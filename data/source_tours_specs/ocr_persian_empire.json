@@ -1,0 +1,479 @@
+{
+  "unitId": "ocr_persian_empire",
+  "preserveExisting": true,
+  "tours": [
+    {
+      "id": "ocr_persia_l1_1_croesus_pyre",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Croesus on the Pyre",
+      "matchSourceIds": [
+        "src_persia_1_1_c"
+      ],
+      "matchImageSubstrings": [
+        "persia_croesus_pyre_louvre"
+      ],
+      "title": "Croesus on the Pyre — Myson’s Attic Red-Figure Amphora (c. 500–490 BC)",
+      "eyebrow": "PRESCRIBED VISUAL & LITERARY TRADITION • VULCI FIND",
+      "image": "/images/ocr_ancient/persia_croesus_pyre_louvre.jpg",
+      "credit": "Attic Red-Figure Amphora by Myson (c. 500–490 BC), Musée du Louvre (G 197) • Photo: Bibi Saint-Pol, Public Domain",
+      "styleSuffix": "speaking with poised classical storytelling clarity and forensic visual precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Enthroned With Libation",
+          "scale": 1.95,
+          "originX": 43,
+          "originY": 28,
+          "text": "Crowned with laurel on an ornate throne, Lydia’s defeated King Croesus grips his royal sceptre and calmly tips a wine offering with his right hand."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stacked Timber Pyre",
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 78,
+          "text": "Beneath his sandalled feet rises a criss-crossed stack of cut logs, painted in Athens barely fifty years after Cyrus captured Sardis around 546 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Torches to the Logs",
+          "scale": 2.0,
+          "originX": 76,
+          "originY": 70,
+          "text": "On the right, his servant Euthymos thrusts burning torches into the wood, preserving a Greek tradition where Croesus chose pious death rather than Persian execution."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l1_3_pasargadae_guardian",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Pasargadae Winged Guardian",
+      "matchSourceIds": [
+        "src_persia_1_3_a"
+      ],
+      "matchImageSubstrings": [
+        "persia_pasargadae_winged_figure"
+      ],
+      "title": "The Four-Winged Guardian at Gate R, Pasargadae (c. 540–530 BC)",
+      "eyebrow": "ARCHAEOLOGICAL MONUMENT • PASARGADAE, FARS",
+      "image": "/images/ocr_ancient/persia_pasargadae_winged_figure.jpg",
+      "credit": "Limestone Four-Winged Guardian Relief, Gate R, Pasargadae (c. 540–530 BC) • UNESCO World Heritage Site, Public Domain",
+      "styleSuffix": "speaking with architectural grandeur and crisp archaeological insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gatehouse Jamb Block",
+          "scale": 1.45,
+          "originX": 52,
+          "originY": 46,
+          "text": "Standing nearly three metres tall on the plain of Pasargadae, this weathered white limestone doorway block guarded the ceremonial entrance to Cyrus’ royal garden capital."
+        },
+        {
+          "id": "b2",
+          "label": "2. Egyptian Triple Crown",
+          "scale": 2.35,
+          "originX": 54,
+          "originY": 24,
+          "text": "Zoom to the top of the carved head: wide horizontal ram’s horns carry a tall Egyptian-style triple crown borrowed from beyond Persia’s borders."
+        },
+        {
+          "id": "b3",
+          "label": "3. Four Wings and Robe",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 47,
+          "text": "Four sweeping Mesopotamian protective wings frame a fringed Elamite robe, showing how Cyrus blended conquered Near Eastern kingdoms into one unmistakable imperial art."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l2_1_phoenician_warship",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Phoenician Warship Relief",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_2_1_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "persia_phoenician_warship_bm"
+      ],
+      "title": "Levantine Oared Warship — How Landlocked Persia Ruled the Sea",
+      "eyebrow": "ARCHAEOLOGICAL CONTEXT RELIEF • LEVANTINE FLEET",
+      "image": "/images/ocr_ancient/persia_phoenician_warship_bm.jpg",
+      "credit": "Carved Gypsum Relief of a Phoenician Warship from Nineveh (BM 124772), British Museum • Photo: World Imaging, CC BY-SA 3.0",
+      "styleSuffix": "speaking with brisk maritime energy and clear tactical focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Banks of Oars",
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 64,
+          "text": "Look along the lower hull of this carved stone slab: two staggered tiers of bearded Levantine oarsmen pull eighteen long sweeps through rippling waves."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shields and Pointed Ram",
+          "scale": 2.05,
+          "originX": 55,
+          "originY": 45,
+          "text": "Above them, five round shields line the raised fighting deck while a sharp pointed ram juts right to smash enemy hulls at ramming speed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sea Power Against Egypt",
+          "scale": 2.1,
+          "originX": 80,
+          "originY": 34,
+          "text": "Ahead in the carved sea a crab grips a fish, recalling how Phoenician and Ionian fleets gave landlocked Cambyses naval mastery over Egypt in 525 BC."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l2_2_udjahorresnet",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Statue of Udjahorresnet",
+      "matchSourceIds": [
+        "src_persia_2_2_c"
+      ],
+      "matchImageSubstrings": [
+        "persia_udjahorresnet_vatican"
+      ],
+      "title": "Shrine-Bearing Statue of Udjahorresnet — Collaborator & Royal Adviser (c. 519 BC)",
+      "eyebrow": "PRESCRIBED ARCHAEOLOGICAL SOURCE • SAIS, EGYPT",
+      "image": "/images/ocr_ancient/persia_udjahorresnet_vatican.jpg",
+      "credit": "Green Basalt Statue of Udjahorresnet (c. 519 BC), Museo Gregoriano Egizio, Vatican Museums (Inv. 22690) • Photo: Gary Todd, CC0",
+      "styleSuffix": "speaking with forensic curator precision and measured analytical authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shrine of Osiris",
+          "scale": 2.15,
+          "originX": 39,
+          "originY": 27,
+          "text": "Carved from dark green basalt at Sais, Egyptian admiral and chief physician Udjahorresnet cradles a small temple shrine housing the god Osiris."
+        },
+        {
+          "id": "b2",
+          "label": "2. Persian Lion Bracelet",
+          "scale": 2.45,
+          "originX": 59,
+          "originY": 34,
+          "text": "Look closely at his left wrist: clasped around an Egyptian priest’s arm sits a Persian bracelet tipped with twin lion heads, marking royal favour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hieroglyphic Defence",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 56,
+          "text": "Incised hieroglyphs across his long robe record how he composed Cambyses’ Pharaonic titles and honoured Neith’s temple, directly challenging Herodotus’ hostile tales of madness."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l2_3_bisitun_relief",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Darius’ Bisitun Relief",
+      "matchSourceIds": [
+        "src_persia_2_3_b"
+      ],
+      "matchImageSubstrings": [
+        "persia_bisitun_relief_darius"
+      ],
+      "title": "Darius I’s Bisitun Rock Relief — Crushing Gaumata & the Nine ‘Liar-Kings’ (c. 520 BC)",
+      "eyebrow": "PRESCRIBED ARCHAEOLOGICAL MONUMENT • MOUNT BISITUN",
+      "image": "/images/ocr_ancient/persia_bisitun_relief_darius.jpg",
+      "credit": "Bisitun (Behistun) Rock Relief of Darius I (c. 520 BC), Kermanshah, Iran • Photo: Patrick C (dynamosquito), CC BY-SA 2.0",
+      "styleSuffix": "speaking with dramatic political tension and sharp epigraphic clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Trampling Gaumata",
+          "scale": 2.1,
+          "originX": 31,
+          "originY": 50,
+          "text": "Cut a hundred metres up an Iranian cliff beside the Babylon highway, bearded Darius plants his left foot squarely upon pinned Gaumata the Magian."
+        },
+        {
+          "id": "b2",
+          "label": "2. Winged Ahuramazda",
+          "scale": 2.25,
+          "originX": 49,
+          "originY": 28,
+          "text": "Darius raises his right hand toward the winged figure of Ahuramazda overhead, claiming Persia’s supreme god personally granted him kingship in 522 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Nine Roped Liar-Kings",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 56,
+          "text": "Ahead stand nine smaller rebel rulers roped neck-to-neck between trilingual cuneiform columns, locking Darius’ disputed coup story into living limestone above every passing caravan."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l3_1_gold_daric",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Darius’ Gold Daric",
+      "matchSourceIds": [
+        "src_persia_3_1_c"
+      ],
+      "matchImageSubstrings": [
+        "persia_gold_daric_coin"
+      ],
+      "title": "The Gold Daric of Darius I — Royal Archer & Imperial Tribute",
+      "eyebrow": "ARCHAEOLOGICAL NUMISMATIC SOURCE • SARDIS MINT",
+      "image": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
+      "credit": "Achaemenid Gold Daric Stater (c. 8.4g, 98% pure gold), Sardis Mint • Classical Numismatic Group, CC BY-SA 3.0",
+      "styleSuffix": "speaking with crisp numismatic precision and engaging authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Five-Pointed Crown",
+          "scale": 2.2,
+          "originX": 47,
+          "originY": 20,
+          "text": "Struck at Sardis from ninety-eight per cent pure gold, this coin weighing just over eight grams crowns the bearded king with a jagged royal tiara."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bow and Royal Spear",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 46,
+          "text": "His left hand grips a curved bow while his right drives a long thrusting spear, broadcasting tireless military reach on every coin in circulation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Kneeling-Running Stance",
+          "scale": 2.0,
+          "originX": 43,
+          "originY": 68,
+          "text": "Dropped onto one knee in the archaic running pose, Darius’ royal archer united tax payments and mercenary wages across twenty satrapies from Lydia to India."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l3_2_hoplite_kylix",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Hoplite vs Persian Kylix",
+      "matchSourceIds": [
+        "src_persia_3_2_c"
+      ],
+      "matchImageSubstrings": [
+        "persia_greek_hoplite_vs_persian_kylix"
+      ],
+      "title": "Greek Hoplite & Persian Warrior — Attic Red-Figure Kylix Tondo (c. 480 BC)",
+      "eyebrow": "ARCHAEOLOGICAL CERAMIC SOURCE • ATHENIAN POTTERY",
+      "image": "/images/ocr_ancient/persia_greek_hoplite_vs_persian_kylix.jpg",
+      "credit": "Attic Red-Figure Kylix by the Triptolemos Painter (c. 480 BC), National Museum of Scotland (A.1887.213) • Public Domain",
+      "styleSuffix": "speaking with vivid visual contrast and sharp source-critical awareness",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pegasus Hoplite Shield",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 48,
+          "text": "Painted inside the circular bowl of an Athenian wine cup, a bronze-crested Greek hoplite lunges left behind a round shield blazoned with winged Pegasus."
+        },
+        {
+          "id": "b2",
+          "label": "2. Patterned Persian Dress",
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 56,
+          "text": "Forced down against the border, the bearded Persian wears a soft peaked cap, spotted sleeves, and zigzag trousers with a bow-case slung low."
+        },
+        {
+          "id": "b3",
+          "label": "3. Clash of Arms and Bias",
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 24,
+          "text": "Overhead their curved blades cross, revealing both the real armour mismatch between heavy hoplites and lighter archers, and triumphant Athenian framing after the Ionian Revolt."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l3_3_corinthian_helmet",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Bronze Corinthian Helmet",
+      "matchSourceIds": [
+        "src_persia_3_3_b"
+      ],
+      "matchImageSubstrings": [
+        "persia_corinthian_bronze_helmet"
+      ],
+      "title": "Hammered Bronze Corinthian Helmet — Armour of the Marathon Phalanx",
+      "eyebrow": "ARCHAEOLOGICAL ARMOUR SOURCE • CLASSICAL GREECE",
+      "image": "/images/ocr_ancient/persia_corinthian_bronze_helmet.jpg",
+      "credit": "Greek Hammered Bronze Corinthian Helmet (5th Century BC), British Museum (GR 1873,0820.258) • Photo: Marie-Lan Nguyen, CC BY 2.5",
+      "styleSuffix": "speaking with grounded battlefield immediacy and tactile craft detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One-Piece Bronze Dome",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 26,
+          "text": "Hammered by hand from a single sheet of bronze weathered dark green, this helmet encased a hoplite’s skull to deflect light arrows at Marathon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nose-Guard and Eye Slits",
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 55,
+          "text": "Raised brow ridges frame narrow almond eye slits and a thick vertical nose-guard, trading side vision and hearing for fierce protection in the press."
+        },
+        {
+          "id": "b3",
+          "label": "3. Flared Cheek Plates",
+          "scale": 2.0,
+          "originX": 34,
+          "originY": 72,
+          "text": "Sweeping cheek-plates and a flared neck rim explain why charging Athenian citizen spears overwhelmed Persian wicker shields once both lines collided on Marathon’s beach."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l4_1_xerxes_relief",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Xerxes Doorway Relief",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_4_1_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "persia_xerxes_relief_persepolis"
+      ],
+      "title": "Xerxes I & Royal Attendants — Doorway Relief at the Hadish Palace, Persepolis",
+      "eyebrow": "ARCHAEOLOGICAL PALACE RELIEF • PERSEPOLIS",
+      "image": "/images/ocr_ancient/persia_xerxes_relief_persepolis.jpg",
+      "credit": "Limestone Doorway Relief from the Palace of Xerxes (Hadish), Persepolis, Iran • UNESCO World Heritage Site, CC BY-SA 3.0",
+      "styleSuffix": "speaking with regal ceremonial poise and observant historical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tower-Scale Great King",
+          "scale": 2.0,
+          "originX": 62,
+          "originY": 44,
+          "text": "Carved onto a tall limestone doorway jamb in his Persepolis palace, Xerxes strides right in a flat royal crown, sculpted far taller than ordinary men."
+        },
+        {
+          "id": "b2",
+          "label": "2. Royal Sun-Parasol",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 22,
+          "text": "Behind him, two smaller bearded attendants hold a fringed fly-whisk and a wide royal parasol overhead to shade the Great King’s sacred majesty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pleated Court Robes",
+          "scale": 1.95,
+          "originX": 60,
+          "originY": 68,
+          "text": "Deeply cut robe pleats project calm dynastic authority after Xerxes succeeded Darius in 486 BC, preparing Persia’s vast multi-ethnic army to march west."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l4_2_thermopylae_weapons",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Thermopylae Arrowheads",
+      "matchSourceIds": [
+        "src_persia_4_2_b"
+      ],
+      "matchImageSubstrings": [
+        "persia_thermopylae_arrowheads"
+      ],
+      "title": "Excavated Arrowheads & Spearheads from Kolonos Hill, Thermopylae (480 BC)",
+      "eyebrow": "ARCHAEOLOGICAL BATTLEFIELD FINDS • THERMOPYLAE",
+      "image": "/images/ocr_ancient/persia_thermopylae_arrowheads.jpg",
+      "credit": "Bronze & Iron Arrowheads and Spearheads from Kolonos Hill, Thermopylae (480 BC), National Archaeological Museum, Athens • Photo: Therese Clutario, CC BY-SA 2.0",
+      "styleSuffix": "speaking with solemn battlefield gravitas and forensic archaeological clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Storm of Bronze Points",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 16,
+          "text": "Across the top fan dozens of socketed three-bladed bronze arrowheads excavated directly from Kolonos Hill, where Leonidas’ surrounded rearguard made its final stand in 480 BC."
+        },
+        {
+          "id": "b2",
+          "label": "2. Leaf Hoplite Spearheads",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 49,
+          "text": "At the centre lie heavy bronze and rusted iron spearheads, the thrusting blades Greek hoplites drove into Persian ranks before their ash shafts snapped."
+        },
+        {
+          "id": "b3",
+          "label": "3. Volleys From All Sides",
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 56,
+          "text": "To the right cluster tanged iron points from massed Persian volleys, offering hard archaeological proof behind Dienekes’ famous remark that arrows would hide the sun."
+        }
+      ]
+    },
+    {
+      "id": "ocr_persia_l4_3_lenormant_trireme",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Lenormant Trireme Relief",
+      "matchSourceIds": [
+        "src_persia_4_3_a"
+      ],
+      "matchImageSubstrings": [
+        "persia_lenormant_trireme_relief"
+      ],
+      "title": "The Athenian Lenormant Trireme Relief — Oar-Power at Salamis (c. 410 BC)",
+      "eyebrow": "ARCHAEOLOGICAL MARBLE RELIEF • ATHENIAN ACROPOLIS",
+      "image": "/images/ocr_ancient/persia_lenormant_trireme_relief.jpg",
+      "credit": "Lenormant Pentelic Marble Trireme Relief (c. 410 BC), Acropolis Museum, Athens (Inv. 1339) • Photo: Marsyas, CC BY-SA 2.5",
+      "styleSuffix": "speaking with rhythmic naval energy and sharp classical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Synchronised Upper Rowers",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 38,
+          "text": "Carved in Pentelic marble on the Athenian Acropolis, nine bare-chested upper rowers lean back together, shoulders taut as they haul their sweeps in rhythm."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Staggered Oar Banks",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 55,
+          "text": "Beneath the timber rail, three angled rows of oar-shafts slice downward, showing clearly how an Athenian trireme packed one hundred and seventy rowers aboard."
+        },
+        {
+          "id": "b3",
+          "label": "3. Victory in the Straits",
+          "scale": 2.1,
+          "originX": 80,
+          "originY": 25,
+          "text": "Above on the deck reclines an officer timing their stroke, explaining how nimble Greek squadrons outmanoeuvred Xerxes’ crowded ships inside Salamis’ narrow straits."
+        }
+      ]
+    }
+  ]
+}

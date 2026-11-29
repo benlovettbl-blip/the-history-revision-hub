@@ -1,0 +1,617 @@
+{
+  "unitId": "ks2_stone_to_iron_age",
+  "tours": [
+    {
+      "id": "stone_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_lesson_1_banner"
+      ],
+      "title": "Ice Age Woolly Mammoth on the Frozen Steppe (c. 800,000–10,000 BC)",
+      "eyebrow": "LESSON SCENE SETTER • ICE AGE BRITAIN",
+      "image": "/units/ks2_stone_to_iron_age/assets/woolly_mammoth_reconstruction.jpg",
+      "credit": "Tracy O, Life-size woolly mammoth reconstruction • Royal BC Museum / Wikimedia Commons (CC BY-SA 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Curved Ivory Tusks",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 36,
+          "text": "Imagine meeting a giant woolly mammoth in Ice Age Britain! Those long curved tusks swept snow off winter grass."
+        },
+        {
+          "id": "b2",
+          "label": "2. Built for Freezing Winds",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 58,
+          "text": "Its shaggy brown coat and tiny ears locked in body heat during freezing storms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Walking Across Doggerland",
+          "scale": 1.85,
+          "originX": 22,
+          "originY": 76,
+          "text": "Back then, grassy Doggerland joined Britain to Europe. How did small Stone Age bands survive beside beasts this big?"
+        }
+      ]
+    },
+    {
+      "id": "stone_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Antler Clue",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_lesson_1_cameo"
+      ],
+      "title": "Carved Red-Deer Antler Headdress from Star Carr (c. 9000 BC)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • STAR CARR, YORKSHIRE, C. 9000 BC",
+      "image": "/units/ks2_stone_to_iron_age/assets/star_carr_antler_headdress.jpg",
+      "credit": "Ethan Doyle White, Mesolithic carved red-deer antler headdress from Star Carr, North Yorkshire (c. 9000 BC) • British Museum / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Real Red-Deer Antlers",
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 38,
+          "text": "Eleven thousand years ago in Yorkshire, a Stone Age maker shaped this real red-deer skull and antlers into headgear!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Two Neat Strap Holes",
+          "scale": 2.35,
+          "originX": 54,
+          "originY": 67,
+          "text": "Zoom in on those two round holes near the bottom. Leather cords tied through them held the mask steady."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hunter Disguise or Ritual?",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 48,
+          "text": "The inside was scraped smooth to make it lighter. Was it a stalking disguise, or a special campfire costume?"
+        }
+      ]
+    },
+    {
+      "id": "stone_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_l1_src_a"
+      ],
+      "matchImageSubstrings": [
+        "palaeolithic_flint_handaxe.jpg"
+      ],
+      "title": "Tear-Drop Chipped Flint Handaxe (Old Stone Age, c. 400,000 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • OLD STONE AGE MULTI-TOOL",
+      "image": "/units/ks2_stone_to_iron_age/assets/palaeolithic_flint_handaxe.jpg",
+      "credit": "Sussex Archaeological Society / Laura Burnett, Palaeolithic flint handaxe (FindID 277003, c. 500,000–300,000 BC) • Portable Antiquities Scheme / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Chipped Flake Scars",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 34,
+          "text": "Spot the ripples across this grey flint! Four hundred thousand years ago, a toolmaker struck off sharp flakes using a hammerstone."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rounded Grip for the Palm",
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 78,
+          "text": "There was no wooden handle at all. That rounded base fitted neatly inside a hunter’s palm for slicing meat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Thin Sharp Side Profile",
+          "scale": 2.2,
+          "originX": 84,
+          "originY": 22,
+          "text": "Check the white side-view shape on the right! Both edges were chipped thin like a Stone Age multi-tool."
+        }
+      ]
+    },
+    {
+      "id": "stone_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_lesson_2_banner"
+      ],
+      "title": "Inside Neolithic House 7 at Skara Brae, Orkney (c. 3100 BC)",
+      "eyebrow": "LESSON SCENE SETTER • SKARA BRAE, ORKNEY, SCOTLAND",
+      "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_dresser_hero.jpg",
+      "credit": "S Marshall, Neolithic stone dresser and central hearth in House 7 at Skara Brae, Orkney • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Buried Under Stormy Dunes",
+          "scale": 1.85,
+          "originX": 35,
+          "originY": 16,
+          "text": "See the blue sea right behind this Orkney mound? In 1850, a wild storm uncovered this five-thousand-year-old village under sand!"
+        },
+        {
+          "id": "b2",
+          "label": "2. The Famous Stone Dresser",
+          "scale": 2.2,
+          "originX": 48,
+          "originY": 44,
+          "text": "Windy Orkney had almost no tall trees. Instead, farming families stacked flat beach stones into two neat shelves!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Cosy Central Fireplace",
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 80,
+          "text": "In the middle sits the square stone fireplace. How did growing crops let Stone Age families settle down?"
+        }
+      ]
+    },
+    {
+      "id": "stone_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_l2_src_c"
+      ],
+      "matchImageSubstrings": [
+        "neolithic_flint_sickle_blade.jpg"
+      ],
+      "title": "Curved Neolithic Flint Sickle Blade for Harvesting Grain (c. 3000 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • FIRST FARMERS’ HARVEST BLADE",
+      "image": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
+      "credit": "Isle of Wight Council / Frank Basford, Late Neolithic flint sickle blade (FindID 142070) • Portable Antiquities Scheme / Wikimedia Commons (CC BY-SA 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Curved Inner Cutting Edge",
+          "scale": 2.15,
+          "originX": 33,
+          "originY": 52,
+          "text": "Look at the curved inside edge of this grey flint blade. Farmers hooked ripe wheat stalks and sliced them clean!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Razor-Thin Middle View",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 48,
+          "text": "Check the thin sideways view in the middle. Tiny chipped teeth worked like a saw on tough straw."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rough Back for Glue",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 38,
+          "text": "On the right view, rough pale stone crust stayed along the back. Sticky tree resin glued it into wood!"
+        }
+      ]
+    },
+    {
+      "id": "stone_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_lesson_3_banner"
+      ],
+      "title": "Giant Sarsen Trilithons at Stonehenge, Wiltshire (c. 2500 BC)",
+      "eyebrow": "LESSON SCENE SETTER • SALISBURY PLAIN, WILTSHIRE",
+      "image": "/units/ks2_stone_to_iron_age/assets/stonehenge_sarsen_trilithons.jpg",
+      "credit": "Diego Delso, Sarsen sandstone trilithons at Stonehenge, Wiltshire • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Spot the Tiny Person!",
+          "scale": 2.35,
+          "originX": 6,
+          "originY": 58,
+          "text": "Spot the tiny walker on the far left! Each giant sandstone upright weighs as much as four double-decker buses."
+        },
+        {
+          "id": "b2",
+          "label": "2. Locked Like Giant Lego",
+          "scale": 2.25,
+          "originX": 59,
+          "originY": 38,
+          "text": "Look at the flat top stones balanced high overhead. Builders carved bumps and sockets so they locked like Lego!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Built to Catch the Sun",
+          "scale": 2.15,
+          "originX": 72,
+          "originY": 34,
+          "text": "Why did communities haul Welsh bluestones and huge boulders here without wheels? Let’s unlock the secrets of Stonehenge!"
+        }
+      ]
+    },
+    {
+      "id": "stone_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_l3_src_a"
+      ],
+      "matchImageSubstrings": [
+        "stonehenge_aerial_henge_ditch_1928.jpg"
+      ],
+      "title": "1928 Royal Air Force Aeroplane Photograph of Stonehenge’s Circular Henge",
+      "eyebrow": "OBJECT DETECTIVE CLUE • SALISBURY PLAIN FROM THE AIR, 1928",
+      "image": "/units/ks2_stone_to_iron_age/assets/stonehenge_aerial_henge_ditch_1928.jpg",
+      "credit": "Royal Air Force aerial photograph of Stonehenge and circular earthwork henge (12 July 1928) • Historic England / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Wide Chalk Ditch",
+          "scale": 2.25,
+          "originX": 43,
+          "originY": 57,
+          "text": "From the sky, see the wide outer circle and white pit markers! Workers dug that chalk ditch using deer-antler picks."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Lone Heel Stone",
+          "scale": 2.4,
+          "originX": 60,
+          "originY": 71,
+          "text": "Beside the tiny 1920s cars stands the lone Heel Stone. Midsummer sunrise shines straight past it into the circle!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Pilot’s Note at One Thousand Feet",
+          "scale": 2.4,
+          "originX": 90,
+          "originY": 10,
+          "text": "Read the pilot’s 1928 note in the top corner. Aeroplane photos spot ancient earthworks you could miss on foot!"
+        }
+      ]
+    },
+    {
+      "id": "stone_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_lesson_4_banner"
+      ],
+      "title": "Bronze Age Round Barrow Burial Mounds Near Stonehenge (Wiltshire)",
+      "eyebrow": "LESSON SCENE SETTER • NEW KING BARROWS, WILTSHIRE",
+      "image": "/images/upgraded/ks2-world/stone_l4_banner_king_barrows.jpg",
+      "credit": "Simon Burchell, Bronze Age round barrow burial mounds (New King Barrows) near Stonehenge, Wiltshire • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Grassy Mystery Mound",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 60,
+          "text": "This looks like a gentle grassy bump in Wiltshire, yet people heaped up this Bronze Age burial mound by hand!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Built on the Skyline",
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 52,
+          "text": "Four thousand years ago, white chalk gleamed on its sides so travellers spotted leaders’ graves from miles away."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secrets Beneath the Turf",
+          "scale": 1.95,
+          "originX": 32,
+          "originY": 72,
+          "text": "Under round barrows lay Beaker pots, bronze daggers, and bright gold! How did metalworking change life in Britain?"
+        }
+      ]
+    },
+    {
+      "id": "stone_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Gold Cape Clue",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_lesson_4_cameo"
+      ],
+      "title": "The Mold Bronze Age Hammered Gold Cape (c. 1900–1600 BC)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MOLD, NORTH WALES, C. 1900–1600 BC",
+      "image": "/units/ks2_stone_to_iron_age/assets/mold_bronze_age_gold_cape.jpg",
+      "credit": "BabelStone, The Mold Bronze Age sheet-gold cape from Flintshire, North Wales (c. 1900–1600 BC) • British Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Beaten From One Gold Ingot",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 22,
+          "text": "Found by quarrymen in North Wales in 1833, this whole shining cape was hammered from one single lump of gold!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Rows of Glowing Beads",
+          "scale": 2.25,
+          "originX": 32,
+          "originY": 52,
+          "text": "Hundreds of tiny raised bumps and ribs copy strings of glowing beads catching warm firelight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stitch Holes Along the Hem",
+          "scale": 2.35,
+          "originX": 48,
+          "originY": 90,
+          "text": "Spot the neat pin-sized holes along the bottom edge! Those stitched the thin gold onto a leather lining."
+        }
+      ]
+    },
+    {
+      "id": "stone_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_l4_src_a"
+      ],
+      "matchImageSubstrings": [
+        "bell_beaker_pottery_vessels.jpg"
+      ],
+      "title": "Decorated Bronze Age Clay Pots, Hafted Axe & Bronze Blades",
+      "eyebrow": "OBJECT DETECTIVE CLUE • BEAKER POTS AND BRONZE METAL",
+      "image": "/units/ks2_stone_to_iron_age/assets/bell_beaker_pottery_vessels.jpg",
+      "credit": "Rept0n1x, Bronze Age Beaker pottery and metalwork collection • Worcester City Art Gallery & Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stamped Clay Pots",
+          "scale": 2.15,
+          "originX": 45,
+          "originY": 25,
+          "text": "Look at the tiny dots and cord lines pressed into wet clay around that top pot before firing!"
+        },
+        {
+          "id": "b2",
+          "label": "2. The Bell-Shaped Beaker",
+          "scale": 2.25,
+          "originX": 43,
+          "originY": 58,
+          "text": "Below sits a reddish Beaker cup shaped like an upside-down bell. Travellers brought this famous style from Europe."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cast Bronze River Sword",
+          "scale": 2.1,
+          "originX": 44,
+          "originY": 80,
+          "text": "Along the front lies a leaf-shaped bronze sword from the River Severn. Mixing copper with tin created tough metal!"
+        }
+      ]
+    },
+    {
+      "id": "stone_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_lesson_5_banner"
+      ],
+      "title": "Reconstructed Bronze Age Roundhouse at Flag Fen (Cambridgeshire)",
+      "eyebrow": "LESSON SCENE SETTER • CAMBRIDGESHIRE FENLANDS, C. 900 BC",
+      "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_age_roundhouse.jpg",
+      "credit": "Viv Hamilton, Reconstructed Bronze Age roundhouse at Flag Fen near Peterborough, Cambridgeshire • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Thick Turf and Thatch Roof",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 32,
+          "text": "Step back three thousand years to watery Cambridgeshire! Grassy turf and thatch blanket this low cone roof against rain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Woven Hazel Door Screen",
+          "scale": 2.2,
+          "originX": 58,
+          "originY": 58,
+          "text": "Peek past that woven hazel door screen. Inside, smoky hearth fires kept the timber roof dry and cosy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stacked Logs for the Fire",
+          "scale": 2.2,
+          "originX": 82,
+          "originY": 62,
+          "text": "Under the eaves sits firewood chopped with bronze axes. Nearby at Must Farm, deep river mud preserved whole homes!"
+        }
+      ]
+    },
+    {
+      "id": "stone_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_l5_src_a"
+      ],
+      "matchImageSubstrings": [
+        "flag_fen_bronze_axes_spearhead.jpg"
+      ],
+      "title": "Cast Bronze Axes and Socketed Spearhead from the Flag Fen Basin",
+      "eyebrow": "OBJECT DETECTIVE CLUE • FENLAND BRONZE TOOLMAKERS",
+      "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
+      "credit": "Cmglee, Bronze Age axes and socketed spearhead from the Flag Fen Basin • Peterborough Museum / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Early Ridged Bronze Blades",
+          "scale": 2.2,
+          "originX": 38,
+          "originY": 20,
+          "text": "Look at that dark fan-shaped bronze axe near the top! Smiths poured glowing liquid metal into stone moulds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hollow Spearhead with Pin-Hole",
+          "scale": 2.4,
+          "originX": 63,
+          "originY": 20,
+          "text": "Zoom in on the pointed bronze spearhead beside it. A tiny peg hole locked a wooden shaft inside!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Clever Side Loop on the Axe",
+          "scale": 2.3,
+          "originX": 86,
+          "originY": 26,
+          "text": "On the right axe, spot the small side loop! Leather cord tied there stopped the blade flying off mid-chop."
+        }
+      ]
+    },
+    {
+      "id": "stone_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_lesson_6_banner"
+      ],
+      "title": "Reconstructed Iron Age Roundhouse Village at Butser Ancient Farm",
+      "eyebrow": "LESSON SCENE SETTER • CELTIC ROUNDHOUSE VILLAGE",
+      "image": "/units/ks2_stone_to_iron_age/assets/butser_iron_age_roundhouse_village.jpg",
+      "credit": "Reconstructed Iron Age roundhouses and wattle enclosures at Butser Ancient Farm, Hampshire • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Through the Timber Gateway",
+          "scale": 2.15,
+          "originX": 47,
+          "originY": 42,
+          "text": "Walk beneath this heavy timber gateway topped with a horned skull! Ahead stands a busy Iron Age village."
+        },
+        {
+          "id": "b2",
+          "label": "2. Woven Hazel Sheep Pens",
+          "scale": 2.1,
+          "originX": 76,
+          "originY": 65,
+          "text": "Along the path run fences woven from bendy hazel rods. Spot the woolly sheep resting safely behind them!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Giant Cone-Shaped Roofs",
+          "scale": 2.05,
+          "originX": 85,
+          "originY": 40,
+          "text": "Steep thatched roundhouses sheltered whole families inside. Why did Iron Age tribes ring hilltops with giant earth ramparts?"
+        }
+      ]
+    },
+    {
+      "id": "stone_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Helmet Clue",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_lesson_6_cameo"
+      ],
+      "title": "The Waterloo Bridge Ceremonial Bronze Horned Helmet (c. 150–50 BC)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • RIVER THAMES, LONDON, C. 150–50 BC",
+      "image": "/units/ks2_stone_to_iron_age/assets/waterloo_bridge_horned_helmet.jpg",
+      "credit": "WordRidden, Iron Age sheet-bronze horned helmet dredged from the River Thames at Waterloo Bridge (c. 150–50 BC) • British Museum / Wikimedia Commons (CC BY 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Riveted Sheet-Bronze Horns",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 28,
+          "text": "Pulled from River Thames mud in 1868, this unique Celtic helmet sprouts two bronze horns joined with neat rivets!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Swirling Curves and Red Glass",
+          "scale": 2.25,
+          "originX": 44,
+          "originY": 52,
+          "text": "Zoom in on the swirling Celtic curves and scored round studs. Those discs once held bright red glass!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Too Thin for Sword Blows",
+          "scale": 2.2,
+          "originX": 35,
+          "originY": 75,
+          "text": "See how wafer-thin the bronze rim is! Too delicate for battle, it likely shone as a sacred river gift."
+        }
+      ]
+    },
+    {
+      "id": "stone_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_stone_to_iron_age_l6_src_c"
+      ],
+      "matchImageSubstrings": [
+        "snettisham_twisted_gold_torc.jpg"
+      ],
+      "title": "The Snettisham Great Torc — Twisted Gold Neck Ring (c. 100 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • SNETTISHAM, NORFOLK, C. 100 BC",
+      "image": "/units/ks2_stone_to_iron_age/assets/snettisham_twisted_gold_torc.jpg",
+      "credit": "Paul Hudson, The Snettisham Great Torc found in Norfolk (c. 100 BC) • British Museum / Wikimedia Commons (CC BY 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sixty-Four Twisted Gold Wires",
+          "scale": 2.25,
+          "originX": 29,
+          "originY": 62,
+          "text": "Ploughed up in Norfolk in 1950, this heavy neck ring weighs over a kilogram! Sixty-four gold wires twist into eight ropes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hollow Doughnut Ends",
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 64,
+          "text": "Both ends slot into hollow gold rings like plump doughnuts. Springy metal let a Celtic leader slip it on."
+        },
+        {
+          "id": "b3",
+          "label": "3. Microscopic Celtic Swirls",
+          "scale": 2.35,
+          "originX": 68,
+          "originY": 60,
+          "text": "Check the tiny basket-weave lines and raised curls on the right end! Iron Age goldsmiths were true master artists."
+        }
+      ]
+    }
+  ]
+}

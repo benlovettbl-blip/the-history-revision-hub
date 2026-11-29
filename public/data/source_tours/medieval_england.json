@@ -1,0 +1,700 @@
+{
+  "unitId": "medieval_england",
+  "version": 1,
+  "tours": {
+    "bayeux_scene50_intro": {
+      "mode": "banner_intro",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchImageSubstrings": [
+        "med_l1_banner_bayeux_scene50.jpg"
+      ],
+      "title": "Dawn Before Hastings — Bayeux Tapestry Scene 50",
+      "eyebrow": "LESSON SCENE SETTER • OCTOBER 1066",
+      "image": "/images/upgraded/ks3-early/med_l1_banner_bayeux_scene50.jpg",
+      "audio": "/audio/source_tours/bayeux_scene50_intro.mp3",
+      "credit": "Musée de la Tapisserie de Bayeux • Scene 50: Scout Reporting Duke William’s Army to King Harold (Public Domain)",
+      "durationSec": 40.2,
+      "beats": [
+        {
+          "id": "lookout",
+          "label": "1. The Lookout",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 45,
+          "subtitle": "October 1066. On the left of this linen embroidery, an Anglo-Saxon lookout shields his eyes, scanning a misty Sussex ridge."
+        },
+        {
+          "id": "armour",
+          "label": "2. The Armour Clue",
+          "startSec": 10,
+          "scale": 2,
+          "originX": 47,
+          "originY": 48,
+          "subtitle": "Notice a surprising detail: these English scouts wear the exact same chainmail and kite shields as Norman knights — elite Anglo-Saxon warriors were just as heavily armoured."
+        },
+        {
+          "id": "harold",
+          "label": "3. King Harold Warned",
+          "startSec": 23.4,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 50,
+          "subtitle": "They rush to warn King Harold on horseback, who rode to battle before dismounting to fight. Duke William’s army has arrived — and by sunset, only one man will hold the crown."
+        }
+      ],
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_1_banner"
+      ]
+    },
+    "med_l2_white_tower_banner": {
+      "mode": "banner_intro",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchImageSubstrings": [
+        "med_l2_banner_white_tower_thames.jpg"
+      ],
+      "title": "The White Tower — William’s Stone Billboard",
+      "eyebrow": "LESSON SCENE SETTER • LONDON, c. 1078",
+      "image": "/images/upgraded/ks3-early/med_l2_banner_white_tower_thames.jpg",
+      "audio": "/audio/source_tours/med_l2_white_tower_banner.mp3",
+      "credit": "The White Tower, Tower of London • Begun by William the Conqueror c. 1078 (CC BY-SA)",
+      "durationSec": 35.7,
+      "beats": [
+        {
+          "id": "tower",
+          "label": "1. Rising Over London",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Towering above the River Thames stands the White Tower — the giant stone keep William the Conqueror built to cow rebellious Londoners into obedience."
+        },
+        {
+          "id": "caen_stone",
+          "label": "2. Why \"White\"?",
+          "startSec": 11.6,
+          "scale": 2,
+          "originX": 55,
+          "originY": 45,
+          "subtitle": "Its pale limestone was shipped across the Channel from Normandy, and medieval kings coated it in dazzling white lime-plaster so it gleamed for miles — a terrifying Norman billboard."
+        },
+        {
+          "id": "gate",
+          "label": "3. Built to Last",
+          "startSec": 25.7,
+          "scale": 1.85,
+          "originX": 30,
+          "originY": 78,
+          "subtitle": "In a city of wooden huts, this 27-metre stone fortress sent one chilling message: the Normans were never leaving."
+        }
+      ],
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_2_banner"
+      ]
+    },
+    "med_l2_william_brothers_cameo": {
+      "mode": "cameo_intro",
+      "ctaLabel": "William & His Half-Brothers (0:31)",
+      "matchImageSubstrings": [
+        "med7_l2_cameo_william_conqueror_bayeux.jpg"
+      ],
+      "title": "William & His Half-Brothers — Bayeux Scene 44",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • c. 1070s",
+      "image": "/images/ks3_med7/med7_l2_cameo_william_conqueror_bayeux.jpg",
+      "audio": "/audio/source_tours/med_l2_william_brothers_cameo.mp3",
+      "credit": "Musée de la Tapisserie de Bayeux • Scene 44: William, Bishop Odo & Robert of Mortain (Public Domain)",
+      "durationSec": 31.5,
+      "beats": [
+        {
+          "id": "trio",
+          "label": "1. Three Half-Brothers",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Seated beneath this roof are the three most powerful men in Norman England — all half-brothers born to the same mother, Herleva."
+        },
+        {
+          "id": "william",
+          "label": "2. William’s Sword",
+          "startSec": 8.9,
+          "scale": 2,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "In the centre sits William with his upright sword of command, flanked on the right by Count Robert, hand resting ready on his hilt."
+        },
+        {
+          "id": "odo",
+          "label": "3. Bishop Odo’s Secret",
+          "startSec": 18.6,
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 52,
+          "subtitle": "And look on the left at Bishop Odo, speaking calmly into William’s ear. Because Odo paid for this very embroidery, he made sure history remembered him right beside the Conqueror."
+        }
+      ],
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_2_cameo"
+      ]
+    },
+    "med_l3_canterbury_cloisters_banner": {
+      "mode": "banner_intro",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchImageSubstrings": [
+        "med_l3_banner_canterbury_cathedral.jpg"
+      ],
+      "title": "The Cloisters of Canterbury Cathedral",
+      "eyebrow": "LESSON SCENE SETTER • 29 DECEMBER 1170",
+      "image": "/images/upgraded/ks3-early/med_l3_banner_canterbury_cathedral.jpg",
+      "audio": "/audio/source_tours/med_l3_canterbury_cloisters_banner.mp3",
+      "credit": "Great Cloister, Canterbury Cathedral • Site of Archbishop Thomas Becket’s final walk (CC BY-SA)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "cloister",
+          "label": "1. Dusk in December",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step into the cold stone cloisters of Canterbury Cathedral on a freezing December afternoon in 1170, as evening shadows lengthen across the courtyard."
+        },
+        {
+          "id": "walkway",
+          "label": "2. The Knights’ Approach",
+          "startSec": 12.2,
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 62,
+          "subtitle": "Down these very walkways strode four royal knights in chainmail, swords drawn, hunting down Archbishop Thomas Becket."
+        },
+        {
+          "id": "doors",
+          "label": "3. Unlock the Doors",
+          "startSec": 21.3,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Terrified monks bolted the cathedral doors — until Becket ordered them unlocked, insisting a church is not a fortress. Minutes later, royal blood stained the stone."
+        }
+      ],
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_3_banner"
+      ]
+    },
+    "med_l3_becket_glass_cameo": {
+      "mode": "cameo_intro",
+      "ctaLabel": "Becket in Stained Glass (0:38)",
+      "matchImageSubstrings": [
+        "med7_l3_cameo_thomas_becket_stained_glass.jpg"
+      ],
+      "title": "Archbishop Thomas Becket in 13th-Century Glass",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • c. 1200s",
+      "image": "/images/ks3_med7/med7_l3_cameo_thomas_becket_stained_glass.jpg",
+      "audio": "/audio/source_tours/med_l3_becket_glass_cameo.mp3",
+      "credit": "13th-Century Stained-Glass Roundel of St Thomas Becket, Canterbury Cathedral (Public Domain)",
+      "durationSec": 38.4,
+      "beats": [
+        {
+          "id": "glass",
+          "label": "1. Glowing Glass",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "This glowing portrait of Thomas Becket was pieced together from coloured glass and lead strips within living memory of his murder."
+        },
+        {
+          "id": "halo",
+          "label": "2. The Crimson Halo",
+          "startSec": 9.9,
+          "scale": 2,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Look at the deep crimson ring behind his white mitre — medieval glaziers chose blood-red glass to mark him instantly as a murdered saint."
+        },
+        {
+          "id": "pallium",
+          "label": "3. The Pope’s Band",
+          "startSec": 21.2,
+          "scale": 2,
+          "originX": 50,
+          "originY": 74,
+          "subtitle": "And notice the white wool band crossed over his green robes: the pallium, woven in Rome and sent directly by the Pope — a quiet reminder that Becket answered to Rome, not the English King."
+        }
+      ],
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_3_cameo"
+      ]
+    },
+    "med_l4_runnymede_banner": {
+      "mode": "banner_intro",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchImageSubstrings": [
+        "med_l4_banner_runnymede_magna_carta_island.jpg"
+      ],
+      "title": "Runnymede & Magna Carta Island",
+      "eyebrow": "LESSON SCENE SETTER • JUNE 1215",
+      "image": "/images/upgraded/ks3-early/med_l4_banner_runnymede_magna_carta_island.jpg",
+      "audio": "/audio/source_tours/med_l4_runnymede_banner.mp3",
+      "credit": "Magna Charta Island, Runnymede • Painted postcard by H. B. Wimbush, early 20th century (Public Domain)",
+      "durationSec": 40,
+      "beats": [
+        {
+          "id": "river",
+          "label": "1. A Peaceful Meadow",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "This Edwardian postcard shows sunny rowboats drifting past Magna Carta Island on the River Thames — a calm, leafy stretch of water."
+        },
+        {
+          "id": "marsh",
+          "label": "2. Why a Boggy Marsh?",
+          "startSec": 10.5,
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 66,
+          "subtitle": "Yet in June 1215, King John and his rebel barons chose this exact wet meadow for a razor-sharp military reason: soft, marshy ground made a surprise cavalry charge impossible."
+        },
+        {
+          "id": "standoff",
+          "label": "3. Zero Trust",
+          "startSec": 24.4,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 36,
+          "subtitle": "Neither side trusted the other not to ambush them. Here, out in the open mud, the barons forced an English king to accept that even he was not above the law."
+        }
+      ],
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_4_banner"
+      ]
+    },
+    "med_l4_king_john_cameo": {
+      "mode": "cameo_intro",
+      "ctaLabel": "How We Know John’s Face (0:36)",
+      "matchImageSubstrings": [
+        "med7_l4_cameo_king_john_portrait.jpg"
+      ],
+      "title": "King John — Reconstructed from Stone",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • 1199–1216",
+      "image": "/images/ks3_med7/med7_l4_cameo_king_john_portrait.jpg",
+      "audio": "/audio/source_tours/med_l4_king_john_cameo.mp3",
+      "credit": "19th-Century Engraving of King John, modelled on his 1230s limestone tomb effigy at Worcester Cathedral (Public Domain)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "portrait",
+          "label": "1. Not Drawn From Life",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Stare at King John’s guarded expression — and here is the catch: not a single painted portrait of King John survives from his own lifetime."
+        },
+        {
+          "id": "crown",
+          "label": "2. Copied From a Tomb",
+          "startSec": 11.7,
+          "scale": 2,
+          "originX": 50,
+          "originY": 28,
+          "subtitle": "This 19th-century engraving was copied directly from the carved limestone effigy laid over John’s tomb in Worcester Cathedral in the 1230s."
+        },
+        {
+          "id": "legacy",
+          "label": "3. A King Remembered",
+          "startSec": 21.6,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Even his face had to be pieced together from cold stone — leaving historians to argue whether John was truly a monster, or a king dealt an impossible hand."
+        }
+      ],
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_4_cameo"
+      ]
+    },
+    "med_l5_danse_macabre_banner": {
+      "mode": "banner_intro",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchImageSubstrings": [
+        "med_l5_banner_danse_macabre.jpg"
+      ],
+      "title": "The Danse Macabre — Medieval Wall Fresco",
+      "eyebrow": "LESSON SCENE SETTER • AFTER THE BLACK DEATH",
+      "image": "/images/upgraded/ks3-early/med_l5_banner_danse_macabre.jpg",
+      "audio": "/audio/source_tours/med_l5_danse_macabre_banner.mp3",
+      "credit": "Medieval Danse Macabre (Dance of Death) Wall Fresco on Lime Plaster (Public Domain)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "fresco",
+          "label": "1. Painted on Plaster",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Painted straight onto wet lime plaster inside a medieval church, this haunting wall fresco shows grinning skeletons leading the living in a Dance of Death."
+        },
+        {
+          "id": "poor",
+          "label": "2. Cradle & Crutches",
+          "startSec": 11.1,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 54,
+          "subtitle": "On the left, death takes the hand of a helpless infant and a beggar leaning on wooden crutches."
+        },
+        {
+          "id": "rich",
+          "label": "3. Velvet Offers No Escape",
+          "startSec": 19.1,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 48,
+          "subtitle": "Yet beside them marches a wealthy merchant in bright red velvet. After the Black Death killed over a third of Europe, ordinary peasants drew a radical lesson: if death treated rich and poor as equals, why shouldn’t the living?"
+        }
+      ],
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_5_banner"
+      ]
+    },
+    "med_l5_richard_ii_cameo": {
+      "mode": "cameo_intro",
+      "ctaLabel": "The Boy King in Gold Leaf (0:37)",
+      "matchImageSubstrings": [
+        "med7_l5_cameo_king_richard_ii_westminster_portrait.jpg"
+      ],
+      "title": "King Richard II — The Westminster Portrait",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • c. 1390s",
+      "image": "/images/ks3_med7/med7_l5_cameo_king_richard_ii_westminster_portrait.jpg",
+      "audio": "/audio/source_tours/med_l5_richard_ii_cameo.mp3",
+      "credit": "The Westminster Portrait of King Richard II, oak panel with hammered gold leaf, c. 1390s (Public Domain)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "oldest",
+          "label": "1. Oldest Royal Portrait",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Painted on six joined oak planks backed with real hammered gold leaf, this is the oldest surviving life-size portrait of any English monarch."
+        },
+        {
+          "id": "regalia",
+          "label": "2. Gold & Ermine",
+          "startSec": 11.1,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Every inch screams sacred majesty — white ermine fur, golden orb and sceptre, and tiny crowned letter R monograms woven across his robes."
+        },
+        {
+          "id": "age14",
+          "label": "3. Only Fourteen Years Old",
+          "startSec": 22.2,
+          "scale": 2,
+          "originX": 50,
+          "originY": 30,
+          "subtitle": "Yet when tens of thousands of furious peasants marched on London in 1381, this grand enthroned king was only fourteen years old — riding out to face the rebels himself."
+        }
+      ],
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_5_cameo"
+      ]
+    },
+    "bayeux_scene30_coronation": {
+      "mode": "cameo_intro",
+      "ctaLabel": "Harold’s Coronation (0:37)",
+      "matchImageSubstrings": [
+        "med7_l1_cameo_harold_coronation_bayeux.jpg"
+      ],
+      "title": "King Harold’s Coronation — Bayeux Tapestry Scene 30",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • 6 JANUARY 1066",
+      "image": "/images/ks3_med7/med7_l1_cameo_harold_coronation_bayeux.jpg",
+      "audio": "/audio/source_tours/bayeux_scene30_coronation.mp3",
+      "credit": "Musée de la Tapisserie de Bayeux • Scene 30: King Harold Enthroned with Archbishop Stigand (Public Domain)",
+      "durationSec": 36.6,
+      "beats": [
+        {
+          "id": "coronation",
+          "label": "1. 6 January 1066",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Sixth of January, 1066 — just hours after King Edward the Confessor was buried. Here sits Harold Godwinson, newly crowned King of England."
+        },
+        {
+          "id": "symbols",
+          "label": "2. Crown, Orb & Sceptre",
+          "startSec": 9.6,
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 42,
+          "subtitle": "Look closely at the royal symbols in his hands: the crown upon his head, the sceptre in his right hand, and the golden orb of kingship in his left."
+        },
+        {
+          "id": "stigand",
+          "label": "3. Archbishop Stigand",
+          "startSec": 21.6,
+          "scale": 2.05,
+          "originX": 79,
+          "originY": 48,
+          "subtitle": "Now look to the right at Archbishop Stigand, named right above his head. Because the Pope in Rome had rejected Stigand, the Normans used this very detail to whisper that Harold’s crown was unlawful."
+        }
+      ],
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "medieval_england_lesson_1_cameo"
+      ]
+    },
+    "bayeux_scene23": {
+      "mode": "source_tour",
+      "matchSourceIds": [
+        "medieval_england_l1_src_a"
+      ],
+      "matchImageSubstrings": [
+        "source_a_bayeux_harold_oath.jpg"
+      ],
+      "title": "The Bayeux Tapestry — Scene 23: Harold’s Sacred Oath",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1070s",
+      "image": "/images/medieval_england/source_a_bayeux_harold_oath.jpg",
+      "audio": "/audio/source_tours/bayeux_scene23_tour.mp3",
+      "credit": "Musée de la Tapisserie de Bayeux • Authentic 11th-century embroidered linen (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "overview",
+          "label": "1. The Tapestry",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Meet the Bayeux Tapestry: seventy metres of linen stitched with coloured wool in the 1070s, telling the story of 1066 from the Norman point of view."
+        },
+        {
+          "id": "william",
+          "label": "2. Duke William",
+          "startSec": 11.7,
+          "scale": 1.95,
+          "originX": 19,
+          "originY": 47,
+          "subtitle": "On the left sits Duke William of Normandy, calm and enthroned, sword raised, pointing firmly towards the centre."
+        },
+        {
+          "id": "latin",
+          "label": "3. The Latin Caption",
+          "startSec": 19.6,
+          "scale": 2.15,
+          "originX": 47,
+          "originY": 22,
+          "subtitle": "Stitched right above them in bold Latin are the words: “UBI HAROLD SACRAMENTUM FECIT WILLELMO DUCI” — Where Harold made an oath to Duke William."
+        },
+        {
+          "id": "relics",
+          "label": "4. The Sacred Relics",
+          "startSec": 27.3,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 54,
+          "subtitle": "Now look to the right: Harold Godwinson stretches both hands across two chests of saints’ relics, framing his later coronation as a broken holy vow."
+        }
+      ],
+      "voice": "British Male Historian"
+    },
+    "med_l2_domesday_src_d": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "medieval_england_l2_src_d"
+      ],
+      "matchImageSubstrings": [
+        "source_b_great_domesday_book.jpg"
+      ],
+      "title": "Great Domesday Book Survey — Decoding the Shorthand (1086)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1086",
+      "image": "/images/medieval_england/source_b_great_domesday_book.jpg",
+      "audio": "/audio/source_tours/med_l2_domesday_src_d.mp3",
+      "credit": "Great Domesday Book Survey of Surrey (Croydon Manor), 1783 Abraham Farley Record-Type Edition, The National Archives (Public Domain)",
+      "durationSec": 43.4,
+      "beats": [
+        {
+          "id": "croydon",
+          "label": "1. Archbishop’s Manor",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 16,
+          "subtitle": "At first glance this looks like impenetrable Latin code — yet you are reading the 1086 Domesday survey for Croydon, held by William’s Archbishop Lanfranc."
+        },
+        {
+          "id": "pigs",
+          "label": "2. T.R.E. & 200 Pigs",
+          "startSec": 11.3,
+          "scale": 2.15,
+          "originX": 35,
+          "originY": 36,
+          "subtitle": "Spot the initials T. R. E. — short for in the time of King Edward — and just below, Silua de cc porc: Norman commissioners even measured woodland by how many two hundred pigs could fatten on its acorns."
+        },
+        {
+          "id": "modo",
+          "label": "3. Tax Value Doubled",
+          "startSec": 29,
+          "scale": 2,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "Then find the word Modo, meaning Now: the manor’s value had more than doubled from twelve pounds to twenty-seven — turning every pig, plough, and shilling into Norman tax power."
+        }
+      ]
+    },
+    "med_l3_becket_murder_src_e": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "medieval_england_l3_src_e"
+      ],
+      "matchImageSubstrings": [
+        "med7_l3_s4_becket_murder_harley_5102.jpg"
+      ],
+      "title": "The Murder of Thomas Becket (Harley MS 5102, c. 1250)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1250",
+      "image": "/images/ks3_med7/med7_l3_s4_becket_murder_harley_5102.jpg",
+      "audio": "/audio/source_tours/med_l3_becket_murder_src_e.mp3",
+      "credit": "British Library Harley MS 5102, f. 32r • Illuminated Psalter on Vellum with Gold Leaf (Public Domain)",
+      "durationSec": 40.1,
+      "beats": [
+        {
+          "id": "illumination",
+          "label": "1. Gold-Leaf Martyrdom",
+          "startSec": 0,
+          "scale": 1.04,
+          "originX": 43,
+          "originY": 50,
+          "subtitle": "Painted on calfskin backed with gleaming gold leaf around 1250, this illumination captures the exact instant Archbishop Thomas Becket was struck down inside Canterbury Cathedral."
+        },
+        {
+          "id": "bear_shield",
+          "label": "2. The Bear Shield Clue",
+          "startSec": 10.5,
+          "scale": 2.15,
+          "originX": 27,
+          "originY": 56,
+          "subtitle": "Zoom in on the front knight’s white shield: that carved bear’s head identifies Reginald FitzUrse — literally son of the bear — as his sword slices into Becket’s head and knocks his cap to the floor."
+        },
+        {
+          "id": "grim",
+          "label": "3. Eyewitness Edward Grim",
+          "startSec": 25.5,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 52,
+          "subtitle": "Across the altar stands loyal clerk Edward Grim, clutching his tall cross while the blade gashes his outstretched arm — an eyewitness wound Grim later wrote down for all of Europe to read."
+        }
+      ]
+    },
+    "med_l4_magna_carta_src_d": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "medieval_england_l4_src_d"
+      ],
+      "matchImageSubstrings": [
+        "med7_l4_s3_magna_carta_1215_cotton_augustus.jpg"
+      ],
+      "title": "Magna Carta 1215 — Sheepskin, Shorthand & Zero Signatures",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 15 JUNE 1215",
+      "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
+      "audio": "/audio/source_tours/med_l4_magna_carta_src_d.mp3",
+      "credit": "British Library Cotton MS Augustus II.106 • Original 1215 Magna Carta Exemplar on Vellum (Public Domain)",
+      "durationSec": 42.7,
+      "beats": [
+        {
+          "id": "vellum",
+          "label": "1. One Crammed Sheepskin",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Forget any picture of a giant poster with neat bullet points: an original 1215 Magna Carta is a single sheet of sheepskin crammed edge-to-edge with over three thousand five hundred words of Latin."
+        },
+        {
+          "id": "shorthand",
+          "label": "2. No Numbered Clauses",
+          "startSec": 15.2,
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Royal scribes wrote continuously without numbered clauses, using tiny shorthand marks above letters so they could copy urgent charters by quill and rush them out to county sheriffs."
+        },
+        {
+          "id": "no_signature",
+          "label": "3. Sealed, Never Signed",
+          "startSec": 28.1,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 91,
+          "subtitle": "And look right along the bottom edge: King John never signed his name. Medieval kings authenticated charters not with ink signatures, but by pressing their heavy Great Seal into beeswax."
+        }
+      ]
+    },
+    "med_l5_wat_tyler_src_e": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "medieval_england_l5_src_e"
+      ],
+      "matchImageSubstrings": [
+        "med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg"
+      ],
+      "title": "Two Kings in One Frame — The Death of Wat Tyler (1381)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1470s",
+      "image": "/images/ks3_med7/med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg",
+      "audio": "/audio/source_tours/med_l5_wat_tyler_src_e.mp3",
+      "credit": "British Library Royal MS 18 E I, f. 175r • Jean Froissart’s Chroniques (Public Domain)",
+      "durationSec": 39,
+      "beats": [
+        {
+          "id": "tyler",
+          "label": "1. Wat Tyler Struck Down",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 21,
+          "originY": 58,
+          "subtitle": "Look on the far left of this 15th-century illumination: London’s Mayor William Walworth raises his broadsword to strike down rebel leader Wat Tyler during tense talks at Smithfield."
+        },
+        {
+          "id": "king_one",
+          "label": "2. Count the Kings",
+          "startSec": 11.2,
+          "scale": 1.95,
+          "originX": 40,
+          "originY": 55,
+          "subtitle": "Now count how many kings appear in this single painting. In the centre sits fourteen-year-old King Richard the Second in a blue cloak beneath England’s royal banner."
+        },
+        {
+          "id": "king_two",
+          "label": "3. “I Will Be Your Captain”",
+          "startSec": 21.9,
+          "scale": 1.95,
+          "originX": 65,
+          "originY": 38,
+          "subtitle": "Yet look just behind him on the right — there is Richard a second time! Like a comic strip, the artist painted two moments side-by-side as the boy-king rode straight up to the rebel archers shouting: I will be your captain!"
+        }
+      ]
+    }
+  }
+}

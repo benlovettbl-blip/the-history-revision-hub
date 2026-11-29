@@ -1,0 +1,740 @@
+{
+  "unitId": "ks2_kingdom_of_benin",
+  "tours": [
+    {
+      "id": "benin_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_1_banner"
+      ],
+      "title": "Misty Rainforest Canopy of Southern Nigeria — Heartland of Early Benin",
+      "eyebrow": "LESSON SCENE SETTER • SOUTHERN NIGERIA RAINFOREST",
+      "image": "/units/ks2_kingdom_of_benin/assets/banner_l1_rainforest_nigeria_canopy.jpg",
+      "credit": "Tropical Rainforest Canopy, Cross River National Park, Southern Nigeria • Photograph by Charles Emogor, Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mist Above the Canopy",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 32,
+          "text": "Look out across waves of white mist drifting over the green rainforest hills of southern Nigeria."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wealth of the Forest",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 56,
+          "text": "Beneath these tall trees grew yams, oil palms, and hardwoods that sustained early Edo farming villages."
+        },
+        {
+          "id": "b3",
+          "label": "3. Digging Giant Earth Walls",
+          "scale": 1.9,
+          "originX": 28,
+          "originY": 66,
+          "text": "Over a thousand years ago, villagers dug huge red-earth ditches and walls here, uniting into the Kingdom of Benin."
+        }
+      ]
+    },
+    {
+      "id": "benin_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Ewuare’s Clue",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_1_cameo"
+      ],
+      "title": "Oba Ewuare the Great — Warrior-Rebuilder of Benin City (r. c. AD 1440–1473)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ROYAL BENIN BRASS",
+      "image": "/units/ks2_kingdom_of_benin/assets/ki_oba_ewuare_the_great.jpg",
+      "credit": "Royal Benin Cast Brass Figure of an Oba Raising an Eben Sword, Igun Eronmwon Guild • MARKK Museum am Rothenbaum, Hamburg, C2436 / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raising the Royal Sword",
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 28,
+          "text": "Look at the giant leaf-shaped dancing sword held high by this cast brass Benin ruler."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crown and Coral Tunic",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 38,
+          "text": "Thick rings of coral beads hug his neck above a woven beaded tunic, honouring warrior-king Oba Ewuare the Great."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rebuilder of Benin City",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 63,
+          "text": "Around AD 1440, Ewuare rebuilt Benin City with wide streets, nine guarded gates, and royal craft guilds."
+        }
+      ]
+    },
+    {
+      "id": "benin_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_l1_src_a"
+      ],
+      "matchImageSubstrings": [
+        "benin_terracotta_head_early"
+      ],
+      "title": "Sculpted Terracotta Commemorative Head From Benin City",
+      "eyebrow": "GUIDED AUDIO CLUE • BENIN TERRACOTTA SCULPTURE",
+      "image": "/units/ks2_kingdom_of_benin/assets/benin_terracotta_head_early.jpg",
+      "credit": "Sculpted Terracotta Commemorative Head from the Brass-Casters’ Quarter, Benin City • British Museum Collection / Photograph by Vassil, Wikimedia Commons (CC0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shaped From River Clay",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 24,
+          "text": "Before brass became plentiful in Benin, Edo sculptors moulded warm red river clay into royal heads like this pointed crown."
+        },
+        {
+          "id": "b2",
+          "label": "2. Calm Watchful Eyes",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 53,
+          "text": "Look at the smooth cheeks, braided side-plaits, and wide eyes, baked hard inside a glowing kiln."
+        },
+        {
+          "id": "b3",
+          "label": "3. Honouring Past Rulers",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 82,
+          "text": "Stacked clay bead rings circle the neck. Brass-casters placed terracotta heads on special altars to remember past leaders."
+        }
+      ]
+    },
+    {
+      "id": "benin_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_2_banner"
+      ],
+      "title": "Panoramic View of Walled Benin City and the Oba’s Procession (1668)",
+      "eyebrow": "LESSON SCENE SETTER • BENIN CITY, 1668 ENGRAVING",
+      "image": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
+      "credit": "Jacob van Meurs for Olfert Dapper, De Stadt Benin (Amsterdam, 1668) • Koninklijke Bibliotheek / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brass Birds on Palace Roofs",
+          "scale": 2.15,
+          "originX": 26,
+          "originY": 38,
+          "text": "Spot the giant cast brass birds spreading their wings atop Benin’s tall pointed palace roofs in this 1668 engraving!"
+        },
+        {
+          "id": "b2",
+          "label": "2. The Oba Rides Out",
+          "scale": 2.05,
+          "originX": 53,
+          "originY": 69,
+          "text": "In the middle rides the Oba on horseback, surrounded by nobles, drummers, and shield-bearing royal guards."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tame Palace Leopards",
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 80,
+          "text": "At the front walk court handlers leading tame leopards on chains! How did Benin City grow so grand?"
+        }
+      ]
+    },
+    {
+      "id": "benin_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Idia’s Clue",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_2_cameo"
+      ],
+      "title": "Queen Mother (Iyoba) Idia — First Crowned Queen Mother of Benin",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ROYAL BENIN COURT",
+      "image": "/units/ks2_kingdom_of_benin/assets/ki_queen_mother_idia.jpg",
+      "credit": "Cast Brass Commemorative Head of a Queen Mother (Iyoba), Benin Kingdom • The Metropolitan Museum of Art, New York, Open Access (CC0 Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Parrot’s-Beak Crown",
+          "scale": 2.0,
+          "originX": 51,
+          "originY": 25,
+          "text": "See how that tall woven bead crown curves forward like a parrot’s beak? Only Benin’s Queen Mother wore this style."
+        },
+        {
+          "id": "b2",
+          "label": "2. Strategist and Healer",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 52,
+          "text": "This brass head honours Iyoba Idia, the wise political adviser who helped her son, Oba Esigie, defend Benin."
+        },
+        {
+          "id": "b3",
+          "label": "3. High Coral Collar",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 77,
+          "text": "Dozens of tight coral-bead rings form her royal collar, celebrating the first woman granted her own palace court."
+        }
+      ]
+    },
+    {
+      "id": "benin_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_l2_src_a"
+      ],
+      "matchImageSubstrings": [
+        "benin_oba_attendants_plaque"
+      ],
+      "title": "Royal Benin Brass Plaque of a Court Leader, Guards and Horn-Blower",
+      "eyebrow": "GUIDED AUDIO CLUE • PALACE PILLAR PLAQUE",
+      "image": "/units/ks2_kingdom_of_benin/assets/benin_oba_attendants_plaque.jpg",
+      "credit": "Royal Benin Cast Brass Relief Plaque of a Court Leader and Attendants • The Metropolitan Museum of Art / Photograph by Julia Manzerova, Wikimedia Commons (CC BY-SA 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Biggest Means Most Important",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 42,
+          "text": "Notice how the central war leader towers over everyone else on this brass plaque. Edo artists made the highest-ranking person largest."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shields and Spears",
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 45,
+          "text": "On either side stand loyal guards holding tall curved shields and spears to protect their commander."
+        },
+        {
+          "id": "b3",
+          "label": "3. Spot the Tiny Musician",
+          "scale": 2.2,
+          "originX": 67,
+          "originY": 20,
+          "text": "Tucked into the top-right corner, a miniature horn-blower puffs a side-blown horn to announce the court’s arrival!"
+        }
+      ]
+    },
+    {
+      "id": "benin_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_3_banner"
+      ],
+      "title": "Sixteenth- and Seventeenth-Century Benin Brass Palace Plaques",
+      "eyebrow": "LESSON SCENE SETTER • IGUN STREET BRASS ARCHIVE",
+      "image": "/units/ks2_kingdom_of_benin/assets/banner_l3_british_museum_benin_plaques_wall.jpg",
+      "credit": "Mounted 16th–17th Century Benin Cast Brass Palace Pillar Plaques • British Museum Collection / Photograph by Geni, Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A History Book in Brass",
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 58,
+          "text": "Instead of writing court history on paper, Benin’s royal artists cast hundreds of gleaming brass plaques like these."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nailed to Palace Pillars",
+          "scale": 2.15,
+          "originX": 43,
+          "originY": 33,
+          "text": "Tiny corner nail holes once fastened each heavy rectangle onto tall wooden pillars around the Oba’s sunlit palace courtyards."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secrets of Lost-Wax Casting",
+          "scale": 2.1,
+          "originX": 20,
+          "originY": 36,
+          "text": "Every warrior, musician, and sword was sculpted first in soft beeswax. How did Igun Street masters turn wax into metal?"
+        }
+      ]
+    },
+    {
+      "id": "benin_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Esigie’s Clue",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_3_cameo"
+      ],
+      "title": "Oba Esigie — Diplomat-King and Patron of Lost-Wax Art (r. c. AD 1504–1550)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BENIN GOLDEN AGE",
+      "image": "/units/ks2_kingdom_of_benin/assets/ki_oba_esigie.jpg",
+      "credit": "Commemorative Royal Benin Head of an Oba in Woven Coral Cap • Ethnologisches Museum, Berlin / Photograph by Ji-Elle, Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lattice Crown of Coral",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 27,
+          "text": "Examine the criss-cross coral bead cap on this royal head representing Oba Esigie, Benin’s Golden Age diplomat-king."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hollow Metal Magic",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 50,
+          "text": "Using lost-wax casting, Igun Street sculptors poured red-hot liquid brass into a clay mould only millimetres thick."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trade Fuelled Great Art",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 74,
+          "text": "Under Oba Esigie in the 1500s, booming overseas trade brought tons of fresh brass to Benin’s royal workshops."
+        }
+      ]
+    },
+    {
+      "id": "benin_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_l3_src_b"
+      ],
+      "matchImageSubstrings": [
+        "benin_brass_cockerel_okpa"
+      ],
+      "title": "Lost-Wax Cast Brass Cockerel (Okpa) for a Queen Mother’s Altar",
+      "eyebrow": "GUIDED AUDIO CLUE • LOST-WAX BRASS MASTERPIECE",
+      "image": "/units/ks2_kingdom_of_benin/assets/benin_brass_cockerel_okpa.jpg",
+      "credit": "Cast Brass Rooster Figure (Okpa), Benin Kingdom, 18th Century • The Metropolitan Museum of Art, New York, 50.145.47 (CC0 Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Rooster Fit for Royalty",
+          "scale": 2.15,
+          "originX": 77,
+          "originY": 22,
+          "text": "Check out the notched comb and alert eye of this proud brass cockerel, called an okpa in Edo."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hundreds of Chiselled Feathers",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 44,
+          "text": "Once the metal cooled, artists used tiny chisels to carve neat, overlapping feather patterns across its chest and arched tail."
+        },
+        {
+          "id": "b3",
+          "label": "3. Made for the Queen Mother",
+          "scale": 2.1,
+          "originX": 51,
+          "originY": 84,
+          "text": "Notice the braided ribbon pattern around its square base. Brass cockerels stood exclusively on royal altars honouring Benin’s Queen Mothers."
+        }
+      ]
+    },
+    {
+      "id": "benin_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_4_banner"
+      ],
+      "title": "Seventeenth-Century Royal Benin Cast Brass Leopard",
+      "eyebrow": "LESSON SCENE SETTER • SACRED SYMBOL OF THE OBA",
+      "image": "/units/ks2_kingdom_of_benin/assets/banner_l4_benin_leopard_pair_display.jpg",
+      "credit": "Royal Benin Cast Brass Leopard Aquamanile (17th Century AD) • Ethnologisches Museum, Berlin / Photograph by Daderot, Wikimedia Commons (CC0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Leopard of the House",
+          "scale": 2.1,
+          "originX": 24,
+          "originY": 23,
+          "text": "Look at the sharp fangs, whiskers, and pricked ears of this seventeenth-century Benin brass leopard."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ring-Punched Spots",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 42,
+          "text": "Hundreds of tiny double circles cover its sleek body. In Benin, the forest leopard matched the Oba’s calm, fearless strength."
+        },
+        {
+          "id": "b3",
+          "label": "3. Inside Sacred Ceremonies",
+          "scale": 2.0,
+          "originX": 78,
+          "originY": 52,
+          "text": "During grand palace festivals, brass leopards stood beside the Oba. What was court and village life like across Benin?"
+        }
+      ]
+    },
+    {
+      "id": "benin_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guild Clue",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_4_cameo"
+      ],
+      "title": "The Royal Brass-Casters’ Guild of Igun Street (Igun Eronmwon)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • IGUN STREET ARTISTS",
+      "image": "/units/ks2_kingdom_of_benin/assets/ki_igun_brass_casters_guild.jpg",
+      "credit": "Terracotta Commemorative Head from Igun Eronmwon Brass-Casters’ Guild, Benin City • MARKK Museum am Rothenbaum, Hamburg, C2910 / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Faces of Master Makers",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 52,
+          "text": "While brass heads honoured kings, this red-clay head belonged to the family altars of Benin’s own Igun Street brass-casters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Secrets of Igun Street",
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 19,
+          "text": "Spot the woven cap and small iron pin at the top. Parents on Igun Street taught casting secrets to their children."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Living Guild",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 82,
+          "text": "Working solely by royal command, this hereditary guild shaped Benin’s greatest treasures across the centuries."
+        }
+      ]
+    },
+    {
+      "id": "benin_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_l4_src_a"
+      ],
+      "matchImageSubstrings": [
+        "queen_mother_idia_ivory_mask_bm"
+      ],
+      "title": "Sixteenth-Century Carved Ivory Pendant Mask of Queen Mother Idia",
+      "eyebrow": "GUIDED AUDIO CLUE • ROYAL IVORY PENDANT MASK",
+      "image": "/units/ks2_kingdom_of_benin/assets/queen_mother_idia_ivory_mask_bm.jpg",
+      "credit": "Queen Mother Pendant Mask: Iyoba Idia (Benin Kingdom, 16th Century, Ivory, Iron and Copper) • The Metropolitan Museum of Art, New York, 1978.412.323 (CC0 Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tiny Sailors in Her Crown",
+          "scale": 2.2,
+          "originX": 49,
+          "originY": 21,
+          "text": "Zoom right into the top of Queen Mother Idia’s ivory crown. Eleven tiny bearded Portuguese heads alternate with sacred mudfish!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Iron Inlaid in Ivory",
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 46,
+          "text": "Dark strips of iron shine on her forehead and outline her watchful eyes against white elephant ivory."
+        },
+        {
+          "id": "b3",
+          "label": "3. Worn at Royal Rituals",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 78,
+          "text": "Delicate loops pierce her collar below. Oba Esigie wore this mask at his waist to honour his mother’s protective wisdom."
+        }
+      ]
+    },
+    {
+      "id": "benin_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_5_banner"
+      ],
+      "title": "Ocean-Going Portuguese Caravels in Lisbon Harbour (1572 Engraving)",
+      "eyebrow": "LESSON SCENE SETTER • MARITIME TRADE LINKS, 1485–1600",
+      "image": "/units/ks2_kingdom_of_benin/assets/banner_l5_portuguese_caravel_ships_maritime.jpg",
+      "credit": "Georg Braun and Franz Hogenberg, Civitates Orbis Terrarum: Lisbon Harbour (1572) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ocean-Going Caravels",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 77,
+          "text": "Watch these tall three-masted ships bobbing in Lisbon harbour in this colourful 1572 map."
+        },
+        {
+          "id": "b2",
+          "label": "2. Embassies Between Equals",
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 18,
+          "text": "From AD 1485, Portuguese captains sailed south to Benin’s river port, and Benin’s own ambassador sailed north to visit Portugal’s king."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trading on Benin’s Terms",
+          "scale": 2.0,
+          "originX": 54,
+          "originY": 46,
+          "text": "Inside Benin, the Oba strictly controlled every foreign deal. What goods made European visitors marvel at Benin City?"
+        }
+      ]
+    },
+    {
+      "id": "benin_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_5_cameo"
+      ],
+      "title": "Oba Ovonramwen Nogbaisi (r. AD 1888–1914)",
+      "eyebrow": "ARCHIVAL PORTRAIT • BENIN SOVEREIGNTY, 1897",
+      "image": "/units/ks2_kingdom_of_benin/assets/ki_oba_ovonramwen.jpg",
+      "credit": "Portrait Photograph of Oba Ovonramwen Nogbaisi Aboard HMCS Ivy (September 1897), probably by Chief J. A. Green • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking calmly and respectfully in a measured British storyteller voice for nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Oba Ovonramwen Nogbaisi",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 26,
+          "text": "This rare 1897 photograph shows Oba Ovonramwen Nogbaisi, who ruled Benin from 1888 and defended his kingdom’s independence."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guarding Royal Trade",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 56,
+          "text": "When British officials demanded control over Benin’s palm-oil and rubber trade, Oba Ovonramwen upheld Edo law and customs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dignity in Exile",
+          "scale": 2.05,
+          "originX": 45,
+          "originY": 73,
+          "text": "Photographed here in a woven royal wrapper aboard ship, he faced forced British exile to Calabar with quiet dignity."
+        }
+      ]
+    },
+    {
+      "id": "benin_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_l5_src_a"
+      ],
+      "matchImageSubstrings": [
+        "benin_portuguese_merchant_manilla_plaque"
+      ],
+      "title": "Benin Brass Plaque of Two Portuguese Merchants Holding Manillas",
+      "eyebrow": "GUIDED AUDIO CLUE • GLOBAL BRASS TRADE",
+      "image": "/units/ks2_kingdom_of_benin/assets/benin_portuguese_merchant_manilla_plaque.jpg",
+      "credit": "Cast Brass Plaque: Two Portuguese Figures with Manillas (Benin Kingdom, 16th–17th Century) • The Metropolitan Museum of Art, New York, 1991.17.16 (CC0 Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Europeans Through Edo Eyes",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 23,
+          "text": "Look at the two bearded strangers in domed hats and straight hair. Edo artists cast how Portuguese visitors looked to them!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Stacks of Brass Manillas",
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 58,
+          "text": "Count the ten heavy horseshoe-shaped rings stacked beneath their hands. These were brass manillas, traded for Benin pepper, cloth, and ivory."
+        },
+        {
+          "id": "b3",
+          "label": "3. Melted Into Masterpieces",
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 45,
+          "text": "Benin’s smiths melted those very brass manillas down to cast royal plaques just like this one!"
+        }
+      ]
+    },
+    {
+      "id": "benin_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_6_banner"
+      ],
+      "title": "Royal Palace of the Oba of Benin in Benin City, Nigeria",
+      "eyebrow": "LESSON SCENE SETTER • BENIN CITY, EDO STATE",
+      "image": "/units/ks2_kingdom_of_benin/assets/banner_l6_benin_city_modern_edo_nigeria.jpg",
+      "credit": "Exterior of the Royal Palace of the Oba of Benin, Benin City, Edo State, Nigeria • Photograph by Kelechukwu Ajoku, Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Royal Palace Rebuilt",
+          "scale": 2.05,
+          "originX": 81,
+          "originY": 41,
+          "text": "Look at the tall white columns and royal crest on the Oba’s Palace in Benin City, Edo State, Nigeria."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rising After 1897",
+          "scale": 2.0,
+          "originX": 23,
+          "originY": 52,
+          "text": "Although British troops burned the old palace in February 1897, Edo kingship and royal traditions were rebuilt and endured."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Living Question",
+          "scale": 2.1,
+          "originX": 70,
+          "originY": 57,
+          "text": "Along the shaded porch, visitors still gather at the living heart of Edo culture. Should Benin’s looted bronzes come home?"
+        }
+      ]
+    },
+    {
+      "id": "benin_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Royal Clue",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_lesson_6_cameo"
+      ],
+      "title": "Oba Ewuare II — Fortieth Oba of Benin and Living Edo Heritage",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LIVING EDO TRADITION",
+      "image": "/units/ks2_kingdom_of_benin/assets/ki_oba_ewuare_ii_edo_heritage.jpg",
+      "credit": "Oba Ewuare II at the Igue Festival in Benin City, Nigeria (2023) • Photograph by OTA11, Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sacred Coral Regalia",
+          "scale": 2.0,
+          "originX": 55,
+          "originY": 26,
+          "text": "Meet Oba Ewuare II, the fortieth Oba of Benin, wearing bright red coral necklaces at the annual Igue Festival."
+        },
+        {
+          "id": "b2",
+          "label": "2. Centuries of Continuity",
+          "scale": 2.1,
+          "originX": 66,
+          "originY": 36,
+          "text": "Notice his heavy coral wrist cuffs and beaded staff, continuing royal traditions first shaped by his ancestors centuries ago."
+        },
+        {
+          "id": "b3",
+          "label": "3. Welcoming Treasures Home",
+          "scale": 2.0,
+          "originX": 28,
+          "originY": 22,
+          "text": "Surrounded by palace chiefs, the Oba leads Edo calls for stolen royal artworks to return to Nigeria."
+        }
+      ]
+    },
+    {
+      "id": "benin_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "ks2_kingdom_of_benin_l6_src_a"
+      ],
+      "matchImageSubstrings": [
+        "british_officers_looted_benin_bronzes_1897"
+      ],
+      "title": "British Expedition Officers Seated Amidst Seized Benin Bronzes (18 February 1897)",
+      "eyebrow": "ARCHIVAL CONTEXT • OBA’S PALACE COURTYARD, FEBRUARY 1897",
+      "image": "/units/ks2_kingdom_of_benin/assets/british_officers_looted_benin_bronzes_1897.jpg",
+      "credit": "Reginald Kerr Granville, Interior of Oba’s Compound Burnt During Siege of Benin City (18 February 1897) • Pitt Rivers Museum / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking calmly and respectfully in a measured British storyteller voice for nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Burned Palace Roof",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 18,
+          "text": "Look up at the bare roof timbers of the Oba’s burned palace on 18 February 1897, during Britain’s invasion."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seized Royal Sacred Art",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 49,
+          "text": "Seated against the scorched wall, three British officers pose behind sacred Edo sculptures torn from royal palace altars."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scattered Across the World",
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 76,
+          "text": "Across the dusty ground lie hundreds of Benin’s historical brass plaques, soon shipped away and sold overseas."
+        }
+      ]
+    }
+  ]
+}

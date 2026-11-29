@@ -1,0 +1,162 @@
+{
+  "weimar_nazi_germany": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL & AQA",
+    "titleSuffix": "GCSE History (Edexcel & AQA)",
+    "playlist": "GCSE History (Edexcel & AQA): Weimar & Nazi Germany",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/weimar-nazi-germany/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #AQAHistory #WeimarGermany #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/31 & AQA 8145/1A/B"
+  },
+  "aqa_germany": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • AQA & EDEXCEL",
+    "titleSuffix": "AQA GCSE History (8145)",
+    "playlist": "AQA GCSE History: Germany 1890–1945",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/aqa-gcse-germany-1890-1945/",
+    "hashtags": "#GCSEHistory #AQAHistory #Germany1890to1945 #HistoryRevision",
+    "examCodes": "AQA 8145/1A/B"
+  },
+  "edexcel_medicine": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL",
+    "titleSuffix": "Edexcel GCSE History: Medicine Through Time",
+    "playlist": "Edexcel GCSE History: Medicine Through Time (c1250–Present)",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/medicine-through-time/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #MedicineThroughTime #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/11"
+  },
+  "eee": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL & AQA",
+    "titleSuffix": "GCSE History (Edexcel & AQA): Elizabethan England",
+    "playlist": "GCSE History (Edexcel & AQA): Early Elizabethan England",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/early-elizabethan-england/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #AQAHistory #ElizabethanEngland #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/B4 & AQA 8145/2B/C"
+  },
+  "gcse_cold_war": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL, AQA & OCR",
+    "titleSuffix": "GCSE History (Edexcel, AQA & OCR): Cold War",
+    "playlist": "GCSE History (Edexcel, AQA & OCR): Superpower Relations & Cold War",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/gcse-cold-war-1941-1991/",
+    "hashtags": "#GCSEHistory #ColdWarHistory #EdexcelHistory #AQAHistory #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/P4, AQA & OCR"
+  },
+  "crime_punishment": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL & OCR",
+    "titleSuffix": "GCSE History (Edexcel & OCR): Crime & Punishment",
+    "playlist": "GCSE History (Edexcel & OCR): Crime & Punishment",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/gcse-crime-punishment-c1000-present/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #CrimeAndPunishment #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/10 & OCR"
+  },
+  "usa": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL & AQA",
+    "titleSuffix": "GCSE History: USA 1954–75 (Civil Rights & Vietnam)",
+    "playlist": "GCSE History: USA 1954–75 (Civil Rights & Vietnam)",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/usa-1954-1975/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #CivilRights #VietnamWar #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/33"
+  },
+  "cme_new": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL",
+    "titleSuffix": "Edexcel GCSE History: Conflict in the Middle East",
+    "playlist": "Edexcel GCSE History: Conflict in the Middle East (1945–95)",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/conflict-in-the-middle-east/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #MiddleEastHistory #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/P5"
+  },
+  "american_west": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL",
+    "titleSuffix": "Edexcel GCSE History: The American West",
+    "playlist": "Edexcel GCSE History: The American West (c1835–c1895)",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/american-west/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #AmericanWest #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/P3"
+  },
+  "anglo_saxon_norman": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL & AQA",
+    "titleSuffix": "GCSE History: Anglo-Saxon & Norman England",
+    "playlist": "GCSE History: Anglo-Saxon & Norman England (c1060–88)",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/anglo-saxon-norman-england/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #NormanEngland #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/B1 & AQA"
+  },
+  "henry_viii_ministers": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL",
+    "titleSuffix": "Edexcel GCSE History: Henry VIII & His Ministers",
+    "playlist": "Edexcel GCSE History: Henry VIII & His Ministers (1509–40)",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/henry-viii-and-his-ministers/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #HenryVIII #Tudors #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/B3"
+  },
+  "migrants_britain": {
+    "keyStage": "GCSE",
+    "boardBadge": "GCSE HISTORY • EDEXCEL & AQA",
+    "titleSuffix": "GCSE History: Migrants in Britain",
+    "playlist": "GCSE History: Migrants in Britain & Notting Hill",
+    "shortsPlaylist": "60-Second GCSE History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/migrants-in-britain/",
+    "hashtags": "#GCSEHistory #EdexcelHistory #MigrantsInBritain #HistoryRevision",
+    "examCodes": "Pearson Edexcel 1HI0/13"
+  },
+  "ocr_alexander": {
+    "keyStage": "GCSE",
+    "boardBadge": "OCR GCSE ANCIENT HISTORY",
+    "titleSuffix": "OCR GCSE Ancient History: Alexander the Great",
+    "playlist": "OCR GCSE Ancient History (J198): Alexander the Great",
+    "shortsPlaylist": "60-Second Ancient History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/",
+    "hashtags": "#AncientHistory #OCRAncientHistory #AlexanderTheGreat #GCSEHistory",
+    "examCodes": "OCR J198/01"
+  },
+  "ocr_cleopatra": {
+    "keyStage": "GCSE",
+    "boardBadge": "OCR GCSE ANCIENT HISTORY",
+    "titleSuffix": "OCR GCSE Ancient History: Cleopatra",
+    "playlist": "OCR GCSE Ancient History (J198): Cleopatra",
+    "shortsPlaylist": "60-Second Ancient History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/",
+    "hashtags": "#AncientHistory #OCRAncientHistory #Cleopatra #GCSEHistory",
+    "examCodes": "OCR J198/02"
+  },
+  "ocr_foundations_of_rome": {
+    "keyStage": "GCSE",
+    "boardBadge": "OCR GCSE ANCIENT HISTORY",
+    "titleSuffix": "OCR GCSE Ancient History: Foundations of Rome",
+    "playlist": "OCR GCSE Ancient History (J198): Foundations of Rome",
+    "shortsPlaylist": "60-Second Ancient History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/",
+    "hashtags": "#AncientHistory #OCRAncientHistory #AncientRome #GCSEHistory",
+    "examCodes": "OCR J198/02"
+  },
+  "ocr_persian_empire": {
+    "keyStage": "GCSE",
+    "boardBadge": "OCR GCSE ANCIENT HISTORY",
+    "titleSuffix": "OCR GCSE Ancient History: The Persian Empire",
+    "playlist": "OCR GCSE Ancient History (J198): The Persian Empire",
+    "shortsPlaylist": "60-Second Ancient History Source Tours",
+    "unitUrl": "https://historyrevisionhub.co.uk/",
+    "hashtags": "#AncientHistory #OCRAncientHistory #PersianEmpire #GCSEHistory",
+    "examCodes": "OCR J198/01"
+  }
+}

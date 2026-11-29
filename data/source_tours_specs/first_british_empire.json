@@ -1,0 +1,876 @@
+{
+  "unitId": "first_british_empire",
+  "tours": [
+    {
+      "id": "fbe_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "first_british_empire_lesson_1_banner"
+      ],
+      "title": "Fort William, Calcutta — From Trading Post to Fortress (1754)",
+      "eyebrow": "LESSON SCENE SETTER • BENGAL, 1754",
+      "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
+      "credit": "Jan van Ryne, Fort William in the Kingdom of Bengal, Belonging to the East India Company of England, London, 1754 (Public Domain)",
+      "styleSuffix": "speaking with atmospheric curiosity as a documentary scene-setter",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Armed Indiamen",
+          "scale": 1.9,
+          "originX": 34,
+          "originY": 75,
+          "text": "Calcutta, 1754. Along the Hooghly River, East India Company merchant ships fire cannon salutes beneath red-striped Company flags."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stone Ramparts",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 56,
+          "text": "Behind the riverfront rise the thick stone bastions of Fort William, built not just to store Bengal silk, but to mount heavy artillery."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Question",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 88,
+          "text": "Within three years, this London trading company would topple the Nawab of Bengal and seize an entire Mughal province by force."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "first_british_empire_lesson_1_cameo"
+      ],
+      "title": "Emperor Jahangir & King James I — Bichitr’s Mughal Miniature",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • c. 1615–1618",
+      "image": "/images/ks3_fbe/fbe_l1_cameo_emperor_jahangir_bichitr.jpg",
+      "credit": "Bichitr, Jahangir Preferring a Sufi Shaikh to Kings, Mughal miniature, c. 1615–1618, Freer Gallery of Art (Public Domain)",
+      "styleSuffix": "speaking with warm curator precision, revealing a surprising visual clue",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Solar Halo",
+          "scale": 1.95,
+          "originX": 53,
+          "originY": 43,
+          "text": "Enthroned atop a jewelled hourglass sits Mughal Emperor Jahangir, framed by a blazing golden sun and crescent moon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Spiritual Priority",
+          "scale": 2.1,
+          "originX": 33,
+          "originY": 48,
+          "text": "Notice whom he honours first: Jahangir hands a sacred book to an elderly Sufi holy man, placing spiritual wisdom above earthly rulers."
+        },
+        {
+          "id": "b3",
+          "label": "3. King James Waits",
+          "scale": 2.25,
+          "originX": 28,
+          "originY": 66,
+          "text": "Now look down in the bottom-left corner: there waits King James I of England, reminding us that English traders arrived in India as humble petitioners."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "fbe_l1_src_e"
+      ],
+      "matchImageSubstrings": [
+        "shah_alam_clive.jpg"
+      ],
+      "title": "The 1765 Grant of the Diwani — Decoding Benjamin West’s Staging",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1818",
+      "image": "/images/shah_alam_clive.jpg",
+      "credit": "Benjamin West, Shah 'Alam Conveying the Grant of the Diwani to Lord Clive, oil on canvas, c. 1818, British Library / India Office Collection (Public Domain)",
+      "styleSuffix": "speaking with sharp historical insight into imperial art and propaganda",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Royal Scroll",
+          "scale": 2.0,
+          "originX": 49,
+          "originY": 60,
+          "text": "Beneath a golden canopy, Mughal Emperor Shah 'Alam II hands a rolled scroll to Robert Clive, surrendering the rich tax revenues of Bengal."
+        },
+        {
+          "id": "b2",
+          "label": "2. Invented Palace",
+          "scale": 1.9,
+          "originX": 25,
+          "originY": 42,
+          "text": "Yet look at those grand stone palace arches. Benjamin West never visited India; in reality, Clive dictated terms inside his army tent."
+        },
+        {
+          "id": "b3",
+          "label": "3. Orientalist Framing",
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 64,
+          "text": "Paid by Clive’s family, West staged British military coercion after battle to look like a calm, voluntary gift from grateful eastern nobles."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "first_british_empire_lesson_2_banner"
+      ],
+      "title": "Captivity on the West African Coast — Before the Middle Passage",
+      "eyebrow": "SOLEMN ARCHIVAL CONTEXT • c. 1833",
+      "image": "/images/upgraded/ks3-early/fbe_l2_banner_biard_slave_trade_1833.jpg",
+      "credit": "François-Auguste Biard, The Slave Trade (Slaves on the West Coast of Africa), c. 1833, Wilberforce House Museum, Hull (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, dignified memorial gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ship Offshore",
+          "scale": 1.75,
+          "originX": 46,
+          "originY": 42,
+          "text": "Offshore at dusk waits an Atlantic slave ship, while captive African men, women, and children are forced onto the beach in chains."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dehumanising Force",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 63,
+          "text": "In the centre, European traders inspect a bound captive beside a heated branding iron, treating human lives as numbered cargo."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Merchant’s Ledger",
+          "scale": 2.0,
+          "originX": 88,
+          "originY": 65,
+          "text": "On the right, a buyer reclines beside an open account book — the same cold financial logic later exposed in the 1783 Zong trial."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "first_british_empire_lesson_2_cameo"
+      ],
+      "title": "Granville Sharp — The Clerk Who Taught Himself English Law",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • 18TH CENTURY",
+      "image": "/images/ks3_fbe/fbe_l2_cameo_granville_sharp_portrait.jpg",
+      "credit": "Profile Portrait Engraving of Granville Sharp (1735–1813), National Portrait Gallery / Abolitionist Archive (Public Domain)",
+      "styleSuffix": "speaking with clear, measured documentary authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An Ordinary Clerk",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "Beneath the arched name Granville Sharp sits neither a wealthy nobleman nor a trained barrister, but a junior clerk from a London government office."
+        },
+        {
+          "id": "b2",
+          "label": "2. Self-Taught Lawyer",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 45,
+          "text": "After helping an injured enslaved teenager named Jonathan Strong in 1765, Sharp spent two years studying law at night to challenge slaveholders in court."
+        },
+        {
+          "id": "b3",
+          "label": "3. Exposing the Zong",
+          "scale": 1.9,
+          "originX": 42,
+          "originY": 72,
+          "text": "In 1783, freed African author Olaudah Equiano brought news of the Zong ship killings straight to Sharp, turning a courtroom insurance dispute into public outrage."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "fbe_l2_src_a"
+      ],
+      "matchImageSubstrings": [
+        "slave_trade_iron_shackles.jpg"
+      ],
+      "title": "Eighteenth-Century Iron Leg Shackles & Wrist Cuffs",
+      "eyebrow": "SOLEMN ARCHIVAL CONTEXT • 18TH CENTURY",
+      "image": "/images/first_british_empire/slave_trade_iron_shackles.jpg",
+      "credit": "Eighteenth-Century Wrought-Iron Transatlantic Slave Trade Leg Shackles and Handcuffs, International Slavery Museum / Maritime Collection (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with quiet, solemn, dignified memorial gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ankle Bolt Irons",
+          "scale": 1.9,
+          "originX": 37,
+          "originY": 28,
+          "text": "At the top lie heavy wrought-iron ankle shackles, sealed shut by thick iron bolt bars hammered into place aboard Atlantic slave ships."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smaller Wrist Cuffs",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 66,
+          "text": "Directly beneath them sit a smaller pair of iron cuffs, forged to lock tight around human wrists or to restrain younger captives below deck."
+        },
+        {
+          "id": "b3",
+          "label": "3. British Foundry Chains",
+          "scale": 1.95,
+          "originX": 84,
+          "originY": 62,
+          "text": "Follow the heavy chain links on the right: manufactured in British metalworking towns like Birmingham, these irons tied British industry directly to human captivity."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "first_british_empire_lesson_3_banner"
+      ],
+      "title": "Roaring River Estate, Jamaica — Beyond the Planter’s Gaze (1778)",
+      "eyebrow": "LESSON SCENE SETTER • JAMAICA, 1778",
+      "image": "/images/upgraded/ks3-early/fbe_l3_banner_roaring_river_jamaica_1778.jpg",
+      "credit": "James Mason after George Robertson, A View in the Island of Jamaica, of the Spring-Head of Roaring River on the Estate of William Beckford, 1778 (Public Domain)",
+      "styleSuffix": "speaking with perceptive documentary insight, contrasting surface calm with hidden reality",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Picturesque Design",
+          "scale": 1.75,
+          "originX": 62,
+          "originY": 46,
+          "text": "Graceful palms and sunlit water frame Roaring River in Jamaica, engraved in 1778 for wealthy absentee sugar planter William Beckford."
+        },
+        {
+          "id": "b2",
+          "label": "2. What Is Hidden",
+          "scale": 2.1,
+          "originX": 43,
+          "originY": 82,
+          "text": "Down by the shallow ford, cattle wander past two tiny figures — deliberately hiding the gruelling cane gangs that built Beckford’s fortune."
+        },
+        {
+          "id": "b3",
+          "label": "3. Maroon Mountains",
+          "scale": 1.85,
+          "originX": 80,
+          "originY": 28,
+          "text": "Now look up toward the dense mountain forests beyond: there, Queen Nanny and free Maroon fighters turned rugged terrain into unconquered strongholds."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "first_british_empire_lesson_3_cameo"
+      ],
+      "title": "Oliver Cromwell — The 1655 Invasion That Sparked Maroon Freedom",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • 1656",
+      "image": "/images/ks3_fbe/fbe_l3_cameo_oliver_cromwell_cooper.jpg",
+      "credit": "After Samuel Cooper, Oliver Cromwell (1599–1658), 1656, National Portrait Gallery, London (Public Domain)",
+      "styleSuffix": "speaking with crisp British documentary clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Puritan Plainness",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 32,
+          "text": "Painted without royal crowns or flattery, Lord Protector Oliver Cromwell looks out above a crisp white Puritan collar."
+        },
+        {
+          "id": "b2",
+          "label": "2. Western Design Armour",
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 66,
+          "text": "Notice his dark steel breastplate. In 1655, Cromwell sent an English fleet across the Atlantic to seize Caribbean islands from Spain."
+        },
+        {
+          "id": "b3",
+          "label": "3. Unintended Consequence",
+          "scale": 1.4,
+          "originX": 48,
+          "originY": 48,
+          "text": "When English troops invaded Jamaica, retreating Spaniards freed and armed enslaved Africans — founding the Maroon communities who defied British rule for decades."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "fbe_l3_src_e"
+      ],
+      "matchImageSubstrings": [
+        "fbe_l3_s4_old_cudjoe_making_peace_1739.jpg"
+      ],
+      "title": "Old Cudjoe Making Peace — Reading Against Colonial Framing (1739)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PUBLISHED 1803",
+      "image": "/images/ks3_fbe/fbe_l3_s4_old_cudjoe_making_peace_1739.jpg",
+      "credit": "Joseph Smith after E. Smith, Old Cudjoe Making Peace, published for Longman & Rees, London, 1803, depicting the 1739 Maroon Peace Treaty (Public Domain)",
+      "styleSuffix": "speaking with forensic source-detective sharpness",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. British Envoy",
+          "scale": 1.95,
+          "originX": 29,
+          "originY": 54,
+          "text": "Under a cotton tree on the left stands British officer Colonel John Guthrie, hand outstretched after years of failed jungle campaigns in Jamaica."
+        },
+        {
+          "id": "b2",
+          "label": "2. Colonial Distortion",
+          "scale": 2.1,
+          "originX": 66,
+          "originY": 56,
+          "text": "Facing him stands Maroon leader Captain Cudjoe with musket and cutlass — yet this 1803 London print shrinks Cudjoe’s stature to soften British humiliation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Armed Maroon Guard",
+          "scale": 2.0,
+          "originX": 85,
+          "originY": 52,
+          "text": "Look right at the tall Maroon sentry holding the high ground: in truth, Maroon victories forced Britain to recognise their freedom by treaty."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "first_british_empire_lesson_4_banner"
+      ],
+      "title": "British Warships Landing Redcoats on Boston’s Long Wharf (1768)",
+      "eyebrow": "LESSON SCENE SETTER • BOSTON, 1768",
+      "image": "/images/upgraded/ks3-early/fbe_l4_banner_revere_boston_landing_1768.jpg",
+      "credit": "Paul Revere, A View of Part of the Town of Boston in New-England and Brittish Ships of War Landing Their Troops!, Boston, 1768–1770 (Public Domain)",
+      "styleSuffix": "speaking with vivid narrative tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Revere’s Protest Banner",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 12,
+          "text": "Read the ribbon across the top, engraved by Boston silversmith Paul Revere with an outraged exclamation mark as British warships arrived in 1768."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ring of Cannon",
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 56,
+          "text": "Eight numbered Royal Navy vessels anchor round the harbour with loaded guns, sent not to fight France, but to enforce British customs taxes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Marching Ashore",
+          "scale": 2.1,
+          "originX": 40,
+          "originY": 54,
+          "text": "Packed longboats unload redcoat regiments straight onto Long Wharf — turning a proud trading port into a garrisoned town ripe for rebellion."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "first_british_empire_lesson_4_cameo"
+      ],
+      "title": "King George III — Empire, War Debt & Colonial Taxation",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • 1762",
+      "image": "/images/king_george_iii.jpg",
+      "credit": "Allan Ramsay, Coronation Portrait of King George III (1738–1820), c. 1762, Royal Collection / National Portrait Gallery (Public Domain)",
+      "styleSuffix": "speaking with engaging historical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Young Monarch",
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 26,
+          "text": "Crowned in his early twenties, young King George III looks calm and confident in powdered curls at the height of British imperial victory."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gold & War Debt",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 46,
+          "text": "Yet beneath his gold-embroidered robes and ermine cloak lay a financial crisis: defeating France in the Seven Years’ War had doubled Britain’s debt."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Imperial Crown",
+          "scale": 2.0,
+          "originX": 86,
+          "originY": 48,
+          "text": "Beside his hand glints the crown on the right. When Westminster taxed the Thirteen Colonies without representation, American loyalty fractured."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "fbe_l4_src_e"
+      ],
+      "matchImageSubstrings": [
+        "able_doctor_cartoon_1774.jpg"
+      ],
+      "title": "The Able Doctor — America Swallowing the Bitter Draught (1774)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MAY 1774",
+      "image": "/images/first_british_empire/able_doctor_cartoon_1774.jpg",
+      "credit": "The Able Doctor, or America Swallowing the Bitter Draught, London Magazine, May 1774, reprinted by Paul Revere in Boston (Public Domain)",
+      "styleSuffix": "speaking with lively analytical clarity, decoding political satire",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Bitter Tea",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 46,
+          "text": "With the Boston Port Bill poking from his pocket, Prime Minister Lord North forces tea down America’s throat — yet she spits it straight back."
+        },
+        {
+          "id": "b2",
+          "label": "2. Law & Bayonets",
+          "scale": 2.0,
+          "originX": 76,
+          "originY": 48,
+          "text": "On the right, Judge Lord Mansfield pins her arms beside a soldier holding the sword of Military Law, while Britannia weeps behind them."
+        },
+        {
+          "id": "b3",
+          "label": "3. Colonial Contradiction",
+          "scale": 2.1,
+          "originX": 36,
+          "originY": 32,
+          "text": "Past warships shelling Boston lies a sharp irony: white settlers used an Indigenous woman to symbolise American liberty while coveting Indigenous western lands."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "first_british_empire_lesson_5_banner"
+      ],
+      "title": "Washington Crossing the Delaware — Myth & Winter Crisis (1776)",
+      "eyebrow": "LESSON SCENE SETTER • DECEMBER 1776",
+      "image": "/images/upgraded/ks3-early/fbe_l5_banner_washington_crossing_delaware.jpg",
+      "credit": "Emanuel Leutze, Washington Crossing the Delaware, oil on canvas, 1851, Metropolitan Museum of Art, New York (CC0 / Public Domain)",
+      "styleSuffix": "speaking with dramatic documentary momentum",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Christmas Night 1776",
+          "scale": 1.9,
+          "originX": 43,
+          "originY": 48,
+          "text": "Christmas night, 1776. Bracing against jagged river ice, General George Washington leads battered Continental troops into a desperate midnight counter-attack."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Flag Anachronism",
+          "scale": 2.0,
+          "originX": 57,
+          "originY": 36,
+          "text": "Spot the painter’s myth: painted in 1851, this canvas flies the Stars and Stripes months before Congress actually adopted that flag."
+        },
+        {
+          "id": "b3",
+          "label": "3. Whose Liberty?",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 62,
+          "text": "Look at the oarsmen straining through the ice. As colonists fought for freedom from Britain, half a million enslaved Africans faced a starker choice."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "first_british_empire_lesson_5_cameo"
+      ],
+      "title": "George Washington — Republican Citizen & Virginia Slaveholder",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • 1796",
+      "image": "/images/ks3_fbe/fbe_l5_cameo_george_washington_stuart.jpg",
+      "credit": "Gilbert Stuart, Portrait of George Washington (1732–1799), c. 1796, National Portrait Gallery, Washington, D.C. (Public Domain)",
+      "styleSuffix": "speaking with thoughtful, balanced historical scrutiny",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. No Crown or Sword",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 36,
+          "text": "Notice what George Washington refuses to wear in this 1796 portrait: there is no royal crown, no gold armour, and no general’s uniform."
+        },
+        {
+          "id": "b2",
+          "label": "2. Black Velvet Coat",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 68,
+          "text": "Dressed in a citizen’s black velvet coat and white lace cravat, America’s first president signalled that power belonged to an elected republic."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Unresolved Paradox",
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 42,
+          "text": "Yet behind this republican ideal lay a deep contradiction: on his Virginia estate at Mount Vernon, Washington held over three hundred people in slavery."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "fbe_l5_src_c"
+      ],
+      "matchImageSubstrings": [
+        "declaration_of_independence.jpg"
+      ],
+      "title": "The 1776 Declaration of Independence — Equality & Exclusion",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 4 JULY 1776",
+      "image": "/images/declaration_of_independence.jpg",
+      "credit": "John Trumbull, Declaration of Independence, oil on canvas, 1818, United States Capitol Rotunda (Public Domain)",
+      "styleSuffix": "speaking with measured analytical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Committee of Five",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 56,
+          "text": "At the central table in Philadelphia, red-waistcoated Thomas Jefferson places the draft Declaration of Independence before Congress President John Hancock."
+        },
+        {
+          "id": "b2",
+          "label": "2. Captured British Flags",
+          "scale": 2.1,
+          "originX": 47,
+          "originY": 31,
+          "text": "High on the back wall hang captured British regimental banners and a war drum, marking a permanent break from King George III."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Was Left Out?",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 58,
+          "text": "Now scan the forty-seven wealthy white delegates: Jefferson proclaimed all men equal while enslaving hundreds, prompting thousands of Black Loyalists to join British lines."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "first_british_empire_lesson_6_banner"
+      ],
+      "title": "Saint-Domingue in Flames — The Birth of Independent Haiti (1802)",
+      "eyebrow": "LESSON SCENE SETTER • SAINT-DOMINGUE, 1802",
+      "image": "/images/ks3_fbe/fbe_l6_banner_san_domingo_battle.jpg",
+      "credit": "January Suchodolski, Legionaries at San Domingo, oil on canvas, 1845, National Museum in Warsaw (Public Domain)",
+      "styleSuffix": "speaking with atmospheric historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Caribbean Mountain Fortress",
+          "scale": 1.75,
+          "originX": 64,
+          "originY": 34,
+          "text": "Beneath a copper sky rise the steep mountains of Saint-Domingue, the wealthy sugar colony shaken to its foundations by the 1791 uprising."
+        },
+        {
+          "id": "b2",
+          "label": "2. Exhausted Invaders",
+          "scale": 2.0,
+          "originX": 57,
+          "originY": 64,
+          "text": "Three weary European soldiers lean on their muskets during Napoleon’s doomed 1802 expedition to crush Black freedom and restore plantation slavery."
+        },
+        {
+          "id": "b3",
+          "label": "3. Watcher in the Reeds",
+          "scale": 2.15,
+          "originX": 12,
+          "originY": 72,
+          "text": "Look into the dark reeds on the far left, where a shadowed fighter watches: by 1804, victorious revolutionaries proclaimed independent Haiti."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "first_british_empire_lesson_6_cameo"
+      ],
+      "title": "General Toussaint Louverture — Architect of Black Liberation",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • c. 1800",
+      "image": "/images/ks3_fbe/fbe_ki_toussaint_louverture_portrait.jpg",
+      "credit": "Portrait Lithograph after Maurin, General Toussaint Louverture (c. 1743–1803), Bibliothèque nationale de France / Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with respectful documentary authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Plumed Command Hat",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 34,
+          "text": "Crowned with white plumes and a revolutionary cockade, General Toussaint Louverture wears the bicorne hat of Saint-Domingue’s supreme commander."
+        },
+        {
+          "id": "b2",
+          "label": "2. General’s Embroidery",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 64,
+          "text": "Look at the gold oak-leaf embroidery on his collar and shoulder epaulette. Born enslaved, Toussaint outfought Spanish, British, and French armies alike."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shaking Westminster",
+          "scale": 2.1,
+          "originX": 44,
+          "originY": 46,
+          "text": "His victories destroyed tens of thousands of British troops in the Caribbean, forcing Westminster politicians to rethink the survival of the slave trade."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "fbe_l6_src_a"
+      ],
+      "matchImageSubstrings": [
+        "brookes_slave_ship.jpg"
+      ],
+      "title": "The Stowage Plan of the Slave Ship Brookes (1788)",
+      "eyebrow": "SOLEMN ARCHIVAL CONTEXT • 1788",
+      "image": "/images/brookes_slave_ship.jpg",
+      "credit": "Stowage of the British Slave Ship 'Brookes' Under the Regulated Slave Trade Act of 1788, Plymouth & London Abolition Committees, Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, dignified memorial gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ship Cross-Section",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 16,
+          "text": "Published by abolitionists in 1788, this measured ship diagram slices open the Liverpool vessel Brookes right beneath the captain’s cabin."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Lower Deck",
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 43,
+          "text": "Across Figure 2 in the middle, 292 enslaved Africans are drawn packed shoulder-to-shoulder, allotted just sixteen inches of width per man."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Feet Seven Inches",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 66,
+          "text": "Below in Figure 3, wooden side shelves labelled Women, Boys, and Men left barely two feet seven inches of headroom — even under legal regulation."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l7_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "first_british_empire_lesson_7_banner"
+      ],
+      "title": "The 1840 Anti-Slavery Convention — Voices Behind Emancipation",
+      "eyebrow": "LESSON SCENE SETTER • LONDON, 1840",
+      "image": "/images/ks3_fbe/fbe_l7_banner_antislavery_convention_haydon.jpg",
+      "credit": "Benjamin Robert Haydon, The Anti-Slavery Society Convention, 1840, oil on canvas, National Portrait Gallery, London, NPG 599 (Public Domain)",
+      "styleSuffix": "speaking with rich documentary warmth and historical perspective",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clarkson’s Address",
+          "scale": 2.0,
+          "originX": 34,
+          "originY": 36,
+          "text": "London, June 1840. Elderly campaigner Thomas Clarkson raises his hand before hundreds of delegates gathered after the end of British colonial slavery."
+        },
+        {
+          "id": "b2",
+          "label": "2. Henry Beckford Front-Centre",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 56,
+          "text": "Seated right in the foreground turns Henry Beckford, a freed Baptist deacon from Jamaica, where Sam Sharpe’s 1831 uprising broke planter control."
+        },
+        {
+          "id": "b3",
+          "label": "3. Women on the Sidelines",
+          "scale": 2.1,
+          "originX": 15,
+          "originY": 42,
+          "text": "Look left at the women in bonnets: barred from voting on the hall floor, even though women’s mass petitions had driven emancipation forward."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l7_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "first_british_empire_lesson_7_cameo"
+      ],
+      "title": "Thomas Fowell Buxton MP — The 1833 Act & Its £20m Price Tag",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • c. 1833",
+      "image": "/images/ks3_fbe/fbe_l7_s2_thomas_fowell_buxton_portrait.jpg",
+      "credit": "Engraved Oval Portrait of Sir Thomas Fowell Buxton, 1st Baronet (1786–1845), Parliamentary Abolitionist Archive (Public Domain)",
+      "styleSuffix": "speaking with clear, probing parliamentary insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wilberforce’s Successor",
+          "scale": 1.45,
+          "originX": 48,
+          "originY": 44,
+          "text": "Beside the engraved initials T. F. Buxton sits the Member of Parliament chosen by an ageing William Wilberforce to fight colonial slavery itself."
+        },
+        {
+          "id": "b2",
+          "label": "2. Evidence-Led Reformer",
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 38,
+          "text": "Behind those round wire spectacles, Buxton armed himself with plantation death statistics and mass petitions signed by over a million Britons."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Bitter Bargain",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 70,
+          "text": "Yet to pass the 1833 Abolition Act, Parliament struck a shocking deal: twenty million pounds for slave-owners, and unpaid apprenticeship for the freed."
+        }
+      ]
+    },
+    {
+      "id": "fbe_l7_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "fbe_l7_src_d"
+      ],
+      "matchImageSubstrings": [
+        "fbe_l7_s3_jamaica_penal_treadmill_1837.jpg"
+      ],
+      "title": "The Jamaica Penal Treadmill — James Williams’s Testimony (1837)",
+      "eyebrow": "SOLEMN ARCHIVAL CONTEXT • JAMAICA, 1837",
+      "image": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
+      "credit": "An Interior View of a Jamaica House of Correction, London, 1837, published alongside A Narrative of Events, Since the First of August, 1834, by James Williams (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, dignified memorial gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Revolving Wheel",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 26,
+          "text": "Published in 1837 with eighteen-year-old Jamaican apprentice James Williams’s testimony, this engraving shows men and women hanging by their wrists above a spinning wooden treadmill."
+        },
+        {
+          "id": "b2",
+          "label": "2. Whip & Magistrates",
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 50,
+          "text": "A driver raises a whip while two colonial magistrates in top hats watch calmly — proving Apprenticeship after 1834 remained slavery in disguise."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ending Apprenticeship",
+          "scale": 2.05,
+          "originX": 55,
+          "originY": 68,
+          "text": "Below, prisoners shear a woman’s hair on the stone floor. Williams’s brave eyewitness testimony shocked Britain and forced full freedom two years early in 1838."
+        }
+      ]
+    }
+  ]
+}

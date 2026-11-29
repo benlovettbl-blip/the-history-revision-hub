@@ -1,0 +1,930 @@
+{
+  "unitId": "the_shoah",
+  "version": 1,
+  "tours": {
+    "shoah_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:35)",
+      "matchSourceIds": [
+        "the_shoah_lesson_1_banner"
+      ],
+      "title": "Nalewki Street, Warsaw — Pre-War Jewish Urban Life (1934)",
+      "eyebrow": "ARCHIVAL CONTEXT • WARSAW, 1934",
+      "image": "/images/upgraded/ks3-modern/shoah_l1_banner_warsaw_jewish_quarter_1934.jpg",
+      "audio": "/audio/source_tours/shoah_l1_banner.mp3",
+      "credit": "Willem van de Poll, Everyday Street Life on Nalewki Street in Warsaw, 1934, Nationaal Archief (Netherlands), Fotocollectie Van de Poll 252-4156 (CC0 Public Domain)",
+      "durationSec": 34.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Nalewki Corner",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 92,
+          "originY": 18,
+          "subtitle": "Warsaw, 1934. On the upper-right building corner hung the street sign for Nalewki Street, the commercial heart of Europe's largest urban Jewish community."
+        },
+        {
+          "id": "b2",
+          "label": "2. Traditional Dress",
+          "startSec": 11.8,
+          "scale": 1.85,
+          "originX": 60,
+          "originY": 46,
+          "subtitle": "Across the cobbled rails walked two young men in traditional Polish Hasidic caps and long coats, deep in quiet conversation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Modern Civic Life",
+          "startSec": 22.1,
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 28,
+          "subtitle": "Behind them, an electric Route One tram rattled past busy pavements, capturing a diverse city of three hundred and fifty thousand Jewish citizens."
+        }
+      ]
+    },
+    "shoah_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "the_shoah_lesson_1_cameo"
+      ],
+      "title": "Professor Albert Einstein — Pre-War Cultural & Scientific Life (1921)",
+      "eyebrow": "BIOGRAPHICAL RECORD • VIENNA, 1921",
+      "image": "/images/the_shoah/shoah_l1_cameo_albert_einstein_1921.jpg",
+      "audio": "/audio/source_tours/shoah_l1_cameo.mp3",
+      "credit": "Ferdinand Schmutzer, Portrait of Professor Albert Einstein Lecturing, 1921, Austrian National Library (ÖNB) (Public Domain)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Nobel Laureate",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 55,
+          "originY": 26,
+          "subtitle": "In 1921, German-Jewish physicist Professor Albert Einstein paused during a university lecture, the same year he received the Nobel Prize in Physics."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chalk Geometry",
+          "startSec": 11.7,
+          "scale": 2,
+          "originX": 24,
+          "originY": 34,
+          "subtitle": "Behind his shoulder, white chalk axes and a hand-drawn circle remained on the blackboard, illustrating how Central European Jewish scholars helped shape modern science."
+        },
+        {
+          "id": "b3",
+          "label": "3. Forced Into Exile",
+          "startSec": 24.4,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 60,
+          "subtitle": "Yet within twelve years, Nazi racial decrees forced Einstein into permanent exile, proving that neither fame nor service protected German Jews from persecution."
+        }
+      ]
+    },
+    "shoah_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchImageSubstrings": [
+        "german_jewish_soldiers_hanukkah_1916.jpg"
+      ],
+      "title": "German-Jewish Soldiers Kindling the Hanukkah Menorah (December 1916)",
+      "eyebrow": "DOCUMENTARY SOURCE RECORD • DECEMBER 1916",
+      "image": "/images/german_jewish_soldiers_hanukkah_1916.jpg",
+      "audio": "/audio/source_tours/shoah_l1_src.mp3",
+      "credit": "Imperial German Military Photographer, German Jewish Soldiers Celebrating Hanukkah, December 1916, Bundesarchiv, Koblenz / Leo Baeck Institute, New York (Public Domain)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved Snow Plinth",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 56,
+          "subtitle": "December 1916. On a winter battlefield, German-Jewish soldiers sculpted a block of snow inscribed in Hebrew for Hanukkah to hold their nine-branched candelabrum."
+        },
+        {
+          "id": "b2",
+          "label": "2. Field Chaplain",
+          "startSec": 11.7,
+          "scale": 2.05,
+          "originX": 63,
+          "originY": 32,
+          "subtitle": "Behind the candles stood a bearded Jewish military chaplain beside comrades in spiked helmets, part of one hundred thousand German Jews who served in uniform."
+        },
+        {
+          "id": "b3",
+          "label": "3. Disproving the Lie",
+          "startSec": 24.5,
+          "scale": 1.85,
+          "originX": 23,
+          "originY": 50,
+          "subtitle": "Twelve thousand fell for Germany, exposing the falsehood of later Nazi claims that Jewish citizens had betrayed the nation during the First World War."
+        }
+      ]
+    },
+    "shoah_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:36)",
+      "matchSourceIds": [
+        "the_shoah_lesson_2_banner"
+      ],
+      "title": "Burned Interior of the Aachen Synagogue — Kristallnacht (November 1938)",
+      "eyebrow": "ARCHIVAL CONTEXT • AACHEN, NOVEMBER 1938",
+      "image": "/images/upgraded/ks3-modern/shoah_l2_banner_aachen_synagogue_kristallnacht_1938.jpg",
+      "audio": "/audio/source_tours/shoah_l2_banner.mp3",
+      "credit": "Anonymous Municipal Photographer, Burned Interior of the Aachen Synagogue After Kristallnacht, November 1938, Stadtarchiv Aachen (Public Domain)",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Charred Roof Beams",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 80,
+          "originY": 22,
+          "subtitle": "Aachen, November 1938. Above the sanctuary, charred roof timbers stood open to the sky after Nazi paramilitaries set the city's main synagogue ablaze."
+        },
+        {
+          "id": "b2",
+          "label": "2. Blistered Stonework",
+          "startSec": 11.9,
+          "scale": 2,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Along the upper wall, intense heat blistered the white plaster from the masonry, leaving a single metal lamp dangling from tangled electrical wires."
+        },
+        {
+          "id": "b3",
+          "label": "3. State-Led Pogrom",
+          "startSec": 23.8,
+          "scale": 1.85,
+          "originX": 44,
+          "originY": 82,
+          "subtitle": "Over fourteen hundred synagogues were torched or wrecked during the November Pogrom, marking the violent shift from legal exclusion to open state terror."
+        }
+      ]
+    },
+    "shoah_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:41)",
+      "matchSourceIds": [
+        "the_shoah_lesson_2_cameo"
+      ],
+      "title": "Rabbi Dr Leo Baeck — Communal Leadership Under Persecution (1933–1943)",
+      "eyebrow": "BIOGRAPHICAL RECORD • GERMANY, 1933–1943",
+      "image": "/images/the_shoah/shoah_l2_cameo_leo_baeck_bust.jpg",
+      "audio": "/audio/source_tours/shoah_l2_cameo.mp3",
+      "credit": "Portrait Bust of Rabbi Dr Leo Baeck (1873–1956), Leo Baeck Collection / Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 41.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steadfast Scholar",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 23,
+          "subtitle": "Cast in dark bronze, the lined face of Rabbi Doctor Leo Baeck recalls the scholar chosen in 1933 to represent Germany's persecuted Jewish community."
+        },
+        {
+          "id": "b2",
+          "label": "2. Communal Defence",
+          "startSec": 14,
+          "scale": 1.7,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "As Nazi decrees barred Jewish pupils and professionals from public life, Baeck organised independent Jewish schools, welfare kitchens, and urgent emigration training."
+        },
+        {
+          "id": "b3",
+          "label": "3. Refusing Safety Abroad",
+          "startSec": 26.9,
+          "scale": 2,
+          "originX": 47,
+          "originY": 76,
+          "subtitle": "Repeatedly offered safe university posts overseas, Baeck declined to leave while a single Jew remained in Germany, enduring deportation to Theresienstadt in 1943."
+        }
+      ]
+    },
+    "shoah_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:38)",
+      "matchImageSubstrings": [
+        "nuremberg_laws_chart_1935.jpg"
+      ],
+      "title": "The Nuremberg Laws Racial Classification Chart (September 1935)",
+      "eyebrow": "DOCUMENTARY SOURCE RECORD • SEPTEMBER 1935",
+      "image": "/images/nuremberg_laws_chart_1935.jpg",
+      "audio": "/audio/source_tours/shoah_l2_src.mp3",
+      "credit": "Reich Ministry of the Interior, Die Nürnberger Gesetze Classification Chart, 1935, US National Archives (NARA RG 242) (Public Domain)",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Five Legal Columns",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 11,
+          "subtitle": "Issued in September 1935, this official chart translated the Nuremberg Laws into five columns, dividing German society by supposed racial ancestry."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Grandparents",
+          "startSec": 11.7,
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 21,
+          "subtitle": "Look at the four circles atop each column: Nazi bureaucrats classified anyone with three or four Jewish grandparents as Jewish, regardless of personal faith."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stripped of Citizenship",
+          "startSec": 25,
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 82,
+          "subtitle": "Down in the lower-right corner appeared the two statutes that revoked German Jews' full Reich citizenship and criminalised marriage with non-Jewish Germans."
+        }
+      ]
+    },
+    "shoah_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:39)",
+      "matchSourceIds": [
+        "the_shoah_lesson_3_banner"
+      ],
+      "title": "The Wooden Footbridge Over Chłodna Street — Warsaw Ghetto (1942)",
+      "eyebrow": "ARCHIVAL CONTEXT • WARSAW GHETTO, 1942",
+      "image": "/images/upgraded/ks3-modern/shoah_l3_banner_warsaw_ghetto_footbridge_1942.jpg",
+      "audio": "/audio/source_tours/shoah_l3_banner.mp3",
+      "credit": "Archival Photograph of the Chłodna Street Footbridge, Warsaw Ghetto, 1942, Emanuel Ringelblum Jewish Historical Institute (ŻIH), Warsaw (Public Domain)",
+      "durationSec": 38.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Overhead Timber Span",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 46,
+          "originY": 12,
+          "subtitle": "Warsaw, 1942. High above Chłodna Street, imprisoned Jewish residents crossed a narrow timber footbridge linking the Small and Large sections of the sealed ghetto."
+        },
+        {
+          "id": "b2",
+          "label": "2. Forbidden Thoroughfare",
+          "startSec": 13.5,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "Directly beneath them, non-Jewish traffic and uniformed guards passed along an open city street where Jewish Varsovians were forbidden to set foot."
+        },
+        {
+          "id": "b3",
+          "label": "3. Engineered Isolation",
+          "startSec": 25.8,
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 66,
+          "subtitle": "Over four hundred thousand people were crowded behind Warsaw's walls on starvation rations, turning an entire urban district into an enclosed prison."
+        }
+      ]
+    },
+    "shoah_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "the_shoah_lesson_3_cameo"
+      ],
+      "title": "Dr Janusz Korczak — Safeguarding Ghetto Children (1878–1942)",
+      "eyebrow": "BIOGRAPHICAL RECORD • WARSAW, c. 1935",
+      "image": "/images/the_shoah/shoah_l3_cameo_janusz_korczak.jpg",
+      "audio": "/audio/source_tours/shoah_l3_cameo.mp3",
+      "credit": "Warsaw Studio Portrait of Dr Janusz Korczak (Henryk Goldszmit), c. 1933–1938, Biblioteka Narodowa (Polona), Warsaw (Public Domain)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Doctor and Author",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 40,
+          "subtitle": "Behind wire-rimmed spectacles looked Doctor Janusz Korczak, the celebrated Polish-Jewish paediatrician, radio broadcaster, and children's rights pioneer known across pre-war Poland."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ghetto Orphanage",
+          "startSec": 11.3,
+          "scale": 1.75,
+          "originX": 49,
+          "originY": 62,
+          "subtitle": "Forced inside the Warsaw Ghetto in 1940, Korczak fought daily for food and medicine to sustain nearly two hundred children in his orphanage."
+        },
+        {
+          "id": "b3",
+          "label": "3. August 1942 March",
+          "startSec": 23.7,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When SS guards ordered the orphanage deported to Treblinka in August 1942, Korczak refused personal rescue so his children would not face terror alone."
+        }
+      ]
+    },
+    "shoah_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:39)",
+      "matchImageSubstrings": [
+        "oneg_shabbat_milk_can_1942.jpg"
+      ],
+      "title": "The Oyneg Shabes Milk Cans & Tin Boxes — Clandestine Ghetto Archive (1942)",
+      "eyebrow": "DOCUMENTARY SOURCE RECORD • WARSAW, 1942",
+      "image": "/images/oneg_shabbat_milk_can_1942.jpg",
+      "audio": "/audio/source_tours/shoah_l3_src.mp3",
+      "credit": "Milk Cans and Metal Boxes of the Underground Oyneg Shabes Archive (Emanuel Ringelblum), 1942, Emanuel Ringelblum Jewish Historical Institute (ŻIH), Warsaw / USHMM (Public Domain)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Buried Milk Cans",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 54,
+          "subtitle": "Look at these two corroded metal milk cans: in 1942, historian Emanuel Ringelblum and his secret Oyneg Shabes team packed them with ghetto testimonies."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tin Document Boxes",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 60,
+          "subtitle": "Beside them stood three tin boxes holding diaries, underground newspapers, ration cards, and teenager David Graber's last testament, sealed against damp soil."
+        },
+        {
+          "id": "b3",
+          "label": "3. Voices From the Ruins",
+          "startSec": 25.7,
+          "scale": 2,
+          "originX": 55,
+          "originY": 32,
+          "subtitle": "Buried beneath cellar rubble on Nowolipki Street and excavated after the war, this clandestine archive ensured Jewish witnesses wrote their own history."
+        }
+      ]
+    },
+    "shoah_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:41)",
+      "matchSourceIds": [
+        "the_shoah_lesson_4_banner"
+      ],
+      "title": "Operation Barbarossa — Invasion and War of Annihilation (Summer 1941)",
+      "eyebrow": "ARCHIVAL CONTEXT • EASTERN FRONT, SUMMER 1941",
+      "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+      "audio": "/audio/source_tours/shoah_l4_banner.mp3",
+      "credit": "German Wehrmacht Troops Beside a Disabled Soviet KV-2 Tank, June–July 1941, German Federal Archives (Bundesarchiv Bild 101I-020-1268-36) (CC BY-SA 3.0 de)",
+      "durationSec": 40.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Disabled Soviet Tank",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Summer 1941. Across open Eastern European farmland stood a disabled Soviet heavy tank, overrun during Operation Barbarossa, Nazi Germany's invasion of the Soviet Union."
+        },
+        {
+          "id": "b2",
+          "label": "2. Advancing Wehrmacht",
+          "startSec": 13.9,
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 62,
+          "subtitle": "Wehrmacht soldiers gathered beside its steel hull, part of a military campaign that Nazi leaders explicitly framed as an ideological war of annihilation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Behind the Front Lines",
+          "startSec": 27.2,
+          "scale": 1.9,
+          "originX": 22,
+          "originY": 68,
+          "subtitle": "Immediately behind these advancing armies followed mobile SS killing squads and police battalions, turning invasion routes into sites of systematic mass shootings."
+        }
+      ]
+    },
+    "shoah_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "the_shoah_lesson_4_cameo"
+      ],
+      "title": "Benjamin B. Ferencz — Prosecuting the Einsatzgruppen (Nuremberg, 1947)",
+      "eyebrow": "BIOGRAPHICAL RECORD • NUREMBERG, 1947",
+      "image": "/images/the_shoah/shoah_l4_cameo_benjamin_ferencz_nuremberg.jpg",
+      "audio": "/audio/source_tours/shoah_l4_cameo.mp3",
+      "credit": "US Army Signal Corps, Chief Prosecutor Benjamin B. Ferencz at the Nuremberg Einsatzgruppen Trial, 1947, US National Archives (NARA) (Public Domain)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Young Chief Prosecutor",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 72,
+          "originY": 28,
+          "subtitle": "At just twenty-seven years old, American lawyer Benjamin Ferencz stood in Nuremberg in 1947 as Chief Prosecutor in the Einsatzgruppen war crimes trial."
+        },
+        {
+          "id": "b2",
+          "label": "2. Captured SS Tallies",
+          "startSec": 12.4,
+          "scale": 2,
+          "originX": 48,
+          "originY": 90,
+          "subtitle": "Beneath his hand lay bound folders of captured SS situation reports, discovered in Berlin files where commanders had recorded exact daily murder totals."
+        },
+        {
+          "id": "b3",
+          "label": "3. Into the Court Record",
+          "startSec": 24.7,
+          "scale": 2.05,
+          "originX": 14,
+          "originY": 70,
+          "subtitle": "Addressing the courtroom microphone, Ferencz called no eyewitnesses, proving from the perpetrators' own signed dispatches the murder of over one million civilians."
+        }
+      ]
+    },
+    "shoah_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:40)",
+      "matchImageSubstrings": [
+        "stahlecker_einsatzgruppe_a_report_map_1941.jpg"
+      ],
+      "title": "The Stahlecker Report Execution Map — Einsatzgruppe A (January 1942)",
+      "eyebrow": "DOCUMENTARY SOURCE RECORD • JANUARY 1942",
+      "image": "/images/stahlecker_einsatzgruppe_a_report_map_1941.jpg",
+      "audio": "/audio/source_tours/shoah_l4_src.mp3",
+      "credit": "SS-Brigadeführer Franz Walter Stahlecker, Einsatzgruppe A Execution Map (Nuremberg Trial Exhibit USA-180, Doc. 180-L), January 1942, US National Archives (NARA RG 238) (Public Domain)",
+      "durationSec": 39.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Top-Secret Stamp",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 26,
+          "originY": 8,
+          "subtitle": "Stamped Top Secret Reich Matter in the upper-left corner, this January 1942 report map was compiled for Berlin by Einsatzgruppe A commander Franz Stahlecker."
+        },
+        {
+          "id": "b2",
+          "label": "2. Drawn Coffin Tallies",
+          "startSec": 13.6,
+          "scale": 2,
+          "originX": 34,
+          "originY": 48,
+          "subtitle": "Across Latvia and Lithuania, SS draughtsmen drew small coffin symbols beside exact figures, recording over one hundred and thirty-six thousand Jewish victims in Lithuania."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bureaucratic Record",
+          "startSec": 27.2,
+          "scale": 2.15,
+          "originX": 39,
+          "originY": 18,
+          "subtitle": "Further north, Estonia bore the cold bureaucratic word Judenfrei, exposing how methodically mobile killing squads and local collaborators tracked total annihilation."
+        }
+      ]
+    },
+    "shoah_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:41)",
+      "matchSourceIds": [
+        "the_shoah_lesson_5_banner"
+      ],
+      "title": "Railway Spur and Main Gatehouse — Auschwitz II-Birkenau (1942–1944)",
+      "eyebrow": "ARCHIVAL CONTEXT • AUSCHWITZ II-BIRKENAU",
+      "image": "/images/upgraded/ks3-modern/shoah_l5_banner_birkenau_gatehouse_tracks.jpg",
+      "audio": "/audio/source_tours/shoah_l5_banner.mp3",
+      "credit": "Railway Spur Leading into the Main Gatehouse of Auschwitz II-Birkenau, Oświęcim, Wikimedia Commons (CC BY-SA)",
+      "durationSec": 41.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Converging Rail Spurs",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 78,
+          "subtitle": "Steel railway tracks cut straight across gravel sleepers toward Auschwitz II-Birkenau, linking Nazi extermination camps to state railway timetables across occupied Europe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Brick Gatehouse",
+          "startSec": 13.4,
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Ahead rose the red-brick main gatehouse, through whose central arch locked deportation cattle wagons carried Jewish families from Greece, Hungary, France, and Poland."
+        },
+        {
+          "id": "b3",
+          "label": "3. Guarded Perimeter",
+          "startSec": 27.4,
+          "scale": 2.1,
+          "originX": 12,
+          "originY": 58,
+          "subtitle": "Flanked by timber guard towers and electrified wire, Birkenau combined industrial murder with forced labour, where prisoners nonetheless organised secret resistance networks."
+        }
+      ]
+    },
+    "shoah_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:34)",
+      "matchSourceIds": [
+        "the_shoah_lesson_5_cameo"
+      ],
+      "title": "Marek Edelman — Deputy Commander of the Warsaw Ghetto Uprising (1943)",
+      "eyebrow": "BIOGRAPHICAL RECORD • WARSAW, 1943–1960",
+      "image": "/images/the_shoah/shoah_l5_cameo_marek_edelman.jpg",
+      "audio": "/audio/source_tours/shoah_l5_cameo.mp3",
+      "credit": "Polish Press Portrait of Marek Edelman (1919–2009), 1960, Wikimedia Commons (Public Domain — PD-Poland)",
+      "durationSec": 33.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Underground Commander",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 38,
+          "originY": 36,
+          "subtitle": "Photographed in Warsaw after the war, Marek Edelman had been a twenty-three-year-old hospital messenger when he helped found the Jewish Combat Organisation."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armed Resistance",
+          "startSec": 11,
+          "scale": 1.8,
+          "originX": 42,
+          "originY": 66,
+          "subtitle": "In April 1943, armed only with smuggled pistols and homemade grenades, Edelman and hundreds of young fighters held off heavily armed SS troops."
+        },
+        {
+          "id": "b3",
+          "label": "3. Lifelong Guardian",
+          "startSec": 22.5,
+          "scale": 1.85,
+          "originX": 84,
+          "originY": 52,
+          "subtitle": "After escaping through flooded sewers, Edelman became a cardiologist in Poland, remaining behind to honour fallen comrades and defend human rights."
+        }
+      ]
+    },
+    "shoah_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:38)",
+      "matchImageSubstrings": [
+        "shoah_l5_src_e_crematorium_iv_ruins.jpg"
+      ],
+      "title": "Ruins of Crematorium IV — Roza Robota & the Sonderkommando Revolt (October 1944)",
+      "eyebrow": "DOCUMENTARY SOURCE RECORD • 7 OCTOBER 1944",
+      "image": "/images/upgraded/ks3-modern/shoah_l5_src_e_crematorium_iv_ruins.jpg",
+      "audio": "/audio/source_tours/shoah_l5_src.mp3",
+      "credit": "Ruins of Crematorium IV and Memorial Plaque at Auschwitz II-Birkenau (Destroyed 7 October 1944), Wikimedia Commons (Commercial Use Permitted)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shattered Brick Walls",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 55,
+          "subtitle": "Beyond the birch trees lay the shattered red-brick foundations of Crematorium IV at Birkenau, destroyed from within during an armed prisoner uprising."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smuggled Gunpowder",
+          "startSec": 12.4,
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 80,
+          "subtitle": "For months, Roza Robota and young Jewish women enslaved in a nearby munitions factory smuggled tiny twists of gunpowder under their fingernails."
+        },
+        {
+          "id": "b3",
+          "label": "3. October 1944 Revolt",
+          "startSec": 24.9,
+          "scale": 1.95,
+          "originX": 27,
+          "originY": 80,
+          "subtitle": "On 7 October 1944, Jewish Sonderkommando prisoners blew up this gas chamber and crematorium, proving that courageous resistance endured even inside Auschwitz."
+        }
+      ]
+    },
+    "shoah_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:36)",
+      "matchSourceIds": [
+        "the_shoah_lesson_6_banner"
+      ],
+      "title": "Garden of the Righteous Among the Nations — Rescue & Moral Choice",
+      "eyebrow": "ARCHIVAL CONTEXT • JERUSALEM MEMORIAL GARDEN",
+      "image": "/images/upgraded/ks3-modern/shoah_l6_banner_righteous_among_nations_yad_vashem.jpg",
+      "audio": "/audio/source_tours/shoah_l6_banner.mp3",
+      "credit": "Garden of the Righteous Among the Nations, Yad Vashem, Jerusalem, Wikimedia Commons (CC BY-SA)",
+      "durationSec": 35.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inscribed Boulder",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 72,
+          "subtitle": "Carved in Hebrew, English, and French, this stone marker was set at the entrance to Jerusalem's Garden of the Righteous Among the Nations."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rescuers' Plaques",
+          "startSec": 12.1,
+          "scale": 2.1,
+          "originX": 28,
+          "originY": 74,
+          "subtitle": "Beneath the shaded carob trees, individual plaques recorded non-Jewish citizens across Europe who hid neighbours, forged papers, or guided fugitives to safety."
+        },
+        {
+          "id": "b3",
+          "label": "3. Moral Courage",
+          "startSec": 23.7,
+          "scale": 1.95,
+          "originX": 19,
+          "originY": 44,
+          "subtitle": "Though rescuers were a rare minority amid widespread collaboration and fear, their choices proved that ordinary individuals still possessed moral agency."
+        }
+      ]
+    },
+    "shoah_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:41)",
+      "matchSourceIds": [
+        "the_shoah_lesson_6_cameo"
+      ],
+      "title": "Raoul Wallenberg — Diplomatic Rescue in Budapest (1944–1945)",
+      "eyebrow": "BIOGRAPHICAL RECORD • BUDAPEST, 1944",
+      "image": "/images/the_shoah/shoah_l6_cameo_raoul_wallenberg.jpg",
+      "audio": "/audio/source_tours/shoah_l6_cameo.mp3",
+      "credit": "Thomas Veres, Swedish Diplomat Raoul Wallenberg at His Desk in Budapest, 1944, Wikimedia Commons (Public Domain)",
+      "durationSec": 41.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Envoy to Budapest",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 28,
+          "subtitle": "Photographed in Budapest in 1944, thirty-two-year-old Swedish diplomat Raoul Wallenberg arrived just as Nazi Germany and Hungarian collaborators deported hundreds of thousands."
+        },
+        {
+          "id": "b2",
+          "label": "2. Protective Passports",
+          "startSec": 13.1,
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 84,
+          "subtitle": "Working from his legation desk, Wallenberg designed official-looking yellow and blue Swedish protective passes and rented apartment blocks flying neutral Swedish flags."
+        },
+        {
+          "id": "b3",
+          "label": "3. Confronting Deportations",
+          "startSec": 26.2,
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Wallenberg personally climbed onto deportation trains and marched beside forced labour columns to hand out papers, saving tens of thousands before vanishing in 1945."
+        }
+      ]
+    },
+    "shoah_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:42)",
+      "matchImageSubstrings": [
+        "sugihara_visas_for_life_1940.jpg"
+      ],
+      "title": "Chiune Sugihara’s Handwritten Transit Visa (Kaunas, August 1940)",
+      "eyebrow": "DOCUMENTARY SOURCE RECORD • KAUNAS, AUGUST 1940",
+      "image": "/images/sugihara_visas_for_life_1940.jpg",
+      "audio": "/audio/source_tours/shoah_l6_src.mp3",
+      "credit": "Chiune Sugihara, Handwritten Japanese Transit Visa Issued in Kaunas, Lithuania, 22 August 1940, Diplomatic Archives of the Ministry of Foreign Affairs of Japan, Tokyo (Public Domain)",
+      "durationSec": 42.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Curaçao Lifeline",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 27,
+          "originY": 16,
+          "subtitle": "Dated 22 August 1940 in Kaunas, Lithuania, this transit visa cleared a Polish-Jewish refugee to travel through Japan toward the Dutch island of Curaçao."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sugihara's Signature",
+          "startSec": 14.3,
+          "scale": 2.05,
+          "originX": 15,
+          "originY": 48,
+          "subtitle": "Beside the purple Kaunas consulate seal ran the vertical Japanese signature of Vice-Consul Chiune Sugihara, who defied Tokyo's orders to handwrite thousands of visas."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stamps of Survival",
+          "startSec": 28.6,
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 62,
+          "subtitle": "Across the opposite page, a Soviet Vladivostok exit visa and April 1941 Japanese port stamps confirmed the holder escaped safely across Siberia."
+        }
+      ]
+    },
+    "shoah_l7_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:43)",
+      "matchSourceIds": [
+        "the_shoah_lesson_7_banner"
+      ],
+      "title": "Courtroom 600, Palace of Justice — The Nuremberg Trials (1945–1946)",
+      "eyebrow": "ARCHIVAL CONTEXT • NUREMBERG, 1945–1946",
+      "image": "/images/upgraded/ks3-modern/shoah_l7_banner_nuremberg_courtroom_600.jpg",
+      "audio": "/audio/source_tours/shoah_l7_banner.mp3",
+      "credit": "Courtroom 600 (Schwurgerichtssaal 600), Palace of Justice, Memorium Nuremberg Trials / Wikimedia Commons (CC BY-SA)",
+      "durationSec": 42.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Judges' Bench",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 64,
+          "subtitle": "Nuremberg, November 1945. Inside wood-panelled Courtroom 600 at the Palace of Justice, Allied judges convened the first International Military Tribunal in history."
+        },
+        {
+          "id": "b2",
+          "label": "2. Witness Stand",
+          "startSec": 13.6,
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 76,
+          "subtitle": "At this solitary microphone stand and along the left-hand dock, surviving witnesses and captured Nazi archives exposed crimes committed across an entire continent."
+        },
+        {
+          "id": "b3",
+          "label": "3. Law Over Obedience",
+          "startSec": 27.9,
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Here international law established a permanent principle: state officials were held personally accountable for crimes against humanity and could not plead superior orders."
+        }
+      ]
+    },
+    "shoah_l7_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:39)",
+      "matchSourceIds": [
+        "the_shoah_lesson_7_cameo"
+      ],
+      "title": "Justice Robert H. Jackson — Opening the Prosecution at Nuremberg (1945)",
+      "eyebrow": "BIOGRAPHICAL RECORD • NUREMBERG, NOVEMBER 1945",
+      "image": "/images/the_shoah/shoah_l7_cameo_robert_jackson_nuremberg.jpg",
+      "audio": "/audio/source_tours/shoah_l7_cameo.mp3",
+      "credit": "US Army Signal Corps (Ray D’Addario), Chief Prosecutor Robert H. Jackson Addressing the International Military Tribunal, November 1945, US National Archives (NARA RG 238) (Public Domain)",
+      "durationSec": 39.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. At the Podium",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 38,
+          "subtitle": "Standing at the Nuremberg podium in November 1945, United States Supreme Court Justice Robert Jackson delivered the tribunal's historic opening prosecution address."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Languages",
+          "startSec": 12.9,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 42,
+          "subtitle": "Around him, lawyers and observers wore newly invented simultaneous-translation headsets, allowing testimony to be heard instantly in English, French, Russian, and German."
+        },
+        {
+          "id": "b3",
+          "label": "3. Documented Proof",
+          "startSec": 25.7,
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 74,
+          "subtitle": "Insisting on documented proof rather than summary executions, Jackson built a public evidentiary record so future generations could never deny Nazi crimes."
+        }
+      ]
+    },
+    "shoah_l7_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:39)",
+      "matchImageSubstrings": [
+        "shoah_l7_s2_exodus_1947_ship_haifa.jpg"
+      ],
+      "title": "The Refugee Steamer Exodus 1947 — Post-War Displaced Persons (July 1947)",
+      "eyebrow": "DOCUMENTARY SOURCE RECORD • HAIFA, JULY 1947",
+      "image": "/images/the_shoah/shoah_l7_s2_exodus_1947_ship_haifa.jpg",
+      "audio": "/audio/source_tours/shoah_l7_src.mp3",
+      "credit": "Government Press Office / Palmach Photographic Archive, The Refugee Steamer Exodus 1947 in Haifa Harbour, July 1947, National Photo Collection of Israel (Public Domain)",
+      "durationSec": 38.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowded River Steamer",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 42,
+          "subtitle": "Haifa harbour, July 1947. Built as an American riverboat, the steamer Exodus 1947 carried over four thousand five hundred Holocaust survivors from post-war Europe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Splintered Timber Decks",
+          "startSec": 13.2,
+          "scale": 2.15,
+          "originX": 33,
+          "originY": 48,
+          "subtitle": "Look amidships at the splintered white railings and torn wooden planking, damaged when British naval destroyers rammed and boarded the vessel at sea."
+        },
+        {
+          "id": "b3",
+          "label": "3. Displaced Persons Crisis",
+          "startSec": 25.9,
+          "scale": 1.95,
+          "originX": 18,
+          "originY": 50,
+          "subtitle": "When Britain sent the survivors back to camps in Germany, their plight showed that liberation in 1945 had not ended Jewish homelessness."
+        }
+      ]
+    }
+  }
+}

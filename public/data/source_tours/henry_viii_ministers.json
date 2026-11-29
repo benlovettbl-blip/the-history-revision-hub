@@ -1,0 +1,1062 @@
+{
+  "unitId": "henry_viii_ministers",
+  "version": 1,
+  "tours": {
+    "h8_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_1_banner"
+      ],
+      "title": "Westminster Abbey, 1509 — A Golden Tudor Inheritance",
+      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER, APRIL 1509",
+      "image": "/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg",
+      "audio": "/audio/source_tours/h8_l1_banner.mp3",
+      "credit": "Westminster Abbey • Carved Fan-Vaulted Ceiling & Heraldic Banners of the Henry VII Lady Chapel (JRennocks / Wikimedia Commons, CC BY-SA 4.0)",
+      "durationSec": 36.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lace Carved in Stone",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 28,
+          "subtitle": "Tilt your head up inside Westminster Abbey’s Lady Chapel, where carved limestone fan vaults hang like weightless lace above gilded stone pendants."
+        },
+        {
+          "id": "b2",
+          "label": "2. Henry VII’s Hoard",
+          "startSec": 11.3,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 48,
+          "subtitle": "Gilded Tudor portcullises glint across the central arch, paid for from the vast treasure chest cautious old King Henry VII left behind in April 1509."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Teenage King",
+          "startSec": 24.1,
+          "scale": 1.85,
+          "originX": 84,
+          "originY": 52,
+          "subtitle": "Beneath silk knightly banners stepped an athletic eighteen-year-old heir, determined to swap his father’s thrifty caution for chivalric glory and foreign war."
+        }
+      ]
+    },
+    "h8_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "h8m_l1_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_a_coronation_henry_catherine_1509.jpg"
+      ],
+      "title": "The 1509 Coronation Woodcut — Tudor Rose Meets Pomegranate",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • JUNE 1509",
+      "image": "/images/henry_viii_ministers/l01_src_a_coronation_henry_catherine_1509.jpg",
+      "audio": "/audio/source_tours/h8_l1_src.mp3",
+      "credit": "Printed by Wynkyn de Worde for Stephen Hawes • Joint Coronation Woodcut of Henry VIII & Catherine of Aragon, 1509 (Public Domain)",
+      "durationSec": 35.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Intertwined Dynasties",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Printed on a London press in June 1509, this cheap celebratory woodcut twines England’s giant double Tudor rose on the left with Spain’s split pomegranate on the right."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowning a Warrior Boy",
+          "startSec": 13.2,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 62,
+          "subtitle": "Below the rose, mitred bishops lower St Edward’s Crown onto eighteen-year-old Henry VIII, who grips the sceptre and orb of an undisputed dynasty."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Spanish Bride",
+          "startSec": 24.1,
+          "scale": 2.05,
+          "originX": 75,
+          "originY": 64,
+          "subtitle": "Opposite him sits his dead brother Arthur’s widow, Catherine of Aragon, sealing a Habsburg-Spanish alliance everyone expected to produce a healthy Tudor son."
+        }
+      ]
+    },
+    "h8_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_2_banner"
+      ],
+      "title": "Hampton Court Gatehouse — The Butcher’s Son Who Ruled Like a King",
+      "eyebrow": "LESSON SCENE SETTER • HAMPTON COURT, c. 1515–25",
+      "image": "/images/henry_viii_ministers/l02_banner_hampton_court_tudor_gatehouse.jpg",
+      "audio": "/audio/source_tours/h8_l2_banner.mp3",
+      "credit": "Hampton Court Palace • Tudor Great Gatehouse Transformed by Cardinal Thomas Wolsey from 1515 (Humphrey Bolton / Geograph, CC BY-SA 2.0)",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Spiral Brick Towers",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 32,
+          "subtitle": "Look up at those octagonal red-brick turrets and twisted Tudor chimneys rising beside the Thames: this palace was built not by a king, but by an Ipswich butcher’s son."
+        },
+        {
+          "id": "b2",
+          "label": "2. England’s ‘Alter Rex’",
+          "startSec": 15.1,
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 60,
+          "subtitle": "Through this arched stone gatehouse rode ambassadors seeking Cardinal Thomas Wolsey, the tireless Lord Chancellor whom jealous nobles whispered was England’s ‘second king’."
+        },
+        {
+          "id": "b3",
+          "label": "3. Price of Ambition",
+          "startSec": 27,
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 66,
+          "subtitle": "Yet behind these sunlit courtyards lay a dangerous bargain: Wolsey stayed supreme only while he funded Henry’s wars without provoking rebellion at home."
+        }
+      ]
+    },
+    "h8_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "h8m_l2_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_a_wolsey_arms_terracotta.jpg"
+      ],
+      "title": "Wolsey’s Terracotta Coat of Arms — Pride Cast in Fired Clay",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1520s",
+      "image": "/images/henry_viii_ministers/l02_src_a_wolsey_arms_terracotta.jpg",
+      "audio": "/audio/source_tours/h8_l2_src.mp3",
+      "credit": "Hampton Court Palace • Glazed Renaissance Terracotta Coat of Arms of Cardinal Thomas Wolsey, attributed to Giovanni da Maiano (Elliott Brown / Wikimedia Commons, CC BY-SA 2.0)",
+      "durationSec": 34.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Cardinal’s Hat",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 34,
+          "subtitle": "At the top of this Italian terracotta plaque, a broad-brimmed cardinal’s hat and processional cross announce Wolsey’s direct authority from Rome as Papal Legate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Renaissance Cherubs",
+          "startSec": 11.4,
+          "scale": 2,
+          "originX": 48,
+          "originY": 55,
+          "subtitle": "Two sculpted Renaissance cherubs prop up Wolsey’s personal shield, crowned with a Tudor rose to advertise his closeness to King Henry VIII."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defiant Latin Motto",
+          "startSec": 21.9,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 78,
+          "subtitle": "Carved along the stone sill below runs his Latin motto, Dominus Mihi Adiutor, ‘The Lord is my helper’ — hubris that infuriated England’s ancient nobility."
+        }
+      ]
+    },
+    "h8_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_3_banner"
+      ],
+      "title": "Sailing from Dover, May 1520 — Bound for the Cloth of Gold",
+      "eyebrow": "LESSON SCENE SETTER • DOVER HARBOUR, MAY 1520",
+      "image": "/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg",
+      "audio": "/audio/source_tours/h8_l3_banner.mp3",
+      "credit": "Royal Collection Trust RCIN 405793 • British School, The Embarkation of Henry VIII at Dover, c. 1520–40 (Public Domain)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sails of Gold Thread",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 71,
+          "originY": 24,
+          "subtitle": "High on the right, Henry VIII’s flagship spreads billowing sails woven with real gold thread as England’s fleet clears Dover for Calais in May 1520."
+        },
+        {
+          "id": "b2",
+          "label": "2. Floating Palaces",
+          "startSec": 13,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 48,
+          "subtitle": "Across the white-capped Channel crowd towering Tudor carracks hung with St George shields, carrying thousands of courtiers to the Field of the Cloth of Gold."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peacemaker’s Gamble",
+          "startSec": 26,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 84,
+          "subtitle": "Cardinal Wolsey had staged Europe’s grandest diplomatic spectacle, yet could glittering theatre really stop Valois France and Habsburg Spain from tearing Christendom apart?"
+        }
+      ]
+    },
+    "h8_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "h8m_l3_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_b_battle_of_pavia_1525.jpg"
+      ],
+      "title": "The Battle of Pavia, 1525 — The Day Wolsey’s Diplomacy Broke",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 24 FEBRUARY 1525",
+      "image": "/images/henry_viii_ministers/l03_src_b_battle_of_pavia_1525.jpg",
+      "audio": "/audio/source_tours/h8_l3_src.mp3",
+      "credit": "Royal Armouries Museum, Leeds (WYL.I.142) • Flemish School, The Battle of Pavia, 16th-Century Oil on Panel (Public Domain)",
+      "durationSec": 35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Imperial Eagle",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 88,
+          "originY": 20,
+          "subtitle": "Above the walled Italian city of Pavia in the upper right flies the black double-headed eagle of Holy Roman Emperor Charles V."
+        },
+        {
+          "id": "b2",
+          "label": "2. Trapped in the Park",
+          "startSec": 10.5,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 60,
+          "subtitle": "In the central crush of pikes and matchlock gunfire, the blue fleur-de-lis banner of France tilts as Imperial troops surround King Francis I and capture him alive."
+        },
+        {
+          "id": "b3",
+          "label": "3. Henry Left Sidelined",
+          "startSec": 23.3,
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 74,
+          "subtitle": "When Henry begged Charles V to partition France together, the triumphant Emperor ignored his bankrupt English ally, wrecking Wolsey’s entire foreign policy overnight."
+        }
+      ]
+    },
+    "h8_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_4_banner"
+      ],
+      "title": "Castel Sant’Angelo, May 1527 — A Prisoner Pope Beside the Tiber",
+      "eyebrow": "LESSON SCENE SETTER • ROME, MAY 1527",
+      "image": "/images/henry_viii_ministers/l04_banner_castel_sant_angelo_rome.jpg",
+      "audio": "/audio/source_tours/h8_l4_banner.mp3",
+      "credit": "Castel Sant’Angelo, Rome • Papal Fortress Above the River Tiber (Andreas Tille / Wikimedia Commons, CC BY-SA 4.0)",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fortress of Refuge",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 49,
+          "originY": 56,
+          "subtitle": "Rising like an iron drum above the River Tiber stands Castel Sant’Angelo, the ancient Roman mausoleum turned emergency fortress of the Popes."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Archangel’s Watch",
+          "startSec": 11.6,
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 34,
+          "subtitle": "In May 1527, mutinous Imperial soldiers of Emperor Charles V sacked Rome, forcing a terrified Pope Clement VII to bolt inside beneath the bronze Archangel."
+        },
+        {
+          "id": "b3",
+          "label": "3. Henry’s Fatal Problem",
+          "startSec": 24.8,
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 80,
+          "subtitle": "That very summer Henry VIII asked Clement to annul his marriage to Catherine of Aragon — Emperor Charles V’s own beloved aunt."
+        }
+      ]
+    },
+    "h8_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "h8m_l4_source_d"
+      ],
+      "matchImageSubstrings": [
+        "ki_catherine_of_aragon_portrait.jpg"
+      ],
+      "title": "Queen Catherine of Aragon, c. 1525 — Faith, Pride & Defiance",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1525",
+      "image": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg",
+      "audio": "/audio/source_tours/h8_l4_src.mp3",
+      "credit": "National Portrait Gallery, London (NPG 163) • Anglo-Flemish Artist, Portrait of Queen Catherine of Aragon, c. 1525 (Public Domain)",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Gabled Tudor Hood",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 45,
+          "originY": 24,
+          "subtitle": "Framed by a pearl-trimmed English gabled hood, Catherine of Aragon was approaching forty around 1525, with Princess Mary her only child to survive infancy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cross and Three Pearls",
+          "startSec": 11.7,
+          "scale": 2.15,
+          "originX": 44,
+          "originY": 51,
+          "subtitle": "At her throat hangs a jewelled gold cross with three pearl drops, proclaiming the unshakeable Catholic conscience that refused every bribe to enter a nunnery."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sprig of Fidelity",
+          "startSec": 24,
+          "scale": 2.15,
+          "originX": 25,
+          "originY": 84,
+          "subtitle": "Look down at her right hand clasping green sprigs of rosemary for marital loyalty: she insisted to her dying breath that she was Henry’s true lawful wife."
+        }
+      ]
+    },
+    "h8_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_5_banner"
+      ],
+      "title": "Whitehall Stairs to Lambeth — Thomas Cromwell’s River Highway",
+      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER & WHITEHALL, 1529–34",
+      "image": "/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg",
+      "audio": "/audio/source_tours/h8_l5_banner.mp3",
+      "credit": "The Metropolitan Museum of Art (DP823187) • Wenceslaus Hollar, Whitehall Stairs Looking Toward Lambeth, 17th-Century Etching (CC0)",
+      "durationSec": 34.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Seizing York Place",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 73,
+          "originY": 48,
+          "subtitle": "On the right rise the brick chimneys of Whitehall, the riverside palace Henry VIII seized from fallen Cardinal Wolsey in 1529 as his new seat of power."
+        },
+        {
+          "id": "b2",
+          "label": "2. Barges of Statute Law",
+          "startSec": 12,
+          "scale": 2.05,
+          "originX": 25,
+          "originY": 78,
+          "subtitle": "Down at the timber river stairs, Thames watermen ferried lawyer Thomas Cromwell between royal council chambers and the Reformation Parliament next door at Westminster."
+        },
+        {
+          "id": "b3",
+          "label": "3. Lambeth Across the Water",
+          "startSec": 22.7,
+          "scale": 2.15,
+          "originX": 27,
+          "originY": 66,
+          "subtitle": "Across the river stands Lambeth Palace, home to reformist Archbishop Thomas Cranmer: together, statute law and a compliant archbishop would sever England from Rome."
+        }
+      ]
+    },
+    "h8_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "h8m_l5_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_c_charles_brandon_suffolk.jpg"
+      ],
+      "title": "Charles Brandon, Duke of Suffolk — Aristocratic Scorn for ‘Low-Born’ Men",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1530",
+      "image": "/images/henry_viii_ministers/l05_src_c_charles_brandon_suffolk.jpg",
+      "audio": "/audio/source_tours/h8_l5_src.mp3",
+      "credit": "Master of the Brandon Portrait • Charles Brandon, 1st Duke of Suffolk, c. 1530, Oil on Panel (Public Domain)",
+      "durationSec": 35.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Golden Hat Badge",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 58,
+          "originY": 18,
+          "subtitle": "Pinned to Charles Brandon’s black velvet bonnet glints a chased gold medallion, marking the King’s closest jousting companion and royal brother-in-law."
+        },
+        {
+          "id": "b2",
+          "label": "2. Collar of the Garter",
+          "startSec": 10,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "Across his fur-lined shoulders sweeps the enamelled Tudor-rose collar of the Order of the Garter, suspending St George slaying the dragon in solid gold."
+        },
+        {
+          "id": "b3",
+          "label": "3. Noble Resentment",
+          "startSec": 21.5,
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 86,
+          "subtitle": "His hand rests on his weapon hilt: proud peers like Suffolk and Norfolk rejoiced when Wolsey fell, yet soon watched a Putney blacksmith’s son outshine them all."
+        }
+      ]
+    },
+    "h8_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_6_banner"
+      ],
+      "title": "The White Tower, May 1536 — Seventeen Days from Throne to Scaffold",
+      "eyebrow": "LESSON SCENE SETTER • TOWER OF LONDON, MAY 1536",
+      "image": "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
+      "audio": "/audio/source_tours/h8_l6_banner.mp3",
+      "credit": "Tower of London • Exterior of the Norman White Tower (SkyRose18 / Wikimedia Commons, CC0)",
+      "durationSec": 40.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fortress and Royal Lodging",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 49,
+          "originY": 44,
+          "subtitle": "Three years after cheering cannon saluted her coronation here at the Tower of London, Queen Anne Boleyn returned by barge on 2 May 1536 as a prisoner."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cromwell’s Dossier",
+          "startSec": 13.8,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 66,
+          "subtitle": "Behind these thick Norman ragstone walls, Chief Minister Thomas Cromwell assembled explosive treason charges accusing the Queen of adultery with five courtiers, including her brother."
+        },
+        {
+          "id": "b3",
+          "label": "3. Waiting in the Wings",
+          "startSec": 26.6,
+          "scale": 2,
+          "originX": 38,
+          "originY": 86,
+          "subtitle": "Seventeen days after Anne entered the Tower, a French swordsman beheaded her — and within twenty-four hours Henry VIII was formally betrothed to Jane Seymour."
+        }
+      ]
+    },
+    "h8_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "h8m_l6_source_b"
+      ],
+      "matchImageSubstrings": [
+        "ki_anne_boleyn_npg_portrait.jpg"
+      ],
+      "title": "Anne Boleyn’s ‘B’ Pearl Portrait — Fashion, Reform & Erasure",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 16TH-CENTURY PANEL",
+      "image": "/images/henry_viii_ministers/ki_anne_boleyn_npg_portrait.jpg",
+      "audio": "/audio/source_tours/h8_l6_src.mp3",
+      "credit": "National Portrait Gallery, London (NPG 668) • Unknown English Artist, Portrait of Queen Anne Boleyn, late 16th Century after c. 1533–36 original (Public Domain)",
+      "durationSec": 39.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Latin Queenly Title",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 48,
+          "originY": 10,
+          "subtitle": "Across the top runs the gilded Latin inscription Anna Bolina Uxor Henri Octa, ‘Anne Boleyn, Wife of Henry VIII’, copied secretly after her fall."
+        },
+        {
+          "id": "b2",
+          "label": "2. The French Hood",
+          "startSec": 13.2,
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 24,
+          "subtitle": "Curving back to reveal her dark hair sits a pearl-rimmed French hood, showcasing the cosmopolitan French court sophistication that first captivated the King."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Iconic ‘B’ Pendant",
+          "startSec": 25.8,
+          "scale": 2.25,
+          "originX": 43,
+          "originY": 58,
+          "subtitle": "From her pearl choker hangs the famous gold initial B with three teardrop pearls: bold family pride that turned fatal after her 1536 miscarriage."
+        }
+      ]
+    },
+    "h8_l7_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_7_banner"
+      ],
+      "title": "Westminster Hall — From Household Rule to Bureaucratic State",
+      "eyebrow": "LESSON SCENE SETTER • PALACE OF WESTMINSTER, 1534–40",
+      "image": "/images/henry_viii_ministers/l07_banner_westminster_hall_roof.jpg",
+      "audio": "/audio/source_tours/h8_l7_banner.mp3",
+      "credit": "Palace of Westminster • Medieval Hammerbeam Oak Roof & Interior of Westminster Hall (Tristan Surtel / Wikimedia Commons, CC BY-SA 4.0)",
+      "durationSec": 38.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hammerbeam Angels",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 26,
+          "subtitle": "High above Westminster Hall arch the colossal medieval oak hammerbeams under which England’s central law courts judged treason and property disputes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Supremacy by Statute",
+          "startSec": 10.6,
+          "scale": 2,
+          "originX": 60,
+          "originY": 64,
+          "subtitle": "Just beyond those stone steps met the Commons and Lords, transformed by Thomas Cromwell from an occasional tax-granting body into the supreme law-making partner of the Crown."
+        },
+        {
+          "id": "b3",
+          "label": "3. Revolution in Government?",
+          "startSec": 24.1,
+          "scale": 1.85,
+          "originX": 36,
+          "originY": 74,
+          "subtitle": "Between 1534 and 1540, Cromwell reshaped royal finance departments and slimmed down the Privy Council — sparking a classic debate over how modern Tudor government really became."
+        }
+      ]
+    },
+    "h8_l7_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "h8m_l7_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l07_src_b_tudor_silver_groat_henry_viii.jpg"
+      ],
+      "title": "Henry VIII’s Silver Groat — Counting the Crown’s New Millions",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • YORK MINT SILVER GROAT",
+      "image": "/images/henry_viii_ministers/l07_src_b_tudor_silver_groat_henry_viii.jpg",
+      "audio": "/audio/source_tours/h8_l7_src.mp3",
+      "credit": "Portable Antiquities Scheme (FindID 590161) • Hammered Tudor Silver Groat of King Henry VIII, York Mint (Graham Bould, CC BY-SA 4.0)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Quartered Royal Arms",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 43,
+          "originY": 42,
+          "subtitle": "At the centre of this wafer-thin silver groat worth fourpence, England’s three lions quarter with France’s lilies to proclaim Henry’s royal sovereignty on every market stall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Anti-Clipping Long Cross",
+          "startSec": 11.8,
+          "scale": 2.15,
+          "originX": 64,
+          "originY": 25,
+          "subtitle": "Notice how the forked cross stretches right out through the Latin rim lettering: if cheats clipped silver shavings off the edge, shopkeepers spotted the missing arms instantly."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cromwell’s Revenue Courts",
+          "startSec": 24,
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 76,
+          "subtitle": "Measured against the centimetre scale at the corner, coins like this poured into Cromwell’s new Court of Augmentations and Court of First Fruits and Tenths."
+        }
+      ]
+    },
+    "h8_l8_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_8_banner"
+      ],
+      "title": "Hampton Court Great Hall — Eavesdroppers & Factional Traps",
+      "eyebrow": "LESSON SCENE SETTER • HAMPTON COURT, 1539–40",
+      "image": "/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg",
+      "audio": "/audio/source_tours/h8_l8_banner.mp3",
+      "credit": "Hampton Court Palace • Carved Tudor Hammerbeam Roof of the Great Hall (JRennocks / Wikimedia Commons, CC BY 4.0)",
+      "durationSec": 40.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved ‘Eavesdroppers’",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 32,
+          "subtitle": "Peer up at the carved wooden pendants hanging from Hampton Court’s Great Hall beams, where painted faces reminded dining courtiers that careless whispers cost heads."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Cleves Miscalculation",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 44,
+          "subtitle": "By New Year 1540, an ageing, ulcer-ridden Henry VIII was furious at Thomas Cromwell for trapping him in an unconsummated diplomatic marriage to Anne of Cleves."
+        },
+        {
+          "id": "b3",
+          "label": "3. Norfolk Springs the Trap",
+          "startSec": 27.4,
+          "scale": 2,
+          "originX": 88,
+          "originY": 48,
+          "subtitle": "Watching from the shadows stood Catholic conservative Thomas Howard, Duke of Norfolk, parading his teenage niece Catherine Howard to destroy Cromwell for good."
+        }
+      ]
+    },
+    "h8_l8_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "h8m_l8_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l08_src_a_tower_hill_execution_engraving.jpg"
+      ],
+      "title": "The Tower of London — Destroyed by His Own Weapon of Attainder",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • JULY 1540",
+      "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
+      "audio": "/audio/source_tours/h8_l8_src.mp3",
+      "credit": "Cleveland Museum of Art (1950.196) • Wenceslaus Hollar, Castrum Royale Londinense vulgo the Tower, 17th-Century Etching (CC0)",
+      "durationSec": 35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stripped in Council",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 41,
+          "originY": 32,
+          "subtitle": "Arrested in council on 10 June 1540 while Norfolk ripped the Garter badge from his coat, Thomas Cromwell was rowed straight beneath the White Tower."
+        },
+        {
+          "id": "b2",
+          "label": "2. Traitors’ Gate Wharf",
+          "startSec": 11.6,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 72,
+          "subtitle": "Below the wharfside cannon arches Traitors’ Gate: inside, Parliament condemned Cromwell without trial by an Act of Attainder, the very weapon he had perfected."
+        },
+        {
+          "id": "b3",
+          "label": "3. Henry’s Late Regret",
+          "startSec": 22.7,
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 65,
+          "subtitle": "Beheaded near Tower Hill on 28 July 1540 as Henry married Catherine Howard, Cromwell was soon mourned by the King as his ‘most faithful servant’."
+        }
+      ]
+    },
+    "h8_l9_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_9_banner"
+      ],
+      "title": "Old St Paul’s Cathedral — From Burning Luther to Preaching Supremacy",
+      "eyebrow": "LESSON SCENE SETTER • LONDON, 1521–34",
+      "image": "/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg",
+      "audio": "/audio/source_tours/h8_l9_banner.mp3",
+      "credit": "The Metropolitan Museum of Art (DP824091) • Wenceslaus Hollar, Prospect of Old St Paul’s Cathedral Before 1666, Etching, 1657 (CC0)",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Medieval London’s Spire",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 57,
+          "originY": 30,
+          "subtitle": "Before London’s medieval St Paul’s vanished in the Great Fire, its colossal spire towered higher than any building in Tudor England."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bonfire of Heresy, 1521",
+          "startSec": 9.9,
+          "scale": 2.05,
+          "originX": 41,
+          "originY": 76,
+          "subtitle": "Outside these stone porches in May 1521, Cardinal Wolsey sat under a cloth-of-gold canopy while baskets of Martin Luther’s Protestant books crackled on a public bonfire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pulpits Flipped",
+          "startSec": 22.1,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 76,
+          "subtitle": "Yet within thirteen years, preachers in this same cathedral precinct were commanded by law to denounce the Bishop of Rome and hail Henry VIII as Supreme Head on earth."
+        }
+      ]
+    },
+    "h8_l9_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "h8m_l9_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l09_src_a_pope_leo_x_raphael.jpg"
+      ],
+      "title": "Raphael’s Pope Leo X — Two Medici Popes Who Shaped Tudor History",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PAINTED 1518",
+      "image": "/images/henry_viii_ministers/l09_src_a_pope_leo_x_raphael.jpg",
+      "audio": "/audio/source_tours/h8_l9_src.mp3",
+      "credit": "Galleria degli Uffizi, Florence (Inv. 1890 no. 40) • Raphael, Portrait of Pope Leo X with Cardinals Giulio de’ Medici & Luigi de’ Rossi, 1518 (Public Domain)",
+      "durationSec": 41.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. ‘Defender of the Faith’",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 30,
+          "subtitle": "Wrapped in crimson velvet and white fur sits Medici Pope Leo X, the pontiff who rewarded Henry VIII’s 1521 anti-Luther book with the proud title Defender of the Faith."
+        },
+        {
+          "id": "b2",
+          "label": "2. Magnifying Glass and Bell",
+          "startSec": 14.4,
+          "scale": 2.15,
+          "originX": 18,
+          "originY": 66,
+          "subtitle": "Look at the gold-rimmed magnifying glass in Leo’s hand beside an illuminated manuscript and chased silver bell — Renaissance papal opulence that scandalised German reformers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Future Pope Clement VII",
+          "startSec": 26.7,
+          "scale": 2.1,
+          "originX": 19,
+          "originY": 24,
+          "subtitle": "Now spot the dark-haired cardinal standing behind Leo’s right shoulder: Giulio de’ Medici became Pope Clement VII, whose refusal to annul Henry’s marriage triggered the Break with Rome."
+        }
+      ]
+    },
+    "h8_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_10_banner"
+      ],
+      "title": "Canterbury Cathedral — Archbishop Cranmer & the Smashing of Shrines",
+      "eyebrow": "LESSON SCENE SETTER • CANTERBURY, KENT, 1533–39",
+      "image": "/images/henry_viii_ministers/l10_banner_canterbury_cathedral_nave.jpg",
+      "audio": "/audio/source_tours/h8_l10_banner.mp3",
+      "credit": "Canterbury Cathedral, Kent • Perpendicular Gothic Stone Nave (Diliff / Wikimedia Commons, CC BY-SA 3.0)",
+      "durationSec": 40,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Seat of the Primate",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 26,
+          "subtitle": "Beneath Canterbury Cathedral’s soaring Perpendicular stone vaults sat the mother church of English Christianity, presided over from 1533 by evangelical Archbishop Thomas Cranmer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Becket’s Shrine Erased",
+          "startSec": 12.9,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Beyond that choir stood St Thomas Becket’s jewelled shrine, until royal commissioners smashed it in 1538 and carted away twenty-six wagonloads of treasure."
+        },
+        {
+          "id": "b3",
+          "label": "3. Conscience on Trial",
+          "startSec": 25.8,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 76,
+          "subtitle": "From Kentish visionary Elizabeth Barton to Bishop John Fisher and Sir Thomas More, anyone refusing to swear to Royal Supremacy faced the executioner’s block."
+        }
+      ]
+    },
+    "h8_l10_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "h8m_l10_source_b"
+      ],
+      "matchImageSubstrings": [
+        "ki_margaret_roper_holbein.jpg"
+      ],
+      "title": "Margaret Roper by Hans Holbein — Scholar, Daughter & Keeper of Conscience",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • VELLUM MINIATURE, c. 1535–36",
+      "image": "/images/henry_viii_ministers/ki_margaret_roper_holbein.jpg",
+      "audio": "/audio/source_tours/h8_l10_src.mp3",
+      "credit": "The Metropolitan Museum of Art (50.69.2) • Hans Holbein the Younger, Portrait Miniature of Margaret Roper, c. 1535–36 (CC0 / Public Domain)",
+      "durationSec": 42.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Painted in the Palm",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 24,
+          "originY": 44,
+          "subtitle": "Painted on vellum stretched over playing-card pasteboard barely five centimetres wide, gold letters on ultramarine blue record Margaret Roper at age thirty around 1535."
+        },
+        {
+          "id": "b2",
+          "label": "2. Daughter in Mourning",
+          "startSec": 12.7,
+          "scale": 1.95,
+          "originX": 47,
+          "originY": 32,
+          "subtitle": "Dressed in fur-trimmed black, Sir Thomas More’s eldest daughter had visited his Tower cell to urge him to swear the oath, before bribing the bridge-keeper to rescue his severed head."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Humanist’s Book",
+          "startSec": 28.5,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 84,
+          "subtitle": "Look at her ringed fingers holding open a green-bound volume: praised by Erasmus and questioned by Cromwell’s council, Margaret preserved her father’s prison letters for history."
+        }
+      ]
+    },
+    "h8_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_11_banner"
+      ],
+      "title": "Rievaulx Abbey, Yorkshire — Eight Centuries Unmade in Five Years",
+      "eyebrow": "LESSON SCENE SETTER • NORTH YORKSHIRE, DECEMBER 1538",
+      "image": "/images/henry_viii_ministers/l11_banner_rievaulx_abbey_ruins.jpg",
+      "audio": "/audio/source_tours/h8_l11_banner.mp3",
+      "credit": "Rievaulx Abbey, North Yorkshire • Stone Archway & Lancet Ruins of the Cistercian Monastery (mattbuck / Wikimedia Commons, CC BY-SA 3.0)",
+      "durationSec": 41.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Roofless Lancets",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 38,
+          "originY": 16,
+          "subtitle": "High on the upper left, empty lancet windows frame open Yorkshire sky where Cistercian monks chanted daily prayers for four hundred years."
+        },
+        {
+          "id": "b2",
+          "label": "2. Commissioners’ Knock",
+          "startSec": 12.5,
+          "scale": 1.95,
+          "originX": 51,
+          "originY": 52,
+          "subtitle": "Through stone doorways like this central arch walked Thomas Cromwell’s commissioners between 1535 and 1540, cataloguing silver chalices, wool flocks, and alleged moral scandals."
+        },
+        {
+          "id": "b3",
+          "label": "3. Melting the Lead",
+          "startSec": 26.2,
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 62,
+          "subtitle": "Once Rievaulx surrendered in December 1538, royal workmen stripped the lead roofs into ingots using timber torn from the abbey’s own rafters, transforming England’s landscape forever."
+        }
+      ]
+    },
+    "h8_l11_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "h8m_l11_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l11_src_c_roche_abbey_yorkshire.jpg"
+      ],
+      "title": "Roche Abbey, June 1538 — Stripped Bare in a Single Afternoon",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SOUTH YORKSHIRE, 1538",
+      "image": "/images/henry_viii_ministers/l11_src_c_roche_abbey_yorkshire.jpg",
+      "audio": "/audio/source_tours/h8_l11_src.mp3",
+      "credit": "Roche Abbey, South Yorkshire • Limestone Transept Ruins Surrendered in June 1538 (Colin Park / Geograph, CC BY-SA 2.0)",
+      "durationSec": 42.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twin Skeleton Walls",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "Only two pale limestone transept walls still stand from Cistercian Roche Abbey, surrendered by its abbot and seventeen monks on 23 June 1538."
+        },
+        {
+          "id": "b2",
+          "label": "2. Vanished Nave",
+          "startSec": 12.5,
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 68,
+          "subtitle": "Scan the cropped grass on the left where the entire nave and cloister vanished down to ankle-high stones as Tudor gentry bought monastic estates at bargain prices."
+        },
+        {
+          "id": "b3",
+          "label": "3. Neighbours Join the Plunder",
+          "startSec": 27.1,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 52,
+          "subtitle": "Local chronicler Michael Sherbrook recalled his own devout father buying timber from this church: even villagers who mourned the monks rushed to grab cheap oak and iron."
+        }
+      ]
+    },
+    "h8_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_12_banner"
+      ],
+      "title": "The Walls of York, October 1536 — Forty Thousand March Under Five Wounds",
+      "eyebrow": "LESSON SCENE SETTER • YORK, AUTUMN 1536–SPRING 1537",
+      "image": "/images/henry_viii_ministers/l12_banner_york_micklegate_bar_walls.jpg",
+      "audio": "/audio/source_tours/h8_l12_banner.mp3",
+      "credit": "City Walls of York • Medieval Magnesian-Limestone Ramparts & Gatehouse Circuit (Chris Morgan / Geograph, CC BY-SA 2.0)",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Northern Bastion",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 18,
+          "subtitle": "Along the crest of this steep earth rampart run the pale limestone battlements of York, Tudor England’s proud northern capital."
+        },
+        {
+          "id": "b2",
+          "label": "2. Aske Enters Peacefully",
+          "startSec": 10.2,
+          "scale": 2.2,
+          "originX": 70,
+          "originY": 36,
+          "subtitle": "In October 1536, York’s citizens threw open their stone gatehouses to one-eyed lawyer Robert Aske and thousands of disciplined Pilgrims wearing badges of Christ’s Five Wounds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pardon Turned to Terror",
+          "startSec": 23.4,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 54,
+          "subtitle": "Outnumbered five to one, Henry VIII’s generals promised pardons to scatter the host — before returning in spring 1537 to hang Robert Aske in chains from York’s walls."
+        }
+      ]
+    },
+    "h8_l12_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "h8m_l12_source_a"
+      ],
+      "matchImageSubstrings": [
+        "h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg"
+      ],
+      "title": "Mapping the Pilgrimage of Grace — Why 40,000 Stopped at Doncaster",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • AUTUMN–WINTER 1536",
+      "image": "/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg",
+      "audio": "/audio/source_tours/h8_l12_src.mp3",
+      "credit": "The History Revision Hub Cartographic Studio • Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (Natural Earth Public Domain Vectors)",
+      "durationSec": 39.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Spark at Louth",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 42,
+          "subtitle": "Start at amber Pin 2 in Lincolnshire, where ten thousand parishioners rose at Louth in October 1536 to defend smaller monasteries, taxes, and traditional parish worship."
+        },
+        {
+          "id": "b2",
+          "label": "2. Yorkshire’s Monastic Heartland",
+          "startSec": 12.4,
+          "scale": 2,
+          "originX": 60,
+          "originY": 28,
+          "subtitle": "Now move north into the red Yorkshire zone around Pin 1 and abbey sites like Fountains and Rievaulx, where Robert Aske mustered over thirty thousand sworn Pilgrims."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Doncaster Standoff",
+          "startSec": 25.3,
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 54,
+          "subtitle": "Follow the dashed blue line up to Pin 3 at Doncaster: there the outnumbered Duke of Norfolk stalled Aske with false promises, saving Henry’s throne without a battle."
+        }
+      ]
+    }
+  }
+}

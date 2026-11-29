@@ -1,0 +1,605 @@
+{
+  "unitId": "great_war_part2",
+  "tours": [
+    {
+      "id": "gw2_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_part2_lesson_1_enlistment_banner"
+      ],
+      "title": "New Recruits of the Lincolnshire Regiment at Lincoln Racecourse (September 1914)",
+      "eyebrow": "LESSON SCENE SETTER • LINCOLN, SEPTEMBER 1914",
+      "image": "/images/upgraded/ks3-empire-gw/gw2_l1_banner_lincolnshire_recruits_1914_q53285.jpg",
+      "credit": "New Recruits to the Lincolnshire Regiment Parading on Lincoln Racecourse (September 1914) • Imperial War Museums Q 53285 (Public Domain)",
+      "styleSuffix": "speaking with atmospheric storytelling and quiet documentary anticipation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Racecourse Parade",
+          "scale": 1.55,
+          "originX": 28,
+          "originY": 43,
+          "text": "Lincoln Racecourse, September 1914. Beneath empty racing grandstands, hundreds of Lincolnshire men stand shoulder to shoulder on the turf after volunteering for war."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flat Caps Instead of Khaki",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 58,
+          "text": "Look closely at their clothes. Almost nobody wears khaki yet, because so many volunteered at once that Britain’s army stores ran out of uniforms."
+        },
+        {
+          "id": "b3",
+          "label": "3. White Kitbags and High Hopes",
+          "scale": 2.0,
+          "originX": 70,
+          "originY": 61,
+          "text": "Clutching white canvas kitbags in everyday suits and flat caps, what persuaded these ordinary workers to leave home so eagerly?"
+        }
+      ]
+    },
+    {
+      "id": "gw2_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Kitchener’s Clue",
+      "matchSourceIds": [
+        "great_war_part2_lesson_1_enlistment_cameo"
+      ],
+      "title": "Field Marshal Lord Kitchener — Architect of the New Armies (1914)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WHITEHALL, AUGUST 1914",
+      "image": "/images/great_war_part2/gw2_l1_cameo_lord_kitchener_portrait.jpg",
+      "credit": "Alexander Bassano / London Stereoscopic Studio, Field Marshal Horatio Herbert Kitchener, 1st Earl Kitchener (c. 1900–1914) • National Portrait Gallery Archive / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with crisp authority and an eye for revealing portrait details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Face on Every Street",
+          "scale": 1.8,
+          "originX": 46,
+          "originY": 36,
+          "text": "Meet Field Marshal Lord Kitchener, Britain’s newly appointed War Secretary in August 1914, whose stern gaze and heavy moustache soon stared from every street corner."
+        },
+        {
+          "id": "b2",
+          "label": "2. Medals of Imperial Command",
+          "scale": 2.1,
+          "originX": 78,
+          "originY": 82,
+          "text": "Scan the crowded campaign medals and braided gold cords across his chest, won commanding ruthless imperial wars across Sudan, Egypt, and South Africa."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Three-Year Warning",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 68,
+          "text": "While politicians promised victory by Christmas, this veteran soldier shocked the Cabinet by warning that Britain faced a brutal three-year war needing millions of men."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [],
+      "matchImageSubstrings": [
+        "gw_scrap_of_paper.jpg"
+      ],
+      "title": "Parliamentary Recruiting Committee Poster No. 15: ‘The Scrap of Paper’ (1914)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, DECEMBER 1914",
+      "image": "/images/gw_scrap_of_paper.jpg",
+      "credit": "Parliamentary Recruiting Committee Poster No. 15, ‘The Scrap of Paper’ (December 1914) • Imperial War Museums Art.IWM PST 0308 (Public Domain)",
+      "styleSuffix": "speaking with forensic clarity, unpacking visual persuasion and state propaganda",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Six Red Wax Seals",
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 34,
+          "text": "Six bright red wax seals and handwritten signatures fill this recruiting poster, reproducing the 1839 treaty that promised to protect neutral Belgium."
+        },
+        {
+          "id": "b2",
+          "label": "2. Palmerston and Bülow",
+          "scale": 2.15,
+          "originX": 41,
+          "originY": 29,
+          "text": "Spot Palmerston’s signature for Britain at the top and Bülow’s for Prussia below. Germany’s Chancellor dismissed that solemn promise as a mere scrap of paper."
+        },
+        {
+          "id": "b3",
+          "label": "3. Turning Insult into Duty",
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 84,
+          "text": "Down at the foot, government printers turned his insult into moral outrage, urging British men to enlist and defend their country’s honour."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_part2_lesson_2_trenches_haig_banner"
+      ],
+      "title": "British Infantry Advancing Under Shellfire at Ginchy, Somme (9 September 1916)",
+      "eyebrow": "LESSON SCENE SETTER • THE SOMME, 9 SEPTEMBER 1916",
+      "image": "/images/upgraded/ks3-empire-gw/gw2_l2_banner_somme_advance_ginchy_1916_q1302.jpg",
+      "credit": "Second Lieutenant Ernest Brooks, British Supporting Troops Advancing Under Shellfire at the Battle of Ginchy (9 September 1916) • Imperial War Museums Q 1302 (Public Domain)",
+      "styleSuffix": "speaking with measured gravity and vivid battlefield observation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shellburst on the Ridge",
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 36,
+          "text": "Near Ginchy on the Somme, September 1916. On the bare horizon, a high-explosive shell bursts white beside a thin line of advancing British infantry."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Shattered Landscape",
+          "scale": 1.95,
+          "originX": 55,
+          "originY": 55,
+          "text": "Every tree and hedgerow has been pulverised into cratered mud, leaving smashed timber and ammunition boxes scattered across open ground."
+        },
+        {
+          "id": "b3",
+          "label": "3. Waiting for the Whistle",
+          "scale": 2.05,
+          "originX": 51,
+          "originY": 84,
+          "text": "Down in the foreground, steel-helmeted support troops crouch under heavy packs, waiting for the whistle that sends them into the barrage."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Haig’s Clue",
+      "matchSourceIds": [
+        "great_war_part2_lesson_2_trenches_haig_cameo"
+      ],
+      "title": "Field Marshal Sir Douglas Haig — Commander of the BEF (1915–1918)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WESTERN FRONT HQ, c. 1916",
+      "image": "/images/great_war_part2/gw2_l2_cameo_douglas_haig_portrait.jpg",
+      "credit": "George Grantham Bain Collection, Field Marshal Sir Douglas Haig (c. 1915–1917) • Library of Congress Prints and Photographs Division LC-B2-3321-15 (Public Domain)",
+      "styleSuffix": "speaking with balanced historical judgement and close visual focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Unblinking Commander",
+          "scale": 1.85,
+          "originX": 39,
+          "originY": 28,
+          "text": "Few commanders divide historians more fiercely than Field Marshal Sir Douglas Haig, photographed here in calm, unblinking profile as chief of Britain’s Western Front army."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Cavalryman’s Collar",
+          "scale": 2.1,
+          "originX": 53,
+          "originY": 46,
+          "text": "Notice the gold oak-leaf collar and braided shoulder cords of an elite cavalry officer trained long before machine guns and barbed wire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Butcher or Learner?",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 72,
+          "text": "Beneath his gleaming campaign stars lies our central debate: was Haig a callous butcher on the Somme, or a general learning industrial combined-arms warfare?"
+        }
+      ]
+    },
+    {
+      "id": "gw2_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [],
+      "matchImageSubstrings": [
+        "gw2_l2_s0_war_office_fire_trench_diagram_1914.jpg"
+      ],
+      "title": "British War Office Standard Fire-Trench Cross-Section (1914 Manual)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WAR OFFICE MANUAL, 1914",
+      "image": "/images/great_war_part2/gw2_l2_s0_war_office_fire_trench_diagram_1914.jpg",
+      "credit": "Capt. E. J. Solano (ed.), ‘Fig. 29: Fire-Trench: Normal Full Section’, Field Entrenchments: Spadework for Riflemen (John Murray, 1914/1916, p. 57) • Internet Archive (Public Domain)",
+      "styleSuffix": "speaking with sharp analytical contrast, comparing textbook theory with frontline reality",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Sandbagged Parapet",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 34,
+          "text": "Open the British War Office’s 1914 trench manual. A rifleman stands on a neat earth fire-step, peering safely over a low sandbagged parapet."
+        },
+        {
+          "id": "b2",
+          "label": "2. Six and a Half Feet Deep",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 56,
+          "text": "Down at six and a half feet deep, the diagram promises a dry, ruler-straight floor with a gentle slope at the back for rainwater."
+        },
+        {
+          "id": "b3",
+          "label": "3. Theory Versus Flanders Mud",
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 88,
+          "text": "Compare this tidy textbook drawing with reality: relentless shellfire and winter rain soon turned clean geometric trenches into waist-deep, rat-infested mud."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_part2_lesson_3_empire_troops_banner"
+      ],
+      "title": "The Landing at ANZAC Cove, Gallipoli (25 April 1915)",
+      "eyebrow": "LESSON SCENE SETTER • GALLIPOLI, 25 APRIL 1915",
+      "image": "/images/upgraded/ks3-empire-gw/gw2_l3_banner_anzac_cove_gallipoli_1915.jpg",
+      "credit": "Australian Imperial Force Photographer (Brookes Series), The Landing at ANZAC, Gallipoli (25 April 1915) • State Library of New South Wales PXB 592 (Public Domain)",
+      "styleSuffix": "speaking with vivid geographical sweep and documentary immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Boats on the Shingle",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 41,
+          "text": "Gallipoli, twenty-fifth of April 1915. Packed wooden rowboats grind onto a narrow Turkish pebble beach as Australian and New Zealand soldiers wade ashore."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ridges Above the Beach",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 67,
+          "text": "Look at the steep, tangled scrub rising straight from the water’s edge, where Ottoman defenders held the high ridges directly above them."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beyond the Western Front",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 92,
+          "text": "Inscribed right onto the glass negative below, this landing opened a global war fought far beyond France by millions of troops across Britain’s empire."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Pratap Singh’s Clue",
+      "matchSourceIds": [
+        "great_war_part2_lesson_3_empire_troops_cameo"
+      ],
+      "title": "Maharaja Sir Pratap Singh of Idar — Veteran Commander in France (1914)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • FLANDERS & INDIA, 1914",
+      "image": "/images/great_war_part2/gw2_l3_cameo_maharaja_pratap_singh_1914.jpg",
+      "credit": "Raoul Hideux, Portrait Miniature of Lieutenant-General Maharaja Sir Pratap Singh of Idar (c. 1914) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm respect and an eye for material craft and dress",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Rajput Plume",
+          "scale": 2.0,
+          "originX": 47,
+          "originY": 33,
+          "text": "Framed in gilded bronze, this hand-painted miniature depicts Maharaja Sir Pratap Singh of Idar, wearing a jewelled Rajput turban plume."
+        },
+        {
+          "id": "b2",
+          "label": "2. Two Worlds on One Tunic",
+          "scale": 2.15,
+          "originX": 53,
+          "originY": 50,
+          "text": "Across his white tunic, British campaign medals sit beside an embroidered Indian silk waistband and his gloved hand upon a cavalry sabre."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sailing West at Sixty-Nine",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 68,
+          "text": "Already sixty-nine in 1914, he refused to stay home, sailing to Flanders alongside over a million Indian soldiers who served across the war."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [],
+      "matchImageSubstrings": [
+        "gw2_l3_s3_chinese_labour_corps_boulogne_1917_q3915.jpg"
+      ],
+      "title": "Chinese Labour Corps Unloading 9.2-Inch Shells at Boulogne (August 1917)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BOULOGNE, 12 AUGUST 1917",
+      "image": "/images/great_war_part2/gw2_l3_s3_chinese_labour_corps_boulogne_1917_q3915.jpg",
+      "credit": "Second Lieutenant David McLellan, Chinese Labour Corps Unloading Heavy 9.2-Inch Artillery Shells at Boulogne (12 August 1917) • Imperial War Museums Q 3915 (Public Domain)",
+      "styleSuffix": "speaking with thoughtful documentary precision, uncovering overlooked human labour",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Heaving the Steel",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 51,
+          "text": "At Boulogne docks in August 1917, Chinese Labour Corps workers muscle giant high-explosive shells from a French railway wagon onto a horse cart."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chalked on the Boxcar",
+          "scale": 2.25,
+          "originX": 28,
+          "originY": 49,
+          "text": "Zoom into the chalked writing on the wooden door: seventy 9.2-inch Lyddite shells, each solid steel cylinder weighing as much as two grown men."
+        },
+        {
+          "id": "b3",
+          "label": "3. Essential Yet Erased",
+          "scale": 2.0,
+          "originX": 83,
+          "originY": 39,
+          "text": "On the right, a British corporal supervises. Nearly 140,000 Chinese labourers kept Allied guns supplied, yet almost none appeared in post-war victory parades."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_part2_lesson_4_home_front_dora_banner"
+      ],
+      "title": "Female Munition Workers at National Shell Filling Factory No. 6, Chilwell (July 1917)",
+      "eyebrow": "LESSON SCENE SETTER • NOTTINGHAMSHIRE, JULY 1917",
+      "image": "/images/upgraded/ks3-empire-gw/gw2_l4_banner_chilwell_canary_girls_1917_q30018.jpg",
+      "credit": "Horace Nicholls, Female Munition Workers in the Shell Warehouse at Chilwell (July 1917) • Imperial War Museums Q 30018 (Public Domain)",
+      "styleSuffix": "speaking with industrial scale, human warmth, and quiet dramatic tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Forest of Shells",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 68,
+          "text": "Chilwell, Nottinghamshire, July 1917. Thousands of nose-up artillery shells stretch like a metal forest to the far horizon of this vast munitions warehouse."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Canary Girls",
+          "scale": 2.05,
+          "originX": 43,
+          "originY": 47,
+          "text": "Between the rows, women in protective overalls inspect live explosives whose toxic yellow powder stained their skin bright yellow, earning the nickname Canary Girls."
+        },
+        {
+          "id": "b3",
+          "label": "3. Danger on the Pillar",
+          "scale": 2.2,
+          "originX": 10,
+          "originY": 31,
+          "text": "Spot the fire-and-explosion warning sign on the far-left pillar. Exactly one year later, an accidental blast inside this very factory killed 134 workers."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Lloyd George’s Clue",
+      "matchSourceIds": [
+        "great_war_part2_lesson_4_home_front_dora_cameo"
+      ],
+      "title": "David Lloyd George — Organiser of Britain’s Total War (1915–1918)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • DOWNING STREET, c. 1916–1919",
+      "image": "/images/great_war_part2/gw2_l4_cameo_david_lloyd_george_portrait.jpg",
+      "credit": "Sir James Guthrie, Oil Study of Prime Minister David Lloyd George (c. 1919–1921) • Scottish National Portrait Gallery PG 1164 / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with lively political insight and attention to painterly technique",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Welsh Wizard",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 29,
+          "text": "Shrewd eyes and swept-back silver hair mark David Lloyd George, painted in energetic oil strokes as the politician who reorganised Britain for total war."
+        },
+        {
+          "id": "b2",
+          "label": "2. Civilian Bow Tie, Total Power",
+          "scale": 2.15,
+          "originX": 55,
+          "originY": 43,
+          "text": "He wears a civilian bow tie rather than a general’s uniform, yet as Minister of Munitions in 1915 he took charge of factories nationwide."
+        },
+        {
+          "id": "b3",
+          "label": "3. Restless Brushstrokes",
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 65,
+          "text": "Notice how the artist left the lower coat unfinished, capturing the restless speed of a Prime Minister governing every workplace, farm, and kitchen."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [],
+      "matchImageSubstrings": [
+        "gw_ration_book.jpg"
+      ],
+      "title": "Ministry of Food Child’s Ration Book (A), Weymouth Rural (October 1918)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • DORSET, 28 OCTOBER 1918",
+      "image": "/images/gw_ration_book.jpg",
+      "credit": "Ministry of Food Child’s Ration Book (A), Weymouth Rural Food Office (28 October 1918) • HMSO / Crown Copyright Expired (Public Domain)",
+      "styleSuffix": "speaking with intimate material-culture curiosity, reading an everyday family document",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rusted Staples and State Control",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 15,
+          "text": "Held together by two rusted wire staples, this small card booklet brought wartime government control right onto a Dorset child’s kitchen table."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gwendoline of Wyke Regis",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 47,
+          "text": "Read the purple stamp and ink handwriting: Weymouth Rural, twenty-eighth of October 1918, issued to young Gwendoline Bourne at four Bay Tree Cottages."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fair Shares Under Blockade",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 75,
+          "text": "Clause three below tied her parents to single local shops for meat, butter, and sugar, stopping wealthy households buying up Britain’s blockaded food."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_part2_lesson_5_versailles_banner"
+      ],
+      "title": "Signing the Treaty of Versailles in the Hall of Mirrors (28 June 1919)",
+      "eyebrow": "LESSON SCENE SETTER • VERSAILLES, 28 JUNE 1919",
+      "image": "/images/upgraded/ks3-empire-gw/gw2_l5_banner_versailles_signing_hall_of_mirrors_1919.jpg",
+      "credit": "Helen Johns Kirtland and Lucian Swift Kirtland, Delegations Signing the Treaty of Versailles in the Hall of Mirrors (28 June 1919) • U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with grand ceremonial atmosphere and underlying diplomatic tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Hall Loaded with Memory",
+          "scale": 1.7,
+          "originX": 36,
+          "originY": 30,
+          "text": "Versailles, twenty-eighth of June 1919. Beneath gilded arches and towering mirrors, hundreds of diplomats and reporters pack the exact hall where Germany’s empire began."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Table of Judgment",
+          "scale": 2.15,
+          "originX": 58,
+          "originY": 56,
+          "text": "Far ahead near the sunlit end window sit the victorious Allied leaders, summoning two isolated German delegates to sign a treaty they could not negotiate."
+        },
+        {
+          "id": "b3",
+          "label": "3. Lasting Peace or Ceasefire?",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 78,
+          "text": "Watch the crowd craning over chairs for a glimpse: were they witnessing a lasting world peace, or merely a twenty-year ceasefire?"
+        }
+      ]
+    },
+    {
+      "id": "gw2_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Clemenceau’s Clue",
+      "matchSourceIds": [
+        "great_war_part2_lesson_5_versailles_cameo"
+      ],
+      "title": "Georges Clemenceau — ‘The Tiger’ at the Paris Peace Conference (1919)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PARIS, 1919",
+      "image": "/images/great_war_part2/gw2_l5_cameo_georges_clemenceau_portrait.jpg",
+      "credit": "Agence Rol, French Prime Minister Georges Clemenceau (1919) • Bibliothèque nationale de France, Gallica Rol 57622 (Public Domain)",
+      "styleSuffix": "speaking with steely resolve and empathetic historical context",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Eyes of the Tiger",
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 39,
+          "text": "Fierce dark eyes and a bristling white moustache earned French Prime Minister Georges Clemenceau his famous wartime nickname: The Tiger."
+        },
+        {
+          "id": "b2",
+          "label": "2. Host of the Peace",
+          "scale": 2.1,
+          "originX": 73,
+          "originY": 86,
+          "text": "Wearing formal evening dress and France’s gleaming Legion of Honour star, this seventy-seven-year-old statesman hosted the 1919 Paris Peace Conference."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twice Invaded in One Lifetime",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 62,
+          "text": "Having lived through two devastating German invasions of France, in 1870 and 1914, Clemenceau demanded harsh reparations and a permanently weakened neighbour."
+        }
+      ]
+    },
+    {
+      "id": "gw2_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [],
+      "matchImageSubstrings": [
+        "gw2_l5_s4_will_dyson_cannon_fodder_1919.jpg"
+      ],
+      "title": "Will Dyson, ‘Peace and Future Cannon Fodder’ (Daily Herald, 17 May 1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 17 MAY 1919",
+      "image": "/images/great_war_part2/gw2_l5_s4_will_dyson_cannon_fodder_1919.jpg",
+      "credit": "Will Dyson, ‘Peace and Future Cannon Fodder’, Daily Herald (17 May 1919) • British Cartoon Archive / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet prophetic weight, decoding a famous political cartoon",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Leaving the Peace Talks",
+          "scale": 1.8,
+          "originX": 63,
+          "originY": 38,
+          "text": "Published in May 1919, even before Versailles was signed, cartoonist Will Dyson shows the Big Four statesmen striding out from the peace talks."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Weeping 1940 Class",
+          "scale": 2.15,
+          "originX": 15,
+          "originY": 56,
+          "text": "Follow Clemenceau’s backward glance behind the stone pillar: a tiny child sobs into its hands beneath a chilling halo labelled 1940 Class."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Twenty-Year Prophecy",
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 91,
+          "text": "At the child’s feet lies the Peace Treaty scroll, warning with eerie accuracy that today’s toddlers would fight another war by 1940."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,743 @@
+{
+  "unitId": "ks2_local_history_detective",
+  "tours": [
+    {
+      "id": "ks2_lhd_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_1_banner"
+      ],
+      "title": "Three Eras in One Glance — Chester’s Eastgate Clock and Walls",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • PLACE-NAMES AND MAPS",
+      "image": "/units/ks2_local_history_detective/assets/banner_l1_ordnance_survey_landscape.jpg",
+      "credit": "Eastgate Clock (1897) and City Walls, Chester • Photograph by W. Bulach / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Golden Jubilee Letters",
+          "scale": 2.2,
+          "originX": 48,
+          "originY": 42,
+          "text": "Look up at Chester’s iron clock! Golden letters V R and 1897 celebrate sixty years of Queen Victoria’s reign."
+        },
+        {
+          "id": "b2",
+          "label": "2. Georgian Stone Below",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 95,
+          "text": "Drop your eyes to the red sandstone arch below. Roman numerals show builders raised this gateway in 1768."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Secret Roman Name",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 72,
+          "text": "Even better, Chester comes from castra, the Latin word for a Roman fort! Every town name hides clues."
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Domesday Clue",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_1_cameo"
+      ],
+      "title": "Counting Thirteen Thousand Villages — Duke William on Tapestry",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • THE 1086 DOMESDAY SURVEY",
+      "image": "/units/ks2_local_history_detective/assets/ki_william_conqueror_domesday.jpg",
+      "credit": "Eleventh-Century Bayeux Tapestry Embroidery Depicting Duke William of Normandy • Photograph by Myrabella / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stitched in Coloured Wool",
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 50,
+          "text": "Zoom onto Duke William sitting on his cushioned throne! Eleventh-century needleworkers stitched this scene in coloured wool."
+        },
+        {
+          "id": "b2",
+          "label": "2. William’s Name Overhead",
+          "scale": 2.2,
+          "originX": 49,
+          "originY": 23,
+          "text": "Read the Latin words overhead: Willelmo Duci, meaning Duke William! In 1086, he ordered a giant national survey."
+        },
+        {
+          "id": "b3",
+          "label": "3. Every Plough and Mill",
+          "scale": 2.1,
+          "originX": 66,
+          "originY": 52,
+          "text": "His clerks rode across England, recording over thirteen thousand place-names, mills, and farms inside the Domesday Book!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "ks2_local_history_detective_l1_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l1_src_a_ordnance_survey_19th_century_map"
+      ],
+      "title": "X-Ray Vision for Streets — 1880s Ordnance Survey Town Plan",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • GLOUCESTER STREET MAP, 1880s",
+      "image": "/units/ks2_local_history_detective/assets/l1_src_a_ordnance_survey_19th_century_map.jpg",
+      "credit": "Large-Scale 1880s Ordnance Survey Town Plan of Central Gloucester • Ordnance Survey / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Banks and Theatre Royal",
+          "scale": 2.25,
+          "originX": 46,
+          "originY": 28,
+          "text": "Zoom to the shaded roof marked Theatre Royal! Victorian mapmakers measured every shopfront, bank, and narrow alley."
+        },
+        {
+          "id": "b2",
+          "label": "2. Vanished Churches Marked!",
+          "scale": 2.3,
+          "originX": 16,
+          "originY": 36,
+          "text": "Look left for the cross marked Holy Trinity Church, Site of. Old maps reveal vanished medieval buildings underground!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Secret Benchmark Numbers",
+          "scale": 2.3,
+          "originX": 57,
+          "originY": 63,
+          "text": "Spot the code B.M. 68.6 near the centre! That marks a carved stone arrow measuring height above sea level."
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_2_banner"
+      ],
+      "title": "Looking Up Above the Shopfronts — Reading a British High Street",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • TIMBER, BRICK AND CYPHERS",
+      "image": "/units/ks2_local_history_detective/assets/banner_l2_british_high_street_buildings.jpg",
+      "credit": "Georgian Brickwork and Timber-Framed Gables on Eastgate Street, Chester • Photograph by Rock drum / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Neat Georgian Red Brick",
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 56,
+          "text": "Always look above modern shop signs! On the left stand neat Georgian red bricks and white sash windows."
+        },
+        {
+          "id": "b2",
+          "label": "2. Black-and-White Timber",
+          "scale": 2.15,
+          "originX": 43,
+          "originY": 46,
+          "text": "Right next door juts a black-and-white timber gable! Builders leaned upper floors outward to win extra room."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Eras Side by Side",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 22,
+          "text": "See the grey slate roofs touching overhead? One short High Street walk lets detectives read whole centuries!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Survey Clue",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_2_cameo"
+      ],
+      "title": "Measuring Britain by Triangle Maths — William Roy’s Great Theodolite",
+      "eyebrow": "OBJECT DETECTIVE CLUE • BIRTH OF THE ORDNANCE SURVEY, 1787",
+      "image": "/units/ks2_local_history_detective/assets/ki_william_roy_ordnance_survey.jpg",
+      "credit": "Jesse Ramsden’s 3-Foot Brass Great Theodolite (1787), built for Major-General William Roy • Science Museum, London / Photograph by Geni, Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Hilltop Telescope",
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 16,
+          "text": "Look at the brass telescope tilting on top! Surveyor William Roy sighted distant hilltops and spires in 1787."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steady in the Wind",
+          "scale": 2.1,
+          "originX": 47,
+          "originY": 42,
+          "text": "Follow the tall brass column down the middle. Weighing ninety kilograms, it travelled in its own sprung wagon!"
+        },
+        {
+          "id": "b3",
+          "label": "3. The Three-Foot Brass Wheel",
+          "scale": 2.0,
+          "originX": 47,
+          "originY": 68,
+          "text": "Inside the round base sits a three-foot brass circle for measuring angles, founding Britain’s Ordnance Survey maps!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "ks2_local_history_detective_l2_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l2_src_a_victorian_vr_pillar_postbox"
+      ],
+      "title": "Royal Initials on the Pavement — Victorian Penfold Postbox",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • CAST-IRON STREET FURNITURE, 1866–1879",
+      "image": "/units/ks2_local_history_detective/assets/l2_src_a_victorian_vr_pillar_postbox.jpg",
+      "credit": "Victorian Hexagonal Penfold Cast-Iron Pillar Postbox, Abercromby Square, Liverpool • Photograph by Rodhullandemu / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Six-Sided Leafy Roof",
+          "scale": 2.2,
+          "originX": 51,
+          "originY": 15,
+          "text": "Check out that six-sided red cap and carved bud! Designer John Penfold created hexagonal iron postboxes in 1866."
+        },
+        {
+          "id": "b2",
+          "label": "2. Coat of Arms Above",
+          "scale": 2.25,
+          "originX": 51,
+          "originY": 32,
+          "text": "Zoom onto the royal coat of arms between POST and OFFICE. Early postboxes were not round tubes yet!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Spot the V.R. Cypher!",
+          "scale": 2.3,
+          "originX": 51,
+          "originY": 55,
+          "text": "Spot the curling letters V and R below! Victoria Regina means Queen Victoria, dating this postbox right away."
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_3_banner"
+      ],
+      "title": "Where Every Generation Left a Trace — The Parish Church",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • CENSUSES AND PARISH BOOKS",
+      "image": "/units/ks2_local_history_detective/assets/banner_l3_parish_church_schoolhouse.jpg",
+      "credit": "St Mary’s Parish Church and Churchyard, Tollesbury, Essex • Photograph by Recent Runes / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flint and Stone Walls",
+          "scale": 2.05,
+          "originX": 14,
+          "originY": 48,
+          "text": "Look at the ancient flint walls and arched window on the left. Churches guarded village memories before computers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Locked Register Books",
+          "scale": 2.05,
+          "originX": 72,
+          "originY": 34,
+          "text": "Beneath that red-brick tower, vicars recorded local baptisms, weddings, and burials in parchment books from 1538 onwards!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stone Pages Outside",
+          "scale": 2.15,
+          "originX": 70,
+          "originY": 88,
+          "text": "Glance down at the weathered headstones along the grass. Carved names and ages turn churchyards into family clues."
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Census Clue",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_3_cameo"
+      ],
+      "title": "Counting Millions in One Night — Dr William Farr (c. 1850)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BRITAIN’S TEN-YEAR CENSUS",
+      "image": "/units/ks2_local_history_detective/assets/ki_william_farr_victorian_census.jpg",
+      "credit": "Victorian Portrait Photograph of Dr William Farr (1807–1883) • Wellcome Collection / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Britain’s Number Detective",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 22,
+          "text": "Meet Dr William Farr, Victorian Britain’s sharpest number detective! He used family facts to make crowded towns healthier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Every Ten Years",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 54,
+          "text": "From 1841, Farr helped shape household census forms delivered across Britain once every ten years on Sunday night."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secret for a Century",
+          "scale": 2.15,
+          "originX": 16,
+          "originY": 64,
+          "text": "Each census stayed locked for one hundred years for privacy — before opening up to local history detectives!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "ks2_local_history_detective_l3_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l3_src_a_uk_census_household_schedule_page"
+      ],
+      "title": "Peeking Behind Victorian Front Doors — 1881 Census Page",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • CHELSEA HOUSEHOLD SCHEDULE, 1881",
+      "image": "/units/ks2_local_history_detective/assets/l3_src_a_uk_census_household_schedule_page.jpg",
+      "credit": "1881 Census Enumerator’s Book Page for Thistle Grove Lane, Chelsea (RG 11) • The National Archives, Kew / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Street and Parish Top Left",
+          "scale": 2.25,
+          "originX": 20,
+          "originY": 16,
+          "text": "Start top left: Chelsea, Number 1 Thistle Grove Lane! An enumerator copied every household’s census sheet in neat ink."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nine People Under One Roof",
+          "scale": 2.25,
+          "originX": 45,
+          "originY": 34,
+          "text": "Count Number 1’s busy household: widow Martha Robinson, her artist son John, five children, and teenaged servant Augusta!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Jobs and Birthplaces",
+          "scale": 2.25,
+          "originX": 62,
+          "originY": 84,
+          "text": "Read the bottom job column: Joiner, Governess, and Carpenter, right beside the towns where each neighbour was born!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_4_banner"
+      ],
+      "title": "A River in the Sky — Telford’s Cast-Iron Canal Aqueduct (1805)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • FARMS, CANALS AND STATIONS",
+      "image": "/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg",
+      "credit": "Narrowboat Crossing Thomas Telford’s Pontcysyllte Aqueduct (1805), Denbighshire • Photograph by Grahamec / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sailing Above the Treetops!",
+          "scale": 2.2,
+          "originX": 53,
+          "originY": 34,
+          "text": "Hold tight — that narrowboat is gliding thirty-eight metres above a valley! Engineer Thomas Telford opened this aqueduct in 1805."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bolted Cast-Iron Trough",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 64,
+          "text": "Look at the bolted iron plates holding the water. One canal horse pulled thirty tonnes of coal smoothly!"
+        },
+        {
+          "id": "b3",
+          "label": "3. The Horse Towpath",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 44,
+          "text": "Spot the stone towpath and iron railing on the right. Canals, mills, and stations show how towns worked."
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Octavia’s Clue",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_4_cameo"
+      ],
+      "title": "Saving Green Spaces for Everyone — Octavia Hill (1877)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • CO-FOUNDER OF THE NATIONAL TRUST",
+      "image": "/units/ks2_local_history_detective/assets/ki_octavia_hill_national_trust.jpg",
+      "credit": "Edward Clifford’s 1877 Portrait Drawing of Octavia Hill (1838–1912) • Published in Life of Octavia Hill (1913) / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Eyes Fixed Forward",
+          "scale": 2.1,
+          "originX": 28,
+          "originY": 42,
+          "text": "Look at Octavia Hill’s determined profile. In smoky Victorian cities, she believed every child needed green open air."
+        },
+        {
+          "id": "b2",
+          "label": "2. Plain Collar and Brooch",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 74,
+          "text": "Notice her simple white collar and plain brooch. She improved crowded homes and saved green hills for families."
+        },
+        {
+          "id": "b3",
+          "label": "3. Signed in 1877",
+          "scale": 2.25,
+          "originX": 76,
+          "originY": 82,
+          "text": "Spot Edward Clifford’s 1877 signature on the right. In 1895, Octavia co-founded the National Trust to protect heritage!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "ks2_local_history_detective_l4_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l4_src_a_turnpike_roadside_stone_milestone"
+      ],
+      "title": "Before Motorway Signs — Carved Turnpike Milestone and Horse Trough",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • GEORGIAN COACHING ROAD",
+      "image": "/units/ks2_local_history_detective/assets/l4_src_a_turnpike_roadside_stone_milestone.jpg",
+      "credit": "Historic Carved Stone Milestone and Horse Trough on the Grantham–Lincoln Road • Photograph by Keith Evans / Geograph 3652666, Wikimedia Commons (CC BY-SA 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tall Stone Obelisk",
+          "scale": 2.05,
+          "originX": 40,
+          "originY": 18,
+          "text": "Look how tall this stone pillar stands beside the hedge! Stagecoach drivers spotted high markers even through mist."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Carved Distances",
+          "scale": 2.35,
+          "originX": 45,
+          "originY": 39,
+          "text": "Read the carved panel: Lincoln 18 miles, Grantham 7 miles, London 117 miles! Travellers paid road tolls here."
+        },
+        {
+          "id": "b3",
+          "label": "3. Spout and Horse Trough",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 76,
+          "text": "Check the iron water spout and stone trough below — a welcome drink stop for tired coaching horses!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_5_banner"
+      ],
+      "title": "Remembered at Home — Port Sunlight’s Stone and Bronze War Memorial",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • WAR MEMORIALS AND RECORDS",
+      "image": "/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg",
+      "credit": "Port Sunlight War Memorial (Sir William Goscombe John, 1921), Wirral • Photograph by Man vyi / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Tall Stone Cross",
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 22,
+          "text": "Look up at the granite cross above the trees. After 1918, towns across Britain raised memorials like this."
+        },
+        {
+          "id": "b2",
+          "label": "2. Families Cast in Bronze",
+          "scale": 2.2,
+          "originX": 53,
+          "originY": 54,
+          "text": "Zoom onto the bronze soldiers, mothers, and children. Fallen soldiers lay buried overseas, leaving families no local grave."
+        },
+        {
+          "id": "b3",
+          "label": "3. Names That Unlock Stories",
+          "scale": 2.0,
+          "originX": 72,
+          "originY": 78,
+          "text": "Above the white roses read the words: SHALL NOT BE FORGOTTEN. Every carved surname unlocks a neighbour’s story."
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Grave Clue",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_5_cameo"
+      ],
+      "title": "Equal Honour for Every Rank — Sir Fabian Ware at Tyne Cot (1922)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • COMMONWEALTH WAR GRAVES, MAY 1922",
+      "image": "/units/ks2_local_history_detective/assets/ki_fabian_ware_cwgc.jpg",
+      "credit": "Major-General Sir Fabian Ware Guiding King George V at Tyne Cot Cemetery (May 1922) • Commonwealth War Graves Commission / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Registers in Hand",
+          "scale": 2.15,
+          "originX": 31,
+          "originY": 38,
+          "text": "Spot Sir Fabian Ware on the left holding grave lists! His wartime team carefully recorded soldiers’ resting places."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guiding the King",
+          "scale": 2.15,
+          "originX": 66,
+          "originY": 32,
+          "text": "Beside him in May 1922 stands King George V listening quietly among rows of graves in Flanders."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Equal Headstone Rule",
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 82,
+          "text": "See the wooden cross in front? Ware’s Commission gave generals and privates identical white headstones for equal honour."
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "ks2_local_history_detective_l5_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l5_src_b_ww1_bronze_memorial_plaque_penny"
+      ],
+      "title": "No Rank, Only a Name — First World War Memorial Plaque",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • NEXT-OF-KIN BRONZE PLAQUE, c. 1919",
+      "image": "/units/ks2_local_history_detective/assets/l5_src_b_ww1_bronze_memorial_plaque_penny.jpg",
+      "credit": "First World War Next-of-Kin Bronze Memorial Plaque (designed by Edward Carter Preston) • Auckland War Memorial Museum AM 2014.34.3-1 / Wikimedia Commons (CC BY 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Britannia and Dolphins",
+          "scale": 2.15,
+          "originX": 44,
+          "originY": 38,
+          "text": "Look at Britannia holding a trident beside two dolphins! Families nicknamed this bronze disc the Dead Man’s Penny."
+        },
+        {
+          "id": "b2",
+          "label": "2. Spot What Is Missing!",
+          "scale": 2.3,
+          "originX": 73,
+          "originY": 45,
+          "text": "Read the raised name: LEMUEL JOHN BAGNALL. Notice zero army rank appears, showing every sacrifice mattered equally!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Lion and Rim Words",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 63,
+          "text": "Below strides a proud lion with the words HE DIED FOR FREEDOM AND HONOUR, sent to grieving families."
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_6_banner"
+      ],
+      "title": "Saved From Bulldozers — Quarry Bank Cotton Mill (1784)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • LIVING MEMORY AND HERITAGE",
+      "image": "/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg",
+      "credit": "Quarry Bank Mill (founded 1784), Styal, Cheshire • Photograph by Francis Franklin / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rows of Bright Windows",
+          "scale": 2.05,
+          "originX": 72,
+          "originY": 46,
+          "text": "Count the tall white windows across this 1784 cotton mill! They flooded spinning floors with bright natural daylight."
+        },
+        {
+          "id": "b2",
+          "label": "2. Water First, Steam Later",
+          "scale": 2.15,
+          "originX": 40,
+          "originY": 28,
+          "text": "Spot the tall brick chimney poking above the roof! It shows where steam engines later joined river waterpower."
+        },
+        {
+          "id": "b3",
+          "label": "3. Protected for Everyone",
+          "scale": 2.15,
+          "originX": 12,
+          "originY": 68,
+          "text": "Down by the stone bridge flows the mill stream. Conservation charities rescue working places like this from bulldozers!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Archive Clue",
+      "matchSourceIds": [
+        "ks2_local_history_detective_lesson_6_cameo"
+      ],
+      "title": "Guardians of Local Memory — Tied Archive Boxes",
+      "eyebrow": "OBJECT DETECTIVE CLUE • COMMUNITY ARCHIVES AND LOGBOOKS",
+      "image": "/units/ks2_local_history_detective/assets/ki_local_archivist_oral_historian.jpg",
+      "credit": "Archival Document Boxes on Repository Shelving • The National Archives, United Kingdom / Wikimedia Commons (CC BY 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tied With White Cotton",
+          "scale": 2.1,
+          "originX": 45,
+          "originY": 26,
+          "text": "Why are these sturdy boxes tied with white cotton tape? Metal clips rust and sticky tape ruins paper!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Secret Shelf Codes",
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 48,
+          "text": "Check numbers 219, 220, and 221 above shelf 491. Catalogue codes help archivists find one local file fast."
+        },
+        {
+          "id": "b3",
+          "label": "3. Acid-Free Treasure Chests",
+          "scale": 2.15,
+          "originX": 67,
+          "originY": 78,
+          "text": "Inside acid-free boxes rest Victorian school logbooks, old street maps, and written records of spoken local memories!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_lhd_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "ks2_local_history_detective_l6_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l6_src_b_vintage_sepia_british_street_photo"
+      ],
+      "title": "Frozen in Time Around 1900 — Curzon Street, Calne",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • WILTSHIRE STREET PHOTOGRAPH, c. 1900",
+      "image": "/units/ks2_local_history_detective/assets/l6_src_b_vintage_sepia_british_street_photo.jpg",
+      "credit": "Archival Street Photograph of Curzon Street, Calne, Wiltshire (c. 1900) • Historic Postcard Archive / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pony Trap and Sunbonnets",
+          "scale": 2.2,
+          "originX": 24,
+          "originY": 80,
+          "text": "Zoom to the pony trap waiting beneath striped shop blinds! Spot zero cars and zero painted road lines."
+        },
+        {
+          "id": "b2",
+          "label": "2. Buckeridge’s Corner Shop",
+          "scale": 2.25,
+          "originX": 68,
+          "originY": 72,
+          "text": "Look right at BUCKERIDGE’s corner shop beside a gas streetlamp. A boy in a flat cap watches closely!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Match the Clock Tower!",
+          "scale": 2.2,
+          "originX": 58,
+          "originY": 58,
+          "text": "Follow the dusty road to the distant clock tower! Detectives use surviving landmarks to match old street photos."
+        }
+      ]
+    }
+  ]
+}

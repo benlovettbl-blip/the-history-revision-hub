@@ -1,0 +1,1578 @@
+{
+  "unitId": "gcse_cold_war",
+  "version": 1,
+  "tours": {
+    "gcw_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_1_banner"
+      ],
+      "title": "The Great Courtyard of Cecilienhof Palace, Potsdam (July–August 1945)",
+      "eyebrow": "LESSON SCENE SETTER • POTSDAM, JULY 1945",
+      "image": "/images/gcse_cold_war/kt1/cw_l1_banner_cecilienhof_potsdam.jpg",
+      "audio": "/audio/source_tours/gcw_l1_banner.mp3",
+      "credit": "Rigorius, Great Courtyard of Schloss Cecilienhof, Potsdam • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 38.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An English Manor in Prussia",
+          "startSec": 0,
+          "scale": 1.35,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Potsdam, outside ruined Berlin, July 1945. Allied leaders gathered inside Cecilienhof Palace, a half-timbered country house built for Germany’s former Crown Prince."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stalin’s Floral Red Star",
+          "startSec": 11.7,
+          "scale": 2.15,
+          "originX": 45,
+          "originY": 74,
+          "subtitle": "Look down at the central courtyard lawn. Before the conference opened, Red Army hosts planted thousands of scarlet geraniums into a giant Soviet five-pointed star."
+        },
+        {
+          "id": "b3",
+          "label": "3. New Leaders, Deepening Distrust",
+          "startSec": 24.9,
+          "scale": 1.95,
+          "originX": 8,
+          "originY": 56,
+          "subtitle": "Through that stone archway walked Harry Truman, Clement Attlee, and Joseph Stalin. With Nazi Germany defeated, wartime unity was already fracturing into Cold War suspicion."
+        }
+      ]
+    },
+    "gcw_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Yalta’s Clue (0:38)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_1_cameo"
+      ],
+      "title": "Churchill, Roosevelt, and Stalin at Livadia Palace, Yalta (February 1945)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • CRIMEA, FEBRUARY 1945",
+      "image": "/images/cold_war/yalta_conference_1945.jpg",
+      "audio": "/audio/source_tours/gcw_l1_cameo.mp3",
+      "credit": "War Office Official Photographer, The Big Three at the Yalta Conference (February 1945) • Imperial War Museum, London, MH 4283 (Public Domain)",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Dying Peacemaker",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 49,
+          "originY": 50,
+          "subtitle": "Crimea, February 1945. Seated at the centre in a heavy black cape, President Franklin Roosevelt smiles warmly, hiding fatal heart failure just two months before his death."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cigar and Marshal’s Coat",
+          "startSec": 14.7,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 48,
+          "subtitle": "On the left, Winston Churchill clutches his trademark cigar, while Joseph Stalin sits opposite in a buttoned Soviet Marshal’s greatcoat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Generals Behind the Smiles",
+          "startSec": 25.6,
+          "scale": 1.9,
+          "originX": 72,
+          "originY": 34,
+          "subtitle": "Behind Stalin’s shoulder stand Red Army officers whose troops already occupied Poland. Friendly Allied poses masked fierce bargaining over post-war Eastern Europe."
+        }
+      ]
+    },
+    "gcw_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "gcse_cw_l1_source_e"
+      ],
+      "matchImageSubstrings": [
+        "berlin_ruins_brandenburg_gate_1945.jpg"
+      ],
+      "title": "The Ruined Brandenburg Gate and Reichstag in Divided Berlin (1945)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BERLIN, SUMMER 1945",
+      "image": "/images/cold_war/berlin_ruins_brandenburg_gate_1945.jpg",
+      "audio": "/audio/source_tours/gcw_l1_src.mp3",
+      "credit": "Otto Donath / Red Army Photo Directorate, Ruined Brandenburg Gate and Reichstag, Berlin (1945) • Bundesarchiv Bild 183-M1015-331 / IWM BU 8529 (Public Domain)",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Shattered Victory Chariot",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 25,
+          "originY": 31,
+          "subtitle": "Central Berlin, summer 1945. Above the shell-scarred columns of the Brandenburg Gate, the bronze Quadriga chariot lies twisted by street fighting."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Gutted Reichstag",
+          "startSec": 11.2,
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 44,
+          "subtitle": "To the right rises the skeleton dome and blackened walls of the Reichstag, captured by Red Army soldiers at enormous human cost."
+        },
+        {
+          "id": "b3",
+          "label": "3. Four Sectors Inside One City",
+          "startSec": 23,
+          "scale": 2.1,
+          "originX": 65,
+          "originY": 86,
+          "subtitle": "Below, a lone Berliner crosses severed tram cables. Splitting this ruined capital into four Allied zones deep inside Soviet territory planted a Cold War flashpoint."
+        }
+      ]
+    },
+    "gcw_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_2_banner"
+      ],
+      "title": "The Moscow Kremlin Walls and Moskva River — Nerve Centre of Soviet Strategy",
+      "eyebrow": "LESSON SCENE SETTER • MOSCOW, 1946–48",
+      "image": "/images/gcse_cold_war/kt1/cw_l2_banner_moscow_kremlin_panorama.jpg",
+      "audio": "/audio/source_tours/gcw_l2_banner.mp3",
+      "credit": "Anton Zelenov, Panoramic View of the Moscow Kremlin and Moskva River • Wikimedia Commons (CC BY 3.0)",
+      "durationSec": 41.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red-Brick Fortress Walls",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 83,
+          "originY": 56,
+          "subtitle": "Look along the high red-brick ramparts and corner watchtower above the Moskva River. From behind Moscow’s Kremlin walls, Joseph Stalin directed Soviet post-war strategy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Secret Wires of 1946",
+          "startSec": 13.5,
+          "scale": 2.1,
+          "originX": 71,
+          "originY": 55,
+          "subtitle": "Near these golden cathedral domes, American diplomat George Kennan sent his eight-thousand-word Long Telegram in February 1946, warning Washington that Moscow sought expansion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Binding Two Rival Blocs",
+          "startSec": 26.4,
+          "scale": 1.65,
+          "originX": 42,
+          "originY": 76,
+          "subtitle": "Months later, Soviet ambassador Nikolai Novikov wired back accusing America of world domination. Within two years, mutual suspicion hardened into Marshall Aid, Cominform, and rival blocs."
+        }
+      ]
+    },
+    "gcw_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Fulton’s Clue (0:37)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_2_cameo"
+      ],
+      "title": "Churchill and Truman Aboard the Special Train to Fulton, Missouri (March 1946)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • EN ROUTE TO FULTON, MARCH 1946",
+      "image": "/images/gcse_cold_war/kt1/cw_l2_iconic_truman_churchill_fulton_1946.jpg",
+      "audio": "/audio/source_tours/gcw_l2_cameo.mp3",
+      "credit": "Abbie Rowe / National Park Service, Truman and Churchill Aboard the B&O Special Train (4 March 1946) • US National Archives, NAID 199350 (Public Domain)",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Presidential Whistle-Stop",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 76,
+          "subtitle": "March 1946. Notice the Baltimore and Ohio presidential seal on the rear railcar carrying Harry Truman and Winston Churchill westward to Fulton, Missouri."
+        },
+        {
+          "id": "b2",
+          "label": "2. Out of Office, Not Silent",
+          "startSec": 11.8,
+          "scale": 2.05,
+          "originX": 39,
+          "originY": 44,
+          "subtitle": "On the left, Churchill flashes his wartime V-for-Victory sign. Though voted out as Prime Minister in 1945, his voice still commanded global headlines."
+        },
+        {
+          "id": "b3",
+          "label": "3. Truman’s Quiet Endorsement",
+          "startSec": 23.6,
+          "scale": 2,
+          "originX": 68,
+          "originY": 42,
+          "subtitle": "Beside him, President Truman waves his pale fedora. By sharing the platform at Fulton, Truman quietly endorsed Churchill’s stark warning of a Soviet Iron Curtain."
+        }
+      ]
+    },
+    "gcw_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "gcse_cw_l2_source_c"
+      ],
+      "matchImageSubstrings": [
+        "illingworth_iron_curtain_1946.jpg"
+      ],
+      "title": "Leslie Illingworth, ‘…A Peep Under the Iron Curtain’, Daily Mail (6 March 1946)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON DAILY MAIL, 6 MARCH 1946",
+      "image": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
+      "audio": "/audio/source_tours/gcw_l2_src.mp3",
+      "credit": "Leslie Gilbert Illingworth, ‘...A peep under the Iron Curtain’, Daily Mail (6 March 1946) • British Cartoon Archive, University of Kent, BCA IL0235 (Public Domain)",
+      "durationSec": 43.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Peeping Under the Steel",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 62,
+          "originY": 77,
+          "subtitle": "Published in the Daily Mail the day after Fulton, Leslie Illingworth’s cartoon shows cigar-smoking Winston Churchill crouching to lift a riveted steel wall slicing across Europe."
+        },
+        {
+          "id": "b2",
+          "label": "2. By Order Joe",
+          "startSec": 14.9,
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 40,
+          "subtitle": "Stamped across the iron plates stands a blunt warning: No Admittance, By Order Joe. The British press blamed Stalin personally for sealing Eastern Europe behind censorship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Factories Behind the Barrier",
+          "startSec": 29.7,
+          "scale": 2.2,
+          "originX": 78,
+          "originY": 12,
+          "subtitle": "Yet glance along the top edge. Beneath the hammer-and-sickle flag, smokestacks, cranes, and warplanes suggest rapid Soviet industrial build-up hidden from Western eyes."
+        }
+      ]
+    },
+    "gcw_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_3_banner"
+      ],
+      "title": "C-54 Skymaster Approaching Tempelhof Airport During the Berlin Airlift (1948)",
+      "eyebrow": "LESSON SCENE SETTER • WEST BERLIN, SEPTEMBER 1948",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg",
+      "audio": "/audio/source_tours/gcw_l3_banner.mp3",
+      "credit": "US Army Corps of Engineers, Douglas C-54 Skymaster Landing at Tempelhof During Runway Construction (September 1948) • USACE Digital Library p15141coll5-630 (Public Domain)",
+      "durationSec": 39.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Skyways Over a Blockade",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 82,
+          "originY": 35,
+          "subtitle": "West Berlin, September 1948. A four-engine American C-54 Skymaster drops toward Tempelhof Airport, hauling vital coal and flour over Stalin’s land and canal blockade."
+        },
+        {
+          "id": "b2",
+          "label": "2. Grading Crushed Brick",
+          "startSec": 12.6,
+          "scale": 1.85,
+          "originX": 32,
+          "originY": 56,
+          "subtitle": "In the foreground, a goggled Berlin worker steers a heavy Caterpillar grader, compacting bombed city rubble into new runways between landings every ninety seconds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defiance Without Gunfire",
+          "startSec": 25.2,
+          "scale": 1.3,
+          "originX": 60,
+          "originY": 52,
+          "subtitle": "Stalin gambled that hunger would force the Western Allies out. Instead, this round-the-clock airbridge kept over two million West Berliners supplied and hastened NATO’s birth."
+        }
+      ]
+    },
+    "gcw_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Halvorsen’s Clue (0:37)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_3_cameo"
+      ],
+      "title": "Lieutenant Gail Halvorsen — ‘The Candy Bomber’ Rigging Parachutes (1948)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • OPERATION LITTLE VITTLES, 1948",
+      "image": "/images/cold_war/candy_bomber_gail_halvorsen_1948.jpg",
+      "audio": "/audio/source_tours/gcw_l3_cameo.mp3",
+      "credit": "US Air Force Official Photographer, Lt. Gail Halvorsen Rigging Miniature Parachutes (1948) • US National Archives (Public Domain)",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Uncle Wiggly Wings",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 48,
+          "subtitle": "Inside an airbase barracks sits American pilot Lieutenant Gail Halvorsen, who wiggled his aircraft wings over Tempelhof so West Berlin children recognised his plane."
+        },
+        {
+          "id": "b2",
+          "label": "2. Handkerchief Parachutes",
+          "startSec": 12.2,
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 70,
+          "subtitle": "Look at his bunk bed. Halvorsen ties miniature cloth parachutes onto rationed chocolate and chewing-gum bars piled beside an open sweet carton."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Cold War Propaganda Coup",
+          "startSec": 23.3,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 20,
+          "subtitle": "Overhead hang dozens of handmade chutes ready for his next flight. Operation Little Vittles turned Western military logistics into an unforgettable Cold War propaganda triumph."
+        }
+      ]
+    },
+    "gcw_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "gcse_cw_l3_source_d"
+      ],
+      "matchImageSubstrings": [
+        "castle_bravo_thermonuclear_test_1954.jpg"
+      ],
+      "title": "US ‘Castle Bravo’ 15-Megaton Hydrogen Bomb Test at Bikini Atoll (1 March 1954)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BIKINI ATOLL, 1 MARCH 1954",
+      "image": "/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg",
+      "audio": "/audio/source_tours/gcw_l3_src.mp3",
+      "credit": "US Department of Defense & Atomic Energy Commission, Operation Castle ‘Bravo’ Detonation (1 March 1954) • US National Archives RG 374 (Public Domain)",
+      "durationSec": 44.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Four-Mile Fireball",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "Bikini Atoll, 1 March 1954. At dawn in the Pacific, America’s Castle Bravo hydrogen bomb erupts into a blinding fireball over four miles wide."
+        },
+        {
+          "id": "b2",
+          "label": "2. Supersonic Shock Rings",
+          "startSec": 14.1,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 32,
+          "subtitle": "Above the glowing core, flat white condensation rings mark supersonic shockwaves slicing through humid ocean air at fifteen megatons, roughly one thousand times Hiroshima’s force."
+        },
+        {
+          "id": "b3",
+          "label": "3. Runaway Arms Escalation",
+          "startSec": 28.7,
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 76,
+          "subtitle": "Beneath it, towering storm clouds look tiny. Unexpected lithium fusion nearly tripled the predicted blast, driving both superpowers deeper into a terrifying thermonuclear arms race."
+        }
+      ]
+    },
+    "gcw_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_4_banner"
+      ],
+      "title": "Demonstrators With Hungarian Flags on Kossuth Lajos Square, Budapest (October 1956)",
+      "eyebrow": "LESSON SCENE SETTER • BUDAPEST, OCTOBER 1956",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l4_budapest_kossuth_square_1956.jpg",
+      "audio": "/audio/source_tours/gcw_l4_banner.mp3",
+      "credit": "Fortepan / Donor: Berkó Pál, Demonstrators on Kossuth Lajos Square, Budapest (October 1956) • Fortepan Archive ID 79426 (CC BY-SA 3.0)",
+      "durationSec": 40,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowds on Kossuth Square",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 62,
+          "subtitle": "Budapest, late October 1956. Thousands of ordinary Hungarians in autumn coats pack Kossuth Lajos Square, openly defying years of Stalinist secret-police terror under Mátyás Rákosi."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tricolours Before the Colonnade",
+          "startSec": 13.9,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 56,
+          "subtitle": "Beside the grand stone colonnade, demonstrators carry Hungarian red-white-and-green national flags, demanding free elections and the withdrawal of Soviet troops."
+        },
+        {
+          "id": "b3",
+          "label": "3. Testing Khrushchev’s Thaw",
+          "startSec": 24.9,
+          "scale": 2,
+          "originX": 74,
+          "originY": 24,
+          "subtitle": "Eight months earlier, Nikita Khrushchev’s Secret Speech had criticised Stalin’s tyranny. Now Budapest tested just how far Moscow would allow a Warsaw Pact ally to go."
+        }
+      ]
+    },
+    "gcw_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Nagy’s Clue (0:40)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_4_cameo"
+      ],
+      "title": "Imre Nagy — Reformist Prime Minister of Hungary (1956)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BUDAPEST, 1953–56",
+      "image": "/images/gcse_cold_war/imre_nagy_portrait.jpg",
+      "audio": "/audio/source_tours/gcw_l4_cameo.mp3",
+      "credit": "Nagy Imre Emlékház Archive, Portrait of Hungarian Prime Minister Imre Nagy (1953) • Wikimedia Commons (Public Domain)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Communist Who Listened",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 30,
+          "subtitle": "With his rimless spectacles and walrus moustache, Prime Minister Imre Nagy looked more like a gentle country professor than a hardline Moscow apparatchik."
+        },
+        {
+          "id": "b2",
+          "label": "2. Civilian Suit, Reformist Vision",
+          "startSec": 12.4,
+          "scale": 2,
+          "originX": 46,
+          "originY": 68,
+          "subtitle": "Wearing an ordinary lounge suit and striped tie, Nagy remained a lifelong Communist yet promised multi-party elections, press freedom, and release for political prisoners."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crossing Moscow’s Red Line",
+          "startSec": 25.4,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 82,
+          "subtitle": "On 1 November 1956, Nagy announced Hungary would leave the Warsaw Pact. That bold step triggered Soviet invasion, his arrest, and his execution in 1958."
+        }
+      ]
+    },
+    "gcw_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "gcse_cw_l4_source_d"
+      ],
+      "matchImageSubstrings": [
+        "budapest_damaged_tank_1956.jpg"
+      ],
+      "title": "Knocked-Out Soviet T-34-85 Tank Outside a Shattered Budapest Apartment Block (November 1956)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BUDAPEST, NOVEMBER 1956",
+      "image": "/images/gcse_cold_war/budapest_damaged_tank_1956.jpg",
+      "audio": "/audio/source_tours/gcw_l4_src.mp3",
+      "credit": "Jack Metzger, Knocked-Out Soviet T-34-85 Tank in Budapest (November 1956) • ETH-Bibliothek Zürich Bildarchiv, Com_M05-0448-0009 (CC BY-SA 4.0)",
+      "durationSec": 42.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Knocked-Out Soviet Armour",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 76,
+          "subtitle": "November 1956. Outside a bullet-pocked Budapest building sits a disabled Soviet T-34-85 tank, its heavy gun silent and its steel caterpillar track blown apart."
+        },
+        {
+          "id": "b2",
+          "label": "2. Abandoned Crew Hatches",
+          "startSec": 13.5,
+          "scale": 2.25,
+          "originX": 60,
+          "originY": 66,
+          "subtitle": "Zoom in on the turret roof. Both round iron hatches stand flung wide open where the Soviet crew bailed out under fierce Hungarian street resistance."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crushed Without Western Aid",
+          "startSec": 27.5,
+          "scale": 1.95,
+          "originX": 59,
+          "originY": 32,
+          "subtitle": "Above it, tank shells have ripped clean through two residential floors. Distracted by the Suez Crisis and fearing nuclear war, Eisenhower sent sympathy, not troops."
+        }
+      ]
+    },
+    "gcw_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_5_banner"
+      ],
+      "title": "West Berliners Before the Newly Sealed Brandenburg Gate (13 August 1961)",
+      "eyebrow": "LESSON SCENE SETTER • BERLIN, 13 AUGUST 1961",
+      "image": "/images/gcse_cold_war/kt2/cw_l5_banner_brandenburg_gate_wall_1961.jpg",
+      "audio": "/audio/source_tours/gcw_l5_banner.mp3",
+      "credit": "US Information Service / CIA Historical Collections, West Berliners Before the Sealed Brandenburg Gate (13 August 1961) • CIA-Brandenburg-Gate-1961-08-13-3 (Public Domain)",
+      "durationSec": 37,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Waking to a Sealed City",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "Sunday, 13 August 1961. Stunned West Berliners on foot and on bicycles gather across the wide boulevard as East German troops seal the sector border."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Closed Brandenburg Gate",
+          "startSec": 12.3,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Straight ahead, the Doric columns of the Brandenburg Gate stand unreachable inside East Berlin, halting a refugee brain drain of nearly three million citizens."
+        },
+        {
+          "id": "b3",
+          "label": "3. Concrete Replaces Ultimatums",
+          "startSec": 24,
+          "scale": 1.85,
+          "originX": 84,
+          "originY": 44,
+          "subtitle": "After three years of failed Soviet ultimatums, barbed wire and concrete solved Khrushchev’s refugee crisis overnight while turning Berlin into a stark symbol of division."
+        }
+      ]
+    },
+    "gcw_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Vienna’s Clue (0:38)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_5_cameo"
+      ],
+      "title": "President John F. Kennedy and Premier Nikita Khrushchev at the Vienna Summit (June 1961)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • VIENNA, 4 JUNE 1961",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l5_kennedy_khrushchev_vienna_1961.jpg",
+      "audio": "/audio/source_tours/gcw_l5_cameo.mp3",
+      "credit": "Stanley Tretick / US Department of State, Kennedy and Khrushchev at the Vienna Summit (4 June 1961) • US National Archives ARC 193203 (Public Domain)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Youth Against Experience",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 32,
+          "originY": 44,
+          "subtitle": "Vienna Summit, June 1961. Newly inaugurated forty-four-year-old President John F. Kennedy leans forward intently, bruised just weeks earlier by the failed Bay of Pigs invasion."
+        },
+        {
+          "id": "b2",
+          "label": "2. Medals on Khrushchev’s Lapel",
+          "startSec": 13.1,
+          "scale": 2.15,
+          "originX": 76,
+          "originY": 56,
+          "subtitle": "Opposite him sits sixty-seven-year-old Nikita Khrushchev, wearing twin gold Hero of Socialist Labour stars and his Lenin Peace Prize medal on his dark suit."
+        },
+        {
+          "id": "b3",
+          "label": "3. Renewing the Six-Month Threat",
+          "startSec": 25.8,
+          "scale": 1.45,
+          "originX": 54,
+          "originY": 46,
+          "subtitle": "Sensing youthful weakness, Khrushchev reissued his six-month ultimatum over Berlin. Yet Kennedy refused to surrender Western rights, accelerating the August border closure."
+        }
+      ]
+    },
+    "gcw_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "gcse_cw_l5_source_c"
+      ],
+      "matchImageSubstrings": [
+        "checkpoint_charlie_tanks_1961.jpg"
+      ],
+      "title": "US M48 Patton and Soviet T-55 Tanks Facing Off at Checkpoint Charlie (27 October 1961)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CHECKPOINT CHARLIE, 27 OCTOBER 1961",
+      "image": "/images/checkpoint_charlie_tanks_1961.jpg",
+      "audio": "/audio/source_tours/gcw_l5_src.mp3",
+      "credit": "US Army Audio-Visual Agency, US and Soviet Tanks at Checkpoint Charlie (27–28 October 1961) • US National Archives 111-SC-541998 / IWM MH 32801 (Public Domain)",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Four-Language Border Line",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 85,
+          "originY": 36,
+          "subtitle": "Friedrichstrasse, 27 October 1961. Look at the famous roadside sign warning travellers in English, Russian, French, and German that they are leaving the American Sector."
+        },
+        {
+          "id": "b2",
+          "label": "2. White-Star Patton Tanks",
+          "startSec": 12.6,
+          "scale": 2,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Beside the sandbagged US Army Checkpoint hut, heavy American M48 Patton tanks wait with engines idling and live shells loaded."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gun Barrels Yards Apart",
+          "startSec": 22.7,
+          "scale": 2.3,
+          "originX": 44,
+          "originY": 31,
+          "subtitle": "Just down the misty street sit rival Soviet T-55 tanks. Only secret Kennedy and Khrushchev back-channel diplomacy pulled both columns back yard by yard without war."
+        }
+      ]
+    },
+    "gcw_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_6_banner"
+      ],
+      "title": "Naval Quarantine Task Force Warships on Caribbean Patrol (1962)",
+      "eyebrow": "LESSON SCENE SETTER • CARIBBEAN SEA, AUTUMN 1962",
+      "image": "/images/gcse_cold_war/kt2/cw_l6_banner_us_navy_quarantine_1962.jpg",
+      "audio": "/audio/source_tours/gcw_l6_banner.mp3",
+      "credit": "United States Navy, Quarantine Task Force Warships on Patrol (1962) • US Naval History and Heritage Command USN 1063366 (Public Domain)",
+      "durationSec": 41.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steel Ring in the Caribbean",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 41,
+          "originY": 68,
+          "subtitle": "October 1962. Grey destroyers cut pale wakes across calm Caribbean waters, enforcing a tight five-hundred-mile naval cordon around Fidel Castro’s Cuba."
+        },
+        {
+          "id": "b2",
+          "label": "2. Why Call It a Quarantine?",
+          "startSec": 12.8,
+          "scale": 2.1,
+          "originX": 14,
+          "originY": 76,
+          "subtitle": "Notice the spaced picket formation. President Kennedy deliberately called this barrier a defensive quarantine, because a formal naval blockade was legally an act of war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Waiting for Soviet Freighters",
+          "startSec": 28,
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 58,
+          "subtitle": "Beyond those tropical hills steamed Soviet ships carrying nuclear missile cargoes. One misjudged order at sea risked triggering global thermonuclear exchange."
+        }
+      ]
+    },
+    "gcw_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "ExComm’s Clue (0:36)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_6_cameo"
+      ],
+      "title": "President Kennedy Meeting With ExComm in the White House Cabinet Room (October 1962)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WHITE HOUSE, OCTOBER 1962",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l6_excomm_cabinet_room_oct_1962.jpg",
+      "audio": "/audio/source_tours/gcw_l6_cameo.mp3",
+      "credit": "Cecil Stoughton / White House Photographs, ExComm Meeting During the Cuban Missile Crisis (29 October 1962) • JFK Library ST-A26-25-62 (Public Domain)",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inside the Thirteen Days",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 51,
+          "subtitle": "Inside the White House Cabinet Room, President Kennedy studies intelligence briefings beside Defence Secretary Robert McNamara as his Executive Committee debates how to stop Soviet missiles."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Back-Channel Brother",
+          "startSec": 12.5,
+          "scale": 2.2,
+          "originX": 10,
+          "originY": 55,
+          "subtitle": "Look at the far-left armchair, where Attorney General Robert Kennedy watches closely. Secretly, he met Soviet Ambassador Dobrynin to trade Jupiter missiles in Turkey for peace."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rejecting Instant Air Strikes",
+          "startSec": 24.9,
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Across the paper-strewn table, hawkish generals urged immediate bombing of Cuba, yet careful deliberation gave Khrushchev space to turn his ships around."
+        }
+      ]
+    },
+    "gcw_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "gcse_cw_l6_source_b"
+      ],
+      "matchImageSubstrings": [
+        "u2_cuba_missile_site_1962.jpg"
+      ],
+      "title": "Declassified USAF U-2 Surveillance Plate of San Cristóbal Missile Site, Cuba (14 October 1962)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SAN CRISTÓBAL, 14 OCTOBER 1962",
+      "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
+      "audio": "/audio/source_tours/gcw_l6_src.mp3",
+      "credit": "Major Richard Heyser / National Photographic Interpretation Center, San Cristóbal MRBM Launch Site No. 1 (14 October 1962) • JFK Library NSF Box 315 (Public Domain)",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fourteen Miles Above Cuba",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 20,
+          "originY": 12,
+          "subtitle": "Read the white intelligence stamp at top left: San Cristóbal Number One, 14 October 1962, snapped by an American U-2 spy plane high above western Cuba."
+        },
+        {
+          "id": "b2",
+          "label": "2. Trailers and Erector Pads",
+          "startSec": 14,
+          "scale": 2.15,
+          "originX": 32,
+          "originY": 66,
+          "subtitle": "Follow the white pointer lines into the forest clearing. Photo-interpreters pinpointed eight Soviet R-12 medium-range nuclear missile trailers alongside erector-launcher equipment."
+        },
+        {
+          "id": "b3",
+          "label": "3. Red Army Tent Camp",
+          "startSec": 25.3,
+          "scale": 2.2,
+          "originX": 77,
+          "originY": 58,
+          "subtitle": "To the right, neat rows of military tents exposed Soviet crews building launch pads capable of striking Washington and New York within minutes."
+        }
+      ]
+    },
+    "gcw_l7_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_7_banner"
+      ],
+      "title": "Charles Bridge and Hradčany (Prague Castle) Across the River Vltava",
+      "eyebrow": "LESSON SCENE SETTER • PRAGUE, SPRING 1968",
+      "image": "/images/gcse_cold_war/kt2/cw_l7_banner_prague_charles_bridge_hradcany.jpg",
+      "audio": "/audio/source_tours/gcw_l7_banner.mp3",
+      "credit": "Jan Rybář, Panoramic View of Charles Bridge and Prague Castle Across the Vltava • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Spires of Hradčany Castle",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "High above the River Vltava rise the Gothic spires of Prague Castle, political seat of Communist Czechoslovakia when hardliner Antonín Novotný lost power in January 1968."
+        },
+        {
+          "id": "b2",
+          "label": "2. Across Charles Bridge",
+          "startSec": 13.1,
+          "scale": 2.1,
+          "originX": 76,
+          "originY": 56,
+          "subtitle": "Below, the medieval stone arches of Charles Bridge link a capital where writers, students, and economists demanded relief from economic stagnation and state censorship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Socialism With a Human Face",
+          "startSec": 25.1,
+          "scale": 1.85,
+          "originX": 26,
+          "originY": 52,
+          "subtitle": "For eight exhilarating months, Prague’s cafés, radio stations, and newspapers burst into open debate under Alexander Dubček’s promise of socialism with a human face."
+        }
+      ]
+    },
+    "gcw_l7_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Dubček’s Clue (0:40)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_7_cameo"
+      ],
+      "title": "Alexander Dubček — Architect of the 1968 Prague Spring",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ALEXANDER DUBČEK",
+      "image": "/images/gcse_cold_war/alexander_dubcek_portrait.png",
+      "audio": "/audio/source_tours/gcw_l7_cameo.mp3",
+      "credit": "Fortepan / Zoltán Szalay, Portrait of Czechoslovak Reform Leader Alexander Dubček • Fortepan Archive via Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 39.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Trusted Friend of Moscow",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 44,
+          "originY": 44,
+          "subtitle": "Look closely at Alexander Dubček’s warm, unguarded expression. Raised partly in the Soviet Union, he became Czechoslovak Party leader in 1968 with Leonid Brezhnev’s initial blessing."
+        },
+        {
+          "id": "b2",
+          "label": "2. Plain Suit, Bold Action Plan",
+          "startSec": 13.5,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 78,
+          "subtitle": "Dressed in a modest tweed suit and tie, Dubček launched his April Action Programme, lifting press censorship while insisting Czechoslovakia would stay loyal to the Warsaw Pact."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twenty Years in Disgrace",
+          "startSec": 27.6,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 26,
+          "subtitle": "Photographed here in later life with silver hair, Dubček endured two decades demoted to a forestry clerk before witnessing Communism’s peaceful fall."
+        }
+      ]
+    },
+    "gcw_l7_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "gcse_cw_l7_source_d"
+      ],
+      "matchImageSubstrings": [
+        "cw_l7_srcd_prague_spring_rip_may_1968.jpg"
+      ],
+      "title": "Prague Spring National Civic Assembly at Mount Říp With Svoboda and Dubček (10 May 1968)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MOUNT ŘÍP, 10 MAY 1968",
+      "image": "/images/gcse_cold_war/kt2/cw_l7_srcd_prague_spring_rip_may_1968.jpg",
+      "audio": "/audio/source_tours/gcw_l7_src.mp3",
+      "credit": "Marie Čcheidzeová, Prague Spring Civic Assembly at Mount Říp (10 May 1968) • Wikimedia Commons Prague Spring 1968 Collection (CC BY-SA 4.0)",
+      "durationSec": 39,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Leaders Without Armed Barriers",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 62,
+          "originY": 56,
+          "subtitle": "Mount Říp, 10 May 1968. In the front row sits Alexander Dubček on a simple folding chair, mingling openly with citizens without a cordon of armed guards."
+        },
+        {
+          "id": "b2",
+          "label": "2. War Hero Beside Reformer",
+          "startSec": 14.1,
+          "scale": 2.15,
+          "originX": 26,
+          "originY": 52,
+          "subtitle": "Further left sits white-haired President Ludvík Svoboda behind wooden orchestra music stands, lending patriotic authority to the Prague Spring’s civic revival."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Moscow Grew Alarmed",
+          "startSec": 25.2,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 34,
+          "subtitle": "Up the wooded hillside press tens of thousands of Czechs and Slovaks, some in folk headscarves. To Kremlin hardliners, unpoliced popular enthusiasm looked dangerously contagious."
+        }
+      ]
+    },
+    "gcw_l8_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_8_banner"
+      ],
+      "title": "Wenceslas Square Looking Toward the National Museum in Central Prague",
+      "eyebrow": "LESSON SCENE SETTER • WENCESLAS SQUARE, PRAGUE",
+      "image": "/images/gcse_cold_war/kt2/cw_l8_banner_wenceslas_square_prague.jpg",
+      "audio": "/audio/source_tours/gcw_l8_banner.mp3",
+      "credit": "giggel, Wenceslas Square Looking Toward the National Museum, Prague • Wikimedia Commons (CC BY 3.0)",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Prague’s Civic Heart",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 92,
+          "originY": 66,
+          "subtitle": "At the top of Prague’s broad Wenceslas Square stands the domed National Museum, whose stone façade was scarred by Warsaw Pact machine-gun fire in August 1968."
+        },
+        {
+          "id": "b2",
+          "label": "2. Boulevard of Non-Violent Defiance",
+          "startSec": 13.5,
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 50,
+          "subtitle": "Past the ornate yellow Grand Hotel Europa, unarmed Czech youths surrounded invading tanks, painted over street signs, and argued face to face with bewildered young soldiers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Enforcing the Brezhnev Doctrine",
+          "startSec": 27.1,
+          "scale": 1.75,
+          "originX": 62,
+          "originY": 80,
+          "subtitle": "Half a million Warsaw Pact troops rolled into Prague overnight, proving Brezhnev would use collective force against any Communist state threatening single-party rule."
+        }
+      ]
+    },
+    "gcw_l8_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Occupation Clue (0:37)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_8_cameo"
+      ],
+      "title": "Soviet Soldier Manning a Heavy Machine Gun in Prague During Operation Danube (21 August 1968)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PRAGUE, 21 AUGUST 1968",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l8_prague_warsaw_pact_invasion_aug_1968.jpg",
+      "audio": "/audio/source_tours/gcw_l8_cameo.mp3",
+      "credit": "František Dostál, Soviet Soldier Manning Machine Gun in Prague (21 August 1968) • František Dostál Prague 1968 Collection via Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 36.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Operation Danube Arrives",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 59,
+          "originY": 39,
+          "subtitle": "Prague, 21 August 1968. A stone-faced Soviet soldier in a peaked cap scans the street from the open hatch of an armoured scout car."
+        },
+        {
+          "id": "b2",
+          "label": "2. Heavy Calibre on a City Street",
+          "startSec": 12,
+          "scale": 2,
+          "originX": 42,
+          "originY": 56,
+          "subtitle": "His hands grip a heavy-calibre machine gun aimed past a pedestrian traffic light, deployed not against NATO armies, but against fellow Warsaw Pact citizens."
+        },
+        {
+          "id": "b3",
+          "label": "3. Everyday Life Under Occupation",
+          "startSec": 23.9,
+          "scale": 2.15,
+          "originX": 86,
+          "originY": 48,
+          "subtitle": "Behind his radio aerial hangs a neighbourhood cinema sign reading Kino beside curtained flat windows, capturing ordinary city life suddenly frozen under military occupation."
+        }
+      ]
+    },
+    "gcw_l8_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "gcse_cw_l8_source_a"
+      ],
+      "matchImageSubstrings": [
+        "soviet_tanks_hradcany_prague_1968.png"
+      ],
+      "title": "Warsaw Pact Tank Column Photographed Outside Hradčany Castle, Prague (21 August 1968)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HRADČANY SQUARE, 21 AUGUST 1968",
+      "image": "/images/gcse_cold_war/soviet_tanks_hradcany_prague_1968.png",
+      "audio": "/audio/source_tours/gcw_l8_src.mp3",
+      "credit": "Clandestine Eyewitness Photograph Published via the Swiss Embassy in Prague, Soviet Tanks in Hradčany Square (21 August 1968) • Wikimedia Commons (CC BY 4.0)",
+      "durationSec": 41.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Snapped Through a Windscreen",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 24,
+          "subtitle": "Notice the dark rear-view mirror at top left and windscreen wipers below. A witness secretly photographed this occupation scene from inside a car on 21 August 1968."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tanks Outside Prague Castle",
+          "startSec": 15.4,
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 60,
+          "subtitle": "Ahead rumble Warsaw Pact tanks carrying extra fuel drums after the overnight drive to seize Hradčany Square and arrest reformist leaders."
+        },
+        {
+          "id": "b3",
+          "label": "3. Splitting World Communism",
+          "startSec": 27.4,
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 62,
+          "subtitle": "While onlookers gather beside a pale saloon car, smuggled photographs reached Western presses via the Swiss embassy, outraging Yugoslav, Chinese, and Eurocommunist parties."
+        }
+      ]
+    },
+    "gcw_l9_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_9_banner"
+      ],
+      "title": "35-Nation Plenary Session Inside Finlandia Hall at the Helsinki Conference (July 1975)",
+      "eyebrow": "LESSON SCENE SETTER • HELSINKI, JULY–AUGUST 1975",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l9_helsinki_csce_finlandia_hall_1975.jpg",
+      "audio": "/audio/source_tours/gcw_l9_banner.mp3",
+      "credit": "White House Photographic Office, Plenary Session Inside Finlandia Hall at the Helsinki CSCE Summit (30 July 1975) • Gerald R. Ford Library / US National Archives 23898491 (Public Domain)",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Thirty-Five Nations Under One Roof",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 58,
+          "subtitle": "Helsinki, July 1975. Inside Alvar Aalto’s modernist Finlandia Hall sit leaders from thirty-five nations, uniting the United States, Canada, the USSR, and nearly all Europe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Recognising Post-War Borders",
+          "startSec": 13.5,
+          "scale": 2.15,
+          "originX": 80,
+          "originY": 58,
+          "subtitle": "At the podium on the right, diplomats finalised three treaty baskets. Basket One recognised post-war European borders, satisfying Moscow’s decades-long security goal."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Surprise of Basket Three",
+          "startSec": 25.5,
+          "scale": 1.85,
+          "originX": 56,
+          "originY": 38,
+          "subtitle": "Beneath those sweeping white balconies, Brezhnev also signed Basket Three on human rights, handing brave dissidents across the Eastern Bloc a legal weapon against censorship."
+        }
+      ]
+    },
+    "gcw_l9_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "SALT 1 Clue (0:44)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_9_cameo"
+      ],
+      "title": "President Richard Nixon and General Secretary Leonid Brezhnev Signing SALT 1 (26 May 1972)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MOSCOW KREMLIN, 26 MAY 1972",
+      "image": "/images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg",
+      "audio": "/audio/source_tours/gcw_l9_cameo.mp3",
+      "credit": "White House Photo Office, Richard Nixon and Leonid Brezhnev Signing the ABM and Interim SALT 1 Agreements (26 May 1972) • US National Archives (Public Domain)",
+      "durationSec": 44,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rivals Penning Nuclear Limits",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 68,
+          "subtitle": "Grand Kremlin Palace, Moscow, 26 May 1972. Lifelong anti-communist Richard Nixon signs the SALT One accords, driven by Vietnam war costs and nuclear parity."
+        },
+        {
+          "id": "b2",
+          "label": "2. Brezhnev’s Red Treaty Folder",
+          "startSec": 14.8,
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 68,
+          "subtitle": "Opposite him, bespectacled Leonid Brezhnev signs the crimson Soviet copy, capping anti-ballistic missile sites and freezing strategic launcher totals for five years."
+        },
+        {
+          "id": "b3",
+          "label": "3. Polite Ceremony, Continuing Arms",
+          "startSec": 28.4,
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 48,
+          "subtitle": "Behind them stand grim-faced Politburo veterans Alexei Kosygin and Nikolai Podgorny. Crucially, SALT One left multi-warhead MIRV missiles uncapped, keeping rivalry alive beneath Détente."
+        }
+      ]
+    },
+    "gcw_l9_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "gcse_cw_l9_source_c"
+      ],
+      "matchImageSubstrings": [
+        "apollo_soyuz_handshake_1975.jpg"
+      ],
+      "title": "The Orbital Handshake During the Joint Apollo–Soyuz Test Project (17 July 1975)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • EARTH ORBIT, 17 JULY 1975",
+      "image": "/images/gcse_cold_war/apollo_soyuz_handshake_1975.jpg",
+      "audio": "/audio/source_tours/gcw_l9_src.mp3",
+      "credit": "NASA, Astronaut Thomas P. Stafford and Cosmonaut Alexei Leonov Shaking Hands in Orbit (17 July 1975) • NASA History Archive (Public Domain)",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clasped Hands in Earth Orbit",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 54,
+          "originY": 70,
+          "subtitle": "Seventeenth of July 1975, over a hundred miles above Earth. Through a circular docking hatch, American commander Thomas Stafford clasps hands with Soviet cosmonaut Alexei Leonov."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stars and Stripes Meets Soyuz",
+          "startSec": 13,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 38,
+          "subtitle": "Notice the American flag patch on Stafford’s tan flight suit as he leans into the Soviet Soyuz tunnel, greeting rivals who once raced to the Moon."
+        },
+        {
+          "id": "b3",
+          "label": "3. Symbolism Versus Reality",
+          "startSec": 26,
+          "scale": 1.75,
+          "originX": 36,
+          "originY": 42,
+          "subtitle": "Designed so either superpower could rescue stranded crews in space, Apollo–Soyuz beamed Détente onto global television even while proxy conflicts simmered below."
+        }
+      ]
+    },
+    "gcw_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_10_banner"
+      ],
+      "title": "Snow-Bound Hindu Kush Peaks Flanking the Salang Tunnel Highway, Afghanistan",
+      "eyebrow": "LESSON SCENE SETTER • SALANG PASS, AFGHANISTAN",
+      "image": "/images/gcse_cold_war/kt3/cw_l10_banner_salang_pass_snow.jpg",
+      "audio": "/audio/source_tours/gcw_l10_banner.mp3",
+      "credit": "Sgt. Scott Davis / United States Army, Snow-Covered Hindu Kush Mountains Outside the Salang Tunnel • US Army Imagery Archive 148037 (Public Domain)",
+      "durationSec": 39.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lifeline Through the Hindu Kush",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 27,
+          "originY": 58,
+          "subtitle": "High in Afghanistan’s freezing Hindu Kush mountains, trace the dark concrete snow-gallery leading into the Salang Tunnel, over eleven thousand feet above sea level."
+        },
+        {
+          "id": "b2",
+          "label": "2. December 1979 Invasion Route",
+          "startSec": 13.4,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 66,
+          "subtitle": "In December 1979, Soviet armoured columns drove south along this treacherous mountain highway toward Kabul, toppling Hafizullah Amin and installing Babrak Karmal."
+        },
+        {
+          "id": "b3",
+          "label": "3. Moscow’s Bleeding Wound",
+          "startSec": 25.7,
+          "scale": 1.75,
+          "originX": 68,
+          "originY": 36,
+          "subtitle": "Look at those steep snow-bound ridges above the valley floor. For nearly ten years, Mujahideen fighters ambushed Soviet convoys here, shattering superpower Détente."
+        }
+      ]
+    },
+    "gcw_l10_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Oval Office Clue (0:38)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_10_cameo"
+      ],
+      "title": "President Ronald Reagan Meeting Afghan Resistance Representatives (2 February 1983)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • OVAL OFFICE, FEBRUARY 1983",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l10_reagan_afghan_delegation_1983.jpg",
+      "audio": "/audio/source_tours/gcw_l10_cameo.mp3",
+      "credit": "Michael Evans / White House Photographic Office, Ronald Reagan Meeting With Afghan Resistance Representatives (2 February 1983) • Ronald Reagan Library Roll C12820 (Public Domain)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Envoys Beneath Washington’s Portrait",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 38,
+          "originY": 42,
+          "subtitle": "February 1983. Beneath George Washington’s gilt-framed portrait, President Ronald Reagan listens intently through an interpreter to six Afghan resistance delegates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Voices From Besieged Villages",
+          "startSec": 11.3,
+          "scale": 2.05,
+          "originX": 82,
+          "originY": 52,
+          "subtitle": "Notice the woman in a white headscarf gesturing on the right beside turbaned commanders, describing Soviet helicopter raids on rural Afghan communities."
+        },
+        {
+          "id": "b3",
+          "label": "3. Covert Billions and Stinger Missiles",
+          "startSec": 23.7,
+          "scale": 1.95,
+          "originX": 20,
+          "originY": 50,
+          "subtitle": "Hailing them publicly as freedom fighters, Washington channelled billions in covert CIA weapons and shoulder-fired Stinger missiles to bleed the Red Army in Afghanistan."
+        }
+      ]
+    },
+    "gcw_l10_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "gcse_cw_l10_source_e"
+      ],
+      "matchImageSubstrings": [
+        "cw_l10_reagan_sdi_oval_office_1983.jpg"
+      ],
+      "title": "President Ronald Reagan’s Oval Office Broadcast Announcing SDI / ‘Star Wars’ (23 March 1983)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • OVAL OFFICE, 23 MARCH 1983",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l10_reagan_sdi_oval_office_1983.jpg",
+      "audio": "/audio/source_tours/gcw_l10_src.mp3",
+      "credit": "White House Photographic Office, Ronald Reagan Addressing the Nation on National Security and SDI (23 March 1983) • Ronald Reagan Library / NARA (Public Domain)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely at the Easel",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 21,
+          "originY": 38,
+          "subtitle": "Oval Office, 23 March 1983. Read the reconnaissance board beside Reagan: Soviet MiGs, Western Cuba. He opened his broadcast with spy-plane proof of widening Soviet reach."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unveiling the Space Shield",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 56,
+          "subtitle": "Turning his typed script pages at the Resolute Desk, Reagan then stunned Moscow by proposing the Strategic Defence Initiative, using orbital lasers to intercept nuclear missiles."
+        },
+        {
+          "id": "b3",
+          "label": "3. Breaking the Balance of Terror",
+          "startSec": 26.9,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Critics mocked it as Star Wars, yet Kremlin leaders knew their stagnant computer industry could never afford a trillion-dollar arms race in space."
+        }
+      ]
+    },
+    "gcw_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_11_banner"
+      ],
+      "title": "Höfði House on Reykjavik’s Waterfront — Venue of the October 1986 Superpower Summit",
+      "eyebrow": "LESSON SCENE SETTER • REYKJAVIK, OCTOBER 1986",
+      "image": "/images/gcse_cold_war/kt3/cw_l11_banner_hofdi_reykjavik_coast.jpg",
+      "audio": "/audio/source_tours/gcw_l11_banner.mp3",
+      "credit": "Laurent Gauthier, Höfði House Beside Faxaflói Bay, Reykjavik • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 42.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Halfway Between Superpowers",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 34,
+          "originY": 50,
+          "subtitle": "Reykjavik, Iceland, October 1986. On a windswept North Atlantic headland stands modest white-timbered Höfði House, chosen at ten days’ notice as neutral superpower ground."
+        },
+        {
+          "id": "b2",
+          "label": "2. Brink of Total Abolition",
+          "startSec": 14.4,
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 62,
+          "subtitle": "Up those front steps walked Ronald Reagan and Mikhail Gorbachev, coming breathtakingly close inside to abolishing every ballistic nuclear missile within ten years."
+        },
+        {
+          "id": "b3",
+          "label": "3. Failure That Unlocked Trust",
+          "startSec": 28.3,
+          "scale": 1.8,
+          "originX": 76,
+          "originY": 52,
+          "subtitle": "Talks broke down beside cold Faxaflói Bay over Reagan’s Star Wars laboratory tests, yet Reykjavik proved genuine nuclear disarmament was suddenly reachable."
+        }
+      ]
+    },
+    "gcw_l11_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Reykjavik’s Clue (0:38)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_11_cameo"
+      ],
+      "title": "Mikhail Gorbachev and Ronald Reagan Inside Höfði House, Reykjavik (11 October 1986)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • HÖFÐI HOUSE, 11 OCTOBER 1986",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l11_reagan_gorbachev_reykjavik_1986.jpg",
+      "audio": "/audio/source_tours/gcw_l11_cameo.mp3",
+      "credit": "White House Photographic Office, Gorbachev and Reagan in One-to-One Talks at Höfði House (11 October 1986) • Ronald Reagan Library / NARA (Public Domain)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Generational Soviet Shift",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 19,
+          "originY": 50,
+          "subtitle": "Seated on the left with his red lapel pin, fifty-five-year-old Mikhail Gorbachev brought Glasnost openness and Perestroika economic restructuring to an overstretched superpower."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chemistry Across the Pennant",
+          "startSec": 12.1,
+          "scale": 2,
+          "originX": 80,
+          "originY": 48,
+          "subtitle": "Opposite Reykjavik’s blue-and-white civic pennant sits Ronald Reagan, who three years earlier called the USSR an Evil Empire yet now engaged Gorbachev with warmth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dropping Cold War Scripts",
+          "startSec": 24.7,
+          "scale": 1.75,
+          "originX": 52,
+          "originY": 38,
+          "subtitle": "Notice the plain sea window and small bronze sculptures behind them. Unscripted personal candour here paved the road to the 1987 Washington INF Treaty."
+        }
+      ]
+    },
+    "gcw_l11_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "gcse_cw_l11_source_c"
+      ],
+      "matchImageSubstrings": [
+        "reagan_brandenburg_gate_1987.jpg"
+      ],
+      "title": "President Ronald Reagan Speaking Before the Brandenburg Gate, West Berlin (12 June 1987)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WEST BERLIN, 12 JUNE 1987",
+      "image": "/images/gcse_cold_war/reagan_brandenburg_gate_1987.jpg",
+      "audio": "/audio/source_tours/gcw_l11_src.mp3",
+      "credit": "White House Photographic Office, Ronald Reagan’s Berlin Wall Speech at the Brandenburg Gate (12 June 1987) • Ronald Reagan Library / NARA (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bulletproof Glass Before the Wall",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "West Berlin, 12 June 1987. Look behind President Reagan’s podium: two giant panes of bulletproof glass shield the platform from East German territory yards away."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tear Down This Wall",
+          "startSec": 12.4,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 34,
+          "subtitle": "Directly behind the glass rises the sealed Brandenburg Gate topped by an East German flag, as Reagan challenged Mikhail Gorbachev to tear down the Berlin Wall."
+        },
+        {
+          "id": "b3",
+          "label": "3. Six Months Before Disarmament",
+          "startSec": 25.2,
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 68,
+          "subtitle": "Seated to Reagan’s left listens West German Chancellor Helmut Kohl. Despite public confrontation, Reagan and Gorbachev signed the landmark INF nuclear treaty just six months later."
+        }
+      ]
+    },
+    "gcw_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_12_banner"
+      ],
+      "title": "Mobile Crane Lifting Out a Slab of the Berlin Wall Before the Brandenburg Gate (December 1989)",
+      "eyebrow": "LESSON SCENE SETTER • BRANDENBURG GATE, DECEMBER 1989",
+      "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+      "audio": "/audio/source_tours/gcw_l12_banner.mp3",
+      "credit": "SSgt. F. Lee Corkran / United States Air Force, Crane Removing Section of Berlin Wall at Brandenburg Gate (21 December 1989) • US National Archives DF-ST-90-07307 (Public Domain)",
+      "durationSec": 40.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lifting Out the Concrete",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 34,
+          "originY": 46,
+          "subtitle": "Brandenburg Gate, night of 21 December 1989. Under bright floodlights, a heavy crane hoists a solid concrete slab clean out of the Berlin Wall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Prophetic Graffiti Fulfilled",
+          "startSec": 13.4,
+          "scale": 2.15,
+          "originX": 19,
+          "originY": 62,
+          "subtitle": "Look at the red spray-painted German words on the left: Irgendwann fällt jede Mauer, meaning someday every wall falls, fulfilled after twenty-eight years."
+        },
+        {
+          "id": "b3",
+          "label": "3. Guards Who Never Fired",
+          "startSec": 26.3,
+          "scale": 2.1,
+          "originX": 47,
+          "originY": 74,
+          "subtitle": "Below the gap, East German border guards watch quietly with holstered weapons. Once Gorbachev abandoned the Brezhnev Doctrine, Communist regimes across Europe crumbled peacefully."
+        }
+      ]
+    },
+    "gcw_l12_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Mauerfall Clue (0:34)",
+      "matchSourceIds": [
+        "gcse_cold_war_lesson_12_cameo"
+      ],
+      "title": "Berliners Helping One Another Climb Atop the Berlin Wall (10 November 1989)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BERLIN, 10 NOVEMBER 1989",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l12_berlin_wall_mauerfall_nov_1989.jpg",
+      "audio": "/audio/source_tours/gcw_l12_cameo.mp3",
+      "credit": "Raphaël Thiémard, Citizens Climbing Atop the Berlin Wall (10 November 1989) • Wikimedia Commons Mauerfall 1989 Collection (CC0 Public Domain)",
+      "durationSec": 34.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hands Boosting Strangers Up",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 28,
+          "originY": 84,
+          "subtitle": "Tenth of November 1989. At the bottom left, two outstretched hands boost a climber in a red jacket up the graffiti-covered face of the Berlin Wall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Reclaiming the Anti-Grip Pipe",
+          "startSec": 11.4,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 52,
+          "subtitle": "Notice the chipped rounded pipe along the top edge. East German engineers added it so escapers could find no fingerhold, yet smiling crowds now sit astride it."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Botched Press Briefing",
+          "startSec": 23.2,
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 36,
+          "subtitle": "The night before, official Günter Schabowski had misread travel rules live on television, sending thousands to the checkpoints and ending Berlin’s division in hours."
+        }
+      ]
+    },
+    "gcw_l12_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "gcse_cw_l12_source_c"
+      ],
+      "matchImageSubstrings": [
+        "cold_war_global_alliances_map_1980.svg"
+      ],
+      "title": "Reference Map of Global Cold War Alliances and the Eastern Bloc Before Collapse",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • GLOBAL ALLIANCE SPHERES",
+      "image": "/images/cold_war/cold_war_global_alliances_map_1980.svg",
+      "audio": "/audio/source_tours/gcw_l12_src.mp3",
+      "credit": "Cold War Alliances Reference Map (1980) • Diplomatic Cartographic Archive / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 44.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Shattered Buffer Zone",
+          "startSec": 0,
+          "scale": 2.4,
+          "originX": 51,
+          "originY": 21,
+          "subtitle": "Zoom into Central Europe in bright red. Under Gorbachev’s Sinatra Doctrine, Poland, Hungary, East Germany, Czechoslovakia, Bulgaria, and Romania all broke from Communist rule in 1989."
+        },
+        {
+          "id": "b2",
+          "label": "2. Costly Global Entanglements",
+          "startSec": 14.3,
+          "scale": 2.1,
+          "originX": 57,
+          "originY": 44,
+          "subtitle": "Follow the blue guerrilla crosses in Afghanistan, Ethiopia, and Angola. Propping up distant client wars drained Moscow’s treasury while oil revenues slumped and shops ran bare."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fifteen Republics Apart",
+          "startSec": 28.7,
+          "scale": 2,
+          "originX": 65,
+          "originY": 19,
+          "subtitle": "Finally scan the vast crimson expanse of the Soviet Union itself. After a failed hardline coup in August 1991, Gorbachev resigned on Christmas Day, ending the USSR."
+        }
+      ]
+    }
+  }
+}

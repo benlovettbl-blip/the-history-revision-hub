@@ -1,0 +1,706 @@
+{
+  "unitId": "ks2_early_islamic_baghdad",
+  "version": 1,
+  "tours": {
+    "baghdad_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:27)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_1_banner"
+      ],
+      "title": "The Spiral Malwiya Minaret and Great Mosque at Samarra (9th Century AD)",
+      "eyebrow": "LESSON SCENE SETTER • SAMARRA, IRAQ, 9TH CENTURY AD",
+      "image": "/images/upgraded/ks2-world/baghdad_l1_banner_samarra_malwiya_minaret.jpg",
+      "audio": "/audio/source_tours/baghdad_l1_banner.mp3",
+      "credit": "Abbasid Spiral Minaret (Malwiya) and Walled Great Mosque at Samarra, Iraq (9th Century AD) • Photograph by Jim Gordon, Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 27.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Giant Spiral Ramp",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 61,
+          "subtitle": "Look at the outside ramp curling like a giant snail shell around this baked-brick tower in Iraq."
+        },
+        {
+          "id": "b2",
+          "label": "2. Climbing Above the Desert",
+          "startSec": 8.4,
+          "scale": 2.15,
+          "originX": 51,
+          "originY": 24,
+          "subtitle": "Built by Baghdad’s Abbasid rulers, the tower rises fifty-two metres high so callers could summon worshippers to prayer."
+        },
+        {
+          "id": "b3",
+          "label": "3. Walls of a Vast Mosque",
+          "startSec": 17.2,
+          "scale": 1.9,
+          "originX": 88,
+          "originY": 64,
+          "subtitle": "Beside it stretch huge brick mosque walls. How did the Abbasid caliphs build cities on such a grand scale?"
+        }
+      ]
+    },
+    "baghdad_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Coin Clue (0:31)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_1_cameo"
+      ],
+      "title": "Abbasid Gold Dinar Minted Under Caliph Harun al-Rashid (AD 787)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • ABBASID MINT, AD 787",
+      "image": "/units/ks2_early_islamic_baghdad/assets/harun_al_rashid_gold_dinar.jpg",
+      "audio": "/audio/source_tours/baghdad_l1_cameo.mp3",
+      "credit": "Abbasid Gold Dinar of Caliph Harun al-Rashid, AH 171 / AD 787–788 • Photograph by Yevlem, Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 30.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. No King’s Face Here",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 50,
+          "subtitle": "Look closely at this shining gold dinar coin from Caliph Harun al-Rashid’s reign. Can you spot a king’s face?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pure Gold and Sacred Words",
+          "startSec": 10.5,
+          "scale": 2.05,
+          "originX": 75,
+          "originY": 50,
+          "subtitle": "There isn’t one! Instead, skilled coin-makers stamped neat rows of Arabic words praising God across pure gold."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trusted Across Continents",
+          "startSec": 19.9,
+          "scale": 2.1,
+          "originX": 75,
+          "originY": 22,
+          "subtitle": "Around the rim runs the year AD 787. Merchants trusted Baghdad’s pure gold coins thousands of miles away."
+        }
+      ]
+    },
+    "baghdad_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_l1_src_b"
+      ],
+      "matchImageSubstrings": [
+        "bab_al_wastani_medieval_baghdad_gate"
+      ],
+      "title": "Bab al-Wastani — Surviving Medieval Abbasid Brick Gate in Baghdad",
+      "eyebrow": "GUIDED AUDIO CLUE • BAGHDAD CITY WALLS, IRAQ",
+      "image": "/units/ks2_early_islamic_baghdad/assets/bab_al_wastani_medieval_baghdad_gate.jpg",
+      "audio": "/audio/source_tours/baghdad_l1_src.mp3",
+      "credit": "Bab al-Wastani, Surviving Medieval Abbasid Baked-Brick City Gate, Baghdad, Iraq • Photograph by David Stanley, Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 25.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Baghdad’s Surviving Brick Gate",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 44,
+          "subtitle": "Zoom into the round brick tower and pointed arch. This is Bab al-Wastani, Baghdad’s surviving medieval gate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Baked Bricks Instead of Stone",
+          "startSec": 8.1,
+          "scale": 2,
+          "originX": 36,
+          "originY": 49,
+          "subtitle": "Follow the arched causeway crossing the old moat. With scarce stone near the Tigris, builders baked tough clay bricks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Guarding the Capital",
+          "startSec": 17.1,
+          "scale": 2.1,
+          "originX": 77,
+          "originY": 34,
+          "subtitle": "Spot the notched battlements along the top. Guards here checked every traveller entering the walled capital."
+        }
+      ]
+    },
+    "baghdad_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_2_banner"
+      ],
+      "title": "Sunlit Courtyard of Al-Mustansiriya Madrasah in Baghdad (Founded AD 1227)",
+      "eyebrow": "LESSON SCENE SETTER • BAGHDAD, IRAQ",
+      "image": "/images/upgraded/ks2-world/baghdad_l2_banner_mustansiriya_madrasah.jpg",
+      "audio": "/audio/source_tours/baghdad_l2_banner.mp3",
+      "credit": "Courtyard of Al-Mustansiriya Madrasah, Baghdad (founded AD 1227) • Photograph by Taisir Mahdi, Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 32.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Courtyard Made for Learning",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 39,
+          "subtitle": "Step inside this sunlit brick courtyard in Baghdad. That giant central arch shaded teachers and students from fierce summer heat."
+        },
+        {
+          "id": "b2",
+          "label": "2. Two Storeys of Study Rooms",
+          "startSec": 11.3,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 36,
+          "subtitle": "Along both sides run neat rows of arched rooms. Here scholars copied books on Maths, Medicine, and the stars."
+        },
+        {
+          "id": "b3",
+          "label": "3. How Paper Changed Everything",
+          "startSec": 22,
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 75,
+          "subtitle": "Above the quiet water rises a turquoise-tiled tower. How did cheap rag paper help Baghdad save world knowledge?"
+        }
+      ]
+    },
+    "baghdad_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_l2_src_c"
+      ],
+      "matchImageSubstrings": [
+        "al_sufi_orion_star_manuscript"
+      ],
+      "title": "Astronomer Al-Sufi’s Book of Fixed Stars — The Constellation Orion (AD 964)",
+      "eyebrow": "GUIDED AUDIO CLUE • ARABIC STAR ATLAS, AD 964",
+      "image": "/units/ks2_early_islamic_baghdad/assets/al_sufi_orion_star_manuscript.jpg",
+      "audio": "/audio/source_tours/baghdad_l2_src.mp3",
+      "credit": "Abd al-Rahman al-Sufi, Kitab Suwar al-Kawakib (Book of Fixed Stars, AD 964): Constellation Orion • Bibliothèque nationale de France / Wikimedia Commons (CC BY 4.0)",
+      "durationSec": 27.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mapping the Giant Orion",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 48,
+          "subtitle": "Meet the constellation Orion, drawn on smooth rag paper in AD 964 by astronomer al-Sufi."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Red Stars on His Belt",
+          "startSec": 7.2,
+          "scale": 2.15,
+          "originX": 61,
+          "originY": 71,
+          "subtitle": "Spot the three bright red ink dots across his waist! Each red dot marks a real star’s exact position."
+        },
+        {
+          "id": "b3",
+          "label": "3. Star Names We Still Use",
+          "startSec": 16.4,
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 50,
+          "subtitle": "Tiny Arabic letters label the stars along his curved sleeve. Many star names in modern astronomy come from books like this."
+        }
+      ]
+    },
+    "baghdad_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_3_banner"
+      ],
+      "title": "Underground Stone Sextant Arc at Samarkand Observatory",
+      "eyebrow": "LESSON SCENE SETTER • MEDIEVAL ISLAMIC OBSERVATORY",
+      "image": "/images/upgraded/ks2-world/baghdad_l3_banner_ulugh_beg_observatory.jpg",
+      "audio": "/audio/source_tours/baghdad_l3_banner.mp3",
+      "credit": "Underground Curved Marble Sextant Arc, Ulugh Beg Observatory, Samarkand • Photograph by Alaexis, Wikimedia Commons (CC BY-SA 2.5)",
+      "durationSec": 29.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twin Tracks Underground",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 72,
+          "subtitle": "No, this isn’t a secret railway tunnel! You are looking down twin marble tracks inside a giant medieval star-observatory."
+        },
+        {
+          "id": "b2",
+          "label": "2. Catching a Beam of Sunlight",
+          "startSec": 9.9,
+          "scale": 2.1,
+          "originX": 47,
+          "originY": 18,
+          "subtitle": "High at the top, a narrow slot let one sharp beam of sunlight slide along carved degree marks below."
+        },
+        {
+          "id": "b3",
+          "label": "3. Measuring the Year",
+          "startSec": 19.7,
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 48,
+          "subtitle": "Digging deep into solid rock stopped the instrument shaking. How accurate do you think Islamic scientists could get?"
+        }
+      ]
+    },
+    "baghdad_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Maths Clue (0:27)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_3_cameo"
+      ],
+      "title": "Al-Khwarizmi’s Kitab al-Jabr — Geometric Algebra Proofs (c. AD 820)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • HOUSE OF WISDOM MATHS",
+      "image": "/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg",
+      "audio": "/audio/source_tours/baghdad_l3_cameo.mp3",
+      "credit": "Muhammad ibn Musa al-Khwarizmi, Kitab al-Jabr (Algebra Manuscript with Geometric Squares) • Bodleian Library, Oxford, MS. Huntington 214 (Public Domain)",
+      "durationSec": 27.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Solving Puzzles With Squares",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 77,
+          "subtitle": "Zoom into the neat red square at the bottom corner. This Arabic page comes from al-Khwarizmi’s famous book, al-Jabr."
+        },
+        {
+          "id": "b2",
+          "label": "2. Birth of the Word Algebra",
+          "startSec": 8.6,
+          "scale": 2.15,
+          "originX": 63,
+          "originY": 79,
+          "subtitle": "Across on the right page, smaller boxes split a puzzle into easy steps. That book title, al-Jabr, gave us the word algebra!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Zero and New Numerals",
+          "startSec": 18.6,
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 14,
+          "subtitle": "Look at the red ink headings above. Al-Khwarizmi also championed zero and the digits zero to nine."
+        }
+      ]
+    },
+    "baghdad_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_l3_src_c"
+      ],
+      "matchImageSubstrings": [
+        "dioscorides_herbal_pharmacy_baghdad"
+      ],
+      "title": "Baghdad Pharmacist Mixing Herbal Remedies (AD 1224 Manuscript)",
+      "eyebrow": "GUIDED AUDIO CLUE • BAGHDAD PHARMACY, AD 1224",
+      "image": "/units/ks2_early_islamic_baghdad/assets/dioscorides_herbal_pharmacy_baghdad.jpg",
+      "audio": "/audio/source_tours/baghdad_l3_src.mp3",
+      "credit": "Preparing Herbal Medicine, Arabic Manuscript of De Materia Medica (Baghdad, AD 1224) • The Metropolitan Museum of Art, New York, 13.152.6 (CC0 Public Domain)",
+      "durationSec": 28.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crushing Fresh Herbs",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 57,
+          "originY": 44,
+          "subtitle": "Painted in Baghdad in AD 1224, this pharmacist in a red robe crushes healing herbs inside a golden mortar."
+        },
+        {
+          "id": "b2",
+          "label": "2. Straining Clean Medicine",
+          "startSec": 9.9,
+          "scale": 2.15,
+          "originX": 32,
+          "originY": 47,
+          "subtitle": "Beside him, a golden strainer hangs from a red tripod, dripping pure syrup into a clean blue bowl."
+        },
+        {
+          "id": "b3",
+          "label": "3. Exact Written Recipes",
+          "startSec": 19.3,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 68,
+          "subtitle": "Below the trees, red and black Arabic lines record exact doses for Baghdad’s free hospital pharmacies."
+        }
+      ]
+    },
+    "baghdad_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:25)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_4_banner"
+      ],
+      "title": "Overland Camel Caravan Crossing Golden Desert Dunes",
+      "eyebrow": "LESSON SCENE SETTER • OVERLAND TRADE ROUTES",
+      "image": "/images/upgraded/ks2-world/baghdad_l4_banner_desert_camel_caravan.jpg",
+      "audio": "/audio/source_tours/baghdad_l4_banner.mp3",
+      "credit": "Dromedary Camel Caravan Crossing Desert Dunes • African Studies Centre Leiden, van Achterberg Collection / Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 25.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Following the Guide",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 54,
+          "subtitle": "Watch the guide on foot leading this line of single-humped camels across hot, rippling desert dunes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ships of the Desert",
+          "startSec": 7.7,
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 49,
+          "subtitle": "Wooden frames on their backs carried heavy bundles of silk, paper, glass, and fragrant spices toward Baghdad."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reaching Distant Lands",
+          "startSec": 15.9,
+          "scale": 2,
+          "originX": 83,
+          "originY": 60,
+          "subtitle": "Camel caravans linked Asia’s overland trails to ocean ports. How far west did Baghdad’s trade goods actually travel?"
+        }
+      ]
+    },
+    "baghdad_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Dirham Clue (0:30)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_4_cameo"
+      ],
+      "title": "Abbasid Silver Dirham Trade Coin (9th Century AD)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • SILK & VIKING ROUTES",
+      "image": "/units/ks2_early_islamic_baghdad/assets/abbasid_silver_dirham_coin.jpg",
+      "audio": "/audio/source_tours/baghdad_l4_cameo.mp3",
+      "credit": "Abbasid Pure Silver Dirham Stamped with Kufic Arabic Script (9th Century AD) • Wikimedia Commons (Public Domain)",
+      "durationSec": 29.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stamped Pure Silver",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 49,
+          "subtitle": "Meet the silver dirham, Baghdad’s everyday trade coin. Bold, straight-edged Arabic letters cross its flat silver centre."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mint City and Date",
+          "startSec": 9.1,
+          "scale": 2.1,
+          "originX": 51,
+          "originY": 28,
+          "subtitle": "Inside the beaded circles, tiny writing records which city struck the coin and the exact Islamic year."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buried in Viking Britain",
+          "startSec": 18.2,
+          "scale": 1.9,
+          "originX": 34,
+          "originY": 62,
+          "subtitle": "Here is the big surprise: archaeologists have dug up thousands of these Arabic silver coins inside Viking hoards in Yorkshire!"
+        }
+      ]
+    },
+    "baghdad_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_l4_src_a"
+      ],
+      "matchImageSubstrings": [
+        "wasiti_indian_ocean_dhow_ship"
+      ],
+      "title": "Yahya al-Wasiti’s Painting of an Indian Ocean Dhow Ship (Baghdad, AD 1237)",
+      "eyebrow": "GUIDED AUDIO CLUE • BAGHDAD MANUSCRIPT, AD 1237",
+      "image": "/units/ks2_early_islamic_baghdad/assets/wasiti_indian_ocean_dhow_ship.jpg",
+      "audio": "/audio/source_tours/baghdad_l4_src.mp3",
+      "credit": "Yahya ibn Mahmud al-Wasiti, Indian Ocean Dhow Ship from Maqamat of al-Hariri (Baghdad, AD 1237) • Bibliothèque nationale de France, MS Arabe 5847 (Public Domain)",
+      "durationSec": 28.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Faces at the Portholes",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "Count the six bearded merchants in colourful turbans peeking from the cabin windows of this AD 1237 Baghdad painting!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Planks Sewn With Rope",
+          "startSec": 9.4,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 69,
+          "subtitle": "Look along the brown wooden hull for tiny black stitch marks. Shipbuilders sewed planks together with flexible coconut-fibre rope, not iron nails."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sailing Monsoon Winds",
+          "startSec": 20.2,
+          "scale": 1.95,
+          "originX": 32,
+          "originY": 29,
+          "subtitle": "Up top, a lookout scans the horizon while the captain steers across Indian Ocean trade winds."
+        }
+      ]
+    },
+    "baghdad_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:27)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_5_banner"
+      ],
+      "title": "Glazed Turquoise Tilework and Shaded Courtyard Arcades (Pascal Coste, 1840)",
+      "eyebrow": "LESSON SCENE SETTER • ISLAMIC COURTYARD ARCHITECTURE",
+      "image": "/images/upgraded/ks2-world/baghdad_l5_banner_islamic_courtyard_coste.jpg",
+      "audio": "/audio/source_tours/baghdad_l5_banner.mp3",
+      "credit": "Pascal Coste, Courtyard View with Glazed Tilework and Iwans (1840) • Wikimedia Commons (Public Domain)",
+      "durationSec": 26.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dazzling Turquoise Tiles",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 44,
+          "subtitle": "Gaze up at that soaring archway covered in thousands of hand-cut blue, turquoise, and gold geometric tiles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cool Shaded Walkways",
+          "startSec": 8.7,
+          "scale": 2,
+          "originX": 79,
+          "originY": 64,
+          "subtitle": "Around the open square run double-decker arched walkways that trapped cool breezes during baking summer afternoons."
+        },
+        {
+          "id": "b3",
+          "label": "3. Everyday Life Around Water",
+          "startSec": 16.9,
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 91,
+          "subtitle": "Beside the central water pool, neighbours gather to talk. What games, food, and crafts filled homes in Baghdad?"
+        }
+      ]
+    },
+    "baghdad_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Lamp Clue (0:26)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_5_cameo"
+      ],
+      "title": "Gilded and Enamelled Islamic Glass Mosque Lamp",
+      "eyebrow": "OBJECT DETECTIVE CLUE • MASTER GLASSMAKING",
+      "image": "/units/ks2_early_islamic_baghdad/assets/gilded_enameled_mosque_lamp_met.jpg",
+      "audio": "/audio/source_tours/baghdad_l5_cameo.mp3",
+      "credit": "Gilded and Enamelled Glass Mosque Lamp with Arabic Calligraphy • The Metropolitan Museum of Art, New York, Open Access (CC0 Public Domain)",
+      "durationSec": 26.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Painted Words of Light",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 33,
+          "subtitle": "Tall blue Arabic letters wrap around the flared neck of this delicate glass mosque lamp."
+        },
+        {
+          "id": "b2",
+          "label": "2. Glass Loops for Chains",
+          "startSec": 6.8,
+          "scale": 2.15,
+          "originX": 35,
+          "originY": 59,
+          "subtitle": "Spot the curved glass handles melted onto its round belly. Brass chains hooked here to hang the lamp from high ceilings."
+        },
+        {
+          "id": "b3",
+          "label": "3. Glowing Gold and Enamel",
+          "startSec": 16.3,
+          "scale": 2,
+          "originX": 55,
+          "originY": 62,
+          "subtitle": "Inside sat a small cup of water and olive oil. When lit, a floating wick made the gold patterns glow."
+        }
+      ]
+    },
+    "baghdad_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_l5_src_c"
+      ],
+      "matchImageSubstrings": [
+        "medieval_islamic_ceramic_chess_set"
+      ],
+      "title": "Complete 32-Piece Glazed Ceramic Shatranj Chess Set (12th Century)",
+      "eyebrow": "GUIDED AUDIO CLUE • MEDIEVAL SHATRANJ CHESS",
+      "image": "/units/ks2_early_islamic_baghdad/assets/medieval_islamic_ceramic_chess_set.jpg",
+      "audio": "/audio/source_tours/baghdad_l5_src.mp3",
+      "credit": "Complete 32-Piece Glazed Fritware Shatranj Chess Set (Nishapur, 12th Century) • The Metropolitan Museum of Art, New York, 1971.193a–ff (CC0 Public Domain)",
+      "durationSec": 29.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Turquoise Against Dark Brown",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 38,
+          "originY": 30,
+          "subtitle": "Ready for a medieval game? Sixteen glossy turquoise clay pieces face sixteen brown ones in shatranj, an ancestor of chess."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shapes Instead of Statues",
+          "startSec": 10,
+          "scale": 2.15,
+          "originX": 16,
+          "originY": 42,
+          "subtitle": "Spot the V-notched corner piece and domed pawns. Potters shaped smooth geometric blocks instead of human statues."
+        },
+        {
+          "id": "b3",
+          "label": "3. Saying ‘Shah Mat!’",
+          "startSec": 18.6,
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 52,
+          "subtitle": "The tallest piece is the ruler, or Shah. Trapping it brought the cry ‘Shah Mat’, giving us our word checkmate!"
+        }
+      ]
+    },
+    "baghdad_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_lesson_6_banner"
+      ],
+      "title": "Historic Bridge and Great Mosque-Cathedral of Córdoba (Al-Andalus)",
+      "eyebrow": "LESSON SCENE SETTER • CÓRDOBA, AL-ANDALUS",
+      "image": "/images/upgraded/ks2-world/baghdad_l6_banner_cordoba_bridge_mezquita.jpg",
+      "audio": "/audio/source_tours/baghdad_l6_banner.mp3",
+      "credit": "Historic Bridge and Great Mosque-Cathedral of Córdoba, Spain • Photograph by Emilio García, Wikimedia Commons (CC BY-SA 2.0)",
+      "durationSec": 30,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crossing Into Córdoba",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 72,
+          "subtitle": "Follow the stone bridge arches across the dark river in Córdoba, southern Spain, once part of Islamic Al-Andalus."
+        },
+        {
+          "id": "b2",
+          "label": "2. Libraries Far From Danger",
+          "startSec": 9.3,
+          "scale": 2.15,
+          "originX": 86,
+          "originY": 49,
+          "subtitle": "Up on the riverbank glows Córdoba’s Great Mosque. Long before Mongol armies struck Baghdad in 1258, Arabic books had reached Spain."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ideas That Could Not Burn",
+          "startSec": 20.1,
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 60,
+          "subtitle": "Here scholars translated Arabic science into Latin. Even when Baghdad’s libraries fell, how did its discoveries live on?"
+        }
+      ]
+    },
+    "baghdad_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_early_islamic_baghdad_l6_src_c"
+      ],
+      "matchImageSubstrings": [
+        "arabic_anatomy_of_the_eye_diagram"
+      ],
+      "title": "Arabic Medical Diagram of the Human Eye and Optic Nerves",
+      "eyebrow": "GUIDED AUDIO CLUE • HUNAYN IBN ISHAQ EYE GUIDE",
+      "image": "/units/ks2_early_islamic_baghdad/assets/arabic_anatomy_of_the_eye_diagram.jpg",
+      "audio": "/audio/source_tours/baghdad_l6_src.mp3",
+      "credit": "Arabic Manuscript Diagram of the Anatomy of the Eye, after Hunayn ibn Ishaq (d. AD 873), Three Treatises on Ophthalmology • Wikimedia Commons (Public Domain)",
+      "durationSec": 27.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inside the Human Eye",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 29,
+          "originY": 50,
+          "subtitle": "Look at the black rings on the left page. This Arabic diagram maps the pupil and lens inside your eye."
+        },
+        {
+          "id": "b2",
+          "label": "2. Muscles and Optic Nerves",
+          "startSec": 9.6,
+          "scale": 2.2,
+          "originX": 41,
+          "originY": 49,
+          "subtitle": "Red wavy bands mark tiny eye muscles, while curving black lines trace nerves carrying sight to the brain."
+        },
+        {
+          "id": "b3",
+          "label": "3. Copied for Centuries",
+          "startSec": 18.2,
+          "scale": 1.95,
+          "originX": 67,
+          "originY": 52,
+          "subtitle": "Copied from Baghdad scholar Hunayn ibn Ishaq’s guide, eye diagrams like this taught doctors across continents for centuries."
+        }
+      ]
+    }
+  }
+}

@@ -5,6 +5,7 @@
 import { appStore } from './store.js';
 import { readAloudText, setSpeechRate, cancelSpeech, toggleVoiceGender } from './speech.js';
 import { formatInteractiveTimestamps } from './video_utils.js';
+import { openSourceTour } from './source_tour_engine.js';
 
 export function initEventDelegation() {
   // Vocabulary Matching Game State
@@ -320,6 +321,21 @@ export function initEventDelegation() {
           window.switchView(target.dataset.view, target.dataset.unit);
         }
         break;
+
+      case 'open-source-tour': {
+        if (
+          target.classList.contains('lesson-hero') &&
+          e.target.closest('button:not([data-action="open-source-tour"]), a, select, input, details, summary, .btn-banner-gallery')
+        ) {
+          break;
+        }
+        const tourTarget = e.target.closest('[data-tour-id]') || target;
+        const tourId = tourTarget?.dataset?.tourId;
+        if (tourId) {
+          openSourceTour(tourId);
+        }
+        break;
+      }
 
       case 'open-modal': {
         if (

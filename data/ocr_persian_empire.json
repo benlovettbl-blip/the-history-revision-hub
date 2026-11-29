@@ -826,11 +826,25 @@
             "heading": "Cyrus’ Accession in Anshan",
             "date": "559 BC",
             "img": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Accession of Cyrus in Anshan",
             "html": "Cyrus II succeeded as King of Anshan in Persis as a tributary vassal beneath King Astyages of the Median Empire at Ecbatana.",
             "spoken": "Understanding the background and accession of Cyrus begins in 559 BC, when he ruled Anshan in Persis as a vassal under King Astyages.",
-            "paired_prose_hash": "d24de18670"
+            "paired_prose_hash": "d24de18670",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Cyrus II in Anshan as vassal beneath Median King Astyages",
+              "leftTitle": "Cyrus II",
+              "leftRole": "King of Anshan",
+              "leftNeed": "Rules Persis base",
+              "leftGive": "Pays Median tribute",
+              "rightTitle": "King Astyages",
+              "rightRole": "Median Overlord",
+              "rightNeed": "Rules from Ecbatana",
+              "rightGive": "Demands vassal duty",
+              "centerLabel": "VASSAL",
+              "bottomNote": "559 BC: Cyrus II begins rule as Astyages’ vassal in Persis"
+            }
           },
           {
             "badge": "Stage 2",
@@ -862,11 +876,39 @@
             "heading": "Winter March and Conquest of Lydia",
             "date": "c. 546 BC",
             "img": "/images/ocr_ancient/persia_croesus_pyre_louvre.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Thymbra Camels and Fall of Sardis",
             "html": "Cyrus marched to Sardis in winter, used Harpagus’ baggage camels at Thymbra to panic Lydian horses, scaled the cliff after 14 days, and subdued Ionian Greece.",
             "spoken": "Cyrus marched straight through winter, deployed camels at Thymbra, scaled Sardis’ cliff after fourteen days, and completed the conquest of Lydia.",
-            "paired_prose_hash": "7447c50000"
+            "paired_prose_hash": "7447c50000",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Winter march, Thymbra camels, 14-day siege of Sardis and conquest of Lydia",
+              "kicker": "C. 546 BC • CONQUEST OF LYDIA",
+              "steps": [
+                {
+                  "label": "Camel Tactic",
+                  "sub1": "Thymbra camels",
+                  "sub2": "panic horses",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "14-Day Siege",
+                  "sub1": "Persians scale",
+                  "sub2": "Sardis cliff",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Lydia & Ionia",
+                  "sub1": "Sardis falls &",
+                  "sub2": "Greeks subdued",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Rising from tributary vassal in Anshan upon his accession in 559 BC, Cyrus overthrew Astyages at Ecbatana (550 BC) and completed the conquest of Lydia at Sardis (c. 546 BC) through winter speed, baggage camels at Thymbra, and co-opting defeated elites.",
@@ -1687,7 +1729,7 @@
           "badge": "ARCHAEOLOGICAL & CARVED STONE EVIDENCE",
           "title": "Source B: The Cyrus Cylinder (Babylon Foundation Deposit, 539 BC — British Museum BM 90920)",
           "provenance": "Baked-clay barrel cylinder inscribed in Babylonian Akkadian cuneiform (22.5 cm long), excavated by Hormuzd Rassam in the Marduk temple precinct at Babylon in 1879.",
-          "image": "/images/ocr_ancient/persia_cyrus_cylinder_bm.jpg",
+          "image": "/images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg",
           "caption": "The Cyrus Cylinder (British Museum, BM 90920, 539 BC): Akkadian cuneiform royal foundation inscription proclaiming Marduk’s selection of Cyrus, King of Anshan.",
           "extract": "Cyrus Cylinder lines 11–32 (Hub Classroom Classics™ modern-English translation): \"Marduk scanned and looked through all the countries, searching for a righteous ruler willing to take his hand. He pronounced the name of Cyrus, king of Anshan, declared him to be ruler of all the world... Without any battle, Marduk made him enter his town Babylon, sparing Babylon any calamity. I am Cyrus, king of the universe, great king, mighty king, king of Babylon, king of Sumer and Akkad, king of the four corners of the world... I returned the images of the gods to the sacred cities across the Tigris whose sanctuaries had long lain in ruins, and I gathered all their former inhabitants and restored them to their dwellings.\"",
           "golden_quotes": [
@@ -1698,21 +1740,21 @@
           "hotspots": [
             {
               "x": 50,
-              "y": 35,
+              "y": 22,
               "label": "Barrel-Shaped Mesopotamian Form",
               "detail": "Shaped like traditional Neo-Babylonian and Assyrian royal foundation cylinders buried inside temple or city walls—deliberately signalling continuity rather than foreign disruption."
             },
             {
-              "x": 34,
-              "y": 55,
+              "x": 28,
+              "y": 46,
               "label": "Akkadian Cuneiform Script",
               "detail": "Written not in Old Persian but in Babylonian Akkadian cuneiform by Marduk’s own temple scribes to persuade Babylonian elites."
             },
             {
-              "x": 68,
-              "y": 58,
-              "label": "Restoration of Gods & Exiles (Lines 30–34)",
-              "detail": "Records returning divine statues and displaced populations to their sanctuaries—corroborating the wider imperial policy behind the Jewish return."
+              "x": 69,
+              "y": 31,
+              "label": "Rejoined Yale Fragment & Restoration of Exiles (Lines 30–36)",
+              "detail": "Slotted into the broken cavity is the rejoined Yale fragment restoring lines on returning divine statues and displaced populations to their sanctuaries."
             }
           ],
           "question": "How does the Cyrus Cylinder show both Cyrus’ religious toleration AND his skill in royal propaganda?",
@@ -1770,16 +1812,44 @@
             "heading": "Battle of Opis and Fall of Babylon",
             "date": "Oct 539 BC",
             "img": "/images/ocr_ancient/persia_babylon_marduk_dragon.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Battle of Opis and Fall of Babylon",
             "html": "Cyrus routed Nabonidus’ army at Opis on the Tigris; Sippar yielded and General Ugbaru entered Babylon without a street battle.",
             "spoken": "In October 539 BC Cyrus crushed Babylonian forces at Opis, allowing Ugbaru to complete the conquest of Babylon without destroying the city.",
-            "paired_prose_hash": "af51db59ce"
+            "paired_prose_hash": "af51db59ce",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Battle of Opis, surrender of Sippar and peaceful entry into Babylon",
+              "kicker": "OCT 539 BC • FALL OF BABYLON",
+              "steps": [
+                {
+                  "label": "Rout at Opis",
+                  "sub1": "Nabonidus’ army",
+                  "sub2": "beaten on Tigris",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Sippar Yields",
+                  "sub1": "Northern gate",
+                  "sub2": "opens swiftly",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Ugbaru Enters",
+                  "sub1": "Babylon taken",
+                  "sub2": "without battle",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Cyrus Cylinder and Conquered Peoples",
+            "heading": "Cyrus Cylinder & Conquered Peoples",
             "date": "29 Oct 539 BC",
             "img": "/images/ocr_ancient/persia_cyrus_cylinder_bm.jpg",
             "mode": "contain",
@@ -1794,11 +1864,23 @@
             "heading": "Edict of Restoration for the Jews",
             "date": "538 BC",
             "img": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Pragmatic Toleration of Conquered Peoples",
             "html": "Cyrus’ liberation of the Jews ended the Babylonian Captivity, returning Nebuchadnezzar’s vessels and funding Jerusalem’s Temple near the Egyptian frontier.",
             "spoken": "In 538 BC Cyrus authorised his liberation of the Jews, letting exiles rebuild Jerusalem’s Temple and securing a loyal province near Egypt.",
-            "paired_prose_hash": "7e861dc0e6"
+            "paired_prose_hash": "7e861dc0e6",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "538 BC Edict restoring Jewish exiles and Temple vessels to Jerusalem",
+              "percent": 100,
+              "statText": "538 BC",
+              "gaugeLabel": "EDICT",
+              "ringColor": "#0284c7",
+              "fromTitle": "BABYLONIAN CAPTIVITY",
+              "fromSub": "Exiled Jews & seized vessels",
+              "toTitle": "JERUSALEM TEMPLE",
+              "toSub": "Vessels returned & frontier ally"
+            }
           }
         ],
         "takeaway": "Through victory at Opis and priestly defection inside Babylon (539 BC), Cyrus achieved the conquest of Babylon, using the Cyrus Cylinder, temple restoration, and his liberation of the Jews (538 BC) to turn conquered peoples into loyal imperial subjects.",
@@ -2709,11 +2791,25 @@
             "heading": "Gate R and Pairidaeza Gardens",
             "date": "c. 540 BC",
             "img": "/images/ocr_ancient/persia_tomyris_cyrus_rubens.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Gate R and the Pairidaeza Gardens",
             "html": "Gate R’s four-winged guardian wore an Egyptian crown, Assyrian wings, and Elamite robe beside stone-irrigated four-quarter pairidaeza gardens.",
             "spoken": "Gate R’s four-winged guardian and the irrigated four-quarter pairidaeza gardens visually proclaimed harmonious multicultural rule.",
-            "paired_prose_hash": "737d547d65"
+            "paired_prose_hash": "737d547d65",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Gate R winged guardian and irrigated four-quarter pairidaeza gardens",
+              "leftTitle": "Gate R Guardian",
+              "leftRole": "4-Winged Relief",
+              "leftNeed": "Egyptian Atef crown",
+              "leftGive": "Assyrian & Elamite",
+              "rightTitle": "Pairidaeza Park",
+              "rightRole": "Royal Gardens",
+              "rightNeed": "Cut-stone channels",
+              "rightGive": "Four-quarter layout",
+              "centerLabel": "FUSION",
+              "bottomNote": "Multi-cultural art & irrigated gardens showcase world rule"
+            }
           },
           {
             "badge": "Stage 3",
@@ -2721,11 +2817,23 @@
             "heading": "Cyrus’ Stepped Limestone Tomb",
             "date": "c. 530 BC",
             "img": "/images/ocr_ancient/persia_pasargadae_winged_figure.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Stepped Limestone Tomb of Cyrus",
             "html": "Fused a six-tier Mesopotamian/Elamite plinth, Iranian gabled chamber, and Lydian-Ionian mouldings to house Cyrus’ golden coffin.",
             "spoken": "Cyrus’ white limestone tomb fused eastern stepped plinths with Lydian-Ionian masonry and housed his body in a golden coffin.",
-            "paired_prose_hash": "6483b81f62"
+            "paired_prose_hash": "6483b81f62",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Six-tier stepped limestone tomb of Cyrus at Pasargadae",
+              "percent": 86,
+              "statText": "6-TIER",
+              "gaugeLabel": "PLINTH",
+              "ringColor": "#d97706",
+              "fromTitle": "MESOPOTAMIAN PLINTH",
+              "fromSub": "Six-tier Elamite stepped base",
+              "toTitle": "GABLED TOMB CHAMBER",
+              "toSub": "Lydian mouldings & gold coffin"
+            }
           },
           {
             "badge": "Outcome",
@@ -3587,11 +3695,25 @@
             "heading": "Phanes and Arabian Desert Water",
             "date": "526–525 BC",
             "img": "/images/ocr_ancient/persia_phoenician_warship_bm.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Phanes and the Arabian Water Camels",
             "html": "Defecting mercenary Phanes of Halicarnassus steered Cambyses into a treaty with the King of the Arabs, whose camel-skin depots bridged the Sinai.",
             "spoken": "Guided by Phanes of Halicarnassus, Cambyses allied with the Sinai Arabs to supply thousands of water-laden camels across the desert.",
-            "paired_prose_hash": "39f194d367"
+            "paired_prose_hash": "39f194d367",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Cambyses II treaty with the King of the Arabs for Sinai water depots",
+              "leftTitle": "Cambyses II",
+              "leftRole": "Persian Invader",
+              "leftNeed": "Safe Sinai crossing",
+              "leftGive": "Guided by Phanes",
+              "rightTitle": "King of Arabs",
+              "rightRole": "Sinai Desert Ally",
+              "rightNeed": "Treaty friendship",
+              "rightGive": "Camel water depots",
+              "centerLabel": "TREATY",
+              "bottomNote": "Camel-skin water depots let Persia’s army cross dry Sinai"
+            }
           },
           {
             "badge": "Stage 3",
@@ -3611,11 +3733,39 @@
             "heading": "Fall of Memphis and Libyan Tribute",
             "date": "525 BC",
             "img": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Pelusium Carnage and Siege of Memphis",
             "html": "Memphis surrendered after siege, Libya and Cyrene offered tribute, and Psammetichus III was spared until caught plotting revolt.",
             "spoken": "Capturing Memphis brought Egypt, Libya, and Cyrene under Persian rule, completing Cambyses’ conquest of Egypt.",
-            "paired_prose_hash": "0ee27ed4bd"
+            "paired_prose_hash": "0ee27ed4bd",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Fall of Memphis, Libyan tribute and suppression of Psammetichus III plot",
+              "kicker": "525 BC • CONQUEST OF EGYPT",
+              "steps": [
+                {
+                  "label": "Memphis Falls",
+                  "sub1": "Capital yields",
+                  "sub2": "after siege",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Libya Tribute",
+                  "sub1": "Libya & Cyrene",
+                  "sub2": "send royal gifts",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Plot Crushed",
+                  "sub1": "Psammetichus III",
+                  "sub2": "caught plotting",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Combining Phanes of Halicarnassus’ intelligence, Arabian camel-water depots across the Sinai, and a newly forged Phoenician-Cypriot fleet, Cambyses’ conquest of Egypt crushed Psammetichus III at Pelusium and Memphis in 525 BC.",
@@ -4536,11 +4686,37 @@
             "heading": "Herodotus’ Portrait of \"Mad\" Rule",
             "date": "Herodotus’ Case",
             "img": "/images/ocr_ancient/persia_siwa_temple_amun.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Herodotus 3",
             "html": "Herodotus accused Cambyses of burning Amasis’ mummy, losing 50,000 men towards Siwa, and stabbing Memphis’ sacred Apis bull in the thigh.",
             "spoken": "Herodotus portrayed Cambyses’ attitude towards the Egyptians and their culture as sacrilegious madness, claiming he stabbed the sacred Apis bull.",
-            "paired_prose_hash": "526c96dc78"
+            "paired_prose_hash": "526c96dc78",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Herodotus’ charges of sacrilege and desert hubris against Cambyses",
+              "leftHeader": "SACRILEGE CHARGES",
+              "leftItems": [
+                {
+                  "title": "Amasis’ Mummy",
+                  "sub": "Burned at royal Sais"
+                },
+                {
+                  "title": "Sacred Apis Bull",
+                  "sub": "Stabbed in thigh"
+                }
+              ],
+              "rightHeader": "MILITARY HUBRIS",
+              "rightItems": [
+                {
+                  "title": "Siwa Oasis March",
+                  "sub": "50,000 lost in desert"
+                },
+                {
+                  "title": "Hostile Tradition",
+                  "sub": "Priestly tales to Greeks"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -4560,11 +4736,25 @@
             "heading": "Udjahorresnet and Title Mesuti-Re",
             "date": "Saqqara Apis Tomb",
             "img": "/images/ocr_ancient/persia_apis_stele_cambyses_louvre.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Sais",
             "html": "Udjahorresnet composed Cambyses’ Horus name Mesuti-Re (\"Offspring of Ra\") and persuaded him to evict foreign squatters and bow to Neith at Sais.",
             "spoken": "Udjahorresnet’s green basalt statue confirms Cambyses took the title Mesuti-Re, purified Neith’s temple at Sais, and bowed like a native pharaoh.",
-            "paired_prose_hash": "a4fd49b87e"
+            "paired_prose_hash": "a4fd49b87e",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Udjahorresnet and Pharaoh Cambyses Mesuti-Re at Sais",
+              "leftTitle": "Cambyses II",
+              "leftRole": "Pharaoh Mesuti-Re",
+              "leftNeed": "Legitimate kingship",
+              "leftGive": "Cleanses Sais shrine",
+              "rightTitle": "Udjahorresnet",
+              "rightRole": "Egyptian Courtier",
+              "rightNeed": "Protects Neith cult",
+              "rightGive": "Writes Horus title",
+              "centerLabel": "ALLIES",
+              "bottomNote": "Mesuti-Re (\"Offspring of Ra\"): Cambyses honours Neith"
+            }
           },
           {
             "badge": "Outcome",
@@ -5465,7 +5655,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Revolt Proclaiming Bardiya / Smerdis",
+            "heading": "Revolt of Bardiya / Smerdis (522)",
             "date": "March 522 BC",
             "img": "/images/ocr_ancient/persia_susa_guards_louvre.jpg",
             "mode": "contain",
@@ -5477,14 +5667,40 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "The Circumstances of Cambyses’ Death",
+            "heading": "Circumstances of Cambyses’ Death",
             "date": "Summer 522 BC",
             "img": "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Cambyses’ Mysterious Death in Syria",
             "html": "Herodotus blames gangrene from Cambyses’ own dagger piercing his thigh in Syria, whereas Bisitun states cryptically that childless Cambyses \"died his own death\".",
             "spoken": "Ancient sources clash over the circumstances of Cambyses’ death: Herodotus blames a thigh wound in Syria, while Bisitun says he died his own death.",
-            "paired_prose_hash": "fe5bb85ffb"
+            "paired_prose_hash": "fe5bb85ffb",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Herodotus versus the Bisitun Inscription on Cambyses’ death",
+              "leftHeader": "HERODOTUS’ ACCOUNT",
+              "leftItems": [
+                {
+                  "title": "Thigh Dagger Wound",
+                  "sub": "Own blade in Syria"
+                },
+                {
+                  "title": "Fatal Gangrene",
+                  "sub": "Died marching homeward"
+                }
+              ],
+              "rightHeader": "BISITUN INSCRIPTION",
+              "rightItems": [
+                {
+                  "title": "\"Died Own Death\"",
+                  "sub": "Cryptic royal phrasing"
+                },
+                {
+                  "title": "Childless Crisis",
+                  "sub": "No son to claim throne"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -5504,11 +5720,23 @@
             "heading": "Proclaiming Victory at Bisitun",
             "date": "c. 520–519 BC",
             "img": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Royal Marriages and Nine Rebellions",
             "html": "After crushing nine rebellions in nineteen battles, Darius carved the trilingual Bisitun Inscription beneath Ahuramazda trampling Gaumata, and sent Aramaic copies to Egypt.",
             "spoken": "After crushing nine rebellions, Darius carved the trilingual Bisitun Inscription beneath Ahuramazda and sent Aramaic copies as far as Egypt.",
-            "paired_prose_hash": "3a2403bef0"
+            "paired_prose_hash": "3a2403bef0",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Darius’ 19 battles crushing 9 rebellions on the Bisitun Inscription",
+              "percent": 95,
+              "statText": "19",
+              "gaugeLabel": "BATTLES",
+              "ringColor": "#7c3aed",
+              "fromTitle": "9 REBELLIONS CRUSHED",
+              "fromSub": "Gaumata & 8 kings defeated",
+              "toTitle": "TRILINGUAL BISITUN",
+              "toSub": "Cliff relief & Aramaic copies"
+            }
           }
         ],
         "takeaway": "Amid rebellion in March 522 BC and the mysterious circumstances of Cambyses’ death in Syria, Darius and six Persian nobles carried out Darius’ overthrow of Smerdis/Bardiya/Gaumata (29 Sept 522 BC), justifying the coup via Ahuramazda and the Bisitun Inscription.",
@@ -6431,14 +6659,42 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Pacification and Control of Babylon",
+            "heading": "Pacification & Control of Babylon",
             "date": "Crushing Rebellions",
             "img": "/images/ocr_ancient/persia_susa_lion_frieze_louvre.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "19 Battles",
             "html": "In 522–521 BC Darius defeated nine divided rebel kings—including Nidintu-Bel and Arakha in Babylon—securing his disputed crown.",
             "spoken": "Fighting nineteen battles in one year, Darius crushed nine rebel kings and restored Persian control over Babylon.",
-            "paired_prose_hash": "d1eebc5b06"
+            "paired_prose_hash": "d1eebc5b06",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Darius’ pacification of nine rebel kings including two Babylonian revolts",
+              "kicker": "522–521 BC • IMPERIAL PACIFICATION",
+              "steps": [
+                {
+                  "label": "9 Rebel Kings",
+                  "sub1": "Divided revolts",
+                  "sub2": "across provinces",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Babylon Twice",
+                  "sub1": "Nidintu-Bel &",
+                  "sub2": "Arakha defeated",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Crown Secured",
+                  "sub1": "Loyal armies",
+                  "sub2": "lock rule down",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -6458,11 +6714,37 @@
             "heading": "Culture and Religion Under Darius",
             "date": "Ceremonial Persepolis",
             "img": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Ahuramazda",
             "html": "Darius promoted Ahuramazda and royal Truth against \"the Lie\" at Naqsh-e Rustam while still funding temples in Egypt and Jerusalem.",
             "spoken": "Darius championed Ahuramazda and Truth against the Lie while continuing pragmatic tolerance toward Egyptian and Jewish temples.",
-            "paired_prose_hash": "a3fd6cf178"
+            "paired_prose_hash": "a3fd6cf178",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Darius promoting Ahuramazda and royal Truth against the Lie while funding local temples",
+              "leftHeader": "ROYAL TRUTH",
+              "leftItems": [
+                {
+                  "title": "Ahuramazda’s Aid",
+                  "sub": "Naqsh-e Rustam reliefs"
+                },
+                {
+                  "title": "Subject Temples",
+                  "sub": "Egypt & Jerusalem funded"
+                }
+              ],
+              "rightHeader": "\"THE LIE\" OPPOSED",
+              "rightItems": [
+                {
+                  "title": "Moralised Revolt",
+                  "sub": "Rebels branded liars"
+                },
+                {
+                  "title": "Righteous Order",
+                  "sub": "King guards cosmic law"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
@@ -7355,7 +7637,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Aegean, India and Scythian Campaign",
+            "heading": "Aegean, India & Scythian Campaign",
             "date": "c. 518–513 BC",
             "img": "/images/ocr_ancient/persia_scythian_gold_warriors.jpg",
             "mode": "contain",
@@ -7367,14 +7649,28 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Relations With Athens Before 499 BC",
+            "heading": "Persia & Athens Before 499 BC",
             "date": "510–500 BC",
             "img": "/images/ocr_ancient/persia_miletus_ruins_ionia.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Bridging Europe Against the Scythians",
             "html": "After expelling Hippias, Athenian envoys gave Artaphernes \"earth and water\" in 507 BC, disowned the oath, and refused orders to restore Hippias.",
             "spoken": "Relations with Athens soured when Athens cancelled its 507 BC earth-and-water submission at Sardis and refused to take back exiled tyrant Hippias.",
-            "paired_prose_hash": "b5910c4d62"
+            "paired_prose_hash": "b5910c4d62",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Broken 507 BC earth and water diplomacy between Athens and Satrap Artaphernes",
+              "leftTitle": "Athenian Envoys",
+              "leftRole": "507 BC Sardis Talks",
+              "leftNeed": "Seek Persian help",
+              "leftGive": "Give earth & water",
+              "rightTitle": "Artaphernes",
+              "rightRole": "Satrap of Sardis",
+              "rightNeed": "Demands submission",
+              "rightGive": "Backs ex-tyrant",
+              "centerLabel": "BROKEN",
+              "bottomNote": "Athens disowns oath & refuses orders to restore Hippias"
+            }
           },
           {
             "badge": "Stage 3",
@@ -7394,11 +7690,37 @@
             "heading": "Battle of Lade and Fall of Miletus",
             "date": "494–493 BC",
             "img": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Aristagoras, Naxos, and Burning Sardis",
             "html": "Naval victory at Lade doomed Miletus, yet Artaphernes fixed fair taxes and courts across Ionia while Darius prepared vengeance against Eretria and Athens.",
             "spoken": "Persia crushed the Ionian fleet at Lade and sacked Miletus in 494 BC, before Artaphernes introduced fair taxes and Darius targeted Athens.",
-            "paired_prose_hash": "cd404b8bd5"
+            "paired_prose_hash": "cd404b8bd5",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Artaphernes’ Ionian settlement contrasted with Persian naval victory at Lade and planned reprisal",
+              "leftHeader": "IONIAN SETTLEMENT",
+              "leftItems": [
+                {
+                  "title": "Measured Taxes",
+                  "sub": "Fair land-survey rates"
+                },
+                {
+                  "title": "Peaceful Courts",
+                  "sub": "Cities settle disputes"
+                }
+              ],
+              "rightHeader": "CRUSHING & REPRISAL",
+              "rightItems": [
+                {
+                  "title": "Victory at Lade",
+                  "sub": "Miletus falls (494 BC)"
+                },
+                {
+                  "title": "Target Mainland",
+                  "sub": "Eretria & Athens next"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Following Persian expansion into the Aegean Sea, the campaign in India, and the war with the Scythians, strained Persian relations with Athens prior to the revolt collided with the Ionian Revolt, including its causes, course and consequences (499–493 BC)—setting Persia on collision course with Athens.",
@@ -8301,11 +8623,23 @@
             "heading": "Mardonius in Ionia and Macedon",
             "date": "493–492 BC",
             "img": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Mardonius’ Democracies and Mount Athos",
             "html": "Mardonius replaced Ionian tyrants with democracies and secured Thasos, Thrace, and Macedon—despite losing ~300 ships in a gale off Mount Athos.",
             "spoken": "In 492 BC Mardonius established democracies across Ionia and secured Thrace and Macedon before a storm off Mount Athos wrecked three hundred ships.",
-            "paired_prose_hash": "c6518404b8"
+            "paired_prose_hash": "c6518404b8",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Mardonius securing Ionia, Thrace and Macedon despite ~300 ships wrecked off Mount Athos",
+              "percent": 72,
+              "statText": "~300",
+              "gaugeLabel": "WRECKED",
+              "ringColor": "#0284c7",
+              "fromTitle": "IONIAN DEMOCRACIES",
+              "fromSub": "Tyrants replaced across Ionia",
+              "toTitle": "THRACE & MACEDON",
+              "toSub": "Secured despite Mt Athos gale"
+            }
           },
           {
             "badge": "Stage 2",
@@ -8325,16 +8659,44 @@
             "heading": "Miltiades’ Victory at Marathon",
             "date": "Sept 490 BC",
             "img": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Landing With Hippias at Marathon Bay",
             "html": "With Sparta delayed by the Carneia, 10,000 Athenians and 1,000 Plataeans charged at a run with strong wings, killing 6,400 Persians for 192 Athenians.",
             "spoken": "Guided by Hippias to Marathon, the Persians were enveloped by Miltiades’ charging hoplite wings, losing 6,400 men against 192 Athenians buried under the Soros.",
-            "paired_prose_hash": "97e49e6826"
+            "paired_prose_hash": "97e49e6826",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Battle of Marathon: Sparta delayed, charging wings and 6,400 Persian dead",
+              "kicker": "SEPT 490 BC • BATTLE OF MARATHON",
+              "steps": [
+                {
+                  "label": "Carneia Delay",
+                  "sub1": "10k Athenians &",
+                  "sub2": "1k Plataeans",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Running Charge",
+                  "sub1": "Reinforced wings",
+                  "sub2": "envelop centre",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "6,400 Killed",
+                  "sub1": "Persians routed",
+                  "sub2": "vs 192 Athenians",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "New Mobilisation and Egyptian Revolt",
+            "heading": "New Mobilisation & Egyptian Revolt",
             "date": "490–486 BC",
             "img": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
             "mode": "contain",
@@ -9254,11 +9616,23 @@
             "heading": "Immortals and Decimal Army Command",
             "date": "Decimal Army & Immortals",
             "img": "/images/ocr_ancient/persia_xerxes_relief_persepolis.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "10,000",
             "html": "Organised in decimal units of 10 to 10,000 around the elite Immortals, Persia combined Iranian professionals with multi-national fleets and cavalry.",
             "spoken": "Persian military organisation rested on decimal units, the 10,000 Immortals, elite cavalry, and Phoenician and Egyptian navies.",
-            "paired_prose_hash": "0bbac36b81"
+            "paired_prose_hash": "0bbac36b81",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "10,000 Immortals and decimal army organisation of the Persian Empire",
+              "percent": 100,
+              "statText": "10,000",
+              "gaugeLabel": "ELITE",
+              "ringColor": "#d97706",
+              "fromTitle": "DECIMAL COMMAND",
+              "fromSub": "Units of 10, 100, 1,000, 10,000",
+              "toTitle": "IMPERIAL COMBINED ARMS",
+              "toSub": "Iranian core + fleets & cavalry"
+            }
           },
           {
             "badge": "Outcome",
@@ -9266,11 +9640,25 @@
             "heading": "Persian Tactics and Susa Council",
             "date": "Weapons & Tactics",
             "img": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Bow and Spara",
             "html": "Massed archers behind wicker spara shields excelled on open plains; backed by Mardonius over Artabanus, Xerxes prepared four years to invade Greece.",
             "spoken": "Relying on arrow volleys behind wicker spara shields and fast cavalry, Xerxes sided with Mardonius to prepare the invasion of Greece.",
-            "paired_prose_hash": "6bd21ab6f5"
+            "paired_prose_hash": "6bd21ab6f5",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Susa council clash between Mardonius and Artabanus over invading Greece",
+              "leftTitle": "Mardonius",
+              "leftRole": "Pro-War Commander",
+              "leftNeed": "Urges Greek war",
+              "leftGive": "Promises easy win",
+              "rightTitle": "Artabanus",
+              "rightRole": "Cautious Uncle",
+              "rightNeed": "Warns of hubris",
+              "rightGive": "Fears land & sea",
+              "centerLabel": "DEBATE",
+              "bottomNote": "Spara archers suit plains → 4 years preparing invasion"
+            }
           }
         ],
         "takeaway": "Following the death of Darius and accession of Xerxes in 486 BC, Xerxes swiftly carried out the suppression of revolts in Babylonia and Egypt (485–484 BC) before mobilising Persian military organisation and fighting techniques—centred on the 10,000 Immortals, spara archers, cavalry, and subject fleets—against Greece.",
@@ -10163,14 +10551,40 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Thermopylae Days 1–2 and Artemisium",
+            "heading": "Thermopylae Days 1–2 & Artemisium",
             "date": "Aug 480 BC",
             "img": "/images/ocr_ancient/persia_athens_acropolis_rock.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Journey From Sardis to Thermopylae",
             "html": "While 271 Greek ships guarded Artemisium, Leonidas’ ~7,000 hoplites used the fifty-foot pass, bronze armour, and feigned retreats to repulse the Immortals.",
             "spoken": "Guarded at sea off Artemisium, Leonidas held the fifty-foot pass of Thermopylae for two days against Medes and the Immortals.",
-            "paired_prose_hash": "d9fd5f65a5"
+            "paired_prose_hash": "d9fd5f65a5",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Greek defence of the 50-foot Thermopylae pass and Artemisium versus Persian assaults",
+              "leftHeader": "GREEK DEFENCE",
+              "leftItems": [
+                {
+                  "title": "50-Foot Pass",
+                  "sub": "~7,000 bronze hoplites"
+                },
+                {
+                  "title": "271 Allied Ships",
+                  "sub": "Guard Cape Artemisium"
+                }
+              ],
+              "rightHeader": "PERSIAN ASSAULTS",
+              "rightItems": [
+                {
+                  "title": "Numbers Cramped",
+                  "sub": "Feigned retreats trap"
+                },
+                {
+                  "title": "Immortals Repulsed",
+                  "sub": "Days 1–2 attacks fail"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -10187,14 +10601,42 @@
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Wooden Walls and the Sack of Athens",
+            "heading": "Wooden Walls & the Sack of Athens",
             "date": "Sept 480 BC",
             "img": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Day 3: Ephialtes’ Path and Final Stand",
             "html": "Themistocles evacuated Athens into its \"wooden wall\" fleet at Salamis while Xerxes burned the Acropolis for Sardis and sent victory news to Susa.",
             "spoken": "With Athens evacuated to Salamis, Xerxes stormed and burned the Acropolis to avenge Sardis, announcing victory to Susa.",
-            "paired_prose_hash": "e7f806fae9"
+            "paired_prose_hash": "e7f806fae9",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Themistocles’ wooden wall evacuation to Salamis and Xerxes burning the Acropolis",
+              "kicker": "SEPT 480 BC • EVACUATION & SACK",
+              "steps": [
+                {
+                  "label": "Wooden Walls",
+                  "sub1": "Themistocles",
+                  "sub2": "evacuates city",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Salamis Fleet",
+                  "sub1": "Athenian navy",
+                  "sub2": "anchored intact",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Athens Burned",
+                  "sub1": "Acropolis razed",
+                  "sub2": "& Susa notified",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Through four years of Persian preparation (Mount Athos canal, twin Hellespont bridges, food depots) and the journey to Greece, Xerxes outflanked Leonidas on Day 3 of the Battle of Thermopylae via Ephialtes’ path and completed the sack of Athens—burning the Acropolis while Athens’ citizens survived aboard Themistocles’ fleet at Salamis.",
@@ -11129,11 +11571,37 @@
             "heading": "The Battle of Salamis",
             "date": "Sept 480 BC",
             "img": "/images/ocr_ancient/persia_xerxes_gate_all_nations.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Artemisia’s Warning and Sicinnus’ Ruse",
             "html": "Ignoring Artemisia and tricked by Sicinnus into narrow straits, Xerxes’ tired, jammed ships were shattered by heavier Greek bronze-rammed triremes.",
             "spoken": "Lured by Themistocles into narrow straits despite Artemisia’s warning, Xerxes’ jammed fleet lost the Battle of Salamis.",
-            "paired_prose_hash": "a9b05a0a92"
+            "paired_prose_hash": "a9b05a0a92",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Greek victory and Sicinnus’ ruse at Salamis versus jammed Persian ships",
+              "leftHeader": "GREEK VICTORY",
+              "leftItems": [
+                {
+                  "title": "Sicinnus’ Ruse",
+                  "sub": "Lures fleet into straits"
+                },
+                {
+                  "title": "Heavy Triremes",
+                  "sub": "Bronze rams smash hulls"
+                }
+              ],
+              "rightHeader": "PERSIAN DISASTER",
+              "rightItems": [
+                {
+                  "title": "Artemisia Ignored",
+                  "sub": "Warned against battle"
+                },
+                {
+                  "title": "Jammed in Straits",
+                  "sub": "Tired oarsmen trapped"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -11162,14 +11630,26 @@
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Eurymedon and the \"Famous Peace\"",
+            "heading": "Eurymedon & the ‘Famous Peace’",
             "date": "c. 466–465 BC",
             "img": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Completing Persepolis and Gate of All Nations",
             "html": "Cimon’s same-day sea-and-land victory at Eurymedon ended Aegean offensives (Plutarch’s debated \"famous peace\") before Xerxes’ 465 BC death.",
             "spoken": "Cimon’s double victory at Eurymedon inspired Plutarch’s debated famous peace before Xerxes’ assassination in 465 BC left the empire intact.",
-            "paired_prose_hash": "89c6f3e429"
+            "paired_prose_hash": "89c6f3e429",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cimon’s double sea-and-land victory at Eurymedon and debated peace",
+              "percent": 100,
+              "statText": "2-IN-1",
+              "gaugeLabel": "VICTORY",
+              "ringColor": "#1d4ed8",
+              "fromTitle": "BATTLE OF EURYMEDON",
+              "fromSub": "Cimon wins on sea & land",
+              "toTitle": "END OF AEGEAN DRIVES",
+              "toSub": "Debated peace & 465 BC death"
+            }
           }
         ],
         "takeaway": "Although Greek triremes shattered Xerxes’ crowded fleet in the Battle of Salamis (480 BC) and Cimon later won the Battle of Eurymedon inspiring Plutarch’s \"famous peace\", Xerxes’ monumental completion of Darius’ building projects at Persepolis proved the Persian Empire remained a rich, stable superpower up to 465 BC.",

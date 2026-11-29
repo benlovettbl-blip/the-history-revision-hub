@@ -1,0 +1,714 @@
+{
+  "unitId": "ks2_romans",
+  "tours": [
+    {
+      "id": "rom_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_romans_lesson_1_banner"
+      ],
+      "title": "Iron Age Earthwork Ramparts at British Camp Hillfort, Malvern Hills (c. 400 BC)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • MALVERN HILLS, IRON AGE BRITAIN",
+      "image": "/images/upgraded/ks2-ancient/romans_l1_banner_british_camp.jpg",
+      "credit": "Iron Age Earthwork Ramparts at British Camp Hillfort (Herefordshire Beacon), Malvern Hills • Photo: Des Blenkinsopp / Geograph 7009030 (CC BY-SA 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Hilltop Ditches",
+          "scale": 1.95,
+          "originX": 67,
+          "originY": 72,
+          "text": "Stand high on these windy Malvern hills before Rome arrived! Deep grassy ditches wrap right around the steep slope."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dug With Antler Picks",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 40,
+          "text": "Iron Age tribes dug these earth banks using deer-antler picks and shoulder-blade shovels, guarding their families and cattle."
+        },
+        {
+          "id": "b3",
+          "label": "3. Watching Every Valley",
+          "scale": 1.9,
+          "originX": 22,
+          "originY": 56,
+          "text": "From here, lookouts spotted strangers miles away across the valley. How did Celtic tribes live before Rome invaded?"
+        }
+      ]
+    },
+    {
+      "id": "rom_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Torc Clue",
+      "matchSourceIds": [
+        "ks2_romans_lesson_1_cameo"
+      ],
+      "title": "The Snettisham Great Gold Torc (c. 150–50 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • SNETTISHAM HOARD, NORFOLK",
+      "image": "/units/ks2_romans/assets/snettisham_great_torc.jpg",
+      "credit": "The Snettisham Great Torc, Iron Age Gold Neck-Ring (c. 150–50 BC) • British Museum, 1951,0402.2 / Photo: Paul Hudson (CC BY 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sixty-Four Gold Wires",
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 56,
+          "text": "Look at those gleaming gold ropes! Celtic goldsmiths twisted sixty-four thin gold threads together to make one heavy neck-ring."
+        },
+        {
+          "id": "b2",
+          "label": "2. Swirls on the Ends",
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 60,
+          "text": "Zoom into the two ring-shaped ends. Tiny raised dots and curving swirls catch the light from every angle."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ploughed Up in Norfolk",
+          "scale": 1.9,
+          "originX": 16,
+          "originY": 44,
+          "text": "Weighing over a kilogram, it was ploughed up in a Norfolk field, proving Iron Age Britons were master metalworkers!"
+        }
+      ]
+    },
+    {
+      "id": "rom_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "ks2_romans_l1_src_c"
+      ],
+      "matchImageSubstrings": [
+        "celtic_gold_stater_coin"
+      ],
+      "title": "Iron Age Celtic Gold Stater Coin Stamped With a Galloping Horse (c. 55–45 BC)",
+      "eyebrow": "COIN DETECTIVE CLUE • IRON AGE BRITAIN, C. 55–45 BC",
+      "image": "/units/ks2_romans/assets/celtic_gold_stater_coin.jpg",
+      "credit": "Iron Age Celtic Gold Stater Coin (c. 55–45 BC) • Portable Antiquities Scheme, FindID 280453 / West Yorkshire Archaeology Service (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Leaping Horse",
+          "scale": 2.15,
+          "originX": 80,
+          "originY": 42,
+          "text": "Spot the prancing horse stamped onto the right-hand side of this gold coin! Chariots and horses showed proud Celtic power."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wreaths and Crescents",
+          "scale": 2.1,
+          "originX": 41,
+          "originY": 40,
+          "text": "Flip to the left-hand side to see curved moon shapes and a leaf pattern copied from Mediterranean coins."
+        },
+        {
+          "id": "b3",
+          "label": "3. Smaller Than a Penny",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 82,
+          "text": "Check the ruler underneath: barely two centimetres across, it proves Britons minted money and traded long before Claudius invaded."
+        }
+      ]
+    },
+    {
+      "id": "rom_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_romans_lesson_2_banner"
+      ],
+      "title": "The White Cliffs of Dover Across the English Channel (Invasion of AD 43)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • KENT COAST, AD 43",
+      "image": "/images/upgraded/ks2-ancient/romans_l2_banner_white_cliffs_dover.jpg",
+      "credit": "Panoramic Sea View of the White Cliffs of Dover, Kent • Photo: Mustang Joe / Wikimedia Commons (CC0 1.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wall of White Chalk",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 75,
+          "text": "In AD 43, forty thousand Roman soldiers stared across the waves at these towering white chalk cliffs in Kent."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watchers on the Cliff",
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 70,
+          "text": "High along the green cliff edge, British fighters could rain javelins down on anyone landing on narrow beaches below."
+        },
+        {
+          "id": "b3",
+          "label": "3. Landing in Kent",
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 82,
+          "text": "So Emperor Claudius’s generals steered their fleet toward wider flat beaches nearby. Why did Rome want Britain so badly?"
+        }
+      ]
+    },
+    {
+      "id": "rom_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Marble Clue",
+      "matchSourceIds": [
+        "ks2_romans_lesson_2_cameo"
+      ],
+      "title": "Roman Marble Portrait Bust of Emperor Claudius (Reigned AD 41–54)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ROME, 1ST CENTURY AD",
+      "image": "/units/ks2_romans/assets/emperor_claudius_bust.jpg",
+      "credit": "First-Century Roman Marble Portrait Bust of Emperor Claudius (reigned AD 41–54) • Antikensammlung Berlin, Sk 1965.10 / Photo: Mark Landon (CC BY 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An Unlikely Emperor",
+          "scale": 2.0,
+          "originX": 49,
+          "originY": 38,
+          "text": "Meet Emperor Claudius, carved in white marble! Relatives once mocked his limp and stammer, never expecting him to rule Rome."
+        },
+        {
+          "id": "b2",
+          "label": "2. Imperial Fringe of Curls",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 19,
+          "text": "Notice his neat row of forward-combed curls, sculpted in the classic style of Rome’s first emperor, Augustus."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hungry for Victory",
+          "scale": 2.0,
+          "originX": 49,
+          "originY": 52,
+          "text": "Look at that stern jaw! Claudius invaded Britain in AD 43—bringing war elephants—to win respect from Rome’s army."
+        }
+      ]
+    },
+    {
+      "id": "rom_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "ks2_romans_l2_src_b"
+      ],
+      "matchImageSubstrings": [
+        "roman_legionary_armour"
+      ],
+      "title": "Roman Lorica Segmentata Iron Strip Armour & Legionary Helmet",
+      "eyebrow": "OBJECT DETECTIVE CLUE • 1ST-CENTURY LEGIONARY KIT",
+      "image": "/units/ks2_romans/assets/roman_legionary_armour.jpg",
+      "credit": "Reconstruction of 1st-Century AD Corbridge-Type Roman Lorica Segmentata Armour • Worcester City Art Gallery & Museum / Photo: Rept0n1x (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Overlapping Iron Hoops",
+          "scale": 2.0,
+          "originX": 49,
+          "originY": 58,
+          "text": "Look how this reconstructed Roman body armour wraps the chest in overlapping iron hoops tied with leather laces."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lobster-Shell Shoulders",
+          "scale": 2.15,
+          "originX": 72,
+          "originY": 38,
+          "text": "Up on the shoulders, curved metal plates slide smoothly over one another like a lobster’s shell as soldiers swing swords."
+        },
+        {
+          "id": "b3",
+          "label": "3. Brass Cheek-Guards",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 19,
+          "text": "Topped with wide brass cheek-guards and a tall horsehair crest, legionaries marched like a wall of steel!"
+        }
+      ]
+    },
+    {
+      "id": "rom_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_romans_lesson_3_banner"
+      ],
+      "title": "Roman Town Wall of Camulodunum (Colchester) Built After Boudicca’s Revolt",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • CAMULODUNUM, COLCHESTER",
+      "image": "/images/upgraded/ks2-ancient/romans_l3_banner_colchester_roman_wall.jpg",
+      "credit": "Surviving Roman Stone and Red-Tile Town Wall of Camulodunum in Colchester Castle Park (built c. AD 65–80) • Photo: Amandajm / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Quiet Park, Fiery Past",
+          "scale": 1.95,
+          "originX": 70,
+          "originY": 70,
+          "text": "Green grass surrounds Colchester’s Roman wall, yet in AD 60 Rome’s first British capital burned to ash here!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Built After Disaster",
+          "scale": 2.15,
+          "originX": 12,
+          "originY": 66,
+          "text": "Spot the walkers beside the stonework on the left. When Queen Boudicca attacked, Camulodunum had no protective wall at all!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Did Boudicca Rebel?",
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 68,
+          "text": "Shocked survivors built this defensive ring soon afterward. What drove the Iceni queen to challenge the Roman Empire?"
+        }
+      ]
+    },
+    {
+      "id": "rom_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Chariot Clue",
+      "matchSourceIds": [
+        "ks2_romans_lesson_3_cameo"
+      ],
+      "title": "Queen Boudicca and Her Daughters in an Iceni War Chariot",
+      "eyebrow": "STATUE DETECTIVE CLUE • REMEMBERING AD 60–61",
+      "image": "/units/ks2_romans/assets/boudicca_chariot_westminster.jpg",
+      "credit": "Thomas Thornycroft, Boadicea and Her Daughters (sculpted c. 1856–1883, cast 1902), Westminster, London • Photo: Paul Walter / Wikimedia Commons (CC BY 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Spear Held High",
+          "scale": 2.05,
+          "originX": 57,
+          "originY": 31,
+          "text": "Look up at Queen Boudicca in dark bronze, gripping a tall spear with her cloak streaming behind!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Fighting for Her Daughters",
+          "scale": 2.15,
+          "originX": 43,
+          "originY": 58,
+          "text": "Crouched inside the chariot beside her sits one of her two daughters, wronged cruelly when Roman officials seized Iceni lands."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rearing Chariot Horses",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 46,
+          "text": "Two powerful horses rear into battle! Sculpted nineteen centuries later, this monument celebrates how fiercely Boudicca shook Roman Britain."
+        }
+      ]
+    },
+    {
+      "id": "rom_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "ks2_romans_l3_src_c"
+      ],
+      "matchImageSubstrings": [
+        "roman_wall_londinium_tower_hill"
+      ],
+      "title": "Roman Stone & Red-Tile City Wall of Londinium at Tower Hill (c. AD 200)",
+      "eyebrow": "ENGINEERING DETECTIVE CLUE • ROMAN LONDINIUM, TOWER HILL",
+      "image": "/units/ks2_romans/assets/roman_wall_londinium_tower_hill.jpg",
+      "credit": "Surviving Roman City Wall of Londinium at Tower Hill, London (built c. AD 200) • Photo: Mx. Granger / Wikimedia Commons (CC0 1.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Squared Ragstone Blocks",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 28,
+          "text": "After Boudicca torched Londinium, Rome eventually wrapped the rebuilt port in thick grey stone shipped upriver by barge."
+        },
+        {
+          "id": "b2",
+          "label": "2. Red Bonding Tiles",
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 75,
+          "text": "Spot those bright red stripes near the grass? Flat baked clay tiles kept the heavy stone courses straight and level."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rock-Hard Roman Mortar",
+          "scale": 2.1,
+          "originX": 76,
+          "originY": 44,
+          "text": "On the right, peek inside the rubble core. Roman mortar set so hard this wall stood eighteen centuries!"
+        }
+      ]
+    },
+    {
+      "id": "rom_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_romans_lesson_4_banner"
+      ],
+      "title": "Hadrian’s Wall Skirting the Volcanic Crags at Steel Rigg (Begun AD 122)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • STEEL RIGG, NORTHUMBERLAND",
+      "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
+      "credit": "Hadrian’s Wall Skirting the Volcanic Crags at Steel Rigg, Northumberland (begun AD 122) • Photo: Peter Jeffery / Geograph 5815022 (CC BY-SA 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Climbing Sheer Cliffs",
+          "scale": 2.0,
+          "originX": 28,
+          "originY": 36,
+          "text": "Follow that stone wall climbing straight up sheer cliffs! In AD 122, Emperor Hadrian ordered a barrier across Britain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seventy-Three Windy Miles",
+          "scale": 1.95,
+          "originX": 84,
+          "originY": 58,
+          "text": "Roman soldiers quarried and stacked millions of heavy stones along seventy-three windswept miles of hills and crags."
+        },
+        {
+          "id": "b3",
+          "label": "3. Guarding the Frontier",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 30,
+          "text": "Beyond the ridge stretches wild northern moorland. Who guarded this chilly frontier, and what messages did they leave behind?"
+        }
+      ]
+    },
+    {
+      "id": "rom_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "ks2_romans_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "vindolanda_birthday_tablet_291"
+      ],
+      "title": "Vindolanda Wooden Ink Tablet 291 — Claudia Severa’s Birthday Invitation (c. AD 100)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • VINDOLANDA FORT, C. AD 100",
+      "image": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
+      "credit": "Vindolanda Wooden Ink Tablet 291: Claudia Severa’s Birthday Party Invitation (c. AD 97–103) • British Museum, 1986,1001.64 / Tab. Vindol. II 291 (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Postcard Made of Wood",
+          "scale": 2.1,
+          "originX": 78,
+          "originY": 16,
+          "text": "Thin as a wood shaving, this birchwood letter survived nearly two thousand years in wet mud at Vindolanda fort!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Birthday Party Invite",
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 54,
+          "text": "On the left, a professional scribe wrote black ink lines inviting Sulpicia Lepidina to Claudia Severa’s September birthday party."
+        },
+        {
+          "id": "b3",
+          "label": "3. Claudia’s Own Handwriting",
+          "scale": 2.2,
+          "originX": 74,
+          "originY": 74,
+          "text": "Down in the right corner, Claudia added a warm goodbye herself — the oldest known Latin handwriting by a woman!"
+        }
+      ]
+    },
+    {
+      "id": "rom_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_romans_lesson_5_banner"
+      ],
+      "title": "Stone Granaries, Columns & Main Street at Corbridge Roman Town (Coria)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • CORIA / CORBRIDGE, NORTHUMBERLAND",
+      "image": "/images/upgraded/ks2-ancient/romans_l5_banner_corbridge_roman_town.jpg",
+      "credit": "Excavated Stone Granaries, Columns, and Main Street at Corbridge Roman Town (Coria), Northumberland • Photo: Michael Garlick / Geograph 7582299 (CC BY-SA 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raised Stone Granaries",
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 64,
+          "text": "Welcome to bustling Roman Corbridge! These thick stone foundations held huge grain storehouses keeping wheat dry for frontier troops."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shopfront Columns",
+          "scale": 2.2,
+          "originX": 86,
+          "originY": 52,
+          "text": "Spot those round stone pillars beside the paved main street! Busy shops, bakeries, and workshops once lined this highway."
+        },
+        {
+          "id": "b3",
+          "label": "3. Changing Everyday Britain",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 46,
+          "text": "With straight roads, piped water, and steaming bathhouses, how deeply did Roman towns change daily life in Britain?"
+        }
+      ]
+    },
+    {
+      "id": "rom_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Mosaic Clue",
+      "matchSourceIds": [
+        "ks2_romans_lesson_5_cameo"
+      ],
+      "title": "‘Cupid on a Dolphin’ Floor Mosaic at Fishbourne Roman Palace (c. AD 160)",
+      "eyebrow": "MOSAIC DETECTIVE CLUE • FISHBOURNE PALACE, SUSSEX",
+      "image": "/units/ks2_romans/assets/fishbourne_cupid_dolphin_mosaic.jpg",
+      "credit": "‘Cupid on a Dolphin’ Floor Mosaic at Fishbourne Roman Palace, West Sussex (c. AD 160) • Photo: Charlesdrakew / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Winged Boy on a Dolphin",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 40,
+          "text": "Right in the middle of this palace floor at Fishbourne, winged Cupid rides a leaping dolphin while holding a trident!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Thousands of Stone Cubes",
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 77,
+          "text": "Below swims a mythical sea-horse! Craftworkers pressed thousands of tiny coloured stone cubes, called tesserae, into wet mortar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mediterranean Luxury",
+          "scale": 2.15,
+          "originX": 22,
+          "originY": 60,
+          "text": "Notice the twisted rope borders and two-handled wine cups. Rich villa owners loved showing off grand Mediterranean art!"
+        }
+      ]
+    },
+    {
+      "id": "rom_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "ks2_romans_l5_src_b"
+      ],
+      "matchImageSubstrings": [
+        "chedworth_hypocaust_pilae"
+      ],
+      "title": "Underfloor Hypocaust Heating Pillars (Pilae) at Chedworth Roman Villa",
+      "eyebrow": "ENGINEERING DETECTIVE CLUE • CHEDWORTH VILLA, GLOUCESTERSHIRE",
+      "image": "/units/ks2_romans/assets/chedworth_hypocaust_pilae.jpg",
+      "credit": "Underfloor Hypocaust Pillars (Pilae) at Chedworth Roman Villa, Gloucestershire (2nd–4th century AD) • National Trust / Photo: Oldchien.rb (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Secret Pillars Underfoot",
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 70,
+          "text": "Why are dozens of short stone pillars standing in neat rows at Chedworth Villa? You are looking underneath a missing floor!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Hot Air Channels",
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 66,
+          "text": "Outside, a roaring wood furnace blew hot air through the gaps between pillars, warming the tiled floor slabs above."
+        },
+        {
+          "id": "b3",
+          "label": "3. Roman Central Heating",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 28,
+          "text": "Hollow wall flues carried warmth upstairs too — keeping wealthy villa families cosy during freezing British winters!"
+        }
+      ]
+    },
+    {
+      "id": "rom_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_romans_lesson_6_banner"
+      ],
+      "title": "Saxon Shore Stone Fort Walls & Towers at Burgh Castle, Norfolk",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • GARIANNONUM / BURGH CASTLE",
+      "image": "/images/upgraded/ks2-ancient/romans_l6_banner_burgh_castle_fort.jpg",
+      "credit": "Late-Roman Saxon Shore Stone Fort Walls and Bastions at Burgh Castle (Gariannonum), Norfolk • Photo: Brian Deegan / Geograph 7530485 (CC BY-SA 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Guarding the Coast",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 50,
+          "text": "Across a quiet Norfolk field stands Burgh Castle, one of Rome’s mighty coastal forts built against sea raiders."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rounded Bastion Towers",
+          "scale": 2.25,
+          "originX": 69,
+          "originY": 49,
+          "text": "Spot those thick rounded stone towers bulging forward! Roman catapults once perched on top to guard the river mouth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Legions Called Home",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 58,
+          "text": "Yet by AD 410, Rome pulled its soldiers home to defend Italy. What happened when Britain stood alone?"
+        }
+      ]
+    },
+    {
+      "id": "rom_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Statue Clue",
+      "matchSourceIds": [
+        "ks2_romans_lesson_6_cameo"
+      ],
+      "title": "Emperor Constantine the Great Proclaimed at Eboracum (York, AD 306)",
+      "eyebrow": "STATUE DETECTIVE CLUE • EBORACUM / YORK, AD 306",
+      "image": "/units/ks2_romans/assets/constantine_statue_york_minster.jpg",
+      "credit": "Philip Jackson, Bronze Statue of Roman Emperor Constantine the Great at York Minster • Photo: Gernot Keller / Wikimedia Commons (CC BY 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowned in Yorkshire",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 22,
+          "text": "Did you know a Roman Emperor was crowned in Yorkshire? In AD 306, troops in York cheered young Constantine as ruler!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Hand on His Sword",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 54,
+          "text": "Dressed in a legionary tunic and strapped sandals, this bronze statue rests one hand firmly on his upright sword."
+        },
+        {
+          "id": "b3",
+          "label": "3. Carved Plinth Clue",
+          "scale": 2.15,
+          "originX": 20,
+          "originY": 89,
+          "text": "Read the words along the base: By this sign conquer! Constantine made Christianity legal across the Roman Empire."
+        }
+      ]
+    },
+    {
+      "id": "rom_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "ks2_romans_l6_src_b"
+      ],
+      "matchImageSubstrings": [
+        "hoxne_hoard_empress_pepper_pot"
+      ],
+      "title": "Gilded Silver ‘Empress’ Pepper Pot from the Hoxne Hoard (Buried After AD 407)",
+      "eyebrow": "HOARD DETECTIVE CLUE • HOXNE, SUFFOLK, AFTER AD 407",
+      "image": "/units/ks2_romans/assets/hoxne_hoard_empress_pepper_pot.jpg",
+      "credit": "Gilded Silver ‘Empress’ Pepper Pot (piperatorium) from the Hoxne Hoard, Suffolk (buried after AD 407) • British Museum, 1994,0408.33 / Photo: BabelStone (CC0 1.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Silver Dinner Guest",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 24,
+          "text": "Staring wide-eyed with neatly braided golden hair, this tiny silver statue is actually a Roman tableware pepper pot!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Spice From Faraway India",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 61,
+          "text": "Look at her gilded necklace and patterned sleeves. Black pepper travelled all the way from India to rich British villas!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Buried in an Oak Chest",
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 89,
+          "text": "Spot the little knob underneath for sprinkling spice! Buried in Suffolk around AD 407, her owners never returned."
+        }
+      ]
+    }
+  ]
+}

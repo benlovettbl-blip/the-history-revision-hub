@@ -1,0 +1,3412 @@
+{
+  "unitId": "edexcel_medicine",
+  "version": 1,
+  "tours": {
+    "med_l1_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_1_banner"
+      ],
+      "title": "Procession of the Flagellants in Flanders (1349)",
+      "eyebrow": "LESSON SCENE SETTER • TOURNAI, 1349",
+      "image": "/images/med_banner_kt1_1_supernatural_belief.jpg",
+      "audio": "/audio/source_tours/med_l1_1_banner.mp3",
+      "credit": "Chronicles of Gilles Li Muisis, Procession of the Flagellants (1349) • Royal Library of Belgium, MS 13076–77 (Public Domain)",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bare Backs and Red Crosses",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 31,
+          "originY": 44,
+          "subtitle": "August 1349, in the streets of Flanders. Five bare-chested penitents in black hats marked with red crosses grip knotted leather scourges against their own shoulders."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crucifix and Scourge Banner",
+          "startSec": 12.4,
+          "scale": 2.05,
+          "originX": 73,
+          "originY": 36,
+          "subtitle": "Ahead of them, robed leaders raise a wooden crucifix alongside an orange banner painted with four whips, chanting prayers for mercy as townsfolk watch."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sin, Stars, and Pestilence",
+          "startSec": 24.3,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 88,
+          "subtitle": "Beneath the miniature, Abbot Gilles Li Muisis recorded two hundred men marching from Bruges, convinced only public penance could turn aside God’s righteous anger."
+        }
+      ]
+    },
+    "med_l1_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Bacon’s Clue (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_1_cameo"
+      ],
+      "title": "Friar Roger Bacon — Testing Ancient Authority (c.1219–c.1292)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • OXFORD, c.1277",
+      "image": "/images/edexcel_medicine/kt12/med_l1_1_cameo_roger_bacon_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l1_1_cameo.mp3",
+      "credit": "Line engraving of Franciscan scholar Roger Bacon • Wellcome Collection, M0004257 (CC BY 4.0 / Public Domain)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Franciscan Tonsure",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 24,
+          "subtitle": "Notice the shaved ring of hair atop Roger Bacon’s head: this thirteenth-century Oxford thinker was a sworn Franciscan friar working inside the medieval Church."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Questioning Gaze",
+          "startSec": 11.9,
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 48,
+          "subtitle": "Look at his furrowed brow and alert sideways glance. Bacon dared argue that scholars should test nature through direct experiment rather than copy ancient books."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silenced by Church Superiors",
+          "startSec": 24.3,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 74,
+          "subtitle": "Yet his coarse friar’s hood carries a warning: Church authorities confined Bacon in the late 1270s, showing how fiercely medieval institutions policed new medical enquiry."
+        }
+      ]
+    },
+    "med_l1_1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "med_l1_source_a"
+      ],
+      "matchImageSubstrings": [
+        "zodiac_man.jpg"
+      ],
+      "title": "The Zodiac Man (Homo Signorum), Almanac of Gutun Owain (c.1488–1489)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WALES, c.1488",
+      "image": "/images/zodiac_man.jpg",
+      "audio": "/audio/source_tours/med_l1_1_src.mp3",
+      "credit": "Gutun Owain, Illuminated Zodiac Man (Homo Signorum), c.1488–1489 • National Library of Wales, NLW MS 3026C (Public Domain)",
+      "durationSec": 31.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Aries Upon the Crown",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 14,
+          "subtitle": "Look right atop the bearded figure’s head, where the curled horns of Aries the Ram rest above the red bull of Taurus guarding the neck."
+        },
+        {
+          "id": "b2",
+          "label": "2. Constellations Mapped to Organs",
+          "startSec": 10.4,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Travel down the torso: Cancer’s crab clutches the chest, Leo’s red lion covers the heart, and Sagittarius draws his bow across the thighs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Welsh Bleeding Warnings",
+          "startSec": 20,
+          "scale": 2,
+          "originX": 24,
+          "originY": 56,
+          "subtitle": "In the margins, poet-scribe Gutun Owain penned red-and-black Welsh rules warning physicians never to cut a limb while the moon stood in its ruling sign."
+        }
+      ]
+    },
+    "med_l1_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_2_banner"
+      ],
+      "title": "Claudius Galen Enthroned in a Venetian Greek Edition (1500)",
+      "eyebrow": "LESSON SCENE SETTER • VENICE, 1500",
+      "image": "/images/edexcel_medicine/kt12/med_l1_2_banner_galen_illuminated_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l1_2_banner.mp3",
+      "credit": "Illuminated headpiece of Claudius Galen enthroned, printed by Nikolaos Vlastos, Venice (1500) • Wellcome Collection (Public Domain)",
+      "durationSec": 40.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Physician Enthroned",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Seated on a golden throne like a medieval monarch, ancient Greek physician Claudius Galen raises one teaching finger while cradling a metal-clasped medical volume."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gilded Greek Titles",
+          "startSec": 13.8,
+          "scale": 2.1,
+          "originX": 30,
+          "originY": 78,
+          "subtitle": "Below his crimson robes, gold Greek letters spell Galen’s name across blue and green plaques printed in Venice over thirteen centuries after his death."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fourteen Centuries of Authority",
+          "startSec": 27.5,
+          "scale": 1.75,
+          "originX": 82,
+          "originY": 48,
+          "subtitle": "Framed by rich arabesque borders, this 1500 headpiece reveals why medieval universities treated Galen’s Theory of Opposites as near-infallible medical truth."
+        }
+      ]
+    },
+    "med_l1_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Avicenna’s Clue (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_2_cameo"
+      ],
+      "title": "Avicenna (Ibn Sina) — Prince of Physicians (980–1037)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PERSIAN SCHOLARSHIP",
+      "image": "/images/edexcel_medicine/kt12/med_l1_2_cameo_avicenna_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l1_2_cameo.mp3",
+      "credit": "Engraved portrait of Avicenna (Ibn Sina) holding The Canon of Medicine • Wellcome Collection, M0000768 (Public Domain)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Crowned Turban",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 49,
+          "originY": 22,
+          "subtitle": "Look closely at the pointed crown set inside Ibn Sina’s turban: European engravers pictured the Persian polymath literally as the royal Prince of Physicians."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Canon of Medicine",
+          "startSec": 12.4,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 66,
+          "subtitle": "In both hands he holds his five-volume Canon of Medicine, completed in 1025, which organised Hippocratic and Galenic humoral theory into one clear encyclopaedia."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bridging Worlds in Latin",
+          "startSec": 24.8,
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 86,
+          "subtitle": "Read the Latin scroll beneath: translated in twelfth-century Toledo, Ibn Sina’s synthesis preserved classical Greek medicine and anchored European university lectures for centuries."
+        }
+      ]
+    },
+    "med_l1_2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "med_l2_source_b"
+      ],
+      "matchImageSubstrings": [
+        "medieval_urine_chart.jpg"
+      ],
+      "title": "Uroscopy Consultation of Petrus de Montagnana, Fasciculo de medicina (1494)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • VENICE, 1494",
+      "image": "/images/medieval_urine_chart.jpg",
+      "audio": "/audio/source_tours/med_l1_2_src.mp3",
+      "credit": "Johannes de Ketham, Consultation of Petrus de Montagnana, Fasciculo de medicina, Venice (1494) • Wellcome Collection (Public Domain)",
+      "durationSec": 41.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shelf of Ancient Authorities",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 7,
+          "subtitle": "Scan the high bookshelf first: carved spines name Aristotle, Hippocrates, Galen, Avicenna, Rhazes, and Averroes, the classical and Islamic pillars of medieval university medicine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Book-Learning Above Touch",
+          "startSec": 13.8,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 32,
+          "subtitle": "Beneath them sits scholar Petrus de Montagnana at his oak lectern beside Pliny’s Natural History, consulting Latin texts rather than physically examining the sick."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wicker Urine Baskets",
+          "startSec": 27.6,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 84,
+          "subtitle": "Now drop to the tiled floor, where three waiting callers bring cylindrical wicker matula baskets protecting glass urine flasks for humoral colour-and-scent diagnosis."
+        }
+      ]
+    },
+    "med_l1_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_3_banner"
+      ],
+      "title": "Phlebotomy — Draining Excess Blood to Rebalance the Humours",
+      "eyebrow": "LESSON SCENE SETTER • GERMAN MEDICAL MANUSCRIPT",
+      "image": "/images/med_banner_kt1_3_bloodletting.jpg",
+      "audio": "/audio/source_tours/med_l1_3_banner.mp3",
+      "credit": "Watercolour illumination of venous phlebotomy (bloodletting) in a German medical manuscript, f. 264 • Wellcome Collection (Public Domain)",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Crimson Tourniquet",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 55,
+          "originY": 34,
+          "subtitle": "Look at the knotted red ribbon tied tightly above the patient’s left elbow, swelling the vein beneath the skin before the barber-surgeon’s lancet strikes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Measured Bowls",
+          "startSec": 12,
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 54,
+          "subtitle": "A dark arc of blood streams steadily into three small bowls lined along the bench, letting the practitioner judge volume, thickness, and humoral heat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Everyday Humoral Routine",
+          "startSec": 24,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 88,
+          "subtitle": "Above handwritten German instructions on when to open a vein, the patient’s calm expression shows how routine preventive bleeding was across medieval Europe."
+        }
+      ]
+    },
+    "med_l1_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Dioscorides’ Clue (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_3_cameo"
+      ],
+      "title": "Pedanius Dioscorides & The Mandrake Root (De Materia Medica)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • HERBAL PHARMACOLOGY",
+      "image": "/images/edexcel_medicine/kt12/med_l1_3_cameo_dioscorides_mandrake_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l1_3_cameo.mp3",
+      "credit": "Ernest Board, Pedanius Dioscorides Compiling De Materia Medica • Wellcome Collection, L0068371 (CC BY 4.0 / Public Domain)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Human-Shaped Root",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 36,
+          "subtitle": "Spot the forked brown root held aloft in the centre: potent mandrake, prized as a numbing sleeping draught yet feared because slight overdoses proved fatal."
+        },
+        {
+          "id": "b2",
+          "label": "2. Recording Six Hundred Remedies",
+          "startSec": 13.1,
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 56,
+          "subtitle": "Seated in purple robes, first-century Greek physician Dioscorides writes De Materia Medica, cataloguing hundreds of plants, minerals, and soothing herbal simples."
+        },
+        {
+          "id": "b3",
+          "label": "3. Copied by Medieval Apothecaries",
+          "startSec": 24.1,
+          "scale": 1.95,
+          "originX": 18,
+          "originY": 50,
+          "subtitle": "Beside fresh chamomile and an artist sketching leaves, this scene explains why medieval wise women and apothecaries relied on classical herbal manuals for centuries."
+        }
+      ]
+    },
+    "med_l1_3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "med_l3_source_clyster_purging"
+      ],
+      "matchImageSubstrings": [
+        "med_stage_medieval_clyster.jpg"
+      ],
+      "title": "Early Modern Clyster Syringe & Enema Pipes for Humoral Purging",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SURGICAL PLATE TAB. XI",
+      "image": "/images/med_stage_medieval_clyster.jpg",
+      "audio": "/audio/source_tours/med_l1_3_src.mp3",
+      "credit": "François Rousset, Engraved Surgical Plate TAB. XI showing Clyster Syringe and Pipes • Wellcome Collection, L0017852 (Public Domain)",
+      "durationSec": 38.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ribbed Brass Plunger Barrel",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 25,
+          "subtitle": "Examine figure one at the top: a heavy, ribbed metal syringe barrel engineered to force warm herbal decoctions, laxatives, or oils into the bowel."
+        },
+        {
+          "id": "b2",
+          "label": "2. Curved Self-Treatment Tubes",
+          "startSec": 12.7,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 58,
+          "subtitle": "Follow the right-angled joint labelled three down the long, smooth-tipped pewter pipe labelled two, curved so patients could administer purging clysters in privacy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Unscrewed Diffuser Nozzle",
+          "startSec": 24.8,
+          "scale": 2.1,
+          "originX": 67,
+          "originY": 88,
+          "subtitle": "At bottom right, the perforated cap labelled four unscrews from tube five, giving mechanical proof of how earnestly doctors purged corrupt bile to rebalance humours."
+        }
+      ]
+    },
+    "med_l1_4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_4_banner"
+      ],
+      "title": "Domenico di Bartolo, Care of the Sick at Santa Maria della Scala (1440–1441)",
+      "eyebrow": "LESSON SCENE SETTER • SIENA, 1441",
+      "image": "/images/edexcel_medicine/kt12/med_l1_4_banner_santa_maria_della_scala_siena.jpg",
+      "audio": "/audio/source_tours/med_l1_4_banner.mp3",
+      "credit": "Domenico di Bartolo, Care of the Sick (1440–1441) • Pellegrinaio, Ospedale di Santa Maria della Scala, Siena (Public Domain)",
+      "durationSec": 36.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Washing the Wounded",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 66,
+          "subtitle": "Step inside a bustling fifteenth-century Italian hospital ward: an attendant in a white apron washes a patient’s injured leg over a gleaming copper basin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Urine Flask and Robed Doctors",
+          "startSec": 11.8,
+          "scale": 2.1,
+          "originX": 33,
+          "originY": 52,
+          "subtitle": "Behind him, a dark-capped physician holds a glass urine flask toward the light. Wealthy civic hospitals in Italy hired doctors far oftener than English monasteries."
+        },
+        {
+          "id": "b3",
+          "label": "3. Confession Before Surgery",
+          "startSec": 24.1,
+          "scale": 2,
+          "originX": 70,
+          "originY": 58,
+          "subtitle": "To the right, a black-robed friar hears a bedridden patient’s confession while servants bring warm food, uniting bodily hospitality with saving the Christian soul."
+        }
+      ]
+    },
+    "med_l1_4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Physician’s Clue (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_4_cameo"
+      ],
+      "title": "Chaucer’s ‘Doctour of Phisik’ in the Ellesmere Manuscript (c.1400–1410)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ENGLAND, c.1405",
+      "image": "/images/edexcel_medicine/kt12/med_l1_4_cameo_ellesmere_physician.jpg",
+      "audio": "/audio/source_tours/med_l1_4_cameo.mp3",
+      "credit": "The Physician, Ellesmere Chaucer Manuscript (c.1400–1410) • Huntington Library, San Marino, MS EL 26 C 9, f. 133r (Public Domain)",
+      "durationSec": 37.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scarlet Silk and Fur",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 61,
+          "originY": 50,
+          "subtitle": "Look at the rider’s costly crimson gown and purple hood: seven years of university lectures made medieval physicians rare, elite figures affordable only to the rich."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Raised Matula Flask",
+          "startSec": 13,
+          "scale": 2.25,
+          "originX": 59,
+          "originY": 41,
+          "subtitle": "Even on horseback, Geoffrey Chaucer’s Doctour of Phisik peers into a rounded glass matula of amber urine, the unmistakable badge of academic humoral diagnosis."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fewer Than A Hundred Doctors",
+          "startSec": 25,
+          "scale": 1.85,
+          "originX": 34,
+          "originY": 22,
+          "subtitle": "Alongside the gilded Middle English verse, this tiny portrait reminds us why ordinary villagers relied on barber-surgeons, apothecaries, and household wise women instead."
+        }
+      ]
+    },
+    "med_l1_4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "med_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "med_l1_4_s2_roger_frugardi_chirurgia_wellcome.jpg"
+      ],
+      "title": "Cranial Surgery in the Chirurgia of Roger Frugardi (c.1300)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ANGLO-NORMAN FOLIO, c.1300",
+      "image": "/images/edexcel_medicine/kt12/med_l1_4_s2_roger_frugardi_chirurgia_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l1_4_src.mp3",
+      "credit": "Illuminated surgical scenes, Roger Frugardi’s Chirurgia (c.1300) • British Library MS Sloane 1977 / Wellcome Collection M0006984 (Public Domain)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sacred Arches Overhead",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 49,
+          "originY": 24,
+          "subtitle": "Look first at the top tier: beneath three Gothic arches stand the Annunciation, Visitation, and Nativity, placing Christian grace directly above every surgical act."
+        },
+        {
+          "id": "b2",
+          "label": "2. Probing a Fractured Skull",
+          "startSec": 12.8,
+          "scale": 2.15,
+          "originX": 47,
+          "originY": 52,
+          "subtitle": "Drop to the middle panels, where a linen-coiffed surgeon probes a kneeling patient’s fractured skull with fine metal instruments beside jars of ointment."
+        },
+        {
+          "id": "b3",
+          "label": "3. Practical Craft Without Anaesthetic",
+          "startSec": 25.1,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 76,
+          "subtitle": "Across the bottom row he washes and dresses the head wound, showing skilled practical craftsmanship even without effective pain relief or knowledge of germs."
+        }
+      ]
+    },
+    "med_l1_5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_5_banner"
+      ],
+      "title": "The Black Death Strikes Europe (1348)",
+      "eyebrow": "LESSON SCENE SETTER • PESTILENCE OF 1348",
+      "image": "/images/upgraded/gcse-med-eee/med_banner_kt1_5_florence_plague_1348.jpg",
+      "audio": "/audio/source_tours/med_l1_5_banner.mp3",
+      "credit": "Luigi Sabatelli, The Plague of Florence in 1348, illustrating Boccaccio’s Decameron • Wellcome Collection (Public Domain)",
+      "durationSec": 38.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Overwhelmed City Streets",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 78,
+          "subtitle": "Look across the stone street heaped with the dead and dying: in 1348, a terrifying pestilence struck Europe, killing victims within days of painful buboes appearing."
+        },
+        {
+          "id": "b2",
+          "label": "2. Skull Banner and Last Rites",
+          "startSec": 13.6,
+          "scale": 2.1,
+          "originX": 42,
+          "originY": 36,
+          "subtitle": "High in the centre, priests march beneath a dark skull-and-crossbones banner while bearers haul bodies toward mass graves with grim urgency."
+        },
+        {
+          "id": "b3",
+          "label": "3. Powerless Against an Unseen Killer",
+          "startSec": 24.7,
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 56,
+          "subtitle": "Under the shadowed city gate, cloaked townspeople recoil in dread. When plague reached Dorset that summer, neither Galenic bleeding nor Church processions could halt it."
+        }
+      ]
+    },
+    "med_l1_5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Edward III’s Clue (0:39)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_1_5_cameo"
+      ],
+      "title": "King Edward III — Royal Orders Against Corrupt Air (1349)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WESTMINSTER, 1349",
+      "image": "/images/edexcel_medicine/kt12/med_l1_5_cameo_king_edward_iii_npg.jpg",
+      "audio": "/audio/source_tours/med_l1_5_cameo.mp3",
+      "credit": "King Edward III, oil on panel (late sixteenth century) • National Portrait Gallery, London, NPG 4980 (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crown of a Plague-Struck Realm",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 18,
+          "subtitle": "Beneath the gilded Latin name of Edward III gleams a jewelled crown that lost over one-third of its English subjects between 1348 and 1349."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fighting Poisonous Miasma",
+          "startSec": 12.9,
+          "scale": 1.9,
+          "originX": 55,
+          "originY": 44,
+          "subtitle": "In April 1349, Edward wrote angrily to London’s Mayor complaining that human filth and foul street odours were poisoning the air and spreading pestilence."
+        },
+        {
+          "id": "b3",
+          "label": "3. Royal Command, Weak Enforcement",
+          "startSec": 25.8,
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 76,
+          "subtitle": "Yet despite his royal ermine mantle, medieval parish officials lacked paid street-cleaners or tax budgets, so municipal rules rarely outlasted an immediate crisis."
+        }
+      ]
+    },
+    "med_l1_5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "med_l5_source_a"
+      ],
+      "matchImageSubstrings": [
+        "plague_ketham_bed.jpg"
+      ],
+      "title": "Physician Attending a Plague Patient, Fasciculo de medicina (1493/1494)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • VENICE, 1494",
+      "image": "/images/plague_ketham_bed.jpg",
+      "audio": "/audio/source_tours/med_l1_5_src.mp3",
+      "credit": "Johannes de Ketham, Physician Visiting a Plague Patient, Fasciculo de medicina, Venice (1494) • Wellcome Collection (Public Domain)",
+      "durationSec": 31.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sponge Against Bad Air",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 53,
+          "originY": 48,
+          "subtitle": "Watch the physician’s two hands carefully: while his right checks the patient’s weak pulse, his left presses a vinegar-soaked sponge against his own nostrils."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flaming Resin Torches",
+          "startSec": 10.5,
+          "scale": 1.95,
+          "originX": 32,
+          "originY": 46,
+          "subtitle": "Flanking the bed, two attendants carry tall burning torches to sweeten corrupt bedroom miasma with fragrant smoke while nurses wait behind the bolster."
+        },
+        {
+          "id": "b3",
+          "label": "3. Urine Basket and Unnoticed Cat",
+          "startSec": 20.7,
+          "scale": 2.05,
+          "originX": 73,
+          "originY": 82,
+          "subtitle": "Spot the wicker urine basket above the little cat on the tiles: nobody suspected that rat fleas, not foul air, carried lethal plague bacteria."
+        }
+      ]
+    },
+    "med_l2_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_1_banner"
+      ],
+      "title": "Inside an Early Modern Dutch Printing Workshop",
+      "eyebrow": "LESSON SCENE SETTER • RENAISSANCE PRINT REVOLUTION",
+      "image": "/images/med_banner_kt2_1_printing_press.jpg",
+      "audio": "/audio/source_tours/med_l2_1_banner.mp3",
+      "credit": "Engraving of an early modern Dutch printing office showing compositors and screw press • Wellcome Collection (Public Domain)",
+      "durationSec": 33,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting Movable Metal Type",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 30,
+          "originY": 56,
+          "subtitle": "On the left, seated compositors pluck cast metal letters from angled wooden cases while a bespectacled proofreader checks every line for copying errors."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pulling the Screw Press",
+          "startSec": 10.8,
+          "scale": 2.05,
+          "originX": 72,
+          "originY": 42,
+          "subtitle": "Across the aisle, a muscular pressman hauls the wooden bar of the screw press beneath freshly printed sheets hung from ceiling rafters to dry."
+        },
+        {
+          "id": "b3",
+          "label": "3. Breaking the Church Monopoly",
+          "startSec": 22,
+          "scale": 1.85,
+          "originX": 55,
+          "originY": 64,
+          "subtitle": "Where monastery scribes once copied single manuscripts slowly by hand, workshops like this multiplied identical anatomical woodcuts across Europe’s universities within weeks."
+        }
+      ]
+    },
+    "med_l2_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Boyle’s Clue (0:38)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_1_cameo"
+      ],
+      "title": "Robert Boyle — Founding Fellow of the Royal Society (1689)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, 1662–1689",
+      "image": "/images/edexcel_medicine/kt12/med_l2_1_cameo_robert_boyle_shannon.jpg",
+      "audio": "/audio/source_tours/med_l2_1_cameo.mp3",
+      "credit": "Johann Kerseboom, Portrait of The Honourable Robert Boyle (1689) • Science History Institute / Wellcome Collection (Public Domain)",
+      "durationSec": 37.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gentleman Experimentalist",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 43,
+          "originY": 26,
+          "subtitle": "Framed by a dark Restoration wig and lace cravat, chemist Robert Boyle helped found London’s Royal Society in 1660 to champion practical laboratory experiment."
+        },
+        {
+          "id": "b2",
+          "label": "2. Take Nobody’s Word",
+          "startSec": 12.4,
+          "scale": 2.05,
+          "originX": 70,
+          "originY": 58,
+          "subtitle": "Follow his gesture toward the open volume on the damask table: King Charles II’s 1662 charter endorsed their motto Nullius in verba, meaning take nobody’s word."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sharing Proof in Print",
+          "startSec": 25.8,
+          "scale": 1.9,
+          "originX": 56,
+          "originY": 62,
+          "subtitle": "Through its journal Philosophical Transactions, launched in 1665, fellows like Boyle published repeatable experiments in plain English for scholars everywhere to test."
+        }
+      ]
+    },
+    "med_l2_1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "med_l6_source_c"
+      ],
+      "matchImageSubstrings": [
+        "med_l2_1_s4_hooke_micrographia_flea_1665_wellcome.jpg"
+      ],
+      "title": "Robert Hooke’s Fold-Out Engraving of a Flea, Micrographia (1665)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ROYAL SOCIETY, 1665",
+      "image": "/images/edexcel_medicine/kt12/med_l2_1_s4_hooke_micrographia_flea_1665_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l2_1_src.mp3",
+      "credit": "Robert Hooke, Scheme XXXIV (A Flea), Micrographia, published by the Royal Society, London (1665) • Wellcome Collection, L0043504 (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Piercing Microscopic Jaws",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 82,
+          "originY": 24,
+          "subtitle": "Zoom into the creature’s head on the right: Robert Hooke’s compound microscope revealed polished black eyes and needle-sharp mouthparts invisible to the naked eye."
+        },
+        {
+          "id": "b2",
+          "label": "2. Overlapping Armour Plates",
+          "startSec": 12.7,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 36,
+          "subtitle": "Across this giant fold-out copperplate, nearly half a metre wide beside the book page, spiny overlapping scales gleam like a medieval knight’s steel armour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seeing Unseen Worlds",
+          "startSec": 25.4,
+          "scale": 2,
+          "originX": 56,
+          "originY": 66,
+          "subtitle": "Study the jointed jumping legs labelled with tiny reference letters: though nobody yet linked microbes to disease, precision lenses proved whole hidden worlds existed."
+        }
+      ]
+    },
+    "med_l2_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_2_banner"
+      ],
+      "title": "Inside a Seventeenth-Century Apothecary’s Dispensary",
+      "eyebrow": "LESSON SCENE SETTER • EARLY MODERN PHARMACY",
+      "image": "/images/med_banner_kt2_2_apothecary_hall.jpg",
+      "audio": "/audio/source_tours/med_l2_2_banner.mp3",
+      "credit": "Oil painting of a seventeenth-century apothecary’s shop with Theriac jar and exotic simples • Wellcome Collection (Public Domain)",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pestle and Brass Mortar",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 24,
+          "originY": 66,
+          "subtitle": "In the dim candlelight of an early modern shop, a red-capped apothecary’s apprentice crushes dried barks and roots inside a heavy brass mortar."
+        },
+        {
+          "id": "b2",
+          "label": "2. New World Botanicals",
+          "startSec": 11.5,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 42,
+          "subtitle": "Behind him, tall glass jars gleam with imported seeds, resins, and exotic remedies like Peruvian cinchona bark brought back along expanding global trade routes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ancient Theriac Lingers On",
+          "startSec": 23.5,
+          "scale": 2.15,
+          "originX": 55,
+          "originY": 82,
+          "subtitle": "Yet read the ceramic jar on the counter inscribed Triacha: ancient multi-ingredient Theriac sat right beside new remedies as old and new medicine collided."
+        }
+      ]
+    },
+    "med_l2_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Locke’s Clue (0:38)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_2_cameo"
+      ],
+      "title": "Dr John Locke — Sydenham’s Bedside Collaborator (1632–1704)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, 1697",
+      "image": "/images/edexcel_medicine/kt12/med_l2_2_cameo_john_locke_kneller.jpg",
+      "audio": "/audio/source_tours/med_l2_2_cameo.mp3",
+      "credit": "Sir Godfrey Kneller, Portrait of John Locke (after 1697) • National Portrait Gallery, London, NPG 3912 (Public Domain)",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Unwigged Plainness",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 30,
+          "subtitle": "Notice what is missing here: unlike fashionable Restoration courtiers, physician-philosopher John Locke posed in his own thin grey hair without a towering wig."
+        },
+        {
+          "id": "b2",
+          "label": "2. Walking Fever Wards",
+          "startSec": 12.7,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 60,
+          "subtitle": "Dressed in an unbuttoned shirt and plain scholar’s robe, Locke accompanied Dr Thomas Sydenham to London bedsides during deadly smallpox and fever outbreaks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Experience Over Theory",
+          "startSec": 25.4,
+          "scale": 2,
+          "originX": 46,
+          "originY": 36,
+          "subtitle": "Those shared clinical notebooks shaped both Sydenham’s disease classifications and Locke’s famous argument that human knowledge begins with direct sensory observation."
+        }
+      ]
+    },
+    "med_l2_2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "med_l7_source_c"
+      ],
+      "matchImageSubstrings": [
+        "med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg"
+      ],
+      "title": "Jan Steen, The Quack (De Kwakzalver, c.1650–1660)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • DUTCH SATIRE, c.1655",
+      "image": "/images/edexcel_medicine/kt12/med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg",
+      "audio": "/audio/source_tours/med_l2_2_src.mp3",
+      "credit": "Jan Steen, The Quack (De Kwakzalver), c.1650–1660 • Rijksmuseum, Amsterdam, SK-A-387 (Public Domain)",
+      "durationSec": 35.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Fake Madness Stone",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 45,
+          "originY": 34,
+          "subtitle": "Under the village oak, a tall-hatted showman triumphantly waves a pebble he pretends to have sliced from the screaming peasant’s neck to cure folly."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bogus Wax-Sealed Diploma",
+          "startSec": 11.5,
+          "scale": 2.15,
+          "originX": 80,
+          "originY": 48,
+          "subtitle": "Glance at his wooden stall: a grand parchment dangling a red wax seal mimics a university licence while a perched monkey above mocks gullible buyers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Sydenham Demanded Rigour",
+          "startSec": 23.6,
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 74,
+          "subtitle": "As another groaning victim arrives in a wheelbarrow, Jan Steen shows why Sydenham urged doctors to abandon theatrical cure-alls for honest bedside records."
+        }
+      ]
+    },
+    "med_l2_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_3_banner"
+      ],
+      "title": "Andreas Vesalius Dissecting in Secret (Padua, c.1537–1543)",
+      "eyebrow": "LESSON SCENE SETTER • UNIVERSITY OF PADUA",
+      "image": "/images/upgraded/gcse-med-eee/med_banner_kt2_3_vesalius_dissection.jpg",
+      "audio": "/audio/source_tours/med_l2_3_banner.mp3",
+      "credit": "After Edouard Hamman, Andreas Vesalius Performing Human Dissection • Wellcome Collection (Public Domain)",
+      "durationSec": 39,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hands Upon the Cadaver",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 48,
+          "subtitle": "Watch bearded Andreas Vesalius lean directly over the dissecting table himself, glancing warily toward the barred window as he opens a human chest."
+        },
+        {
+          "id": "b2",
+          "label": "2. Saw, Scalpel, and Open Folio",
+          "startSec": 12.1,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 76,
+          "subtitle": "Beside the corpse lie a steel bone-saw and scalpel below an open Latin tome, allowing Vesalius to test Galen’s ancient claims against real human organs."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Empty Professorial Chair",
+          "startSec": 25.2,
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 62,
+          "subtitle": "Spot the empty high chair on the right: at Padua in 1537, Vesalius stepped down from lecturing aloofly and exposed over three hundred Galenic errors."
+        }
+      ]
+    },
+    "med_l2_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Charles V’s Clue (0:35)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_3_cameo"
+      ],
+      "title": "Holy Roman Emperor Charles V — Vesalius’s Royal Patron",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • IMPERIAL COURT, 1544",
+      "image": "/images/edexcel_medicine/kt12/med_l2_3_cameo_emperor_charles_v_titian.jpg",
+      "audio": "/audio/source_tours/med_l2_3_cameo.mp3",
+      "credit": "Titian (Tiziano Vecellio), Portrait of Emperor Charles V • Museo e Real Bosco di Capodimonte, Naples (Public Domain)",
+      "durationSec": 35.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Europe’s Most Powerful Ruler",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 24,
+          "subtitle": "Painted by Titian in austere black velvet, Holy Roman Emperor Charles V ruled vast territories stretching from Spain and Germany to the Americas."
+        },
+        {
+          "id": "b2",
+          "label": "2. Emblem of the Golden Fleece",
+          "startSec": 11.3,
+          "scale": 2.1,
+          "originX": 44,
+          "originY": 56,
+          "subtitle": "Against his dark doublet glints the golden ram of the Order of the Golden Fleece, imperial prestige that shielded bold Renaissance scholars from traditionalist critics."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dedicated to the Emperor",
+          "startSec": 23.7,
+          "scale": 2,
+          "originX": 34,
+          "originY": 86,
+          "subtitle": "Vesalius dedicated his 1543 Fabrica directly to Charles V, who appointed the twenty-nine-year-old anatomist his personal Imperial Physician the very next year."
+        }
+      ]
+    },
+    "med_l2_3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "med_l8_source_a"
+      ],
+      "matchImageSubstrings": [
+        "vesalius_fabrica_frontispiece.jpg"
+      ],
+      "title": "Woodcut Frontispiece of De Humani Corporis Fabrica (Basel, 1543)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BASEL, 1543",
+      "image": "/images/vesalius_fabrica_frontispiece.jpg",
+      "audio": "/audio/source_tours/med_l2_3_src.mp3",
+      "credit": "Andreas Vesalius, Woodcut Frontispiece to De Humani Corporis Fabrica, printed by Johannes Oporinus, Basel (1543) • Wellcome Collection (Public Domain)",
+      "durationSec": 34.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Vesalius at Centre Stage",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 60,
+          "subtitle": "Find Vesalius right beside the opened female abdomen: with quill, inkpot, and scalpel on the table, he points directly into human anatomy himself."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Teaching Skeleton",
+          "startSec": 11.1,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Directly above the cadaver stands an articulated human skeleton grasping a staff beneath Vesalius’s Latin title, reminding students structure anchors all surgery."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sidelining Galen’s Ape and Dog",
+          "startSec": 21.7,
+          "scale": 2.15,
+          "originX": 12,
+          "originY": 72,
+          "subtitle": "Now spot the chained monkey on the left, paired with a dog opposite, cleverly pushed to the margins because Galen had dissected animals instead of humans."
+        }
+      ]
+    },
+    "med_l2_4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_4_banner"
+      ],
+      "title": "The Entrance of the Royal College of Physicians, London",
+      "eyebrow": "LESSON SCENE SETTER • ROYAL COLLEGE OF PHYSICIANS",
+      "image": "/images/upgraded/gcse-med-eee/med_banner_kt2_4_rcp_london_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l2_4_banner.mp3",
+      "credit": "Hand-coloured engraving of The Entrance of the Royal College of Physicians, Warwick Lane, London • Wellcome Collection (Public Domain)",
+      "durationSec": 33.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Octagonal Anatomy Dome",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 42,
+          "subtitle": "Look up at the tall octagonal lantern dome rising above classical stone pilasters, built to flood London’s elite anatomy theatre with clear overhead daylight."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seat of Licensed Physicians",
+          "startSec": 11.4,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 14,
+          "subtitle": "Above the spire runs the title of the Royal College of Physicians, where Dr William Harvey served for decades as Lumleian Lecturer in anatomy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Challenging Galenic Blood",
+          "startSec": 22.8,
+          "scale": 2,
+          "originX": 49,
+          "originY": 80,
+          "subtitle": "Behind wrought-iron gates like these, conservative doctors resisted Harvey’s 1628 proof that the heart pumps blood continuously around a closed circuit."
+        }
+      ]
+    },
+    "med_l2_4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Fabricius’s Clue (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_4_cameo"
+      ],
+      "title": "Girolamo Fabricius — Discoverer of One-Way Venous Valves (1603)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PADUA, c.1603",
+      "image": "/images/edexcel_medicine/kt12/med_l2_4_cameo_girolamo_fabricius_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l2_4_cameo.mp3",
+      "credit": "Line engraving of Hieronymus Fabricius ab Aquapendente • Wellcome Collection, V0001828 (Public Domain)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Harvey’s Paduan Master",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 34,
+          "subtitle": "Meet Professor Girolamo Fabricius of Padua, the celebrated Italian anatomist who taught young Englishman William Harvey between 1599 and 1602."
+        },
+        {
+          "id": "b2",
+          "label": "2. Knight of Anatomy",
+          "startSec": 10.9,
+          "scale": 2,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "The heavy gold chain across his dark gown marks his Venetian knighthood, earned after designing Padua’s permanent six-tier wooden anatomy theatre."
+        },
+        {
+          "id": "b3",
+          "label": "3. Valves Waiting for an Answer",
+          "startSec": 22.4,
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 90,
+          "subtitle": "In 1603 Fabricius published drawings of tiny flap-like valves inside human veins, yet missed their true purpose, leaving Harvey to prove they directed blood one way."
+        }
+      ]
+    },
+    "med_l2_4_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "med_l9_source_a"
+      ],
+      "matchImageSubstrings": [
+        "harvey_de_motu_cordis_valves.jpg"
+      ],
+      "title": "Forearm Venous Valve Experiment, William Harvey’s De Motu Cordis (1628)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FRANKFURT, 1628",
+      "image": "/images/harvey_de_motu_cordis_valves.jpg",
+      "audio": "/audio/source_tours/med_l2_4_src.mp3",
+      "credit": "William Harvey, Copperplate Engraving of Forearm Venous Valves (Figura 1 & 2), Exercitatio Anatomica de Motu Cordis, Frankfurt (1628) • Wellcome Collection (Public Domain)",
+      "durationSec": 33.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tourniquet Reveals Valve Nodes",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 34,
+          "originY": 22,
+          "subtitle": "Start with Figura 1 at the top: tying ribbon A above the elbow while the fist grips a staff raises swollen vein knots labelled B, C, and D."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressing Down at Point H",
+          "startSec": 12.2,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 64,
+          "subtitle": "Now look at Figura 2 below: a fingertip presses vein H and strokes blood toward the hand, trying to push venous blood backward."
+        },
+        {
+          "id": "b3",
+          "label": "3. One-Way Return to the Heart",
+          "startSec": 22.3,
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 72,
+          "subtitle": "Notice the emptied vein between O and H stays completely flat: valve O blocks backflow, proving veins carry blood solely back toward the heart."
+        }
+      ]
+    },
+    "med_l2_5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_5_banner"
+      ],
+      "title": "The Great Plague in London (1665)",
+      "eyebrow": "LESSON SCENE SETTER • LONDON, SUMMER 1665",
+      "image": "/images/edexcel_medicine/kt12/med_l2_5_banner_plague_street_1665_wellcome_v0010608.jpg",
+      "audio": "/audio/source_tours/med_l2_5_banner.mp3",
+      "credit": "Copperplate engraving, The Great Plague in London, 1665 • Wellcome Collection, V0010608 (Public Domain)",
+      "durationSec": 37.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stricken on the Cobblestones",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 68,
+          "originY": 64,
+          "subtitle": "Summer 1665, in sweltering Restoration London: a small child clings to a plague-stricken parent collapsed beneath shuttered timber-framed houses."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Rumbling Dead-Cart",
+          "startSec": 11.3,
+          "scale": 2.15,
+          "originX": 21,
+          "originY": 44,
+          "subtitle": "Down the darkened lane on the left, a horse-drawn dead-cart heaped with bodies rolls toward overflowing parish churchyards after nightfall."
+        },
+        {
+          "id": "b3",
+          "label": "3. Breakthroughs Without a Cure",
+          "startSec": 23.2,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 88,
+          "subtitle": "Even after Vesalius and Harvey transformed anatomy, Londoners facing Britain’s last great bubonic epidemic still relied on miasma fires, prayer, and enforced quarantine."
+        }
+      ]
+    },
+    "med_l2_5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Pepys’s Clue (0:34)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_2_5_cameo"
+      ],
+      "title": "Samuel Pepys — Eyewitness Diarist of Plague Year 1665",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, 1666",
+      "image": "/images/edexcel_medicine/kt12/med_l2_5_cameo_samuel_pepys_hayls_1666.jpg",
+      "audio": "/audio/source_tours/med_l2_5_cameo.mp3",
+      "credit": "John Hayls, Portrait of Samuel Pepys (1666) • National Portrait Gallery, London, NPG 211 (Public Domain)",
+      "durationSec": 34.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Staying in Infected London",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 24,
+          "subtitle": "Painted in 1666 at thirty-three, naval administrator Samuel Pepys remained working in London while King Charles II’s court fled the plague-struck capital."
+        },
+        {
+          "id": "b2",
+          "label": "2. Song Sheet of Survival",
+          "startSec": 10.4,
+          "scale": 2.15,
+          "originX": 12,
+          "originY": 66,
+          "subtitle": "Look at the folded music score in his hand, titled Beauty Retire: a proud personal touch celebrating life just months after sixty-eight thousand Londoners died."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secret Shorthand Diary",
+          "startSec": 22.3,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Each night in secret shorthand, Pepys recorded red crosses painted on locked doors, grass growing in Whitehall, and chewing tobacco to ward off miasma."
+        }
+      ]
+    },
+    "med_l2_5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "med_l10_source_a"
+      ],
+      "matchImageSubstrings": [
+        "great_plague_1665_broadside.jpg"
+      ],
+      "title": "John Dunstall’s Nine-Panel Broadside of the Great Plague (c.1665–1666)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON BROADSIDE, 1665",
+      "image": "/images/great_plague_1665_broadside.jpg",
+      "audio": "/audio/source_tours/med_l2_5_src.mp3",
+      "credit": "John Dunstall, Nine-Panel Pictorial Copperplate Broadside of the Great Plague of London (c.1665–1666) • Wellcome Collection (Public Domain)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Watchmen and Sealed Houses",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 18,
+          "subtitle": "Zoom into top-centre panel two: armed parish watchmen with halberds guard shut-up houses for forty days while women searchers carry warning wands."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flight Down the Thames",
+          "startSec": 11.4,
+          "scale": 2.15,
+          "originX": 82,
+          "originY": 18,
+          "subtitle": "In panel three on the right, packed barges flee down the River Thames, though country guards with pikes soon barred travellers lacking health certificates."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mass Parish Plague Pits",
+          "startSec": 23.8,
+          "scale": 2.15,
+          "originX": 18,
+          "originY": 82,
+          "subtitle": "Drop to bottom-left panel seven, where gravediggers tip shrouded bodies into wide open pits: tighter civic policing than in 1348, yet still helpless to cure."
+        }
+      ]
+    },
+    "med_l3_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_1_banner"
+      ],
+      "title": "Louis Pasteur at the Microscope in His Paris Laboratory",
+      "eyebrow": "LESSON SCENE SETTER • PARIS, c.1861",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l1_banner_pasteur_lab.jpg",
+      "audio": "/audio/source_tours/med_l3_1_banner.mp3",
+      "credit": "Nineteenth-century wood engraving of Louis Pasteur working at a microscope in his Paris laboratory • Wellcome Collection (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Focussing on Invisible Microbes",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 54,
+          "subtitle": "Inside his Paris laboratory, French chemist Louis Pasteur bends intently over a brass compound microscope, hunting living organisms smaller than dust motes."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Curved Glass Flask",
+          "startSec": 12.1,
+          "scale": 2.15,
+          "originX": 32,
+          "originY": 62,
+          "subtitle": "Look left along the bench at the curved-neck glass flask: boiled broth stayed clear when airborne microbes were trapped, refuting spontaneous generation in 1861."
+        },
+        {
+          "id": "b3",
+          "label": "3. Overturning Centuries of Miasma",
+          "startSec": 25.4,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 38,
+          "subtitle": "Surrounded by belt-driven stirrers and notebooks, Pasteur proved decay came from living germs in the air, not mysterious bad smells or spontaneous rot."
+        }
+      ]
+    },
+    "med_l3_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Pasteur’s Clue (0:39)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_1_cameo"
+      ],
+      "title": "Louis Pasteur — Chemist Who Sparked the Germ Revolution",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PARIS, STUDIO OF PAUL NADAR",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l1_cameo_louis_pasteur.jpg",
+      "audio": "/audio/source_tours/med_l3_1_cameo.mp3",
+      "credit": "Paul Nadar, Studio Portrait Photograph of Louis Pasteur • Bibliothèque nationale de France / Wikimedia Commons (Public Domain)",
+      "durationSec": 39.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Not a Medical Doctor",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 28,
+          "subtitle": "Study Louis Pasteur’s steady gaze: remarkably, the man who transformed modern medicine held no medical degree, causing conservative physicians like Charlton Bastian to scoff."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rosette of Honour",
+          "startSec": 13,
+          "scale": 2.1,
+          "originX": 64,
+          "originY": 52,
+          "subtitle": "On his dark lapel sits France’s Legion of Honour rosette above dangling spectacles, earned first by saving French brewers, winemakers, and silkworm farmers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Working After Paralysis",
+          "startSec": 25.4,
+          "scale": 2,
+          "originX": 76,
+          "originY": 86,
+          "subtitle": "Notice his carefully clasped hands: a severe stroke at forty-six paralysed Pasteur’s left side, yet his greatest anthrax and rabies vaccines still lay ahead."
+        }
+      ]
+    },
+    "med_l3_1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "source_c_koch_bacteria"
+      ],
+      "matchImageSubstrings": [
+        "med_kt3_l1_s3_koch_tb_solid_culture_plate.jpg"
+      ],
+      "title": "Robert Koch’s Solid Culture & Microscopic Study of Tuberculosis (1884)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BERLIN, 1882–1884",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l1_s3_koch_tb_solid_culture_plate.jpg",
+      "audio": "/audio/source_tours/med_l3_1_src.mp3",
+      "credit": "Robert Koch, Culturing and Magnifying Mycobacterium tuberculosis on Solid Media (1884) • Wellcome Collection, M0012591 (Public Domain)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pure Colonies on Solid Serum",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 18,
+          "originY": 56,
+          "subtitle": "Examine Figure 1 on the left: inside a cotton-plugged glass tube, Robert Koch grew wrinkled colonies of pure tuberculosis bacteria on sloped solid serum."
+        },
+        {
+          "id": "b2",
+          "label": "2. Isolating Single Species",
+          "startSec": 12.5,
+          "scale": 2.1,
+          "originX": 62,
+          "originY": 16,
+          "subtitle": "In Figure 2 at top right, a covered glass dish separates individual bacterial streaks, solving the messy soup of mixed microbes in liquid broths."
+        },
+        {
+          "id": "b3",
+          "label": "3. Corded Tuberculosis Bacilli",
+          "startSec": 25,
+          "scale": 2.05,
+          "originX": 65,
+          "originY": 86,
+          "subtitle": "Drop to Figure 4 below, where chemical aniline dyes and high-powered lenses reveal twisted chains of tuberculosis rods, linking one specific germ to one disease."
+        }
+      ]
+    },
+    "med_l3_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:45)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_2_banner"
+      ],
+      "title": "Dr Edward Jenner Vaccinating Eight-Year-Old James Phipps (14 May 1796)",
+      "eyebrow": "LESSON SCENE SETTER • BERKELEY, GLOUCESTERSHIRE, 1796",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l2_banner_jenner_board.jpg",
+      "audio": "/audio/source_tours/med_l3_2_banner.mp3",
+      "credit": "Ernest Board, Dr Edward Jenner Vaccinating James Phipps, 14 May 1796 • Wellcome Collection, V0010539 (CC BY 4.0 / Public Domain)",
+      "durationSec": 44.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Scratches on a Boy’s Arm",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 54,
+          "subtitle": "Fourteenth of May 1796, in rural Gloucestershire: country doctor Edward Jenner lightly scratches eight-year-old James Phipps’s arm with cowpox matter from milkmaid Sarah Nelmes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lancets and Clean Linen",
+          "startSec": 14.5,
+          "scale": 2.1,
+          "originX": 84,
+          "originY": 66,
+          "subtitle": "On the polished side-table rest a glass phial and lancet blade. Six weeks later, Jenner dared test live smallpox pus on James, and no disease developed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Proof Without Knowing Why",
+          "startSec": 30.1,
+          "scale": 1.9,
+          "originX": 56,
+          "originY": 30,
+          "subtitle": "Remarkably, sixty-five years before Pasteur’s Germ Theory, Jenner proved vaccination worked through careful country observation, though he could not explain how immunity functioned."
+        }
+      ]
+    },
+    "med_l3_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Jenner’s Clue (0:35)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_2_cameo"
+      ],
+      "title": "Dr Edward Jenner Beside His Cowpox Treatise (1803)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • AFTER JAMES NORTHCOTE, 1803",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l2_cameo_edward_jenner.jpg",
+      "audio": "/audio/source_tours/med_l3_2_cameo.mp3",
+      "credit": "Mezzotint portrait of Dr Edward Jenner FRS after James Northcote (1803) • Wellcome Collection, M0009130 (Public Domain)",
+      "durationSec": 35.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Listening to Dairymaids",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 30,
+          "subtitle": "Resting one finger thoughtfully against his temple, country surgeon Edward Jenner took seriously rural dairymaids’ claim that mild cowpox protected them from deadly smallpox."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Cow Upon the Page",
+          "startSec": 11.6,
+          "scale": 2.2,
+          "originX": 90,
+          "originY": 46,
+          "subtitle": "Zoom into the open book on his table: above the title On the Origin of the Vaccine Inoculation sits a round engraving of a cow."
+        },
+        {
+          "id": "b3",
+          "label": "3. Published Freely for Humanity",
+          "startSec": 23.6,
+          "scale": 1.95,
+          "originX": 12,
+          "originY": 78,
+          "subtitle": "After the Royal Society declined his paper, Jenner privately printed his 1798 Inquiry with this quill, gifting vaccination freely without patenting his method."
+        }
+      ]
+    },
+    "med_l3_2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "source_a_gillray_cow_pock"
+      ],
+      "matchImageSubstrings": [
+        "gillray_cow_pock_1802.jpg"
+      ],
+      "title": "James Gillray, ‘The Cow-Pock—or—the Wonderful Effects of the New Inoculation!’ (1802)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 12 JUNE 1802",
+      "image": "/images/gillray_cow_pock_1802.jpg",
+      "audio": "/audio/source_tours/med_l3_2_src.mp3",
+      "credit": "James Gillray, The Cow-Pock—or—the Wonderful Effects of the New Inoculation!, published by Hannah Humphrey, London (12 June 1802) • Library of Congress / Wellcome Collection (Public Domain)",
+      "durationSec": 35.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hot From the Cow",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 50,
+          "subtitle": "Look left of the terrified woman’s chair: stony-faced Jenner cuts her arm while a ragged boy holds a bucket labelled Vaccine Pock hot from ye Cow."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sprouting Horns and Calves",
+          "startSec": 11.9,
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 46,
+          "subtitle": "Across the right half of the room, miniature cows burst comically from patients’ cheeks, swollen noses, arms, and breeches while bull horns sprout from foreheads."
+        },
+        {
+          "id": "b3",
+          "label": "3. Golden Calf and Vested Interests",
+          "startSec": 23.4,
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 10,
+          "subtitle": "Spot the Golden Calf painting high on the wall: Gillray mocked religious fears of mixing human and animal matter alongside Inoculation doctors losing lucrative fees."
+        }
+      ]
+    },
+    "med_l3_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_3_banner"
+      ],
+      "title": "Florence Nightingale Receiving the Wounded at Scutari (1854–1856)",
+      "eyebrow": "LESSON SCENE SETTER • SCUTARI BARRACK HOSPITAL, CRIMEAN WAR",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg",
+      "audio": "/audio/source_tours/med_l3_3_banner.mp3",
+      "credit": "Samuel Bellin after Jerry Barrett, The Mission of Mercy: Florence Nightingale Receiving the Wounded at Scutari (1857) • National Portrait Gallery / Wellcome Collection (Public Domain)",
+      "durationSec": 40.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arrival From the Battlefield",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 60,
+          "subtitle": "Autumn 1854, inside Constantinople’s vast Scutari Barrack Hospital: Florence Nightingale stands calmly above a kneeling nurse tending an exhausted casualty on the flagstones."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crutches and Filthy Wards",
+          "startSec": 12.9,
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 62,
+          "subtitle": "Wounded redcoats hobble in on sticks, yet overflowing sewers beneath Scutari’s floors killed far more British soldiers through typhus and cholera than Russian bullets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ships Across the Bosphorus",
+          "startSec": 26.3,
+          "scale": 2,
+          "originX": 84,
+          "originY": 56,
+          "subtitle": "Through the stone arch ride supply transports on the Bosphorus. Soon Nightingale’s thirty-eight nurses scrubbed wards, boiled linen, and proved clean hospitals saved lives."
+        }
+      ]
+    },
+    "med_l3_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Nightingale’s Clue (0:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_3_cameo"
+      ],
+      "title": "Florence Nightingale — Nurse, Reformer & Pioneer Statistician (c.1858)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, c.1858",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l3_cameo_florence_nightingale.jpg",
+      "audio": "/audio/source_tours/med_l3_3_cameo.mp3",
+      "credit": "Henry Hering, Studio Photograph of Florence Nightingale, London (c.1858) • National Portrait Gallery, London (Public Domain)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Beyond the Gentle Lamp Myth",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 16,
+          "subtitle": "Photographed in London soon after returning from the Crimea, Florence Nightingale looks straight at the lens: not a sentimental angel, but a relentless hospital organiser."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armed With Hard Data",
+          "startSec": 12.2,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 44,
+          "subtitle": "Look at the folded paper held firmly in her hands: in 1858 she became the first woman elected to the Royal Statistical Society."
+        },
+        {
+          "id": "b3",
+          "label": "3. Professionalising British Nursing",
+          "startSec": 23.5,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 68,
+          "subtitle": "Still believing miasma caused disease, her Notes on Nursing and 1860 St Thomas’s training school enforced fresh air, pavilion wards, and strict nursing discipline."
+        }
+      ]
+    },
+    "med_l3_3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "source_a_nightingale_coxcomb"
+      ],
+      "matchImageSubstrings": [
+        "med_kt3_l3_s2_nightingale_coxcomb_1858.jpg"
+      ],
+      "title": "Florence Nightingale’s ‘Coxcomb’ Polar Area Mortality Diagram (1858)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 1858",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l3_s2_nightingale_coxcomb_1858.jpg",
+      "audio": "/audio/source_tours/med_l3_3_src.mp3",
+      "credit": "Florence Nightingale, Diagram of the Causes of Mortality in the Army in the East (1858) • Wellcome Collection, L0041105 (Public Domain)",
+      "durationSec": 39.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Blue Disease Wedges",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 73,
+          "originY": 56,
+          "subtitle": "Start on the right diagram covering 1854 to March 1855: vast pale-blue wedges represent soldiers dying from preventable epidemic diseases, dwarfing pink battle-wound slices."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dramatic Drop After Spring 1855",
+          "startSec": 13.4,
+          "scale": 2.05,
+          "originX": 19,
+          "originY": 32,
+          "subtitle": "Follow the dotted line left to April 1855 onward: once the Sanitary Commission flushed sewers and ventilated Scutari, blue disease deaths collapsed dramatically."
+        },
+        {
+          "id": "b3",
+          "label": "3. Persuading Politicians at a Glance",
+          "startSec": 26.3,
+          "scale": 2,
+          "originX": 25,
+          "originY": 76,
+          "subtitle": "Read Nightingale’s italic key below: she invented this polar area chart so busy Cabinet ministers could not ignore preventable army hospital deaths."
+        }
+      ]
+    },
+    "med_l3_4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_4_banner"
+      ],
+      "title": "Robert Liston’s First Public Ether Operation in Europe (21 December 1846)",
+      "eyebrow": "LESSON SCENE SETTER • UNIVERSITY COLLEGE HOSPITAL, LONDON, 1846",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
+      "audio": "/audio/source_tours/med_l3_4_banner.mp3",
+      "credit": "Ernest Board, Robert Liston Performing the First Public Ether Operation in Europe, 21 December 1846 • Wellcome Collection, L0011351 (CC BY 4.0 / Public Domain)",
+      "durationSec": 39.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Knife Ready, Patient Still",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 42,
+          "subtitle": "Twenty-first of December 1846, in London: famed speed-surgeon Robert Liston grips his long amputation blade, yet butler Frederick Churchill lies completely still without screaming."
+        },
+        {
+          "id": "b2",
+          "label": "2. Squire’s Glass Ether Inhaler",
+          "startSec": 13.3,
+          "scale": 2.2,
+          "originX": 93,
+          "originY": 46,
+          "subtitle": "On the wooden table to the right rests Peter Squire’s glass ether flask and rubber tube, which lulled the patient into painless unconsciousness."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pain Defeated, Sepsis Waiting",
+          "startSec": 26.1,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 36,
+          "subtitle": "Doctors crowd the wooden gallery in astonishment, yet notice their unwashed street coats, reminding us conquering pain still left deadly post-operative infection unsolved."
+        }
+      ]
+    },
+    "med_l3_4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Lister’s Clue (0:40)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_4_cameo"
+      ],
+      "title": "Joseph Lister — Pioneer of Antiseptic Surgery (1827–1912)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • GLASGOW & LONDON, c.1865",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_cameo_joseph_lister.jpg",
+      "audio": "/audio/source_tours/med_l3_4_cameo.mp3",
+      "credit": "Engraved portrait of Joseph Lister, 1st Baron Lister • Wellcome Collection (Public Domain)",
+      "durationSec": 40.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Reading Pasteur With Fresh Eyes",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 34,
+          "subtitle": "Meet Glasgow surgeon Joseph Lister, who in 1865 connected Louis Pasteur’s Germ Theory directly to the rotting hospital gangrene killing nearly half his amputation patients."
+        },
+        {
+          "id": "b2",
+          "label": "2. From Sewage Works to Wards",
+          "startSec": 13.6,
+          "scale": 2,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Knowing Carlisle authorities used carbolic acid to deodorise sewage, Lister soaked bandages in carbolic to kill airborne microbes before they entered open fractures."
+        },
+        {
+          "id": "b3",
+          "label": "3. Overcoming Surgeons’ Scorn",
+          "startSec": 26.1,
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 74,
+          "subtitle": "Behind his calm Victorian bow tie lay years of fierce debate: rivals complained carbolic cracked their skin until Lister’s plummeting ward death rates proved undeniable."
+        }
+      ]
+    },
+    "med_l3_4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "source_d_lister_carbolic_spray_1882"
+      ],
+      "matchImageSubstrings": [
+        "med_kt3_l4_s3_lister_carbolic_spray_1882.jpg"
+      ],
+      "title": "Operating Under Lister’s Steam Carbolic Spray, Antiseptic Surgery (1882)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 1882",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_s3_lister_carbolic_spray_1882.jpg",
+      "audio": "/audio/source_tours/med_l3_4_src.mp3",
+      "credit": "William Watson Cheyne, Figure 23: Operating Under the Steam Carbolic Spray, Antiseptic Surgery (1882) • Wellcome Collection, M0003436 (Public Domain)",
+      "durationSec": 35.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Brass Steam Atomiser",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 30,
+          "originY": 48,
+          "subtitle": "Look at the three-legged stool on the left: a brass boiler blasts a continuous cone of carbolic acid mist directly across the open incision."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hands Inside the Chemical Cloud",
+          "startSec": 11.6,
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 40,
+          "subtitle": "Follow the spray across the table, where the house surgeon passes forceps from a carbolic lotion dish so every instrument enters through antiseptic mist."
+        },
+        {
+          "id": "b3",
+          "label": "3. Street Coats and Bare Hands",
+          "startSec": 23.1,
+          "scale": 2,
+          "originX": 66,
+          "originY": 36,
+          "subtitle": "Yet notice every doctor still wears a woollen frock coat without gloves or masks, showing why steam-sterilised aseptic theatres replaced chemical sprays by 1900."
+        }
+      ]
+    },
+    "med_l3_5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_5_banner"
+      ],
+      "title": "Sir Joseph Bazalgette’s Thames Embankment & Main Drainage Cutaway (1867)",
+      "eyebrow": "LESSON SCENE SETTER • VICTORIA EMBANKMENT, LONDON, 1867",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l5_banner_metropolis_main_drainage.jpg",
+      "audio": "/audio/source_tours/med_l3_5_banner.mp3",
+      "credit": "Cutaway engineering engraving of the Thames Embankment and Main Drainage, The Illustrated London News (22 June 1867) • Wellcome Collection (Public Domain)",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hidden Brick Intercepting Sewers",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 64,
+          "subtitle": "Peer underground beneath the granite river wall: tunnel two carries London’s low-level intercepting sewer below service pipes in gallery one, sealing waste away."
+        },
+        {
+          "id": "b2",
+          "label": "2. Underground Steam Railway",
+          "startSec": 12.2,
+          "scale": 2.05,
+          "originX": 17,
+          "originY": 61,
+          "subtitle": "Beside it in chamber three puffs a subterranean steam train, part of engineer Joseph Bazalgette’s vast civic redesign after the 1858 Great Stink."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ending Cholera Along the Thames",
+          "startSec": 24.5,
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 48,
+          "subtitle": "Once over a thousand miles of new sewers diverted waste downstream away from drinking-water intakes, epidemic cholera never devastated central London again."
+        }
+      ]
+    },
+    "med_l3_5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Snow’s Clue (0:40)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_3_5_cameo"
+      ],
+      "title": "Dr John Snow — Detective of the 1854 Soho Cholera Outbreak",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, 1856",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l5_cameo_john_snow_1856.jpg",
+      "audio": "/audio/source_tours/med_l3_5_cameo.mp3",
+      "credit": "Seated studio portrait photograph of Dr John Snow (1856) • Wellcome Collection / Wikimedia Commons (Public Domain)",
+      "durationSec": 40.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Doubting the Miasma Consensus",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 56,
+          "originY": 22,
+          "subtitle": "Photographed in 1856 at forty-three, Soho physician John Snow challenged Victorian orthodoxy by arguing cholera attacked the gut through swallowed contaminated water, not foul air."
+        },
+        {
+          "id": "b2",
+          "label": "2. Knocking on Soho Doors",
+          "startSec": 13.9,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 60,
+          "subtitle": "When hundreds died around Broad Street in August 1854, Snow walked poisoned streets himself, interviewing bereaved families and tracing every victim’s drinking water."
+        },
+        {
+          "id": "b3",
+          "label": "3. Right Before Germ Theory",
+          "startSec": 26.6,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Persuading parish guardians to remove the Broad Street pump handle halted local deaths, though officials rejected his waterborne proof until Pasteur and Koch."
+        }
+      ]
+    },
+    "med_l3_5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "source_a_snow_cholera_map"
+      ],
+      "matchImageSubstrings": [
+        "snow_cholera_map.jpg"
+      ],
+      "title": "Dr John Snow’s Spot Map of the Broad Street Cholera Outbreak (1854–1855)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SOHO, LONDON, 1854",
+      "image": "/images/snow_cholera_map.jpg",
+      "audio": "/audio/source_tours/med_l3_5_src.mp3",
+      "credit": "Dr John Snow & Charles Cheffins, Spot Map of Fatal Cholera Cases around Broad Street, Soho, On the Mode of Communication of Cholera (1855) • Wellcome Collection (Public Domain)",
+      "durationSec": 31.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Death Bars Around the Pump",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 55,
+          "originY": 49,
+          "subtitle": "Zoom straight to the Broad Street crossroads: thick black bars, one for each cholera death, stack tightly around the street water pump near a leaking cesspool."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Spared Workhouse Clue",
+          "startSec": 10.5,
+          "scale": 2.2,
+          "originX": 48,
+          "originY": 35,
+          "subtitle": "Now shift north-west to the Poland Street Workhouse: over five hundred inmates lived there, yet almost none died because they had their own private well."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Lion Brewery Proof",
+          "startSec": 20.6,
+          "scale": 2.25,
+          "originX": 64,
+          "originY": 45,
+          "subtitle": "Look just east of the pump at the Lion Brewery: zero black bars appear there because brewery workers drank daily beer rations instead of pump water."
+        }
+      ]
+    },
+    "med_l4_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_1_banner"
+      ],
+      "title": "Reading the Genetic Code on Backlit DNA Autoradiographs",
+      "eyebrow": "LESSON SCENE SETTER • MOLECULAR GENETICS LABORATORY",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_1_banner_dna_sequencing_nci.jpg",
+      "audio": "/audio/source_tours/med_l4_1_banner.mp3",
+      "credit": "Researchers inspecting backlit X-ray DNA sequencing autoradiograph columns • National Cancer Institute / National Institutes of Health (Public Domain)",
+      "durationSec": 39.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dark Rungs of the Code",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 52,
+          "subtitle": "Follow the researcher’s marker pen across the glowing X-ray lightbox: each dark horizontal band marks one chemical letter along a strand of human DNA."
+        },
+        {
+          "id": "b2",
+          "label": "2. Collaboration Across Disciplines",
+          "startSec": 13.2,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 46,
+          "subtitle": "Two geneticists compare results side by side. Modern breakthroughs shifted from lone Victorian pioneers to vast international teams combining biology, physics, and computing."
+        },
+        {
+          "id": "b3",
+          "label": "3. Inherited Causes Unlocked",
+          "startSec": 25.9,
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 48,
+          "subtitle": "Where Germ Theory explained infectious microbes, reading three billion base pairs revealed why inherited conditions like cystic fibrosis and BRCA-linked cancers run in families."
+        }
+      ]
+    },
+    "med_l4_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Crick’s Clue (0:35)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_1_cameo"
+      ],
+      "title": "Francis Crick — Co-Discoverer of the DNA Double Helix (1953)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • CAMBRIDGE LECTURE PODIUM",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_1_cameo_francis_crick_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l4_1_cameo.mp3",
+      "credit": "Photograph of Francis Crick lecturing at a podium • Wellcome Collection, L0042633 / PPCRI-A-1-2-9a01 (CC BY 4.0)",
+      "durationSec": 35.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. From Wartime Physics to Biology",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 55,
+          "originY": 30,
+          "subtitle": "Trained originally as a physicist, Francis Crick teamed up with young American biologist James Watson at Cambridge’s Cavendish Laboratory in 1951."
+        },
+        {
+          "id": "b2",
+          "label": "2. Announcing Life’s Copying Secret",
+          "startSec": 11.1,
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 46,
+          "subtitle": "Leaning toward the lecture microphone, Crick explained how DNA’s paired chemical bases unzip and copy hereditary instructions into every new human cell."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rosalind Franklin’s Vital X-Ray",
+          "startSec": 22.8,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 68,
+          "subtitle": "Yet their 1953 model depended crucially on Photograph 51, high-resolution X-ray diffraction evidence captured in London by Rosalind Franklin alongside Maurice Wilkins."
+        }
+      ]
+    },
+    "med_l4_1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "source_a_watson_crick_model"
+      ],
+      "matchImageSubstrings": [
+        "dna_structure.jpg"
+      ],
+      "title": "Three-Dimensional Metal Demonstration Model of the DNA Double Helix (1953)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAMBRIDGE MODEL DESIGN, 1953",
+      "image": "/images/dna_structure.jpg",
+      "audio": "/audio/source_tours/med_l4_1_src.mp3",
+      "credit": "Reconstruction of James Watson and Francis Crick’s 1953 metal-plate and rod DNA Double Helix model • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flat Sheet-Metal Base Rungs",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "Look closely at the flat metal plates clamped horizontally across the central stand: Adenine pairs strictly with Thymine, and Cytosine pairs with Guanine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twin Spiralling Backbones",
+          "startSec": 12.5,
+          "scale": 2,
+          "originX": 30,
+          "originY": 44,
+          "subtitle": "Trace the slender brass rods twisting around the outside like a spiral staircase, mapping the twin sugar-phosphate chains measured by X-ray crystallography."
+        },
+        {
+          "id": "b3",
+          "label": "3. Diagnosis Before Cure",
+          "startSec": 24.4,
+          "scale": 2,
+          "originX": 50,
+          "originY": 20,
+          "subtitle": "Like Harvey’s circulation proof in 1628, unlocking DNA’s structure revolutionised genetic screening long before doctors could repair faulty genes directly."
+        }
+      ]
+    },
+    "med_l4_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_2_banner"
+      ],
+      "title": "Inside a Modern Hospital CT Diagnostic Imaging Suite",
+      "eyebrow": "LESSON SCENE SETTER • HIGH-TECH CLINICAL DIAGNOSIS",
+      "image": "/images/med_banner_kt4_2_ct_diagnostic_suite.jpg",
+      "audio": "/audio/source_tours/med_l4_2_banner.mp3",
+      "credit": "Radiographer positioning a patient in a hospital CT scanner gantry behind a multi-slice diagnostic console • Wikimedia Commons (CC BY-SA)",
+      "durationSec": 34.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Slices Through the Skull",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 54,
+          "subtitle": "On the darkened control monitor glow four detailed cross-sectional brain scans, letting doctors spot strokes or tumours within seconds without touching a scalpel."
+        },
+        {
+          "id": "b2",
+          "label": "2. Behind Leaded Safety Glass",
+          "startSec": 12.2,
+          "scale": 2.05,
+          "originX": 72,
+          "originY": 32,
+          "subtitle": "Through the shielded observation window, a radiographer guides the patient onto a motorised couch sliding smoothly inside the rotating X-ray scanner ring."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Urine Flasks to 3D Imaging",
+          "startSec": 23.9,
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "Compare this suite with medieval uroscopy: microcomputers, physics, and engineering now turn invisible radiation beams into millimetre-sharp internal maps."
+        }
+      ]
+    },
+    "med_l4_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Röntgen’s Clue (0:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_2_cameo"
+      ],
+      "title": "Wilhelm Conrad Röntgen — Discoverer of X-Rays (November 1895)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WÜRZBURG & FRANKFURT, c.1896",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_2_cameo_wilhelm_roentgen.jpg",
+      "audio": "/audio/source_tours/med_l4_2_cameo.mp3",
+      "credit": "Erwin Hanfstaengl, Studio Portrait of Wilhelm Conrad Röntgen, Frankfurt • Wikimedia Commons (Public Domain)",
+      "durationSec": 35.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Accidental Glow in a Dark Lab",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 34,
+          "subtitle": "In November 1895, German physicist Wilhelm Röntgen noticed mysterious rays passing straight through black cardboard to light a treated screen across his laboratory."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seeing Bones Through Living Flesh",
+          "startSec": 12,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Days later he photographed the bones and wedding ring inside his wife Bertha’s living hand, launching non-invasive internal diagnosis across the world."
+        },
+        {
+          "id": "b3",
+          "label": "3. Refusing a Patent",
+          "startSec": 23.4,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 84,
+          "subtitle": "Like Edward Jenner a century earlier, Röntgen refused to patent X-ray machines so hospital radiology departments could adopt them immediately within months."
+        }
+      ]
+    },
+    "med_l4_2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "source_a_rontgen_ct_prototype"
+      ],
+      "matchImageSubstrings": [
+        "emi_ct_scanner_original.jpg"
+      ],
+      "title": "Godfrey Hounsfield’s Original EMI CT Brain Scanner in Clinical Use (c.1972)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BRITAIN, EARLY 1970s",
+      "image": "/images/emi_ct_scanner_original.jpg",
+      "audio": "/audio/source_tours/med_l4_2_src.mp3",
+      "credit": "Clinical photograph of Godfrey Hounsfield’s original EMI Computed Tomography Brain Scanner (early 1970s) • Wellcome Collection / Open Clinical Archive (CC BY 4.0)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The EMI Badge at Top Right",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 82,
+          "originY": 22,
+          "subtitle": "Spot the small EMI Scanner nameplate on the casing: electrical engineer Godfrey Hounsfield built the first computed tomography scanner at a British music-and-electronics firm."
+        },
+        {
+          "id": "b2",
+          "label": "2. Positioning Inside the Head Ring",
+          "startSec": 12,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 42,
+          "subtitle": "A white-coated clinician gently eases the patient’s head into the narrow central aperture, where rotating X-ray beams scanned brain tissue from hundreds of angles."
+        },
+        {
+          "id": "b3",
+          "label": "3. Everyday Shoes, Zero Surgery",
+          "startSec": 24.1,
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 62,
+          "subtitle": "Notice the patient still wears ordinary shoes and a wristwatch. Beginning in 1971 at Wimbledon’s Atkinson Morley Hospital, CT scans spared patients exploratory skull surgery."
+        }
+      ]
+    },
+    "med_l4_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_3_banner"
+      ],
+      "title": "Voluntary Hospital Ward Nurses at St Bartholomew’s, London (c.1908)",
+      "eyebrow": "LESSON SCENE SETTER • LONDON BEFORE THE NHS, c.1908",
+      "image": "/images/upgraded/gcse-med-eee/med_banner_kt4_3_st_barts_ward_nurses.jpg",
+      "audio": "/audio/source_tours/med_l4_3_banner.mp3",
+      "credit": "Photograph of uniformed nurses in a ward at St Bartholomew’s Hospital, London (c.1908) • Wellcome Collection (CC BY 4.0 / Public Domain)",
+      "durationSec": 38.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Starched Aprons and Clean Wards",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Along a polished timber ward in Edwardian London, five uniformed nurses stand beside tidy iron beds transformed since Florence Nightingale’s sanitary reforms."
+        },
+        {
+          "id": "b2",
+          "label": "2. Coal Stove and Charitable Care",
+          "startSec": 12.4,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 78,
+          "subtitle": "In the foreground glows a cast-iron ward stove: historic voluntary hospitals like St Bartholomew’s relied heavily on charitable donations and municipal patchworks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Paid the Family Doctor?",
+          "startSec": 24.8,
+          "scale": 1.95,
+          "originX": 18,
+          "originY": 48,
+          "subtitle": "Even after 1911 National Insurance covered low-paid workers, millions of women, children, and elderly Britons still feared steep doctors’ bills before July 1948."
+        }
+      ]
+    },
+    "med_l4_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Beveridge’s Clue (0:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_3_cameo"
+      ],
+      "title": "Sir William Beveridge Beside David Low’s Cartoon (Oxford, 1943)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • OXFORD, 1943",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_3_cameo_william_beveridge_1943_iwm.jpg",
+      "audio": "/audio/source_tours/med_l4_3_cameo.mp3",
+      "credit": "Ministry of Information official photograph of Sir William Beveridge at University College, Oxford (1943) • Imperial War Museums, D 17134 (Public Domain)",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blueprint From the Blitz",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 48,
+          "subtitle": "In November 1942, economist Sir William Beveridge published a bestselling government report urging Britain to slay Five Giants, including Disease, from cradle to grave."
+        },
+        {
+          "id": "b2",
+          "label": "2. Trolley Into the Inner Cabinet",
+          "startSec": 12.3,
+          "scale": 2.2,
+          "originX": 64,
+          "originY": 36,
+          "subtitle": "Peer over his left shoulder at David Low’s framed cartoon: Beveridge wheels stacked Beveridge Plans straight into the Inner Cabinet while Anti-Plan critics bolt."
+        },
+        {
+          "id": "b3",
+          "label": "3. Six Hundred Thousand Copies Sold",
+          "startSec": 24.5,
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 48,
+          "subtitle": "Queues formed outside stationery shops during wartime rationing to buy his report, creating unstoppable public demand for a tax-funded National Health Service."
+        }
+      ]
+    },
+    "med_l4_3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "med_l18_source_bevan_vs_bma"
+      ],
+      "matchImageSubstrings": [
+        "med_kt4_3_s3_aneurin_bevan_speaking_1949.jpg"
+      ],
+      "title": "Health Minister Aneurin Bevan Defending the New NHS (February 1949)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CORWEN PAVILION, WALES, 1949",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_3_s3_aneurin_bevan_speaking_1949.jpg",
+      "audio": "/audio/source_tours/med_l4_3_src.mp3",
+      "credit": "Geoff Charles, Health Minister Aneurin Bevan Speaking at Corwen Pavilion (12 February 1949) • National Library of Wales, Geoff Charles Collection (Public Domain)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bevan At the Microphone",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 44,
+          "subtitle": "Look at Labour Health Minister Aneurin Bevan leaning past the stand microphone with outstretched finger just seven months after launching the NHS on 5 July 1948."
+        },
+        {
+          "id": "b2",
+          "label": "2. Winning Over Doctors",
+          "startSec": 12.6,
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 76,
+          "subtitle": "Below the table hangs a bold campaign poster: before launch day, forty thousand doctors in the British Medical Association had threatened to boycott state control."
+        },
+        {
+          "id": "b3",
+          "label": "3. Compromise and Surging Demand",
+          "startSec": 24.7,
+          "scale": 2,
+          "originX": 76,
+          "originY": 36,
+          "subtitle": "Beneath Labour posters along the hall wall, Bevan won consultants over by protecting private fee-paying beds, whereupon eight million Britons claimed free spectacles and dental care."
+        }
+      ]
+    },
+    "med_l4_4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_4_banner"
+      ],
+      "title": "Purifying Penicillin at Oxford’s Dyson Perrins Laboratory (1944)",
+      "eyebrow": "LESSON SCENE SETTER • UNIVERSITY OF OXFORD, 1944",
+      "image": "/images/med_banner_kt4_4_penicillin_mass_prod.jpg",
+      "audio": "/audio/source_tours/med_l4_4_banner.mp3",
+      "credit": "Ministry of Information official photograph of Dr Wilson Baker purifying penicillin at Oxford (1944) • Imperial War Museums (Public Domain)",
+      "durationSec": 34.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Drop by Precious Drop",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 46,
+          "subtitle": "Inside Oxford’s Dyson Perrins Laboratory in 1944, chemist Dr Wilson Baker carefully turns the glass tap of a separating funnel to purify liquid penicillin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowded Wartime Glassware",
+          "startSec": 11.8,
+          "scale": 1.95,
+          "originX": 60,
+          "originY": 58,
+          "subtitle": "Scan the packed bench of distillation columns and desiccators: in 1940–41, Florey’s team even grew mould inside ceramic bedpans and milk churns."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scaling Up for D-Day",
+          "startSec": 22.7,
+          "scale": 2,
+          "originX": 82,
+          "originY": 24,
+          "subtitle": "Turning Alexander Fleming’s fragile mould juice into 2.3 million Allied D-Day doses took Oxford biochemistry backed by giant US government fermentation plants."
+        }
+      ]
+    },
+    "med_l4_4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Florey’s Clue (0:43)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_4_cameo"
+      ],
+      "title": "Sir Howard Florey — Leader of the Oxford Penicillin Team",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • OXFORD & WASHINGTON, 1941–1960",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_4_cameo_howard_florey_1960.jpg",
+      "audio": "/audio/source_tours/med_l4_4_cameo.mp3",
+      "credit": "Portrait photograph of Professor Sir Howard Florey • National Library of Australia (Public Domain)",
+      "durationSec": 42.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rescuing a Neglected Paper",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 33,
+          "originY": 28,
+          "subtitle": "Behind wire-rimmed spectacles, Australian pathologist Howard Florey assembled Ernst Chain and Norman Heatley at Oxford in 1939 to test overlooked antibacterial moulds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crossing the Wartime Atlantic",
+          "startSec": 12.5,
+          "scale": 2,
+          "originX": 42,
+          "originY": 56,
+          "subtitle": "Look at the thick research folder tucked beneath his arm: with British chemical factories bombed in 1941, Florey and Heatley flew mould strains to Peoria, Illinois."
+        },
+        {
+          "id": "b3",
+          "label": "3. Unpatented Gift, Shared Nobel",
+          "startSec": 27.3,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 66,
+          "subtitle": "Refusing on ethical grounds to patent penicillin in Britain, Florey shared the 1945 Nobel Prize with Chain and Fleming as the first true antibiotic saved millions."
+        }
+      ]
+    },
+    "med_l4_4_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "source_a_fleming_1929_combined"
+      ],
+      "matchImageSubstrings": [
+        "fleming_petri_dish.jpg"
+      ],
+      "title": "Penicillium Mould Colony Dissolving Staphylococci on Agar (1928 Discovery)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ST MARY’S HOSPITAL, LONDON, 1928",
+      "image": "/images/fleming_petri_dish.jpg",
+      "audio": "/audio/source_tours/med_l4_4_src.mp3",
+      "credit": "Demonstration culture dish illustrating Alexander Fleming’s September 1928 Penicillium notatum bacterial lysis discovery • Wellcome Collection / Wikimedia Commons (CC BY 4.0)",
+      "durationSec": 40.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Stray Mould Colony",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 66,
+          "originY": 36,
+          "subtitle": "Zoom into the fuzzy, white-rimmed blue-green patch at top right: in September 1928, stray Penicillium notatum spores landed on Alexander Fleming’s unwashed culture dish."
+        },
+        {
+          "id": "b2",
+          "label": "2. Thriving Golden Staphylococci",
+          "startSec": 13.4,
+          "scale": 2.05,
+          "originX": 31,
+          "originY": 54,
+          "subtitle": "Now pan to the far left of the yellow agar jelly, where round golden colonies of pus-forming Staphylococcus bacteria multiply thickly undisturbed."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Clear Zone of Death",
+          "startSec": 25.8,
+          "scale": 2,
+          "originX": 56,
+          "originY": 46,
+          "subtitle": "Look right between them at the empty translucent halo: diffusing mould juice killed nearby bacteria, though Fleming lacked chemists to purify unstable penicillin for patients."
+        }
+      ]
+    },
+    "med_l4_5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_5_banner"
+      ],
+      "title": "Unveiling the Landmark Smoking and Health Report (11 January 1964)",
+      "eyebrow": "LESSON SCENE SETTER • PUBLIC HEALTH VS BIG TOBACCO, 1964",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_5_banner_surgeon_general_smoking_1964_nih.jpg",
+      "audio": "/audio/source_tours/med_l4_5_banner.mp3",
+      "credit": "Surgeon General Dr Luther Terry and Advisory Committee unveiling Smoking and Health (11 January 1964) • National Library of Medicine / NIH (Public Domain)",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stepping Up to the Microphones",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 17,
+          "originY": 40,
+          "subtitle": "January 1964: behind twin press microphones, medical authorities announce to television cameras that cigarette smoking directly causes fatal lung cancer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seven Thousand Studies Weighed",
+          "startSec": 10.8,
+          "scale": 2,
+          "originX": 66,
+          "originY": 54,
+          "subtitle": "Along the stage sit suited doctors gripping printed reports that confirmed the statistical link first proved in Britain by Richard Doll and Austin Bradford Hill."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Action Took Decades",
+          "startSec": 24.4,
+          "scale": 1.9,
+          "originX": 36,
+          "originY": 52,
+          "subtitle": "Because millions smoked and tobacco taxes enriched governments, turning medical proof into advertising bans and smoke-free laws took another forty years."
+        }
+      ]
+    },
+    "med_l4_5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Doll’s Clue (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_4_5_cameo"
+      ],
+      "title": "Sir Richard Doll — Epidemiologist Who Proved Smoking Caused Lung Cancer",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • GREEN COLLEGE, OXFORD",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_5_cameo_sir_richard_doll_nlm.jpg",
+      "audio": "/audio/source_tours/med_l4_5_cameo.mp3",
+      "credit": "Sir Richard Doll with his wife Dr Joan Faulkner and daughter at Oxford • National Cancer Institute / NIH, ID 8174 (Public Domain)",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blaming Tarmac Before Tobacco",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 34,
+          "subtitle": "When British lung-cancer deaths soared fifteenfold before 1950, researcher Richard Doll initially suspected motor-car exhaust fumes and newly tarmacked roads rather than cigarettes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Giving Up His Own Pipe",
+          "startSec": 12.1,
+          "scale": 2,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Interviewing hundreds of London hospital patients with Austin Bradford Hill changed everything: two-thirds through the study, Doll quit smoking himself."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tracking Forty Thousand Doctors",
+          "startSec": 22.7,
+          "scale": 1.9,
+          "originX": 82,
+          "originY": 44,
+          "subtitle": "Alongside fellow medical researcher Dr Joan Faulkner on the right, Doll went on to track thirty-four thousand British doctors across fifty years of overwhelming statistical proof."
+        }
+      ]
+    },
+    "med_l4_5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "source_e_govt_antismoking_combined"
+      ],
+      "matchImageSubstrings": [
+        "plain_cigarette_packaging_uk.jpg"
+      ],
+      "title": "Statutory UK Indoor ‘No Smoking or Vaping’ Penalty Notice",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • COMPULSORY PUBLIC HEALTH, POST-2007",
+      "image": "/images/plain_cigarette_packaging_uk.jpg",
+      "audio": "/audio/source_tours/med_l4_5_src.mp3",
+      "credit": "UK indoor No Smoking or Vaping enforcement notice citing £100 statutory penalty • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 34.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crossed-Out Cigarette and Vape",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 38,
+          "subtitle": "Look at the red-rimmed warning circle at the top: both traditional tobacco cigarettes and modern electronic vapes are barred inside shared UK indoor spaces."
+        },
+        {
+          "id": "b2",
+          "label": "2. From Advice to Compulsion",
+          "startSec": 11.1,
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 53,
+          "subtitle": "Read the bold white headline below: under the Health Act 2006, enforced across England in July 2007, voluntary health warnings gave way to binding law."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sensors and Hundred-Pound Fines",
+          "startSec": 22.7,
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 72,
+          "subtitle": "Notice the sensitive smoke-detector warning and one-hundred-pound fine, joined later by 2015 car bans with children and 2016 plain packaging to prevent lung cancer."
+        }
+      ]
+    },
+    "med_l5_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_1_banner"
+      ],
+      "title": "Casualties Along the Shell-Swept Menin Road, Ypres (September 1917)",
+      "eyebrow": "LESSON SCENE SETTER • YPRES SALIENT, SEPTEMBER 1917",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l51_banner_menin_road_ypres_1917.jpg",
+      "audio": "/audio/source_tours/med_l5_1_banner.mp3",
+      "credit": "Official First World War photograph of wounded awaiting evacuation beside a ditched lorry on the Menin Road, Ypres (September 1917) • Imperial War Museums / Australian War Memorial (Public Domain)",
+      "durationSec": 37.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ditched Lorry Off the Camber",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 72,
+          "originY": 40,
+          "subtitle": "September 1917, along the shell-blasted Menin Road east of Ypres: a heavy canvas-topped lorry tilts helplessly with its rear wheel sunk into churned mud."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stretcher Cases Side by Side",
+          "startSec": 12.2,
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 70,
+          "subtitle": "Across the verge lie blanket-wrapped stretcher casualties waiting exposed under open sky because German artillery overlooked the low Flanders basin from three sides."
+        },
+        {
+          "id": "b3",
+          "label": "3. Walking Wounded Limping Rearward",
+          "startSec": 23.9,
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 38,
+          "subtitle": "On the left, bandaged walking wounded limp past with slings and sticks, showing how Western Front terrain turned every yard of medical rescue into a battle."
+        }
+      ]
+    },
+    "med_l5_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Ypres Clue (0:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_1_cameo"
+      ],
+      "title": "Shattered Belfry of the Medieval Cloth Hall at Ypres (c.1915)",
+      "eyebrow": "LANDMARK DETECTIVE CLUE • YPRES SALIENT, FLANDERS",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l51_cameo_ypres_cloth_hall.jpg",
+      "audio": "/audio/source_tours/med_l5_1_cameo.mp3",
+      "credit": "Official Canadian Expeditionary Force photograph of the ruined Cloth Hall at Ypres, C 449 (c.1915) • Library and Archives Canada / IWM (Public Domain)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Jagged Medieval Belfry",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Rising jagged against the Flanders sky stands the shelled Gothic belfry of Ypres’s medieval Cloth Hall, hammered relentlessly by German heavy howitzers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Surrounded on High Ground",
+          "startSec": 11.1,
+          "scale": 2,
+          "originX": 16,
+          "originY": 76,
+          "subtitle": "Because the British line bulged eastward into a three-sided salient around Ypres, German observers on the surrounding ridges could shell every road through town."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Soldiers in the Rubble",
+          "startSec": 23.1,
+          "scale": 2.2,
+          "originX": 75,
+          "originY": 88,
+          "subtitle": "Spot the two tiny soldiers standing amid shattered stone at bottom right: every ambulance convoy evacuating Salient casualties had to thread bottlenecks like this."
+        }
+      ]
+    },
+    "med_l5_1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "med_l21_source_a"
+      ],
+      "matchImageSubstrings": [
+        "aerial_trench_ypres.jpg"
+      ],
+      "title": "Vertical Aerial Reconnaissance of Flanders Trenches near Ypres (3 January 1918)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BELGIAN MILITARY AVIATION, 1,500M",
+      "image": "/images/aerial_trench_ypres.jpg",
+      "audio": "/audio/source_tours/med_l5_1_src.mp3",
+      "credit": "Belgian Military Aviation vertical aerial photograph, Av. M. B. Z 2842, Tranchée du Cimetière near Ypres (3 January 1918) • Royal Museum of the Armed Forces, Brussels / Wikimedia Commons (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Zig-Zagging Trench Bays",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 74,
+          "originY": 22,
+          "subtitle": "Look at the pale jagged lines snaking across the upper right: trenches were dug in sharp zig-zag bays with traverses so shell blasts could not sweep straight along."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flooded Shell-Crater Lakes",
+          "startSec": 14.4,
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 28,
+          "subtitle": "Across the upper left, smashed field drains turned low-lying Flanders clay into black water-filled craters that drowned wounded men and blocked wheeled stretchers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Railway Spine and Recon Strip",
+          "startSec": 26.2,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Trace the straight dark railway embankment slicing across the centre above the pilot’s 1,500-metre data strip, showing why stretcher-bearers faced tortuous right-angled corners."
+        }
+      ]
+    },
+    "med_l5_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_2_banner"
+      ],
+      "title": "Regimental Water Cart & Horses Bogged in Passchendaele Mud (11 August 1917)",
+      "eyebrow": "LESSON SCENE SETTER • THIRD BATTLE OF YPRES, AUGUST 1917",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l52_banner_passchendaele_mud_q5943.jpg",
+      "audio": "/audio/source_tours/med_l5_2_banner.mp3",
+      "credit": "Lieutenant John Warwick Brooke, Regimental Water Cart Bogged in Flanders Mud, Third Battle of Ypres (11 August 1917) • Imperial War Museums, Q 5943 (Public Domain)",
+      "durationSec": 38.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sunk Belly-Deep in Clay",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 64,
+          "subtitle": "August 1917, during torrential Passchendaele rain: a white-blazed artillery horse lies trapped belly-deep in liquid Flanders mud after stepping off broken timber tracks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unhooking the Water Cart",
+          "startSec": 13,
+          "scale": 2,
+          "originX": 44,
+          "originY": 46,
+          "subtitle": "Behind the animal tilts an iron regimental water cart while mud-caked soldiers watch the driver struggle to free tangled wooden shafts."
+        },
+        {
+          "id": "b3",
+          "label": "3. An Environment That Sickened Armies",
+          "startSec": 24.8,
+          "scale": 1.95,
+          "originX": 73,
+          "originY": 32,
+          "subtitle": "Manured farmland churned with stagnant water bred crippling trench foot, lice-borne trench fever, and deadly wound infections before a soldier even reached safety."
+        }
+      ]
+    },
+    "med_l5_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Chavasse’s Clue (0:37)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_2_cameo"
+      ],
+      "title": "Captain Noel Chavasse VC and Bar, MC — Regimental Medical Officer",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • RAMC, 1914–1917",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l52_cameo_noel_chavasse_q67309.jpg",
+      "audio": "/audio/source_tours/med_l5_2_cameo.mp3",
+      "credit": "Portrait photograph of Captain Noel Godfrey Chavasse VC and Bar, MC, RAMC • Imperial War Museums, Q 67309 (Public Domain)",
+      "durationSec": 37,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glengarry Cap and Serpent Badge",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 24,
+          "subtitle": "Spot the chequered Liverpool Scottish Glengarry cap above the medical serpent badge on his collar: Oxford doctor and Olympian Noel Chavasse served right in the front line."
+        },
+        {
+          "id": "b2",
+          "label": "2. Checking Feet and Delousing Men",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 50,
+          "subtitle": "Between battles, battalion Medical Officers like Chavasse enforced daily whale-oil foot rubbings, dry sock changes, and hot-iron delousing to keep riflemen fit."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twice Awarded the Victoria Cross",
+          "startSec": 24.4,
+          "scale": 2,
+          "originX": 38,
+          "originY": 70,
+          "subtitle": "Refusing to leave his Passchendaele Aid Post despite fatal shell wounds in August 1917, Chavasse became the war’s only man awarded two Victoria Crosses."
+        }
+      ]
+    },
+    "med_l5_2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "med_l22_source_a"
+      ],
+      "matchImageSubstrings": [
+        "med_kt5_l52_s0_trench_feet_wellcome_l0025834.jpg"
+      ],
+      "title": "RAMC Clinical Photograph of Bilateral Trench Foot (29 November 1916)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KING GEORGE V MILITARY HOSPITAL, 1916",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l52_s0_trench_feet_wellcome_l0025834.jpg",
+      "audio": "/audio/source_tours/med_l5_2_src.mp3",
+      "credit": "RAMC clinical record photograph, Case 155 (Waldron), Bilateral Trench Feet (29 November 1916) • Wellcome Collection, L0025834 (CC BY 4.0 / Public Domain)",
+      "durationSec": 41.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blackened Frost-Like Tissue",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 32,
+          "subtitle": "Examine the darkened, shrivelled toes on the left foot: standing days in near-freezing trench water restricted blood flow until deprived tissue began dying."
+        },
+        {
+          "id": "b2",
+          "label": "2. Swelling and Gangrene Risk",
+          "startSec": 13.2,
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 64,
+          "subtitle": "Across the swollen instep, dead skin has sloughed away. Painful numbness often turned to deadly gangrene before twenty thousand winter 1914–15 cases forced preventive action."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dated RAMC Case Record",
+          "startSec": 27.5,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 94,
+          "subtitle": "Read the handwritten mount dated 29 November 1916: military hospitals systematically photographed cases like Private Waldron’s to improve army prevention and surgical care."
+        }
+      ]
+    },
+    "med_l5_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_3_banner"
+      ],
+      "title": "John Singer Sargent, Gassed (August 1918–1919)",
+      "eyebrow": "LESSON SCENE SETTER • ARRAS–DOULLENS ROAD, AUGUST 1918",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l53_banner_sargent_gassed_1919.jpg",
+      "audio": "/audio/source_tours/med_l5_3_banner.mp3",
+      "credit": "John Singer Sargent, Gassed (1919) • Imperial War Museums, IWM ART 1460 (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hand Upon Comrades’ Shoulders",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 40,
+          "subtitle": "August 1918, behind the Western Front: blinded by blistering mustard gas, British soldiers shuffle single-file with each man gripping the shoulder ahead."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stepping Onto the Duckboards",
+          "startSec": 12,
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 46,
+          "subtitle": "A shirt-sleeved medical orderly guides the lead casualty onto wooden duckboards while guy-ropes mark a packed dressing station tent just off right."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hundreds Awaiting Triage",
+          "startSec": 23.9,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 82,
+          "subtitle": "Across the grass lie scores more gas-burned soldiers. Though poison gas caused fewer than five per cent of deaths, shrapnel, bullets, and gas overwhelmed forward stations."
+        }
+      ]
+    },
+    "med_l5_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Harrison’s Clue (0:39)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_3_cameo"
+      ],
+      "title": "Lieutenant-Colonel Edward Frank Harrison — Architect of the Small Box Respirator",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • RAMC ANTI-GAS SERVICE, 1916",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l53_cameo_edward_harrison_1916.jpg",
+      "audio": "/audio/source_tours/med_l5_3_cameo.mp3",
+      "credit": "Angle Studio London, Portrait photograph of Lieutenant-Colonel Edward Frank Harrison, RAMC (c.1916) • Wellcome Collection / Royal Society of Chemistry (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Enlisting At Forty-Five",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 30,
+          "subtitle": "Pharmaceutical chemist Edward Harrison understated his age to enlist as an ordinary soldier before joining the Royal Army Medical Corps after Ypres’s 1915 chlorine attack."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Small Box Respirator",
+          "startSec": 13.2,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "In 1916 Harrison perfected the Small Box Respirator, pairing a tight rubber mask and nose-clip with a charcoal-and-permanganate filter tin issued in millions."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cost of Self-Experimentation",
+          "startSec": 25.4,
+          "scale": 2,
+          "originX": 44,
+          "originY": 36,
+          "subtitle": "Repeatedly breathing experimental poison gases himself to test filters weakened his lungs, and Harrison died of influenza and pneumonia days before the 1918 Armistice."
+        }
+      ]
+    },
+    "med_l5_3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "source_e_british_ph_gas_helmet_1916"
+      ],
+      "matchImageSubstrings": [
+        "med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg"
+      ],
+      "title": "British Vickers Machine-Gun Crew in PH Anti-Gas Helmets, Somme (July 1916)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NEAR OVILLERS, SOMME, JULY 1916",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg",
+      "audio": "/audio/source_tours/med_l5_3_src.mp3",
+      "credit": "Lieutenant John Warwick Brooke, British Vickers Machine-Gunners Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916) • Imperial War Museums, Q 3995 (Public Domain)",
+      "durationSec": 35.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Chemical-Soaked Flannel Hoods",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "Look closely at the ghostly flannel hoods tucked inside both gunners’ collars: dipped in phenate and hexamine chemicals, PH helmets neutralised deadly phosgene gas."
+        },
+        {
+          "id": "b2",
+          "label": "2. Glass Eyepieces and Mouth Tube",
+          "startSec": 11.5,
+          "scale": 2.2,
+          "originX": 66,
+          "originY": 54,
+          "subtitle": "Spot the round glass eyepieces and the rubber exhaust tube clenched in the gunner’s teeth, letting soldiers breathe out stale air without fogging or leaking."
+        },
+        {
+          "id": "b3",
+          "label": "3. Steel Helmets and Heavy Fire",
+          "startSec": 23.4,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 62,
+          "subtitle": "Beside their water-cooled Vickers gun, while a Brodie-helmeted sentry watches top right, these rapid 1915–16 upgrades kept casualties fighting until box respirators arrived."
+        }
+      ]
+    },
+    "med_l5_4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_4_banner"
+      ],
+      "title": "Loading a Motor Ambulance at Bertrancourt Casualty Clearing Station (6 April 1918)",
+      "eyebrow": "LESSON SCENE SETTER • BERTRANCOURT, SOMME SECTOR, APRIL 1918",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l54_banner_ccs_ambulance_bertrancourt_1918.jpg",
+      "audio": "/audio/source_tours/med_l5_4_banner.mp3",
+      "credit": "Second Lieutenant Henry Armytage Sanders, Loading Wounded into a Motor Ambulance at Bertrancourt (6 April 1918) • Alexander Turnbull Library / IWM, H 479 (Public Domain)",
+      "durationSec": 36.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shoulder-High Onto Upper Racks",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 54,
+          "subtitle": "Sixth of April 1918, during Germany’s Spring Offensive: steel-helmeted orderlies hoist a blanketed stretcher patient smoothly onto the upper bunk of a motor ambulance."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Stretchers Per Lorry",
+          "startSec": 11.8,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 54,
+          "subtitle": "Inside the Red Cross-marked van sit two-tier metal racks carrying four lying casualties, replacing bone-shaking horse wagons that had overwhelmed the 1914 retreat."
+        },
+        {
+          "id": "b3",
+          "label": "3. White Triage Label on the Tunic",
+          "startSec": 23.1,
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 74,
+          "subtitle": "Spot the white medical tag tied to the wounded soldier’s jacket on the right, recording dressings and morphine from Regimental Aid Post to Base Hospital."
+        }
+      ]
+    },
+    "med_l5_4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "FANY Clue (0:38)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_4_cameo"
+      ],
+      "title": "Volunteer Women Ambulance Drivers of the First Aid Nursing Yeomanry (1917)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • NORTHERN FRANCE, JANUARY 1917",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l54_cameo_fany_drivers_1917.jpg",
+      "audio": "/audio/source_tours/med_l5_4_cameo.mp3",
+      "credit": "Official British photograph of First Aid Nursing Yeomanry (FANY) ambulance drivers in northern France (January 1917) • Imperial War Museums (Public Domain)",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fur Coats Against Freezing Mud",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Wrapped in heavy winter fur coats in January 1917, five volunteer women of the First Aid Nursing Yeomanry stand ready beside their ambulance convoy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Red Cross Badges and Mechanics",
+          "startSec": 12.1,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 22,
+          "subtitle": "Look at the circular Red Cross badges on their soft caps: initially rejected by British generals, FANY women proved indispensable drivers for Belgian, French, and British units."
+        },
+        {
+          "id": "b3",
+          "label": "3. Driving Blacked-Out Under Shellfire",
+          "startSec": 25.6,
+          "scale": 2.05,
+          "originX": 88,
+          "originY": 46,
+          "subtitle": "Behind them wait heavy open-cab motor ambulances. Women drivers cranked frozen engines, repaired tyres, and ferried wounded men from railheads to coastal hospitals."
+        }
+      ]
+    },
+    "med_l5_4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "med_l24_source_a"
+      ],
+      "matchImageSubstrings": [
+        "med_kt5_l54_s0_passchendaele_bearers_q5935.jpg"
+      ],
+      "title": "Stretcher Bearers Carrying a Wounded Man Through Passchendaele Mud (August 1917)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BOESINGHE, YPRES, AUGUST 1917",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l54_s0_passchendaele_bearers_q5935.jpg",
+      "audio": "/audio/source_tours/med_l5_4_src.mp3",
+      "credit": "Lieutenant John Warwick Brooke, Stretcher-Bearers Struggling Through Mud near Boesinghe, Third Battle of Ypres (August 1917) • Imperial War Museums, Q 5935 (Public Domain)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Six Men for One Stretcher",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Count the steel helmets around the canvas stretcher: where dry ground needed two bearers, liquid Passchendaele mud forced six exhausted men to haul one casualty."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sinking Knee-Deep Every Step",
+          "startSec": 12.3,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 74,
+          "subtitle": "Drop to their legs plunged knee-deep in sucking clay: carrying a wounded soldier just a few hundred yards to the Regimental Aid Post took hours."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gas Satchels and Golden Hours",
+          "startSec": 24.5,
+          "scale": 2.1,
+          "originX": 78,
+          "originY": 42,
+          "subtitle": "With Small Box Respirator satchels strapped across their chests, these RAMC bearers show why mud-delayed evacuation let shock, blood loss, and gas gangrene turn fatal."
+        }
+      ]
+    },
+    "med_l5_5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_5_banner"
+      ],
+      "title": "Operating Theatre Inside the 34th Casualty Clearing Station",
+      "eyebrow": "LESSON SCENE SETTER • CASUALTY CLEARING STATION, WESTERN FRONT",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l55_banner_ccs_operating_theatre_l0030464.jpg",
+      "audio": "/audio/source_tours/med_l5_5_banner.mp3",
+      "credit": "Surgical team operating inside the 34th (West Lancashire) Casualty Clearing Station • Wellcome Collection, L0030464 (CC BY 4.0 / Public Domain)",
+      "durationSec": 33.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Electric Light Near the Front",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 39,
+          "originY": 24,
+          "subtitle": "Inside a timber hut just miles behind the trenches, a wired electric lamp blazes overhead so Casualty Clearing Station surgeons can operate day and night."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cutting Away Infected Tissue",
+          "startSec": 11.1,
+          "scale": 2,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "White-gowned surgeons and a nursing sister bend over the table: because soil bacteria triggered gas gangrene within hours, teams excised damaged flesh and shrapnel promptly."
+        },
+        {
+          "id": "b3",
+          "label": "3. Antiseptics on Packing Crates",
+          "startSec": 22.3,
+          "scale": 2.05,
+          "originX": 88,
+          "originY": 62,
+          "subtitle": "Along the plank wall stand rows of Carrel-Dakin antiseptic bottles above wooden supply crates, turning forward tents and huts into life-saving surgical hubs."
+        }
+      ]
+    },
+    "med_l5_5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Thomas’s Clue (0:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_5_cameo"
+      ],
+      "title": "Hugh Owen Thomas — Inventor of the Life-Saving Traction Splint",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LIVERPOOL TO FLANDERS, 1875–1916",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l55_cameo_hugh_owen_thomas_l0018018.jpg",
+      "audio": "/audio/source_tours/med_l5_5_cameo.mp3",
+      "credit": "Studio photograph of Liverpool orthopaedic surgeon Hugh Owen Thomas • Wellcome Collection, L0018018 (CC BY 4.0 / Public Domain)",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Peaked Cap and Cigarette",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 20,
+          "subtitle": "Sporting his trademark black peaked cap pulled over one eye and an ever-present cigarette, Liverpool surgeon Hugh Owen Thomas descended from generations of Welsh bone-setters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pulling Broken Femurs Straight",
+          "startSec": 11.8,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "In the 1870s he designed a simple iron-rod traction splint that pulled shattered thigh-bones straight so jagged bone ends could not sever major arteries."
+        },
+        {
+          "id": "b3",
+          "label": "3. Eighty Per Cent Down to Twenty",
+          "startSec": 23.2,
+          "scale": 2,
+          "originX": 84,
+          "originY": 68,
+          "subtitle": "When his nephew Sir Robert Jones trained Western Front stretcher-bearers to fit the Thomas Splint from December 1915, compound femur deaths plunged below twenty per cent."
+        }
+      ]
+    },
+    "med_l5_5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "med_l25_source_c"
+      ],
+      "matchImageSubstrings": [
+        "med_kt5_l55_s3_voiture_radiologique_exterior_1914.jpg"
+      ],
+      "title": "Allied Mobile Field Radiography Van (Voiture Radiologique, 1914–1915)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MOBILE X-RAY UNIT, WESTERN FRONT",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l55_s3_voiture_radiologique_exterior_1914.jpg",
+      "audio": "/audio/source_tours/med_l5_5_src.mp3",
+      "credit": "Agence Rol, Voiture Radiologique (Mobile Field X-Ray Van, 43169 / 1914–1915) • Bibliothèque nationale de France (Public Domain)",
+      "durationSec": 33.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rolling Darkroom Marked Radiologie",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 34,
+          "subtitle": "Read the white lettering curved beneath the Red Cross: organised on the Western Front from 1914, light-tight vans carried X-ray machines and darkrooms to forward hospitals."
+        },
+        {
+          "id": "b2",
+          "label": "2. Car Engine Powers the X-Rays",
+          "startSec": 11.3,
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 62,
+          "subtitle": "Look at the open front cab and bolted tool-chest: where field hospitals lacked mains electricity, the motor car’s own petrol engine drove an electric dynamo."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pinpointing Hidden Shrapnel",
+          "startSec": 22.2,
+          "scale": 2,
+          "originX": 56,
+          "originY": 16,
+          "subtitle": "With folding tent poles strapped to the roof rack, mobile X-ray units located buried bullets and cloth-wrapped shrapnel before surgeons made a single cut."
+        }
+      ]
+    },
+    "med_l5_6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:41)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_6_banner"
+      ],
+      "title": "John Hodgson Lobley, The Commercial Class at Queen’s Hospital, Sidcup (1918)",
+      "eyebrow": "LESSON SCENE SETTER • QUEEN’S HOSPITAL, SIDCUP, KENT, 1918",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l56_banner_queens_hospital_sidcup_iwm3767.jpg",
+      "audio": "/audio/source_tours/med_l5_6_banner.mp3",
+      "credit": "John Hodgson Lobley, The Commercial Class, Queen’s Hospital, Sidcup (1918) • Imperial War Museums, IWM ART 3767 (Public Domain)",
+      "durationSec": 41.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hospital-Blue Suits and Jaw Slings",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 70,
+          "originY": 50,
+          "subtitle": "Inside a sunlit hut at Sidcup in Kent, soldiers in blue convalescent suits wear white jaw bandages between staged operations to rebuild shattered faces."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bookkeeping Inkwells and Rulers",
+          "startSec": 13.5,
+          "scale": 2,
+          "originX": 52,
+          "originY": 64,
+          "subtitle": "Along the green baize table lie accounting sheets, rulers, and inkpots. While skin grafts healed over months, patients retrained in commercial skills for civilian life."
+        },
+        {
+          "id": "b3",
+          "label": "3. Restoring Dignity After Trench Trauma",
+          "startSec": 27.5,
+          "scale": 1.9,
+          "originX": 20,
+          "originY": 52,
+          "subtitle": "Opened in 1917 after sniper and shrapnel head wounds multiplied, Sidcup combined pioneering blood-era surgery with psychological care, even banning mirrors from wards."
+        }
+      ]
+    },
+    "med_l5_6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Gillies’s Clue (0:39)",
+      "matchSourceIds": [
+        "edexcel_medicine_lesson_5_6_cameo"
+      ],
+      "title": "Major Harold Delf Gillies — Pioneer of Reconstructive Plastic Surgery",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • SIDCUP & LONDON, 1917–1929",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l56_cameo_harold_gillies_v0011539.jpg",
+      "audio": "/audio/source_tours/med_l5_6_cameo.mp3",
+      "credit": "George Belcher, Mr. H. D. Gillies, Punch, or The London Charivari (9 October 1929) • Wellcome Collection, V0011539 (CC BY 4.0 / Public Domain)",
+      "durationSec": 39.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Masked, Gowned, and Gloved",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 28,
+          "subtitle": "Clad in sterile cap, high-necked surgical gown, and rubber gloves, New Zealand-born ear, nose, and throat surgeon Harold Gillies founded Sidcup’s facial unit in 1917."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Tubed Pedicle Skin Graft",
+          "startSec": 13.2,
+          "scale": 2.1,
+          "originX": 42,
+          "originY": 40,
+          "subtitle": "With those gloved hands, Gillies stitched living tubes of chest or forehead skin that kept their own blood supply alive while reconstructing noses and cheeks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Five Thousand Rebuilt Faces",
+          "startSec": 26.5,
+          "scale": 2,
+          "originX": 48,
+          "originY": 84,
+          "subtitle": "Below George Belcher’s sketch, Punch praised his plastic art: at Sidcup, Gillies’s teams performed over eleven thousand operations on five thousand wounded servicemen."
+        }
+      ]
+    },
+    "med_l5_6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "med_l26_source_e"
+      ],
+      "matchImageSubstrings": [
+        "gillies_plastic_surgery_titlepage.jpg"
+      ],
+      "title": "Title Page of Harold Gillies’s Plastic Surgery of the Face (1920)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • OXFORD UNIVERSITY PRESS, 1920",
+      "image": "/images/gillies_plastic_surgery_titlepage.jpg",
+      "audio": "/audio/source_tours/med_l5_6_src.mp3",
+      "credit": "H. D. Gillies, Title Page of Plastic Surgery of the Face: Based on Selected Cases of War Injuries of the Face Including Burns (1920) • Wellcome Collection (Public Domain)",
+      "durationSec": 38.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Born Directly From War Wounds",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 46,
+          "originY": 18,
+          "subtitle": "Read the bold subtitle beneath Plastic Surgery of the Face: Western Front shellfire, cordite burns, and sniper bullets created an entirely new surgical discipline."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dental Surgeons Beside Surgeons",
+          "startSec": 12.5,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Drop to the middle credit for Captain Kelsey Fry: Sidcup paired surgeons with dental specialists, artists, and photographers to rebuild jaws before grafting skin."
+        },
+        {
+          "id": "b3",
+          "label": "3. Breathing Tubes for Facial Surgery",
+          "startSec": 24.9,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 62,
+          "subtitle": "Below that, Captain Wade’s anaesthesia chapter records another breakthrough: passing breathing tubes safely into the windpipe so surgeons could operate freely across the face."
+        }
+      ]
+    }
+  }
+}

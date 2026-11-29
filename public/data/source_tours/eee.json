@@ -1,0 +1,1578 @@
+{
+  "unitId": "eee",
+  "version": 1,
+  "tours": {
+    "eee_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "eee_lesson_1_1_banner"
+      ],
+      "title": "Hampton Court Palace — The Throne Nobody Expected Her to Keep",
+      "eyebrow": "LESSON SCENE SETTER • NOVEMBER 1558",
+      "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
+      "audio": "/audio/source_tours/eee_l1_banner.mp3",
+      "credit": "Tudor West Front and Great Gatehouse of Hampton Court Palace, Richmond upon Thames (Wikimedia Commons, CC BY-SA)",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twisted Tudor Chimneys",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 32,
+          "subtitle": "Look up at the spiralling red-brick chimneys rising above Hampton Court’s Tudor west front, built to warm royal apartments along the Thames."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Great Gatehouse",
+          "startSec": 11.8,
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 48,
+          "subtitle": "Now pan right to the stone oriel window above the Great Gatehouse arch, where couriers rode in bearing urgent dispatches from Europe."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Precarious Crown",
+          "startSec": 23.7,
+          "scale": 1.35,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "Inside palaces like this in November 1558, twenty-five-year-old Elizabeth inherited a bankrupt crown, religious division, and powerful Catholic neighbours doubting a female ruler."
+        }
+      ]
+    },
+    "eee_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "The Darnley Portrait (0:34)",
+      "matchSourceIds": [
+        "eee_lesson_1_1_cameo"
+      ],
+      "title": "The Darnley Portrait — Painting Away Female Weakness",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • c. 1575",
+      "image": "/images/eee/kt1/cameo_l1_elizabeth_darnley_portrait_npg2082.jpg",
+      "audio": "/audio/source_tours/eee_l1_cameo.mp3",
+      "credit": "National Portrait Gallery, London (NPG 2082) • The Darnley Portrait of Queen Elizabeth I, c. 1575 (Public Domain)",
+      "durationSec": 34.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Unflinching Royal Gaze",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 45,
+          "originY": 18,
+          "subtitle": "Study Elizabeth’s pale, composed face above her crisp lace ruff: the artist painted an unmarried queen with cool, commanding royal authority."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crown in the Shadows",
+          "startSec": 11.1,
+          "scale": 2.15,
+          "originX": 90,
+          "originY": 53,
+          "subtitle": "Peer into the dark right edge behind her sleeve, where an imperial crown and golden sceptre rest solely under her command."
+        },
+        {
+          "id": "b3",
+          "label": "3. Masking Early Fragility",
+          "startSec": 22.3,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Gold braid and looped pearls project unshakeable majesty, deliberately hiding how fragile her legitimacy and finances really were at her accession."
+        }
+      ]
+    },
+    "eee_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "eee_l1_source_e"
+      ],
+      "matchImageSubstrings": [
+        "queen_mary_i_mary_tudor.jpg"
+      ],
+      "title": "Queen Mary I (1554) — The Inheritance of War and Debt",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1554",
+      "image": "/images/queen_mary_i_mary_tudor.jpg",
+      "audio": "/audio/source_tours/eee_l1_src.mp3",
+      "credit": "Museo Nacional del Prado, Madrid • Antonis Mor, Portrait of Queen Mary I of England, 1554 (Public Domain)",
+      "durationSec": 34.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Habsburg Court Portrait",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 20,
+          "subtitle": "Painted in 1554 by Habsburg court artist Antonis Mor, Elizabeth’s half-sister Mary I stares out beneath a jewelled French hood."
+        },
+        {
+          "id": "b2",
+          "label": "2. Philip’s Betrothal Jewel",
+          "startSec": 9.9,
+          "scale": 2.2,
+          "originX": 44,
+          "originY": 39,
+          "subtitle": "Zoom onto the huge black diamond and hanging pearl on her chest: a marriage gift from Philip of Spain that pulled England into war against France."
+        },
+        {
+          "id": "b3",
+          "label": "3. Calais Lost, Treasury Empty",
+          "startSec": 22.8,
+          "scale": 2.1,
+          "originX": 20,
+          "originY": 62,
+          "subtitle": "Clutching a red Tudor rose, Mary died four years later leaving Elizabeth humbling defeat at Calais and three hundred thousand pounds of debt."
+        }
+      ]
+    },
+    "eee_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "eee_lesson_1_2_banner"
+      ],
+      "title": "King’s College Chapel — Caught Between Two Faiths",
+      "eyebrow": "LESSON SCENE SETTER • SPRING 1559",
+      "image": "/images/eee/kt1/banner_l2_kings_college_chapel_tudor.jpg",
+      "audio": "/audio/source_tours/eee_l2_banner.mp3",
+      "credit": "Tudor Fan-Vaulted Interior of King’s College Chapel, Cambridge (Wikimedia Commons, CC BY-SA)",
+      "durationSec": 36.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tudor Stone Lacework",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Tilt your eyes up into the webbed stone fan vaulting of King’s College Chapel, completed by Elizabeth’s own Tudor family."
+        },
+        {
+          "id": "b2",
+          "label": "2. Contested Stained Glass",
+          "startSec": 11.1,
+          "scale": 1.95,
+          "originX": 16,
+          "originY": 32,
+          "subtitle": "Glowing stained-glass windows line both walls: traditional Catholics cherished this sacred colour, whereas returning Protestant exiles condemned religious images as superstition."
+        },
+        {
+          "id": "b3",
+          "label": "3. Walking the Middle Way",
+          "startSec": 22.8,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 76,
+          "subtitle": "Down at the carved oak screen dividing the chapel, how could Elizabeth craft one national church settlement without tearing England into religious war?"
+        }
+      ]
+    },
+    "eee_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "The Pelican Jewel (0:33)",
+      "matchSourceIds": [
+        "eee_lesson_1_2_cameo"
+      ],
+      "title": "The Pelican Portrait — Mother of the English Church",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • c. 1575",
+      "image": "/images/eee/kt1/cameo_l2_elizabeth_pelican_portrait_1575.jpg",
+      "audio": "/audio/source_tours/eee_l2_cameo.mp3",
+      "credit": "Walker Art Gallery, National Museums Liverpool • Attributed to Nicholas Hilliard, The Pelican Portrait of Elizabeth I, c. 1575 (Public Domain)",
+      "durationSec": 32.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Bleeding Pelican",
+          "startSec": 0,
+          "scale": 2.3,
+          "originX": 57,
+          "originY": 65,
+          "subtitle": "Zoom straight to the jewelled bird pinned at Elizabeth’s chest: in Tudor belief, a mother pelican pierced her own breast to feed her young."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowned Tudor Rose",
+          "startSec": 11.4,
+          "scale": 2.15,
+          "originX": 10,
+          "originY": 15,
+          "subtitle": "Up in the top-left corner floats a crowned Tudor rose, pairing dynastic union with her royal duty to protect English Protestantism."
+        },
+        {
+          "id": "b3",
+          "label": "3. Supreme Governor",
+          "startSec": 21.4,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 24,
+          "subtitle": "Under her 1559 Act of Supremacy, Elizabeth chose the title Supreme Governor rather than Supreme Head, calming moderates while ending papal authority."
+        }
+      ]
+    },
+    "eee_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "eee_l2_source_d"
+      ],
+      "matchImageSubstrings": [
+        "elizabeth_i_in_parliament_engraving.jpg"
+      ],
+      "title": "Elizabeth I in Parliament — Winning the 1559 Settlement by Three Votes",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1559",
+      "image": "/images/elizabeth_i_in_parliament_engraving.jpg",
+      "audio": "/audio/source_tours/eee_l2_src.mp3",
+      "credit": "Folger Shakespeare Library / British Museum • Robert Glover, Engraving of Queen Elizabeth I in the House of Lords, c. 1608 (Public Domain)",
+      "durationSec": 33.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Enthroned Beneath the Arms",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 23,
+          "subtitle": "High beneath the royal canopy sits Queen Elizabeth holding orb and sceptre, flanked by her Lord Chancellor and Lord Treasurer."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Bishops’ Bench",
+          "startSec": 9.5,
+          "scale": 2.05,
+          "originX": 24,
+          "originY": 49,
+          "subtitle": "Look along the left-hand benches where bishops sit in white sleeves: in 1559, Mary’s Catholic bishops voted against the Uniformity Bill, losing by just three votes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Protestant Commons at the Bar",
+          "startSec": 21.8,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 84,
+          "subtitle": "Crowded behind the wooden bar at the bottom stand elected Protestant MPs, whose firm backing helped push Elizabeth’s compromise Church settlement into law."
+        }
+      ]
+    },
+    "eee_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "matchSourceIds": [
+        "eee_lesson_1_3_banner"
+      ],
+      "title": "The Iconoclastic Fury — Calvinist Riot Across the Channel (1566)",
+      "eyebrow": "LESSON SCENE SETTER • ANTWERP, AUGUST 1566",
+      "image": "/images/eee/kt1/banner_l3_hogenberg_reformation_1566.jpg",
+      "audio": "/audio/source_tours/eee_l3_banner.mp3",
+      "credit": "Rijksmuseum, Amsterdam • Frans Hogenberg, The Iconoclastic Fury in Antwerp on 20 August 1566 (Public Domain)",
+      "durationSec": 30.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hauling Down Statues",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 31,
+          "originY": 56,
+          "subtitle": "On the left of this contemporary engraving, radical Calvinists strain on ropes to wrench a carved saint’s statue crashing off its church pillar."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ladders and Hammers",
+          "startSec": 10,
+          "scale": 2.05,
+          "originX": 70,
+          "originY": 38,
+          "subtitle": "Over on the right, men scale tall wooden ladders swinging axes at stained glass while shattered stone heads litter the nave floor."
+        },
+        {
+          "id": "b3",
+          "label": "3. Alba’s Army Next Door",
+          "startSec": 19.5,
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "This August 1566 Dutch uprising provoked Philip II to march the Duke of Alba’s Catholic army to the Channel coast, alarming Elizabeth’s Privy Council."
+        }
+      ]
+    },
+    "eee_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Pope Pius IV (0:36)",
+      "matchSourceIds": [
+        "eee_lesson_1_3_cameo"
+      ],
+      "title": "Pope Pius IV — Why Rome Held Back in the 1560s",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • REIGNED 1559–1565",
+      "image": "/images/eee/kt1/cameo_l3_pope_pius_iv_pulzone.jpg",
+      "audio": "/audio/source_tours/eee_l3_cameo.mp3",
+      "credit": "Circle of Scipione Pulzone • Portrait of Pope Pius IV (Giovanni Angelo Medici), c. 1560s (Public Domain)",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Watchful Diplomat",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 46,
+          "originY": 33,
+          "subtitle": "Beneath his crimson velvet cap, Pope Pius IV gazes out with the calculating patience of a Renaissance diplomat rather than a crusader."
+        },
+        {
+          "id": "b2",
+          "label": "2. Restraining Excommunication",
+          "startSec": 11.4,
+          "scale": 2.1,
+          "originX": 90,
+          "originY": 80,
+          "subtitle": "Follow his ringed left hand resting calmly on a prayer book: throughout the early 1560s, Rome hoped Elizabeth might still return to Catholicism."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Quiet Catholic Survival",
+          "startSec": 23.3,
+          "scale": 2,
+          "originX": 58,
+          "originY": 78,
+          "subtitle": "Although the papacy forbade attending Protestant services in 1566, lack of firm papal action kept English Catholic resistance largely passive during Elizabeth’s first decade."
+        }
+      ]
+    },
+    "eee_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "eee_l3_source_c"
+      ],
+      "matchImageSubstrings": [
+        "elizabethan_england_catholic_revolt_mary_scots_map.jpg"
+      ],
+      "title": "Geography of Religious Loyalty — North, South-East, and Channel Ports",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1558–1588",
+      "image": "/images/elizabethan_england_catholic_revolt_mary_scots_map.jpg",
+      "audio": "/audio/source_tours/eee_l3_src.mp3",
+      "credit": "The History Revision Hub Cartographic Archive • Reference Map of Elizabethan Religious Strongholds and Castle Custodies (Hub IP)",
+      "durationSec": 34.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Northern Catholic Strongholds",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 51,
+          "originY": 22,
+          "subtitle": "Focus first on the northern uplands around Carlisle, Durham, and Topcliffe, where powerful earls and rural gentry remained deeply loyal to traditional Catholicism."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Protestant South-East",
+          "startSec": 11.2,
+          "scale": 2,
+          "originX": 66,
+          "originY": 72,
+          "subtitle": "Now drop to the shaded counties around London: thriving trade links with Antwerp and close royal oversight made the South-East England’s Protestant heartland."
+        },
+        {
+          "id": "b3",
+          "label": "3. Watched Channel Harbours",
+          "startSec": 22.5,
+          "scale": 2,
+          "originX": 60,
+          "originY": 82,
+          "subtitle": "Along the southern coast at Dover, Portsmouth, and Plymouth, sea lanes connected England to Catholic France and Spanish-ruled Flanders, keeping royal officials vigilant."
+        }
+      ]
+    },
+    "eee_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "eee_lesson_1_4_banner"
+      ],
+      "title": "Lochleven Castle — The Midnight Escape That Shook England",
+      "eyebrow": "LESSON SCENE SETTER • MAY 1568",
+      "image": "/images/eee/kt1/banner_l4_lochleven_castle_panorama.jpg",
+      "audio": "/audio/source_tours/eee_l4_banner.mp3",
+      "credit": "Lochleven Castle on Castle Island, Kinross-shire, Scotland (Historic Environment Scotland / Wikimedia Commons, CC BY-SA)",
+      "durationSec": 39.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Island Stone Prison",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 42,
+          "subtitle": "Half-hidden among island trees rises the square stone tower of Lochleven Castle, where Protestant Scottish lords imprisoned Mary, Queen of Scots, and forced her abdication."
+        },
+        {
+          "id": "b2",
+          "label": "2. Escape Across the Loch",
+          "startSec": 13.8,
+          "scale": 2.15,
+          "originX": 7,
+          "originY": 52,
+          "subtitle": "Down at the water’s edge on the far left, disguised Mary slipped into a small boat in May 1568 and escaped captivity."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fleeing South to Elizabeth",
+          "startSec": 25.8,
+          "scale": 1.3,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Defeated days later in battle, Mary crossed into northern England expecting military help from her cousin Elizabeth, sparking nineteen years of political crisis."
+        }
+      ]
+    },
+    "eee_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Mary Stuart’s Claim (0:32)",
+      "matchSourceIds": [
+        "eee_lesson_1_4_cameo"
+      ],
+      "title": "Mary, Queen of Scots — The Rival Tudor Bloodline",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • c. 1558–1560",
+      "image": "/images/eee/kt1/cameo_l4_mary_stuart_clouet_miniature.jpg",
+      "audio": "/audio/source_tours/eee_l4_cameo.mp3",
+      "credit": "Royal Collection Trust (RCIN 403429) • François Clouet, Portrait Miniature of Mary, Queen of Scots, c. 1558–1560 (Public Domain)",
+      "durationSec": 32.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ultramarine Royal Miniature",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 53,
+          "originY": 22,
+          "subtitle": "Painted against rare lapis-lazuli blue at the French royal court, young Mary Stuart wears pearls braided through auburn hair."
+        },
+        {
+          "id": "b2",
+          "label": "2. Legitimate Catholic Heiress",
+          "startSec": 8.9,
+          "scale": 2,
+          "originX": 56,
+          "originY": 55,
+          "subtitle": "Gold braid and pearls cross her crimson bodice: as Henry VII’s legitimate Catholic great-granddaughter, she had already claimed England’s royal coat of arms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Elizabeth’s Impossible Dilemma",
+          "startSec": 19.7,
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 91,
+          "subtitle": "Look at her ringed hand below: freeing Mary risked a French or Spanish alliance, yet keeping her captive made her the magnet for Catholic plots."
+        }
+      ]
+    },
+    "eee_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "eee_l4_source_b"
+      ],
+      "matchImageSubstrings": [
+        "sir_francis_walsingham_npg.jpg"
+      ],
+      "title": "Sir Francis Walsingham — Watching the Queen in Custody",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1585",
+      "image": "/images/eee/kt2/sir_francis_walsingham_npg.jpg",
+      "audio": "/audio/source_tours/eee_l4_src.mp3",
+      "credit": "National Portrait Gallery, London (NPG 1807) • Attributed to John de Critz the Elder, Portrait of Sir Francis Walsingham, c. 1585 (Public Domain)",
+      "durationSec": 34,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dressed in Puritan Black",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 27,
+          "subtitle": "Clad in plain Puritan black beneath a tight skullcap, Principal Secretary Sir Francis Walsingham watches with the sleepless focus of Elizabeth’s spymaster."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Folded Intelligence Dispatch",
+          "startSec": 11.6,
+          "scale": 2.2,
+          "originX": 25,
+          "originY": 84,
+          "subtitle": "Drop to the bottom-left corner, where his right hand clasps a folded state paper representing dispatches gathered from agents across Europe."
+        },
+        {
+          "id": "b3",
+          "label": "3. Waiting for Written Treason",
+          "startSec": 22.7,
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 78,
+          "subtitle": "Because Elizabeth refused to execute an anointed monarch without undeniable proof, men like Walsingham kept Mary under strict manor-house surveillance."
+        }
+      ]
+    },
+    "eee_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "eee_lesson_2_1_banner"
+      ],
+      "title": "Durham Cathedral — Defiant Mass of the Northern Earls (1569)",
+      "eyebrow": "LESSON SCENE SETTER • NOVEMBER 1569",
+      "image": "/images/eee/kt2/durham_cathedral_exterior_banner.jpg",
+      "audio": "/audio/source_tours/eee_l5_banner.mp3",
+      "credit": "Durham Cathedral Western and Central Towers, County Durham (Wikimedia Commons, CC BY-SA)",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fortress of the Old Faith",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 34,
+          "subtitle": "Rising like a sandstone fortress, Durham Cathedral’s Norman towers stood at the heart of northern England’s proud Catholic nobility."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tearing Up the English Bible",
+          "startSec": 10.4,
+          "scale": 2.1,
+          "originX": 32,
+          "originY": 68,
+          "subtitle": "Beneath that pointed west window in November 1569, the Earls of Northumberland and Westmorland stormed inside and tore up the Protestant English Bible."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rebellion Without Foreign Aid",
+          "startSec": 23.1,
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 48,
+          "subtitle": "Celebrating an illegal Latin Mass, four thousand six hundred rebels hoped to free Mary Stuart, before royal armies crushed the revolt and executed hundreds."
+        }
+      ]
+    },
+    "eee_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Regnans in Excelsis (0:38)",
+      "matchSourceIds": [
+        "eee_lesson_2_1_cameo"
+      ],
+      "title": "Pope Pius V — The 1570 Bull That Changed Everything",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PAPAL BULL, 1570",
+      "image": "/images/eee/kt2/pope_pius_v_passarotti_walters.jpg",
+      "audio": "/audio/source_tours/eee_l5_cameo.mp3",
+      "credit": "Walters Art Museum, Baltimore (37.453) • Bartolomeo Passarotti, Portrait of Pope Pius V, c. 1566 (Public Domain)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Former Grand Inquisitor",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 52,
+          "originY": 24,
+          "subtitle": "Gaunt and unyielding in crimson velvet, former Dominican inquisitor Pope Pius V swept aside Rome’s earlier diplomatic caution."
+        },
+        {
+          "id": "b2",
+          "label": "2. Excommunicating the Queen",
+          "startSec": 9.7,
+          "scale": 2.1,
+          "originX": 26,
+          "originY": 33,
+          "subtitle": "With his right hand raised in judgement, in February 1570 Pius V issued Regnans in Excelsis, excommunicating Elizabeth and calling on Catholics to depose her."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fuel for Secret Plots",
+          "startSec": 23.3,
+          "scale": 2.15,
+          "originX": 88,
+          "originY": 19,
+          "subtitle": "Beside the crossed papal keys on his throne, that decree arrived too late for the Northern Earls, yet inspired the Ridolfi, Throckmorton, and Babington plots."
+        }
+      ]
+    },
+    "eee_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "eee_l5_source_e"
+      ],
+      "matchImageSubstrings": [
+        "babington_cipher_postscript.jpg"
+      ],
+      "title": "The Cracked Babington Cipher — Sealing Mary Stuart’s Fate (1586)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SEPTEMBER 1586",
+      "image": "/images/babington_cipher_postscript.jpg",
+      "audio": "/audio/source_tours/eee_l5_src.mp3",
+      "credit": "The National Archives, Kew (SP 12/193) • Deciphered Babington Plot Key and Forged Postscript Signed by Anthony Babington, 1586 (Public Domain)",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Phelippes’s Forged Postscript",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 14,
+          "subtitle": "Across the top runs codebreaker Thomas Phelippes’s forged cipher postscript, added to Mary’s smuggled beer-barrel letter to trap Babington into naming his six assassins."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Cracked Alphabet Key",
+          "startSec": 12.5,
+          "scale": 2.05,
+          "originX": 45,
+          "originY": 55,
+          "subtitle": "Drop to the middle sheet: Walsingham’s team mapped every secret symbol against English letters, decoy nulls, and whole words like beware and send."
+        },
+        {
+          "id": "b3",
+          "label": "3. Babington’s Signed Confession",
+          "startSec": 24.5,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 90,
+          "subtitle": "At the very bottom stands Anthony Babington’s own signature, acknowledging the cipher under interrogation on 1 September 1586 and sealing Mary Stuart’s execution."
+        }
+      ]
+    },
+    "eee_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:41)",
+      "matchSourceIds": [
+        "eee_lesson_2_2_banner"
+      ],
+      "title": "El Escorial — Nerve Centre of Philip II’s Global Empire",
+      "eyebrow": "LESSON SCENE SETTER • MADRID FOOTHILLS, 1570s",
+      "image": "/images/eee/kt2/el_escorial_monastery_spain_banner.jpg",
+      "audio": "/audio/source_tours/eee_l6_banner.mp3",
+      "credit": "Royal Site of San Lorenzo de El Escorial, Community of Madrid, Spain (Wikimedia Commons, CC BY-SA)",
+      "durationSec": 40.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Counter-Reformation Basilica",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 45,
+          "originY": 38,
+          "subtitle": "Crowning this vast granite complex outside Madrid rises the domed basilica of El Escorial, built by King Philip II to champion Catholic Europe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Empire Ruled by Pen",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 56,
+          "subtitle": "Behind those austere grey stone wings, Philip read dispatches late into the night governing Spain, the Netherlands, and silver-rich colonies across the Americas."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provoked Across Two Seas",
+          "startSec": 26.8,
+          "scale": 1.3,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Between 1569 and 1585, English privateering raids on Spanish silver fleets and covert aid to Dutch rebels pushed this superpower steadily toward war."
+        }
+      ]
+    },
+    "eee_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "The Sieve Portrait (0:31)",
+      "matchSourceIds": [
+        "eee_lesson_2_2_cameo"
+      ],
+      "title": "The Sieve Portrait (1583) — Virgin Queen With Global Eyes",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • 1583",
+      "image": "/images/eee/kt2/elizabeth_i_sieve_portrait_1583.jpg",
+      "audio": "/audio/source_tours/eee_l6_cameo.mp3",
+      "credit": "Pinacoteca Nazionale di Siena • Quentin Metsys the Younger, The Sieve Portrait of Queen Elizabeth I, 1583 (Public Domain)",
+      "durationSec": 31.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Vestal Virgin’s Sieve",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 88,
+          "subtitle": "Look down at the golden sieve in Elizabeth’s left hand: a Roman symbol of pure chastity declaring she would rule unmarried."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dido and Aeneas Pillar",
+          "startSec": 9.8,
+          "scale": 2.05,
+          "originX": 15,
+          "originY": 25,
+          "subtitle": "Along the dark pillar behind her right shoulder, oval gold medallions show Aeneas leaving Queen Dido to fulfil his imperial destiny."
+        },
+        {
+          "id": "b3",
+          "label": "3. Challenging Spain’s Monopoly",
+          "startSec": 19.7,
+          "scale": 2.15,
+          "originX": 90,
+          "originY": 42,
+          "subtitle": "Behind her left shoulder glows a globe crowded with ships and an Italian motto meaning I see everything, signalling bold English commercial ambition."
+        }
+      ]
+    },
+    "eee_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "eee_l6_source_d"
+      ],
+      "matchImageSubstrings": [
+        "hondius_drake_circumnavigation_map_1595.jpg"
+      ],
+      "title": "Hondius’s World Map — Drake’s Raid Around the Globe (1577–1580)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PRINTED 1595",
+      "image": "/images/hondius_drake_circumnavigation_map_1595.jpg",
+      "audio": "/audio/source_tours/eee_l6_src.mp3",
+      "credit": "British Library / Library of Congress • Jodocus Hondius, Vera Totius Expeditionis Nauticae, 1595 (Public Domain)",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Royal Arms Over Two Hemispheres",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 14,
+          "subtitle": "Right between the two hemispheres sits Elizabeth’s royal coat of arms, celebrating Francis Drake’s three-year voyage straight across Spain’s Pacific trade routes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Claiming Nova Albion",
+          "startSec": 12.2,
+          "scale": 2.3,
+          "originX": 8,
+          "originY": 9,
+          "subtitle": "Check the top-left corner inset of Portus Novae Albionis in California, where Drake repaired his hull in 1579 and challenged Iberian claims."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Golden Hind’s Silver",
+          "startSec": 24.3,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 84,
+          "subtitle": "Down at bottom centre sails the Golden Hind: when Elizabeth knighted Drake aboard her deck in 1581, Philip II saw an open royal insult."
+        }
+      ]
+    },
+    "eee_l7_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "eee_lesson_2_3_banner"
+      ],
+      "title": "War Off the Flemish Coast — Why the Dutch Revolt Drew England In",
+      "eyebrow": "LESSON SCENE SETTER • TREATY OF NONSUCH, 1585",
+      "image": "/images/eee/kt2/vroom_dutch_revolt_spanish_galleys_banner.jpg",
+      "audio": "/audio/source_tours/eee_l7_banner.mp3",
+      "credit": "Rijksmuseum, Amsterdam (SK-A-460) • Hendrick Cornelisz Vroom, Dutch Ships Ramming Spanish Galleys off the Flemish Coast, 1617 (Public Domain)",
+      "durationSec": 32.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ramming Spanish Galleys",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 46,
+          "subtitle": "Flying orange-white-blue rebel flags, a towering northern warship crashes straight across low oar-driven Spanish galleys off the coast of Flanders."
+        },
+        {
+          "id": "b2",
+          "label": "2. Splintered Oars and Cannon Fire",
+          "startSec": 9.7,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 76,
+          "subtitle": "Down on the left, wooden oars snap as bow cannon flash point-blank above crews struggling in the cold North Sea surf."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crossing the Line in 1585",
+          "startSec": 19.9,
+          "scale": 2,
+          "originX": 94,
+          "originY": 56,
+          "subtitle": "After Antwerp fell and William the Silent was assassinated, Elizabeth signed the 1585 Treaty of Nonsuch, sending Robert Dudley’s army into open war with Spain."
+        }
+      ]
+    },
+    "eee_l7_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Lord High Admiral (0:32)",
+      "matchSourceIds": [
+        "eee_lesson_2_3_cameo"
+      ],
+      "title": "Lord Howard of Effingham — Commanding Rival Sea Dogs",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LORD HIGH ADMIRAL, 1588",
+      "image": "/images/eee/kt2/charles_howard_nottingham_admiral.jpg",
+      "audio": "/audio/source_tours/eee_l7_cameo.mp3",
+      "credit": "National Portrait Gallery / British Museum • Engraved Portrait of Charles Howard, 1st Earl of Nottingham, with Reigate Coffin Inscription (Public Domain)",
+      "durationSec": 32.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Aristocratic Authority",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 36,
+          "subtitle": "Wearing an embroidered skullcap and starched ruff, Charles Howard possessed the noble rank needed to command fiery privateers like Francis Drake."
+        },
+        {
+          "id": "b2",
+          "label": "2. Collar of the Garter",
+          "startSec": 9.7,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 63,
+          "subtitle": "Across his shoulders rests the jewelled collar of the Order of the Garter, marking Elizabeth’s deep trust in her cousin as Lord High Admiral."
+        },
+        {
+          "id": "b3",
+          "label": "3. Engraved Coffin Testimony",
+          "startSec": 20.8,
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 87,
+          "subtitle": "Read the coffin inscription copied at the foot: it honours him as General of Queen Elizabeth’s Navy Royal against Spain’s self-styled Invincible Navy."
+        }
+      ]
+    },
+    "eee_l7_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "eee_l7_source_a"
+      ],
+      "matchImageSubstrings": [
+        "sir_francis_drake_hondius_1583.jpg"
+      ],
+      "title": "Sir Francis Drake — Singeing the King of Spain’s Beard at Cadiz (1587)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1583",
+      "image": "/images/eee/kt2/sir_francis_drake_hondius_1583.jpg",
+      "audio": "/audio/source_tours/eee_l7_src.mp3",
+      "credit": "National Portrait Gallery / Metropolitan Museum of Art • Jodocus Hondius, Copperplate Portrait of Sir Francis Drake Aged 43, c. 1583 (Public Domain)",
+      "durationSec": 30,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Globe and Harbour Window",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 20,
+          "subtitle": "In the arched window beside Drake hangs a globe marked America and Asia above a fortified port like Spanish Cadiz."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Dragon’s Crest",
+          "startSec": 8.6,
+          "scale": 2.15,
+          "originX": 82,
+          "originY": 22,
+          "subtitle": "On the right hangs his knight’s coat of arms topped by a ship upon the globe, feared across Spain as El Draque."
+        },
+        {
+          "id": "b3",
+          "label": "3. Burning the Barrel Staves",
+          "startSec": 18.1,
+          "scale": 2,
+          "originX": 18,
+          "originY": 76,
+          "subtitle": "Hand resting on his plumed steel helmet, in April 1587 Drake raided Cadiz, burning warships and seasoned barrel staves and delaying the Armada for a year."
+        }
+      ]
+    },
+    "eee_l8_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "eee_lesson_2_4_banner"
+      ],
+      "title": "The Spanish Armada in the Channel — Broadsides and Overboard Horses",
+      "eyebrow": "LESSON SCENE SETTER • JULY–AUGUST 1588",
+      "image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
+      "audio": "/audio/source_tours/eee_l8_banner.mp3",
+      "credit": "Rijksmuseum, Amsterdam (SK-A-1629) • Cornelis Claesz van Wieringen, The Spanish Armada off the English Coast, c. 1620–1625 (Public Domain)",
+      "durationSec": 32.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. High Boarding Castles",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 56,
+          "subtitle": "At the centre rolls a towering Spanish flagship packed with soldiers on high wooden castles designed to grapple and board enemy decks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Long-Range Broadsides",
+          "startSec": 10.6,
+          "scale": 2.05,
+          "originX": 10,
+          "originY": 56,
+          "subtitle": "Over on the far left, orange gunsmoke erupts from lower decks as faster English galleons fire long-range culverins without letting Spain close."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cavalry Cast Into the Sea",
+          "startSec": 21.1,
+          "scale": 2.2,
+          "originX": 56,
+          "originY": 92,
+          "subtitle": "Look into the dark foreground waves: white warhorses swim desperately after broken Spanish transports jettisoned mounts to save water during their flight north."
+        }
+      ]
+    },
+    "eee_l8_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Frobisher’s Pistol (0:32)",
+      "matchSourceIds": [
+        "eee_lesson_2_4_cameo"
+      ],
+      "title": "Sir Martin Frobisher — Sea Dog Squadron Commander",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PAINTED 1577",
+      "image": "/images/eee/kt2/sir_martin_frobisher_ketel_1577.jpg",
+      "audio": "/audio/source_tours/eee_l8_cameo.mp3",
+      "credit": "Bodleian Libraries, University of Oxford (LP 50) • Cornelis Ketel, Portrait of Sir Martin Frobisher, 1577 (Public Domain)",
+      "durationSec": 32.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cocked Wheel-Lock Pistol",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 45,
+          "originY": 79,
+          "subtitle": "Forget courtly silk: Yorkshire sea captain Martin Frobisher grips a heavy steel wheel-lock pistol straight across his buff leather jerkin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Arctic Navigator’s Globe",
+          "startSec": 9.7,
+          "scale": 2.15,
+          "originX": 9,
+          "originY": 55,
+          "subtitle": "Behind his right elbow stands a blue terrestrial globe from his icy Arctic voyages before commanding one of four English squadrons in 1588."
+        },
+        {
+          "id": "b3",
+          "label": "3. Knighted After Gravelines",
+          "startSec": 20.9,
+          "scale": 1.95,
+          "originX": 55,
+          "originY": 24,
+          "subtitle": "Hardened in Atlantic storms, Frobisher fought so fiercely off Portland Bill and Gravelines that Lord Howard knighted him at sea immediately afterward."
+        }
+      ]
+    },
+    "eee_l8_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "eee_l8_source_b"
+      ],
+      "matchImageSubstrings": [
+        "elizabeth_i_armada_portrait_woburn_hires.jpg"
+      ],
+      "title": "The Armada Portrait (1588) — Protestant Wind and Imperial Globe",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1588",
+      "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+      "audio": "/audio/source_tours/eee_l8_src.mp3",
+      "credit": "Woburn Abbey Collection / National Maritime Museum • English School, The Armada Portrait of Queen Elizabeth I, c. 1588 (Public Domain)",
+      "durationSec": 35.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fireships and Storm Cliffs",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 20,
+          "originY": 20,
+          "subtitle": "Compare the twin background windows: on the sunny left, English fireships scatter Spain’s fleet, while the stormy right window wrecks Spanish galleons against cliffs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hand Over the Americas",
+          "startSec": 12.2,
+          "scale": 2.15,
+          "originX": 16,
+          "originY": 84,
+          "subtitle": "Drop to the lower left beneath her imperial crown, where Elizabeth lays her hand directly across the Americas on a terrestrial globe."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mermaid and Virgin Pearls",
+          "startSec": 23.3,
+          "scale": 2.15,
+          "originX": 93,
+          "originY": 78,
+          "subtitle": "Beside a carved golden mermaid luring sailors to destruction, ropes of pearls proclaim that God’s Protestant wind defended England’s unconquered Virgin Queen."
+        }
+      ]
+    },
+    "eee_l9_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "eee_lesson_3_1_banner"
+      ],
+      "title": "Hardwick Hall — More Glass Than Wall",
+      "eyebrow": "LESSON SCENE SETTER • DERBYSHIRE PRODIGY HOUSE",
+      "image": "/images/eee/kt3/eee_l9_banner_hardwick_hall.jpg",
+      "audio": "/audio/source_tours/eee_l9_banner.mp3",
+      "credit": "Hardwick Hall, Derbyshire, Designed by Robert Smythson for Bess of Hardwick (National Trust / Wikimedia Commons, CC BY-SA)",
+      "durationSec": 32.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Soaring Grids of Glass",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 63,
+          "originY": 56,
+          "subtitle": "Notice how the leaded glass windows grow taller with every floor upward, inspiring the Elizabethan saying, Hardwick Hall, more glass than wall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Initials Against the Sky",
+          "startSec": 11.2,
+          "scale": 2.25,
+          "originX": 62,
+          "originY": 35,
+          "subtitle": "Zoom right to the stone tower parapet: giant carved letters E S for Elizabeth Shrewsbury blaze proudly beneath a countess’s coronet."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wealth and Strict Hierarchy",
+          "startSec": 21.9,
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 66,
+          "subtitle": "Unfortified and bathed in light, Renaissance prodigy houses displayed booming noble wealth, grammar-school classical taste, and strict Tudor social rank."
+        }
+      ]
+    },
+    "eee_l9_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Bess of Hardwick (0:35)",
+      "matchSourceIds": [
+        "eee_lesson_3_1_cameo"
+      ],
+      "title": "Bess of Hardwick — Dynastic Builder and Industrial Magnate",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • c. 1590",
+      "image": "/images/eee/kt3/eee_l9_cameo_bess_of_hardwick_npg203.jpg",
+      "audio": "/audio/source_tours/eee_l9_cameo.mp3",
+      "credit": "National Portrait Gallery, London (NPG 203) • Follower of Rowland Lockey, Elizabeth Talbot, Countess of Shrewsbury ('Bess of Hardwick'), c. 1590 (Public Domain)",
+      "durationSec": 35.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rise From Minor Gentry",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 24,
+          "subtitle": "Framed by a starched cartwheel ruff and black widow’s hood, Bess of Hardwick rose from modest Derbyshire roots to become England’s richest noblewoman."
+        },
+        {
+          "id": "b2",
+          "label": "2. Five Ropes of Pearls",
+          "startSec": 12.4,
+          "scale": 2,
+          "originX": 48,
+          "originY": 58,
+          "subtitle": "Five long strands of pearls gleam against black velvet, funded by shrewd marriages alongside Derbyshire coal pits, glassworks, and ironworks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Literacy Behind the Estate",
+          "startSec": 23.2,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 75,
+          "subtitle": "Her steady hands checked every household ledger personally, showing how educated noblewomen exercised immense economic power even while universities barred women."
+        }
+      ]
+    },
+    "eee_l9_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "eee_l9_source_e"
+      ],
+      "matchImageSubstrings": [
+        "swan_theatre_interior_de_witt.jpg"
+      ],
+      "title": "The Swan Theatre Sketch (1596) — All Tudor Society Under One Sky",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, c. 1596",
+      "image": "/images/swan_theatre_interior_de_witt.jpg",
+      "audio": "/audio/source_tours/eee_l9_src.mp3",
+      "credit": "Utrecht University Library (MS Var. 355) • Arend van Buchell after Johannes de Witt, Eyewitness Sketch of the Swan Theatre Interior, c. 1596 (Public Domain)",
+      "durationSec": 29.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Thrust Stage and Yard",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 49,
+          "originY": 68,
+          "subtitle": "Look at the raised wooden proscenium thrusting into the open yard, where three actors perform in daylight above standing penny groundlings."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Tiered Galleries",
+          "startSec": 9.1,
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 48,
+          "subtitle": "Up the curved left wall climb three covered wooden galleries, where merchants and gentry paid extra pennies for seats, separating classes by price."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trumpeter Under the Flag",
+          "startSec": 19.1,
+          "scale": 2.2,
+          "originX": 66,
+          "originY": 15,
+          "subtitle": "High beneath the Swan flag stands a trumpeter announcing the play in the only surviving eyewitness interior drawing of an Elizabethan London theatre."
+        }
+      ]
+    },
+    "eee_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "eee_lesson_3_2_banner"
+      ],
+      "title": "Summer Reapers — Harvest Fragility and the Enclosure Shock",
+      "eyebrow": "LESSON SCENE SETTER • RURAL LABOUR, 1565",
+      "image": "/images/eee/kt3/eee_l10_banner_bruegel_harvesters_1565.jpg",
+      "audio": "/audio/source_tours/eee_l10_banner.mp3",
+      "credit": "Metropolitan Museum of Art, New York (19.164) • Pieter Bruegel the Elder, The Harvesters, 1565 (Public Domain)",
+      "durationSec": 30.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cutting the Parish Grain",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 22,
+          "originY": 76,
+          "subtitle": "On the left, farm labourers bend low swinging blades through tall summer wheat, earning vital harvest wages to survive winter."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Bad Harvest Away",
+          "startSec": 9.1,
+          "scale": 2.05,
+          "originX": 57,
+          "originY": 86,
+          "subtitle": "Under the pear tree, an exhausted reaper sprawls beside villagers sharing bowls of bread: wet summers in the 1570s sent grain prices soaring."
+        },
+        {
+          "id": "b3",
+          "label": "3. Displaced by Sheep Enclosure",
+          "startSec": 19.7,
+          "scale": 1.85,
+          "originX": 36,
+          "originY": 48,
+          "subtitle": "When English landlords fenced open cornfields into sheep pastures needing barely a tenth of the workers, evicted families drifted onto parish roads."
+        }
+      ]
+    },
+    "eee_l10_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Silver Shilling (0:34)",
+      "matchSourceIds": [
+        "eee_lesson_3_2_cameo"
+      ],
+      "title": "Elizabeth’s Hammered Silver Shilling — Sound Coin, Rising Prices",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • TUDOR COINAGE",
+      "image": "/images/eee/kt3/eee_l10_cameo_elizabeth_i_silver_shilling.jpg",
+      "audio": "/audio/source_tours/eee_l10_cameo.mp3",
+      "credit": "Portable Antiquities Scheme / British Museum • Hammered Silver Shilling of Queen Elizabeth I, Tower Mint, 1583–1603 (CC BY-SA)",
+      "durationSec": 33.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Worn Smooth by Trade",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 50,
+          "subtitle": "On the left coin face, countless market hands have rubbed Elizabeth’s crowned bust almost flat inside her Latin royal inscription."
+        },
+        {
+          "id": "b2",
+          "label": "2. Restoring Pure Silver",
+          "startSec": 9.5,
+          "scale": 1.95,
+          "originX": 75,
+          "originY": 50,
+          "subtitle": "On the reverse sits the quartered Tudor shield: early in her reign, William Cecil withdrew debased copper-heavy coins to restore trust in English money."
+        },
+        {
+          "id": "b3",
+          "label": "3. Population Outrunning Wages",
+          "startSec": 21,
+          "scale": 2.2,
+          "originX": 80,
+          "originY": 12,
+          "subtitle": "Spot the tiny hand mintmark at top right: despite purer silver, rapid population growth from three to four million still pushed food prices past wages."
+        }
+      ]
+    },
+    "eee_l10_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "eee_l10_source_d"
+      ],
+      "matchImageSubstrings": [
+        "eee_l10_s3_tudor_sturdy_beggar_woodcut.jpg"
+      ],
+      "title": "The ‘Upright Man’ Woodcut — Gentry Fear of Vagabondage",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1570s",
+      "image": "/images/eee/kt3/eee_l10_s3_tudor_sturdy_beggar_woodcut.jpg",
+      "audio": "/audio/source_tours/eee_l10_src.mp3",
+      "credit": "Bodleian Libraries / Folger Digital Collection • Contemporary Elizabethan Woodcut of an Armed ‘Upright Man’ (Sturdy Beggar), c. 1570s (Public Domain)",
+      "durationSec": 34.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Masterless Wanderer",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 52,
+          "subtitle": "Striding forward in torn hose with a bulging hip pouch comes the able-bodied Upright Man, feared by Tudor authorities as an idle vagabond."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armed With a Heavy Staff",
+          "startSec": 11.1,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Notice the thick wooden staff taller than his hat: sensational cheap print warned that wandering gangs used threats and trickery along country highways."
+        },
+        {
+          "id": "b3",
+          "label": "3. Whipping and Poor Relief",
+          "startSec": 22.2,
+          "scale": 2,
+          "originX": 76,
+          "originY": 58,
+          "subtitle": "As two parish women recoil on the right, Parliament paired harsh 1572 punishments for vagabonds with compulsory poor rates and 1576 raw-material work schemes."
+        }
+      ]
+    },
+    "eee_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "eee_lesson_3_3_banner"
+      ],
+      "title": "Race-Built Galleons — Engineering England’s Oceanic Reach",
+      "eyebrow": "LESSON SCENE SETTER • LATE 16TH-CENTURY SHIPDESIGN",
+      "image": "/images/eee/kt3/eee_l11_banner_vroom_galleons_1600.jpg",
+      "audio": "/audio/source_tours/eee_l11_banner.mp3",
+      "credit": "Rijksmuseum, Amsterdam (SK-A-1361) • Hendrick Cornelisz Vroom, Ocean-Going Galleons Setting Sail, 1600 (Public Domain)",
+      "durationSec": 33.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lowered Sleek Hull",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 58,
+          "subtitle": "Trace the long, streamlined hull of the central galleon: John Hawkins cut down top-heavy castles so English warships sliced faster through Atlantic rollers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Square and Lateen Rigging",
+          "startSec": 11.7,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 38,
+          "subtitle": "Broad square sails forward harnessed trade winds across oceans, while the triangular lateen sail aft helped pilots tack cleanly against headwinds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Low Gun Decks",
+          "startSec": 22.4,
+          "scale": 2.15,
+          "originX": 55,
+          "originY": 68,
+          "subtitle": "Along the lower planking, lidded gunports mounted heavy cannon safely near the waterline, turning merchant explorers into formidable oceanic fighting ships."
+        }
+      ]
+    },
+    "eee_l11_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Drake’s Royal Jewel (0:36)",
+      "matchSourceIds": [
+        "eee_lesson_3_3_cameo"
+      ],
+      "title": "Sir Francis Drake (1591) — Great Things From Small Beginnings",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PAINTED 1591",
+      "image": "/images/upgraded/gcse-med-eee/eee_drake_1591_rmg_bhc2662.jpg",
+      "audio": "/audio/source_tours/eee_l11_cameo.mp3",
+      "credit": "Royal Museums Greenwich / National Maritime Museum (BHC2662) • Marcus Gheeraerts the Younger, Sir Francis Drake, 1591 (Public Domain)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sic Parvis Magna",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 20,
+          "originY": 15,
+          "subtitle": "Up in the top-left corner sits Drake’s Latin motto, Sic Parvis Magna — Great things from small beginnings — celebrating his global rise."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Queen’s Cameo Gift",
+          "startSec": 11.6,
+          "scale": 2.3,
+          "originX": 47,
+          "originY": 70,
+          "subtitle": "At his waist hangs the gold-and-pearl Drake Jewel, presented personally by Elizabeth to reward privateering profits that exceeded a full year’s royal income."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mathematical Ocean Crossing",
+          "startSec": 23.2,
+          "scale": 2.15,
+          "originX": 10,
+          "originY": 71,
+          "subtitle": "Down at the bottom-left table rests a gridded globe, reflecting how printed charts, compasses, and astrolabes opened the Americas and Asia to English trade."
+        }
+      ]
+    },
+    "eee_l11_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "eee_l11_source_a"
+      ],
+      "matchImageSubstrings": [
+        "mariners_astrolabe_1603.jpg"
+      ],
+      "title": "The Mariner’s Astrolabe — Sighting the Sun on Rolling Decks",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • OCEANIC NAVIGATION",
+      "image": "/images/mariners_astrolabe_1603.jpg",
+      "audio": "/audio/source_tours/eee_l11_src.mp3",
+      "credit": "Cast-Brass Mariner’s Sea Astrolabe, dated 1603, of Late-16th-Century Oceanic Design (Wikimedia Commons, CC BY-SA)",
+      "durationSec": 31.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gravity Thumb-Ring",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 10,
+          "subtitle": "At the top swivels a heavy brass ring: a pilot hooked one thumb through it so gravity held the scale upright on heaving decks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pinhole Sunbeam Vanes",
+          "startSec": 10.5,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Across the centre turns the sighting rule with two raised pinhole plates, letting navigators align a pinpoint sunbeam without blinding their eyes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cut-Outs Against Ocean Gales",
+          "startSec": 20.1,
+          "scale": 2,
+          "originX": 44,
+          "originY": 72,
+          "subtitle": "Four wide cut-out spokes let fierce Atlantic winds blow straight through the weighted brass frame, giving sailors reliable latitude far out of sight of land."
+        }
+      ]
+    },
+    "eee_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "eee_lesson_3_4_banner"
+      ],
+      "title": "The Outer Banks — Shelter From Spain, Trap for the Tiger",
+      "eyebrow": "LESSON SCENE SETTER • ROANOKE APPROACHES, JUNE 1585",
+      "image": "/images/eee/kt3/eee_l12_banner_outer_banks_hatteras_coast.jpg",
+      "audio": "/audio/source_tours/eee_l12_banner.mp3",
+      "credit": "Barrier-Island Dunes and Atlantic Shoals, Cape Hatteras National Seashore, Outer Banks, North Carolina (National Park Service, Public Domain)",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hidden Behind White Surf",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 38,
+          "subtitle": "Watch the Atlantic breakers foaming over shallow sandbars on the right: these barrier islands screened Roanoke inside Pamlico Sound from passing Spanish patrols."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wrecking the Tiger’s Stores",
+          "startSec": 12.1,
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 56,
+          "subtitle": "Yet in June 1585 those shifting shoals grounded Richard Grenville’s flagship Tiger, soaking the colonists’ seed corn and winter food supplies with seawater."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hungry Settlers Ashore",
+          "startSec": 24.3,
+          "scale": 1.85,
+          "originX": 24,
+          "originY": 62,
+          "subtitle": "Landing too late to plant crops behind these sandy dunes, desperate English settlers leaned heavily on Algonquian neighbours, poisoning relations from the start."
+        }
+      ]
+    },
+    "eee_l12_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Raleigh’s Patent (0:35)",
+      "matchSourceIds": [
+        "eee_lesson_3_4_cameo"
+      ],
+      "title": "Sir Walter Raleigh (c. 1585) — The Coloniser Who Never Sailed There",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • c. 1585 MINIATURE",
+      "image": "/images/eee/kt3/eee_l12_cameo_raleigh_hilliard_miniature_1585.jpg",
+      "audio": "/audio/source_tours/eee_l12_cameo.mp3",
+      "credit": "National Portrait Gallery, London (NPG 4106) • Nicholas Hilliard, Portrait Miniature of Sir Walter Raleigh, c. 1585 (Public Domain)",
+      "durationSec": 34.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Courtier’s Lace Ruff",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Framed inside an intricate cutwork lace ruff, royal favourite Sir Walter Raleigh secured Elizabeth’s six-year patent in 1584 to colonise North America."
+        },
+        {
+          "id": "b2",
+          "label": "2. Kept Close at Court",
+          "startSec": 10.9,
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 14,
+          "subtitle": "Pearls glint in his dark hair above: because Elizabeth forbade her favourite to risk his life abroad, Raleigh never once stepped ashore in Virginia."
+        },
+        {
+          "id": "b3",
+          "label": "3. Blueprint for Empire",
+          "startSec": 22.7,
+          "scale": 2,
+          "originX": 44,
+          "originY": 42,
+          "subtitle": "Instead, he raised merchant investment, hired scientist Thomas Harriot and painter John White, and promoted Virginia as an English base against Spanish shipping."
+        }
+      ]
+    },
+    "eee_l12_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "eee_l12_source_b"
+      ],
+      "matchImageSubstrings": [
+        "john_white_roanoke_map_1585_authentic.jpg"
+      ],
+      "title": "John White’s Roanoke Map (1585) — Algonquian Towns and a Vanished Colony",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SURVEYED 1585",
+      "image": "/images/john_white_roanoke_map_1585_authentic.jpg",
+      "audio": "/audio/source_tours/eee_l12_src.mp3",
+      "credit": "British Museum, London (1906,0509.1.2) • John White, Watercolour Map 'La Virginea Pars' from Cape Lookout to Chesapeake Bay, 1585 (Public Domain)",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Algonquian Towns Around Roanoke",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 66,
+          "originY": 25,
+          "subtitle": "Zoom into the upper-right inlets around Roanoke and Croatoan, where red circles mark established Algonquian towns like Secotan and Weapemeoc."
+        },
+        {
+          "id": "b2",
+          "label": "2. Raleigh’s Crest and Paper Patch",
+          "startSec": 10.9,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 24,
+          "subtitle": "Pan left to Raleigh’s red-and-silver coat of arms stamped across Indigenous land, right beside a pale paper patch concealing a planned inland fort."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cut Off by the Armada War",
+          "startSec": 23.5,
+          "scale": 2.1,
+          "originX": 89,
+          "originY": 33,
+          "subtitle": "Out in the Atlantic sail English ships: when the 1588 Armada requisitioned every vessel, John White’s 1587 Roanoke settlers were stranded and vanished."
+        }
+      ]
+    }
+  }
+}

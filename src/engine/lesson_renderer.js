@@ -2,6 +2,12 @@ import { cleanQuestionText } from '../data_parser.js';
 import { generateKeyIndividualEmbedHTML } from '../key_individuals.js';
 import { appStore } from './store.js';
 import { getAssetUrl } from './assets.js';
+import {
+  getSourceTourForAsset,
+  isSolemnTour,
+  isUnitSourceToursLoaded,
+  preloadUnitSourceTours,
+} from './source_tour_engine.js';
 import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor } from './workbook_page_map.js';
 import {
   renderClassroomDeskLocatorHTML,
@@ -363,6 +369,14 @@ export function renderLesson(lesson) {
 
   const activeUnit =
     window.currentUnitData || (appStore && appStore.state && appStore.state.activeUnitData) || {};
+  const tourUnitId = activeUnit?.id || window.currentUnitId || appStore?.state?.activeUnitId;
+  if (tourUnitId && !isUnitSourceToursLoaded(tourUnitId)) {
+    preloadUnitSourceTours(tourUnitId).then((loaded) => {
+      if (loaded && (window.currentUnitId === tourUnitId || appStore?.state?.activeUnitId === tourUnitId)) {
+        renderLesson(lesson);
+      }
+    });
+  }
   if (typeof window !== 'undefined' && Array.isArray(activeUnit.lessons) && lesson) {
     const foundLessonIdx = activeUnit.lessons.findIndex(
       (l) => l === lesson || (l && lesson.id && l.id === lesson.id),
@@ -970,10 +984,15 @@ export function renderLesson(lesson) {
     cameoImageUrl && cameoImageUrl !== resolvedHeroImage && cameoImageUrl !== firstStageImageUrl,
   );
 
-  const heroZoomAttrs = resolvedHeroImage
-    ? ` data-action="open-modal" data-src="${resolvedHeroImage}" data-caption="${safeBannerCap}" data-banner-clue="${safeBannerCap}"`
-    : '';
-  const heroCursorRule = resolvedHeroImage ? ' cursor: zoom-in;' : '';
+  const bannerTour = getSourceTourForAsset(resolvedHeroImage, `${unitId}_${lesson.id}_banner`);
+  const cameoTour = hasHeroCameo ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${lesson.id}_cameo`) : null;
+
+  const heroZoomAttrs = bannerTour
+    ? ` data-action="open-source-tour" data-tour-id="${bannerTour.id}" data-src="${resolvedHeroImage}" data-caption="${safeBannerCap}" data-banner-clue="${safeBannerCap}"`
+    : resolvedHeroImage
+      ? ` data-action="open-modal" data-src="${resolvedHeroImage}" data-caption="${safeBannerCap}" data-banner-clue="${safeBannerCap}"`
+      : '';
+  const heroCursorRule = bannerTour ? ' cursor: pointer;' : resolvedHeroImage ? ' cursor: zoom-in;' : '';
 
   const heroContainerStyle = isKs2
     ? `position: relative; width: 100%; margin-left: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a url('${resolvedHeroImage}') ${bannerPosition}/cover no-repeat; margin-bottom: 0.6rem; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.12); box-shadow: 0 6px 18px rgba(15,23,42,0.12);${heroCursorRule}`
@@ -987,7 +1006,14 @@ export function renderLesson(lesson) {
 
   const safeCameoAlt = String((iconicVisuals && iconicVisuals.cameoAlt) || cleanLessonHeading).replace(/"/g, '&quot;');
   const heroCameoHtml = hasHeroCameo
-    ? `
+    ? cameoTour
+      ? `
+      <div class="lesson-hero-cameo" data-action="open-source-tour" data-tour-id="${cameoTour.id}" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} — Click for Guided Audio Tour" role="button" tabindex="0" style="cursor: pointer;">
+        <img src="${cameoImageUrl}" alt="${safeCameoAlt}" data-action="open-source-tour" data-tour-id="${cameoTour.id}" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" decoding="async" />
+        <span style="position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); background: rgba(15, 23, 42, 0.92); color: #fef3c7; border: 1px solid #fbbf24; border-radius: 999px; padding: 2px 8px; font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 800; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.5); pointer-events: none;"><i class="fas fa-headphones" style="color: #fbbf24; font-size: 0.6rem;"></i> Audio Tour</span>
+      </div>
+    `
+      : `
       <div class="lesson-hero-cameo" data-action="open-modal" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} (Click to zoom)" role="button" tabindex="0">
         <img src="${cameoImageUrl}" alt="${safeCameoAlt}" data-action="open-modal" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" decoding="async" />
       </div>
@@ -1003,6 +1029,36 @@ export function renderLesson(lesson) {
     `
     : '';
 
+  const bannerTourSolemn = bannerTour ? isSolemnTour(bannerTour, unitId) : false;
+  const cameoTourSolemn = cameoTour ? isSolemnTour(cameoTour, unitId) : false;
+  const bannerPillBorder = bannerTourSolemn ? '#cbd5e1' : '#fbbf24';
+  const bannerPillText = bannerTourSolemn ? '#f1f5f9' : '#fef3c7';
+  const bannerDefaultCta = bannerTourSolemn ? 'Archival Context' : 'Enter the Scene';
+
+  const bannerTourPillHtml =
+    bannerTour || cameoTour
+      ? `
+      <div style="margin-top: 8px; pointer-events: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+        ${
+          bannerTour
+            ? `<button type="button" data-action="open-source-tour" data-tour-id="${bannerTour.id}" style="background: rgba(15, 23, 42, 0.88); color: ${bannerPillText}; border: 1.5px solid ${bannerPillBorder}; border-radius: 999px; padding: 6px 14px; font-family: 'Inter', sans-serif; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 14px rgba(0,0,0,0.45); backdrop-filter: blur(4px);">
+                <i class="fas fa-headphones" style="color: ${bannerPillBorder};"></i>
+                <span>${bannerTourSolemn ? 'Archival Context' : bannerTour.ctaLabel || bannerDefaultCta}</span>
+              </button>`
+            : ''
+        }
+        ${
+          cameoTour
+            ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${cameoTour.id}" style="background: rgba(15, 23, 42, 0.88); color: ${cameoTourSolemn ? '#f1f5f9' : '#fef3c7'}; border: 1.5px solid ${cameoTourSolemn ? '#cbd5e1' : '#fbbf24'}; border-radius: 999px; padding: 6px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; align-items: center; gap: 6px; box-shadow: 0 4px 14px rgba(0,0,0,0.45); backdrop-filter: blur(4px);">
+                <i class="fas fa-user-circle" style="color: ${cameoTourSolemn ? '#cbd5e1' : '#fbbf24'};"></i>
+                <span>Portrait Clue</span>
+              </button>`
+            : ''
+        }
+      </div>
+    `
+      : '';
+
   html += `
       <div class="lesson-hero${heroExtraClass}${isKs2 ? ' ks2-hero' : ''}${hasHeroCameo ? ' has-hero-cameo' : ''}"${heroZoomAttrs} style="${heroContainerStyle}">
         <div style="${heroOverlayStyle}"></div>
@@ -1012,6 +1068,7 @@ export function renderLesson(lesson) {
           </div>
           <h2 style="font-family: 'Playfair Display', serif; color: white; font-size: 1.55rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.75);">${cleanLessonHeading}</h2>
           ${enquirySubtitle}
+          ${bannerTourPillHtml}
         </div>
         ${heroCameoHtml}
         ${bannerInspectHtml}
@@ -1157,6 +1214,11 @@ export function renderLesson(lesson) {
             ? `<span class="living-archive-voice-pill" style="font-size: 0.67rem; font-weight: 700; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 2px 7px; border-radius: 999px; white-space: nowrap;">${String(source.studio_voice_label).replace(/</g, '&lt;')}</span>`
             : '';
 
+        const drawerTourMatch = getSourceTourForAsset(sourceImgUrl, source?.id);
+        const drawerTourSummaryPill = drawerTourMatch
+          ? `<span style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 7px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</span>`
+          : '';
+
         htmlSources1 += `
           <details class="cme-source-drawer eee-source-drawer archival-drawer gcse-source-container archival-source-box" ${cardIdAttr}${standaloneStudioAttr} style="margin: 6px 0; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.02); transition: all 0.25s ease;">
             <summary style="padding: 4px 10px; min-height: 28px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: #f8fafc; color: #0f172a; list-style: none; user-select: none; transition: background 0.15s ease;">
@@ -1164,6 +1226,7 @@ export function renderLesson(lesson) {
                 <span class="archival-meta-tag" style="background: #1e40af; color: #ffffff; padding: 2px 6px; border-radius: 3px; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">${sLetter ? `SOURCE ${sLetter}` : 'ARCHIVAL EVIDENCE'}</span>
                 <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
                 ${standaloneVoicePill}
+                ${drawerTourSummaryPill}
               </div>
               <div style="display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0;">
                 ${standaloneAudioHtml}
@@ -1186,11 +1249,23 @@ export function renderLesson(lesson) {
               })()}
               ${
                 sourceImgUrl
-                  ? `
+                  ? (() => {
+                      const sourceTour = getSourceTourForAsset(sourceImgUrl, source?.id);
+                      const imgAction = sourceTour ? 'open-source-tour' : 'open-modal';
+                      const tourAttr = sourceTour ? `data-tour-id="${sourceTour.id}"` : '';
+                      const tourOverlay = sourceTour
+                        ? `<button type="button" class="hrh-source-tour-trigger-pill" data-action="open-source-tour" data-tour-id="${sourceTour.id}" style="position: absolute; bottom: 10px; left: 10px; background: rgba(15,23,42,0.9); color: #fef3c7; border: 1px solid rgba(251,191,36,0.6); border-radius: 999px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.35);"><i class="fas fa-headphones"></i> Guided Audio Tour</button>`
+                        : '';
+                      const tourCtaBtn = sourceTour
+                        ? `<div style="display: flex; justify-content: center; margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${sourceTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(15,23,42,0.18);"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button></div>`
+                        : '';
+                      return `
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 10px; text-align: center;">
                   <div style="position: relative; width: 100%; display: flex; justify-content: center;">
-                    <img src="${sourceImgUrl}" alt="${displayTitle}" data-action="open-modal" data-src="${sourceImgUrl}" class="archival-image" style="cursor: zoom-in; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
+                    <img src="${sourceImgUrl}" alt="${displayTitle}" data-action="${imgAction}" ${tourAttr} data-src="${sourceImgUrl}" class="archival-image" style="cursor: ${sourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
+                    ${tourOverlay}
                   </div>
+                  ${tourCtaBtn}
                   ${sourceSpotlightBtn ? `<div style="display: flex; justify-content: center; margin-top: 8px;">${sourceSpotlightBtn}</div>` : ''}
                 </div>
                 ${
@@ -1198,7 +1273,8 @@ export function renderLesson(lesson) {
                     ? `<div style="margin-top: 8px;">${renderArchivalSourceBody(sourceText, source, { maxHeight: '240px', fontSize: '0.94rem', lineHeight: '1.6', padding: '10px 14px', marginBottom: '4px', accentColor: '#1e3a8a' })}</div>`
                     : ''
                 }
-              `
+              `;
+                    })()
                   : sourceText
                     ? renderArchivalSourceBody(sourceText, source, { maxHeight: '350px', marginBottom: '4px', accentColor: '#1e3a8a' })
                     : ''
@@ -4543,11 +4619,15 @@ export function renderLesson(lesson) {
                 ${sideTitle ? `<h5 class="perspective-card-title">${escHtmlSafe(sideTitle)}</h5>` : ''}
                 ${
                   sImgUrl
-                    ? `
-                  <div class="perspective-card-thumb-wrap">
-                    <img src="${sImgUrl}" alt="${escAttrSafe(sAlt)}" class="archival-image perspective-card-thumb" data-action="open-modal" data-src="${sImgUrl}" />
+                    ? (() => {
+                        const pSideTour = getSourceTourForAsset(sImgUrl, side.id || rawSource?.id);
+                        return `
+                  <div class="perspective-card-thumb-wrap" style="position: relative;">
+                    <img src="${sImgUrl}" alt="${escAttrSafe(sAlt)}" class="archival-image perspective-card-thumb" data-action="${pSideTour ? 'open-source-tour' : 'open-modal'}" ${pSideTour ? `data-tour-id="${pSideTour.id}"` : ''} data-src="${sImgUrl}" />
+                    ${pSideTour ? `<div style="margin-top: 6px; text-align: center;"><button type="button" data-action="open-source-tour" data-tour-id="${pSideTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
                   </div>
-                `
+                `;
+                      })()
                     : ''
                 }
                 ${
@@ -4564,11 +4644,15 @@ export function renderLesson(lesson) {
             `;
           };
 
+          const sharedMediaTour = hasDistinctSharedImg
+            ? getSourceTourForAsset(rawSourceImgUrl, rawSource?.id)
+            : null;
           const sharedMediaHtml = hasDistinctSharedImg
             ? `
               <div class="perspective-shared-media">
-                <div class="perspective-shared-img-wrap">
-                  <img src="${rawSourceImgUrl}" alt="${escAttrSafe(rawSource.image_alt || sourceTitle || 'Historical Source')}" class="archival-image perspective-shared-img" data-action="open-modal" data-src="${rawSourceImgUrl}" />
+                <div class="perspective-shared-img-wrap" style="position: relative; text-align: center;">
+                  <img src="${rawSourceImgUrl}" alt="${escAttrSafe(rawSource.image_alt || sourceTitle || 'Historical Source')}" class="archival-image perspective-shared-img" data-action="${sharedMediaTour ? 'open-source-tour' : 'open-modal'}" ${sharedMediaTour ? `data-tour-id="${sharedMediaTour.id}"` : ''} data-src="${rawSourceImgUrl}" />
+                  ${sharedMediaTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${sharedMediaTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 6px 14px; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-headphones"></i> Watch Guided Source Tour</button></div>` : ''}
                 </div>
               </div>
             `
@@ -4643,11 +4727,22 @@ export function renderLesson(lesson) {
               </div>
             `;
           } else {
+            const rawSourceTour = getSourceTourForAsset(rawSourceImgUrl, rawSource?.id);
+            const rawImgAction = rawSourceTour ? 'open-source-tour' : 'open-modal';
+            const rawTourAttr = rawSourceTour ? `data-tour-id="${rawSourceTour.id}"` : '';
+            const rawTourOverlay = rawSourceTour
+              ? `<button type="button" class="hrh-source-tour-trigger-pill" data-action="open-source-tour" data-tour-id="${rawSourceTour.id}" style="position: absolute; bottom: 10px; left: 10px; background: rgba(15,23,42,0.9); color: #fef3c7; border: 1px solid rgba(251,191,36,0.6); border-radius: 999px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.35);"><i class="fas fa-headphones"></i> Guided Audio Tour</button>`
+              : '';
+            const rawTourCtaBtn = rawSourceTour
+              ? `<div style="display: flex; justify-content: center; margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${rawSourceTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 7px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 2px 8px rgba(15,23,42,0.18);"><i class="fas fa-play-circle"></i> Watch Guided Source Tour (Audio &amp; Pan)</button></div>`
+              : '';
             mediaCleanHtml = `
               <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 10px; text-align: center;">
                 <div style="position: relative; width: 100%; display: flex; justify-content: center;">
-                  <img src="${rawSourceImgUrl}" alt="${sourceTitle || 'Source'}" data-action="open-modal" data-src="${rawSourceImgUrl}" ${rawSource.default_zoom || rawSource.defaultZoom || (rawSourceImgUrl && rawSourceImgUrl.includes('vesalius_fabrica_frontispiece')) ? `data-default-zoom="${rawSource.default_zoom || rawSource.defaultZoom || '2x'}"` : ''} class="archival-image" style="cursor: zoom-in; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
+                  <img src="${rawSourceImgUrl}" alt="${sourceTitle || 'Source'}" data-action="${rawImgAction}" ${rawTourAttr} data-src="${rawSourceImgUrl}" ${rawSource.default_zoom || rawSource.defaultZoom || (rawSourceImgUrl && rawSourceImgUrl.includes('vesalius_fabrica_frontispiece')) ? `data-default-zoom="${rawSource.default_zoom || rawSource.defaultZoom || '2x'}"` : ''} class="archival-image" style="cursor: ${rawSourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
+                  ${rawTourOverlay}
                 </div>
+                ${rawTourCtaBtn}
                 ${examSpotlightBtn}
               </div>
             `;
@@ -4712,12 +4807,18 @@ export function renderLesson(lesson) {
               ? `<span class="living-archive-voice-pill" style="font-size: 0.67rem; font-weight: 700; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 2px 7px; border-radius: 999px; white-space: nowrap;">${String(rawSource.studio_voice_label).replace(/</g, '&lt;')}</span>`
               : '';
 
+          const rawDrawerTourMatch = getSourceTourForAsset(rawSource?.image || rawSource?.src || '', rawSource?.id);
+          const rawDrawerTourPill = rawDrawerTourMatch
+            ? `<span style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 7px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</span>`
+            : '';
+
           return `
             <details class="cme-source-drawer medicine-source-drawer eee-source-drawer weimar-source-drawer usa-source-drawer cold-war-source-drawer gcse-source-drawer archival-drawer gcse-source-container archival-source-box${hasPerspectivePair ? ' has-perspective-pair' : ''}" ${bCardIdAttr}${studioSrcAudioAttr} style="margin: 5px 0 0 0; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.02); transition: all 0.25s ease;">
               <summary style="padding: 5px 12px; min-height: 32px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: #f1f5f9; color: #0f172a; list-style: none; user-select: none; transition: background 0.15s ease;">
                 <div style="display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; margin-right: 10px; flex-wrap: wrap;">
                   <span class="archival-meta-tag${hasPerspectivePair ? ' is-competing-perspectives' : ''}" style="background: #1e40af; color: #ffffff; padding: 2px 7px; border-radius: 4px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">${drawerPillLabel}</span>
                   <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.85rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
+                  ${rawDrawerTourPill}
                 </div>
                 <div style="display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0;">
                   ${studioSrcVoicePill}
@@ -5209,9 +5310,12 @@ export function renderLesson(lesson) {
         const isSvgPlate = /\.svg(?:[?#]|$)/i.test(effectiveImage);
         const plateMaxImgHeight = isSvgPlate ? '360px' : '260px';
         const dualHookId = `dual-widget-plate-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
+        const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
+        const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
         const visualPlatePaneHtml = `
           <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
-            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: zoom-in; display: block; margin: 0 auto;" data-action="open-modal" data-src="${getAssetUrl(effectiveImage)}">
+            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
+            ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
             ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #64748b; margin-top: 8px; font-style: italic; line-height: 1.4; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
           </div>
         `;
@@ -5285,9 +5389,12 @@ export function renderLesson(lesson) {
         const platePadding = isCompactNarrative ? '12px 14px' : '14px 16px';
         const plateClass = `${isCompactNarrative ? 'narrative-visual-plate plate-compact' : 'narrative-visual-plate plate-standard'}${isSvgPlate ? ' plate-svg-map' : ''}`;
 
+        const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
+        const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
         const visualPlateHtml = `
           <div class="${plateClass}" style="flex: 0 0 ${plateFlexBasis}; max-width: ${plateMaxWidth}; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: ${platePadding}; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
-            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: zoom-in; display: block; margin: 0 auto;" data-action="open-modal" data-src="${getAssetUrl(effectiveImage)}">
+            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
+            ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
             ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #64748b; margin-top: 8px; font-style: italic; line-height: 1.4; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
           </div>
         `;

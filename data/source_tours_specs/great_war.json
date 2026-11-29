@@ -1,0 +1,737 @@
+{
+  "unitId": "great_war",
+  "tours": [
+    {
+      "id": "gw1_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_lesson_1_banner"
+      ],
+      "title": "The Defence of Champigny Outside Besieged Paris (December 1870)",
+      "eyebrow": "LESSON SCENE SETTER • CHAMPIGNY, DECEMBER 1870",
+      "image": "/images/upgraded/ks3-empire-gw/gw1_l1_banner_champigny_1870_detaille.jpg",
+      "credit": "Édouard Detaille, The Defence of Champigny, December 1870 (painted 1879) • The Metropolitan Museum of Art, New York, 87.15.111 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Shattered Market Garden",
+          "scale": 2.05,
+          "originX": 23,
+          "originY": 76,
+          "text": "December 1870, on the freezing outskirts of besieged Paris. Look at the smashed glass bell-jars while an elderly gardener in a blue apron watches helplessly."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pickaxes and Barricades",
+          "scale": 2.1,
+          "originX": 14,
+          "originY": 56,
+          "text": "Along the white wall, French soldiers hack rifle loopholes with pickaxes. Beside them, comrades haul wooden furniture to barricade the gate against Prussian shells."
+        },
+        {
+          "id": "b3",
+          "label": "3. A New Superpower Rises",
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 62,
+          "text": "Painted by French veteran Édouard Detaille, this defeat forged a unified German Empire and unsettled Europe’s balance of power for forty-three years."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Bismarck’s Clue",
+      "matchSourceIds": [
+        "great_war_lesson_1_cameo"
+      ],
+      "title": "Prince Otto von Bismarck — The Iron Chancellor (1890)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • FRIEDRICHSRUH, 1890",
+      "image": "/images/great_war/gw1_l1_cameo_bismarck_lenbach.jpg",
+      "credit": "Franz von Lenbach, Prince Otto von Bismarck in Halberstadt Cuirassier Uniform (1890) • Städtische Galerie im Lenbachhaus, Munich (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Iron Cavalryman",
+          "scale": 1.85,
+          "originX": 44,
+          "originY": 28,
+          "text": "Meet Otto von Bismarck, Germany’s first Chancellor. Although a civilian diplomat, he posed in a spiked brass cavalry helmet to project Prussian military strength."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sash of Unification",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 54,
+          "text": "Across his white cuirassier tunic runs the orange sash of the Black Eagle. Bismarck had united thirty-nine German states through three swift wars."
+        },
+        {
+          "id": "b3",
+          "label": "3. Painted at His Dismissal",
+          "scale": 2.15,
+          "originX": 16,
+          "originY": 10,
+          "text": "Notice Franz von Lenbach’s 1890 signature in the top corner. That very year, young Kaiser Wilhelm II forced this cautious alliance-builder from office."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "gw_l1_src_d"
+      ],
+      "matchImageSubstrings": [
+        "la_tache_noire_1887.jpg"
+      ],
+      "title": "Albert Bettannier, La Tache Noire — The Black Stain (1887)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FRENCH CLASSROOM, 1887",
+      "image": "/units/great_war/assets/la_tache_noire_1887.jpg",
+      "credit": "Albert Bettannier, La Tache Noire (1887) • Musée de la Cour d’Or, Metz Métropole, Inv. Bettannier-1887 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Blackened Border",
+          "scale": 2.15,
+          "originX": 16,
+          "originY": 31,
+          "text": "Look where the schoolmaster’s wooden pointer rests on the map of France. Alsace and Lorraine, seized by Germany in 1871, are painted pitch black."
+        },
+        {
+          "id": "b2",
+          "label": "2. Schoolboy Soldiers",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 52,
+          "text": "The boy at attention wears a dark-blue school cadet uniform. Beside him, a classmate in white wears a red-ribboned merit cross."
+        },
+        {
+          "id": "b3",
+          "label": "3. Drum and Rifle Rack",
+          "scale": 2.15,
+          "originX": 84,
+          "originY": 36,
+          "text": "Spot the rack of training rifles behind the desks. Artist Albert Bettannier, himself from lost Metz, showed France raising a generation to reclaim that border."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_lesson_2_banner"
+      ],
+      "title": "Diplomatic Session of the Algeciras Conference (1906)",
+      "eyebrow": "LESSON SCENE SETTER • ALGECIRAS, SPAIN, 1906",
+      "image": "/images/upgraded/ks3-empire-gw/gw1_l2_banner_algeciras_conference_1906.jpg",
+      "credit": "Bringer, Diplomatic Session of the Algeciras Conference, Le Petit Parisien Supplément littéraire illustré (18 February 1906) • Bibliothèque nationale de France (Public Domain)",
+      "styleSuffix": "speaking with sharp diplomatic tension and clear narrative focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Showdown Over Morocco",
+          "scale": 1.75,
+          "originX": 44,
+          "originY": 44,
+          "text": "January 1906, inside the Spanish port of Algeciras. Along this paper-strewn table, European diplomats clash after Kaiser Wilhelm II challenged French influence in Morocco."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sidelined Moroccan Envoys",
+          "scale": 2.0,
+          "originX": 68,
+          "originY": 66,
+          "text": "Look in the foreground at the Moroccan delegates in white hooded robes. Foreign empires argued right past them over Morocco’s police and banks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Berlin Left Isolated",
+          "scale": 1.85,
+          "originX": 35,
+          "originY": 40,
+          "text": "Kaiser Wilhelm hoped to split Britain from France. Instead, Britain backed Paris firmly, leaving Germany outvoted twelve to two and bitterly humiliated."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Wilhelm II’s Clue",
+      "matchSourceIds": [
+        "great_war_lesson_2_cameo"
+      ],
+      "title": "Kaiser Wilhelm II — Ambition for ‘A Place in the Sun’ (1902)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BERLIN, 1902",
+      "image": "/images/great_war/gw1_l2_cameo_kaiser_wilhelm_ii.jpg",
+      "credit": "Reichard & Lindner, Studio Portrait of German Emperor Kaiser Wilhelm II (1902) • Library of Congress Prints and Photographs Division, LC-USZ62-42590 (Public Domain)",
+      "styleSuffix": "speaking with measured authority and keen psychological insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Restless Emperor",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 34,
+          "text": "Crowned in 1888 at twenty-nine, Kaiser Wilhelm II dismissed cautious Bismarck and demanded what his ministers called Germany’s rightful place in the sun."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Imperial Moustache",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 48,
+          "text": "His fiercely waxed, upturned moustache became an unmistakable trademark across Europe, curated by court barbers to project bold, modern imperial confidence."
+        },
+        {
+          "id": "b3",
+          "label": "3. Prussian War Honours",
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 84,
+          "text": "Beneath heavy braided shoulder boards hangs Prussia’s crowned Pour le Mérite cross — worn by a ruler whose theatrical threats repeatedly rattled his neighbours."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "gw_l2_src_a"
+      ],
+      "matchImageSubstrings": [
+        "was_greedy_boy.png"
+      ],
+      "title": "Sir John Tenniel, ‘The Greedy Boy’ (Punch, 10 January 1885)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, JANUARY 1885",
+      "image": "/units/great_war/assets/was_greedy_boy.png",
+      "credit": "Sir John Tenniel, ‘The Greedy Boy’, Punch, Vol. 88, p. 19 (10 January 1885) • British Cartoon Archive / Punch Archive (Public Domain)",
+      "styleSuffix": "speaking with wry historical sharpness, decoding political satire",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carving the Colonial Pudding",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 42,
+          "text": "On the right, German Chancellor Bismarck sits dressed as a greedy schoolboy. Holding south-west Africa’s Angra Pequena on his plate, he slices off New Guinea too."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shocked Johnny Bull",
+          "scale": 2.05,
+          "originX": 24,
+          "originY": 46,
+          "text": "Across the table, Britain’s Johnny Bull stares open-mouthed in a sailor suit, clutching his knife and fork above an empty plate in outrage."
+        },
+        {
+          "id": "b3",
+          "label": "3. Whose Pudding Was It?",
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 24,
+          "text": "Spot the tiny Union Jack stuck atop the steaming pudding. British cartoonist John Tenniel mocked German greed, yet assumed overseas lands belonged to Britain first."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_lesson_3_banner"
+      ],
+      "title": "The First Battle Squadron of Dreadnoughts at Sea (1910)",
+      "eyebrow": "LESSON SCENE SETTER • NORTH SEA WATERS, 1910",
+      "image": "/images/upgraded/ks3-empire-gw/gw1_l3_banner_first_battle_squadron_dreadnoughts.jpg",
+      "credit": "Alma Claude Burlton Cull, The First Battle Squadron of Dreadnoughts (1910) • Maritime Historical Collection / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with atmospheric maritime scale and crisp historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steel Giants in Line",
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 52,
+          "text": "Look at that lead battleship cutting white foam through the sea. Its three-legged tripod mast held spotters high above funnel smoke to aim ten twelve-inch guns."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stretching to the Horizon",
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 60,
+          "text": "Behind her, six sister dreadnoughts steam in single file against the sunset, driven by steam turbines that made every older battleship overnight obsolete."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sail Meets Super-Weapons",
+          "scale": 2.1,
+          "originX": 78,
+          "originY": 70,
+          "text": "Notice the tiny brown-sailed fishing boat bobbing on the right. As Germany built a rival battle fleet across the North Sea, British public fear soared."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Jackie Fisher’s Clue",
+      "matchSourceIds": [
+        "great_war_lesson_3_cameo"
+      ],
+      "title": "Admiral Sir John ‘Jackie’ Fisher — Father of HMS Dreadnought",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ADMIRALTY, LONDON",
+      "image": "/images/great_war/gw1_l3_cameo_jackie_fisher.jpg",
+      "credit": "Bain News Service, Portrait of First Sea Lord Admiral of the Fleet Sir John ‘Jackie’ Fisher • Library of Congress, George Grantham Bain Collection, LC-DIG-ggbain-18977 (Public Domain)",
+      "styleSuffix": "speaking with brisk naval energy and eye-opening detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ruthless Naval Reformer",
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 36,
+          "text": "Meet First Sea Lord Sir John ‘Jackie’ Fisher. Behind that unblinking stare stood a relentless reformer who scrapped over a hundred outdated warships at a stroke."
+        },
+        {
+          "id": "b2",
+          "label": "2. From Sail to Turbines",
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 76,
+          "text": "Scan the crowded row of Victorian campaign medals on his chest. Fisher joined the Royal Navy under wooden sails in 1854, yet championed oil-fired turbine giants."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Order of Merit",
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 88,
+          "text": "At his throat hangs the crossed-sword badge reading ‘For Merit’. HMS Dreadnought had been built at Portsmouth in just a year and a day."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "gw_l3_src_d"
+      ],
+      "matchImageSubstrings": [
+        "Naval-race-1909.jpg"
+      ],
+      "title": "L. M. Glackens, ‘No Limit’ Naval Race Cartoon (Puck, 1909)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NEW YORK, SEPTEMBER 1909",
+      "image": "/units/great_war/assets/Naval-race-1909.jpg",
+      "credit": "Louis M. Glackens, ‘No Limit’, Puck, Vol. 66, No. 1699 (22 September 1909) • Library of Congress Prints and Photographs Division, LC-DIG-ppmsca-26327 (Public Domain)",
+      "styleSuffix": "speaking with lively analytical precision, unpacking an illustrated magazine cover",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raising a Dreadnought",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 42,
+          "text": "On this 1909 American Puck cover, naval spending is drawn as an uncapped poker game. Japan’s player lifts a black dreadnought to raise two smaller cruisers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wilhelm’s Warship Pile",
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 58,
+          "text": "On the left, Kaiser Wilhelm II sits beside John Bull with a Zeppelin on his lap. German battleships are stacked like poker chips below."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Ruinous Global Gamble",
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 66,
+          "text": "Across the baize, cigar-smoking Uncle Sam guards white battleships, a balloon, and an early biplane — warning that no great power dared fold first."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_lesson_4_banner"
+      ],
+      "title": "The Congress of Berlin — Redrawing the Balkans (13 July 1878)",
+      "eyebrow": "LESSON SCENE SETTER • BERLIN, JULY 1878",
+      "image": "/images/upgraded/ks3-empire-gw/gw1_l4_banner_congress_of_berlin_1878_werner.jpg",
+      "credit": "Anton von Werner, The Congress of Berlin, 13 July 1878 (painted 1881) • Rotes Rathaus / Deutsches Historisches Museum, Berlin (Public Domain)",
+      "styleSuffix": "speaking with poised diplomatic drama and clear geographical context",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The ‘Honest Broker’",
+          "scale": 2.0,
+          "originX": 61,
+          "originY": 56,
+          "text": "Berlin, July 1878. Towering at centre-right, Chancellor Bismarck shakes Russian envoy Shuvalov’s hand while Austria-Hungary’s Count Andrássy stands beside him in blue hussar braid."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carving Balkan Borders",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 58,
+          "text": "On the left, frail British Prime Minister Benjamin Disraeli leans on his cane, cutting secret deals that handed Bosnia-Herzegovina to Austro-Hungarian administration."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sidelined on the Margin",
+          "scale": 2.1,
+          "originX": 88,
+          "originY": 55,
+          "text": "Look far right, where Ottoman envoys in red fezzes stand pushed to the edge — leaving deep Russian and Serbian grievances smouldering across the Balkans."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Schlieffen’s Clue",
+      "matchSourceIds": [
+        "great_war_lesson_4_cameo"
+      ],
+      "title": "Field Marshal Count Alfred von Schlieffen — War by Timetable",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • GENERAL STAFF, BERLIN",
+      "image": "/units/great_war/assets/alfred_von_schlieffen.jpg",
+      "credit": "Emil Bieber, Studio Portrait of Field Marshal Count Alfred von Schlieffen • Bundesarchiv, Bild 183-R43302 (Public Domain)",
+      "styleSuffix": "speaking with cool strategic precision and quiet foreboding",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Two-Front Nightmare",
+          "scale": 1.8,
+          "originX": 43,
+          "originY": 32,
+          "text": "Study the cool, calculating gaze of Count Alfred von Schlieffen. After France and Russia allied in 1894, Germany faced the nightmare of fighting both at once."
+        },
+        {
+          "id": "b2",
+          "label": "2. General Staff Insignia",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 54,
+          "text": "His stiff silver-embroidered collar and heavy fringed shoulder boards mark him as Chief of the Prussian General Staff, obsessed with railway mobilisation timetables."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Deadly Gamble",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 72,
+          "text": "In 1905, Schlieffen planned to knock France out in six weeks by sweeping through neutral Belgium. That gamble risked dragging Britain into war."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "gw_l4_src_d"
+      ],
+      "matchImageSubstrings": [
+        "gw1_l4_s3_punch_boiling_point_1912.jpg"
+      ],
+      "title": "Leonard Raven-Hill, ‘The Boiling Point’ (Punch, 2 October 1912)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, OCTOBER 1912",
+      "image": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
+      "credit": "Leonard Raven-Hill, ‘The Boiling Point’, Punch, or the London Charivari, Vol. 143, p. 275 (2 October 1912) • Punch Archive (Public Domain)",
+      "styleSuffix": "speaking with vivid analytical tension, unpacking a prophetic cartoon",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Seething Cauldron",
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 68,
+          "text": "Read the white capitals across that black iron pot: ‘Balkan Troubles’. Drawn days before the First Balkan War erupted in 1912, fierce flames lick underneath."
+        },
+        {
+          "id": "b2",
+          "label": "2. Five Powers on One Lid",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 31,
+          "text": "Perched nervously on top sit Europe’s Great Powers — Kaiser Wilhelm in his spiked helmet, bearded Franz Joseph on the left, and top-hatted France behind."
+        },
+        {
+          "id": "b3",
+          "label": "3. Escaping Steam",
+          "scale": 2.15,
+          "originX": 35,
+          "originY": 52,
+          "text": "Look at the white steam already hissing beneath the tilted rim. Raven-Hill warned that rival alliances might soon fail to hold Balkan nationalism down."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_lesson_5_banner"
+      ],
+      "title": "Chaos on the Streets of Sarajevo (28 June 1914)",
+      "eyebrow": "LESSON SCENE SETTER • SARAJEVO, 28 JUNE 1914",
+      "image": "/images/upgraded/ks3-empire-gw/gw1_l5_banner_sarajevo_arrest_28_june_1914.jpg",
+      "credit": "Contemporary Press Photograph, Arrest of a Suspect in Sarajevo, 28 June 1914 (published in Het Leven, 7 July 1914) • Nationaal Archief / Spaarnestad Photo SFA022822425 (Public Domain)",
+      "styleSuffix": "speaking with taut eyewitness urgency and strict historical accuracy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Minutes After the Shots",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 42,
+          "text": "Midday sunlight, Sarajevo, 28 June 1914. Uniformed Austro-Hungarian gendarmes wrestle a bareheaded suspect outside a stone doorway minutes after two pistol shots rang out."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sabres and Crowd Panic",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 62,
+          "text": "Notice the officer’s long steel sabre scabbard swinging across the bright pavement while onlookers in Bosnian fezzes press forward in stunned confusion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Five Weeks to World War",
+          "scale": 1.85,
+          "originX": 26,
+          "originY": 38,
+          "text": "Nearby, nineteen-year-old Gavrilo Princip had fatally shot Archduke Franz Ferdinand and Duchess Sophie — igniting a five-week diplomatic crisis that engulfed Europe."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Franz Ferdinand’s Clue",
+      "matchSourceIds": [
+        "great_war_lesson_5_cameo"
+      ],
+      "title": "Archduke Franz Ferdinand — Heir to the Habsburg Throne",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • VIENNA, PRE-1914",
+      "image": "/images/great_war/gw1_l5_cameo_archduke_franz_ferdinand.jpg",
+      "credit": "Ferdinand Schmutzer, Portrait of Archduke Franz Ferdinand of Austria-Este • Österreichische Nationalbibliothek, Vienna, Pf 18.887:C(1) (Public Domain)",
+      "styleSuffix": "speaking with measured historical irony and clear portrait observation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Habsburg Heir",
+          "scale": 1.8,
+          "originX": 45,
+          "originY": 36,
+          "text": "Meet Archduke Franz Ferdinand, nephew and heir to Emperor Franz Joseph of Austria-Hungary, ruling a fragile patchwork of eleven different nationalities."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Golden Fleece",
+          "scale": 2.15,
+          "originX": 41,
+          "originY": 74,
+          "text": "Hanging from his red-and-gold general’s collar gleams the jewelled ram of the Order of the Golden Fleece, symbol of ancient Habsburg dynastic pride."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Tragic Irony",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 68,
+          "text": "Here lies the cruel irony of June 1914: inside Vienna’s court, Franz Ferdinand had actually opposed war with Serbia — until his murder silenced restraint."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "gw_l5_src_a"
+      ],
+      "matchImageSubstrings": [
+        "map_sarajevo_route.jpg"
+      ],
+      "title": "Official Sarajevo Police Investigation Map (28 June 1914)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SARAJEVO FORENSIC RECORD, 1914",
+      "image": "/units/great_war/assets/map_sarajevo_route.jpg",
+      "credit": "Sarajevo Municipal Police & Judicial Investigation Committee, Reconstructed Street Map of the First and Second Assassination Attempts (1914) • Historical Archive of Sarajevo, Akt-Pr-1914-Doc-4 (Public Domain)",
+      "styleSuffix": "speaking like a forensic investigator tracing a street-by-street police map",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Failed Bomb Attack",
+          "scale": 2.25,
+          "originX": 17,
+          "originY": 73,
+          "text": "Start bottom left beside the Miljacka River. Point 1 marks the tram pole where conspirator Čabrinović primed his bomb, which bounced off the Archduke’s car."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Fatal Wrong Turn",
+          "scale": 2.3,
+          "originX": 80,
+          "originY": 33,
+          "text": "Now jump upper right to the Latin Bridge. Arrow 8 traces the chauffeur’s wrong turn into Franz Josef Street, braking right outside Moritz Schiller’s delicatessen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Point Seven: Princip Fires",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 72,
+          "text": "As recorded in the police key below, dot 7 marks where Gavrilo Princip stood just paces away — turning a driver’s mistake into global catastrophe."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "great_war_lesson_6_banner"
+      ],
+      "title": "Crowds Outside Buckingham Palace on the Night of War (4 August 1914)",
+      "eyebrow": "LESSON SCENE SETTER • LONDON, NIGHT OF 4 AUGUST 1914",
+      "image": "/images/upgraded/ks3-empire-gw/gw1_l6_banner_outbreak_first_world_war_1914_q81832.jpg",
+      "credit": "British Press Photograph, Crowds Cheering Outside Buckingham Palace on the Outbreak of the First World War (August 1914) • Imperial War Museums, IWM Q 81832 (Public Domain)",
+      "styleSuffix": "speaking with poignant documentary reflection and atmospheric hush",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Sea of Straw Boaters",
+          "scale": 1.95,
+          "originX": 45,
+          "originY": 80,
+          "text": "Midnight approaches in London on 4 August 1914. Thousands pack the Mall outside Buckingham Palace, waving white straw boater hats as Britain’s ultimatum expires."
+        },
+        {
+          "id": "b2",
+          "label": "2. Figures on the Balcony",
+          "scale": 2.3,
+          "originX": 53,
+          "originY": 43,
+          "text": "Zoom up to the lit central window above the railings. Tiny silhouettes of King George V and Queen Mary stand before the roaring crowd."
+        },
+        {
+          "id": "b3",
+          "label": "3. Lamps Going Out",
+          "scale": 1.95,
+          "originX": 85,
+          "originY": 50,
+          "text": "Beside the glowing palace gateposts, few cheering onlookers imagined four years of industrial trench slaughter — raising our central question: why did peace collapse?"
+        }
+      ]
+    },
+    {
+      "id": "gw1_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Nicholas II’s Clue",
+      "matchSourceIds": [
+        "great_war_lesson_6_cameo"
+      ],
+      "title": "Tsar Nicholas II of Russia — The Mobilisation Order (1900)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ST PETERSBURG, 1900",
+      "image": "/images/great_war/gw1_l6_cameo_tsar_nicholas_ii.jpg",
+      "credit": "Valentin Serov, Portrait of Emperor Nicholas II (1900) • State Tretyakov Gallery, Moscow, Inv. 1522 (Public Domain)",
+      "styleSuffix": "speaking with quiet psychological insight and measured gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An Uncrowned Autocrat",
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 30,
+          "text": "Look into the hesitant eyes of Tsar Nicholas II, supreme ruler of the Russian Empire, painted informally by Valentin Serov without crown or ermine robes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Plain Grey Tunic",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 54,
+          "text": "Instead of court splendour, he wears a plain grey officer’s tunic with red collar tabs — yet his word alone commanded millions of peasant conscripts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tightly Clasped Hands",
+          "scale": 2.15,
+          "originX": 18,
+          "originY": 86,
+          "text": "Notice his tightly interlaced fingers on the table. On 30 July 1914, after agonised hesitation, Nicholas signed Russia’s general mobilisation order to defend Serbia."
+        }
+      ]
+    },
+    {
+      "id": "gw1_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "gw_l6_src_e"
+      ],
+      "matchImageSubstrings": [
+        "july_crisis.svg"
+      ],
+      "title": "The Causal Chain of the July Crisis (28 June – 4 August 1914)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • THIRTY-SEVEN DAYS IN 1914",
+      "image": "/units/great_war/assets/july_crisis.svg",
+      "credit": "Chronological Causal Flowchart: The Domino Collapse of the July Crisis (28 June – 4 August 1914) • The History Revision Hub Cartographic & Diagram Archive (HRH-JULY-CRISIS-2026-SVG)",
+      "styleSuffix": "speaking with crystal-clear analytical precision, tracing causal links",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Twenty-Five-Day Gap",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 22,
+          "text": "Trace the top two boxes from 28 June to 23 July. Vienna waited twenty-five days, securing Germany’s unconditional Blank Cheque before handing Serbia a harsh ultimatum."
+        },
+        {
+          "id": "b2",
+          "label": "2. Balkan Spark to Alliance Trigger",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Follow the middle arrows. Once Austria-Hungary attacked Serbia on 28 July, Russia mobilised within forty-eight hours rather than accept another Balkan humiliation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Timetables Overrule Diplomacy",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 85,
+          "text": "At the bottom, Schlieffen’s timetable forced Germany against Russia, France, and Belgium between 1 and 4 August — pulling Britain into continental war."
+        }
+      ]
+    }
+  ]
+}

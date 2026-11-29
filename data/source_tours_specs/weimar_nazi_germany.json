@@ -1,0 +1,1963 @@
+{
+  "unitId": "weimar_nazi_germany",
+  "tours": [
+    {
+      "id": "wng_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_1_1_banner"
+      ],
+      "title": "Pro-Republican Crowd Along Unter den Linden, Berlin (Winter 1918–1919)",
+      "eyebrow": "LESSON SCENE SETTER • BERLIN, WINTER 1918–1919",
+      "image": "/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg",
+      "credit": "Underwood & Underwood / U.S. Signal Corps, Pro-Republican Demonstration on Unter den Linden, Berlin (1918–1919) • U.S. National Archives, NARA 165-WW-159-35 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Against Street Terror",
+          "scale": 2.2,
+          "originX": 22,
+          "originY": 28,
+          "text": "Berlin, winter 1918, weeks after the Kaiser fled. High above this carriage roof, a painted placard backs the Ebert-Scheidemann government 'against terror'."
+        },
+        {
+          "id": "b2",
+          "label": "2. Brass on the Wagon",
+          "scale": 2.25,
+          "originX": 39,
+          "originY": 38,
+          "text": "Just behind the cab, musicians with brass tubas and trombones pack an open wagon to rally exhausted Berliners around parliamentary democracy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Soldiers Among Civilians",
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 68,
+          "text": "Scan the hats filling Unter den Linden: demobilised soldiers in flat army caps press shoulder to shoulder with civilians, unsure whether democracy can survive."
+        }
+      ]
+    },
+    {
+      "id": "wng_l01_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Ebert’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_1_1_cameo"
+      ],
+      "title": "Reich President Friedrich Ebert — First Head of the Weimar Republic (1918–1925)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BERLIN, LATE 1918",
+      "image": "/images/weimar_nazi_germany/kt1/wng_l01_cameo_friedrich_ebert.jpg",
+      "credit": "Hermann Noack / Bain News Service, Portrait of Friedrich Ebert (late 1918) • Library of Congress, LCCN 2014711530 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Saddler Who Replaced a Kaiser",
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 36,
+          "text": "Meet Friedrich Ebert, leader of the Social Democrats. Trained as a humble leather saddler, he became head of Germany's new republic on 9 November 1918."
+        },
+        {
+          "id": "b2",
+          "label": "2. Civilian Suit, Not Royal Gold",
+          "scale": 1.9,
+          "originX": 45,
+          "originY": 74,
+          "text": "Notice his dark wool coat, stiff white collar, and plain tie. For the first time, Germany's ruler wore civilian dress rather than Prussian military braid."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Secret Telephone Bargain",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 50,
+          "text": "Yet Ebert's calm expression hid fierce anxiety. Within twenty-four hours, he struck the Ebert-Groener Pact, relying on conservative army generals to prevent communist revolution."
+        }
+      ]
+    },
+    {
+      "id": "wng_l01_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "weimar_l1_source_b"
+      ],
+      "matchImageSubstrings": [
+        "weimar_spartacist_barricades_rolls_1919"
+      ],
+      "title": "Armed Fighters Behind Newsprint Barricades in Berlin (Winter 1918–1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BERLIN NEWSPAPER QUARTER, 1918–1919",
+      "image": "/images/weimar_spartacist_barricades_rolls_1919.jpg",
+      "credit": "Armed Workers and Soldiers Behind Newsprint Roll Barricades in Berlin (1918–1919) • Bundesarchiv, Bild 183-B24528 (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Fortress of Paper",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 52,
+          "text": "Look closely at what shields these riflemen. Dragged straight from Berlin's newspaper presses, giant reels of newsprint and corded paper bales stop bullets like sandbags."
+        },
+        {
+          "id": "b2",
+          "label": "2. Front-Line Steel on City Streets",
+          "scale": 2.1,
+          "originX": 16,
+          "originY": 50,
+          "text": "On the far left, a fighter in a steel trench helmet and belted army tunic sights his rifle, bringing Western Front habits home to Berlin."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Lawmakers Fled to Weimar",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 56,
+          "text": "Beside him crouch armed civilians in felt hats and flat caps. Street gunfire like this forced Germany's elected National Assembly to meet in quiet Weimar instead."
+        }
+      ]
+    },
+    {
+      "id": "wng_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_1_2_banner"
+      ],
+      "title": "French Troops and Armoured Car Patrolling Occupied Dortmund (1923)",
+      "eyebrow": "LESSON SCENE SETTER • DORTMUND IN THE RUHR, 1923",
+      "image": "/images/upgraded/gcse-p3/weimar_l02_banner_ruhr_occupation_dortmund_1923.jpg",
+      "credit": "George Grantham Bain Collection, French Troops in Dortmund During the Occupation of the Ruhr (1923) • Library of Congress, LCCN 2014715868 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Foreign Armour in Germany's Heartland",
+          "scale": 2.15,
+          "originX": 67,
+          "originY": 26,
+          "text": "January 1923, on a wintry street in Dortmund. A camouflaged French turret armoured car halts on the road after Germany missed reparations deliveries of coal and timber."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armed Patrols on Every Corner",
+          "scale": 2.0,
+          "originX": 31,
+          "originY": 62,
+          "text": "Along the left pavement stride French officers in flat-topped caps beside helmeted riflemen, occupying the Ruhr factories that produced four-fifths of Germany's coal and steel."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hands in Pockets",
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 58,
+          "text": "Watch the German townsfolk walking silently along the wet tramlines. Ordered into passive resistance, workers went on strike—while Berlin printed money to pay their wages."
+        }
+      ]
+    },
+    {
+      "id": "wng_l02_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Rathenau’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_1_2_cameo"
+      ],
+      "title": "Foreign Minister Walther Rathenau — Target of Right-Wing Assassins (1922)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • JANUARY 1922",
+      "image": "/images/weimar_nazi_germany/kt1/wng_l02_cameo_walther_rathenau.jpg",
+      "credit": "Agence Rol, Portrait of German Foreign Minister Walther Rathenau (January 1922) • Bibliothèque nationale de France, Gallica Rol 71416 (Public Domain)",
+      "styleSuffix": "speaking with measured gravitas and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Diplomat Under Threat",
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 34,
+          "text": "Look into the steady eyes of Walther Rathenau, industrialist and Jewish Foreign Minister of the Weimar Republic, photographed in January 1922."
+        },
+        {
+          "id": "b2",
+          "label": "2. Statesman of Fulfilment",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 62,
+          "text": "Dressed in a crisp wing-collar and silk tie, Rathenau sought treaty cooperation abroad, earning furious hatred from nationalists who branded ministers 'November Criminals'."
+        },
+        {
+          "id": "b3",
+          "label": "3. Murdered Five Months Later",
+          "scale": 1.85,
+          "originX": 78,
+          "originY": 26,
+          "text": "Behind him rise stone conference steps. Five months after this photograph, far-right Organisation Consul gunmen ambushed his open car in Berlin with grenades and submachine guns."
+        }
+      ]
+    },
+    {
+      "id": "wng_l02_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "weimar_l2_source_c"
+      ],
+      "matchImageSubstrings": [
+        "weimar_hyperinflation_note"
+      ],
+      "title": "Overstamped One-Billion-Mark Reichsbank Banknote (November 1923)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • REICHSBANK BERLIN, AUTUMN 1923",
+      "image": "/images/weimar_hyperinflation_note.jpg",
+      "credit": "Reichsbank Directorate, Berlin, 1,000-Mark Banknote Overprinted 'Eine Milliarde Mark' (1923) • German Federal Archives Numismatic Collection (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Yesterday's Thousand Marks",
+          "scale": 2.1,
+          "originX": 42,
+          "originY": 22,
+          "text": "Read the black Fraktur lettering first: 'Eintausend Mark', dated 15 December 1922. When engraved, one thousand marks still represented a substantial sum."
+        },
+        {
+          "id": "b2",
+          "label": "2. Emergency Crimson Ink",
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 26,
+          "text": "Slashed diagonally across that engraving blazes a red stamp: 'Eine Milliarde Mark'—one billion marks. Hyperinflation moved so fast the Reichsbank simply recycled unissued notes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Savings Wiped to Dust",
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 73,
+          "text": "Below, the reverse carries the same billion-mark surcharge. By November 1923, one loaf of bread cost two hundred billion marks, destroying middle-class life savings overnight."
+        }
+      ]
+    },
+    {
+      "id": "wng_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_1_3_banner"
+      ],
+      "title": "European Statesmen Gathered at the Locarno Pact Negotiations (October 1925)",
+      "eyebrow": "LESSON SCENE SETTER • LOCARNO, SWITZERLAND, OCTOBER 1925",
+      "image": "/images/upgraded/gcse-p3/weimar_l03_banner_locarno_treaties_1925.jpg",
+      "credit": "Locarno Conference Delegation Photograph (October 1925) • Nationaal Archief / Spaarnestad Photo Collection, SFA022825021 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Germany Back as an Equal",
+          "scale": 2.15,
+          "originX": 57,
+          "originY": 52,
+          "text": "October 1925, in lakeside Locarno. Centre-right stands bald Foreign Minister Gustav Stresemann beside bespectacled Chancellor Hans Luther—negotiating freely rather than receiving allied orders."
+        },
+        {
+          "id": "b2",
+          "label": "2. Palm Trees, Not Palace Mirrors",
+          "scale": 1.95,
+          "originX": 65,
+          "originY": 20,
+          "text": "Notice the sunlit Swiss palms and gravel path behind them. Unlike the humiliated Diktat at Versailles, Germany signed the Locarno Pact voluntarily."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peace Abroad, Fury at Home",
+          "scale": 1.85,
+          "originX": 34,
+          "originY": 52,
+          "text": "Alongside European envoys in tailored lounge suits, Stresemann guaranteed France and Belgium's western borders, paving Germany's entry into the League of Nations."
+        }
+      ]
+    },
+    {
+      "id": "wng_l03_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Stresemann’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_1_3_cameo"
+      ],
+      "title": "Gustav Stresemann — Autochrome Portrait Weeks Before His Death (August 1929)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • AUGUST 1929",
+      "image": "/images/weimar_nazi_germany/kt1/wng_l03_cameo_gustav_stresemann.jpg",
+      "credit": "Stéphane Passet, Autochrome Portrait of Gustav Stresemann (24 August 1929) • Musée départemental Albert-Kahn, Archives de la Planète (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Exhausted Architect of Recovery",
+          "scale": 2.2,
+          "originX": 43,
+          "originY": 18,
+          "text": "Taken on colour glass plate in August 1929, this rare portrait reveals Gustav Stresemann's pale, strained face just six weeks before a fatal stroke."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steady Hands in Crisis",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 43,
+          "text": "His fingers interlock calmly across his dark suit. As Chancellor and Foreign Minister, he ended hyperinflation with the Rentenmark and eased reparations twice."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dancing on a Volcano",
+          "scale": 1.85,
+          "originX": 78,
+          "originY": 66,
+          "text": "Look at the long evening shadows slanting across the carpet. Stresemann himself warned that Germany was 'dancing on a volcano' built on short-term American loans."
+        }
+      ]
+    },
+    {
+      "id": "wng_l03_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "weimar_l3_source_b"
+      ],
+      "matchImageSubstrings": [
+        "weimar_dawes_bond_1924"
+      ],
+      "title": "$1,000 German External Loan Gold Bond Under the Dawes Plan (October 1924)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NEW YORK & BERLIN, OCTOBER 1924",
+      "image": "/images/weimar_dawes_bond_1924.jpg",
+      "credit": "German External Loan 1924 $1,000 7% Gold Bond Certificate (10 October 1924) • Federal Reserve Bank of New York Historical Archives (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dollars for German Industry",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 22,
+          "text": "Look at the winged classical helmet flanked by twin '1000' medallions—not marks, but American gold dollars, floated under the October 1924 Dawes Plan."
+        },
+        {
+          "id": "b2",
+          "label": "2. Payable in Manhattan",
+          "scale": 2.15,
+          "originX": 32,
+          "originY": 46,
+          "text": "Notice the twin English and German columns below. Berlin promised Wall Street investors seven per cent annual gold interest out of a hundred-and-ten-million-dollar loan."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tied to Wall Street",
+          "scale": 2.1,
+          "originX": 38,
+          "originY": 85,
+          "text": "At the foot, New York's Bankers Trust countersigns beside the red Reich eagle seal. Eight hundred million gold marks rebuilt German factories—until Wall Street crashed."
+        }
+      ]
+    },
+    {
+      "id": "wng_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_1_4_banner"
+      ],
+      "title": "Modernist Traffic Tower and Trams on Potsdamer Platz, Berlin (April 1927)",
+      "eyebrow": "LESSON SCENE SETTER • POTSDAMER PLATZ, BERLIN, APRIL 1927",
+      "image": "/images/weimar_nazi_germany/kt1/wng_l04_banner_potsdamer_platz_1920s.jpg",
+      "credit": "Willy Pragher, Potsdamer Platz in Berlin (April 1927) • Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 000137A (CC BY 4.0)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Europe's First Traffic Light Tower",
+          "scale": 2.15,
+          "originX": 22,
+          "originY": 28,
+          "text": "Berlin, April 1927, at Europe's busiest crossroads. Inside that five-sided steel tower on Potsdamer Platz, a policeman switches electric traffic signals above the clock."
+        },
+        {
+          "id": "b2",
+          "label": "2. Taxis and Tram Wires",
+          "scale": 2.0,
+          "originX": 38,
+          "originY": 64,
+          "text": "Beneath a web of overhead cables, a chequered Berlin motor cab swings past a Route 40 electric tram, capturing the speed of Weimar's 'Golden Twenties'."
+        },
+        {
+          "id": "b3",
+          "label": "3. Boom City, Divided Country",
+          "scale": 2.1,
+          "originX": 80,
+          "originY": 62,
+          "text": "Commuters, cyclists, and shoppers hurry past smart department stores on the right—yet outside booming cities, struggling farmers and conservatives resented modern Berlin."
+        }
+      ]
+    },
+    {
+      "id": "wng_l04_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Gropius’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_1_4_cameo"
+      ],
+      "title": "Architect Walter Gropius — Founder of the Bauhaus Design Movement (c. 1919)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WEIMAR, C. 1919",
+      "image": "/images/weimar_nazi_germany/kt1/wng_l04_cameo_walter_gropius_1919.jpg",
+      "credit": "Louis Held, Studio Portrait of Architect Walter Gropius (c. 1919) • Klassik Stiftung Weimar / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Architect Who Stripped Ornament",
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 42,
+          "text": "Resting his cheek thoughtfully on two fingers, architect Walter Gropius founded the famous Bauhaus design school in Weimar in 1919."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clean Lines, Everyday Function",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 63,
+          "text": "Even his neat geometric bow tie matches his motto that form should follow function, replacing fussy Imperial carvings with steel, glass, and sunlit workers' flats."
+        },
+        {
+          "id": "b3",
+          "label": "3. Branded 'Un-German' by the Right",
+          "scale": 1.75,
+          "originX": 52,
+          "originY": 28,
+          "text": "Notice the stark, unadorned white backdrop. While Weimar's constitution freed artists from censorship, nationalist critics attacked Bauhaus modernism as rootless and 'degenerate'."
+        }
+      ]
+    },
+    {
+      "id": "wng_l04_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "weimar_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "weimar_otto_dix_skat_players_1920"
+      ],
+      "title": "Otto Dix, The Skat Players — Card-Playing War Veterans (1920)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NEW OBJECTIVITY ART, 1920",
+      "image": "/images/weimar_otto_dix_skat_players_1920.jpg",
+      "credit": "Otto Dix, Die Skatspieler / The Skat Players (1920) • Staatliche Museen zu Berlin, Neue Nationalgalerie Inv. NG 8/95 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cards Gripped in Teeth and Toes",
+          "scale": 2.2,
+          "originX": 51,
+          "originY": 25,
+          "text": "Look at the central veteran's glass eye, metal skull plate, and cards clamped between his teeth, while his companion on the left plays using bare toes."
+        },
+        {
+          "id": "b2",
+          "label": "2. 'Jaw Prosthesis: Brand Dix'",
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 48,
+          "text": "On the right, a legless officer wears the Iron Cross, a mechanical claw, and a silver jaw stamped by front-line machine-gunner Otto Dix himself."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Skull Inside the Café Lamp",
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 14,
+          "text": "Spot the human skull glowing inside the yellow lamp beside hanging Dresden newspapers. Weimar's 'New Objectivity' painters refused to glorify war—infuriating Nazi nationalists."
+        }
+      ]
+    },
+    {
+      "id": "wng_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_2_1_banner"
+      ],
+      "title": "Captured Red Guards Escorted Across Munich’s Max-Joseph-Platz (May 1919)",
+      "eyebrow": "LESSON SCENE SETTER • MUNICH, MAY 1919",
+      "image": "/images/upgraded/gcse-p3/weimar_l05_banner_munich_1919_uprising.jpg",
+      "credit": "Heinrich Hoffmann Studio, Suppression of the Bavarian Soviet Republic in Munich (May 1919) • Bayerische Staatsbibliothek, hoff-5257 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Prisoners After Red Rule Fell",
+          "scale": 1.95,
+          "originX": 51,
+          "originY": 60,
+          "text": "Munich, May 1919. Hands locked behind their caps, captured communist Red Guards march across rain-slicked cobbles as troops crush the short-lived Bavarian Soviet Republic."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fixed Bayonet on Watch",
+          "scale": 2.1,
+          "originX": 19,
+          "originY": 58,
+          "text": "To their left strides an armed government soldier with bayonet fixed. Right-wing Freikorps units executed hundreds in Munich, leaving Bavaria bitterly anti-communist."
+        },
+        {
+          "id": "b3",
+          "label": "3. Where Corporal Hitler Spied",
+          "scale": 2.0,
+          "originX": 58,
+          "originY": 22,
+          "text": "Behind them stands Munich's royal square. Four months later, army intelligence sent Corporal Adolf Hitler to monitor a tiny fringe group: Anton Drexler's German Workers' Party."
+        }
+      ]
+    },
+    {
+      "id": "wng_l05_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Hitler’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_2_1_cameo"
+      ],
+      "title": "Adolf Hitler — Early Munich Studio Portrait as NSDAP Chairman (c. 1921–1923)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MUNICH, C. 1921–1923",
+      "image": "/images/weimar_nazi_germany/kt2/wng_l2_1_cameo_hitler_early_1923.jpg",
+      "credit": "Early Studio Portrait of Adolf Hitler in Munich (c. 1921–1923) • Public Domain Historical Press Archive",
+      "styleSuffix": "speaking with measured analytical clarity and an eye for portrait staging",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rehearsed Intensity",
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 40,
+          "text": "Before brown uniforms made him famous, thirty-two-year-old Adolf Hitler posed in Munich studios with slicked hair, cropped moustache, and an unblinking stare."
+        },
+        {
+          "id": "b2",
+          "label": "2. Courting Wealthy Backers",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 74,
+          "text": "Notice the pinned white collar, woven tie, and dark three-piece suit. Hitler dressed like a respectable bourgeois politician to win funds from wealthy Munich nationalists."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dictator Inside His Own Party",
+          "scale": 2.25,
+          "originX": 81,
+          "originY": 88,
+          "text": "Down on his dark lapel glints a small party pin. By July 1921, Hitler had ousted Anton Drexler and imposed the Führerprinzip—unchallenged personal command."
+        }
+      ]
+    },
+    {
+      "id": "wng_l05_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "weimar_l5_source_b"
+      ],
+      "matchImageSubstrings": [
+        "hitler_munich_1920s"
+      ],
+      "title": "Adolf Hitler with NSDAP Followers and SA Stormtroopers in a Munich Beer Hall (1923)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MUNICH TAVERN POLITICS, 1923",
+      "image": "/images/hitler_munich_1920s.jpg",
+      "credit": "Heinrich Hoffmann, Adolf Hitler with NSDAP Members and SA Stormtroopers in a Munich Beer Hall (1923) • Bayerische Staatsbibliothek, Hoffmann-Archiv Bild 1923-08 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Politics Over Beer Steins",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 66,
+          "text": "Look at the half-empty glass stein and bottles on the chequered tablecloth. In Munich's smoke-filled beer halls, Hitler's fiery speeches drew thousands of angry ex-soldiers."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Swastika Armband",
+          "scale": 2.05,
+          "originX": 69,
+          "originY": 68,
+          "text": "In the foreground sits a follower in white shirt, leather braces, and a bold black-white-red swastika armband—visual branding Hitler personally designed in 1920."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ernst Röhm's Street Muscle",
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 28,
+          "text": "Behind the table stand uniformed SA stormtroopers wearing war medals beside a party standard. Founded in August 1921, these 'Brownshirts' beat up rival speakers."
+        }
+      ]
+    },
+    {
+      "id": "wng_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_2_2_banner"
+      ],
+      "title": "Nazi Stormtroopers Marching in Munich Four Days Before the Putsch (4 November 1923)",
+      "eyebrow": "LESSON SCENE SETTER • MUNICH, 4 NOVEMBER 1923",
+      "image": "/images/upgraded/gcse-p3/weimar_l06_banner_munich_nsdap_march_nov1923.jpg",
+      "credit": "Spiessl (Munich), NSDAP Stormtroopers Marching on Münchner Trauertag (4 November 1923) • Munich Historical Postcard Archive (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Days Before the Putsch",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 56,
+          "text": "Munich, 4 November 1923—dated right across the building wall. Columns of uniformed SA stormtroopers march behind a swastika banner at the height of hyperinflation."
+        },
+        {
+          "id": "b2",
+          "label": "2. Spiked Helmets Looking On",
+          "scale": 2.25,
+          "originX": 20,
+          "originY": 56,
+          "text": "Look left at the elderly generals in spiked Prussian helmets and royal sashes saluting the column, convincing Hitler that Bavaria's army and police would back a coup."
+        },
+        {
+          "id": "b3",
+          "label": "3. Brass Band and Restless Ranks",
+          "scale": 2.1,
+          "originX": 53,
+          "originY": 86,
+          "text": "Gleaming brass tubas blare in the foreground. With fifty-five thousand party members itching for action, Hitler gambled on seizing power by force four nights later."
+        }
+      ]
+    },
+    {
+      "id": "wng_l06_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Ludendorff’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_2_2_cameo"
+      ],
+      "title": "General Erich Ludendorff — War Commander and 1923 Putsch Co-Leader",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • GENERAL ERICH LUDENDORFF",
+      "image": "/images/weimar_nazi_germany/kt2/wng_l2_2_cameo_erich_ludendorff.jpg",
+      "credit": "Alexander Binder / Bain News Service, General Erich Ludendorff Wearing the Pour le Mérite (c. 1918–1920) • Library of Congress, LC-DIG-ggbain-30813 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Prussia's Highest War Cross",
+          "scale": 2.15,
+          "originX": 51,
+          "originY": 65,
+          "text": "At General Erich Ludendorff's throat hangs the star-shaped Pour le Mérite, Imperial Germany's highest bravery award, flanked by braided general's shoulder boards."
+        },
+        {
+          "id": "b2",
+          "label": "2. Figurehead for the Army",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 34,
+          "text": "Hitler lacked military rank, so he recruited this famous wartime commander to win over Reichswehr soldiers during the November 1923 Munich Putsch."
+        },
+        {
+          "id": "b3",
+          "label": "3. Acquitted by Sympathetic Judges",
+          "scale": 2.15,
+          "originX": 69,
+          "originY": 75,
+          "text": "Look at the long ribbon bar on his chest. Even after marching straight into police gunfire, conservative treason judges acquitted Ludendorff completely in April 1924."
+        }
+      ]
+    },
+    {
+      "id": "wng_l06_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "weimar_l6_source_d"
+      ],
+      "matchImageSubstrings": [
+        "weimar_munich_putsch_marienplatz_1923"
+      ],
+      "title": "Armed SA Stormtroopers Occupying Munich’s Marienplatz (9 November 1923)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MARIENPLATZ, 9 NOVEMBER 1923",
+      "image": "/images/weimar_munich_putsch_marienplatz_1923.jpg",
+      "credit": "Heinrich Hoffmann, Armed SA Stormtroopers on Marienplatz During the Munich Putsch (9 November 1923) • Bundesarchiv, Bild 119-1486 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rebels in a Brewery Lorry",
+          "scale": 2.0,
+          "originX": 78,
+          "originY": 65,
+          "text": "Morning, 9 November 1923. On the right, steel-helmeted SA men wearing swastika armbands crowd onto a commandeered brewery lorry after Kahr alerted the authorities."
+        },
+        {
+          "id": "b2",
+          "label": "2. Beneath the Town Hall",
+          "scale": 2.0,
+          "originX": 55,
+          "originY": 32,
+          "text": "Above them rises Munich's Gothic New Town Hall. Having failed to seize army barracks or telegraph exchanges, the putschists controlled a square—not the state."
+        },
+        {
+          "id": "b3",
+          "label": "3. Onlookers, Not Insurgents",
+          "scale": 2.1,
+          "originX": 34,
+          "originY": 82,
+          "text": "Notice the halted Route 6 tram and trilby-hatted bystanders merely watching. Minutes later, state police bullets killed sixteen Nazis, teaching Hitler to seek power through elections."
+        }
+      ]
+    },
+    {
+      "id": "wng_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_2_3_banner"
+      ],
+      "title": "Adolf Hitler Inspecting Supporters at the Potsdam Youth Rally (October 1932)",
+      "eyebrow": "LESSON SCENE SETTER • POTSDAM STADIUM, OCTOBER 1932",
+      "image": "/images/upgraded/gcse-p3/weimar_l07_banner_potsdam_hitler_rally_1932.jpg",
+      "credit": "Heinrich Hoffmann Studio, Adolf Hitler and NSDAP Officials at the Potsdam Rally (October 1932) • USHMM Public Domain Collection, bib22612 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mass Politics in Motion",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 42,
+          "text": "October 1932, with six million Germans unemployed. Hitler strides in brown uniform and Iron Cross beside Youth Leader Baldur von Schirach before tens of thousands at Potsdam."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Sea of Young Voters",
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 42,
+          "text": "Look at the disciplined ranks of girls on the right and packed stadium terraces behind. While older parties looked paralysed, Nazi rallies projected energy and order."
+        },
+        {
+          "id": "b3",
+          "label": "3. Targeted Appeal to Women",
+          "scale": 2.0,
+          "originX": 20,
+          "originY": 46,
+          "text": "Walking on Hitler's right is a young female youth organiser. By tailoring messages to youth, farmers, the middle classes, and women, the Nazis won 230 Reichstag seats."
+        }
+      ]
+    },
+    {
+      "id": "wng_l07_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Brüning’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_2_3_cameo"
+      ],
+      "title": "Chancellor Heinrich Brüning — ‘The Hunger Chancellor’ (July 1931)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • JULY 1931",
+      "image": "/images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg",
+      "credit": "Agence Rol, Reich Chancellor Heinrich Brüning Reading Dispatches (19 July 1931) • Bibliothèque nationale de France, Gallica Rol 156485 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Technocrat in a Bowler Hat",
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 32,
+          "text": "Peering through wire-rimmed spectacles beneath a dark bowler hat, Centre Party Chancellor Heinrich Brüning studies emergency news during the July 1931 banking crisis."
+        },
+        {
+          "id": "b2",
+          "label": "2. Benefit Cuts and Wage Slashes",
+          "scale": 2.1,
+          "originX": 78,
+          "originY": 63,
+          "text": "He grips folded financial newspapers tightly. Terrified of another 1923 inflation, Brüning raised taxes and cut unemployment pay, earning the bitter nickname 'the Hunger Chancellor'."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rule by Article 48",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 56,
+          "text": "Lacking a Reichstag majority, Brüning bypassed parliament using President Hindenburg's Article 48 decrees—sixty-six times by 1932—weakening democracy before Hitler ever took office."
+        }
+      ]
+    },
+    {
+      "id": "wng_l07_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "weimar_l7_source_a"
+      ],
+      "matchImageSubstrings": [
+        "nazi_poster_our_last_hope"
+      ],
+      "title": "Mjölnir, ‘Unsere letzte Hoffnung: HITLER’ Election Poster (1932)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PRESIDENTIAL ELECTION, 1932",
+      "image": "/images/nazi_poster_our_last_hope.jpg",
+      "credit": "Hans Schweitzer ('Mjölnir'), Unsere letzte Hoffnung: Hitler Election Poster (1932) • Deutsches Historisches Museum, Inv. P 63/120 / Staatsarchiv Freiburg (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Words of Desperation",
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 14,
+          "text": "Drawn in 1932 by Goebbels's favourite illustrator, Mjölnir, the stark white headline reads simply: 'Unsere letzte Hoffnung'—'Our Last Hope'."
+        },
+        {
+          "id": "b2",
+          "label": "2. Every Face of the Depression",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 50,
+          "text": "Scan the charcoal faces closely: hollow-cheeked workmen in flat caps, a grey-haired man in a suit, an elderly woman, and a young mother cradling her baby."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Name, Zero Fine Print",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 84,
+          "text": "Across the bottom stands a single giant word: 'HITLER'. By leaving promises deliberately vague, propaganda turned millions of desperate voters toward one strongman saviour."
+        }
+      ]
+    },
+    {
+      "id": "wng_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_2_4_banner"
+      ],
+      "title": "Franz von Papen’s Conservative ‘Cabinet of Barons’ in Berlin (November 1932)",
+      "eyebrow": "LESSON SCENE SETTER • REICH CHANCELLERY, BERLIN, NOVEMBER 1932",
+      "image": "/images/upgraded/gcse-p3/weimar_l08_banner_papen_schleicher_cabinet_1932.jpg",
+      "credit": "Mondial Photo-Presse, Franz von Papen's Cabinet in Berlin (17 November 1932) • Bibliothèque nationale de France, Gallica Mondial 5203 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Aristocratic Insider",
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 42,
+          "text": "Berlin, November 1932. Seated second from left with folded papers is wealthy aristocrat Franz von Papen, whose 'Cabinet of Barons' enjoyed almost zero support in parliament."
+        },
+        {
+          "id": "b2",
+          "label": "2. The General Behind the Chair",
+          "scale": 2.2,
+          "originX": 31,
+          "originY": 22,
+          "text": "Standing right behind Papen's shoulder in army uniform is Defence Minister General Kurt von Schleicher—who soon persuaded Hindenburg to sack Papen and make him Chancellor instead."
+        },
+        {
+          "id": "b3",
+          "label": "3. Backstairs Rivalry",
+          "scale": 1.85,
+          "originX": 64,
+          "originY": 56,
+          "text": "Look at these pinstriped landowners and diplomats on their patterned rug. Determined to topple Schleicher in revenge, Papen secretly plotted to bring Hitler into coalition."
+        }
+      ]
+    },
+    {
+      "id": "wng_l08_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Hindenburg’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_2_4_cameo"
+      ],
+      "title": "Reich President Paul von Hindenburg — Gatekeeper of the Chancellorship",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • REICH PRESIDENT HINDENBURG",
+      "image": "/images/weimar_nazi_germany/kt2/wng_l2_4_cameo_paul_von_hindenburg.jpg",
+      "credit": "Die Woche Erinnerungsheft (Verlag August Scherl, Berlin), Autochrome Portrait of President Paul von Hindenburg (October 1927) • Weimar Periodical Archive (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Reluctant Field Marshal",
+          "scale": 2.0,
+          "originX": 65,
+          "originY": 22,
+          "text": "By January 1933, eighty-five-year-old President Paul von Hindenburg despised Hitler personally, dismissing the Austrian ex-corporal as a noisy upstart unfit to govern."
+        },
+        {
+          "id": "b2",
+          "label": "2. Imperial Star on a Civilian Coat",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 62,
+          "text": "Notice the star-shaped Prussian order pinned to his dark frock coat. At heart an old monarchist, Hindenburg trusted fellow aristocrats like Franz von Papen."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Fateful Signature",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 84,
+          "text": "Reassured by Papen that conservatives would outnumber Nazis in cabinet and 'push Hitler into a corner', Hindenburg appointed him Chancellor on 30 January 1933."
+        }
+      ]
+    },
+    {
+      "id": "wng_l08_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "weimar_l8_source_a"
+      ],
+      "matchImageSubstrings": [
+        "papen_hitler_cartoon"
+      ],
+      "title": "Bernard Partridge, ‘The Temporary Triangle’ (Punch, 8 February 1933)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PUNCH MAGAZINE, 8 FEBRUARY 1933",
+      "image": "/images/papen_hitler_cartoon.jpg",
+      "credit": "Sir Bernard Partridge, 'The Temporary Triangle', Punch, or the London Charivari, Vol. 184, p. 155 (8 February 1933) • Punch Magazine Archive (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hoisted Into Power",
+          "scale": 1.9,
+          "originX": 43,
+          "originY": 46,
+          "text": "Published in Britain nine days after Hitler took office, Bernard Partridge shows burly President Hindenburg and top-hatted Vice-Chancellor Papen carrying Hitler on their shoulders."
+        },
+        {
+          "id": "b2",
+          "label": "2. Who Controls Whom?",
+          "scale": 2.15,
+          "originX": 45,
+          "originY": 22,
+          "text": "Look at Hitler's hands: instead of looking grateful, he presses firmly down on Hindenburg's cap and Papen's bare head while glaring forward in command."
+        },
+        {
+          "id": "b3",
+          "label": "3. 'Aside: Confound Him!'",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 88,
+          "text": "Below, both elites sing 'For he's a jolly good fellow' while muttering 'Confound him!'—spotting immediately that Papen's 'temporary' puppet could not be tamed."
+        }
+      ]
+    },
+    {
+      "id": "wng_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_1_banner"
+      ],
+      "title": "Police Inspecting the Gutted Reichstag Chamber After the Fire (28 February 1933)",
+      "eyebrow": "LESSON SCENE SETTER • BERLIN REICHSTAG, 28 FEBRUARY 1933",
+      "image": "/images/upgraded/gcse-p3/weimar_l09_banner_reichstag_fire_chamber_1933.jpg",
+      "credit": "Gutted Plenary Chamber of the Reichstag on 28 February 1933 • Narodowe Archiwum Cyfrowe, NAC 3/1/0/17/11933/5 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flooded Floor of Parliament",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 78,
+          "text": "Dawn, 28 February 1933. Black fire-hose water swirls between rows of scorched deputies' desks inside Berlin's Reichstag, gutted by arson the night before."
+        },
+        {
+          "id": "b2",
+          "label": "2. Police Amid the Ash",
+          "scale": 2.2,
+          "originX": 16,
+          "originY": 43,
+          "text": "On the left, helmeted Berlin police inspect the ruined chamber where young Dutch communist Marinus van der Lubbe was arrested carrying matches and firelighters."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hitler's Golden Opportunity",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 28,
+          "text": "Before the charred wood cooled, Hitler persuaded Hindenburg to sign the Reichstag Fire Decree—suspending free speech, press freedom, and trial before arrest."
+        }
+      ]
+    },
+    {
+      "id": "wng_l09_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Potsdam’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_1_cameo"
+      ],
+      "title": "The Bow at Potsdam — Hitler and Hindenburg (21 March 1933)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • POTSDAM GARRISON CHURCH, 21 MARCH 1933",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l9_iconic_potsdam_hitler_hindenburg_1933.jpg",
+      "credit": "Theo Eisenhart, Chancellor Adolf Hitler Bowing Before President Paul von Hindenburg on the Day of Potsdam (21 March 1933) • Bundesarchiv, Bild 183-S38324 (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Humble Morning Coat",
+          "scale": 1.9,
+          "originX": 42,
+          "originY": 62,
+          "text": "Look how deeply Hitler bows on 21 March 1933. Leaving his brown uniform behind, he wore a formal black cutaway coat to clasp Hindenburg's gloved hand."
+        },
+        {
+          "id": "b2",
+          "label": "2. Old Prussia's Blessing",
+          "scale": 2.0,
+          "originX": 83,
+          "originY": 36,
+          "text": "Opposite him towers Field Marshal Hindenburg in spiked Prussian helmet and wartime crosses outside Potsdam's royal Garrison Church."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning Two-Thirds Two Days Later",
+          "scale": 2.05,
+          "originX": 53,
+          "originY": 50,
+          "text": "Between them watches a steel-helmeted Reichswehr soldier. Staged by Goebbels, this show of humility helped persuade Centre and Nationalist deputies to pass the Enabling Act."
+        }
+      ]
+    },
+    {
+      "id": "wng_l09_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_1_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "kroll_opera_enabling_act_1933"
+      ],
+      "title": "Passing the Enabling Act Inside the Kroll Opera House (23 March 1933)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KROLL OPERA HOUSE, 23 MARCH 1933",
+      "image": "/images/kroll_opera_enabling_act_1933.jpg",
+      "credit": "Georg Pahl, Adolf Hitler Addressing the Reichstag on the Enabling Act in the Kroll Opera House (23 March 1933) • Bundesarchiv, Bild 102-14438 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Parliament Under the Swastika",
+          "scale": 1.95,
+          "originX": 47,
+          "originY": 20,
+          "text": "With the Reichstag burned out, deputies met across the square in the Kroll Opera House beneath a giant swastika banner replacing Weimar's republican eagle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Back in Brown Uniform",
+          "scale": 2.25,
+          "originX": 58,
+          "originY": 56,
+          "text": "Two days after bowing in a tailcoat, Hitler stands at the rostrum in SA uniform beneath Hermann Göring, demanding four years of law-making power without parliament."
+        },
+        {
+          "id": "b3",
+          "label": "3. Voted Away Under Intimidation",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 66,
+          "text": "With Communist deputies barred and stormtroopers chanting outside, the Centre Party yielded. Only ninety-four Social Democrats voted no against 444, ending Weimar democracy."
+        }
+      ]
+    },
+    {
+      "id": "wng_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_2_banner"
+      ],
+      "title": "Signing the Reichskonkordat Inside the Vatican (20 July 1933)",
+      "eyebrow": "LESSON SCENE SETTER • VATICAN CITY, 20 JULY 1933",
+      "image": "/images/upgraded/gcse-p3/weimar_l10_banner_reichskonkordat_rome_1933.jpg",
+      "credit": "Heinrich Hoffmann, Cardinal Eugenio Pacelli and Vice-Chancellor Franz von Papen Signing the Reichskonkordat (20 July 1933) • Bundesarchiv, Bild 183-R24391 (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Treaty With the Vatican",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 42,
+          "text": "Rome, 20 July 1933. Seated at the centre of this ornate Vatican table is Cardinal Secretary of State Eugenio Pacelli, negotiating on behalf of Pope Pius XI."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hitler's Catholic Envoy",
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 45,
+          "text": "Second from left sits Vice-Chancellor Franz von Papen in ceremonial sash. Through the Concordat, Hitler promised to leave Catholic schools, youth leagues, and worship untouched."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Bargain Quickly Broken",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 68,
+          "text": "Silver inkstands rest beside the treaty sheets. In return, Catholic bishops stayed out of German politics—yet within years the Nazis harassed priests and closed church schools."
+        }
+      ]
+    },
+    {
+      "id": "wng_l10_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_2_cameo"
+      ],
+      "title": "Heinrich Himmler and Reinhard Heydrich — Architects of the SS Police State (March 1938)",
+      "eyebrow": "ARCHIVAL CONTEXT • VIENNA, MARCH 1938",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l10_iconic_himmler_heydrich_1938.jpg",
+      "credit": "Reichsführer-SS Heinrich Himmler and SD/Gestapo Chief Reinhard Heydrich in Vienna (March 1938) • Archival Press Collection (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn historical gravity and measured precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Commander of the Black Order",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 26,
+          "text": "On the left walks Reichsführer-SS Heinrich Himmler, wearing rimless spectacles and oak-leaf collar insignia as commander of all German police and SS forces."
+        },
+        {
+          "id": "b2",
+          "label": "2. Master of Surveillance",
+          "scale": 2.05,
+          "originX": 77,
+          "originY": 26,
+          "text": "Beside him strides his ruthless deputy Reinhard Heydrich, who ran both the SD intelligence service and the Gestapo secret state police."
+        },
+        {
+          "id": "b3",
+          "label": "3. Arrest Without Trial",
+          "scale": 1.85,
+          "originX": 55,
+          "originY": 58,
+          "text": "Together they expanded Dachau into a nationwide concentration camp network, using 'protective custody' and neighbourly denunciations to silence political and religious dissent."
+        }
+      ]
+    },
+    {
+      "id": "wng_l10_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_2_plate_5"
+      ],
+      "matchImageSubstrings": [
+        "wng_l10_b4_hitler_ludwig_mueller_1934"
+      ],
+      "title": "Adolf Hitler Greeting Reich Bishop Ludwig Müller in Nuremberg (September 1934)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NUREMBERG, SEPTEMBER 1934",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l10_b4_hitler_ludwig_mueller_1934.jpg",
+      "credit": "Robert Sennecke, Adolf Hitler Greeting Reich Bishop Ludwig Müller Outside the Frauenkirche in Nuremberg (September 1934) • Narodowe Archiwum Cyfrowe, NAC 3/1/0/17/12272/33879 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hitler's Handpicked Bishop",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 64,
+          "text": "Nuremberg, September 1934. Across a pine-decked balcony, Hitler shakes hands with former naval chaplain Ludwig Müller, installed as 'Reich Bishop' over Germany's Protestant churches."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cross Beside Iron Cross",
+          "scale": 2.2,
+          "originX": 66,
+          "originY": 56,
+          "text": "Look closely at Müller's black cassock: a Christian cross hangs right beside military Iron Crosses. His 'German Christians' marched in brown uniforms and banned Jewish scripture."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provoking the Confessing Church",
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 22,
+          "text": "Beneath Nuremberg's Gothic church spire, crowds raise the Nazi salute. Yet six thousand Protestant pastors rejected Müller's interference, founding the rival Confessing Church."
+        }
+      ]
+    },
+    {
+      "id": "wng_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_3_banner"
+      ],
+      "title": "Hitler Saluting Marching Columns and Cameras at Nuremberg (September 1934)",
+      "eyebrow": "LESSON SCENE SETTER • NUREMBERG PARTY RALLY, SEPTEMBER 1934",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l11_banner_nuremberg_rally_1934.jpg",
+      "credit": "Robert Sennecke, Adolf Hitler Saluting SA Stormtroopers in Nuremberg (September 1934) • Narodowe Archiwum Cyfrowe, NAC 3/1/0/17/12272/33878 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stagecraft From an Open Car",
+          "scale": 2.0,
+          "originX": 75,
+          "originY": 48,
+          "text": "September 1934, at the annual Nuremberg Rally. Standing upright inside an open Mercedes, Hitler holds a rigid salute as thousands of uniformed men march past."
+        },
+        {
+          "id": "b2",
+          "label": "2. Built for the Camera Lens",
+          "scale": 2.25,
+          "originX": 86,
+          "originY": 44,
+          "text": "Spot the tripod movie camera perched directly behind Hitler's car. Leni Riefenstahl filmed this 1934 rally for Triumph of the Will, carrying Nuremberg to every cinema."
+        },
+        {
+          "id": "b3",
+          "label": "3. Every Window Draped",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 52,
+          "text": "Above marching columns with rolled packs, medieval timbered windows overflow with garlands, eagles, and onlookers—choreographed by Joseph Goebbels to make Nazi power feel irresistible."
+        }
+      ]
+    },
+    {
+      "id": "wng_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_3_cameo"
+      ],
+      "title": "Burning Banned Books on Berlin’s Opernplatz (10 May 1933)",
+      "eyebrow": "ARCHIVAL CONTEXT • OPERNPLATZ, BERLIN, 10 MAY 1933",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l11_cameo_book_burning_opernplatz_1933.jpg",
+      "credit": "Robert Sennecke, Book Burning on Berlin's Opernplatz (10 May 1933) • Narodowe Archiwum Cyfrowe, NAC 3/1/0/17/12419/34420 (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn historical gravity and measured precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flames Opposite the University",
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 36,
+          "text": "Midnight, 10 May 1933, on Berlin's Opernplatz. Stacked timber logs feed a roaring bonfire of twenty thousand looted library volumes judged 'un-German'."
+        },
+        {
+          "id": "b2",
+          "label": "2. Students Leading the Purge",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 62,
+          "text": "Marching past the pyre are uniformed SA stormtroopers and nationalist university students, who organised synchronised book burnings across thirty-four German university towns."
+        },
+        {
+          "id": "b3",
+          "label": "3. Torn Pages on the Cobbles",
+          "scale": 2.15,
+          "originX": 24,
+          "originY": 52,
+          "text": "Look left at loose white pages littering the stones. Works by Jewish, pacifist, and socialist thinkers—from Albert Einstein to Erich Maria Remarque—were consigned to ash."
+        }
+      ]
+    },
+    {
+      "id": "wng_l11_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "weimar_l11_source_a"
+      ],
+      "matchImageSubstrings": [
+        "wng_l11_s1_volksempfaenger_ve301_hires"
+      ],
+      "title": "The Volksempfänger VE 301 ‘People’s Receiver’ Radio (1933–1938)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • REICH CHAMBER OF RADIO, 1933",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l11_s1_volksempfaenger_ve301_hires.jpg",
+      "credit": "Walter Maria Kersting, Volksempfänger VE 301 Dyn Bakelite Radio Receiver (c. 1938) • Rijksmuseum, Amsterdam, NG-2009-110 (CC0 Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Propaganda on the Living-Room Table",
+          "scale": 1.85,
+          "originX": 40,
+          "originY": 42,
+          "text": "Named 'VE 301' after 30 January 1933, this cheap dark Bakelite wireless put Joseph Goebbels's voice into seventy per cent of German households by 1939."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eagles Flanking the Dial",
+          "scale": 2.4,
+          "originX": 62,
+          "originY": 72,
+          "text": "Zoom into the circular roundels either side of the glass window: embossed Reich eagles clutching swastikas turned an ordinary family appliance into state property."
+        },
+        {
+          "id": "b3",
+          "label": "3. Engineered Against Foreign Truth",
+          "scale": 2.35,
+          "originX": 40,
+          "originY": 71,
+          "text": "Read the city names printed across the tuning scale—Berlin, Munich, Cologne, Königsberg. Deliberately weak circuitry blocked distant foreign broadcasts like the BBC."
+        }
+      ]
+    },
+    {
+      "id": "wng_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_4_banner"
+      ],
+      "title": "Folded Arms Amid a Sea of Salutes at Blohm+Voss Shipyard, Hamburg (June 1936)",
+      "eyebrow": "LESSON SCENE SETTER • HAMBURG DOCKYARD, 13 JUNE 1936",
+      "image": "/images/upgraded/gcse-p3/weimar_l12_banner_august_landmesser_1936.jpg",
+      "credit": "Launch of the Training Vessel Horst Wessel at Blohm+Voss Shipyard, Hamburg (13 June 1936) • Public Domain Historical Photograph",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Conformity Under Watchful Eyes",
+          "scale": 1.8,
+          "originX": 35,
+          "originY": 55,
+          "text": "Hamburg dockyard, 13 June 1936. As a new naval vessel slides down the slipway with Hitler present, hundreds of shipyard workers raise their right arms."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Man With Arms Folded",
+          "scale": 2.45,
+          "originX": 69,
+          "originY": 40,
+          "text": "Now look straight into the upper-right crowd. One worker—widely identified as August Landmesser, forbidden under Nazi race laws from marrying his Jewish fiancée—stands with arms folded."
+        },
+        {
+          "id": "b3",
+          "label": "3. Uniformed Foremen Below",
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 82,
+          "text": "Just rows below stand uniformed party officials in peaked caps, showing why quiet non-conformity took immense courage when informers watched every workplace."
+        }
+      ]
+    },
+    {
+      "id": "wng_l12_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Niemöller’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_3_4_cameo"
+      ],
+      "title": "Confessing Church ‘Red Card’ Signed by Pastor Martin Niemöller (July 1934)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BERLIN-DAHLEM, 19 JULY 1934",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l12_cameo_confessing_church_red_card_1934.jpg",
+      "credit": "Evangelische Bekenntnisgemeinde Berlin-Dahlem Membership Card Signed by Pastor Martin Niemöller (19 July 1934) • Martin-Niemöller-Haus Archive / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden documentary clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Member Number Fifteen",
+          "scale": 2.05,
+          "originX": 25,
+          "originY": 32,
+          "text": "Issued in suburban Berlin-Dahlem in July 1934, this card enrolled parishioner Käthe Fischer as member number fifteen of the breakaway Confessing Church."
+        },
+        {
+          "id": "b2",
+          "label": "2. Conscience Over State Force",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 50,
+          "text": "On the reverse, members pledged 'determined struggle against every falsification of the Gospel and every use of force and coercion of conscience'."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pastor Niemöller's Signature",
+          "scale": 2.25,
+          "originX": 36,
+          "originY": 88,
+          "text": "At the foot sits the bold ink signature 'Niemöller'. Former U-boat commander Pastor Martin Niemöller was arrested in 1937 and held in Sachsenhausen and Dachau."
+        }
+      ]
+    },
+    {
+      "id": "wng_l12_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "weimar_l12_source_c"
+      ],
+      "matchImageSubstrings": [
+        "reclam_tarnschrift_1935"
+      ],
+      "title": "Camouflaged Anti-Nazi Resistance Booklet (‘Tarnschrift’, 1935)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • UNDERGROUND OPPOSITION, 1935",
+      "image": "/images/reclam_tarnschrift_1935.jpg",
+      "credit": "Camouflaged Anti-Nazi Booklet ('Tarnschrift') Mimicking Reclams Universal-Bibliothek Nr. 7248 (1935) • Reclam-Museum Leipzig, Inv. RM-T1935/04 (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Safe Patriotic Title",
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 38,
+          "text": "On the right sits a genuine cheap Reclam paperback—Issue 7248, titled 'The Diktat of Versailles', a nationalist book no Gestapo agent on a tram would question."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smuggled Resistance Inside",
+          "scale": 1.9,
+          "originX": 25,
+          "originY": 38,
+          "text": "Now compare the matching orange cover on the left. Printed abroad by exiled socialists and communists, its inner pages hid illegal anti-Nazi reports after page three."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tiny Printer's Clues",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 76,
+          "text": "Look closely at the round monogram and toothed border: only tiny type shifts betray the forgery. Being caught smuggling one meant prison or a concentration camp."
+        }
+      ]
+    },
+    {
+      "id": "wng_l13_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_4_1_banner"
+      ],
+      "title": "Mass Assembly of the National Socialist Women’s League in Sigmaringen (c. 1935)",
+      "eyebrow": "LESSON SCENE SETTER • SIGMARINGEN TOWN HALL, MID-1930S",
+      "image": "/images/upgraded/gcse-p3/weimar_l13_banner_ns_frauenschaft_assembly.jpg",
+      "credit": "NS-Frauenschaft Assembly in Sigmaringen (c. 1935) • Landesarchiv Baden-Württemberg, Staatsarchiv Sigmaringen N 1/68 Nr. 936 (CC BY 4.0)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Organising Germany's Homemakers",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 58,
+          "text": "Mid-1930s, inside Sigmaringen's municipal hall. Rows of local organisers in crisp white blouses and dark ties bearing Nazi runes raise the Hitler salute."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Life Rune Overhead",
+          "scale": 2.3,
+          "originX": 51,
+          "originY": 12,
+          "text": "High on the balcony between swastika banners hangs a garlanded shield showing the upward-branching Lebensrune—symbol of the National Socialist Women's League under Gertrud Scholtz-Klink."
+        },
+        {
+          "id": "b3",
+          "label": "3. Goodbye to Weimar's 'New Woman'",
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 52,
+          "text": "Notice the pinned-back hair, plain skirts, and absence of cosmetics, enforcing the Nazi slogan Kinder, Küche, Kirche—Children, Kitchen, and Church."
+        }
+      ]
+    },
+    {
+      "id": "wng_l13_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Poster Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_4_1_cameo"
+      ],
+      "title": "Werner Beucke, ‘Mother and Child’ Welfare Poster (1934)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • NSV WELFARE CAMPAIGN, 1934",
+      "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l13_cameo_mutter_und_kind_1934.jpg",
+      "credit": "Werner Beucke, 'Deutschland muß stärker werden — Spendet für Mutter und Kind' NSV Poster (1934) • Public Domain",
+      "styleSuffix": "speaking with warm authority and an eye for hidden propaganda clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. 'Germany Must Grow Stronger'",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 22,
+          "text": "Against bright blue sky, a blonde boy waves swastika paper flags beneath the slogan 'Germany must grow stronger'—linking childbirth directly to future military manpower."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Devoted Rural Mother",
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 52,
+          "text": "Kneeling in a modest puff-sleeved dress with braided hair, his mother gazes adoringly upward at her son rather than claiming any public role of her own."
+        },
+        {
+          "id": "b3",
+          "label": "3. Welfare Only for the 'Racially Pure'",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 88,
+          "text": "Red lettering urges Germans to donate for 'Mother and Child'—yet marriage loans and welfare grants excluded Jewish families and those judged 'hereditarily diseased'."
+        }
+      ]
+    },
+    {
+      "id": "wng_l13_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_4_1_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "weimar_l13_b3_mothers_cross_award"
+      ],
+      "title": "Gold Cross of Honour of the German Mother (Instituted December 1938)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • STATE NATALIST MEDAL, 1938",
+      "image": "/images/upgraded/gcse-p3/weimar_l13_b3_mothers_cross_award.jpg",
+      "credit": "First-Class Gold Ehrenkreuz der Deutschen Mutter with Presentation Case and Pin Bar (instituted December 1938) • Frankenmaddin / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gold for Eight Children",
+          "scale": 2.15,
+          "originX": 88,
+          "originY": 70,
+          "text": "Awarded each 12 August—Hitler's mother's birthday—this blue-enamelled Mother's Cross came in bronze for four children, silver for six, and gold here for eight."
+        },
+        {
+          "id": "b2",
+          "label": "2. Styled Like a Battle Medal",
+          "scale": 2.45,
+          "originX": 88,
+          "originY": 68,
+          "text": "Read the gilt ring around the swastika: 'Der Deutschen Mutter'. Shaped deliberately like a military cross, it treated childbirth as a woman's front-line battle duty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Saluted on the Street",
+          "scale": 1.9,
+          "originX": 32,
+          "originY": 48,
+          "text": "Beside the blue case rests a miniature everyday pin bar. Uniformed Hitler Youth members were ordered to salute any mother wearing it—even as rearmament pulled women back into factories."
+        }
+      ]
+    },
+    {
+      "id": "wng_l14_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_4_2_banner"
+      ],
+      "title": "Hitler, Hess, and Schirach Inspecting Hitler Youth Ranks at Nuremberg (September 1935)",
+      "eyebrow": "LESSON SCENE SETTER • NUREMBERG STADIUM, SEPTEMBER 1935",
+      "image": "/images/upgraded/gcse-p3/weimar_l14_banner_hitler_youth_nuremberg_1935.jpg",
+      "credit": "Robert Sennecke, Adolf Hitler, Rudolf Hess, and Baldur von Schirach Inspecting Hitlerjugend Formations at Nuremberg (September 1935) • Narodowe Archiwum Cyfrowe, NAC 3/1/0/17/12273/34003 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dressed Like Little Soldiers",
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 52,
+          "text": "Nuremberg, September 1935. Fingers pressed rigidly along trouser seams, teenage boys of the Hitler Youth stand in identical brown shirts, shorts, and white knee-socks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inspected by the Leadership",
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 45,
+          "text": "Walking down the grass line come Hitler, Deputy Führer Rudolf Hess on the far left, and Reich Youth Leader Baldur von Schirach, claiming Germany's children after school hours."
+        },
+        {
+          "id": "b3",
+          "label": "3. Daggers and Canteens",
+          "scale": 2.25,
+          "originX": 52,
+          "originY": 56,
+          "text": "Spot the sheathed belt knives and canvas water flasks strapped to their hips. Camping, map-reading, and rifle practice prepared these boys directly for the Wehrmacht."
+        }
+      ]
+    },
+    {
+      "id": "wng_l14_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Schirach’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_4_2_cameo"
+      ],
+      "title": "Reich Youth Leader Baldur von Schirach Reviewing a Rally in Bremen (1937)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BREMEN, 1937",
+      "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_cameo_baldur_von_schirach_1937.jpg",
+      "credit": "Baldur von Schirach and Count Yoshinori Futara at a Hitlerjugend Rally in Bremen (1937) • Narodowe Archiwum Cyfrowe / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Commander of Eight Million Youth",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 36,
+          "text": "Seated in the centre in eagle-badged cap and polished boots is Baldur von Schirach, who dissolved rival scout and Protestant youth clubs into the Hitler Youth."
+        },
+        {
+          "id": "b2",
+          "label": "2. Showcasing Youth to Axis Allies",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 40,
+          "text": "Notice the Japanese flag patch on Count Yoshinori Futara's jacket beside him, invited in 1937 to witness how thoroughly Nazi Germany drilled its teenagers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Compulsory Membership",
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 22,
+          "text": "Behind them rise packed stadium tiers. By March 1939, compulsory Youth Service decrees forced reluctant teenagers—though secret Edelweiss Pirates and Swing Youth still rebelled."
+        }
+      ]
+    },
+    {
+      "id": "wng_l14_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "weimar_l14_source_a"
+      ],
+      "matchImageSubstrings": [
+        "wng_kt4_l14_s2_bdm_sportfest_1937"
+      ],
+      "title": "League of German Maidens (BDM) Synchronised Sports Display in Tübingen (July 1937)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • TÜBINGEN SPORTS FESTIVAL, JULY 1937",
+      "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_s2_bdm_sportfest_1937.jpg",
+      "credit": "Wilhelm Kleinfeldt, Hitler Youth District Sports Festival in Tübingen (4 July 1937) • Stadtarchiv Tübingen, TJiG17 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Separate Roles for Girls",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 72,
+          "text": "Look along the chalked athletics track: girls of the League of German Maidens wear identical white tops, dark shorts, and braided hair, stretching arms in lockstep."
+        },
+        {
+          "id": "b2",
+          "label": "2. Drums Beneath the Banner",
+          "scale": 2.1,
+          "originX": 28,
+          "originY": 64,
+          "text": "To their left, young Jungvolk boys beat side-drums under a giant swastika flag, keeping every movement timed to collective obedience rather than individual flair."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fitness for Future Motherhood",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 38,
+          "text": "While boys atop the podium trained for combat, BDM gymnastics, cooking, and racial hygiene lessons prepared girls aged fourteen to eighteen to bear healthy Aryan children."
+        }
+      ]
+    },
+    {
+      "id": "wng_l15_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_4_3_banner"
+      ],
+      "title": "German Passengers Aboard a ‘Strength Through Joy’ (KdF) Cruise Ship (c. 1934–1935)",
+      "eyebrow": "LESSON SCENE SETTER • KDF CRUISE DECK, C. 1934–1935",
+      "image": "/images/upgraded/gcse-p3/weimar_l15_banner_kdf_ship_passengers_1934.jpg",
+      "credit": "Wilhelm Walther, Shipboard Brass Band and Passengers on a Kraft durch Freude Cruise Vessel (c. 1934–1935) • Fotosammlung Wilhelm Walther, Bildnr. 8164 (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brass Band on the Open Sea",
+          "scale": 1.9,
+          "originX": 45,
+          "originY": 74,
+          "text": "Out at sea in the mid-1930s, white-jacketed musicians play brass fanfares on the sun deck of a Kraft durch Freude—'Strength Through Joy'—cruise liner."
+        },
+        {
+          "id": "b2",
+          "label": "2. Winning Over the Workforce",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 50,
+          "text": "Passengers wave cheerfully beneath the ventilator funnel. Cheap theatre tickets, hiking trips, and cruises were designed to reconcile German workers to longer hours and frozen wages."
+        },
+        {
+          "id": "b3",
+          "label": "3. Uniforms Along the Rail",
+          "scale": 2.15,
+          "originX": 80,
+          "originY": 46,
+          "text": "Yet glance along the upper deck rail: uniformed officials still supervise the voyage, and most ocean cruise berths actually went to middle-class officials rather than factory labourers."
+        }
+      ]
+    },
+    {
+      "id": "wng_l15_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Ley’s Clue",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_4_3_cameo"
+      ],
+      "title": "Dr Robert Ley — Head of the German Labour Front (DAF)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • DR ROBERT LEY, 1930S",
+      "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l15_cameo_robert_ley_1930s.jpg",
+      "credit": "Portrait of Dr Robert Ley, Head of the Deutsche Arbeitsfront (1930s) • Bundesarchiv / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Boss of Every German Worker",
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 32,
+          "text": "Meet Dr Robert Ley. On 2 May 1933, SA squads raided union offices, and Ley replaced all free trade unions with his German Labour Front."
+        },
+        {
+          "id": "b2",
+          "label": "2. Party Eagle on the Collar",
+          "scale": 2.25,
+          "originX": 56,
+          "originY": 64,
+          "text": "Zoom into his gold-piped collar tab bearing the Nazi eagle. Under the DAF, strikes were outlawed and employment books stopped workers switching jobs freely."
+        },
+        {
+          "id": "b3",
+          "label": "3. 'Invisible Unemployment'",
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 88,
+          "text": "While Autobahn builds and rearmament cut official joblessness near zero, Nazi figures hid sacked Jewish citizens, young men in labour service, and women."
+        }
+      ]
+    },
+    {
+      "id": "wng_l15_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "weimar_l15_source_a"
+      ],
+      "matchImageSubstrings": [
+        "kdf_emblem_symbol_1938"
+      ],
+      "title": "Official Emblem of ‘Strength Through Joy’ (Kraft durch Freude, 1938)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • GERMAN LABOUR FRONT EMBLEM, 1938",
+      "image": "/images/kdf_emblem_symbol_1938.png",
+      "credit": "Official Emblem of Kraft durch Freude / Deutsche Arbeitsfront (1938) • Bundesarchiv, Bild 183-H27150 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Swastika Inside the Cogwheel",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 50,
+          "text": "At the dead centre of this KdF badge, a heavy black factory cogwheel locks around a tilted swastika—signalling that every German workplace belonged to the party."
+        },
+        {
+          "id": "b2",
+          "label": "2. Spinning Rays of Leisure",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 26,
+          "text": "Curving outward from the iron teeth spin four crimson sun-ray wings, promising bright holidays, sports clubs, and cleaner factories through 'Beauty of Labour'."
+        },
+        {
+          "id": "b3",
+          "label": "3. The People's Car Nobody Received",
+          "scale": 1.9,
+          "originX": 34,
+          "originY": 68,
+          "text": "Hundreds of thousands paid five marks weekly under this emblem toward a 'People's Car'—yet factories switched to military vehicles in 1939 without delivering a single civilian car."
+        }
+      ]
+    },
+    {
+      "id": "wng_l16_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_4_4_banner"
+      ],
+      "title": "Charred Interior Ruins of the Old Synagogue in Aachen (10 November 1938)",
+      "eyebrow": "ARCHIVAL CONTEXT • AACHEN, 10 NOVEMBER 1938",
+      "image": "/images/upgraded/gcse-p3/weimar_l16_banner_aachen_synagogue_kristallnacht_1938.jpg",
+      "credit": "Charred Ruins of the Old Synagogue in Aachen After Kristallnacht (10 November 1938) • United States Holocaust Memorial Museum, Public Domain Collection (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, respectful historical dignity appropriate for Holocaust education",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. After the Night of Broken Glass",
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 55,
+          "text": "Aachen, 10 November 1938. Daylight falls through twisted window frames onto blackened rafters inside the Old Synagogue, torched overnight during the Kristallnacht pogrom."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ordered From Above",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 32,
+          "text": "Soot scars the stripped walls. Though Goebbels claimed 'spontaneous' public anger, SA and SS squads followed state orders while firemen protected only neighbouring buildings."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fining the Victims",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 74,
+          "text": "Nationwide, thousands of Jewish shops were smashed and thirty thousand Jewish men entered concentration camps. Days later, the regime fined Germany's Jewish community one billion marks."
+        }
+      ]
+    },
+    {
+      "id": "wng_l16_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "weimar_nazi_germany_lesson_4_4_cameo"
+      ],
+      "title": "Jewish Refugee Children Arriving at Harwich Aboard the First Kindertransport (December 1938)",
+      "eyebrow": "ARCHIVAL CONTEXT • HARWICH DOCKS, 2 DECEMBER 1938",
+      "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l16_cameo_kindertransport_harwich_1938.jpg",
+      "credit": "Jewish Refugee Children Arriving at Harwich Docks on the First Kindertransport (2 December 1938) • Public Domain British Press Photograph",
+      "styleSuffix": "speaking with quiet, solemn, respectful historical dignity appropriate for Holocaust education",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Numbered Labels Around Their Necks",
+          "scale": 2.0,
+          "originX": 44,
+          "originY": 38,
+          "text": "2 December 1938, three weeks after Kristallnacht. Three Jewish refugee girls step onto wet Harwich planks, wearing white numbered identity cards around their necks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Parents Left Behind",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 58,
+          "text": "Look at the strapped blanket roll and hand luggage. British Kindertransport visas admitted unaccompanied children under seventeen, forcing parents to part at German stations."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rescue Before Borders Closed",
+          "scale": 1.95,
+          "originX": 84,
+          "originY": 42,
+          "text": "Beside the gangway waits a British policeman. Nearly ten thousand children reached safety before war broke out, while persecution inside Germany intensified relentlessly."
+        }
+      ]
+    },
+    {
+      "id": "wng_l16_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "weimar_l16_source_a"
+      ],
+      "matchImageSubstrings": [
+        "anti_jewish_boycott_1933"
+      ],
+      "title": "SA Stormtroopers Picketing the N. Israel Department Store in Berlin (1 April 1933)",
+      "eyebrow": "ARCHIVAL CONTEXT • BERLIN, 1 APRIL 1933",
+      "image": "/images/anti_jewish_boycott_1933.jpg",
+      "credit": "Georg Pahl, SA Stormtroopers Enforcing the Anti-Jewish Boycott Outside the N. Israel Department Store in Berlin (1 April 1933) • Bundesarchiv, Bild 102-14468 (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, respectful historical dignity appropriate for Holocaust education",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Guarding Every Doorway",
+          "scale": 1.85,
+          "originX": 42,
+          "originY": 56,
+          "text": "Berlin, Saturday 1 April 1933—just nine weeks after Hitler became Chancellor. Four jackbooted SA stormtroopers form a human wall across the entrance to a major department store."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Berlin Business Since 1815",
+          "scale": 2.35,
+          "originX": 41,
+          "originY": 28,
+          "text": "Carved into the stone pillar above them stands the name 'N. Israel', one of Berlin's oldest family businesses, targeted alongside Jewish shops, doctors, and lawyers nationwide."
+        },
+        {
+          "id": "b3",
+          "label": "3. 'Do Not Buy From Jews!'",
+          "scale": 2.15,
+          "originX": 72,
+          "originY": 66,
+          "text": "Their printed placards claim Germans are merely 'defending themselves'. From this 1933 boycott, state persecution escalated step by step to the 1935 Nuremberg Laws and 'Aryanisation' seizures."
+        }
+      ]
+    }
+  ]
+}

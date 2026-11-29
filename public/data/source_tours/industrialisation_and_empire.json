@@ -1,0 +1,661 @@
+{
+  "unitId": "industrialisation_and_empire",
+  "version": 1,
+  "tours": {
+    "iae_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_1_banner"
+      ],
+      "title": "The Iron Bridge at Coalbrookdale (c. 1780s)",
+      "eyebrow": "LESSON SCENE SETTER • SHROPSHIRE, 1779",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l1_banner_iron_bridge_coalbrookdale.jpg",
+      "audio": "/audio/source_tours/iae_l1_banner.mp3",
+      "credit": "Thomas Frederick Burney, The Iron Bridge, Coalbrookdale (c. 1780s) • Yale Center for British Art, Paul Mellon Collection B1981.25.2406 (Public Domain)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Spanning the Gorge",
+          "startSec": 0,
+          "scale": 1.06,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "Shropshire, 1779. Arching high above the River Severn stands a world first: a thirty-metre bridge cast entirely from iron."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carpentry in Cast Iron",
+          "startSec": 10.4,
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 61,
+          "subtitle": "Zoom into those curved ribs and iron rings. Abraham Darby’s founders had no steel bolts, so they slotted solid iron together using traditional wooden carpentry joints."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Coal-Fired Future",
+          "startSec": 24.7,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 70,
+          "subtitle": "While pack-horses plod along the muddy towpath below, smoky furnaces on the bank hint at the coal-fired revolution about to transform Britain."
+        }
+      ]
+    },
+    "iae_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Matthew Boulton’s Clue (0:34)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_1_cameo"
+      ],
+      "title": "Matthew Boulton — Steam Power’s Business Brain (1801)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • SOHO, BIRMINGHAM, 1801",
+      "image": "/images/ks3_ind/ind_l1_cameo_matthew_boulton_beechey.jpg",
+      "audio": "/audio/source_tours/iae_l1_cameo.mp3",
+      "credit": "William Sharp after Sir William Beechey, Matthew Boulton FRS (1801) • Wellcome Collection V0006455 (CC BY 4.0 / Public Domain)",
+      "durationSec": 33.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Watt’s Birmingham Partner",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 36,
+          "originY": 30,
+          "subtitle": "Meet Matthew Boulton, the sharp-eyed Birmingham manufacturer whose Soho factory turned James Watt’s steam engines into a global business."
+        },
+        {
+          "id": "b2",
+          "label": "2. Loupe and Steam Coin",
+          "startSec": 9.5,
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 66,
+          "subtitle": "Look closely at his hands. Boulton holds a magnifying glass beside a freshly struck copper coin, stamped by steam presses to defeat counterfeiters."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mineral Wealth",
+          "startSec": 21,
+          "scale": 2.05,
+          "originX": 81,
+          "originY": 44,
+          "subtitle": "Behind him sits raw mineral ore under glass — a quiet boast that British coal, metal, and steam now sold power to the world."
+        }
+      ]
+    },
+    "iae_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "iae_l1_src_c"
+      ],
+      "matchImageSubstrings": [
+        "ind_l1_s2_reverberatory_puddling_furnace.jpg"
+      ],
+      "title": "Henry Cort’s Reverberatory Puddling Furnace (1783 Design)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FUNTLEY, 1783",
+      "image": "/images/ks3_ind/ind_l1_s2_reverberatory_puddling_furnace.jpg",
+      "audio": "/audio/source_tours/iae_l1_src.mp3",
+      "credit": "Technical Cross-Section and Plan of a Reverberatory Puddling Furnace (after Henry Cort’s 1783 Funtley Patent), Louis Figuier, Les Merveilles de l’Industrie (1873) • Bibliothèque nationale de France (Public Domain)",
+      "durationSec": 34.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Brick Fire-Bridge",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 23,
+          "originY": 21,
+          "subtitle": "In 1783, Hampshire ironmaster Henry Cort solved a major puzzle. In this upper-left firebox, cheap coal burned fiercely behind a solid brick wall."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Reverberating Roof",
+          "startSec": 11.2,
+          "scale": 2.1,
+          "originX": 40,
+          "originY": 18,
+          "subtitle": "That wall stopped dirty sulphur from ruining the metal, while the low arched roof bounced intense flames straight down onto the molten iron."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stirring the Puddle",
+          "startSec": 22.4,
+          "scale": 2,
+          "originX": 36,
+          "originY": 73,
+          "subtitle": "Down in the lower plan, exhausted workers called puddlers stirred the glowing pool through a narrow doorway until brittle cast iron turned tough."
+        }
+      ]
+    },
+    "iae_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_2_banner"
+      ],
+      "title": "Quarry Bank Cotton Mill, Styal (Founded 1784)",
+      "eyebrow": "LESSON SCENE SETTER • CHESHIRE, c. 1784–1833",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l2_banner_quarry_bank_mill.jpg",
+      "audio": "/audio/source_tours/iae_l2_banner.mp3",
+      "credit": "Quarry Bank Cotton Mill, Styal, Cheshire (founded by Samuel Greg, 1784) • Photograph by Francis Franklin, Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 33.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Walls of Daylight",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 68,
+          "originY": 48,
+          "subtitle": "Behind these four storeys of red brick and tall white windows at Quarry Bank Mill, cotton spinning stopped being home craftwork forever."
+        },
+        {
+          "id": "b2",
+          "label": "2. Water and Steam",
+          "startSec": 11,
+          "scale": 2,
+          "originX": 34,
+          "originY": 46,
+          "subtitle": "Notice the river arches below and the tall brick chimney above. When summer droughts slowed the waterwheel, coal-fired steam kept every machine turning."
+        },
+        {
+          "id": "b3",
+          "label": "3. Locked to the Clock",
+          "startSec": 22.6,
+          "scale": 1.95,
+          "originX": 20,
+          "originY": 64,
+          "subtitle": "Hundreds of workers, including parish orphans as young as nine, crossed that stone bridge before dawn to obey the factory bell."
+        }
+      ]
+    },
+    "iae_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Arkwright’s Rise (0:32)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_2_cameo"
+      ],
+      "title": "Sir Richard Arkwright — From Wig-Maker to Mill Magnate (c. 1790)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • DERBYSHIRE, c. 1790",
+      "image": "/images/ks3_ind/ind_l2_cameo_sir_richard_arkwright.jpg",
+      "audio": "/audio/source_tours/iae_l2_cameo.mp3",
+      "credit": "Joseph Wright of Derby, Sir Richard Arkwright (c. 1790) • National Portrait Gallery / Wikimedia Commons (Public Domain)",
+      "durationSec": 32,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Wig-Maker’s Secret",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 49,
+          "originY": 32,
+          "subtitle": "Look at that neatly curled white wig. Before becoming a millionaire, Richard Arkwright was a poor Lancashire barber who dyed hair for wigs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Waistcoat of Wealth",
+          "startSec": 10.9,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 72,
+          "subtitle": "Joseph Wright painted him bulging proudly in a fine striped waistcoat after Arkwright’s water-powered spinning mills at Cromford made him a knight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Inventing Shift Discipline",
+          "startSec": 21.4,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Arkwright did not invent spinning from scratch, yet his strict twelve-hour shifts and locked mill gates created the modern factory system."
+        }
+      ]
+    },
+    "iae_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "iae_l2_src_c"
+      ],
+      "matchImageSubstrings": [
+        "ind_l2_s2_factory_child_labour_1840.jpg"
+      ],
+      "title": "Child Scavengers Under the Spinning Mule (1839–1840)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 1839",
+      "image": "/images/ks3_ind/ind_l2_s2_factory_child_labour_1840.jpg",
+      "audio": "/audio/source_tours/iae_l2_src.mp3",
+      "credit": "Auguste Hervieu, “Love Conquered Fear”, in Frances Trollope, The Life and Adventures of Michael Armstrong, the Factory Boy (London: Henry Colburn, 1839–1840) • Internet Archive (Public Domain)",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Underneath the Mule",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 41,
+          "originY": 68,
+          "subtitle": "Look down beside that spoked iron wheel on the left. A tiny scavenger crawls on hands and knees right beneath moving cotton threads."
+        },
+        {
+          "id": "b2",
+          "label": "2. Barefoot on Oily Boards",
+          "startSec": 11.9,
+          "scale": 2,
+          "originX": 61,
+          "originY": 60,
+          "subtitle": "Beside her, a ragged, barefoot factory boy hugs his friend while leather drive-belts overhead keep the heavy mule carriage clattering back and forth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Campaigning Through Print",
+          "startSec": 23.9,
+          "scale": 2.1,
+          "originX": 70,
+          "originY": 45,
+          "subtitle": "Behind them watches the top-hatted mill owner. Novelist Frances Trollope published this 1839 engraving to shock middle-class readers into demanding tougher factory laws."
+        }
+      ]
+    },
+    "iae_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_3_banner"
+      ],
+      "title": "Manchester from Kersal Moor — “Cottonopolis” (1852)",
+      "eyebrow": "LESSON SCENE SETTER • MANCHESTER, 1852",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l3_banner_manchester_cottonopolis_1852.jpg",
+      "audio": "/audio/source_tours/iae_l3_banner.mp3",
+      "credit": "William Wyld, Manchester from Kersal Moor (1852) • Royal Collection Trust RCIN 920223 (Public Domain)",
+      "durationSec": 33.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sunlight on Kersal Moor",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 14,
+          "originY": 66,
+          "subtitle": "At first glance, William Wyld’s 1852 watercolour looks peaceful: couples rest on a grassy hillside above a bend in the River Irwell."
+        },
+        {
+          "id": "b2",
+          "label": "2. Forest of Chimneys",
+          "startSec": 11.1,
+          "scale": 2.1,
+          "originX": 64,
+          "originY": 54,
+          "subtitle": "Now scan the horizon. Dozens of tall mill chimneys pour coal smoke across Manchester, turning a market town into booming Cottonopolis."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beneath the Smoke",
+          "startSec": 21.8,
+          "scale": 1.95,
+          "originX": 33,
+          "originY": 56,
+          "subtitle": "Commissioned by Queen Victoria, this golden view hid a deadly truth: beneath that haze lay damp cellar dwellings, open cesspools, and cholera."
+        }
+      ]
+    },
+    "iae_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Dr John Snow (0:36)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_3_cameo"
+      ],
+      "title": "Dr John Snow — The Soho Water-Pump Detective (1856)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, 1856",
+      "image": "/images/ks3_ind/ind_l3_cameo_john_snow_1856.jpg",
+      "audio": "/audio/source_tours/iae_l3_cameo.mp3",
+      "credit": "Presentation Portrait Photograph and Autograph Facsimile of Dr John Snow (1856) • Wellcome Collection M0009238 (CC BY 4.0 / Public Domain)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Rebel Physician",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 26,
+          "subtitle": "In 1854, most Victorian doctors blamed cholera on foul-smelling air called miasma. London physician John Snow suspected something else entirely: drinking water."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mapping Broad Street",
+          "startSec": 11.6,
+          "scale": 1.85,
+          "originX": 30,
+          "originY": 54,
+          "subtitle": "Walking Soho’s streets notebook in hand, he mapped every cholera death around one street pump on Broad Street and had its handle removed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Signed Before the Great Stink",
+          "startSec": 23.7,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 90,
+          "subtitle": "Look at his signature from 1856 below. Snow died just two years later, moments before London’s Great Stink finally proved him right."
+        }
+      ]
+    },
+    "iae_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "iae_l3_src_d"
+      ],
+      "matchImageSubstrings": [
+        "ind_l3_s3_father_thames_punch_1858.jpg"
+      ],
+      "title": "Father Thames Introducing His Offspring (Punch, July 1858)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • THE GREAT STINK, 1858",
+      "image": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
+      "audio": "/audio/source_tours/iae_l3_src.mp3",
+      "credit": "John Leech, “Father Thames Introducing His Offspring to the Fair City of London”, Punch, Vol. XXXV, p. 5 (3 July 1858) • British Library / Punch Archive (Public Domain)",
+      "durationSec": 36.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rising from Raw Sewage",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 70,
+          "originY": 44,
+          "subtitle": "July 1858: a scorching heatwave baked raw sewage along the River Thames. Here Punch magazine draws Father Thames rising from the filth."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Deadly Children",
+          "startSec": 12.3,
+          "scale": 2,
+          "originX": 58,
+          "originY": 64,
+          "subtitle": "Beside floating animal carcasses, he presents three skeletal children named along the bottom border: Diphtheria, Scrofula, and waterborne Cholera."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mocking Parliament",
+          "startSec": 23,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 54,
+          "subtitle": "Crowned Lady London recoils in horror. Because the stench filled Westminster’s brand-new riverside Parliament, MPs rushed through funding for Joseph Bazalgette’s giant sewers."
+        }
+      ]
+    },
+    "iae_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_4_banner"
+      ],
+      "title": "St Peter’s Field — The Peterloo Massacre (16 August 1819)",
+      "eyebrow": "LESSON SCENE SETTER • MANCHESTER, 16 AUGUST 1819",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l4_banner_peterloo_st_peters_field_1819.jpg",
+      "audio": "/audio/source_tours/iae_l4_banner.mp3",
+      "credit": "Richard Carlile, St Peter’s Field, Manchester, 16th August 1819 (published October 1819) • Manchester Libraries, Information and Archives (Public Domain)",
+      "durationSec": 42,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Banners for the Vote",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 55,
+          "originY": 34,
+          "subtitle": "Sixteen August 1819. Sixty thousand working men, women, and children dressed in their Sunday best gather peacefully around banners demanding Universal Suffrage."
+        },
+        {
+          "id": "b2",
+          "label": "2. Drawn Sabres",
+          "startSec": 13.2,
+          "scale": 2,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "Suddenly, local magistrates panic. Below the platform, mounted Manchester Yeomanry slash with drawn sabres straight through the unarmed crowd to arrest speaker Henry Hunt."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why “Peterloo”?",
+          "startSec": 27.6,
+          "scale": 2,
+          "originX": 24,
+          "originY": 78,
+          "subtitle": "Around eighteen people died and hundreds were wounded. Outraged journalists nicknamed St Peter’s Field Peterloo, mocking Waterloo generals who attacked their own citizens."
+        }
+      ]
+    },
+    "iae_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "The Protest Cup (0:33)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_4_cameo"
+      ],
+      "title": "“Hunt and Liberty” — Radical Protest on a Teacup (1819)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • STAFFORDSHIRE, 1819",
+      "image": "/images/ks3_ind/ind_l4_cameo_henry_hunt_cup_1819.jpg",
+      "audio": "/audio/source_tours/iae_l4_cameo.mp3",
+      "credit": "Staffordshire Lustreware Portrait Beaker of Henry “Orator” Hunt (1819) • British Museum / Photograph by BabelStone, Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 32.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Orator Hunt in Print",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 53,
+          "originY": 48,
+          "subtitle": "This is no oil painting in a grand mansion. It is a cheap earthenware drinking cup stamped with radical speaker Henry Orator Hunt."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pink Metallic Lustre",
+          "startSec": 10.6,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 18,
+          "subtitle": "Notice the shimmering pink rim at the top. Staffordshire potters glazed humble clay with metallic lustre so working families could afford a keepsake."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defiance on the Shelf",
+          "startSec": 21.3,
+          "scale": 2.05,
+          "originX": 53,
+          "originY": 72,
+          "subtitle": "Even after Parliament jailed Hunt and gagged radical newspapers, the words Hunt and Liberty turned cottage kitchen shelves into quiet acts of protest."
+        }
+      ]
+    },
+    "iae_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "iae_l4_src_c"
+      ],
+      "matchImageSubstrings": [
+        "captain_swing_letter.jpg"
+      ],
+      "title": "The Threat of “Captain Swing” (Home Office Archive, 1830)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • AUTUMN 1830",
+      "image": "/images/captain_swing_letter.jpg",
+      "audio": "/audio/source_tours/iae_l4_src.mp3",
+      "credit": "Anonymous “Captain Swing” Threatening Letter (Autumn 1830) • Home Office Papers HO 52/6, The National Archives, Kew (Public Domain)",
+      "durationSec": 39.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Delivered After Dark",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 28,
+          "subtitle": "In autumn 1830, starving farmworkers across southern England fought back against threshing machines. Read the inked warning: shalt be fired very shortly."
+        },
+        {
+          "id": "b2",
+          "label": "2. Spoken Spelling Clue",
+          "startSec": 12.4,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 40,
+          "subtitle": "Spot the word hear spelled H-E-R-E on the third line — a poignant clue that self-taught labourers wrote by sound and risked hanging."
+        },
+        {
+          "id": "b3",
+          "label": "3. Signed by a Phantom",
+          "startSec": 25.4,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 74,
+          "subtitle": "At the bottom sits the signature Swing, Head Quarters, beside a government archive stamp. Captain Swing never existed, hiding every villager behind one name."
+        }
+      ]
+    },
+    "iae_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_5_banner"
+      ],
+      "title": "Inside Britain’s Newly Reformed House of Commons (1833)",
+      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER, FEBRUARY 1833",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l5_banner_reformed_house_of_commons_1833.jpg",
+      "audio": "/audio/source_tours/iae_l5_banner.mp3",
+      "credit": "Sir George Hayter, The House of Commons, 1833 • National Portrait Gallery, London NPG 54 (Public Domain)",
+      "durationSec": 38.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. St Stephen’s Chapel",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 42,
+          "subtitle": "February 1833. Beneath the brass chandeliers of old Westminster meets Britain’s first reformed Parliament, elected after the Great Reform Act swept away rotten boroughs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nearly 400 Likenesses",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 62,
+          "subtitle": "Painter George Hayter spent ten years sketching nearly four hundred individual MPs, welcoming representatives from booming industrial cities like Manchester and Birmingham."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Is Still Missing?",
+          "startSec": 25.7,
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 64,
+          "subtitle": "Yet scan every bench carefully: every single face belongs to a wealthy man, leaving working-class men and all women locked outside."
+        }
+      ]
+    },
+    "iae_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Feargus O’Connor (0:37)",
+      "matchSourceIds": [
+        "industrialisation_and_empire_lesson_5_cameo"
+      ],
+      "title": "Feargus O’Connor — The “Lion of Freedom” (1847)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • NOTTINGHAM MP, 1847",
+      "image": "/images/ks3_ind/ind_l5_cameo_feargus_oconnor_1847.jpg",
+      "audio": "/audio/source_tours/iae_l5_cameo.mp3",
+      "credit": "Steel-Engraved Portrait of Chartist Leader Feargus O’Connor MP (c. 1847) • National Portrait Gallery / Wikimedia Commons (Public Domain)",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Voice Without a Microphone",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 32,
+          "subtitle": "Standing over six feet tall with a booming Irish voice, Feargus O’Connor could hold tens of thousands spellbound on rainy Yorkshire hillsides."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gentleman’s Silk, Workers’ Cause",
+          "startSec": 11.4,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 56,
+          "subtitle": "Notice his fine silk cravat and tailored coat. Born into Irish gentry, O’Connor poured his fortune into the Northern Star, Britain’s bestselling radical newspaper."
+        },
+        {
+          "id": "b3",
+          "label": "3. Inside Westminster",
+          "startSec": 23.9,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Engraved in 1847 when Nottingham voters elected him an MP, he carried the Chartists’ giant 1848 petition for working-class votes straight into Parliament."
+        }
+      ]
+    },
+    "iae_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "iae_l5_src_e"
+      ],
+      "matchImageSubstrings": [
+        "ind_l5_s4_pontefract_secret_ballot_box_1872.jpg"
+      ],
+      "title": "Britain’s First Secret Ballot Box — Pontefract (August 1872)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PONTEFRACT, 15 AUGUST 1872",
+      "image": "/images/ks3_ind/ind_l5_s4_pontefract_secret_ballot_box_1872.jpg",
+      "audio": "/audio/source_tours/iae_l5_src.mp3",
+      "credit": "Locked Wooden Ballot Box and Liquorice-Stamp Wax Seals Used at the First UK Secret Ballot, Pontefract (15 August 1872) • Pontefract Museum, Wakefield Museums WKM 1974.22 / Photograph by Rept0n1x (CC BY-SA 3.0)",
+      "durationSec": 33.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ending Open Bribery",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "On fifteen August 1872, voters in Pontefract slipped folded paper through this narrow wooden slot — casting Britain’s very first secret parliamentary ballots."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Liquorice Wax Seal",
+          "startSec": 10.9,
+          "scale": 2.15,
+          "originX": 29,
+          "originY": 31,
+          "subtitle": "Spot the wooden stamp and red wax splashes sealing the lid. Lacking an official die, clerks borrowed a liquorice-sweet stamp from a local factory."
+        },
+        {
+          "id": "b3",
+          "label": "3. Locked Against Intimidation",
+          "startSec": 22.2,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Once that brass lock clicked shut, no landlord or factory boss could see how a worker voted — fulfilling a key Chartist demand."
+        }
+      ]
+    }
+  }
+}

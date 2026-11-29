@@ -1,0 +1,798 @@
+{
+  "unitId": "ks2_crime_and_punishment",
+  "version": 1,
+  "tours": {
+    "ks2_cp_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:26)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_1_banner"
+      ],
+      "title": "Inside a Giant Roman Law Court — The Basilica of Maxentius",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • ROMAN COURTS, AD 43–410",
+      "image": "/units/ks2_crime_and_punishment/assets/roman_forum_basilica_law_court.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l1_banner.mp3",
+      "credit": "Basilica of Maxentius at the Roman Forum • Photograph by Michael Wilson / Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 25.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Brick Arches",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 16,
+          "originY": 46,
+          "subtitle": "Look up at that huge brick arch! Roman towns built stone court halls called basilicas for judges."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Figures Below",
+          "startSec": 8.2,
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 80,
+          "subtitle": "Spot the tiny people along the dusty path below. Towering walls showed everyone the power of Roman law."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Caught the Thief?",
+          "startSec": 16.8,
+          "scale": 1.9,
+          "originX": 26,
+          "originY": 50,
+          "subtitle": "Here is our detective puzzle: Roman Britain had grand judges, yet zero police officers to chase thieves!"
+        }
+      ]
+    },
+    "ks2_cp_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Curse Clue (0:29)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_1_cameo"
+      ],
+      "title": "A Secret Message to a Goddess — Roman Lead Curse Tablet",
+      "eyebrow": "OBJECT DETECTIVE CLUE • AQUAE SULIS (BATH), c. AD 150–300",
+      "image": "/units/ks2_crime_and_punishment/assets/bath_roman_lead_curse_tablet.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l1_cameo.mp3",
+      "credit": "Roman Lead Curse Tablet (Defixio) from Aquae Sulis, Roman Baths, Bath • Photograph by Mike Peel / Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 29.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scratched in Soft Lead",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 35,
+          "originY": 56,
+          "subtitle": "Look closely at the faint scratches on this thin lead sheet. Angry Roman bathers scratched stolen items here."
+        },
+        {
+          "id": "b2",
+          "label": "2. Folded Like a Secret",
+          "startSec": 9.9,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 36,
+          "subtitle": "See the deep fold crease at the top? Writers folded curses tight to hide the suspect’s name."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dropped in the Spring",
+          "startSec": 19.2,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 68,
+          "subtitle": "They dropped it into Bath’s steaming spring, begging goddess Sulis Minerva to punish whoever stole their cloak!"
+        }
+      ]
+    },
+    "ks2_cp_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:26)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_l1_src_b"
+      ],
+      "matchImageSubstrings": [
+        "roman_bronze_steelyard_scales"
+      ],
+      "title": "Catching Cheating Traders — Roman Bronze Steelyard Scales",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • ROMAN MARKETPLACE",
+      "image": "/units/ks2_crime_and_punishment/assets/roman_bronze_steelyard_scales.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l1_src.mp3",
+      "credit": "Roman Bronze Steelyard Balance Beam • Musée gallo-romain de Fourvière, Lyon / Photograph by Rama, Wikimedia Commons (CC BY-SA 2.0 FR)",
+      "durationSec": 26.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Hanging Loops",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 17,
+          "originY": 49,
+          "subtitle": "Zoom to the three bronze rings on the left. Roman market officials hooked heavy grain sacks right here."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Sliding Bar",
+          "startSec": 8.6,
+          "scale": 2.15,
+          "originX": 53,
+          "originY": 49,
+          "subtitle": "Follow the green bronze bar across the middle. A weight slid along tiny marks until the beam balanced."
+        },
+        {
+          "id": "b3",
+          "label": "3. The End Stop-Knob",
+          "startSec": 17.1,
+          "scale": 2.25,
+          "originX": 91,
+          "originY": 49,
+          "subtitle": "Spot the round bronze knob on the right tip. It stopped weights slipping while inspectors caught cheating traders!"
+        }
+      ]
+    },
+    "ks2_cp_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:28)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_2_banner"
+      ],
+      "title": "Where Neighbours Kept the Peace — An Anglo-Saxon Village",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • ANGLO-SAXON BRITAIN, AD 410–1066",
+      "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l2_banner.mp3",
+      "credit": "Reconstructed Anglo-Saxon Timber Village at West Stow, Suffolk • Photograph by Midnightblueowl / Wikimedia Commons (CC BY 3.0)",
+      "durationSec": 27.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steep Thatched Halls",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 55,
+          "subtitle": "Step into this grassy clearing after Rome’s courts crumbled. Anglo-Saxon families lived side by side in thatched timber halls."
+        },
+        {
+          "id": "b2",
+          "label": "2. Low Craft Huts",
+          "startSec": 9.2,
+          "scale": 2.15,
+          "originX": 18,
+          "originY": 60,
+          "subtitle": "Look left at those low wooden workshops. In small villages, everybody knew their neighbours’ faces, tools, and sheep."
+        },
+        {
+          "id": "b3",
+          "label": "3. Within Shouting Distance",
+          "startSec": 18,
+          "scale": 2.1,
+          "originX": 77,
+          "originY": 57,
+          "subtitle": "See the open doorway on the right? If someone shouted thief, ten neighbours had to drop everything and chase!"
+        }
+      ]
+    },
+    "ks2_cp_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Alfred’s Clue (0:26)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_2_cameo"
+      ],
+      "title": "King Alfred the Great — Sword and Lawmaker of Wessex",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WINCHESTER, WESSEX",
+      "image": "/units/ks2_crime_and_punishment/assets/ki_alfred_the_great.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l2_cameo.mp3",
+      "credit": "Hamo Thornycroft’s Bronze Statue of King Alfred the Great, Winchester (1899) • Photograph by NickDenbow / Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 25.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Upside-Down Sword",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 39,
+          "originY": 24,
+          "subtitle": "Look at King Alfred’s raised hand! He grips the blade so the hilt shines above like a cross."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crown of Wisdom",
+          "startSec": 8.3,
+          "scale": 2.15,
+          "originX": 45,
+          "originY": 34,
+          "subtitle": "Zoom into his bronze crown and steady gaze. Alfred gathered English customs into one famous written Doom Book."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Round Shield",
+          "startSec": 16.7,
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 61,
+          "subtitle": "Beside his knee rests a bossed shield. Alfred used silver wergild fines to stop angry family blood feuds."
+        }
+      ]
+    },
+    "ks2_cp_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:29)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_l2_src_a"
+      ],
+      "matchImageSubstrings": [
+        "anglo_saxon_law_code_manuscript"
+      ],
+      "title": "Britain’s Oldest English Law List — Textus Roffensis",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • OLD ENGLISH PARCHMENT",
+      "image": "/units/ks2_crime_and_punishment/assets/anglo_saxon_law_code_manuscript.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l2_src.mp3",
+      "credit": "King Aethelberht’s Law Code in Textus Roffensis (c. 1123), Rochester Cathedral Library • Photograph by Clem Rutter / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 28.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Giant Red G",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 52,
+          "originY": 22,
+          "subtitle": "Spot the giant red letter G near the top! These Old English words record Britain’s earliest royal laws."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Secret Letter Key",
+          "startSec": 9.3,
+          "scale": 2.2,
+          "originX": 25,
+          "originY": 36,
+          "subtitle": "Glance at the left page titled Saxon Characters. Later readers added that alphabet chart to decode Old English!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Shillings for Every Hurt",
+          "startSec": 18.6,
+          "scale": 2.2,
+          "originX": 55,
+          "originY": 56,
+          "subtitle": "Scan the brown ink lines below. They list exact shilling fines for hurts, from broken teeth to bruises!"
+        }
+      ]
+    },
+    "ks2_cp_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:29)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_3_banner"
+      ],
+      "title": "Angels Watching the Judges — Medieval Westminster Hall",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • ROYAL COURTS, 1066–1485",
+      "image": "/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l3_banner.mp3",
+      "credit": "Carved Medieval Oak Hammerbeam Angel inside Westminster Hall, London • Photograph by Jon Worth / Wikimedia Commons (CC BY-SA 2.0)",
+      "durationSec": 28.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wooden Angel Overhead",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 71,
+          "originY": 26,
+          "subtitle": "Look high into the oak roof of Westminster Hall! Giant carved angels watched over medieval royal courts from 1399."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lions and Lilies Shield",
+          "startSec": 9.5,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 64,
+          "subtitle": "Zoom onto the wooden shield in its hands. Royal lions and lilies reminded everyone this was the King’s court."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Common Law",
+          "startSec": 19,
+          "scale": 2,
+          "originX": 28,
+          "originY": 31,
+          "subtitle": "From beneath these oak wings, royal judges rode out so every English county followed one shared Common Law."
+        }
+      ]
+    },
+    "ks2_cp_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Charter Clue (0:32)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_3_cameo"
+      ],
+      "title": "Even Kings Must Obey the Law — Magna Carta (1215)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • RUNNYMEDE, JUNE 1215",
+      "image": "/units/ks2_crime_and_punishment/assets/magna_carta_1215_british_library.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l3_cameo.mp3",
+      "credit": "Original 1215 Exemplar of Magna Carta (Cotton MS Augustus II.106) • British Library, London / Wikimedia Commons (Public Domain)",
+      "durationSec": 32,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. King John’s Name First",
+          "startSec": 0,
+          "scale": 2.3,
+          "originX": 16,
+          "originY": 7,
+          "subtitle": "Peer top left for fancy letters spelling Johannes Rex. In 1215, barons forced King John to accept fair rules."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eighty Cramped Lines",
+          "startSec": 10.8,
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Over eighty tiny Latin lines crowd this single sheepskin! Hidden inside sits a famous promise of fair trials."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sealed with Wax, Not Signed",
+          "startSec": 21.1,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 90,
+          "subtitle": "Check the bottom fold — there is zero pen signature! King John pressed a heavy beeswax seal instead."
+        }
+      ]
+    },
+    "ks2_cp_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:29)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_l3_src_a"
+      ],
+      "matchImageSubstrings": [
+        "durham_cathedral_sanctuary_knocker"
+      ],
+      "title": "Thirty-Seven Days of Safety — The Durham Sanctuary Knocker",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • DURHAM CATHEDRAL, 12TH CENTURY",
+      "image": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l3_src.mp3",
+      "credit": "Twelfth-Century Bronze Sanctuary Knocker Style on the North Door of Durham Cathedral • Photograph by Michael Beckwith / Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 28.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hollow Watching Eyes",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Stare into this bronze lion’s hollow eye sockets! They once gleamed with bright glass to guard Durham’s oak door."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flaming Bronze Mane",
+          "startSec": 9.6,
+          "scale": 2,
+          "originX": 48,
+          "originY": 22,
+          "subtitle": "Count the curling bronze mane locks fanning out like flames. Inside the cathedral, monks listened night and day."
+        },
+        {
+          "id": "b3",
+          "label": "3. Grab the Heavy Ring!",
+          "startSec": 18.8,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 78,
+          "subtitle": "Any runaway suspect who grabbed this heavy ring won thirty-seven days of safe church sanctuary before standing trial!"
+        }
+      ]
+    },
+    "ks2_cp_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:28)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_4_banner"
+      ],
+      "title": "Fortress of Royal Secrets — The Tower of London",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • TREASON AND TRIALS, 1485–1700",
+      "image": "/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l4_banner.mp3",
+      "credit": "Aerial View of the Tower of London and River Thames • Photograph by Colin / Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 28.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Four-Turret Keep",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 54,
+          "originY": 34,
+          "subtitle": "Spot the square stone White Tower in the centre. Tudor and Stuart rulers locked royal plotters inside this fortress."
+        },
+        {
+          "id": "b2",
+          "label": "2. Double Stone Walls",
+          "startSec": 9.7,
+          "scale": 2.1,
+          "originX": 35,
+          "originY": 48,
+          "subtitle": "Trace the two rings of thick guard walls around it. Plotting against the monarch was called High Treason."
+        },
+        {
+          "id": "b3",
+          "label": "3. Prisoners by Riverboat",
+          "startSec": 18.9,
+          "scale": 2.2,
+          "originX": 66,
+          "originY": 53,
+          "subtitle": "Look along the River Thames to the low water-gate arch. Boats rowed prisoners straight beneath Traitors’ Gate!"
+        }
+      ]
+    },
+    "ks2_cp_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Lantern Clue (0:28)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_4_cameo"
+      ],
+      "title": "Caught in the Cellars — Guy Fawkes’s Dark Lantern (1605)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • WESTMINSTER, 5 NOVEMBER 1605",
+      "image": "/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l4_cameo.mp3",
+      "credit": "Guy Fawkes’s 1605 Sheet-Iron Dark Lantern • Ashmolean Museum, University of Oxford / Photograph after Philip Sidney, Wikimedia Commons (Public Domain)",
+      "durationSec": 28,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Stealthy Iron Cylinder",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 45,
+          "subtitle": "Guards seized this iron lantern from Guy Fawkes on 5 November 1605! Spot the Latin brass plate on its side."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Carrying Strap",
+          "startSec": 9.9,
+          "scale": 2.15,
+          "originX": 68,
+          "originY": 25,
+          "subtitle": "See the curved handle on top? An inner metal shutter twisted shut to hide the candle glow instantly."
+        },
+        {
+          "id": "b3",
+          "label": "3. Safe Near Gunpowder",
+          "startSec": 18.9,
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 78,
+          "subtitle": "Beside it lies the detached candle cap. Fawkes needed hidden light near thirty-six barrels of explosive gunpowder!"
+        }
+      ]
+    },
+    "ks2_cp_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:29)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_l4_src_c"
+      ],
+      "matchImageSubstrings": [
+        "matthew_hopkins_witches_1647_woodcut"
+      ],
+      "title": "Fear on Paper — Matthew Hopkins’s Witchcraft Woodcut (1647)",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • EAST ANGLIA, 1647",
+      "image": "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l4_src.mp3",
+      "credit": "Frontispiece Woodcut from Matthew Hopkins, The Discovery of Witches (London, 1647) • British Library / Wikimedia Commons (Public Domain)",
+      "durationSec": 28.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Self-Named Witchfinder",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 22,
+          "subtitle": "Read the title above the cloaked man: Witch Finder Generall! Matthew Hopkins actually invented that grand title himself."
+        },
+        {
+          "id": "b2",
+          "label": "2. Speech Ribbons of Fear",
+          "startSec": 9.8,
+          "scale": 2.15,
+          "originX": 80,
+          "originY": 36,
+          "subtitle": "Look right at the seated woman’s speech ribbon. Exhausted suspects were pressured into naming imaginary magical helpers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Strange Named Creatures",
+          "startSec": 19,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 76,
+          "subtitle": "Spot the horned creature labelled Vinegar Tom below! Cheap printed pamphlets spread fearful rumours across 1640s villages."
+        }
+      ]
+    },
+    "ks2_cp_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:27)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_5_banner"
+      ],
+      "title": "Twelve Thousand Miles From Home — Port Arthur Convict Ruins",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • GEORGIAN JUSTICE, 1700–1820",
+      "image": "/units/ks2_crime_and_punishment/assets/banner_l5_old_bailey_newgate_georgian.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l5_banner.mp3",
+      "credit": "Convict Settlement Ruins at Port Arthur Historic Site, Tasmania • Photograph by Jerrye & Roy Klotz MD / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 27.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crumbling Red-Brick Walls",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 32,
+          "originY": 55,
+          "subtitle": "Imagine landing on the far side of Earth in Tasmania! Over 160,000 British convicts were shipped to settlements like this."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stone Prison Archways",
+          "startSec": 9.6,
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 54,
+          "subtitle": "Zoom to the empty stone archway in the centre. Even stealing a handkerchief could bring seven years’ transportation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wild Forest Hills",
+          "startSec": 18.3,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "See the steep wooded hills behind the ruins? Thick bushland and cold sea hemmed prisoners in naturally."
+        }
+      ]
+    },
+    "ks2_cp_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Fry’s Clue (0:32)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_5_cameo"
+      ],
+      "title": "Kindness Inside Newgate — Quaker Reformer Elizabeth Fry",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON PRISON REFORM, 1813",
+      "image": "/units/ks2_crime_and_punishment/assets/ki_elizabeth_fry.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l5_cameo.mp3",
+      "credit": "Portrait Engraving of Mrs Elizabeth Fry (1780–1845) • Wellcome Collection L0017611 / Wikimedia Commons (CC BY 4.0)",
+      "durationSec": 32.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Plain White Quaker Cap",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 48,
+          "originY": 19,
+          "subtitle": "Notice Elizabeth Fry’s plain white cap with zero jewels. Her peaceful Quaker faith valued every single human life."
+        },
+        {
+          "id": "b2",
+          "label": "2. Neat Shawl, Brave Heart",
+          "startSec": 10.4,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 40,
+          "subtitle": "Look at her simple pale shawl. In 1813, she walked bravely inside freezing, overcrowded Newgate Prison in London!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Schooling and Sewing",
+          "startSec": 20.8,
+          "scale": 2.2,
+          "originX": 57,
+          "originY": 38,
+          "subtitle": "Spot her calm folded hand. She started sewing work and a prison schoolroom so women and children had hope."
+        }
+      ]
+    },
+    "ks2_cp_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:24)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_l5_src_a"
+      ],
+      "matchImageSubstrings": [
+        "flintlock_highwayman_pistol"
+      ],
+      "title": "Stand and Deliver! — Eighteenth-Century Flintlock Horse Pistol",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • TURNPIKE ROADS, 1700s",
+      "image": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l5_src.mp3",
+      "credit": "Silver-Mounted Eighteenth-Century Flintlock Pistol • The Metropolitan Museum of Art, New York, DP163754 / Wikimedia Commons (CC0)",
+      "durationSec": 24.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flint and Steel Sparks",
+          "startSec": 0,
+          "scale": 2.3,
+          "originX": 36,
+          "originY": 45,
+          "subtitle": "Zoom onto the curved metal jaws on top! Pulling the trigger snapped sharp stone flint to spark gunpowder."
+        },
+        {
+          "id": "b2",
+          "label": "2. Curved Saddle Grip",
+          "startSec": 7.7,
+          "scale": 2.2,
+          "originX": 16,
+          "originY": 64,
+          "subtitle": "Check the rounded silver grip on the left. Masked highwaymen tucked pistols inside saddle holsters on dark roads."
+        },
+        {
+          "id": "b3",
+          "label": "3. Only One Shot!",
+          "startSec": 15.4,
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 49,
+          "subtitle": "Follow the smooth barrel right to the muzzle. It fired just one shot, and rain could ruin the powder!"
+        }
+      ]
+    },
+    "ks2_cp_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:28)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_6_banner"
+      ],
+      "title": "Towers of Modern Trial Law — The Royal Courts of Justice",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • MODERN JUSTICE, 1829–PRESENT",
+      "image": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l6_banner.mp3",
+      "credit": "Victorian Gothic Facade of the Royal Courts of Justice, Strand, London • Photograph by David Castor / Wikimedia Commons (CC0)",
+      "durationSec": 28.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Grand Stone Archway",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 82,
+          "subtitle": "Look at the pointed stone entrance arch in the centre. Inside these London halls, juries weigh careful evidence."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rose Window and Spire",
+          "startSec": 9.4,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Follow the carved round window up to the tall spire. Victorian builders wanted justice to look solemn and fair."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Patrols to DNA",
+          "startSec": 19.4,
+          "scale": 2.05,
+          "originX": 27,
+          "originY": 56,
+          "subtitle": "Since 1829, uniformed police, reformed prisons, fingerprints, and DNA science have transformed how Britain solves crime!"
+        }
+      ]
+    },
+    "ks2_cp_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Peel’s Clue (0:29)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_lesson_6_cameo"
+      ],
+      "title": "Why Police Are Called Bobbies — Sir Robert Peel (1829)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON METROPOLITAN POLICE, 1829",
+      "image": "/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l6_cameo.mp3",
+      "credit": "Portrait of Sir Robert Peel after Sir Thomas Lawrence • National Portrait Archive / Wikimedia Commons (Public Domain)",
+      "durationSec": 29.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Architect of Policing",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 14,
+          "subtitle": "Meet Home Secretary Sir Robert Peel! In 1829, he persuaded Parliament to start London’s first uniformed police force."
+        },
+        {
+          "id": "b2",
+          "label": "2. Blue Coats, Not Red",
+          "startSec": 9.7,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Notice his smart dark coat. Peel dressed constables in blue tailcoats so they never looked like red-coat soldiers!"
+        },
+        {
+          "id": "b3",
+          "label": "3. A Famous Nickname",
+          "startSec": 19.4,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 94,
+          "subtitle": "Read his name engraved along the bottom. Londoners nicknamed officers Peelers and Bobbies straight after Robert Peel!"
+        }
+      ]
+    },
+    "ks2_cp_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:26)",
+      "matchSourceIds": [
+        "ks2_crime_and_punishment_l6_src_b"
+      ],
+      "matchImageSubstrings": [
+        "victorian_prison_treadwheel_engraving"
+      ],
+      "title": "Climbing Nowhere All Day — The Brixton Prison Tread-Mill (1822)",
+      "eyebrow": "GUIDED DETECTIVE SOURCE TOUR • LONDON BROADSIDE, 1822",
+      "image": "/units/ks2_crime_and_punishment/assets/victorian_prison_treadwheel_engraving.jpg",
+      "audio": "/audio/source_tours/ks2_cp_l6_src.mp3",
+      "credit": "Broadside Engraving of the Tread-Mill at Brixton Prison, printed by J. Catnach (London, 1822) • British Library / Wikimedia Commons (Public Domain)",
+      "durationSec": 25.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Penny Street Headline",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 10,
+          "subtitle": "Read the bold headline across the top: THE TREAD-MILL! Street sellers sold penny sheets like this in 1822."
+        },
+        {
+          "id": "b2",
+          "label": "2. Endless Wooden Steps",
+          "startSec": 8.3,
+          "scale": 2.3,
+          "originX": 62,
+          "originY": 33,
+          "subtitle": "Zoom to the prisoners gripping a rail on the right. They climbed turning wooden paddles for exhausting hours!"
+        },
+        {
+          "id": "b3",
+          "label": "3. The Watching Governor",
+          "startSec": 16.5,
+          "scale": 2.2,
+          "originX": 20,
+          "originY": 24,
+          "subtitle": "Spot the eight-sided tower on the left. From its windows, the governor watched every prison yard at once!"
+        }
+      ]
+    }
+  }
+}

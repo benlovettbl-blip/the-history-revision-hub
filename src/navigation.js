@@ -44,9 +44,9 @@ import {
 export { jumpToKeyIndividual };
 
 const DEFAULT_DOCUMENT_TITLE =
-  'The History Revision Hub | UK KS2, KS3 & Edexcel GCSE History Revision';
+  'The History Revision Hub | UK KS2, KS3 & GCSE History Revision';
 const DEFAULT_META_DESCRIPTION =
-  'Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and Pearson Edexcel GCSE (9–1) History—featuring primary sources, studio audio read-alouds, retrieval quizzes, and revision games.';
+  'Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and GCSE History (Edexcel, AQA & OCR)—featuring primary sources, studio audio read-alouds, retrieval quizzes, and revision games.';
 
 function syncDynamicSeoMetadata(viewName, unitId) {
   if (typeof document === 'undefined') return;

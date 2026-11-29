@@ -31,6 +31,12 @@ import {
 } from '../ocr_prescribed_sources_vault.js';
 import { openOcrAncientAtlasModal } from '../ocr_ancient_atlas.js';
 import { initLaptopModeForLesson } from './laptop_mode.js';
+import {
+  getSourceTourForAsset,
+  isUnitSourceToursLoaded,
+  preloadUnitSourceTours,
+  openSourceTour,
+} from './source_tour_engine.js';
 
 export const OCR_GCSE_CANONICAL_UNITS = [
   'ocr_persian_empire',
@@ -413,7 +419,7 @@ function ensureAncientLessonStyles() {
   document.head.appendChild(st);
 }
 
-function renderVisualAnchorHtml(block, unitId, beatIdx) {
+function renderVisualAnchorHtml(block, unitId, beatIdx, lessonId = '') {
   const cw = block.concept_widget || null;
   const stepperSteps = Array.isArray(cw?.steps) ? cw.steps : null;
 
@@ -532,16 +538,21 @@ function renderVisualAnchorHtml(block, unitId, beatIdx) {
   const rawImg = block.image || '';
   if (!rawImg) return '';
   const imgUrl = getAssetUrl(rawImg, unitId);
+  const plateSlotId = `${unitId}_${lessonId || 'lesson'}_plate_${beatIdx + 1}`;
+  const plateTour = getSourceTourForAsset(rawImg, plateSlotId) || getSourceTourForAsset(imgUrl, plateSlotId);
   return `
     <figure style="margin:0;background:#0f172a;border-radius:12px;overflow:hidden;border:1.5px solid #cbd5e1;box-shadow:0 4px 12px rgba(15,23,42,0.08);">
-      <div style="background:#0f172a;display:flex;align-items:center;justify-content:center;max-height:290px;padding:8px;">
-        <img src="${esc(imgUrl)}" alt="${esc(block.image_alt || block.title || `Visual plate ${beatIdx + 1}`)}" class="archival-image" loading="${beatIdx === 0 ? 'eager' : 'lazy'}" style="width:100%;max-height:274px;object-fit:contain;display:block;cursor:zoom-in;" data-action="open-modal" data-src="${esc(imgUrl)}" data-caption="${esc(block.caption || '')}" />
+      <div style="background:#0f172a;display:flex;align-items:center;justify-content:center;max-height:290px;padding:8px;position:relative;">
+        <img src="${esc(imgUrl)}" alt="${esc(block.image_alt || block.title || `Visual plate ${beatIdx + 1}`)}" class="archival-image" loading="${beatIdx === 0 ? 'eager' : 'lazy'}" style="width:100%;max-height:274px;object-fit:contain;display:block;cursor:${plateTour ? 'pointer' : 'zoom-in'};" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${esc(plateTour.id)}"` : ''} data-src="${esc(imgUrl)}" data-caption="${esc(block.caption || '')}" />
       </div>
       ${
-        block.caption
+        plateTour || block.caption
           ? `<figcaption style="background:#f8fafc;padding:10px 13px;font-size:0.88rem;line-height:1.5;color:#334155;border-top:1px solid #e2e8f0;">
-              <div style="margin-bottom:5px;"><span style="display:inline-block;background:#e2e8f0;color:#475569;font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;padding:2px 7px;border-radius:4px;">Context Image</span></div>
-              ${esc(block.caption)}
+              <div style="margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                <span style="display:inline-block;background:#e2e8f0;color:#475569;font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;padding:2px 7px;border-radius:4px;">Context Image</span>
+                ${plateTour ? `<button type="button" data-action="open-source-tour" data-tour-id="${esc(plateTour.id)}" onclick="window.openSourceTour && window.openSourceTour('${esc(plateTour.id)}')" style="background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);color:#fef3c7;border:1.5px solid #f59e0b;border-radius:999px;padding:4px 11px;font-size:0.74rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;"><i class="fa-solid fa-headphones" style="color:#fbbf24;"></i> Guided Source Tour</button>` : ''}
+              </div>
+              ${block.caption ? esc(block.caption) : ''}
             </figcaption>`
           : ''
       }
@@ -553,6 +564,13 @@ function renderWitnessStationHtml(src, sIdx, unitId, isDepth) {
   const domId = `ocr-witness-${sIdx}`;
   const isCoinOrArtefact = Boolean(src.hotspots && (src.image || src.obverse_image));
   const vaultId = `${window.currentUnitData?.lessons?.[window.currentLessonIndex || 0]?.id || 'l1'}_src_${sIdx + 1}`;
+  const ocrSrcTour = getSourceTourForAsset(src?.obverse_image || src?.image || '', src?.id || '');
+  const ocrTourBtnHtml = ocrSrcTour
+    ? `<button type="button" data-action="open-source-tour" data-tour-id="${esc(ocrSrcTour.id)}" onclick="window.openSourceTour && window.openSourceTour('${esc(ocrSrcTour.id)}')" style="background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);color:#fef3c7;border:1.5px solid #f59e0b;border-radius:999px;padding:6px 14px;font-size:0.78rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 2px 8px rgba(15,23,42,0.18);">
+        <i class="fa-solid fa-headphones" style="color:#fbbf24;"></i>
+        <span>Watch Guided Source Tour (Audio &amp; Pan)</span>
+      </button>`
+    : '';
 
   let mediaBodyHtml = '';
   if (isCoinOrArtefact) {
@@ -569,6 +587,7 @@ function renderWitnessStationHtml(src, sIdx, unitId, isDepth) {
       <div class="ocr-artefact-lab" id="${domId}-lab" data-cold-mode="0" data-obv-label="${esc(obvLabel)}" data-rev-label="${esc(revLabel)}" style="background:#ffffff;border:1.5px solid #e2e8f0;border-radius:12px;padding:14px;margin-bottom:12px;">
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${ocrTourBtnHtml}
             ${
               hasReverse
                 ? `<button type="button" class="ocr-dock-btn ocr-dock-btn-primary" id="${domId}-flip-btn" onclick="window.ocrFlipCoin('${domId}')">
@@ -931,6 +950,12 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   const contentArea = document.getElementById('content-area') || document.getElementById('main-content');
   if (!contentArea || !lesson) return;
 
+  if (unitId && !isUnitSourceToursLoaded(unitId)) {
+    preloadUnitSourceTours(unitId).then((loaded) => {
+      if (loaded) renderAncientLesson(lesson, unitData, unitId);
+    });
+  }
+
   const isDepth = Boolean(
     unitData?.is_ocr_depth_study || unitId === 'ocr_alexander' || unitId === 'ocr_cleopatra',
   );
@@ -1038,6 +1063,28 @@ export function renderAncientLesson(lesson, unitData, unitId) {
         <h1 style="margin:0;font-family:'Playfair Display',serif;font-size:clamp(1.38rem,3.2vw,1.95rem);line-height:1.24;color:#ffffff;font-weight:800;">
           ${esc(lesson.enquiry || lesson.enquiry_question || lesson.title || '')}
         </h1>
+        ${(() => {
+          const lid = lesson.id || `lesson_${(window.currentLessonIndex || 0) + 1}`;
+          const heroMatchedTour =
+            sources
+              .map((s) => getSourceTourForAsset(s?.obverse_image || s?.image || '', s?.id || ''))
+              .find(Boolean) ||
+            blocks
+              .map(
+                (b, bi) =>
+                  getSourceTourForAsset(b?.image || '', `${unitId}_${lid}_plate_${bi + 1}`) ||
+                  getSourceTourForAsset(getAssetUrl(b?.image || '', unitId), `${unitId}_${lid}_plate_${bi + 1}`)
+              )
+              .find(Boolean);
+          return heroMatchedTour
+            ? `<div style="margin-top:10px;">
+                <button type="button" data-action="open-source-tour" data-tour-id="${esc(heroMatchedTour.id)}" onclick="window.openSourceTour && window.openSourceTour('${esc(heroMatchedTour.id)}')" style="background:rgba(15,23,42,0.9);color:#fef3c7;border:1.5px solid #fbbf24;border-radius:999px;padding:7px 15px;font-family:'Inter',sans-serif;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,0.35);">
+                  <i class="fa-solid fa-headphones" style="color:#fbbf24;"></i>
+                  <span>${esc(heroMatchedTour.ctaLabel || `Guided Source Tour: ${heroMatchedTour.title}`)}</span>
+                </button>
+              </div>`
+            : '';
+        })()}
         <div style="margin-top:10px;padding-top:9px;border-top:1px solid rgba(254,215,170,0.28);font-size:0.82rem;color:#ffedd5;line-height:1.45;">
           ${
             isDepth
@@ -1140,7 +1187,12 @@ export function renderAncientLesson(lesson, unitData, unitId) {
           const isReversed = bIdx % 2 === 1;
           const dockedList = sourcesByBeat.get(beatNum) || [];
           const proseHtml = formatNarrativeProseHtml(block.text || block.content || '', vocab);
-          const visualHtml = renderVisualAnchorHtml(block, unitId, bIdx);
+          const visualHtml = renderVisualAnchorHtml(
+            block,
+            unitId,
+            bIdx,
+            lesson.id || `lesson_${(window.currentLessonIndex || 0) + 1}`
+          );
           const beatTheme = isThematic
             ? stg.theme || spStg.theme || stg.date || spStg.date || ''
             : '';

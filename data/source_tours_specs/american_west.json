@@ -1,0 +1,1179 @@
+{
+  "unitId": "american_west",
+  "tours": [
+    {
+      "id": "aw_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_1_banner"
+      ],
+      "title": "A Brulé Lakota Tipi Camp Beside White Clay Creek (1891)",
+      "eyebrow": "LESSON SCENE SETTER • PINE RIDGE, LAKOTA HOMELANDS",
+      "image": "/images/american_west/l01_banner_lakota_camp.jpg",
+      "credit": "John C. H. Grabill, Villa of Brule (1891) • Library of Congress, Prints and Photographs Division, ppmsc.02508 (Public Domain)",
+      "styleSuffix": "speaking with atmospheric curiosity and grounded documentary warmth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Water and Horses",
+          "scale": 2.0,
+          "originX": 35,
+          "originY": 73,
+          "text": "Step onto the cold banks of White Clay Creek, where hardy Plains horses wade shoulder-deep into an ice-rimmed bend to drink fresh prairie water."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sheltered Tipi Bands",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 36,
+          "text": "Beyond the stream, dozens of conical tipis cluster in the sheltered valley, designed to fold swiftly onto horse travois whenever buffalo herds moved."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outsider Misunderstanding",
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 77,
+          "text": "Notice photographer John Grabill’s stamped caption calling this Brulé Lakota community a hostile camp, revealing how outsiders misread mobile life on the Great Plains."
+        }
+      ]
+    },
+    {
+      "id": "aw_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l1_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l01_sD_ledger_art_warfare"
+      ],
+      "title": "Kiowa Ledger Art — Mounted Plains Bravery on Trader Paper (1874)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SOUTHERN PLAINS, 1874",
+      "image": "/images/american_west/l01_sD_ledger_art_warfare.jpg",
+      "credit": "Kiowa Warrior-Artist, Mounted Plains Warfare (Buffalo Wallow Fight, 1874), coloured pencil and ink on ruled ledger paper • US Public Domain Historical Archive",
+      "styleSuffix": "speaking with forensic material-culture precision and respectful clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ruled Accounting Paper",
+          "scale": 2.1,
+          "originX": 84,
+          "originY": 66,
+          "text": "Look closely at the faint blue lines and red margin column: as buffalo hides grew scarce, Kiowa artists recorded history inside lined merchant account books."
+        },
+        {
+          "id": "b2",
+          "label": "2. Counting Close Bravery",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 22,
+          "text": "At upper right, mounted warriors in trailing eagle-feather war bonnets ride painted horses close to danger, prizing personal courage over fighting from afar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pinned in the Pit",
+          "scale": 2.1,
+          "originX": 35,
+          "originY": 52,
+          "text": "In the centre, three blue-coated soldiers crouch inside a shallow buffalo wallow firing smoking rifles, preserving an Indigenous eyewitness memory of 1874 Plains combat."
+        }
+      ]
+    },
+    {
+      "id": "aw_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_2_banner"
+      ],
+      "title": "John Gast’s American Progress — Decoding Manifest Destiny (1872)",
+      "eyebrow": "LESSON SCENE SETTER • OVERLAND TRAILS MYTHOLOGY, 1872",
+      "image": "/images/american_west/l02_banner_american_progress.jpg",
+      "credit": "John Gast, American Progress (1872) • Library of Congress, Prints and Photographs Division, ppmsca.09855 (Public Domain)",
+      "styleSuffix": "speaking with sharp documentary insight and clear narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Star of Empire",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 32,
+          "text": "Floating high above the plains, allegorical figure Columbia wears the gold Star of Empire, clutching a schoolbook while stringing telegraph wire westward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ploughs and Rails",
+          "scale": 2.0,
+          "originX": 84,
+          "originY": 62,
+          "text": "Behind her in golden eastern sunlight, farmers guide ox-ploughs inside wooden fences while steam trains and an Overland Mail stagecoach race across the prairie."
+        },
+        {
+          "id": "b3",
+          "label": "3. Driven Into Shadow",
+          "scale": 2.05,
+          "originX": 14,
+          "originY": 58,
+          "text": "Ahead under dark storm clouds, buffalo herds and Indigenous families retreat westward, exposing how Manifest Destiny painted violent dispossession as divine progress."
+        }
+      ]
+    },
+    {
+      "id": "aw_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l2_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l02_sB_california_forty_niners"
+      ],
+      "title": "Clipper Ship California — Selling Gold Rush Speed (c. 1850)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NEW YORK HARBOUR, c. 1850",
+      "image": "/images/american_west/l02_sB_california_forty_niners.jpg",
+      "credit": "G. F. Nesbitt & Co., Clipper Ship California Sailing Card (c. 1850) • Bancroft Library, University of California, Berkeley (Public Domain)",
+      "styleSuffix": "speaking with lively curator precision, unpacking commercial print clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Promised Easy Riches",
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 46,
+          "text": "Scan the left side of this glazed pocket card: miners swing pickaxes and wheel ore carts straight off the beach, making California gold look effortless."
+        },
+        {
+          "id": "b2",
+          "label": "2. Racing Cape Horn",
+          "scale": 2.0,
+          "originX": 62,
+          "originY": 42,
+          "text": "A red-shirted Forty-Niner waves toward the three-masted clipper ship California, built for speed so eager prospectors could rival gruelling six-month wagon trails."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wall Street Profits",
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 86,
+          "text": "Check the bottom booking address at Pier 13 and Wall Street: eastern shipping merchants made sure profits long before passengers ever panned a stream."
+        }
+      ]
+    },
+    {
+      "id": "aw_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_3_banner"
+      ],
+      "title": "Chinese Gold Miners Working a Wooden Cradle in California",
+      "eyebrow": "LESSON SCENE SETTER • SIERRA FOOTHILLS MINING CAMP",
+      "image": "/images/american_west/l03_banner_mining_camp.jpg",
+      "credit": "Chinese Gold Miners Working a Wooden Rocker Cradle (19th century) • Roy D. Graves Pictorial Collection, Bancroft Library (Public Domain)",
+      "styleSuffix": "speaking with vivid frontier immediacy and measured historical authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rocking the Cradle",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 58,
+          "text": "Beside a rocky California creek, a Chinese miner rocks a wooden cradle box while ladling water over gravel to trap heavy gold flakes below."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sieving Every Stone",
+          "scale": 2.0,
+          "originX": 18,
+          "originY": 44,
+          "text": "To his left, a partner in a wide woven hat tips coarse riverbed stones from a hand-built wooden sieve after hours of back-breaking labour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Camps Beyond the Law",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 18,
+          "text": "High on the bare ridge, men haul shoulder poles far from federal courts, where unmarked claims, greed, and anti-Chinese racism bred sudden violence."
+        }
+      ]
+    },
+    {
+      "id": "aw_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Stagecoach Clue",
+      "matchSourceIds": [
+        "american_west_lesson_3_cameo"
+      ],
+      "title": "Wells Fargo Concord Stagecoach No. 251 — Gold on Lonely Trails",
+      "eyebrow": "OBJECT DETECTIVE CLUE • OVERLAND MAIL & GOLD ROUTES",
+      "image": "/images/american_west/l03_p3_stagecoach_wells_fargo.jpg",
+      "credit": "Wells Fargo & Company Concord Stagecoach No. 251 • Photograph by Captain-tucker, Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with warm authority and an eye for practical engineering details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Roofline Mail Sack",
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 12,
+          "text": "Read the gold lettering for Wells Fargo and Company beneath a canvas mail sack, linking isolated western mining towns across hundreds of miles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Riding Shotgun",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 38,
+          "text": "Above that black leather front boot sat an armed guard cradling a double-barrelled shotgun to protect wooden treasure boxes packed with gold dust."
+        },
+        {
+          "id": "b3",
+          "label": "3. Built for Ambush Country",
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 60,
+          "text": "Massive yellow hickory wheels and thick oxhide suspension straps cushioned rutted mountain passes, where slow climbs left stagecoaches vulnerable to masked road agents."
+        }
+      ]
+    },
+    {
+      "id": "aw_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l3_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l03_sD_vigilante_certificate"
+      ],
+      "title": "San Francisco Committee of Vigilance Membership Certificate (June 1851)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SAN FRANCISCO, JUNE 1851",
+      "image": "/images/american_west/l03_sD_vigilante_certificate.jpg",
+      "credit": "Alex Zakreski & Co., Membership Certificate of the San Francisco Committee of Vigilance (June 1851) • California Historical Society (Public Domain)",
+      "styleSuffix": "speaking with crisp forensic focus, decoding hidden civic symbols",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The All-Seeing Eye",
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 31,
+          "text": "Right under the Latin banner stares an unblinking watchful eye above scales and a crossed sword, warning criminals that citizen vigilantes never slept."
+        },
+        {
+          "id": "b2",
+          "label": "2. Secret Member Numbers",
+          "scale": 2.2,
+          "originX": 67,
+          "originY": 41,
+          "text": "Inside the right oak wreath sits the motto calling self-preservation nature’s first law, while numbered blanks let vigilantes act under secret code numbers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hangings Without Courts",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 69,
+          "text": "Formed on the ninth of June 1851 blaming weak courts, wealthy merchants printed grand certificates to legitimise lynchings completely outside official US law."
+        }
+      ]
+    },
+    {
+      "id": "aw_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_4_banner"
+      ],
+      "title": "Alfred Jacob Miller, Interior of Fort Laramie — Trail Crossroads",
+      "eyebrow": "LESSON SCENE SETTER • FORT LARAMIE, WYOMING",
+      "image": "/images/american_west/l04_banner_fort_laramie_miller.jpg",
+      "credit": "Alfred Jacob Miller, Interior of Fort Laramie (watercolour, c. 1858–60, from 1837 sketches) • The Walters Art Museum, Baltimore, 37.1940.150 (Public Domain)",
+      "styleSuffix": "speaking with evocative frontier atmosphere and steady historical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Watching From the Loggia",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 72,
+          "text": "Framed beneath shaded timber beams, an Indigenous hunter in a fringed buffalo robe cradles a rifle while surveying the sunlit courtyard of Fort Laramie."
+        },
+        {
+          "id": "b2",
+          "label": "2. Blockhouse Over the Gate",
+          "scale": 2.1,
+          "originX": 67,
+          "originY": 33,
+          "text": "Above the main entrance rises a timber blockhouse watchtower where armed lookouts scanned the Oregon Trail corridor crossing Northern Plains hunting grounds."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Trade to Treaty",
+          "scale": 2.05,
+          "originX": 45,
+          "originY": 60,
+          "text": "Sketched by Alfred Jacob Miller during fur-trade days, this busy meeting ground soon gave its name to the landmark 1851 Fort Laramie Treaty."
+        }
+      ]
+    },
+    {
+      "id": "aw_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l4_source_e"
+      ],
+      "matchImageSubstrings": [
+        "l04_sE_indian_annuity_rations"
+      ],
+      "title": "Government Agency Annuity Food Rations — Treaty Dependency in Practice",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FEDERAL INDIAN AGENCY",
+      "image": "/images/american_west/l04_sE_indian_annuity_rations.jpg",
+      "credit": "Edward A. Bromley (attrib.), Distribution of Government Agency Annuity Food Rations • Digital Public Library of America / Minnesota Historical Archive (Public Domain)",
+      "styleSuffix": "speaking with quiet documentary empathy and sharp analytical focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sacks of Treaty Flour",
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 57,
+          "text": "At the centre of the grass circle sit white cloth sacks of flour and heaps of potatoes, issued as government treaty payments in exchange for land."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tipis Beside Agency Halls",
+          "scale": 2.25,
+          "originX": 47,
+          "originY": 41,
+          "text": "Look directly behind the standing officials: white clapboard agency buildings rise behind canvas tipis, marking the shift from free hunting to supervised dependency."
+        },
+        {
+          "id": "b3",
+          "label": "3. Families Waiting on Congress",
+          "scale": 2.1,
+          "originX": 8,
+          "originY": 56,
+          "text": "On the far left, a father holds a young child on a crate, showing who suffered whenever corrupt contractors delivered spoiled or late rations."
+        }
+      ]
+    },
+    {
+      "id": "aw_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_5_banner"
+      ],
+      "title": "The Sylvester Rawding Family Outside Their Nebraska Sod House (1886)",
+      "eyebrow": "LESSON SCENE SETTER • CUSTER COUNTY, NEBRASKA, 1886",
+      "image": "/images/american_west/l05_banner_sod_house_nebraska.jpg",
+      "credit": "Solomon D. Butcher, Sylvester Rawding Family in Front of Sod House, Custer County, Nebraska (1886) • Library of Congress, LCCN 2005693378 (Public Domain)",
+      "styleSuffix": "speaking with warm storytelling immediacy and observant eye for detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Cow on the Roof",
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 38,
+          "text": "Look straight above the doorway: a white cow stands on the turf roof, because treeless Nebraska forced homesteaders to build walls from prairie sod."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watermelons on Display",
+          "scale": 2.15,
+          "originX": 24,
+          "originY": 69,
+          "text": "Out in the dirt yard, the Rawding family carried their parlour table outside and sliced fresh watermelons to show photographer Solomon Butcher hard-won abundance."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mule Power on the Plains",
+          "scale": 2.0,
+          "originX": 80,
+          "originY": 63,
+          "text": "Beside the boys stand two harnessed work mules needed to break tangled prairie roots, raising the question of how technology made dry homesteads viable."
+        }
+      ]
+    },
+    {
+      "id": "aw_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l5_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l05_sD_glidden_barbed_wire"
+      ],
+      "title": "Joseph F. Glidden’s US Patent Drawing for Barbed Wire (24 November 1874)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • US PATENT NO. 157,124 (1874)",
+      "image": "/images/american_west/l05_sD_glidden_barbed_wire.jpg",
+      "credit": "Joseph F. Glidden, US Patent No. 157,124 for Wire-Fences (24 November 1874) • US National Archives and Records Administration, NARA 302051 (Public Domain)",
+      "styleSuffix": "speaking with crisp engineering clarity and historical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Invented for Treeless Farms",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 16,
+          "text": "At the top sits Patent 157,124 granted to Illinois farmer Joseph Glidden in November 1874, solving how to fence Plains crops without scarce timber."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Locked Double Twist",
+          "scale": 2.3,
+          "originX": 69,
+          "originY": 34,
+          "text": "Zoom into Figure Three: Glidden coiled a sharp wire barb around one strand, then twisted a second smooth wire over it so points never slipped."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cranked Tight by the Mile",
+          "scale": 2.15,
+          "originX": 31,
+          "originY": 33,
+          "text": "Notice the winged hand crank at the upper post twisting both strands taut, creating cheap steel fencing that shut roaming cattle off homestead fields."
+        }
+      ]
+    },
+    {
+      "id": "aw_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_6_banner"
+      ],
+      "title": "Open-Range Cattle Roundup on the Sherman Ranch, Kansas",
+      "eyebrow": "LESSON SCENE SETTER • GENESEE, KANSAS OPEN RANGE",
+      "image": "/images/american_west/l06_banner_cowboys_roundup.jpg",
+      "credit": "Roundup on the Sherman Ranch, Genesee, Kansas • US National Archives and Records Administration, NARA 533791 (Public Domain)",
+      "styleSuffix": "speaking with spacious prairie atmosphere and clear historical authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lasso Held Ready",
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 52,
+          "text": "Seen from behind on the open Kansas grass, a mounted cowboy steadies his stock horse with a long hemp lasso looped in his right hand."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sea of Unfenced Cattle",
+          "scale": 2.15,
+          "originX": 58,
+          "originY": 38,
+          "text": "Before him stretches a vast herd gathered during spring roundup, when outfits sorted mixed cattle across fenceless public grassland to brand new calves."
+        },
+        {
+          "id": "b3",
+          "label": "3. Distant Trail Partners",
+          "scale": 2.3,
+          "originX": 79,
+          "originY": 32,
+          "text": "Spot the tiny mounted rider far along the right horizon, showing that ranch work meant long, dusty teamwork rather than lone dime-novel glamour."
+        }
+      ]
+    },
+    {
+      "id": "aw_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l6_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l06_sB_black_cowboys_west"
+      ],
+      "title": "African American Cowboy Nat Love (“Deadwood Dick”) in Trail Gear",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BLACK COWBOYS OF THE PLAINS",
+      "image": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+      "credit": "Studio Portrait of Nat Love (1854–1921) in Full Trail Gear, from The Life and Adventures of Nat Love (1907) • UC San Diego / Public Domain",
+      "styleSuffix": "speaking with engaging biographical authority and material-culture detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. From Slavery to the Trail",
+          "scale": 2.05,
+          "originX": 57,
+          "originY": 18,
+          "text": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen, posing here in his wide-brimmed felt hat and knotted dust bandana."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chaps and Winchester",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 54,
+          "text": "Scan his working kit: a cartridge belt packed with brass rounds, fringed leather chaps against thorny brush, and a lever-action Winchester carbine."
+        },
+        {
+          "id": "b3",
+          "label": "3. Saddle and Roping Crown",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 88,
+          "text": "At his boots rest the stock saddle and lariat that won Deadwood’s 1876 roping prize, representing the many Black cowboys erased from later myths."
+        }
+      ]
+    },
+    {
+      "id": "aw_l7_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_7_banner"
+      ],
+      "title": "The Dodge City Peace Commission — Lawmen and Saloon Politics (June 1883)",
+      "eyebrow": "LESSON SCENE SETTER • DODGE CITY, KANSAS, JUNE 1883",
+      "image": "/images/american_west/l07_p2_dodge_city_peace_commission.jpg",
+      "credit": "Camillus S. Fly, The Dodge City Peace Commission (June 1883) • Boot Hill Museum / US Public Domain Historical Archive",
+      "styleSuffix": "speaking with taut documentary intrigue and sharp historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wyatt Earp Returns",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 46,
+          "text": "Seated second from left stares former Dodge City lawman Wyatt Earp, photographed in June 1883 alongside armed allies styled the Dodge City Peace Commission."
+        },
+        {
+          "id": "b2",
+          "label": "2. Backing a Saloon Owner",
+          "scale": 2.1,
+          "originX": 73,
+          "originY": 22,
+          "text": "Standing at upper right in a bowler hat is Bat Masterson, arriving to defend saloon partner Luke Short during a feud with town officials."
+        },
+        {
+          "id": "b3",
+          "label": "3. Suits and Watch Chains",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 58,
+          "text": "Notice their pressed woollen suits and silver watch chains: cow-town policing tangled gun bans and civic order with lucrative gambling and saloon rivalries."
+        }
+      ]
+    },
+    {
+      "id": "aw_l7_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Hickok’s Clue",
+      "matchSourceIds": [
+        "american_west_lesson_7_cameo"
+      ],
+      "title": "James Butler “Wild Bill” Hickok — Abilene’s Salaried Marshal (1871)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ABILENE, KANSAS, 1871",
+      "image": "/images/american_west/l07_p1_wild_bill_hickok.png",
+      "credit": "Sepia Portrait of James Butler “Wild Bill” Hickok (c. 1870s) • US Public Domain Historical Archive",
+      "styleSuffix": "speaking with wry curator precision, contrasting frontier myth and reality",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dime-Novel Celebrity",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 32,
+          "text": "Meet James Butler Hickok, known as Wild Bill, whose shoulder-length curls and sweeping moustache made him famous in sensational eastern magazines."
+        },
+        {
+          "id": "b2",
+          "label": "2. Respectable Town Salary",
+          "scale": 2.1,
+          "originX": 51,
+          "originY": 63,
+          "text": "Below his chin sits a neat silk bow tie and tailored coat, matching the respectable image Abilene sought when hiring him in 1871."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sacked Within Months",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 44,
+          "text": "Yet Hickok policed largely from gambling tables and accidentally shot his own deputy dead, prompting Abilene’s council to dismiss him that December."
+        }
+      ]
+    },
+    {
+      "id": "aw_l7_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l7_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l07_sD_bass_reeves_deputy_marshal"
+      ],
+      "title": "US Deputy Marshal Bass Reeves — Federal Law Across Indian Territory",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FORT SMITH FEDERAL COURT",
+      "image": "/images/american_west/l07_sD_bass_reeves_deputy_marshal.jpg",
+      "credit": "Portrait of US Deputy Marshal Bass Reeves (c. 1900) • Western History Collections, University of Oklahoma Libraries (Public Domain)",
+      "styleSuffix": "speaking with clear historical admiration and grounded evidentiary detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Multilingual Tracker",
+          "scale": 1.95,
+          "originX": 51,
+          "originY": 36,
+          "text": "Born into slavery, Bass Reeves escaped into Indian Territory, learned Indigenous languages, and became the first Black US Deputy Marshal west of the Mississippi."
+        },
+        {
+          "id": "b2",
+          "label": "2. Master of Disguise",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 43,
+          "text": "Riding from Judge Isaac Parker’s federal court, Reeves often hid that famous walrus moustache behind false beards and worn clothes to snare outlaws peacefully."
+        },
+        {
+          "id": "b3",
+          "label": "3. Three Thousand Arrests",
+          "scale": 2.15,
+          "originX": 38,
+          "originY": 77,
+          "text": "Notice his crisp plaid bow tie and round lapel badge: across thirty-two years of federal duty, Reeves arrested over three thousand felons."
+        }
+      ]
+    },
+    {
+      "id": "aw_l8_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_8_banner"
+      ],
+      "title": "US Peace Commissioners in Council at Fort Laramie (May 1868)",
+      "eyebrow": "LESSON SCENE SETTER • SECOND FORT LARAMIE TREATY, 1868",
+      "image": "/images/american_west/l08_banner_fort_laramie_1868.jpg",
+      "credit": "Alexander Gardner, U.S. Army Commissioners in Council with Arapahoes and Cheyennes, Fort Laramie (1868) • Missouri History Museum (Public Domain)",
+      "styleSuffix": "speaking with measured diplomatic tension and documentary gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Generals Under Canvas",
+          "scale": 2.05,
+          "originX": 65,
+          "originY": 48,
+          "text": "Beneath a propped army tent at Fort Laramie in 1868, Civil War General William Sherman and federal commissioners sit elevated on wooden crates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Across the Blanket Floor",
+          "scale": 2.05,
+          "originX": 31,
+          "originY": 58,
+          "text": "Facing them on the ground sit Arapaho and Cheyenne delegates wrapped in blankets, negotiating after Red Cloud’s warriors forced army forts off the Bozeman Trail."
+        },
+        {
+          "id": "b3",
+          "label": "3. Promises Written on Paper",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 81,
+          "text": "Alexander Gardner’s printed label records solemn peace talks, yet how long would Washington honour reservation borders once prospectors smelled gold?"
+        }
+      ]
+    },
+    {
+      "id": "aw_l8_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "american_west_lesson_8_cameo"
+      ],
+      "title": "Dakota Family Held Inside Fort Snelling Internment Compound (1864)",
+      "eyebrow": "ARCHIVAL CONTEXT • FORT SNELLING, MINNESOTA, 1864",
+      "image": "/images/american_west/l08_p1_dakota_war_1862_camp.jpg",
+      "credit": "Benjamin Franklin Upton, Dakota Woman and Two Children at Fort Snelling Internment Compound (1864 carte-de-visite) • Minnesota Historical Society, Neg. 36722 (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, respectful historical dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inside the Stockade",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 48,
+          "text": "Photographed in 1864 inside Minnesota’s Fort Snelling military compound, a Dakota mother sits wrapped in a plaid shawl between two quiet children."
+        },
+        {
+          "id": "b2",
+          "label": "2. Aftermath of Starvation",
+          "scale": 2.1,
+          "originX": 24,
+          "originY": 60,
+          "text": "Identified at the time as relatives of Dakota leader Little Crow, these children endured confinement after unpaid annuities and hunger triggered the 1862 war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Civilian Winter Toll",
+          "scale": 2.0,
+          "originX": 68,
+          "originY": 24,
+          "text": "Behind them crowd tipis where over sixteen hundred Dakota women, elders, and children suffered disease and cold before forced expulsion from Minnesota."
+        }
+      ]
+    },
+    {
+      "id": "aw_l8_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l8_source_e"
+      ],
+      "matchImageSubstrings": [
+        "l08_sE_black_hills_custer_1874"
+      ],
+      "title": "Custer’s 1874 Military Column Entering Pahá Sápa / the Black Hills",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • DAKOTA TERRITORY, SUMMER 1874",
+      "image": "/images/american_west/l08_sE_black_hills_custer_1874.jpg",
+      "credit": "William H. Illingworth, Column of Cavalry, Artillery, and Wagons Commanded by Lt.-Col. George A. Custer (1874) • US National Archives, NARA 519427 (Public Domain)",
+      "styleSuffix": "speaking with forensic documentary clarity and measured gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Ribbons of Wagons",
+          "scale": 2.2,
+          "originX": 56,
+          "originY": 14,
+          "text": "Trace those four white lines snaking to the horizon: one hundred and ten canvas wagons carrying Custer’s thousand-strong expedition across Dakota grass in 1874."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cannon and Gold Miners",
+          "scale": 2.2,
+          "originX": 58,
+          "originY": 34,
+          "text": "In the centre rank roll spoked artillery wheels beside cavalry escorts, protecting civilian geologists and prospectors hunting gold rumours."
+        },
+        {
+          "id": "b3",
+          "label": "3. Invading Sacred Hills",
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 38,
+          "text": "Mounted scouts pause in front as this column marches straight into Pahá Sápa, the sacred Black Hills promised forever to the Lakota in 1868."
+        }
+      ]
+    },
+    {
+      "id": "aw_l9_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_9_banner"
+      ],
+      "title": "High Noon at the Starting Line — The Oklahoma Land Rush (22 April 1889)",
+      "eyebrow": "LESSON SCENE SETTER • OKLAHOMA DISTRICT, 22 APRIL 1889",
+      "image": "/images/american_west/l09_banner_oklahoma_land_rush.jpg",
+      "credit": "Starting Charge of the Oklahoma Land Rush (22 April 1889) • McClenny Family Archival Photograph / US Public Domain",
+      "styleSuffix": "speaking with kinetic documentary energy and crisp historical framing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Noon Bugle",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 62,
+          "text": "High noon, 22 April 1889. At the army signal, riders whip galloping horses through prairie dust to stake free one-hundred-and-sixty-acre farms."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wagons in Pursuit",
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 36,
+          "text": "Just behind the fastest saddle horses, families jolt forward in packed wagons as fifty thousand settlers surge into Oklahoma in a single afternoon."
+        },
+        {
+          "id": "b3",
+          "label": "3. Closing the Frontier",
+          "scale": 2.15,
+          "originX": 26,
+          "originY": 26,
+          "text": "Across the distant skyline, claimants race onto two million acres taken from Indigenous nations, marking the final rush before the frontier closed."
+        }
+      ]
+    },
+    {
+      "id": "aw_l9_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l9_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l09_sA_pap_singleton_ho_for_kansas_1878"
+      ],
+      "title": "Benjamin “Pap” Singleton’s “Ho for Kansas!” Exoduster Handbill (March 1878)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NASHVILLE TO KANSAS, 1878",
+      "image": "/images/american_west/l09_sA_pap_singleton_ho_for_kansas_1878.jpg",
+      "credit": "Benjamin “Pap” Singleton, Ho for Kansas! Real Estate and Homestead Association Handbill (Nashville, 18 March 1878) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with warm documentary authority, illuminating print ephemera",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Calling Fellow Citizens",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 13,
+          "text": "Bold woodblock type proclaims Ho for Kansas, addressing formerly enslaved Southerners as fellow citizens seeking freedom from racist terror and sharecropping debt."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pooled Group Travel",
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 46,
+          "text": "Look at the April 1878 departure date: the Homestead Association bargained cheaper riverboat and rail fares so Black families could travel safely together."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pap Singleton’s Warning",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 80,
+          "text": "At the foot, seventy-year-old Nashville carpenter Benjamin Pap Singleton warns migrants against greedy land speculators, guiding thousands of Exodusters toward Kansas."
+        }
+      ]
+    },
+    {
+      "id": "aw_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_10_banner"
+      ],
+      "title": "Panorama of Silver-Mining Boomtown Tombstone, Arizona Territory",
+      "eyebrow": "LESSON SCENE SETTER • TOMBSTONE, COCHISE COUNTY, ARIZONA",
+      "image": "/images/american_west/l10_banner_tombstone_arizona.jpg",
+      "credit": "West Coast Art Co., Panoramic View of Tombstone, Arizona from Cochise County Courthouse • Library of Congress, pan.6a00647 (Public Domain)",
+      "styleSuffix": "speaking with desert-town atmosphere and sharp investigative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Desert Boomtown Grid",
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 70,
+          "text": "Viewed from the Cochise County Courthouse roof, wide dusty streets carve a neat town grid out of the dry Arizona scrub."
+        },
+        {
+          "id": "b2",
+          "label": "2. Silver Shafts and Railcars",
+          "scale": 2.25,
+          "originX": 74,
+          "originY": 66,
+          "text": "Along the right edge stand a timber mine headframe, pale waste heaps, and dark freight boxcars hauling rich silver ore east."
+        },
+        {
+          "id": "b3",
+          "label": "3. Town Business Versus Ranchers",
+          "scale": 2.1,
+          "originX": 38,
+          "originY": 48,
+          "text": "Out in those bare hills grazed local ranching factions, setting northern town marshals like the Earps on a collision course with rural Cowboys."
+        }
+      ]
+    },
+    {
+      "id": "aw_l10_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "aw_l10_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l10_sB_lincoln_county_courthouse_nm"
+      ],
+      "title": "Old Lincoln County Courthouse — From Monopoly Store to Billy the Kid’s Escape",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LINCOLN, NEW MEXICO",
+      "image": "/images/american_west/l10_sB_lincoln_county_courthouse_nm.jpg",
+      "credit": "James W. Rosenthal, Old Lincoln County Courthouse (Former Murphy-Dolan Store), Lincoln, New Mexico • Historic American Buildings Survey, Library of Congress, HABS NM-216-1 (Public Domain)",
+      "styleSuffix": "speaking with architectural detective flair and crisp narrative pace",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Built as The House",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 56,
+          "text": "This thick-walled adobe building in Lincoln began not as a court, but as Murphy and Dolan’s monopoly store controlling county beef contracts and credit."
+        },
+        {
+          "id": "b2",
+          "label": "2. Upstairs Improvised Jail",
+          "scale": 2.2,
+          "originX": 32,
+          "originY": 56,
+          "text": "After the 1878 Lincoln County War bankrupted Dolan’s faction, officials bought the store and locked Billy the Kid behind that upper-left window."
+        },
+        {
+          "id": "b3",
+          "label": "3. Balcony Escape of 1881",
+          "scale": 2.1,
+          "originX": 53,
+          "originY": 68,
+          "text": "Look at the central timber balcony and twin stairs: in April 1881, Billy slipped his irons, shot two guards inside, and rode away."
+        }
+      ]
+    },
+    {
+      "id": "aw_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "american_west_lesson_11_banner"
+      ],
+      "title": "Amos Bad Heart Bull — Mounted Lakota Warriors in Regalia",
+      "eyebrow": "LESSON SCENE SETTER • OGLALA LAKOTA PICTOGRAPHIC HISTORY",
+      "image": "/images/american_west/l11_banner_amos_bad_heart_bull_warriors.jpg",
+      "credit": "Amos Bad Heart Bull (Tatanka Chante Shicha, 1869–1913), Mounted Lakota Warriors in Ink and Pastel • Public Domain Indigenous Historical Record",
+      "styleSuffix": "speaking with respectful documentary clarity and vivid visual attention",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lakota Tribal Historian",
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 46,
+          "text": "Drawn by Oglala Lakota historian Amos Bad Heart Bull, mounted warriors ride abreast carrying eagle-feather lances, rifles, and sacred war regalia."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hoofprints of Honour",
+          "scale": 2.2,
+          "originX": 25,
+          "originY": 52,
+          "text": "Inspect the spotted horse on the left: crescent hoofprint marks record raids survived, beside a crimson cloth hanging lined with black-tipped feathers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defending the Northern Plains",
+          "scale": 2.05,
+          "originX": 82,
+          "originY": 44,
+          "text": "On the right, paired warhorses step together with tied tails, capturing Lakota unity and pride on the eve of the 1876 Little Bighorn campaign."
+        }
+      ]
+    },
+    {
+      "id": "aw_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Comanche’s Clue",
+      "matchSourceIds": [
+        "american_west_lesson_11_cameo"
+      ],
+      "title": "Cavalry Horse Comanche — 7th Cavalry Survivor of Little Bighorn",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • FORT MEADE, DAKOTA TERRITORY",
+      "image": "/images/american_west/l11_p1_comanche_7th_cavalry_horse.jpg",
+      "credit": "John C. H. Grabill, “Comanche,” Survivor of the Battle of the Little Bighorn (1887 print) • Library of Congress, Prints and Photographs Division (Public Domain)",
+      "styleSuffix": "speaking with measured historical gravitas and sharp archival insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Found at Greasy Grass",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 46,
+          "text": "Meet Comanche, the bay cavalry gelding found severely wounded two days after Custer’s detachment perished at Greasy Grass, called the Little Bighorn."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unridden by Order",
+          "scale": 2.1,
+          "originX": 11,
+          "originY": 48,
+          "text": "Notice the 7th Cavalry trooper holds only a bridle: regimental orders excused Comanche from ever carrying a saddle or rider again."
+        },
+        {
+          "id": "b3",
+          "label": "3. Framing Defeat as Massacre",
+          "scale": 2.25,
+          "originX": 28,
+          "originY": 86,
+          "text": "Down by his hooves, John Grabill’s placard labels Custer’s defeat a massacre, fuelling public demands to crush Lakota independence completely."
+        }
+      ]
+    },
+    {
+      "id": "aw_l11_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aw_l11_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l11_sD_death_of_sitting_bull_1890"
+      ],
+      "title": "Kurz & Allison Lithograph — The Killing of Sitting Bull (15 December 1890)",
+      "eyebrow": "ARCHIVAL CONTEXT • STANDING ROCK, 15 DECEMBER 1890",
+      "image": "/images/american_west/l11_sD_death_of_sitting_bull_1890.jpg",
+      "credit": "Kurz & Allison (Chicago), Capture & Death of Sitting Bull (chromolithograph, 1890) • Library of Congress / US Public Domain Historical Archive",
+      "styleSuffix": "speaking with quiet, solemn historical dignity and critical archival precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Staged Cavalry Battle",
+          "scale": 2.1,
+          "originX": 37,
+          "originY": 54,
+          "text": "Near the centre, Chicago printmakers Kurz and Allison show Hunkpapa leader Sitting Bull falling from a rearing white horse on 15 December 1890."
+        },
+        {
+          "id": "b2",
+          "label": "2. Invented Field Cannon",
+          "scale": 2.2,
+          "originX": 81,
+          "originY": 28,
+          "text": "On the snowy ridge, artists added wheeled cannon and charging cavalry, yet Sitting Bull was actually shot outside his Standing Rock log cabin at dawn."
+        },
+        {
+          "id": "b3",
+          "label": "3. Road to Wounded Knee",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 95,
+          "text": "Sensationalised prints inflamed panic over the peaceful Ghost Dance, just fourteen days before the 7th Cavalry massacred Lakota families at Wounded Knee Creek."
+        }
+      ]
+    },
+    {
+      "id": "aw_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "american_west_lesson_12_banner"
+      ],
+      "title": "Mountain of Slaughtered Plains Bison Skulls in Detroit (1892)",
+      "eyebrow": "ARCHIVAL CONTEXT • MICHIGAN CARBON WORKS, 1892",
+      "image": "/images/american_west/l12_banner_buffalo_skulls_pile.jpg",
+      "credit": "Mountain of American Bison Skulls at Michigan Carbon Works, Rougeville, Detroit (1892) • Burton Historical Collection, Detroit Public Library (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn historical gravitas and measured restraint",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Human Scale Below",
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 79,
+          "text": "Find the man at the base resting one boot upon a horned skull, dwarfed beside a wall of bleached bone shipped east by rail."
+        },
+        {
+          "id": "b2",
+          "label": "2. Summit of Extermination",
+          "scale": 2.15,
+          "originX": 35,
+          "originY": 12,
+          "text": "Thirty feet higher stands a second figure atop tens of thousands of Plains buffalo skulls stacked outside Detroit’s Michigan Carbon Works in 1892."
+        },
+        {
+          "id": "b3",
+          "label": "3. Destroying Plains Survival",
+          "scale": 2.05,
+          "originX": 90,
+          "originY": 62,
+          "text": "Ground into industrial fertiliser and bone-ash charcoal, this deliberate slaughter destroyed the sacred animal that sustained free Indigenous life across the Plains."
+        }
+      ]
+    },
+    {
+      "id": "aw_l12_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aw_l12_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l12_sD_tom_torlino_carlisle_1882"
+      ],
+      "title": "Carlisle School “Before and After” Portraits of Tom Torlino (1882 & 1885)",
+      "eyebrow": "ARCHIVAL CONTEXT • CARLISLE BOARDING SCHOOL, 1882–85",
+      "image": "/images/american_west/l12_sD_tom_torlino_carlisle_1882.jpg",
+      "credit": "John N. Choate, Navajo Student Tom Torlino Upon Arrival (1882) and Three Years Later (1885), Carlisle Indian Industrial School • Beinecke Library, Yale University (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn historical dignity and critical photographic insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arrival From Navajo Country",
+          "scale": 2.0,
+          "originX": 25,
+          "originY": 52,
+          "text": "On the left, Navajo student Tom Torlino arrives at Pennsylvania’s Carlisle boarding school in 1882 wearing silver hoop earrings, shell beads, and a headscarf."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stripped of Heritage",
+          "scale": 2.0,
+          "originX": 74,
+          "originY": 52,
+          "text": "On the right in 1885, officials have cropped his hair, confiscated every Navajo ornament, and buttoned him into a dark woollen suit."
+        },
+        {
+          "id": "b3",
+          "label": "3. Manipulated Studio Lighting",
+          "scale": 2.2,
+          "originX": 74,
+          "originY": 40,
+          "text": "Notice how photographer John Choate flooded the second portrait with harsh lamp light so Torlino’s skin looked paler, staging assimilation propaganda for Congress."
+        }
+      ]
+    }
+  ]
+}

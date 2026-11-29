@@ -17,18 +17,20 @@ const DYNAMIC_CACHE_FALLBACK = 'history-hub-dynamic-v20-gdpr';
 const LIVE_HUB_ORIGIN = 'https://historyrevisionhub.co.uk';
 
 export const CANONICAL_COURSES = [
-  // GCSE (Edexcel 9–1 — Papers 1–3)
-  { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'gcse', badge: 'GCSE Paper 1' },
-  { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'gcse', badge: 'GCSE Paper 1' },
-  { id: 'migrants_britain', title: 'Migrants in Britain (c800–Present & Notting Hill)', group: 'gcse', badge: 'GCSE Paper 1' },
-  { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'gcse', badge: 'GCSE Paper 2' },
-  { id: 'henry_viii_ministers', title: 'Henry VIII & his Ministers (1509–40)', group: 'gcse', badge: 'GCSE Paper 2' },
-  { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'gcse', badge: 'GCSE Paper 2' },
-  { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'gcse', badge: 'GCSE Paper 2' },
-  { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'gcse', badge: 'GCSE Paper 2' },
-  { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'gcse', badge: 'GCSE Paper 2' },
-  { id: 'weimar_nazi_germany', title: 'Weimar & Nazi Germany (1918–1939)', group: 'gcse', badge: 'GCSE Paper 3' },
-  { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'gcse', badge: 'GCSE Paper 3' },
+  // GCSE (Edexcel 1HI0, AQA 8145 & OCR J198)
+  { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'gcse', badge: 'Edexcel Paper 1' },
+  { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'gcse', badge: 'Edexcel Paper 1' },
+  { id: 'migrants_britain', title: 'Migrants in Britain (c800–Present & Notting Hill)', group: 'gcse', badge: 'Edexcel Paper 1' },
+  { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'gcse', badge: 'Edexcel Paper 2' },
+  { id: 'henry_viii_ministers', title: 'Henry VIII & his Ministers (1509–40)', group: 'gcse', badge: 'Edexcel Paper 2' },
+  { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'gcse', badge: 'Edexcel Paper 2' },
+  { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'gcse', badge: 'Edexcel Paper 2' },
+  { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'gcse', badge: 'Edexcel Paper 2' },
+  { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'gcse', badge: 'Edexcel Paper 2' },
+  { id: 'weimar_nazi_germany', title: 'Weimar & Nazi Germany (1918–1939)', group: 'gcse', badge: 'Edexcel Paper 3' },
+  { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'gcse', badge: 'Edexcel Paper 3' },
+  { id: 'aqa_germany', title: 'Germany: Democracy & Dictatorship (1890–1945)', group: 'gcse', badge: 'AQA Paper 1A' },
+  { id: 'aqa_conflict_interwar', title: 'Conflict & Tension: Inter-War Years (1918–1939)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'ocr_persian_empire', title: 'The Persian Empire (559–465 BC)', group: 'gcse', badge: 'OCR J198 P1' },
   { id: 'ocr_alexander', title: 'Alexander the Great (356–323 BC)', group: 'gcse', badge: 'OCR J198 P1' },
   { id: 'ocr_foundations_of_rome', title: 'Foundations of Rome (753–440 BC)', group: 'gcse', badge: 'OCR J198 P2' },

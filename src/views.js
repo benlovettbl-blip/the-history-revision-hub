@@ -84,11 +84,9 @@ export function renderDashboard() {
           <button type="button" class="course-filter-pill" data-filter="ks3-early" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Medieval &amp; Tudors</button>
           <button type="button" class="course-filter-pill" data-filter="ks3-empire" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Empire &amp; Industry</button>
           <button type="button" class="course-filter-pill" data-filter="ks3-modern" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Modern World</button>
-          <button type="button" class="course-filter-pill" data-filter="p1" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">Edexcel P1</button>
-          <button type="button" class="course-filter-pill" data-filter="p2" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">Edexcel P2</button>
-          <button type="button" class="course-filter-pill" data-filter="p3" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">Edexcel P3</button>
+          <button type="button" class="course-filter-pill" data-filter="gcse" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">Edexcel GCSE</button>
           <button type="button" class="course-filter-pill" data-filter="aqa-gcse" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">AQA GCSE</button>
-          <button type="button" class="course-filter-pill" data-filter="ocr-ancient" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">OCR Ancient</button>
+          <button type="button" class="course-filter-pill" data-filter="ocr-ancient" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">OCR GCSE</button>
         </div>
         <div style="display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;">
           <button type="button" onclick="window.switchView && window.switchView('mock-exams', null, false, { preservePupilTab: true })" style="background: #eef2ff; color: #3730a3; border: 1px solid #a5b4fc; border-radius: 7px; padding: 5px 11px; font-size: 0.75rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Open Year 11 GCSE Paper Blueprint, Quick Questions, Grade 9 Answers & Interactive Spec Mind Map">
@@ -148,17 +146,17 @@ export function renderDashboard() {
 
   // GCSE Grouping (In official Edexcel Paper Order: Paper 1, Paper 2, Paper 3)
   const gcseMeta = {
-    crime_punishment: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1', stageLabel: 'Edexcel Paper 1' },
-    edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1', stageLabel: 'Edexcel Paper 1' },
-    migrants_britain: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1', stageLabel: 'Edexcel Paper 1' },
-    anglo_saxon_norman: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
-    henry_viii_ministers: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
-    eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
-    american_west: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
-    gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
-    cme_new: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2', stageLabel: 'Edexcel Paper 2' },
-    weimar_nazi_germany: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3', stageLabel: 'Edexcel Paper 3' },
-    usa: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3', stageLabel: 'Edexcel Paper 3' },
+    crime_punishment: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
+    edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
+    migrants_britain: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
+    anglo_saxon_norman: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
+    henry_viii_ministers: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
+    eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
+    american_west: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
+    gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
+    cme_new: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
+    weimar_nazi_germany: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
+    usa: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
   };
   const gcseOrder = Object.keys(gcseMeta);
   const gcseUnits = units

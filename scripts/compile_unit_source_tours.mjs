@@ -1,0 +1,416 @@
+#!/usr/bin/env node
+/**
+ * scripts/compile_unit_source_tours.mjs <unit_id>
+ *
+ * Compiles `data/source_tours_specs/<unit_id>.json` into:
+ *  - Synthesized Studio Historian MP3s in `public/audio/source_tours/` (via Gemini Batch API at 50% discount,
+ *    with fast `gemini-3.8-flash-lite-tts` fallback for small deltas)
+ *  - Validated `public/data/source_tours/<unit_id>.json`
+ *
+ * Spec file format (`data/source_tours_specs/<unit_id>.json`):
+ * {
+ *   "unitId": "<unit_id>",
+ *   "tours": [
+ *     {
+ *       "id": "<unique_tour_id>",
+ *       "mode": "banner_intro" | "cameo_intro" | "source_tour",
+ *       "voiceKey": "male_historian" | "female_historian",
+ *       "tone": "standard" | "solemn", // optional
+ *       "ctaLabel": "Enter the Scene", // optional (duration appended automatically for banner_intro / ocr)
+ *       "matchSourceIds": ["..."],
+ *       "matchImageSubstrings": ["..."], // optional
+ *       "title": "...",
+ *       "eyebrow": "...",
+ *       "image": "/images/...",
+ *       "credit": "...",
+ *       "styleSuffix": "speaking with ...",
+ *       "beats": [
+ *         { "id": "b1", "label": "1. ...", "scale": 1.02, "originX": 50, "originY": 50, "text": "..." }
+ *       ]
+ *     }
+ *   ]
+ * }
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { expandBritishDatesForSpeech } from './spoken_date_normalizer.mjs';
+import {
+  resolveGeminiApiKey,
+  ensureHouseVoiceId,
+  HOUSE_VOICES,
+} from './studio_voice_registry.mjs';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+const AUDIO_DIR = path.join(ROOT, 'public', 'audio', 'source_tours');
+const HASH_CACHE_DIR = path.join(ROOT, 'data', 'source_tours_hashes');
+
+const BANNED_SPOKEN_PATTERNS = [
+  new RegExp('\\b' + 'meon' + 'cross\\b', 'i'),
+  /\bhanging today in\b/i,
+  /\bhangs today in\b/i,
+  /\bcurrently in the\b/i,
+  /\bcurrently on display\b/i,
+  /\bright now in\b/i,
+  /\btoday it sits in\b/i,
+  /\btoday it is kept in\b/i,
+];
+
+function validateTourSpec(unitId, t) {
+  if (!t.id || !t.image || !Array.isArray(t.beats) || t.beats.length < 2) {
+    throw new Error(`[${unitId}] Invalid tour spec for ${t.id || '(missing id)'}`);
+  }
+  const diskImg = path.join(ROOT, 'public', t.image.replace(/^\/+/, ''));
+  if (!fs.existsSync(diskImg)) {
+    throw new Error(`[${unitId}] Missing image on disk for ${t.id}: ${diskImg}`);
+  }
+  if (!['male_historian', 'female_historian'].includes(t.voiceKey)) {
+    throw new Error(`[${unitId}] ${t.id}: voiceKey must be male_historian or female_historian`);
+  }
+  const fullText = t.beats.map((b) => b.text || b.subtitle || '').join(' ');
+  for (const pat of BANNED_SPOKEN_PATTERNS) {
+    if (pat.test(fullText)) {
+      throw new Error(`[${unitId}] ${t.id}: Evergreen/Sanitization violation matching ${pat} in "${fullText}"`);
+    }
+  }
+}
+
+function encodeWavBufferToMp3(wavBuffer, outMp3Path) {
+  const tmpWav = `${outMp3Path}.tmp.${process.pid}.${Math.random().toString(36).slice(2, 7)}.wav`;
+  fs.mkdirSync(path.dirname(outMp3Path), { recursive: true });
+  fs.writeFileSync(tmpWav, wavBuffer);
+  execFileSync(
+    'ffmpeg',
+    [
+      '-y',
+      '-i',
+      tmpWav,
+      '-af',
+      'apad=pad_dur=0.25',
+      '-codec:a',
+      'libmp3lame',
+      '-ar',
+      '24000',
+      '-ac',
+      '1',
+      '-b:a',
+      '48k',
+      outMp3Path,
+    ],
+    { stdio: 'pipe' }
+  );
+  if (fs.existsSync(tmpWav)) fs.unlinkSync(tmpWav);
+}
+
+async function synthesizeRealtimeClip(apiKey, voiceId, stylePrompt, fullScript, outMp3Path) {
+  for (const modelName of ['gemini-3.8-flash-lite-tts', 'gemini-3.8-flash-tts']) {
+    const res = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
+      method: 'POST',
+      headers: {
+        'x-goog-api-key': apiKey,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        model: modelName,
+        store: false,
+        input: [
+          {
+            type: 'user_input',
+            content: [
+              {
+                type: 'text',
+                text: fullScript,
+                annotations: [{ type: 'speech_metadata', style: stylePrompt }],
+              },
+            ],
+          },
+        ],
+        response_format: { type: 'audio' },
+        generation_config: { speech_config: [{ voice: voiceId }] },
+      }),
+    });
+    if (res.ok) {
+      const json = await res.json();
+      const audioPart = (json.steps || [])
+        .filter((s) => s.type === 'model_output')
+        .flatMap((s) => s.content || [])
+        .filter((c) => c.type === 'audio')
+        .pop();
+      if (audioPart?.data) {
+        encodeWavBufferToMp3(Buffer.from(audioPart.data, 'base64'), outMp3Path);
+        return;
+      }
+    }
+    if (res.status !== 429 && res.status < 500) {
+      const txt = await res.text();
+      throw new Error(`Realtime TTS (${modelName}) HTTP ${res.status}: ${txt.slice(0, 240)}`);
+    }
+  }
+  throw new Error('REALTIME_QUOTA_EXHAUSTED');
+}
+
+async function runBatchChunk(apiKey, voiceId, jobs, labelPrefix) {
+  if (jobs.length === 0) return;
+  const inlineRequests = jobs.map((j) => ({
+    request: {
+      contents: [
+        {
+          role: 'user',
+          parts: [{ text: j.fullScript, speech_metadata: { style: j.stylePrompt } }],
+        },
+      ],
+      generationConfig: {
+        responseModalities: ['AUDIO'],
+        speechConfig: {
+          voiceConfig: {
+            prebuiltVoiceConfig: { voiceName: voiceId },
+          },
+        },
+      },
+    },
+  }));
+
+  let batchName = null;
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    const res = await fetch(
+      'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-tts:batchGenerateContent',
+      {
+        method: 'POST',
+        headers: { 'x-goog-api-key': apiKey, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          batch: {
+            display_name: `hrh-tour-${labelPrefix}-${Date.now()}`,
+            input_config: { requests: { requests: inlineRequests } },
+          },
+        }),
+      }
+    );
+    if (res.ok) {
+      const created = await res.json();
+      batchName = created.name;
+      break;
+    }
+    if (attempt === 4) {
+      throw new Error(`Batch create failed (${res.status}): ${(await res.text()).slice(0, 250)}`);
+    }
+    await new Promise((r) => setTimeout(r, attempt * 6000));
+  }
+
+  console.log(`   📦 Submitted Batch ${batchName} (${jobs.length} clips · 50% discount)...`);
+  for (let poll = 1; poll <= 180; poll++) {
+    await new Promise((r) => setTimeout(r, 6000));
+    const pollRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/${batchName}`, {
+      headers: { 'x-goog-api-key': apiKey },
+    }).catch(() => null);
+    if (!pollRes || !pollRes.ok) continue;
+    const pollJson = await pollRes.json();
+    const state = pollJson.metadata?.state || '';
+    if (state === 'BATCH_STATE_SUCCEEDED') {
+      const responses =
+        pollJson.response?.inlinedResponses?.inlinedResponses ||
+        pollJson.response?.inlinedResponses ||
+        [];
+      responses.forEach((entry, idx) => {
+        const job = jobs[idx];
+        if (!job) return;
+        const b64 = entry?.response?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)
+          ?.inlineData?.data;
+        if (!b64) throw new Error(`Missing audio in batch response for ${job.tour.id}`);
+        encodeWavBufferToMp3(Buffer.from(b64, 'base64'), job.outMp3Path);
+      });
+      return;
+    }
+    if (state === 'BATCH_STATE_FAILED' || state === 'BATCH_STATE_CANCELLED') {
+      throw new Error(`Batch ${batchName} failed: ${JSON.stringify(pollJson.error || {})}`);
+    }
+  }
+  throw new Error(`Timed out polling Batch ${batchName}`);
+}
+
+async function synthesizeQueue(apiKey, voiceId, jobs, labelPrefix) {
+  if (jobs.length === 0) return;
+  // Fast parallel real-time lane via gemini-3.8-flash-lite-tts (concurrency 3), with automatic 50%-off Batch fallback on 429!
+  const remainingForBatch = [];
+  let cursor = 0;
+  let quotaHit = false;
+
+  async function worker() {
+    while (!quotaHit) {
+      const i = cursor++;
+      if (i >= jobs.length) break;
+      const job = jobs[i];
+      try {
+        await synthesizeRealtimeClip(apiKey, voiceId, job.stylePrompt, job.fullScript, job.outMp3Path);
+        console.log(`   ✓ [${labelPrefix}] ${job.tour.id}`);
+      } catch (err) {
+        if (String(err.message).includes('REALTIME_QUOTA_EXHAUSTED')) {
+          quotaHit = true;
+          remainingForBatch.push(job);
+        } else {
+          throw err;
+        }
+      }
+    }
+  }
+
+  await Promise.all(Array.from({ length: Math.min(3, jobs.length) }, () => worker()));
+  if (quotaHit) {
+    while (cursor < jobs.length) {
+      remainingForBatch.push(jobs[cursor++]);
+    }
+    for (let offset = 0; offset < remainingForBatch.length; offset += 15) {
+      await runBatchChunk(apiKey, voiceId, remainingForBatch.slice(offset, offset + 15), labelPrefix);
+    }
+  }
+}
+
+async function compileSingleUnit(unitId, apiKey, maleId, femaleId) {
+  const specPath = path.join(ROOT, 'data', 'source_tours_specs', `${unitId}.json`);
+  if (!fs.existsSync(specPath)) {
+    throw new Error(`Spec file not found: ${specPath}`);
+  }
+  const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
+  const toursList = spec.tours || [];
+  if (toursList.length === 0) throw new Error(`No tours in ${specPath}`);
+
+  toursList.forEach((t) => validateTourSpec(unitId, t));
+
+  fs.mkdirSync(AUDIO_DIR, { recursive: true });
+  fs.mkdirSync(HASH_CACHE_DIR, { recursive: true });
+  const hashFile = path.join(HASH_CACHE_DIR, `${unitId}.json`);
+  const prevHashes = fs.existsSync(hashFile) ? JSON.parse(fs.readFileSync(hashFile, 'utf8')) : {};
+  const nextHashes = { ...prevHashes };
+
+  const maleJobs = [];
+  const femaleJobs = [];
+
+  for (const tour of toursList) {
+    const outMp3Path = path.join(AUDIO_DIR, `${tour.id}.mp3`);
+    const persona = HOUSE_VOICES[tour.voiceKey];
+    const stylePrompt = tour.styleSuffix ? `${persona.style}, ${tour.styleSuffix}` : persona.style;
+    const rawScript =
+      tour.beats.map((b) => String(b.text || b.subtitle).trim()).join(' <short pause> ') + ' <short pause>';
+    const fullScript = expandBritishDatesForSpeech(rawScript);
+    const hash = crypto
+      .createHash('sha256')
+      .update(`${tour.voiceKey}|${stylePrompt}|${fullScript}`)
+      .digest('hex')
+      .slice(0, 16);
+
+    nextHashes[tour.id] = hash;
+    if (prevHashes[tour.id] === hash && fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 8000) {
+      continue;
+    }
+    const job = { tour, outMp3Path, stylePrompt, fullScript };
+    if (tour.voiceKey === 'female_historian') femaleJobs.push(job);
+    else maleJobs.push(job);
+  }
+
+  console.log(
+    `🎙️ [${unitId}] Synthesizing ${maleJobs.length} Male + ${femaleJobs.length} Female new/updated tour(s) (${toursList.length} total)...`
+  );
+  await Promise.all([
+    synthesizeQueue(apiKey, maleId, maleJobs, `${unitId}-M`),
+    synthesizeQueue(apiKey, femaleId, femaleJobs, `${unitId}-F`),
+  ]);
+
+  // Build final public/data/source_tours/<unit_id>.json with exact ffprobe durations & beat timings
+  const existingOutPath = path.join(ROOT, 'public', 'data', 'source_tours', `${unitId}.json`);
+  const existingDoc =
+    spec.preserveExisting && fs.existsSync(existingOutPath)
+      ? JSON.parse(fs.readFileSync(existingOutPath, 'utf8')).tours || {}
+      : {};
+  const outTours = { ...existingDoc };
+
+  for (const tour of toursList) {
+    const outMp3Path = path.join(AUDIO_DIR, `${tour.id}.mp3`);
+    const dur = Number(
+      execFileSync(
+        'ffprobe',
+        ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', outMp3Path],
+        { encoding: 'utf8' }
+      ).trim()
+    );
+    const wordCounts = tour.beats.map((b) => String(b.text || b.subtitle).trim().split(/\s+/).length);
+    const totalWords = wordCounts.reduce((a, b) => a + b, 0);
+    const speechDur = Math.max(4, dur - 0.7);
+    let cumWords = 0;
+    const computedBeats = tour.beats.map((b, idx) => {
+      const startSec = idx === 0 ? 0 : Number(((cumWords / totalWords) * speechDur).toFixed(1));
+      cumWords += wordCounts[idx];
+      return {
+        id: b.id || `beat_${idx + 1}`,
+        label: b.label,
+        startSec,
+        scale: Number(b.scale) || 1.85,
+        originX: Number(b.originX ?? 50),
+        originY: Number(b.originY ?? 50),
+        subtitle: String(b.text || b.subtitle).trim(),
+      };
+    });
+
+    const mins = Math.floor(Math.round(dur) / 60);
+    const secs = Math.round(dur) % 60;
+    const durFmt = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+    const voiceLabel = tour.voiceKey === 'female_historian' ? 'British Female Historian' : 'British Male Historian';
+    const isSolemn = tour.tone === 'solemn' || unitId === 'the_shoah';
+    let ctaLabel = tour.ctaLabel || '';
+    if (!ctaLabel && tour.mode === 'banner_intro') {
+      ctaLabel = isSolemn ? `Archival Context (${durFmt})` : `Enter the Scene (${durFmt})`;
+    } else if (ctaLabel && !/\(\d+:\d+\)/.test(ctaLabel)) {
+      ctaLabel = `${ctaLabel} (${durFmt})`;
+    } else if (ctaLabel) {
+      ctaLabel = ctaLabel.replace(/\(\d+:\d+\)/, `(${durFmt})`);
+    }
+
+    outTours[tour.id] = {
+      mode: tour.mode,
+      voice: voiceLabel,
+      ...(isSolemn ? { tone: 'solemn' } : {}),
+      ...(ctaLabel ? { ctaLabel } : {}),
+      ...(tour.matchSourceIds?.length ? { matchSourceIds: tour.matchSourceIds } : {}),
+      ...(tour.matchImageSubstrings?.length ? { matchImageSubstrings: tour.matchImageSubstrings } : {}),
+      title: tour.title,
+      eyebrow: tour.eyebrow,
+      image: tour.image,
+      audio: `/audio/source_tours/${tour.id}.mp3`,
+      credit: tour.credit,
+      durationSec: Number(dur.toFixed(1)),
+      beats: computedBeats,
+    };
+  }
+
+  fs.mkdirSync(path.dirname(existingOutPath), { recursive: true });
+  fs.writeFileSync(
+    existingOutPath,
+    JSON.stringify({ unitId, version: 1, tours: outTours }, null, 2) + '\n',
+    'utf8'
+  );
+  fs.writeFileSync(hashFile, JSON.stringify(nextHashes, null, 2) + '\n', 'utf8');
+  console.log(`✅ [${unitId}] Compiled ${Object.keys(outTours).length} tours -> ${existingOutPath}`);
+}
+
+async function main() {
+  const unitIds = process.argv.slice(2);
+  if (unitIds.length === 0) {
+    console.error('Usage: node scripts/compile_unit_source_tours.mjs <unit_id> [unit_id_2 ...]');
+    process.exit(1);
+  }
+  const apiKey = resolveGeminiApiKey();
+  if (!apiKey) throw new Error('No GEMINI_API_KEY resolved.');
+  const maleId = await ensureHouseVoiceId(apiKey, 'male_historian');
+  const femaleId = await ensureHouseVoiceId(apiKey, 'female_historian');
+
+  for (const unitId of unitIds) {
+    await compileSingleUnit(unitId, apiKey, maleId, femaleId);
+  }
+}
+
+main().catch((err) => {
+  console.error('ERROR:', err.message);
+  process.exit(1);
+});

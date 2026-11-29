@@ -1,0 +1,859 @@
+{
+  "unitId": "cold_war",
+  "tours": [
+    {
+      "id": "cw_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cold_war_lesson_1_banner"
+      ],
+      "title": "American and Soviet Officers Embracing at Torgau on Elbe Day (25 April 1945)",
+      "eyebrow": "LESSON SCENE SETTER • TORGAU ON THE ELBE, APRIL 1945",
+      "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
+      "credit": "Pfc. William E. Poulson, U.S. Army Signal Corps, 'East Meets West' at Torgau (April 1945) • U.S. National Archives, NARA 111-SC-205228 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Allies Across Ruined Germany",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 32,
+          "text": "25 April 1945, at Torgau in shattered Germany. American Lieutenant William Robertson, in his netted steel helmet, grins nose-to-nose with Soviet Lieutenant Alexander Sylvashko."
+        },
+        {
+          "id": "b2",
+          "label": "2. 'East Meets West'",
+          "scale": 2.15,
+          "originX": 84,
+          "originY": 46,
+          "text": "Behind Sylvashko’s shoulder hangs a hand-painted sign reading 'East Meets West', framed between the American Stars and Stripes and the Soviet red flag."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Last Warm Embrace",
+          "scale": 2.0,
+          "originX": 58,
+          "originY": 64,
+          "text": "Look at Sylvashko’s bandaged finger and combat medal as their hands clasp. Once Hitler fell days later, rival capitalist and communist visions turned allies into enemies."
+        }
+      ]
+    },
+    {
+      "id": "cw_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Stalin’s Clue",
+      "matchSourceIds": [
+        "cold_war_lesson_1_cameo"
+      ],
+      "title": "Soviet Premier Joseph Stalin Seated in the Kremlin (c. 1942)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MOSCOW KREMLIN, C. 1942",
+      "image": "/images/ks3_cold_war/cw_l1_cameo_stalin_portrait_1942.jpg",
+      "credit": "Official Soviet Press Portrait distributed via U.S. Office of War Information (c. 1942) • Library of Congress, LC-USW33-019081-C (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Calm Gaze of Power",
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 22,
+          "text": "From a leather Kremlin armchair, Soviet dictator Joseph Stalin gazes straight into the lens, instantly recognisable by his thick dark moustache and swept-back hair."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tunic Without Medals",
+          "scale": 1.9,
+          "originX": 40,
+          "originY": 48,
+          "text": "Notice his plain buttoned party tunic and polished riding boots, completely bare of medals. Stalin deliberately posed as a modest servant of the working class."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wartime Image, Iron Rule",
+          "scale": 2.1,
+          "originX": 82,
+          "originY": 31,
+          "text": "Beside his wooden desk rack sits neat paperwork. Circulated to Western allies in 1942, this reassuring 'Uncle Joe' portrait masked ruthless one-party police terror."
+        }
+      ]
+    },
+    {
+      "id": "cw_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "cw_l1_src_b"
+      ],
+      "matchImageSubstrings": [
+        "vladimir_lenin_speech_1920.jpg"
+      ],
+      "title": "Vladimir Lenin Addressing Red Army Troops in Sverdlov Square (5 May 1920)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MOSCOW, MAY 1920",
+      "image": "/images/cold_war/vladimir_lenin_speech_1920.jpg",
+      "credit": "Grigoriy Goldshtein, Vladimir Lenin Addressing Red Army Troops in Sverdlov Square, Moscow (5 May 1920) • RGAKFD Archive 4-12891 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Voice of Revolution",
+          "scale": 2.15,
+          "originX": 31,
+          "originY": 30,
+          "text": "Moscow, May 1920. Bolshevik leader Vladimir Lenin leans urgently over a rough wooden podium, clutching his cloth cap as he rallies Red Army recruits."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Man Later Erased",
+          "scale": 2.25,
+          "originX": 55,
+          "originY": 54,
+          "text": "Look closely at the wooden steps right beside the platform. Leon Trotsky waits in military uniform and peaked cap—before Stalin’s censors airbrushed him from Soviet prints."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Vanguard Party",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 78,
+          "text": "Packed soldiers and workers listen across the square. By replacing multi-party democracy with iron one-party rule, Lenin forged the system Western capitalism feared."
+        }
+      ]
+    },
+    {
+      "id": "cw_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cold_war_lesson_2_banner"
+      ],
+      "title": "Allied Delegations Around the Round Table at Cecilienhof Palace, Potsdam (July 1945)",
+      "eyebrow": "LESSON SCENE SETTER • POTSDAM, JULY 1945",
+      "image": "/images/upgraded/ks3-modern/cw_l2_banner_potsdam_round_table_1945.jpg",
+      "credit": "Official Conference Photograph, Cecilienhof Palace, Potsdam (July–August 1945) • Wikimedia Commons, File:Potsdam-Konferenz-1945.jpg (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Flags, One Table",
+          "scale": 2.1,
+          "originX": 51,
+          "originY": 46,
+          "text": "July 1945, inside Cecilienhof Palace near conquered Berlin. Three small desk flags—British, Soviet, and American—stand together at the centre of a vast oak table."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stalin in White Uniform",
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 36,
+          "text": "Across the cloth sits Joseph Stalin in a bright white Marshal’s tunic beside Foreign Minister Molotov, backed by Red Army divisions occupying half of Europe."
+        },
+        {
+          "id": "b3",
+          "label": "3. An Atomic Secret",
+          "scale": 2.05,
+          "originX": 82,
+          "originY": 42,
+          "text": "Opposite them sit American negotiators holding a transformative secret from the New Mexico desert: the world’s first atomic bomb had just been detonated."
+        }
+      ]
+    },
+    {
+      "id": "cw_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Truman’s Clue",
+      "matchSourceIds": [
+        "cold_war_lesson_2_cameo"
+      ],
+      "title": "President Harry S. Truman — New Leader at Potsdam (1945)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WASHINGTON, 1945",
+      "image": "/images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg",
+      "credit": "Edmonston Studio, Official Presidential Portrait of Harry S. Truman (1945) • Harry S. Truman Library / Library of Congress, cph 3a53228 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Accidental President",
+          "scale": 1.9,
+          "originX": 55,
+          "originY": 32,
+          "text": "Behind round wire-rimmed spectacles, Harry S. Truman looks squarely into the camera. Thrust into office when Roosevelt died in April 1945, he barely knew America’s war secrets."
+        },
+        {
+          "id": "b2",
+          "label": "2. Plain Missouri Tailoring",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 72,
+          "text": "Notice the neat striped tie and plain wool jacket of a former Missouri haberdasher. Blunt and direct, Truman hated diplomatic ambiguity with Moscow."
+        },
+        {
+          "id": "b3",
+          "label": "3. Getting Tough with Stalin",
+          "scale": 1.75,
+          "originX": 52,
+          "originY": 44,
+          "text": "Look at the firm, unsmiling set of his mouth. Armed with atomic power at Potsdam, Truman vowed to stop Soviet expansion in Eastern Europe."
+        }
+      ]
+    },
+    {
+      "id": "cw_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cw_l2_src_a"
+      ],
+      "matchImageSubstrings": [
+        "yalta_conference_1945.jpg"
+      ],
+      "title": "The Big Three Seated in the Courtyard of Livadia Palace, Yalta (February 1945)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • YALTA, FEBRUARY 1945",
+      "image": "/images/cold_war/yalta_conference_1945.jpg",
+      "credit": "War Office Official Photographer, The Big Three at Livadia Palace, Yalta (February 1945) • Imperial War Museum, London, IWM MH 4283 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Churchill’s Cigar and Scowl",
+          "scale": 2.05,
+          "originX": 27,
+          "originY": 52,
+          "text": "February 1945, in the Crimean courtyard of Livadia Palace. On the left, Winston Churchill grips a thick cigar, anxious to safeguard free elections in Poland."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Dying Mediator",
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 50,
+          "text": "In the centre sits President Franklin D. Roosevelt inside a heavy dark naval cloak. Look at his gaunt face and thin hands—he died just eight weeks later."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stalin Holds the Ground",
+          "scale": 2.0,
+          "originX": 71,
+          "originY": 52,
+          "text": "On the right, Stalin smiles calmly in his greatcoat and boots. With Red Army tanks already standing across Poland, promises made at Yalta soon unravelled."
+        }
+      ]
+    },
+    {
+      "id": "cw_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cold_war_lesson_3_banner"
+      ],
+      "title": "Expanding Tempelhof Runway Under an Approaching C-54 Skymaster (September 1948)",
+      "eyebrow": "LESSON SCENE SETTER • WEST BERLIN, SEPTEMBER 1948",
+      "image": "/images/upgraded/ks3-modern/cw_l3_banner_berlin_airlift_tempelhof_1948.jpg",
+      "credit": "United States Air Force / U.S. Army Corps of Engineers, Tempelhof Runway Expansion During the Berlin Airlift (September 1948) • USACE Digital Library p15141coll5-630 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lifeline Every Ninety Seconds",
+          "scale": 2.2,
+          "originX": 81,
+          "originY": 36,
+          "text": "September 1948, over blockaded West Berlin. Wheels down against the clouds, a four-engine American C-54 Skymaster glides toward Tempelhof Airport loaded with coal and flour."
+        },
+        {
+          "id": "b2",
+          "label": "2. Grading Crushed Brick",
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 52,
+          "text": "Below, a goggled driver steers a heavy Caterpillar grader stamped with a faded Allied star, levelling bombed city rubble into urgently needed extra runways."
+        },
+        {
+          "id": "b3",
+          "label": "3. Breaking Stalin’s Siege",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 78,
+          "text": "When Stalin cut every road, railway, and canal into West Berlin, round-the-clock Western flights kept two and a half million citizens free without firing a shot."
+        }
+      ]
+    },
+    {
+      "id": "cw_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Fulton Clue",
+      "matchSourceIds": [
+        "cold_war_lesson_3_cameo"
+      ],
+      "title": "Churchill and Truman Aboard the Special Train to Fulton, Missouri (March 1946)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • EN ROUTE TO FULTON, MARCH 1946",
+      "image": "/images/gcse_cold_war/kt1/cw_l2_iconic_truman_churchill_fulton_1946.jpg",
+      "credit": "Abbie Rowe, National Park Service, Truman and Churchill Aboard the B&O Special Train (4 March 1946) • Harry S. Truman Library / NARA NAID 199350 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Victory Sign Out of Office",
+          "scale": 2.05,
+          "originX": 40,
+          "originY": 46,
+          "text": "4 March 1946, on the rear platform of a presidential train. Winston Churchill—now opposition leader in pinstripe suit and bow tie—raises his famous V-for-Victory salute."
+        },
+        {
+          "id": "b2",
+          "label": "2. Truman’s Quiet Endorsement",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 44,
+          "text": "Beside him, President Truman laughs broadly and waves his pale fedora. By escorting Churchill personally, Truman signalled quiet White House approval for a tough message."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bound for the Iron Curtain Speech",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 75,
+          "text": "Below the railing hangs the Capitol badge of the Baltimore and Ohio Special. Next afternoon in Fulton, Churchill declared an Iron Curtain had split Europe."
+        }
+      ]
+    },
+    {
+      "id": "cw_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "cw_l3_src_d"
+      ],
+      "matchImageSubstrings": [
+        "candy_bomber_gail_halvorsen_1948.jpg"
+      ],
+      "title": "Lieutenant Gail Halvorsen Preparing 'Operation Little Vittles' Candy Parachutes (1948)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • AIRLIFT QUARTERS, 1948",
+      "image": "/images/candy_bomber_gail_halvorsen_1948.jpg",
+      "credit": "U.S. Air Force Official Photograph, Lt. Gail Halvorsen Preparing Miniature Parachutes (1948) • U.S. National Archives, NARA 342-AF-542289 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Meet the Candy Bomber",
+          "scale": 2.0,
+          "originX": 33,
+          "originY": 48,
+          "text": "Seated on an iron barracks cot in 1948, American transport pilot Lieutenant Gail Halvorsen smiles in khaki uniform—known to Berlin children as Uncle Wiggly Wings."
+        },
+        {
+          "id": "b2",
+          "label": "2. Handkerchiefs and Rations",
+          "scale": 2.15,
+          "originX": 55,
+          "originY": 70,
+          "text": "Look at his hands and the blanket beside him. Halvorsen ties white cloth handkerchiefs onto chocolate bars and chewing gum unpacked from the ration carton."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning Hearts From the Sky",
+          "scale": 1.95,
+          "originX": 20,
+          "originY": 20,
+          "text": "Spare parachute silk hangs from the ceiling rafters above. Dropping twenty-three tons of sweets over blockaded Berlin turned former wartime foes into lifelong Western allies."
+        }
+      ]
+    },
+    {
+      "id": "cw_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cold_war_lesson_4_banner"
+      ],
+      "title": "White House ExComm Deliberations During the Cuban Missile Crisis (29 October 1962)",
+      "eyebrow": "LESSON SCENE SETTER • WHITE HOUSE CABINET ROOM, OCTOBER 1962",
+      "image": "/images/upgraded/ks3-modern/cw_l4_banner_excomm_meeting_october_1962.jpg",
+      "credit": "Cecil Stoughton, White House Photograph, ExComm Meeting in the Cabinet Room (29 October 1962) • John F. Kennedy Presidential Library, ST-A26-25-62 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Thirteen Days on the Brink",
+          "scale": 2.1,
+          "originX": 53,
+          "originY": 52,
+          "text": "October 1962, inside the White House Cabinet Room. Under glaring ceiling lights, President Kennedy bends over intelligence files with ExComm while nuclear forces stand at DEFCON 2."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Back-Channel Envoy",
+          "scale": 2.3,
+          "originX": 9,
+          "originY": 55,
+          "text": "Look far left in the shadows beside wooden map easels. Attorney General Robert Kennedy watches quietly—having secretly offered Moscow a pledge to remove Jupiter missiles from Turkey."
+        },
+        {
+          "id": "b3",
+          "label": "3. Exhaustion and Secret Tapes",
+          "scale": 2.15,
+          "originX": 78,
+          "originY": 56,
+          "text": "To the right, a weary official rubs his brow over stacked folders. Unknown to almost everyone seated here, hidden microphones recorded every word of debate."
+        }
+      ]
+    },
+    {
+      "id": "cw_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Kennedy’s Clue",
+      "matchSourceIds": [
+        "cold_war_lesson_4_cameo"
+      ],
+      "title": "President John F. Kennedy — Television-Age Statesman (1963)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WHITE HOUSE, JULY 1963",
+      "image": "/images/ks3_cold_war/cw_l4_cameo_jfk_white_house_portrait_1963.jpg",
+      "credit": "Cecil W. Stoughton, Official White House Colour Portrait of President John F. Kennedy (11 July 1963) • JFK Presidential Library / NARA NAID 194255 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Youthful Cold War Glamour",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 36,
+          "text": "Captured in vivid White House colour, forty-six-year-old John F. Kennedy radiates tanned, athletic confidence—mastering live television like no Cold War leader before him."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hidden Pain and Early Setbacks",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 72,
+          "text": "Beneath the tailored dark suit and striped tie, Kennedy endured constant spinal pain and the humiliating 1961 Bay of Pigs invasion failure in Cuba."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tested by Khrushchev",
+          "scale": 2.0,
+          "originX": 38,
+          "originY": 40,
+          "text": "Notice the fine tension lines around his eyes. Judging young Kennedy inexperienced, Khrushchev gambled on sneaking Soviet nuclear missiles ninety miles from Florida."
+        }
+      ]
+    },
+    {
+      "id": "cw_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cw_l4_src_a"
+      ],
+      "matchImageSubstrings": [
+        "u2_cuba_missile_site_1962.jpg"
+      ],
+      "title": "Declassified CIA U-2 Reconnaissance Plate of San Cristóbal, Cuba (14 October 1962)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SAN CRISTÓBAL, 14 OCTOBER 1962",
+      "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
+      "credit": "Major Richard Heyser / National Photographic Interpretation Center, San Cristóbal MRBM Site No. 1 (14 October 1962) • JFK Presidential Library (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fourteen Miles High",
+          "scale": 2.2,
+          "originX": 19,
+          "originY": 11,
+          "text": "Read the white intelligence stamp top left: 'MRBM FIELD LAUNCH SITE, SAN CRISTOBAL NO 1, 14 OCTOBER 1962', photographed from an American U-2 spy plane."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hidden Launch Trailers",
+          "scale": 2.25,
+          "originX": 30,
+          "originY": 66,
+          "text": "Follow the sharp white pointer lines into the dark treeline. Analysts identified eight Soviet medium-range missile trailers and erector launchers able to hit Washington."
+        },
+        {
+          "id": "b3",
+          "label": "3. Soviet Tents in the Clearing",
+          "scale": 2.2,
+          "originX": 73,
+          "originY": 56,
+          "text": "On the right, tidy rows labelled 'TENT AREAS' betray secret Red Army crews. Shown to Kennedy two mornings later, this photograph ignited the Cuban Missile Crisis."
+        }
+      ]
+    },
+    {
+      "id": "cw_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cold_war_lesson_5_banner"
+      ],
+      "title": "U.S. Army UH-1 Huey Helicopters Lifting Off Over Lai Khe, South Vietnam (22 August 1967)",
+      "eyebrow": "LESSON SCENE SETTER • LAI KHE, SOUTH VIETNAM, AUGUST 1967",
+      "image": "/images/upgraded/ks3-modern/cw_l5_banner_vietnam_uh1c_lai_khe_1967.jpg",
+      "credit": "PFC Wendell D. Garrett, U.S. Army, UH-1C Helicopters Over Lai Khe Base (22 August 1967) • U.S. National Archives, NARA 111-CCV-96-CC42665 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rotors Over the Jungle",
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 38,
+          "text": "August 1967, above Lai Khe in South Vietnam. Five American Huey helicopters bank together over dense tropical forest beneath heavy monsoon clouds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Red-Dirt Base Perimeter",
+          "scale": 2.2,
+          "originX": 92,
+          "originY": 66,
+          "text": "In the bottom-right corner, stacked sandbags guard a bulldozed red-earth airstrip. Fear of falling communist dominoes drew half a million American troops into Vietnam."
+        },
+        {
+          "id": "b3",
+          "label": "3. Where the Cold War Turned Hot",
+          "scale": 1.85,
+          "originX": 55,
+          "originY": 42,
+          "text": "While nuclear standoffs froze borders across Europe, proxy battlefields in Korea and Vietnam unleashed devastating conventional and guerrilla warfare across Asia."
+        }
+      ]
+    },
+    {
+      "id": "cw_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Ho’s Clue",
+      "matchSourceIds": [
+        "cold_war_lesson_5_cameo"
+      ],
+      "title": "Young Ho Chi Minh in France Before Leading Vietnamese Independence (c. 1921)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • TOURS AND PARIS, C. 1921",
+      "image": "/units/usa/assets/sources/portraits/ho_chi_minh.jpg",
+      "credit": "Agence Meurisse, Portrait of Nguyễn Ái Quốc (Ho Chi Minh) at the Congress of Tours (1920–1921) • Bibliothèque nationale de France, Gallica (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Before 'Uncle Ho'",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 38,
+          "text": "Decades before becoming white-bearded 'Uncle Ho', thirty-year-old Vietnamese exile Ho Chi Minh stares intently into a French press camera in 1921."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wing Collar in Paris",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 70,
+          "text": "Notice his crisp white wing collar, dark tie, and Western overcoat. After World War One, he petitioned Allied leaders at Versailles for Vietnamese self-rule."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Petition to Revolution",
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 46,
+          "text": "Turned away by Western democracies, he embraced Lenin’s anti-colonial communism—building a movement that defeated both French empire and American containment."
+        }
+      ]
+    },
+    {
+      "id": "cw_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "cw_l5_src_d"
+      ],
+      "matchImageSubstrings": [
+        "cu_chi_tunnel_rats_1967.jpg"
+      ],
+      "title": "U.S. Army Combat Engineer 'Tunnel Rat' at a Củ Chi Viet Cong Shaft (January 1967)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CỦ CHI DISTRICT, JANUARY 1967",
+      "image": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
+      "credit": "U.S. Army Signal Corps, Operation Cedar Falls Combat Engineers at Củ Chi Tunnel Complex (January 1967) • U.S. National Archives, NARA 111-SC-530612 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Emerging From the Earth",
+          "scale": 2.15,
+          "originX": 30,
+          "originY": 83,
+          "text": "January 1967, in the Củ Chi jungle. Head and shoulders bare to the dirt, an American 'Tunnel Rat' squeezes out of a tiny Viet Cong shaft."
+        },
+        {
+          "id": "b2",
+          "label": "2. Satchel of Explosives",
+          "scale": 2.2,
+          "originX": 54,
+          "originY": 78,
+          "text": "Above him, a shirtless engineer hauls up a heavy canvas satchel stuffed with white demolition blocks and pale firing cord to blow the bunker shut."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outlasting Superpower Firepower",
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 48,
+          "text": "Beside the scrub, another soldier readies spare charges. Stretching over a hundred miles underground with hospitals and kitchens, Viet Cong tunnels blunted American airpower."
+        }
+      ]
+    },
+    {
+      "id": "cw_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cold_war_lesson_6_banner"
+      ],
+      "title": "Berliners Standing on Bins Beside the Breached Berlin Wall at Potsdamer Platz (14 November 1989)",
+      "eyebrow": "LESSON SCENE SETTER • POTSDAMER PLATZ, NOVEMBER 1989",
+      "image": "/images/upgraded/ks3-modern/cw_l6_banner_berlin_wall_potsdamer_platz_1989.jpg",
+      "credit": "Office of the U.S. Secretary of Defense Photographer, Breached Berlin Wall at Potsdamer Platz (14 November 1989) • U.S. National Archives, NARA ARC 6460115 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Graffiti on Concrete",
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 46,
+          "text": "November 1989, at Potsdamer Platz in Berlin. Layers of vibrant Western graffiti coat the concrete slabs beneath a rounded pipe top built to stop climbers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Standing on Rubbish Bins",
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 62,
+          "text": "Look at the improvised viewing platform in the centre: Berliners in denim jeans balance atop grey wheeled rubbish bins to peer across the misty death strip."
+        },
+        {
+          "id": "b3",
+          "label": "3. Guards Without Gunfire",
+          "scale": 2.3,
+          "originX": 48,
+          "originY": 54,
+          "text": "Right inside the newly smashed gap stands an East German border guard in his peaked cap—watching calmly as peaceful people power ends twenty-eight years of division."
+        }
+      ]
+    },
+    {
+      "id": "cw_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Gorbachev’s Clue",
+      "matchSourceIds": [
+        "cold_war_lesson_6_cameo"
+      ],
+      "title": "Soviet General Secretary Mikhail Gorbachev at the Washington Summit (December 1987)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WASHINGTON SUMMIT, DECEMBER 1987",
+      "image": "/images/ks3_cold_war/cw_l6_s4_gorbachev_white_house_1987.jpg",
+      "credit": "White House Photographic Office, Portrait of Mikhail Gorbachev During the Washington INF Summit (8 December 1987) • Ronald Reagan Presidential Library C44530 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A New Kremlin Generation",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 32,
+          "text": "Photographed during the December 1987 nuclear disarmament summit, fifty-six-year-old Mikhail Gorbachev offers an approachable smile—breaking sharply with ageing Soviet hardliners."
+        },
+        {
+          "id": "b2",
+          "label": "2. Reformer in Pinstripes",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 76,
+          "text": "Wearing a tailored pinstripe suit and red-striped tie, Gorbachev championed Glasnost openness and Perestroika economic restructuring to rescue the stagnant Soviet system."
+        },
+        {
+          "id": "b3",
+          "label": "3. Keeping Tanks in Barracks",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 42,
+          "text": "Crucially, when Eastern Europeans marched for freedom in 1989, Gorbachev refused to send Red Army tanks—ending the Cold War peacefully before the USSR itself dissolved."
+        }
+      ]
+    },
+    {
+      "id": "cw_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cw_l6_src_a"
+      ],
+      "matchImageSubstrings": [
+        "checkpoint_charlie_tanks_1961.jpg"
+      ],
+      "title": "American and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (27–28 October 1961)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FRIEDRICHSTRASSE, OCTOBER 1961",
+      "image": "/images/checkpoint_charlie_tanks_1961.jpg",
+      "credit": "U.S. Army Audio-Visual Agency, Tank Standoff at Checkpoint Charlie, Berlin (October 1961) • U.S. National Archives, NARA 111-SC-541998 / IWM MH 32801 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sandbags at Checkpoint Charlie",
+          "scale": 2.15,
+          "originX": 40,
+          "originY": 52,
+          "text": "October 1961, on Berlin’s Friedrichstraße. Sandbags surround the tiny white 'US ARMY CHECKPOINT' hut while heavy M48 Patton tanks aim north across the sector boundary."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four-Language Border Sign",
+          "scale": 2.25,
+          "originX": 85,
+          "originY": 36,
+          "text": "Beside the pavement stands the stark warning board in English, Russian, French, and German: 'YOU ARE LEAVING THE AMERICAN SECTOR'."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gun-Barrel to Gun-Barrel",
+          "scale": 2.3,
+          "originX": 45,
+          "originY": 31,
+          "text": "Peer a hundred yards up the misty street: Soviet tanks wait with live shells loaded—showing how close divided Berlin came to World War Three."
+        }
+      ]
+    },
+    {
+      "id": "cw_l7_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cold_war_lesson_7_banner"
+      ],
+      "title": "Operation Crossroads 'Baker' Underwater Atomic Detonation at Bikini Atoll (25 July 1946)",
+      "eyebrow": "LESSON SCENE SETTER • BIKINI ATOLL, JULY 1946",
+      "image": "/images/upgraded/ks3-modern/cw_l7_banner_crossroads_baker_1946.jpg",
+      "credit": "Joint Task Force One Photographer, U.S. Department of Defense, Operation Crossroads 'Baker' Test at Bikini Atoll (25 July 1946) • U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Million Tons of Water",
+          "scale": 2.05,
+          "originX": 51,
+          "originY": 48,
+          "text": "25 July 1946, at Bikini Atoll in the Pacific. Detonated ninety feet underwater, Operation Crossroads 'Baker' blasts a mile-wide column of seawater into the sky."
+        },
+        {
+          "id": "b2",
+          "label": "2. Warships Like Toy Boats",
+          "scale": 2.25,
+          "originX": 38,
+          "originY": 60,
+          "text": "Look along the dark base of the water column: captured battleships and cruisers appear as tiny black specks against a single atomic explosion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Frozen Europe, Global Fire",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 84,
+          "text": "Across the lagoon sway quiet palm trees and island huts. Nuclear terror kept Europe locked in uneasy peace while displacing superpower bloodshed across the globe."
+        }
+      ]
+    },
+    {
+      "id": "cw_l7_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Gagarin’s Clue",
+      "matchSourceIds": [
+        "cold_war_lesson_7_cameo"
+      ],
+      "title": "Soviet Cosmonaut Major Yuri Gagarin After Orbiting the Earth (July 1961)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • HELSINKI TOUR, JULY 1961",
+      "image": "/images/ks3_cold_war/cw_l7_cameo_yuri_gagarin_1961.jpg",
+      "credit": "Arto Jousi, Uusi Suomi Collection, Portrait of Major Yuri Gagarin (July 1961) • Finnish Museum of Photography, JOKAUAS2_11250:3 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. First Human in Orbit",
+          "scale": 1.9,
+          "originX": 49,
+          "originY": 36,
+          "text": "At twenty-seven years old, Soviet Air Force Major Yuri Gagarin beams with winning warmth, photographed three months after orbiting Earth aboard Vostok 1 in April 1961."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gold Star and Parachute Badge",
+          "scale": 2.2,
+          "originX": 78,
+          "originY": 72,
+          "text": "On his tunic shines the Gold Star of a Hero of the Soviet Union, opposite silver pilot wings and a numbered parachute instructor badge."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rockets With Dual Purpose",
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 54,
+          "text": "Yet Gagarin rode into space atop a modified R-7 intercontinental ballistic missile—proving every Space Race triumph also measured nuclear strike reach."
+        }
+      ]
+    },
+    {
+      "id": "cw_l7_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "cw_l7_src_b"
+      ],
+      "matchImageSubstrings": [
+        "cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg"
+      ],
+      "title": "British Home Office Nuclear Civil Defence Booklet, Protect and Survive (May 1980)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • UK HOME OFFICE, MAY 1980",
+      "image": "/images/upgraded/ks3-modern/cw_l7_src_b_protect_and_survive_inner_refuge_1980.jpg",
+      "credit": "UK Home Office & Central Office of Information, Protect and Survive, 'Now the Inner Refuge', pp. 10–11 (HMSO, May 1980) • The National Archives, HO 322/963 (OGL v3.0)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Propping Internal Doors",
+          "scale": 2.1,
+          "originX": 26,
+          "originY": 66,
+          "text": "Open pages ten and eleven of Britain’s 1980 nuclear booklet, Protect and Survive. On the left, a householder nails wooden strips down to brace detached house doors."
+        },
+        {
+          "id": "b2",
+          "label": "2. Under the Dining Table",
+          "scale": 2.15,
+          "originX": 76,
+          "originY": 28,
+          "text": "Top right, a family shelters beneath a table heaped with sandbags, heavy drawers, and suitcases packed with books or soil against radioactive fallout."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cold War in Every Home",
+          "scale": 2.15,
+          "originX": 75,
+          "originY": 70,
+          "text": "Below, earth bags barricade the under-stairs cupboard. Against multi-megaton hydrogen bombs, such fragile household shelters brought Cold War dread straight indoors."
+        }
+      ]
+    }
+  ]
+}

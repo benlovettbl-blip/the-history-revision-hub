@@ -1,0 +1,1103 @@
+{
+  "unitId": "ks2_ww2",
+  "version": 1,
+  "tours": {
+    "ww2_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:29)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_1_banner"
+      ],
+      "title": "Giant Sky Searchlight at Chelsea, London (April 1940)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • CHELSEA, LONDON, 1940",
+      "image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg",
+      "audio": "/audio/source_tours/ww2_l1_banner.mp3",
+      "credit": "Captain Console, Anti-Aircraft Searchlight and Crew at Royal Hospital Chelsea (17 April 1940) • Imperial War Museum H 1291 (Public Domain)",
+      "durationSec": 29.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Giant Glass Mirror",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 41,
+          "subtitle": "Look at that huge round glass mirror tilting towards the sky. At night it shone a beam miles above London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Walls of Sandbags",
+          "startSec": 9.8,
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 38,
+          "subtitle": "Count the rows of heavy sandbags stacked neatly around the pit. They protected the crew from flying bomb splinters."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ready on Every Chest",
+          "startSec": 19.1,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 46,
+          "subtitle": "Both tin-hatted soldiers wear square gas-mask bags strapped to their chests. Why did families across Britain prepare in 1939?"
+        }
+      ]
+    },
+    "ww2_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l1_src_b"
+      ],
+      "matchImageSubstrings": [
+        "gas_mask_box_1939"
+      ],
+      "title": "Everyday Survival Kit — The 1939 Civilian Gas Mask",
+      "eyebrow": "CLUE TOUR • BRITISH CIVILIAN RESPIRATOR, 1939",
+      "image": "/units/ks2_ww2/assets/gas_mask_box_1939.jpg",
+      "audio": "/audio/source_tours/ww2_l1_src.mp3",
+      "credit": "British General Civilian Rubber Respirator and Filter Canister (1939) • UK Wartime Civil Defence Collection / Wikimedia Commons (CC BY-SA)",
+      "durationSec": 32,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clear Plastic Window",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 57,
+          "originY": 36,
+          "subtitle": "Imagine pulling this tight black rubber hood over your face. You peered out through one wide stitched plastic window."
+        },
+        {
+          "id": "b2",
+          "label": "2. Green Filter Holes",
+          "startSec": 10.3,
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 63,
+          "subtitle": "Look at the round green metal lid punched with neat holes. Charcoal pads inside cleaned poison gas from every breath."
+        },
+        {
+          "id": "b3",
+          "label": "3. Carried Everywhere",
+          "startSec": 21.1,
+          "scale": 2,
+          "originX": 56,
+          "originY": 68,
+          "subtitle": "The tin canister screwed tightly onto the rubber nosepiece. Thirty-eight million Britons carried masks to school, shops, and work."
+        }
+      ]
+    },
+    "ww2_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:28)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_2_banner"
+      ],
+      "title": "Evacuee Friends Linking Arms in Reading (1940)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • READING, BERKSHIRE, 1940",
+      "image": "/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg",
+      "audio": "/audio/source_tours/ww2_l2_banner.mp3",
+      "credit": "Smiling Evacuees from Rotherhithe Holding Hands in Reading (1940) • Imperial War Museum D 824 (Public Domain)",
+      "durationSec": 27.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tin Under His Arm",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 41,
+          "subtitle": "Spot the boy in glasses hugging a round metal gas-mask tin. These city children had left home without their parents."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cardboard Shoulder Boxes",
+          "startSec": 9.6,
+          "scale": 2.15,
+          "originX": 76,
+          "originY": 60,
+          "subtitle": "Beside him, friends carry square cardboard gas-mask boxes and small cloth bags. Every child packed only one tiny bag."
+        },
+        {
+          "id": "b3",
+          "label": "3. Brave Smiles Far from Home",
+          "startSec": 18.6,
+          "scale": 1.95,
+          "originX": 32,
+          "originY": 42,
+          "subtitle": "They link arms and smile bravely together. What did it feel like to be sent away in 1939?"
+        }
+      ]
+    },
+    "ww2_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l2_src_b"
+      ],
+      "matchImageSubstrings": [
+        "evacuees_devon_arrival"
+      ],
+      "title": "Stepping Off the Train at Brent Station, Devon (September 1939)",
+      "eyebrow": "CLUE TOUR • RURAL DEVON PLATFORM, SEPTEMBER 1939",
+      "image": "/units/ks2_ww2/assets/evacuees_devon_arrival.jpg",
+      "audio": "/audio/source_tours/ww2_l2_src.mp3",
+      "credit": "London Evacuees Arriving at Brent Railway Station, Devon (September 1939) • Imperial War Museum Collection (Public Domain)",
+      "durationSec": 24.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Journey’s End",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 34,
+          "subtitle": "Look at the railway guard helping London children off the train. Steam trains had brought them to quiet Devon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Cases and Labels",
+          "startSec": 7.9,
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 66,
+          "subtitle": "Check the battered little suitcases and white name tags in their hands. Helpers read those labels to find host families."
+        },
+        {
+          "id": "b3",
+          "label": "3. Snack on the Platform",
+          "startSec": 16.3,
+          "scale": 2.1,
+          "originX": 73,
+          "originY": 56,
+          "subtitle": "On the right, one boy munches a snack under his huge sack. Everything he packed fits on his back!"
+        }
+      ]
+    },
+    "ww2_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_3_banner"
+      ],
+      "title": "Sunlit Morning on Nalewki Street, Warsaw (1934)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • WARSAW, POLAND, 1934",
+      "image": "/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg",
+      "audio": "/audio/source_tours/ww2_l3_banner.mp3",
+      "credit": "Willem van de Poll, Street Life on Nalewki Street, Warsaw (1934) • Nationaal Archief Netherlands 190-0052 (CC0 Public Domain)",
+      "durationSec": 30.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Friends in the Sunshine",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 61,
+          "originY": 45,
+          "subtitle": "Step onto cobbled Nalewki Street in Warsaw in 1934. Two Jewish boys chat warmly in the morning sunshine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Number One Tram",
+          "startSec": 9,
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 25,
+          "subtitle": "Behind them, electric tram number one rolls past busy pavements and families. Jewish life across Europe was vibrant and proud."
+        },
+        {
+          "id": "b3",
+          "label": "3. Busy Neighbourhood Shops",
+          "startSec": 19.1,
+          "scale": 2.15,
+          "originX": 88,
+          "originY": 25,
+          "subtitle": "Spot the busy shop signs along the sunny pavement. Yet in nearby Nazi Germany, unfair new laws were taking rights away."
+        }
+      ]
+    },
+    "ww2_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l3_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l03_src0_hakoah_vienna_team_1927"
+      ],
+      "title": "Jewish Football Champions — SC Hakoah Vienna on Tour (1927)",
+      "eyebrow": "CLUE TOUR • FOOTBALL STADIUM, 1927",
+      "image": "/images/upgraded/ks2-ww2/l03_src0_hakoah_vienna_team_1927.jpg",
+      "audio": "/audio/source_tours/ww2_l3_src.mp3",
+      "credit": "SC Hakoah Vienna Football Team Exchanging Pennants with Indiana Flooring (1927) • Wikimedia Commons (Public Domain)",
+      "durationSec": 28,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. League Champions in White",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 45,
+          "subtitle": "Meet the white-shirted footballers of Hakoah Vienna, a famous Jewish sports club. They had just won the Austrian football league!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Swapping Club Pennants",
+          "startSec": 9.3,
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 56,
+          "subtitle": "In the centre, the two captains shake hands and swap cloth flags. Huge crowds cheered their tour across America."
+        },
+        {
+          "id": "b3",
+          "label": "3. Before Doors Closed",
+          "startSec": 18.1,
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 12,
+          "subtitle": "Look at the packed stadium stands rising behind the players. Soon Nazi rulers would unfairly ban Jewish athletes from competing."
+        }
+      ]
+    },
+    "ww2_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:26)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_4_banner"
+      ],
+      "title": "Channel Crossing to Life — Kindertransport Memorial",
+      "eyebrow": "HISTORY DETECTIVE SCENE • HOOK OF HOLLAND HARBOUR",
+      "image": "/images/upgraded/ks2-ww2/l04_banner_channel_crossing_to_life_hoek.jpg",
+      "audio": "/audio/source_tours/ww2_l4_banner.mp3",
+      "credit": "Frank Meisler and Arie Ovadia, Channel Crossing to Life Bronze Memorial, Hook of Holland • Photograph by Wikifrits, Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 26.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hugging a Teddy Bear",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 35,
+          "originY": 51,
+          "subtitle": "Look at the smallest bronze boy hugging his teddy bear tightly. From this Dutch harbour, refugee children sailed for Britain."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Suitcase and a Violin",
+          "startSec": 8.6,
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 68,
+          "subtitle": "At their feet lie small suitcases and a single violin case. Each child could pack only what they could carry."
+        },
+        {
+          "id": "b3",
+          "label": "3. Travelling Without Parents",
+          "startSec": 17.2,
+          "scale": 2.15,
+          "originX": 78,
+          "originY": 58,
+          "subtitle": "On the right, one boy sits quietly on his case. How did ten thousand children make this brave journey?"
+        }
+      ]
+    },
+    "ww2_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "kindertransport_england_arrival_1938"
+      ],
+      "title": "Safe at Last — Young Refugees Resting in England (December 1938)",
+      "eyebrow": "CLUE TOUR • ARRIVAL HALL, DECEMBER 1938",
+      "image": "/units/ks2_ww2/assets/kindertransport_england_arrival_1938.jpg",
+      "audio": "/audio/source_tours/ww2_l4_src.mp3",
+      "credit": "Young Jewish Refugee Girls Resting After Arrival in England (December 1938) • Bundesarchiv Bild 183-1987-0928-501 (CC BY-SA 3.0 DE)",
+      "durationSec": 27.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Asleep on Her Suitcase",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 10,
+          "originY": 62,
+          "subtitle": "On the left, a tired girl sleeps leaning on her suitcase. She has travelled overnight by train and ferry."
+        },
+        {
+          "id": "b2",
+          "label": "2. White Arrival Cards",
+          "startSec": 8.9,
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 52,
+          "subtitle": "Spot the white paper labels tucked into their warm winter coats. Helpers used numbered cards so nobody got lost."
+        },
+        {
+          "id": "b3",
+          "label": "3. Safe in a New Land",
+          "startSec": 17.8,
+          "scale": 2.1,
+          "originX": 64,
+          "originY": 26,
+          "subtitle": "Behind them, an older girl in a spotted scarf looks bravely ahead. Kind British foster families soon welcomed them."
+        }
+      ]
+    },
+    "ww2_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_5_banner"
+      ],
+      "title": "The Winton Train — Remembering Prague to London",
+      "eyebrow": "HISTORY DETECTIVE SCENE • LIVERPOOL STREET STATION",
+      "image": "/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg",
+      "audio": "/audio/source_tours/ww2_l5_banner.mp3",
+      "credit": "Commemorative ‘Winton Train (1939–2009): Prague – London’ Steam Locomotive 60163 at Liverpool Street Station • Photograph by sunil060902, Wikimedia Commons (CC0)",
+      "durationSec": 30.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Flags on the Front",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 69,
+          "originY": 22,
+          "subtitle": "Read the blue sign above the steam engine’s smokebox. Czech and British flags frame the words Prague to London."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Wreath of Remembrance",
+          "startSec": 9.7,
+          "scale": 2.2,
+          "originX": 70,
+          "originY": 38,
+          "subtitle": "Below the number plate hangs a ring of white flowers. It honours eight rescue trains that left Prague in 1939."
+        },
+        {
+          "id": "b3",
+          "label": "3. Racing Against Time",
+          "startSec": 19.8,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 74,
+          "subtitle": "Follow the gleaming green wheels and long carriages behind. How did ordinary volunteers rescue 669 children before war began?"
+        }
+      ]
+    },
+    "ww2_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Winton’s Clue (0:29)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_5_cameo"
+      ],
+      "title": "Sir Nicholas Winton — The Quiet Rescuer",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PRAGUE VISIT, 2007",
+      "image": "/units/ks2_ww2/assets/sir_nicholas_winton_portrait_2007.jpg",
+      "audio": "/audio/source_tours/ww2_l5_cameo.mp3",
+      "credit": "Sir Nicholas Winton in Prague (October 2007) • Photograph by Liška, Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 28.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gentle Eyes Behind Glasses",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 26,
+          "subtitle": "Meet Sir Nicholas Winton at ninety-eight years old. In 1938, he was a young London clerk planning a skiing holiday."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Lapel Pins",
+          "startSec": 9.5,
+          "scale": 2.2,
+          "originX": 75,
+          "originY": 52,
+          "subtitle": "Spot the small honour pins on his dark suit jacket. Instead of skiing, he went to Prague to rescue children."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fifty Years a Secret",
+          "startSec": 19.1,
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 84,
+          "subtitle": "Look at his calm clasped hands. Amazingly, Nicky kept his rescue secret in an attic scrapbook for fifty years!"
+        }
+      ]
+    },
+    "ww2_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l5_src_c"
+      ],
+      "matchImageSubstrings": [
+        "fuer_das_kind_winton_memorial_liverpool_st"
+      ],
+      "title": "For the Child — Bronze Kindertransport Sculpture",
+      "eyebrow": "CLUE TOUR • BILINGUAL MEMORIAL SCULPTURE",
+      "image": "/units/ks2_ww2/assets/fuer_das_kind_winton_memorial_liverpool_st.jpg",
+      "audio": "/audio/source_tours/ww2_l5_src.mp3",
+      "credit": "Flor Kent, Für Das Kind · Pro Dítě Kindertransport Memorial, Liverpool Street Station • Photograph by Loco Steve, Wikimedia Commons (CC BY-SA 2.0)",
+      "durationSec": 29.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Waiting on the Platform",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 30,
+          "originY": 34,
+          "subtitle": "Look at the bronze girl standing straight in her buttoned cardigan. Beside her sits a young boy in buckled shoes."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Heavy Case",
+          "startSec": 9.7,
+          "scale": 2.15,
+          "originX": 76,
+          "originY": 52,
+          "subtitle": "Behind the boy rests a battered bronze suitcase with metal corner clasps. Everything from home had to fit inside."
+        },
+        {
+          "id": "b3",
+          "label": "3. Carved in Two Languages",
+          "startSec": 19,
+          "scale": 2.15,
+          "originX": 30,
+          "originY": 74,
+          "subtitle": "Read the stone words Für Das Kind and Pro Dítě. In German and Czech, both phrases mean For the Child."
+        }
+      ]
+    },
+    "ww2_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_6_banner"
+      ],
+      "title": "Smoke Over Tower Bridge — The Blitz Begins (7 September 1940)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • RIVER THAMES, SEPTEMBER 1940",
+      "image": "/images/upgraded/ks2-ww2/l06_banner_london_blitz_thames_7sep1940.jpg",
+      "audio": "/audio/source_tours/ww2_l6_banner.mp3",
+      "credit": "Smoke Rising Over London Docks and Tower Bridge (7 September 1940) • U.S. National Archives NARA 541917 (Public Domain)",
+      "durationSec": 32.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Clouds of Smoke",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 40,
+          "originY": 44,
+          "subtitle": "Look at the huge dark cloud billowing high above East London. On seventh September 1940, the London Blitz had begun."
+        },
+        {
+          "id": "b2",
+          "label": "2. Burning Dock Warehouses",
+          "startSec": 10.8,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 82,
+          "subtitle": "Down along the riverbank stand tall dock cranes beside warehouses of food, timber, and tea targeted by air raids."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tower Bridge Stands Firm",
+          "startSec": 21.1,
+          "scale": 2.1,
+          "originX": 80,
+          "originY": 79,
+          "subtitle": "On the right, Tower Bridge still spans the River Thames. How did families keep safe when sirens wailed each night?"
+        }
+      ]
+    },
+    "ww2_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "St Paul’s Clue (0:29)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_6_cameo"
+      ],
+      "title": "St Paul’s Cathedral Shining Through Blitz Smoke (December 1940)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON ROOFTOPS, 1940",
+      "image": "/units/ks2_ww2/assets/st_pauls_survives_blitz_1940.jpg",
+      "audio": "/audio/source_tours/ww2_l6_cameo.mp3",
+      "credit": "Herbert Mason, St Paul’s Survives (29 December 1940) • Imperial War Museum / Wikimedia Commons (Public Domain)",
+      "durationSec": 28.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Great Stone Dome",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 47,
+          "originY": 40,
+          "subtitle": "Above thick black smoke rises the stone dome of St Paul’s Cathedral. Herbert Mason photographed it from a roof."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sparks in the Night",
+          "startSec": 9.2,
+          "scale": 2.2,
+          "originX": 75,
+          "originY": 58,
+          "subtitle": "Spot the bright white flare of fire burning behind the buildings. Volunteer fire-watchers stayed on the cathedral roof all night."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Symbol of Courage",
+          "startSec": 19,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 86,
+          "subtitle": "Darkened London rooftops stand silhouetted along the bottom edge. Seeing St Paul’s unharmed next morning gave Britons fresh hope."
+        }
+      ]
+    },
+    "ww2_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l6_src_c"
+      ],
+      "matchImageSubstrings": [
+        "tube_station_shelter_1940"
+      ],
+      "title": "Bunk Beds Deep Underground — Swiss Cottage Tube Shelter (1940)",
+      "eyebrow": "CLUE TOUR • LONDON UNDERGROUND PLATFORM, 1940",
+      "image": "/units/ks2_ww2/assets/tube_station_shelter_1940.jpg",
+      "audio": "/audio/source_tours/ww2_l6_src.mp3",
+      "credit": "Bunk Beds on Swiss Cottage Underground Station Platform (November 1940) • Imperial War Museum D 1568 (Public Domain)",
+      "durationSec": 28.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sleeping on the Bakerloo Line",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 24,
+          "originY": 14,
+          "subtitle": "Read the tiled station signs for Swiss Cottage on the Bakerloo Line. Deep Tube tunnels became safe night shelters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three-Tier Platform Bunks",
+          "startSec": 9.4,
+          "scale": 2,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "Look at the three-tier metal bunk beds bolted along the platform. Families brought their own blankets, pillows, and suitcases."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gas Mask on the Bedpost",
+          "startSec": 18.8,
+          "scale": 2.25,
+          "originX": 72,
+          "originY": 92,
+          "subtitle": "Down at the bottom right hangs a round tin gas-mask case. Even underground, Londoners kept safety kit within reach!"
+        }
+      ]
+    },
+    "ww2_l7_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:26)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_7_banner"
+      ],
+      "title": "Tea Break on an Acton ‘Dig for Victory’ Allotment (1940)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • ACTON, LONDON, 1940",
+      "image": "/images/upgraded/ks2-ww2/l07_banner_dig_for_victory_acton_d477.jpg",
+      "audio": "/audio/source_tours/ww2_l7_banner.mp3",
+      "credit": "Gardeners Sharing Tea on an Allotment in Acton, London (1940) • Imperial War Museum D 477 (Public Domain)",
+      "durationSec": 26,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Spades Resting by the Table",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 13,
+          "originY": 78,
+          "subtitle": "Spot the two muddy garden spades leaning against the wooden table leg. Neighbours have been digging soil to grow vegetables."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hot Tea in Enamel Mugs",
+          "startSec": 8.6,
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 56,
+          "subtitle": "Along the bench, gardeners warm their hands on white mugs of tea. Even parks and lawns became wartime vegetable plots!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Young Helpers Too",
+          "startSec": 17.2,
+          "scale": 2.15,
+          "originX": 81,
+          "originY": 63,
+          "subtitle": "On the right sits a child in a knitted hood. Why did home-grown carrots and potatoes matter so much?"
+        }
+      ]
+    },
+    "ww2_l7_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l7_src_c"
+      ],
+      "matchImageSubstrings": [
+        "dig_for_victory_poster"
+      ],
+      "title": "Young Gardener Marching to ‘Dig for Victory’ (c. 1942)",
+      "eyebrow": "CLUE TOUR • WARTIME HOME FRONT POSTER, c. 1942",
+      "image": "/units/ks2_ww2/assets/dig_for_victory_poster.jpg",
+      "audio": "/audio/source_tours/ww2_l7_src.mp3",
+      "credit": "Mary Tunbridge, ‘Dig for Victory’ Poster (c. 1941–1942) • Ministry of Information / The National Archives INF 13/146 (Open Government Licence)",
+      "durationSec": 29.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sunhat and Garden Hoe",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 22,
+          "subtitle": "Look at this young gardener in a white sunhat carrying a long hoe. Artist Mary Tunbridge drew children helping Britain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Spade Nearly as Tall",
+          "startSec": 9.8,
+          "scale": 2.15,
+          "originX": 64,
+          "originY": 65,
+          "subtitle": "In the other hand swings a heavy metal garden spade. Children dug school flowerbeds to plant cabbages and turnips!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Marching Over Victory",
+          "startSec": 19.1,
+          "scale": 2,
+          "originX": 50,
+          "originY": 84,
+          "subtitle": "Bold red letters spell Victory right beneath those sturdy brown shoes. Growing food at home saved room on cargo ships."
+        }
+      ]
+    },
+    "ww2_l8_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:26)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_8_banner"
+      ],
+      "title": "Women’s Land Army Harvesting Flax by Tractor (1942)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • HUNTINGDONSHIRE, 1942",
+      "image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg",
+      "audio": "/audio/source_tours/ww2_l8_banner.mp3",
+      "credit": "Three Women’s Land Army Workers Harvesting Flax in Huntingdonshire (1942) • Imperial War Museum D 9617 (Public Domain)",
+      "durationSec": 25.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Driving the Iron Tractor",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 76,
+          "originY": 46,
+          "subtitle": "Look at the smiling Land Girl steering this heavy farm tractor. Notice its spiked iron wheels gripping the muddy field!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pulling Tall Flax Crops",
+          "startSec": 8.6,
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 54,
+          "subtitle": "Behind the tractor, two teammates guide a noisy harvesting machine. That flax plant made strong linen for pilot parachutes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Keeping Britain Fed",
+          "startSec": 16.8,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Eighty thousand women joined the Women’s Land Army during the war. What other vital jobs did women take on?"
+        }
+      ]
+    },
+    "ww2_l8_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l8_src_c"
+      ],
+      "matchImageSubstrings": [
+        "ata_women_pilots_1942"
+      ],
+      "title": "Solo in the Cockpit — Ferry Pilot Lettice Curtis (c. 1942)",
+      "eyebrow": "CLUE TOUR • AIR TRANSPORT AUXILIARY, c. 1942",
+      "image": "/units/ks2_ww2/assets/ata_women_pilots_1942.jpg",
+      "audio": "/audio/source_tours/ww2_l8_src.mp3",
+      "credit": "Air Transport Auxiliary Pilot Lettice Curtis in Cockpit (c. 1942) • Imperial War Museum CH 8192 (Public Domain)",
+      "durationSec": 27.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Alone at the Controls",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 55,
+          "originY": 38,
+          "subtitle": "Zoom into the glass cockpit window above the wing. Sitting alone at the controls is pilot Lettice Curtis."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twin Warplane Engines",
+          "startSec": 8.9,
+          "scale": 2.05,
+          "originX": 39,
+          "originY": 52,
+          "subtitle": "Check the huge camouflaged engine and metal propeller right beside her. Women ferry pilots delivered brand-new planes from factories."
+        },
+        {
+          "id": "b3",
+          "label": "3. Flying Without Radios",
+          "startSec": 18.2,
+          "scale": 2,
+          "originX": 68,
+          "originY": 80,
+          "subtitle": "Above those yellow landing wheels, pilots flew without radios, navigating across misty British skies using only paper maps!"
+        }
+      ]
+    },
+    "ww2_l9_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:29)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_9_banner"
+      ],
+      "title": "Top Secret Inside an Ordinary Shed — Hut 8 at Bletchley Park",
+      "eyebrow": "HISTORY DETECTIVE SCENE • BLETCHLEY PARK, BUCKINGHAMSHIRE",
+      "image": "/images/upgraded/ks2-ww2/l09_banner_bletchley_hut8_exterior.jpg",
+      "audio": "/audio/source_tours/ww2_l9_banner.mp3",
+      "credit": "Exterior of Wartime Wooden Hut 8, Bletchley Park • Photograph by Vintage Fan 5678, Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 29.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Disguised as a Wooden Shed",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 35,
+          "originY": 48,
+          "subtitle": "At first glance, this green wooden building looks like an ordinary garden shed. Enemy spy planes flew past without guessing!"
+        },
+        {
+          "id": "b2",
+          "label": "2. The Hut Eight Sign",
+          "startSec": 10,
+          "scale": 2.25,
+          "originX": 83,
+          "originY": 43,
+          "subtitle": "Zoom into the simple white Hut Eight sign beside the door. Inside worked Britain’s cleverest puzzle-solvers and mathematicians."
+        },
+        {
+          "id": "b3",
+          "label": "3. Saving Ships at Sea",
+          "startSec": 18.9,
+          "scale": 1.9,
+          "originX": 65,
+          "originY": 46,
+          "subtitle": "Day and night behind blacked-out windows, they cracked secret German naval codes. How did puzzle-solving help win the war?"
+        }
+      ]
+    },
+    "ww2_l9_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Turing’s Clue (0:29)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_9_cameo"
+      ],
+      "title": "Alan Turing — Codebreaker and Computer Pioneer",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MATHEMATICIAN PORTRAIT",
+      "image": "/units/ks2_ww2/assets/alan_turing_portrait.jpg",
+      "audio": "/audio/source_tours/ww2_l9_cameo.mp3",
+      "credit": "Portrait Photograph of Alan Mathison Turing (1912–1954) • King’s College Archive / Wikimedia Commons (Public Domain)",
+      "durationSec": 29,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Quiet Puzzle Genius",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Look into the thoughtful eyes of young mathematician Alan Turing. From childhood, he loved number puzzles, science, and codes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tweed Jacket and Polka Dots",
+          "startSec": 9.4,
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 78,
+          "subtitle": "Dressed in a simple tweed jacket and spotted tie, he looked like any ordinary university teacher rather than a spy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Machines That Think",
+          "startSec": 19.3,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Yet Turing designed whirring codebreaking machines at Bletchley Park and dreamed up ideas behind every computer we use!"
+        }
+      ]
+    },
+    "ww2_l9_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l9_src_c"
+      ],
+      "matchImageSubstrings": [
+        "colossus_computer_bletchley"
+      ],
+      "title": "Running Colossus — The World’s First Electronic Computer (1944)",
+      "eyebrow": "CLUE TOUR • BLOCK F, BLETCHLEY PARK, 1944",
+      "image": "/units/ks2_ww2/assets/colossus_computer_bletchley.jpg",
+      "audio": "/audio/source_tours/ww2_l9_src.mp3",
+      "credit": "WRNS Operators Dorothy Du Boisson and Elsie Booker Operating Colossus Mark 2 (1944) • The National Archives FO 850/234 (Public Domain)",
+      "durationSec": 26.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rows of Code Switches",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 31,
+          "originY": 63,
+          "subtitle": "On the left, naval operator Dorothy Du Boisson sets rows of switches. This giant machine filled an entire room!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Glowing Glass Bulbs",
+          "startSec": 8.7,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Look at hundreds of glass electronic valves packed across the centre rack. They counted coded letters at lightning speed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Whizzing Paper Tape",
+          "startSec": 17.5,
+          "scale": 2.1,
+          "originX": 80,
+          "originY": 44,
+          "subtitle": "On the right, punched paper tape whizzes round metal wheels at thirty miles an hour, cracking top-secret enemy messages!"
+        }
+      ]
+    },
+    "ww2_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:32)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_10_banner"
+      ],
+      "title": "Cheering Crowds and Quiet Memory on Whitehall (8 May 1945)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • WHITEHALL, 8 MAY 1945",
+      "image": "/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg",
+      "audio": "/audio/source_tours/ww2_l10_banner.mp3",
+      "credit": "VE Day Crowds Around the Cenotaph on Whitehall, London (8 May 1945) • Imperial War Museum TR 2876 (Public Domain)",
+      "durationSec": 31.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Sea of People",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 28,
+          "originY": 62,
+          "subtitle": "Look down Whitehall in rare wartime colour on eighth May 1945. Thousands of cheering Londoners pack every inch of road!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Allied Flags High Above",
+          "startSec": 10.6,
+          "scale": 2.2,
+          "originX": 33,
+          "originY": 27,
+          "subtitle": "High on the rooftops wave British and American flags together. After six long years, war in Europe had ended."
+        },
+        {
+          "id": "b3",
+          "label": "3. Remembering Beside the Cenotaph",
+          "startSec": 20.8,
+          "scale": 2.1,
+          "originX": 89,
+          "originY": 64,
+          "subtitle": "Yet beside the crowd stands the white stone Cenotaph war memorial. Why did VE Day bring joy and sadness?"
+        }
+      ]
+    },
+    "ww2_l10_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l10_src_b"
+      ],
+      "matchImageSubstrings": [
+        "ve_day_children_table_1945"
+      ],
+      "title": "Two Young Sisters Waving Flags on Battersea Rubble (May 1945)",
+      "eyebrow": "CLUE TOUR • BATTERSEA, LONDON, MAY 1945",
+      "image": "/units/ks2_ww2/assets/ve_day_children_table_1945.jpg",
+      "audio": "/audio/source_tours/ww2_l10_src.mp3",
+      "credit": "Two Young Girls Waving Union Flags Amidst Bomb Rubble in Battersea (May 1945) • Imperial War Museum Collection (Public Domain)",
+      "durationSec": 25.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cheering With a Giant Flag",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 32,
+          "subtitle": "Look at the older girl cheering while waving a huge Union Flag. Peace has finally returned to London!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Quiet Little Sister",
+          "startSec": 7.8,
+          "scale": 2.1,
+          "originX": 36,
+          "originY": 56,
+          "subtitle": "Beside her stands her toddler sister in dungarees, holding a smaller flag. She has never known a world without war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Standing on Broken Bricks",
+          "startSec": 16.5,
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 86,
+          "subtitle": "Now look beneath their shoes at the smashed house bricks. Peace had come, yet Britain had huge rebuilding ahead."
+        }
+      ]
+    },
+    "ww2_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:32)",
+      "matchSourceIds": [
+        "ks2_ww2_lesson_11_banner"
+      ],
+      "title": "Peaceful Waters — Lake Windermere and the Cumbria Fells",
+      "eyebrow": "HISTORY DETECTIVE SCENE • LAKE WINDERMERE, CUMBRIA",
+      "image": "/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg",
+      "audio": "/audio/source_tours/ww2_l11_banner.mp3",
+      "credit": "View of Northern Lake Windermere from Orrest Head • Photograph by Mystery Ray, Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 32,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Still Silver Water",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 57,
+          "subtitle": "Gaze across the calm silver water of Lake Windermere in northern England. No sirens or bombers disturb this quiet valley."
+        },
+        {
+          "id": "b2",
+          "label": "2. Green Woodland Shores",
+          "startSec": 10.8,
+          "scale": 2.05,
+          "originX": 65,
+          "originY": 76,
+          "subtitle": "Thick green woods shelter the lakeshore near Calgarth Estate. In August 1945, three hundred orphaned child survivors arrived here."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Place to Heal",
+          "startSec": 21,
+          "scale": 1.9,
+          "originX": 42,
+          "originY": 38,
+          "subtitle": "Many called serene Windermere paradise after years of wartime fear. How did kindness, friendship, and school help them heal?"
+        }
+      ]
+    },
+    "ww2_l11_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_ww2_l11_src_a"
+      ],
+      "matchImageSubstrings": [
+        "windermere_raf_orphans_arrival_ch15903"
+      ],
+      "title": "Bombers Turned Rescue Planes — Arriving in Britain (August 1945)",
+      "eyebrow": "CLUE TOUR • RAF AIRFIELD ARRIVAL, AUGUST 1945",
+      "image": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
+      "audio": "/audio/source_tours/ww2_l11_src.mp3",
+      "credit": "Flight Lieutenant Miller, RAF Stirlings Fly Czechoslovak Orphans to Great Britain (August 1945) • Imperial War Museum CH 15903 (Public Domain)",
+      "durationSec": 27.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Smiles in the Doorway",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 23,
+          "subtitle": "Look at those beaming boys leaning from the round doorway of a plane. They have just landed safely in Britain!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Helping the Youngest Down",
+          "startSec": 9,
+          "scale": 2.15,
+          "originX": 38,
+          "originY": 44,
+          "subtitle": "Strong arms lift the smallest toddler gently down the metal ladder. Behind him, an older boy holds one small suitcase."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Warplane Brings Peace",
+          "startSec": 18,
+          "scale": 2.2,
+          "originX": 82,
+          "originY": 63,
+          "subtitle": "Spot the military stencil painted on the dark metal fuselage. Royal Air Force bombers had become life-saving rescue planes!"
+        }
+      ]
+    }
+  }
+}

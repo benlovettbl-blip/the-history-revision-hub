@@ -1,0 +1,1580 @@
+{
+  "unitId": "cme_new",
+  "version": 1,
+  "tours": {
+    "cme_l0_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "cme_new_lesson_0_banner"
+      ],
+      "title": "Pedestrians and Street Vendors Outside Damascus Gate, Jerusalem (c. 1920–1936)",
+      "eyebrow": "LESSON SCENE SETTER • DAMASCUS GATE, JERUSALEM",
+      "image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
+      "audio": "/audio/source_tours/cme_l0_banner.mp3",
+      "credit": "American Colony Photo Department (G. Eric and Edith Matson Collection), People and Vendors at the Damascus Gate, Jerusalem (c. 1920–1936) • Library of Congress, LC-DIG-matpc-11326 (Public Domain)",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Sixteenth-Century Arch",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "Step outside Damascus Gate in Jerusalem during the interwar years. Above the busy cobbles rises the pointed limestone arch built under Ottoman rule four centuries earlier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Everyday Market Life",
+          "startSec": 12.5,
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 73,
+          "subtitle": "On the steps below, Arab townspeople in fezzes, headscarves, and long coats gather around a wooden street stall while folded rugs hang beside the wall."
+        },
+        {
+          "id": "b3",
+          "label": "3. Competing Wartime Promises",
+          "startSec": 24.6,
+          "scale": 2,
+          "originX": 26,
+          "originY": 76,
+          "subtitle": "Britain now governed Palestine under a League of Nations Mandate, caught between incompatible First World War promises made to both Arabs and Jews."
+        }
+      ]
+    },
+    "cme_l0_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Cairo’s Clue (0:39)",
+      "matchSourceIds": [
+        "cme_new_lesson_0_cameo"
+      ],
+      "title": "Churchill, Gertrude Bell, and T. E. Lawrence at the Cairo Conference (March 1921)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • GIZA, MARCH 1921",
+      "image": "/images/upgraded/gcse-cw-cme/cme_l0_cairo_conference_1921.jpg",
+      "audio": "/audio/source_tours/cme_l0_cameo.mp3",
+      "credit": "George M. Georgoulas, Winston Churchill, Gertrude Bell, and T. E. Lawrence at Giza during the Cairo Conference (20 March 1921) • Gertrude Bell Archive, Newcastle University, GB-PERS-F-002 (Public Domain)",
+      "durationSec": 39,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Empire Before the Sphinx",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 39,
+          "originY": 52,
+          "subtitle": "March 1921, beneath the Great Sphinx near Cairo. Colonial Secretary Winston Churchill sits mounted beside explorer Gertrude Bell and wartime adviser T. E. Lawrence."
+        },
+        {
+          "id": "b2",
+          "label": "2. Handlers on Foot",
+          "startSec": 13,
+          "scale": 2.1,
+          "originX": 27,
+          "originY": 78,
+          "subtitle": "Look below the saddles at the Egyptian camel handlers standing on the sand in white turbans, holding the reins while British officials pose overhead."
+        },
+        {
+          "id": "b3",
+          "label": "3. Redrawing Ottoman Lands",
+          "startSec": 25.9,
+          "scale": 1.85,
+          "originX": 58,
+          "originY": 48,
+          "subtitle": "Between sightseeing excursions in Cairo, Churchill’s forty British advisers mapped new borders and monarchies across Iraq and Transjordan without a single Palestinian delegate."
+        }
+      ]
+    },
+    "cme_l0_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cme_l1_source_b"
+      ],
+      "matchImageSubstrings": [
+        "cme_sykes_picot_1916_map"
+      ],
+      "title": "The Secret Sykes-Picot Agreement Partition Map (May 1916)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON AND PARIS, MAY 1916",
+      "image": "/images/cme_sykes_picot_1916_map.jpg",
+      "audio": "/audio/source_tours/cme_l0_src.mp3",
+      "credit": "Sir Mark Sykes and François Georges-Picot, Secret Partition Map Attached to the Anglo-French Agreement (May 1916) • The National Archives, Kew, FO 93/110/68 (Public Domain)",
+      "durationSec": 37,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Ruler Across the Desert",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 43,
+          "originY": 61,
+          "subtitle": "Look at the straight diagonal line slicing across the Syrian Desert between giant stamped letters A and B, dividing future French and British spheres."
+        },
+        {
+          "id": "b2",
+          "label": "2. Yellow-Shaded Palestine",
+          "startSec": 11.9,
+          "scale": 2.2,
+          "originX": 10,
+          "originY": 75,
+          "subtitle": "Along the Mediterranean coast at the bottom left, Palestine is shaded yellow for international control, contradicting Arab hopes of unified independence from Ottoman rule."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Diplomats’ Signatures",
+          "startSec": 23.9,
+          "scale": 2.35,
+          "originX": 90,
+          "originY": 96,
+          "subtitle": "Spot the handwritten ink signatures of François Georges-Picot and Mark Sykes in the bottom-right corner. Exposed in 1917, their secret deal fuelled lasting Arab anger."
+        }
+      ]
+    },
+    "cme_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "cme_new_lesson_1_banner"
+      ],
+      "title": "Aerial View of the King David Hotel and YMCA Tower, Jerusalem (1931)",
+      "eyebrow": "LESSON SCENE SETTER • WESTERN JERUSALEM",
+      "image": "/images/cme_new/kt1/cme_l1_banner_jerusalem_king_david_ymca.jpg",
+      "audio": "/audio/source_tours/cme_l1_banner.mp3",
+      "credit": "American Colony Photo Department (Matson Collection), Aerial Panorama of Newer Jerusalem: YMCA and King David Hotel (1931) • Library of Congress, LC-DIG-matpc-00246 (Public Domain)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fortress of Mandate Rule",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 56,
+          "subtitle": "Look down at the six-storey limestone block of Jerusalem’s luxury King David Hotel, where British Mandate officials established their military and administrative headquarters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Across Julian’s Way",
+          "startSec": 13.1,
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 46,
+          "subtitle": "Directly opposite rises the tall bell-tower of the Jerusalem YMCA beside its running track, surrounded by new stone neighbourhoods spreading into the hills."
+        },
+        {
+          "id": "b3",
+          "label": "3. Exhausted Empire After 1945",
+          "startSec": 26.3,
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 54,
+          "subtitle": "By 1945, war-bankrupted Britain stationed a hundred thousand troops across Palestine, facing Holocaust survivors demanding entry, Arab opposition, and escalating underground insurgency."
+        }
+      ]
+    },
+    "cme_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Bevin’s Clue (0:35)",
+      "matchSourceIds": [
+        "cme_new_lesson_1_cameo"
+      ],
+      "title": "British Foreign Secretary Ernest Bevin at His Whitehall Desk (c. 1945)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WHITEHALL, LONDON, 1945",
+      "image": "/images/cme_new/kt1/cme_l1_iconic_ernest_bevin.jpg",
+      "audio": "/audio/source_tours/cme_l1_cameo.mp3",
+      "credit": "Official Press Portrait, Foreign Secretary Ernest Bevin Seated at His Desk (c. 1945) • Library of Congress, Prints and Photographs Division, LC-USZ62-93494 (Public Domain)",
+      "durationSec": 35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Blunt Union Negotiator",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 38,
+          "subtitle": "Meet Labour Foreign Secretary Ernest Bevin, a former dockers’ union leader staring guardedly across his desk as post-war crises pile onto exhausted Britain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pen Over Immigration Quotas",
+          "startSec": 10.8,
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 78,
+          "subtitle": "His fountain pen hovers over official papers beside his spectacles. Fearing Arab oil states would turn against Britain, Bevin enforced strict limits on Jewish immigration."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Transatlantic Telephone",
+          "startSec": 22.6,
+          "scale": 2.05,
+          "originX": 83,
+          "originY": 83,
+          "subtitle": "Notice the heavy telephone in the foreground. President Truman’s public calls to admit a hundred thousand Jewish refugees left Bevin squeezed between Washington and Palestine."
+        }
+      ]
+    },
+    "cme_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cme_l2_source_e"
+      ],
+      "matchImageSubstrings": [
+        "exodus_ship"
+      ],
+      "title": "The Refugee Ship SS Exodus 1947 in Haifa Harbour (18 July 1947)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HAIFA HARBOUR, JULY 1947",
+      "image": "/units/cme_new/assets/exodus_ship.jpg",
+      "audio": "/audio/source_tours/cme_l1_src.mp3",
+      "credit": "Associated Press Photographer, The Damaged Ship Exodus 1947 in Haifa Harbour (18 July 1947) • United States Holocaust Memorial Museum, USHMM 24195 (CDPA s.30(1ZA) Fair Dealing)",
+      "durationSec": 38.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Packed Wooden Decks",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 42,
+          "subtitle": "July 1947, inside Haifa harbour. Over four thousand five hundred Holocaust survivors crowd every rail and roof of the battered river steamer Exodus 1947."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guarded on the Quayside",
+          "startSec": 12.4,
+          "scale": 2.05,
+          "originX": 15,
+          "originY": 74,
+          "subtitle": "In the left foreground stands a British soldier in an airborne beret, guarding the concrete dock after Royal Navy warships rammed and boarded the vessel."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shipped Back to Germany",
+          "startSec": 25.4,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 32,
+          "subtitle": "Beneath that tall black funnel, Britain transferred the passengers onto deportation ships bound for British-occupied Germany, devastating London’s moral case before United Nations investigators."
+        }
+      ]
+    },
+    "cme_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "cme_new_lesson_2_banner"
+      ],
+      "title": "The Mount of Olives and the Judean Hills Overlooking Jerusalem",
+      "eyebrow": "LESSON SCENE SETTER • JERUSALEM AND THE JUDEAN HILLS",
+      "image": "/images/cme_new/kt1/cme_l2_banner_jerusalem_judean_hills.jpg",
+      "audio": "/audio/source_tours/cme_l2_banner.mp3",
+      "credit": "Andrew Shiva (Godot13), Aerial Panorama of the Mount of Olives and Judean Hills in Jerusalem • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 34.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. High Ground Above the City",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 58,
+          "subtitle": "Look across the terraced limestone slopes of the Mount of Olives, rising steeply east of Jerusalem along the rugged spine of the Judean Hills."
+        },
+        {
+          "id": "b2",
+          "label": "2. Commanding Ridge Towers",
+          "startSec": 11.2,
+          "scale": 2.1,
+          "originX": 70,
+          "originY": 33,
+          "subtitle": "Along the upper skyline stand stone church towers commanding every road into the city, showing why hilltops and supply routes mattered so fiercely in 1948."
+        },
+        {
+          "id": "b3",
+          "label": "3. Midnight in May 1948",
+          "startSec": 22.8,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 32,
+          "subtitle": "When the last British High Commissioner departed in May 1948 and Israel declared independence, five neighbouring Arab armies crossed Palestine’s borders within hours."
+        }
+      ]
+    },
+    "cme_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Weizmann’s Clue (0:44)",
+      "matchSourceIds": [
+        "cme_new_lesson_2_cameo"
+      ],
+      "title": "Dr Chaim Weizmann, First President of the State of Israel (March 1949)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • REHOVOT, MARCH 1949",
+      "image": "/images/cme_new/kt1/cme_l2_cameo_chaim_weizmann_1949.jpg",
+      "audio": "/audio/source_tours/cme_l2_cameo.mp3",
+      "credit": "Hugo Mendelson, Portrait of Dr Chaim Weizmann, First President of Israel (26 March 1949) • Israel Government Press Office, D670-029 (CC BY-SA 3.0 / PD-Israel)",
+      "durationSec": 43.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scientist Turned Statesman",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 53,
+          "originY": 30,
+          "subtitle": "Beneath a dark felt fedora, veteran biochemist Chaim Weizmann smiles behind thick round spectacles after becoming the newborn State of Israel’s first President in 1949."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Diplomat’s Tweed Suit",
+          "startSec": 14.8,
+          "scale": 2,
+          "originX": 55,
+          "originY": 68,
+          "subtitle": "Notice his English three-piece tweed suit and woven tie. Decades earlier in Britain, Weizmann had lobbied tirelessly to secure the 1917 Balfour Declaration."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ceremonial Office",
+          "startSec": 28.3,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 92,
+          "subtitle": "A fine watch chain crosses his waistcoat pocket. Having won President Truman’s swift diplomatic recognition, Weizmann held ceremonial office while David Ben-Gurion directed the war."
+        }
+      ]
+    },
+    "cme_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:36)",
+      "matchSourceIds": [
+        "cme_l3_source_c"
+      ],
+      "matchImageSubstrings": [
+        "nakba_unrwa_khan_younis_1948"
+      ],
+      "title": "Displaced Palestinian Mother and Child at Khan Yunis Camp, Gaza (1948–1949)",
+      "eyebrow": "ARCHIVAL CONTEXT • KHAN YUNIS, GAZA STRIP, 1948–1949",
+      "image": "/images/nakba_unrwa_khan_younis_1948.jpg",
+      "audio": "/audio/source_tours/cme_l2_src.mp3",
+      "credit": "UNRWA Photographic Archive, Displaced Palestinian Family at Khan Yunis Camp, Gaza (1948–1949) • United Nations Relief and Works Agency Archives, UNRWA-Gaza-1948-KY (Public Domain)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Barefoot on Coastal Sand",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 53,
+          "originY": 53,
+          "subtitle": "Khan Yunis in the Egyptian-held Gaza Strip, 1948. A displaced Palestinian mother in a striped traditional dress shields her eyes against the desert glare."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Child in Layered Clothes",
+          "startSec": 11.4,
+          "scale": 2.15,
+          "originX": 40,
+          "originY": 67,
+          "subtitle": "Beside her stands a small barefoot child wrapped in makeshift layers, far from the village homes and farmland families had fled or been expelled from."
+        },
+        {
+          "id": "b3",
+          "label": "3. Canvas Tents of the Nakba",
+          "startSec": 23.3,
+          "scale": 1.85,
+          "originX": 81,
+          "originY": 48,
+          "subtitle": "Behind them stretches a pitched relief tent among rows of canvas shelters. Over seven hundred thousand Palestinian refugees were barred from returning after the armistice."
+        }
+      ]
+    },
+    "cme_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "cme_new_lesson_3_banner"
+      ],
+      "title": "Merchant Cargo Vessel and Pilot Launch Transiting the Suez Canal",
+      "eyebrow": "LESSON SCENE SETTER • THE SUEZ CANAL, EGYPT",
+      "image": "/images/cme_new/kt1/cme_l3_banner_suez_canal_transit.jpg",
+      "audio": "/audio/source_tours/cme_l3_banner.mp3",
+      "credit": "Comet Photo AG, Merchant Cargo Vessel Jalagouri Transiting the Suez Canal • ETH-Bibliothek Zürich Image Archive, Com_LC0730-046 (CC BY 4.0)",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lifeline of Oil and Trade",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 66,
+          "originY": 40,
+          "subtitle": "Watch this ocean-going cargo freighter glide between flat desert banks along Egypt’s Suez Canal, the sea shortcut carrying two-thirds of Western Europe’s oil."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Canal Pilot Launch",
+          "startSec": 11.8,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "In the foreground, a compact white pilot boat cuts a foaming wake, guiding heavy hulls safely down the narrow artificial channel without running aground."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Owns an Egyptian Waterway?",
+          "startSec": 24.2,
+          "scale": 1.9,
+          "originX": 28,
+          "originY": 42,
+          "subtitle": "Although dug by Egyptian labour across Egyptian soil, foreign shareholders in Paris and London still controlled the canal when President Nasser challenged them in July 1956."
+        }
+      ]
+    },
+    "cme_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Nasser’s Clue (0:34)",
+      "matchSourceIds": [
+        "cme_new_lesson_3_cameo"
+      ],
+      "title": "President Gamal Abdel Nasser Cheered in Cairo After Nationalising the Canal (1 August 1956)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • CAIRO, AUGUST 1956",
+      "image": "/images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg",
+      "audio": "/audio/source_tours/cme_l3_cameo.mp3",
+      "credit": "Egyptian Press Archive, President Gamal Abdel Nasser Cheered by Supporters in Cairo (1 August 1956) • Wikimedia Commons (Public Domain)",
+      "durationSec": 34.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Suit Instead of Uniform",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 61,
+          "originY": 44,
+          "subtitle": "1 August 1956, in central Cairo. Former army officer Gamal Abdel Nasser wears a sharp civilian suit and waves a white handkerchief to jubilant crowds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Workers’ Banner and Troops",
+          "startSec": 11.3,
+          "scale": 2.1,
+          "originX": 40,
+          "originY": 52,
+          "subtitle": "Behind his right shoulder rises an embroidered Arabic workers’ banner beside beret-wearing soldiers, uniting ordinary citizens and the army behind canal nationalisation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Packed Cairo Balconies",
+          "startSec": 21.2,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 10,
+          "subtitle": "Look up at the crowded apartment balconies overhead. After America and Britain cancelled funding for his Aswan High Dam, Nasser seized canal tolls to build it himself."
+        }
+      ]
+    },
+    "cme_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cme_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "cme_operation_black_arrow_idf_1955"
+      ],
+      "title": "Secret Israeli Army Diagram of Operation Black Arrow — The Gaza Raid (February 1955)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • GAZA FRONTIER, FEBRUARY 1955",
+      "image": "/images/cme_operation_black_arrow_idf_1955.jpg",
+      "audio": "/audio/source_tours/cme_l3_src.mp3",
+      "credit": "IDF General Staff History Branch, Tactical Diagram of Operation Black Arrow, Gaza Raid (July 1955) • IDF Spokesperson’s Unit / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 34.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stamped ‘Secret’ in Hebrew",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 8,
+          "subtitle": "At the top centre stands the underlined Hebrew word Sodi, meaning Secret, on this July 1955 Israeli military map of the Gaza Raid."
+        },
+        {
+          "id": "b2",
+          "label": "2. Through the Citrus Grove",
+          "startSec": 10.9,
+          "scale": 2.05,
+          "originX": 73,
+          "originY": 62,
+          "subtitle": "Follow the black arrow curving north through tiny tree symbols labelled Citrus Grove A, showing where Ariel Sharon’s paratroopers slipped silently past Egyptian sentries."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Camp and Railway",
+          "startSec": 22.3,
+          "scale": 2.1,
+          "originX": 43,
+          "originY": 46,
+          "subtitle": "The looped arrows strike the Egyptian camp gates and waterworks beside the Gaza railway, killing thirty-eight Egyptian soldiers and driving Nasser to buy Soviet-bloc arms."
+        }
+      ]
+    },
+    "cme_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "cme_new_lesson_4_banner"
+      ],
+      "title": "Looking West from the Golan Heights Escarpment Across the Sea of Galilee",
+      "eyebrow": "LESSON SCENE SETTER • GOLAN HEIGHTS AND SEA OF GALILEE",
+      "image": "/images/cme_new/kt2/cme_l4_banner_galilee_golan_gamla.jpg",
+      "audio": "/audio/source_tours/cme_l4_banner.mp3",
+      "credit": "Davidbena, The Sea of Galilee Seen Looking West from Gamla on the Golan Heights • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Syrian High Ground",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 72,
+          "subtitle": "Stand high on the rocky volcanic ridge of the Golan Heights, looking down across green gullies from the steep escarpment held by Syria before June 1967."
+        },
+        {
+          "id": "b2",
+          "label": "2. Freshwater Lifeline Below",
+          "startSec": 12.7,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 58,
+          "subtitle": "Far below glimmers the Sea of Galilee, Israel’s vital freshwater reservoir, which Israeli engineers began pumping southward in 1964 to irrigate the dry Negev desert."
+        },
+        {
+          "id": "b3",
+          "label": "3. Exposed Valley Settlements",
+          "startSec": 25,
+          "scale": 2.1,
+          "originX": 32,
+          "originY": 64,
+          "subtitle": "Notice the winding valley roads and kibbutz fields directly beneath these slopes. Disputes over River Jordan headwaters, guerrilla raids, and artillery duels soon turned deadly."
+        }
+      ]
+    },
+    "cme_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Command Clue (0:40)",
+      "matchSourceIds": [
+        "cme_new_lesson_4_cameo"
+      ],
+      "title": "Prime Minister Levi Eshkol Conferring with Chief of Staff Yitzhak Rabin (October 1966)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ISRAEL, OCTOBER 1966",
+      "image": "/images/cme_new/kt2/cme_l4_cameo_eshkol_rabin_1964_67.jpg",
+      "audio": "/audio/source_tours/cme_l4_cameo.mp3",
+      "credit": "Yad Levi Eshkol Archive, Prime Minister Levi Eshkol and IDF Chief of Staff Yitzhak Rabin (8 October 1966) • Wikimedia Commons (Public Domain / PD-Israel)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Cautious Premier",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 32,
+          "subtitle": "October 1966. Civilian Prime Minister Levi Eshkol, wearing thick dark spectacles and a heavy suit, peers ahead as cross-border raids strain Israel’s frontiers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Paratrooper Wings Behind Him",
+          "startSec": 11.9,
+          "scale": 2.05,
+          "originX": 82,
+          "originY": 42,
+          "subtitle": "Right behind Eshkol’s shoulder stands Chief of Staff Yitzhak Rabin in khaki shirt-sleeves, paratrooper wings pinned above his pocket as he presses for tougher retaliation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gripping the Railing",
+          "startSec": 24.9,
+          "scale": 2.1,
+          "originX": 14,
+          "originY": 88,
+          "subtitle": "Look at Eshkol’s hand braced firmly on the rail alongside Rabin’s wristwatch. Publicly mocked as hesitant, Eshkol quietly modernised the army with American tanks and French jets."
+        }
+      ]
+    },
+    "cme_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cme_l5_source_d"
+      ],
+      "matchImageSubstrings": [
+        "cme_samu_raid_halftracks_1966"
+      ],
+      "title": "Israeli Paratroopers in Half-Tracks Entering Samu in the West Bank (13 November 1966)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SAMU, WEST BANK, NOVEMBER 1966",
+      "image": "/images/cme_samu_raid_halftracks_1966.jpg",
+      "audio": "/audio/source_tours/cme_l4_src.mp3",
+      "credit": "Mickey Astel, Bamahane (IDF Magazine), Israeli Half-Tracks Entering Samu (13 November 1966) • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 42.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Armoured Column at Dawn",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 62,
+          "subtitle": "13 November 1966. Helmeted Israeli paratroopers packed into armoured half-tracks roll into Samu in the Jordanian-ruled West Bank after a Fatah landmine killed three border policemen."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stone Village Houses",
+          "startSec": 14.2,
+          "scale": 2.05,
+          "originX": 24,
+          "originY": 61,
+          "subtitle": "On the left stand flat-roofed limestone village houses behind dry-stone walls, where Israeli sappers dynamited dozens of homes and clashed fiercely with Jordanian troops."
+        },
+        {
+          "id": "b3",
+          "label": "3. Smoke and Diplomatic Fallout",
+          "startSec": 27.3,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 36,
+          "subtitle": "Black smoke rises over the ridge. Condemned by the United Nations under Resolution 228, this raid destabilised King Hussein and pushed Jordan toward alliance with Egypt."
+        }
+      ]
+    },
+    "cme_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "cme_new_lesson_5_banner"
+      ],
+      "title": "Southern Sinai Mountain Pass Looking Toward the Gulf of Aqaba",
+      "eyebrow": "LESSON SCENE SETTER • SOUTHERN SINAI AND GULF OF AQABA",
+      "image": "/images/cme_new/kt2/cme_l5_banner_sinai_mountains_aqaba.jpg",
+      "audio": "/audio/source_tours/cme_l5_banner.mp3",
+      "credit": "Vyacheslav Argenberg, Desert Canyon Through the Southern Sinai Mountains Toward the Gulf of Aqaba • Wikimedia Commons (CC BY 4.0)",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Granite Walls of Sinai",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 22,
+          "originY": 44,
+          "subtitle": "Jagged, sun-baked granite ridges tower above a barren desert valley in southern Sinai, the vast peninsula separating Egypt from Israel’s southern border."
+        },
+        {
+          "id": "b2",
+          "label": "2. Narrow Sea Bottleneck",
+          "startSec": 11,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Straight ahead shines the blue strip of the Gulf of Aqaba, Israel’s only sea route to East Africa, Asia, and vital Iranian oil imports."
+        },
+        {
+          "id": "b3",
+          "label": "3. Closing the Straits of Tiran",
+          "startSec": 23,
+          "scale": 2,
+          "originX": 52,
+          "originY": 62,
+          "subtitle": "After false Soviet warnings of an Israeli troop build-up against Syria in May 1967, Nasser expelled United Nations peacekeepers and blockaded the narrow Straits of Tiran."
+        }
+      ]
+    },
+    "cme_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Dayan’s Clue (0:34)",
+      "matchSourceIds": [
+        "cme_new_lesson_5_cameo"
+      ],
+      "title": "Defence Minister Moshe Dayan and General Uzi Narkiss Entering Bethlehem (8 June 1967)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BETHLEHEM, 8 JUNE 1967",
+      "image": "/images/cme_new/kt2/cme_l5_cameo_moshe_dayan_june_1967.jpg",
+      "audio": "/audio/source_tours/cme_l5_cameo.mp3",
+      "credit": "Moshe Milner, Defence Minister Moshe Dayan and Major General Uzi Narkis at the Entrance to Bethlehem (8 June 1967) • Israel Government Press Office, D327-074 (CC BY-SA 4.0 / PD-Israel)",
+      "durationSec": 34.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Famous Eyepatch",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 48,
+          "subtitle": "8 June 1967. Newly appointed Israeli Defence Minister Moshe Dayan, recognisable by his black eyepatch, unbuckles his netted steel helmet in open sunlight."
+        },
+        {
+          "id": "b2",
+          "label": "2. ‘Welcome to Bethlehem’",
+          "startSec": 10.8,
+          "scale": 2.1,
+          "originX": 45,
+          "originY": 22,
+          "subtitle": "Look at the metal gantry overhead reading Welcome to Bethlehem, showing how swiftly Israeli forces had overrun Jordan’s West Bank towns within seventy-two hours."
+        },
+        {
+          "id": "b3",
+          "label": "3. Field Radio and Commanders",
+          "startSec": 22,
+          "scale": 2,
+          "originX": 32,
+          "originY": 68,
+          "subtitle": "Beside Dayan smiles Central Command chief General Uzi Narkiss in dark sunglasses while an aide holds a microphone, broadcasting triumph after weeks of public panic."
+        }
+      ]
+    },
+    "cme_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cme_l6_source_b"
+      ],
+      "matchImageSubstrings": [
+        "cme_nasser_hussein_defence_pact_1967"
+      ],
+      "title": "King Hussein, President Nasser, and Field Marshal Amer in Cairo (30 May 1967)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAIRO, 30 MAY 1967",
+      "image": "/images/cme_nasser_hussein_defence_pact_1967.jpg",
+      "audio": "/audio/source_tours/cme_l5_src.mp3",
+      "credit": "Official Cairo Press Photograph, King Hussein, President Nasser, and Field Marshal Abdel Hakim Amer Before Signing the Defence Pact (30 May 1967) • Wikimedia Commons (Public Domain)",
+      "durationSec": 43,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Rival King in Fatigues",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 14,
+          "originY": 46,
+          "subtitle": "30 May 1967, inside a Cairo corridor. Jordan’s King Hussein arrives wearing combat fatigues, a dark beret, and a white pistol belt despite bitter past feuds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nasser at the Centre",
+          "startSec": 13.7,
+          "scale": 1.95,
+          "originX": 53,
+          "originY": 44,
+          "subtitle": "Walking beside him in a dark suit smiles President Nasser. Fearing Arab street unrest at home if he stayed neutral, Hussein placed Jordan’s army under Egyptian command."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fear of Encirclement",
+          "startSec": 28,
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 38,
+          "subtitle": "On the right strides Egyptian commander Abdel Hakim Amer in medal ribbons. Watching Egypt, Syria, and Jordan unite convinced Israel’s cabinet to strike first on 5 June."
+        }
+      ]
+    },
+    "cme_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "cme_new_lesson_6_banner"
+      ],
+      "title": "East Jerusalem’s Old City Walls and the Dome of the Rock",
+      "eyebrow": "LESSON SCENE SETTER • EAST JERUSALEM",
+      "image": "/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg",
+      "audio": "/audio/source_tours/cme_l6_banner.mp3",
+      "credit": "Andrew Shiva (Godot13), View of the Old City Walls, Haram al-Sharif (Temple Mount), and Dome of the Rock from the Mount of Olives • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 36.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sacred Contested Ground",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Above blue patterned tiles gleams the golden Dome of the Rock on the plateau Muslims revere as the Haram al-Sharif and Jews revere as the Temple Mount."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Old City Ramparts",
+          "startSec": 12.7,
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 73,
+          "subtitle": "Across the foreground runs the limestone eastern wall of Jerusalem’s Old City, ruled by Jordan for nineteen years until Israeli troops captured it in June 1967."
+        },
+        {
+          "id": "b3",
+          "label": "3. Victory Without Peace",
+          "startSec": 25,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 36,
+          "subtitle": "Holding Sinai, Gaza, the West Bank, East Jerusalem, and the Golan raised a stark choice: trade land for peace, or keep it?"
+        }
+      ]
+    },
+    "cme_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Rabin’s Clue (0:42)",
+      "matchSourceIds": [
+        "cme_new_lesson_6_cameo"
+      ],
+      "title": "Chief of Staff Yitzhak Rabin Speaking on Mount Scopus, Jerusalem (28 June 1967)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MOUNT SCOPUS, JUNE 1967",
+      "image": "/images/upgraded/gcse-cw-cme/cme_l6_rabin_mount_scopus_june_1967.jpg",
+      "audio": "/audio/source_tours/cme_l6_cameo.mp3",
+      "credit": "Israel Government Press Office, Chief of Staff Yitzhak Rabin Speaking at Mount Scopus Amphitheatre (28 June 1967) • GPO National Photo Collection, D91-126 (CC BY-SA 4.0 / PD-Israel)",
+      "durationSec": 42.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. No Dress Medals",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 46,
+          "subtitle": "28 June 1967, at Jerusalem’s Hebrew University on Mount Scopus. Victorious commander Yitzhak Rabin wears plain khaki shirt-sleeves without ceremonial ribbons."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sober Typed Pages",
+          "startSec": 12.5,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 56,
+          "subtitle": "Look at his hands resting flat on typed notes beneath twin microphones. Avoiding triumphalism, Rabin spoke of the heavy human price paid on both sides."
+        },
+        {
+          "id": "b3",
+          "label": "3. Overlooking the New Frontier",
+          "startSec": 27.4,
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 42,
+          "subtitle": "Thousands pack the stone amphitheatre behind him. Within weeks, Arab leaders at Khartoum vowed no negotiations while Israelis argued fiercely over settling captured land."
+        }
+      ]
+    },
+    "cme_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cme_l7_source_d"
+      ],
+      "matchImageSubstrings": [
+        "cme_allon_plan_1967_map"
+      ],
+      "title": "Strategic Map of the Allon Plan for the West Bank and Jordan Valley (1967–1968)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • JERUSALEM, JULY 1967",
+      "image": "/images/cme_allon_plan_1967_map.jpg",
+      "audio": "/audio/source_tours/cme_l6_src.mp3",
+      "credit": "After Yigal Allon’s Strategic Proposal to the Israeli Cabinet (July 1967) • Israel State Archives Reference Cartography, ISA-M-1967-ALLON (Public Domain)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Blue Jordan Valley Belt",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 82,
+          "originY": 36,
+          "subtitle": "Drafted by minister Yigal Allon in July 1967, this map shades a wide blue security strip down the Jordan River valley for permanent Israeli annexation."
+        },
+        {
+          "id": "b2",
+          "label": "2. Green Highland Towns",
+          "startSec": 12.3,
+          "scale": 2,
+          "originX": 65,
+          "originY": 28,
+          "subtitle": "Inside that barrier, green hill areas around Jenin, Nablus, and Ramallah would return to Jordan through a narrow corridor at Jericho, avoiding ruling dense Arab populations."
+        },
+        {
+          "id": "b3",
+          "label": "3. Early Settlement Circles",
+          "startSec": 25.1,
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 57,
+          "subtitle": "Spot the yellow circles around Gush Etzion and Kiryat Arba near Hebron. King Hussein rejected losing East Jerusalem and the valley, while Israeli settlements steadily expanded."
+        }
+      ]
+    },
+    "cme_l7_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "cme_new_lesson_7_banner"
+      ],
+      "title": "Tensile Roof Canopies of Munich’s 1972 Olympic Park, West Germany",
+      "eyebrow": "LESSON SCENE SETTER • OLYMPIAPARK, MUNICH, SEPTEMBER 1972",
+      "image": "/images/cme_new/kt2/cme_l7_banner_munich_olympiapark_canopy.jpg",
+      "audio": "/audio/source_tours/cme_l7_banner.mp3",
+      "credit": "Lukáš Hron, Architectural Panorama of the 1972 Munich Olympiapark and Tensile Roof Canopy • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 39.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glass-Like Tent Roofs",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 82,
+          "originY": 28,
+          "subtitle": "Sweeping translucent canopies hang from steel masts across Munich’s Olympic Park, built for September 1972 to present an open, peaceful West Germany to the world."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stadium and Athletes’ Village",
+          "startSec": 13.2,
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 22,
+          "subtitle": "Beyond the open stadium bowl on the left, concrete apartment blocks housed athletes from over a hundred nations under deliberately light, unarmed security."
+        },
+        {
+          "id": "b3",
+          "label": "3. Live Before Nine Hundred Million",
+          "startSec": 25.3,
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 16,
+          "subtitle": "Before dawn on 5 September 1972, armed militants from Black September scaled the village fence, forcing the Palestinian struggle onto live global television through terror."
+        }
+      ]
+    },
+    "cme_l7_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Hussein’s Clue (0:36)",
+      "matchSourceIds": [
+        "cme_new_lesson_7_cameo"
+      ],
+      "title": "King Hussein of Jordan Addressing International Reporters in Amman",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ROYAL PALACE, AMMAN",
+      "image": "/images/cme_new/kt2/cme_l7_cameo_king_hussein_amman.jpg",
+      "audio": "/audio/source_tours/cme_l7_cameo.mp3",
+      "credit": "Official Jordanian Press Archive, King Hussein bin Talal Addressing a Palace Press Conference in Amman • Wikimedia Commons (Public Domain / PD-Jordan)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crown and Khaki Tunic",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 34,
+          "subtitle": "Framed by a carved royal chair crested with the Hashemite crown, King Hussein faces reporters in Amman wearing military shoulder boards and air-force wings."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Forest of Microphones",
+          "startSec": 11.5,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 66,
+          "subtitle": "Five microphones crowd his polished desk. After 1967, armed Palestinian fedayeen groups in Jordan ran their own roadblocks and courts like a rival state."
+        },
+        {
+          "id": "b3",
+          "label": "3. Guarded Behind the Throne",
+          "startSec": 22.9,
+          "scale": 2,
+          "originX": 86,
+          "originY": 26,
+          "subtitle": "Notice the dark-suited palace official watching closely behind him. Having survived assassination attempts, Hussein would use his army in September 1970 to drive the PLO out."
+        }
+      ]
+    },
+    "cme_l7_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cme_l8_source_b"
+      ],
+      "matchImageSubstrings": [
+        "cme_dawsons_field_1970"
+      ],
+      "title": "Hijacked Airliners Detonated at Dawson’s Field, Jordan (12 September 1970)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • DAWSON’S FIELD, JORDAN, SEPTEMBER 1970",
+      "image": "/images/cme_dawsons_field_1970.jpg",
+      "audio": "/audio/source_tours/cme_l7_src.mp3",
+      "credit": "Associated Press Photographer, PFLP Guerrillas Detonating Hijacked Airliners at Dawson’s Field, Jordan (12 September 1970) • AP Photo Archive, 700912089 (CDPA s.30(1ZA) / Archive Record)",
+      "durationSec": 39.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Desert Fireball",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 39,
+          "originY": 54,
+          "subtitle": "12 September 1970, on a remote desert airstrip in Jordan called Dawson’s Field. Black smoke and shattered fuselage fragments blast skyward from a hijacked airliner."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Western Jets Lined Up",
+          "startSec": 12.4,
+          "scale": 2.15,
+          "originX": 86,
+          "originY": 61,
+          "subtitle": "Look right at the Swissair tail cross beside a second parked jetliner. Radical PFLP fighters evacuated the passengers, then blew up three planes before invited film crews."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trigger for Black September",
+          "startSec": 25.8,
+          "scale": 2.05,
+          "originX": 16,
+          "originY": 62,
+          "subtitle": "While the stunt grabbed headlines worldwide, defying Jordanian authority on its own desert soil convinced King Hussein to unleash tanks against fedayeen camps four days later."
+        }
+      ]
+    },
+    "cme_l8_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "cme_new_lesson_8_banner"
+      ],
+      "title": "Israeli Tanks Crossing a Roller Pontoon Bridge Over the Suez Canal (October 1973)",
+      "eyebrow": "LESSON SCENE SETTER • THE SUEZ CANAL, OCTOBER 1973",
+      "image": "/images/upgraded/gcse-cw-cme/cme_l8_yom_kippur_suez_pontoon_bridge_1973.jpg",
+      "audio": "/audio/source_tours/cme_l8_banner.mp3",
+      "credit": "Ron Ilan, IDF Tanks Crossing a Mobile Roller Pontoon Bridge Over the Suez Canal (October 1973) • Israel Government Press Office, D607-030 (Public Domain / PD-Israel)",
+      "durationSec": 39.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rolling Onto the Water",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 50,
+          "subtitle": "October 1973, on the sunlit Suez Canal. Exhaust smoke trails behind a heavy battle tank rumbling down onto a floating bridge, commander’s machine-gun pointed forward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steel Rollers and Grating",
+          "startSec": 13,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 48,
+          "subtitle": "Look at the grated steel roadway resting on hollow cylinders, towed painstakingly across the desert to span a waterway that had divided two armies since 1967."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Crossings in Ten Days",
+          "startSec": 26.4,
+          "scale": 2.1,
+          "originX": 82,
+          "originY": 24,
+          "subtitle": "Days after Egypt’s shock assault smashed eastward across this canal on Yom Kippur, Israeli armour crossed westward toward those trees, threatening a superpower collision."
+        }
+      ]
+    },
+    "cme_l8_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Sadat’s Clue (0:40)",
+      "matchSourceIds": [
+        "cme_new_lesson_8_cameo"
+      ],
+      "title": "President Anwar Sadat Holding His Marshal’s Baton During the October War (1973)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • EGYPTIAN FRONT, OCTOBER 1973",
+      "image": "/images/cme_new/kt2/cme_l8_cameo_anwar_sadat_october_1973.jpg",
+      "audio": "/audio/source_tours/cme_l8_cameo.mp3",
+      "credit": "Official Egyptian Armed Forces Photograph, President Anwar Sadat in Field Uniform During the October 1973 War • Wikimedia Commons (Public Domain / PD-Egypt)",
+      "durationSec": 40.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Safari Tunic in the Desert",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 23,
+          "originY": 28,
+          "subtitle": "October 1973. Egyptian President Anwar Sadat, often underestimated abroad after succeeding Nasser, stands confident in a plain khaki field tunic and soft cap."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Marshal’s Baton",
+          "startSec": 12.5,
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 44,
+          "subtitle": "Both hands clasp his short marshal’s baton. After Israel dismissed his 1971 peace feeler, Sadat planned a limited war with Syria to force superpower diplomacy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secrecy and Discipline",
+          "startSec": 26,
+          "scale": 1.95,
+          "originX": 83,
+          "originY": 32,
+          "subtitle": "On the right stands a helmeted military policeman wearing an Arabic armband, reflecting the deception plan that disguised Egypt’s real attack as routine autumn exercises."
+        }
+      ]
+    },
+    "cme_l8_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cme_l9_source_e"
+      ],
+      "matchImageSubstrings": [
+        "kissinger_golda_meir_1973"
+      ],
+      "title": "Golda Meir, Richard Nixon, and Henry Kissinger in the Oval Office (1 November 1973)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WHITE HOUSE, 1 NOVEMBER 1973",
+      "image": "/units/cme_new/assets/kissinger_golda_meir_1973.jpg",
+      "audio": "/audio/source_tours/cme_l8_src.mp3",
+      "credit": "Oliver F. Atkins, White House Photographic Office, Prime Minister Golda Meir with President Richard Nixon and Henry Kissinger (1 November 1973) • Nixon Presidential Library, WHPO-MP-E1748 (Public Domain)",
+      "durationSec": 41.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Exhausted After October",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 54,
+          "subtitle": "1 November 1973, in Washington’s Oval Office. Israeli Prime Minister Golda Meir sits tensely in a yellow armchair, hands resting heavily on her knees after costly fighting."
+        },
+        {
+          "id": "b2",
+          "label": "2. Airlift and Oil Shock",
+          "startSec": 13.8,
+          "scale": 1.95,
+          "originX": 63,
+          "originY": 50,
+          "subtitle": "Opposite her leans President Richard Nixon, whose emergency arms airlift saved Israel’s front line. In response, Arab oil producers embargoed America and quadrupled oil prices."
+        },
+        {
+          "id": "b3",
+          "label": "3. Kissinger’s Leverage",
+          "startSec": 26.6,
+          "scale": 2.05,
+          "originX": 85,
+          "originY": 76,
+          "subtitle": "Watching in the right foreground sits Secretary of State Henry Kissinger. Eager to end the oil embargo and win Egypt from Moscow, he pressed Israel for concessions."
+        }
+      ]
+    },
+    "cme_l9_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "cme_new_lesson_9_banner"
+      ],
+      "title": "The South Portico and South Lawn of the White House, Washington, D.C.",
+      "eyebrow": "LESSON SCENE SETTER • THE WHITE HOUSE, WASHINGTON, D.C.",
+      "image": "/images/cme_new/kt3/cme_l9_banner_white_house_south_lawn.jpg",
+      "audio": "/audio/source_tours/cme_l9_banner.mp3",
+      "credit": "Daniel Schwen, Panoramic View of the White House South Portico and South Lawn, Washington, D.C. • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Presidential Stage",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Across the striped green sweep of the White House lawn rises the curved white South Portico beneath the American flag in Washington, D.C."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fountain and Ceremonial Lawn",
+          "startSec": 10.8,
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 68,
+          "subtitle": "Below those columns arcs a white fountain jet beside clipped hedges, the outdoor setting chosen in March 1979 for Israel’s first peace treaty with an Arab state."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peace at a Deadly Price",
+          "startSec": 23.5,
+          "scale": 1.85,
+          "originX": 24,
+          "originY": 54,
+          "subtitle": "Yet how did sworn battlefield enemies reach this lawn after four wars, and why would signing peace here leave Egypt isolated across the Arab world?"
+        }
+      ]
+    },
+    "cme_l9_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Camp David Clue (0:40)",
+      "matchSourceIds": [
+        "cme_new_lesson_9_cameo"
+      ],
+      "title": "Menachem Begin, Jimmy Carter, and Anwar Sadat at Camp David (7 September 1978)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • CAMP DAVID, MARYLAND, SEPTEMBER 1978",
+      "image": "/images/cme_new/kt3/cme_l9_cameo_carter_sadat_begin_camp_david_1978.jpg",
+      "audio": "/audio/source_tours/cme_l9_cameo.mp3",
+      "credit": "White House Photographic Office, Menachem Begin, Jimmy Carter, and Anwar Sadat Outside Aspen Lodge, Camp David (7 September 1978) • Jimmy Carter Presidential Library, 10729701903 (Public Domain)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Open Collar in the Woods",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 45,
+          "originY": 40,
+          "subtitle": "7 September 1978, outside wooded Aspen Lodge at Camp David. President Jimmy Carter wears casual short sleeves, hoping secluded cabin talks will melt decades of distrust."
+        },
+        {
+          "id": "b2",
+          "label": "2. Begin’s Formal Suit",
+          "startSec": 12.9,
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 48,
+          "subtitle": "On the left, former Irgun commander and Israeli Prime Minister Menachem Begin stays buttoned in a dark business suit, gripping white negotiating papers tightly."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sadat’s Folder and Glasses",
+          "startSec": 24.9,
+          "scale": 2,
+          "originX": 62,
+          "originY": 44,
+          "subtitle": "Beside them in a pale safari suit stands Anwar Sadat holding his spectacle case. Within days the two rivals stopped speaking face-to-face, leaving Carter carrying drafts between cabins."
+        }
+      ]
+    },
+    "cme_l9_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cme_l10_source_b"
+      ],
+      "matchImageSubstrings": [
+        "cme_sadat_begin_king_david_1977"
+      ],
+      "title": "Anwar Sadat and Menachem Begin Conversing in Jerusalem (November 1977)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KING DAVID HOTEL, JERUSALEM, NOVEMBER 1977",
+      "image": "/images/cme_sadat_begin_king_david_1977.jpg",
+      "audio": "/audio/source_tours/cme_l9_src.mp3",
+      "credit": "Israel Government Press Office, President Anwar Sadat and Prime Minister Menachem Begin at the King David Hotel Dinner (November 1977) • GPO National Photo Collection, D3-004 (CC BY-SA 3.0)",
+      "durationSec": 44.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Foreheads Inches Apart",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 38,
+          "subtitle": "November 1977, inside Jerusalem’s King David Hotel. Egyptian President Anwar Sadat leans in until his forehead almost touches Israeli Prime Minister Menachem Begin’s spectacles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dinner Between Enemies",
+          "startSec": 14.2,
+          "scale": 2,
+          "originX": 32,
+          "originY": 72,
+          "subtitle": "Look at Sadat’s pinstriped suit and crystal glass at the banquet table. Only forty-eight hours earlier, Egypt and Israel were still formally at war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Candles and Unresolved Divides",
+          "startSec": 28.5,
+          "scale": 2,
+          "originX": 76,
+          "originY": 76,
+          "subtitle": "Behind two glowing dinner candles, Sadat’s bold visit shattered psychological barriers. Yet in the Knesset he demanded full Israeli withdrawal and Palestinian rights that Begin resisted."
+        }
+      ]
+    },
+    "cme_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "cme_new_lesson_10_banner"
+      ],
+      "title": "Mediterranean Limestone Cliffs Along the Raouche Coastline, West Beirut",
+      "eyebrow": "LESSON SCENE SETTER • WEST BEIRUT, LEBANON",
+      "image": "/images/cme_new/kt3/cme_l10_banner_beirut_raouche_coast.jpg",
+      "audio": "/audio/source_tours/cme_l10_banner.mp3",
+      "credit": "Oussama Tahmaz, Mediterranean Limestone Cliffs and Headland at Raouche, West Beirut • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cliffs of West Beirut",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 55,
+          "originY": 48,
+          "subtitle": "Pale layered limestone cliffs drop steeply into the Mediterranean along the Raouche headland on the western edge of Beirut, Lebanon’s coastal capital."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seafront Headland",
+          "startSec": 10.6,
+          "scale": 2.15,
+          "originX": 32,
+          "originY": 35,
+          "subtitle": "After Jordan expelled the PLO in 1970, Yasser Arafat rebuilt his headquarters and guerrilla bases inside civil-war-torn Lebanon along this coast and the southern border."
+        },
+        {
+          "id": "b3",
+          "label": "3. Besieged From Land and Sea",
+          "startSec": 22.7,
+          "scale": 1.95,
+          "originX": 88,
+          "originY": 52,
+          "subtitle": "When Israeli forces invaded up to Beirut in June 1982 to crush the PLO for good, nobody foresaw how exile abroad would spark an uprising back home."
+        }
+      ]
+    },
+    "cme_l10_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Harbour Clue (0:37)",
+      "matchSourceIds": [
+        "cme_new_lesson_10_cameo"
+      ],
+      "title": "US Navy Landing Craft Evacuating Civilians from Lebanon (24 June 1982)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LEBANESE COAST, JUNE 1982",
+      "image": "/images/cme_new/kt3/cme_l10_iconic_lebanon_sea_evacuation_1982.jpg",
+      "audio": "/audio/source_tours/cme_l10_cameo.mp3",
+      "credit": "United States Navy Photographer, Utility Landing Craft Evacuating Civilians from a Lebanese Harbour (24 June 1982) • U.S. National Archives, DPLA 3172360530e772ce9695359d28e94d97 (Public Domain)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stars and Stripes Ashore",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 29,
+          "originY": 14,
+          "subtitle": "24 June 1982, off war-torn Lebanon. High above the grey steel wheelhouse of an American landing craft flies the Stars and Stripes below Mount Lebanon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Suitcases on the Deck",
+          "startSec": 12,
+          "scale": 2,
+          "originX": 46,
+          "originY": 68,
+          "subtitle": "White-capped sailors check passenger lists with a clipboard while anxious families crowd the open deck beside leather suitcases and piles of green canvas kitbags."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cameras Watching the Siege",
+          "startSec": 23.6,
+          "scale": 2.05,
+          "originX": 86,
+          "originY": 58,
+          "subtitle": "Spot the press photographer perched on the right gunwale. Within two months, American envoy Philip Habib brokered a sea evacuation sending PLO fighters out to distant Tunis."
+        }
+      ]
+    },
+    "cme_l10_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cme_l11_source_d"
+      ],
+      "matchImageSubstrings": [
+        "cme_rabin_gaza_1987"
+      ],
+      "title": "Defence Minister Yitzhak Rabin Inspecting Patrols in Gaza During the First Intifada (December 1987)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • GAZA STRIP, DECEMBER 1987",
+      "image": "/units/cme_new/assets/cme_rabin_gaza_1987.jpg",
+      "audio": "/audio/source_tours/cme_l10_src.mp3",
+      "credit": "Nati Harnik, Defence Minister Yitzhak Rabin in the Gaza Strip During the Outbreak of the First Intifada (December 1987) • Israel Government Press Office, GPO-D11-098 (CDPA s.30(1ZA) Fair Dealing)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Parka on a Gaza Street",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "December 1987, inside the occupied Gaza Strip. Israeli Defence Minister Yitzhak Rabin strides through town zipped into a heavy winter parka, jaw clenched tightly."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shuttered Shopfronts",
+          "startSec": 12.2,
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 48,
+          "subtitle": "Look left at the bolted metal shop shutters. During the First Intifada, grassroots Palestinian committees organised commercial strikes, tax boycotts, and daily street demonstrations."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silent Onlookers Behind Barriers",
+          "startSec": 24.5,
+          "scale": 2.05,
+          "originX": 85,
+          "originY": 48,
+          "subtitle": "Behind the striped barrier on the right, Palestinian men and a young boy stare back. Tough military policing against unarmed youths damaged Israel’s image abroad."
+        }
+      ]
+    },
+    "cme_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "cme_new_lesson_11_banner"
+      ],
+      "title": "Twin Red-Brick Towers of Oslo City Hall, Norway",
+      "eyebrow": "LESSON SCENE SETTER • OSLO, NORWAY",
+      "image": "/images/cme_new/kt3/cme_l11_banner_oslo_city_hall.jpg",
+      "audio": "/audio/source_tours/cme_l11_banner.mp3",
+      "credit": "Ryan Hodnett, Twin Red-Brick Towers and Waterfront Plaza of Oslo City Hall (Oslo Rådhus), Norway • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 39.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Far From the Checkpoints",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 26,
+          "subtitle": "Twin red-brick towers rise into crisp northern air above Oslo City Hall in Norway, three thousand miles away from Jerusalem, Gaza, and Washington."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Tower Clock",
+          "startSec": 11.8,
+          "scale": 2.15,
+          "originX": 61,
+          "originY": 24,
+          "subtitle": "High on the eastern tower glints a gilded clock face above bronze sculptures, inside the hall where Nobel Peace Prizes are presented before the world."
+        },
+        {
+          "id": "b3",
+          "label": "3. Norway’s Secret Back-Channel",
+          "startSec": 24.6,
+          "scale": 2,
+          "originX": 50,
+          "originY": 64,
+          "subtitle": "While public peace talks stalled after the Cold War ended, Norwegian diplomats quietly hosted secret Israeli-PLO meetings nearby in 1993. Could an interim deal bring lasting peace?"
+        }
+      ]
+    },
+    "cme_l11_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Oslo II Clue (0:39)",
+      "matchSourceIds": [
+        "cme_new_lesson_11_cameo"
+      ],
+      "title": "Rabin, Mubarak, King Hussein, Clinton, and Arafat Before Signing Oslo II (28 September 1995)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WHITE HOUSE, 28 SEPTEMBER 1995",
+      "image": "/images/cme_new/kt3/cme_l11_cameo_oslo_ii_leaders_white_house_1995.jpg",
+      "audio": "/audio/source_tours/cme_l11_cameo.mp3",
+      "credit": "White House Photograph Office, Principal Leaders Straightening Ties Before Signing the Israeli-Palestinian Interim Agreement (28 September 1995) • Clinton Presidential Library / NARA (Public Domain)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Five Ties Adjusted at Once",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 40,
+          "subtitle": "28 September 1995, backstage at the White House. Caught in an unscripted moment, four heads of state adjust their neckties simultaneously before signing Oslo II."
+        },
+        {
+          "id": "b2",
+          "label": "2. Former Enemies Side by Side",
+          "startSec": 12.6,
+          "scale": 2,
+          "originX": 28,
+          "originY": 42,
+          "subtitle": "On the left stand Israel’s Yitzhak Rabin, Egypt’s Hosni Mubarak, and Jordan’s King Hussein, who had signed his own peace treaty with Israel in 1994."
+        },
+        {
+          "id": "b3",
+          "label": "3. Five Weeks Before Tragedy",
+          "startSec": 25.2,
+          "scale": 2,
+          "originX": 82,
+          "originY": 34,
+          "subtitle": "President Bill Clinton faces PLO Chairman Yasser Arafat in his chequered keffiyeh. Amid Hamas bus bombings and settler anger, an Israeli extremist assassinated Rabin thirty-seven days later."
+        }
+      ]
+    },
+    "cme_l11_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cme_l12_source_d"
+      ],
+      "matchImageSubstrings": [
+        "cme_oslo_ii_official_map"
+      ],
+      "title": "Official Negotiating Map No. 1 of the Oslo II Interim Agreement (September 1995)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • TABA AND WASHINGTON, SEPTEMBER 1995",
+      "image": "/images/cme_oslo_ii_official_map.jpg",
+      "audio": "/audio/source_tours/cme_l11_src.mp3",
+      "credit": "Bilateral Israeli-Palestinian Mapping Committee, Interim Agreement Map No. 1 Delineating Areas A and B (September 1995) • Israel State Archives, MFA-OSLO2-MAP (Public Domain)",
+      "durationSec": 43.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Areas A, B, and C",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 11,
+          "originY": 10,
+          "subtitle": "Read the title panel in the top-left corner: Map Number One of the September 1995 Interim Agreement, dividing the West Bank into three administrative zones."
+        },
+        {
+          "id": "b2",
+          "label": "2. Scattered Yellow Islands",
+          "startSec": 14.2,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 24,
+          "subtitle": "Across the northern hills, brown Palestinian towns in Area A and yellow villages in Area B sit broken into separate islands surrounded by Israeli-controlled Area C."
+        },
+        {
+          "id": "b3",
+          "label": "3. Final Questions Left Unsolved",
+          "startSec": 28.9,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 63,
+          "subtitle": "Notice the unshaded gap around Jerusalem splitting north from south. Deferring borders, settlements, refugees, and Jerusalem left critics like Edward Said warning statehood was fragmented."
+        }
+      ]
+    }
+  }
+}

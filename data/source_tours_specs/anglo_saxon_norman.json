@@ -1,0 +1,985 @@
+{
+  "unitId": "anglo_saxon_norman",
+  "tours": [
+    {
+      "id": "asn_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_1_banner"
+      ],
+      "title": "Inside an Anglo-Saxon Ceorl Village — Timber, Thatch and Hidden Wealth",
+      "eyebrow": "LESSON SCENE SETTER • PRE-CONQUEST ENGLAND, c. 1060",
+      "image": "/images/anglo_saxon_norman/l01_banner_west_stow_village.jpg",
+      "credit": "West Stow Anglo-Saxon Village Reconstruction, Suffolk • Photograph by Colin Park / Geograph 6442982 (CC BY-SA 2.0)",
+      "styleSuffix": "speaking with grounded rural atmosphere and crisp historical curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Timber Plank Walls",
+          "scale": 1.95,
+          "originX": 53,
+          "originY": 53,
+          "text": "Step onto this grassy Suffolk clearing around 1060, where nine in ten English people lived in villages built from split oak planks and reed thatch."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sunken Craft Huts",
+          "scale": 2.0,
+          "originX": 79,
+          "originY": 56,
+          "text": "Look right at that low roof sweeping almost to the turf: underneath lay a dug-out pit that kept wool damp on peasant weaving looms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Europe’s Richest Prize",
+          "scale": 1.9,
+          "originX": 31,
+          "originY": 53,
+          "text": "These humble timber farms look simple, yet their wool, grain, and silver taxes made England one of the richest kingdoms in eleventh-century Europe."
+        }
+      ]
+    },
+    {
+      "id": "asn_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "asn_l1_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_a_edward_silver_penny.jpg"
+      ],
+      "title": "King Edward’s Hammered Silver Penny — Royal Power in Your Palm (c. 1050–53)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • YORK MINT, c. 1050–53",
+      "image": "/images/anglo_saxon_norman/l01_src_a_edward_silver_penny.jpg",
+      "credit": "York Museums Trust YORYM : 2000.702 • Obverse of Silver Penny of King Edward the Confessor, c. 1050–53 (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with forensic numismatic precision and engaging warmth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sceptre and Profile",
+          "scale": 1.95,
+          "originX": 43,
+          "originY": 46,
+          "text": "Zoom into the centre of this tiny hammered silver disc: King Edward faces left in a pointed helmet, gripping a three-balled royal sceptre before his eyes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stamped Latin Rim",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 36,
+          "text": "Follow the beaded border past the top cross: stamped letters spell out Edward Rex, carrying the king’s image into every market stall across England."
+        },
+        {
+          "id": "b3",
+          "label": "3. Recalled Every Few Years",
+          "scale": 1.95,
+          "originX": 55,
+          "originY": 72,
+          "text": "Every few years the crown recalled old coins and melted foreign silver down at royal mints like York, proving fierce central control over trade."
+        }
+      ]
+    },
+    {
+      "id": "asn_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_2_banner"
+      ],
+      "title": "Six January 1066 — Harold’s Rushed Coronation in the Bayeux Embroidery",
+      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER, 6 JANUARY 1066",
+      "image": "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
+      "credit": "Musée de la Tapisserie de Bayeux • Bayeux Tapestry Scenes 29–31: Coronation of King Harold II, c. 1070s (Public Domain)",
+      "styleSuffix": "speaking with taut political suspense and vivid storytelling clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Axe and Offered Crown",
+          "scale": 1.95,
+          "originX": 19,
+          "originY": 49,
+          "text": "On the left, English nobles thrust a royal crown toward Harold Godwinson while clutching a tall battle-axe, hours after old King Edward died childless."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enthroned in Majesty",
+          "scale": 2.0,
+          "originX": 53,
+          "originY": 47,
+          "text": "In the centre, Harold sits enthroned with orb and sceptre beneath stitched Latin calling him King of the English, chosen urgently by the Witan."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stigand’s Trap",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 52,
+          "text": "Yet look beside him at Archbishop Stigand: Rome condemned Stigand as unlawful, handing Norman propagandists the excuse that Harold’s crowning was tainted from day one."
+        }
+      ]
+    },
+    {
+      "id": "asn_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "asn_l2_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_a_bayeux_harold_oath.jpg"
+      ],
+      "title": "Caught Between Two Shrines — Harold’s 1064 Oath to Duke William",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BAYEUX EMBROIDERY SCENE 23",
+      "image": "/images/anglo_saxon_norman/l02_src_a_bayeux_harold_oath.jpg",
+      "credit": "Musée de la Tapisserie de Bayeux • Bayeux Tapestry Scene 23: Harold’s Oath on the Sacred Relics, c. 1070s (Public Domain)",
+      "styleSuffix": "speaking with forensic courtroom precision and dramatic restraint",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Double Reliquary Trap",
+          "scale": 1.95,
+          "originX": 70,
+          "originY": 55,
+          "text": "Look how woollen thread traps Earl Harold on the right: he stretches both arms wide to touch two holy shrines packed with saints’ bones."
+        },
+        {
+          "id": "b2",
+          "label": "2. William’s Pointing Finger",
+          "scale": 2.0,
+          "originX": 24,
+          "originY": 48,
+          "text": "Across on a cushioned throne, Duke William shoulders an unsheathed sword and points straight at Harold, turning a diplomatic guest into a sworn subordinate."
+        },
+        {
+          "id": "b3",
+          "label": "3. Odo’s Propaganda Stitch",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 24,
+          "text": "Commissioned by William’s half-brother Odo, the Latin heading proclaims Harold swore an oath, giving William papal backing to brand King Harold a perjurer."
+        }
+      ]
+    },
+    {
+      "id": "asn_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_3_banner"
+      ],
+      "title": "Warhorses Across the Channel — William’s Fleet Sails for Pevensey",
+      "eyebrow": "LESSON SCENE SETTER • LATE SEPTEMBER 1066",
+      "image": "/images/anglo_saxon_norman/l03_banner_bayeux_norman_fleet.jpg",
+      "credit": "Musée de la Tapisserie de Bayeux • Bayeux Tapestry Scene 38: Duke William’s Fleet Crossing to Pevensey, c. 1070s (Public Domain)",
+      "styleSuffix": "speaking with brisk maritime urgency and vivid historical pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stallions in Longships",
+          "scale": 2.0,
+          "originX": 39,
+          "originY": 56,
+          "text": "Peer over the striped wooden gunwales in the centre: anxious Norman warhorses crane their necks above the waves during a risky night crossing."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unopposed Channel Waters",
+          "scale": 2.0,
+          "originX": 84,
+          "originY": 46,
+          "text": "Overlapping kite shields guard the oarsmen while the stitched Latin tracks their landfall at Pevensey on twenty-eight September, without a single English ship in sight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Hundred Miles Away",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 50,
+          "text": "Why was the southern coast unguarded? Because Harold had dissolved his exhausted southern levy and marched north to fight Harald Hardrada at Stamford Bridge."
+        }
+      ]
+    },
+    {
+      "id": "asn_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "asn_l3_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_b_bayeux_shipbuilding_scene35.jpg"
+      ],
+      "title": "From Norman Forest to Invasion Fleet — Building Seven Hundred Ships",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BAYEUX EMBROIDERY SCENE 35",
+      "image": "/images/anglo_saxon_norman/l03_src_b_bayeux_shipbuilding_scene35.jpg",
+      "credit": "Musée de la Tapisserie de Bayeux • Bayeux Tapestry Scene 35: Building Duke William’s Invasion Fleet, c. 1070s (Public Domain)",
+      "styleSuffix": "speaking with crisp craft appreciation and analytical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. William’s Building Order",
+          "scale": 2.0,
+          "originX": 20,
+          "originY": 49,
+          "text": "Under the gabled arch on the left, Duke William sits beside his half-brother Odo, ordering a master carpenter to build an invasion fleet from scratch."
+        },
+        {
+          "id": "b2",
+          "label": "2. Felling and Splitting Oak",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 52,
+          "text": "Move right into the Normandy woods: axe-men fell tall oaks while a joiner straddles stacked planks, trimming green timber with a broad iron axe."
+        },
+        {
+          "id": "b3",
+          "label": "3. Clinker-Built Hulls",
+          "scale": 2.05,
+          "originX": 85,
+          "originY": 56,
+          "text": "At the far right, bearded shipwrights rivet overlapping planks into shallow Viking-style hulls light enough to beach straight onto Sussex shingle with armoured horses."
+        }
+      ]
+    },
+    {
+      "id": "asn_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_4_banner"
+      ],
+      "title": "Dawn on Senlac Ridge — Scouts Spot Duke William’s Advancing Host",
+      "eyebrow": "LESSON SCENE SETTER • 14 OCTOBER 1066",
+      "image": "/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg",
+      "credit": "Musée de la Tapisserie de Bayeux • Bayeux Tapestry Scene 50: Scouts Reporting Before Hastings, c. 1070s (Public Domain)",
+      "styleSuffix": "speaking with hushed battlefield tension and sharp observational focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shading His Eyes",
+          "scale": 2.05,
+          "originX": 29,
+          "originY": 44,
+          "text": "Fourteenth of October 1066. On the wooded crest above Hastings, an English scout in chainmail lifts one hand to shade his eyes toward the coast."
+        },
+        {
+          "id": "b2",
+          "label": "2. Urgent Mounted Warning",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 48,
+          "text": "Opposite him, a rider on a rearing black stallion points urgently back: William’s scouts had caught Harold before his full southern levy could assemble."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shield Wall on the Ridge",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 50,
+          "text": "Trapped on steep Senlac Hill, Harold locked his exhausted housecarls into a tight shield wall that William’s knights and archers had to break before dusk."
+        }
+      ]
+    },
+    {
+      "id": "asn_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "asn_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_a_bayeux_harold_death.jpg"
+      ],
+      "title": "How Did King Harold Die? — Decoding Bayeux Scene 57",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BAYEUX EMBROIDERY SCENE 57",
+      "image": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
+      "credit": "Musée de la Tapisserie de Bayeux • Bayeux Tapestry Scene 57: Death of King Harold II ('Harold Rex Interfectus Est'), c. 1070s (Public Domain)",
+      "styleSuffix": "speaking with forensic detective intrigue and authoritative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Famous Eye Arrow",
+          "scale": 2.05,
+          "originX": 27,
+          "originY": 38,
+          "text": "Directly beneath the stitched name Harold Rex, a mailed warrior clutches an arrow shaft in his eye, his kite shield bristling with Norman shafts."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hacked Down Beside Him",
+          "scale": 2.0,
+          "originX": 74,
+          "originY": 54,
+          "text": "Yet look right under the words ‘is slain’: a Norman horseman hacks the thigh of a falling warrior dropping a royal two-handed Danish battle-axe."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stripping Mail Below",
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 88,
+          "text": "Whether those two figures show two moments or two men, look along the bottom border: looters are already stripping priceless chainmail from England’s dead."
+        }
+      ]
+    },
+    {
+      "id": "asn_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_5_banner"
+      ],
+      "title": "Forced Spades at Hastings — Raising England’s First Norman Motte",
+      "eyebrow": "LESSON SCENE SETTER • AUTUMN 1066",
+      "image": "/images/anglo_saxon_norman/l05_banner_bayeux_hastings_motte.jpg",
+      "credit": "Musée de la Tapisserie de Bayeux • Bayeux Tapestry Scene 45: Raising the Motte-and-Bailey Castle at Hastings, c. 1070s (Public Domain)",
+      "styleSuffix": "speaking with gritty physical immediacy and clear analytical weight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Layered Earth and Timber",
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 42,
+          "text": "Look right at those coloured stripes of soil, clay, and turf: within two weeks, Norman engineers could throw up an earthen castle mound crowned with timber."
+        },
+        {
+          "id": "b2",
+          "label": "2. Supervised by Pennons",
+          "scale": 2.0,
+          "originX": 54,
+          "originY": 48,
+          "text": "In the centre, a cloaked Norman officer grips a war pennon while forced English villagers bend double with iron-tipped wooden spades and picks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Clashing Spades",
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 47,
+          "text": "Spot the sly English embroiderer’s joke on the left: behind the supervisor’s back, two exhausted labourers swing their spades at each other’s heads."
+        }
+      ]
+    },
+    {
+      "id": "asn_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "asn_l5_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_d_old_sarum_motte_bailey.jpg"
+      ],
+      "title": "Castle Inside a Burh — How Old Sarum Rewrote English Power",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • OLD SARUM, WILTSHIRE",
+      "image": "/images/anglo_saxon_norman/l05_src_d_old_sarum_motte_bailey.jpg",
+      "credit": "Old Sarum Royal Motte-and-Bailey Earthworks, Wiltshire • Aerial Photograph by MARKEDWARDS (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with panoramic strategic clarity and sharp contrast",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stamped in the Centre",
+          "scale": 1.9,
+          "originX": 56,
+          "originY": 50,
+          "text": "From the air, you can see Conquest geometry at a glance: William punched this inner circular castle mound straight into the middle of Old Sarum."
+        },
+        {
+          "id": "b2",
+          "label": "2. Burh Versus Private Fort",
+          "scale": 2.0,
+          "originX": 84,
+          "originY": 44,
+          "text": "Notice the difference: the wide outer earth ring was an Anglo-Saxon burh built to shelter whole townsfolk, whereas that narrow-bridged inner motte locked locals out."
+        },
+        {
+          "id": "b3",
+          "label": "3. Castle Meets Cathedral",
+          "scale": 2.05,
+          "originX": 13,
+          "originY": 28,
+          "text": "Now glance to the upper left: inside the outer rampart lie the cross-shaped foundations of a Norman cathedral, pairing military terror with church authority."
+        }
+      ]
+    },
+    {
+      "id": "asn_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_6_banner"
+      ],
+      "title": "The Island in the Marshes — Hereward’s Last Stand at Ely",
+      "eyebrow": "LESSON SCENE SETTER • THE EAST ANGLIAN FENS, 1070–71",
+      "image": "/images/anglo_saxon_norman/l06_banner_ely_cathedral_fens.jpg",
+      "credit": "Isle of Ely Across the Fenland Levels, Cambridgeshire • Photograph by Roger Geach / Geograph 885845 (CC BY-SA 2.0)",
+      "styleSuffix": "speaking with atmospheric fenland tension and vivid geographical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Dead-Flat Horizon",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 56,
+          "text": "Look across these dead-flat Cambridgeshire pastures: in 1070, before modern drainage ditches existed, this entire plain was a treacherous maze of reed swamps and peat bogs."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Gravel Island Ridge",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 39,
+          "text": "Only the low clay island of Ely rose dry on the horizon, where outlawed thegn Hereward the Wake rallied English rebels and Danish ships."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sinking Heavy Knights",
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 52,
+          "text": "Armoured Norman warhorses sank helplessly in the mud, forcing King William to build a two-mile timber causeway and bribe local monks to break in."
+        }
+      ]
+    },
+    {
+      "id": "asn_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "asn_l6_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_c_ely_park_norman_towers.jpg"
+      ],
+      "title": "Stamping Stone Over Rebellion — Abbot Simeon’s Norman Tower at Ely",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ELY ABBEY, BEGUN 1080s",
+      "image": "/images/anglo_saxon_norman/l06_src_c_ely_park_norman_towers.jpg",
+      "credit": "Norman West Tower and South-West Transept of Ely Cathedral • Photograph by Chris Holifield / Geograph 5405772 (CC BY-SA 2.0)",
+      "styleSuffix": "speaking with architectural authority and forensic eye for detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fortress-Like West Front",
+          "scale": 2.0,
+          "originX": 24,
+          "originY": 46,
+          "text": "Focus on the colossal square stone tower on the left: after crushing Hereward’s revolt, William installed eighty-seven-year-old Norman Abbot Simeon to rebuild Ely completely."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiers of Blind Arcading",
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 56,
+          "text": "Count the dense rows of round-headed Norman arches carved into the flanking turret: continental Romanesque masonry erased the old Anglo-Saxon abbey where rebels once prayed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Knight Quota From Monks",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 54,
+          "text": "William also punished Ely’s treasury with a heavy quota of forty knights, turning a defiant English shrine into a loyal pillar of Norman rule."
+        }
+      ]
+    },
+    {
+      "id": "asn_l7_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_7_banner"
+      ],
+      "title": "Names Crossed Out in Red — Yorkshire After the Harrying",
+      "eyebrow": "LESSON SCENE SETTER • YORKSHIRE DOMESDAY FOLIO, 1086",
+      "image": "/images/anglo_saxon_norman/l07_b1_domesday_sneculfcros_yorkshire.jpg",
+      "credit": "The National Archives E 31/2 • Great Domesday Book Rubricated Facsimile for Sneculfcros Hundred, Yorkshire, 1086 (Public Domain)",
+      "styleSuffix": "speaking with measured gravity and sharp archival precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Struck Through in Scarlet",
+          "scale": 2.05,
+          "originX": 24,
+          "originY": 10,
+          "text": "At the top left, a royal scribe drew a bold scarlet line straight through Sneculfcros Hundred in Yorkshire, sixteen winters after William’s brutal Harrying."
+        },
+        {
+          "id": "b2",
+          "label": "2. Red Norman Overlords",
+          "scale": 2.05,
+          "originX": 45,
+          "originY": 28,
+          "text": "Now scan the cramped red abbreviations squeezed above each black village line: Rex for the King, Count of Mortain, William de Percy, Bishop of Durham."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wiped From the Land",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 65,
+          "text": "Scorched earth and famine broke northern resistance in 1070; this parchment finished the job, wiping Anglo-Saxon earls and thegns off England’s rent rolls forever."
+        }
+      ]
+    },
+    {
+      "id": "asn_l7_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [],
+      "matchImageSubstrings": [
+        "ki_robert_de_mortain_bayeux.jpg"
+      ],
+      "title": "Count Robert of Mortain — The Half-Brother Who Gained 793 Manors",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BAYEUX EMBROIDERY SCENE 44",
+      "image": "/images/anglo_saxon_norman/ki_robert_de_mortain_bayeux.jpg",
+      "credit": "Musée de la Tapisserie de Bayeux • Bayeux Tapestry Scene 44 Detail: Count Robert of Mortain ('Rotbert'), c. 1070s (Public Domain)",
+      "styleSuffix": "speaking with incisive political insight and crisp visual focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stitched Name Rotbert",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 14,
+          "text": "Beneath the stitched letters Rotbert sits William’s loyal half-brother, Count Robert of Mortain, who bankrolled a hundred and twenty ships for the 1066 invasion."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sword Across His Knees",
+          "scale": 2.0,
+          "originX": 44,
+          "originY": 57,
+          "text": "Drop down to his hands: resting one elbow against a carved pillar, Robert slides a broadsword from its scabbard, ready to enforce family rule."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scattered Across Twenty Shires",
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 74,
+          "text": "William rewarded him with seven hundred and ninety-three forfeited English manors, yet deliberately scattered them across twenty shires so even a brother could never rival the crown."
+        }
+      ]
+    },
+    {
+      "id": "asn_l8_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_8_banner"
+      ],
+      "title": "Siege on Norwich Motte — Where the 1075 Earls’ Revolt Unravelled",
+      "eyebrow": "LESSON SCENE SETTER • NORWICH CASTLE, 1075",
+      "image": "/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg",
+      "credit": "Norwich Castle Romanesque Stone Keep and Norman Motte, Norfolk • Photograph by Chris McAuley / Geograph 3548102 (CC BY-SA 2.0)",
+      "styleSuffix": "speaking with dramatic siege tension and poised historical command",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Steep Norman Motte",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 80,
+          "text": "Look up this steep grassy castle mound at Norwich: in 1075, rebel Norman earl Ralph de Gael fled overseas, leaving his bride Emma to hold the fortress."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Months Under Siege",
+          "scale": 2.0,
+          "originX": 62,
+          "originY": 46,
+          "text": "Countess Emma withstood royal siege engines for three months before negotiating safe passage to Brittany, later inspiring this pale limestone royal keep above her earthworks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defeated Without the King",
+          "scale": 2.0,
+          "originX": 60,
+          "originY": 25,
+          "text": "Even while William stayed across the Channel in Normandy, Archbishop Lanfranc and English shire levies crushed two Norman earls before Danish ships arrived."
+        }
+      ]
+    },
+    {
+      "id": "asn_l8_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [],
+      "matchImageSubstrings": [
+        "l08_b4_william_great_seal.jpg"
+      ],
+      "title": "Two Sides of One Ruler — The Great Seal of King William I",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ROYAL CHANCERY SEAL, c. 1069",
+      "image": "/images/anglo_saxon_norman/l08_b4_william_great_seal.jpg",
+      "credit": "British Library Seal XXXV.1 • Double-Sided Wax Great Seal of King William I, c. 1069 (Public Domain)",
+      "styleSuffix": "speaking with curatorial authority and sharp constitutional insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lawful English King",
+          "scale": 2.0,
+          "originX": 25,
+          "originY": 48,
+          "text": "Examine the left side of William’s double wax seal: copying Edward the Confessor, he sits enthroned with sword and orb as lawful King of the English."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mounted Norman Warlord",
+          "scale": 2.0,
+          "originX": 75,
+          "originY": 48,
+          "text": "Flip to the right face and the message transforms: wearing chainmail and conical helmet, Duke William charges on horseback beneath a three-tailed war banner."
+        },
+        {
+          "id": "b3",
+          "label": "3. Portable Cross-Channel Rule",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 50,
+          "text": "Clamped onto royal writs in beeswax, this double seal projected William’s authority across England even when he spent three quarters of his late reign in Normandy."
+        }
+      ]
+    },
+    {
+      "id": "asn_l9_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_9_banner"
+      ],
+      "title": "Imported Stone Above the Thames — William’s White Tower",
+      "eyebrow": "LESSON SCENE SETTER • TOWER OF LONDON, BEGUN c. 1078",
+      "image": "/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg",
+      "credit": "The White Tower Viewed Across the River Thames, London • Photograph by Bob Collowan (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with commanding architectural sweep and measured clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ninety Feet Above London",
+          "scale": 1.95,
+          "originX": 53,
+          "originY": 45,
+          "text": "Rising ninety feet above the River Thames, William’s square White Tower dwarfed every timber hall in eleventh-century London when Bishop Gundulf began it around 1078."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shipped From Normandy",
+          "scale": 2.05,
+          "originX": 63,
+          "originY": 55,
+          "text": "Look closely at the pale cream stone framing those round arches and the curved chapel wall: barges shipped that limestone all the way from Caen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Throne Room and Garrison",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 28,
+          "text": "More than a fortress, it housed a royal chapel, council hall, and garrison, reminding wealthy Londoners and Norman barons alike that all land belonged to the King."
+        }
+      ]
+    },
+    {
+      "id": "asn_l9_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "asn_l9_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l09_src_c_paxs_lincoln_penny.jpg"
+      ],
+      "title": "Norman King, Saxon Moneyer — The Lincoln PAXS Penny",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LINCOLN MINT, c. 1083–86",
+      "image": "/images/anglo_saxon_norman/l09_src_c_paxs_lincoln_penny.jpg",
+      "credit": "Portable Antiquities Scheme FindID 253040 / Derby Museums Trust • Silver PAXS Penny of William I Struck by Wihtric at Lincoln, c. 1083–86 (CC BY-SA 2.0)",
+      "styleSuffix": "speaking with forensic clarity and delight in material evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowned Facing Portrait",
+          "scale": 2.0,
+          "originX": 25,
+          "originY": 50,
+          "text": "On the left side of this soil-cracked silver penny, King William stares straight forward in his crown, gripping a royal sceptre to project majesty."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Circles Spell PAXS",
+          "scale": 2.1,
+          "originX": 75,
+          "originY": 50,
+          "text": "Now zoom into the four quadrants of the cross on the right: tiny stamped circles spell out P-A-X-S, Latin for the King’s Peace."
+        },
+        {
+          "id": "b3",
+          "label": "3. Struck by Wihtric at Lincoln",
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 82,
+          "text": "Yet read the rim and you meet an English moneyer named Wihtric at Lincoln: William replaced the earls, but kept Anglo-Saxon tax and mint machinery intact."
+        }
+      ]
+    },
+    {
+      "id": "asn_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_10_banner"
+      ],
+      "title": "Stone Zigzags in the Sky — Normanising the English Church",
+      "eyebrow": "LESSON SCENE SETTER • DURHAM CATHEDRAL NAVE",
+      "image": "/images/anglo_saxon_norman/l10_banner_durham_cathedral_nave.jpg",
+      "credit": "Romanesque Nave Piers and Vaulting of Durham Cathedral • Photograph by Michael D. Beckwith (CC0 Public Domain)",
+      "styleSuffix": "speaking with hushed architectural awe and crisp historical framing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Incised Drum Piers",
+          "scale": 1.95,
+          "originX": 71,
+          "originY": 56,
+          "text": "Stand between Durham’s giant cylindrical stone piers, each deeply chiselled with bold zigzag chevrons to awe northern worshippers into obedience."
+        },
+        {
+          "id": "b2",
+          "label": "2. Round Romanesque Arches",
+          "scale": 2.0,
+          "originX": 28,
+          "originY": 34,
+          "text": "Under Archbishop Lanfranc, every major Anglo-Saxon church save Westminster was torn down and rebuilt in towering continental Romanesque stone like these round arches."
+        },
+        {
+          "id": "b3",
+          "label": "3. Only One Saxon Bishop Left",
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 20,
+          "text": "By 1080 only one English bishop, Wulfstan of Worcester, kept his seat, as Norman prelates reshaped parish discipline, church courts, and Latin liturgy."
+        }
+      ]
+    },
+    {
+      "id": "asn_l10_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "asn_l10_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l10_src_d_bayeux_feast_pevensey.jpg"
+      ],
+      "title": "Horn Blasts and Finger-Bowls — Norman Aristocratic Dining at Pevensey",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BAYEUX EMBROIDERY SCENE 43",
+      "image": "/images/anglo_saxon_norman/l10_src_d_bayeux_feast_pevensey.jpg",
+      "credit": "Musée de la Tapisserie de Bayeux • Bayeux Tapestry Scene 43: Bishop Odo Blessing the Feast at Pevensey, c. 1070s (Public Domain)",
+      "styleSuffix": "speaking with lively cultural observation and wry historical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Summoned by the Horn",
+          "scale": 2.05,
+          "originX": 19,
+          "originY": 34,
+          "text": "On the left beneath the Latin word Prandium, meaning a meal, a servant blasts a curved horn to summon freshly landed Norman knights to dine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Odo’s Blessing and Shaved Napes",
+          "scale": 2.0,
+          "originX": 64,
+          "originY": 39,
+          "text": "At the curved high table, Bishop Odo blesses fish and bread while French-speaking lords display the distinctive shaved-nape hairstyles that set conquerors apart."
+        },
+        {
+          "id": "b3",
+          "label": "3. Kneeling With Towel and Bowl",
+          "scale": 2.1,
+          "originX": 60,
+          "originY": 68,
+          "text": "Down in front, a kneeling page offers a washing bowl and fringed linen towel, advertising refined chivalric manners even inside an invasion camp."
+        }
+      ]
+    },
+    {
+      "id": "asn_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_11_banner"
+      ],
+      "title": "Not One Pig Missed — Decoding Lanfranc’s Manor of Croydon (1086)",
+      "eyebrow": "LESSON SCENE SETTER • GREAT DOMESDAY BOOK, 1086",
+      "image": "/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg",
+      "credit": "The National Archives E 31/2/1 • Abraham Farley Record-Type Facsimile of Great Domesday Book Entry for Croydon, Surrey, 1086 (Public Domain)",
+      "styleSuffix": "speaking with forensic investigative relish and crystal-clear explanation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Before and After 1066",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 13,
+          "text": "Read the second line for Croydon in Surrey: those initials T.R.E. mean in King Edward’s time, comparing taxes before 1066 with Archbishop Lanfranc’s manor in 1086."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ploughs, Villagers and Pigs",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 31,
+          "text": "Lines four and five count four lord’s ploughs, forty-eight villeins, twenty-five bordars, a five-shilling watermill, and even oak woodland fattening two hundred pigs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Value More Than Doubled",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 57,
+          "text": "Drop to line eight for the sting: Croydon’s yearly value jumped from twelve pounds under Edward to twenty-seven pounds, pushing up royal geld and feudal dues."
+        }
+      ]
+    },
+    {
+      "id": "asn_l11_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "asn_l11_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l11_src_c_domesday_volumes_binding.jpg"
+      ],
+      "title": "Great and Little Domesday — Eight Hundred Sheepskins in Eight Months",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WINCHESTER ROYAL TREASURY, 1086",
+      "image": "/images/anglo_saxon_norman/l11_src_c_domesday_volumes_binding.jpg",
+      "credit": "William Andrews, Historic Byways and Highways of Old England (1900) • Engraving of Great and Little Domesday Book Bindings and Chest Covers (Public Domain)",
+      "styleSuffix": "speaking with curatorial wonder at medieval craftsmanship and speed",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Great Domesday’s Single Hand",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 30,
+          "text": "Ordered at Gloucester at Christmas 1085 when Viking invasion threatened, that thick back volume, Great Domesday, was written out by a single master scribe on sheepskin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Why Little Domesday Exists",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 49,
+          "text": "In front sits Little Domesday, covering Essex, Norfolk, and Suffolk: its raw livestock tallies were never edited down before William sailed for Normandy in 1086."
+        },
+        {
+          "id": "b3",
+          "label": "3. Final Like Judgement Day",
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 66,
+          "text": "Locked inside the royal treasury at Winchester, its rulings on thirteen thousand settlements were unappealable, prompting English people to nickname it the Book of Judgement."
+        }
+      ]
+    },
+    {
+      "id": "asn_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_12_banner"
+      ],
+      "title": "Penance and Chaos at Caen — The Conqueror’s Final Resting Place",
+      "eyebrow": "LESSON SCENE SETTER • ABBAYE-AUX-HOMMES, CAEN, SEPTEMBER 1087",
+      "image": "/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg",
+      "credit": "Wyke Bayliss, Interior of the Abbaye-aux-Hommes (Saint-Étienne), Caen, 1866 • Croydon Art Collection / Art UK (Public Domain)",
+      "styleSuffix": "speaking with solemn cathedral resonance and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Built in Papal Penance",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 36,
+          "text": "William and Queen Matilda founded these soaring stone arches at Saint-Étienne in Caen to win papal forgiveness for their disputed cousin marriage."
+        },
+        {
+          "id": "b2",
+          "label": "2. Disputed Tomb Sanctuary",
+          "scale": 2.05,
+          "originX": 47,
+          "originY": 63,
+          "text": "Look between the great pillars toward the iron-railed sanctuary: at William’s September 1087 funeral here, a local knight halted the burial, claiming William stole the ground."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Divided Inheritance",
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 79,
+          "text": "Worse still, William’s deathbed split Normandy for rebellious eldest son Robert Curthose and England for William Rufus, sparking Bishop Odo’s baronial revolt within months."
+        }
+      ]
+    },
+    {
+      "id": "asn_l12_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "asn_l12_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l12_src_b_william_rufus_silver_penny.jpg"
+      ],
+      "title": "Securing the Crown — Silver Penny of King William II Rufus (c. 1089)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • YORK MINT, c. 1089",
+      "image": "/images/anglo_saxon_norman/l12_src_b_william_rufus_silver_penny.jpg",
+      "credit": "York Museums Trust YORYM : 2000.2062 • Obverse of Silver Penny of King William II ('Rufus'), c. 1089 (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with crisp numismatic authority and satisfying course synthesis",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pearl-Crowned Stare",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 44,
+          "text": "Staring out from darkened silver with raised pellet eyes and a pearl-studded crown is William Rufus, struck at York right after he crushed the 1088 rebellion."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sword of Royal Justice",
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 48,
+          "text": "Beside his right cheek rises an upright royal blade, stamped onto pennies paid in taxes by the very English fyrd militia who rallied behind him."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning English Loyalty",
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 54,
+          "text": "By promising lower taxes, fairer forest rules, and Bishop Odo’s exile, Rufus turned conquered English churchmen and soldiers into defenders of the Norman throne."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,989 @@
+{
+  "unitId": "aqa_conflict_interwar",
+  "tours": [
+    {
+      "id": "aqaci_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_1_banner"
+      ],
+      "title": "The Council of Four at the Paris Peace Conference (27 May 1919)",
+      "eyebrow": "LESSON SCENE SETTER • PARIS, 27 MAY 1919",
+      "image": "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
+      "credit": "Edward N. Jackson (U.S. Army Signal Corps), Council of Four: David Lloyd George, Vittorio Orlando, Georges Clemenceau, and Woodrow Wilson in Paris (27 May 1919) • U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pressing Allied Demands",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 42,
+          "text": "Paris, 27 May 1919. Outside Woodrow Wilson’s residence, Britain’s David Lloyd George listens as Italy’s Vittorio Orlando stabs a finger into the air to press Italian border claims."
+        },
+        {
+          "id": "b2",
+          "label": "2. France’s Iron-Willed Tiger",
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 42,
+          "text": "Beside the open French doors, seventy-seven-year-old Georges Clemenceau stares squarely into the lens. Twice in his lifetime, German armies had invaded French soil."
+        },
+        {
+          "id": "b3",
+          "label": "3. Three Allies, Three Visions",
+          "scale": 1.95,
+          "originX": 77,
+          "originY": 38,
+          "text": "On the right stands American President Woodrow Wilson, preaching Fourteen Points and self-determination. How could three allies with rival aims write one lasting peace?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l01_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l1_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_c_wilson_overweighted_punch_1919.jpg"
+      ],
+      "title": "Leonard Raven-Hill, “Overweighted” — Wilson’s Heavy Olive Branch (Punch, 26 March 1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, MARCH 1919",
+      "image": "/images/aqa_conflict_interwar/l01_src_c_wilson_overweighted_punch_1919.jpg",
+      "credit": "Leonard Raven-Hill, 'Overweighted', Punch Magazine, London (26 March 1919) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp satirical insight and forensic eye for cartoon detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Confident Idealist",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 22,
+          "text": "Look at President Woodrow Wilson leaning forward in pince-nez spectacles and morning coat, beaming with confidence during the Paris Peace Conference in March 1919."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Crushing Olive Branch",
+          "scale": 2.2,
+          "originX": 61,
+          "originY": 38,
+          "text": "Instead of a light olive twig, he offers a thick, heavy tree bough carved in capital letters with his prized plan: League of Nations."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Alarmed Peace Dove",
+          "scale": 2.1,
+          "originX": 80,
+          "originY": 50,
+          "text": "On the stone plinth, a tiny peace dove gapes upwards in alarm. British magazine Punch doubted a fragile peace could carry such weight."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_2_banner"
+      ],
+      "title": "Signing the Treaty of Versailles in the Hall of Mirrors (28 June 1919)",
+      "eyebrow": "LESSON SCENE SETTER • VERSAILLES, 28 JUNE 1919",
+      "image": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
+      "credit": "Helen Johns Kirtland and Lucian Swift Kirtland, Delegations Signing the Treaty of Versailles in the Hall of Mirrors (28 June 1919) • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bismarck’s Hall Reversed",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 40,
+          "text": "28 June 1919, inside the Palace of Versailles. Beneath gilded arches and tall mirrors, France chose the exact hall where Bismarck had proclaimed the German Empire in 1871."
+        },
+        {
+          "id": "b2",
+          "label": "2. Standing on Chairs to Watch",
+          "scale": 2.15,
+          "originX": 18,
+          "originY": 56,
+          "text": "Look along the mirrored wall on the left: reporters and diplomats climb onto chairs, craning over hundreds of heads to glimpse the signing table."
+        },
+        {
+          "id": "b3",
+          "label": "3. Four Hundred and Forty Clauses",
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 56,
+          "text": "Summoned without negotiation under threat of renewed invasion, two German delegates signed 440 clauses that stripped Germany’s borders, treasury, and armed forces."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l02_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_2_plate_4"
+      ],
+      "matchImageSubstrings": [
+        "l02_b4_german_weapons_destroyed_1919"
+      ],
+      "title": "William Lionel Wyllie, Surrendered German Submarine U-131 Beached at Portsmouth (c. 1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PORTSMOUTH HARBOUR, 1919",
+      "image": "/images/aqa_conflict_interwar/l02_b4_german_weapons_destroyed_1919.jpg",
+      "credit": "William Lionel Wyllie, A Surrendered and Beached German Submarine, Portsmouth ('U 131', c. 1919) • Royal Museums Greenwich, PW2084 / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Beached in Seaweed and Rust",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 72,
+          "text": "Stranded on tidal mudflats in Portsmouth Harbour, green seaweed and rust creep up the steel hull of a surrendered German submarine painted by marine artist William Wyllie."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watched by British Warships",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 62,
+          "text": "Above the silent deck gun and rusted conning tower, British Royal Navy warships loom through the harbour mist, guarding the disarmed vessel."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pencilled Number U-131",
+          "scale": 2.3,
+          "originX": 84,
+          "originY": 94,
+          "text": "Spot Wyllie’s pencilled label, U 131, in the bottom corner. Versailles banned Germany from owning a single submarine, tank, or military aircraft."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_3_banner"
+      ],
+      "title": "Austrian Ratification Document of the Treaty of Saint-Germain-en-Laye (October 1919)",
+      "eyebrow": "LESSON SCENE SETTER • VIENNA & SAINT-GERMAIN, 1919",
+      "image": "/images/aqa_conflict_interwar/l03_banner_paris_treaties_1919.jpg",
+      "credit": "Official Austrian Ratification Instrument of the Treaty of Saint-Germain-en-Laye (25 October 1919) • C.Stadler/Bwag / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Wider Paris Settlement",
+          "scale": 2.1,
+          "originX": 35,
+          "originY": 36,
+          "text": "Versailles was only one of five Paris treaties. On the left page of Austria’s Treaty of Saint-Germain sits a printed roll of Allied signatories, led by Clemenceau."
+        },
+        {
+          "id": "b2",
+          "label": "2. Karl Renner’s Signature",
+          "scale": 2.15,
+          "originX": 68,
+          "originY": 45,
+          "text": "Across the fold, Austrian Chancellor Karl Renner signs in black ink in October 1919, accepting the breakup of the Habsburgs’ multi-national empire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wax Seal and Forbidden Union",
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 70,
+          "text": "Sealed in red wax over red-white-red ribbons, the treaty shrank Austria to a tiny landlocked republic and barred union with Germany."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l03_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_3_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "l03_b2_ruhr_occupation_1923"
+      ],
+      "title": "French Troops and Armoured Car Patrolling Dortmund During the Ruhr Occupation (1923)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • DORTMUND, RUHR VALLEY, 1923",
+      "image": "/images/aqa_conflict_interwar/l03_b2_ruhr_occupation_1923.jpg",
+      "credit": "French Troops and Armoured Car in Dortmund During the Occupation of the Ruhr (1923) • Library of Congress, George Grantham Bain Collection, LCCN 2014715868 (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Armoured Cars in Dortmund",
+          "scale": 2.1,
+          "originX": 67,
+          "originY": 26,
+          "text": "Dortmund, 1923, inside Germany’s Ruhr industrial heartland. When Berlin missed reparations deliveries, France and Belgium sent sixty thousand troops and camouflaged armoured cars to seize coal and steel."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rifles Along the Tramlines",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 56,
+          "text": "Along the city’s tram tracks, French soldiers in steel helmets patrol with slung rifles, enforcing foreign military checkpoints on German streets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Passive Resistance and Ruin",
+          "scale": 2.05,
+          "originX": 70,
+          "originY": 56,
+          "text": "Beside them, German workers in flat caps walk past without cooperating. Weimar’s strike pay for passive resistance soon plunged the mark into hyperinflation."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_4_banner"
+      ],
+      "title": "Architectural Detail from Sir William Orpen’s “The Signing of Peace in the Hall of Mirrors” (1919)",
+      "eyebrow": "LESSON SCENE SETTER • HALL OF MIRRORS DETAIL, 1919",
+      "image": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
+      "credit": "Sir William Orpen, The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919 (architectural detail, 1919) • Imperial War Museum, ART 2856 / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Louis XIV’s Gilded Boast",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 14,
+          "text": "Look high at the gilded ceiling plaque in Sir William Orpen’s 1919 Versailles painting: Le Roy Gouverne—Louis XIV’s boast that the king rules alone."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dwarfing the Politicians",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 36,
+          "text": "Official war artist Orpen grew so disillusioned with Allied squabbling that he gave four-fifths of his canvas to cold marble columns and heavy gold trim."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fractured Glass Reflections",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 80,
+          "text": "In the tilted mirror panes below, daylight fractures into crooked angles, asking whether human peacemakers could ever master the war’s vast wreckage."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l04_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l4_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_b_dyson_cannon_fodder_1919.jpg"
+      ],
+      "title": "Will Dyson, “Peace and Future Cannon Fodder” (Daily Herald, 17 May 1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 17 MAY 1919",
+      "image": "/images/aqa_conflict_interwar/l04_src_b_dyson_cannon_fodder_1919.jpg",
+      "credit": "Will Dyson, 'Peace and Future Cannon Fodder', The Daily Herald, London (17 May 1919) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp satirical insight and forensic eye for cartoon detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Tiger Leaves the Hall",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 36,
+          "text": "Published in London’s Daily Herald on 17 May 1919, Will Dyson’s cartoon shows Clemenceau leading Wilson, Orlando, and Lloyd George out from Paris peace talks."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Weeping 1940 Class",
+          "scale": 2.2,
+          "originX": 15,
+          "originY": 58,
+          "text": "Behind a stone pillar weeps a naked child branded 1940 Class—the exact generation that would reach fighting age twenty-one years later."
+        },
+        {
+          "id": "b3",
+          "label": "3. Prophecy at the Pillar’s Foot",
+          "scale": 2.2,
+          "originX": 24,
+          "originY": 91,
+          "text": "At the child’s feet lies the discarded Peace Treaty scroll. Published six weeks before Versailles was signed, Dyson warned that a harsh peace bred future war."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_5_banner"
+      ],
+      "title": "Conference Hall Annex of the Palais Wilson, Geneva (1920)",
+      "eyebrow": "LESSON SCENE SETTER • GENEVA, SWITZERLAND, 1920",
+      "image": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+      "credit": "Aerial View of the Newly Constructed Conference Hall Adjoining the Palais Wilson in Geneva (1920) • Bibliothèque nationale de France, EI-13 (738) / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Headquarters on Lake Geneva",
+          "scale": 2.0,
+          "originX": 76,
+          "originY": 20,
+          "text": "Geneva, 1920. From the air, look at the grand lakeside hotel upper right—renamed the Palais Wilson to house the new League of Nations Secretariat."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nine Arched Windows",
+          "scale": 2.0,
+          "originX": 34,
+          "originY": 58,
+          "text": "Stretching left along the waterfront sits the newly built conference annex, lit by nine tall arched windows for forty-two founding member states."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scaffolding on a Fragile Vision",
+          "scale": 2.1,
+          "originX": 80,
+          "originY": 52,
+          "text": "Spot the builders’ scaffolding still framing the side wing. Even as Geneva opened for business, the League lacked its own army and vital great powers."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l05_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l5_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_b_gap_in_the_bridge_1919.jpg"
+      ],
+      "title": "Leonard Raven-Hill, “The Gap in the Bridge” (Punch, 10 December 1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 10 DECEMBER 1919",
+      "image": "/images/aqa_conflict_interwar/l05_src_b_gap_in_the_bridge_1919.jpg",
+      "credit": "Leonard Raven-Hill, 'The Gap in the Bridge', Punch Magazine, London (10 December 1919) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp satirical insight and forensic eye for cartoon detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The American Blueprint",
+          "scale": 2.15,
+          "originX": 17,
+          "originY": 17,
+          "text": "Read the wooden noticeboard on the left: This League of Nations Bridge was designed by the President of the U.S.A., complete with a finished blueprint."
+        },
+        {
+          "id": "b2",
+          "label": "2. An Arch Without Its Centre",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 46,
+          "text": "Yet across the chasm, stone blocks marked Belgium, France, England, and Italy hang precariously around a gaping hole where the central arch stone belongs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Resting on the USA Keystone",
+          "scale": 2.1,
+          "originX": 82,
+          "originY": 28,
+          "text": "On the right bank, Uncle Sam puffs a cigar against the missing USA keystone. Without Senate ratification, the League lost its richest superpower."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_6_banner"
+      ],
+      "title": "Partition Proposals and League Boundary in Upper Silesia (1921)",
+      "eyebrow": "LESSON SCENE SETTER • UPPER SILESIA PLEBISCITE, 1921",
+      "image": "/images/aqa_conflict_interwar/l06_banner_upper_silesia_plebiscite_1921.jpg",
+      "credit": "Cartographic Map of 1921 Upper Silesia Partition Proposals and League of Nations Boundary • Lokiseinchef / Wikimedia Commons (CC BY 4.0)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rival Allied Border Lines",
+          "scale": 2.1,
+          "originX": 84,
+          "originY": 16,
+          "text": "Upper Silesia, 1921. Check the map key upper right: Britain, France, and local leaders proposed rival border lines across this rich coal-and-steel region between Germany and Poland."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Million Voters",
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 50,
+          "text": "Across the green plebiscite zone, nearly one million residents voted under League supervision—mostly German in western towns, mostly Polish in eastern mining districts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Threading the Industrial Triangle",
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 62,
+          "text": "Trace the bold black League line threading the industrial south-east. Paired with shared water and rail rules, it became Geneva’s finest early border settlement."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l06_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l6_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_b_league_cartoon_1920s.jpg"
+      ],
+      "title": "Elmer A. Bushnell, Uncle Sam Sitting on His “Bag of Troubles” (October 1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • UNITED STATES, OCTOBER 1919",
+      "image": "/images/aqa_conflict_interwar/l06_src_b_league_cartoon_1920s.jpg",
+      "credit": "Elmer Andrews Bushnell, Editorial Cartoon on Uncle Sam Ignoring World Troubles for the World Series (October 1919) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp satirical insight and forensic eye for cartoon detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Eyes on the Baseball Scorecard",
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 42,
+          "text": "Drawn by American cartoonist Elmer Bushnell in late 1919, a grinning Uncle Sam sits in a packed ballpark absorbed in his World’s Series scorecard."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sitting on the Bag of Troubles",
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 66,
+          "text": "Beneath him bulges a bursting valise stamped U.S. Bag of Troubles, held shut blindly with one hand while he watches the game."
+        },
+        {
+          "id": "b3",
+          "label": "3. Retreating into Isolationism",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 36,
+          "text": "Behind his back, clouds labelled League of Nations and Peace Treaty leak into the air—capturing America’s retreat into domestic life during the 1920s."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_7_banner"
+      ],
+      "title": "Gustav Stresemann, Hans Luther, and Diplomats at the Locarno Conference (October 1925)",
+      "eyebrow": "LESSON SCENE SETTER • LOCARNO, SWITZERLAND, OCTOBER 1925",
+      "image": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
+      "credit": "German Delegation Including Chancellor Hans Luther and Foreign Minister Gustav Stresemann at Locarno (October 1925) • Nationaal Archief / Spaarnestad Photo, SFA022825021 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stresemann and Luther at Locarno",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 46,
+          "text": "Locarno, Switzerland, October 1925. Standing centre-right in a dark double-breasted coat is German Foreign Minister Gustav Stresemann beside spectacled Chancellor Hans Luther."
+        },
+        {
+          "id": "b2",
+          "label": "2. Palms Instead of Palace Mirrors",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 20,
+          "text": "Framed by lakeside palm trees rather than palace mirrors, Germany met Britain, France, Belgium, and Italy as an equal partner, not a defeated prisoner."
+        },
+        {
+          "id": "b3",
+          "label": "3. How Fragile Was the Spirit?",
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 50,
+          "text": "Relaxed in lounge suits with cigars in hand, they guaranteed western borders voluntarily—yet how long could this Locarno honeymoon survive an economic crash?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l07_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l7_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l07_src_d_disarmament_conference_1932.jpg"
+      ],
+      "title": "Opening of the World Disarmament Conference in Geneva (2 February 1932)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • GENEVA, 2 FEBRUARY 1932",
+      "image": "/images/aqa_conflict_interwar/l07_src_d_disarmament_conference_1932.jpg",
+      "credit": "Agence de presse Meurisse, Arthur Henderson Addressing the World Disarmament Conference in Geneva (2 February 1932) • Bibliothèque nationale de France / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arthur Henderson at the Rostrum",
+          "scale": 2.15,
+          "originX": 86,
+          "originY": 28,
+          "text": "Geneva, February 1932. High on the wooden rostrum upper right, British chair Arthur Henderson speaks into broadcast microphones to open the World Disarmament Conference."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twelve Years Too Late",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 56,
+          "text": "Below the dais, League stenographers bend over thick briefing files—twelve years after the Covenant first promised global arms cuts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sixty Nations Deadlocked",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 64,
+          "text": "Along the paper-strewn benches on the left, sixty nations deadlocked: France feared disarming without guarantees, giving Hitler his excuse to walk out in 1933."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_8_banner"
+      ],
+      "title": "Japanese Kwantung Army Cavalry Entering Mukden (Shenyang, September 1931)",
+      "eyebrow": "LESSON SCENE SETTER • MUKDEN, MANCHURIA, SEPTEMBER 1931",
+      "image": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+      "credit": "Japanese Kwantung Army Cavalry Entering Shenyang (Mukden) Following the Mukden Incident (September 1931) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Kwantung Cavalry Ride In",
+          "scale": 2.0,
+          "originX": 64,
+          "originY": 66,
+          "text": "September 1931, inside the Manchurian city of Mukden. Mounted Japanese Kwantung Army troopers ride forward in steel helmets with bayoneted rifles slung across their backs."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Staged Railway Pretext",
+          "scale": 2.1,
+          "originX": 14,
+          "originY": 26,
+          "text": "Ahead rises Mukden’s traditional Chinese gatehouse, seized hours after Japanese officers staged a minor explosion on their own South Manchurian Railway track."
+        },
+        {
+          "id": "b3",
+          "label": "3. Testing Collective Security",
+          "scale": 2.0,
+          "originX": 74,
+          "originY": 42,
+          "text": "Past shuttered wooden shopfronts, Japan occupied an entire Chinese province—handing the League of Nations its first test against a permanent Council power."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l08_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l8_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l08_src_b_haile_selassie_geneva_1936.jpg"
+      ],
+      "title": "Emperor Haile Selassie I Addressing the League of Nations Assembly (30 June 1936)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • GENEVA, 30 JUNE 1936",
+      "image": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
+      "credit": "Emperor Haile Selassie I of Ethiopia Addressing the League of Nations Assembly in Geneva (30 June 1936) • League of Nations Archive / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An Exiled Emperor Speaks",
+          "scale": 2.1,
+          "originX": 41,
+          "originY": 40,
+          "text": "30 June 1936, Geneva. Clad in a black royal cape, Ethiopian Emperor Haile Selassie stands alone before the League Assembly after Italian armies occupied his capital."
+        },
+        {
+          "id": "b2",
+          "label": "2. Microphones Against Jeers",
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 46,
+          "text": "Under the angled desk lamp, radio microphones carried his Amharic appeal across the world—even after jeering Italian reporters tried to drown him out."
+        },
+        {
+          "id": "b3",
+          "label": "3. “It Will Be You Tomorrow”",
+          "scale": 2.05,
+          "originX": 70,
+          "originY": 46,
+          "text": "Beside him, League officials listen in silence. Having spared Mussolini an oil ban and left Suez open, Britain and France heard his warning: It will be you tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_9_banner"
+      ],
+      "title": "Joseph Goebbels and Luftwaffe Commander Hermann Göring at Nuremberg (September 1937)",
+      "eyebrow": "LESSON SCENE SETTER • NUREMBERG RALLY, 1930s REARMAMENT",
+      "image": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
+      "credit": "Presse-Photo, Joseph Goebbels and Hermann Göring in Conversation at the Nuremberg Party Rally (September 1937) • Narodowe Archiwum Cyfrowe, NAC 3/1/0/17/12275/34088 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Selling Treaty Defiance",
+          "scale": 2.0,
+          "originX": 28,
+          "originY": 38,
+          "text": "At a sunlit Nuremberg rally, Nazi Propaganda Minister Joseph Goebbels gestures intently on the left—masterminding the slogans that sold treaty-breaking as national pride."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chief of a Forbidden Air Force",
+          "scale": 2.0,
+          "originX": 66,
+          "originY": 30,
+          "text": "Listening on the right is Hermann Göring, former First World War fighter ace, dressed openly as Commander-in-Chief of Germany’s new air force."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Silver Luftwaffe Badge",
+          "scale": 2.25,
+          "originX": 79,
+          "originY": 60,
+          "text": "Spot the winged Luftwaffe pilot badge below his Iron Cross. Versailles banned every German warplane, yet by 1935 Hitler paraded conscription and bombers unchallenged."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l09_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l9_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l09_src_c_rearmament_rhineland_cartoon.jpg"
+      ],
+      "title": "Adolf Hitler Receiving Papal Nuncio Cesare Orsenigo and Foreign Envoys in Berlin (January 1935)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BERLIN, 1 JANUARY 1935",
+      "image": "/images/aqa_conflict_interwar/l09_src_c_rearmament_rhineland_cartoon.jpg",
+      "credit": "Adolf Hitler Greeting Papal Nuncio Cesare Orsenigo at the New Year Diplomatic Reception in Berlin (1 January 1935) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tailcoat Instead of Brown Shirt",
+          "scale": 2.05,
+          "originX": 67,
+          "originY": 44,
+          "text": "Berlin, January 1935. Notice what Adolf Hitler wears on the right: not a brown stormtrooper tunic, but a civilian evening tailcoat with hands clasped politely."
+        },
+        {
+          "id": "b2",
+          "label": "2. Reassuring Foreign Diplomats",
+          "scale": 2.05,
+          "originX": 37,
+          "originY": 42,
+          "text": "Facing him in silk cape and skullcap stands Papal Nuncio Cesare Orsenigo, clutching a rolled diplomatic address at Berlin’s New Year reception."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peace Speeches, Secret Arms",
+          "scale": 2.05,
+          "originX": 15,
+          "originY": 48,
+          "text": "Behind him wait foreign envoys in gold-braided coats. By preaching peaceful equality abroad while rearming in secret, Hitler lulled Britain and France until Rhineland remilitarisation."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_10_banner"
+      ],
+      "title": "Viennese Voters Queuing Outside a Polling Station for the Anschluss Plebiscite (10 April 1938)",
+      "eyebrow": "LESSON SCENE SETTER • VIENNA, 10 APRIL 1938",
+      "image": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
+      "credit": "Voters Queuing Outside a Vienna Polling Station During the Anschluss Plebiscite (10 April 1938) • Bundesarchiv, Bild 183-2006-1411-500 (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hitler’s Poster on the Door",
+          "scale": 2.15,
+          "originX": 12,
+          "originY": 28,
+          "text": "Vienna, 10 April 1938—four weeks after German troops marched into Austria. Pasted onto the polling-station door hangs Hitler’s portrait above a swastika emblem."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armed Guards on the Steps",
+          "scale": 2.1,
+          "originX": 40,
+          "originY": 66,
+          "text": "Right beside the entrance steps stand uniformed Nazi guards wearing swastika armbands and sidearms, watching every voter enter and leave."
+        },
+        {
+          "id": "b3",
+          "label": "3. Versailles’s Ban Overturned",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 64,
+          "text": "Along the pavement stretches a quiet Vienna queue. With opponents arrested and Mussolini now Hitler’s Axis ally, Versailles’s ban on Austro-German union lay shattered."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l10_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l10_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l10_src_c_anschluss_ballot_1938.jpg"
+      ],
+      "title": "Official Rigged Ballot Paper (Stimmzettel) for the Anschluss Plebiscite (10 April 1938)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • AUSTRIA & GERMANY, 10 APRIL 1938",
+      "image": "/images/aqa_conflict_interwar/l10_src_c_anschluss_ballot_1938.jpg",
+      "credit": "Official Stimmzettel (Ballot Paper) for the 10 April 1938 Plebiscite on the Reunification of Austria with the German Reich • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Voting After the Invasion",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 40,
+          "text": "Examine the wording on this 10 April 1938 plebiscite slip: it asks voters to approve Austria’s union with Germany, already seized on 13 March, under Adolf Hitler."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Giant Central “Ja”",
+          "scale": 2.15,
+          "originX": 51,
+          "originY": 76,
+          "text": "Dead centre sits a giant target circle beneath a bold Ja—guiding every pencil straight toward approval inside booths watched by stormtroopers."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Shrunken Corner “Nein”",
+          "scale": 2.35,
+          "originX": 80,
+          "originY": 80,
+          "text": "Shoved into the right corner shrinks a tiny Nein circle. Unsurprisingly, Nazi officials announced a 99.7 per cent Yes vote across Austria."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_11_banner"
+      ],
+      "title": "Chamberlain, Daladier, Hitler, Mussolini, and Ciano at the Munich Conference (29 September 1938)",
+      "eyebrow": "LESSON SCENE SETTER • MUNICH, 29 SEPTEMBER 1938",
+      "image": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+      "credit": "Neville Chamberlain, Édouard Daladier, Adolf Hitler, Benito Mussolini, and Galeazzo Ciano at the Munich Conference (29 September 1938) • Bundesarchiv, Bild 183-R69173 (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Britain and France Yield",
+          "scale": 2.0,
+          "originX": 21,
+          "originY": 42,
+          "text": "Munich, 29 September 1938. On the left, British Prime Minister Neville Chamberlain clutches folded notes beside grim-faced French Premier Édouard Daladier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mussolini’s Staged Mediation",
+          "scale": 2.0,
+          "originX": 60,
+          "originY": 40,
+          "text": "Beside the fireplace stand Adolf Hitler and Benito Mussolini, who posed as a neutral mediator while presenting terms drafted in Berlin."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Nations Shut Outside",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 42,
+          "text": "Notice who is missing from the lineup: neither Czechoslovakia, losing its fortified Sudetenland border, nor Joseph Stalin’s Soviet Union was invited inside."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l11_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l11_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l11_src_c_appeasement_cartoon_berryman_1938.jpg"
+      ],
+      "title": "Neville Chamberlain and Adolf Hitler Across the Tea Table During the Sudeten Crisis (September 1938)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SUDETEN CRISIS TALKS, SEPTEMBER 1938",
+      "image": "/images/aqa_conflict_interwar/l11_src_c_appeasement_cartoon_berryman_1938.jpg",
+      "credit": "Neville Chamberlain in Direct Talks with Adolf Hitler During the Sudetenland Crisis (September 1938) • Bundesarchiv, Bild 146-1972-001-03 (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Personal Shuttle Diplomacy",
+          "scale": 2.1,
+          "originX": 41,
+          "originY": 32,
+          "text": "September 1938, inside Hitler’s German talks. Sixty-nine-year-old Neville Chamberlain rests his chin on his hand after boarding an aeroplane for face-to-face crisis diplomacy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Raising Demands Across the Table",
+          "scale": 2.15,
+          "originX": 81,
+          "originY": 32,
+          "text": "Across the flower-decked table sits Adolf Hitler in a swastika armband, staring fixedly across the room as he escalates his demands for Czech territory."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buying Time or Feeding Ambition?",
+          "scale": 2.0,
+          "originX": 24,
+          "originY": 56,
+          "text": "Past the teacups on the left, German officials lean in. Did Appeasement buy Britain vital rearmament time, or convince Hitler the democracies would never fight?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_12_banner"
+      ],
+      "title": "Joseph Stalin and Joachim von Ribbentrop Shaking Hands in the Kremlin (23 August 1939)",
+      "eyebrow": "LESSON SCENE SETTER • MOSCOW KREMLIN, 23 AUGUST 1939",
+      "image": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+      "credit": "Helmut Laux, Joseph Stalin and German Foreign Minister Joachim von Ribbentrop in the Moscow Kremlin (23 August 1939) • Bundesarchiv, Bild 183-H27337 (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Handshake That Shocked Europe",
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 58,
+          "text": "Moscow, 23 August 1939. Inside the Kremlin, a single handshake between sworn ideological enemies stunned every capital in Europe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stalin Buys Breathing Space",
+          "scale": 2.0,
+          "originX": 24,
+          "originY": 38,
+          "text": "On the left, Soviet leader Joseph Stalin smiles in a plain tunic, cigarette still pinched between his fingers, buying time after Munich shut him out."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secretly Partitioning Poland",
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 28,
+          "text": "Facing him with a Nazi lapel badge stands Joachim von Ribbentrop. Their secret protocol partitioned Poland, clearing Hitler’s path to invade nine days later."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l12_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_l12_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l12_src_a_berryman_honeymoon_1939.jpg"
+      ],
+      "title": "Clifford K. Berryman, “Wonder How Long the Honeymoon Will Last?” (9 October 1939)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WASHINGTON, D.C., OCTOBER 1939",
+      "image": "/images/aqa_conflict_interwar/l12_src_a_berryman_honeymoon_1939.jpg",
+      "credit": "Clifford K. Berryman, 'Wonder How Long the Honeymoon Will Last?', The Washington Evening Star (9 October 1939) • U.S. National Archives / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp satirical insight and forensic eye for cartoon detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Cynical Dictators’ Wedding",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 24,
+          "text": "Drawn by Clifford Berryman in October 1939, Adolf Hitler plays the smiling bridegroom opposite a moustached Joseph Stalin draped in a white bridal veil."
+        },
+        {
+          "id": "b2",
+          "label": "2. Swastika and Sickle Cake",
+          "scale": 2.25,
+          "originX": 19,
+          "originY": 66,
+          "text": "Look bottom left at their tiered wedding cake, iced with rows of Nazi swastikas above Soviet hammers and sickles after both regimes invaded Poland."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twenty-Two Months to Invasion",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 94,
+          "text": "Read Berryman’s prophetic question below: Wonder how long the honeymoon will last? Twenty-two months later, Hitler tore up the pact and invaded Russia."
+        }
+      ]
+    }
+  ]
+}

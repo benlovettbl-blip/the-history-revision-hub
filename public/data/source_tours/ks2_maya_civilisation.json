@@ -1,0 +1,706 @@
+{
+  "unitId": "ks2_maya_civilisation",
+  "version": 1,
+  "tours": {
+    "maya_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_1_banner"
+      ],
+      "title": "Stepped Limestone Pyramids of Tikal Above the Rainforest (Guatemala)",
+      "eyebrow": "LESSON SCENE SETTER • TIKAL RAINFOREST, GUATEMALA",
+      "image": "/units/ks2_maya_civilisation/assets/tikal_pyramids_above_rainforest.jpg",
+      "audio": "/audio/source_tours/maya_l1_banner.mp3",
+      "credit": "Stepped limestone temples of Tikal rising above the Petén rainforest canopy, Guatemala • Wikimedia Commons (Public Domain)",
+      "durationSec": 29.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sea of Jungle Treetops",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 35,
+          "originY": 72,
+          "subtitle": "Imagine climbing high above the thick green rainforest of Guatemala, where giant trees stretch for miles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Towering Limestone Steps",
+          "startSec": 8.8,
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 38,
+          "subtitle": "Suddenly, huge stepped stone pyramids burst through the treetops! Look at that tall stone crest catching the sun."
+        },
+        {
+          "id": "b3",
+          "label": "3. Built Without Metal or Wheels",
+          "startSec": 18.7,
+          "scale": 2.05,
+          "originX": 10,
+          "originY": 28,
+          "subtitle": "Across the leaves rises another temple. How did Maya builders raise stone cities without horses, carts, or metal tools?"
+        }
+      ]
+    },
+    "maya_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_l1_src_c"
+      ],
+      "matchImageSubstrings": [
+        "yucatec_maya_thatched_house_1913.jpg"
+      ],
+      "title": "Traditional Yucatec Maya Family House with Palm-Thatch Roof (1913)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • ACANCEH, YUCATÁN, 1913",
+      "image": "/units/ks2_maya_civilisation/assets/yucatec_maya_thatched_house_1913.jpg",
+      "audio": "/audio/source_tours/maya_l1_src.mp3",
+      "credit": "Wilhelm Schirp Laabs, Traditional Maya family house in Acanceh, Yucatán (1913) • Wikimedia Commons (Public Domain)",
+      "durationSec": 29,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rainproof Palm-Thatch Roof",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 26,
+          "subtitle": "Look at this steep roof woven from dried palm leaves. Heavy tropical rain slid straight off its slanted sides."
+        },
+        {
+          "id": "b2",
+          "label": "2. Breezy Wooden Pole Walls",
+          "startSec": 9.8,
+          "scale": 2.15,
+          "originX": 38,
+          "originY": 54,
+          "subtitle": "Spot the Maya family beside the shady doorway. Upright wooden poles let cool breezes blow right inside."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stacked Limestone Yard Wall",
+          "startSec": 18.5,
+          "scale": 2.1,
+          "originX": 78,
+          "originY": 64,
+          "subtitle": "Out front runs a neat wall of white limestone rocks. Maya families built clever homes like this for centuries."
+        }
+      ]
+    },
+    "maya_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:28)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_2_banner"
+      ],
+      "title": "Stepped Temples and Royal Palace Tower of Palenque (c. AD 600–800)",
+      "eyebrow": "LESSON SCENE SETTER • PALENQUE, CHIAPAS RAINFOREST",
+      "image": "/images/upgraded/ks2-world/maya_l2_banner_palenque_panorama.jpg",
+      "audio": "/audio/source_tours/maya_l2_banner.mp3",
+      "credit": "Adam Jones, Panorama across the stepped temples and Royal Palace tower of Palenque, Chiapas, Mexico • Wikimedia Commons (CC BY-SA 2.0)",
+      "durationSec": 27.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Jungle Royal Capital",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 36,
+          "originY": 38,
+          "subtitle": "Welcome to Palenque, a grand Maya royal capital. Look at the steep stone stairs climbing that hillside temple!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Plazas for Royal Crowds",
+          "startSec": 8.8,
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 60,
+          "subtitle": "Down on the green plaza, huge crowds gathered at festivals to watch kings lead ceremonies on stone stages."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Four-Storey Watchtower",
+          "startSec": 17.5,
+          "scale": 2.25,
+          "originX": 75,
+          "originY": 22,
+          "subtitle": "Spot the four-storey stone tower above the Royal Palace. From up there, rulers watched the stars and their kingdom."
+        }
+      ]
+    },
+    "maya_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Pakal’s Clue (0:31)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_2_cameo"
+      ],
+      "title": "Green Jade Mosaic Funerary Mask of King Pakal (AD 683)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PALENQUE ROYAL TOMB, AD 683",
+      "image": "/units/ks2_maya_civilisation/assets/king_pakal_jade_funerary_mask.jpg",
+      "audio": "/audio/source_tours/maya_l2_cameo.mp3",
+      "credit": "Green jade mosaic funerary mask and burial jewellery of King K’inich Janaab’ Pakal from Palenque (AD 683) • Museo Nacional de Antropología, Mexico City / Wikimedia Commons (Public Domain)",
+      "durationSec": 30.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Hundred Pieces of Jade",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 13,
+          "subtitle": "Meet King Pakal, wearing a burial mask of two hundred green jade tiles! Shells and black volcanic glass form his eyes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Six Collars of Green Stone",
+          "startSec": 10.7,
+          "scale": 2.05,
+          "originX": 47,
+          "originY": 31,
+          "subtitle": "Six heavy jade necklaces drape across his chest. To the Maya, green jade was far more precious than gold."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bracelets and Finger Rings",
+          "startSec": 20.4,
+          "scale": 2.2,
+          "originX": 85,
+          "originY": 68,
+          "subtitle": "Check his beaded wrist cuffs and chunky jade finger rings! Buried inside a pyramid, they showed Pakal’s royal power."
+        }
+      ]
+    },
+    "maya_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_l2_src_b"
+      ],
+      "matchImageSubstrings": [
+        "maya_enthroned_ruler_painted_relief.jpg"
+      ],
+      "title": "Carved and Painted Limestone Wall Panel of a Maya Ruler (Classic Period)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • CLASSIC MAYA STONE CARVING",
+      "image": "/units/ks2_maya_civilisation/assets/maya_enthroned_ruler_painted_relief.jpg",
+      "audio": "/audio/source_tours/maya_l2_src.mp3",
+      "credit": "Chakalte’, Carved and Painted Limestone Relief with Enthroned Maya Ruler (c. AD 795) • The Metropolitan Museum of Art, New York, Open Access CC0",
+      "durationSec": 27.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Original Bright Red Paint",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 30,
+          "originY": 10,
+          "subtitle": "Look along the top at those carved stone glyphs. Real red paint from twelve hundred years ago still glows!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Royal Nose Bar and Necklace",
+          "startSec": 8.9,
+          "scale": 2.1,
+          "originX": 38,
+          "originY": 48,
+          "subtitle": "Zoom in on the ruler’s carved face and heavy beaded collar. Every jewel proved he was a sacred king."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sweeping Quetzal Feathers",
+          "startSec": 17.9,
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 48,
+          "subtitle": "Down the right side sweep long green-painted tail feathers. Rare quetzal bird plumes were saved strictly for royal crowns."
+        }
+      ]
+    },
+    "maya_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_3_banner"
+      ],
+      "title": "El Caracol Sky-Watching Observatory at Chichén Itzá",
+      "eyebrow": "LESSON SCENE SETTER • CHICHÉN ITZÁ, YUCATÁN",
+      "image": "/units/ks2_maya_civilisation/assets/el_caracol_observatory_chichen_itza.jpg",
+      "audio": "/audio/source_tours/maya_l3_banner.mp3",
+      "credit": "El Caracol astronomical observatory at Chichén Itzá, Yucatán, Mexico • Wikimedia Commons (Public Domain)",
+      "durationSec": 30.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Grand Stone Stairways",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 68,
+          "subtitle": "Climb these wide stone steps at Chichén Itzá. Up here, Maya sky-watchers tracked stars without any glass telescopes!"
+        },
+        {
+          "id": "b2",
+          "label": "2. The Round Snail-Shell Tower",
+          "startSec": 9.3,
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Inside this round dome winds a spiral stair like a snail shell. Top windows lined up with bright Venus."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tracking Seasons and Numbers",
+          "startSec": 19.1,
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 58,
+          "subtitle": "How did Maya thinkers measure centuries so neatly? Let’s explore their bark books, stone writing, and clever sign for zero!"
+        }
+      ]
+    },
+    "maya_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Zero Clue (0:30)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_3_cameo"
+      ],
+      "title": "Painted Fig-Bark Page from the Maya Dresden Codex",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MAYA FIG-BARK STAR BOOK",
+      "image": "/units/ks2_maya_civilisation/assets/dresden_codex_bark_paper_numbers.jpg",
+      "audio": "/audio/source_tours/maya_l3_cameo.mp3",
+      "credit": "Painted fig-bark page from the Postclassic Maya Dresden Codex • Sächsische Landesbibliothek (SLUB), Dresden / Wikimedia Commons (Public Domain)",
+      "durationSec": 30.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dots and Bars for Maths",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 65,
+          "subtitle": "Scribes beat this page from fig-tree bark and white lime paste. Each black dot means one, and each bar means five!"
+        },
+        {
+          "id": "b2",
+          "label": "2. The Red Shell for Zero",
+          "startSec": 11,
+          "scale": 2.4,
+          "originX": 41,
+          "originY": 94,
+          "subtitle": "Spot that red oval shell near the bottom! Maya mathematicians used zero centuries before most other civilisations."
+        },
+        {
+          "id": "b3",
+          "label": "3. Painted Star Gods",
+          "startSec": 19.8,
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 63,
+          "subtitle": "Beside the numbers kneels a painted god holding sharp darts. These star tables predicted eclipses and rainy planting seasons."
+        }
+      ]
+    },
+    "maya_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_l3_src_b"
+      ],
+      "matchImageSubstrings": [
+        "palenque_carved_maya_glyph_blocks.jpg"
+      ],
+      "title": "Twelve Carved Limestone Hieroglyphic Blocks from Palenque",
+      "eyebrow": "OBJECT DETECTIVE CLUE • PALENQUE CARVED GLYPHS",
+      "image": "/units/ks2_maya_civilisation/assets/palenque_carved_maya_glyph_blocks.jpg",
+      "audio": "/audio/source_tours/maya_l3_src.mp3",
+      "credit": "Carved Classic Maya limestone hieroglyphic blocks from Palenque, Chiapas • Site Museum of Palenque / Wikimedia Commons (Public Domain)",
+      "durationSec": 29.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Square Speaking Pictures",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 14,
+          "originY": 20,
+          "subtitle": "Look closely at the top-left stone square. A carved human face sits tightly beside neat bars and loops."
+        },
+        {
+          "id": "b2",
+          "label": "2. Whole Words and Sound Parts",
+          "startSec": 9.4,
+          "scale": 2.2,
+          "originX": 36,
+          "originY": 51,
+          "subtitle": "Check the middle block with tiny dots around an animal head. Scribes cleverly mixed whole-word signs with smaller sound signs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reading Down in Pairs",
+          "startSec": 19.8,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 83,
+          "subtitle": "Spot that criss-cross pattern below! Maya readers read down two columns at a time, from top to bottom."
+        }
+      ]
+    },
+    "maya_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_4_banner"
+      ],
+      "title": "The Great Ball Court at Chichén Itzá (Pok-ta-Pok Arena)",
+      "eyebrow": "LESSON SCENE SETTER • GREAT BALL COURT, CHICHÉN ITZÁ",
+      "image": "/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg",
+      "audio": "/audio/source_tours/maya_l4_banner.mp3",
+      "credit": "edenpictures, Great Ball Court (Gran Juego de Pelota) at Chichén Itzá, Mexico • Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 29.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Stone Stadium Walls",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 55,
+          "originY": 62,
+          "subtitle": "Step onto ancient America’s biggest ball court, longer than a football pitch! Cheering crowds once packed both high walls."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sloping Bouncing Benches",
+          "startSec": 9.5,
+          "scale": 2.15,
+          "originX": 24,
+          "originY": 56,
+          "subtitle": "Along the bottom run sloping stone benches. Players bounced a heavy rubber ball using padded hips, never hands or feet!"
+        },
+        {
+          "id": "b3",
+          "label": "3. The Royal Viewing Temple",
+          "startSec": 19.5,
+          "scale": 2.2,
+          "originX": 34,
+          "originY": 42,
+          "subtitle": "Atop the wall perches a stone royal box. Kings watched fierce games here while markets traded maize and cacao."
+        }
+      ]
+    },
+    "maya_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Cacao Clue (0:31)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_4_cameo"
+      ],
+      "title": "Classic Maya Carved Cylinder Vase for Frothy Cacao (c. AD 650–800)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ROYAL CHOCOLATE CUP",
+      "image": "/units/ks2_maya_civilisation/assets/carved_maya_cacao_drinking_vase.jpg",
+      "audio": "/audio/source_tours/maya_l4_cameo.mp3",
+      "credit": "Classic Maya carved ceramic cacao drinking vessel (c. AD 650–800) • Ethnologisches Museum, Berlin / Wikimedia Commons (Public Domain)",
+      "durationSec": 30.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tall Rim for Thick Foam",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 22,
+          "subtitle": "Forget sweet chocolate bars! Maya nobles poured spicy, bitter cacao into this tall clay cup to whip up thick foam."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carved Noble in Profile",
+          "startSec": 10,
+          "scale": 2.2,
+          "originX": 51,
+          "originY": 57,
+          "subtitle": "Look at the figure carved into the dark clay wall. His sweeping headdress shows a wealthy noble owned this cup."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beans Used Like Money",
+          "startSec": 20.1,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 80,
+          "subtitle": "Scientists found real chocolate traces inside Maya vessels! Dried cacao beans were so valuable that traders spent them like coins."
+        }
+      ]
+    },
+    "maya_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_l4_src_c"
+      ],
+      "matchImageSubstrings": [
+        "chichen_itza_stone_ballcourt_ring.jpg"
+      ],
+      "title": "Carved Stone Pok-ta-Pok Ballcourt Ring at Chichén Itzá (1924 Photograph)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • CHICHÉN ITZÁ, 1924 EXPEDITION",
+      "image": "/units/ks2_maya_civilisation/assets/chichen_itza_stone_ballcourt_ring.jpg",
+      "audio": "/audio/source_tours/maya_l4_src.mp3",
+      "credit": "Carnegie Institution photograph of the fallen carved stone ballcourt ring at Chichén Itzá, National Geographic Magazine (1924) • Wikimedia Commons (Public Domain)",
+      "durationSec": 28.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One Tight Eighteen-Inch Hole",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 51,
+          "originY": 48,
+          "subtitle": "See this explorer squeezing through a fallen stone goal ring in 1924! Imagine knocking a rubber ball through using only hips."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twin Feathered Rattlesnakes",
+          "startSec": 9.6,
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 24,
+          "subtitle": "At the top, two carved feathered snakes meet face to face. Their twisting bodies coil right around the ring."
+        },
+        {
+          "id": "b3",
+          "label": "3. Carved Rattles on the Sides",
+          "startSec": 18.3,
+          "scale": 2.15,
+          "originX": 22,
+          "originY": 45,
+          "subtitle": "Spot the ridged rattlesnake tail carved on the left! Fixed high on the court wall, one goal won instant glory."
+        }
+      ]
+    },
+    "maya_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:28)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_5_banner"
+      ],
+      "title": "Carved Stone Columns Beside the Temple of the Warriors (Chichén Itzá)",
+      "eyebrow": "LESSON SCENE SETTER • TEMPLE OF THE WARRIORS, CHICHÉN ITZÁ",
+      "image": "/images/upgraded/ks2-world/maya_l5_banner_temple_of_warriors_columns.jpg",
+      "audio": "/audio/source_tours/maya_l5_banner.mp3",
+      "credit": "Infrogmation, Carved limestone columns beside the Temple of the Warriors at Chichén Itzá (1986) • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 28.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Forest of Stone Pillars",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 76,
+          "subtitle": "Count the rows of square stone pillars at Chichén Itzá. Long ago, they held up a huge hall for ceremonies."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steep Temple Stairway",
+          "startSec": 9.4,
+          "scale": 2.15,
+          "originX": 14,
+          "originY": 54,
+          "subtitle": "Beside them climbs the steep stairway of the Temple of the Warriors, where priests carried sweet smoking incense."
+        },
+        {
+          "id": "b3",
+          "label": "3. Serpent Guard at the Top",
+          "startSec": 17.9,
+          "scale": 2.4,
+          "originX": 4,
+          "originY": 28,
+          "subtitle": "Spot the stone serpent head high on the stairs! How did beliefs about maize, rain, and sun shape Maya temples?"
+        }
+      ]
+    },
+    "maya_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Incense Clue (0:30)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_5_cameo"
+      ],
+      "title": "Tall Terracotta God-Effigy Incense Stand from Palenque (c. AD 700)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PALENQUE TEMPLE STAND, C. AD 700",
+      "image": "/units/ks2_maya_civilisation/assets/palenque_terracotta_god_censer.jpg",
+      "audio": "/audio/source_tours/maya_l5_cameo.mp3",
+      "credit": "Classic Maya terracotta god-effigy incense burner stand from Palenque (c. AD 700) • Museo Nacional de Antropología, Mexico City / Wikimedia Commons (Public Domain)",
+      "durationSec": 30.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fierce Clay Sun-God Face",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 60,
+          "subtitle": "Stare into the wide eyes and round ear-rings of this clay god! Priests burned sweet tree resin on stands like this."
+        },
+        {
+          "id": "b2",
+          "label": "2. Traces of Sacred Maya Blue",
+          "startSec": 10.4,
+          "scale": 2.3,
+          "originX": 48,
+          "originY": 40,
+          "subtitle": "Spot the bright turquoise specks on the headband! Makers mixed plant dye with special clay so Maya blue never faded."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stacked Spirit Headdress",
+          "startSec": 20.2,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 18,
+          "subtitle": "Above rises a tall crown of carved creatures. Fragrant smoke curled upwards to carry prayers to the sky gods."
+        }
+      ]
+    },
+    "maya_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_l5_src_c"
+      ],
+      "matchImageSubstrings": [
+        "carved_green_jade_ajaw_plaque.jpg"
+      ],
+      "title": "Carved Green Jade Royal Chest Plaque from Nebaj (c. AD 600–800)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • HIGHLAND MAYA GREEN JADE",
+      "image": "/units/ks2_maya_civilisation/assets/carved_green_jade_ajaw_plaque.jpg",
+      "audio": "/audio/source_tours/maya_l5_src.mp3",
+      "credit": "Classic Maya carved apple-green jade chest plaque of an enthroned ruler (c. AD 600–800) • British Museum / Wikimedia Commons (Public Domain)",
+      "durationSec": 29.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Seated King on His Throne",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 48,
+          "subtitle": "Carved into glowing green jade sits a cross-legged Maya king, holding a sacred royal bar across his chest."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Helper Below",
+          "startSec": 9,
+          "scale": 2.35,
+          "originX": 30,
+          "originY": 68,
+          "subtitle": "Look down in the bottom-left corner! A tiny court helper gazes right up at the ruler during a ceremony."
+        },
+        {
+          "id": "b3",
+          "label": "3. Carved Without Metal Chisels",
+          "startSec": 18.6,
+          "scale": 2.2,
+          "originX": 82,
+          "originY": 28,
+          "subtitle": "Trace those curving feathers above. Jade is harder than steel, so artists rubbed every line using stone and wet sand!"
+        }
+      ]
+    },
+    "maya_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_lesson_6_banner"
+      ],
+      "title": "Lake Atitlán and the Volcanic Maya Highlands of Guatemala",
+      "eyebrow": "LESSON SCENE SETTER • LAKE ATITLÁN, GUATEMALA",
+      "image": "/images/upgraded/ks2-world/maya_l6_banner_lake_atitlan_maya_highlands.jpg",
+      "audio": "/audio/source_tours/maya_l6_banner.mp3",
+      "credit": "Bruno Rijsman, Lake Atitlán and volcanic highlands in Sololá, Guatemala (2020) • Wikimedia Commons (CC BY-SA 2.0)",
+      "durationSec": 30.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Volcanoes in the Clouds",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 55,
+          "originY": 38,
+          "subtitle": "Gaze across blue Lake Atitlán towards that tall volcano in Guatemala. Around AD 900, many southern jungle cities fell quiet."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fresh Highland Waters",
+          "startSec": 10.5,
+          "scale": 1.9,
+          "originX": 42,
+          "originY": 58,
+          "subtitle": "Did the Maya vanish? Never! Families moved towards northern wells, busy sea ports, and cool mountain lakes like this."
+        },
+        {
+          "id": "b3",
+          "label": "3. Living Maya Towns Below",
+          "startSec": 20.5,
+          "scale": 2.15,
+          "originX": 26,
+          "originY": 88,
+          "subtitle": "Down among these tiled roofs, millions of Maya people still speak Maya languages and keep proud traditions thriving!"
+        }
+      ]
+    },
+    "maya_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_maya_civilisation_l6_src_c"
+      ],
+      "matchImageSubstrings": [
+        "guatemala_maya_backstrap_loom_weaver.jpg"
+      ],
+      "title": "Living Highland Maya Weaver Using a Portable Backstrap Loom (Guatemala)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • TWO-THOUSAND-YEAR WEAVING ART",
+      "image": "/units/ks2_maya_civilisation/assets/guatemala_maya_backstrap_loom_weaver.jpg",
+      "audio": "/audio/source_tours/maya_l6_src.mp3",
+      "credit": "Infrogmation, Maya woman weaving on a traditional backstrap loom in highland Guatemala (1979) • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 28.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Clever Backstrap Belt",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 66,
+          "originY": 78,
+          "subtitle": "Spot the leather belt looped around this weaver’s waist. Leaning gently back pulls all her red threads tight!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Anchored to a Tree Trunk",
+          "startSec": 8.7,
+          "scale": 2.15,
+          "originX": 57,
+          "originY": 64,
+          "subtitle": "Follow the top cords tied to a shady tree. Afterwards, the whole wooden loom rolls up neatly under one arm!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stories Woven in Colour",
+          "startSec": 18.4,
+          "scale": 2.15,
+          "originX": 22,
+          "originY": 52,
+          "subtitle": "Look at the bright birds and diamonds along the line. Maya families have shared these patterns for two thousand years!"
+        }
+      ]
+    }
+  }
+}

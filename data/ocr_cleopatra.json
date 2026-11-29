@@ -1036,7 +1036,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Ptolemaic Family and Macedonian",
+            "heading": "Ptolemaic Family and Origins",
             "date": "69 BC",
             "img": "/images/ocr_ancient/cleo_pharos_coin.jpg",
             "mode": "contain",
@@ -1048,19 +1048,31 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Likely Education, Upbringing",
+            "heading": "Royal Education and Character",
             "date": "69–51 BC",
             "img": "/images/ocr_ancient/cleo_edfu_temple.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "9 Tongues",
             "html": "Her likely education and upbringing beside Alexandria’s Mouseion shaped her character as depicted in the sources: Plutarch and Horace highlight her conversational charm, salted-fish humour, royal courage, and nine languages.",
             "spoken": "Her likely education and upbringing in Alexandria shaped her character as depicted in the sources, including her charm, her humour, her courage, and nine languages.",
-            "paired_prose_hash": "3c7d003bc6"
+            "paired_prose_hash": "3c7d003bc6",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cleopatra education and nine spoken languages",
+              "percent": 90,
+              "statText": "9",
+              "gaugeLabel": "TONGUES",
+              "ringColor": "#7c3aed",
+              "fromTitle": "EARLIER PTOLEMIES",
+              "fromSub": "Spoke Greek; used translators",
+              "toTitle": "MOUSEION UPBRINGING",
+              "toSub": "Wit, courage & 9 languages"
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Client States, Foreigners",
+            "heading": "Client States and Nile Grain",
             "date": "Source Portrait",
             "img": "/images/ocr_ancient/cleo_ptolemy_xii_coin.jpg",
             "mode": "contain",
@@ -1072,14 +1084,28 @@
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Overview of Rome in Egypt (59–55 BC)",
+            "heading": "Rome in Egypt (59–55 BC)",
             "date": "60s–50s BC",
             "img": "/images/ocr_ancient/cleo_vatican_marble_head.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Roman Clientage and Egypt’s Grain Wealth",
             "html": "An overview of Rome’s involvement in the 60s and 50s BC shows Auletes paying Caesar 6,000 talents (59 BC), fleeing over Cyprus (58 BC), and hiring Aulus Gabinius for 10,000 talents (55 BC), leaving Roman Gabinians in Alexandria.",
             "spoken": "An overview of Rome’s involvement in Egypt in the sixties and fifties BC shows Ptolemy the Twelfth borrowing thousands of talents and relying on Gabinian troops.",
-            "paired_prose_hash": "eb2d122c08"
+            "paired_prose_hash": "eb2d122c08",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Ptolemy XII Auletes bribes Caesar and hires Aulus Gabinius in 59 to 55 BC",
+              "leftTitle": "Ptolemy XII",
+              "leftRole": "Exiled King, 58 BC",
+              "leftNeed": "Pays Caesar 6,000t",
+              "leftGive": "Promises 10,000t",
+              "rightTitle": "Aulus Gabinius",
+              "rightRole": "Governor of Syria",
+              "rightNeed": "Invades in 55 BC",
+              "rightGive": "Leaves Gabinians",
+              "centerLabel": "DEBT",
+              "bottomNote": "59–55 BC: Bribes restore Auletes & garrison Alexandria"
+            }
           }
         ],
         "takeaway": "Cleopatra’s family combined Macedonian heritage and Egyptian pharaonic rule; her likely education and upbringing in Alexandria forged the charm, humour, and courage depicted in the sources, while Egypt’s importance economically and politically to Rome—despite Roman scorn for foreigners—trapped client king Ptolemy XII in debt during the 60s and 50s BC.",
@@ -2043,14 +2069,26 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Death of Ptolemy XII and First Years",
+            "heading": "Death of Ptolemy XII and Solo Rule",
             "date": "Spring 51 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Auletes’ Will and First Years as Queen",
             "html": "After the death of Ptolemy XII in 51 BC, eighteen-year-old Cleopatra pushed aside ten-year-old Ptolemy XIII during her first years as queen, minting solo coins as Thea Philopator and honouring the Buchis bull.",
             "spoken": "After the death of Ptolemy the Twelfth in fifty-one BC, Cleopatra sidelined ten-year-old Ptolemy the Thirteenth during her first years as queen.",
-            "paired_prose_hash": "77c13cd16e"
+            "paired_prose_hash": "77c13cd16e",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cleopatra solo rule after death of Ptolemy XII in 51 BC",
+              "percent": 85,
+              "statText": "51 BC",
+              "gaugeLabel": "SOLO RULE",
+              "ringColor": "#0284c7",
+              "fromTitle": "AULETES’ JOINT WILL",
+              "fromSub": "Paired 18-yr queen & 10-yr king",
+              "toTitle": "THEA PHILOPATOR",
+              "toSub": "Solo coins & Buchis bull honours"
+            }
           },
           {
             "badge": "Stage 2",
@@ -2067,7 +2105,7 @@
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Civil War Between Cleopatra",
+            "heading": "Civil War with Ptolemy XIII",
             "date": "49–48 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
             "mode": "contain",
@@ -2082,11 +2120,37 @@
             "heading": "Relationship with Her Brothers",
             "date": "51–41 BC",
             "img": "/images/ocr_ancient/cleo_nile_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Pompey’s Murder and Caesar in Alexandria",
             "html": "Cleopatra’s relationship with her brothers and Arsinoe stayed ruthless because courtiers used siblings as rivals: Ptolemy XIII drowned (47 BC), Arsinoe IV was exiled then executed (41 BC), and boy Ptolemy XIV died in 44 BC.",
             "spoken": "Cleopatra’s relationship with her brothers and Arsinoe stayed tense: Ptolemy the Thirteenth drowned, rival queen Arsinoe was later executed at Ephesus, and boy co-ruler Ptolemy the Fourteenth died in forty-four BC.",
-            "paired_prose_hash": "1230395785"
+            "paired_prose_hash": "1230395785",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Cleopatra rivalry with brother kings and sister Arsinoe IV",
+              "leftHeader": "BROTHER CO-RULERS",
+              "leftItems": [
+                {
+                  "title": "Ptolemy XIII",
+                  "sub": "Drowned in Nile, 47 BC"
+                },
+                {
+                  "title": "Ptolemy XIV",
+                  "sub": "Boy king died in 44 BC"
+                }
+              ],
+              "rightHeader": "RIVAL SISTER",
+              "rightItems": [
+                {
+                  "title": "Arsinoe IV Exiled",
+                  "sub": "Led in 46 BC triumph"
+                },
+                {
+                  "title": "Executed (41 BC)",
+                  "sub": "Slain at Ephesus temple"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Following the death of Ptolemy XII in 51 BC and Cleopatra’s turbulent first years as queen (Bibulus’ murdered sons and the 50 BC low Nile flood), regents Pothinus, Achillas, and Theodotus sparked civil war between Cleopatra and Ptolemy XIII, murdered Pompey off Pelusium in 48 BC, and exposed the bitter dynastic rivalry binding Cleopatra to her brothers and Arsinoe.",
@@ -3086,7 +3150,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Initial Meeting and Decision",
+            "heading": "Meeting Caesar and His Support",
             "date": "Oct 48 BC",
             "img": "/images/ocr_ancient/cleo_caesar_tusculum.jpg",
             "mode": "contain",
@@ -3098,14 +3162,26 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Alexandrian War and Battle",
+            "heading": "Alexandrian War and Nile Battle",
             "date": "48–47 BC",
             "img": "/images/ocr_ancient/cleo_pharos_coin.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Caesar’s Decision and Outbreak of War",
             "html": "Besieged by Achillas and Arsinoe IV for four months, Caesar executed Pothinus, burned the harbour fleet, swam to safety at Pharos, and defeated Ptolemy XIII on the Nile with Mithridates’ relief force.",
             "spoken": "During the four-month Alexandrian War, Caesar executed Pothinus, burned the harbour ships, and defeated Ptolemy the Thirteenth at the Battle of the Nile.",
-            "paired_prose_hash": "53380170b0"
+            "paired_prose_hash": "53380170b0",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Four-month Alexandrian War siege and Battle of the Nile",
+              "percent": 75,
+              "statText": "4 MOS",
+              "gaugeLabel": "SIEGE",
+              "ringColor": "#d97706",
+              "fromTitle": "BESIEGED AT PHAROS",
+              "fromSub": "Achillas & Arsinoe trap Caesar",
+              "toTitle": "BATTLE OF THE NILE",
+              "toSub": "Mithridates aids 47 BC victory"
+            }
           },
           {
             "badge": "Stage 3",
@@ -3122,14 +3198,40 @@
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "The Birth of Caesarion (Ptolemy XV)",
+            "heading": "Birth of Caesarion (Ptolemy XV)",
             "date": "Summer 47 BC",
             "img": "/images/ocr_ancient/cleo_caesar_tusculum.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Co-Rule, Three Legions and Nile Barge",
             "html": "The birth of Caesarion gave Egypt a male Ptolemaic heir while sparking Roman debate in Suetonius 52 between Mark Antony (claiming Caesar acknowledged him) and Gaius Oppius’ denial book.",
             "spoken": "The birth of Caesarion in summer forty-seven BC gave Cleopatra a male Ptolemaic heir while sparking paternity clashes between Mark Antony and Gaius Oppius.",
-            "paired_prose_hash": "37c6ed94fa"
+            "paired_prose_hash": "37c6ed94fa",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Roman debate over paternity of Caesarion in Suetonius 52",
+              "leftHeader": "PATERNITY CLAIMED",
+              "leftItems": [
+                {
+                  "title": "Ptolemy XV Caesar",
+                  "sub": "Gave Egypt a male heir"
+                },
+                {
+                  "title": "Mark Antony’s Claim",
+                  "sub": "Told Senate Caesar knew"
+                }
+              ],
+              "rightHeader": "ROMAN DENIAL",
+              "rightItems": [
+                {
+                  "title": "Gaius Oppius’ Book",
+                  "sub": "Denied Caesar was father"
+                },
+                {
+                  "title": "Suetonius Divus 52",
+                  "sub": "Records fierce Roman row"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Cleopatra’s bold initial meeting with Caesar inside Apollodorus’ bed-sack won Caesar’s decision to support her through the 48–47 BC Alexandrian War; their personal and political relationship reshaped both Rome and Egypt (Cyprus, three legions, and the Nile state barge) and culminated in the birth of Caesarion in summer 47 BC.",
@@ -4168,11 +4270,25 @@
             "heading": "Graeco-Egyptian Public Persona",
             "date": "Cultural Dualism",
             "img": "/images/ocr_ancient/cleo_isis_horus_met.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Dual Image",
             "html": "Cleopatra’s Graeco-Egyptian public persona and representation in the archaeological sources addressed two audiences: a diademed Hellenistic monarch for Greeks and a uraeus-crowned sacred queen for Egyptians.",
             "spoken": "Cleopatra’s Graeco-Egyptian public persona and representation in the archaeological sources spoke fluently to both Greeks and native Egyptians.",
-            "paired_prose_hash": "a87513f922"
+            "paired_prose_hash": "a87513f922",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Cleopatra dual Graeco-Egyptian public persona",
+              "leftTitle": "Greek Audience",
+              "leftRole": "Hellenistic World",
+              "leftNeed": "Broad royal diadem",
+              "leftGive": "Greek coin legends",
+              "rightTitle": "Egyptian Subjects",
+              "rightRole": "Nile Priesthoods",
+              "rightNeed": "Sacred uraeus cobra",
+              "rightGive": "Temple wall reliefs",
+              "centerLabel": "ROLES",
+              "bottomNote": "Archaeology shows tailored royal styles for two peoples"
+            }
           },
           {
             "badge": "Stage 2",
@@ -4180,16 +4296,42 @@
             "heading": "Stern Hellenistic Coinage Realism",
             "date": "50/49–39 BC",
             "img": "/images/ocr_ancient/cleo_dendera_turin_cc0.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Ascalon Coin",
             "html": "On her British Museum Ascalon silver coin, Cleopatra wears the Macedonian diadem and melon hair bun with a prominent hooked nose echoing Ptolemy XII Auletes to project dynastic authority over beauty.",
             "spoken": "On her Ascalon silver coin, Cleopatra’s royal diadem, melon bun, and hooked nose projected stern dynastic legitimacy from her father.",
-            "paired_prose_hash": "23f2520609"
+            "paired_prose_hash": "23f2520609",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Ascalon silver coin realism versus later beauty myth",
+              "leftHeader": "ASCALON SILVER COIN",
+              "leftItems": [
+                {
+                  "title": "Diadem & Melon Bun",
+                  "sub": "Macedonian royal styling"
+                },
+                {
+                  "title": "Auletes’ Hooked Nose",
+                  "sub": "Signals lawful bloodline"
+                }
+              ],
+              "rightHeader": "ROMAN SEDUCER MYTH",
+              "rightItems": [
+                {
+                  "title": "Glamour Stereotype",
+                  "sub": "Absent on her own coins"
+                },
+                {
+                  "title": "Dynastic Authority",
+                  "sub": "Ranked power above looks"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Promotion of Isis and Its Rationale",
+            "heading": "Promoting Isis as Patron Goddess",
             "date": "47–30 BC",
             "img": "/images/ocr_ancient/cleo_dendera_stone.jpg",
             "mode": "contain",
@@ -5177,7 +5319,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Cleopatra’s Relationship with Her",
+            "heading": "Cleopatra and Egyptian Subjects",
             "date": "51–30 BC",
             "img": "/images/ocr_ancient/cleo_edfu_temple.jpg",
             "mode": "contain",
@@ -5189,7 +5331,7 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Famine Granaries and Co-Ruler",
+            "heading": "Famine Granaries and Co-Rule",
             "date": "44–41 BC",
             "img": "/images/ocr_ancient/cleo_nile_mosaic.jpg",
             "mode": "contain",
@@ -5204,23 +5346,63 @@
             "heading": "Expansion of Egyptian Territory",
             "date": "47 & 37 BC",
             "img": "/images/ocr_ancient/cleo_dendera_relief.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Famine Relief and Elevating Caesarion",
             "html": "The expansion of Egyptian territory under Cleopatra restored Cyprus via Caesar (47 BC) and added Phoenicia, Coele-Syria, Rough Cilicia, Nabataean Red Sea strips, and Jericho balsam via Antony (37 BC).",
             "spoken": "The expansion of Egyptian territory under Cleopatra recovered Cyprus under Caesar and added Phoenicia, Coele-Syria, Cilicia, and Jericho under Antony.",
-            "paired_prose_hash": "ebf87e55f1"
+            "paired_prose_hash": "ebf87e55f1",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Territorial expansion of Egypt under Caesar and Antony",
+              "kicker": "47 & 37 BC • PTOLEMAIC RECOVERY",
+              "steps": [
+                {
+                  "label": "Cyprus (47 BC)",
+                  "sub1": "Restored to rule",
+                  "sub2": "by Julius Caesar",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Levant Coasts",
+                  "sub1": "Phoenicia, Syria",
+                  "sub2": "& Rough Cilicia",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Jericho Groves",
+                  "sub1": "Balsam groves &",
+                  "sub2": "Red Sea strips",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Ship-Timber, Balsam and Ptolemaic",
+            "heading": "Ship-Timber, Balsam and Wealth",
             "date": "47–34 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Timber and Gold",
             "html": "Rough Cilicia supplied cedar and pine timber for 200 Egyptian warships, while leasing Jericho’s balsam groves to Herod brought 200 talents yearly and boosted Alexandria’s pride.",
             "spoken": "Cilician ship-timber built two hundred warships and Jericho balsam leases paid two hundred talents yearly into Egypt’s treasury.",
-            "paired_prose_hash": "8b49cb6dfb"
+            "paired_prose_hash": "8b49cb6dfb",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cilician ship-timber for 200 warships and 200 talents balsam rent",
+              "percent": 85,
+              "statText": "200",
+              "gaugeLabel": "WARSHIPS",
+              "ringColor": "#0284c7",
+              "fromTitle": "CILICIAN FORESTS",
+              "fromSub": "Cedar & pine for 200 warships",
+              "toTitle": "JERICHO BALSAM RENT",
+              "toSub": "Herod pays 200 talents yearly"
+            }
           }
         ],
         "takeaway": "Cleopatra’s relationship with her subjects combined native Egyptian loyalty (speaking Egyptian in Plutarch Antony 27, Dendera reliefs, and 43–41 BC famine relief) with Alexandrian civic pride after Caesarion became co-ruler in 44 BC, reinforced by the dramatic expansion of Egyptian territory across Cyprus (47 BC) and the Levant, Cilicia, and Jericho (37 BC).",
@@ -6171,7 +6353,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Cleopatra’s Visit to Rome and Senate",
+            "heading": "Visit to Rome and Senate Treaty",
             "date": "46 BC",
             "img": "/images/ocr_ancient/cleo_venus_genetrix.jpg",
             "mode": "contain",
@@ -6183,26 +6365,68 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Scandal Over Villa and Venus",
+            "heading": "Roman Villa and Venus Statue",
             "date": "46–45 BC",
             "img": "/images/ocr_ancient/cleo_cicero_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Horti Caesaris",
             "html": "Cassius Dio 43.27 and Suetonius 52 show Caesar housing her across the Tiber, placing her golden statue in the Temple of Venus Genetrix, and sparking rumours of Helvius Cinna’s polygamy bill.",
             "spoken": "Housing Cleopatra across the Tiber and placing her golden statue inside the Temple of Venus Genetrix outraged traditional Romans.",
-            "paired_prose_hash": "b4676a1fd3"
+            "paired_prose_hash": "b4676a1fd3",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Scandal in Rome over Tiber villa, Venus statue and Cinna rumour",
+              "kicker": "46–45 BC • PROVOCATION IN ROME",
+              "steps": [
+                {
+                  "label": "Tiber Villa",
+                  "sub1": "Housed across",
+                  "sub2": "Tiber by Caesar",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Golden Statue",
+                  "sub1": "Placed inside",
+                  "sub2": "Venus Genetrix",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Cinna Rumour",
+                  "sub1": "Whispered bill",
+                  "sub2": "for royal heirs",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Frosty Reception in Cicero Ad",
+            "heading": "Frosty Reception in Cicero",
             "date": "June 44 BC",
             "img": "/images/ocr_ancient/cleo_eid_mar_coin.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Cicero’s Letter: 'I Detest the Queen'",
             "html": "Eyewitness senator Cicero captured her hostile reception in Rome, writing 'I detest the Queen' over Ammonius’ undelivered scholarly books and 'the arrogance of the Queen herself'.",
             "spoken": "Eyewitness Cicero captured her frosty reception in Rome, writing I detest the Queen and complaining bitterly of her royal arrogance.",
-            "paired_prose_hash": "608d245135"
+            "paired_prose_hash": "608d245135",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Cicero hostile letters regarding Cleopatra and envoy Ammonius",
+              "leftTitle": "Senator Cicero",
+              "leftRole": "Ad Atticum 15.15",
+              "leftNeed": "Promised rare books",
+              "leftGive": "Writes I detest her",
+              "rightTitle": "Queen Cleopatra",
+              "rightRole": "Envoy Ammonius",
+              "rightNeed": "Regal court pride",
+              "rightGive": "Gifts left ungiven",
+              "centerLabel": "SNUB",
+              "bottomNote": "June 44 BC: Cicero fumes at royal arrogance in Rome"
+            }
           },
           {
             "badge": "Outcome",
@@ -7197,7 +7421,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Mark Antony’s Position After",
+            "heading": "Antony’s Position After 44 BC",
             "date": "44–42 BC",
             "img": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
             "mode": "contain",
@@ -7209,7 +7433,7 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Dionysus at Ephesus and Dellius’",
+            "heading": "Dionysus at Ephesus and Summons",
             "date": "Spring 41 BC",
             "img": "/images/ocr_ancient/cleo_tarsus_gate.jpg",
             "mode": "contain",
@@ -7221,26 +7445,68 @@
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Cleopatra’s Meeting with Mark Antony",
+            "heading": "Meeting Mark Antony at Tarsus",
             "date": "Summer 41 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Aphrodite Barge on the River Cydnus",
             "html": "Cleopatra’s meeting with Mark Antony at Tarsus staged her arrival up the Cydnus on a gilded, purple-sailed barge dressed as Aphrodite-Isis greeting Dionysus-Osiris as royal equals.",
             "spoken": "Cleopatra’s meeting with Mark Antony at Tarsus used her purple-sailed Aphrodite barge to greet Dionysus-Antony as a divine equal.",
-            "paired_prose_hash": "3bbfdb8e11"
+            "paired_prose_hash": "3bbfdb8e11",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Cleopatra and Mark Antony meeting as royal equals at Tarsus in 41 BC",
+              "leftTitle": "Cleopatra VII",
+              "leftRole": "Aphrodite-Isis",
+              "leftNeed": "Purple-sailed barge",
+              "leftGive": "Hosts royal feasts",
+              "rightTitle": "Mark Antony",
+              "rightRole": "Dionysus-Osiris",
+              "rightNeed": "Parthian war funds",
+              "rightGive": "Greets as equal",
+              "centerLabel": "41 BC",
+              "bottomNote": "River Cydnus at Tarsus: Aphrodite comes to feast Dionysus"
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Arsinoe’s Execution and Winter",
+            "heading": "Arsinoe’s Death and Winter Court",
             "date": "41–40 BC",
             "img": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Arsinoe’s Execution and Parthian Pact",
             "html": "Antony ordered rival Arsinoe IV executed at Ephesus in return for Parthian funding, then wintered with Cleopatra’s 'Inimitable Livers' in Alexandria (Philotas’ eight boars) until 40 BC crises.",
             "spoken": "Antony ordered Arsinoe executed at Ephesus for Parthian aid and wintered in Alexandria’s Inimitable Livers club until forty BC.",
-            "paired_prose_hash": "646518483e"
+            "paired_prose_hash": "646518483e",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Execution of Arsinoe IV and winter in Alexandria 41 to 40 BC",
+              "kicker": "41–40 BC • PACT SEALED AT ALEXANDRIA",
+              "steps": [
+                {
+                  "label": "Ephesus Order",
+                  "sub1": "Antony executes",
+                  "sub2": "rival Arsinoe IV",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Winter Feasts",
+                  "sub1": "Inimitable club",
+                  "sub2": "8-boar banquets",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "40 BC Crises",
+                  "sub1": "Parthian war &",
+                  "sub2": "Perusia call him",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Mark Antony’s position in Roman politics after Caesar’s death moved from Mutina to the Second Triumvirate (43 BC), victory at Philippi (42 BC), and ruling the East; needing Egyptian wealth for Parthia, Cleopatra’s meeting with Mark Antony at Tarsus (41 BC) aboard her Aphrodite barge forged an alliance executing Arsinoe IV and wintering in Alexandria (Plutarch Antony 24–29).",
@@ -8245,7 +8511,7 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Tarentum Breach and Antioch Reunion",
+            "heading": "Tarentum and Antioch Reunion",
             "date": "37 BC",
             "img": "/images/ocr_ancient/cleo_antony_cleo_antioch_coin.jpg",
             "mode": "contain",
@@ -8257,26 +8523,64 @@
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Parthian Defeat, Leucocome",
+            "heading": "Parthian Defeat and Leucocome",
             "date": "36–35 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Parthian Disaster and Leucocome",
             "html": "After losing over 20,000 men in Parthia (Velleius 2.82), Antony relied on Cleopatra’s cash and clothing at Leucocome (Plutarch 51) and turned Octavia back at Athens in 35 BC (Plutarch 53).",
             "spoken": "After heavy Parthian losses, Antony relied on Cleopatra’s supplies at Leucocome and sent Octavia back from Athens in thirty-five BC.",
-            "paired_prose_hash": "12133f7828"
+            "paired_prose_hash": "12133f7828",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Antony loses over 20,000 soldiers in Parthia before Leucocome relief",
+              "percent": 68,
+              "statText": "20K+",
+              "gaugeLabel": "LOST MEN",
+              "ringColor": "#dc2626",
+              "fromTitle": "PARTHIAN DISASTER",
+              "fromSub": "20,000+ lost on 36 BC retreat",
+              "toTitle": "LEUCOCOME RELIEF",
+              "toSub": "Cleopatra brings pay & clothes"
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Significance for Both Egypt and Rome",
+            "heading": "Impact on Both Egypt and Rome",
             "date": "Spring 35 BC",
             "img": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Dual Impact",
             "html": "The political and personal relationship held deep significance for both Egypt and Rome: Egypt gained security, ship-timber, and revived empire, while snubbing virtuous Octavia handed Octavian moral victory in Italy.",
             "spoken": "Their political and personal relationship held major significance for both Egypt and Rome, strengthening Egypt while wrecking Antony’s support in Italy.",
-            "paired_prose_hash": "6dd87117f0"
+            "paired_prose_hash": "6dd87117f0",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Significance of alliance for both Egypt and Rome by 35 BC",
+              "leftHeader": "GAINS FOR EGYPT",
+              "leftItems": [
+                {
+                  "title": "Revived Empire",
+                  "sub": "Timber, ports & security"
+                },
+                {
+                  "title": "Roman Protection",
+                  "sub": "Backed by Antony’s army"
+                }
+              ],
+              "rightHeader": "COST IN ROME",
+              "rightItems": [
+                {
+                  "title": "Octavia Turned Back",
+                  "sub": "Snubbed at Athens, 35 BC"
+                },
+                {
+                  "title": "Propaganda Gift",
+                  "sub": "Won Octavian moral edge"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "The development of the political and personal relationship between Cleopatra and Mark Antony paused during his Brundisium marriage to Octavia (40–37 BC), reignited at Antioch after Tarentum (37 BC), deepened through Cleopatra’s Leucocome rescue after his 36 BC Parthian disaster and 35 BC Athens snub of Octavia, and carried profound significance for both Egypt and Rome.",
@@ -9301,16 +9605,44 @@
             "heading": "Regina Regum Silver Denarius",
             "date": "32 BC Coin",
             "img": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "The Donations of Alexandria",
             "html": "Antony minted Roman silver denarii pairing ARMENIA DEVICTA with diademed Cleopatra as REGINA REGUM (warship prow) and evicted weeping Octavia from his Roman house (Plutarch 57).",
             "spoken": "In thirty-two BC Antony stamped Cleopatra as Queen of Kings onto Roman silver denarii and evicted virtuous Octavia from his Roman home.",
-            "paired_prose_hash": "4266c8716c"
+            "paired_prose_hash": "4266c8716c",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Joint silver denarius and formal divorce of Octavia in 32 BC",
+              "kicker": "32 BC • COINAGE & DIVORCE BREACH",
+              "steps": [
+                {
+                  "label": "Joint Denarius",
+                  "sub1": "ARMENIA DEVICTA",
+                  "sub2": "minted on silver",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Regina Regum",
+                  "sub1": "Cleopatra & prow",
+                  "sub2": "on reverse side",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Octavia Ousted",
+                  "sub1": "Divorced & cast",
+                  "sub2": "from Roman home",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Plancus Defects and the Seized",
+            "heading": "Plancus Defects and Seized Will",
             "date": "Summer 32 BC",
             "img": "/images/ocr_ancient/cleo_armenia_denarius_obv.jpg",
             "mode": "contain",
@@ -9325,11 +9657,37 @@
             "heading": "Role Played by Cleopatra",
             "date": "Late 32 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Plancus’ Defection and Antony’s Will",
             "html": "While two rival Triumvirs made clash likely, the role played by Cleopatra in the breakdown of Mark Antony and Octavian’s relationship gave Octavian (and Calvisius’ lies) a foreign queen to declare war against.",
             "spoken": "The role played by Cleopatra in the breakdown of Mark Antony and Octavian’s relationship gave Octavian the ideal foreign enemy to declare war upon.",
-            "paired_prose_hash": "0ecee8d307"
+            "paired_prose_hash": "0ecee8d307",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Underlying Triumviral rivalry versus Cleopatra pretext in 32 BC",
+              "leftHeader": "TRIUMVIR RIVALRY",
+              "leftItems": [
+                {
+                  "title": "Two Ambitions",
+                  "sub": "Clash for sole rule"
+                },
+                {
+                  "title": "Caesarion’s Claim",
+                  "sub": "Rivalled adoptive heir"
+                }
+              ],
+              "rightHeader": "OCTAVIAN’S PRETEXT",
+              "rightItems": [
+                {
+                  "title": "Calvisius’ Lies",
+                  "sub": "Slandered Antony in Rome"
+                },
+                {
+                  "title": "Foreign Target",
+                  "sub": "War framed vs Cleopatra"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "The role played by Cleopatra in the breakdown of Mark Antony and Octavian’s relationship accelerated sharply through the 34 BC Donations of Alexandria (crowning Caesarion), the 32 BC Regina Regum silver denarius, Octavia’s eviction, and staying at Ephesus (driving Plancus to reveal Antony’s Vestal will)—handing Octavian ideal propaganda for an already inevitable power struggle.",
@@ -10277,7 +10635,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Causes of War and Targeting",
+            "heading": "Causes of War on Cleopatra",
             "date": "Late 32 BC",
             "img": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
             "mode": "contain",
@@ -10301,26 +10659,68 @@
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Agrippa Storms Methone, Leucas",
+            "heading": "Agrippa Storms Methone and Ports",
             "date": "Spring 31 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Divided Command and Sea Strategy",
             "html": "Admiral Marcus Agrippa struck south to storm Methone and seized Leucas, Patrae, and Corinth (Velleius 2.84), cutting Egyptian grain convoys and trapping Antony’s fleet inside the Ambracian Gulf at Actium.",
             "spoken": "Admiral Marcus Agrippa stormed Methone, Leucas, Patrae, and Corinth, cutting Egyptian grain ships and blockading Actium.",
-            "paired_prose_hash": "d9d4296355"
+            "paired_prose_hash": "d9d4296355",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Agrippa naval campaign trapping Antony fleet at Actium in 31 BC",
+              "kicker": "SPRING 31 BC • AGRIPPA’S BLOCKADE",
+              "steps": [
+                {
+                  "label": "Methone Raid",
+                  "sub1": "Agrippa strikes",
+                  "sub2": "southern base",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Seizes Ports",
+                  "sub1": "Leucas, Patrae",
+                  "sub2": "& Corinth fall",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Trapped at Sea",
+                  "sub1": "Nile grain cut",
+                  "sub2": "inside Actium",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Malaria, Defections and Sea Breakout",
+            "heading": "Malaria, Defections and Breakout",
             "date": "Summer 31 BC",
             "img": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Agrippa Captures Methone and Corinth",
             "html": "As malaria and famine killed rowers and Dellius, Amyntas, Deiotarus, and Domitius defected, Canidius urged marching inland—yet Cleopatra and Antony chose a sea breakout.",
             "spoken": "Ravaged by malaria and defections inside Actium camp, Antony rejected Canidius’ land retreat and backed Cleopatra’s sea breakout.",
-            "paired_prose_hash": "c6bce94665"
+            "paired_prose_hash": "c6bce94665",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "War council clash between Canidius land retreat and Cleopatra sea breakout",
+              "leftTitle": "General Canidius",
+              "leftRole": "Roman Land Chief",
+              "leftNeed": "Leave trapped ships",
+              "leftGive": "March inland east",
+              "rightTitle": "Queen Cleopatra",
+              "rightRole": "Fleet Paymaster",
+              "rightNeed": "Save Egyptian ships",
+              "rightGive": "Break out by sea",
+              "centerLabel": "SPLIT",
+              "bottomNote": "Summer 31 BC: Disease & defections precede sea breakout"
+            }
           }
         ],
         "takeaway": "The causes of the war between Octavian and Antony and Cleopatra combined Triumviral rivalry with the Donations, Octavia’s divorce, and Antony’s Vestal will—letting Octavian declare war on Cleopatra alone; during preparations for the battle, Marcus Agrippa stormed Methone, Leucas, Patrae, and Corinth, starving Antony’s undercrewed 500-ship fleet and sparking mass defections before Actium.",
@@ -11327,14 +11727,26 @@
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Outcome and Reasons Described",
+            "heading": "Actium Outcome and Key Reasons",
             "date": "Afternoon, 2 Sept 31 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "300 Ships",
             "html": "The outcome cost Antony 300 captured ships (<=5,000 dead) and 19 surrendered legions; reasons as described by the sources mix cowardly passion (Plutarch 66; Velleius 2.85) with Agrippa’s blockade, malaria, and agile Liburnians.",
             "spoken": "The outcome and reasons for it as described by the sources blend moralising attacks on passion with Agrippa’s blockade, malaria, and nimble Liburnians.",
-            "paired_prose_hash": "402c2d8e4c"
+            "paired_prose_hash": "402c2d8e4c",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Outcome of Battle of Actium with 300 captured ships and 19 legions",
+              "percent": 80,
+              "statText": "300",
+              "gaugeLabel": "SHIPS",
+              "ringColor": "#dc2626",
+              "fromTitle": "FLEET & ARMY LOST",
+              "fromSub": "300 ships & 19 legions yield",
+              "toTitle": "REASONS IN SOURCES",
+              "toSub": "Blockade, disease & Liburnians"
+            }
           },
           {
             "badge": "Outcome",
@@ -11342,11 +11754,37 @@
             "heading": "Different Views of the Battle",
             "date": "Sept 31 BC",
             "img": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "3 Views",
             "html": "Different views of the battle in the sources span Plutarch’s moral tragedy (Nicarchus and loaded sails), Velleius’ praise of Roman troops and Octavian’s clemency, and Virgil’s Aeneid 8 cosmic clash of Actian Apollo vs barking Anubis.",
             "spoken": "Different views of the battle in the sources contrast Plutarch’s tragedy and Velleius’ loyalist history with Virgil’s Shield of Aeneas.",
-            "paired_prose_hash": "7a298d7584"
+            "paired_prose_hash": "7a298d7584",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Competing ancient views of Battle of Actium in Plutarch, Velleius and Virgil",
+              "leftHeader": "HISTORICAL SOURCES",
+              "leftItems": [
+                {
+                  "title": "Plutarch Antony",
+                  "sub": "Loaded sails vs passion"
+                },
+                {
+                  "title": "Velleius 2.85",
+                  "sub": "Praises Roman clemency"
+                }
+              ],
+              "rightHeader": "AUGUSTAN POETRY",
+              "rightItems": [
+                {
+                  "title": "Virgil Aeneid 8",
+                  "sub": "Cosmic West vs East war"
+                },
+                {
+                  "title": "Apollo vs Anubis",
+                  "sub": "Roman gods rout Egypt"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "On 2 September 31 BC, key events of the battle pitted Mark Antony and Cleopatra (with loaded sails on 60 treasury ships) against Octavian and Agrippa’s enveloping Liburnians; the outcome (300 ships and 19 legions lost) and reasons for it as described by the sources clash sharply across different views of the battle in the sources—from Plutarch’s loaded-sails tragedy and Velleius’ soldier praise to Virgil’s Apollo vs barking Anubis epic.",
@@ -12335,7 +12773,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Impact on Cleopatra’s and Antony’s",
+            "heading": "Impact on Cleopatra and Antony",
             "date": "31–30 BC",
             "img": "/images/ocr_ancient/cleo_aegypto_capta_coin.jpg",
             "mode": "contain",
@@ -12347,7 +12785,7 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Fleet Defection and Mark Antony’s",
+            "heading": "Fleet Defection and Antony’s End",
             "date": "1 Aug 30 BC",
             "img": "/images/ocr_ancient/cleo_aegypto_capta_denarius.jpg",
             "mode": "contain",
@@ -12362,11 +12800,39 @@
             "heading": "Method of Cleopatra’s Suicide",
             "date": "Aug 30 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Proculeius, Dolabella and Cleopatra’s Suicide",
             "html": "Captured via Proculeius’ ladder and warned by Dolabella of Octavian’s Roman triumph, reasons for her actions centred on royal honour; on the method of Cleopatra’s suicide, Plutarch 85–86 weighs an asp in figs against hairpin poison.",
             "spoken": "Warned by Dolabella of Octavian’s triumph, Cleopatra chose royal death—with Plutarch weighing an asp in figs against hairpin poison as the method of Cleopatra’s suicide.",
-            "paired_prose_hash": "f5be02622d"
+            "paired_prose_hash": "f5be02622d",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Capture of Cleopatra in mausoleum and accounts of her death in August 30 BC",
+              "kicker": "AUG 30 BC • CAPTURE & ROYAL DEATH",
+              "steps": [
+                {
+                  "label": "Ladder Entry",
+                  "sub1": "Proculeius takes",
+                  "sub2": "mausoleum, 30 BC",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Triumph Warn",
+                  "sub1": "Dolabella warns",
+                  "sub2": "of Roman parade",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Asp or Poison",
+                  "sub1": "Plutarch weighs",
+                  "sub2": "two accounts",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
@@ -12374,11 +12840,25 @@
             "heading": "Significance of the Suicides",
             "date": "Aug 30–28 BC",
             "img": "/images/ocr_ancient/cleo_aegypto_capta_coin.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "AEGYPTO CAPTA",
             "html": "The significance of the suicides for Octavian was immense: sparing him executing Antony or risking crowd pity, freeing him to execute Caesarion and seize Egypt’s gold, and letting Horace Odes 1.37 praise 'no humble woman'.",
             "spoken": "The significance of the suicides for Octavian handed him Egypt’s treasury and Caesarion’s removal while Horace praised no humble woman.",
-            "paired_prose_hash": "5ebf494781"
+            "paired_prose_hash": "5ebf494781",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Significance of suicides for Cleopatra royal honour and Octavian political victory",
+              "leftTitle": "Cleopatra’s End",
+              "leftRole": "Royal Defiance",
+              "leftNeed": "Escapes Rome chains",
+              "leftGive": "Horace: noble queen",
+              "rightTitle": "Octavian’s Gain",
+              "rightRole": "Sole Roman Master",
+              "rightNeed": "Spared crowd pity",
+              "rightGive": "Takes Egypt & gold",
+              "centerLabel": "IMPACT",
+              "bottomNote": "Aug 30 BC: Caesarion killed; Egypt annexed as prize"
+            }
           }
         ],
         "takeaway": "Actium’s impact on Cleopatra’s and Antony’s careers left them isolated in Alexandria; after fleet desertion triggered Mark Antony’s suicide (1 August 30 BC), Dolabella’s triumph warning drove Cleopatra’s actions—though Plutarch admits uncertainty over the method of Cleopatra’s suicide (asp vs hairpin poison)—and the significance of the suicides for Octavian secured Egypt’s wealth, Caesarion’s removal, and Horace Odes 1.37’s tribute.",

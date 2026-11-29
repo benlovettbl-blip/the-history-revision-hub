@@ -1,0 +1,706 @@
+{
+  "unitId": "ks2_anglo_saxons_vikings",
+  "version": 1,
+  "tours": {
+    "asv_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:29)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_1_banner"
+      ],
+      "title": "Early Anglo-Saxon Timber Village at West Stow, Suffolk (c. AD 450–600)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • WEST STOW, SUFFOLK",
+      "image": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg",
+      "audio": "/audio/source_tours/asv_l1_banner.mp3",
+      "credit": "Reconstructed Early Anglo-Saxon Timber Houses at West Stow Village, Suffolk (c. AD 420–650) • Photo: Colin Park / Geograph 6442982 (CC BY-SA 2.0)",
+      "durationSec": 29.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Oak Plank Walls",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 84,
+          "originY": 58,
+          "subtitle": "Step into a Suffolk clearing fifteen hundred years ago! Split oak planks form sturdy walls with no glass windows."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steep Reed Thatch",
+          "startSec": 9.7,
+          "scale": 2,
+          "originX": 31,
+          "originY": 48,
+          "subtitle": "Look at those steep roofs of bundled river reeds. Rainwater slid straight off before soaking the smoky room inside."
+        },
+        {
+          "id": "b3",
+          "label": "3. Built Over Post-Holes",
+          "startSec": 19.3,
+          "scale": 1.75,
+          "originX": 53,
+          "originY": 55,
+          "subtitle": "Archaeologists rebuilt these homes right over ancient post-holes. Why did families cross the stormy sea to farm here?"
+        }
+      ]
+    },
+    "asv_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_l1_src_c"
+      ],
+      "matchImageSubstrings": [
+        "anglo_saxon_claw_beaker"
+      ],
+      "title": "Anglo-Saxon Blown-Glass Claw Beaker for Mead-Hall Feasts (6th Century AD)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • BROOMFIELD BURIAL, 6TH CENTURY AD",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_claw_beaker.jpg",
+      "audio": "/audio/source_tours/asv_l1_src.mp3",
+      "credit": "Anglo-Saxon Blown-Glass Claw Beaker from Broomfield, Essex (6th Century AD) • British Museum, London / Photo: Linda Spashett (CC BY 3.0)",
+      "durationSec": 27.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hollow Glass Claws",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Look at the curved glass loops clinging to this green cup. Glassmakers blew hot bubbles and pulled them into claws."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fine Spiral Threads",
+          "startSec": 9.5,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 16,
+          "subtitle": "Near the wide rim, thin glass threads wrap neatly round and round. Making unbroken glass took astonishing skill."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Wobbly Foot",
+          "startSec": 18,
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 91,
+          "subtitle": "Spot the tiny wobbly foot underneath! At feasts, guests had to finish their drink before putting it down."
+        }
+      ]
+    },
+    "asv_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:28)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_2_banner"
+      ],
+      "title": "The Great Gold Belt Buckle from Sutton Hoo Mound 1 (Early AD 600s)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • SUTTON HOO, SUFFOLK, C. AD 625",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_gold_buckle.jpg",
+      "audio": "/audio/source_tours/asv_l2_banner.mp3",
+      "credit": "The Great Gold Belt Buckle from Mound 1 Ship Burial, Sutton Hoo, Suffolk (early 7th century AD) • British Museum, 1939,1010.1 / Photo: Geni (CC BY-SA 4.0)",
+      "durationSec": 28.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Solid Gold Treasure",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 50,
+          "subtitle": "Inside a buried wooden ship at Sutton Hoo lay this solid gold belt buckle. It weighs over four hundred grams!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Thirteen Tangled Beasts",
+          "startSec": 9.5,
+          "scale": 2.15,
+          "originX": 58,
+          "originY": 50,
+          "subtitle": "Zoom into the middle and trace the dark black lines. Thirteen wriggling snakes and fierce birds bite one another."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Secret Hinge",
+          "startSec": 18.5,
+          "scale": 2.05,
+          "originX": 85,
+          "originY": 49,
+          "subtitle": "Spot the shiny gold dome at the tip? The whole buckle opens on a hidden hinge like a locket!"
+        }
+      ]
+    },
+    "asv_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Helmet Clue (0:29)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_2_cameo"
+      ],
+      "title": "Royal Face of the Sutton Hoo Helmet (Buried c. AD 625)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • SUTTON HOO SHIP BURIAL",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_helmet_closeup.jpg",
+      "audio": "/audio/source_tours/asv_l2_cameo.mp3",
+      "credit": "Museum Reconstruction of the Sutton Hoo Mound 1 Anglo-Saxon Helmet (original buried c. AD 625) • British Museum, London / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 29.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shining Royal Mask",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 56,
+          "subtitle": "This shining reconstruction shows the Sutton Hoo helmet when new. Spot the golden nose-guard and neat metal moustache!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Hidden Flying Dragon",
+          "startSec": 9.7,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 37,
+          "subtitle": "Follow the red garnet eyebrows to tiny boar heads. With the nose, they form a flying dragon!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Dancing Spear Warriors",
+          "startSec": 18.9,
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 24,
+          "subtitle": "Above the brow, tiny stamped warriors wave twin spears. Only a mighty ruler wore a mask like this."
+        }
+      ]
+    },
+    "asv_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_l2_src_b"
+      ],
+      "matchImageSubstrings": [
+        "asv_l2_src2_lindisfarne_gospels_carpet"
+      ],
+      "title": "Illuminated Cross-Carpet Page from the Lindisfarne Gospels (c. AD 715)",
+      "eyebrow": "MANUSCRIPT DETECTIVE CLUE • HOLY ISLAND, NORTHUMBRIA, C. AD 715",
+      "image": "/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg",
+      "audio": "/audio/source_tours/asv_l2_src.mp3",
+      "credit": "Eadfrith of Lindisfarne, Cross-Carpet Page, Lindisfarne Gospels (c. AD 715–720) • British Library, Cotton MS Nero D IV, fol. 26v (Public Domain)",
+      "durationSec": 28.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Painted on Calfskin",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 43,
+          "subtitle": "Around thirteen hundred years ago on Holy Island, a monk named Eadfrith painted this glowing cross onto smooth calfskin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Endless Golden Knots",
+          "startSec": 9.7,
+          "scale": 2.2,
+          "originX": 40,
+          "originY": 28,
+          "subtitle": "Look closely at the yellow squares around the cross. Every thin ribbon twists over and under without a single break!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Tangled Corner Birds",
+          "startSec": 20,
+          "scale": 2.25,
+          "originX": 11,
+          "originY": 9,
+          "subtitle": "Up in the corner, tangled birds stretch out curved beaks. Monks turned book-making into dazzling worship."
+        }
+      ]
+    },
+    "asv_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_3_banner"
+      ],
+      "title": "Viking Raiders Locking a Coastal Shield Wall (c. AD 793–878)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • NORTH SEA COAST, AD 793",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/viking_coastal_shield_wall.jpg",
+      "audio": "/audio/source_tours/asv_l3_banner.mp3",
+      "credit": "Historical Re-enactment of a Viking Coastal Shield Wall • Photo: Battlelight / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 30.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sails on the Sea",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 22,
+          "originY": 38,
+          "subtitle": "Imagine standing on a quiet English beach in AD 793 as fast wooden ships scrape onto the sand."
+        },
+        {
+          "id": "b2",
+          "label": "2. Locked Round Shields",
+          "startSec": 9.4,
+          "scale": 2,
+          "originX": 44,
+          "originY": 52,
+          "subtitle": "Look how these warriors lock painted wooden shields edge to edge. Iron bosses in the middle bat enemy spears aside."
+        },
+        {
+          "id": "b3",
+          "label": "3. Chainmail and Spears",
+          "startSec": 19.9,
+          "scale": 1.95,
+          "originX": 77,
+          "originY": 42,
+          "subtitle": "Behind that wall bristle long ash spears and heavy chainmail shirts. How could coastal kingdoms stop raiders this fast?"
+        }
+      ]
+    },
+    "asv_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_l3_src_b"
+      ],
+      "matchImageSubstrings": [
+        "asv_l3_src1_lindisfarne_raider_stone"
+      ],
+      "title": "Carved 9th-Century Lindisfarne 'Viking Raider' Grave Marker Stone",
+      "eyebrow": "OBJECT DETECTIVE CLUE • LINDISFARNE, C. AD 800–825",
+      "image": "/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg",
+      "audio": "/audio/source_tours/asv_l3_src.mp3",
+      "credit": "Carved 9th-Century Lindisfarne 'Viking Raider' Sandstone Grave Marker (c. AD 800–825) • Lindisfarne Priory Museum, English Heritage Inv. 81077057 (CC0 1.0)",
+      "durationSec": 27.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Battle-Axes Aloft",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 64,
+          "originY": 24,
+          "subtitle": "Carved into Holy Island sandstone soon after the first Viking raids, these warriors swing wide battle-axes high overhead."
+        },
+        {
+          "id": "b2",
+          "label": "2. Heavy Iron Broadswords",
+          "startSec": 9,
+          "scale": 2.1,
+          "originX": 38,
+          "originY": 24,
+          "subtitle": "Beside them, comrades brandish thick double-edged swords. Notice how they charge forward together with weapons raised!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Seven Marching Raiders",
+          "startSec": 17,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 65,
+          "subtitle": "Count the seven pairs of legs marching in pleated tunics! Monks carved this stone so nobody forgot that raid."
+        }
+      ]
+    },
+    "asv_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:29)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_4_banner"
+      ],
+      "title": "Defending the Timber Palisade — Wessex & Fortified Burhs (AD 878)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • WESSEX FRONTIER, AD 878",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/viking_palisade_shield_wall.jpg",
+      "audio": "/audio/source_tours/asv_l4_banner.mp3",
+      "credit": "Early Medieval Shield Wall Before a Timber Palisade • Photo: Jakub T. Jankiewicz / Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 28.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wessex Stands Alone",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 70,
+          "subtitle": "By AD 878, Viking armies had toppled nearly every Saxon kingdom. Only King Alfred’s Wessex still stood in their way."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pointed Timber Walls",
+          "startSec": 9.9,
+          "scale": 2,
+          "originX": 64,
+          "originY": 32,
+          "subtitle": "Look past the raised spears and axes to that tall row of pointed tree trunks forming a fort wall."
+        },
+        {
+          "id": "b3",
+          "label": "3. Holding the Line",
+          "startSec": 19.3,
+          "scale": 1.95,
+          "originX": 85,
+          "originY": 74,
+          "subtitle": "Every fighter guarded his neighbour behind locked wooden shields. Could Alfred rally Wessex and build forts strong enough?"
+        }
+      ]
+    },
+    "asv_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Alfred’s Clue (0:24)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_4_cameo"
+      ],
+      "title": "Engraved Back & Inscription of the Alfred Jewel (c. AD 880s)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • ATHELNEY, SOMERSET, C. AD 880S",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/alfred_jewel_ashmolean.jpg",
+      "audio": "/audio/source_tours/asv_l4_cameo.mp3",
+      "credit": "Engraving of the Reverse and Inscription of the Alfred Jewel (c. AD 880s) • Ashmolean Museum, Oxford, AN1836 p.135.371 / Wikimedia Commons (Public Domain)",
+      "durationSec": 23.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Alfred’s Own Name",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 27,
+          "originY": 58,
+          "subtitle": "Read the bold letters along the left edge: AELFRED MEC HEHT — Alfred ordered me to be made!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Animal-Head Socket",
+          "startSec": 8,
+          "scale": 2.15,
+          "originX": 55,
+          "originY": 20,
+          "subtitle": "At the top sits a tiny animal-head socket that once gripped a thin wooden reading pointer."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gifts for Learning",
+          "startSec": 15.1,
+          "scale": 1.9,
+          "originX": 55,
+          "originY": 62,
+          "subtitle": "Dug up in Somerset near Alfred’s marsh hideout, this treasure shows how fiercely he championed books and learning."
+        }
+      ]
+    },
+    "asv_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "alfred_the_great_silver_penny"
+      ],
+      "title": "Silver Offering Coin of King Alfred the Great (AD 871–899)",
+      "eyebrow": "COIN DETECTIVE CLUE • WESSEX MINT, C. AD 880S",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/alfred_the_great_silver_penny.jpg",
+      "audio": "/audio/source_tours/asv_l4_src.mp3",
+      "credit": "Silver Offering Coin of King Alfred the Great Inscribed +AELFRED REX SAXONVM (AD 871–899) • British Museum, London / Photo: PHGCOM (Public Domain)",
+      "durationSec": 27,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stamped With Alfred’s Name",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 49,
+          "originY": 38,
+          "subtitle": "Look at the raised letters across the top two lines of this silver coin! They spell AELFRED — King Alfred himself."
+        },
+        {
+          "id": "b2",
+          "label": "2. King of the Saxons",
+          "startSec": 9.5,
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 64,
+          "subtitle": "Below it, REX SAXONUM means King of the Saxons. Every market trader who held this coin saw who ruled."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ring of Silver Dots",
+          "startSec": 18.2,
+          "scale": 2,
+          "originX": 75,
+          "originY": 46,
+          "subtitle": "Spot the neat circle of silver dots near the rim? Nobody could secretly snip silver off the edge!"
+        }
+      ]
+    },
+    "asv_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:27)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_5_banner"
+      ],
+      "title": "Reconstructed Viking Townhouse & Timber Street (9th–10th Century Style)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • EVERYDAY VIKING TOWN LIFE",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg",
+      "audio": "/audio/source_tours/asv_l5_banner.mp3",
+      "credit": "Reconstructed Viking-Age Townhouse and Timber Street at Ribe VikingeCenter • Photo: Sintakso / Wikimedia Commons (CC0 1.0)",
+      "durationSec": 27.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Planked Wooden Streets",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 80,
+          "subtitle": "Step onto these wide oak planks in a busy Viking town! Wooden walkways kept boots out of sticky mud."
+        },
+        {
+          "id": "b2",
+          "label": "2. Slanted Oak Timbers",
+          "startSec": 9.4,
+          "scale": 2,
+          "originX": 38,
+          "originY": 58,
+          "subtitle": "Look at the sturdy slanted timbers propping up whitewashed walls. One small window let daylight into the workshop inside."
+        },
+        {
+          "id": "b3",
+          "label": "3. More Than Raiders",
+          "startSec": 18.9,
+          "scale": 1.85,
+          "originX": 64,
+          "originY": 36,
+          "subtitle": "Under thick reed roofs in Jorvik, Viking families carved combs, baked bread, and traded peacefully."
+        }
+      ]
+    },
+    "asv_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Helmet Secret (0:28)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_5_cameo"
+      ],
+      "title": "The Coppergate Helmet Unearthed in Waterlogged York (Late 8th Century)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • COPPERGATE, YORK",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/coppergate_helmet_york.jpg",
+      "audio": "/audio/source_tours/asv_l5_cameo.mp3",
+      "credit": "The Anglo-Saxon Iron-and-Brass Coppergate Helmet (late 8th century AD, found in York in 1982) • Yorkshire Museum, York / Photo: Jonathan Cardy (CC BY-SA 3.0)",
+      "durationSec": 28.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Saved by Wet Mud",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 40,
+          "subtitle": "Builders digging in York found this helmet preserved in wet mud. Along its brass crest runs a Latin prayer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Brass Nose-Guard",
+          "startSec": 10.3,
+          "scale": 2.15,
+          "originX": 35,
+          "originY": 68,
+          "subtitle": "Zoom into the long brass nose-guard! Twisting animals decorate the metal, watching straight ahead between two arched eyebrows."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hinged Cheek-Plates",
+          "startSec": 20.1,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 66,
+          "subtitle": "Curved cheek-plates and chainmail still hang round the sides, surviving twelve hundred years underground!"
+        }
+      ]
+    },
+    "asv_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_l5_src_b"
+      ],
+      "matchImageSubstrings": [
+        "viking_gaming_pieces_bone"
+      ],
+      "title": "Viking-Age Strategy Gaming Counters for Hnefatafl ('The King’s Table')",
+      "eyebrow": "OBJECT DETECTIVE CLUE • VIKING BOARD GAMES IN ENGLAND",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/viking_gaming_pieces_bone.jpg",
+      "audio": "/audio/source_tours/asv_l5_src.mp3",
+      "credit": "Early Medieval Gaming Counters Found in England (c. AD 850–1100) • Portable Antiquities Scheme, FindID 258020 / Stuart Noon (CC BY-SA 4.0)",
+      "durationSec": 24.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fireside Strategy Games",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 13,
+          "originY": 56,
+          "subtitle": "What did Viking families do on dark winter evenings? They slid smooth round counters like this across wooden game boards!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Spot the King Piece",
+          "startSec": 8.8,
+          "scale": 2.25,
+          "originX": 37,
+          "originY": 55,
+          "subtitle": "Look at the little raised bump on the second counter. In the game hnefatafl, defenders protected one central king!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Pocket-Sized Counters",
+          "startSec": 17.2,
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 68,
+          "subtitle": "Check the ruler below: each counter is two centimetres wide, small enough for any traveller’s pouch!"
+        }
+      ]
+    },
+    "asv_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:27)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_6_banner"
+      ],
+      "title": "Clash of the Shield Wall at the Battle of Hastings (14 October 1066)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • SENLAC HILL, OCTOBER 1066",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/hastings_1066_shield_wall.jpg",
+      "audio": "/audio/source_tours/asv_l6_banner.mp3",
+      "credit": "Battle of Hastings Shield-Wall Re-enactment at Battle Abbey • Photo: Antonio Borrillo / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 27.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Battle Flags Aloft",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 32,
+          "subtitle": "October 1066, high on a Sussex ridge! Beneath fluttering battle flags, tired English defenders lock their shield wall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clashing Ash Spears",
+          "startSec": 9,
+          "scale": 2,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Right in the middle, long wooden spears crash against chainmail and helmets as two armies wrestle for the hilltop."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Fateful Sunset",
+          "startSec": 18.5,
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 62,
+          "subtitle": "Spot the painted dragon shield! By sunset, six hundred years of Anglo-Saxon rule would end forever."
+        }
+      ]
+    },
+    "asv_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:26)",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_lesson_6_cameo"
+      ],
+      "title": "King Athelstan Presenting a Book to Saint Cuthbert (c. AD 934)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • EARLIEST PORTRAIT OF AN ENGLISH KING",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/king_athelstan_portrait_934.jpg",
+      "audio": "/audio/source_tours/asv_l6_cameo.mp3",
+      "credit": "Illuminated Manuscript of King Athelstan Presenting Bede’s Life of St Cuthbert (c. AD 934) • Corpus Christi College, Cambridge, MS 183, fol. 1v (Public Domain)",
+      "durationSec": 25.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Oldest Royal Portrait",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 43,
+          "originY": 42,
+          "subtitle": "Spot the gold crown on the left! Painted around AD 934, this is the oldest portrait of an English king."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gifting a Precious Book",
+          "startSec": 9.2,
+          "scale": 2.25,
+          "originX": 49,
+          "originY": 47,
+          "subtitle": "Notice how King Athelstan bows respectfully to hand a handwritten book across to Saint Cuthbert."
+        },
+        {
+          "id": "b3",
+          "label": "3. Forging One England",
+          "startSec": 16,
+          "scale": 2,
+          "originX": 68,
+          "originY": 46,
+          "subtitle": "Saint Cuthbert raises one hand in blessing beside a tiled church. Athelstan united Saxon and Viking lands into one England."
+        }
+      ]
+    },
+    "asv_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "ks2_anglo_saxons_vikings_l6_src_c"
+      ],
+      "matchImageSubstrings": [
+        "bayeux_harold_coronation_1066"
+      ],
+      "title": "The Bayeux Tapestry — King Harold’s Coronation & Awed Watchers (1066)",
+      "eyebrow": "TAPESTRY DETECTIVE CLUE • EMBROIDERED IN THE 1070S",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/bayeux_harold_coronation_1066.jpg",
+      "audio": "/audio/source_tours/asv_l6_src.mp3",
+      "credit": "Bayeux Tapestry, Scenes 29–31: Coronation of King Harold Godwinson (embroidered wool on linen, 1070s) • Musée de la Tapisserie de Bayeux / Photo: Myrabella (Public Domain)",
+      "durationSec": 27,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Offered Crown and Axe",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 21,
+          "originY": 42,
+          "subtitle": "Stitched in coloured wool on linen cloth, two English nobles offer Harold Godwinson the royal crown and a long battle-axe."
+        },
+        {
+          "id": "b2",
+          "label": "2. King on His Throne",
+          "startSec": 9.5,
+          "scale": 2.05,
+          "originX": 55,
+          "originY": 44,
+          "subtitle": "In the middle sits Harold on his high throne, holding a sceptre and orb beside Archbishop Stigand."
+        },
+        {
+          "id": "b3",
+          "label": "3. Staring at the Sky",
+          "startSec": 17.7,
+          "scale": 2.1,
+          "originX": 85,
+          "originY": 40,
+          "subtitle": "Yet look right: five onlookers spin round and throw up their hands, staring toward Halley’s Comet blazing overhead!"
+        }
+      ]
+    }
+  }
+}

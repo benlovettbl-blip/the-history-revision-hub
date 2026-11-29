@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>The History Revision Hub | UK KS2, KS3 &amp; Edexcel GCSE History Revision</title>
+    <title>The History Revision Hub | UK KS2, KS3 &amp; GCSE History Revision</title>
     <meta
       name="description"
-      content="Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and Pearson Edexcel GCSE (9–1) History—featuring primary sources, studio audio read-alouds, retrieval quizzes, and revision games."
+      content="Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and GCSE History (Edexcel, AQA &amp; OCR)—featuring primary sources, studio audio read-alouds, retrieval quizzes, and revision games."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://historyrevisionhub.co.uk/" />
@@ -15,12 +15,43 @@
     <meta property="og:title" content="The History Revision Hub | UK KS2, KS3 &amp; GCSE History Revision" />
     <meta
       property="og:description"
-      content="Interactive UK History lessons, primary source enquiries, audio read-aloud companions, and retrieval quizzes for KS2, KS3, and Edexcel GCSE History."
+      content="Interactive UK History lessons, primary source enquiries, audio read-aloud companions, and retrieval quizzes for KS2, KS3, and GCSE History (Edexcel, AQA &amp; OCR)."
     />
     <meta property="og:url" content="https://historyrevisionhub.co.uk/" />
     <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="pragma" content="no-cache" />
     <meta http-equiv="expires" content="0" />
+
+    <script>
+      // Prevent flash of prerendered SEO course word-list & unstyled curtain before style.css loads
+      document.documentElement.classList.add('hh-js-boot');
+    </script>
+    <style>
+      .hh-js-boot .seo-prerender-directory,
+      .hh-js-boot [class*="seo-"][class*="prerender"] {
+        display: none !important;
+      }
+      #page-curtain {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: 999999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: #f8fafc;
+        color: #0f172a;
+        opacity: 1;
+        visibility: visible;
+      }
+      #page-curtain.hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+    </style>
 
     <script>
       // Immediate One-Time GDPR Cache, Storage, and Service Worker Purge

@@ -1,0 +1,697 @@
+{
+  "unitId": "ks2_ancient_egypt",
+  "tours": [
+    {
+      "id": "ks2_egypt_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_1_banner"
+      ],
+      "title": "Egypt From Space — Green River, Golden Desert",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • THE RIVER NILE",
+      "image": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg",
+      "credit": "International Space Station Crew Earth Observation Photograph of the Nile Delta, Sinai, and Sahara Desert • NASA Johnson Space Center / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Green Fan",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 64,
+          "text": "Imagine floating high in space above Egypt! Spot that lush green triangle of farmland fanning out towards the sparkling sea."
+        },
+        {
+          "id": "b2",
+          "label": "2. Scorching Red Land",
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 62,
+          "text": "All around the river stretches dry, baking Sahara sand where rain almost never falls."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gift of the Flood",
+          "scale": 1.8,
+          "originX": 54,
+          "originY": 76,
+          "text": "Every summer, the River Nile flooded and left rich black mud behind. How did one river build a mighty kingdom?"
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Clue",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_1_cameo"
+      ],
+      "title": "King Narmer’s Royal Sandal-Bearer (c. 3100 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • HIERAKONPOLIS, c. 3100 BC",
+      "image": "/units/ks2_ancient_egypt/assets/narmer_palette_unification.jpg",
+      "credit": "Detail of the Royal Sandal-Bearer on the Carved Siltstone Narmer Palette, from Hierakonpolis (c. 3100 BC) • Egyptian Museum, Cairo / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Secret Helper",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 14,
+          "text": "Look closely at this five-thousand-year-old green stone carving! That star flower shows this man served Egypt’s newly united ruler, King Narmer."
+        },
+        {
+          "id": "b2",
+          "label": "2. The King’s Sandals",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 48,
+          "text": "In his left hand, he carefully carries a pair of woven royal sandals."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sacred Foot-Washing Pot",
+          "scale": 2.1,
+          "originX": 20,
+          "originY": 64,
+          "text": "His other hand holds a little water pot to wash the pharaoh’s bare feet on holy ground!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_l1_src_b"
+      ],
+      "matchImageSubstrings": [
+        "ipuy_shaduf_garden_painting"
+      ],
+      "title": "Tomb Painting of an Egyptian Shaduf Gardener (c. 1250 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • DEIR EL-MEDINA, THEBES",
+      "image": "/units/ks2_ancient_egypt/assets/ipuy_shaduf_garden_painting.jpg",
+      "credit": "Facsimile by Norman de Garis Davies of Gardener Using a Shaduf, Tomb of Ipuy (TT217), Deir el-Medina, West Bank of Thebes • Metropolitan Museum of Art / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Wooden Lever",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 48,
+          "text": "Watch how hard this barefoot Egyptian gardener works! He pulls a tall wooden lever called a shaduf to lift cool water."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bucket and Flowers",
+          "scale": 2.1,
+          "originX": 43,
+          "originY": 78,
+          "text": "His pointed clay bucket dips into a fish-filled canal beside bright blue lotus flowers and fruit trees."
+        },
+        {
+          "id": "b3",
+          "label": "3. Spot the Pet Dog!",
+          "scale": 2.2,
+          "originX": 72,
+          "originY": 75,
+          "text": "Look right behind his heels! His little brown dog wears a smart white collar while keeping him company."
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_2_banner"
+      ],
+      "title": "The Great Sphinx Standing Guard at Giza (c. 2520 BC)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • GIZA PLATEAU",
+      "image": "/units/ks2_ancient_egypt/assets/great_sphinx_giza_khafre.jpg",
+      "credit": "The Great Sphinx and Pyramid at Giza (c. 2520 BC) • Photograph via Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Face of a Pharaoh",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 25,
+          "text": "Step onto sunlit Giza! Wearing a striped royal headdress, Pharaoh Khafre’s stone face stares out across the sand."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carved From One Rock",
+          "scale": 1.9,
+          "originX": 36,
+          "originY": 56,
+          "text": "Masons never stacked this lion body from bricks. They chiselled it straight out of the natural limestone cliff!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Giant Guardian Paws",
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 64,
+          "text": "Between its huge outstretched paws sits a carved stone slab. How did ancient workers build wonders this big without machines?"
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_l2_src_c"
+      ],
+      "matchImageSubstrings": [
+        "seated_statue_pharaoh_khafre"
+      ],
+      "title": "Diorite Statue of Pharaoh Khafre and the Horus Falcon (c. 2520 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • VALLEY TEMPLE OF GIZA",
+      "image": "/units/ks2_ancient_egypt/assets/seated_statue_pharaoh_khafre.jpg",
+      "credit": "Seated Gneiss/Diorite Statue of Pharaoh Khafre Protected by Horus, from the Valley Temple at Giza (c. 2520 BC) • Egyptian Museum, Cairo, CG 14 / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Secret Falcon Wings",
+          "scale": 2.2,
+          "originX": 33,
+          "originY": 14,
+          "text": "Peek behind Pharaoh Khafre’s striped royal headdress! The sky-god Horus perches there as a stone falcon, wrapping wings around his neck."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ultra-Hard Dark Stone",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 38,
+          "text": "Craftworkers polished this super-hard dark stone until it shone like glass inside Khafre’s Giza temple."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Lands Knotted Together",
+          "scale": 2.15,
+          "originX": 29,
+          "originY": 62,
+          "text": "On his lion-paw throne, knotted lotus and papyrus stems show he ruled both southern and northern Egypt."
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_3_banner"
+      ],
+      "title": "Giant Carved Columns at Karnak Temple (c. 1290 BC)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • KARNAK, THEBES",
+      "image": "/images/upgraded/ks2-world/egypt_l3_banner_karnak_panorama.jpg",
+      "credit": "Great Hypostyle Hall Sandstone Columns Carved in Sunken Relief Hieroglyphs, Karnak Temple Complex, Luxor • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Forest of Giant Pillars",
+          "scale": 1.85,
+          "originX": 36,
+          "originY": 44,
+          "text": "Walk between the towering sandstone pillars of Karnak Temple! Twelve children holding hands could barely reach around one column base."
+        },
+        {
+          "id": "b2",
+          "label": "2. Royal Name Rings",
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 24,
+          "text": "Every inch is chiselled with sacred hieroglyphs, including oval rings called cartouches protecting the pharaoh’s royal name."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Forgotten Code",
+          "scale": 2.0,
+          "originX": 88,
+          "originY": 28,
+          "text": "For centuries nobody could read these picture signs at all. Ready to find out how detectives cracked the code?"
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Clue",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_3_cameo"
+      ],
+      "title": "The Rosetta Stone Carved in Three Scripts (196 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • RASHID (ROSETTA), 196 BC",
+      "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
+      "credit": "The Rosetta Stone (Granodiorite Decree of King Ptolemy V, 196 BC) • British Museum, London, EA24 / Photograph © Hans Hillewaert, CC BY-SA 4.0",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sacred Picture Signs",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 18,
+          "text": "This heavy dark slab carries the same royal message three times! At the top sit tiny carved Egyptian hieroglyphs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Everyday Egyptian Ink-Script",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 46,
+          "text": "Across the middle run thirty-two speedy lines of Demotic, the everyday script busy Egyptian scribes used."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Greek Code-Breaker",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 76,
+          "text": "At the bottom sit Ancient Greek capital letters. Because scholars still knew Greek, they finally unlocked Egypt’s lost writing!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_l3_src_c"
+      ],
+      "matchImageSubstrings": [
+        "egypt_l3_srcc_senet_board_amenhotep_iii"
+      ],
+      "title": "Glazed Blue Faience Senet Board Game (c. 1390 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • THEBES, c. 1390 BC",
+      "image": "/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg",
+      "credit": "Glazed Blue Faience Senet Game Board Inscribed for Pharaoh Amenhotep III (c. 1390 BC) • Brooklyn Museum, Charles Edwin Wilbour Fund, 49.56 / Wikimedia Commons (CC BY 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Thirty Shiny Squares",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 34,
+          "text": "Fancy an ancient board game? Egyptians raced tall cone pieces and flat spools across thirty bright-blue glazed squares."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watch Out for the Cross!",
+          "scale": 2.2,
+          "originX": 68,
+          "originY": 52,
+          "text": "Spot the X carved near the end! That was the dreaded water-trap square that knocked careless players backwards."
+        },
+        {
+          "id": "b3",
+          "label": "3. Built-In Toy Drawer",
+          "scale": 2.1,
+          "originX": 27,
+          "originY": 20,
+          "text": "After playing, you tucked every counter neatly inside this sliding drawer at the end of the box!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_4_banner"
+      ],
+      "title": "Weighing Hunefer’s Heart in the Underworld (c. 1275 BC)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • BOOK OF THE DEAD",
+      "image": "/units/ks2_ancient_egypt/assets/hunefer_weighing_of_the_heart.jpg",
+      "credit": "Judgement of Hunefer Before Osiris, Painted Papyrus Book of the Dead of Hunefer (c. 1275 BC) • British Museum, London, EA9901,3 / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Heart Versus Feather",
+          "scale": 2.1,
+          "originX": 28,
+          "originY": 66,
+          "text": "Hold your breath inside the Hall of Truth! Jackal-headed Anubis tests royal scribe Hunefer’s heart against one tiny ostrich feather."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Hungry Monster",
+          "scale": 2.15,
+          "originX": 38,
+          "originY": 64,
+          "text": "Right beside the scales crouches Ammit, part crocodile, lion, and hippo, waiting to gobble up any heavy, selfish heart!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Welcomed by Osiris",
+          "scale": 2.0,
+          "originX": 82,
+          "originY": 56,
+          "text": "Hunefer passes the test! On the right, green-skinned Osiris welcomes him into Egypt’s peaceful afterlife."
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Clue",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_4_cameo"
+      ],
+      "title": "Gilded Bronze Statue of Jackal-Headed Anubis (c. 664–332 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • GUARDIAN OF TOMBS",
+      "image": "/units/ks2_ancient_egypt/assets/anubis_jackal_shrine_statue.jpg",
+      "credit": "Bronze Group Statue of Jackal-Headed Anubis Inlaid With Gold Before a Kneeling Worshipper • Walters Art Museum, Baltimore, 54.400 / Wikimedia Commons (CC0 Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Alert Jackal Ears",
+          "scale": 2.1,
+          "originX": 31,
+          "originY": 24,
+          "text": "Why give the mummy-god a wild jackal’s head? Desert jackals prowled around graveyards, so Egyptians hoped Anubis would guard tombs instead!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Shimmering Gold Leaf",
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 44,
+          "text": "Real gold still gleams on his pleated kilt and shoulders, because Egyptians believed gods had skin of pure gold."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tiny Kneeling Worshipper",
+          "scale": 2.15,
+          "originX": 68,
+          "originY": 66,
+          "text": "Down in front, a tiny bronze worshipper kneels with raised hands beside two protective cobras."
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_l4_src_c"
+      ],
+      "matchImageSubstrings": [
+        "blue_faience_shabti_servants"
+      ],
+      "title": "Bright-Blue Glazed Shabti Servant Figurine (c. 1100 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • TOMB HELPER FOR ETERNITY",
+      "image": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
+      "credit": "Turquoise-Blue Glazed Faience Shabti Servant Figurine Painted With Black Ink Hieroglyphs (New Kingdom / Third Intermediate Period) • Walters Art Museum / Wikimedia Commons (CC0 Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glowing Sky-Blue Glaze",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 16,
+          "text": "Meet a pocket-sized afterlife helper called a shabti! Craftworkers baked crushed quartz paste to create its dazzling sky-blue shine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Farming Tools",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 36,
+          "text": "Look at its crossed arms painted in black ink, clutching little hoes ready to dig canals and harvest grain."
+        },
+        {
+          "id": "b3",
+          "label": "3. Magic Wake-Up Spell",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 68,
+          "text": "Down its legs runs a hieroglyph spell telling the figure to shout, 'Here I am!' whenever farm chores were called."
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_5_banner"
+      ],
+      "title": "Giant Cliff Statues of Ramesses II at Abu Simbel (c. 1264 BC)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • NUBIA, SOUTHERN EGYPT",
+      "image": "/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg",
+      "credit": "Colossal Rock-Cut Facade of the Great Temple of Pharaoh Ramesses II at Abu Simbel (c. 1264 BC) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Giant Kings",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 44,
+          "text": "Craning your neck up at Abu Simbel, four twenty-metre statues of Pharaoh Ramesses the Second tower taller than three houses!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Fallen in an Earthquake",
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 78,
+          "text": "Spot the giant stone head resting in the sand below! An ancient earthquake shook the second statue’s shoulders down."
+        },
+        {
+          "id": "b3",
+          "label": "3. Family by His Knees",
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 64,
+          "text": "Tucked beside the king’s huge shins stand smaller statues of Queen Nefertari. How did Egypt’s greatest rulers show their power?"
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Clue",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_5_cameo"
+      ],
+      "title": "Painted Limestone Bust of Queen Nefertiti (c. 1345 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • AMARNA SCULPTOR’S WORKSHOP",
+      "image": "/units/ks2_ancient_egypt/assets/queen_nefertiti_painted_bust.jpg",
+      "credit": "Royal Sculptor Thutmose, Painted Limestone and Stucco Bust of Queen Nefertiti, from Amarna (c. 1345 BC) • Neues Museum, Berlin / Photograph by Philip Pikart, CC BY-SA 3.0",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Her Tall Blue Crown",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 22,
+          "text": "Over three thousand years ago, royal sculptor Thutmose carved Queen Nefertiti wearing this tall, flat-topped blue crown trimmed with gold."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Missing Left Eye",
+          "scale": 2.2,
+          "originX": 68,
+          "originY": 42,
+          "text": "Look closely at her eyes! One shines with polished rock crystal, while the other socket was left blank as a teaching model."
+        },
+        {
+          "id": "b3",
+          "label": "3. Jewelled Floral Collar",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 78,
+          "text": "Around her graceful neck, original red, green, and blue paints still glow like fresh flower petals."
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_l5_src_a"
+      ],
+      "matchImageSubstrings": [
+        "queen_hatshepsut_granite_sphinx"
+      ],
+      "title": "Seated Limestone Statue of Female Pharaoh Hatshepsut (c. 1470 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • DEIR EL-BAHARI, THEBES",
+      "image": "/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg",
+      "credit": "Seated Indurated Limestone Statue of Female Pharaoh Hatshepsut, from Deir el-Bahari, Thebes (c. 1479–1458 BC) • Metropolitan Museum of Art, New York, 29.3.2 (CC0 Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Woman Wearing the King’s Cloth",
+          "scale": 2.15,
+          "originX": 58,
+          "originY": 15,
+          "text": "Meet Hatshepsut, the bold queen who crowned herself full pharaoh! Notice her delicate face framed by a king’s striped headdress."
+        },
+        {
+          "id": "b2",
+          "label": "2. Royal Pleated Kilt",
+          "scale": 2.05,
+          "originX": 55,
+          "originY": 38,
+          "text": "Rather than a queen’s long dress, the sculptor dressed her in a traditional ruler’s short pleated kilt."
+        },
+        {
+          "id": "b3",
+          "label": "3. Carved Throne Titles",
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 62,
+          "text": "Down the front of her stone throne, neat hieroglyphs proudly name her Lady of the Two Lands!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_6_banner"
+      ],
+      "title": "Secret Cliffs of the Valley of the Kings, Luxor",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • WEST BANK OF THEBES",
+      "image": "/images/upgraded/ks2-world/egypt_l6_banner_valley_of_the_kings.jpg",
+      "credit": "Limestone Cliffs and Natural Pyramid Peak (el-Qurn) in the Valley of the Kings, West Bank of Luxor • Photograph by Marc Ryckaert, CC BY 3.0",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Nature’s Giant Pyramid",
+          "scale": 1.95,
+          "originX": 80,
+          "originY": 24,
+          "text": "Look up at that sharp desert mountain peak! It looks just like a natural stone pyramid watching over this silent valley."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hiding From Tomb Robbers",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 44,
+          "text": "After thieves raided Giza’s pyramids, later pharaohs tunnelled secret royal tombs deep inside these baking limestone cliffs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buried Under Rubble",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 72,
+          "text": "Rock chippings hid one young boy-king’s doorway for over three thousand years. Ready to step inside Tutankhamun’s tomb?"
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Clue",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_lesson_6_cameo"
+      ],
+      "title": "Solid Gold Funerary Mask of Boy-Pharaoh Tutankhamun (c. 1323 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • TOMB KV62, VALLEY OF THE KINGS",
+      "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_death_mask.jpg",
+      "credit": "Solid Gold and Lapis Lazuli Funerary Mask of Pharaoh Tutankhamun, from Tomb KV62 (c. 1323 BC) • Photograph by Roland Unger / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twin Royal Guardians",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 12,
+          "text": "Spot the vulture and cobra perched side by side on Tutankhamun’s brow! Together they guarded both halves of united Egypt."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eleven Kilos of Gold",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 32,
+          "text": "Royal goldsmiths beat solid gold and inlaid deep-blue lapis lazuli stone to protect the nineteen-year-old king’s mummy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Braided Beard of a God",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 66,
+          "text": "His long plaited beard curls forward at the tip, showing the boy-king had joined the gods forever."
+        }
+      ]
+    },
+    {
+      "id": "ks2_egypt_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_l6_src_b"
+      ],
+      "matchImageSubstrings": [
+        "tutankhamun_golden_throne"
+      ],
+      "title": "Inlaid Golden Backrest of Tutankhamun’s Throne (c. 1330 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • TOMB KV62 TREASURE",
+      "image": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
+      "credit": "Gold, Silver, Carnelian, and Coloured Glass Backrest of Pharaoh Tutankhamun’s Wooden Throne, from Tomb KV62 (c. 1330 BC) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Relaxing Young Pharaoh",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 42,
+          "text": "Most royal art looks stiff, yet look how relaxed young Tutankhamun sits on his cushioned blue chair!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Perfumed Oil From the Queen",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 44,
+          "text": "Queen Ankhesenamun leans in gently, dabbing sweet-smelling ointment from a little silver cup onto her husband’s collar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sunbeams With Tiny Hands",
+          "scale": 2.2,
+          "originX": 52,
+          "originY": 12,
+          "text": "Now look right at the top! Golden sunbeams stream down from the sky, ending in tiny blessing hands."
+        }
+      ]
+    }
+  ]
+}

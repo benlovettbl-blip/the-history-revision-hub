@@ -1,0 +1,2007 @@
+{
+  "unitId": "usa",
+  "tours": [
+    {
+      "id": "usa_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_1_1_banner"
+      ],
+      "title": "Segregated Entrance at the Crescent Theatre, Belzoni, Mississippi (October 1939)",
+      "eyebrow": "LESSON SCENE SETTER • BELZONI, MISSISSIPPI",
+      "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
+      "credit": "Marion Post Wolcott, Segregated Entrance at the Crescent Theatre, Belzoni, Mississippi (October 1939) • Library of Congress, FSA/OWI Collection, LC-USF34-052508-D (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ground-Floor Privilege",
+          "scale": 2.1,
+          "originX": 17,
+          "originY": 82,
+          "text": "Step onto a sunlit pavement in Belzoni, Mississippi. Down at street level, stencilled black letters on the whitewashed cinema door declare 'White Men Only'."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ten-Cent Balcony Stairs",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 66,
+          "text": "Above it, a painted arrow directs Black patrons up a steep outside concrete staircase marked ten cents, separating neighbours at the box office."
+        },
+        {
+          "id": "b3",
+          "label": "3. Everyday Jim Crow",
+          "scale": 1.85,
+          "originX": 58,
+          "originY": 32,
+          "text": "Beneath a cheerful soft-drink mural, one man climbs alone into the dark upper gallery. How could activists begin dismantling a racial system built into daily life?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l01_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Randolph’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_1_1_cameo"
+      ],
+      "title": "A. Philip Randolph — Trade Unionist and Civil Rights Strategist (1942)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WASHINGTON, D.C., 1942",
+      "image": "/images/usa/kt1/usa_l01_cameo_a_philip_randolph_1942.jpg",
+      "credit": "Gordon Parks, Portrait of A. Philip Randolph (1942) • Library of Congress, Office of War Information Collection, LC-USW3-001420-C (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Unflinching Negotiator",
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 34,
+          "text": "Meet A. Philip Randolph, leader of the Brotherhood of Sleeping Car Porters, photographed in 1942 by pioneering Black photojournalist Gordon Parks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dignity in Tweed",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 76,
+          "text": "Notice his tailored tweed three-piece suit, crisp white pocket square, and silver tie-pin, projecting boardroom authority against Southern racial stereotypes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Power of Mass Pressure",
+          "scale": 1.75,
+          "originX": 46,
+          "originY": 48,
+          "text": "By threatening a hundred-thousand-strong wartime march on Washington, Randolph forced two presidents to open defence factories and desegregate the armed forces."
+        }
+      ]
+    },
+    {
+      "id": "usa_l01_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_1_1_e"
+      ],
+      "matchImageSubstrings": [
+        "usa_school_segregation_brown_1954_map"
+      ],
+      "title": "State Laws Governing Public School Segregation Before Brown v. Topeka (1953)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • UNITED STATES, 1953",
+      "image": "/images/usa_school_segregation_brown_1954_map.png",
+      "credit": "Cartographic Analysis of U.S. State School Segregation Statutes Prior to Brown v. Board of Education (1953) • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with clear geographical precision and analytical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Crimson Wall",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 66,
+          "text": "Scan the solid crimson bloc stretching from Texas to Virginia and Washington, D.C. Across seventeen states, separate Black and white schools were compulsory by law."
+        },
+        {
+          "id": "b2",
+          "label": "2. Why Kansas Matters",
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 53,
+          "text": "Now zoom into light-blue Kansas in the centre. State law made segregation optional for cities, allowing Topeka to segregate primary classrooms while integrating high schools."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Legal Patchwork",
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 83,
+          "text": "Compare the four-colour key on the lower left. Because segregation rested on state statutes, one Supreme Court ruling could strike down classroom barriers nationwide."
+        }
+      ]
+    },
+    {
+      "id": "usa_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_1_2_banner"
+      ],
+      "title": "Facade of Little Rock Central High School, Arkansas",
+      "eyebrow": "LESSON SCENE SETTER • LITTLE ROCK, SEPTEMBER 1957",
+      "image": "/images/usa/kt1/usa_l02_banner_central_high_little_rock_loc.jpg",
+      "credit": "Carol M. Highsmith, Little Rock Central High School, Arkansas • Library of Congress, Carol M. Highsmith Archive, LC-DIG-highsm-04741 (Public Domain)",
+      "styleSuffix": "speaking with atmospheric architectural poise and rising constitutional tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. 'Most Beautiful High School'",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 28,
+          "text": "Built in 1927 for one and a half million dollars, Little Rock Central High rose five storeys in tan brick like a civic cathedral—exclusively for white pupils."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Civic Virtues",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 52,
+          "text": "Above the three tall oak doors stand four carved limestone figures representing Ambition, Personality, Opportunity, and Preparation."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Constitutional Steps",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 84,
+          "text": "Down at this wide brick portico in September 1957, an Arkansas governor posted armed guardsmen to bar nine Black teenagers—forcing a showdown with the White House."
+        }
+      ]
+    },
+    {
+      "id": "usa_l02_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Linda Brown’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_1_2_cameo"
+      ],
+      "title": "Linda Brown — Named Plaintiff in Brown v. Board of Education",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • TOPEKA LEGACY",
+      "image": "/images/usa/kt1/usa_l02_cameo_linda_brown_loc.jpg",
+      "credit": "Archival Press Photograph of Linda Brown • Library of Congress, New York World-Telegram and the Sun Newspaper Photograph Collection, LC-USZ62-122432 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Grown Beyond Childhood",
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 44,
+          "text": "Look closely: this is not a child, but Linda Brown photographed as a young woman, caught mid-sentence as reporters asked how her schoolgirl case reshaped America."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sunday-Best Poise",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 76,
+          "text": "Dressed in a crisp white bow-collar blouse and button earring, she was only a Topeka primary pupil when her father Oliver joined an NAACP lawsuit."
+        },
+        {
+          "id": "b3",
+          "label": "3. Alphabetical Accident",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 32,
+          "text": "Thirteen Topeka families sued together in 1951, yet Oliver Brown stood near the top of the list—linking Linda’s name forever to the end of legal classroom segregation."
+        }
+      ]
+    },
+    {
+      "id": "usa_l02_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_1_2_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l02_s3_elizabeth_eckford_central_high_1957"
+      ],
+      "title": "Elizabeth Eckford Walking Past Hostile Crowd Outside Central High School (4 September 1957)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LITTLE ROCK, 4 SEPTEMBER 1957",
+      "image": "/images/usa/kt1/usa_l02_s3_elizabeth_eckford_central_high_1957.jpg",
+      "credit": "Will Counts, Arkansas Democrat, Elizabeth Eckford Approaching Little Rock Central High School (4 September 1957) • Indiana University Archives / Wikimedia Commons",
+      "styleSuffix": "speaking with quiet narrative precision and dignified historical gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Walking Alone",
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 44,
+          "text": "Fifteen-year-old Elizabeth Eckford walks upright in a crisp white dress she sewed the night before, dark sunglasses shielding her eyes because her family had no telephone."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Classmate’s Snarl",
+          "scale": 2.1,
+          "originX": 33,
+          "originY": 38,
+          "text": "Steps behind her, white student Hazel Bryan screams abuse while clutching her own schoolbooks, revealing how fiercely ordinary teenagers absorbed Southern resistance."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seen Around the World",
+          "scale": 2.0,
+          "originX": 88,
+          "originY": 66,
+          "text": "Spot Eckford’s tight grip on her notebook. Flashed across global newspapers, Will Counts’s photograph shamed Washington during the Cold War."
+        }
+      ]
+    },
+    {
+      "id": "usa_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_1_3_banner"
+      ],
+      "title": "Sanctuary of Dexter Avenue Baptist Church, Montgomery, Alabama",
+      "eyebrow": "LESSON SCENE SETTER • MONTGOMERY, DECEMBER 1955",
+      "image": "/images/upgraded/gcse-p3/usa_l03_banner_dexter_ave_baptist_montgomery.jpg",
+      "credit": "Carol M. Highsmith, Sanctuary of Dexter Avenue King Memorial Baptist Church, Montgomery, Alabama • Library of Congress, LC-DIG-highsm-05265 (Public Domain)",
+      "styleSuffix": "speaking with resonant documentary warmth and measured historical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Wooden Pulpit",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 64,
+          "text": "Step down the red-carpeted aisle of Dexter Avenue Baptist Church in Montgomery, one block from Alabama’s Capitol, toward the carved wooden pulpit."
+        },
+        {
+          "id": "b2",
+          "label": "2. Packed Mahogany Pews",
+          "scale": 1.9,
+          "originX": 26,
+          "originY": 84,
+          "text": "In December 1955, domestic workers, teachers, and porters crowded sanctuaries like these to organise carpools rather than ride segregated municipal buses."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Twenty-Six-Year-Old Pastor",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 46,
+          "text": "Beneath that glowing cross stood a new twenty-six-year-old minister, Martin Luther King Jr. How did this congregation sustain a boycott for three hundred and eighty-one days?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l03_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Rosa Parks’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_1_3_cameo"
+      ],
+      "title": "Rosa Parks — Montgomery NAACP Secretary (November 1956)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MONTGOMERY, NOVEMBER 1956",
+      "image": "/images/usa/kt1/usa_l03_cameo_rosa_parks_1956_loc.jpg",
+      "credit": "United Press Portrait of Rosa Parks (November 1956) • Library of Congress, Visual Materials from the NAACP Records, LC-USZ62-109643 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Calm Determination",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 44,
+          "text": "Photographed in November 1956 as the Supreme Court struck down Montgomery’s bus laws, forty-three-year-old seamstress Rosa Parks meets the camera with quiet resolve."
+        },
+        {
+          "id": "b2",
+          "label": "2. Neat Collar, Steel Will",
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 84,
+          "text": "Her buttoned blouse reflects impeccable respectability—the exact reason local leaders chose her arrest over earlier cases to test segregation in federal court."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seasoned Investigator",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 28,
+          "text": "Far from a tired accidental protester, Parks had served twelve years as Montgomery NAACP branch secretary and trained at the activist Highlander Folk School."
+        }
+      ]
+    },
+    {
+      "id": "usa_l03_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_1_3_c"
+      ],
+      "matchImageSubstrings": [
+        "usa_l03_s1_mia_boycott_flyer_1956"
+      ],
+      "title": "Montgomery Handbill Announcing Bus Desegregation After Federal Ruling (1956)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MONTGOMERY, DECEMBER 1956",
+      "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+      "credit": "Original Montgomery Bus Desegregation Handbill ('Negroes Can Now Sit Anywhere on Buses!', 1956) • Schomburg Center for Research in Black Culture, NYPL / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with forensic clarity, unpacking printed grassroots detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bold Victory Headline",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 18,
+          "text": "Read the bold ink across cheap brown card: 'Negroes Can Now Sit Anywhere on Buses!'—printed in December 1956 after the boycott won in court."
+        },
+        {
+          "id": "b2",
+          "label": "2. Quoting Federal Law",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 48,
+          "text": "Look under 'Proof' in the centre. Organisers reprinted exact sentences from the Browder v. Gayle ruling so passengers knew police had lost legal authority to move them."
+        },
+        {
+          "id": "b3",
+          "label": "3. Non-Violent Discipline",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 86,
+          "text": "Down at the foot comes Dr King’s discipline: 'Be calm, be quiet, be friendly, be prayerful—but be FREE!' preventing segregationists from provoking riots."
+        }
+      ]
+    },
+    {
+      "id": "usa_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "usa_lesson_1_4_banner"
+      ],
+      "title": "Ruins of Bryant’s Grocery and Meat Market, Money, Mississippi",
+      "eyebrow": "ARCHIVAL CONTEXT • MONEY, LEFLORE COUNTY, MISSISSIPPI",
+      "image": "/images/upgraded/gcse-p3/usa_l04_banner_bryants_grocery_money_ms.jpg",
+      "credit": "Aerial View of the Ruins of Bryant’s Grocery and Meat Market and Mississippi Freedom Trail Marker, Money, Mississippi • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with quiet, solemn, respectful historical dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Rural Delta Crossroads",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 54,
+          "text": "At this quiet Mississippi Delta crossroads stand the vine-covered brick walls of Bryant’s Grocery, where fourteen-year-old Chicago schoolboy Emmett Till bought sweets in August 1955."
+        },
+        {
+          "id": "b2",
+          "label": "2. Freedom Trail Marker",
+          "scale": 2.2,
+          "originX": 20,
+          "originY": 66,
+          "text": "Beside the gravel shoulder stands the dark Mississippi Freedom Trail marker, recording how white half-brothers Roy Bryant and J. W. Milam abducted and murdered him."
+        },
+        {
+          "id": "b3",
+          "label": "3. Impunity Under Jim Crow",
+          "scale": 1.75,
+          "originX": 36,
+          "originY": 56,
+          "text": "Because Blacks were barred from Leflore County’s voter rolls, an all-white jury acquitted both killers in sixty-seven minutes, exposing violent Southern defiance."
+        }
+      ]
+    },
+    {
+      "id": "usa_l04_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Thurmond’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_1_4_cameo"
+      ],
+      "title": "Senator Strom Thurmond of South Carolina (1961)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • CAPITOL HILL, 1961",
+      "image": "/images/usa/kt1/usa_l04_cameo_strom_thurmond_1961_loc.jpg",
+      "credit": "Warren K. Leffler, U.S. News & World Report Portrait of Senator Strom Thurmond (1961) • Library of Congress, LC-U9-6102-18 (Public Domain)",
+      "styleSuffix": "speaking with analytical precision and measured political insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Respectable Face of Defiance",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 36,
+          "text": "Meet South Carolina Senator Strom Thurmond. Instead of Klan robes, constitutional resistance in Washington wore dark worsted suits and Senate committee pins."
+        },
+        {
+          "id": "b2",
+          "label": "2. Architect of the Manifesto",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 76,
+          "text": "In 1956, Thurmond drafted the first fierce version of the Southern Manifesto, rallying a hundred and one Southern congressmen to denounce Brown as unconstitutional."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twenty-Four-Hour Filibuster",
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 50,
+          "text": "One year later, he spoke non-stop on the Senate floor for twenty-four hours and eighteen minutes trying to block the Civil Rights Act of 1957."
+        }
+      ]
+    },
+    {
+      "id": "usa_l04_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_1_4_b"
+      ],
+      "matchImageSubstrings": [
+        "little-rock-protest-1957"
+      ],
+      "title": "Segregationist Rally on the Steps of the Arkansas State Capitol (20 August 1959)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LITTLE ROCK, AUGUST 1959",
+      "image": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
+      "credit": "John T. Bledsoe, Segregationist Rally Against Integration at the Arkansas State Capitol, Little Rock (20 August 1959) • Library of Congress, U.S. News & World Report Collection, LC-U9-2908-15 (Public Domain)",
+      "styleSuffix": "speaking with forensic clarity, unpacking political symbolism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cold War Smears",
+          "scale": 2.1,
+          "originX": 43,
+          "originY": 50,
+          "text": "Read the printed placards held high: 'Race Mixing is Communism' and 'Stop the Race Mixing March of the Antichrist', blending Cold War fear with religious alarm."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wrapping Resistance in the Flag",
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 46,
+          "text": "To the right, demonstrators hoist giant Stars and Stripes banners before marble Capitol columns, framing segregation as patriotic defence of states’ rights."
+        },
+        {
+          "id": "b3",
+          "label": "3. Daylight Citizens’ Councils",
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 68,
+          "text": "Notice the speaker at the chrome microphone flanked by families in summer shirts. White Citizens’ Councils mobilised respectable townsfolk openly in broad daylight."
+        }
+      ]
+    },
+    {
+      "id": "usa_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_2_1_banner"
+      ],
+      "title": "Storefront of the F. W. Woolworth Building, Greensboro, North Carolina",
+      "eyebrow": "LESSON SCENE SETTER • GREENSBORO, FEBRUARY 1960",
+      "image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg",
+      "credit": "Historic Storefront of the F. W. Woolworth Building on South Elm Street, Greensboro, North Carolina • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with vivid documentary immediacy and youthful momentum",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red-and-Gold Five-and-Dime",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 48,
+          "text": "Look up at the crimson fascia and gilt lettering of F. W. Woolworth on South Elm Street in Greensboro, a national department-store chain across America."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four College Freshmen",
+          "scale": 2.15,
+          "originX": 12,
+          "originY": 69,
+          "text": "In the left display window appears the archival photograph of four North Carolina A and T students walking out in neat winter coats on 1 February 1960."
+        },
+        {
+          "id": "b3",
+          "label": "3. Welcome to Spend, Forbidden to Sit",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 66,
+          "text": "Woolworth gladly took Black shoppers’ money for stationery, yet barred them from its sixty-six-seat lunch counter. What happened when students simply refused to leave?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l05_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "John Lewis’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_2_1_cameo"
+      ],
+      "title": "SNCC Chairman and Freedom Rider John Lewis (16 April 1964)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • APRIL 1964",
+      "image": "/images/usa/kt2/usa_l2_1_cameo_john_lewis_1964.jpg",
+      "credit": "Marion S. Trikosko, SNCC Chairman John Lewis Speaking at a Press Conference (16 April 1964) • Library of Congress, U.S. News & World Report Collection, LC-U9-11689-16A (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twenty-Four-Year-Old Leader",
+          "scale": 1.9,
+          "originX": 53,
+          "originY": 38,
+          "text": "At just twenty-four years old, sharecropper’s son John Lewis chaired the Student Nonviolent Coordinating Committee, giving college activists an independent national voice."
+        },
+        {
+          "id": "b2",
+          "label": "2. Facing Broadcast Microphones",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 64,
+          "text": "Clustered chrome press microphones capture how student organisers turned non-violent sit-ins and interstate bus rides into unmissable national news."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beaten Yet Unbowed",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 72,
+          "text": "Dressed in a dark suit and narrow tie, Lewis had already survived brutal mob beatings as one of the thirteen original May 1961 Freedom Riders."
+        }
+      ]
+    },
+    {
+      "id": "usa_l05_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "usa_lesson_2_1_b"
+      ],
+      "matchImageSubstrings": [
+        "usa_l2_1_s2_anniston_bus_birmingham_news_1961"
+      ],
+      "title": "Front Page of The Birmingham News After the Anniston Bus Firebombing (15 May 1961)",
+      "eyebrow": "ARCHIVAL CONTEXT • BIRMINGHAM, ALABAMA, 15 MAY 1961",
+      "image": "/images/usa/kt2/usa_l2_1_s2_anniston_bus_birmingham_news_1961.jpg",
+      "credit": "Front Page of The Birmingham News ('Integrationist Group Continuing Trip After Brutal Beatings', 15 May 1961) • Archival Newspaper Facsimile (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, respectful historical dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Firebombed Outside Anniston",
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 52,
+          "text": "At the centre of Monday’s Birmingham News smoulders the gutted Greyhound bus, after a Klan mob slashed its tyres outside Anniston, firebombed it, and held the doors shut."
+        },
+        {
+          "id": "b2",
+          "label": "2. 'Where Were the Police?'",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 8,
+          "text": "Above the masthead, even a white Southern editorial asks, 'Where were the police?' after Birmingham officers vanished for fifteen minutes during Mother’s Day beatings."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bull Connor Versus Kennedy",
+          "scale": 2.1,
+          "originX": 82,
+          "originY": 82,
+          "text": "Compare the bottom-right column: Police Commissioner Bull Connor blames 'out-of-towners' and Mother’s Day leave, forcing Attorney General Robert Kennedy to intervene."
+        }
+      ]
+    },
+    {
+      "id": "usa_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "usa_lesson_2_2_banner"
+      ],
+      "title": "The Edmund Pettus Bridge Across the Alabama River, Selma",
+      "eyebrow": "ARCHIVAL CONTEXT • SELMA, ALABAMA, MARCH 1965",
+      "image": "/images/upgraded/gcse-p3/usa_l06_banner_edmund_pettus_bridge_selma.jpg",
+      "credit": "Carol M. Highsmith, The Edmund Pettus Bridge Spanning the Alabama River in Selma, Alabama • Library of Congress, LC-DIG-highsm-05298 (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, respectful historical dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Named for a Klan Leader",
+          "scale": 2.15,
+          "originX": 44,
+          "originY": 48,
+          "text": "Spanning the muddy Alabama River in Selma rises the steel arch of the Edmund Pettus Bridge, named after a Confederate general and Grand Dragon of the Alabama Klan."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Blind Upward Crest",
+          "scale": 2.0,
+          "originX": 78,
+          "originY": 56,
+          "text": "Notice how the roadway climbs steeply from the red-brick riverfront on the right, hiding whatever waited on the highway beyond the summit."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bloody Sunday’s Turning Point",
+          "scale": 1.9,
+          "originX": 22,
+          "originY": 55,
+          "text": "When six hundred peaceful voting-rights marchers crested that span on 7 March 1965, gas-masked state troopers charged with clubs—shocking television viewers nationwide."
+        }
+      ]
+    },
+    {
+      "id": "usa_l06_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Capitol Handshake Clue",
+      "matchSourceIds": [
+        "usa_lesson_2_2_cameo"
+      ],
+      "title": "President Johnson Shaking Hands with Dr King After Signing the Voting Rights Act (6 August 1965)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • U.S. CAPITOL, 6 AUGUST 1965",
+      "image": "/images/usa/kt2/usa_l2_2_cameo_lbj_mlk_capitol_1965.jpg",
+      "credit": "Yoichi Okamoto, President Lyndon B. Johnson Shaking Hands with Dr Martin Luther King Jr. in the President’s Room of the U.S. Capitol (6 August 1965) • LBJ Presidential Library, Serial A1065-17A (Public Domain)",
+      "styleSuffix": "speaking with warm documentary authority and political insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Alliance in the Capitol",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 60,
+          "text": "Beneath gilded Capitol frescoes on 6 August 1965, Texan President Lyndon Johnson clasps hands with Dr Martin Luther King Jr. moments after signing the Voting Rights Act."
+        },
+        {
+          "id": "b2",
+          "label": "2. Witnesses of Montgomery",
+          "scale": 2.05,
+          "originX": 80,
+          "originY": 56,
+          "text": "Look right to Coretta Scott King in a checked suit beside Rosa Parks in a white cloche hat—honoured ten years after her Montgomery bus arrest."
+        },
+        {
+          "id": "b3",
+          "label": "3. Lincoln’s Unfinished Room",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 16,
+          "text": "Johnson deliberately chose this ornate President’s Room because Abraham Lincoln had signed the first emancipation measure freeing enslaved soldiers here in 1861."
+        }
+      ]
+    },
+    {
+      "id": "usa_l06_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_2_2_a"
+      ],
+      "matchImageSubstrings": [
+        "mlk-waving-washington-1963"
+      ],
+      "title": "Dr Martin Luther King Jr. Addressing the March on Washington (28 August 1963)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LINCOLN MEMORIAL, 28 AUGUST 1963",
+      "image": "/units/usa/assets/sources/mlk-waving-washington-1963.jpg",
+      "credit": "U.S. Information Agency, Dr Martin Luther King Jr. Waving to Demonstrators at the March on Washington for Jobs and Freedom (28 August 1963) • U.S. National Archives, NARA 306-SSM-4D-107-8 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary poise and curatorial precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Across the Reflecting Pool",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 28,
+          "text": "High on the Lincoln Memorial steps on 28 August 1963, Dr King raises his right hand toward the distant Washington Monument obelisk."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Set-Aside Script",
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 66,
+          "text": "Notice the typed speech pages clutched in his left hand: mid-address, gospel singer Mahalia Jackson urged him to leave his script and preach about his dream."
+        },
+        {
+          "id": "b3",
+          "label": "3. Quarter-Million Disciplined Marchers",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 54,
+          "text": "Spot the volunteer marshals in white hats below a peaceful multiracial crowd of two hundred and fifty thousand, pressuring Congress over Kennedy’s civil rights bill."
+        }
+      ]
+    },
+    {
+      "id": "usa_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_2_3_banner"
+      ],
+      "title": "Dr Martin Luther King Jr. and Malcolm X Meeting in the U.S. Capitol (26 March 1964)",
+      "eyebrow": "LESSON SCENE SETTER • U.S. CAPITOL, 26 MARCH 1964",
+      "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
+      "credit": "Marion S. Trikosko, Martin Luther King Jr. and Malcolm X Waiting for Press Conference at the U.S. Capitol (26 March 1964) • Library of Congress, LC-U9-11526-24A (Public Domain)",
+      "styleSuffix": "speaking with electric historical immediacy and analytical balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sixty Seconds in a Corridor",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 44,
+          "text": "26 March 1964, in a marble corridor of the United States Capitol. For barely one minute, Martin Luther King Jr. and Malcolm X met face-to-face for the only time."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guarded Capitol Watch",
+          "scale": 2.05,
+          "originX": 14,
+          "originY": 38,
+          "text": "On the far left, a uniformed Capitol police officer watches closely while senators inside debated the Civil Rights Act."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Rival Visions",
+          "scale": 2.0,
+          "originX": 68,
+          "originY": 34,
+          "text": "Smiling wryly beneath horn-rimmed spectacles, Malcolm had just left the Nation of Islam. Why did growing numbers of young Black Americans reject King’s non-violence?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l07_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Bobby Seale’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_2_3_cameo"
+      ],
+      "title": "Bobby Seale — Co-Founder and Chairman of the Black Panther Party",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • OAKLAND, CALIFORNIA",
+      "image": "/images/usa/kt2/usa_l2_3_cameo_bobby_seale_panthers.jpg",
+      "credit": "Portrait of Black Panther Party Co-Founder Bobby Seale in California (1973) • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Beyond the Leather Beret",
+          "scale": 2.0,
+          "originX": 49,
+          "originY": 54,
+          "text": "Look closely at Black Panther co-founder Bobby Seale: instead of a black leather jacket and beret, he wears a smart dark suit and wide patterned tie."
+        },
+        {
+          "id": "b2",
+          "label": "2. Oakland’s Palm Skyline",
+          "scale": 1.9,
+          "originX": 69,
+          "originY": 38,
+          "text": "Framed against a California palm tree, Seale co-founded the Black Panther Party for Self-Defense with Huey Newton in Oakland in October 1966."
+        },
+        {
+          "id": "b3",
+          "label": "3. Survival Programmes and Ballots",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 80,
+          "text": "Alongside armed police patrols and their Ten-Point Programme, the Panthers ran free children’s breakfast clinics—and in 1973 Seale nearly won election as Mayor of Oakland."
+        }
+      ]
+    },
+    {
+      "id": "usa_l07_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_2_3_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l2_3_s4_olympics_salute_1968_full"
+      ],
+      "title": "Tommie Smith and John Carlos on the 200m Podium at the Mexico City Olympics (16 October 1968)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MEXICO CITY, 16 OCTOBER 1968",
+      "image": "/images/usa/kt2/usa_l2_3_s4_olympics_salute_1968_full.jpg",
+      "credit": "Angelo Cozzi, Olympic 200m Medal Podium Featuring Tommie Smith, John Carlos, and Peter Norman, Mexico City (16 October 1968) • Mondadori Portfolio / Wikimedia Commons (Public Domain in Italy)",
+      "styleSuffix": "speaking with forensic clarity, unpacking every visual symbol",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One Shared Pair of Gloves",
+          "scale": 2.15,
+          "originX": 58,
+          "originY": 48,
+          "text": "Notice why gold medallist Tommie Smith raises his right black-gloved fist while John Carlos raises his left: Carlos forgot his gloves, so they split Smith’s pair."
+        },
+        {
+          "id": "b2",
+          "label": "2. Badges and Shoeless Socks",
+          "scale": 2.2,
+          "originX": 42,
+          "originY": 64,
+          "text": "On step two, Australian sprinter Peter Norman wears the same round Human Rights badge, while both Americans stood in black socks to symbolise Black poverty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Live Global Broadcast",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 82,
+          "text": "Down on the turf, a television camera beams their silent bowed-head protest around the world; within forty-eight hours, Olympic officials expelled both Americans."
+        }
+      ]
+    },
+    {
+      "id": "usa_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "usa_lesson_2_4_banner"
+      ],
+      "title": "Federal Soldiers Guarding Ruined Intersection in Washington, D.C. After Dr King’s Assassination (8 April 1968)",
+      "eyebrow": "ARCHIVAL CONTEXT • WASHINGTON, D.C., 8 APRIL 1968",
+      "image": "/images/upgraded/gcse-p3/usa_l08_banner_washington_riots_troops_apr1968.jpg",
+      "credit": "Warren K. Leffler, Federal Troops at 7th and N Streets NW After the Assassination of Martin Luther King Jr., Washington, D.C. (8 April 1968) • Library of Congress, LC-U9-19036-30 (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, respectful historical dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bayonet on an Urban Corner",
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 54,
+          "text": "Four days after Dr Martin Luther King Jr. was murdered in Memphis on 4 April 1968, an armed paratrooper with a sheathed bayonet guards Seventh Street in Washington."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smouldering Brick Rubble",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 42,
+          "text": "Across the junction, pale smoke still drifts from collapsed brick storefronts, while fire hoses play down the avenue behind a lone resident in a white coat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Over One Hundred Cities",
+          "scale": 1.85,
+          "originX": 22,
+          "originY": 44,
+          "text": "Grief and long-festering northern anger erupted across more than a hundred cities, testing how much legal civil rights victories had really changed urban Black lives."
+        }
+      ]
+    },
+    {
+      "id": "usa_l08_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Dr King’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_2_4_cameo"
+      ],
+      "title": "Dr Martin Luther King Jr. During His Northern Economic Justice Campaigns",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • NORTHERN CAMPAIGNS, 1966–68",
+      "image": "/images/usa/kt2/usa_l2_4_cameo_mlk_1968_portrait.jpg",
+      "credit": "Portrait of Dr Martin Luther King Jr. Speaking • Library of Congress, Prints and Photographs Division, LC-USZ62-126559 (Public Domain)",
+      "styleSuffix": "speaking with measured gravitas and biographical insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Challenging Northern Inequality",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 32,
+          "text": "After winning Southern voting rights in 1965, Dr King turned north to Chicago, discovering that unwritten housing discrimination proved harder to defeat than Jim Crow signs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Preaching Economic Justice",
+          "scale": 2.0,
+          "originX": 20,
+          "originY": 28,
+          "text": "With his right hand raised in mid-appeal, King demanded fair wages, decent slum repairs, and an end to the costly Vietnam War."
+        },
+        {
+          "id": "b3",
+          "label": "3. Final Journey to Memphis",
+          "scale": 1.85,
+          "originX": 56,
+          "originY": 68,
+          "text": "Supporting striking Black sanitation workers in Memphis cost him his life at thirty-nine—just seven days before Congress passed the Fair Housing Act."
+        }
+      ]
+    },
+    {
+      "id": "usa_l08_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_2_4_b"
+      ],
+      "matchImageSubstrings": [
+        "poor-peoples-campaign-1968"
+      ],
+      "title": "Plywood Shanties of 'Resurrection City' on the National Mall, Washington, D.C. (May–June 1968)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NATIONAL MALL, SUMMER 1968",
+      "image": "/units/usa/assets/sources/poor-peoples-campaign-1968.jpg",
+      "credit": "Warren K. Leffler, Resurrection City Encampment on the National Mall During the Poor People’s Campaign, Washington, D.C. (June 1968) • Library of Congress, LC-U9-19344-27 (Public Domain)",
+      "styleSuffix": "speaking with crisp curatorial precision, highlighting spatial contrasts",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Plywood A-Frames",
+          "scale": 2.0,
+          "originX": 49,
+          "originY": 54,
+          "text": "Weeks after Dr King’s assassination, three thousand Poor People’s Campaign demonstrators hammered together plywood and tarpaulin A-frame huts across sixteen acres of Washington parkland."
+        },
+        {
+          "id": "b2",
+          "label": "2. '47th Street' in the Mud",
+          "scale": 2.2,
+          "originX": 65,
+          "originY": 54,
+          "text": "Zoom onto the hand-painted '47th Street' sign above wooden duckboards: relentless June rain turned the camp into ankle-deep mud before police cleared it."
+        },
+        {
+          "id": "b3",
+          "label": "3. In Sight of the Capitol Dome",
+          "scale": 2.15,
+          "originX": 59,
+          "originY": 33,
+          "text": "Peer just above the trees to spot the white Capitol dome, placing American poverty directly beneath the lawmakers funding war in Vietnam."
+        }
+      ]
+    },
+    {
+      "id": "usa_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_3_1_banner"
+      ],
+      "title": "South Vietnamese President Ngo Dinh Diem Addressing the U.S. Congress (9 May 1957)",
+      "eyebrow": "LESSON SCENE SETTER • WASHINGTON, D.C., 9 MAY 1957",
+      "image": "/images/upgraded/gcse-p3/usa_l09_banner_ngo_dinh_diem_us_congress_1957.jpg",
+      "credit": "President Ngo Dinh Diem Addressing a Joint Session of the United States Congress (9 May 1957) • U.S. National Archives / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp Cold War diplomatic poise and dramatic irony",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Standing Ovation on Capitol Hill",
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 36,
+          "text": "9 May 1957, inside the House chamber in Washington. Beneath a forty-eight-star flag, South Vietnamese President Ngo Dinh Diem addresses Congress beneath Vice President Richard Nixon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eisenhower’s 'Miracle Man'",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 52,
+          "text": "Applauding American lawmakers hailed this anti-communist leader as Asia’s 'miracle man', pouring billions of dollars into Saigon to stop Eisenhower’s Domino Theory."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Fatal Blind Spot",
+          "scale": 1.85,
+          "originX": 25,
+          "originY": 72,
+          "text": "Yet back in South Vietnam, Diem’s corrupt Catholic family rule alienated the Buddhist majority and rural peasants. Why did Washington trap itself behind an unpopular ally?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l09_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Diem’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_3_1_cameo"
+      ],
+      "title": "President Ngo Dinh Diem Arriving in Washington, D.C. (8 May 1957)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WASHINGTON ARRIVAL, MAY 1957",
+      "image": "/images/usa/kt3/usa_l09_cameo_ngo_dinh_diem_1957.jpg",
+      "credit": "U.S. Air Force, President Ngo Dinh Diem Upon Arrival at Washington National Airport (8 May 1957) • U.S. National Archives, NARA ARC 542189 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for hidden portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Westernised Statesman",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 28,
+          "text": "Stepping off President Eisenhower’s personal aircraft in May 1957, Ngo Dinh Diem wore a double-breasted Western suit rather than traditional Vietnamese dress."
+        },
+        {
+          "id": "b2",
+          "label": "2. American Military Escort",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 20,
+          "text": "Notice the uniformed American officer and smiling Washington officials flanking him: Diem had lived in the United States during the early 1950s cultivating powerful backers."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Ally to Liability",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 62,
+          "text": "Six years after this red-carpet welcome, exasperated Kennedy officials quietly cleared the way for Saigon generals to overthrow him in November 1963."
+        }
+      ]
+    },
+    {
+      "id": "usa_l09_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_3_1_e"
+      ],
+      "matchImageSubstrings": [
+        "usa_l09_s1_ho_chi_minh_trail_usmc_map"
+      ],
+      "title": "U.S. Marine Corps Map of the Ho Chi Minh Trail Network Through Laos and Cambodia",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • INDOCHINA BORDERLANDS",
+      "image": "/images/usa/kt3/usa_l09_s1_ho_chi_minh_trail_usmc_map.jpg",
+      "credit": "U.S. Marine Corps Historical Division, Operational Map of the Ho Chi Minh Trail Network Across Laos, Cambodia, and Vietnam (Public Domain)",
+      "styleSuffix": "speaking with clear strategic precision, tracing military geography",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bypassing the 17th Parallel",
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 16,
+          "text": "Start near Quang Tri at the 17th Parallel border. Instead of attacking straight across that guarded zone, North Vietnamese routes slipped west through mountain passes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Neutral Laos and Cambodia",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 42,
+          "text": "Follow the thick branching arrows down through officially neutral Laos and Cambodia, feeding shaded communist sanctuaries labelled Base Areas 609 and 702."
+        },
+        {
+          "id": "b3",
+          "label": "3. Unsealed Jungle Flank",
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 74,
+          "text": "Trace the lowest arrow curving past Tay Ninh toward Saigon: thousands of jungle tracks supplied Vietcong guerrillas along a thousand-kilometre border South Vietnam could not seal."
+        }
+      ]
+    },
+    {
+      "id": "usa_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_3_2_banner"
+      ],
+      "title": "Captain John Herrick and Commander Herbert Ogier Aboard Destroyer USS Maddox (13 August 1964)",
+      "eyebrow": "LESSON SCENE SETTER • GULF OF TONKIN, AUGUST 1964",
+      "image": "/images/upgraded/gcse-p3/usa_l10_banner_uss_maddox_herrick_aug1964.jpg",
+      "credit": "U.S. Navy, Captain John J. Herrick and Commander Herbert L. Ogier Aboard USS Maddox (DD-731) Following the Gulf of Tonkin Incident (13 August 1964) • Naval History and Heritage Command, NH 63417 (Public Domain)",
+      "styleSuffix": "speaking with taut naval suspense and investigative clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Battle Helmets on Deck",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 32,
+          "text": "August 1964, aboard the American destroyer USS Maddox in the Gulf of Tonkin. Division Commander John Herrick and Captain Herbert Ogier stand in stencilled steel helmets and flak vests."
+        },
+        {
+          "id": "b2",
+          "label": "2. Phantom Night Radar",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 76,
+          "text": "Two days after clashing with North Vietnamese torpedo boats, jittery sonar crews reported a second night attack in heavy weather—which Herrick himself cabled might be false."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trigger for Undeclared War",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 44,
+          "text": "Yet Washington acted before the fog cleared. How did one disputed night at sea hand President Johnson legal authority to wage full-scale war?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l10_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Johnson’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_3_2_cameo"
+      ],
+      "title": "President Lyndon B. Johnson Delivering His Late-Night Gulf of Tonkin Address (4 August 1964)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WHITE HOUSE, 4 AUGUST 1964",
+      "image": "/images/usa/kt3/usa_l10_cameo_lbj_tonkin_midnight_address_1964.jpg",
+      "credit": "Cecil Stoughton, President Lyndon B. Johnson Delivering Televised Address on the Gulf of Tonkin Incident (4 August 1964) • LBJ Presidential Library, Serial C576-8 (Public Domain)",
+      "styleSuffix": "speaking with measured political insight and eye for detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Midnight Presidential Gravity",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 34,
+          "text": "Just before midnight on 4 August 1964, stern-faced President Lyndon Johnson interrupted American television schedules to announce retaliatory air strikes against North Vietnam."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seal of Commander-in-Chief",
+          "scale": 2.05,
+          "originX": 8,
+          "originY": 72,
+          "text": "Standing behind the Presidential Seal and Stars and Stripes, Johnson defeated Republican hawk Barry Goldwater’s charges of weakness three months before the presidential election."
+        },
+        {
+          "id": "b3",
+          "label": "3. 'Grandma’s Nightshirt'",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 52,
+          "text": "Three days later Congress passed the Gulf of Tonkin Resolution by 416 to nil in the House—a blank cheque Johnson privately joked covered everything like grandma’s nightshirt."
+        }
+      ]
+    },
+    {
+      "id": "usa_l10_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_3_2_d"
+      ],
+      "matchImageSubstrings": [
+        "b52_rolling_thunder_vietnam"
+      ],
+      "title": "USAF Boeing B-52F Stratofortress Releasing Conventional Bombs Over Vietnam (c. 1966)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • OPERATION ROLLING THUNDER",
+      "image": "/units/usa/assets/sources/b52_rolling_thunder_vietnam.jpg",
+      "credit": "U.S. Air Force, Boeing B-52F Stratofortress (Serial 57-0162) Dropping 750-Pound Ordnance Over Vietnam • National Museum of the United States Air Force (Public Domain)",
+      "styleSuffix": "speaking with crisp technical clarity and strategic balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Built for Nuclear War",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 27,
+          "text": "Look at the eight-engine Boeing B-52 Stratofortress stencilled 'U.S. Air Force': originally designed to carry Cold War nuclear weapons, it was refitted for conventional bombing."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twenty-Four Falling Bombs",
+          "scale": 2.0,
+          "originX": 65,
+          "originY": 62,
+          "text": "Beneath its open belly and underwing pylons tumble strings of seven-hundred-and-fifty-pound iron bombs, dropped from thirty thousand feet beyond the sight or hearing of crews below."
+        },
+        {
+          "id": "b3",
+          "label": "3. Superpower Tonnage, Rural War",
+          "scale": 2.1,
+          "originX": 26,
+          "originY": 18,
+          "text": "Although Rolling Thunder dropped more explosive tonnage than the Allied air war in Europe, agricultural North Vietnam lacked giant factory cities to knock out."
+        }
+      ]
+    },
+    {
+      "id": "usa_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_3_3_banner"
+      ],
+      "title": "U.S. Army UH-1D 'Huey' Helicopters Landing Infantry Northeast of Cu Chi (16 May 1966)",
+      "eyebrow": "LESSON SCENE SETTER • CU CHI SECTOR, 16 MAY 1966",
+      "image": "/images/upgraded/gcse-p3/usa_l11_banner_uh1d_helicopters_air_assault_1966.jpg",
+      "credit": "U.S. Army Signal Corps, UH-1D Helicopters Airlifting 25th Infantry Division Troops During Operation Wahiawa Northeast of Cu Chi (16 May 1966) • U.S. National Archives, NARA 111-CCV-524-CC34987 (Public Domain)",
+      "styleSuffix": "speaking with kinetic battlefield immediacy and tactical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Workhorse of Air Mobility",
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 54,
+          "text": "May 1966, northeast of Cu Chi in South Vietnam. A Bell UH-1D Huey touches its steel skids onto red scrubland, door gunner scanning the tree line."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sprinting Into the Brush",
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 60,
+          "text": "Crouched beneath spinning rotors, young American infantrymen sprint clear clutching M16 rifles as three more helicopters descend behind them."
+        },
+        {
+          "id": "b3",
+          "label": "3. Vanishing Enemy",
+          "scale": 1.9,
+          "originX": 18,
+          "originY": 52,
+          "text": "Helicopters let American commanders drop battalions into any clearing within minutes—yet why could high-tech Search and Destroy sweeps never hold the countryside?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Westmoreland’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_3_3_cameo"
+      ],
+      "title": "General William Westmoreland Addressing 1st Cavalry Troopers Atop a Jeep (6 December 1966)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LZ HAMMOND, DECEMBER 1966",
+      "image": "/images/usa/kt3/usa_l11_cameo_westmoreland_1st_cav_vietnam.jpg",
+      "credit": "U.S. Army, General William C. Westmoreland Addressing Troopers of the 1st Cavalry Division (Airmobile) at LZ Hammond (6 December 1966) • U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with crisp analytical poise and an eye for portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Stars in Jungle Fatigues",
+          "scale": 2.0,
+          "originX": 66,
+          "originY": 20,
+          "text": "Towering above his troops in pressed jungle fatigues and four-star collar insignia stands General William Westmoreland, commander of all American forces in Vietnam from 1964 to 1968."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bonnet-Top Pep Talk",
+          "scale": 2.05,
+          "originX": 61,
+          "originY": 78,
+          "text": "Notice his polished combat boots planted squarely on the stencilled bonnet of an Army jeep, microphone cord trailing down to young First Cavalry conscripts."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Body-Count Trap",
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 54,
+          "text": "Trained in Second World War artillery warfare, Westmoreland measured victory by enemy 'body counts' rather than winning rural villagers’ loyalty."
+        }
+      ]
+    },
+    {
+      "id": "usa_l11_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_3_3_e"
+      ],
+      "matchImageSubstrings": [
+        "cu-chi-tunnel-rats-1967"
+      ],
+      "title": "U.S. Army 'Tunnel Rats' Preparing Demolition Charges at a Vietcong Tunnel Entrance (1967)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CU CHI TUNNELS, 1967",
+      "image": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
+      "credit": "U.S. Army Signal Corps, Infantry Engineers ('Tunnel Rats') Handling C-4 Demolition Charges at a Vietcong Tunnel Shaft in South Vietnam (1967) • U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with forensic battlefield detail and measured tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Emerging From Red Clay",
+          "scale": 2.1,
+          "originX": 30,
+          "originY": 82,
+          "text": "Look at the narrow earthen shaft at the bottom: a volunteer American 'Tunnel Rat' squeezes shoulder-first out of a Vietcong entryway barely sixty centimetres wide."
+        },
+        {
+          "id": "b2",
+          "label": "2. Satchels of C-4 Explosive",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 82,
+          "text": "His shirtless comrade hauls a canvas satchel packed with white blocks of C-4 plastic explosive and white detonating cord used to collapse underground chambers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cities Beneath Bombs",
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 48,
+          "text": "Around Cu Chi alone, Vietcong fighters dug over two hundred kilometres of multi-level tunnels with trapdoors, hospitals, and kitchens impervious to B-52 raids."
+        }
+      ]
+    },
+    {
+      "id": "usa_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_3_4_banner"
+      ],
+      "title": "President Richard Nixon Pointing to Cambodia Map During Oval Office Broadcast (30 April 1970)",
+      "eyebrow": "LESSON SCENE SETTER • OVAL OFFICE, 30 APRIL 1970",
+      "image": "/images/upgraded/gcse-p3/usa_l12_banner_nixon_cambodia_incursion_map_1970.jpg",
+      "credit": "Jack Kightlinger, White House Photo Office, President Richard Nixon Explaining the Cambodian Incursion on National Television (30 April 1970) • Richard Nixon Presidential Library / NARA (Public Domain)",
+      "styleSuffix": "speaking with sharp broadcast tension and political precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Promise of Withdrawal",
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 48,
+          "text": "30 April 1970, live from the White House Oval Office. Elected promising 'peace with honour' and troop withdrawals under Vietnamisation, President Richard Nixon grips his script."
+        },
+        {
+          "id": "b2",
+          "label": "2. Finger on the Border",
+          "scale": 2.15,
+          "originX": 43,
+          "originY": 67,
+          "text": "Follow his extended finger onto the shaded border sanctuaries inside neutral Cambodia, just northwest of Saigon, where communist forces stored weapons."
+        },
+        {
+          "id": "b3",
+          "label": "3. Widening the War",
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 42,
+          "text": "Instead of announcing peace, Nixon stunned millions by sending American ground troops across into Cambodia—why did his gamble ignite fury across America?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l12_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Nixon’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_3_4_cameo"
+      ],
+      "title": "President Richard M. Nixon — Strategist of Vietnamisation (1969)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WHITE HOUSE, 1969",
+      "image": "/images/usa/kt3/usa_l12_cameo_richard_nixon_portrait_1969.jpg",
+      "credit": "White House Photo Office, Close-Up Portrait of President Richard M. Nixon (1969) • U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with measured political insight and an eye for portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Calculated Composure",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 42,
+          "text": "Resting his chin thoughtfully on his left hand in 1969, newly inaugurated President Richard Nixon projects the calm calculation of a veteran Cold War strategist."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Nixon Doctrine",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 74,
+          "text": "Entering office after the 1968 Tet shock had broken Johnson’s presidency, Nixon unveiled 'Vietnamisation': bringing American conscripts home while arming South Vietnamese troops."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secret 'Madman' Coercion",
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 62,
+          "text": "Behind this composed pose, Nixon privately urged aides to convince Hanoi he might use extreme force—secretly bombing Cambodia under Operation Menu."
+        }
+      ]
+    },
+    {
+      "id": "usa_l12_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_3_4_d"
+      ],
+      "matchImageSubstrings": [
+        "walter_cronkite_vietnam_hue_1968"
+      ],
+      "title": "CBS News Anchor Walter Cronkite Filming in Battle-Scarred Hue During the Tet Offensive (February 1968)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HUE, FEBRUARY 1968",
+      "image": "/units/usa/assets/sources/walter_cronkite_vietnam_hue_1968.jpg",
+      "credit": "CBS News Archive Still, Walter Cronkite Interviewing in Hue During the Tet Offensive (February 1968) • Wikimedia Commons (Public Domain pre-1978 U.S. publicity still without copyright notice)",
+      "styleSuffix": "speaking with vivid media-history clarity and analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. 'Most Trusted Man' in Flak Vest",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 36,
+          "text": "Look at CBS newsreader Walter Cronkite—having swapped his New York studio suit for combat fatigues and a flak jacket among the shelled walls of Hue."
+        },
+        {
+          "id": "b2",
+          "label": "2. Heavy 16mm Sound Camera",
+          "scale": 2.1,
+          "originX": 16,
+          "originY": 52,
+          "text": "In the left foreground, a field cameraman shoulders a portable sixteen-millimetre sound-on-film camera wired to a technician, bringing urban street fighting into living rooms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Verdict of Stalemate",
+          "scale": 2.0,
+          "originX": 64,
+          "originY": 44,
+          "text": "Returning from Tet, Cronkite told millions on 27 February 1968 the war was mired in stalemate—prompting Lyndon Johnson to sigh that he had lost Middle America."
+        }
+      ]
+    },
+    {
+      "id": "usa_l13_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_4_1_banner"
+      ],
+      "title": "Anti-War Pickets Outside the White House Fence, Washington, D.C. (19 January 1968)",
+      "eyebrow": "LESSON SCENE SETTER • PENNSYLVANIA AVENUE, JANUARY 1968",
+      "image": "/images/upgraded/gcse-p3/usa_l13_banner_antiwar_protest_washington_loc.jpg",
+      "credit": "Warren K. Leffler, Women Strike for Peace Anti-Vietnam War Pickets Outside the White House (19 January 1968) • Library of Congress, LC-U9-18595-21 (Public Domain)",
+      "styleSuffix": "speaking with crisp documentary immediacy and civic tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Civilian Cost on Placards",
+          "scale": 2.1,
+          "originX": 15,
+          "originY": 68,
+          "text": "January 1968, along the iron railings of the White House. On the left, a demonstrator carries a Women Strike for Peace poster reading 'No More... Stop the War!'"
+        },
+        {
+          "id": "b2",
+          "label": "2. 'Eartha Kitt Speaks'",
+          "scale": 2.15,
+          "originX": 67,
+          "originY": 54,
+          "text": "Read the hand-lettered placard in the centre: the day before, singer Eartha Kitt stunned a White House luncheon by confronting Lady Bird Johnson over casualties."
+        },
+        {
+          "id": "b3",
+          "label": "3. 'End the Draft!'",
+          "scale": 2.1,
+          "originX": 91,
+          "originY": 56,
+          "text": "On the right marches a young man demanding 'End the Draft!' Why did protest swell from small pickets into America’s largest anti-war movement?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l13_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Ali’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_4_1_cameo"
+      ],
+      "title": "World Heavyweight Champion Muhammad Ali (1967)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • HOUSTON DRAFT REFUSAL, 1967",
+      "image": "/images/usa/kt4/usa_kt4_l13_cameo_muhammad_ali_1967.jpg",
+      "credit": "Ira Rosenberg, World Journal Tribune Portrait of Heavyweight Champion Muhammad Ali (1967) • Library of Congress, LC-USZ62-115058 (Public Domain)",
+      "styleSuffix": "speaking with warm authority and biographical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Champion in His Prime",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 44,
+          "text": "Photographed in 1967 at twenty-five years old, undefeated heavyweight boxing champion Muhammad Ali risked fame, fortune, and prison at the peak of his career."
+        },
+        {
+          "id": "b2",
+          "label": "2. White Training Robe Stripped",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 88,
+          "text": "Notice the white terrycloth boxing robe around his shoulders: when he refused Army induction in Houston on religious grounds, boxing boards stripped his world title within hours."
+        },
+        {
+          "id": "b3",
+          "label": "3. Linking Civil Rights and War",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 56,
+          "text": "Fined ten thousand dollars and banned for over three years, Ali asked why Black Americans denied rights at home should shoot farmers ten thousand miles away."
+        }
+      ]
+    },
+    {
+      "id": "usa_l13_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "usa_lesson_4_1_c"
+      ],
+      "matchImageSubstrings": [
+        "my_lai_soldier_hut_fire_1968"
+      ],
+      "title": "Ronald L. Haeberle’s Photograph of Dwelling Set Alight During the My Lai Massacre (16 March 1968)",
+      "eyebrow": "ARCHIVAL CONTEXT • SON MY (MY LAI), 16 MARCH 1968",
+      "image": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
+      "credit": "SP4 Ronald L. Haeberle, U.S. Army Combat Photographer, Infantryman Burning Dwelling in My Lai (16 March 1968) • Report of the Department of the Army Review of the Preliminary Investigations into the My Lai Incident / U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with quiet, solemn, respectful historical dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Burning Civilian Homes",
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 38,
+          "text": "On the morning of 16 March 1968 in My Lai hamlet, an American Charlie Company soldier with a slung M16 rifle holds flame to a family’s thatched roof."
+        },
+        {
+          "id": "b2",
+          "label": "2. Everyday Village Basket",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 72,
+          "text": "In the foreground leans a woven bamboo rice basket: troops met no enemy fire here, yet murdered between three hundred and fifty and five hundred unarmed villagers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Inquiry Evidence Stamp",
+          "scale": 2.2,
+          "originX": 76,
+          "originY": 96,
+          "text": "Read 'Haeberle' along the bottom margin: Army photographer Ronald Haeberle kept extra rolls in his personal camera, exposing the twenty-month cover-up in November 1969."
+        }
+      ]
+    },
+    {
+      "id": "usa_l14_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_4_2_banner"
+      ],
+      "title": "President Richard Nixon Greeting Supporters at an Evening Rally in Ontario, California (4 November 1972)",
+      "eyebrow": "LESSON SCENE SETTER • ONTARIO, CALIFORNIA, NOVEMBER 1972",
+      "image": "/images/upgraded/gcse-p3/usa_l14_banner_nixon_rally_silent_majority_1972.jpg",
+      "credit": "Ollie Atkins, White House Photo Office, President Richard Nixon Greeting Supporters at Ontario Airport, California (4 November 1972) • Richard Nixon Presidential Library / NARA (Public Domain)",
+      "styleSuffix": "speaking with atmospheric political energy and analytical balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Floodlit Airport Crowd",
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 38,
+          "text": "4 November 1972, under aircraft-hangar floodlights in California. Stepping away from his wooden podium on the left, President Richard Nixon leans into a sea of outstretched hands."
+        },
+        {
+          "id": "b2",
+          "label": "2. Waving Stars and Stripes",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 58,
+          "text": "Look across the packed crowd waving miniature American flags: three days later, Nixon carried forty-nine out of fifty states in a historic re-election landslide."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Were the 'Silent Majority'?",
+          "scale": 1.9,
+          "originX": 22,
+          "originY": 24,
+          "text": "If anti-war marches filled television screens every evening, why did millions of suburban and working-class voters rally behind Nixon’s war policies?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l14_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Nixon’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_4_2_cameo"
+      ],
+      "title": "Official Oval Office Portrait of President Richard M. Nixon (July 1971)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • OVAL OFFICE, JULY 1971",
+      "image": "/images/usa/kt4/usa_kt4_l14_cameo_richard_nixon_1971.jpg",
+      "credit": "White House Photo Office, Official Portrait of President Richard M. Nixon (8 July 1971) • U.S. National Archives, NARA 306-PSD-71-2492 (Public Domain)",
+      "styleSuffix": "speaking with crisp political insight and an eye for portrait staging",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Law, Order, and Tradition",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 28,
+          "text": "Seated before leather-bound Oval Office bookshelves and the American flag in July 1971, Nixon deliberately styled himself the defender of traditional patriotic order."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clasped Hands, Reassuring Calm",
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 80,
+          "text": "His folded hands project steady statesmanship to what his November 1969 speech famously called the 'great silent majority' of non-protesting Americans."
+        },
+        {
+          "id": "b3",
+          "label": "3. Splitting the Opposition",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 52,
+          "text": "By replacing student draft deferments with a birthdate lottery and steadily cutting troop numbers, Nixon defused middle-class anger while isolating radical protesters."
+        }
+      ]
+    },
+    {
+      "id": "usa_l14_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_4_2_e"
+      ],
+      "matchImageSubstrings": [
+        "usa_kt4_l14_s2_cabinet_table_hardhats_1970"
+      ],
+      "title": "Construction Union Hard Hats Displayed on the White House Cabinet Table (26 May 1970)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WHITE HOUSE, 26 MAY 1970",
+      "image": "/images/usa/kt4/usa_kt4_l14_s2_cabinet_table_hardhats_1970.jpg",
+      "credit": "White House Photo Office, Construction Union Hard Hats on the Cabinet Room Table Following Meeting with New York Union Leaders (26 May 1970) • Library of Congress / NARA, LC-U9-22770-32 (Public Domain)",
+      "styleSuffix": "speaking with sharp curatorial wit and political clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flag-Topped 'Nixon' Helmet",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 44,
+          "text": "Right on the polished mahogany table of the White House Cabinet Room sits a dark construction helmet stencilled 'Nixon' and topped with a miniature Stars and Stripes."
+        },
+        {
+          "id": "b2",
+          "label": "2. 'Safety First' and Union Seals",
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 62,
+          "text": "Beside it rests a workman’s helmet bearing a 'Safety First' cross and union badge, presented by New York building-trades chief Peter Brennan."
+        },
+        {
+          "id": "b3",
+          "label": "3. Blue-Collar Realignment",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 28,
+          "text": "Weeks earlier, two hundred New York hard-hats had attacked anti-war students on Wall Street; welcoming union bosses here helped Nixon win working-class Democrats."
+        }
+      ]
+    },
+    {
+      "id": "usa_l15_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_4_3_banner"
+      ],
+      "title": "U.S. Navy Sailors Pushing South Vietnamese UH-1 Helicopter Overboard from USS Blue Ridge (29 April 1975)",
+      "eyebrow": "LESSON SCENE SETTER • SOUTH CHINA SEA, 29 APRIL 1975",
+      "image": "/images/upgraded/gcse-p3/usa_l15_banner_frequent_wind_uh1_overboard_1975.jpg",
+      "credit": "PHCull, U.S. Navy, Sailors Pushing a South Vietnamese UH-1 Helicopter Overboard from USS Blue Ridge During Operation Frequent Wind (29 April 1975) • U.S. National Archives, NARA 428-K-108995 (Public Domain)",
+      "styleSuffix": "speaking with urgent documentary drama and historical gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tipped Into the Sea",
+          "scale": 1.95,
+          "originX": 32,
+          "originY": 36,
+          "text": "29 April 1975, off the coast of collapsing South Vietnam. A million-dollar Huey helicopter bearing South Vietnamese markings tilts skyward toward the grey South China Sea."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flight-Deck Crew Heaving",
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 66,
+          "text": "Twelve American sailors in red and white deck jerseys strain shoulder-to-shoulder aboard USS Blue Ridge to shove the aircraft over the safety netting."
+        },
+        {
+          "id": "b3",
+          "label": "3. Clearing Room for Refugees",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 68,
+          "text": "Every cleared square metre let another packed refugee helicopter land from burning Saigon. Why did America’s 'peace with honour' collapse in just twenty-seven months?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l15_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Kissinger’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_4_3_cameo"
+      ],
+      "title": "Dr Henry A. Kissinger — National Security Advisor and Secretary of State (1973)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WASHINGTON / PARIS, 1973",
+      "image": "/images/usa/kt4/usa_kt4_l15_cameo_henry_kissinger_1973.jpg",
+      "credit": "Department of State Official Portrait of Dr Henry A. Kissinger (1973) • U.S. National Archives / Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with crisp diplomatic insight and an eye for portrait clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Harvard Realpolitik",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 38,
+          "text": "Behind thick black-framed spectacles gazes German-born Harvard professor Henry Kissinger, President Nixon’s National Security Advisor and chief secret negotiator."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Years of Secret Talks",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 76,
+          "text": "Flying secretly to Paris suburbs from 1969, Kissinger bargained opposite North Vietnamese diplomat Le Duc Tho while Nixon courted Beijing and Moscow."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Divided Nobel Prize",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 52,
+          "text": "Awarded the 1973 Nobel Peace Prize jointly for the Paris Accords, Le Duc Tho refused his medal—insisting real peace had still not arrived in Vietnam."
+        }
+      ]
+    },
+    {
+      "id": "usa_l15_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_4_3_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_kt4_l15_s0_paris_peace_accords_rogers_1973"
+      ],
+      "title": "Secretary of State William P. Rogers Signing the Paris Peace Accords (27 January 1973)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HOTEL MAJESTIC, PARIS, 27 JANUARY 1973",
+      "image": "/images/usa/kt4/usa_kt4_l15_s0_paris_peace_accords_rogers_1973.jpg",
+      "credit": "White House Photo Office, U.S. Secretary of State William P. Rogers Signing the Agreement on Ending the War and Restoring Peace in Viet-Nam, Paris (27 January 1973) • Richard Nixon Presidential Library / NARA (Public Domain)",
+      "styleSuffix": "speaking with measured diplomatic precision, unpacking staging clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ceremonial Pens on Green Felt",
+          "scale": 2.1,
+          "originX": 36,
+          "originY": 64,
+          "text": "In Paris’s Hotel Majestic on 27 January 1973, American Secretary of State William Rogers works through a wooden rack of pens to sign the ceasefire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Silent Protocol, Bitter Rivals",
+          "scale": 2.05,
+          "originX": 86,
+          "originY": 38,
+          "text": "Behind him stands a white-gloved French usher wearing a chain of office; no flags or nameplates appeared because Saigon initially refused to recognise Vietcong delegates."
+        },
+        {
+          "id": "b3",
+          "label": "3. Northern Troops Left in Place",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 72,
+          "text": "Crucially, the treaty brought American troops and prisoners home, yet allowed over a hundred and fifty thousand North Vietnamese soldiers to remain inside South Vietnam."
+        }
+      ]
+    },
+    {
+      "id": "usa_l16_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "usa_lesson_4_4_banner"
+      ],
+      "title": "1st Cavalry Infantrymen Searching a Rural Dwelling Watched by Villagers, Qui Nhon Sector (6 October 1966)",
+      "eyebrow": "LESSON SCENE SETTER • BINH DINH PROVINCE, OCTOBER 1966",
+      "image": "/images/upgraded/gcse-p3/usa_l16_banner_1st_cavalry_patrol_vietnam_1966.jpg",
+      "credit": "U.S. Army Signal Corps, 1st Cavalry Division Soldiers Searching Rural Dwelling During Operation Irving Near Qui Nhon (6 October 1966) • U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with quiet documentary empathy and synoptic historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Radio Pack and Raised Rifle",
+          "scale": 2.0,
+          "originX": 18,
+          "originY": 58,
+          "text": "October 1966, in coastal Binh Dinh province. On the left, an American signaller weighed down by a field radio levels his rifle beside woven rice baskets."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watching From the Doorway",
+          "scale": 2.2,
+          "originX": 35,
+          "originY": 56,
+          "text": "In the dark doorway sit an elderly barefoot villager and a small child beside clay cooking pots while another soldier searches their mud-walled home."
+        },
+        {
+          "id": "b3",
+          "label": "3. The 'Hearts and Minds' Dilemma",
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 54,
+          "text": "Every frame captures America’s central dilemma: how did the wealthiest military superpower on earth lose both the rural struggle and political will by 1975?"
+        }
+      ]
+    },
+    {
+      "id": "usa_l16_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Abrams’s Clue",
+      "matchSourceIds": [
+        "usa_lesson_4_4_cameo"
+      ],
+      "title": "General Creighton W. Abrams — Commander of U.S. Forces in Vietnam, 1968–1972",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MACV COMMAND, 1968–72",
+      "image": "/images/usa/kt4/usa_kt4_l16_cameo_creighton_abrams.jpg",
+      "credit": "U.S. Army Portrait of General Creighton W. Abrams • Department of Defense / U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with measured analytical authority and eye for military detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Westmoreland’s Successor",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 34,
+          "text": "Taking command in Saigon after the 1968 Tet Offensive, tough Second World War tank commander Creighton Abrams inherited an exhausted army of half a million men."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ribbons and Four Stars",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 64,
+          "text": "Beneath four silver shoulder stars and six rows of campaign ribbons, Abrams tried shifting tactics from giant Search and Destroy sweeps to 'clear and hold' village security."
+        },
+        {
+          "id": "b3",
+          "label": "3. Managing Retreat",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 54,
+          "text": "Yet domestic time had already run out: instead of winning the war, Abrams spent four years managing troop withdrawals and declining conscript morale."
+        }
+      ]
+    },
+    {
+      "id": "usa_l16_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "usa_lesson_4_4_c"
+      ],
+      "matchImageSubstrings": [
+        "usa_kt4_l16_s2_war_powers_statute_1973"
+      ],
+      "title": "Enrolled Parchment of the War Powers Resolution Enacted Over Nixon’s Veto (7 November 1973)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAPITOL HILL, NOVEMBER 1973",
+      "image": "/images/usa/kt4/usa_kt4_l16_s2_war_powers_statute_1973.jpg",
+      "credit": "Enrolled Original Statute of the War Powers Resolution (Public Law 93-148, H.J. Res. 542, 7 November 1973) • U.S. National Archives, Record Group 11, General Records of the United States Government (Public Domain)",
+      "styleSuffix": "speaking with forensic constitutional clarity, unpacking archival stamps",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Reversing Tonkin’s Blank Cheque",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 16,
+          "text": "Framed in red ink sits Public Law 93-148, the War Powers Resolution—passed by Congress to reclaim the war-making authority surrendered in the 1964 Gulf of Tonkin vote."
+        },
+        {
+          "id": "b2",
+          "label": "2. Vetoed at the White House",
+          "scale": 2.25,
+          "originX": 7,
+          "originY": 22,
+          "text": "Zoom onto the oval stamp in the left margin reading 'The White House Received Oct 12 1973': twelve days later, embattled President Nixon vetoed the bill."
+        },
+        {
+          "id": "b3",
+          "label": "3. Enacted Without His Signature",
+          "scale": 2.25,
+          "originX": 93,
+          "originY": 22,
+          "text": "Now inspect the circular Federal Register stamp on the right dated 'Nov 8 1973', proving Congress overrode Nixon’s veto and barred future presidents from re-entering Vietnam."
+        }
+      ]
+    }
+  ]
+}

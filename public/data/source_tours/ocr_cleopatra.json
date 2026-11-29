@@ -1,0 +1,558 @@
+{
+  "unitId": "ocr_cleopatra",
+  "version": 1,
+  "tours": {
+    "ocr_cleo_l1_1_auletes_coin": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Ptolemy XII Tetradrachm (0:44)",
+      "matchSourceIds": [
+        "src_cleo_1_1_auletes_coin"
+      ],
+      "matchImageSubstrings": [
+        "cleo_ptolemy_xii_coin.jpg"
+      ],
+      "title": "Silver Tetradrachm of Ptolemy XII Auletes — Macedonian Pride & Roman Debt",
+      "eyebrow": "PRESCRIBED NUMISMATIC SOURCE • ALEXANDRIA MINT, c. 69–51 BC",
+      "image": "/images/ocr_ancient/cleo_ptolemy_xii_coin.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l1_1_auletes_coin.mp3",
+      "credit": "Bibliothèque nationale de France, Cabinet des Médailles (btv1b11353689x / OCR BM Type) • Silver Tetradrachm of Ptolemy XII Auletes, Alexandria Mint (Public Domain)",
+      "durationSec": 44,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Macedonian Diadem & Ivy",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 48,
+          "originY": 28,
+          "subtitle": "Zoom into the crown of Cleopatra’s father, Ptolemy XII: a broad Greek royal headband winds through ivy leaves proclaiming him Neos Dionysos, the living New Dionysus."
+        },
+        {
+          "id": "b2",
+          "label": "2. Scaly Cloak of Zeus",
+          "startSec": 14.8,
+          "scale": 2.1,
+          "originX": 44,
+          "originY": 67,
+          "subtitle": "Around his throat hang overlapping scales from the divine aegis of Zeus, advertising three centuries of proud Macedonian rule from Alexandria since Alexander the Great."
+        },
+        {
+          "id": "b3",
+          "label": "3. Debased Silver Bribes",
+          "startSec": 29.1,
+          "scale": 1.95,
+          "originX": 73,
+          "originY": 51,
+          "subtitle": "Yet metallurgical tests reveal Auletes watered down Alexandria’s silver purity to pay Julius Caesar six thousand talents for Roman recognition—leaving young Cleopatra a bankrupt throne."
+        }
+      ]
+    },
+    "ocr_cleo_l1_2_nile_mosaic": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: The Palestrina Nile Mosaic (0:38)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_1_2_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "cleo_nile_mosaic.jpg"
+      ],
+      "title": "The Palestrina Nile Mosaic — River Galleys, Soldiers & Contested Egypt",
+      "eyebrow": "ARCHAEOLOGICAL CONTEXT TOUR • HELLENISTIC FLOOR MOSAIC, c. 100 BC",
+      "image": "/images/ocr_ancient/cleo_nile_mosaic.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l1_2_nile_mosaic.mp3",
+      "credit": "Museo Archeologico Nazionale di Palestrina • Nilotic Floor Mosaic of Praeneste, c. 100 BC (Public Domain)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Oared Delta Warship",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 16,
+          "originY": 76,
+          "subtitle": "On the lower left of this intricate stone mosaic, a sleek oared Ptolemaic galley cuts across flooded Nile channels teeming with hippos and crocodiles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Macedonian Palace Troops",
+          "startSec": 11.6,
+          "scale": 2.2,
+          "originX": 67,
+          "originY": 88,
+          "subtitle": "Pan right to the helmeted Greek soldiers gathered beneath a colonnaded canopy: armed regents like Pothinus and general Achillas wielded garrison troops to expel eighteen-year-old Cleopatra."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sacred Pharaonic Pylons",
+          "startSec": 24.2,
+          "scale": 2.1,
+          "originX": 83,
+          "originY": 60,
+          "subtitle": "Above them rise towering Egyptian temple pylons beside floodwaters—showing why losing Nile harvests in 50 and 49 BC plunged Cleopatra and young Ptolemy XIII into civil war."
+        }
+      ]
+    },
+    "ocr_cleo_l1_3_pharos_coin": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Alexandrian Pharos Coin (0:42)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_1_3_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "cleo_pharos_coin.jpg"
+      ],
+      "title": "Alexandrian Bronze Coin of the Pharos — Battlefield of the Alexandrian War",
+      "eyebrow": "NUMISMATIC TOPOGRAPHY TOUR • ALEXANDRIA HARBOUR, 48–47 BC",
+      "image": "/images/ocr_ancient/cleo_pharos_coin.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l1_3_pharos_coin.mp3",
+      "credit": "Münzkabinett, Staatliche Museen zu Berlin (5473362) • Alexandrian Bronze Coin Depicting the Ptolemaic Pharos Lighthouse • Photograph by Reinhard Saczewski (Public Domain)",
+      "durationSec": 41.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tapering Harbour Tower",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 58,
+          "subtitle": "Focus on the right-hand bronze reverse minted at Alexandria: a towering stone lighthouse rises from its square entrance doorway, pierced with rows of lookout windows."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sea-Tritons & Beacon Statue",
+          "startSec": 13.7,
+          "scale": 2.25,
+          "originX": 77,
+          "originY": 27,
+          "subtitle": "At the summit corners, twin sea-gods blow warning trumpets beneath a colossal crowning statue—preserving the lost Ptolemaic wonder guarding Alexandria’s narrow Great Harbour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Caesar’s Harbour Gamble",
+          "startSec": 26.2,
+          "scale": 1.95,
+          "originX": 73,
+          "originY": 72,
+          "subtitle": "Besieged beside these docks in winter 48 BC, Julius Caesar burned Egypt’s moored fleet and stormed Pharos Island so relief ships could rescue his alliance with Cleopatra."
+        }
+      ]
+    },
+    "ocr_cleo_l2_1_ascalon_coin": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: Cleopatra Silver Tetradrachm (0:39)",
+      "matchSourceIds": [
+        "src_cleo_2_1_ascalon_coin"
+      ],
+      "matchImageSubstrings": [
+        "cleo_portrait_coin_ascalon.jpg"
+      ],
+      "title": "Silver Tetradrachm of Cleopatra VII — Royal Diadem & Dynastic Realism",
+      "eyebrow": "PRESCRIBED NUMISMATIC SOURCE • ASCALON MINT, c. 50–38 BC",
+      "image": "/images/ocr_ancient/cleo_portrait_coin_ascalon.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l2_1_ascalon_coin.mp3",
+      "credit": "Münzkabinett Berlin / OCR BM Type • Silver Tetradrachm of Cleopatra VII, Ascalon Mint • Photograph by PHGCOM (Public Domain)",
+      "durationSec": 39.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Broad Royal Diadem",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 46,
+          "originY": 26,
+          "subtitle": "Look across Cleopatra’s brow on this prescribed silver coin: a wide cloth diadem—the unmistakable badge of Hellenistic monarchy—binds her ribbed ‘melon’ waves."
+        },
+        {
+          "id": "b2",
+          "label": "2. Braided Bun & Pearls",
+          "startSec": 11.4,
+          "scale": 2.1,
+          "originX": 24,
+          "originY": 55,
+          "subtitle": "Behind her ear, coiled braids gather into a neat bun above dangling ribbon ties and a pearl necklace, projecting refined Greek court authority across Levantine ports."
+        },
+        {
+          "id": "b3",
+          "label": "3. Deliberate Father’s Profile",
+          "startSec": 25,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 50,
+          "subtitle": "Notice her strong hooked nose and firm chin: Cleopatra chose dynastic realism echoing her father Ptolemy XII, backing Plutarch’s claim that wit and voice—not beauty—won allies."
+        }
+      ]
+    },
+    "ocr_cleo_l2_2_dendera_relief": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Dendera Temple Relief (0:40)",
+      "matchSourceIds": [
+        "src_cleo_2_2_dendera_lepsius"
+      ],
+      "matchImageSubstrings": [
+        "cleo_dendera_relief.jpg"
+      ],
+      "title": "The Dendera Temple Wall — Pharaoh Caesarion & Cleopatra as Isis-Hathor",
+      "eyebrow": "PRESCRIBED ARCHAEOLOGICAL SOURCE • TEMPLE OF HATHOR, DENDERA, c. 44–35 BC",
+      "image": "/images/ocr_ancient/cleo_dendera_relief.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l2_2_dendera_relief.mp3",
+      "credit": "Karl Richard Lepsius, Denkmäler aus Ägypten (IV.54) • Archaeological Survey of the South Exterior Wall, Temple of Hathor at Dendera (Public Domain)",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cleopatra as Isis-Hathor",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 17,
+          "originY": 44,
+          "subtitle": "On the left of Dendera’s monumental south wall, Cleopatra wears cow-horns, solar disc, and tall plumes while shaking a sacred sistrum rattle as living Isis-Hathor."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pharaoh Caesarion Leads",
+          "startSec": 13,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 44,
+          "subtitle": "Stepping ahead of her in the Double Crown of Upper and Lower Egypt stands young Ptolemy XV Caesarion, offering smoking incense beneath carved royal cartouches."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning Upper Egypt",
+          "startSec": 26,
+          "scale": 1.95,
+          "originX": 81,
+          "originY": 54,
+          "subtitle": "Facing them on the right, goddess Hathor receives their gifts: honouring traditional Egyptian priesthoods kept southern Egypt peaceful throughout Cleopatra’s reign despite earlier Ptolemaic revolts."
+        }
+      ]
+    },
+    "ocr_cleo_l2_3_eid_mar_coin": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: Brutus’ EID MAR Gold Coin (0:40)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_2_3_plate_4"
+      ],
+      "matchImageSubstrings": [
+        "cleo_eid_mar_coin.jpg"
+      ],
+      "title": "Gold EID·MAR Aureus of Brutus — Celebrating the Murder That Ended Cleopatra’s Stay",
+      "eyebrow": "NUMISMATIC CONTEXT TOUR • MOVING MILITARY MINT, 42 BC (RRC 508/3)",
+      "image": "/images/ocr_ancient/cleo_eid_mar_coin.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l2_3_eid_mar_coin.mp3",
+      "credit": "The British Museum Collection / Loan (RRC 508/3) • Gold Aureus of Marcus Junius Brutus, 42 BC • Photograph by Geni (CC BY-SA 4.0)",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twin Assassin Daggers",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 44,
+          "subtitle": "Flanking the centre of this rare gold coin stand two unsheathed Roman daggers with distinct hilts—representing Brutus and Cassius striking down Julius Caesar in 44 BC."
+        },
+        {
+          "id": "b2",
+          "label": "2. Freedman’s Liberty Cap",
+          "startSec": 13,
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 49,
+          "subtitle": "Between the blades sits a domed pileus cap given to emancipated slaves above EID MAR, the Ides of March, framing assassination as liberation from kingship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pierced Medal of Defiance",
+          "startSec": 25.5,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 16,
+          "subtitle": "Look at the hole punched near the top rim so an officer could wear it: Caesar’s murder shattered Cleopatra’s Roman treaty and forced her swift flight home."
+        }
+      ]
+    },
+    "ocr_cleo_l3_1_tarsus_gate": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Cleopatra’s Gate at Tarsus (0:41)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_3_1_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "cleo_tarsus_gate.jpg"
+      ],
+      "title": "Cleopatra’s Gate at Tarsus — Turning a Roman Summons into Royal Theatre (41 BC)",
+      "eyebrow": "ARCHAEOLOGICAL SITE TOUR • TARSUS, CILICIA, 41 BC",
+      "image": "/images/ocr_ancient/cleo_tarsus_gate.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l3_1_tarsus_gate.mp3",
+      "credit": "Kleopatra Kapısı, Tarsus, Mersin Province • Ancient Limestone City Archway • Photograph by Nedim Ardoğa (CC BY-SA 3.0)",
+      "durationSec": 40.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Harbour Entrance Arch",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 45,
+          "originY": 55,
+          "subtitle": "Through this vaulted limestone archway at Tarsus in southern Anatolia ran the road linking the River Cydnus harbour basin to Mark Antony’s eastern headquarters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fortified Provincial Hub",
+          "startSec": 12.3,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 56,
+          "subtitle": "Examine the heavy squared stone blocks and rubble core: in 41 BC Antony summoned client monarchs here to demand cash and troops for his planned Parthian invasion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Aphrodite Meets Dionysus",
+          "startSec": 26.2,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Instead of arriving as a frightened suspect, Cleopatra sailed upriver beneath purple sails dressed as Aphrodite, drawing Tarsus’ crowds from the marketplace and winning Antony as partner."
+        }
+      ]
+    },
+    "ocr_cleo_l3_2_antioch_coin": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: Antioch Joint Tetradrachm (0:39)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_3_2_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "cleo_antony_cleo_antioch_coin.jpg"
+      ],
+      "title": "Antioch Silver Tetradrachm — Antony & Cleopatra’s Eastern Partnership (c. 35 BC)",
+      "eyebrow": "NUMISMATIC CONTEXT TOUR • ANTIOCH MINT, SYRIA, c. 36–35 BC",
+      "image": "/images/ocr_ancient/cleo_antony_cleo_antioch_coin.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l3_2_antioch_coin.mp3",
+      "credit": "Fitzwilliam Museum, University of Cambridge (CM.BM.960-R) • Silver Tetradrachm of Mark Antony & Cleopatra VII, Antioch Mint • Photograph by SpeakingArch (CC BY-SA 4.0)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bare-Headed Roman General",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 47,
+          "subtitle": "Study Mark Antony’s thick-necked portrait struck at Syrian Antioch around 35 BC: crucially, he wears no royal diadem, preserving his appearance as a Republican magistrate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Greek Triumviral Title",
+          "startSec": 12.6,
+          "scale": 2.1,
+          "originX": 73,
+          "originY": 53,
+          "subtitle": "Curving inside the beaded rim, Greek letters still title him Imperator and Triumvir—even after he left his Roman wife Octavia behind to reunite with Cleopatra."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silver for Eastern Legions",
+          "startSec": 25.2,
+          "scale": 1.9,
+          "originX": 42,
+          "originY": 62,
+          "subtitle": "Paired with Queen Cleopatra on the opposite face, heavy Syrian silver coins like this funded Antony’s eastern campaigns while treating Egypt’s queen as co-ruler of the East."
+        }
+      ]
+    },
+    "ocr_cleo_l3_3_armenia_denarius": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Armenia Devicta Denarius (0:41)",
+      "matchSourceIds": [
+        "src_cleo_3_3_denarius"
+      ],
+      "matchImageSubstrings": [
+        "cleo_armenia_denarius_obv.jpg"
+      ],
+      "title": "The 32 BC ‘Armenia Devicta’ Denarius — Silver Fuel for Octavian’s Propaganda",
+      "eyebrow": "PRESCRIBED NUMISMATIC SOURCE • MOVING EASTERN MINT, 32 BC (RRC 543/1)",
+      "image": "/images/ocr_ancient/cleo_armenia_denarius_obv.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l3_3_armenia_denarius.mp3",
+      "credit": "Portable Antiquities Scheme / The British Museum (FindID 620934 • RRC 543/1 Obverse) • Silver Denarius of Mark Antony & Cleopatra VII, 32 BC (CC BY-SA 4.0)",
+      "durationSec": 40.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Legionary Pay Coin",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 49,
+          "originY": 44,
+          "subtitle": "Worn smooth by ancient hands, this Roman silver denarius from 32 BC shows Mark Antony facing right—struck on standard legionary weight to pay Roman citizen troops."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armenian Royal Tiara",
+          "startSec": 13.7,
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 46,
+          "subtitle": "Just behind Antony’s neck sits the faint outline of a pointed Armenian crown, celebrating Armenia vanquished—the triumph Antony paraded in Alexandria rather than Rome."
+        },
+        {
+          "id": "b3",
+          "label": "3. Queen of Kings Shock",
+          "startSec": 26.3,
+          "scale": 2,
+          "originX": 60,
+          "originY": 55,
+          "subtitle": "Placing foreign Cleopatra on the reverse of a Roman denarius as ‘Queen of Kings’ handed Octavian explosive proof that Antony was giving Roman provinces to Alexandria."
+        }
+      ]
+    },
+    "ocr_cleo_l4_1_prima_porta": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: Augustus of Prima Porta (0:41)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_4_1_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "cleo_augustus_prima_porta.jpg"
+      ],
+      "title": "Octavian as Roman Imperator — Framing Civil War as Foreign Crusade (32 BC)",
+      "eyebrow": "SCULPTURAL CONTEXT TOUR • VILLA OF LIVIA, PRIMA PORTA, c. 20 BC",
+      "image": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l4_1_prima_porta.mp3",
+      "credit": "Braccio Nuovo, Vatican Museums (Inv. 2290) • Marble Statue of Augustus from Prima Porta • Photograph by Daderot (Public Domain)",
+      "durationSec": 40.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Commander’s Raised Arm",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 44,
+          "originY": 24,
+          "subtitle": "Carved from gleaming marble, Octavian raises his right arm in calm Roman command—the disciplined Western defender he claimed to be when rallying Italy in 32 BC."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cosmic Victory Breastplate",
+          "startSec": 13.7,
+          "scale": 2.2,
+          "originX": 59,
+          "originY": 41,
+          "subtitle": "Zoom into his sculpted cuirass: Roman eagles and gods frame military victory as sacred cosmic order, echoing how Octavian declared war solely against foreign Queen Cleopatra."
+        },
+        {
+          "id": "b3",
+          "label": "3. Divine Son of Caesar",
+          "startSec": 27.4,
+          "scale": 2.15,
+          "originX": 45,
+          "originY": 80,
+          "subtitle": "Beside his bare right leg rides tiny winged Cupid on a dolphin, reminding every Roman soldier that Caesar’s adopted son—not Caesarion—carried Venus’ true bloodline."
+        }
+      ]
+    },
+    "ocr_cleo_l4_2_praeneste_bireme": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Actium War-Galley Relief (0:37)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_4_2_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "cleo_praeneste_bireme.jpg"
+      ],
+      "title": "The Praeneste War-Galley Relief — Heavy Turrets & Crocodile Prows at Actium",
+      "eyebrow": "NAVAL ARCHAEOLOGY TOUR • PRAENESTE MARBLE RELIEF, c. 30–20 BC",
+      "image": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l4_2_praeneste_bireme.mp3",
+      "credit": "Museo Pio-Clementino, Vatican Museums (Inv. 31680) • Marble Naval Relief from Praeneste, c. 30–20 BC • Photograph by Rabax63 (CC BY-SA 4.0)",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved Crocodile Prow",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 24,
+          "originY": 69,
+          "subtitle": "Look along the lower left waterline of this marble warship from Praeneste: a scaly Nile crocodile clings to the hull, marking an Egyptian-allied squadron."
+        },
+        {
+          "id": "b2",
+          "label": "2. Timber Fighting Tower",
+          "startSec": 11.9,
+          "scale": 2.1,
+          "originX": 36,
+          "originY": 29,
+          "subtitle": "Above the curving prow rises a crenellated wooden tower: Antony mounted heavy catapults and archers on towering decks like this across the Gulf of Ambracia."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crowded Shields & Oars",
+          "startSec": 24.3,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 48,
+          "subtitle": "Packed helmeted marines stand above double banks of oars—showing why Antony’s disease-weakened, heavy warships stalled against Agrippa’s nimble encirclement until Cleopatra’s sails broke through."
+        }
+      ]
+    },
+    "ocr_cleo_l4_3_chained_crocodile": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: Chained Crocodile Coin (0:42)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_4_3_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "cleo_aegypto_capta_coin.jpg"
+      ],
+      "title": "Colonia Nemausus Bronze Coin — Agrippa, Octavian & Egypt in Chains",
+      "eyebrow": "NUMISMATIC LEGACY TOUR • NEMAUSUS VETERAN COLONY, GAUL, c. 20–10 BC",
+      "image": "/images/ocr_ancient/cleo_aegypto_capta_coin.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l4_3_chained_crocodile.mp3",
+      "credit": "Münzkabinett, Staatliche Museen zu Berlin (5500967) • Bronze Dupondius of Colonia Nemausus (IMP DIVI F / COL NEM) • Photograph by Reinhard Saczewski (Public Domain)",
+      "durationSec": 41.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Victors Back-to-Back",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 25,
+          "originY": 49,
+          "subtitle": "On the left obverse beneath IMP DIVI F, Admiral Agrippa wears his spiked naval crown back-to-back with Octavian—the partnership that crushed Antony and Cleopatra."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crocodile Chained to Palm",
+          "startSec": 13.4,
+          "scale": 2.05,
+          "originX": 75,
+          "originY": 58,
+          "subtitle": "Shift to the right reverse stamped COL NEM: a snapping Nile crocodile—symbol of Ptolemaic Egypt—hangs chained to a tall palm branch of Roman military victory."
+        },
+        {
+          "id": "b3",
+          "label": "3. Spoils That Made Augustus",
+          "startSec": 27.4,
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 34,
+          "subtitle": "Minted for veterans settled in Gaul, this coin celebrates how Cleopatra’s suicide handed Octavian Alexandria’s royal treasury, Rome’s grain supply, and undisputed one-man rule."
+        }
+      ]
+    }
+  }
+}

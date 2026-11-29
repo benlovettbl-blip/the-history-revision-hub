@@ -830,11 +830,25 @@
             "heading": "Youth at Pella and Mother Olympias",
             "date": "356 BC",
             "img": "/images/ocr_ancient/alexander_philip_ii_vergina.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Polygamous Court Politics at Pella",
             "html": "Born at Pella to Philip II and Molossian princess Olympias, Alexander’s youth and character were shaped by personal and political court rivalry, Achilles lineage, and Zeus Ammon birth omens—later stamped onto Lysimachus’ silver tetradrachm.",
             "spoken": "Alexander’s youth and character at Pella were shaped by the strong personal and political influence of Olympias and Zeus Ammon myths later shown on Lysimachus’ coins.",
-            "paired_prose_hash": "0d1628dd5a"
+            "paired_prose_hash": "0d1628dd5a",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Pella court rivalry between Philip II and Olympias",
+              "leftTitle": "King Philip II",
+              "leftRole": "Macedonian Father",
+              "leftNeed": "Polygamous marriages",
+              "leftGive": "Fierce court rivalry",
+              "rightTitle": "Queen Olympias",
+              "rightRole": "Molossian Mother",
+              "rightNeed": "Achilles bloodline",
+              "rightGive": "Zeus Ammon omens",
+              "centerLabel": "COURT",
+              "bottomNote": "356 BC Pella: Rivalry & divine myths stamped on coins"
+            }
           },
           {
             "badge": "Stage 2",
@@ -854,16 +868,44 @@
             "heading": "Chaeronea Pride to Wedding Exile",
             "date": "340–337 BC",
             "img": "/images/ocr_ancient/alexander_aristotle_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Taming the Stallion Bucephalas",
             "html": "After regency against the Maedi and charging the Sacred Band at Chaeronea (338 BC), Alexander’s relationship with Philip ruptured when Attalus toasted a \"legitimate heir\" in 337 BC.",
             "spoken": "Despite triumphing at Chaeronea, Alexander’s relationship with Philip fractured violently when Attalus demanded a legitimate Macedonian heir in 337 BC.",
-            "paired_prose_hash": "a57175a3c2"
+            "paired_prose_hash": "a57175a3c2",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "From Maedi regency and Chaeronea to the Attalus wedding brawl",
+              "kicker": "340–337 BC • PRIDE TO COURT RUPTURE",
+              "steps": [
+                {
+                  "label": "Maedi Regency",
+                  "sub1": "Defeats rebels",
+                  "sub2": "as young regent",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Chaeronea 338",
+                  "sub1": "Charges Theban",
+                  "sub2": "Sacred Band",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Attalus Brawl",
+                  "sub1": "Heir toast 337",
+                  "sub2": "sparks exile",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Assassination at Aegae and Accession",
+            "heading": "Murder at Aegae & 336 BC Accession",
             "date": "336 BC",
             "img": "/images/ocr_ancient/alexander_lysimachus_tetradrachm.jpg",
             "mode": "contain",
@@ -1734,23 +1776,77 @@
             "heading": "Competing Views of Philip’s Murder",
             "date": "336 BC",
             "img": "/images/ocr_ancient/alex_azara_herm.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Differing Interpretations of Philip’s Murder",
             "html": "Differing interpretations surrounding the murder pitted Pausanias’ lone revenge against suspicions around Olympias and Alexander (Plutarch 9–10) and Alexander’s claim of Persian bribery.",
             "spoken": "Differing interpretations of the events surrounding the murder blamed either Pausanias alone, dynastic plotting by Olympias, or Persian gold.",
-            "paired_prose_hash": "911852a72a"
+            "paired_prose_hash": "911852a72a",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Competing ancient interpretations of Philip II's assassination",
+              "leftHeader": "LONE REVENGE VIEW",
+              "leftItems": [
+                {
+                  "title": "Pausanias' Grudge",
+                  "sub": "Fury at Attalus' abuse"
+                },
+                {
+                  "title": "Denied Justice",
+                  "sub": "Philip left insult stand"
+                }
+              ],
+              "rightHeader": "CONSPIRACY CLAIMS",
+              "rightItems": [
+                {
+                  "title": "Olympias & Son",
+                  "sub": "Plutarch 9–10 suspicions"
+                },
+                {
+                  "title": "Persian Gold Claim",
+                  "sub": "Blamed by Alexander"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Corinthian League and Razing Thebes",
+            "heading": "Corinthian League & Razing Thebes",
             "date": "335 BC",
             "img": "/images/ocr_ancient/persia_lenormant_trireme_relief.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Purging Rivals and Destroying Thebes",
             "html": "Acclaimed king with Antipater’s support, Alexander eliminated Attalus, secured the League of Corinth, and razed rebellious Thebes to silence Greek opposition.",
             "spoken": "Alexander secured the Macedonian crown, took command of the League of Corinth, and destroyed rebellious Thebes in 335 BC.",
-            "paired_prose_hash": "88c365e306"
+            "paired_prose_hash": "88c365e306",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Securing Macedon, League of Corinth, and razing of Thebes",
+              "kicker": "336–335 BC • SECURING GREEK RULE",
+              "steps": [
+                {
+                  "label": "Rivals Purged",
+                  "sub1": "Antipater backs;",
+                  "sub2": "Attalus removed",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Corinth League",
+                  "sub1": "Named Hegemon",
+                  "sub2": "of Greek states",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Thebes Razed",
+                  "sub1": "335 BC revolt",
+                  "sub2": "crushed in fear",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
@@ -2635,11 +2731,37 @@
             "heading": "Frontline Bravery vs Temper",
             "date": "Character Balance",
             "img": "/images/ocr_ancient/alex_macedonian_phalanx.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Character",
             "html": "Arrian (7.28–30) praises Alexander’s speed, shared wounds, and generosity to his army, while excusing his fiery anger, drinking, and love of praise via youth and remorse.",
             "spoken": "Alexander won fierce loyalty by leading every charge in person, though fiery anger and wine endangered his closest companions.",
-            "paired_prose_hash": "d5586d5fac"
+            "paired_prose_hash": "d5586d5fac",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Arrian's balance of Alexander's virtues and volatile flaws",
+              "leftHeader": "ARRIAN'S PRAISE",
+              "leftItems": [
+                {
+                  "title": "Speed & Bravery",
+                  "sub": "Shared frontline wounds"
+                },
+                {
+                  "title": "Loyal Generosity",
+                  "sub": "Rewards & honours troops"
+                }
+              ],
+              "rightHeader": "VOLATILE FLAWS",
+              "rightItems": [
+                {
+                  "title": "Fiery Anger & Wine",
+                  "sub": "Sudden drunken rages"
+                },
+                {
+                  "title": "Love of Flattery",
+                  "sub": "Excused by deep remorse"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -2656,14 +2778,26 @@
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Specialist Troops, Pikes and Armour",
+            "heading": "Specialist Troops, Pikes & Armour",
             "date": "Cavalry Hammer",
             "img": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Specialists and Gear",
             "html": "Three thousand hypaspists linked horse and pike alongside Agrianes javelin-men and Cretan archers, equipped with Boeotian helmets, linothorax armour, swords, and torsion catapults.",
             "spoken": "The use of specialist troops like the hypaspists and Agrianes alongside light armour and deadly weapons gave the army total flexibility.",
-            "paired_prose_hash": "31edebcf0a"
+            "paired_prose_hash": "31edebcf0a",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "3,000 hypaspists linking phalanx pikes and Companion cavalry",
+              "percent": 80,
+              "statText": "3,000",
+              "gaugeLabel": "HYPASPISTS",
+              "ringColor": "#2563eb",
+              "fromTitle": "HINGE INFANTRY CORPS",
+              "fromSub": "Links sarissa pikes & cavalry",
+              "toTitle": "SPECIALIST SUPPORT",
+              "toSub": "Agrianes, archers & catapults"
+            }
           }
         ],
         "takeaway": "Combining Alexander’s Homeric character, daily religious piety, and frontline bravery (Arrian 1.11–12, 7.28–30) with Philip’s combined-arms army—the sarissa phalanx, xyston-armed Companion and Thessalian cavalry, specialist troops (hypaspists, Agrianes, archers), light linothorax armour, and siege weapons—made Macedon nearly unstoppable.",
@@ -3506,7 +3640,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Battles at the Granicus: Rival Plans",
+            "heading": "Battle of Granicus: Rival Plans",
             "date": "May 334 BC",
             "img": "/images/ocr_ancient/persia_greek_hoplite_vs_persian_kylix.jpg",
             "mode": "contain",
@@ -3533,11 +3667,23 @@
             "heading": "Cleitus Saves Alexander in Battle",
             "date": "May 334 BC",
             "img": "/images/ocr_ancient/alex_gordium_citadel.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Frontline Rescue",
             "html": "Cleitus sliced off Spithridates’ sword-arm behind bare-headed Alexander; Alexander then slaughtered ~18,000 Greek mercenaries, honoured 25 dead Companions, and sent 300 panoplies to Athens.",
             "spoken": "Cleitus the Black saved Alexander from Spithridates’ scimitar before Alexander crushed the Greek mercenaries and dedicated three hundred Persian panoplies in Athens.",
-            "paired_prose_hash": "b8c6c895b7"
+            "paired_prose_hash": "b8c6c895b7",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cleitus rescues Alexander and 300 Persian panoplies sent to Athens",
+              "percent": 85,
+              "statText": "300",
+              "gaugeLabel": "PANOPLIES",
+              "ringColor": "#dc2626",
+              "fromTitle": "CLEITUS SAVES KING",
+              "fromSub": "Cuts off Spithridates' sword-arm",
+              "toTitle": "GRANICUS AFTERMATH",
+              "toSub": "25 Companions • ~18,000 slain"
+            }
           },
           {
             "badge": "Outcome",
@@ -3545,11 +3691,25 @@
             "heading": "Gordian Knot Prophecy of Asia",
             "date": "Spring 333 BC",
             "img": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Mercenary Slaughter and Athens Panoplies",
             "html": "At Phrygian Gordium (Arrian 2.3), Alexander either sliced Midas’ bark knot with his sword or pulled the pole-pin (Aristobulus), claiming Zeus’ thunder-backed prophecy to rule Asia.",
             "spoken": "At Gordium in 333 BC Alexander cut or unpinned the Gordian Knot, advertising his divine destiny to conquer all Asia.",
-            "paired_prose_hash": "8d6bb790d5"
+            "paired_prose_hash": "8d6bb790d5",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Two ancient accounts of Alexander solving the Gordian Knot",
+              "leftTitle": "Sword-Cut Story",
+              "leftRole": "Popular Tradition",
+              "leftNeed": "Slices Midas' knot",
+              "leftGive": "Bold warrior stroke",
+              "rightTitle": "Aristobulus View",
+              "rightRole": "Arrian 2.3 Source",
+              "rightNeed": "Pulls out pole-pin",
+              "rightGive": "Draws yoke free",
+              "centerLabel": "KNOT",
+              "bottomNote": "333 BC Gordium: Zeus' thunder confirms rule over Asia"
+            }
           }
         ],
         "takeaway": "In the Battles at the Granicus (May 334 BC), the events and significance of the tactics used at the main battles—vanguard feints, diagonal Companion cavalry charges with xyston lances, pinning sarissa phalanx, and mingled light troops—won western Asia Minor after Cleitus saved Alexander, before Alexander solved the Gordian Knot in 333 BC.",
@@ -4436,7 +4596,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Pompeii Mosaic and Sidon Sarcophagus",
+            "heading": "Pompeii Mosaic & Sidon Sarcophagus",
             "date": "Nov 333 BC",
             "img": "/images/ocr_ancient/alex_darius_iii_mosaic.jpg",
             "mode": "contain",
@@ -4460,14 +4620,26 @@
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Actions During Final Capture of Tyre",
+            "heading": "Storming & Final Capture of Tyre",
             "date": "July 332 BC",
             "img": "/images/ocr_ancient/persia_siwa_temple_amun.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Fury and Pardon in the Final Capture",
             "html": "In Arrian 2.24, the actions of Alexander and his army during the final capture of Tyre saw 8,000 killed and 30,000 enslaved in rage over murdered captives, yet pardon inside Heracles’ temple.",
             "spoken": "During the final capture of Tyre, Alexander’s furious army killed eight thousand and enslaved thirty thousand, though Alexander spared suppliants in Heracles’ temple.",
-            "paired_prose_hash": "3a1f49d686"
+            "paired_prose_hash": "3a1f49d686",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "30,000 enslaved and 8,000 killed in final capture of Tyre",
+              "percent": 82,
+              "statText": "30,000",
+              "gaugeLabel": "ENSLAVED",
+              "ringColor": "#b91c1c",
+              "fromTitle": "BREACH FURY (JUL 332)",
+              "fromSub": "8,000 killed for slain captives",
+              "toTitle": "HERACLES TEMPLE PARDON",
+              "toSub": "Suppliants & envoys spared"
+            }
           },
           {
             "badge": "Outcome",
@@ -4475,11 +4647,39 @@
             "heading": "Siwah Oracle and Foundation Cities",
             "date": "331 BC",
             "img": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Egypt and the Oracle at Siwah",
             "html": "Greeted as Pharaoh in Egypt and son of Zeus Ammon at Siwah, Alexander established foundation cities led by Alexandria as trade ports, veteran frontier garrisons, and Greek cultural hubs.",
             "spoken": "Confirmed as son of Zeus Ammon at Siwah, Alexander planted foundation cities like Alexandria to secure trade, frontiers, and Greek culture.",
-            "paired_prose_hash": "3ba3b5cb2b"
+            "paired_prose_hash": "3ba3b5cb2b",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Egyptian welcome, Siwah oracle, and founding of Alexandria",
+              "kicker": "332–331 BC • EGYPT, SIWAH & CITIES",
+              "steps": [
+                {
+                  "label": "Egypt Pharaoh",
+                  "sub1": "Greeted freely",
+                  "sub2": "as liberator",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Siwah Oracle",
+                  "sub1": "Hailed son of",
+                  "sub2": "Zeus Ammon",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Alexandria",
+                  "sub1": "Trade port &",
+                  "sub2": "Greek garrison",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Following Issus (celebrated on the Pompeii Mosaic and Abdalonymus’ Sidon Sarcophagus), the use of siege warfare at Tyre (mole, 50m towers, defecting fleets) ended in the brutal yet calculated actions of Alexander and his army during the final capture of Tyre (Arrian 2.24), before Siwah and foundation cities like Alexandria anchored Greek rule.",
@@ -5389,11 +5589,25 @@
             "heading": "Babylon Diary and Saving Parmenio",
             "date": "1 Oct 331 BC",
             "img": "/images/ocr_ancient/persia_persepolis_terrace_columns.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Clay vs Greek",
             "html": "While Plutarch and Arrian claim Darius fled first before Alexander rescued Parmenio’s left wing, the contemporary Babylonian Astronomical Diary states Darius’ troops deserted him before welcoming Alexander into Babylon.",
             "spoken": "The Babylonian Astronomical Diary challenges Greek accounts by recording that Darius’ own soldiers deserted him before Alexander entered Babylon peacefully.",
-            "paired_prose_hash": "8880e052a9"
+            "paired_prose_hash": "8880e052a9",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Greek literary historians versus the Babylonian Astronomical Diary",
+              "leftTitle": "Arrian & Plutarch",
+              "leftRole": "Greek Histories",
+              "leftNeed": "Darius flees first",
+              "leftGive": "Parmenio rescued",
+              "rightTitle": "Babylon Diary",
+              "rightRole": "331 BC Clay Tablet",
+              "rightNeed": "Troops desert king",
+              "rightGive": "Babylon welcomes",
+              "centerLabel": "CLASH",
+              "bottomNote": "1 Oct 331 BC: Contemporary clay vs Greek battle accounts"
+            }
           },
           {
             "badge": "Stage 3",
@@ -5413,11 +5627,37 @@
             "heading": "The Burning of Persepolis",
             "date": "Spring 330 BC",
             "img": "/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Parmenio’s Warning at Persepolis",
             "html": "Ignoring Parmenio’s warning not to burn his own property, Alexander oversaw the burning of Persepolis—presented as sober pan-Hellenic payback for Xerxes in Arrian 3.18 vs Thais’ drunken torch party in Plutarch 38.",
             "spoken": "The burning of Persepolis avenged Xerxes’ sack of Athens, though Arrian frames it as calculated policy whereas Plutarch blames Thais’ drunken banquet.",
-            "paired_prose_hash": "9ad04ef03c"
+            "paired_prose_hash": "9ad04ef03c",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Arrian versus Plutarch on the burning of Persepolis in 330 BC",
+              "leftHeader": "ARRIAN 3.18 POLICY",
+              "leftItems": [
+                {
+                  "title": "Deliberate Payback",
+                  "sub": "Avenges Xerxes' invasion"
+                },
+                {
+                  "title": "Parmenio Ignored",
+                  "sub": "Warned it was own wealth"
+                }
+              ],
+              "rightHeader": "PLUTARCH 38 REVELRY",
+              "rightItems": [
+                {
+                  "title": "Thais' Torch Party",
+                  "sub": "Wine-fuelled hall blaze"
+                },
+                {
+                  "title": "Swift Remorse",
+                  "sub": "Orders fire put out"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across the Battles at Gaugamela (Oct 331 BC — tested via Plutarch 31–33, Arrian 3.9–15, and the Babylonian Astronomical Diary) and the night flanking of Ariobarzanes at the Persian Gates (Jan 330 BC), Alexander toppled Persian power before the controversial burning of Persepolis.",
@@ -6304,23 +6544,63 @@
             "heading": "Killing of Cleitus at Maracanda",
             "date": "Autumn 328 BC",
             "img": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Crossing the Oxus and Capturing Bessus",
             "html": "At Maracanda, after omitting Dionysus for the Dioscuri, flatterers belittled Philip II and mocked ambushed Macedonians until drunken Cleitus raised the right arm that saved Alexander at Granicus.",
             "spoken": "At Maracanda Cleitus furiously defended Philip’s generation against flatterers and reminded Alexander who saved him at the Granicus.",
-            "paired_prose_hash": "871ba2ef5b"
+            "paired_prose_hash": "871ba2ef5b",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Banquet quarrel escalating to Cleitus' killing at Maracanda",
+              "kicker": "328 BC • MARACANDA BANQUET QUARREL",
+              "steps": [
+                {
+                  "label": "Dionysus Snub",
+                  "sub1": "Sacrifices to",
+                  "sub2": "Dioscuri instead",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Court Flattery",
+                  "sub1": "Mock Philip II",
+                  "sub2": "& slain troops",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Granicus Taunt",
+                  "sub1": "Cleitus raises",
+                  "sub2": "saving right arm",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Killing Cleitus and Three-Day Grief",
+            "heading": "Killing Cleitus & Three-Day Grief",
             "date": "328 BC",
             "img": "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Flattery and Resentment at Maracanda",
             "html": "When Cleitus returned reciting Euripides, the murder of Cleitus with a guard’s spear plunged Alexander into three days of suicidal fasting (Plutarch 50–51; Arrian 4.8–9) until Anaxarchus placed kings above law.",
             "spoken": "After the drunken murder of Cleitus with a guard’s spear, Alexander wept fasting for three days until Anaxarchus flattered him above the law.",
-            "paired_prose_hash": "14039a97c7"
+            "paired_prose_hash": "14039a97c7",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Three days of fasting grief after killing Cleitus",
+              "percent": 75,
+              "statText": "3 DAYS",
+              "gaugeLabel": "FASTING",
+              "ringColor": "#dc2626",
+              "fromTitle": "SPEAR MURDER (328 BC)",
+              "fromSub": "Kills Cleitus quoting Euripides",
+              "toTitle": "ANAXARCHUS' PLEA",
+              "toSub": "Claims kings stand above the law"
+            }
           }
         ],
         "takeaway": "During the pursuits of Darius and Bessus across Iran and Bactria (330–329 BC), Alexander’s relationships with companions fractured violently—first executing Philotas and assassinating veteran Parmenio at Ecbatana, then culminating in the drunken murder of Cleitus at Maracanda in 328 BC (Plutarch 50–51; Arrian 4.8–9).",
@@ -7215,7 +7495,7 @@
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Adoption of Persian Dress and Roxane",
+            "heading": "Persian Court Dress & Roxane",
             "date": "330–327 BC",
             "img": "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
             "mode": "contain",
@@ -7227,26 +7507,66 @@
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Proskynesis and Callisthenes’ Speech",
+            "heading": "Proskynesis & Callisthenes’ Speech",
             "date": "Bactra 327 BC",
             "img": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Cultural Clash Over Proskynesis",
             "html": "When Anaxarchus urged divine honours and proskynesis, relationships with companions fractured as Callisthenes defended free Greeks (Arrian 4.9–12) and walked away from the golden goblet \"poorer by a kiss\".",
             "spoken": "Callisthenes opposed proskynesis at Bactra as slavish blasphemy reserved for gods and refused to bow during the golden goblet test.",
-            "paired_prose_hash": "e7461c4b29"
+            "paired_prose_hash": "e7461c4b29",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Debate between Anaxarchus and Callisthenes over proskynesis",
+              "leftTitle": "Anaxarchus",
+              "leftRole": "Court Philosopher",
+              "leftNeed": "Urges proskynesis",
+              "leftGive": "Honour living king",
+              "rightTitle": "Callisthenes",
+              "rightRole": "Court Historian",
+              "rightNeed": "Defends free Greeks",
+              "rightGive": "Bowing is for gods",
+              "centerLabel": "DEBATE",
+              "bottomNote": "327 BC Bactra: Leaves goblet test \"poorer by a kiss\""
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Pages’ Plot and Callisthenes’ Arrest",
+            "heading": "Pages’ Plot & Callisthenes’ Arrest",
             "date": "Spring 327 BC",
             "img": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Callisthenes and the Goblet Kiss Test",
             "html": "After whipped page Hermolaus’ boar-hunt plot to kill sleeping Alexander failed, Alexander arrested Callisthenes—leaving even Ptolemy (hanged) and Aristobulus (illness) split over his death.",
             "spoken": "Following Hermolaus’ failed Royal Pages’ plot, Alexander arrested Callisthenes, permanently alienating Aristotle and silencing open court criticism.",
-            "paired_prose_hash": "8218074acb"
+            "paired_prose_hash": "8218074acb",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Royal Pages' plot and split accounts of Callisthenes' death",
+              "leftHeader": "HERMOLAUS' PLOT",
+              "leftItems": [
+                {
+                  "title": "Boar-Hunt Whipping",
+                  "sub": "Sparks night-watch plot"
+                },
+                {
+                  "title": "Plot Foiled (327)",
+                  "sub": "Callisthenes arrested"
+                }
+              ],
+              "rightHeader": "SPLIT DEATH ACCOUNTS",
+              "rightItems": [
+                {
+                  "title": "Ptolemy's Version",
+                  "sub": "Tortured & hanged"
+                },
+                {
+                  "title": "Aristobulus' View",
+                  "sub": "Died ill in chains"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "As the changing aims of his expeditions shifted his views of Persians and the Persian empire toward permanent partnership (Mazaeus, 30,000 epigoni, Roxane), Alexander’s adoption of Persian dress and customs—climaxing in proskynesis—provoked fierce resistance from Callisthenes before the Pages’ Conspiracy (Arrian 4.9–12).",
@@ -8133,11 +8453,23 @@
             "heading": "Siege Warfare at the Aornus Rock",
             "date": "Spring 326 BC",
             "img": "/images/ocr_ancient/alex_azara_herm.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Heracles and the Birdless Aornus Rock",
             "html": "To surpass Heracles at the \"birdless\" Aornus Rock (Arrian 4.28–30), every soldier cut 100 stakes to build a catapult-backed mound across a deep ravine in four days before Alexander scaled the cliff first.",
             "spoken": "Alexander’s use of siege warfare at the Aornus Rock bridged a deep chasm with a timber mound to capture a fortress where Heracles had failed.",
-            "paired_prose_hash": "b913e04087"
+            "paired_prose_hash": "b913e04087",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "100 stakes per soldier building the Aornus siege mound in 4 days",
+              "percent": 88,
+              "statText": "4 DAYS",
+              "gaugeLabel": "100 STAKES",
+              "ringColor": "#d97706",
+              "fromTitle": "100 STAKES PER SOLDIER",
+              "fromSub": "Catapult ramp spans deep ravine",
+              "toTitle": "AORNUS SCALED (326 BC)",
+              "toSub": "Surpasses Heracles at cliff fort"
+            }
           },
           {
             "badge": "Stage 2",
@@ -8169,11 +8501,39 @@
             "heading": "Mallian Arrow and Indian Ocean",
             "date": "Early 325 BC",
             "img": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Monsoon Mutiny at the River Hyphasis",
             "html": "Fighting south down the Indus Valley, Alexander leaped inside the Mallian citadel when ladders snapped and suffered a punctured lung from an Indian arrow before reaching the Indian Ocean.",
             "spoken": "Fighting down the Indus, Alexander survived a near-fatal arrow through the lung at the Mallian town before reaching the Indian Ocean.",
-            "paired_prose_hash": "cb9e6cc13c"
+            "paired_prose_hash": "cb9e6cc13c",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Mallian citadel leap, punctured lung, and reaching the Indian Ocean",
+              "kicker": "325 BC • MALLIAN ASSAULT TO OCEAN",
+              "steps": [
+                {
+                  "label": "Ladders Snap",
+                  "sub1": "Leaps inside",
+                  "sub2": "Mallian citadel",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Lung Pierced",
+                  "sub1": "Struck deep by",
+                  "sub2": "Indian arrow",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Indian Ocean",
+                  "sub1": "Recovers & sails",
+                  "sub2": "south to sea",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "After the use of siege warfare at the Aornus Rock (4-day timber mound, Arrian 4.28–30) surpassed Heracles, Alexander’s final campaign in the Indus Valley defeated King Porus’ elephants at the Hydaspes (commemorated on Ptolemy I’s elephant-scalp tetradrachm) before monsoon exhaustion triggered the mutiny at the Hyphasis and the near-fatal Mallian arrow.",
@@ -9006,11 +9366,23 @@
             "heading": "Difficulties on the Return Journey",
             "date": "Autumn 325 BC",
             "img": "/images/ocr_ancient/alex_makran_gedrosia.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Disaster in the Gedrosian Desert",
             "html": "Crossing the Gedrosian Desert to supply Nearchus’ fleet and outdo Cyrus, the difficulties encountered on the return journey to Babylon included 60 days of thirst, starvation, a deadly flash flood, and purging rogue satraps like Abulites.",
             "spoken": "Severe difficulties encountered on the return journey to Babylon through Gedrosia killed thousands before Alexander executed corrupt satraps.",
-            "paired_prose_hash": "b28c21414f"
+            "paired_prose_hash": "b28c21414f",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "60 days crossing the Gedrosian Desert and satrap purges",
+              "percent": 80,
+              "statText": "60d",
+              "gaugeLabel": "GEDROSIA",
+              "ringColor": "#b45309",
+              "fromTitle": "DESERT DISASTER (325)",
+              "fromSub": "Thirst, famine & flash flood",
+              "toTitle": "SATRAPS PURGED",
+              "toSub": "Executes rogue rulers (Abulites)"
+            }
           },
           {
             "badge": "Stage 2",
@@ -9042,11 +9414,25 @@
             "heading": "Relationship With His Army at Opis",
             "date": "Summer 324 BC",
             "img": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Debt Payoff vs the Epigoni Arrival",
             "html": "Testing Alexander’s relationship with his army at Opis, veterans jeered \"campaign with your father Ammon\"—until executing 13 ringleaders and naming Persian guards brought tearful reconciliation and a 9,000-man banquet.",
             "spoken": "At Opis Alexander’s relationship with his army moved from mutiny and thirteen executions to tearful reconciliation as kinsmen.",
-            "paired_prose_hash": "96f819ae64"
+            "paired_prose_hash": "96f819ae64",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Mutiny at Opis and tearful reconciliation banquet",
+              "leftTitle": "Macedonian Vets",
+              "leftRole": "Mutiny at Opis",
+              "leftNeed": "Fear replacement",
+              "leftGive": "Mock father Ammon",
+              "rightTitle": "King Alexander",
+              "rightRole": "Summer 324 BC",
+              "rightNeed": "Executes 13 leaders",
+              "rightGive": "Names Persian guards",
+              "centerLabel": "OPIS",
+              "bottomNote": "324 BC Opis: Tearful pardon & 9,000-man unity banquet"
+            }
           }
         ],
         "takeaway": "Surviving terrible difficulties encountered on the return journey to Babylon across Gedrosia and purging corrupt satraps, Alexander staged the mass marriages at Susa (Arrian 7.4) and paid 20,000 talents of debts—before 30,000 Asian epigoni tested Alexander’s relationship with his army in the Opis mutiny and reconciliation.",
@@ -9923,11 +10309,39 @@
             "heading": "Sudden Fever Death at Ecbatana",
             "date": "Autumn 324 BC",
             "img": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Seven-Day Fever and Death at Ecbatana",
             "html": "During festival games at Ecbatana (Arrian 7.14), thirty-two-year-old Hephaestion collapsed with a seven-day fever, ate boiled fowl and chilled wine while doctor Glaucias was out, and died before Alexander arrived.",
             "spoken": "At Ecbatana in autumn 324 BC, Hephaestion died suddenly on the seventh day of a festival fever before Alexander reached his bedside.",
-            "paired_prose_hash": "9b055c8a41"
+            "paired_prose_hash": "9b055c8a41",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Hephaestion's seven-day fever and sudden death at Ecbatana",
+              "kicker": "AUTUMN 324 BC • DEATH AT ECBATANA",
+              "steps": [
+                {
+                  "label": "7-Day Fever",
+                  "sub1": "Collapses at",
+                  "sub2": "Ecbatana games",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Glaucias Out",
+                  "sub1": "Eats boiled fowl",
+                  "sub2": "& chilled wine",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Dies Age 32",
+                  "sub1": "Expires before",
+                  "sub2": "king arrives",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
@@ -9935,11 +10349,37 @@
             "heading": "Achilles Grief and Siwah Hero Cult",
             "date": "324–323 BC",
             "img": "/images/ocr_ancient/alex_pella_lion_hunt.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Achilles Mourning and Disputed Excesses",
             "html": "Fasting three days, shearing hair and horses’ manes, extinguishing Persia’s sacred fire, and executing Glaucias (while Arrian doubts razing Asclepius’ temple), Alexander won Ammon’s blessing for a divine Hero cult and 10,000-talent pyre.",
             "spoken": "Mourning like Achilles for three days without food, Alexander secured Zeus Ammon’s permission to worship Hephaestion forever as a Hero.",
-            "paired_prose_hash": "5132be9b7f"
+            "paired_prose_hash": "5132be9b7f",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Achilles-style mourning and divine Hero cult for Hephaestion",
+              "leftHeader": "ACHILLES MOURNING",
+              "leftItems": [
+                {
+                  "title": "3-Day Fast & Hair",
+                  "sub": "Shorn manes & fire out"
+                },
+                {
+                  "title": "Glaucias Executed",
+                  "sub": "Temple razing doubted"
+                }
+              ],
+              "rightHeader": "SIWAH HERO CULT",
+              "rightItems": [
+                {
+                  "title": "Ammon's Blessing",
+                  "sub": "Honoured as divine Hero"
+                },
+                {
+                  "title": "10,000-Talent Pyre",
+                  "sub": "Vast Babylon memorial"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across the course of his life and his relationships with companions, Hephaestion alone remained unconditionally loyal as \"lover of Alexander\" and Chiliarch—so his sudden fever death at Ecbatana in 324 BC triggered Achilles-like mourning, Glaucias’ execution, and a Siwah-sanctioned Hero cult (Arrian 7.14).",
@@ -10840,7 +11280,7 @@
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Chaldean Omens and Fear of Antipater",
+            "heading": "Chaldean Omens & Fear of Antipater",
             "date": "Spring 323 BC",
             "img": "/images/ocr_ancient/persia_babylon_marduk_dragon.jpg",
             "mode": "contain",
@@ -10867,23 +11307,63 @@
             "heading": "Fever vs Poison Rumours in Babylon",
             "date": "10/11 June 323 BC",
             "img": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Medius’ Banquet and the Royal Journals",
             "html": "Whispering \"to the strongest\", Alexander’s death sparked differing explanations surrounding it: natural fever worsened by exhaustion and wine vs Olympias’ later rumour of Styx poison in a mule’s hoof poured by Iolaus (rejected as his body stayed uncorrupted).",
             "spoken": "Differing explanations of the events surrounding Alexander’s death pitted natural twelve-day fever against Olympias’ later mule-hoof poison plot.",
-            "paired_prose_hash": "2107fd53c6"
+            "paired_prose_hash": "2107fd53c6",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Competing explanations of Alexander's death in Babylon",
+              "leftTitle": "Natural Illness",
+              "leftRole": "Royal Journals",
+              "leftNeed": "12-day raging fever",
+              "leftGive": "Worn by wine & war",
+              "rightTitle": "Poison Rumour",
+              "rightRole": "Olympias' Claim",
+              "rightNeed": "Styx water in hoof",
+              "rightGive": "Poured by Iolaus",
+              "centerLabel": "CAUSE?",
+              "bottomNote": "June 323 BC: Whispered \"to the strongest\" • Body unspoiled"
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Successor Wars and Arrian’s Verdict",
+            "heading": "Successor Wars & Arrian’s Verdict",
             "date": "June 323 BC",
             "img": "/images/ocr_ancient/persia_babylon_marduk_dragon.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Legacy",
             "html": "Dead at 32 with Roxane pregnant and zero adult heir, Successor generals tore his empire apart while Arrian 7.28–30 weighed unmatched strategic genius against anger, flatterers, and genuine remorse.",
             "spoken": "Leaving no adult heir plunged his empire into forty years of Successor Wars while Arrian weighed his unmatched genius against mortal flaws.",
-            "paired_prose_hash": "5123ea74d6"
+            "paired_prose_hash": "5123ea74d6",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Successor breakup and Arrian's final verdict on Alexander",
+              "leftHeader": "EMPIRE FRACTURES",
+              "leftItems": [
+                {
+                  "title": "Dead at Age 32",
+                  "sub": "Roxane pregnant; no heir"
+                },
+                {
+                  "title": "Successor Wars",
+                  "sub": "Generals carve up realm"
+                }
+              ],
+              "rightHeader": "ARRIAN 7.28 VERDICT",
+              "rightItems": [
+                {
+                  "title": "Unmatched Genius",
+                  "sub": "Boldness & battle skill"
+                },
+                {
+                  "title": "Human Failings",
+                  "sub": "Anger, flatterers, grief"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Returning amid Chaldean omens and fear of Antipater/Cassander in spring 323 BC, Alexander’s death in Babylon aged thirty-two sparked differing explanations of the events surrounding it: the Royal Journals’ 12-day fever after Medius’ banquet (Plutarch 75–76; Arrian 7.24–26) versus Olympias’ later Antipater/Iolaus mule-hoof poison rumour (Plutarch 77), leaving his leaderless empire \"to the strongest\".",

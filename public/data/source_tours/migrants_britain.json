@@ -1,0 +1,1773 @@
+{
+  "unitId": "migrants_britain",
+  "version": 1,
+  "tours": {
+    "mb_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_1_banner"
+      ],
+      "title": "The Gokstad Ship’s Spiral Prow — Shallow-Draught Vessels Across the North Sea",
+      "eyebrow": "LESSON SCENE SETTER • NORTH SEA & EASTERN ENGLAND, c. 800–1066",
+      "image": "/images/migrants_britain/l01_banner_gokstad_viking_ship.jpg",
+      "audio": "/audio/source_tours/mb_l1_banner.mp3",
+      "credit": "Carved oak spiral prow of the late-ninth-century Gokstad Viking ship • Viking Ship Museum, Oslo / Photograph by Richard Mortel (CC BY 2.0)",
+      "durationSec": 35.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Coiled Oak Serpent",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 41,
+          "originY": 46,
+          "subtitle": "Imagine this dark oak spiral slicing through North Sea mist in the ninth century, rising high above a fast clinker-built Scandinavian longship."
+        },
+        {
+          "id": "b2",
+          "label": "2. Interlaced Beast Carving",
+          "startSec": 11,
+          "scale": 2.15,
+          "originX": 51,
+          "originY": 74,
+          "subtitle": "Look down the stem post at the tangled ribbon beasts carved into seasoned timber: prestige craftsmanship announcing a chieftain’s wealth before anyone stepped ashore."
+        },
+        {
+          "id": "b3",
+          "label": "3. Raiders Turning Settlers",
+          "startSec": 22.9,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 28,
+          "subtitle": "Because overlapping oak hulls drew barely a metre of water, crews rowed straight up English rivers, turning summer raids into permanent Danelaw farms."
+        }
+      ]
+    },
+    "mb_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mb_l1_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_a_york_cnut_penny_rev"
+      ],
+      "title": "Silver Penny of Viking King Cnut of Jorvik — Christian Symbolism & Trade (c. 895–903)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • JORVIK MINT, c. 895–903",
+      "image": "/images/migrants_britain/l01_src_a_york_cnut_penny_rev.jpg",
+      "audio": "/audio/source_tours/mb_l1_src.mp3",
+      "credit": "York Museums Trust YORYM : 2000.594 • Reverse of Silver Penny of Viking King Cnut of Jorvik, c. 895–903 (CC BY-SA 4.0)",
+      "durationSec": 37.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Christian Cross in Jorvik",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 50,
+          "subtitle": "Zoom into the centre of this tiny silver penny struck in Viking York around 900: a neat Christian cross sits framed inside a beaded ring."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stamped Latin Letters",
+          "startSec": 13,
+          "scale": 2.15,
+          "originX": 68,
+          "originY": 28,
+          "subtitle": "Follow the outer rim past the top cross: Anglo-Scandinavian moneyers stamped Latin letters naming the city of York rather than carving pagan runes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Adaptation Through Coinage",
+          "startSec": 25,
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 76,
+          "subtitle": "Striking thousands of uniform silver pennies shows how quickly Scandinavian rulers adapted to English Christianity and governed Jorvik as a thriving market capital."
+        }
+      ]
+    },
+    "mb_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_2_banner"
+      ],
+      "title": "The Twelfth-Century ‘Jew’s House’ on Steep Hill, Lincoln — Stone, Wool & Royal Finance",
+      "eyebrow": "LESSON SCENE SETTER • STEEP HILL, LINCOLN, c. 1170",
+      "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+      "audio": "/audio/source_tours/mb_l2_banner.mp3",
+      "credit": "Twelfth-century Norman limestone townhouse (‘Jew’s House’), Steep Hill, Lincoln • Photograph by Marek69 (CC BY-SA 4.0)",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved Norman Doorway",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 55,
+          "originY": 64,
+          "subtitle": "Pause halfway up Steep Hill in medieval Lincoln before this carved round-headed doorway, supporting an upstairs fireplace chimney built in costly dressed limestone."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fireproof Upper Hall",
+          "startSec": 11.9,
+          "scale": 2.15,
+          "originX": 19,
+          "originY": 42,
+          "subtitle": "Above the street, twin arched stone windows lit a secure first-floor hall where chests of silver coin and royal loan tallies stayed safe from fire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Invited by the Crown",
+          "startSec": 24.8,
+          "scale": 2.1,
+          "originX": 75,
+          "originY": 40,
+          "subtitle": "From Jewish financiers in Lincoln to Flemish weavers and Hanseatic merchants, medieval kings actively invited skilled Europeans to power England’s wool boom."
+        }
+      ]
+    },
+    "mb_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "mb_l2_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_b_cliffords_tower_york"
+      ],
+      "title": "Clifford’s Tower on the Royal Castle Mound at York — The March 1190 Massacre",
+      "eyebrow": "ARCHIVAL CONTEXT • ROYAL CASTLE MOUND, YORK, MARCH 1190",
+      "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+      "audio": "/audio/source_tours/mb_l2_src.mp3",
+      "credit": "Clifford’s Tower on the Royal Castle Motte, York • Photograph by Steven Fruitsmaak / Wikimedia Commons (Public Domain)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Royal Castle Mound",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 72,
+          "subtitle": "In March 1190, around one hundred and fifty Jewish men, women, and children climbed this steep royal castle mound in York seeking the sheriff’s protection."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rebuilt Over Ashes",
+          "startSec": 12.6,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Henry III later raised this four-lobed limestone keep where the earlier timber tower burned during a siege led by indebted local nobles and crusaders."
+        },
+        {
+          "id": "b3",
+          "label": "3. Burned Debt Records",
+          "startSec": 24.7,
+          "scale": 2.2,
+          "originX": 56,
+          "originY": 47,
+          "subtitle": "After the community perished inside the keep, attackers marched to York Minster to burn their loan bonds, exposing how financial greed fuelled religious violence."
+        }
+      ]
+    },
+    "mb_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_3_banner"
+      ],
+      "title": "Durham Cathedral’s Crossing Tower — How Migrants Reshaped Medieval England",
+      "eyebrow": "LESSON SCENE SETTER • DURHAM, BEGUN 1093",
+      "image": "/images/migrants_britain/l03_banner_durham_cathedral_nave.jpg",
+      "audio": "/audio/source_tours/mb_l3_banner.mp3",
+      "credit": "Crossing tower and Romanesque masonry of Durham Cathedral • Photograph by Redgaul / Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Norman Stone Buttresses",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 68,
+          "subtitle": "Look up at these massive sandstone buttresses begun in 1093, raised by Norman bishops and continental master masons above the River Wear at Durham."
+        },
+        {
+          "id": "b2",
+          "label": "2. Romanesque Arches",
+          "startSec": 13,
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 78,
+          "subtitle": "Deep round-headed arches and fortress-thick walls proclaimed that a French-speaking ruling class had permanently reshaped England’s church, law, and language."
+        },
+        {
+          "id": "b3",
+          "label": "3. Welcome Versus Hostility",
+          "startSec": 23.8,
+          "scale": 2,
+          "originX": 58,
+          "originY": 28,
+          "subtitle": "Yet while migrant masons, weavers, and bankers enriched the realm, later medieval crises brought alien taxes, guild riots, and the 1290 expulsion."
+        }
+      ]
+    },
+    "mb_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mb_l3_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_c_westminster_chapter_tiles"
+      ],
+      "title": "Medieval Apocalypse Wall Painting at Westminster Abbey — Continental Court Artistry",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WESTMINSTER ABBEY CHAPTER HOUSE",
+      "image": "/images/migrants_britain/l03_src_c_westminster_chapter_tiles.jpg",
+      "audio": "/audio/source_tours/mb_l3_src.mp3",
+      "credit": "Apocalypse Wall Painting (Agnus Dei), Chapter House, Westminster Abbey • Medieval anonymous (Public Domain)",
+      "durationSec": 33.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Golden Lamb",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 24,
+          "originY": 48,
+          "subtitle": "Look left inside the pointed oval frame: the Lamb of God stands upon a draped altar while winged angels swing censers overhead."
+        },
+        {
+          "id": "b2",
+          "label": "2. Elders With Harps",
+          "startSec": 11.5,
+          "scale": 2.15,
+          "originX": 41,
+          "originY": 48,
+          "subtitle": "In the central panels, crowned elders pluck stringed instruments and cast golden crowns across rich vermilion and gilded plaster."
+        },
+        {
+          "id": "b3",
+          "label": "3. European Court Craft",
+          "startSec": 21.5,
+          "scale": 2.05,
+          "originX": 77,
+          "originY": 48,
+          "subtitle": "Beside Christ in Majesty on the right, French and Italian painting techniques show how continental craftsmen transformed English royal patronage at Westminster."
+        }
+      ]
+    },
+    "mb_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_4_banner"
+      ],
+      "title": "The Ramparts of York Near Monk Bar — Defending Cosmopolitan Jorvik",
+      "eyebrow": "LESSON SCENE SETTER • JORVIK (YORK), c. 866–1066",
+      "image": "/images/migrants_britain/l04_banner_york_city_walls_monk_bar.jpg",
+      "audio": "/audio/source_tours/mb_l4_banner.mp3",
+      "credit": "York City Walls and earthwork ramparts near Monk Bar • Photograph by Harry Mitchell / Wikimedia Commons (CC BY 3.0)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Buried Viking Earthworks",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 28,
+          "originY": 44,
+          "subtitle": "Look beneath the pale medieval limestone parapet to that steep grassy bank: underneath lie the timber-laced earth ramparts raised after Vikings captured York in 866."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guarding River Confluence",
+          "startSec": 13.9,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 46,
+          "subtitle": "This defensive ring enclosed booming streets between the Rivers Ouse and Foss, where Scandinavian settlers renamed Anglian Eoforwic as Jorvik."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ten Thousand Residents",
+          "startSec": 25,
+          "scale": 2.05,
+          "originX": 63,
+          "originY": 36,
+          "subtitle": "Inside these ramparts grew England’s second largest city, linking North Sea workshops to merchants from Ireland, the Rhineland, and distant Samarkand."
+        }
+      ]
+    },
+    "mb_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mb_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_a_yorkshire_museum_viking_72"
+      ],
+      "title": "Excavated Viking-Age Pottery, Turned Wood & Leatherwork From Jorvik",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • COPPERGATE EXCAVATIONS, YORK",
+      "image": "/images/migrants_britain/l04_src_a_yorkshire_museum_viking_72.jpg",
+      "audio": "/audio/source_tours/mb_l4_src.mp3",
+      "credit": "Excavated Viking-Age ceramics, turned wooden bowls, and leatherwork from York • Yorkshire Museum / Photograph by FrDr (CC BY-SA 4.0)",
+      "durationSec": 33.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wheel-Thrown Cooking Ware",
+          "startSec": 0,
+          "scale": 2.3,
+          "originX": 25,
+          "originY": 58,
+          "subtitle": "Start on the left with that pale wheel-thrown ceramic jar: migrant potters introduced fast continental kilns that mass-produced tough kitchenware across Viking York."
+        },
+        {
+          "id": "b2",
+          "label": "2. Turned Wooden Bowls",
+          "startSec": 11.4,
+          "scale": 2.35,
+          "originX": 44,
+          "originY": 75,
+          "subtitle": "Move centre to the smooth wooden bowls and lids, preserved for a thousand years inside Coppergate’s damp, oxygen-free peat soil."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stitched Leather Shoes",
+          "startSec": 21.3,
+          "scale": 2.35,
+          "originX": 24,
+          "originY": 80,
+          "subtitle": "Down at the front sit stitched leather shoes from crowded tenements whose street name, Coppergate, comes from Old Norse for the cup-makers’ street."
+        }
+      ]
+    },
+    "mb_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_5_banner"
+      ],
+      "title": "Claes Jansz Visscher’s London Bridge Panorama (1616) — A Global Protestant Port",
+      "eyebrow": "LESSON SCENE SETTER • RIVER THAMES, LONDON, 1616",
+      "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+      "audio": "/audio/source_tours/mb_l5_banner.mp3",
+      "credit": "Claes Jansz Visscher, Engraved Panorama of London Bridge (1616) • Wikimedia Commons (Public Domain)",
+      "durationSec": 33.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Houses Across the Arches",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 58,
+          "originY": 56,
+          "subtitle": "Engraved in 1616 by Dutch artist Claes Visscher, multi-storey timber houses crowd right across the stone arches of Old London Bridge."
+        },
+        {
+          "id": "b2",
+          "label": "2. Masts in the Pool",
+          "startSec": 10.5,
+          "scale": 2.15,
+          "originX": 91,
+          "originY": 28,
+          "subtitle": "Look upriver to the right where tall square-rigged merchantmen cluster below the bridge, linking Protestant London to Antwerp, the Mediterranean, and Mughal India."
+        },
+        {
+          "id": "b3",
+          "label": "3. Refuge and Global Trade",
+          "startSec": 22,
+          "scale": 2.05,
+          "originX": 31,
+          "originY": 66,
+          "subtitle": "Past Southwark’s church tower stepped European Reformation refugees, free Black Tudors, and Asian lascar sailors drawn into England’s expanding maritime world."
+        }
+      ]
+    },
+    "mb_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mb_l5_source_a"
+      ],
+      "matchImageSubstrings": [
+        "ki_john_blanke_tournament_roll"
+      ],
+      "title": "Royal Trumpeter John Blanke on the 1511 Westminster Tournament Roll",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • COURT OF HENRY VIII, 1511",
+      "image": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
+      "audio": "/audio/source_tours/mb_l5_src.mp3",
+      "credit": "Westminster Tournament Roll depicting Royal Trumpeter John Blanke (1511) • College of Arms, London (Public Domain)",
+      "durationSec": 32.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pleated Green Head-Wrap",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 26,
+          "subtitle": "Spot the mounted musician in the centre of this 1511 painted vellum roll: royal trumpeter John Blanke wears a distinctive pleated green-and-gold turban."
+        },
+        {
+          "id": "b2",
+          "label": "2. Henry VIII’s Royal Banner",
+          "startSec": 11.5,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "From his brass trumpet hangs Henry VIII’s blue-and-red royal arms, identical to every white court musician riding beside him."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning Double Wages",
+          "startSec": 21,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 50,
+          "subtitle": "Dressed in yellow-and-grey Tudor livery, Blanke was a free salaried professional who petitioned the King in writing and won double daily pay."
+        }
+      ]
+    },
+    "mb_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_6_banner"
+      ],
+      "title": "Wenceslaus Hollar’s Royal Exchange Etching (c. 1647) — Migrant Skill & City Commerce",
+      "eyebrow": "LESSON SCENE SETTER • CITY OF LONDON, c. 1647",
+      "image": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
+      "audio": "/audio/source_tours/mb_l6_banner.mp3",
+      "credit": "Wenceslaus Hollar, Byrsa Londinensis vulgo the Royal Exchange (c. 1647) • Metropolitan Museum of Art DP823174 (CC0 Public Domain)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Modelled on Antwerp",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 35,
+          "originY": 44,
+          "subtitle": "Look up at that slender bell tower crowned with a gilded grasshopper: London’s Royal Exchange was modelled on Antwerp’s Bourse using Flemish stone, slate, and glass."
+        },
+        {
+          "id": "b2",
+          "label": "2. Etched by a Bohemian Exile",
+          "startSec": 13.8,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 12,
+          "subtitle": "Even this copperplate print, titled Byrsa Londinensis across the sky ribbon, was etched around 1647 by Bohemian Protestant migrant Wenceslaus Hollar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rivalries Under the Arches",
+          "startSec": 25,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 82,
+          "subtitle": "Beneath these colonnades traded Dutch, French, and Jewish merchants whose skills transformed English finance and agriculture, even when London guilds complained bitterly."
+        }
+      ]
+    },
+    "mb_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mb_l6_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_d_visscher_thames_panorama"
+      ],
+      "title": "Visscher’s Thames Shipping Panorama (1616) — Maritime Trade & Stranger Communities",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • THAMESIS FLUVIUS, 1616",
+      "image": "/images/migrants_britain/l06_src_d_visscher_thames_panorama.jpg",
+      "audio": "/audio/source_tours/mb_l6_src.mp3",
+      "credit": "Claes Jansz Visscher, Panorama of London Across the River Thames (1616) • Wikimedia Commons (Public Domain)",
+      "durationSec": 32.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Old St Paul’s Skyline",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 29,
+          "originY": 24,
+          "subtitle": "Scan the north bank beneath Old St Paul’s Cathedral, where royal charters sheltered Dutch and French Stranger congregations inside the City walls."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowded Thames Highway",
+          "startSec": 11.2,
+          "scale": 2.2,
+          "originX": 33,
+          "originY": 60,
+          "subtitle": "Across the river labelled Thamesis Fluvius glide Flemish hoys, Dutch merchantmen, and watermen’s wherries carrying imported silk, hops, and fine cloth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Southwark Craft Suburbs",
+          "startSec": 21.8,
+          "scale": 2.15,
+          "originX": 58,
+          "originY": 82,
+          "subtitle": "Along the foreground bank at Southwark, migrant brewers, hatmakers, and weavers set up workshops just beyond strict City guild controls."
+        }
+      ]
+    },
+    "mb_l7_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_7_banner"
+      ],
+      "title": "The Medieval Fisher Gate at Sandwich — Arrival Point of the 1561 Flemish ‘Strangers’",
+      "eyebrow": "LESSON SCENE SETTER • SANDWICH QUAY, KENT, JULY 1561",
+      "image": "/images/migrants_britain/l07_banner_fisher_gate_sandwich.jpg",
+      "audio": "/audio/source_tours/mb_l7_banner.mp3",
+      "credit": "The Fisher Gate on the River Stour Quay, Sandwich, Kent • Photograph by Jim / Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 35.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Archway From the Quay",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 78,
+          "subtitle": "Step through this pointed stone archway at Fisher Gate in Sandwich, opening straight off the River Stour quay where Flemish Protestant exiles landed in 1561."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Silted Cinque Port",
+          "startSec": 12.4,
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 50,
+          "subtitle": "Behind its dark knapped flint walls lay a struggling port whose silted harbour desperately needed Elizabeth I’s Letters Patent inviting skilled cloth-makers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Brick Date of 1571",
+          "startSec": 23.3,
+          "scale": 2.25,
+          "originX": 49,
+          "originY": 16,
+          "subtitle": "Look right up into the yellow-brick gable where red bricks spell 1571, laid during the very decade Flemish bays weavers revived Sandwich’s fortunes."
+        }
+      ]
+    },
+    "mb_l7_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mb_l7_source_e"
+      ],
+      "matchImageSubstrings": [
+        "l07_src_e_canterbury_stour_weavers"
+      ],
+      "title": "Sixteenth-Century Walloon Weavers’ Houses Beside the River Stour, Canterbury",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • RIVER STOUR, CANTERBURY",
+      "image": "/images/migrants_britain/l07_src_e_canterbury_stour_weavers.jpg",
+      "audio": "/audio/source_tours/mb_l7_src.mp3",
+      "credit": "Sixteenth-century timber-framed weavers’ houses on the River Stour, Canterbury • Photograph by Chris Brown (CC BY 2.0)",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wide Loom Windows",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 24,
+          "originY": 43,
+          "subtitle": "Look at the wide leaded casement windows projecting from the upper timber storeys: French-speaking Walloon weavers needed maximum daylight for delicate silk threads."
+        },
+        {
+          "id": "b2",
+          "label": "2. Jettied Attic Gables",
+          "startSec": 12.5,
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 48,
+          "subtitle": "Inside these overhanging gables buzzed hundreds of looms after Canterbury invited Walloon families from crowded Sandwich in 1575 to revive empty properties."
+        },
+        {
+          "id": "b3",
+          "label": "3. Flowing Dyeing Water",
+          "startSec": 24.4,
+          "scale": 2,
+          "originX": 68,
+          "originY": 76,
+          "subtitle": "Down at the brick foundations, the clear River Stour washed and dyed lightweight new draperies that employed English spinners across Kent."
+        }
+      ]
+    },
+    "mb_l8_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_8_banner"
+      ],
+      "title": "Fournier Street & Christ Church Spitalfields — Heart of Huguenot Silk London",
+      "eyebrow": "LESSON SCENE SETTER • SPITALFIELDS, EAST LONDON, POST-1685",
+      "image": "/images/migrants_britain/l08_banner_christ_church_fournier_st.jpg",
+      "audio": "/audio/source_tours/mb_l8_banner.mp3",
+      "credit": "Fournier Street looking toward Christ Church Spitalfields, London • Photograph by Robert Lamb / Geograph 4658472 (CC BY-SA 2.0)",
+      "durationSec": 37.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glass-Walled Weaving Lofts",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 16,
+          "originY": 28,
+          "subtitle": "Glance high up the brick townhouses lining Fournier Street in Spitalfields: wide top-floor windows flooded Huguenot silk looms with precious East End daylight."
+        },
+        {
+          "id": "b2",
+          "label": "2. Master Silk-Merchants’ Doors",
+          "startSec": 12.5,
+          "scale": 2.05,
+          "originX": 73,
+          "originY": 54,
+          "subtitle": "Down at street level, carved classical doorcases show how French Protestant refugees rose from penniless exiles after 1685 into prosperous master silk-merchants."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hawksmoor’s White Spire",
+          "startSec": 24.5,
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 42,
+          "subtitle": "Rising at the street’s end stands Christ Church Spitalfields, anchoring a neighbourhood where forty thousand Huguenots reshaped British fashion, banking, and craft."
+        }
+      ]
+    },
+    "mb_l8_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "mb_l8_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l08_src_a_huguenot_persecution_print_1686"
+      ],
+      "title": "Dutch Broadsheet Depicting the Dragonnades & Flight of French Huguenots (1686)",
+      "eyebrow": "ARCHIVAL CONTEXT • PROTESTANT PRINT CULTURE, 1686",
+      "image": "/images/migrants_britain/l08_src_a_huguenot_persecution_print_1686.jpg",
+      "audio": "/audio/source_tours/mb_l8_src.mp3",
+      "credit": "Tyrannies Against the Reformed in France (Tirannien tegen de Gereformeerden in Vrankryk), 1686 • Rijksmuseum RP-P-OB-79.327A (CC0 Public Domain)",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Smashed Reformed Churches",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 60,
+          "originY": 14,
+          "subtitle": "In the upper border panel of this 1686 Dutch engraving, Louis XIV’s soldiers tear down a French Protestant church after revoking the Edict of Nantes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clandestine Escape by Boat",
+          "startSec": 12.8,
+          "scale": 2.25,
+          "originX": 84,
+          "originY": 36,
+          "subtitle": "Look right to panel G, where Huguenot families crowd into open rowing boats, risking galley slavery to escape across the Channel."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stirring Protestant Sympathy",
+          "startSec": 23.5,
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 51,
+          "subtitle": "In the central scene dated 1686, Protestant rulers welcome the exiles: prints like this inspired English churchgoers to donate generously to the Royal Bounty fund."
+        }
+      ]
+    },
+    "mb_l9_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_9_banner"
+      ],
+      "title": "Canning Half-Tide Dock, Liverpool — Steam, Empire & Industrial Migration",
+      "eyebrow": "LESSON SCENE SETTER • MERSEY DOCKLANDS, c. 1700–1900",
+      "image": "/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg",
+      "audio": "/audio/source_tours/mb_l9_banner.mp3",
+      "credit": "Canning Half-Tide Dock and hydraulic chimney, Liverpool • Photograph by Robert Eva / Geograph 5558164 (CC BY-SA 2.0)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hydraulic Pump Chimney",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 21,
+          "originY": 32,
+          "subtitle": "Rising beside Liverpool’s Canning Dock stands a tall red-brick hydraulic chimney that powered heavy iron lock gates across the nineteenth-century waterfront."
+        },
+        {
+          "id": "b2",
+          "label": "2. Granite Atlantic Basin",
+          "startSec": 11.4,
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 76,
+          "subtitle": "Through these dressed-granite dock entrances steamed Irish famine packets, transatlantic cargo ships, and imperial vessels crewed by West African and Asian sailors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Workshop of the World",
+          "startSec": 23.3,
+          "scale": 1.95,
+          "originX": 33,
+          "originY": 62,
+          "subtitle": "Between 1700 and 1900, booming factories, imperial shipping lanes, and European pogroms turned Britain’s ports and mill towns into magnets for millions."
+        }
+      ]
+    },
+    "mb_l9_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mb_l9_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l09_src_c_ayahs_group_portrait_hackney"
+      ],
+      "title": "South Asian Nannies at the Hackney Ayahs’ Home — Imperial Mobility & Agency",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HACKNEY, EAST LONDON, c. 1900–1920",
+      "image": "/images/migrants_britain/l09_src_c_ayahs_group_portrait_hackney.jpg",
+      "audio": "/audio/source_tours/mb_l9_src.mp3",
+      "credit": "Group Portrait of Resident Ayahs at the Ayahs’ Home, Hackney • London City Mission Magazine (Public Domain)",
+      "durationSec": 36.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Skilled Travelling Childcarers",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "Look closely at the South Asian women standing composed in cotton saris: as skilled ayahs, they cared for British colonial children on steamships from India."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mission Superintendents Behind",
+          "startSec": 12.7,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 16,
+          "subtitle": "Behind them stand missionary William Fletcher and his family at the Hackney hostel, where stranded ayahs pooled contacts to negotiate paid return voyages."
+        },
+        {
+          "id": "b3",
+          "label": "3. Paternalistic Printed Caption",
+          "startSec": 24.4,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 93,
+          "subtitle": "Read the printed caption calling experienced working women daughters of India, revealing how Victorian charity blended genuine shelter with patronising imperial attitudes."
+        }
+      ]
+    },
+    "mb_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_10_banner"
+      ],
+      "title": "St Peter’s Italian Church Loggia, Clerkenwell — Spiritual Heart of ‘Little Italy’",
+      "eyebrow": "LESSON SCENE SETTER • CLERKENWELL ROAD, LONDON, CONSECRATED 1863",
+      "image": "/images/migrants_britain/l10_banner_st_peters_italian_church_clerkenwell.jpg",
+      "audio": "/audio/source_tours/mb_l10_banner.mp3",
+      "credit": "Loggia of St Peter’s Italian Catholic Church, Clerkenwell Road, London • Photograph by Paul the Archivist (CC BY-SA 4.0)",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Vault of Gold Stars",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 16,
+          "subtitle": "Step beneath this sky-blue vault scattered with gold stars on Clerkenwell Road, consecrated in 1863 as the basilica of London’s Little Italy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bilingual Parish Noticeboard",
+          "startSec": 12.7,
+          "scale": 2.15,
+          "originX": 51,
+          "originY": 57,
+          "subtitle": "Designed by Irish architect John Miller Bryson, its bilingual Sante Messe board welcomed Italian street musicians, mosaic craftworkers, and ice-cream vendors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Community Solidarity",
+          "startSec": 24.8,
+          "scale": 2.05,
+          "originX": 14,
+          "originY": 74,
+          "subtitle": "Behind these gilded iron gates, mutual aid, faith schools, and processions helped Victorian migrants withstand hostile newspapers and overcrowded tenements."
+        }
+      ]
+    },
+    "mb_l10_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mb_l10_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l10_src_b_kennington_common_daguerreotype"
+      ],
+      "title": "Daguerreotype of the Great Chartist Rally on Kennington Common (10 April 1848)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KENNINGTON COMMON, 10 APRIL 1848",
+      "image": "/images/migrants_britain/l10_src_b_kennington_common_daguerreotype.jpg",
+      "audio": "/audio/source_tours/mb_l10_src.mp3",
+      "credit": "William Edward Kilburn, Daguerreotype of the Great Chartist Meeting on Kennington Common (10 April 1848) • Royal Collection / Wikimedia Commons (Public Domain)",
+      "durationSec": 29.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sea of Working-Class Hats",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 62,
+          "subtitle": "Captured on silvered copper plate on 10 April 1848, tens of thousands of working-class Londoners pack Kennington Common demanding votes for all men."
+        },
+        {
+          "id": "b2",
+          "label": "2. Numbered Assembly Banner",
+          "startSec": 10,
+          "scale": 2.2,
+          "originX": 24,
+          "originY": 48,
+          "subtitle": "Spot the white flag marked number two on the left, organising district contingents around the central speakers’ wagon."
+        },
+        {
+          "id": "b3",
+          "label": "3. O’Connor and Cuffay",
+          "startSec": 17.9,
+          "scale": 2.15,
+          "originX": 53,
+          "originY": 45,
+          "subtitle": "This democratic rally was led jointly by Irish MP Feargus O’Connor and Black London tailor William Cuffay, proving migrants stood at the forefront of British reform."
+        }
+      ]
+    },
+    "mb_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_11_banner"
+      ],
+      "title": "Liverpool’s Waterfront & Dock Basins — Second City of the British Empire",
+      "eyebrow": "LESSON SCENE SETTER • LIVERPOOL DOCKS, NINETEENTH CENTURY",
+      "image": "/images/migrants_britain/l11_banner_liverpool_dockside_mersey.jpg",
+      "audio": "/audio/source_tours/mb_l11_banner.mp3",
+      "credit": "Canning Half-Tide Dock looking toward Pier Head, Liverpool • Photograph by Colin Park / Geograph 6493794 (CC BY-SA 2.0)",
+      "durationSec": 31.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Imperial Shipping Domes",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 36,
+          "subtitle": "Across the dock water rise Liverpool’s grand shipping offices, crowning seven miles of enclosed Mersey basins that handled forty percent of world trade."
+        },
+        {
+          "id": "b2",
+          "label": "2. Working Harbour Tugs",
+          "startSec": 10.6,
+          "scale": 2.05,
+          "originX": 53,
+          "originY": 56,
+          "subtitle": "Past working harbour tugs like this steamed packed ferries from Dublin, bringing over one million Irish migrants through Liverpool during the Great Famine."
+        },
+        {
+          "id": "b3",
+          "label": "3. Four Migrant Communities",
+          "startSec": 21.2,
+          "scale": 2.15,
+          "originX": 38,
+          "originY": 51,
+          "subtitle": "Beside rail-linked transit sheds settled Irish dockers, West African Kru sailors, Chinese seamen on Pitt Street, and skilled Welsh builders."
+        }
+      ]
+    },
+    "mb_l11_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mb_l11_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l11_src_a_canning_half_tide_dock"
+      ],
+      "title": "Five-Storey Brick Maritime Warehouses at Liverpool’s South-Central Docks",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CANNING & ALBERT DOCKS, LIVERPOOL",
+      "image": "/images/migrants_britain/l11_src_a_canning_half_tide_dock.jpg",
+      "audio": "/audio/source_tours/mb_l11_src.mp3",
+      "credit": "Multi-storey brick warehouses at Canning and Albert Docks, Liverpool • Photograph by William Starkey / Geograph 3612212 (CC BY-SA 2.0)",
+      "durationSec": 38.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fireproof Cargo Vaults",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 35,
+          "subtitle": "Count the five storeys of thick brick walls and small iron-shuttered windows built to store cotton, grain, sugar, and West African palm oil."
+        },
+        {
+          "id": "b2",
+          "label": "2. Casual Quayside Hiring",
+          "startSec": 13.2,
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 48,
+          "subtitle": "Along these quayside bays, foremen picked casual dock porters by the half-day, trapping Catholic Irish labourers in exhausting, insecure poverty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Deep-Water Global Links",
+          "startSec": 24.6,
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 68,
+          "subtitle": "Meanwhile, steamship lines berthed in these basins paid Chinese and Kru mariners lower colonial wages, anchoring Britain’s oldest Chinatown and Black port community."
+        }
+      ]
+    },
+    "mb_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_12_banner"
+      ],
+      "title": "Petticoat Lane Market in London’s Jewish East End — Tailoring, Trade & Survival",
+      "eyebrow": "LESSON SCENE SETTER • MIDDLESEX STREET, SPITALFIELDS, c. 1900",
+      "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+      "audio": "/audio/source_tours/mb_l12_banner.mp3",
+      "credit": "Petticoat Lane (Middlesex Street) Market, London • George Grantham Bain Collection, Library of Congress (Public Domain)",
+      "durationSec": 32.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ready-Made Tailored Coats",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 90,
+          "originY": 38,
+          "subtitle": "Look right at the racks of woollen coats with white price tickets hanging above Petticoat Lane, stitched in nearby Whitechapel and Spitalfields workshops."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pitching Above the Crowd",
+          "startSec": 11.2,
+          "scale": 2.2,
+          "originX": 59,
+          "originY": 58,
+          "subtitle": "In the centre, a top-hatted trader stands high on his barrow calling out bargains in Yiddish and English across Sunday morning shoppers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Refuge From Tsarist Pogroms",
+          "startSec": 21.9,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 74,
+          "subtitle": "After 1881, over one hundred thousand Eastern European Jews fled Russian persecution to build vibrant East End communities, despite anti-alien hostility."
+        }
+      ]
+    },
+    "mb_l12_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mb_l12_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l12_src_b_pavilion_theatre_whitechapel"
+      ],
+      "title": "Interior of the Pavilion Theatre, 85 Whitechapel Road — Home of London Yiddish Drama",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 85 WHITECHAPEL ROAD, EAST END",
+      "image": "/images/migrants_britain/l12_src_b_pavilion_theatre_whitechapel.jpg",
+      "audio": "/audio/source_tours/mb_l12_src.mp3",
+      "credit": "Interior Wash Drawing of the Pavilion Theatre, 85 Whitechapel Road • Yale Center for British Art B1977.14.18591 (CC0 Public Domain)",
+      "durationSec": 31.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lit Whitechapel Stage",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 66,
+          "originY": 62,
+          "subtitle": "Look past the glowing footlights at 85 Whitechapel Road, where the Pavilion Theatre became the celebrated heart of Yiddish drama and opera in Britain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Packed Upper Galleries",
+          "startSec": 11.4,
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 28,
+          "subtitle": "Up in the steep wooden galleries, garment pressers, cap-makers, and machinists packed the cheap benches on Saturday nights once Shabbat ended."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shared Cultural Belonging",
+          "startSec": 21.4,
+          "scale": 2,
+          "originX": 50,
+          "originY": 82,
+          "subtitle": "Alongside Yiddish newspapers, soup kitchens, and trade unions, this crowded auditorium shows how East End migrants sustained proud cultural life."
+        }
+      ]
+    },
+    "mb_l13_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_13_banner"
+      ],
+      "title": "Pilots of No. 303 (Polish) Squadron RAF Beside a Hawker Hurricane (October 1940)",
+      "eyebrow": "LESSON SCENE SETTER • RAF LECONFIELD, OCTOBER 1940",
+      "image": "/images/migrants_britain/l13_banner_303_polish_squadron_raf_1940.jpg",
+      "audio": "/audio/source_tours/mb_l13_banner.mp3",
+      "credit": "Stanley Arthur Devon, Pilots of No. 303 (Polish) Squadron RAF with Hawker Hurricane, October 1940 • Imperial War Museum CH 1535 (Public Domain)",
+      "durationSec": 37.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hurricane Fighter Wing",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 28,
+          "subtitle": "October 1940, on a wartime British airfield. Behind these airmen stands a Hawker Hurricane of No. 303 Polish Squadron, highest-scoring unit in the Battle of Britain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Exiles in RAF Uniform",
+          "startSec": 13.6,
+          "scale": 1.95,
+          "originX": 55,
+          "originY": 45,
+          "subtitle": "Wearing sheepskin flying jackets and life-preservers, exiled Polish airmen fought Nazi Germany from British skies before settling permanently under the 1947 Polish Resettlement Act."
+        },
+        {
+          "id": "b3",
+          "label": "3. Century of Global Change",
+          "startSec": 26.1,
+          "scale": 2.15,
+          "originX": 67,
+          "originY": 54,
+          "subtitle": "Across the twentieth century, world wars, decolonisation, European free movement, and shifting immigration laws transformed who came to Britain and why."
+        }
+      ]
+    },
+    "mb_l13_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:40)",
+      "matchSourceIds": [
+        "mb_l13_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l13_src_a_kindertransport_harwich_dec_1938"
+      ],
+      "title": "Jewish Refugee Children Disembarking on the First Kindertransport at Harwich (2 December 1938)",
+      "eyebrow": "ARCHIVAL CONTEXT • HARWICH QUAY, ESSEX, 2 DECEMBER 1938",
+      "image": "/images/migrants_britain/l13_src_a_kindertransport_harwich_dec_1938.jpg",
+      "audio": "/audio/source_tours/mb_l13_src.mp3",
+      "credit": "Jewish Refugee Children Arriving at Harwich on the Kindertransport, 2 December 1938 • Library of Congress LC-USZ62-127082 (Public Domain)",
+      "durationSec": 40,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One Small Suitcase Each",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 45,
+          "subtitle": "2 December 1938, at Harwich in Essex. Weeks after Nazi Kristallnacht terror, young Jewish children step down the ship’s gangplank carrying single hand-cases."
+        },
+        {
+          "id": "b2",
+          "label": "2. Travelling Without Parents",
+          "startSec": 12.9,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 52,
+          "subtitle": "Look at the older girls gripping the white rope rail: Britain waived visa rules for nearly ten thousand unaccompanied children, yet excluded their parents."
+        },
+        {
+          "id": "b3",
+          "label": "3. Voluntary Rescue Guarantee",
+          "startSec": 26.4,
+          "scale": 2.05,
+          "originX": 88,
+          "originY": 58,
+          "subtitle": "At the foot stands a refugee-committee escort, because voluntary charities had to guarantee fifty pounds per child so none relied on state funds."
+        }
+      ]
+    },
+    "mb_l14_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_14_banner"
+      ],
+      "title": "Launch Day of the National Health Service at Park Hospital, Manchester (5 July 1948)",
+      "eyebrow": "LESSON SCENE SETTER • PARK HOSPITAL, MANCHESTER, 5 JULY 1948",
+      "image": "/images/migrants_britain/l14_banner_bevan_nhs_launch_july_1948.jpg",
+      "audio": "/audio/source_tours/mb_l14_banner.mp3",
+      "credit": "Aneurin Bevan visiting Sylvia Diggory on NHS Launch Day, 5 July 1948 • University of Liverpool Faculty of Health & Life Sciences (CC BY-SA 2.0)",
+      "durationSec": 35.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Britain’s First NHS Patient",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 14,
+          "originY": 66,
+          "subtitle": "5 July 1948, inside Park Hospital near Manchester. Thirteen-year-old Sylvia Diggory looks up from her ward bed on the first morning of free healthcare."
+        },
+        {
+          "id": "b2",
+          "label": "2. Aneurin Bevan’s Promise",
+          "startSec": 12.4,
+          "scale": 2,
+          "originX": 33,
+          "originY": 46,
+          "subtitle": "Health Minister Aneurin Bevan leans forward just two weeks after the Empire Windrush docked, facing an urgent shortage of thirty thousand nurses."
+        },
+        {
+          "id": "b3",
+          "label": "3. Staffed by the Commonwealth",
+          "startSec": 23.7,
+          "scale": 1.9,
+          "originX": 72,
+          "originY": 48,
+          "subtitle": "Direct recruitment across the Caribbean, Ireland, India, and Pakistan built Britain’s hospitals and transport, even as migrant workers battled everyday colour bars."
+        }
+      ]
+    },
+    "mb_l14_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mb_l14_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l14_src_a_convalescent_sepoys_brighton"
+      ],
+      "title": "Wounded Indian Soldiers Recovering at Brighton Royal Pavilion Hospital (1915)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BRIGHTON PAVILION, 1915",
+      "image": "/images/migrants_britain/l14_src_a_convalescent_sepoys_brighton.jpg",
+      "audio": "/audio/source_tours/mb_l14_src.mp3",
+      "credit": "H. D. Girdwood, Convalescent Sepoys at Brighton Royal Pavilion (1915) • British Library Photo 24/22 (Public Domain)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crutches from the Western Front",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 28,
+          "originY": 58,
+          "subtitle": "Look along the front bench in 1915: wounded Indian soldiers in hospital coats rest wooden crutches across their knees after fighting in Flanders trenches."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pavilion Military Hospital",
+          "startSec": 12.4,
+          "scale": 2.15,
+          "originX": 19,
+          "originY": 16,
+          "subtitle": "Behind them rises Brighton’s Royal Pavilion, converted to treat twelve thousand Indian casualties with separate Hindu, Muslim, and Sikh kitchens."
+        },
+        {
+          "id": "b3",
+          "label": "3. Care Paired With Control",
+          "startSec": 22.7,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Notice the British officer standing watch beside the wheelchairs: official publicity praised loyal empire troops, yet high fences restricted soldiers from meeting local residents."
+        }
+      ]
+    },
+    "mb_l15_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_15_banner"
+      ],
+      "title": "The 1961 Bristol Lodekka Double-Decker — Challenging the 1963 Bus Colour Bar",
+      "eyebrow": "LESSON SCENE SETTER • BRISTOL STREETS, SPRING–SUMMER 1963",
+      "image": "/images/migrants_britain/l15_banner_bristol_lodekka_1961_bus.jpg",
+      "audio": "/audio/source_tours/mb_l15_banner.mp3",
+      "credit": "1961 Bristol Lodekka F56G double-decker bus (109 DRM) • Photograph by Terry Wha / Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 33,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Bristol Radiator Badge",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 35,
+          "originY": 71,
+          "subtitle": "Zoom onto the chrome Bristol script across the radiator grille of this 1961 red-and-cream Lodekka bus, built for narrow city bridges."
+        },
+        {
+          "id": "b2",
+          "label": "2. Barred From Platform Crews",
+          "startSec": 10.4,
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 53,
+          "subtitle": "Despite severe crew shortages in 1963, the state-owned Bristol Omnibus Company refused to employ Black or Asian drivers and conductors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Four Months of Boycott",
+          "startSec": 20.4,
+          "scale": 2.05,
+          "originX": 40,
+          "originY": 34,
+          "subtitle": "When qualified Jamaican clerk Guy Bailey was cancelled on sight, Roy Hackett, Owen Henry, Prince Brown, and Paul Stephenson launched a historic city-wide boycott."
+        }
+      ]
+    },
+    "mb_l15_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mb_l15_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l15_src_d_st_pauls_carnival_parade"
+      ],
+      "title": "Masquerade Float & Crowds at St Paul’s African-Caribbean Carnival, Bristol",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ST PAUL’S, BRISTOL, FOUNDED 1968",
+      "image": "/images/migrants_britain/l15_src_d_st_pauls_carnival_parade.jpg",
+      "audio": "/audio/source_tours/mb_l15_src.mp3",
+      "credit": "Masquerade costume and spectators at St Paul’s Carnival, Bristol • Photograph by Dave Robinson (CC BY-SA 2.0)",
+      "durationSec": 37,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sculpted Coral Masquerade",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 28,
+          "subtitle": "Look up at this towering lime-green sea spirit crowned with golden coral branches and striped fish, handcrafted in Caribbean mas camp tradition."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carried From Within",
+          "startSec": 11.9,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 72,
+          "subtitle": "Inside the wire-and-cane frame, a performer in turquoise silk steers the float down streets where Caribbean families overcame mortgage redlining."
+        },
+        {
+          "id": "b3",
+          "label": "3. Founded by Boycott Leaders",
+          "startSec": 22.8,
+          "scale": 2.05,
+          "originX": 20,
+          "originY": 66,
+          "subtitle": "Launched in 1968 by Carmen Beckford alongside boycott veterans Roy Hackett and Owen Henry, St Paul’s Festival united Black and white Bristolians through shared pride."
+        }
+      ]
+    },
+    "mb_l16_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_16_banner"
+      ],
+      "title": "Diwali Illuminations Along Belgrave Road — Leicester’s ‘Golden Mile’",
+      "eyebrow": "LESSON SCENE SETTER • BELGRAVE ROAD, LEICESTER, POST-1972",
+      "image": "/images/migrants_britain/l16_banner_belgrave_road_diwali_leicester.jpg",
+      "audio": "/audio/source_tours/mb_l16_banner.mp3",
+      "credit": "Diwali illuminations along Belgrave Road (‘the Golden Mile’), Leicester • Photograph by Matt Preston (CC BY-SA 2.0)",
+      "durationSec": 34.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glowing Diva Garlands",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 28,
+          "subtitle": "Look up along Belgrave Road in Leicester, spanned by thousands of glowing Diwali oil-lamp lights in the largest celebration outside India."
+        },
+        {
+          "id": "b2",
+          "label": "2. Revitalised Victorian Terraces",
+          "startSec": 11.2,
+          "scale": 2.05,
+          "originX": 16,
+          "originY": 42,
+          "subtitle": "Beneath those lights stand Victorian brick shopfronts rescued from 1970s hosiery decline by Gujarati, Punjabi, and Ugandan Asian family businesses."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defying the 1972 Warning",
+          "startSec": 21.8,
+          "scale": 2.15,
+          "originX": 80,
+          "originY": 28,
+          "subtitle": "Remarkably, the same city council that once bought newspaper adverts telling Ugandan Asians to stay away later celebrated the Golden Mile’s civic renewal."
+        }
+      ]
+    },
+    "mb_l16_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mb_l16_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l16_src_d_jayaben_desai_handsworth_mural"
+      ],
+      "title": "Street Mural Celebrating East African Asian Strike Leader Jayaben Desai",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • EAST AFRICAN ASIAN LABOUR ACTIVISM, 1974–78",
+      "image": "/images/migrants_britain/l16_src_d_jayaben_desai_handsworth_mural.jpg",
+      "audio": "/audio/source_tours/mb_l16_src.mp3",
+      "credit": "Commemorative street mural of Jayaben Desai, Soho Road • Photograph by A. J. Paxton / Geograph 8007155 (CC BY-SA 2.0)",
+      "durationSec": 35.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Strikers in Pink Saris",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 52,
+          "subtitle": "Focus on trade-union leader Jayaben Desai raising her fist in a pink sari: expelled from East Africa, South Asian women refused second-class factory pay."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Struggle Placards",
+          "startSec": 12,
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 39,
+          "subtitle": "Read the painted placards declaring One Struggle and Enough Is Enough, echoing Leicester’s 1974 Imperial Typewriters walkout and the Grunwick dispute."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reshaping British Unions",
+          "startSec": 22.5,
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 63,
+          "subtitle": "Notice the sea of raised fists behind her: when some local union officials hesitated, Asian women strikers forced Britain’s labour movement to confront workplace racism."
+        }
+      ]
+    },
+    "mb_l17_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_17_banner"
+      ],
+      "title": "Portobello Road Market & Multi-Storey Terraces — Post-War Notting Hill (W11)",
+      "eyebrow": "HISTORIC ENVIRONMENT SCENE SETTER • PORTOBELLO ROAD, NOTTING HILL, W11",
+      "image": "/images/migrants_britain/l17_banner_portobello_road_market_notting_hill.jpg",
+      "audio": "/audio/source_tours/mb_l17_banner.mp3",
+      "credit": "Portobello Road Market and Victorian terraces, Notting Hill (W11) • Photograph by Cristian Bortes (CC BY 2.0)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Divided Victorian Houses",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 52,
+          "originY": 26,
+          "subtitle": "Look up above Portobello Road’s shops to the tall Victorian stucco terraces: after 1948, landlords carved these grand townhouses into cramped single-room lets."
+        },
+        {
+          "id": "b2",
+          "label": "2. Caribbean Market Barrows",
+          "startSec": 12.1,
+          "scale": 2,
+          "originX": 38,
+          "originY": 64,
+          "subtitle": "Down along the kerbside stalls, Windrush-generation shoppers prompted grocers and barrows to stock yams, green bananas, saltfish, and Scotch bonnet peppers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Exploitation Versus Reform",
+          "startSec": 23.2,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 68,
+          "subtitle": "Because ‘No Coloureds’ signs barred Black newcomers elsewhere, Notting Hill became both extortionate Rachman territory and the birthplace of Notting Hill Housing Trust."
+        }
+      ]
+    },
+    "mb_l17_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mb_l17_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l17_src_a_ladbroke_grove_station_w11"
+      ],
+      "title": "Ladbroke Grove Underground Station — Transport Geography of Caribbean Settlement",
+      "eyebrow": "HISTORIC ENVIRONMENT SOURCE TOUR • LADBROKE GROVE, W11",
+      "image": "/images/migrants_britain/l17_src_a_ladbroke_grove_station_w11.jpg",
+      "audio": "/audio/source_tours/mb_l17_src.mp3",
+      "credit": "Ladbroke Grove Underground Station entrance, Notting Hill (W11) • Photograph by Ewan Munro (CC BY-SA 2.0)",
+      "durationSec": 32.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Stops From Paddington",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 42,
+          "subtitle": "Read the blue fascia sign at Ladbroke Grove Station, sitting right between Portobello Road and the multi-occupied terraces of North Kensington."
+        },
+        {
+          "id": "b2",
+          "label": "2. London Transport Shift Hub",
+          "startSec": 10.8,
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 66,
+          "subtitle": "Through this brick ticket hall walked Caribbean guards, ticket collectors, and bus crews recruited directly in Barbados, Jamaica, and Trinidad."
+        },
+        {
+          "id": "b3",
+          "label": "3. Walking Distance to Depots",
+          "startSec": 21.2,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 24,
+          "subtitle": "Living beside Ladbroke Grove meant early-morning workers reached Paddington railway terminus, St Mary’s Hospital, and Westbourne Park bus garage within minutes."
+        }
+      ]
+    },
+    "mb_l18_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_18_banner"
+      ],
+      "title": "48–50 All Saints Road, Notting Hill — Caribbean Cafes, Music & ‘Pardner’ Solidarity",
+      "eyebrow": "HISTORIC ENVIRONMENT SCENE SETTER • ALL SAINTS ROAD, W11, c. 1955–1970",
+      "image": "/images/migrants_britain/l18_banner_all_saints_road_48_50_w11.jpg",
+      "audio": "/audio/source_tours/mb_l18_banner.mp3",
+      "credit": "48 and 50 All Saints Road, Notting Hill (W11) • Photograph by Doyle of London (CC BY-SA 4.0)",
+      "durationSec": 34.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Frontline Community Hub",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 70,
+          "subtitle": "Stand outside 48 to 50 All Saints Road in W11, where pillared stucco doorways and basement steps sheltered post-war Notting Hill’s Caribbean social heart."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shebeens and Pardner Hands",
+          "startSec": 11.8,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 46,
+          "subtitle": "Shut out of white pubs and high-street bank loans, residents created lively basement shebeens, calypso cafes, and trusted weekly pardner savings pools."
+        },
+        {
+          "id": "b3",
+          "label": "3. Kensal Skyline Behind",
+          "startSec": 22.6,
+          "scale": 2.25,
+          "originX": 6,
+          "originY": 56,
+          "subtitle": "Spot Trellick Tower peeking above the roofline on the far left, showing how tightly packed North Kensington’s streets, cafes, and tenements stood."
+        }
+      ]
+    },
+    "mb_l18_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mb_l18_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l18_src_b_all_saints_church_portobello"
+      ],
+      "title": "All Saints Church & Talbot Road Soundscape — Faith, Ska & Cultural Exchange in W11",
+      "eyebrow": "HISTORIC ENVIRONMENT SOURCE TOUR • CLYDESDALE ROAD & TALBOT ROAD, W11",
+      "image": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
+      "audio": "/audio/source_tours/mb_l18_src.mp3",
+      "credit": "All Saints Church viewed from Portobello and Talbot Road, W11 • Photograph by Robert Lamb / Geograph 2169550 (CC BY-SA 2.0)",
+      "durationSec": 36.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. All Saints Ragstone Tower",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 43,
+          "originY": 36,
+          "subtitle": "Rising above Powis Square and Clydesdale Road stands All Saints Church, surrounded by halls where Caribbean Pentecostal congregations built joyful spiritual community."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four-Storey Tenement Rows",
+          "startSec": 11.8,
+          "scale": 2,
+          "originX": 16,
+          "originY": 42,
+          "subtitle": "Along these four-storey brick terraces lived Trinidadian steel-pan pioneers like Russ Henderson and Jamaican ska musicians who rehearsed in basement rooms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sound-System Legacy",
+          "startSec": 23,
+          "scale": 2.25,
+          "originX": 13,
+          "originY": 79,
+          "subtitle": "Down at pavement level sits Rough Trade’s famous record shopfront, testifying to how Caribbean calypso, ska, and reggae permanently transformed West London’s music culture."
+        }
+      ]
+    },
+    "mb_l19_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:41)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_19_banner"
+      ],
+      "title": "Memorial Avenue at Kensal Green Cemetery — Solidarity at Kelso Cochrane’s Funeral (6 June 1959)",
+      "eyebrow": "ARCHIVAL CONTEXT • KENSAL GREEN CEMETERY, NORTH KENSINGTON, 6 JUNE 1959",
+      "image": "/images/migrants_britain/l19_banner_kensal_green_cemetery_avenue.jpg",
+      "audio": "/audio/source_tours/mb_l19_banner.mp3",
+      "credit": "Memorial avenue inside Kensal Green Cemetery, North Kensington • Photograph by Rc1959 (CC0 Public Domain)",
+      "durationSec": 41.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Funeral Procession Route",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 28,
+          "originY": 82,
+          "subtitle": "6 June 1959. Along Kensal Green Cemetery’s main avenue walked more than twelve hundred Black and white mourners behind Antiguan carpenter Kelso Cochrane’s coffin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Generations of London Migrants",
+          "startSec": 13.9,
+          "scale": 2,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "Stone family mausoleums lining the avenue reflect generations of migrant Londoners near Southam Street, where thirty-two-year-old Cochrane had been stabbed on 17 May."
+        },
+        {
+          "id": "b3",
+          "label": "3. Answering Hatred With Unity",
+          "startSec": 27.2,
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 58,
+          "subtitle": "Although police denied racial motive and never caught his killers, North Kensington’s dignified turnout helped defeat Oswald Mosley’s fascist election campaign that autumn."
+        }
+      ]
+    },
+    "mb_l19_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "mb_l19_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l19_src_b_kensal_town_trellick_context"
+      ],
+      "title": "Trellick Tower Entrance & Golborne Redevelopment — Clearing the Southam Street Slums",
+      "eyebrow": "HISTORIC ENVIRONMENT SOURCE TOUR • GOLBORNE ROAD & SOUTHAM STREET, W10",
+      "image": "/images/migrants_britain/l19_src_b_kensal_town_trellick_context.jpg",
+      "audio": "/audio/source_tours/mb_l19_src.mp3",
+      "credit": "Ground-floor entrance colonnade of Trellick Tower, Golborne Road, North Kensington • Photograph by Rc1959 (CC0 Public Domain)",
+      "durationSec": 39.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Commissioned After Slum Scandals",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 47,
+          "subtitle": "Read the white lettering above Trellick Tower’s timber lobby: commissioned in 1966 by migrant Hungarian architect Ernő Goldfinger beside old Southam Street."
+        },
+        {
+          "id": "b2",
+          "label": "2. Replacing Tenement Squalor",
+          "startSec": 13,
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 28,
+          "subtitle": "These concrete piers replaced damp nineteenth-century slums where whole families shared cold landings and outdoor taps just yards from Kelso Cochrane’s murder site."
+        },
+        {
+          "id": "b3",
+          "label": "3. Housing Pressure and Flashpoints",
+          "startSec": 26.5,
+          "scale": 2.05,
+          "originX": 88,
+          "originY": 48,
+          "subtitle": "Understanding Kensal New Town’s acute housing shortage explains how fascist agitators exploited slum neglect during the 1958 riots and 1959 campaign."
+        }
+      ]
+    },
+    "mb_l20_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "migrants_britain_lesson_20_banner"
+      ],
+      "title": "Masquerade Costumes on Notting Hill’s Streets — From Claudia Jones to Europe’s Largest Carnival",
+      "eyebrow": "HISTORIC ENVIRONMENT SCENE SETTER • NOTTING HILL CARNIVAL, W11",
+      "image": "/images/migrants_britain/l20_banner_notting_hill_carnival_1989.jpg",
+      "audio": "/audio/source_tours/mb_l20_banner.mp3",
+      "credit": "Masquerade costumes parading at Notting Hill Carnival (1989) • Photograph by Magadag (CC BY 4.0)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tiger Masquerade Craft",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Look into the jaws of this yellow-and-black tiger costume where a young masquerader peers out, parading Trinidadian Carnival artistry down Notting Hill."
+        },
+        {
+          "id": "b2",
+          "label": "2. Young Generation in Motion",
+          "startSec": 12.8,
+          "scale": 2.05,
+          "originX": 12,
+          "originY": 54,
+          "subtitle": "Beside him march children in feathered headdresses, carrying forward Claudia Jones’s 1959 indoor Caribbean Carnival and Rhaune Laslett’s 1966 street festival."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reclaiming W11’s Pavements",
+          "startSec": 25,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 16,
+          "subtitle": "Past the same white stucco porticoes once scarred by 1958 rioters, joyous cultural defiance and Black activism transformed modern Britain."
+        }
+      ]
+    },
+    "mb_l20_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "mb_l20_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l20_src_a_mangrove_nine_tna_evidence_photo"
+      ],
+      "title": "Evidentiary Photograph From the 9 August 1970 ‘Hands Off the Mangrove’ March",
+      "eyebrow": "HISTORIC ENVIRONMENT SOURCE TOUR • CRIM 1/5261, NOTTING HILL, 9 AUGUST 1970",
+      "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
+      "audio": "/audio/source_tours/mb_l20_src.mp3",
+      "credit": "Evidentiary Photograph from the ‘Hands Off the Mangrove’ March, 9 August 1970 • The National Archives CRIM 1/5261 (Open Government Licence v3.0 / Public Domain)",
+      "durationSec": 34.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Black Panther Banner",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 64,
+          "originY": 62,
+          "subtitle": "9 August 1970, in Notting Hill. A young demonstrator carries the Black Panther Movement flag protesting twelve raids on Frank Crichlow’s Mangrove Restaurant."
+        },
+        {
+          "id": "b2",
+          "label": "2. Five Hundred Police",
+          "startSec": 11.6,
+          "scale": 2,
+          "originX": 27,
+          "originY": 56,
+          "subtitle": "Notice the wall of uniformed officers and senior inspectors flanking just one hundred and fifty marchers past Lansdowne Lodge."
+        },
+        {
+          "id": "b3",
+          "label": "3. Old Bailey Breakthrough",
+          "startSec": 21.2,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Filed as prosecution evidence against the Mangrove Nine, this photograph witnessed the protest whose 1971 trial forced the first judicial admission of police racial hatred."
+        }
+      ]
+    }
+  }
+}

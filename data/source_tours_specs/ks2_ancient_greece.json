@@ -1,0 +1,657 @@
+{
+  "unitId": "ks2_ancient_greece",
+  "tours": [
+    {
+      "id": "ks2_greece_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_1_banner"
+      ],
+      "title": "Temple of Poseidon Above the Sparkling Aegean Sea (c. 444 BC)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • CAPE SOUNION, GREECE",
+      "image": "/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg",
+      "credit": "Marble Doric Columns of the Temple of Poseidon at Cape Sounion Overlooking the Aegean Sea • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clifftop Marble Pillars",
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 32,
+          "text": "Feel the salty sea breeze high on Cape Sounion! White marble columns still gleam where Greek sailors thanked sea-god Poseidon."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Highway of Blue Water",
+          "scale": 2.0,
+          "originX": 20,
+          "originY": 62,
+          "text": "Down below, wooden ships hopped from island to island across the bright blue Aegean Sea."
+        },
+        {
+          "id": "b3",
+          "label": "3. Steep Mountain Walls",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 54,
+          "text": "Spot those rugged ridges across the bay! Why did mountains split Ancient Greece into fierce rival city-states?"
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_ancient_greece_l1_src_a"
+      ],
+      "matchImageSubstrings": [
+        "mycenae_bronze_age_lion_gate"
+      ],
+      "title": "Carved Stone Lion Gate at Bronze Age Mycenae (c. 1250 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • CITADEL OF MYCENAE",
+      "image": "/units/ks2_ancient_greece/assets/mycenae_bronze_age_lion_gate.jpg",
+      "credit": "Limestone Relief of the Lion Gate at the Bronze Age Citadel of Mycenae (c. 1250 BC) • Photograph by Andreas Trepte / Wikimedia Commons (CC BY-SA 2.5)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Cyclops Boulders",
+          "scale": 1.95,
+          "originX": 18,
+          "originY": 30,
+          "text": "Look at the massive boulders framing this fortress gate! Later Greeks joked that only one-eyed giants could lift rocks this heavy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twin Guardian Lions",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 48,
+          "text": "Above the doorway, two muscular stone lions rear up with their front paws resting on twin altars."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mystery of the Missing Heads",
+          "scale": 2.2,
+          "originX": 62,
+          "originY": 18,
+          "text": "Spot the tiny peg-holes on their necks! Separate bronze or stone heads once stared straight down at approaching visitors."
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_2_banner"
+      ],
+      "title": "The Pnyx Hill Speakers’ Platform in Democratic Athens",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • PNYX HILL, ATHENS",
+      "image": "/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg",
+      "credit": "Carved Limestone Speakers’ Platform (Bema) of the Athenian Ekklesia on the Pnyx Hill, Athens • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Speaker’s Stone Block",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 46,
+          "text": "Climb these ancient stone steps in Athens! From this rock platform, citizens spoke out loud with no microphones at all."
+        },
+        {
+          "id": "b2",
+          "label": "2. Six Thousand Raised Hands",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 82,
+          "text": "Right before this stage, six thousand Athenian voters packed the open hillside and raised hands to decide new laws!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Athens Versus Sparta",
+          "scale": 2.0,
+          "originX": 25,
+          "originY": 62,
+          "text": "Yet rival Sparta had zero citizen voting and trained children for battle instead. Where would you rather grow up?"
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Clue",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_2_cameo"
+      ],
+      "title": "Helmeted Marble Portrait Bust of Pericles (After c. 430 BC)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LEADER OF ATHENS",
+      "image": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
+      "credit": "Inscribed Roman Marble Portrait Herm of Athenian Statesman Pericles After Kresilas (Original c. 430 BC) • Museo Pio-Clementino, Vatican Museums / Photograph by Jastrow (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tilted Warrior Helmet",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 18,
+          "text": "Meet Pericles, the most famous speaker in Athens! His bronze-style helmet rests high on his head, showing voters elected him general."
+        },
+        {
+          "id": "b2",
+          "label": "2. Peeking Through Eye-Slits",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 14,
+          "text": "Look inside the helmet’s eye-holes—the sculptor even carved tiny curls of hair poking right through!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Spell His Name in Greek",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 84,
+          "text": "Chiselled capital letters on the stone pillar spell out 'Pericles, son of Xanthippus, the Athenian'."
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_ancient_greece_l2_src_c"
+      ],
+      "matchImageSubstrings": [
+        "bronze_corinthian_hoplite_helmet"
+      ],
+      "title": "Hammered Bronze Corinthian Hoplite Helmet (c. 500 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • GREEK SHIELD-WALL ARMOUR",
+      "image": "/units/ks2_ancient_greece/assets/bronze_corinthian_hoplite_helmet.jpg",
+      "credit": "Archaic Greek Hammered Bronze Corinthian Hoplite Helmet (c. 500 BC) • Staatliche Antikensammlungen, Munich / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Real Battle Dent",
+          "scale": 2.1,
+          "originX": 44,
+          "originY": 24,
+          "text": "Armourers hammered this heavy helmet from one single sheet of bronze! Spot that sharp crack near the top from ancient combat."
+        },
+        {
+          "id": "b2",
+          "label": "2. Riveted Nose-Guard",
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 58,
+          "text": "A thick metal strip guarded the soldier’s nose against spear thrusts, edged with neat rows of tiny rivets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Swept Cheek Plates",
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 76,
+          "text": "Tiny pinholes around the cheek-guards held soft leather padding, though solid bronze walls made hearing orders tricky!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_3_banner"
+      ],
+      "title": "The Ancient Olympic Running Track at Olympia (776 BC)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • SANCTUARY OF OLYMPIA",
+      "image": "/units/ks2_ancient_greece/assets/olympia_ancient_running_track.jpg",
+      "credit": "Packed-Earth Stadion Sprint Track and Stone Starting Sill at Ancient Olympia • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Toes on the Starting Stone",
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 56,
+          "text": "Take your marks at Olympia! Barefoot Greek sprinters curled their toes into that white stone starting-line cut across baked earth."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Athletes’ Secret Tunnel",
+          "scale": 2.15,
+          "originX": 20,
+          "originY": 42,
+          "text": "Over in the far corner, runners marched out through an arched stone tunnel to thunderous cheers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Racing for Sky-God Zeus",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 38,
+          "text": "Forty thousand spectators packed these grassy banks every four years, pausing wars to honour Zeus on Mount Olympus!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_ancient_greece_l3_src_c"
+      ],
+      "matchImageSubstrings": [
+        "heracles_hydra_black_figure_vase"
+      ],
+      "title": "Black-Figure Clay Jar of Heracles Battling the Hydra (c. 530 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • MYTHS PAINTED ON CLAY",
+      "image": "/units/ks2_ancient_greece/assets/heracles_hydra_black_figure_vase.jpg",
+      "credit": "Etruscan/Greek Black-Figure Neck-Amphora Showing Heracles Fighting the Lernaean Hydra (c. 530–520 BC) • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hero in a Lion Cloak",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 56,
+          "text": "Action freezes right across this orange clay jar! Mighty Heracles wears a fierce lion-skin hood as he charges forward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Writhing Monster Heads",
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 56,
+          "text": "In front of him coils the scaly swamp Hydra! Whenever Heracles chopped one snake head off, two new heads sprouted."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scratched Clay Details",
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 35,
+          "text": "Before firing the pot, the artist scratched fine lines through glossy black slip to draw manes, scales, and chariot horses."
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_4_banner"
+      ],
+      "title": "Looking Down Toward the Narrow Pass of Thermopylae (1816 Engraving)",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • THERMOPYLAE PASS",
+      "image": "/images/upgraded/ks2-world/greece_l4_banner_thermopylae_defile_1816.jpg",
+      "credit": "Edward Daniel Clarke (etched by F. R. Hay), Descent to Thronium and to the Defile of Thermopylae (1816) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steep Pine-Covered Slopes",
+          "scale": 2.15,
+          "originX": 53,
+          "originY": 84,
+          "text": "Spot the tiny travellers leading a horse through dark mountain pines! Steep cliffs made marching an army through Greece tough."
+        },
+        {
+          "id": "b2",
+          "label": "2. Squeezed Beside the Sea",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 56,
+          "text": "Down below, towering rock walls pinched the coastal road against the water at the Hot Gates of Thermopylae."
+        },
+        {
+          "id": "b3",
+          "label": "3. Clever Greek Geography",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 42,
+          "text": "On land and narrow sea straits, outnumbered Greeks used tight bottlenecks to trap Persia’s giant invading forces!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Clue",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_4_cameo"
+      ],
+      "title": "Marble Statue of a Crested Spartan Hoplite (c. 480 BC)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ACROPOLIS OF SPARTA",
+      "image": "/units/ks2_ancient_greece/assets/spartan_warrior_leonidas_statue.jpg",
+      "credit": "Archaic Marble Torso of a Helmeted Spartan Hoplite Popularly Linked to King Leonidas, Found Near the Sanctuary of Athena Chalkioikos, Sparta (c. 480 BC) • Archaeological Museum of Sparta / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Towering Helmet Crest",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 18,
+          "text": "Unearthed in Sparta itself, this marble warrior wears a giant curved crest designed to make commanders look taller and fiercer!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Ram-Horn Cheek Guards",
+          "scale": 2.2,
+          "originX": 52,
+          "originY": 36,
+          "text": "Zoom onto his cheek-piece! A charging ram’s curled horn frames his calm, fearless battle smile."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hero of Thermopylae",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 62,
+          "text": "Carved around 480 BC, people linked this statue to Spartan King Leonidas, who stood firm at Thermopylae."
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_ancient_greece_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "persian_immortals_glazed_frieze"
+      ],
+      "title": "Glazed Brick Palace Frieze of Persian Immortals From Susa (c. 510 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • ROYAL PALACE OF SUSA",
+      "image": "/units/ks2_ancient_greece/assets/persian_immortals_glazed_frieze.jpg",
+      "credit": "Polychrome Glazed Siliceous Brick Frieze of Royal Guards ('Immortals') From the Palace of Darius I at Susa (c. 510 BC) • Musée du Louvre, Paris / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bows, Quivers, and Spears",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 32,
+          "text": "Now meet Greece’s mighty rivals! These elite Persian royal guards carry iron-tipped spears, curved bows, and tasselled arrow quivers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Colourful Glazed Palace Bricks",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 56,
+          "text": "Persian artists moulded bright blue, gold, and white glazed bricks to show off their patterned robes in King Darius’s palace."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Call Them Immortals?",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 88,
+          "text": "Look at the silver ball balancing each spear! Whenever one guard fell, another stepped up so ten thousand stayed ready."
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_5_banner"
+      ],
+      "title": "Mountain Sanctuary Terraces at Delphi on Mount Parnassus",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • DELPHI, GREECE",
+      "image": "/images/upgraded/ks2-world/greece_l5_banner_delphi_athena_pronaia.jpg",
+      "credit": "Marble Tholos of the Sanctuary of Athena Pronaia at Delphi on the Slopes of Mount Parnassus • Photograph by George E. Koronaios, CC BY-SA 4.0",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Round Marble Temple",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 48,
+          "text": "High on misty Mount Parnassus stands Delphi’s famous round marble sanctuary, balanced with clever Greek geometry!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Know Yourself",
+          "scale": 2.0,
+          "originX": 72,
+          "originY": 74,
+          "text": "Travellers climbed past carved stone terraces where wise sayings urged visitors to think carefully and ask big questions."
+        },
+        {
+          "id": "b3",
+          "label": "3. New Ways of Thinking",
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 32,
+          "text": "Across Greece, curious thinkers began testing maths, medicine, and human drama instead of blaming every mystery on angry gods!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Clue",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_5_cameo"
+      ],
+      "title": "Inscribed Portrait Bust of Physician Hippocrates of Kos",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • FATHER OF MEDICINE",
+      "image": "/units/ks2_ancient_greece/assets/hippocrates_inscribed_bust.jpg",
+      "credit": "Bronze Portrait Bust on Inscribed Stone Pedestal Honouring Ancient Greek Physician Hippocrates of Kos (c. 460–370 BC) • Wikimedia Commons (Public Domain / CC BY-SA)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Watchful Doctor’s Eyes",
+          "scale": 2.1,
+          "originX": 51,
+          "originY": 36,
+          "text": "Notice the lined forehead and watchful eyes on this bronze portrait of Hippocrates, the famous doctor from Kos!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Checking Real Symptoms",
+          "scale": 2.05,
+          "originX": 51,
+          "originY": 50,
+          "text": "Instead of blaming sickness on magic curses, he taught doctors to check breathing, fever, clean water, and rest."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Promise Still Remembered",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 64,
+          "text": "His name carved below still inspires the Hippocratic Oath, promising never to harm a patient on purpose!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_ancient_greece_l5_src_a"
+      ],
+      "matchImageSubstrings": [
+        "greek_terracotta_theatre_mask"
+      ],
+      "title": "Ancient Greek Baked-Clay Theatre Mask Plaque (c. 300 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • ANCIENT GREEK DRAMA",
+      "image": "/units/ks2_ancient_greece/assets/greek_terracotta_theatre_mask.jpg",
+      "credit": "Hellenistic Greek Terracotta Roundel With Tragic Female Theatre Mask (3rd–1st Century BC) • Metropolitan Museum of Art, New York, 06.1097 (CC0 Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pierced Stage Eyes",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 36,
+          "text": "Look into the hollow dark eye-holes of this baked-clay theatre mask! Three actors swapped masks to play every single character."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wide-Open Tragic Mouth",
+          "scale": 2.2,
+          "originX": 51,
+          "originY": 52,
+          "text": "See that wide, sorrowful mouth? Bold expressions helped fourteen thousand spectators spot shock or sadness from the back row!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Wavy Carved Curls",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 22,
+          "text": "Because only men acted on stage, moulded wavy hair like this turned male performers into queens and heroines."
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_6_banner"
+      ],
+      "title": "Marble Facade of the Ancient Library of Celsus at Ephesus",
+      "eyebrow": "HISTORY DETECTIVE SCENE SETTER • EPHESUS, ASIA MINOR",
+      "image": "/images/upgraded/ks2-world/greece_l6_banner_library_of_celsus_ephesus.jpg",
+      "credit": "Two-Storey Marble Facade of the Ancient Library of Celsus at Ephesus • Photograph by CherryX / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Storeys of Marble Columns",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 50,
+          "text": "Gaze up at this grand two-storey library front at Ephesus, far across the Aegean Sea from mainland Greece!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Home to Thousands of Scrolls",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 64,
+          "text": "Behind those tall shaded doorways, scholars once unrolled twelve thousand handwritten papyrus scrolls of science, history, and poetry."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ideas That Travelled the World",
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 78,
+          "text": "After Alexander the Great’s marches, Greek columns, language, and learning spread across three continents—and still shape our towns today!"
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Clue",
+      "matchSourceIds": [
+        "ks2_ancient_greece_lesson_6_cameo"
+      ],
+      "title": "Silver Coin of Alexander Wearing Heracles’s Lion Skin (c. 325 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • ROYAL SILVER TETRADRACHM",
+      "image": "/units/ks2_ancient_greece/assets/alexander_heracles_silver_coin.jpg",
+      "credit": "Struck Silver Tetradrachm Coin Showing Alexander the Great Wearing the Lion-Scalp Headdress of Heracles (c. 325 BC) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Roaring Lion Jaws",
+          "scale": 2.1,
+          "originX": 42,
+          "originY": 34,
+          "text": "Look closely at the hood on this shiny silver coin! Those are the roaring jaws and shaggy mane of a lion."
+        },
+        {
+          "id": "b2",
+          "label": "2. Knotted Paws Under His Chin",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 80,
+          "text": "Right under the young ruler’s chin, two heavy lion paws tie together just like mythical hero Heracles wore!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Pocket-Sized Propaganda",
+          "scale": 2.0,
+          "originX": 70,
+          "originY": 50,
+          "text": "Millions of coins like this carried twenty-something King Alexander’s fearless image from Greece all the way to Egypt and India."
+        }
+      ]
+    },
+    {
+      "id": "ks2_greece_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_ancient_greece_l6_src_c"
+      ],
+      "matchImageSubstrings": [
+        "artemision_bronze_racehorse_jockey"
+      ],
+      "title": "Shipwreck Bronze Statue of the Galloping Racehorse and Boy Jockey (c. 140 BC)",
+      "eyebrow": "GUIDED OBJECT TOUR • RESCUED FROM CAPE ARTEMISION",
+      "image": "/units/ks2_ancient_greece/assets/artemision_bronze_racehorse_jockey.jpg",
+      "credit": "Hellenistic Bronze Sculpture of the Jockey and Racehorse Rescued From the Cape Artemision Shipwreck (c. 140 BC) • National Archaeological Museum, Athens, X 15177 / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bareback Boy Rider",
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 24,
+          "text": "Hold tight! Without a saddle or stirrups, this tiny barefoot boy jockey leans forward, shouting to urge his horse faster."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flared Nostrils at Full Gallop",
+          "scale": 2.1,
+          "originX": 26,
+          "originY": 18,
+          "text": "Look at the racehorse’s open mouth, bulging veins, and flying front hooves cast in lifelike hollow bronze!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Saved by a Shipwreck",
+          "scale": 2.0,
+          "originX": 64,
+          "originY": 48,
+          "text": "Most ancient bronzes were melted down, yet this masterpiece survived two thousand years hidden beneath Aegean waves!"
+        }
+      ]
+    }
+  ]
+}

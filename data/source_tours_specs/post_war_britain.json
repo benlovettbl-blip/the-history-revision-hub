@@ -1,0 +1,615 @@
+{
+  "unitId": "post_war_britain",
+  "tours": [
+    {
+      "id": "pwb_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "post_war_britain_lesson_1_banner"
+      ],
+      "title": "Women’s Coronation Suffrage Procession Through London (1911)",
+      "eyebrow": "LESSON SCENE SETTER • LONDON, 17 JUNE 1911",
+      "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
+      "credit": "Women’s Coronation Suffrage Procession, London (17 June 1911) • The Women’s Library at LSE 22923470965 (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary poise and street-level immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Forty Thousand Strong",
+          "scale": 1.06,
+          "originX": 52,
+          "originY": 52,
+          "text": "London, 17 June 1911. Five days before King George the Fifth’s coronation, over forty thousand women march side by side through packed streets."
+        },
+        {
+          "id": "b2",
+          "label": "2. Badges of Prison",
+          "scale": 2.05,
+          "originX": 61,
+          "originY": 27,
+          "text": "Look up at that towering silk banner: 690 Imprisonments to Win Freedom for Women. Marchers in white turned jail records into public honour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Persuasion or Protest?",
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 46,
+          "text": "Mounted police flank the calm column while bowler-hatted crowds stare, capturing a movement torn between peaceful persuasion and militant defiance."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Emmeline Pankhurst’s Clue",
+      "matchSourceIds": [
+        "post_war_britain_lesson_1_cameo"
+      ],
+      "title": "Emmeline Pankhurst — Militancy in Edwardian Lace (1913)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • NOVEMBER 1913",
+      "image": "/images/post_war_britain/pwb_l1_cameo_emmeline_pankhurst_1913.jpg",
+      "credit": "Underwood & Underwood, Emmeline Pankhurst Seated Studio Portrait (November 1913) • Library of Congress mnwp.275016 (Public Domain)",
+      "styleSuffix": "speaking with measured curiosity, unpacking deliberate visual staging in a portrait",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Freedom or Death",
+          "scale": 1.75,
+          "originX": 52,
+          "originY": 22,
+          "text": "Meet Emmeline Pankhurst in November 1913, founder of the militant Suffragettes, photographed during her famous Freedom or Death speaking tour."
+        },
+        {
+          "id": "b2",
+          "label": "2. Respectable Disguise",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 44,
+          "text": "Notice her fine white lace blouse, neat dark bow tie, and slender chain. She dressed with strict Edwardian elegance to defeat hostile press caricatures."
+        },
+        {
+          "id": "b3",
+          "label": "3. Calm Under Arrest",
+          "scale": 2.05,
+          "originX": 61,
+          "originY": 71,
+          "text": "Her hands rest quietly around folded eyeglasses, projecting calm resolve even while police repeatedly arrested her under the Cat and Mouse Act."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "pwb_l1_src_c"
+      ],
+      "matchImageSubstrings": [
+        "wspu_hunger_strike_medal.jpg"
+      ],
+      "title": "Silver WSPU Hunger Strike Medal Awarded to Helen MacRae (1912)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MARCH 1912",
+      "image": "/images/post_war_britain/wspu_hunger_strike_medal.jpg",
+      "credit": "Toye & Co. for the WSPU, Silver Hunger Strike Medal Awarded to Helen MacRae (March 1912) • Museum of London Suffragette Collection MOL 74.204 (Public Domain)",
+      "styleSuffix": "speaking with quiet forensic authority, examining an engraved silver artefact",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Borrowed Military Honour",
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 48,
+          "text": "Look at the top silver clasp: For Valour. The Suffragettes borrowed the exact motto of Britain’s Victoria Cross above purple, white, and green silk."
+        },
+        {
+          "id": "b2",
+          "label": "2. Engraved Force-Feeding",
+          "scale": 2.25,
+          "originX": 74,
+          "originY": 76,
+          "text": "Flip to the reverse silver bar on the right. Engraved words read Fed by Force, 4/3/12, marking the March day prison doctors force-fed Helen MacRae."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silk Presentation Box",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 17,
+          "text": "Above, gold lettering on cream silk praises endurance to the last extremity of hunger, turning painful prison punishment into proud political defiance."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "post_war_britain_lesson_2_banner"
+      ],
+      "title": "VE Day Crowds Packed Across Whitehall, London (8 May 1945)",
+      "eyebrow": "LESSON SCENE SETTER • WHITEHALL, 8 MAY 1945",
+      "image": "/images/upgraded/ks3-modern/pwb_l2_banner_ve_day_whitehall_1945.jpg",
+      "credit": "Ministry of Information Photo Division, VE Day Celebrations in Whitehall, London (8 May 1945) • Imperial War Museums D 24584 (Public Domain)",
+      "styleSuffix": "speaking with warm documentary energy and historical weight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Victory in Whitehall",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 52,
+          "text": "Whitehall, London, 8 May 1945. Tens of thousands of citizens and uniformed soldiers pack the street shoulder to shoulder to celebrate Victory in Europe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Soldiers and Families",
+          "scale": 2.1,
+          "originX": 45,
+          "originY": 44,
+          "text": "Zoom to the mounted policeman in the centre: beside him, a young boy sits perched on shoulders wearing a V-for-Victory cap among cheering troops."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning the Peace",
+          "scale": 1.95,
+          "originX": 73,
+          "originY": 44,
+          "text": "After six years of rationing and Blitz bombs, these crowds demanded a fairer Britain that would never return to pre-war hunger and slums."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Aneurin Bevan’s Clue",
+      "matchSourceIds": [
+        "post_war_britain_lesson_2_cameo"
+      ],
+      "title": "Aneurin ‘Nye’ Bevan — Architect of the Free NHS (1952)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WALES, OCTOBER 1952",
+      "image": "/images/post_war_britain/pwb_l2_cameo_aneurin_bevan_1952_nlw.jpg",
+      "credit": "Geoff Charles, Aneurin Bevan Addressing a Public Meeting at Corwen Pavilion (3 October 1952) • National Library of Wales 15368872658 (CC0 Public Domain)",
+      "styleSuffix": "speaking with warm authority and an eye for oratorical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Miner Turned Minister",
+          "scale": 1.85,
+          "originX": 56,
+          "originY": 22,
+          "text": "Meet Aneurin Bevan, the former Welsh coal miner who served as Health Minister and launched Britain’s National Health Service in July 1948."
+        },
+        {
+          "id": "b2",
+          "label": "2. Winning Fierce Arguments",
+          "scale": 2.05,
+          "originX": 53,
+          "originY": 36,
+          "text": "Watch his raised right hand beside the tall chrome microphone. Bevan needed fierce persuasion and compromise to win over reluctant doctors’ leaders."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rapt Listeners Below",
+          "scale": 1.95,
+          "originX": 16,
+          "originY": 74,
+          "text": "Seated listeners on the left look up intently as he defends a bold promise: medical care paid through taxes, free when you need it."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "pwb_l2_src_e"
+      ],
+      "matchImageSubstrings": [
+        "nhs_spectacles_wellcome.jpg"
+      ],
+      "title": "Standard-Issue Free NHS Cellulose Acetate Spectacles (1948)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BRITAIN, 1948",
+      "image": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
+      "credit": "Ministry of Health Medical Supply Department, Standard-Issue NHS Cellulose Acetate Coil-Spring Spectacles (1948) • Wellcome Collection L0059061 (CC BY 4.0)",
+      "styleSuffix": "speaking with warm curator precision, unpacking an everyday object that changed millions of lives",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Everyday Plastic Frames",
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 64,
+          "text": "Look closely at these pale pink plastic rims from 1948. Under the new National Health Service, spectacles like these were issued completely free."
+        },
+        {
+          "id": "b2",
+          "label": "2. Built to Last",
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 62,
+          "text": "Follow the metal hinge into those curved wire ear-hooks. Simple coil-spring arms kept glasses secure during factory shifts, housework, and school lessons."
+        },
+        {
+          "id": "b3",
+          "label": "3. Unexpected Rush",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 55,
+          "text": "Before 1948, millions squinted or bought cheap store lenses without sight tests. Overnight, over five million free pairs were ordered in year one."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "post_war_britain_lesson_3_banner"
+      ],
+      "title": "Tate Central Library and Windrush Square, Brixton",
+      "eyebrow": "LESSON SCENE SETTER • BRIXTON, SOUTH LONDON",
+      "image": "/images/upgraded/ks3-modern/pwb_l3_banner_windrush_square_brixton.jpg",
+      "credit": "Colette Lambeth, Tate Brixton Library and Civic Plaza at Windrush Square, London • Wikimedia Commons (CC0 1.0 Public Domain)",
+      "styleSuffix": "speaking with warm civic pride and clear historical grounding",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Heart of Caribbean London",
+          "scale": 1.08,
+          "originX": 56,
+          "originY": 54,
+          "text": "Stand in Windrush Square in Brixton, South London — the civic crossroads that became home for hundreds of Caribbean pioneers from June 1948."
+        },
+        {
+          "id": "b2",
+          "label": "2. From Shelter to Employment",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 36,
+          "text": "Above the red-brick facade sits the carved stone name of Tate Central Library. Just down the road stood the labour exchange where newcomers found jobs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defying the Colour Bar",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 64,
+          "text": "Shut out by landlords’ racist signs across these surrounding streets, West Indian families pooled savings to build their own churches, papers, and markets."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Claudia Jones’s Clue",
+      "matchSourceIds": [
+        "post_war_britain_lesson_3_cameo"
+      ],
+      "title": "Claudia Jones — Voice of Black Britain and Carnival Pioneer (1948)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • JANUARY 1948",
+      "image": "/images/upgraded/ks3-modern/pwb_l3_block4_claudia_jones_1948.jpg",
+      "credit": "Anthony Camerano (restored by Adam Cuerden), Press Portrait of Claudia Jones (22 January 1948) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm admiration and sharp biographical focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fearless Campaigner",
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 45,
+          "text": "Meet Trinidadian-born journalist Claudia Jones, smiling directly into a press camera with the warmth and steel that made her a civil rights leader."
+        },
+        {
+          "id": "b2",
+          "label": "2. Deported to London",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 73,
+          "text": "Dressed in a sharp tailored jacket and striped blouse, Jones reached London in 1955 after Cold War America deported her for anti-racist activism."
+        },
+        {
+          "id": "b3",
+          "label": "3. Newsprint and Carnival",
+          "scale": 1.95,
+          "originX": 33,
+          "originY": 18,
+          "text": "Behind her hangs a busy office wall calendar. In Brixton, she founded the West Indian Gazette and launched London’s first Caribbean Carnival."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "pwb_l3_src_b"
+      ],
+      "matchImageSubstrings": [
+        "windrush_passenger_manifest_1948.jpg"
+      ],
+      "title": "Official Passenger Manifest for HMT Empire Windrush (22 June 1948)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • TILBURY DOCKS, 1948",
+      "image": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
+      "credit": "Board of Trade / Ministry of Transport, Inward Passenger List Header for HMT Empire Windrush (22 June 1948) • The National Archives, Kew BT 26/1237/10 (OGL v3.0 / Public Domain)",
+      "styleSuffix": "speaking with archival detective precision, reading ink stamps and typewriter clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Typewriter and Ink",
+          "scale": 2.1,
+          "originX": 45,
+          "originY": 13,
+          "text": "Look at the blue typewritten ship name, Empire Windrush, beside Port of Arrival written in sweeping ink on the right: Tilbury."
+        },
+        {
+          "id": "b2",
+          "label": "2. British Citizens Ashore",
+          "scale": 2.2,
+          "originX": 73,
+          "originY": 31,
+          "text": "An oval Immigration Officer stamp dated 22 June 1948 crosses the words British Passengers — proof that Caribbean arrivals held full legal citizenship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pencilled Passenger Tallies",
+          "scale": 2.15,
+          "originX": 80,
+          "originY": 93,
+          "text": "Down at the bottom right, clerks pencilled tallies of skilled mechanics, nurses, and ex-servicemen arriving to rebuild shattered post-war Britain."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "post_war_britain_lesson_4_banner"
+      ],
+      "title": "1960s Bristol Omnibus Company Bus 2934 (‘City Centre Circle’)",
+      "eyebrow": "LESSON SCENE SETTER • BRISTOL, SPRING 1963",
+      "image": "/images/upgraded/ks3-modern/pwb_l4_banner_bristol_omnibus_1960s.jpg",
+      "credit": "Geof Sheppard, Restored 1960s Bristol Omnibus Company Single-Decker 2934 (924 AHY) • Bristol Vintage Bus Group / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with crisp narrative drive, turning an everyday bus into a civil rights stage",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Everyday City Transport",
+          "scale": 1.08,
+          "originX": 48,
+          "originY": 52,
+          "text": "Meet green-and-cream Bristol Omnibus number 2934. In spring 1963, ordinary buses like this triggered a landmark four-month British civil rights protest."
+        },
+        {
+          "id": "b2",
+          "label": "2. Short of Crews",
+          "scale": 2.15,
+          "originX": 25,
+          "originY": 24,
+          "text": "Read the route blind above the windscreen: City Centre Circle, Temple Meads. Despite severe staff shortages, managers banned Black and Asian bus crews."
+        },
+        {
+          "id": "b3",
+          "label": "3. Refusing to Board",
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 54,
+          "text": "Look at that open folding doorway. After qualified applicant Guy Bailey was rejected because of his race, thousands walked to work rather than ride."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Harold Wilson’s Clue",
+      "matchSourceIds": [
+        "post_war_britain_lesson_4_cameo"
+      ],
+      "title": "Harold Wilson — Taking Bristol’s Protest to Parliament (1967)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WESTMINSTER POLITICS, 1960s",
+      "image": "/images/post_war_britain/harold_wilson_1967.jpg",
+      "credit": "Eric Koch / Anefo, Prime Minister Harold Wilson Press Conference Portrait (27 February 1967) • Nationaal Archief 920-1175 (CC BY-SA 3.0 NL)",
+      "styleSuffix": "speaking with clear political insight and measured broadcast cadence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. From Street to Commons",
+          "scale": 1.7,
+          "originX": 48,
+          "originY": 42,
+          "text": "Meet Labour leader Harold Wilson, captured mid-answer at a press conference. In 1963, Bristol’s local bus protest caught his national spotlight."
+        },
+        {
+          "id": "b2",
+          "label": "2. Backing the Boycott",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 84,
+          "text": "Notice the formal suit and tie pin of a Westminster statesman. As Opposition Leader, Wilson publicly condemned Bristol’s racist colour bar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Changing British Law",
+          "scale": 1.9,
+          "originX": 49,
+          "originY": 50,
+          "text": "Once elected Prime Minister, his government passed the 1965 and 1968 Race Relations Acts, making racial discrimination illegal in jobs and housing."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "pwb_l4_src_c"
+      ],
+      "matchImageSubstrings": [
+        "bristol_bus_boycott_student_march_1963.jpg"
+      ],
+      "title": "University of Bristol Students Marching for the Boycott (May 1963)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BRISTOL, MAY 1963",
+      "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+      "credit": "Bristol Evening Post Photojournalism Bureau, University of Bristol Students Marching in Support of the Boycott (May 1963) • Bristol Archives BA-EP-1963-05-BBB (Public Domain)",
+      "styleSuffix": "speaking with engaged documentary clarity, reading street protest placards and background clues",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hand-Painted Demand",
+          "scale": 2.0,
+          "originX": 45,
+          "originY": 30,
+          "text": "Read the bold hand-painted sign held high in the centre: No Colour Bar — Boycott the Buses, marched through Bristol in May 1963."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cross-City Solidarity",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 43,
+          "text": "Beside it, two placards declare Every Man Right to Work, as university students joined West Indian organisers Roy Hackett and Paul Stephenson."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bus on the Margin",
+          "scale": 2.05,
+          "originX": 16,
+          "originY": 68,
+          "text": "Spot the double-decker bus lurking on the far left behind smartly dressed marchers — empty seats finally forced managers to drop the ban."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "post_war_britain_lesson_5_banner"
+      ],
+      "title": "RAF Avro Vulcan B.2 Strategic Nuclear V-Bomber (XL426)",
+      "eyebrow": "LESSON SCENE SETTER • COLD WAR AIRFIELD, BRITAIN",
+      "image": "/images/upgraded/ks3-modern/pwb_l5_banner_raf_vulcan_nuclear_bomber.jpg",
+      "credit": "TSgt Jose Lopez Jr. (USAF), Royal Air Force Avro Vulcan B.2 Strategic Bomber XL426 (9 June 1984) • US National Archives DF-ST-85-13445 (Public Domain)",
+      "styleSuffix": "speaking with taut Cold War atmosphere and clear engineering detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Delta Wing",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 52,
+          "text": "Stretched across concrete airfield slabs sits Royal Air Force Vulcan XL426, the sweeping triangle-winged jet built to carry Britain’s nuclear bomb."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four-Minute Warning",
+          "scale": 2.1,
+          "originX": 51,
+          "originY": 55,
+          "text": "Zoom into the camouflaged tailfin and four clustered jet exhausts. During Cold War crises, alert crews practised scrambling airborne inside four minutes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Deterrent or Danger?",
+          "scale": 2.0,
+          "originX": 25,
+          "originY": 36,
+          "text": "Tiny airmen on the tarmac reveal the bomber’s vast scale, showing why millions argued over whether nuclear weapons protected Britain or risked ruin."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Bertrand Russell’s Clue",
+      "matchSourceIds": [
+        "post_war_britain_lesson_5_cameo"
+      ],
+      "title": "Bertrand Russell — Philosopher Turned Peace Rebel (1950)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ANTI-NUCLEAR CAMPAIGNER",
+      "image": "/images/post_war_britain/pwb_l5_cameo_bertrand_russell_1950.jpg",
+      "credit": "Press Portrait of Bertrand Russell in Study (1950) • Rijksmuseum Amsterdam RP-F-F01634 (CC0 1.0 Public Domain)",
+      "styleSuffix": "speaking with quiet intellectual gravitas and biographical warmth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pipe and Profile",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 50,
+          "text": "Meet Nobel Prize-winning philosopher Bertrand Russell, smoking his curved pipe in sharp profile beside sunlit Venetian blinds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Warning the World",
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 25,
+          "text": "Towering bookshelves behind him reflect a lifetime of mathematics and science. In 1955, he joined Albert Einstein to warn of hydrogen-bomb extinction."
+        },
+        {
+          "id": "b3",
+          "label": "3. Jailed at Eighty-Nine",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 62,
+          "text": "Though dressed like a quiet professor in pinstripes, Russell co-founded CND in 1958 and went to prison aged eighty-nine for anti-nuclear sit-downs."
+        }
+      ]
+    },
+    {
+      "id": "pwb_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "pwb_l5_src_c"
+      ],
+      "matchImageSubstrings": [
+        "york_cold_war_bunker.jpg"
+      ],
+      "title": "Royal Observer Corps Semi-Subterranean Cold War Bunker, York (1961)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • YORK, BUILT 1961",
+      "image": "/images/york_cold_war_bunker.jpg",
+      "credit": "Royal Observer Corps / Ministry of Defence, Entrance and Decontamination Airlock of the York Cold War Bunker (1961) • English Heritage Historic Properties Archive EH-YORK-BUNKER-1961",
+      "styleSuffix": "speaking with forensic architectural intrigue, revealing hidden Cold War features beside suburban homes",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Next Door to Suburbia",
+          "scale": 2.1,
+          "originX": 12,
+          "originY": 42,
+          "text": "Look past the green concrete wall to the far left: ordinary red-brick family houses sit just metres from a 1961 nuclear fallout bunker."
+        },
+        {
+          "id": "b2",
+          "label": "2. Blast Door and Airlock",
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 41,
+          "text": "Centre left, a white Vigilance State sign flanks a heavy steel blast door and filtered air turret built to block radioactive dust."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buried Beneath Grass",
+          "scale": 2.0,
+          "originX": 65,
+          "originY": 50,
+          "text": "Beneath that grass mound and steel radio mast lay three underground floors, where sixty volunteers trained to track deadly nuclear fallout across Britain."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "unitId": "ocr_alexander",
+  "tours": [
+    {
+      "id": "ocr_alex_l1_1_lysimachus_coin",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Lysimachus Tetradrachm",
+      "matchSourceIds": [
+        "src_alex_1_1_lysimachus_coin"
+      ],
+      "matchImageSubstrings": [
+        "alexander_lysimachus_tetradrachm"
+      ],
+      "title": "Silver Tetradrachm of King Lysimachus — Deified Alexander & Ammon’s Horn (c. 305–281 BC)",
+      "eyebrow": "PRESCRIBED OCR SET SOURCE • HELLENISTIC SILVER COINAGE",
+      "image": "/images/ocr_ancient/alexander_lysimachus_tetradrachm.jpg",
+      "credit": "Silver Tetradrachm of King Lysimachus (Prescribed OCR Type BM 1919,0820.1; Specimen: Cleveland Museum of Art 1917.984) • CC0 Public Domain",
+      "styleSuffix": "speaking with forensic numismatic clarity and measured classical authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Upward Heroic Gaze",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 44,
+          "text": "Struck in silver by Alexander’s former bodyguard King Lysimachus, this prescribed tetradrachm shows young Alexander facing right with parted lips and wide eyes gazing upward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Curved Horn of Ammon",
+          "scale": 2.3,
+          "originX": 43,
+          "originY": 35,
+          "text": "Curling around his ear through wind-swept locks arcs the ribbed ram’s horn of Zeus Ammon, echoing Olympias’ divine-birth tales and the Egyptian oracle’s greeting."
+        },
+        {
+          "id": "b3",
+          "label": "3. Royal Macedonian Diadem",
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 57,
+          "text": "Behind his neck streams the knotted headband of Macedonian kingship, showing how successor generals minted dead Alexander’s godlike face to legitimise their own rival kingdoms."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l1_2_vergina_larnax",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Golden Larnax at Aegae",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_1_2_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "alex_vergina_larnax"
+      ],
+      "title": "Golden Larnax & Royal Oak Wreath — Tomb II at Vergina / Ancient Aegae (c. 336 BC)",
+      "eyebrow": "ARCHAEOLOGICAL ROYAL BURIAL • ANCIENT AEGAE",
+      "image": "/images/ocr_ancient/alex_vergina_larnax.jpg",
+      "credit": "Golden Larnax & Oak Wreath from Royal Tomb II, Museum of the Royal Tombs of Aigai, Vergina • Photo: Digitalphilologist, CC BY-SA 4.0",
+      "styleSuffix": "speaking with hushed archaeological wonder and taut dynastic suspense",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Solid Gold Bone Chest",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 75,
+          "text": "Excavated unlooted beneath the royal burial mound at ancient Aegae, this heavy solid-gold casket on lion-paw feet held cremated bones wrapped in purple cloth."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sixteen-Rayed Starburst",
+          "scale": 2.4,
+          "originX": 50,
+          "originY": 68,
+          "text": "Embossed across the lid blazes the sixteen-rayed Macedonian sunburst above fine rosettes, proclaiming royal blood after Philip II fell to Pausanias’ dagger in 336 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beaten Gold Oak Wreath",
+          "scale": 2.35,
+          "originX": 51,
+          "originY": 46,
+          "text": "Above shines a fragile wreath of hammered gold oak leaves and acorns, buried when twenty-year-old Alexander staged pious funeral rites before marching against Persia."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l1_3_aristotle_bust",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Portrait of Aristotle",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_1_3_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "alexander_aristotle_bust"
+      ],
+      "title": "Marble Bust of Aristotle — Tutor at Mieza & Homer’s ‘Casket Iliad’",
+      "eyebrow": "ARCHAEOLOGICAL PORTRAIT SCULPTURE • AFTER LYSIPPOS",
+      "image": "/images/ocr_ancient/alexander_aristotle_bust.jpg",
+      "credit": "Roman Marble Bust of Aristotle after a Bronze Original by Lysippos (c. 330 BC), Palazzo Altemps, Museo Nazionale Romano • Photo: Jastrow, Public Domain",
+      "styleSuffix": "speaking with thoughtful intellectual warmth and crisp biographical focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Furrowed Thinker’s Brow",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 36,
+          "text": "Copied in white marble from a fourth-century bronze by court sculptor Lysippos, Aristotle’s lined brow recalls three formative years tutoring teenage Alexander at Mieza."
+        },
+        {
+          "id": "b2",
+          "label": "2. Court Insider’s Beard",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 54,
+          "text": "His neatly trimmed curls mark a polished court insider whose doctor father served Macedon’s kings, grounding young Alexander in medicine, politics, and inquiry."
+        },
+        {
+          "id": "b3",
+          "label": "3. Homer Beneath the Pillow",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 78,
+          "text": "Aristotle personally annotated the treasured Iliad scroll that Alexander kept beside a dagger under his pillow, fuelling his lifelong rivalry with Homeric Achilles."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l2_1_gordium_citadel",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Citadel of Gordium",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_2_1_plate_5"
+      ],
+      "matchImageSubstrings": [
+        "alex_gordium_citadel"
+      ],
+      "title": "Excavated Phrygian Citadel at Gordium — Winter Quarters & the Gordian Knot (333 BC)",
+      "eyebrow": "ARCHAEOLOGICAL EXCAVATION • GORDIUM, PHRYGIA",
+      "image": "/images/ocr_ancient/alex_gordium_citadel.jpg",
+      "credit": "Excavated Phrygian Citadel Mound at Gordium (Yassıhöyük, Central Anatolia) • Photo: Gordion Project, CC BY-SA 3.0",
+      "styleSuffix": "speaking with atmospheric Anatolian sweep and sharp narrative clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Phrygian Palace Walls",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 68,
+          "text": "Across the foreground run excavated stone wall foundations on the citadel mound of Gordium in central Anatolia, where Alexander regrouped his army in 333 BC."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fortified Citadel Gate",
+          "scale": 2.35,
+          "originX": 51,
+          "originY": 53,
+          "text": "Beyond stands the monumental masonry of the ancient Phrygian gatehouse leading toward Zeus’ sanctuary, where King Midas’ tangled bark wagon knot awaited any challenger."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crossroads of Asia",
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 46,
+          "text": "Royal burial mounds line the distant plain around this highway junction, where slicing or unhooking that knot publicly proclaimed Alexander destined ruler of Asia."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l2_2_pompeii_mosaic",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Pompeii Alexander Mosaic",
+      "matchSourceIds": [
+        "src_alex_2_2_mosaic"
+      ],
+      "matchImageSubstrings": [
+        "alexander_cover_mosaic"
+      ],
+      "title": "The House of the Faun Mosaic — Alexander Charging Darius III at Issus (c. 100 BC)",
+      "eyebrow": "PRESCRIBED OCR SET ARTEFACT • POMPEII FLOOR MOSAIC",
+      "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
+      "credit": "Alexander Mosaic from the House of the Faun, Pompeii (c. 100 BC), Museo Archeologico Nazionale di Napoli • Photo: Berthold Werner, Public Domain",
+      "styleSuffix": "speaking with gripping battlefield momentum and forensic visual precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Charging on Bucephalas",
+          "scale": 2.35,
+          "originX": 20,
+          "originY": 43,
+          "text": "Set from over a million tiny stone cubes buried at Pompeii, bare-headed Alexander charges right on Bucephalas with Medusa glaring from his royal breastplate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nobleman’s Sacrifice",
+          "scale": 2.2,
+          "originX": 38,
+          "originY": 52,
+          "text": "Follow his long cavalry lance straight into a Persian nobleman whose horse collapses beneath him, dying bravely to shield his endangered Great King."
+        },
+        {
+          "id": "b3",
+          "label": "3. Darius’ Outstretched Hand",
+          "scale": 2.25,
+          "originX": 61,
+          "originY": 36,
+          "text": "High in his war-chariot beneath bristling Macedonian pikes, Darius stretches a hand toward the fallen horseman as his driver whips black horses into retreat."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l2_3_babylon_diary",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Babylonian Gaugamela Tablet",
+      "matchSourceIds": [
+        "src_alex_2_3_babylon_diary"
+      ],
+      "matchImageSubstrings": [
+        "alex_babylon_diary_gaugamela"
+      ],
+      "title": "Babylonian Astronomical Diary Tablet — Contemporary Record of Gaugamela (331 BC)",
+      "eyebrow": "PRESCRIBED OCR SET ARTEFACT • BM 36761, BABYLON",
+      "image": "/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg",
+      "credit": "Babylonian Astronomical Diary Clay Tablet Mentioning Gaugamela (Sept–Oct 331 BC, BM 36761), British Museum • Photo: Zunkir, CC BY-SA 4.0",
+      "styleSuffix": "speaking with forensic archival excitement and exam-sharp clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Contemporary Clay Diary",
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 22,
+          "text": "Stamped into palm-sized clay by scholar-priests at Babylon in autumn 331 BC, this prescribed tablet is a rare non-Greek witness written as events unfolded."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eclipse and Desertion",
+          "scale": 2.25,
+          "originX": 44,
+          "originY": 45,
+          "text": "Across tight Akkadian cuneiform rows, astronomers logged September’s lunar eclipse before Gaugamela and noted bluntly that Persian troops deserted Darius during the battle."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peaceful Entry to Babylon",
+          "scale": 2.15,
+          "originX": 55,
+          "originY": 68,
+          "text": "Lower lines record Alexander’s negotiated entry into Babylon weeks later, giving historians an independent check against Arrian’s and Plutarch’s much later Greek accounts."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l3_1_ai_khanoum",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Ai-Khanoum Bactrian Relief",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_3_1_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "alex_ai_khanoum_bactria"
+      ],
+      "title": "Hellenistic Limestone Relief from Ai-Khanoum — Greek Settlers on the Oxus",
+      "eyebrow": "ARCHAEOLOGICAL RELIEF • AI-KHANOUM, BACTRIA",
+      "image": "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
+      "credit": "Hellenistic Limestone Relief of a Youth in Chlamys from Ai-Khanoum, Afghanistan (National Museum of Afghanistan / Musée Guimet Exhibition) • Photo: H Sinica, CC BY-SA 4.0",
+      "styleSuffix": "speaking with frontier atmosphere and measured historical empathy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Greek Stone on the Oxus",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 46,
+          "text": "Unearthed at Ai-Khanoum beside the Oxus River in northern Afghanistan, this pale limestone relief shows a Greek youth carved three thousand miles from Macedon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Draped Military Cloak",
+          "scale": 2.2,
+          "originX": 62,
+          "originY": 32,
+          "text": "Pinned across his chest and falling down his left side hangs a heavy woollen riding cloak, worn across Alexander’s remote Central Asian garrisons."
+        },
+        {
+          "id": "b3",
+          "label": "3. Frontier Exhaustion",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 72,
+          "text": "These fractured stones reveal why planting permanent military colonies across harsh Bactria and Sogdiana bred deep veteran resentment that exploded in Cleitus’ murder."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l3_2_achaemenid_seal",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Royal Persian Cylinder Seal",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_3_2_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "persia_darius_cylinder_seal_bm"
+      ],
+      "title": "Royal Achaemenid Cylinder Seal Impression — Court Authority & Proskynesis Context",
+      "eyebrow": "ARCHAEOLOGICAL COURT ARTEFACT • THEBES FIND, BM 89132",
+      "image": "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
+      "credit": "Impression of the Agate Cylinder Seal of Darius I found at Thebes, Egypt (BM 89132), British Museum • Public Domain",
+      "styleSuffix": "speaking with lucid cultural nuance and analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Chariot Lion Hunt",
+          "scale": 2.05,
+          "originX": 43,
+          "originY": 48,
+          "text": "Rolled from a carved agate cylinder discovered in Egypt, the crowned Persian Great King draws his bow from a spoked chariot between tall palms."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mortal King Under God",
+          "scale": 2.3,
+          "originX": 60,
+          "originY": 22,
+          "text": "Overhead hovers winged Ahuramazda above a rearing lion, showing that Persians honoured their monarch as god’s earthly regent rather than a living deity."
+        },
+        {
+          "id": "b3",
+          "label": "3. Clash Over Proskynesis",
+          "scale": 2.2,
+          "originX": 12,
+          "originY": 48,
+          "text": "Trilingual cuneiform on the left proclaims royal rank, explaining why Persian court bowing meant respectful etiquette to Iranians yet intolerable worship to Callisthenes."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l3_3_ptolemy_elephant",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Ptolemy Elephant Tetradrachm",
+      "matchSourceIds": [
+        "src_alex_3_3_ptolemy_coin"
+      ],
+      "matchImageSubstrings": [
+        "alex_ptolemy_elephant_obv"
+      ],
+      "title": "Ptolemy I’s Silver Tetradrachm — Alexander in Indian Elephant-Scalp Headdress (c. 319–305 BC)",
+      "eyebrow": "PRESCRIBED OCR SET SOURCE • ALEXANDRIA MINT",
+      "image": "/images/ocr_ancient/alex_ptolemy_elephant_obv.jpg",
+      "credit": "Silver Tetradrachm of Ptolemy I Soter (Prescribed OCR Type BM 1987,0649.508; Specimen: Münzkabinett Berlin) • CC BY-SA 3.0",
+      "styleSuffix": "speaking with forensic numismatic authority and sharp propaganda insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Indian Elephant Hood",
+          "scale": 2.2,
+          "originX": 44,
+          "originY": 28,
+          "text": "Minted at Alexandria by former bodyguard Ptolemy I, this prescribed silver coin crowns Alexander with an Indian elephant’s wrinkled scalp, trunk, and jutting tusks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ammon’s Horn and Headband",
+          "scale": 2.3,
+          "originX": 52,
+          "originY": 40,
+          "text": "Below the elephant hide, Zeus Ammon’s ram’s horn curls above a Dionysian brow-band, fusing hard-won victory over King Porus with eastern divine myth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scaly Snake-Tied Aegis",
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 75,
+          "text": "Knotted under his chin glints Zeus’ scaly protective cloak tied with snakes, turning a monsoon campaign halted by mutiny into undefeated world conquest."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l4_1_susa_guard",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Susa Royal Guard Frieze",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_4_1_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "persia_susa_guards_louvre"
+      ],
+      "title": "Polychrome Glazed-Brick Royal Guard from Susa — Setting of the 324 BC Mass Marriages",
+      "eyebrow": "ARCHAEOLOGICAL PALACE FRIEZE • SUSA, ELAM",
+      "image": "/images/ocr_ancient/persia_susa_guards_louvre.jpg",
+      "credit": "Glazed Siliceous-Brick Frieze of a Royal Guardsman from Darius’ Palace at Susa (Musée du Louvre, Sb 3320) • Public Domain",
+      "styleSuffix": "speaking with rich ceremonial colour and clear political tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glazed-Brick Immortal",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 28,
+          "text": "Moulded from vivid turquoise and yellow glazed bricks for Susa’s palace walls, this bearded Persian guard wears the twisted headband of royal palace troops."
+        },
+        {
+          "id": "b2",
+          "label": "2. Quiver and Court Robes",
+          "scale": 2.1,
+          "originX": 25,
+          "originY": 42,
+          "text": "Across his shoulder hangs a patterned quiver over rosette-trimmed robes, echoing the Persian splendour of Alexander’s ninety-couch wedding pavilion at Susa in 324 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Spear of Shared Rule",
+          "scale": 2.15,
+          "originX": 88,
+          "originY": 54,
+          "text": "Both hands grip an upright spear, symbolising the thirty thousand Asian youths Alexander armed in Macedonian style, provoking open mutiny among scarred veterans at Opis."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l4_2_pella_mosaic",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour: Pella Lion-Hunt Mosaic",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_4_2_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "alex_pella_lion_hunt"
+      ],
+      "title": "The Pella Pebble Lion-Hunt Mosaic — Alexander & Hephaestion Side by Side (Late 4th Century BC)",
+      "eyebrow": "ARCHAEOLOGICAL FLOOR MOSAIC • PELLA, MACEDON",
+      "image": "/images/ocr_ancient/alex_pella_lion_hunt.jpg",
+      "credit": "Pebble Mosaic of the Lion Hunt from the House of Dionysus, Pella (Late 4th Century BC), Archaeological Museum of Pella • Photo: Jean-Pol Grandmont, CC BY-SA 3.0",
+      "styleSuffix": "speaking with intimate human warmth and dramatic classical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Macedonian Hat and Spear",
+          "scale": 2.15,
+          "originX": 18,
+          "originY": 36,
+          "text": "Laid from natural river pebbles in a noble mansion at Pella, the left hunter wearing Macedon’s broad-brimmed hat poises his spear beside a companion."
+        },
+        {
+          "id": "b2",
+          "label": "2. Snarling Cornered Lion",
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 50,
+          "text": "At the centre, a tawny-maned lion twists its roaring jaws right, turning away from the spearman as the second hunter draws its deadly charge."
+        },
+        {
+          "id": "b3",
+          "label": "3. Companion’s Raised Sword",
+          "scale": 2.1,
+          "originX": 80,
+          "originY": 36,
+          "text": "Swinging his sword high with billowing cloak, that right-hand figure evokes loyal Hephaestion, whose sudden death at Ecbatana plunged Alexander into inconsolable grief."
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l4_3_dying_alexander",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour: Marble ‘Dying Alexander’",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_4_3_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "alex_dying_alexander"
+      ],
+      "title": "Hellenistic Marble Head Known as the ‘Dying Alexander’ — Fever & Farewell in Babylon (323 BC)",
+      "eyebrow": "HELLENISTIC SCULPTURAL TRADITION • ROYAL DEATH",
+      "image": "/images/ocr_ancient/alex_dying_alexander.jpg",
+      "credit": "Hellenistic/Roman Marble Head Known as the ‘Dying Alexander’ (2nd Century BC Type), Galleria degli Uffizi, Florence • Photo: Yair Haklai, CC BY-SA 3.0",
+      "styleSuffix": "speaking with quiet, reflective gravity and vivid sculptural observation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Upswept Lion-Mane Curls",
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 16,
+          "text": "Sweeping upward from the centre of his brow rise thick lion-mane curls, the signature royal hairstyle sculpted for Alexander across Hellenistic portrait art."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fevered Parted Lips",
+          "scale": 2.35,
+          "originX": 43,
+          "originY": 26,
+          "text": "Knotted brows and gasping parted lips capture exhausting pain, recalling the twelve-day Babylon fever recorded in the court Royal Journals after Medius’ banquet."
+        },
+        {
+          "id": "b3",
+          "label": "3. Speechless Final Farewell",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 46,
+          "text": "Twisted neck tendons tilt his head sideways: speechless at thirty-two in June 323 BC, Alexander could only raise his eyes as veterans filed silently past."
+        }
+      ]
+    }
+  ]
+}

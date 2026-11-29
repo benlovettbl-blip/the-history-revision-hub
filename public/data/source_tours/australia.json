@@ -1,0 +1,664 @@
+{
+  "unitId": "australia",
+  "version": 1,
+  "tours": {
+    "aus_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "matchSourceIds": [
+        "australia_lesson_1_banner"
+      ],
+      "title": "Kamay (Botany Bay), 1770 — Decoding E. Phillips Fox’s Federation Myth",
+      "eyebrow": "LESSON SCENE SETTER • KAMAY / BOTANY BAY, 1770",
+      "image": "/images/upgraded/ks3-empire-gw/aus_l1_banner_cook_landing_botany_bay_1770.jpg",
+      "audio": "/audio/source_tours/aus_l1_banner.mp3",
+      "credit": "E. Phillips Fox, Landing of Captain Cook at Botany Bay, 1770, oil on canvas, 1902, National Gallery of Victoria, Melbourne (Public Domain)",
+      "durationSec": 31.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Staged Gesture",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 44,
+          "subtitle": "Beneath a billowing Red Ensign, Lieutenant James Cook steps ashore at Kamay, called Botany Bay, raising one hand as if ordering calm restraint."
+        },
+        {
+          "id": "b2",
+          "label": "2. Loaded Muskets",
+          "startSec": 10.4,
+          "scale": 2.05,
+          "originX": 73,
+          "originY": 58,
+          "subtitle": "Yet look right beside him: a redcoat marine kneels to aim his musket while armed sailors advance up the sandbank."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defending Country",
+          "startSec": 19.5,
+          "scale": 2.25,
+          "originX": 92,
+          "originY": 34,
+          "subtitle": "High on the distant ridge, two Gweagal warriors raise spears to defend Country — showing this land was never empty when Britain claimed it."
+        }
+      ]
+    },
+    "aus_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "australia_lesson_1_cameo"
+      ],
+      "title": "Sir Joseph Banks — Royal Society Science & Imperial Ambition",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • LONDON, 1812",
+      "image": "/images/ks3_aus/aus_l1_cameo_sir_joseph_banks_portrait.jpg",
+      "audio": "/audio/source_tours/aus_l1_cameo.mp3",
+      "credit": "Niccolò Schiavonetti after Thomas Phillips RA, Sir Joseph Banks Bt, President of the Royal Society, engraving, 1812, National Portrait Gallery / British Museum (Public Domain)",
+      "durationSec": 33.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Royal Society Motto",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 58,
+          "originY": 15,
+          "subtitle": "Look above Sir Joseph Banks’s powdered hair: carved into his grand chair is the Royal Society’s Latin motto, Nullius in verba — trust only evidence."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ceremonial Authority",
+          "startSec": 11.8,
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 78,
+          "subtitle": "Across the velvet cushion rests a heavy ceremonial mace beside silver inkpots, celebrating the wealthy botanist who sailed with Cook in 1770."
+        },
+        {
+          "id": "b3",
+          "label": "3. Advising Parliament",
+          "startSec": 22.3,
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 46,
+          "subtitle": "Yet nine years later, Banks ignored what he saw at Kamay and told Parliament that Botany Bay would make an ideal convict colony."
+        }
+      ]
+    },
+    "aus_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aus_l1_src_b"
+      ],
+      "matchImageSubstrings": [
+        "tupaia_map_1769.jpg"
+      ],
+      "title": "Tupaia’s Chart of the Pacific Ocean — Indigenous Navigational Mastery (c. 1769)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HMS ENDEAVOUR, c. 1769",
+      "image": "/images/tupaia_map_1769.jpg",
+      "audio": "/audio/source_tours/aus_l1_src.mp3",
+      "credit": "Tupaia (with James Cook and Richard Pickersgill), Chart of the Society Islands and Pacific Ocean, c. 1769, British Library Add MS 21593 C (Public Domain)",
+      "durationSec": 35.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Centre of the Ocean",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 53,
+          "originY": 49,
+          "subtitle": "Zoom to the centre crosshairs: tiny sketched European ships sit beside Tahiti and Ra’iatea, homeland of Polynesian high priest and master navigator Tupaia."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seventy-Four Islands",
+          "startSec": 12,
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 35,
+          "subtitle": "Radiating outward across three thousand miles of ocean, Tupaia named over seventy Pacific islands from memory using star paths and ocean swells."
+        },
+        {
+          "id": "b3",
+          "label": "3. Challenging Empire",
+          "startSec": 23.5,
+          "scale": 2,
+          "originX": 78,
+          "originY": 41,
+          "subtitle": "Drawn aboard Endeavour without European clocks or compasses, Tupaia’s chart proves Pacific peoples possessed deep geographical science long before British arrival."
+        }
+      ]
+    },
+    "aus_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "australia_lesson_2_banner"
+      ],
+      "title": "Entering Sydney Heads — The First Fleet Arrives in Gadigal Waters (1788)",
+      "eyebrow": "LESSON SCENE SETTER • PORT JACKSON / CADI, 26 JANUARY 1788",
+      "image": "/images/upgraded/ks3-empire-gw/aus_l2_banner_first_fleet_port_jackson_1788.jpg",
+      "audio": "/audio/source_tours/aus_l2_banner.mp3",
+      "credit": "Lieutenant William Bradley RN, Entrance of Port Jackson, 26 January 1788, watercolour from A Voyage to New South Wales, Mitchell Library, State Library of New South Wales (Public Domain)",
+      "durationSec": 34.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sandstone Cliffs",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 63,
+          "subtitle": "26 January 1788. Towering sandstone cliffs guard the narrow harbour entrance that British naval officers named Port Jackson."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eleven Convict Ships",
+          "startSec": 9.1,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 70,
+          "subtitle": "Filing beneath the rock face sail eleven wooden ships of the First Fleet, carrying over seven hundred convicts after an eight-month voyage."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gadigal Country",
+          "startSec": 20.3,
+          "scale": 2,
+          "originX": 74,
+          "originY": 64,
+          "subtitle": "Beyond those headlands lay sheltered coves cared for by the Gadigal people of the Eora Nation — whose homeland was about to become a prison colony."
+        }
+      ]
+    },
+    "aus_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "australia_lesson_2_cameo"
+      ],
+      "title": "Captain Arthur Phillip — Planning a Colony on Paper Before Sailing",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • LONDON, 1786–1787",
+      "image": "/images/ks3_aus/aus_l2_cameo_arthur_phillip_wheatley_1786.jpg",
+      "audio": "/audio/source_tours/aus_l2_cameo.mp3",
+      "credit": "Francis Wheatley, Captain Arthur Phillip, oil on canvas, 1786–1787, Mitchell Library, State Library of New South Wales ML 124 (Public Domain)",
+      "durationSec": 34.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Naval Commander",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 47,
+          "originY": 42,
+          "subtitle": "Framed in gold oval leaf, Royal Navy Captain Arthur Phillip wears the blue coat and gold-braided lapels of New South Wales’s first Governor."
+        },
+        {
+          "id": "b2",
+          "label": "2. Painted Before Sailing",
+          "startSec": 10.8,
+          "scale": 2.2,
+          "originX": 84,
+          "originY": 66,
+          "subtitle": "Look closely at the dark stone plinth on the right: artist Francis Wheatley signed this portrait in London before the First Fleet even left England."
+        },
+        {
+          "id": "b3",
+          "label": "3. Paper Fortifications",
+          "startSec": 22.5,
+          "scale": 2.15,
+          "originX": 66,
+          "originY": 83,
+          "subtitle": "Now read the unrolled paper in Phillip’s hand: labelled New South Wales 1787, it sketches fortress walls for Eora land Britain had barely seen."
+        }
+      ]
+    },
+    "aus_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aus_l2_src_c"
+      ],
+      "matchImageSubstrings": [
+        "francis_fowkes_sydney_cove_1788.jpg"
+      ],
+      "title": "Francis Fowkes’s Convict Plan of Sydney Cove (16 April 1788)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SYDNEY COVE / WARRANE, 1788",
+      "image": "/images/francis_fowkes_sydney_cove_1788.jpg",
+      "audio": "/audio/source_tours/aus_l2_src.mp3",
+      "credit": "Francis Fowkes, Sketch & Description of the Settlement at Sydney Cove Port Jackson, 16 April 1788, published London 1789, National Library of Australia (Public Domain)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Drawn by a Convict",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 90,
+          "subtitle": "Read the engraved inscription along the bottom: this earliest surviving map of Sydney Cove was drawn in April 1788 by Francis Fowkes, a transported convict."
+        },
+        {
+          "id": "b2",
+          "label": "2. Segregated Camps",
+          "startSec": 12.9,
+          "scale": 2.1,
+          "originX": 66,
+          "originY": 53,
+          "subtitle": "Around the Gadigal freshwater creek, red rectangles mark marine barracks, segregated men’s and women’s convict tents, storehouses, and the Governor’s house."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ploughing Country",
+          "startSec": 23.8,
+          "scale": 2.05,
+          "originX": 63,
+          "originY": 74,
+          "subtitle": "Down by the bay, neat striped fields labelled Farm cut straight into ancestral Gadigal hunting and fishing grounds without treaty or consent."
+        }
+      ]
+    },
+    "aus_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:35)",
+      "matchSourceIds": [
+        "australia_lesson_3_banner"
+      ],
+      "title": "The Hawkesbury-Nepean River — Dharug Country & Frontier Conflict",
+      "eyebrow": "SOLEMN ARCHIVAL CONTEXT • DHARUG COUNTRY, c. 1794–1825",
+      "image": "/images/upgraded/ks3-empire-gw/aus_l3_banner_nepean_river_lycett_1825.jpg",
+      "audio": "/audio/source_tours/aus_l3_banner.mp3",
+      "credit": "Joseph Lycett, View on the Nepean River, at the Cow Pastures, New South Wales, hand-coloured aquatint from Views in Australia, London, 1825, National Library of Australia (Public Domain)",
+      "durationSec": 34.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dharug Riverlands",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 64,
+          "subtitle": "West of Sydney winds Dyarubbin, the Hawkesbury-Nepean River, whose fertile banks and yam beds sustained Dharug families for thousands of years."
+        },
+        {
+          "id": "b2",
+          "label": "2. Parkland by Fire",
+          "startSec": 10.4,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 55,
+          "subtitle": "Notice the open, grassy woodland between the river bends — carefully shaped by Indigenous fire-stick farming, yet seized by British settlers for wheat farms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Armed Encampment",
+          "startSec": 22.3,
+          "scale": 2.2,
+          "originX": 82,
+          "originY": 85,
+          "subtitle": "In the bottom-right corner, an armed colonist cradles a flintlock musket beside a campfire, hinting at the violent Frontier Wars fought along this river."
+        }
+      ]
+    },
+    "aus_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "australia_lesson_3_cameo"
+      ],
+      "title": "Governor Philip Gidley King — Martial Law on the Hawkesbury Frontier",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • NEW SOUTH WALES, c. 1800",
+      "image": "/images/ks3_aus/aus_l3_cameo_governor_philip_gidley_king.jpg",
+      "audio": "/audio/source_tours/aus_l3_cameo.mp3",
+      "credit": "Portrait of Governor Philip Gidley King RN (1758–1808), oil on canvas, Mitchell Library, State Library of New South Wales (Public Domain)",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crown Commander",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 36,
+          "subtitle": "Powdered and unsmiling, Royal Navy officer Philip Gidley King became third Governor of New South Wales in 1800 amid fierce frontier resistance."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gold Naval Epaulettes",
+          "startSec": 11.7,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 64,
+          "subtitle": "His heavy gold-fringed naval epaulettes and braided collar remind us that early colonial Australia was ruled under strict British military command."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outlawing Pemulwuy",
+          "startSec": 22.8,
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 78,
+          "subtitle": "In May 1801, King issued a government order offering a reward for Bidjigal warrior Pemulwuy dead or alive, before Pemulwuy was shot in 1802."
+        }
+      ]
+    },
+    "aus_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aus_l3_src_c"
+      ],
+      "matchImageSubstrings": [
+        "aus_l3_s2_bennelong_neagle_1798.jpg"
+      ],
+      "title": "Woollarawarre Bennelong — Interrogating the 1798 Colonial Portrait",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON & SYDNEY, 1798",
+      "image": "/images/ks3_aus/aus_l3_s2_bennelong_neagle_1798.jpg",
+      "audio": "/audio/source_tours/aus_l3_src.mp3",
+      "credit": "James Neagle, Portrait of Ben-nil-long in his European dress, engraving in David Collins, An Account of the English Colony in New South Wales, London, 1798, National Library of Australia (Public Domain)",
+      "durationSec": 33.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tailored English Coat",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Inside the central oval sits Wangal senior man Woollarawarre Bennelong, engraved in London wearing a tailored English coat and ruffled silk cravat."
+        },
+        {
+          "id": "b2",
+          "label": "2. Framed Eora Weapons",
+          "startSec": 11,
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 48,
+          "subtitle": "Yet look behind the oval frame: the British engraver arranged Eora bark shields and barbed fishing spears like captured curiosities."
+        },
+        {
+          "id": "b3",
+          "label": "3. Between Two Worlds",
+          "startSec": 21,
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 50,
+          "subtitle": "Though British writers claimed European dress had assimilated him, Bennelong used diplomacy to navigate empire before returning home to lead his clan on Country."
+        }
+      ]
+    },
+    "aus_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:33)",
+      "matchSourceIds": [
+        "australia_lesson_4_banner"
+      ],
+      "title": "John Glover’s River Nile (1837) — Painting Dispossessed Palawa Country",
+      "eyebrow": "SOLEMN ARCHIVAL CONTEXT • LUTRUWITA / VAN DIEMEN’S LAND, 1837",
+      "image": "/images/upgraded/ks3-empire-gw/aus_l4_banner_glover_river_nile_1837.jpg",
+      "audio": "/audio/source_tours/aus_l4_banner.mp3",
+      "credit": "John Glover, The River Nile, Van Diemen's Land, from Mr Glover's Farm, oil on canvas, 1837, National Gallery of Victoria, Melbourne (Public Domain)",
+      "durationSec": 33.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sunlit Gum Trees",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "At first glance, English settler artist John Glover paints a peaceful summer afternoon beside the River Nile on his Tasmanian sheep farm."
+        },
+        {
+          "id": "b2",
+          "label": "2. Palawa Figures",
+          "startSec": 10.8,
+          "scale": 2.25,
+          "originX": 83,
+          "originY": 72,
+          "subtitle": "Along the right bank, Palawa people walk beside campfire smoke and swim in the shallows beneath twisting eucalyptus branches."
+        },
+        {
+          "id": "b3",
+          "label": "3. Painted From Memory",
+          "startSec": 20.1,
+          "scale": 2.1,
+          "originX": 35,
+          "originY": 76,
+          "subtitle": "Yet by 1837 this scene was an elegy from memory: Tasmania’s Black War and forced removals had already exiled Palawa clans from these hunting grounds."
+        }
+      ]
+    },
+    "aus_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "australia_lesson_4_cameo"
+      ],
+      "title": "Woureddy (1834) — Nuennonne Warrior, Storyteller & Survivor",
+      "eyebrow": "SOLEMN ARCHIVAL CONTEXT • HOBART / NIPALUNA, 1834",
+      "image": "/images/ks3_aus/aus_l4_cameo_woureddy_duterrau_1834.jpg",
+      "audio": "/audio/source_tours/aus_l4_cameo.mp3",
+      "credit": "Benjamin Duterrau, Woureddy, an Aboriginal Chief of Van Diemen's Land, oil on canvas, 1834, Tasmanian Museum and Art Gallery / British Museum Oc2006,Ptg.22 (Public Domain)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ochre Hairlocks",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 51,
+          "originY": 24,
+          "subtitle": "Meet Woureddy, a senior Nuennonne warrior, master boatbuilder, and storyteller of Lutruwita, wearing traditional hairlocks dressed with red ochre."
+        },
+        {
+          "id": "b2",
+          "label": "2. Kangaroo Cloak",
+          "startSec": 10.9,
+          "scale": 2,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Draped across his shoulder sits a kangaroo-skin cloak alongside coiled shell necklaces, symbols of living Palawa culture and kinship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Broken Promises",
+          "startSec": 21.8,
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 52,
+          "subtitle": "Gripping his hunting spear in 1834, Woureddy negotiated peace to save his people — only for British officials to exile them to Wybalenna on Flinders Island."
+        }
+      ]
+    },
+    "aus_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:32)",
+      "matchSourceIds": [
+        "aus_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "governor_arthur_proclamation_board_1829.jpg"
+      ],
+      "title": "Governor Arthur’s Pictorial Proclamation Board — The Myth of Equal Justice",
+      "eyebrow": "SOLEMN ARCHIVAL CONTEXT • VAN DIEMEN’S LAND, c. 1829–1830",
+      "image": "/images/governor_arthur_proclamation_board_1829.jpg",
+      "audio": "/audio/source_tours/aus_l4_src.mp3",
+      "credit": "Colonial Pictorial Proclamation Board issued under Lieutenant-Governor George Arthur during the Tasmanian Black War, c. 1829–1830 (1866 lithograph misattributed to Governor Davey, 1816), State Library of Tasmania / National Library of Australia (Public Domain)",
+      "durationSec": 32.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Staged Harmony",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 49,
+          "originY": 34,
+          "subtitle": "Issued during Governor George Arthur’s Black War — though mislabelled Governor Davey on this later print — the top panels show Palawa and British families living peacefully."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hanging for Murder",
+          "startSec": 11.7,
+          "scale": 2,
+          "originX": 54,
+          "originY": 60,
+          "subtitle": "In the third strip, an Aboriginal man spears a white settler and is hanged from a tree under British military watch."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Hollow Promise",
+          "startSec": 20.8,
+          "scale": 2,
+          "originX": 52,
+          "originY": 80,
+          "subtitle": "Below it, a white gunman is also hanged for shooting an Aboriginal man — yet in reality martial law shielded armed roving parties across Tasmania."
+        }
+      ]
+    },
+    "aus_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "matchSourceIds": [
+        "australia_lesson_5_banner"
+      ],
+      "title": "Dawn at Ballarat — Storming the Eureka Stockade (3 December 1854)",
+      "eyebrow": "LESSON SCENE SETTER • BALLARAT GOLDFIELDS, 1854",
+      "image": "/images/upgraded/ks3-empire-gw/aus_l5_banner_eureka_stockade_1854_henderson.jpg",
+      "audio": "/audio/source_tours/aus_l5_banner.mp3",
+      "credit": "John Black Henderson, Eureka Slaughter, 3 December 1854, eyewitness watercolour, Mitchell Library, State Library of New South Wales (Public Domain)",
+      "durationSec": 34.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bayonets at Dawn",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 48,
+          "subtitle": "Dawn, 3 December 1854. Through gunsmoke on the Ballarat goldfields, British redcoats charge with fixed bayonets over a rough timber palisade."
+        },
+        {
+          "id": "b2",
+          "label": "2. Defiant Diggers",
+          "startSec": 10.5,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 54,
+          "subtitle": "On the right, gold miners in work shirts and slouch hats fire back with pistols and muskets, protesting harsh licence fees without voting rights."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twenty Minutes",
+          "startSec": 22.4,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 72,
+          "subtitle": "The Eureka Stockade fell in twenty minutes, yet public anger forced colonial Victoria to abolish the hated licence and grant white male suffrage."
+        }
+      ]
+    },
+    "aus_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "australia_lesson_5_cameo"
+      ],
+      "title": "Peter Lalor — From Outlawed Rebel to Elected Member of Parliament",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • VICTORIA, 1856",
+      "image": "/images/ks3_aus/aus_l5_cameo_peter_lalor_portrait.jpg",
+      "audio": "/audio/source_tours/aus_l5_cameo.mp3",
+      "credit": "After Ludwig Becker, Peter Lalor, hand-coloured lithograph portrait, 1856, National Portrait Gallery of Australia / State Library Victoria (Public Domain)",
+      "durationSec": 35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Elected Rebel Leader",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 47,
+          "originY": 34,
+          "subtitle": "Meet Irish-born engineer Peter Lalor, elected by Ballarat gold miners in November 1854 to command their rebellion beneath the Southern Cross flag."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Hidden Sleeve",
+          "startSec": 10.9,
+          "scale": 2,
+          "originX": 52,
+          "originY": 75,
+          "subtitle": "Look closely at how his right hand pulls a heavy brown cloak tightly across his chest, concealing his empty left side."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outlaw to MP",
+          "startSec": 21.4,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 68,
+          "subtitle": "Shattered by a musket ball at Eureka, Lalor’s left arm was amputated in hiding — yet within a year, voters elected this former outlaw to Parliament."
+        }
+      ]
+    },
+    "aus_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "aus_l5_src_e"
+      ],
+      "matchImageSubstrings": [
+        "aus_l5_srce_day_of_mourning_hall_1938.jpg"
+      ],
+      "title": "26 January 1938 — The Day of Mourning & Protest at the Australian Hall",
+      "eyebrow": "SOLEMN ARCHIVAL CONTEXT • SYDNEY, 26 JANUARY 1938",
+      "image": "/images/upgraded/ks3-empire-gw/aus_l5_srce_day_of_mourning_hall_1938.jpg",
+      "audio": "/audio/source_tours/aus_l5_src.mp3",
+      "credit": "Aborigines Progressive Association delegates and families outside the Australian Hall, Sydney, Day of Mourning and Protest, 26 January 1938, Man Magazine / AIATSIS & Mitchell Library, State Library of New South Wales (Public Domain in Australia)",
+      "durationSec": 36.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Day of Mourning",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 51,
+          "originY": 32,
+          "subtitle": "While white Australians celebrated 150 years since the First Fleet on 26 January 1938, this Sydney chalkboard announced an Aboriginal Day of Mourning."
+        },
+        {
+          "id": "b2",
+          "label": "2. Citizen Rights",
+          "startSec": 13,
+          "scale": 2.1,
+          "originX": 20,
+          "originY": 60,
+          "subtitle": "On the left, a suited delegate and a young boy hold printed placards declaring: Aborigines Claim Citizen Rights!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Unfinished Justice",
+          "startSec": 23.1,
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 52,
+          "subtitle": "Shut out of colonial democracy and facing forced child removals, First Nations leaders launched Australia’s modern campaign for equal citizenship and land justice."
+        }
+      ]
+    }
+  }
+}

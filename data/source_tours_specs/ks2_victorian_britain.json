@@ -1,0 +1,737 @@
+{
+  "unitId": "ks2_victorian_britain",
+  "tours": [
+    {
+      "id": "vb_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_1_banner"
+      ],
+      "title": "Rain, Steam, and Speed — Roaring Across Maidenhead Bridge (1844)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • MAIDENHEAD BRIDGE, 1844",
+      "image": "/units/ks2_victorian_britain/assets/banner_l1_paddington_railway_station.jpg",
+      "credit": "J. M. W. Turner, Rain, Steam, and Speed – The Great Western Railway (1844) • The National Gallery, London (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fire Through the Rain",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 61,
+          "text": "Peer through the swirling golden rain. A black steam engine roars towards us with its red firebox glowing brightly."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Slow Old World",
+          "scale": 2.1,
+          "originX": 12,
+          "originY": 70,
+          "text": "Now glance left at the quiet river below. A tiny rowing boat drifts slowly beside an old stone road bridge."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shrinking Queen Victoria’s Britain",
+          "scale": 1.85,
+          "originX": 60,
+          "originY": 58,
+          "text": "Painter Joseph Turner captured this thrilling new speed in 1844. How did fast steam railways change everyday life across Britain?"
+        }
+      ]
+    },
+    {
+      "id": "vb_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Victoria’s Clue",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_1_cameo"
+      ],
+      "title": "Queen Victoria — Sixty-Three Years on the Throne",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ROYAL PHOTOGRAPH, 1887",
+      "image": "/units/ks2_victorian_britain/assets/ki_queen_victoria.jpg",
+      "credit": "Alexander Bassano, Queen Victoria Golden Jubilee Portrait (1882/1887) • National Portrait Gallery / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Tiny Diamond Crown",
+          "scale": 2.1,
+          "originX": 66,
+          "originY": 15,
+          "text": "Spot the tiny diamond crown balanced on Queen Victoria’s white lace veil. She became queen at just eighteen years old."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dressed in Mourning Black",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 36,
+          "text": "Notice her dark silk dress and royal medals. After Prince Albert died, Victoria wore mourning black for forty years."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sixty-Three Years of Change",
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 48,
+          "text": "Her ringed hand rests calmly on a folded fan. During her long reign, steam and new inventions transformed Britain."
+        }
+      ]
+    },
+    {
+      "id": "vb_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_victorian_britain_l1_src_b"
+      ],
+      "matchImageSubstrings": [
+        "src_l1_b_penny_black_postage_stamp_1840"
+      ],
+      "title": "The World’s First Sticky Stamp — The 1840 Penny Black",
+      "eyebrow": "CLUE TOUR • BRITISH POST OFFICE, MAY 1840",
+      "image": "/units/ks2_victorian_britain/assets/src_l1_b_penny_black_postage_stamp_1840.jpg",
+      "credit": "First Issue Sheet of Great Britain One Penny Black Postage Stamps (May 1840) • UK Post Office / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One Penny Anywhere",
+          "scale": 2.2,
+          "originX": 28,
+          "originY": 13,
+          "text": "Read the words on each black stamp. From May 1840, just one penny sent a letter anywhere across Britain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sticky Glue Warning",
+          "scale": 2.25,
+          "originX": 3,
+          "originY": 52,
+          "text": "Zoom to the paper edge on the far left. Printed instructions warn senders not to wash off the sticky glue!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Secret Anti-Cheat Letters",
+          "scale": 2.15,
+          "originX": 44,
+          "originY": 48,
+          "text": "Spot the tiny letters in the bottom corners. Every stamp had its own pair to stop cheats copying them."
+        }
+      ]
+    },
+    {
+      "id": "vb_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_2_banner"
+      ],
+      "title": "Smoking Factory Chimneys Over Cottonopolis (1857)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • MANCHESTER, 1857",
+      "image": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg",
+      "credit": "William Wyld, Manchester from Kersal Moor (1857) • Royal Collection / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Watching from the Hill",
+          "scale": 2.05,
+          "originX": 12,
+          "originY": 70,
+          "text": "Stand on this green hillside outside Manchester in 1857. Below the trees stretches a dramatic new factory city."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Forest of Chimneys",
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 54,
+          "text": "Count the tall brick chimneys pouring coal smoke across the sky. Steam engines inside spun cotton into cloth all day."
+        },
+        {
+          "id": "b3",
+          "label": "3. Life Inside Cottonopolis",
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 56,
+          "text": "People nicknamed Manchester Cottonopolis. What was work really like for children inside those noisy mills and coal mines?"
+        }
+      ]
+    },
+    {
+      "id": "vb_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Brunel’s Clue",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_2_cameo"
+      ],
+      "title": "Isambard Kingdom Brunel — Master of Iron and Steam (1857)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MILLWALL SHIPYARD, 1857",
+      "image": "/units/ks2_victorian_britain/assets/ki_isambard_kingdom_brunel.jpg",
+      "credit": "Robert Howlett, Isambard Kingdom Brunel Before the Launching Chains of the Great Eastern (1857) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Top Hat Engineer",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 24,
+          "text": "Meet engineer Isambard Kingdom Brunel in his tall top hat. He built bridges, tunnels, railways, and iron steamships."
+        },
+        {
+          "id": "b2",
+          "label": "2. Giant Iron Chains",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 38,
+          "text": "Look at the huge iron chain links towering behind his shoulders. Each link is nearly as wide as Brunel’s chest!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Mud on His Trousers",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 82,
+          "text": "Spot the shipyard mud splashed on his trousers. Brunel inspected building sites himself rather than sitting in an office."
+        }
+      ]
+    },
+    {
+      "id": "vb_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_victorian_britain_l2_src_b"
+      ],
+      "matchImageSubstrings": [
+        "src_l2_b_1842_mines_commission_hurrier_woodcut"
+      ],
+      "title": "Hurrier and Thruster — Children Underground (1842)",
+      "eyebrow": "CLUE TOUR • ROYAL COMMISSION COAL MINE INQUIRY, 1842",
+      "image": "/units/ks2_victorian_britain/assets/src_l2_b_1842_mines_commission_hurrier_woodcut.jpg",
+      "credit": "First Report of the Children’s Employment Commissioners: Mines (Parliamentary Papers, 1842) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crawling Through the Dark",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 46,
+          "text": "Look at the girl crawling through this dark coal tunnel. The rock roof is too low to stand upright."
+        },
+        {
+          "id": "b2",
+          "label": "2. Belt and Iron Chain",
+          "scale": 2.25,
+          "originX": 62,
+          "originY": 52,
+          "text": "See the thick iron chain fastened to her waist belt. It pulls a wheeled wooden tub filled with coal."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Younger Pushers",
+          "scale": 2.1,
+          "originX": 24,
+          "originY": 46,
+          "text": "Behind the cart, two younger children push with all their strength. This 1842 picture shocked Parliament into changing the law."
+        }
+      ]
+    },
+    {
+      "id": "vb_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_3_banner"
+      ],
+      "title": "Over London by Rail — Crowded Backstreets (1872)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • EAST LONDON, 1872",
+      "image": "/units/ks2_victorian_britain/assets/banner_l3_ragged_school_workhouse_london.jpg",
+      "credit": "Gustave Doré, Over London — By Rail, from London: A Pilgrimage (1872) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Trains Above the Roofs",
+          "scale": 2.1,
+          "originX": 64,
+          "originY": 14,
+          "text": "Peer up to the high brick bridge at the top. A steam train puffs right above rows of crowded chimneys."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Brick Backyards",
+          "scale": 2.15,
+          "originX": 45,
+          "originY": 68,
+          "text": "Now look down into the narrow brick yards squeezed side by side. Families share tiny spaces hung with damp washing."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Helped Poor Children?",
+          "scale": 2.05,
+          "originX": 25,
+          "originY": 82,
+          "text": "Artist Gustave Doré drew East London’s poorest streets in 1872. How did bold reformers rescue hungry children living here?"
+        }
+      ]
+    },
+    {
+      "id": "vb_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Shaftesbury’s Clue",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_3_cameo"
+      ],
+      "title": "Lord Shaftesbury — Voice for Working Children",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WESTMINSTER REFORMER",
+      "image": "/units/ks2_victorian_britain/assets/ki_lord_shaftesbury.jpg",
+      "credit": "George Frederic Watts, Anthony Ashley-Cooper, 7th Earl of Shaftesbury • National Portrait Gallery / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Serious Expression",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 34,
+          "text": "Study Lord Shaftesbury’s lined brow and serious, thoughtful eyes. Though born a rich nobleman, he fought for Britain’s poorest children."
+        },
+        {
+          "id": "b2",
+          "label": "2. Plain Black Coat",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 56,
+          "text": "Notice his plain dark coat and crisp white collar. In Parliament, he demanded new laws to protect young workers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Champion of Ragged Schools",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 42,
+          "text": "He also led free Ragged Schools for barefoot street children. Thousands of Londoners cheered him as their truest friend."
+        }
+      ]
+    },
+    {
+      "id": "vb_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_victorian_britain_l3_src_a"
+      ],
+      "matchImageSubstrings": [
+        "src_l3_a_victorian_workhouse_dining_hall"
+      ],
+      "title": "Oliver Twist Asking for More Workhouse Gruel (1838)",
+      "eyebrow": "CLUE TOUR • GEORGE CRUIKSHANK ETCHING, 1838",
+      "image": "/units/ks2_victorian_britain/assets/src_l3_a_victorian_workhouse_dining_hall.jpg",
+      "credit": "George Cruikshank, ‘Oliver Asking for More’, steel etching for Charles Dickens’s Oliver Twist (1838) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One Empty Bowl",
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 54,
+          "text": "Look at thin nine-year-old Oliver holding out his empty bowl and spoon. Workhouse meals were watery oatmeal porridge called gruel."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Shocked Master",
+          "scale": 2.1,
+          "originX": 30,
+          "originY": 46,
+          "text": "Compare tiny Oliver with the round, well-fed master in his white apron. Even the cook behind him gasps in horror!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Licking Their Fingers",
+          "scale": 2.15,
+          "originX": 72,
+          "originY": 42,
+          "text": "At the bench, starving boys lick their fingers clean. Charles Dickens used this story to expose cruel workhouse rules."
+        }
+      ]
+    },
+    {
+      "id": "vb_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_4_banner"
+      ],
+      "title": "Inside a Strict Late-Victorian Schoolroom (1895)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • VICTORIAN SCHOOLROOM, 1895",
+      "image": "/units/ks2_victorian_britain/assets/banner_l4_victorian_board_school_hall.jpg",
+      "credit": "Preserved Late-Victorian Classroom Interior • Ragged School Museum, East London / Geograph Marathon (CC BY-SA 2.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Chalk Letters on the Board",
+          "scale": 2.05,
+          "originX": 23,
+          "originY": 36,
+          "text": "Spot the chalk date of April 1895 on the blackboard. Pupils copied every neat looped letter onto stone slates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Paper Dunce Caps",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 34,
+          "text": "Look on top of the wooden cupboard under Queen Victoria’s picture. Those two paper cones marked D are dunce caps!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Abacus and Cane",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 48,
+          "text": "On the high wooden desk sit counting beads and a cane. Would you have survived a strict Victorian school day?"
+        }
+      ]
+    },
+    {
+      "id": "vb_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Barnardo’s Clue",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_4_cameo"
+      ],
+      "title": "Dr Thomas Barnardo — Open Doors for Every Child",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • EAST END FOUNDER",
+      "image": "/units/ks2_victorian_britain/assets/ki_thomas_barnardo.jpg",
+      "credit": "Frederick Hager, Portrait Lithograph of Dr Thomas John Barnardo • Wellcome Collection V0006446 (CC BY 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clip-On Eyeglasses",
+          "scale": 2.15,
+          "originX": 60,
+          "originY": 34,
+          "text": "Look at the clip-on glasses perched on Dr Thomas Barnardo’s nose. He arrived in London to train as a doctor."
+        },
+        {
+          "id": "b2",
+          "label": "2. Safe Homes in East London",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 56,
+          "text": "Shocked to find homeless children sleeping on freezing roofs, he opened free schools and safe homes across East London."
+        },
+        {
+          "id": "b3",
+          "label": "3. Signed in His Own Ink",
+          "scale": 2.2,
+          "originX": 70,
+          "originY": 93,
+          "text": "Spot his neat ink signature at the bottom corner. Barnardo promised that no homeless child would ever be turned away."
+        }
+      ]
+    },
+    {
+      "id": "vb_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_victorian_britain_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "src_l4_b_victorian_classroom_children_photo"
+      ],
+      "title": "Pupils of Orange Street Board School, Southwark (1894)",
+      "eyebrow": "CLUE TOUR • LONDON CLASS PHOTOGRAPH, 1894",
+      "image": "/units/ks2_victorian_britain/assets/src_l4_b_victorian_classroom_children_photo.jpg",
+      "credit": "Class Photograph at Orange Street Board School, Southwark, London (1894) • Wellcome Collection L0024915 (CC BY 4.0)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Holding the Class Slate",
+          "scale": 2.25,
+          "originX": 47,
+          "originY": 73,
+          "text": "Zoom into the wooden slate held in the front row. Chalk writing names their London school as Orange Street."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Watchful Teacher",
+          "scale": 2.1,
+          "originX": 85,
+          "originY": 25,
+          "text": "On the top right stands their teacher in high-necked black. Nobody dared wriggle during a slow Victorian camera flash!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Pinafores and Heavy Boots",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 86,
+          "text": "Notice the clean white pinafores and thick leather boots below. New board schools finally brought lessons to poorer city children."
+        }
+      ]
+    },
+    {
+      "id": "vb_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_5_banner"
+      ],
+      "title": "The Gleaming Crystal Palace in Hyde Park (1851)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • HYDE PARK, LONDON, 1851",
+      "image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
+      "credit": "Dickinson Brothers, The Crystal Palace from the Northeast, Great Exhibition of 1851 • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Giant Glass Greenhouse",
+          "scale": 2.1,
+          "originX": 60,
+          "originY": 56,
+          "text": "Marvel at that curved glass roof glittering across London’s Hyde Park. Builders bolted together iron frames and giant glass panes!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Six Million Visitors",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 82,
+          "text": "Down on the grass, families arrive with prams and horse carriages. Six million visitors queued to see inventions from everywhere."
+        },
+        {
+          "id": "b3",
+          "label": "3. Built Over Living Trees",
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 55,
+          "text": "The hall even arched right over living park trees! Why did Britain’s new machines amaze visitors in 1851?"
+        }
+      ]
+    },
+    {
+      "id": "vb_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Seacole’s Clue",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_5_cameo"
+      ],
+      "title": "Mary Seacole — Brave Healer Near the Battlefield (1869)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • OIL PORTRAIT, 1869",
+      "image": "/units/ks2_victorian_britain/assets/ki_mary_seacole.jpg",
+      "credit": "Albert Charles Challen, Mary Jane Seacole (1869) • National Portrait Gallery / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Determined Gaze",
+          "scale": 2.0,
+          "originX": 40,
+          "originY": 38,
+          "text": "Meet Jamaican-Scottish healer Mary Seacole, painted in warm oil colours in 1869. She learned herbal medicine from her mother."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Shiny Medals",
+          "scale": 2.25,
+          "originX": 71,
+          "originY": 80,
+          "text": "Zoom into the three small medals pinned to her blue coat. Grateful soldiers honoured her courage during the Crimean War."
+        },
+        {
+          "id": "b3",
+          "label": "3. Caring Near the Front",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 64,
+          "text": "Wearing her bright red scarf, she funded her own trip to nurse sick and wounded troops near the battlefield."
+        }
+      ]
+    },
+    {
+      "id": "vb_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "ks2_victorian_britain_l5_src_c"
+      ],
+      "matchImageSubstrings": [
+        "src_l5_c_cooke_wheatstone_electric_telegraph"
+      ],
+      "title": "Victorian Text Messaging — The Electric Telegraph",
+      "eyebrow": "CLUE TOUR • RAILWAY TELEGRAPH INSTRUMENT",
+      "image": "/units/ks2_victorian_britain/assets/src_l5_c_cooke_wheatstone_electric_telegraph.jpg",
+      "credit": "Single-Needle Railway Electric Telegraph, in Rankin Kennedy, Electrical Installations, Vol. V (1903) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Alphabet Dial",
+          "scale": 2.3,
+          "originX": 45,
+          "originY": 31,
+          "text": "Zoom into the round white dial at the top. Letters of the alphabet sit neatly to the left and right."
+        },
+        {
+          "id": "b2",
+          "label": "2. Swinging the Handle",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 76,
+          "text": "Gripping the wooden handle below sent electric clicks along copper wires. That made the pointer needle swing to spell words!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Faster Than Any Horse",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 56,
+          "text": "Clerks scribbled each message on this sloped wooden rest. Suddenly news flashed between cities in seconds instead of days."
+        }
+      ]
+    },
+    {
+      "id": "vb_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_6_banner"
+      ],
+      "title": "Bank Holiday Crowds at Blackpool North Pier (1890s)",
+      "eyebrow": "HISTORY DETECTIVE SCENE • BLACKPOOL PROMENADE, 1890s",
+      "image": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg",
+      "credit": "Blackpool North Pier Photochrom Print (c. 1890–1900) • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Walking Out Over the Waves",
+          "scale": 2.1,
+          "originX": 42,
+          "originY": 38,
+          "text": "Follow Blackpool’s wooden pier stretching far out across the sea. Hundreds of holidaymakers stroll in their best Sunday hats!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Seaside Trams",
+          "scale": 2.2,
+          "originX": 54,
+          "originY": 70,
+          "text": "Look down at the busy seafront road below the pier. Early trams carry excited families towards the Winter Gardens."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wheeled Bathing Machines",
+          "scale": 2.25,
+          "originX": 91,
+          "originY": 55,
+          "text": "On the right, little wheeled huts roll into the shallow surf. Cheap train tickets had given workers real seaside holidays!"
+        }
+      ]
+    },
+    {
+      "id": "vb_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Ada’s Clue",
+      "matchSourceIds": [
+        "ks2_victorian_britain_lesson_6_cameo"
+      ],
+      "title": "Ada Lovelace — The World’s First Computer Programmer",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • OIL PORTRAIT, 1836",
+      "image": "/units/ks2_victorian_britain/assets/ki_ada_lovelace.jpg",
+      "credit": "Margaret Sarah Carpenter, Portrait of Ada Lovelace (1836) • Government Art Collection / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Brilliant Young Mind",
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 18,
+          "text": "Meet Ada Lovelace wearing a sparkling tiara in her braided hair. Even as a child, she loved mathematics and machines."
+        },
+        {
+          "id": "b2",
+          "label": "2. Satin Gown and Big Ideas",
+          "scale": 1.95,
+          "originX": 51,
+          "originY": 44,
+          "text": "Behind this shimmering white satin dress beat an inventive mind. She studied plans for a giant brass calculating machine."
+        },
+        {
+          "id": "b3",
+          "label": "3. First Computer Instructions",
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 65,
+          "text": "In 1843, Ada wrote step-by-step instructions for that machine, imagining modern computers a whole century before electronics!"
+        }
+      ]
+    },
+    {
+      "id": "vb_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "ks2_victorian_britain_l6_src_b"
+      ],
+      "matchImageSubstrings": [
+        "src_l6_b_early_victorian_fa_cup_football_team"
+      ],
+      "title": "The Very First FA Cup Final Team — Royal Engineers (1872)",
+      "eyebrow": "CLUE TOUR • KENNINGTON OVAL, MARCH 1872",
+      "image": "/units/ks2_victorian_britain/assets/src_l6_b_early_victorian_fa_cup_football_team.jpg",
+      "credit": "Royal Engineers AFC Squad Photograph at the First FA Cup Final (March 1872) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Heavy Leather Ball",
+          "scale": 2.2,
+          "originX": 15,
+          "originY": 34,
+          "text": "Spot the player on the back left holding a heavy leather football. His team contested the first FA Cup Final!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Woolly Hats on the Pitch",
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 34,
+          "text": "Look at their knitted woollen caps and thick long-sleeved jumpers. Imagine running for ninety minutes dressed in heavy winter wool!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Striped Socks and Boots",
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 76,
+          "text": "Check their striped socks and heavy leather boots without shin pads. Saturday half-holidays made football Britain’s favourite game."
+        }
+      ]
+    }
+  ]
+}

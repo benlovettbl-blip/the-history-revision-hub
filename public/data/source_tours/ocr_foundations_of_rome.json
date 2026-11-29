@@ -1,0 +1,540 @@
+{
+  "unitId": "ocr_foundations_of_rome",
+  "version": 1,
+  "tours": {
+    "ocr_rome_l1_1_she_wolf": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: The Capitoline She-Wolf (0:41)",
+      "matchSourceIds": [
+        "src_rome_1_1_b"
+      ],
+      "matchImageSubstrings": [
+        "rome_cover_capitoline_wolf.jpg"
+      ],
+      "title": "The Capitoline She-Wolf — Hollow Bronze Myth & Renaissance Twins",
+      "eyebrow": "ARCHAEOLOGICAL SOURCE TOUR • ROME, TRADITIONALLY 5TH C. BC / MEDIEVAL CASTING",
+      "image": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l1_1_she_wolf.mp3",
+      "credit": "Musei Capitolini, Palazzo dei Conservatori, Rome (MC 1181) • Photograph by Diego Delso (CC BY-SA 4.0)",
+      "durationSec": 41.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Snarling Sentinel",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 25,
+          "subtitle": "Zoom into the wolf’s bared fangs, pricked ears, and wide staring eyes: every tense muscle guards the Tiber riverbank where Roman myth placed abandoned royal twins."
+        },
+        {
+          "id": "b2",
+          "label": "2. Patterned Neck Curls",
+          "startSec": 13.5,
+          "scale": 2.1,
+          "originX": 33,
+          "originY": 31,
+          "subtitle": "Trace those tight, flame-shaped curls running down her neck: scholars long dated this hollow bronze to Etruscan workshops, though radiocarbon testing sparked fierce debate over medieval casting."
+        },
+        {
+          "id": "b3",
+          "label": "3. Later Bronze Twins",
+          "startSec": 27.6,
+          "scale": 2,
+          "originX": 64,
+          "originY": 72,
+          "subtitle": "Now look beneath her belly at chubby Romulus and Remus reaching upward: Renaissance sculptors added both babies around 1471 to complete Rome’s favourite foundation legend."
+        }
+      ]
+    },
+    "ocr_rome_l1_2_sabine_denarius": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Sabinus Silver Denarius (0:41)",
+      "matchSourceIds": [
+        "src_rome_1_2_c"
+      ],
+      "matchImageSubstrings": [
+        "rome_sabine_denarius_obv.jpg"
+      ],
+      "title": "Silver Denarius of L. Titurius Sabinus — King Titus Tatius in Coinage (89 BC)",
+      "eyebrow": "NUMISMATIC EVIDENCE TOUR • ROME MINT, 89 BC (RRC 344/1c)",
+      "image": "/images/ocr_ancient/rome_sabine_denarius_obv.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l1_2_sabine_denarius.mp3",
+      "credit": "Roman Republican Silver Denarius of L. Titurius Sabinus, Rome Mint, 89 BC (RRC 344/1c) • Photograph by Johny Sysel (CC BY 4.0)",
+      "durationSec": 41,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bearded Sabine King",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "In the centre of this Roman silver coin, thick archaic curls and a heavy beard frame King Titus Tatius, Romulus’ Sabine rival turned joint ruler."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stamped SABIN Legend",
+          "startSec": 12.8,
+          "scale": 2.1,
+          "originX": 19,
+          "originY": 55,
+          "subtitle": "Behind his neck, bold Latin letters read SABIN: moneyer Lucius Titurius Sabinus struck this coin in 89 BC to advertise his own family’s ancient Sabine bloodline."
+        },
+        {
+          "id": "b3",
+          "label": "3. Public War Silver",
+          "startSec": 26,
+          "scale": 2.05,
+          "originX": 80,
+          "originY": 56,
+          "subtitle": "Before his chin sit the letters A PV above a victory palm, marking treasury silver minted during Italy’s Social War to remind rebels how shared citizenship united foes."
+        }
+      ]
+    },
+    "ocr_rome_l1_3_alba_longa": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: Lake Albano & Alba Longa (0:40)",
+      "matchSourceIds": [
+        "src_rome_1_3_b"
+      ],
+      "matchImageSubstrings": [
+        "rome_alba_longa_lake.jpg"
+      ],
+      "title": "Lake Albano & The Alban Ridge — Landscape of Royal Alba Longa",
+      "eyebrow": "TOPOGRAPHICAL SOURCE TOUR • ALBAN HILLS, LATIUM",
+      "image": "/images/ocr_ancient/rome_alba_longa_lake.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l1_3_alba_longa.mp3",
+      "credit": "Metropolitan Museum of Art, New York (2019.167.2) • Jean-Baptiste-Camille Corot, Lake Albano and Castel Gandolfo, 1826–27 (CC0 1.0)",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Volcanic Crater Lake",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 28,
+          "originY": 58,
+          "subtitle": "Twelve miles south-east of Rome, deep volcanic waters fill the sunken crater of Lake Albano, natural moat to the Latin heartland from which Rome claimed descent."
+        },
+        {
+          "id": "b2",
+          "label": "2. Long High Ridge",
+          "startSec": 13.5,
+          "scale": 2.05,
+          "originX": 63,
+          "originY": 28,
+          "subtitle": "Follow the steep rim upward to that commanding crest: Roman historians placed Ascanius’ mother-city of Alba Longa stretched along this narrow, easily defended ridge."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tullus’ Strategic Prize",
+          "startSec": 26,
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 64,
+          "subtitle": "Yet archaeology finds scattered Iron Age villages rather than one great capital, suggesting Tullus Hostilius’ destruction story dramatised Rome absorbing fertile Latin hills and manpower."
+        }
+      ]
+    },
+    "ocr_rome_l2_1_capitoline_podium": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Capitoline Temple Podium (0:42)",
+      "matchSourceIds": [
+        "src_rome_2_1_b"
+      ],
+      "matchImageSubstrings": [
+        "rome_jupiter_capitolinus.jpg"
+      ],
+      "title": "Archaic Tufa Podium of Jupiter Capitolinus — Monumental Etruscan Rome",
+      "eyebrow": "ARCHAEOLOGICAL SOURCE TOUR • CAPITOLINE HILL, ROME, 6TH C. BC",
+      "image": "/images/ocr_ancient/rome_jupiter_capitolinus.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l2_1_capitoline_podium.mp3",
+      "credit": "Musei Capitolini (Palazzo Caffarelli), Rome • 6th-Century BC Cappellaccio Tufa Podium of Jupiter Optimus Maximus (Public Domain)",
+      "durationSec": 41.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dry-Laid Tufa Courses",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 46,
+          "subtitle": "Count these stacked rows of grey volcanic tufa stone: sixth-century quarrymen cut and fitted hundreds of heavy rectangular blocks without mortar on the Capitoline Hill."
+        },
+        {
+          "id": "b2",
+          "label": "2. Towering Human Scale",
+          "startSec": 13.5,
+          "scale": 2,
+          "originX": 54,
+          "originY": 58,
+          "subtitle": "Compare the standing visitors beside the iron grate: this buried foundation once carried a temple platform over sixty metres long, rivalling the grandest sanctuaries in Etruria."
+        },
+        {
+          "id": "b3",
+          "label": "3. Royal State Power",
+          "startSec": 27.4,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 28,
+          "subtitle": "Vowed by Tarquinius Priscus and raised under Superbus, stonework on this scale proves sixth-century kings commanded organised taxes, skilled Etruscan craftsmen, and mass citizen labour."
+        }
+      ]
+    },
+    "ocr_rome_l2_2_francois_tomb": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: The François Tomb Fresco (0:42)",
+      "matchSourceIds": [
+        "src_rome_2_2_d"
+      ],
+      "matchImageSubstrings": [
+        "rome_francois_tomb_mastarna.jpg"
+      ],
+      "title": "The François Tomb Fresco at Vulci — Etruscan Memory of Mastarna (4th C. BC)",
+      "eyebrow": "ARCHAEOLOGICAL SOURCE TOUR • VULCI, ETRURIA, 4TH C. BC",
+      "image": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l2_2_francois_tomb.mp3",
+      "credit": "Villa Albani / Museo Gregoriano Etrusco • 19th-Century Carlo Ruspi Facsimile of the 4th-Century BC François Tomb Fresco at Vulci (Public Domain)",
+      "durationSec": 41.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dawn Sword Ambush",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 23,
+          "originY": 46,
+          "subtitle": "On the left of this painted Etruscan tomb frieze from Vulci, a tunic-clad fighter drives his blade into a startled sleeping rival while comrades carry spare swords."
+        },
+        {
+          "id": "b2",
+          "label": "2. Named Etruscan Heroes",
+          "startSec": 14.4,
+          "scale": 2,
+          "originX": 60,
+          "originY": 42,
+          "subtitle": "Beneath the Greek-key border, faint Etruscan labels name companions of the Vibenna brothers and Macstrna—whom Emperor Claudius identified as Rome’s sixth king, Servius Tullius."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rival Roman Defeat",
+          "startSec": 27.3,
+          "scale": 1.95,
+          "originX": 86,
+          "originY": 48,
+          "subtitle": "Further right, Aulus Vibenna strikes down an armoured warrior, elsewhere paired with Gnaeus Tarquinius of Rome—preserving a rival Etruscan memory of warlord coups behind palace omens."
+        }
+      ]
+    },
+    "ocr_rome_l2_3_pyrgi_kingship": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: The Pyrgi Gold Tablets (0:43)",
+      "matchSourceIds": [
+        "src_rome_2_3_d"
+      ],
+      "title": "The Pyrgi Gold Tablets — Contemporary Proof of Etruscan Rule (c. 500 BC)",
+      "eyebrow": "EPIGRAPHIC SOURCE TOUR • PYRGI SANCTUARY, CAERE, c. 500 BC",
+      "image": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l2_3_pyrgi_kingship.mp3",
+      "credit": "Museo Nazionale Etrusco di Villa Giulia, Rome • Epigraphic Transcription of the Pyrgi Gold Laminae, c. 500 BC (Public Domain)",
+      "durationSec": 43.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Gold Sheets",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Excavated in 1964 beside a coastal temple at Pyrgi near Etruscan Caere, these three thin gold sheets date to around 500 BC—the very decade Superbus fell."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ruler Thefarie Velianas",
+          "startSec": 13.9,
+          "scale": 2,
+          "originX": 49,
+          "originY": 45,
+          "subtitle": "Zoom into the sixteen-line Etruscan inscription in the centre: reading right to left, it names Thefarie Velianas dedicating a sacred shrine in the third year of his rule."
+        },
+        {
+          "id": "b3",
+          "label": "3. Nail-Holes and Kingship",
+          "startSec": 28.8,
+          "scale": 2,
+          "originX": 81,
+          "originY": 48,
+          "subtitle": "Notice the tiny nail-holes pierced round each edge to pin the gold onto timber doors, confirming powerful one-man rulers governed cities beside Rome around 500 BC."
+        }
+      ]
+    },
+    "ocr_rome_l3_1_capitoline_brutus": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: The Capitoline Brutus (0:42)",
+      "matchSourceIds": [
+        "src_rome_3_1_b"
+      ],
+      "title": "The ‘Capitoline Brutus’ — Republican Severity & Anti-Royal Memory",
+      "eyebrow": "SCULPTURAL SOURCE TOUR • MID-REPUBLICAN BRONZE, c. 300 BC",
+      "image": "/images/ocr_ancient/rome_capitoline_brutus.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l3_1_capitoline_brutus.mp3",
+      "credit": "Musei Capitolini, Palazzo dei Conservatori, Rome (MC 1183) • Mid-Republican Bronze Head (‘Capitoline Brutus’), c. 300 BC • Photograph by Jastrow (Public Domain)",
+      "durationSec": 41.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inlaid Ivory Gaze",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 24,
+          "subtitle": "Look straight into those unblinking inlaid eyes of pale ivory and dark glass paste: Republican bronze-casters designed this portrait to command instant civic respect."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clamped Anti-Royal Jaw",
+          "startSec": 12.8,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 35,
+          "subtitle": "Every clipped hair, deep brow furrow, and tight-lipped jaw rejects royal luxury, projecting the stern self-discipline Romans associated with Lucius Junius Brutus’ oath against kings."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ancestor Prestige",
+          "startSec": 26.2,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 66,
+          "subtitle": "Cast around 300 BC and later mounted onto a bronze toga bust, portraits like this show how noble clans used 509 BC liberation memory to justify senatorial leadership."
+        }
+      ]
+    },
+    "ocr_rome_l3_2_pyrgi_treaty": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Pyrgi Phoenician Plaque (0:41)",
+      "matchSourceIds": [
+        "src_rome_3_2_e"
+      ],
+      "title": "The Bilingual Pyrgi Plaques — Punic Sea Power & The 509 BC Treaty",
+      "eyebrow": "DIPLOMATIC SOURCE TOUR • TYRRHENIAN COAST, c. 500 BC",
+      "image": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l3_2_pyrgi_treaty.mp3",
+      "credit": "Museo Nazionale Etrusco di Villa Giulia, Rome • Bilingual Phoenician-Etruscan Pyrgi Gold Laminae, c. 500 BC (Public Domain)",
+      "durationSec": 41.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carthaginian Punic Script",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 18,
+          "originY": 46,
+          "subtitle": "Focus on the left-hand gold tablet: its eleven angular lines are written not in Etruscan or Latin, but in Phoenician—the language of maritime Carthage—honouring goddess Astarte."
+        },
+        {
+          "id": "b2",
+          "label": "2. Parallel Port Diplomacy",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 52,
+          "subtitle": "Beside it, the central Etruscan tablet translates that dedication for local officials at Caere’s port, just thirty miles up the coast from the River Tiber."
+        },
+        {
+          "id": "b3",
+          "label": "3. Backing Polybius 3.22",
+          "startSec": 26.2,
+          "scale": 2,
+          "originX": 18,
+          "originY": 84,
+          "subtitle": "Pinned with gold-headed nails around 500 BC, these bilingual plaques strongly support Polybius’ claim that Rome’s infant Republic signed a real trading treaty with Carthage in 509 BC."
+        }
+      ]
+    },
+    "ocr_rome_l3_3_satricum_publicola": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: The Stone of Satricum (0:42)",
+      "matchSourceIds": [
+        "src_rome_3_3_a"
+      ],
+      "title": "The Lapis Satricanus — Archaic Latin Proof of Publicola (c. 500 BC)",
+      "eyebrow": "ARCHAEOLOGICAL INSCRIPTION TOUR • SATRICUM ACROPOLIS, LATIUM, c. 500 BC",
+      "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l3_3_satricum_publicola.mp3",
+      "credit": "Museo Nazionale Romano, Terme di Diocleziano, Rome • Lapis Satricanus from the Temple of Mater Matuta at Satricum, c. 500 BC • Photograph by Fabrizio Garrisi (CC0 1.0)",
+      "durationSec": 42.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Recycled Temple Block",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 30,
+          "originY": 57,
+          "subtitle": "Unearthed in 1977 inside temple foundations at Satricum south of Rome, this rough yellow tufa block preserves genuine archaic Latin chiselled around 500 BC."
+        },
+        {
+          "id": "b2",
+          "label": "2. Publius Valerius Named",
+          "startSec": 13.4,
+          "scale": 2.2,
+          "originX": 64,
+          "originY": 54,
+          "subtitle": "Look along the upper line on the right: carved letters spell POPLIOSIO VALESIOSIO—archaic Latin for ‘of Publius Valerius’, matching early consul Publius Valerius Publicola."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beyond Pure Myth",
+          "startSec": 26.9,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 64,
+          "subtitle": "Finding that exact aristocratic name in Latium right at the birth of the Republic proves Livy’s early consular Fasti preserved real sixth-century leaders alongside later legend."
+        }
+      ]
+    },
+    "ocr_rome_l4_1_temple_saturn": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Temple of Saturn & Treasury (0:41)",
+      "matchSourceIds": [
+        "src_rome_4_1_d"
+      ],
+      "matchImageSubstrings": [
+        "rome_temple_saturn.jpg"
+      ],
+      "title": "The Temple of Saturn & The Aerarium — State Silver, Famine & Secession",
+      "eyebrow": "FORUM ARCHAEOLOGY TOUR • ROMAN FORUM, DEDICATED c. 497 BC",
+      "image": "/images/ocr_ancient/rome_temple_saturn.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l4_1_temple_saturn.mp3",
+      "credit": "Parco Archeologico del Colosseo, Forum Romanum • Temple of Saturn and Aerarium Podium • Photograph by Nhartmannphotos (CC BY-SA 4.0)",
+      "durationSec": 40.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Towering Forum Columns",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 26,
+          "originY": 34,
+          "subtitle": "Rising at the foot of the Capitoline Hill, eight tall granite columns mark the sanctuary of Saturn—first dedicated around 497 BC just before the First Secession."
+        },
+        {
+          "id": "b2",
+          "label": "2. Vaulted State Treasury",
+          "startSec": 13.2,
+          "scale": 2,
+          "originX": 35,
+          "originY": 76,
+          "subtitle": "Drop your gaze to the heavy stone podium and brick chambers underneath: here Rome locked its public treasury, the aerarium, holding war booty and state grain funds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Grain, Debt and Veto",
+          "startSec": 26.9,
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 54,
+          "subtitle": "Across this open Forum valley in 491 BC, patricians like Coriolanus tried to trade famine grain for plebeian surrender—testing the brand-new Tribunes won on Mons Sacer."
+        }
+      ]
+    },
+    "ocr_rome_l4_2_satricum_suodales": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour: Clan Warbands on Stone (0:42)",
+      "matchSourceIds": [
+        "src_rome_4_2_e"
+      ],
+      "title": "‘Suodales Mamartei’ — Patrician Clan Retainers & Early Voting Power",
+      "eyebrow": "EPIGRAPHIC SOURCE TOUR • SATRICUM, LATIUM, c. 500 BC",
+      "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l4_2_satricum_suodales.mp3",
+      "credit": "Museo Nazionale Romano, Terme di Diocleziano, Rome • Lapis Satricanus (‘Suodales Mamartei’), c. 500 BC • Photograph by Fabrizio Garrisi (CC0 1.0)",
+      "durationSec": 42.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sworn Companions of Mars",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 43,
+          "originY": 65,
+          "subtitle": "Zoom into the lower chiselled row on the Satricum stone: SUODALES MAMARTEI means ‘sworn companions dedicated to Mars’, an armed warband loyal to one noble commander."
+        },
+        {
+          "id": "b2",
+          "label": "2. Private Clan Armies",
+          "startSec": 13.6,
+          "scale": 2.1,
+          "originX": 64,
+          "originY": 55,
+          "subtitle": "Bound to Publius Valerius above, these retainers mirror how the patrician Fabian clan marched three hundred kinsmen and thousands of clients to fight Veii in 479 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Volero Reformed Voting",
+          "startSec": 27.7,
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 58,
+          "subtitle": "Inside Rome, clans like the Claudii packed early assemblies with those same dependent clients—explaining why Volero Publilius shifted tribunician elections to independent land-based tribes in 471 BC."
+        }
+      ]
+    },
+    "ocr_rome_l4_3_brutus_memory": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour: Republican Liberty Memory (0:49)",
+      "matchSourceIds": [
+        "src_rome_4_3_e"
+      ],
+      "title": "Republican Portrait Memory — Why 449 BC Echoed 509 BC",
+      "eyebrow": "HISTORIOGRAPHICAL SOURCE TOUR • REPUBLICAN BRONZE PORTRAITURE",
+      "image": "/images/ocr_ancient/rome_capitoline_brutus.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l4_3_brutus_memory.mp3",
+      "credit": "Musei Capitolini, Palazzo dei Conservatori, Rome (MC 1183) • Mid-Republican Bronze Portrait (‘Capitoline Brutus’) • Photograph by Jastrow (Public Domain)",
+      "durationSec": 48.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mask of Civic Duty",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 28,
+          "subtitle": "Study the severe, lined brow and steady gaze of this Republican bronze head: generations of Roman nobles grew up surrounded by ancestor portraits preaching hatred of tyranny."
+        },
+        {
+          "id": "b2",
+          "label": "2. Repeating Moral Template",
+          "startSec": 16.4,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 37,
+          "subtitle": "Centuries before Livy and Cicero wrote, oral family traditions shaped 449 BC around 509 BC—pairing lustful Decemvir Appius Claudius and Verginia directly against Sextus Tarquinius and Lucretia."
+        },
+        {
+          "id": "b3",
+          "label": "3. Law Over Tyrants",
+          "startSec": 32.8,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 65,
+          "subtitle": "Even if Roman storytellers polished those dramatic parallels, the Second Secession left hard institutional bedrock: the published Twelve Tables and Valerio-Horatian laws protecting every citizen."
+        }
+      ]
+    }
+  }
+}

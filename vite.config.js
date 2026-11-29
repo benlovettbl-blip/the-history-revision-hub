@@ -138,11 +138,11 @@ function seoCoursePagesPlugin() {
             name: 'The History Revision Hub',
             url: `${SITE_ORIGIN}/`,
             description:
-              'Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and Pearson Edexcel GCSE (9–1) History.',
+              'Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and GCSE History (Edexcel, AQA & OCR).',
           },
           {
             '@type': 'ItemList',
-            name: 'UK History Courses (KS2, KS3 & Edexcel GCSE 9–1)',
+            name: 'UK History Courses (KS2, KS3 & GCSE — Edexcel, AQA & OCR)',
             itemListElement: SEO_UNIT_ROUTES.map((r, idx) => ({
               '@type': 'ListItem',
               position: idx + 1,
@@ -155,8 +155,8 @@ function seoCoursePagesPlugin() {
 
       const homeDirectoryHtml = `
           <section class="seo-prerender-directory" style="max-width: 920px; margin: 24px auto; padding: 20px;">
-            <h1 style="font-size: 1.6rem; margin-bottom: 8px;">The History Revision Hub — UK KS2, KS3 &amp; Edexcel GCSE (9–1) History</h1>
-            <p style="margin-bottom: 18px; line-height: 1.6;">Interactive History lessons, archival primary sources, studio audio read-alouds, retrieval quizzes, and printable classroom Textbooks, Pupil Workbooks, and Knowledge Retrieval Companions across Key Stage 2, Key Stage 3, and Pearson Edexcel GCSE History.</p>
+            <h1 style="font-size: 1.6rem; margin-bottom: 8px;">The History Revision Hub — UK KS2, KS3 &amp; GCSE History (Edexcel, AQA &amp; OCR)</h1>
+            <p style="margin-bottom: 18px; line-height: 1.6;">Interactive History lessons, archival primary sources, studio audio read-alouds, retrieval quizzes, and printable classroom Textbooks, Pupil Workbooks, and Knowledge Retrieval Companions across Key Stage 2, Key Stage 3, and GCSE History (Pearson Edexcel, AQA, and OCR).</p>
             <nav aria-label="History Courses Directory">
               <ul style="line-height: 1.8; padding-left: 20px;">
                 ${SEO_UNIT_ROUTES.map(

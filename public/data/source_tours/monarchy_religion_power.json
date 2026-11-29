@@ -1,0 +1,661 @@
+{
+  "unitId": "monarchy_religion_power",
+  "version": 1,
+  "tours": {
+    "mrp_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_1_banner"
+      ],
+      "title": "The Embarkation at Dover — Warships Paid for by Monasteries",
+      "eyebrow": "LESSON SCENE SETTER • DOVER HARBOUR, c. 1540",
+      "image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
+      "audio": "/audio/source_tours/mrp_l1_banner.mp3",
+      "credit": "Royal Collection Trust RCIN 405793 • The Embarkation of Henry VIII at Dover, c. 1540 (Public Domain)",
+      "durationSec": 30.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Golden Sails",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 24,
+          "subtitle": "Look to the upper right of Dover harbour, where the royal warship Great Harry spreads dazzling sails woven from real gold thread."
+        },
+        {
+          "id": "b2",
+          "label": "2. Monastic Stone Forts",
+          "startSec": 10,
+          "scale": 1.9,
+          "originX": 20,
+          "originY": 67,
+          "subtitle": "Now drop your eyes to the round stone forts smoking in the foreground: Henry paid for new coastal defences by tearing down England’s monasteries."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defying Catholic Europe",
+          "startSec": 20.9,
+          "scale": 2,
+          "originX": 43,
+          "originY": 46,
+          "subtitle": "With St George banners snapping above bristling bronze cannon, England’s king was ready to defy the Pope, whatever the cost."
+        }
+      ]
+    },
+    "mrp_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Holbein’s Miniature King (0:33)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_1_cameo"
+      ],
+      "title": "King Henry VIII Up Close — Holbein’s Tiny Oak Panel",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • c. 1537",
+      "image": "/images/ks3_mrp/mrp_l1_cameo_henry_viii_thyssen_holbein.jpg",
+      "audio": "/audio/source_tours/mrp_l1_cameo.mp3",
+      "credit": "Museo Nacional Thyssen-Bornemisza, Madrid • Hans Holbein the Younger, Portrait of Henry VIII on Oak Panel, c. 1537 (Public Domain)",
+      "durationSec": 33,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Smaller Than Paper",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 26,
+          "subtitle": "Henry looks gigantic here, yet Hans Holbein painted this fierce likeness on an oak board smaller than a sheet of school paper."
+        },
+        {
+          "id": "b2",
+          "label": "2. Slashed Silk and Gold",
+          "startSec": 10.6,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 64,
+          "subtitle": "Every slash in his silver doublet pulls through puffs of white silk, framed by a heavy gold collar stamped with his initial H."
+        },
+        {
+          "id": "b3",
+          "label": "3. Iron Grip",
+          "startSec": 21.7,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 92,
+          "subtitle": "Down at the bottom edge, his ringed fingers clench tight around kidskin gloves: a ruler who crushed ministers, wives, and monks alike."
+        }
+      ]
+    },
+    "mrp_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "monarchy_religion_power_l1_src_d"
+      ],
+      "matchImageSubstrings": [
+        "mrp_l1_s3_great_bible_frontispiece_1539.jpg"
+      ],
+      "title": "The Great Bible Title Page — Cutting Out the Pope (1539)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1539",
+      "image": "/images/ks3_mrp/mrp_l1_s3_great_bible_frontispiece_1539.jpg",
+      "audio": "/audio/source_tours/mrp_l1_src.mp3",
+      "credit": "National Library of Wales • Hand-Coloured Woodcut Title Page of the Great Bible ('The Byble in Englyshe'), 1539 (Public Domain)",
+      "durationSec": 32.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Supreme Head",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 20,
+          "subtitle": "At the top of this 1539 English Bible, a giant enthroned Henry VIII dwarfs everyone around him, and the Pope has vanished completely."
+        },
+        {
+          "id": "b2",
+          "label": "2. Handing Down Scripture",
+          "startSec": 10.6,
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 22,
+          "subtitle": "Receiving God’s word directly from heaven, Henry hands English Bibles down to Archbishop Cranmer on the left and chief minister Cromwell on the right."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cheers and Prison Bars",
+          "startSec": 21.7,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 81,
+          "subtitle": "Look closely at the bottom: villagers shout God save the King instead of Amen, while rebels sit locked behind prison bars."
+        }
+      ]
+    },
+    "mrp_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:32)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_2_banner"
+      ],
+      "title": "Winning London’s Streets — Elizabeth’s 1559 Coronation Roll",
+      "eyebrow": "LESSON SCENE SETTER • 14 JANUARY 1559",
+      "image": "/images/eee/kt1/banner_l2_coronation_procession_1559.jpg",
+      "audio": "/audio/source_tours/mrp_l2_banner.mp3",
+      "credit": "College of Arms, London MS M.6 • Contemporary Ink Drawing of Queen Elizabeth I’s Coronation Procession, January 1559 (Public Domain)",
+      "durationSec": 32.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Open Litter",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 53,
+          "originY": 62,
+          "subtitle": "Fourteenth of January 1559. Twenty-five-year-old Elizabeth rides through snowy London in an open horse-drawn litter so every citizen can see their new queen."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bare-Headed Escort",
+          "startSec": 10.5,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 23,
+          "subtitle": "Look along the top row of this herald’s ink sketch: royal footmen march bare-headed in the winter cold as a sign of devotion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Robert Dudley Behind",
+          "startSec": 21,
+          "scale": 2,
+          "originX": 16,
+          "originY": 66,
+          "subtitle": "Riding close behind on the left is her favourite, Lord Robert Dudley. Tomorrow she will be crowned in a kingdom torn by faith."
+        }
+      ]
+    },
+    "mrp_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "The Mask of Youth (0:36)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_2_cameo"
+      ],
+      "title": "The Darnley Portrait — How Faded Paint Created a Legend",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • c. 1575",
+      "image": "/images/ks3_mrp/mrp_l2_cameo_elizabeth_darnley_npg2082.jpg",
+      "audio": "/audio/source_tours/mrp_l2_cameo.mp3",
+      "credit": "National Portrait Gallery, London NPG 2082 • Queen Elizabeth I ('The Darnley Portrait'), Oil on Oak Panel, c. 1575 (Public Domain)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Faded Red Pigment",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 47,
+          "originY": 20,
+          "subtitle": "Painted from life around 1575, Elizabeth’s porcelain-white skin hides a chemical surprise: her rosy cheek paint faded over centuries, leaving her ghostly pale."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Soldier’s Doublet",
+          "startSec": 12.5,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Trace the gold-and-orange braided loops across her chest: she chose a style tailored like a man’s doublet to project princely authority."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crown in Waiting",
+          "startSec": 23.9,
+          "scale": 2.05,
+          "originX": 88,
+          "originY": 54,
+          "subtitle": "Tucked quietly on the crimson cushion behind her elbow rests England’s imperial crown, reminding Catholic rivals across Europe who truly ruled."
+        }
+      ]
+    },
+    "mrp_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "monarchy_religion_power_l2_src_e"
+      ],
+      "matchImageSubstrings": [
+        "mary_queen_of_scots_execution_fotheringhay_1587.jpg"
+      ],
+      "title": "Fotheringhay 1587 — Why Guards Burned Mary’s Robes",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 8 FEBRUARY 1587",
+      "image": "/images/mary_queen_of_scots_execution_fotheringhay_1587.jpg",
+      "audio": "/audio/source_tours/mrp_l2_src.mp3",
+      "credit": "National Portrait Gallery, London • Contemporary Dutch News Engraving of the Execution of Mary, Queen of Scots, 1587 (Public Domain)",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Indoor Scaffold",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 40,
+          "subtitle": "Inside the Great Hall of Fotheringhay Castle, an executioner raises his axe above Mary, Queen of Scots, watched closely by Elizabeth’s loyal earls."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Courtyard Bonfire",
+          "startSec": 12.2,
+          "scale": 2.1,
+          "originX": 10,
+          "originY": 36,
+          "subtitle": "Now look through the doorway on the far left: guards hurl Mary’s blood-stained clothes onto a blazing fire so Catholics cannot steal relics."
+        },
+        {
+          "id": "b3",
+          "label": "3. Breaking News in Dutch",
+          "startSec": 24.4,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 86,
+          "subtitle": "Below, Dutch lettering rushes news of an anointed queen’s execution across Europe, giving Spain’s King Philip the excuse to launch his Armada."
+        }
+      ]
+    },
+    "mrp_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_3_banner"
+      ],
+      "title": "Warhorses in the Waves — The Armada Off England (1588)",
+      "eyebrow": "LESSON SCENE SETTER • ENGLISH CHANNEL, AUGUST 1588",
+      "image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
+      "audio": "/audio/source_tours/mrp_l3_banner.mp3",
+      "credit": "Rijksmuseum, Amsterdam SK-A-1699 • Cornelis Claesz van Wieringen, The Spanish Armada off the English Coast, c. 1620–1625 (Public Domain)",
+      "durationSec": 30.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Battered Flagship",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 56,
+          "originY": 54,
+          "subtitle": "August 1588. A towering Spanish galleon wallows low in the choppy grey Channel, its decks crammed with soldiers unable to board fast English ships."
+        },
+        {
+          "id": "b2",
+          "label": "2. Horses Overboard",
+          "startSec": 10.8,
+          "scale": 2.15,
+          "originX": 55,
+          "originY": 91,
+          "subtitle": "Look down into the dark waves at the bottom edge: frantic warhorses swim for their lives, thrown overboard to save precious drinking water."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trapped in the North",
+          "startSec": 21.2,
+          "scale": 1.9,
+          "originX": 14,
+          "originY": 54,
+          "subtitle": "With gunfire flashing to the west and winds driving them north, how had Europe’s mightiest invasion fleet unravelled so fast?"
+        }
+      ]
+    },
+    "mrp_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "The Coffin-Plate Clue (0:35)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_3_cameo"
+      ],
+      "title": "Lord Howard of Effingham — The Coffin-Plate Inscription",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • 1588 / 1624",
+      "image": "/images/eee/kt2/charles_howard_nottingham_admiral.jpg",
+      "audio": "/audio/source_tours/mrp_l3_cameo.mp3",
+      "credit": "National Maritime Museum / British Museum • Engraved Portrait of Charles Howard, 1st Earl of Nottingham, with Reigate Coffin Inscription (Public Domain)",
+      "durationSec": 34.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Elizabeth’s Admiral",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Francis Drake steals the fame, yet this bearded nobleman in the embroidered skullcap, Lord Charles Howard, actually commanded Elizabeth’s entire fleet."
+        },
+        {
+          "id": "b2",
+          "label": "2. Copied From His Coffin",
+          "startSec": 10.9,
+          "scale": 2,
+          "originX": 42,
+          "originY": 87,
+          "subtitle": "Read the remarkable text underneath: the engraver copied the exact words hammered onto Howard’s lead coffin inside Reigate Church when he died aged eighty-seven."
+        },
+        {
+          "id": "b3",
+          "label": "3. Invincible Navy Mocked",
+          "startSec": 23.3,
+          "scale": 2.05,
+          "originX": 45,
+          "originY": 90,
+          "subtitle": "Even on his tomb, Tudors could not resist mocking Philip’s defeated fleet, spelling out how Howard beat Spain’s so-called Invincible Navy."
+        }
+      ]
+    },
+    "mrp_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "monarchy_religion_power_l3_src_c"
+      ],
+      "matchImageSubstrings": [
+        "armada_gravelines_chart_1590.jpg"
+      ],
+      "title": "Fireships and Sandbanks — Robert Adams’s Armada Chart (1590)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1590",
+      "image": "/images/armada_gravelines_chart_1590.jpg",
+      "audio": "/audio/source_tours/mrp_l3_src.mp3",
+      "credit": "British Library Maps C.2.cc.2 • Robert Adams & Augustine Ryther, Hand-Coloured Chart of the Armada Off Calais and Gravelines, 1590 (Public Domain)",
+      "durationSec": 33.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fireships Off Calais",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 63,
+          "subtitle": "Zoom in just above walled Calais at the bottom centre: tiny orange flames mark eight blazing English fireships drifting toward Spain’s anchored fleet."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crescent Broken",
+          "startSec": 10.9,
+          "scale": 2.05,
+          "originX": 57,
+          "originY": 24,
+          "subtitle": "Follow the ships north toward Gravelines: having cut their anchor cables in panic, Spain’s tight defensive crescent scatters under relentless English gunfire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Deadly Shoals",
+          "startSec": 21.4,
+          "scale": 2,
+          "originX": 35,
+          "originY": 21,
+          "subtitle": "And notice the pale yellow sandbanks mapped beside Elizabeth’s royal coat of arms: trapped between shallow Flanders shoals and English cannon, invasion died here."
+        }
+      ]
+    },
+    "mrp_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_4_banner"
+      ],
+      "title": "Landing at Torbay — The Invited Invasion of 1688",
+      "eyebrow": "LESSON SCENE SETTER • TORBAY, NOVEMBER 1688",
+      "image": "/images/upgraded/ks3-early/mrp_l4_banner_william_landing_torbay_1688.jpg",
+      "audio": "/audio/source_tours/mrp_l4_banner.mp3",
+      "credit": "Tate / British Museum • Engraving by William Miller after J. M. W. Turner, The Prince of Orange Landing at Torbay, November 1688 (Public Domain)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Through Devon Surf",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 49,
+          "originY": 55,
+          "subtitle": "November 1688. Pitching across rolling Devon surf, an open rowboat carries Dutch Protestant Prince William of Orange ashore, lifting his hat toward England."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bigger Than the Armada",
+          "startSec": 12.6,
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 34,
+          "subtitle": "Looming through gunsmoke behind him sails a vast fleet of over four hundred vessels, an armada four times larger than Spain’s in 1588."
+        },
+        {
+          "id": "b3",
+          "label": "3. Invited by Politicians",
+          "startSec": 25.1,
+          "scale": 1.9,
+          "originX": 76,
+          "originY": 76,
+          "subtitle": "Yet English leaders had secretly invited this foreign army in, determined that no Stuart king would ever rule above Parliament again."
+        }
+      ]
+    },
+    "mrp_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Warts and All (0:33)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_4_cameo"
+      ],
+      "title": "Oliver Cromwell — Plain Steel, White Linen, and 'Warts and All'",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • c. 1656",
+      "image": "/images/ks3_fbe/fbe_l3_cameo_oliver_cromwell_cooper.jpg",
+      "audio": "/audio/source_tours/mrp_l4_cameo.mp3",
+      "credit": "National Portrait Gallery, London NPG 3065 • Oliver Cromwell, Oil Portrait after Samuel Cooper, 1656 (Public Domain)",
+      "durationSec": 33.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Zero Royal Lace",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 56,
+          "originY": 66,
+          "subtitle": "Compare Oliver Cromwell with any Stuart king: gone are silk ribbons and pearls, replaced by blackened battle armour and a plain Puritan collar."
+        },
+        {
+          "id": "b2",
+          "label": "2. Warts Unhidden",
+          "startSec": 11.1,
+          "scale": 2.1,
+          "originX": 51,
+          "originY": 26,
+          "subtitle": "Look just above his right eyebrow and beneath his lower lip: Cromwell famously forbade artists to flatter him, demanding every crease and wart."
+        },
+        {
+          "id": "b3",
+          "label": "3. King Without a Crown",
+          "startSec": 22.2,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Yet this country squire who helped execute Charles the First ended up dismissing MPs by force, ruling Britain as Lord Protector."
+        }
+      ]
+    },
+    "mrp_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "monarchy_religion_power_l4_src_d"
+      ],
+      "matchImageSubstrings": [
+        "death_warrant_charles_i_1649.jpg"
+      ],
+      "title": "Scraped Parchment and 59 Seals — Charles I’s Death Warrant (1649)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 29 JANUARY 1649",
+      "image": "/images/monarchy_religion_power/death_warrant_charles_i_1649.jpg",
+      "audio": "/audio/source_tours/mrp_l4_src.mp3",
+      "credit": "Parliamentary Archives, London HL/PO/JO/10/1/297 • Original Parchment Death Warrant of King Charles I, January 1649 (Public Domain)",
+      "durationSec": 33.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scraped-Out Mistakes",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 28,
+          "subtitle": "Peer closely at the smudged lines near the top: nervous clerks scraped away earlier words with a knife and rewrote the execution order."
+        },
+        {
+          "id": "b2",
+          "label": "2. Oliver Cromwell’s Seal",
+          "startSec": 11.3,
+          "scale": 2.15,
+          "originX": 11,
+          "originY": 74,
+          "subtitle": "Now scan three names down the far-left column to find O. Cromwell in bold dark ink, pressed right beside his personal red wax seal."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fifty-Nine Regicides",
+          "startSec": 23.2,
+          "scale": 1.95,
+          "originX": 60,
+          "originY": 68,
+          "subtitle": "Across seven columns, fifty-nine commissioners signed their king’s death sentence, gambling their own lives if the Stuart monarchy ever returned."
+        }
+      ]
+    },
+    "mrp_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_5_banner"
+      ],
+      "title": "Westminster Hall, 1647 — The Courtyard Where Power Shifted",
+      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER, 1647",
+      "image": "/images/upgraded/ks3-early/mrp_l5_banner_hollar_westminster_1647.jpg",
+      "audio": "/audio/source_tours/mrp_l5_banner.mp3",
+      "credit": "Metropolitan Museum of Art / British Museum • Wenceslaus Hollar, Etching of New Palace Yard and Westminster Hall, 1647 (Public Domain)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Westminster Hall",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 20,
+          "originY": 56,
+          "subtitle": "Look to the great arched doorway on the left: Bohemian artist Wenceslaus Hollar etched Westminster Hall in 1647 while Parliament held King Charles prisoner."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carriages and Law Courts",
+          "startSec": 12.3,
+          "scale": 2.05,
+          "originX": 29,
+          "originY": 82,
+          "subtitle": "Outside its medieval walls, horse-drawn coaches of MPs and lawyers crowd past bookstalls, two years before Charles stood trial inside for treason."
+        },
+        {
+          "id": "b3",
+          "label": "3. Civic Power",
+          "startSec": 23.6,
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 68,
+          "subtitle": "Across one hundred and seventy turbulent years, authority slowly moved from royal thrones into this busy yard of statutes, courts, and elected MPs."
+        }
+      ]
+    },
+    "mrp_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "The Wigless Philosopher (0:34)",
+      "matchSourceIds": [
+        "monarchy_religion_power_lesson_5_cameo"
+      ],
+      "title": "John Locke — The Philosopher Who Refused the Court Wig",
+      "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • 1697",
+      "image": "/images/ks3_mrp/mrp_l5_cameo_john_locke_kneller_1697.jpg",
+      "audio": "/audio/source_tours/mrp_l5_cameo.mp3",
+      "credit": "State Hermitage Museum • Sir Godfrey Kneller, Portrait of John Locke, Oil on Canvas, 1697 (Public Domain)",
+      "durationSec": 33.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Natural Grey Hair",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 25,
+          "subtitle": "Notice what sixty-five-year-old John Locke is missing: while grand Stuart lords wore towering powdered wigs, Locke posed in his own loose grey hair."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unbuttoned Collar",
+          "startSec": 11.2,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 56,
+          "subtitle": "Wrapped in a plain brown scholar’s gown with an open white shirt, he looks like a working writer rather than a royal courtier."
+        },
+        {
+          "id": "b3",
+          "label": "3. Consent of the People",
+          "startSec": 22.5,
+          "scale": 2,
+          "originX": 48,
+          "originY": 28,
+          "subtitle": "Published in 1689, his books argued a revolutionary truth: governments rule only by the people’s consent, and citizens may remove a tyrant."
+        }
+      ]
+    },
+    "mrp_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "monarchy_religion_power_l5_src_d"
+      ],
+      "matchImageSubstrings": [
+        "hobbes_leviathan_frontispiece_1651.jpg"
+      ],
+      "title": "Three Hundred Tiny Citizens — Hobbes’s Leviathan (1651)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1651",
+      "image": "/images/monarchy_religion_power/hobbes_leviathan_frontispiece_1651.jpg",
+      "audio": "/audio/source_tours/mrp_l5_src.mp3",
+      "credit": "British Library • Etched Frontispiece by Abraham Bosse for Thomas Hobbes’s Leviathan, Printed in London, 1651 (Public Domain)",
+      "durationSec": 32.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Armour Made of People",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 21,
+          "subtitle": "Zoom right into the crowned giant’s chest: what looks like chainmail armour is actually over three hundred tiny citizens gazing upward toward their ruler."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sword and Crosier",
+          "startSec": 11.1,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 16,
+          "subtitle": "Terrified by civil war chaos, philosopher Thomas Hobbes drew his sovereign gripping both an army sword and a bishop’s staff to keep peace."
+        },
+        {
+          "id": "b3",
+          "label": "3. State Versus Church",
+          "startSec": 21.8,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 72,
+          "subtitle": "Down below, five military panels on the left mirror five church panels on the right, capturing Britain’s century-long struggle over supreme power."
+        }
+      ]
+    }
+  }
+}

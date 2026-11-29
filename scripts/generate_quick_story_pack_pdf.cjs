@@ -356,6 +356,22 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
     )
     .join('');
 
+  const coverImg1 = lessons[0]?.visual_story_sheet?.cards?.[0]?.img || '';
+  const midCards = lessons[Math.floor(lessons.length / 2)]?.visual_story_sheet?.cards || lessons[6]?.visual_story_sheet?.cards || [];
+  const coverImg2 =
+    [midCards[4], midCards[1], midCards[2], midCards[3], midCards[0]]
+      .map((c) => c?.img)
+      .find((img) => img && img !== coverImg1) ||
+    midCards[0]?.img ||
+    '';
+  const lastCards = lessons[lessons.length - 1]?.visual_story_sheet?.cards || [];
+  const coverImg3 =
+    [lastCards[3], lastCards[1], lastCards[2], lastCards[0]]
+      .map((c) => c?.img)
+      .find((img) => img && img !== coverImg1 && img !== coverImg2) ||
+    lastCards[0]?.img ||
+    '';
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -583,14 +599,14 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
     <div style="display:flex; flex-direction:column; gap:${isMegaUnit ? '7px' : '13px'}; flex:1;">
       <div class="cover-top">
         <div class="cover-brand">The History Revision Hub • <span class="school-brand-target">The History Department</span></div>
-        <h1 class="cover-title">${escHtml(unitTitle)}</h1>
+        <h1 class="cover-title"${unitTitle.length > 52 && !isMegaUnit ? ' style="font-size:21.5pt;"' : ''}>${escHtml(unitTitle)}</h1>
         <div class="cover-sub">Quick Story Revision Pack • Listen &amp; Fill-In Booklet</div>
       </div>
 
       <div class="cover-photo-strip">
-        <div class="cover-photo-card"><img src="${escHtml(lessons[0]?.visual_story_sheet?.cards?.[0]?.img || '')}" style="object-position: center 15%;" alt="Cover historical plate 1" /></div>
-        <div class="cover-photo-card"><img src="${escHtml(lessons[Math.floor(lessons.length / 2)]?.visual_story_sheet?.cards?.[4]?.img || lessons[Math.floor(lessons.length / 2)]?.visual_story_sheet?.cards?.[1]?.img || lessons[6]?.visual_story_sheet?.cards?.[1]?.img || '')}" style="object-position: center 25%;" alt="Cover historical plate 2" /></div>
-        <div class="cover-photo-card"><img src="${escHtml(lessons[lessons.length - 1]?.visual_story_sheet?.cards?.[3]?.img || lessons[lessons.length - 1]?.visual_story_sheet?.cards?.[0]?.img || '')}" style="object-position: center 20%;" alt="Cover historical plate 3" /></div>
+        <div class="cover-photo-card"><img src="${escHtml(coverImg1)}" style="object-position: center 15%;" alt="Cover historical plate 1" /></div>
+        <div class="cover-photo-card"><img src="${escHtml(coverImg2)}" style="object-position: center 25%;" alt="Cover historical plate 2" /></div>
+        <div class="cover-photo-card"><img src="${escHtml(coverImg3)}" style="object-position: center 20%;" alt="Cover historical plate 3" /></div>
       </div>
 
       <div class="pupil-box">

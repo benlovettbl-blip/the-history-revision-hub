@@ -1,0 +1,792 @@
+{
+  "unitId": "water_and_sanitation",
+  "version": 1,
+  "tours": {
+    "was_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_1_banner"
+      ],
+      "title": "The Great Roman Bath at Aquae Sulis",
+      "eyebrow": "LESSON SCENE SETTER • BATH, c. AD 70",
+      "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
+      "audio": "/audio/source_tours/was_l1_banner.mp3",
+      "credit": "Great Roman Bath, Aquae Sulis (Bath, Somerset, c. AD 70) • Roman Baths Museum / Historic England (CC BY-SA)",
+      "durationSec": 33.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steaming Sacred Waters",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Step beside the steaming green pool of Aquae Sulis in Somerset, where over a million litres of hot spring water bubble up every day."
+        },
+        {
+          "id": "b2",
+          "label": "2. Roman Bases Below",
+          "startSec": 11.1,
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 52,
+          "subtitle": "Look closely at the weathered stone bases beside the pool: those lower blocks are Roman originals, while the upper columns are Victorian rebuilds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Luxury or Public Health?",
+          "startSec": 21.7,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 72,
+          "subtitle": "Roman engineers lined this entire pool with heavy lead sheets. Did such dazzling water engineering protect ordinary Britons, or mainly showcase imperial power?"
+        }
+      ]
+    },
+    "was_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Emperor Claudius (0:37)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_1_cameo"
+      ],
+      "title": "Emperor Claudius — The Unlikely Conqueror",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • REIGNED AD 41–54",
+      "image": "/images/ks3_was/was_l1_cameo_emperor_claudius_bust.jpg",
+      "audio": "/audio/source_tours/was_l1_cameo.mp3",
+      "credit": "Roman Marble Portrait Bust of Emperor Claudius (reigned AD 41–54) • Antikensammlung Berlin, Sk 1965.10 (CC BY-SA)",
+      "durationSec": 37,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Imperial Fringe",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 24,
+          "subtitle": "Look at the neatly curled fringe brushed forward across Emperor Claudius’s brow — a deliberate Roman style linking him to Rome’s first emperor, Augustus."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lined Face of an Outsider",
+          "startSec": 12.1,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Yet the sculptor kept his furrowed forehead and deep facial lines. Claudius walked with a limp and stammered, so his own family mocked him."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning Over Britain",
+          "startSec": 24.2,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "To prove his strength, Claudius invaded Britain in AD 43 — and his governors built stone aqueducts and bathhouses to win conquered chiefs over."
+        }
+      ]
+    },
+    "was_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "water_l1_src_b"
+      ],
+      "matchImageSubstrings": [
+        "was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg"
+      ],
+      "title": "Inside a Roman Bathhouse — The Hidden Engine Room",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ROMAN THERMAE",
+      "image": "/images/ks3_was/was_l1_s1_roman_bathhouse_cutaway_wellcome.jpg",
+      "audio": "/audio/source_tours/was_l1_src.mp3",
+      "credit": "Hand-Coloured Architectural Cutaway Engraving of a Roman Bathhouse (c. 1804–1811) • Wellcome Collection L0047693 (Public Domain)",
+      "durationSec": 31.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sliced Open",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "This cutaway engraving slices straight through a Roman public bathhouse, from wooden changing lockers on the far left to steaming washrooms on the right."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Stacked Boilers",
+          "startSec": 10.6,
+          "scale": 2.15,
+          "originX": 88,
+          "originY": 50,
+          "subtitle": "Zoom to the far right: three copper water tanks sit on brick steps over roaring flames, feeding cold, warm, and piping-hot baths in turn."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fires Under Their Feet",
+          "startSec": 21.2,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 66,
+          "subtitle": "Now look beneath the bathers in that round tub: fierce hypocaust fires burn under the hollow floor, tended non-stop by enslaved workers."
+        }
+      ]
+    },
+    "was_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_2_banner"
+      ],
+      "title": "Monks Among the Dying — The Black Death of 1348",
+      "eyebrow": "LESSON SCENE SETTER • THE BLACK DEATH, 1348",
+      "image": "/images/upgraded/ks3-early/was_l2_banner_medieval_plague_victims.jpg",
+      "audio": "/audio/source_tours/was_l2_banner.mp3",
+      "credit": "Giuseppe Maria Crespi, Blessed Bernardo Tolomei Visiting Victims of the 1348 Plague (c. 1735) • Public Domain",
+      "durationSec": 33.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Darkness Over Europe",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "It is 1348, and the Black Death has turned crowded medieval streets into scenes of terror, killing nearly half of Europe’s people."
+        },
+        {
+          "id": "b2",
+          "label": "2. White-Robed Monks",
+          "startSec": 10.7,
+          "scale": 2,
+          "originX": 64,
+          "originY": 52,
+          "subtitle": "In the centre, white-robed monks step out of their clean stone monastery, clutching a small wooden cross as they tend dying townsfolk."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Worlds Apart",
+          "startSec": 21.5,
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 78,
+          "subtitle": "At their feet, a small child clings to a fallen mother. Why were monasteries so much cleaner than the towns outside their walls?"
+        }
+      ]
+    },
+    "was_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "King Edward III (0:34)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_2_cameo"
+      ],
+      "title": "King Edward III — The Furious Royal Writ",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, 1349",
+      "image": "/images/ks3_was/was_l2_cameo_king_edward_iii_npg.jpg",
+      "audio": "/audio/source_tours/was_l2_cameo.mp3",
+      "credit": "Portrait of King Edward III of England (late 16th century) • National Portrait Gallery, London, NPG 4980 (Public Domain)",
+      "durationSec": 33.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crown and Ermine",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 24,
+          "subtitle": "Beneath the gold Latin lettering for Edward the Third, England’s warrior king wears a jewelled crown and ermine fur — painted long after his reign."
+        },
+        {
+          "id": "b2",
+          "label": "2. A King Disgusted",
+          "startSec": 11.9,
+          "scale": 2,
+          "originX": 54,
+          "originY": 45,
+          "subtitle": "Yet in 1349, as plague swept London, Edward sent a furious order to the Mayor complaining of streets choked with human waste."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fighting Bad Air",
+          "startSec": 22.3,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Edward believed rotting filth poisoned the air with deadly miasma. Even without knowing about germs, why couldn't town councils enforce his clean-up law?"
+        }
+      ]
+    },
+    "was_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "water_l2_src_b"
+      ],
+      "matchImageSubstrings": [
+        "canterbury_waterworks_plan_1165.jpg"
+      ],
+      "title": "Canterbury Priory Waterworks Plan (c. 1165)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • EADWINE PSALTER, c. 1165",
+      "image": "/images/canterbury_waterworks_plan_1165.jpg",
+      "audio": "/audio/source_tours/was_l2_src.mp3",
+      "credit": "Waterworks Plan of Christ Church Priory, Canterbury, Eadwine Psalter (c. 1165) • Trinity College Library, Cambridge, MS R.17.1 (Public Domain)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An 850-Year-Old Plumbing Map",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Drawn on calfskin around 1165, this colourful plan of Canterbury Priory is the oldest surviving plumbing diagram in British history."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressurised Lead Pipes",
+          "startSec": 10.5,
+          "scale": 2.1,
+          "originX": 65,
+          "originY": 62,
+          "subtitle": "Follow the bold red lines crossing beneath the city wall: underground lead pipes carried fresh spring water through settling tanks straight into the monastery."
+        },
+        {
+          "id": "b3",
+          "label": "3. Flushing the Necessarium",
+          "startSec": 23.2,
+          "scale": 2.2,
+          "originX": 44,
+          "originY": 41,
+          "subtitle": "Now spot the building labelled Necessarium in the centre: waste water flushed a fifty-five-seat toilet block, proving wealthy monks never lacked engineering skill."
+        }
+      ]
+    },
+    "was_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_3_banner"
+      ],
+      "title": "Stuart London Overhanging the Thames (1647)",
+      "eyebrow": "LESSON SCENE SETTER • LONDON, 1647",
+      "image": "/images/upgraded/ks3-early/was_l3_banner_hollar_london_1647.jpg",
+      "audio": "/audio/source_tours/was_l3_banner.mp3",
+      "credit": "Wenceslaus Hollar, Long View of London from Bankside (1647) • Copperplate Etching (Public Domain)",
+      "durationSec": 32.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. View from Bankside",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 16,
+          "originY": 82,
+          "subtitle": "Stand on the south bank beside the flagged roof of the Globe Theatre in 1647, gazing across the River Thames toward Stuart London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Jammed Timber Tenements",
+          "startSec": 10.5,
+          "scale": 2.1,
+          "originX": 32,
+          "originY": 48,
+          "subtitle": "Look across the water at Blackfriars: hundreds of tall timber houses cram shoulder to shoulder as London’s booming population passed four hundred thousand."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cesspits Beneath Every Floor",
+          "startSec": 21.1,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Beneath those packed cellars lay leaky brick cesspits, while chamber pots splashed into narrow alleys — priming London for the Great Plague of 1665."
+        }
+      ]
+    },
+    "was_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Queen Elizabeth I (0:34)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_3_cameo"
+      ],
+      "title": "Queen Elizabeth I — Perfumed Splendour & Palace Filth",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • c. 1575",
+      "image": "/images/ks3_was/was_l3_cameo_queen_elizabeth_i_phoenix_npg.jpg",
+      "audio": "/audio/source_tours/was_l3_cameo.mp3",
+      "credit": "Nicholas Hilliard, Queen Elizabeth I ('The Phoenix Portrait', c. 1575) • National Portrait Gallery, London, NPG 190 (Public Domain)",
+      "durationSec": 34.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lace and Pearls",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 28,
+          "subtitle": "Spotless white linen lace frames Queen Elizabeth’s face. In Tudor England, changing into clean linen shirts mattered far more than washing skin in water."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Sweet-Smelling Rose",
+          "startSec": 11.2,
+          "scale": 2.15,
+          "originX": 53,
+          "originY": 67,
+          "subtitle": "Look down at the red rose in her pale fingers beside her gold phoenix jewel: courtiers carried sweet flowers to block out foul smells."
+        },
+        {
+          "id": "b3",
+          "label": "3. Moving From the Stench",
+          "startSec": 22.4,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Even royal palaces grew so foul from overflowing cesspits that Elizabeth’s entire court packed up every few weeks so servants could scrub them clean."
+        }
+      ]
+    },
+    "was_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "water_l3_src_b"
+      ],
+      "matchImageSubstrings": [
+        "harington_toilet.jpg"
+      ],
+      "title": "Sir John Harington’s Flushing ‘Ajax’ Toilet (1596)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 1596",
+      "image": "/units/water_and_sanitation/assets/harington_toilet.jpg",
+      "audio": "/audio/source_tours/was_l3_src.mp3",
+      "credit": "Sir John Harington, A New Discourse of a Stale Subject, Called the Metamorphosis of Ajax (1596) • British Library C.115.a.37 (Public Domain)",
+      "durationSec": 31.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Tudor Flat-Pack Kit",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 46,
+          "subtitle": "Printed in 1596 by Queen Elizabeth’s godson, Sir John Harington, this left-hand woodcut lays out Britain’s first flushing toilet in priced, numbered parts."
+        },
+        {
+          "id": "b2",
+          "label": "2. Live Fish in the Tank",
+          "startSec": 10.1,
+          "scale": 2.2,
+          "originX": 65,
+          "originY": 24,
+          "subtitle": "Zoom into the water tank at the top right: the artist drew live fish swimming inside to prove the flushing water stayed fresh."
+        },
+        {
+          "id": "b3",
+          "label": "3. Genius Without Sewers",
+          "startSec": 20.2,
+          "scale": 2.05,
+          "originX": 70,
+          "originY": 62,
+          "subtitle": "Pulling the brass handle opened a valve below to flush the bowl — yet without water mains or sewers, Londoners ignored Harington’s gadget for centuries."
+        }
+      ]
+    },
+    "was_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_4_banner"
+      ],
+      "title": "Beneath the Embankment — Bazalgette’s Super-Sewer (1867)",
+      "eyebrow": "LESSON SCENE SETTER • VICTORIA EMBANKMENT, 1867",
+      "image": "/images/upgraded/ks3-early/was_l4_banner_bazalgette_sewer_construction.jpg",
+      "audio": "/audio/source_tours/was_l4_banner.mp3",
+      "credit": "Section of the Thames Embankment Showing Bazalgette’s Low-Level Intercepting Sewer, The Illustrated London News (1867) • Public Domain",
+      "durationSec": 34.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Slicing Under London",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Peel back the granite riverbank beside Charing Cross station in 1867 to see how Victorian engineers rewired London after the Great Stink."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tunnel Number Two",
+          "startSec": 10.7,
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 64,
+          "subtitle": "Spot circular brick tunnel number two inside the river wall: Sir Joseph Bazalgette’s giant intercepting sewer, carrying filth eastward away from drinking water."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trains Beside Sewers",
+          "startSec": 22,
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 62,
+          "subtitle": "And on the left, a steam train puffs through an underground railway tunnel — built in one bold stroke once Parliament finally smelled the Thames."
+        }
+      ]
+    },
+    "was_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Michael Faraday (0:33)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_4_cameo"
+      ],
+      "title": "Michael Faraday — The White-Card River Test",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, 1855",
+      "image": "/images/ks3_was/was_l4_cameo_michael_faraday_portrait.jpg",
+      "audio": "/audio/source_tours/was_l4_cameo.mp3",
+      "credit": "Professor Michael Faraday FRS, photographed by Maull & Polyblank (c. 1857) • Wellcome Collection M0017169 (CC BY 4.0)",
+      "durationSec": 33,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Glass Bar",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 38,
+          "subtitle": "Notice the heavy bar of optical glass raised in Michael Faraday’s right hand — a nod to his world-famous experiments on light and magnetism."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tearing Up Calling Cards",
+          "startSec": 10.9,
+          "scale": 2,
+          "originX": 48,
+          "originY": 28,
+          "subtitle": "Yet in July 1855, this sharp-eyed scientist rode a Thames steamer and dropped torn pieces of white card into the brown river water."
+        },
+        {
+          "id": "b3",
+          "label": "3. Warning The Times",
+          "startSec": 21.4,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Every white card vanished before sinking an inch. Faraday warned The Times immediately, three full years before the Great Stink forced MPs to act."
+        }
+      ]
+    },
+    "was_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "water_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "court_for_king_cholera.png"
+      ],
+      "title": "‘A Court for King Cholera’ — Punch Magazine (1852)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PUNCH, SEPTEMBER 1852",
+      "image": "/images/court_for_king_cholera.png",
+      "audio": "/audio/source_tours/was_l4_src.mp3",
+      "credit": "John Leech, 'A Court for King Cholera', Punch Magazine (25 September 1852) • Wellcome Collection (Public Domain)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inside an Industrial Court",
+          "startSec": 0,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1852, Punch cartoonist John Leech crammed an entire industrial slum alley into one frame, challenging wealthy readers to look where cholera bred."
+        },
+        {
+          "id": "b2",
+          "label": "2. Handstands on a Dung-Heap",
+          "startSec": 11.7,
+          "scale": 2.1,
+          "originX": 18,
+          "originY": 66,
+          "subtitle": "Look in the bottom-left corner: a barefoot boy does a handstand right on top of a huge dung-heap while neighbours scavenge rotting scraps."
+        },
+        {
+          "id": "b3",
+          "label": "3. ‘Good Beds’ and a Coffin",
+          "startSec": 23.5,
+          "scale": 2.1,
+          "originX": 82,
+          "originY": 34,
+          "subtitle": "Now scan up to the right: beneath mocking signs advertising lodging for travellers, a workman carries a tiny child’s coffin on his head."
+        }
+      ]
+    },
+    "was_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_5_banner"
+      ],
+      "title": "‘Monster Soup’ — Panic Under the Microscope (1828)",
+      "eyebrow": "LESSON SCENE SETTER • LONDON, 1828",
+      "image": "/images/upgraded/ks3-early/was_l5_banner_monster_soup_thames_water.jpg",
+      "audio": "/audio/source_tours/was_l5_banner.mp3",
+      "credit": "William Heath, 'Monster Soup Commonly Called Thames Water' (1828) • Hand-Coloured Etching, Wellcome Collection (Public Domain)",
+      "durationSec": 33,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Dropped Teacup",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 23,
+          "originY": 58,
+          "subtitle": "Look on the left of this 1828 cartoon: a horrified London lady drops her teacup the instant she peers through a brass microscope."
+        },
+        {
+          "id": "b2",
+          "label": "2. Monsters in a Drop",
+          "startSec": 10.8,
+          "scale": 2,
+          "originX": 66,
+          "originY": 50,
+          "subtitle": "Inside the magnified drop of Thames drinking water swim fanged monsters and armoured beasts — mocking private water companies that pumped raw river filth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Invisible Killers",
+          "startSec": 22,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet most doctors still blamed bad air, not water. How would hard evidence finally prove invisible water-borne germs were the real killers?"
+        }
+      ]
+    },
+    "was_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Dr Robert Koch (0:40)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_5_cameo"
+      ],
+      "title": "Dr Robert Koch — Hunting the Comma Germ",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • BERLIN & CALCUTTA, 1884",
+      "image": "/images/ks3_was/was_l5_cameo_robert_koch_portrait.jpg",
+      "audio": "/audio/source_tours/was_l5_cameo.mp3",
+      "credit": "Engraved Portrait of Dr Robert Koch (1843–1910) by Nordgren • Public Domain",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Microscope Spectacles",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 28,
+          "subtitle": "Peer at the narrow wire-rimmed spectacles perched on German doctor Robert Koch’s nose — eyes trained by thousands of hours over laboratory lenses."
+        },
+        {
+          "id": "b2",
+          "label": "2. What Snow Never Saw",
+          "startSec": 13,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "John Snow traced cholera to dirty water in 1854, and Louis Pasteur proved germs caused disease, yet neither man ever saw the cholera microbe."
+        },
+        {
+          "id": "b3",
+          "label": "3. The 1884 Proof",
+          "startSec": 26.6,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Using chemical dyes and glass slides in 1884, Koch finally isolated the comma-shaped cholera bacterium in polluted water, silencing miasma doubters forever."
+        }
+      ]
+    },
+    "was_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "water_l5_src_a"
+      ],
+      "matchImageSubstrings": [
+        "was_l5_s0_snow_cholera_spot_map_1854.jpg"
+      ],
+      "title": "Dr John Snow’s Soho Cholera Spot Map (1854)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SOHO, LONDON, 1854",
+      "image": "/images/ks3_was/was_l5_s0_snow_cholera_spot_map_1854.jpg",
+      "audio": "/audio/source_tours/was_l5_src.mp3",
+      "credit": "Dr John Snow, Soho Cholera Spot Map, lithographed by C. F. Cheffins (1855) • Wellcome Collection (Public Domain)",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Counting Every Death",
+          "startSec": 0,
+          "scale": 1.04,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "When cholera killed over five hundred Soho residents in ten days during 1854, Dr John Snow knocked on doors and mapped every single death."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Broad Street Pump",
+          "startSec": 12.2,
+          "scale": 2.25,
+          "originX": 56,
+          "originY": 47,
+          "subtitle": "Zoom into Broad Street at the centre: tall black stacks of death bars cluster around one street pump poisoned by a leaking cesspit."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Brewery Mystery",
+          "startSec": 24,
+          "scale": 2.25,
+          "originX": 65,
+          "originY": 45,
+          "subtitle": "Now slide slightly right to the Lion Brewery: zero black bars appear there, because seventy brewery workers drank weak beer instead of pump water."
+        }
+      ]
+    },
+    "was_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_6_banner"
+      ],
+      "title": "Opening the Southern Thames Embankment at Lambeth (1869)",
+      "eyebrow": "LESSON SCENE SETTER • LAMBETH, LONDON, 1869",
+      "image": "/images/upgraded/ks3-early/was_l6_banner_thames_embankment_1869.jpg",
+      "audio": "/audio/source_tours/was_l6_banner.mp3",
+      "credit": "Opening of the Southern Embankment of the Thames at Lambeth, The Illustrated London News (1869) • Public Domain",
+      "durationSec": 37.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Strolling Beside a Clean River",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 76,
+          "subtitle": "Look at Victorian families strolling calmly beside the Thames at Lambeth in 1869 — just eleven years after the Great Stink choked London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lambeth Palace Above",
+          "startSec": 12.5,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 38,
+          "subtitle": "Behind the medieval stone towers of Lambeth Palace, foul tidal mudflats had vanished beneath paved walkways and giant underground brick sewers."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Drove the Breakthrough?",
+          "startSec": 24,
+          "scale": 1.95,
+          "originX": 86,
+          "originY": 58,
+          "subtitle": "Flags fly near Lambeth Bridge on the right. Was this Victorian transformation driven most by bold engineering, new germ science, or government laws?"
+        }
+      ]
+    },
+    "was_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Benjamin Disraeli (0:39)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_6_cameo"
+      ],
+      "title": "Benjamin Disraeli — Votes, Reform & Compulsory Sewers",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • PAINTED 1881",
+      "image": "/images/ks3_was/was_l6_cameo_benjamin_disraeli_millais_npg.jpg",
+      "audio": "/audio/source_tours/was_l6_cameo.mp3",
+      "credit": "Sir John Everett Millais, Benjamin Disraeli, 1st Earl of Beaconsfield (1881) • National Portrait Gallery, London, NPG 3241 (Public Domain)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Aged Statesman",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 52,
+          "originY": 22,
+          "subtitle": "Painted in 1881 just weeks before his death, Prime Minister Benjamin Disraeli stands in sharp profile with his trademark goatee and dyed curl."
+        },
+        {
+          "id": "b2",
+          "label": "2. Arms Folded in Resolve",
+          "startSec": 12.4,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 52,
+          "subtitle": "Notice his arms folded firmly across his dark coat. Once working-class town men won the vote in 1867, politicians could no longer ignore slum disease."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ending Laissez-Faire",
+          "startSec": 25.9,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Disraeli’s landmark 1875 Public Health Act finally ended government laissez-faire, forcing every local council in Britain by law to provide clean water and sewers."
+        }
+      ]
+    },
+    "was_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "water_l6_src_d"
+      ],
+      "matchImageSubstrings": [
+        "pasteur_actual_flask.jpg"
+      ],
+      "title": "Louis Pasteur’s Glass Swan-Neck Flask (1861)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PARIS, 1861",
+      "image": "/images/pasteur_actual_flask.jpg",
+      "audio": "/audio/source_tours/was_l6_src.mp3",
+      "credit": "Original Glass Swan-Neck Flask Used by Louis Pasteur (1861) • Musée Pasteur, Institut Pasteur, Paris (CC BY-SA)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clear Broth After a Century",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 74,
+          "originY": 68,
+          "subtitle": "Look inside the round glass bulb on the right: Louis Pasteur boiled that pale nutrient broth in 1861, yet it never turned cloudy or rotten."
+        },
+        {
+          "id": "b2",
+          "label": "2. Open to the Air",
+          "startSec": 12.1,
+          "scale": 2.15,
+          "originX": 20,
+          "originY": 20,
+          "subtitle": "Follow the long glass tube up to the top left: its tip was left wide open to ordinary air, disproving the old miasma theory."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Gravity Germ Trap",
+          "startSec": 23.7,
+          "scale": 2.1,
+          "originX": 40,
+          "originY": 46,
+          "subtitle": "The secret lies in this deep U-shaped bend: gravity trapped dust and living microbes inside the curve, proving invisible germs cause decay and disease."
+        }
+      ]
+    }
+  }
+}

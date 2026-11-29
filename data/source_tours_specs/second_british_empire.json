@@ -1,0 +1,630 @@
+{
+  "unitId": "second_british_empire",
+  "tours": [
+    {
+      "id": "sbe_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "second_british_empire_lesson_1_banner"
+      ],
+      "title": "The Wooden Walls at Portsmouth Anchorage",
+      "eyebrow": "LESSON SCENE SETTER • PORTSMOUTH ROYAL DOCKYARD",
+      "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
+      "credit": "Royal Collection Trust • A View of Part of the British Fleet at Portsmouth (Public Domain)",
+      "styleSuffix": "speaking with measured maritime atmosphere and clear storytelling",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Warships on the Solent",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 66,
+          "text": "At the centre of this calm anchorage, a towering British warship unfurls cream canvas topsails beneath the Union Flag."
+        },
+        {
+          "id": "b2",
+          "label": "2. Floating Artillery",
+          "scale": 2.05,
+          "originX": 12,
+          "originY": 73,
+          "text": "Look left at the carved stern gallery and triple rows of gunports: each wooden battleship carried more cannon than a whole land army."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Industrial Shore",
+          "scale": 2.0,
+          "originX": 80,
+          "originY": 80,
+          "text": "Behind the red-hulled ship on the right sit Portsmouth’s stone storehouses and roperies — the industrial machine that kept Britain’s global trade lanes open."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Nelson’s Pinned Sleeve",
+      "matchSourceIds": [
+        "second_british_empire_lesson_1_cameo"
+      ],
+      "title": "Vice-Admiral Horatio Nelson (1797)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • ROYAL NAVY COMMAND",
+      "image": "/images/ks3_sbe/sbe_l1_cameo_horatio_nelson_abbott.jpg",
+      "credit": "National Portrait Gallery, London (NPG 394) • Horatio, Viscount Nelson by Lemuel Francis Abbott, 1797 (Public Domain)",
+      "styleSuffix": "speaking with quiet detective curiosity and crisp historical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Painted After Battle",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 28,
+          "text": "Lemuel Francis Abbott painted Horatio Nelson in autumn 1797, while the forty-year-old admiral was recovering in England from fierce sea fighting."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Pinned Empty Sleeve",
+          "scale": 2.1,
+          "originX": 53,
+          "originY": 78,
+          "text": "Look closely below his gold naval medal: his empty right coat sleeve is pinned flat across his chest after cannon grape-shot shattered his arm."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mastery of the Oceans",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 68,
+          "text": "Eight years later, wearing the silver star on his coat, Nelson won Cape Trafalgar and gave Britain a century of unchallenged sea power."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "sbe_l1_src_a"
+      ],
+      "matchImageSubstrings": [
+        "sbe_l1_s0_imperial_federation_map_1886.jpg"
+      ],
+      "title": "Walter Crane’s Imperial Federation Map (1886)",
+      "eyebrow": "SOURCE A • IMPERIAL CARTOGRAPHY & HIDDEN CRITIQUE",
+      "image": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
+      "credit": "Boston Public Library, Norman B. Leventhal Map Center • Walter Crane, Imperial Federation Map, The Graphic, 24 July 1886 (Public Domain)",
+      "styleSuffix": "speaking with sharp visual analysis as if guiding pupils through a hidden political clue",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Banners of Empire",
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 14,
+          "text": "Printed in 1886, this red-shaded map celebrates global steamship routes beneath bold banners proclaiming Freedom, Fraternity, and Federation."
+        },
+        {
+          "id": "b2",
+          "label": "2. Human Labour Below",
+          "scale": 2.2,
+          "originX": 49,
+          "originY": 84,
+          "text": "Yet artist Walter Crane was a socialist: beneath Britannia’s throne, a straining Atlas figure labelled Human Labour holds up the entire world."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Carries the Wealth?",
+          "scale": 2.1,
+          "originX": 17,
+          "originY": 76,
+          "text": "On the lower left, bent Indian porters haul heavy bales past an armed British soldier — quietly asking whose sweat truly sustained this empire."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "second_british_empire_lesson_2_banner"
+      ],
+      "title": "Calcutta from the Garden Reach (1797)",
+      "eyebrow": "LESSON SCENE SETTER • BENGAL & THE HOOGHLY RIVER",
+      "image": "/images/upgraded/ks3-empire-gw/sbe_l2_banner_calcutta_garden_reach_daniell.jpg",
+      "credit": "Yale Center for British Art • Thomas & William Daniell, Calcutta from the Garden Reach, c. 1797 (Public Domain)",
+      "styleSuffix": "speaking with evocative geographical clarity and measured pace",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. East Indiamen on the River",
+          "scale": 1.95,
+          "originX": 16,
+          "originY": 62,
+          "text": "On the left of this tinted wash drawing, armed East India Company merchant ships crowd the wide Hooghly River in Bengal."
+        },
+        {
+          "id": "b2",
+          "label": "2. Palaces of Corporate Rule",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 67,
+          "text": "Across the water gleam white columned mansions built by British Company officials, funded by taxes collected directly from Indian villages."
+        },
+        {
+          "id": "b3",
+          "label": "3. Carriers Along the Bank",
+          "scale": 2.0,
+          "originX": 76,
+          "originY": 84,
+          "text": "In the foreground, barefoot Bengali bearers carry shaded palanquins past tall palms, as Company rule reshapes India’s rich textile economy to serve Britain."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Battle in the Background",
+      "matchSourceIds": [
+        "second_british_empire_lesson_2_cameo"
+      ],
+      "title": "Robert Clive — From Company Clerk to Baron",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • CORPORATE CONQUEST",
+      "image": "/images/ks3_sbe/sbe_l2_cameo_robert_clive_dance.jpg",
+      "credit": "National Portrait Gallery, London (NPG 39) • Robert Clive, 1st Baron Clive by Studio of Nathaniel Dance (Public Domain)",
+      "styleSuffix": "speaking with incisive biographical insight and steady documentary authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dressed Like a Royal General",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 32,
+          "text": "Robert Clive poses in a scarlet general’s coat and red knighthood sash, even though he began in India as a teenage Company clerk."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smoke Behind His Elbow",
+          "scale": 2.2,
+          "originX": 88,
+          "originY": 69,
+          "text": "Zoom into the low horizon behind his left sleeve: charging cavalry and gun-smoke recall his 1757 victory at Plassey in Bengal."
+        },
+        {
+          "id": "b3",
+          "label": "3. Corporate Wealth on Trial",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 64,
+          "text": "Clive shipped vast personal treasure back to Britain, sparking fierce parliamentary inquiries into how a private trading company plundered a whole province."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "sbe_l2_src_a"
+      ],
+      "matchImageSubstrings": [
+        "sbe_l2_s0_shah_alam_clive_diwani_1765.jpg"
+      ],
+      "title": "Staging the 1765 Diwani Treaty — Benjamin West",
+      "eyebrow": "SOURCE A • INTERROGATING THE IMPERIAL GAZE",
+      "image": "/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg",
+      "credit": "British Library, Asia, Pacific and Africa Collections (Foster 29) • Benjamin West, Shah ’Alam Conveying the Grant of the Diwani to Lord Clive, c. 1818 (Public Domain)",
+      "styleSuffix": "speaking with forensic source criticism, exposing staged visual propaganda",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Grand Palace Ceremony?",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 60,
+          "text": "Under a gilded canopy, Mughal Emperor Shah Alam the Second hands Robert Clive the 1765 Diwani scroll, signing over Bengal’s tax revenues."
+        },
+        {
+          "id": "b2",
+          "label": "2. Invented in London",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 42,
+          "text": "Look left at the soaring palace domes and British flags: painter Benjamin West never visited India and invented this grand hall decades later."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Real Tent Witness",
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 54,
+          "text": "Indian historian Ghulam Husain Khan recorded the truth: defeated in war, the Emperor was forced to sign inside Clive’s canvas army tent."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "second_british_empire_lesson_3_banner"
+      ],
+      "title": "The Relief of Lucknow, November 1857",
+      "eyebrow": "LESSON SCENE SETTER • THE 1857 INDIAN REBELLION",
+      "image": "/images/upgraded/ks3-empire-gw/sbe_l3_banner_relief_of_lucknow_1857.jpg",
+      "credit": "National Portrait Gallery, London (NPG 5851) • Thomas Jones Barker, The Relief of Lucknow, 1859 (Public Domain)",
+      "styleSuffix": "speaking with solemn, measured documentary gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Generals Amid the Smoke",
+          "scale": 1.95,
+          "originX": 47,
+          "originY": 66,
+          "text": "In November 1857, three British commanders shake hands beside a white horse as gun-smoke drifts across the shattered domes of Lucknow."
+        },
+        {
+          "id": "b2",
+          "label": "2. Framed for Victorian Galleries",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 76,
+          "text": "Painted two years later from sketches, this canvas spotlights British endurance on the left while hiding the brutal reprisals that followed across northern India."
+        },
+        {
+          "id": "b3",
+          "label": "3. End of Company Rule",
+          "scale": 1.95,
+          "originX": 63,
+          "originY": 66,
+          "text": "Notice the Indian orderlies standing beside British officers: within months of this uprising, Parliament abolished the East India Company and imposed direct Crown rule."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Weapons of Command",
+      "matchSourceIds": [
+        "second_british_empire_lesson_3_cameo"
+      ],
+      "title": "Rani Lakshmibai of Jhansi on Horseback",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • INDIAN RESISTANCE VOICE",
+      "image": "/images/ks3_sbe/sbe_l3_cameo_rani_lakshmibai_equestrian.jpg",
+      "credit": "Contemporary Indian Equestrian Gouache on Paper • Rani Lakshmibai of Jhansi, c. 1860 (Public Domain)",
+      "styleSuffix": "speaking with respectful clarity and vivid material-culture detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Painted by an Indian Artist",
+          "scale": 1.85,
+          "originX": 53,
+          "originY": 28,
+          "text": "Painted in vibrant gouache on handmade paper around 1860, this Indian portrait honours Rani Lakshmibai, the dispossessed queen who defended Jhansi."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armed for Frontline Battle",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 34,
+          "text": "Count her weapons closely: she grips both a curved talwar sword and a long lance, with a matchlock musket slung behind her armoured arm."
+        },
+        {
+          "id": "b3",
+          "label": "3. Remembering 1857",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 58,
+          "text": "Astride her rearing white charger, she defied Company annexation to the death — becoming an enduring Indian symbol of resistance to British rule."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "sbe_l3_src_d"
+      ],
+      "matchImageSubstrings": [
+        "sbe_l3_s3_indian_rebellion_1857_map.jpg"
+      ],
+      "title": "Mapping the 1857 Uprising — Roads, Rivers & Rail",
+      "eyebrow": "SOURCE D • STRATEGIC CARTOGRAPHY & IMPERIAL NAMING",
+      "image": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
+      "credit": "Cambridge University Press • Cambridge Modern History Atlas, Map 123: Northern India, 1857–1859 (Public Domain)",
+      "styleSuffix": "speaking with crisp cartographic precision and analytical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Loaded Map Title",
+          "scale": 2.1,
+          "originX": 81,
+          "originY": 20,
+          "text": "Look at the top-right legend: British mapmakers titled this crisis The Mutiny, shrinking a vast regional uprising into simple military disobedience."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Gangetic Spine",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 46,
+          "text": "Follow the double line down the Ganges valley: underlined rebel strongholds like Meerut, Delhi, Lucknow, and Jhansi cluster along the Grand Trunk Road."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Railways Mattered",
+          "scale": 2.15,
+          "originX": 79,
+          "originY": 63,
+          "text": "Near Calcutta, short hatched lines show how little railway existed in 1857, prompting the Raj to expand rail tracks to rush troops inland."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "second_british_empire_lesson_4_banner"
+      ],
+      "title": "The Defence of Rorke’s Drift, January 1879",
+      "eyebrow": "LESSON SCENE SETTER • ANGLO-ZULU WAR, 1879",
+      "image": "/images/upgraded/ks3-empire-gw/sbe_l4_banner_rorkes_drift_1879.jpg",
+      "credit": "Art Gallery of New South Wales • Alphonse de Neuville, The Defence of Rorke’s Drift, 1880 (Public Domain)",
+      "styleSuffix": "speaking with measured dramatic focus and balanced historical perspective",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fire at the Mission Post",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 38,
+          "text": "Flames roar from a thatched hospital roof in January 1879 as a small British garrison fights through the night at Rorke’s Drift."
+        },
+        {
+          "id": "b2",
+          "label": "2. Biscuit-Box Barricades",
+          "scale": 2.15,
+          "originX": 44,
+          "originY": 84,
+          "text": "Look at the foreground crates stamped Navy Biscuit: outnumbered defenders stacked supply boxes and grain sacks to hold back four thousand Zulu warriors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Before the Maxim Gun",
+          "scale": 2.0,
+          "originX": 86,
+          "originY": 55,
+          "text": "Just hours earlier at Isandlwana, Zulu regiments had wiped out a British column — fierce African resistance soon met with industrial machine guns."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Why No Uniform?",
+      "matchSourceIds": [
+        "second_british_empire_lesson_4_cameo"
+      ],
+      "title": "Cecil Rhodes — Conquest in a Business Suit",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • CHARTERED COMPANY EMPIRE",
+      "image": "/images/ks3_sbe/sbe_l4_cameo_cecil_rhodes_portrait.jpg",
+      "credit": "Archival Portrait Engraving with Autograph Facsimile • Cecil John Rhodes, c. 1890s (Public Domain)",
+      "styleSuffix": "speaking with sharp biographical clarity and analytical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Financier, Not General",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 36,
+          "text": "Notice what Cecil Rhodes wears: no scarlet tunic or battle medals, just the dark woollen suit and wing-collar of a Victorian businessman."
+        },
+        {
+          "id": "b2",
+          "label": "2. Diamonds & Royal Charter",
+          "scale": 2.0,
+          "originX": 49,
+          "originY": 56,
+          "text": "Backed by De Beers diamond profits, Rhodes used a private royal charter and Maxim guns to seize huge African territories for mineral wealth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Signing the Map",
+          "scale": 2.1,
+          "originX": 63,
+          "originY": 90,
+          "text": "Beneath the portrait sits his bold signature: Rhodes even stamped his own surname across southern African lands, naming his company colony Rhodesia."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "sbe_l4_src_a"
+      ],
+      "matchImageSubstrings": [
+        "sbe_l4_s0_berlin_conference_roessler_1884.jpg"
+      ],
+      "title": "The Berlin Conference — Carving Up Africa (1884)",
+      "eyebrow": "SOURCE A • DIPLOMATIC PARTITION & ABSENT VOICES",
+      "image": "/images/ks3_sbe/sbe_l4_s0_berlin_conference_roessler_1884.jpg",
+      "credit": "Allgemeine Illustrirte Zeitung / Über Land und Meer • Adalbert von Rößler, The Berlin Conference, 1884 (Public Domain)",
+      "styleSuffix": "speaking with quiet authority, highlighting the missing African voices in the room",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Five-Metre Wall Map",
+          "scale": 1.95,
+          "originX": 33,
+          "originY": 28,
+          "text": "Towering above this Berlin hall hangs a giant wall map of Africa, while a European delegate points straight toward the Congo river basin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bismarck’s Rules of Conquest",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 58,
+          "text": "Seated on the right in military uniform, German Chancellor Otto von Bismarck chairs fourteen Western and Ottoman powers agreeing rules to claim African soil."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Was Locked Out?",
+          "scale": 1.9,
+          "originX": 24,
+          "originY": 54,
+          "text": "Scan every seat around that table: not a single African ruler or envoy was invited while strangers drew borders across their continent."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "second_british_empire_lesson_5_banner"
+      ],
+      "title": "Opening the Suez Canal at Port Said (1869)",
+      "eyebrow": "LESSON SCENE SETTER • GLOBAL IMPERIAL ARTERY",
+      "image": "/images/upgraded/ks3-empire-gw/sbe_l5_banner_suez_canal_opening_1869.jpg",
+      "credit": "Édouard Riou • Inauguration of the Suez Canal at Port Said, 17 November 1869 (Public Domain)",
+      "styleSuffix": "speaking with expansive historical sweep and clear causal insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steamships in the Desert",
+          "scale": 2.0,
+          "originX": 70,
+          "originY": 45,
+          "text": "Cannon smoke drifts past Port Said’s tall lighthouse in November 1869 as steamships line up to enter the newly dug Suez Canal."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pavilions on the Shore",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 57,
+          "text": "In the centre, green Islamic and crimson Christian pavilions celebrate a shortcut that slashed four thousand miles off voyages between Britain and India."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dug by Egyptians, Bought by Britain",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 80,
+          "text": "Tens of thousands of Egyptian labourers dug this canal in the foreground’s desert sands, yet six years later Britain bought control of Egypt’s shares."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Robes of the Raj",
+      "matchSourceIds": [
+        "second_british_empire_lesson_5_cameo"
+      ],
+      "title": "Lord Curzon in Star of India Robes",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • HIGH IMPERIAL PAGEANTRY",
+      "image": "/images/ks3_sbe/sbe_l5_cameo_lord_curzon_viceroy.jpg",
+      "credit": "Library of Congress, George Grantham Bain Collection • George Nathaniel Curzon, Viceroy of India (Public Domain)",
+      "styleSuffix": "speaking with measured poise, contrasting imperial pageantry with lived colonial reality",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Viceroy of Three Hundred Million",
+          "scale": 1.85,
+          "originX": 51,
+          "originY": 28,
+          "text": "Appointed Viceroy of India at thirty-nine, Lord Curzon stares into the lens as the supreme British official ruling three hundred million subjects."
+        },
+        {
+          "id": "b2",
+          "label": "2. Star of India Regalia",
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 72,
+          "text": "Look at the heavy gold-embroidered tunic, pale silk mantle, and Queen Victoria medallion designed to stage British power like an ancient royal court."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Empire Debate",
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 62,
+          "text": "Curzon praised British railways and administration as a civilising mission, even as severe famines and Indian nationalists challenged who empire truly served."
+        }
+      ]
+    },
+    {
+      "id": "sbe_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "sbe_l5_src_c"
+      ],
+      "matchImageSubstrings": [
+        "sbe_l5_s2_punch_capital_and_labour_1843.jpg"
+      ],
+      "title": "Capital and Labour — Punch’s Two-Tier Britain (1843)",
+      "eyebrow": "SOURCE C • SATIRICAL CROSS-SECTION OF WEALTH & TOIL",
+      "image": "/images/ks3_sbe/sbe_l5_s2_punch_capital_and_labour_1843.jpg",
+      "credit": "Punch, or the London Charivari, Vol. V (July 1843) • R. J. Hamerton ('Shallabala'), Capital and Labour (Public Domain)",
+      "styleSuffix": "speaking with incisive satirical clarity, guiding pupils from top luxury to underground labour",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Luxury Above Ground",
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 17,
+          "text": "Across the top of this 1843 Punch cartoon, wealthy Victorians lounge on silk cushions beside wine trays, lapdogs, and colonial luxuries."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crawling Through the Seam",
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 40,
+          "text": "Directly beneath their floorboards, bent miners and barefoot children haul heavy coal tubs on hands and knees along a suffocating tunnel."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hope Locked Outside",
+          "scale": 2.1,
+          "originX": 20,
+          "originY": 70,
+          "text": "On the lower left, a stout guard sits on sacks marked Gold behind a padlocked door, locking winged Hope away from Britain’s own workers."
+        }
+      ]
+    }
+  ]
+}
