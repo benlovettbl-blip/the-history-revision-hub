@@ -1,0 +1,310 @@
+{
+  "unit_id": "aqa_germany",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 1 Section A Option AB: Germany, 1890–1945: Democracy and dictatorship (8145/1A/B).",
+    "disciplinary_threads": "Strict AQA Paper 1A Tariffs (40 marks, 0 SPaG, 60 mins): Q1 Interp Difference (4m content only), Q2 Why Interps Differ (4m provenance only), Q3 More Convincing Interp (8m own knowledge), Q4 Describe Two (4m), Q5 In What Ways Affected (8m), Q6 Two-Bullet Evaluation Essay (12m).",
+    "non_specialist_summary": "Unlike Edexcel’s 1918–39 course, AQA Option 1A/B spans a full fifty-five years (1890–1945): teaching Kaiser Wilhelm II, rapid industrialisation, the SPD, and five Navy Laws before 1914 (Part 1), the Depression and rise of dictatorship (Part 2), AND full Second World War experiences 1939–45 including rationing, Total War, Allied bombing, refugees, wartime reversal for women, the Final Solution, White Rose, and the 1944 July Bomb Plot (Part 3)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 Kaiser Wilhelm II and the difficulties of ruling Germany: Kaiser Wilhelm II character, personal rule, imperial constitution (Kaiser, Chancellor, Bundesrat, Reichstag); rapid industrialisation, social reform, parliamentary government and the Social Democratic Party (SPD); Prussian militarism, Weltpolitik, and the Navy Laws (1898–1912). (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "Why was Imperial Germany so difficult for Kaiser Wilhelm II to govern between 1890 and 1914?",
+      "hinge_guidance": "Five Navy Laws between 1898 and 1912 built a massive High Seas Fleet that triggered an Anglo-German naval race, pushed national debt to 5 billion marks, and forced taxes onto rich elites.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1890–1914 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: Why was Imperial Germany so difficult for Kaiser Wilhelm II to govern between 1890 and 1914?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Wilhelm II delivered frequent public speeches celebrating Germany’s High Seas Fleet to rally nationalist support in port cities like Hamburg and Kiel. Class Discussion: Why did British ministers read Wilhelm’s claim that \"our future lies upon the water\" as a threat rather than a \"pledge of peace\"?",
+        "Source B": "By 1914, the Krupp works in Essen employed over 80,000 workers producing armour plate, artillery, and naval guns for the Imperial German armed forces. Class Discussion: How did industrialists’ interests in the Ruhr differ from those of the factory workers who voted SPD?",
+        "Source C": "Before 1913, the imperial government relied heavily on indirect tariffs and sales taxes that hit working-class household budgets far harder than wealthy landowners. Class Discussion: Why was the 1912 election result a turning point for Imperial German politics even though the Kaiser still chose the Chancellor?",
+        "Source D": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe. Class Discussion: What clues in Source D show that international observers blamed more than one country for the naval arms race?",
+        "Source E": "In December 1913, the Reichstag voted 293 to 54 against Chancellor Bethmann-Hollweg over military misconduct in Zabern, yet the Chancellor stayed in office because he answered only to the Kaiser. Class Discussion: How does the Zabern Affair demonstrate both the growing confidence AND the constitutional limits of the Reichstag before 1914?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "1.2 Impact of the First World War on Germany: war weariness, economic problems, British naval blockade, and the 1918 Kiel Mutiny and revolution; abdication of Kaiser Wilhelm II, the November 1918 armistice, and the ‘stab in the back’ myth (Dolchstoss); end of the monarchy and creation of the Weimar Republic. (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "How did the First World War destroy the Kaiser’s empire and give birth to the Weimar Republic?",
+      "hinge_guidance": "Friedrich Ebert struck the Ebert-Groener Pact for army backing, held democratic January 1919 elections with women voting for the first time, and opened the National Assembly safely in Weimar.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1914–1919 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How did the First World War destroy the Kaiser’s empire and give birth to the Weimar Republic?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony. Class Discussion: Why did moderate socialists fear a Russian-style Bolshevik revolution in Berlin in November 1918?",
+        "Source B": "By 1918, daily German civilian rations had fallen below 1,000 calories per day, less than half an adult’s basic nutritional need. Class Discussion: How did the British naval blockade affect both civilian morale at home and soldiers’ willingness to keep fighting?",
+        "Source C": "Far-right assassins later murdered Matthias Erzberger in August 1921 specifically for signing the 1918 armistice. Class Discussion: Should German generals Hindenburg and Ludendorff have been forced to sign the armistice themselves?",
+        "Source D": "Thirty-seven women were elected to the 1919 Weimar National Assembly—one of the highest proportions of female legislators anywhere in Europe at the time. Class Discussion: How does Source D challenge the stereotype that the Weimar Republic began solely in failure and chaos?",
+        "Source E": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda. Class Discussion: Why do myths like the Dolchstoss often prove more politically powerful than verified facts during a national crisis?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "1.3 Weimar democracy: political change and unrest, 1919–1923: Weimar Constitution strengths and weaknesses (proportional representation, Article 48, President and Chancellor); impact of the Treaty of Versailles (1919) territorial, military, war guilt, and reparations terms; political uprisings: Spartacist Uprising (1919), Kapp Putsch (1920), and Munich Putsch (1923); Occupation of the Ruhr (1923) and the hyperinflation crisis. (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "Why did the Weimar Republic almost collapse during the crisis years of 1919 to 1923?",
+      "hinge_guidance": "Bavarian police crushed the November 1923 Munich Putsch after leaders von Kahr and Lossow withdrew backing, yet Hitler’s treason trial gave him nationwide fame and nine months in Landsberg to write Mein Kampf.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1919–1923 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: Why did the Weimar Republic almost collapse during the crisis years of 1919 to 1923?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Chancellor Philipp Scheidemann resigned in June 1919 rather than sign the Treaty of Versailles, asking \"What hand would not wither that binds itself and us in these chains?\" Class Discussion: Did the Weimar government have any realistic alternative to signing the Treaty of Versailles in June 1919?",
+        "Source B": "Even democratic President Ebert used Article 48 over 130 times between 1919 and 1924 to deal with uprisings and economic chaos. Class Discussion: Why did the framers of the Weimar Constitution include Article 48 if they wanted a democratic republic?",
+        "Source C": "Between 1919 and 1922, right-wing extremists committed over 350 political assassinations (including Foreign Minister Walther Rathenau) while nationalist judges handed out lenient sentences. Class Discussion: Why did Berlin’s working-class general strike succeed in stopping Wolfgang Kapp where the German army refused to act?",
+        "Source D": "By November 1923, one US dollar exchanged for 4.2 trillion German marks. Class Discussion: Why did hyperinflation hurt middle-class pensioners and savers far worse than industrialists with large debts?",
+        "Source E": "Although treason carried a mandatory life sentence or execution, right-wing Bavarian judges sentenced Hitler to the minimum five years and paroled him after nine months. Class Discussion: What does Hitler’s lenient nine-month sentence reveal about the attitude of German judges toward right-wing extremists?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "1.4 Stresemann era: recovery and Weimar culture, 1924–1929: economic recovery under Gustav Stresemann: Rentenmark, Dawes Plan (1924), and Young Plan (1929); international rehabilitation: Locarno Pact (1925), League of Nations (1926), and Kellogg-Briand Pact (1928); Weimar culture: Bauhaus architecture, cinema, cabaret, and traditionalist opposition. (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "How far were the years 1924 to 1929 a genuine \"Golden Age\" for the Weimar Republic?",
+      "hinge_guidance": "Rural conservatives, churches, and nationalists mounted fierce traditionalist opposition against Berlin cabaret and Bauhaus modernism, while falling farm prices, weak coalitions, and Hindenburg’s 1925 election exposed deep cracks.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1924–1929 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How far were the years 1924 to 1929 a genuine \"Golden Age\" for the Weimar Republic?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Stresemann died of a stroke on 3 October 1929—just three weeks before the Wall Street Crash fulfilled his warning. Class Discussion: Does Source A prove Stresemann failed, or that he achieved as much as anyone could under impossible Versailles limits?",
+        "Source B": "The 1928 Kellogg-Briand Pact had no military enforcement power, yet symbolised Germany’s full return to respectable international diplomacy. Class Discussion: Why did right-wing nationalists still attack Stresemann even after he won Germany a League of Nations Council seat?",
+        "Source C": "Later Nazi propaganda directly harnessed this conservative cultural backlash, shutting the Bauhaus in 1933 and branding modernist art \"degenerate\". Class Discussion: Why did cultural freedoms in Berlin accidentally make it harder for moderate politicians to keep conservative rural voters loyal?",
+        "Source D": "Weimar’s UFA studios rivalled Hollywood in technical skill during the 1920s, innovating lighting, camera movement, and Expressionist set design. Class Discussion: Why did artists like Fritz Lang and Marlene Dietrich later flee Germany once the Nazis took power?",
+        "Source E": "Although 86% of voters rejected the anti-Young Plan referendum in December 1929, Hugenberg’s press empire had introduced Hitler to millions of middle-class households. Class Discussion: Why did nationalists reject the Young Plan even though it cut Germany’s reparations bill by two-thirds?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 The impact of the Wall Street Crash and Great Depression: US loan recalls, bank failures, mass unemployment reaching 6 million, and homelessness; failure of Weimar governments (Müller, Brüning, Papen, Schleicher) to deal with the Depression and reliance on Article 48. (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "How did the Wall Street Crash and Great Depression destroy faith in Weimar democracy?",
+      "hinge_guidance": "As moderate parties failed to stop 6 million unemployed and ruled through hated Article 48 cuts, desperate voters abandoned the centre for the Communist KPD or the Nazi Party’s bold promises.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1929–1932 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How did the Wall Street Crash and Great Depression destroy faith in Weimar democracy?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "By 1932, roughly forty per cent of factory workers and half of all young men aged 16–30 were unemployed. Class Discussion: Why did the sight of respectable white-collar clerks in soup queues terrify middle-class German voters?",
+        "Source B": "By 1932, SA membership had surged past 400,000 men, many recruited directly from unemployed youths and war veterans. Class Discussion: Why did offering soup and a uniform win stronger loyalty than Weimar parliamentary speeches?",
+        "Source C": "Historians call the 1930–33 cabinets of Brüning, Papen, and Schleicher \"presidential governments\" because they depended strictly on Hindenburg rather than Reichstag votes. Class Discussion: Could Germany still be called a working democracy by the end of 1932?",
+        "Source D": "Schleicher convinced Hindenburg to sack both Brüning and Papen before becoming Germany’s final Weimar Chancellor himself for just 57 days. Class Discussion: Why did repeatedly dissolving the Reichstag in 1930 and 1932 weaken moderate parties rather than strengthen them?",
+        "Source E": "Brüning prioritised ending reparations and balancing the state budget rather than borrowing money to fund job-creation schemes. Class Discussion: Why did fear of repeating the 1923 hyperinflation stop Brüning from printing or borrowing money to create jobs?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "2.2 The growth in support for the Nazi Party and Communism: appeal of Adolf Hitler and the Nazi Party: 25-Point Programme, propaganda under Goebbels, and role of the SA; why different social groups (middle classes, farmers, industrialists, unemployed workers) backed the Nazis; growth of the German Communist Party (KPD) and fear of Communism. (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "Why did millions of Germans from different social groups vote for Adolf Hitler by 1932?",
+      "hinge_guidance": "As the German Communist Party (KPD) surged to 100 seats by November 1932, intense fear of Communism drove property owners and business elites to Hitler while bitter KPD hostility to the SPD blocked a united left.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1929–1932 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: Why did millions of Germans from different social groups vote for Adolf Hitler by 1932?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Goebbels deliberately kept posters like Source A short and emotional so passers-by grasped the message in two seconds. Class Discussion: Why does Source A say nothing at all about the Nazis’ racial ideology or foreign wars?",
+        "Source B": "In rural Protestant Schleswig-Holstein, the Nazi Party won over fifty-one per cent of the vote in July 1932—its highest regional score anywhere in Germany. Class Discussion: Why did Catholic farmers in southern Bavaria resist Nazi propaganda much more strongly than Protestant farmers in the north?",
+        "Source C": "During 1932, the Nazis ran four separate nationwide election campaigns, exhausting rivals financially while saturating streets with posters. Class Discussion: How did wealthy industrialists’ donations make Goebbels’s constant 1932 poster campaigns possible?",
+        "Source D": "In November 1932, the SPD (121 seats) and KPD (100 seats) held 221 combined seats—more than the Nazis’ 196—yet never formed a joint anti-Nazi front. Class Discussion: Could a united SPD–KPD front have stopped Adolf Hitler from becoming Chancellor in 1932–33?",
+        "Source E": "In June 1932, Chancellor Franz von Papen lifted Brüning’s short-lived ban on the SA, unleashing weeks of violent street battles. Class Discussion: Why did the same SA men appear like \"defenders of order\" to a shopkeeper yet like \"brutal thugs\" to a trade unionist?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "2.3 How Hitler became Chancellor in January 1933: electoral breakthroughs of 1930 and 1932 and political deadlock in the Reichstag; backstairs intrigue: roles of President Hindenburg, Franz von Papen, and Kurt von Schleicher. (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "Why was Adolf Hitler appointed Chancellor in January 1933 when Nazi votes were actually falling?",
+      "hinge_guidance": "Although Nazis held only three cabinet posts on 30 January 1933, Hitler became Chancellor while Wilhelm Frick and Hermann Göring controlled the national and Prussian police—giving Nazis lethal state power.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1930–Jan 1933 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: Why was Adolf Hitler appointed Chancellor in January 1933 when Nazi votes were actually falling?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Even in the semi-free March 1933 election after the Reichstag Fire, the Nazis still failed to win an outright 50% majority on their own. Class Discussion: If Nazi votes were already falling in November 1932, why did Hitler still look indispensable to conservative elites?",
+        "Source B": "Foreign observers immediately saw the irony that aristocratic conservatives who despised Hitler had just handed him the Chancellorship. Class Discussion: Why did the cartoonist title Source B \"The Temporary Triangle\"—and who did he suspect would be thrown off first?",
+        "Source C": "Within eighteen months, Nazi SS squads murdered two of Papen’s own close assistants during the Night of the Long Knives, forcing Papen to resign as Vice-Chancellor. Class Discussion: Why did wealthy aristocratic conservatives underestimate Adolf Hitler so catastrophically in January 1933?",
+        "Source D": "Just two days after this humble ceremony at Potsdam, Hitler pushed the Enabling Act through the Reichstag to end democracy. Class Discussion: How does contrasting Source D with the blazing SA parade on 30 January show the two faces of Nazi strategy?",
+        "Source E": "Signatories included banker Hjalmar Schacht and industrialist Fritz Thyssen, illustrating how conservative elites preferred authoritarian Nazi rule over left-wing democracy. Class Discussion: Who bears greater responsibility for 30 January 1933: the millions of ordinary voters of 1932, or the small circle of elites around Hindenburg?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "2.4 The elimination of democracy and establishment of dictatorship, 1933–1934: The Reichstag Fire (February 1933) and the Reichstag Fire Decree; The Enabling Act (March 1933), banning of trade unions and political parties (Gleichschaltung); Night of the Long Knives (June 1934), death of Hindenburg, and the Army Oath to the Führer. (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "How did Adolf Hitler transform a fragile coalition into an absolute dictatorship in just eighteen months?",
+      "hinge_guidance": "Upon the death of Hindenburg on 2 August 1934, Hitler merged President and Chancellor to become supreme Führer and required every soldier to swear the personal Army Oath to the Führer.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across Feb 1933–Aug 1934 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How did Adolf Hitler transform a fragile coalition into an absolute dictatorship in just eighteen months?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "The Reichstag Fire Decree remained in continuous force throughout all twelve years of the Third Reich. Class Discussion: Why did the Nazis care about publishing decrees like Source A in the official law gazette rather than just seizing power openly?",
+        "Source B": "Weeks after this speech, the SPD was banned and Wels fled into exile in Prague while thousands of socialists were sent to Dachau. Class Discussion: Why did the Catholic Centre Party choose to vote for the Enabling Act while the SPD voted against it?",
+        "Source C": "Most modern historians conclude van der Lubbe acted alone, though Hitler instantly exploited the blaze as a golden political gift. Class Discussion: Did it matter politically whether the Nazis actually started the Reichstag Fire or simply exploited it?",
+        "Source D": "President Hindenburg even sent Hitler a telegram thanking him for his \"determined action\" in crushing treason. Class Discussion: Why did ordinary Germans and army officers largely accept Hitler executing citizens without trial in June 1934?",
+        "Source E": "Even in 1943–44 when Germany was clearly losing the Second World War, many conservative generals hesitated to join anti-Hitler plots because of this sacred oath. Class Discussion: Which did more to lock Hitler’s power permanently in place: the March 1933 Enabling Act or the August 1934 Army Oath?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "3.1 Economic changes and the impact of war: Nazi economic policies: public works (autobahns), Reich Labour Service (RAD), rearmament, and Schacht’s New Plan; Göring’s Four-Year Plan (1936), self-sufficiency (autarky), German Labour Front (DAF), Strength Through Joy (KdF), and Beauty of Labour; impact of the Second World War (1939–1945): rationing, total war, Allied bombing, refugees, and labour shortages. (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "Did Nazi economic policies genuinely improve German living standards between 1933 and 1945?",
+      "hinge_guidance": "Intensive Allied bombing devastated cities like Hamburg and Dresden, killing around 500,000 civilians and leaving millions homeless, while millions of refugees fled westward in freezing conditions as the Third Reich collapsed in May 1945.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1933–1945 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: Did Nazi economic policies genuinely improve German living standards between 1933 and 1945?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "By 1938, military spending absorbed over half of all German government expenditure under Göring’s Four-Year Plan. Class Discussion: Why were many German families still willing to tolerate butter shortages in 1936 compared to 1932?",
+        "Source B": "The KdF-Wagen scheme raised 280 million Reichsmarks from ordinary savers, effectively helping finance Nazi war preparations. Class Discussion: Why did Strength Through Joy perks still win genuine goodwill from many workers before 1939 despite scams like the KdF car?",
+        "Source C": "Underground Sopade informants smuggled detailed reports out of Germany to Prague and Paris throughout the 1930s. Class Discussion: Was having a steady, low-paid job in 1938 with no union rights better or worse for workers than Weimar in 1932?",
+        "Source D": "By 1944–45, weekly meat rations dropped further to 250 grams and civilians ate ersatz (substitute) coffee made from roasted acorns. Class Discussion: Why did Nazi leaders desperately avoid harsh ration cuts until 1942–43—remembering what happened in 1918?",
+        "Source E": "After Hamburg’s devastation in July 1943, even Joseph Goebbels privately recorded panic spreading through Berlin. Class Discussion: Why did devastating Allied bombing raids lower German civilian morale yet fail to spark a 1918-style revolution against Hitler?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "3.2 Social policy and practice: women, youth, and religion: women and the family: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and wartime reversal; youth and education: Nazi curriculum, teachers, Hitler Youth, and League of German Maidens (BDM); control of religion: Concordat with the Catholic Church, Reich Church, and Confessional Church (Martin Niemöller). (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "How successfully did the Nazis reshape family life, young minds, and Christian churches?",
+      "hinge_guidance": "Hitler signed the 1933 Concordat with the Catholic Church before breaking it, and set up the pro-Nazi Protestant Reich Church—yet Martin Niemöller’s Confessional Church and Catholic bishops resisted total control.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1933–1945 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How successfully did the Nazis reshape family life, young minds, and Christian churches?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "While propaganda celebrated healthy \"Aryan\" mothers, disabled or Jewish women were brutally excluded from marriage loans and welfare. Class Discussion: Why did the Nazi regime need both financial incentives like marriage loans AND emotional propaganda posters like Source A?",
+        "Source B": "Mathematics, history, geography, and biology textbooks were all vetted by Nazi officials to normalise racial hierarchy and war. Class Discussion: Why was embedding Nazi ideas inside maths and biology lessons often more effective than obvious political lectures?",
+        "Source C": "Many parents complained privately that the Hitler Youth made teenagers arrogant and encouraged them to inform on critical remarks made at home. Class Discussion: Why did teenagers who loved Hitler Youth camping in 1935 often grow resentful of the movement by 1939–42?",
+        "Source D": "By 1939, nearly four million German girls belonged to the BDM and its junior branch, the Jungmädel. Class Discussion: Does Source D suggest the Nazis succeeded or failed in winning the loyalty of young German women?",
+        "Source E": "Around 800 Confessional Church pastors were arrested and sent to concentration camps, though most focused on defending church independence rather than protesting Jewish persecution. Class Discussion: Why did the Nazis arrest brave pastors like Niemöller yet never dare ban Christianity completely in Germany?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "3.3 Racial policy and persecution, 1933–1945: Nazi racial ideology: ‘Aryan’ master race, persecution of disabled people (T4 programme), Roma and Sinti, and gay men; persecution of Jews: 1933 boycotts, Nuremberg Laws (1935), and Kristallnacht (November 1938); wartime escalation: ghettos, Einsatzgruppen, the Wannsee Conference (1942), and the ‘Final Solution’. (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "How did Nazi racial persecution escalate from discrimination in 1933 to mass murder in the Final Solution?",
+      "hinge_guidance": "Chaired by Reinhard Heydrich in Berlin, the January 1942 Wannsee Conference coordinated German ministries and railways to deport eleven million European Jews to extermination camps like Auschwitz-Birkenau in the \"Final Solution\", murdering six million.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1933–1945 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How did Nazi racial persecution escalate from discrimination in 1933 to mass murder in the Final Solution?",
+      "safeguarding_impartiality": "Present Nazi racial persecution, T4 killings, Kristallnacht, Einsatzgruppen shootings, the Wannsee Conference, and the Holocaust with solemn historical dignity—foregrounding survivor/victim humanity and strictly avoiding graphic trauma imagery or Nazi roleplay.",
+      "source_context": {
+        "Source A": "In 1941, Catholic Bishop Clemens von Galen’s courageous public sermons exposing the T4 killings forced Hitler to halt official gas-chamber operations inside Germany, though secret killings continued. Class Discussion: Why did public protests by families and Bishop von Galen temporarily curb the T4 programme in 1941, whereas similar mass protests rarely happened for Jewish neighbours?",
+        "Source B": "Charts like Source B were hung in schools, town halls, and marriage registry offices across Germany from autumn 1935. Class Discussion: How did turning antisemitism into formal charts and bureaucratic laws make ordinary clerks and officials complicit in persecution?",
+        "Source C": "Foreign diplomats reported that while many ordinary Germans privately felt disgusted by the vandalism of Kristallnacht, fear of the Gestapo silenced public protest. Class Discussion: Why did Nazi leaders stage Kristallnacht in plain clothes to pretend it was \"spontaneous public anger\"?",
+        "Source D": "Victor Klemperer survived the war in Dresden thanks to his non-Jewish wife Eva and escaping deportation chaos during the February 1945 bombing. Class Discussion: Why are secret diaries written at the time, like Victor Klemperer’s, uniquely valuable to historians studying Nazi Germany?",
+        "Source E": "Heydrich brought this exact 31 July 1941 letter to the Wannsee Conference in January 1942 to prove his authority over government civil servants. Class Discussion: Why did Nazi officials use cold bureaucratic phrases like \"Final Solution\" and \"evacuation to the East\" in written orders instead of plain words?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "3.4 Control, propaganda, terror, and opposition: the police state: SS (Himmler), Gestapo, concentration camps, and Nazi courts; propaganda and censorship: Goebbels, rallies, radio, press, cinema, 1936 Berlin Olympics, and Nazi culture; opposition and resistance: Edelweiss Pirates, Swing Youth, White Rose group (Sophie and Hans Scholl), Dietrich Bonhoeffer, and the July Bomb Plot (1944). (AQA Paper 1 Sec A 8145/1A/B: Q1–Q3 Interpretations 4m+4m+8m, Q4 Describe 4m, Q5 In What Ways 8m, Q6 Two Bullets 12m; 0 SPaG).",
+      "hinge_question": "How did the Nazis keep control of Germany—and why was organised opposition so difficult?",
+      "hinge_guidance": "Munich students Sophie and Hans Scholl of the White Rose distributed anti-Nazi leaflets exposing mass murder until caught and executed in 1943; Colonel Stauffenberg’s July Bomb Plot (1944) missed killing Hitler behind a heavy oak table, triggering 5,000 executions.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing AQA Paper 1A Q1 (content difference only) with Q2 (provenance only) or adding a third bullet on Q6 (12m).",
+          "correction": "Remind pupils: Q1 = what A & B say; Q2 = author/date/purpose; Q3 = test both against own knowledge; Q6 = stick strictly to BOTH printed bullets and link them."
+        },
+        {
+          "misconception": "Forgetting AQA Germany spans 1890–1945 (including Kaiser Wilhelm II before 1914 and Second World War impacts 1939–45).",
+          "correction": "Anchor students strictly across 1933–1945 using the 5-Stage Chronological Spine and d3-geo Era Atlas."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How did the Nazis keep control of Germany—and why was organised opposition so difficult?",
+      "safeguarding_impartiality": "Present Nazi racial persecution, T4 killings, Kristallnacht, Einsatzgruppen shootings, the Wannsee Conference, and the Holocaust with solemn historical dignity—foregrounding survivor/victim humanity and strictly avoiding graphic trauma imagery or Nazi roleplay.",
+      "source_context": {
+        "Source A": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens. Class Discussion: What is more frightening for a dictatorship’s opponents: thousands of secret police agents, or not knowing if your own neighbour will report you?",
+        "Source B": "During the Second World War, listening to foreign radio broadcasts carried harsh prison sentences or even execution. Class Discussion: Why did Goebbels put loudspeakers in factories, cafés, and town squares in addition to selling millions of cheap home radios?",
+        "Source C": "In November 1944, the Gestapo publicly hanged twelve Cologne resisters—including teenage Edelweiss Pirates—without trial near Ehrenfeld railway station. Class Discussion: Where is the dividing line between teenage \"non-conformity\" (like listening to jazz) and active political \"resistance\"?",
+        "Source D": "British RAF planes later dropped millions of smuggled copies of the Sixth Leaflet over German cities in summer 1943. Class Discussion: Even though Sophie and Hans Scholl were executed four days later without toppling Hitler, why do historians still regard the White Rose as historically vital?",
+        "Source E": "Wounded severely in North Africa (losing his left eye, right hand, and two fingers), Stauffenberg personally armed the briefcase bomb with pliers inside Hitler’s Wolf’s Lair. Class Discussion: Why did the July Bomb Plot have a far stronger realistic chance of removing Hitler than youth or church opposition—yet still fail?"
+      }
+    }
+  }
+}

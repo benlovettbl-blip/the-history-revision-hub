@@ -1,0 +1,954 @@
+{
+  "unitId": "aqa_germany",
+  "optionCode": "8145/1A/B",
+  "paperLabel": "AQA Paper 1 · Section A (Period Study)",
+  "courseTitle": "Germany, 1890–1945: Democracy and Dictatorship",
+  "examDateBoundary": "1890–1945",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1A/B). Independent educational resource — not endorsed by AQA.",
+  "nonExaminedContextNote": "German unification in 1871 provides brief background to 1890; postwar Cold War division (1945–90) lies outside AQA Option AB (1890–1945).",
+  "rescueTop10": [
+    {
+      "year": "1890–1914",
+      "event": "Kaiser Wilhelm II, Rapid Industrialisation, SPD & Five Navy Laws",
+      "significance": "Wilhelm II ruled personally via the imperial constitution while steel boomed, the SPD won 110 Reichstag seats (1912), and Tirpitz’s Navy Laws (1898–1912) drove 5bn marks of debt and British rivalry."
+    },
+    {
+      "year": "1918–1919",
+      "event": "Blockade, Kiel Mutiny, Abdication & Birth of Weimar Republic",
+      "significance": "Over 400,000 blockade deaths and the Oct 1918 Kiel Mutiny forced Wilhelm’s abdication (9 Nov), the 11 Nov armistice, the false Dolchstoss myth, and Jan 1919 democratic elections including women."
+    },
+    {
+      "year": "1919–1923",
+      "event": "Weimar Constitution, Treaty of Versailles, Uprisings & Hyperinflation",
+      "significance": "Proportional representation and Article 48 weakened Weimar alongside Versailles’s Diktat, Spartacist (1919), Kapp (1920), and Munich (1923) uprisings, plus the 1923 Ruhr Occupation and 200bn-mark bread."
+    },
+    {
+      "year": "1924–1929",
+      "event": "Stresemann’s Recovery, Locarno, League & Weimar Culture",
+      "significance": "Rentenmark, Dawes US loans (1924), Young Plan (1929), Locarno (1925), League entry (1926), and Bauhaus/cinema brought calm—yet Stresemann warned Germany was \"dancing on a volcano\"."
+    },
+    {
+      "year": "1929–1932",
+      "event": "Wall Street Crash, 6 Million Jobless & Article 48 Rule",
+      "significance": "US loan recalls caused 1931 bank failures, 6m unemployed, and homelessness; Müller’s coalition split, Brüning cut benefits, and Article 48 decrees surged to 66 in 1932."
+    },
+    {
+      "year": "1929–1933",
+      "event": "Hitler’s Appeal, Goebbels, SA, Fear of KPD & Backstairs Intrigue",
+      "significance": "Propaganda, 400,000 SA men, and KPD fear (100 seats) lifted Nazis to 230 seats (July 1932) before dipping to 196; Papen’s Jan 1933 Cologne deal persuaded Hindenburg to appoint Hitler Chancellor."
+    },
+    {
+      "year": "1933–1934",
+      "event": "Reichstag Fire, Enabling Act, Gleichschaltung, Long Knives & Führer",
+      "significance": "Fire Decree suspended rights, Enabling Act (444–94) let Hitler ban unions and parties by July 1933, June 1934 Long Knives tamed the SA, and Hindenburg’s death brought the Aug 1934 Army Oath."
+    },
+    {
+      "year": "1933–1945",
+      "event": "Nazi Economic Policies, DAF/KdF & Impact of Second World War",
+      "significance": "Autobahns, RAD, Schacht’s New Plan, and Göring’s 1936 Four-Year Plan cut joblessness while DAF stripped unions; WWII brought rationing, 1943 Total War, 7m forced workers, bombing, and refugees."
+    },
+    {
+      "year": "1933–1945",
+      "event": "Women, Youth, Education, Churches & Racial Persecution",
+      "significance": "Kinder, Küche, Kirche reversed in wartime; schools and compulsory HJ/BDM drilled 8m youths; Confessional Church resisted; eugenics/T4, Nuremberg Laws, Kristallnacht, ghettos, Einsatzgruppen, and Wannsee murdered 6m Jews."
+    },
+    {
+      "year": "1933–1945",
+      "event": "Police State, Propaganda, 1936 Olympics & German Resistance",
+      "significance": "Himmler’s SS, Gestapo informers, and Goebbels’s radio/rallies enforced control—yet Edelweiss Pirates, Swing Youth, Bonhoeffer, White Rose (1943), and Stauffenberg’s July Bomb Plot (1944) resisted bravely."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Part one: Germany and the growth of democracy, 1890–1929",
+      "dateFence": "1890–1929",
+      "outsideFenceWarning": "Part 1 covers Imperial Germany under Kaiser Wilhelm II (1890–1918) AND Weimar democracy through Stresemann’s recovery (1919–1929). Do not drift into the Wall Street Crash (Oct 1929+).",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "Kaiser Wilhelm II and the difficulties of ruling Germany",
+          "dateFence": "1890–1914",
+          "outsideFenceTrap": "Part 1 covers Imperial Germany under Kaiser Wilhelm II (1890–1918) AND Weimar democracy through Stresemann’s recovery (1919–1929). Do not drift into the Wall Street Crash (Oct 1929+).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Kaiser Wilhelm II & the Imperial Constitution & Rapid Industrialisation & Social Tensions",
+              "dateTag": "1888–1890",
+              "lessonIndex": 0,
+              "recallPrompt": "How did the imperial constitution support Kaiser Wilhelm II’s personal rule?",
+              "facts": [
+                "Under the imperial constitution, Kaiser Wilhelm II exercised personal rule by appointing the Chancellor, commanding the army, and guiding foreign policy, while the conservative Bundesrat could block laws passed by the elected Reichstag.",
+                "Rapid industrialisation made Germany produce more steel and chemicals than Britain by 1914, enriching industrialists while drawing millions into crowded, low-wage cities that demanded stronger social reform.",
+                "Specification focus: Kaiser Wilhelm II: character, personal rule, and the imperial constitution Kaiser, Chancellor, Bundesrat, Reichstag; Rapid industrialisation, social reform, and the growth of parliamentary government and the Social Democratic Party SPD."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on kaiser wilhelm ii & the imperial constitution."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on kaiser wilhelm ii & the imperial constitution."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "kaiser"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Growth of Parliamentary Government & the SPD, Prussian Militarism & Weltpolitik & Tirpitz & the Navy Laws",
+              "dateTag": "1890–1911",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did Wilhelm II embrace Prussian militarism and Weltpolitik?",
+              "facts": [
+                "Backed by over three million trade unionists, the Social Democratic Party (SPD) won 110 seats in 1912 to become the largest Reichstag party, demanding true parliamentary government and fairer wealth distribution.",
+                "Wilhelm II embraced Prussian militarism and Weltpolitik (\"world policy\") to win overseas colonies, match Britain’s global prestige, and unite Germans patriotically against the rising SPD at home.",
+                "Five Navy Laws between 1898 and 1912 built a massive High Seas Fleet that triggered an Anglo-German naval race, pushed national debt to 5 billion marks, and forced taxes onto rich elites. (Prussian militarism, Weltpolitik, and the Navy Laws 1898–1912)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of prussian militarism & weltpolitik."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1890–1914."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for Why was Imperial Germany so difficult for Kaiser Wilhelm II to govern between 1890 and 1914?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "bundesrat"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "Impact of the First World War on Germany",
+          "dateFence": "1914–1919",
+          "outsideFenceTrap": "Part 1 covers Imperial Germany under Kaiser Wilhelm II (1890–1918) AND Weimar democracy through Stresemann’s recovery (1919–1929). Do not drift into the Wall Street Crash (Oct 1929+).",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "War Weariness, Blockade & Economic Collapse & The 1918 Kiel Mutiny & German Revolution",
+              "dateTag": "1914–1918",
+              "lessonIndex": 1,
+              "recallPrompt": "How did the First World War and British naval blockade devastate Germany?",
+              "facts": [
+                "The First World War killed two million German soldiers, tripled national debt, and—through the British naval blockade—cut food imports so sharply that over 400,000 civilians died of hunger and flu by 1918.",
+                "When admirals ordered a suicidal last-ditch attack on the Royal Navy in late October 1918, sailors mutinied at Wilhelmshaven and Kiel, sparking workers’ and soldiers’ councils that seized cities across Germany.",
+                "Specification focus: War weariness, economic problems, British naval blockade, and the 1918 Kiel Mutiny and revolution; Abdication of Kaiser Wilhelm II, the November 1918 armistice, and the ‘stab in the back’ myth Dolchstoss."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on war weariness, blockade & economic collapse."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on war weariness, blockade & economic collapse."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "british naval blockade"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "Abdication of Kaiser Wilhelm II & End of Monarchy, The Armistice & the \"Stab in the Back\" Myth & Creation of the Weimar Republic",
+              "dateTag": "11 November 1918",
+              "lessonIndex": 1,
+              "recallPrompt": "Why did the November 1918 armistice fuel the \"stab in the back\" myth?",
+              "facts": [
+                "With strikes paralysing Berlin and generals warning that front-line troops would no longer fight for him, Prince Max announced the abdication of Kaiser Wilhelm II, who fled into Dutch exile.",
+                "Because German armies still stood on foreign soil when civilians signed the November 1918 armistice, nationalist generals invented the Dolchstoss (\"stab in the back\") myth blaming \"November Criminals\" for betraying an undefeated army.",
+                "Friedrich Ebert struck the Ebert-Groener Pact for army backing, held democratic January 1919 elections with women voting for the first time, and opened the National Assembly safely in Weimar. (End of the monarchy and creation of the Weimar Republic)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of the armistice & the \"stab in the back\" myth."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1914–1919."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for How did the First World War destroy the Kaiser’s empire and give birth to the Weimar Republic?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "kiel mutiny"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "Weimar democracy: political change and unrest, 1919–1923",
+          "dateFence": "1919–1923",
+          "outsideFenceTrap": "Part 1 covers Imperial Germany under Kaiser Wilhelm II (1890–1918) AND Weimar democracy through Stresemann’s recovery (1919–1929). Do not drift into the Wall Street Crash (Oct 1929+).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "Weimar Constitution: Strengths & Weaknesses & Impact of the Treaty of Versailles (1919)",
+              "dateTag": "August 1919",
+              "lessonIndex": 2,
+              "recallPrompt": "What were the main strengths and weaknesses of the Weimar Constitution?",
+              "facts": [
+                "The Weimar Constitution granted universal suffrage for men and women over twenty and basic civil rights, but proportional representation produced weak coalitions while Article 48 allowed the President to rule by decree.",
+                "Germans hated the dictated Treaty of Versailles (1919) for its Article 231 war guilt clause, £6.6 billion reparations, military cuts to 100,000 troops, and territorial losses of 13% of land including the Polish Corridor.",
+                "Specification focus: Weimar Constitution: strengths and weaknesses proportional representation, Article 48, President and Chancellor; Impact of the Treaty of Versailles 1919: territorial, military, war guilt, and reparations terms."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on weimar constitution: strengths & weaknesses."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on weimar constitution: strengths & weaknesses."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "proportional representation"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "Spartacist Uprising (1919) & Kapp Putsch (1920), Occupation of the Ruhr & Hyperinflation Crisis & Adolf Hitler & the Munich Putsch (1923)",
+              "dateTag": "January–November 1923",
+              "lessonIndex": 2,
+              "recallPrompt": "How did the 1923 Occupation of the Ruhr cause the hyperinflation crisis?",
+              "facts": [
+                "In January 1919, communist rebels led the Spartacist Uprising until Ebert’s right-wing Freikorps crushed them; in March 1920, Freikorps troops backed Wolfgang Kapp’s Kapp Putsch until a Berlin workers’ general strike defeated it.",
+                "When Germany missed reparations deliveries, France and Belgium launched the Occupation of the Ruhr; Berlin funded striking workers by printing trillions of marks, causing the hyperinflation crisis that destroyed savings.",
+                "Bavarian police crushed the November 1923 Munich Putsch after leaders von Kahr and Lossow withdrew backing, yet Hitler’s treason trial gave him nationwide fame and nine months in Landsberg to write Mein Kampf. (Political uprisings: Spartacist Uprising 1919, Kapp Putsch 1920, and Munich Putsch 1923; Occupation of the Ruhr 1923 and the hyperinflation crisis)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of occupation of the ruhr & hyperinflation crisis."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1919–1923."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for Why did the Weimar Republic almost collapse during the crisis years of 1919 to 1923?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "treaty of versailles"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "Stresemann era: recovery and Weimar culture, 1924–1929",
+          "dateFence": "1924–1929",
+          "outsideFenceTrap": "Part 1 covers Imperial Germany under Kaiser Wilhelm II (1890–1918) AND Weimar democracy through Stresemann’s recovery (1919–1929). Do not drift into the Wall Street Crash (Oct 1929+).",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "Gustav Stresemann & the Rentenmark & The Dawes Plan (1924) & Young Plan (1929)",
+              "dateTag": "Autumn 1923",
+              "lessonIndex": 3,
+              "recallPrompt": "How did Gustav Stresemann end hyperinflation in late 1923?",
+              "facts": [
+                "Appointed Chancellor in August 1923, Gustav Stresemann ended Ruhr passive resistance, cut state spending, and introduced a strictly limited new currency—the Rentenmark—backed by German land and industry.",
+                "The Dawes Plan (1924) brought 800 million marks in US loans and French Ruhr withdrawal, while the Young Plan (1929) cut reparations to £2 billion; yet reliance on short-term American loans left Germany vulnerable.",
+                "Specification focus: Economic recovery under Gustav Stresemann: Rentenmark, Dawes Plan 1924, and Young Plan 1929; International rehabilitation: Locarno Pact 1925, League of Nations 1926, and Kellogg-Briand Pact 1928."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on gustav stresemann & the rentenmark."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on gustav stresemann & the rentenmark."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "rentenmark"
+            },
+            {
+              "id": "kt1_4_a2",
+              "title": "International Rehabilitation: Locarno, League & Kellogg-Briand, Weimar Culture: Bauhaus, Cinema & Cabaret & Traditionalist Opposition & Hidden Cracks",
+              "dateTag": "1924–1929",
+              "lessonIndex": 3,
+              "recallPrompt": "How did Weimar culture transform architecture, cinema, and nightlife?",
+              "facts": [
+                "Through the 1925 Locarno Pact accepting western borders, joining the League of Nations Council in 1926, and signing the 1928 Kellogg-Briand Pact against war, Stresemann restored Germany’s great-power status.",
+                "Freed from imperial censorship, Weimar culture pioneered functional glass-and-steel Bauhaus architecture under Walter Gropius, visionary Expressionist cinema like Fritz Lang’s Metropolis, and bold Berlin cabaret alongside freer roles for women.",
+                "Rural conservatives, churches, and nationalists mounted fierce traditionalist opposition against Berlin cabaret and Bauhaus modernism, while falling farm prices, weak coalitions, and Hindenburg’s 1925 election exposed deep cracks. (Weimar culture: Bauhaus architecture, cinema, cabaret, and traditionalist opposition)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of weimar culture: bauhaus, cinema & cabaret."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1924–1929."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for How far were the years 1924 to 1929 a genuine \"Golden Age\" for the Weimar Republic?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "young plan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Part two: Germany and the Depression, 1929–1934",
+      "dateFence": "1929–August 1934",
+      "outsideFenceWarning": "Part 2 covers the Great Depression (1929–32), rise of Nazis & KPD, backstairs intrigue (Jan 1933), and dictatorship consolidation through August 1934.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "The impact of the Wall Street Crash and Great Depression",
+          "dateFence": "1929–1932",
+          "outsideFenceTrap": "Part 2 covers the Great Depression (1929–32), rise of Nazis & KPD, backstairs intrigue (Jan 1933), and dictatorship consolidation through August 1934.",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "The Wall Street Crash & US Loan Recalls & Bank Failures, 6 Million Unemployed & Homelessness",
+              "dateTag": "October 1929",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did the October 1929 Wall Street Crash hit Germany harder than most nations?",
+              "facts": [
+                "Because Weimar’s recovery relied on short-term Dawes Plan loans, the Wall Street Crash triggered instant US loan recalls and collapsing export orders, plunging Germany into the Great Depression.",
+                "Major bank failures in 1931 wiped out savings again, while mass unemployment reached 6 million by early 1932, driving evicted families into shantytown homelessness and breadlines.",
+                "Specification focus: US loan recalls, bank failures, mass unemployment reaching 6 million, and homelessness."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on the wall street crash & us loan recalls."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on the wall street crash & us loan recalls."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "wall street crash"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "Collapse of Müller & Brüning’s \"Hunger\" Rule, Growing Reliance on Article 48 Decrees & Political Polarisation & Rise of Extremists",
+              "dateTag": "1930–1932",
+              "lessonIndex": 4,
+              "recallPrompt": "How did reliance on Article 48 weaken democracy from 1930 to 1932?",
+              "facts": [
+                "Hermann Müller’s coalition collapsed in March 1930 over unemployment benefit funding, while Heinrich Brüning raised taxes and cut benefits by decree—earning hatred as the \"Hunger Chancellor\" without lowering joblessness.",
+                "Unable to pass budgets in parliament, Brüning, Papen, and Schleicher governed through Hindenburg’s Article 48 decrees—rising from 5 in 1930 to 66 in 1932—sidelining the Reichstag completely.",
+                "As moderate parties failed to stop 6 million unemployed and ruled through hated Article 48 cuts, desperate voters abandoned the centre for the Communist KPD or the Nazi Party’s bold promises. (Failure of Weimar governments Müller, Brüning, Papen, Schleicher to deal with the Depression and reliance on Article 48)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of growing reliance on article 48 decrees."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1929–1932."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for How did the Wall Street Crash and Great Depression destroy faith in Weimar democracy?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "us loan recalls"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "The growth in support for the Nazi Party and Communism",
+          "dateFence": "1929–1932",
+          "outsideFenceTrap": "Part 2 covers the Great Depression (1929–32), rise of Nazis & KPD, backstairs intrigue (Jan 1933), and dictatorship consolidation through August 1934.",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Appeal of Adolf Hitler & the 25-Point Programme & Modern Propaganda Under Joseph Goebbels",
+              "dateTag": "1920–1932",
+              "lessonIndex": 5,
+              "recallPrompt": "What made Adolf Hitler and the 25-Point Programme appealing to angry voters?",
+              "facts": [
+                "The appeal of Adolf Hitler rested on passionate speeches promising strong leadership and simple scapegoats, backed by the 25-Point Programme’s vows to scrap Versailles, destroy communism, and deliver \"Work and Bread\".",
+                "Propaganda under Goebbels used striking posters, gramophone records, loudspeakers, films, and the 1932 \"Hitler Over Germany\" aeroplane tour to tailor simple, repetitive slogans to every region and social class.",
+                "Specification focus: Appeal of Adolf Hitler and the Nazi Party: 25-Point Programme, propaganda under Goebbels, and role of the SA; Why different social groups middle classes, farmers, industrialists, unemployed workers backed the Nazis."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on appeal of adolf hitler & the 25-point programme."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on appeal of adolf hitler & the 25-point programme."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "25-point programme"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "The Role of the SA (Stormtroopers), Why Different Social Groups Backed the Nazis & Growth of the KPD & Fear of Communism",
+              "dateTag": "1930–1932",
+              "lessonIndex": 5,
+              "recallPrompt": "Why did different social groups back the Nazis by 1932?",
+              "facts": [
+                "Growing to 400,000 uniformed brownshirts by 1932, the SA impressed anxious conservatives with disciplined parades and soup kitchens while violently disrupting Communist and SPD rallies and intimidating voters.",
+                "Middle classes sought protection for savings and traditional values, indebted farmers wanted debt relief and food tariffs, wealthy industrialists feared communism and trade unions, and some unemployed workers trusted promises of \"Work and Bread\".",
+                "As the German Communist Party (KPD) surged to 100 seats by November 1932, intense fear of Communism drove property owners and business elites to Hitler while bitter KPD hostility to the SPD blocked a united left. (Growth of the German Communist Party KPD and fear of Communism)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of why different social groups backed the nazis."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1929–1932."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for Why did millions of Germans from different social groups vote for Adolf Hitler by 1932?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "sa (sturmabteilung)"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "How Hitler became Chancellor in January 1933",
+          "dateFence": "1930–Jan 1933",
+          "outsideFenceTrap": "Part 2 covers the Great Depression (1929–32), rise of Nazis & KPD, backstairs intrigue (Jan 1933), and dictatorship consolidation through August 1934.",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Electoral Breakthroughs of 1930 & 1932 & Political Deadlock in the Reichstag & Nazi Setback",
+              "dateTag": "1930–July 1932",
+              "lessonIndex": 6,
+              "recallPrompt": "What did the electoral breakthroughs of 1930 and 1932 achieve for Hitler?",
+              "facts": [
+                "The electoral breakthroughs of 1930 (107 seats) and July 1932 (230 seats, 37.3%) plus 13 million votes in the 1932 presidential race made Hitler leader of Germany’s largest party—yet never gave him a majority.",
+                "Franz von Papen lost a crushing 512–42 Reichstag vote of no confidence; fresh November 1932 elections cut the Nazis to 196 seats and left them broke, yet anti-democratic parties still blocked any democratic majority.",
+                "Specification focus: Electoral breakthroughs of 1930 and 1932 and political deadlock in the Reichstag."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on electoral breakthroughs of 1930 & 1932."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on electoral breakthroughs of 1930 & 1932."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "electoral breakthrough"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "Kurt von Schleicher’s Failed Chancellorship, Backstairs Intrigue: Papen’s Fatal Deal to \"Box Hitler In\" & Hitler Appointed Chancellor (30 January 1933)",
+              "dateTag": "4–29 January 1933",
+              "lessonIndex": 6,
+              "recallPrompt": "Why did Franz von Papen and conservative elites agree to make Hitler Chancellor?",
+              "facts": [
+                "Appointed in December 1932, Kurt von Schleicher failed to split the Nazis via Gregor Strasser or win trade union backing; when Hindenburg refused him emergency dictatorship powers, Schleicher resigned on 28 January 1933.",
+                "Determined to take revenge on Schleicher and secure a mass right-wing majority, Franz von Papen held secret backstairs intrigue talks with Hitler, assuring President Hindenburg that conservatives would control him in cabinet.",
+                "Although Nazis held only three cabinet posts on 30 January 1933, Hitler became Chancellor while Wilhelm Frick and Hermann Göring controlled the national and Prussian police—giving Nazis lethal state power. (Backstairs intrigue: roles of President Hindenburg, Franz von Papen, and Kurt von Schleicher)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of backstairs intrigue: papen’s fatal deal to \"box hitler in\"."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1930–Jan 1933."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for Why was Adolf Hitler appointed Chancellor in January 1933 when Nazi votes were actually falling?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "backstairs intrigue"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "The elimination of democracy and establishment of dictatorship, 1933–1934",
+          "dateFence": "Feb 1933–Aug 1934",
+          "outsideFenceTrap": "Part 2 covers the Great Depression (1929–32), rise of Nazis & KPD, backstairs intrigue (Jan 1933), and dictatorship consolidation through August 1934.",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "The Reichstag Fire & Reichstag Fire Decree & The Enabling Act (March 1933)",
+              "dateTag": "27–28 February 1933",
+              "lessonIndex": 7,
+              "recallPrompt": "How did the February 1933 Reichstag Fire help Hitler attack his opponents?",
+              "facts": [
+                "Blaming a Communist plot after Dutchman Marinus van der Lubbe was caught at the burning Reichstag, Hitler persuaded Hindenburg to sign the Reichstag Fire Decree suspending free speech and allowing mass arrests of 4,000 Communists.",
+                "Barred Communists from voting, surrounded the Kroll Opera House with armed SA and SS guards, and promised Catholic rights to win over the Centre Party—passing the Enabling Act 444–94 despite brave SPD opposition.",
+                "Specification focus: The Reichstag Fire February 1933 and the Reichstag Fire Decree; The Enabling Act March 1933, banning of trade unions and political parties Gleichschaltung."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on the reichstag fire & reichstag fire decree."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on the reichstag fire & reichstag fire decree."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "reichstag fire decree"
+            },
+            {
+              "id": "kt2_4_a2",
+              "title": "Gleichschaltung: Banning Trade Unions & Political Parties, The Night of the Long Knives (June 1934) & Death of Hindenburg & the Army Oath to the Führer",
+              "dateTag": "30 June 1934",
+              "lessonIndex": 7,
+              "recallPrompt": "Why did Hitler order the Night of the Long Knives in June 1934?",
+              "facts": [
+                "Using Enabling Act powers for Gleichschaltung (\"coordination\"), Hitler abolished state parliaments, banned trade unions in May 1933 (replacing them with the DAF), and outlawed all rival political parties in July 1933.",
+                "Fearing Ernst Röhm’s 3-million-strong SA wanted a \"second revolution\" to swallow the regular German Army, Hitler used the SS in the Night of the Long Knives (June 1934) to murder Röhm and rivals, securing army backing.",
+                "Upon the death of Hindenburg on 2 August 1934, Hitler merged President and Chancellor to become supreme Führer and required every soldier to swear the personal Army Oath to the Führer. (Night of the Long Knives June 1934, death of Hindenburg, and the Army Oath to the Führer)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of the night of the long knives (june 1934)."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across Feb 1933–Aug 1934."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for How did Adolf Hitler transform a fragile coalition into an absolute dictatorship in just eighteen months?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "gleichschaltung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Part three: The experiences of Germans under the Nazis, 1933–1945",
+      "dateFence": "1933–May 1945",
+      "outsideFenceWarning": "Part 3 spans ALL twelve years of Nazi rule including Second World War impacts (1939–45): rationing, Total War, bombing, wartime reversal for women, Final Solution, White Rose, and 1944 July Bomb Plot.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "Economic changes and the impact of war",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Part 3 spans ALL twelve years of Nazi rule including Second World War impacts (1939–45): rationing, Total War, bombing, wartime reversal for women, Final Solution, White Rose, and 1944 July Bomb Plot.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Public Works, RAD & Schacht’s New Plan & Rearmament & Göring’s Four-Year Plan (1936)",
+              "dateTag": "1933–1936",
+              "lessonIndex": 8,
+              "recallPrompt": "How did public works, the RAD, and Schacht’s New Plan cut unemployment?",
+              "facts": [
+                "Nazi economic policies funded public works like autobahns, made six months’ Reich Labour Service (RAD) compulsory for young men, and used Schacht’s New Plan to control imports and expand bilateral trade.",
+                "Replacing cautious Schacht, Göring’s Four-Year Plan (1936) accelerated rearmament and pursued economic self-sufficiency (\"autarky\") through synthetic oil and rubber so no wartime blockade could starve Germany again.",
+                "Specification focus: Nazi economic policies: public works autobahns, Reich Labour Service RAD, rearmament, and Schacht’s New Plan; Göring’s Four-Year Plan 1936, self-sufficiency \"autarky\", German Labour Front DAF, Strength Through Joy KdF, and Beauty of Labour."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on public works, rad & schacht’s new plan."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on public works, rad & schacht’s new plan."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "reich labour service"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Workers Under the DAF, Strength Through Joy & Beauty of Labour, Impact of the Second World War: Rationing & Total War & Allied Bombing, Refugees & Total Collapse",
+              "dateTag": "1939–1943",
+              "lessonIndex": 8,
+              "recallPrompt": "How did the Second World War bring rationing and total war to Germany?",
+              "facts": [
+                "Replacing banned unions, the German Labour Front (DAF) froze wages and stretched working hours to 49 per week, while Strength Through Joy (KdF) and Beauty of Labour offered cheap holidays, theatre trips, and cleaner factory canteens.",
+                "From 1939, the Second World War brought strict food and clothes rationing; after defeats in Russia from 1941–43, Goebbels declared total war, closing non-essential shops as severe labour shortages drew in women and millions of forced foreign workers.",
+                "Intensive Allied bombing devastated cities like Hamburg and Dresden, killing around 500,000 civilians and leaving millions homeless, while millions of refugees fled westward in freezing conditions as the Third Reich collapsed in May 1945. (Impact of the Second World War 1939–1945: rationing, total war, Allied bombing, refugees, and labour shortages)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of impact of the second world war: rationing & total war."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1933–1945."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for Did Nazi economic policies genuinely improve German living standards between 1933 and 1945?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "four-year plan"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "Social policy and practice: women, youth, and religion",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Part 3 spans ALL twelve years of Nazi rule including Second World War impacts (1939–45): rationing, Total War, bombing, wartime reversal for women, Final Solution, White Rose, and 1944 July Bomb Plot.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Women & the Family: Kinder, Küche, Kirche & Limits & Wartime Reversal of Policies on Women",
+              "dateTag": "1933–1939",
+              "lessonIndex": 9,
+              "recallPrompt": "How did the Nazis try to reshape women and family life from 1933?",
+              "facts": [
+                "Guided by Kinder, Küche, Kirche (children, kitchen, church), Nazis barred women from senior professions, offered 1,000-mark marriage loans cancelling 25% per child, and awarded the Mother’s Cross for large families.",
+                "Even before 1939 rearmament created labour shortages, forcing the Nazis to scrap the job-leaving rule on marriage loans in 1937 and later call up millions of women into munitions factories and auxiliary duties during the war.",
+                "Specification focus: Women and the family: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and wartime reversal; Youth and education: Nazi curriculum, teachers, Hitler Youth, and League of German Maidens BDM."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on women & the family: kinder, küche, kirche."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on women & the family: kinder, küche, kirche."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "kinder, küche, kirche"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Education: Teachers & the Nazi Curriculum, Hitler Youth & the League of German Maidens (BDM) & Control of Religion: Concordat, Reich Church & Confessional Church",
+              "dateTag": "1933–1945",
+              "lessonIndex": 9,
+              "recallPrompt": "How did the Hitler Youth and League of German Maidens prepare boys and girls?",
+              "facts": [
+                "Under Bernhard Rust, Jewish and anti-Nazi teachers were sacked and 97% joined the Nazi Teachers’ League, while the Nazi curriculum rewrote history, maths, and biology to teach Race Studies, military fitness, and loyalty to Hitler.",
+                "Made compulsory by 1936–39, the Hitler Youth trained boys in marching, camping, map-reading, and shooting for war, while the League of German Maidens (BDM) combined gymnastics with childcare and cooking for motherhood.",
+                "Hitler signed the 1933 Concordat with the Catholic Church before breaking it, and set up the pro-Nazi Protestant Reich Church—yet Martin Niemöller’s Confessional Church and Catholic bishops resisted total control. (Control of religion: Concordat with the Catholic Church, Reich Church, and Confessional Church Martin Niemöller)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of hitler youth & the league of german maidens (bdm)."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1933–1945."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for How successfully did the Nazis reshape family life, young minds, and Christian churches?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "mother’s cross"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "Racial policy and persecution, 1933–1945",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Part 3 spans ALL twelve years of Nazi rule including Second World War impacts (1939–45): rationing, Total War, bombing, wartime reversal for women, Final Solution, White Rose, and 1944 July Bomb Plot.",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Nazi Racial Ideology, Eugenics & Persecuted Minorities & Escalating Persecution of Jews: 1933 Boycotts & Nuremberg Laws (1935)",
+              "dateTag": "1933–1941",
+              "lessonIndex": 10,
+              "recallPrompt": "How did Nazi racial ideology target disabled people, Roma and Sinti, and gay men?",
+              "facts": [
+                "Driven by false eugenics and the \"Aryan\" master race myth, Nazis sterilised 350,000 disabled people and murdered 70,000+ in the T4 programme, while deporting Roma and Sinti and arresting 50,000+ gay men.",
+                "Starting with SA-enforced 1933 boycotts of Jewish shops and dismissals from civil service jobs, persecution escalated with the September 1935 Nuremberg Laws, stripping Jews of German citizenship and banning marriage with non-Jews.",
+                "Specification focus: Nazi racial ideology: ‘Aryan’ master race, persecution of disabled people T4 programme, Roma and Sinti, and gay men; Persecution of Jews: 1933 boycotts, Nuremberg Laws 1935, and Kristallnacht November 1938."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on nazi racial ideology, eugenics & persecuted minorities."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on nazi racial ideology, eugenics & persecuted minorities."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "aryan"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "Kristallnacht (Night of Broken Glass, November 1938), Wartime Escalation: Ghettos & Einsatzgruppen & The Wannsee Conference (1942) & the \"Final Solution\"",
+              "dateTag": "1939–1941",
+              "lessonIndex": 10,
+              "recallPrompt": "How did war escalate Nazi persecution in 1939–1941?",
+              "facts": [
+                "During Kristallnacht (9–10 November 1938), Nazi-organised mobs murdered nearly 100 Jews, burned over 250 synagogues, smashed 7,500 shops, sent 30,000 Jewish men to camps, and fined the Jewish community one billion Reichsmarks.",
+                "Conquering Poland brought three million Jews under Nazi rule, forced into walled, starving ghettos like Warsaw; invading the USSR in June 1941 unleashed SS Einsatzgruppen squads who shot over one million Jewish men, women, and children.",
+                "Chaired by Reinhard Heydrich in Berlin, the January 1942 Wannsee Conference coordinated German ministries and railways to deport eleven million European Jews to extermination camps like Auschwitz-Birkenau in the \"Final Solution\", murdering six million. (Wartime escalation: ghettos, Einsatzgruppen, the Wannsee Conference 1942, and the ‘Final Solution’)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of wartime escalation: ghettos & einsatzgruppen."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1933–1945."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for How did Nazi racial persecution escalate from discrimination in 1933 to mass murder in the Final Solution?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "t4 programme"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "Control, propaganda, terror, and opposition",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Part 3 spans ALL twelve years of Nazi rule including Second World War impacts (1939–45): rationing, Total War, bombing, wartime reversal for women, Final Solution, White Rose, and 1944 July Bomb Plot.",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "The Police State: SS, Gestapo, Camps & Nazi Courts & Propaganda & Censorship: Goebbels, Rallies, Radio, Press & Cinema",
+              "dateTag": "1933–1945",
+              "lessonIndex": 11,
+              "recallPrompt": "How did the SS, Gestapo, concentration camps, and Nazi courts enforce fear?",
+              "facts": [
+                "Heinrich Himmler’s black-uniformed SS ran brutal concentration camps while the Gestapo secret police relied on ordinary informers and block wardens to arrest suspects without trial, backed by biased Nazi courts.",
+                "Goebbels combined strict press censorship with cheap Volksempfänger radios reaching 70% of homes, dazzling Nuremberg rallies lit by Speer’s searchlights, and emotionally charged cinema newsreels and films.",
+                "Specification focus: The police state: SS Himmler, Gestapo, concentration camps, and Nazi courts; Propaganda and censorship: Goebbels, rallies, radio, press, cinema, 1936 Berlin Olympics, and Nazi culture."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on the police state: ss, gestapo, camps & nazi courts."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on the police state: ss, gestapo, camps & nazi courts."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "police state"
+            },
+            {
+              "id": "kt3_4_a2",
+              "title": "1936 Berlin Olympics & Nazi Culture, Youth & Church Opposition: Edelweiss Pirates, Swing Youth & Bonhoeffer & The White Rose Group & the July Bomb Plot (1944)",
+              "dateTag": "1936–1945",
+              "lessonIndex": 11,
+              "recallPrompt": "How did Edelweiss Pirates, Swing Youth, and Bonhoeffer show resistance?",
+              "facts": [
+                "The 1936 Berlin Olympics showcased gleaming stadiums, organisation, and Germany’s top medal haul—despite Jesse Owens’s four golds—while Nazi culture burned banned books, censored jazz, and mocked modernist art as \"degenerate\".",
+                "Working-class Edelweiss Pirates mocked and fought Hitler Youth patrols and hid wartime deserters, middle-class Swing Youth danced to banned jazz, and pastor Dietrich Bonhoeffer helped Jews escape and joined anti-Hitler plots.",
+                "Munich students Sophie and Hans Scholl of the White Rose distributed anti-Nazi leaflets exposing mass murder until caught and executed in 1943; Colonel Stauffenberg’s July Bomb Plot (1944) missed killing Hitler behind a heavy oak table, triggering 5,000 executions. (Opposition and resistance: Edelweiss Pirates, Swing Youth, White Rose group Sophie and Hans Scholl, Dietrich Bonhoeffer, and the July Bomb Plot 1944)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/B)",
+                "points": [
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Name two concrete features or consequences of youth & church opposition: edelweiss pirates, swing youth & bonhoeffer."
+                  },
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Compare impacts across contrasting social groups or changing years across 1933–1945."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Weigh relative importance across both printed bullets for How did the Nazis keep control of Germany—and why was organised opposition so difficult?"
+                  }
+                ]
+              },
+              "questionSearchTerm": "gestapo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

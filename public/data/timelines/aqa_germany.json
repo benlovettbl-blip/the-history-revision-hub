@@ -1,0 +1,1288 @@
+{
+  "unitId": "aqa_germany",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Germany, 1890–1945: Democracy and Dictatorship",
+  "eyebrow": "AQA GCSE 8145/1A/B (PAPER 1A) • CHRONOLOGICAL & 4-STRAND THEMATIC TIMELINE • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Cause",
+    "turningPoint": "2. Key Action / Turning Point",
+    "impact": "3. Consequence & Significance (Q5/Q6)",
+    "bridgeBadge": "🔗 Chronological Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "imperial_weimar",
+      "label": "Imperial Rule & Weimar Democracy"
+    },
+    {
+      "id": "depression_rise",
+      "label": "Depression & Dictatorship (1929–34)"
+    },
+    {
+      "id": "economy_war",
+      "label": "Economy, Society & Total War"
+    },
+    {
+      "id": "terror_resistance",
+      "label": "Persecution, Terror & Resistance"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "Part 1",
+      "badge": "PART 1 (KT1)",
+      "pillLabel": "Part 1: Democracy (1890–1929)",
+      "title": "Part 1: Germany and the Growth of Democracy, 1890–1929",
+      "color": "#0369a1",
+      "accent": "#0284c7",
+      "softBg": "#f0f9ff",
+      "softBorder": "#bae6fd"
+    },
+    {
+      "id": "kt2",
+      "code": "Part 2",
+      "badge": "PART 2 (KT2)",
+      "pillLabel": "Part 2: Depression (1929–1934)",
+      "title": "Part 2: Germany and the Depression, 1929–1934",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt3",
+      "code": "Part 3",
+      "badge": "PART 3 (KT3)",
+      "pillLabel": "Part 3: Nazi Rule (1933–1945)",
+      "title": "Part 3: Experiences of Germans under the Nazis, 1933–1945",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aqa_germany_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "kt1",
+      "stream": "imperial_weimar",
+      "date": "1890–1912",
+      "shortDate": "1890–1912",
+      "shortTitle": "Kaiser Rule & SPD Rise",
+      "title": "Kaiser Wilhelm II’s Personal Rule, Rapid Industrialisation & 1912 SPD Victory",
+      "specTag": "Part 1.1 • Imperial Germany",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_germany/l01_banner_imperial_reichstag_1900.jpg",
+      "image": "/images/aqa_germany/l01_banner_imperial_reichstag_1900.jpg",
+      "caption": "1898 Berlin postcard showing the domed Imperial Reichstag building beside the Brandenburg Gate, symbolising the tension between parliament and crown (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar_1890_1929.svg",
+      "mapCaption": "Reference Map: Kiel Naval Base, Ruhr Industrial Belt, Berlin, Weimar, Versailles Losses & Locarno (1890–1929).",
+      "catalyst": "Dismissing Bismarck in 1890, Kaiser Wilhelm II used the imperial constitution to govern personally while Ruhr steelworks surged past Britain.",
+      "turningPoint": "Millions of urban industrial workers joined trade unions and backed the Social Democratic Party (SPD), winning 110 Reichstag seats in 1912.",
+      "impact": "Conservative Prussian elites faced a growing democratic parliament pushing for social reform and blocking indirect food taxes.",
+      "bridgeToNext": "Wilhelm leaned on Prussian militarism and naval rivalry to rally patriotic backing.",
+      "keyAgents": [
+        "Kaiser Wilhelm II",
+        "August Bebel",
+        "Social Democratic Party"
+      ],
+      "keyTerms": [
+        {
+          "term": "Kaiser",
+          "definition": "The hereditary German Emperor who commanded the army, guided foreign policy, and appointed the Chancellor."
+        },
+        {
+          "term": "Industrialisation",
+          "definition": "The rapid expansion of coal mining, steelworks, chemical plants, and factories that turned Germany into an economic giant by 1914."
+        },
+        {
+          "term": "Social Democratic Party",
+          "definition": "Germany’s main socialist party (SPD), backed by trade unions, campaigning for workers’ rights and parliamentary democracy."
+        }
+      ],
+      "vocabTerms": [
+        "Kaiser",
+        "Industrialisation",
+        "Social Democratic Party"
+      ],
+      "stageQuestion": "Why did the growth of the SPD alarm Kaiser Wilhelm II by 1912?"
+    },
+    {
+      "id": "aqa_germany_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "kt1",
+      "stream": "imperial_weimar",
+      "date": "1898–1912",
+      "shortDate": "1898–1912",
+      "shortTitle": "Weltpolitik & Navy Laws",
+      "title": "Admiral Tirpitz’s Five Navy Laws & Anglo-German Naval Race",
+      "specTag": "Part 1.1 • Navy Laws",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
+      "image": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
+      "caption": "Battleships of the German High Seas Fleet steaming in formation across the North Sea after the expansion funded by Tirpitz’s Navy Laws (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar_1890_1929.svg",
+      "mapCaption": "Reference Map: Kiel Naval Base, Ruhr Industrial Belt, Berlin, Weimar, Versailles Losses & Locarno (1890–1929).",
+      "catalyst": "Seeking a German \"place in the sun\" under Weltpolitik, Wilhelm II and Admiral Tirpitz launched five Navy Laws to rival the Royal Navy.",
+      "turningPoint": "Britain launched HMS Dreadnought in 1906 and outbuilt Germany, while warship spending pushed imperial debt to five billion marks by 1913.",
+      "impact": "Germany entered 1914 diplomatically encircled by the Triple Entente and bitterly split at home over military taxes.",
+      "bridgeToNext": "Four years of First World War soon destroyed the Kaiser’s empire completely.",
+      "keyAgents": [
+        "Alfred von Tirpitz",
+        "Kaiser Wilhelm II",
+        "Navy League"
+      ],
+      "keyTerms": [
+        {
+          "term": "Prussian militarism",
+          "definition": "The cultural and political dominance of aristocratic Prussian army officers who prized obedience, discipline, and military prestige."
+        },
+        {
+          "term": "Weltpolitik",
+          "definition": "Kaiser Wilhelm II’s ambitious \"world policy\" aiming to win overseas colonies and turn Germany into a leading global power."
+        },
+        {
+          "term": "Navy Laws",
+          "definition": "Five laws passed between 1898 and 1912 that funded a massive German High Seas Fleet to challenge British naval supremacy."
+        }
+      ],
+      "vocabTerms": [
+        "Prussian militarism",
+        "Weltpolitik",
+        "Navy Laws"
+      ],
+      "stageQuestion": "What were the domestic and foreign consequences of the Navy Laws?"
+    },
+    {
+      "id": "aqa_germany_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "kt1",
+      "stream": "imperial_weimar",
+      "date": "Oct–Nov 1918",
+      "shortDate": "Oct–Nov 1918",
+      "shortTitle": "Kiel Mutiny & Abdication",
+      "title": "British Blockade, Kiel Mutiny & Abdication of Kaiser Wilhelm II",
+      "specTag": "Part 1.2 • End of Monarchy",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_germany/l02_b3_wilhelm_ii_eijsden_exile_1918.jpg",
+      "image": "/images/aqa_germany/l02_b3_wilhelm_ii_eijsden_exile_1918.jpg",
+      "caption": "Ex-Kaiser Wilhelm II waiting on the railway platform at Eijsden in neutral Holland on 10 November 1918 after his forced abdication (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar_1890_1929.svg",
+      "mapCaption": "Reference Map: Kiel Naval Base, Ruhr Industrial Belt, Berlin, Weimar, Versailles Losses & Locarno (1890–1929).",
+      "catalyst": "Two million dead soldiers, triple war debt, and over 400,000 blockade-linked civilian deaths left Germany exhausted by autumn 1918.",
+      "turningPoint": "Sailors mutinied at Kiel rather than launch a suicidal naval attack, sparking nationwide councils and forcing Wilhelm II’s abdication on 9 November.",
+      "impact": "The Hohenzollern monarchy ended overnight as SPD leaders proclaimed a German Republic and Friedrich Ebert took charge.",
+      "bridgeToNext": "Two days later, civilian ministers signed the November 1918 armistice.",
+      "keyAgents": [
+        "Kaiser Wilhelm II",
+        "Philipp Scheidemann",
+        "Friedrich Ebert"
+      ],
+      "keyTerms": [
+        {
+          "term": "British naval blockade",
+          "definition": "The Royal Navy’s wartime sea barrier that cut off Germany’s food and supply imports, causing severe famine by 1917–18."
+        },
+        {
+          "term": "Kiel Mutiny",
+          "definition": "The late October 1918 revolt of German sailors who refused suicidal orders to attack Britain, sparking the German Revolution."
+        },
+        {
+          "term": "Abdication",
+          "definition": "The formal surrender of a monarch’s throne, forced upon Kaiser Wilhelm II on 9 November 1918."
+        }
+      ],
+      "vocabTerms": [
+        "British naval blockade",
+        "Kiel Mutiny",
+        "Abdication"
+      ],
+      "stageQuestion": "Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?"
+    },
+    {
+      "id": "aqa_germany_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "kt1",
+      "stream": "imperial_weimar",
+      "date": "Nov 1918–Feb 1919",
+      "shortDate": "1918–1919",
+      "shortTitle": "Armistice & Birth of Weimar",
+      "title": "November 1918 Armistice, Dolchstoss Myth & Weimar National Assembly",
+      "specTag": "Part 1.2 • Birth of Weimar",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l02_b5_weimar_assembly_1919.jpg",
+      "image": "/images/aqa_germany/l02_b5_weimar_assembly_1919.jpg",
+      "caption": "Elected deputies gathered inside the National Theatre in Weimar in February 1919 to draft Germany’s new democratic constitution (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar_1890_1929.svg",
+      "mapCaption": "Reference Map: Kiel Naval Base, Ruhr Industrial Belt, Berlin, Weimar, Versailles Losses & Locarno (1890–1929).",
+      "catalyst": "Generals Ludendorff and Hindenburg stepped aside so civilian politician Matthias Erzberger signed the 11 November 1918 armistice.",
+      "turningPoint": "Nationalists spread the false Dolchstoss (\"stab in the back\") myth blaming \"November Criminals\", even as 83% turnout elected the Weimar Assembly.",
+      "impact": "Women voted nationally for the first time, yet Weimar democracy inherited bitter right-wing resentment and reliance on army officers.",
+      "bridgeToNext": "New constitutional flaws and the 1919 Treaty of Versailles immediately tested the Republic.",
+      "keyAgents": [
+        "Friedrich Ebert",
+        "Marie Juchacz",
+        "Matthias Erzberger"
+      ],
+      "keyTerms": [
+        {
+          "term": "Armistice",
+          "definition": "The ceasefire agreement signed on 11 November 1918 that halted fighting in the First World War."
+        },
+        {
+          "term": "Dolchstoss",
+          "definition": "The false \"stab in the back\" myth claiming civilians—not the defeated army—betrayed Germany in November 1918."
+        },
+        {
+          "term": "Weimar Republic",
+          "definition": "Germany’s democratic republic founded in 1919 after the collapse of the Kaiser’s empire, named after the town of Weimar."
+        }
+      ],
+      "vocabTerms": [
+        "Armistice",
+        "Dolchstoss",
+        "Weimar Republic"
+      ],
+      "stageQuestion": "How was the Weimar Republic created amidst the chaos of early 1919?"
+    },
+    {
+      "id": "aqa_germany_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "kt1",
+      "stream": "imperial_weimar",
+      "date": "1919–1920",
+      "shortDate": "1919–1920",
+      "shortTitle": "Versailles & Early Revolts",
+      "title": "Weimar Constitution, Treaty of Versailles, Spartacists & Kapp Putsch",
+      "specTag": "Part 1.3 • Unrest 1919–20",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_germany/l03_b3_spartacist_barricades_1919.jpg",
+      "image": "/images/aqa_germany/l03_b3_spartacist_barricades_1919.jpg",
+      "caption": "Armed revolutionaries crouching behind newspaper-roll barricades in Berlin during the January 1919 Spartacist Uprising (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar_1890_1929.svg",
+      "mapCaption": "Reference Map: Kiel Naval Base, Ruhr Industrial Belt, Berlin, Weimar, Versailles Losses & Locarno (1890–1929).",
+      "catalyst": "The June 1919 Treaty of Versailles stripped 13% of land, cut the army to 100,000 men, imposed war guilt, and set £6.6 billion reparations.",
+      "turningPoint": "Freikorps crushed Rosa Luxemburg’s January 1919 Spartacist Uprising, then backed the March 1920 Kapp Putsch until a Berlin general strike broke it.",
+      "impact": "Proportional representation produced nine unstable coalitions in four years while biased courts went easy on right-wing rebels.",
+      "bridgeToNext": "Unpaid reparations sparked the 1923 Ruhr crisis and hyperinflation.",
+      "keyAgents": [
+        "Rosa Luxemburg",
+        "Wolfgang Kapp",
+        "Friedrich Ebert"
+      ],
+      "keyTerms": [
+        {
+          "term": "Proportional representation",
+          "definition": "A voting system awarding Reichstag seats strictly matching each party’s percentage of votes, creating fragile multi-party coalitions."
+        },
+        {
+          "term": "Treaty of Versailles",
+          "definition": "The harsh 1919 peace treaty imposing territorial losses, military limits, war guilt, and reparations on Germany."
+        },
+        {
+          "term": "Spartacist Uprising",
+          "definition": "The failed January 1919 communist revolt in Berlin led by Rosa Luxemburg and Karl Liebknecht."
+        },
+        {
+          "term": "Freikorps",
+          "definition": "Heavily armed right-wing volunteer units of former soldiers who crushed left-wing revolts and later backed the Kapp Putsch."
+        }
+      ],
+      "vocabTerms": [
+        "Proportional representation",
+        "Treaty of Versailles",
+        "Spartacist Uprising",
+        "Freikorps"
+      ],
+      "stageQuestion": "How did the Spartacist Uprising and Kapp Putsch threaten the republic?"
+    },
+    {
+      "id": "aqa_germany_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "kt1",
+      "stream": "imperial_weimar",
+      "date": "Jan–Nov 1923",
+      "shortDate": "1923",
+      "shortTitle": "1923 Ruhr & Munich Putsch",
+      "title": "Occupation of the Ruhr, Hyperinflation Crisis & Munich Putsch",
+      "specTag": "Part 1.3 • 1923 Crisis",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l03_b5_munich_putsch_marienplatz_1923.jpg",
+      "image": "/images/aqa_germany/l03_b5_munich_putsch_marienplatz_1923.jpg",
+      "caption": "Armed SA stormtroopers gathering in Munich’s Marienplatz on 9 November 1923 shortly before Bavarian police shattered the Munich Putsch (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar_1890_1929.svg",
+      "mapCaption": "Reference Map: Kiel Naval Base, Ruhr Industrial Belt, Berlin, Weimar, Versailles Losses & Locarno (1890–1929).",
+      "catalyst": "French and Belgian troops occupied the Ruhr in January 1923; Berlin funded striking workers by printing trillions of paper marks.",
+      "turningPoint": "Bread hit 200 billion marks by November 1923, wiping out middle-class savings and tempting Adolf Hitler into the failed Munich Putsch.",
+      "impact": "Though Bavarian police crushed the putsch, Hitler’s 1924 treason trial gave him national fame and shifted Nazis to legal elections.",
+      "bridgeToNext": "Statesman Gustav Stresemann stepped in to stabilise Germany’s currency and diplomacy.",
+      "keyAgents": [
+        "Adolf Hitler",
+        "Erich Ludendorff",
+        "Middle-Class Savers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Occupation of the Ruhr",
+          "definition": "The January 1923 invasion of Germany’s industrial Ruhr region by French and Belgian troops over unpaid reparations."
+        },
+        {
+          "term": "Hyperinflation",
+          "definition": "Extreme, runaway price rises in 1923 that made the German mark worthless and wiped out middle-class life savings."
+        }
+      ],
+      "vocabTerms": [
+        "Occupation of the Ruhr",
+        "Hyperinflation"
+      ],
+      "stageQuestion": "Why did the 1923 Munich Putsch fail, yet still benefit Adolf Hitler?"
+    },
+    {
+      "id": "aqa_germany_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "kt1",
+      "stream": "imperial_weimar",
+      "date": "Nov 1923–1929",
+      "shortDate": "1923–1929",
+      "shortTitle": "Rentenmark, Dawes & Young",
+      "title": "Stresemann’s Rentenmark, Dawes Plan (1924) & Young Plan (1929)",
+      "specTag": "Part 1.4 • Economic Recovery",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_germany/l04_b2_dawes_bond_1924.jpg",
+      "image": "/images/aqa_germany/l04_b2_dawes_bond_1924.jpg",
+      "caption": "A 1924 $1,000 German External Loan bond certificate issued under the Dawes Plan, channelling American capital into Weimar industry (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar_1890_1929.svg",
+      "mapCaption": "Reference Map: Kiel Naval Base, Ruhr Industrial Belt, Berlin, Weimar, Versailles Losses & Locarno (1890–1929).",
+      "catalyst": "Ending Ruhr passive resistance, Gustav Stresemann and Hjalmar Schacht launched the strictly limited Rentenmark in November 1923.",
+      "turningPoint": "The 1924 Dawes Plan brought 800 million gold marks in US loans and Ruhr exit, before the 1929 Young Plan slashed reparations to £2 billion.",
+      "impact": "Industrial output surpassed 1913 levels and Nazi seats fell to 12 in 1928, yet Stresemann warned Germany was \"dancing on a volcano\" of US credit.",
+      "bridgeToNext": "Cooperative diplomacy simultaneously ended Germany’s isolation across Europe.",
+      "keyAgents": [
+        "Gustav Stresemann",
+        "Hjalmar Schacht",
+        "Charles Dawes"
+      ],
+      "keyTerms": [
+        {
+          "term": "Rentenmark",
+          "definition": "The strictly limited new currency introduced in November 1923 backed by German land and industry to end hyperinflation."
+        },
+        {
+          "term": "Dawes Plan",
+          "definition": "The 1924 agreement lowering annual reparations, ending the Ruhr occupation, and lending Germany 800 million gold marks from the USA."
+        },
+        {
+          "term": "Young Plan",
+          "definition": "The 1929 agreement reducing total German reparations from £6.6 billion to £2 billion with payments spread to 1988."
+        }
+      ],
+      "vocabTerms": [
+        "Rentenmark",
+        "Dawes Plan",
+        "Young Plan"
+      ],
+      "stageQuestion": "Why were the Dawes and Young Plans both a triumph and a risk?"
+    },
+    {
+      "id": "aqa_germany_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "kt1",
+      "stream": "imperial_weimar",
+      "date": "1925–1929",
+      "shortDate": "1925–1929",
+      "shortTitle": "Locarno, League & Culture",
+      "title": "Locarno Pact, League of Nations, Bauhaus & Traditionalist Backlash",
+      "specTag": "Part 1.4 • Diplomacy & Arts",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
+      "image": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
+      "caption": "Walter Gropius’s pioneering Bauhaus design school in Dessau (1925–26), showcasing clean geometric glass-and-steel modernism (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar_1890_1929.svg",
+      "mapCaption": "Reference Map: Kiel Naval Base, Ruhr Industrial Belt, Berlin, Weimar, Versailles Losses & Locarno (1890–1929).",
+      "catalyst": "Accepting western borders voluntarily in the 1925 Locarno Pact built European trust and won Germany a League of Nations Council seat in 1926.",
+      "turningPoint": "Germany signed the 1928 Kellogg-Briand Pact as Berlin dazzled Europe with Bauhaus architecture, Fritz Lang’s Metropolis, and bold cabaret.",
+      "impact": "Yet rural traditionalists hated Berlin modernism, farm prices slumped from 1927, and monarchist Hindenburg sat as President.",
+      "bridgeToNext": "Weeks after Stresemann died in October 1929, Wall Street crashed.",
+      "keyAgents": [
+        "Gustav Stresemann",
+        "Walter Gropius",
+        "Marlene Dietrich"
+      ],
+      "keyTerms": [
+        {
+          "term": "Locarno Pact",
+          "definition": "The 1925 treaty in which Germany freely accepted its western borders with France and Belgium, improving European relations."
+        },
+        {
+          "term": "League of Nations",
+          "definition": "The international peacekeeping organisation which Germany joined with a permanent Council seat in September 1926."
+        },
+        {
+          "term": "Bauhaus",
+          "definition": "The pioneering modernist German school of architecture and design founded by Walter Gropius using clean glass, steel, and concrete."
+        },
+        {
+          "term": "Cabaret",
+          "definition": "Lively Weimar nightclubs blending live music, jazz, and sharp political satire that thrilled Berliners yet outraged traditionalists."
+        }
+      ],
+      "vocabTerms": [
+        "Locarno Pact",
+        "League of Nations",
+        "Bauhaus",
+        "Cabaret"
+      ],
+      "stageQuestion": "How did Weimar culture transform architecture, cinema, and nightlife?"
+    },
+    {
+      "id": "aqa_germany_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "kt2",
+      "stream": "depression_rise",
+      "date": "Oct 1929–1932",
+      "shortDate": "1929–1932",
+      "shortTitle": "Crash & 6 Million Jobless",
+      "title": "Wall Street Crash, US Loan Recalls, Bank Failures & 6 Million Unemployed",
+      "specTag": "Part 2.1 • Great Depression",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
+      "image": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
+      "caption": "Unemployed German men queuing outside a Berlin municipal labour exchange in 1930 as joblessness spiralled toward six million (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_2_depression_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression Heartland, Berlin Reichstag, Potsdam, Munich, Dachau & Neudeck (1929–1934).",
+      "catalyst": "After Wall Street crashed in October 1929, panicked American banks recalled short-term Dawes Plan loans within ninety days.",
+      "turningPoint": "Industrial output plunged over 40%, major banks collapsed in July 1931, and mass unemployment hit 6 million with widespread homelessness.",
+      "impact": "Respectable middle-class savers and factory hands queued at soup kitchens, turning furiously against moderate Weimar parties.",
+      "bridgeToNext": "Successive Weimar cabinets failed to halt the slump and abandoned parliament.",
+      "keyAgents": [
+        "Unemployed Workers",
+        "Middle-Class Savers",
+        "US Banks"
+      ],
+      "keyTerms": [
+        {
+          "term": "Wall Street Crash",
+          "definition": "The October 1929 collapse of the New York stock market that triggered US loan recalls and the global Great Depression."
+        },
+        {
+          "term": "US loan recalls",
+          "definition": "Demands by panicked American banks after October 1929 for German businesses and cities to repay Dawes loans immediately."
+        },
+        {
+          "term": "Bank failures",
+          "definition": "The collapse of major German financial institutions such as the Danat Bank in July 1931, wiping out deposits and credit."
+        },
+        {
+          "term": "Mass unemployment",
+          "definition": "Joblessness soaring to six million Germans by early 1932—roughly one in three workers—accompanied by severe poverty."
+        }
+      ],
+      "vocabTerms": [
+        "Wall Street Crash",
+        "US loan recalls",
+        "Bank failures",
+        "Mass unemployment"
+      ],
+      "stageQuestion": "How did bank failures and mass unemployment affect German families by 1932?"
+    },
+    {
+      "id": "aqa_germany_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "kt2",
+      "stream": "depression_rise",
+      "date": "Mar 1930–1932",
+      "shortDate": "1930–1932",
+      "shortTitle": "Brüning & Article 48 Rule",
+      "title": "Fall of Müller, \"Hunger Chancellor\" Brüning & Reliance on Article 48",
+      "specTag": "Part 2.1 • Weimar Failure",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_germany/l05_b4_papen_schleicher_cabinet_1932.jpg",
+      "image": "/images/aqa_germany/l05_b4_papen_schleicher_cabinet_1932.jpg",
+      "caption": "Chancellor Franz von Papen (centre) and General Kurt von Schleicher with their unelected conservative \"Cabinet of Barons\" in 1932 (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_2_depression_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression Heartland, Berlin Reichstag, Potsdam, Munich, Dachau & Neudeck (1929–1934).",
+      "catalyst": "Hermann Müller’s last majority coalition split in March 1930 over funding soaring unemployment benefits.",
+      "turningPoint": "Heinrich Brüning raised taxes and slashed benefits via President Hindenburg’s Article 48 decrees, which surged from 5 in 1930 to 66 in 1932.",
+      "impact": "The Reichstag met on just 13 days in 1932 as unelected cabinets under Papen and Schleicher hollowed out democracy.",
+      "bridgeToNext": "Desperate voters poured into Hitler’s Nazi Party and the Communist KPD.",
+      "keyAgents": [
+        "Hermann Müller",
+        "Heinrich Brüning",
+        "Paul von Hindenburg"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hunger Chancellor",
+          "definition": "The bitter public nickname for Chancellor Heinrich Brüning (1930–32) after he raised taxes and cut unemployment benefits."
+        },
+        {
+          "term": "Presidential decree",
+          "definition": "Emergency laws issued by President Hindenburg under Article 48 without requiring a majority vote in the Reichstag."
+        },
+        {
+          "term": "Political polarisation",
+          "definition": "The rapid shift of desperate voters away from moderate centre parties toward anti-democratic extremes (Nazis and Communists)."
+        }
+      ],
+      "vocabTerms": [
+        "Hunger Chancellor",
+        "Presidential decree",
+        "Political polarisation"
+      ],
+      "stageQuestion": "How did reliance on Article 48 weaken democracy from 1930 to 1932?"
+    },
+    {
+      "id": "aqa_germany_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "kt2",
+      "stream": "depression_rise",
+      "date": "1929–1932",
+      "shortDate": "1929–1932",
+      "shortTitle": "Hitler, Goebbels & the SA",
+      "title": "Hitler’s Appeal, Goebbels’s Modern Propaganda & 400,000 SA Stormtroopers",
+      "specTag": "Part 2.2 • Nazi Appeal",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_germany/l06_b2_hitler_goebbels_lustgarten_1932.jpg",
+      "image": "/images/aqa_germany/l06_b2_hitler_goebbels_lustgarten_1932.jpg",
+      "caption": "Adolf Hitler speaking through amplified microphones beside propaganda chief Joseph Goebbels during the 1932 election campaign (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_2_depression_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression Heartland, Berlin Reichstag, Potsdam, Munich, Dachau & Neudeck (1929–1934).",
+      "catalyst": "Adapting the 25-Point Programme to promise \"Work and Bread\", Hitler offered decisive leadership and simple scapegoats.",
+      "turningPoint": "Goebbels flew Hitler to fifty cities in the 1932 \"Hitler Over Germany\" tour while 400,000 brownshirt SA men paraded and beat rivals.",
+      "impact": "Protestant middle classes, indebted northern farmers, wealthy industrialists, and young jobless workers built a broad cross-class coalition.",
+      "bridgeToNext": "Surging Communist strength amplified conservative panic.",
+      "keyAgents": [
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Ernst Röhm"
+      ],
+      "keyTerms": [
+        {
+          "term": "25-Point Programme",
+          "definition": "The Nazi Party’s 1920 manifesto combining extreme nationalism, scrapping Versailles, antisemitism, and promises of welfare and jobs."
+        },
+        {
+          "term": "Joseph Goebbels",
+          "definition": "The Nazi propaganda chief from 1929 who pioneered modern poster, film, radio, and aeroplane campaigns."
+        },
+        {
+          "term": "SA (Sturmabteilung)",
+          "definition": "The Nazi Party’s brown-shirted paramilitary force, reaching 400,000 men by 1932, which staged rallies and attacked opponents."
+        },
+        {
+          "term": "Hitler Over Germany",
+          "definition": "Goebbels’s pioneering 1932 election tour flying Adolf Hitler by aeroplane to fifty cities in fifteen days."
+        }
+      ],
+      "vocabTerms": [
+        "25-Point Programme",
+        "Joseph Goebbels",
+        "SA (Sturmabteilung)",
+        "Hitler Over Germany"
+      ],
+      "stageQuestion": "How did Joseph Goebbels modernise Nazi propaganda after 1929?"
+    },
+    {
+      "id": "aqa_germany_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "kt2",
+      "stream": "depression_rise",
+      "date": "1930–Nov 1932",
+      "shortDate": "1930–1932",
+      "shortTitle": "KPD Surge & Fear of Reds",
+      "title": "Growth of the KPD to 100 Seats & Middle-Class Fear of Communism",
+      "specTag": "Part 2.2 • Fear of KPD",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l06_b5_kpd_liebknecht_haus_march.jpg",
+      "image": "/images/aqa_germany/l06_b5_kpd_liebknecht_haus_march.jpg",
+      "caption": "SA stormtroopers marching past Berlin’s Karl-Liebknecht-Haus, headquarters of the German Communist Party (KPD), highlighting bitter left–right street tension (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_2_depression_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression Heartland, Berlin Reichstag, Potsdam, Munich, Dachau & Neudeck (1929–1934).",
+      "catalyst": "Jobless industrial workers pushed Ernst Thälmann’s German Communist Party (KPD) up to 89 seats in July 1932 and 100 by November.",
+      "turningPoint": "Terror of a Russian-style revolution drove farmers, shopkeepers, and tycoons like Thyssen to back Hitler while the KPD refused to unite with the SPD.",
+      "impact": "Anti-Communism funded Nazi campaigns and left Germany’s left-wing opposition fatally split.",
+      "bridgeToNext": "Electoral breakthroughs deadlocked the Reichstag completely by summer 1932.",
+      "keyAgents": [
+        "Ernst Thälmann",
+        "Fritz Thyssen",
+        "German Communist Party"
+      ],
+      "keyTerms": [
+        {
+          "term": "Industrialists",
+          "definition": "Wealthy factory, steel, and coal owners such as Fritz Thyssen who funded the Nazis to block Communism and crush unions."
+        },
+        {
+          "term": "German Communist Party",
+          "definition": "The revolutionary Marxist KPD led by Ernst Thälmann, rising to 100 Reichstag seats by November 1932."
+        },
+        {
+          "term": "Fear of Communism",
+          "definition": "Deep middle-class, rural, and business terror of a Russian-style revolution seizing private property and churches."
+        }
+      ],
+      "vocabTerms": [
+        "Industrialists",
+        "German Communist Party",
+        "Fear of Communism"
+      ],
+      "stageQuestion": "How did the growth of the KPD and fear of Communism help the Nazis?"
+    },
+    {
+      "id": "aqa_germany_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "kt2",
+      "stream": "depression_rise",
+      "date": "July–Nov 1932",
+      "shortDate": "July–Nov 1932",
+      "shortTitle": "230 Peak & Nov Setback",
+      "title": "July 1932 Peak (230 Seats), Reichstag Deadlock & November 1932 Dip",
+      "specTag": "Part 2.3 • 1932 Deadlock",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_germany/l07_b2_franz_von_papen_portrait.jpg",
+      "image": "/images/aqa_germany/l07_b2_franz_von_papen_portrait.jpg",
+      "caption": "Conservative politician Franz von Papen, whose failure in parliament and personal jealousy of Schleicher triggered the backstairs deal with Hitler (Bundesarchiv CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_2_depression_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression Heartland, Berlin Reichstag, Potsdam, Munich, Dachau & Neudeck (1929–1934).",
+      "catalyst": "Winning 230 seats (37.3%) in July 1932 made the Nazis Germany’s largest party, yet Hindenburg refused to appoint Hitler.",
+      "turningPoint": "Franz von Papen lost a 512–42 no-confidence vote, and November 1932 elections cut Nazi seats down to 196, leaving the party broke.",
+      "impact": "Nazi electoral momentum had stalled short of a majority—only elite scheming could put Hitler in power.",
+      "bridgeToNext": "General Schleicher’s 57-day Chancellorship triggered Papen’s revenge.",
+      "keyAgents": [
+        "Franz von Papen",
+        "Kurt von Schleicher",
+        "Paul von Hindenburg"
+      ],
+      "keyTerms": [
+        {
+          "term": "Electoral breakthrough",
+          "definition": "The sudden leap in Nazi Reichstag seats from 12 in 1928 to 107 in 1930 and 230 in July 1932."
+        },
+        {
+          "term": "Political deadlock",
+          "definition": "The paralysis of the Reichstag in 1932 when anti-democratic Nazis and Communists blocked any working government majority."
+        },
+        {
+          "term": "November 1932 setback",
+          "definition": "The election in which the Nazis lost two million votes (falling from 230 to 196 seats), leaving the party broke before Papen rescued them."
+        }
+      ],
+      "vocabTerms": [
+        "Electoral breakthrough",
+        "Political deadlock",
+        "November 1932 setback"
+      ],
+      "stageQuestion": "Why did political deadlock grip the Reichstag despite November 1932 losses?"
+    },
+    {
+      "id": "aqa_germany_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "kt2",
+      "stream": "depression_rise",
+      "date": "4–30 January 1933",
+      "shortDate": "Jan 1933",
+      "shortTitle": "Backstairs Deal & 30 Jan",
+      "title": "Cologne Backstairs Intrigue & Hitler Sworn in as Chancellor",
+      "specTag": "Part 2.3 • Backstairs Intrigue",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l07_b5_torchlight_parade_30jan1933.jpg",
+      "image": "/images/aqa_germany/l07_b5_torchlight_parade_30jan1933.jpg",
+      "caption": "Blazing SA torchlight parade marching through the Brandenburg Gate on the evening of 30 January 1933 after Hitler’s appointment as Chancellor (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_2_depression_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression Heartland, Berlin Reichstag, Potsdam, Munich, Dachau & Neudeck (1929–1934).",
+      "catalyst": "Ousted by Schleicher, Franz von Papen met Hitler secretly in Cologne on 4 January 1933 to clear Nazi debts and plot a coalition.",
+      "turningPoint": "Promising Hindenburg conservatives would \"box Hitler in\" with only 3 Nazis in a 12-man cabinet, Papen saw Hitler sworn in on 30 January 1933.",
+      "impact": "Nazis immediately seized the Chancellorship and Hermann Göring’s Prussian police across two-thirds of Germany.",
+      "bridgeToNext": "Four weeks later, the Reichstag went up in flames.",
+      "keyAgents": [
+        "Franz von Papen",
+        "Paul von Hindenburg",
+        "Adolf Hitler"
+      ],
+      "keyTerms": [
+        {
+          "term": "Backstairs intrigue",
+          "definition": "Secret, behind-the-scenes political scheming by conservative insiders—Papen, Schleicher, and Hindenburg’s circle—that handed Hitler power."
+        },
+        {
+          "term": "Franz von Papen",
+          "definition": "Conservative aristocrat, 1932 Chancellor, and Vice-Chancellor in 1933 who struck the secret deal convincing Hindenburg to appoint Hitler."
+        },
+        {
+          "term": "Paul von Hindenburg",
+          "definition": "Elderly Imperial war hero and Reich President (1925–34) who held Article 48 powers and reluctantly appointed Hitler Chancellor."
+        },
+        {
+          "term": "Prussian police",
+          "definition": "The huge regional police force covering two-thirds of Germany placed directly under Nazi minister Hermann Göring on 30 January 1933."
+        }
+      ],
+      "vocabTerms": [
+        "Backstairs intrigue",
+        "Franz von Papen",
+        "Paul von Hindenburg",
+        "Prussian police"
+      ],
+      "stageQuestion": "Why did the terms of Hitler’s January 1933 appointment fail to contain him?"
+    },
+    {
+      "id": "aqa_germany_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "kt2",
+      "stream": "depression_rise",
+      "date": "Feb–July 1933",
+      "shortDate": "Feb–July 1933",
+      "shortTitle": "Fire, Enabling Act & Ban",
+      "title": "Reichstag Fire Decree, Enabling Act & Gleichschaltung One-Party State",
+      "specTag": "Part 2.4 • Ending Democracy",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg",
+      "image": "/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg",
+      "caption": "Berlin police inspecting the gutted, flooded plenary chamber of the Reichstag on 28 February 1933 the morning after the fire (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_2_depression_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression Heartland, Berlin Reichstag, Potsdam, Munich, Dachau & Neudeck (1929–1934).",
+      "catalyst": "Exploiting the 27 February 1933 Reichstag Fire, Hitler secured the Reichstag Fire Decree suspending civil freedoms and jailing 4,000 Communists.",
+      "turningPoint": "With armed SA guards at the Kroll Opera House, the Enabling Act passed 444–94 (23 March); by July 1933 trade unions and all rival parties were banned.",
+      "impact": "Weimar parliamentary democracy was legally dismantled within six months under Gleichschaltung.",
+      "bridgeToNext": "Only Ernst Röhm’s restless SA and ageing President Hindenburg remained.",
+      "keyAgents": [
+        "Adolf Hitler",
+        "Otto Wels",
+        "Robert Ley"
+      ],
+      "keyTerms": [
+        {
+          "term": "Reichstag Fire Decree",
+          "definition": "The 28 February 1933 emergency order suspending free speech, press, and assembly and allowing arrest without trial."
+        },
+        {
+          "term": "Enabling Act",
+          "definition": "The March 1933 law passed 444–94 letting Hitler make laws for four years without consulting the Reichstag."
+        },
+        {
+          "term": "Gleichschaltung",
+          "definition": "The Nazi policy of \"coordination\" bringing state parliaments, courts, unions, and parties under total Nazi control."
+        },
+        {
+          "term": "One-party state",
+          "definition": "The political dictatorship created on 14 July 1933 when all political parties except the Nazi Party were outlawed."
+        }
+      ],
+      "vocabTerms": [
+        "Reichstag Fire Decree",
+        "Enabling Act",
+        "Gleichschaltung",
+        "One-party state"
+      ],
+      "stageQuestion": "How did Gleichschaltung turn Germany into a one-party state by July 1933?"
+    },
+    {
+      "id": "aqa_germany_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "kt2",
+      "stream": "depression_rise",
+      "date": "June–Aug 1934",
+      "shortDate": "Summer 1934",
+      "shortTitle": "Long Knives & Führer Oath",
+      "title": "Night of the Long Knives (June 1934), Death of Hindenburg & Army Oath",
+      "specTag": "Part 2.4 • Absolute Dictator",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l08_b5_hindenburg_funeral_1934.jpg",
+      "image": "/images/aqa_germany/l08_b5_hindenburg_funeral_1934.jpg",
+      "caption": "Adolf Hitler walking alongside German army commanders at President Hindenburg’s funeral in August 1934, days after soldiers swore their personal oath to the Führer (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_2_depression_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression Heartland, Berlin Reichstag, Potsdam, Munich, Dachau & Neudeck (1929–1934).",
+      "catalyst": "Army generals threatened martial law over Ernst Röhm’s three-million-man SA demanding to absorb the regular German Army.",
+      "turningPoint": "On 30 June 1934 Himmler’s SS executed Röhm and rivals; when Hindenburg died on 2 August, Hitler became Führer and soldiers swore him personal obedience.",
+      "impact": "No constitutional or military check remained anywhere inside Germany.",
+      "bridgeToNext": "Absolute power let Nazis reshape Germany’s economy, society, and racial laws.",
+      "keyAgents": [
+        "Adolf Hitler",
+        "Heinrich Himmler",
+        "Ernst Röhm"
+      ],
+      "keyTerms": [
+        {
+          "term": "Night of the Long Knives",
+          "definition": "The bloody 30 June 1934 SS purge in which Hitler executed SA leader Ernst Röhm and political rivals to win army loyalty."
+        },
+        {
+          "term": "Führer",
+          "definition": "The supreme title meaning \"Leader\" assumed by Hitler on 2 August 1934 by merging the offices of President and Chancellor."
+        },
+        {
+          "term": "Army Oath",
+          "definition": "The sacred vow of unconditional personal obedience to Adolf Hitler sworn by every German soldier from 2 August 1934."
+        }
+      ],
+      "vocabTerms": [
+        "Night of the Long Knives",
+        "Führer",
+        "Army Oath"
+      ],
+      "stageQuestion": "How did the death of Hindenburg complete Hitler’s dictatorship in August 1934?"
+    },
+    {
+      "id": "aqa_germany_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "kt3",
+      "stream": "economy_war",
+      "date": "1933–1939",
+      "shortDate": "1933–1939",
+      "shortTitle": "RAD, Rearmament & KdF",
+      "title": "Autobahns, Schacht’s New Plan, Göring’s Four-Year Plan & DAF/KdF",
+      "specTag": "Part 3.1 • Nazi Economy",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
+      "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
+      "caption": "Heavy construction along a Reichsautobahn motorway cutting near Berlin in 1939; workers gained steady jobs yet lost all independent trade union rights (CC BY 4.0).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Berlin & Wannsee, Nuremberg, Cologne, Dresden, Munich, Auschwitz & Wolf’s Lair (1933–1945).",
+      "catalyst": "Public works (autobahns), compulsory RAD camps, Schacht’s New Plan, and Göring’s 1936 Four-Year Plan rearmament slashed joblessness below one million.",
+      "turningPoint": "Workers lost trade unions under the DAF and worked 49-hour weeks while Strength Through Joy (KdF) and Beauty of Labour offered cheap leisure perks.",
+      "impact": "Full employment won broad pre-war gratitude even as \"guns before butter\" squeezed consumer goods and failed full self-sufficiency.",
+      "bridgeToNext": "Launching the Second World War in 1939 transformed economic relief into ruin.",
+      "keyAgents": [
+        "Hjalmar Schacht",
+        "Hermann Göring",
+        "Robert Ley"
+      ],
+      "keyTerms": [
+        {
+          "term": "Reich Labour Service",
+          "definition": "Compulsory six-month work corps (RAD) from 1935 putting young German men to manual labour on roads, forests, and marshes."
+        },
+        {
+          "term": "New Plan",
+          "definition": "Economics Minister Hjalmar Schacht’s 1934 policy controlling imports, signing trade deals, and using Mefo bills to fund recovery."
+        },
+        {
+          "term": "Four-Year Plan",
+          "definition": "Hermann Göring’s 1936 economic drive ordering Germany to rearm rapidly and achieve self-sufficiency ready for war by 1940."
+        },
+        {
+          "term": "Strength Through Joy",
+          "definition": "The DAF leisure scheme (KdF) providing cheap theatre tickets, hikes, cruises, and the unfulfilled Volkswagen savings plan."
+        }
+      ],
+      "vocabTerms": [
+        "Reich Labour Service",
+        "New Plan",
+        "Four-Year Plan",
+        "Strength Through Joy"
+      ],
+      "stageQuestion": "How did the DAF, Strength Through Joy, and Beauty of Labour change workers’ lives?"
+    },
+    {
+      "id": "aqa_germany_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "kt3",
+      "stream": "economy_war",
+      "date": "1939–May 1945",
+      "shortDate": "1939–1945",
+      "shortTitle": "Total War, Bombing & Ruin",
+      "title": "Wartime Rationing, 1943 Total War, Allied Bombing & Refugees",
+      "specTag": "Part 3.1 • Impact of WWII",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg",
+      "image": "/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg",
+      "caption": "Shattered central Dresden in 1945 showing gutted commercial buildings, rubble, and the ruined Kreuzkirche after devastating Allied bombing raids (Deutsche Fotothek CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Berlin & Wannsee, Nuremberg, Cologne, Dresden, Munich, Auschwitz & Wolf’s Lair (1933–1945).",
+      "catalyst": "War imposed strict rationing from 1939; after Stalingrad (Feb 1943), Goebbels declared Total War and Speer relied on women and seven million forced workers.",
+      "turningPoint": "Allied bombing firestorms devastated Hamburg (1943) and Dresden (1945), killing 500,000 civilians while millions of eastern refugees fled advancing Soviet armies.",
+      "impact": "Cities lay in ash and the Third Reich surrendered unconditionally in May 1945.",
+      "bridgeToNext": "Wartime needs also overturned Nazi policies toward women, youth, and churches.",
+      "keyAgents": [
+        "Albert Speer",
+        "Joseph Goebbels",
+        "German Civilians"
+      ],
+      "keyTerms": [
+        {
+          "term": "Total war",
+          "definition": "Full wartime mobilisation proclaimed by Goebbels in February 1943 shutting non-essential shops and using women and forced labour."
+        },
+        {
+          "term": "Reich Labour Service",
+          "definition": "Compulsory six-month work corps (RAD) from 1935 putting young German men to manual labour on roads, forests, and marshes."
+        },
+        {
+          "term": "New Plan",
+          "definition": "Economics Minister Hjalmar Schacht’s 1934 policy controlling imports, signing trade deals, and using Mefo bills to fund recovery."
+        }
+      ],
+      "vocabTerms": [
+        "Total war",
+        "Reich Labour Service",
+        "New Plan"
+      ],
+      "stageQuestion": "How did Allied bombing and refugee crises shatter life in Germany by 1945?"
+    },
+    {
+      "id": "aqa_germany_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "kt3",
+      "stream": "economy_war",
+      "date": "1933–1945",
+      "shortDate": "1933–1945",
+      "shortTitle": "Women & Wartime Reversal",
+      "title": "Kinder, Küche, Kirche, Mother’s Cross & 1943 Wartime Reversal",
+      "specTag": "Part 3.2 • Women & Family",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_germany/l10_banner_hitler_youth_nuremberg_1935.jpg",
+      "image": "/images/aqa_germany/l10_banner_hitler_youth_nuremberg_1935.jpg",
+      "caption": "Adolf Hitler and Youth Leader Baldur von Schirach inspecting massed Hitler Youth formations at Nuremberg in 1935 (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Berlin & Wannsee, Nuremberg, Cologne, Dresden, Munich, Auschwitz & Wolf’s Lair (1933–1945).",
+      "catalyst": "Nazi leaders used 1,000-mark marriage loans and the Mother’s Cross to push women out of professions and boost \"Aryan\" births.",
+      "turningPoint": "Rearmament forced removal of the loan work-ban in 1937, and 1943 Total War brought three million additional women into war plants and air defence.",
+      "impact": "Military survival completely overturned early Nazi domestic gender ideology.",
+      "bridgeToNext": "Meanwhile, the regime reshaped every child’s schoolroom and evening club.",
+      "keyAgents": [
+        "German Women",
+        "Gertrud Scholtz-Klink",
+        "Nazi Planners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Kinder, Küche, Kirche",
+          "definition": "The Nazi slogan (\"Children, Kitchen, Church\") defining women’s ideal role strictly as mothers and homemakers."
+        },
+        {
+          "term": "Marriage loans",
+          "definition": "State loans of 1,000 Reichsmarks offered from 1933 to newlywed couples if the wife left work, cancelling 25% per baby born."
+        },
+        {
+          "term": "Mother’s Cross",
+          "definition": "Bronze, silver, and gold medals awarded from 1938 to German mothers bearing four, six, or eight or more children."
+        }
+      ],
+      "vocabTerms": [
+        "Kinder, Küche, Kirche",
+        "Marriage loans",
+        "Mother’s Cross"
+      ],
+      "stageQuestion": "Why did Nazi policies toward women undergo a major wartime reversal?"
+    },
+    {
+      "id": "aqa_germany_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "kt3",
+      "stream": "economy_war",
+      "date": "1933–1945",
+      "shortDate": "1933–1945",
+      "shortTitle": "Youth, Schools & Churches",
+      "title": "Nazi Curriculum, Hitler Youth, BDM & Pastor Niemöller’s Confessional Church",
+      "specTag": "Part 3.2 • Youth & Religion",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l10_b5_reichskonkordat_rome_1933.jpg",
+      "image": "/images/aqa_germany/l10_b5_reichskonkordat_rome_1933.jpg",
+      "caption": "Cardinal Pacelli (future Pope Pius XII) and Vice-Chancellor Franz von Papen signing the July 1933 Concordat in Rome—an agreement Hitler soon broke (Bundesarchiv CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Berlin & Wannsee, Nuremberg, Cologne, Dresden, Munich, Auschwitz & Wolf’s Lair (1933–1945).",
+      "catalyst": "With 97% of teachers in the Nazi Teachers’ League, schools taught Race Studies while compulsory laws brought 8 million youths into HJ and BDM.",
+      "turningPoint": "Hitler broke his 1933 Catholic Concordat and backed the Nazi Reich Church, sparking Pope Pius XI’s 1937 protest and Pastor Niemöller’s Confessional Church.",
+      "impact": "Youth indoctrination ran deep, yet Christian churches and bored teenagers exposed real limits to Nazi control.",
+      "bridgeToNext": "Far more deadly was Nazi racial persecution of minorities and Jews.",
+      "keyAgents": [
+        "Baldur von Schirach",
+        "Martin Niemöller",
+        "Pope Pius XI"
+      ],
+      "keyTerms": [
+        {
+          "term": "Nazi curriculum",
+          "definition": "Rewritten school lessons centring on Race Studies, military Physical Education, German nationalism, and obedience to Hitler."
+        },
+        {
+          "term": "Hitler Youth",
+          "definition": "The compulsory Nazi youth movement training boys aged 14–18 in camping, marching, shooting, and loyalty to Hitler."
+        },
+        {
+          "term": "League of German Maidens",
+          "definition": "The compulsory Nazi youth organisation (BDM) training teenage girls in physical fitness, cooking, childcare, and motherhood."
+        },
+        {
+          "term": "Confessional Church",
+          "definition": "The independent Protestant church founded in 1934 by Pastor Martin Niemöller to oppose the pro-Nazi Reich Church."
+        }
+      ],
+      "vocabTerms": [
+        "Nazi curriculum",
+        "Hitler Youth",
+        "League of German Maidens",
+        "Confessional Church"
+      ],
+      "stageQuestion": "How did the Nazis try to control Catholic and Protestant churches?"
+    },
+    {
+      "id": "aqa_germany_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "kt3",
+      "stream": "terror_resistance",
+      "date": "1933–Nov 1938",
+      "shortDate": "1933–1938",
+      "shortTitle": "Nuremberg & Kristallnacht",
+      "title": "Eugenics, 1933 Boycotts, Nuremberg Laws (1935) & Kristallnacht (1938)",
+      "specTag": "Part 3.3 • Pre-War Persecution",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
+      "image": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
+      "caption": "Charred interior ruins of the Old Synagogue in Aachen on 10 November 1938 following the nationwide Kristallnacht pogrom (USHMM / Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Berlin & Wannsee, Nuremberg, Cologne, Dresden, Munich, Auschwitz & Wolf’s Lair (1933–1945).",
+      "catalyst": "Nazi eugenics sterilised 350,000 disabled people and later launched the T4 murder programme alongside persecuting Roma, Sinti, and gay men.",
+      "turningPoint": "Anti-Jewish policy escalated from 1933 shop boycotts and 1935 Nuremberg citizenship bans to Kristallnacht (Nov 1938), burning 250+ synagogues and jailing 30,000 men.",
+      "impact": "German Jewish life was shattered publicly as 10,000 children fled via the Kindertransport.",
+      "bridgeToNext": "Wartime conquest escalated persecution into continent-wide genocide.",
+      "keyAgents": [
+        "Victor Klemperer",
+        "Joseph Goebbels",
+        "Bishop von Galen"
+      ],
+      "keyTerms": [
+        {
+          "term": "Eugenics",
+          "definition": "Cruel pseudo-scientific policies of forced sterilisation and murder aiming to \"purify\" the German population."
+        },
+        {
+          "term": "T4 programme",
+          "definition": "The secret Nazi programme from 1939 that murdered over 70,000 disabled adults and 5,000 children using injections and gas."
+        },
+        {
+          "term": "Nuremberg Laws",
+          "definition": "The September 1935 statutes stripping German Jews of citizenship and outlawing marriage between Jews and non-Jews."
+        },
+        {
+          "term": "Kristallnacht",
+          "definition": "The state-directed 9–10 November 1938 pogrom burning synagogues, wrecking 7,500 Jewish shops, and jailing 30,000 men."
+        }
+      ],
+      "vocabTerms": [
+        "Eugenics",
+        "T4 programme",
+        "Nuremberg Laws",
+        "Kristallnacht"
+      ],
+      "stageQuestion": "Why was Kristallnacht in November 1938 a devastating turning point?"
+    },
+    {
+      "id": "aqa_germany_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "kt3",
+      "stream": "terror_resistance",
+      "date": "1939–1945",
+      "shortDate": "1939–1945",
+      "shortTitle": "Wannsee & Final Solution",
+      "title": "Polish Ghettos, Einsatzgruppen, Wannsee Conference (1942) & Final Solution",
+      "specTag": "Part 3.3 • Final Solution",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l11_b4_wannsee_conference_villa.jpg",
+      "image": "/images/aqa_germany/l11_b4_wannsee_conference_villa.jpg",
+      "caption": "The lakeside villa in Berlin where Reinhard Heydrich chaired the Wannsee Conference on 20 January 1942 to coordinate the continent-wide \"Final Solution\" (CC BY 4.0).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Berlin & Wannsee, Nuremberg, Cologne, Dresden, Munich, Auschwitz & Wolf’s Lair (1933–1945).",
+      "catalyst": "Conquering Poland trapped 3 million Jews in starving ghettos, and invading the USSR (1941) unleashed SS Einsatzgruppen shooting over a million victims.",
+      "turningPoint": "At the January 1942 Wannsee Conference, Reinhard Heydrich coordinated ministries and railways to deport Europe’s Jews to extermination camps like Auschwitz-Birkenau.",
+      "impact": "Six million European Jews and millions of Roma, Poles, Soviet prisoners, and disabled victims were murdered by 1945.",
+      "bridgeToNext": "Inside Germany, police terror and propaganda enforced obedience against brave resisters.",
+      "keyAgents": [
+        "Reinhard Heydrich",
+        "SS Authorities",
+        "Holocaust Victims"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ghettos",
+          "definition": "Walled, overcrowded urban zones in Nazi-occupied Poland (such as Warsaw) where Jews faced starvation and disease from 1939."
+        },
+        {
+          "term": "Einsatzgruppen",
+          "definition": "Mobile SS killing squads following German armies into the USSR in 1941 who shot over one million Jewish civilians and others."
+        },
+        {
+          "term": "Wannsee Conference",
+          "definition": "The 20 January 1942 Berlin meeting chaired by Reinhard Heydrich to coordinate the Europe-wide \"Final Solution\"."
+        }
+      ],
+      "vocabTerms": [
+        "Ghettos",
+        "Einsatzgruppen",
+        "Wannsee Conference"
+      ],
+      "stageQuestion": "What was coordinated at the January 1942 Wannsee Conference?"
+    },
+    {
+      "id": "aqa_germany_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "kt3",
+      "stream": "terror_resistance",
+      "date": "1933–1939",
+      "shortDate": "1933–1939",
+      "shortTitle": "Police State & Olympics",
+      "title": "Himmler’s SS & Gestapo, Goebbels’s Radio, 1936 Berlin Olympics & Culture",
+      "specTag": "Part 3.4 • Control & Media",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_germany/l12_b3_jesse_owens_berlin_1936.jpg",
+      "image": "/images/aqa_germany/l12_b3_jesse_owens_berlin_1936.jpg",
+      "caption": "African-American sprinter Jesse Owens on the gold-medal podium beside German long-jumper Luz Long at the 1936 Berlin Olympics, embarrassing Nazi racial myths (Public Domain).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Berlin & Wannsee, Nuremberg, Cologne, Dresden, Munich, Auschwitz & Wolf’s Lair (1933–1945).",
+      "catalyst": "Himmler’s SS camps, warrantless Gestapo arrests backed by citizen informers, and biased People’s Courts crushed open political dissent.",
+      "turningPoint": "Goebbels paired press censorship and 1933 book burnings with cheap Volksempfänger radios (70% of homes), Nuremberg rallies, and the 1936 Berlin Olympics.",
+      "impact": "A potent mix of awe, propaganda, and everyday fear kept most Germans outwardly compliant.",
+      "bridgeToNext": "Yet courageous minorities still risked death to resist Nazi tyranny.",
+      "keyAgents": [
+        "Heinrich Himmler",
+        "Joseph Goebbels",
+        "Jesse Owens"
+      ],
+      "keyTerms": [
+        {
+          "term": "Police state",
+          "definition": "A dictatorship controlled by secret police, camps, informers, and biased courts rather than independent law."
+        },
+        {
+          "term": "Gestapo",
+          "definition": "The feared Nazi secret state police able to arrest suspects without warrants using networks of citizen informers."
+        },
+        {
+          "term": "Volksempfänger",
+          "definition": "The cheap, short-range \"People’s Receiver\" radio placed in 70% of German homes to broadcast Nazi speeches and block foreign stations."
+        },
+        {
+          "term": "1936 Berlin Olympics",
+          "definition": "The international sporting showcase used by Goebbels to project Nazi prestige despite African-American Jesse Owens winning four golds."
+        }
+      ],
+      "vocabTerms": [
+        "Police state",
+        "Gestapo",
+        "Volksempfänger",
+        "1936 Berlin Olympics"
+      ],
+      "stageQuestion": "How did the 1936 Berlin Olympics and Nazi cultural policies serve the regime?"
+    },
+    {
+      "id": "aqa_germany_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "kt3",
+      "stream": "terror_resistance",
+      "date": "1936–1945",
+      "shortDate": "1936–1945",
+      "shortTitle": "White Rose & July Bomb Plot",
+      "title": "Edelweiss Pirates, Swing Youth, Bonhoeffer, White Rose & July Bomb Plot (1944)",
+      "specTag": "Part 3.4 • Opposition",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_germany/l12_b5_july_bomb_plot_1944_wolfs_lair.jpg",
+      "image": "/images/aqa_germany/l12_b5_july_bomb_plot_1944_wolfs_lair.jpg",
+      "caption": "Adolf Hitler and Benito Mussolini inspecting the wrecked Wolf’s Lair briefing room hours after Colonel Stauffenberg’s briefcase bomb narrowly failed on 20 July 1944 (Bundesarchiv CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/aqa_germany/atlas/aqa_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Berlin & Wannsee, Nuremberg, Cologne, Dresden, Munich, Auschwitz & Wolf’s Lair (1933–1945).",
+      "catalyst": "Growing wartime horror inspired youth gangs (Edelweiss Pirates, Swing Youth), Pastor Dietrich Bonhoeffer, students, and army officers to act.",
+      "turningPoint": "Munich students Sophie and Hans Scholl printed White Rose leaflets before execution (Feb 1943); Stauffenberg’s 20 July 1944 Wolf’s Lair bomb narrowly missed Hitler.",
+      "impact": "Gestapo reprisals killed 5,000 suspects—proving German resistance existed yet only Allied defeat in 1945 ended Nazi rule.",
+      "bridgeToNext": "Completes the 55-year arc of Germany from 1890 to 1945.",
+      "keyAgents": [
+        "Sophie and Hans Scholl",
+        "Dietrich Bonhoeffer",
+        "Claus von Stauffenberg"
+      ],
+      "keyTerms": [
+        {
+          "term": "Edelweiss Pirates",
+          "definition": "Working-class youth gangs in Rhineland cities who mocked and fought Hitler Youth patrols and aided wartime deserters."
+        },
+        {
+          "term": "White Rose group",
+          "definition": "The Munich student resistance circle led by Sophie and Hans Scholl who printed anti-Nazi leaflets before execution in February 1943."
+        },
+        {
+          "term": "July Bomb Plot",
+          "definition": "The 20 July 1944 military assassination attempt led by Colonel Claus von Stauffenberg at Hitler’s Wolf’s Lair."
+        }
+      ],
+      "vocabTerms": [
+        "Edelweiss Pirates",
+        "White Rose group",
+        "July Bomb Plot"
+      ],
+      "stageQuestion": "Why did the White Rose and July Bomb Plot (1944) fail to stop Hitler?"
+    }
+  ]
+}
