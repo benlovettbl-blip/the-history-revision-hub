@@ -1717,7 +1717,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_01_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_01_visual_story.html",
+        "num": "01"
       },
       "four_corners": {
         "prompt": "What posed the biggest threat to Kaiser Wilhelm II’s personal rule between 1890 and 1914?",
@@ -3246,7 +3247,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_02_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_02_visual_story.html",
+        "num": "02"
       },
       "four_corners": {
         "prompt": "Which legacy of November 1918 crippled the newborn Weimar Republic most severely?",
@@ -4547,7 +4549,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_03_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_03_visual_story.html",
+        "num": "03"
       },
       "four_corners": {
         "prompt": "Which crisis of 1919–1923 left the deepest permanent scar on the Weimar Republic?",
@@ -6076,7 +6079,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_04_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_04_visual_story.html",
+        "num": "04"
       },
       "four_corners": {
         "prompt": "Which verdict best describes the Weimar Republic during the Stresemann years (1924–1929)?",
@@ -7452,7 +7456,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_05_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_05_visual_story.html",
+        "num": "05"
       },
       "four_corners": {
         "prompt": "What did the most damage to Weimar democracy between 1929 and 1932?",
@@ -8980,7 +8985,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_06_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_06_visual_story.html",
+        "num": "06"
       },
       "four_corners": {
         "prompt": "Which factor mattered most in lifting the Nazi Party from 12 seats in 1928 to 230 seats in July 1932?",
@@ -10318,7 +10324,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_07_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_07_visual_story.html",
+        "num": "07"
       },
       "four_corners": {
         "prompt": "Who made the biggest fatal blunder leading to Hitler’s appointment on 30 January 1933?",
@@ -11846,7 +11853,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_08_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_08_visual_story.html",
+        "num": "08"
       },
       "four_corners": {
         "prompt": "Which single milestone between 1933 and 1934 truly locked Hitler’s dictatorship beyond reversal?",
@@ -13184,7 +13192,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_09_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_09_visual_story.html",
+        "num": "09"
       },
       "four_corners": {
         "prompt": "How should a historian summarise the impact of Nazi economic policies on ordinary Germans (1933–1945)?",
@@ -14713,7 +14722,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_10_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_10_visual_story.html",
+        "num": "10"
       },
       "four_corners": {
         "prompt": "In which area of German social life did Nazi ideology clash hardest with reality between 1933 and 1945?",
@@ -16053,7 +16063,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_11_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_11_visual_story.html",
+        "num": "11"
       },
       "four_corners": {
         "prompt": "Which moment between 1933 and 1942 marks the sharpest escalation in Nazi racial persecution?",
@@ -17545,7 +17556,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_12_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_12_visual_story.html",
+        "num": "12"
       },
       "four_corners": {
         "prompt": "Which resistance group posed the most serious moral or practical challenge to the Nazi dictatorship?",
