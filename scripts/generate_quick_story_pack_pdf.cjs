@@ -52,6 +52,95 @@ function makePrintBlankCue(str) {
     .join(' ');
 }
 
+const FALLBACK_STOP_SINGLE = new Set([
+  'The','A','An','In','On','At','By','To','From','For','With','Into','Onto','Upon',
+  'After','Before','During','Under','Over','Through','Between','Within','Without','Across','Around','Against','Alongside','Amid','Among','Beyond','Behind','Beside',
+  'Despite','Although','Though','While','When','Whenever','Where','Once','Since','Until','Unless','Because','As','If',
+  'However','Meanwhile','Later','Soon','Then','There','Here','Thus','Yet','Still','Instead','Finally','Ultimately','Eventually','Gradually','Rapidly',
+  'This','That','These','Those','His','Her','Their','Its','Our','My','Your','Such',
+  'Both','All','Each','Every','Many','Most','Some','Several','Few','No','None','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten',
+  'First','Second','Third','Fourth','Final','Early','Late','New','Old','Great','High','Low','Major','Key',
+  'Born','Saved','Driven','Faced','Forced','Backed','Led','Built','Crowned','Stabbed','Defeated','Crushed','Seized','Sent','Left','Held','Made','Named','Called','Known','Seen','Told','Warned','Ordered','Asked','Hired','Paid','Joined','Fleeing','Using','Combining','Ruling','Writing','Drawing','Marching','Crossing','Landing','Returning','Turning','Claiming','Seeking','Hoping','Fearing','Refusing','Accepting','Rejecting',
+  'According','Modern','Ancient','Royal','Imperial','Sacred','Volcanic','Regional','Local','Foreign','Civil','Public','Private','Political','Military','Economic','Religious','Cultural','Social',
+  'King','Kings','Queen','Prince','Princess','Emperor','General','Consul','Book','Books','Chapter','Source','Sources',
+]);
+
+function applyPlainProseBlankFallback(html) {
+  const parts = String(html || '').split(/(<[^>]+>)/g);
+  const candidates = [];
+  let globalOffset = 0;
+
+  parts.forEach((part, pIdx) => {
+    if (part.startsWith('<')) {
+      globalOffset += part.length;
+      return;
+    }
+    const re = /\b(\d{1,4}\s*(?:BC|BCE|AD)|AD\s*\d{1,4}|[A-Z][a-zA-Z’'-]+(?:\s+(?:[IVX]+|[A-Z][a-zA-Z’'-]+)){0,2})\b/g;
+    let m;
+    while ((m = re.exec(part)) !== null) {
+      let raw = m[1];
+      let startInPart = m.index;
+      raw = raw.replace(/[’']s$/, '');
+      if (raw.length < 4 || raw.length > 26) continue;
+
+      const words = raw.split(/\s+/);
+      if (words.length === 1 && FALLBACK_STOP_SINGLE.has(words[0])) continue;
+      if (FALLBACK_STOP_SINGLE.has(words[0]) && words.length > 1 && !['King', 'Queen', 'Prince', 'Emperor', 'Consul', 'General', 'New', 'Old', 'Great'].includes(words[0])) {
+        const trimmed = words.slice(1).join(' ');
+        if (trimmed.length >= 4 && !(trimmed.split(/\s+/).length === 1 && FALLBACK_STOP_SINGLE.has(trimmed))) {
+          startInPart += words[0].length + raw.slice(words[0].length).match(/^\s+/)[0].length;
+          raw = trimmed;
+        } else {
+          continue;
+        }
+      }
+      if (FALLBACK_STOP_SINGLE.has(raw)) continue;
+
+      const beforeStr = String(html || '').slice(0, globalOffset + startInPart).replace(/<[^>]+>/g, '');
+      const atSentStart = /^\s*$/.test(beforeStr) || /[.!?—–:]\s*["'“‘(]*$/.test(beforeStr);
+
+      candidates.push({
+        pIdx,
+        startInPart,
+        endInPart: startInPart + raw.length,
+        text: raw,
+        atSentStart,
+        pos: globalOffset + startInPart,
+      });
+    }
+    globalOffset += part.length;
+  });
+
+  const nonStart = candidates.filter((c) => !c.atSentStart);
+  const pool = nonStart.length >= 2 ? nonStart : candidates;
+  if (pool.length === 0) return { guidedHtml: String(html || ''), answers: [] };
+
+  const chosen = [pool[0]];
+  if (pool.length > 1) {
+    const fLow = pool[0].text.toLowerCase();
+    const isDistinct = (c) => {
+      const cLow = c.text.toLowerCase();
+      return cLow !== fLow && !cLow.includes(fLow) && !fLow.includes(cLow);
+    };
+    const midCandidate = pool.find((c, i) => i >= Math.floor(pool.length / 2) && isDistinct(c));
+    const anyDistinct = midCandidate || pool.find(isDistinct);
+    if (anyDistinct) chosen.push(anyDistinct);
+  }
+  chosen.sort((a, b) => a.pos - b.pos);
+
+  // Splice from right to left so part indices stay exact
+  const answers = chosen.map((c) => c.text);
+  for (let i = chosen.length - 1; i >= 0; i--) {
+    const c = chosen[i];
+    const orig = parts[c.pIdx];
+    parts[c.pIdx] =
+      orig.slice(0, c.startInPart) +
+      `<span class="write-blank">${escHtml(makePrintBlankCue(c.text))}</span>` +
+      orig.slice(c.endInPart);
+  }
+  return { guidedHtml: parts.join(''), answers };
+}
+
 function convertProseToGuidedBlanks(html) {
   let blankIdx = 0;
   const answers = [];
@@ -64,6 +153,9 @@ function convertProseToGuidedBlanks(html) {
     }
     return `<strong>${inner}</strong>`;
   });
+  if (answers.length === 0) {
+    return applyPlainProseBlankFallback(html);
+  }
   return { guidedHtml, answers };
 }
 
@@ -121,7 +213,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
           <div class="p-audio-tag">🎧 Listen &amp; Fill In</div>
         </header>
 
-        <div class="p-grid">
+        <div class="p-grid${(s.cards || []).length === 4 ? ' p-grid-4' : ''}">
           ${cardsHtml}
         </div>
 
@@ -398,6 +490,12 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
       padding: 6px 8px; font-size: 9.8pt; line-height: 1.95; color: #0f172a; flex: 1;
       display: block;
     }
+    .p-grid.p-grid-4 {
+      grid-template-rows: repeat(2, 1fr);
+      gap: 9px;
+    }
+    .p-grid-4 .p-visual { height: 42mm; }
+    .p-grid-4 .p-prose { font-size: 10.4pt; line-height: 2.05; padding: 8px 10px; }
     .write-blank {
       display: inline; font-weight: 800; color: #0f172a; letter-spacing: 0.05em;
       white-space: normal;
@@ -491,7 +589,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
 
       <div class="cover-photo-strip">
         <div class="cover-photo-card"><img src="${escHtml(lessons[0]?.visual_story_sheet?.cards?.[0]?.img || '')}" style="object-position: center 15%;" alt="Cover historical plate 1" /></div>
-        <div class="cover-photo-card"><img src="${escHtml(lessons[Math.floor(lessons.length / 2)]?.visual_story_sheet?.cards?.[4]?.img || lessons[6]?.visual_story_sheet?.cards?.[1]?.img || '')}" style="object-position: center 25%;" alt="Cover historical plate 2" /></div>
+        <div class="cover-photo-card"><img src="${escHtml(lessons[Math.floor(lessons.length / 2)]?.visual_story_sheet?.cards?.[4]?.img || lessons[Math.floor(lessons.length / 2)]?.visual_story_sheet?.cards?.[1]?.img || lessons[6]?.visual_story_sheet?.cards?.[1]?.img || '')}" style="object-position: center 25%;" alt="Cover historical plate 2" /></div>
         <div class="cover-photo-card"><img src="${escHtml(lessons[lessons.length - 1]?.visual_story_sheet?.cards?.[3]?.img || lessons[lessons.length - 1]?.visual_story_sheet?.cards?.[0]?.img || '')}" style="object-position: center 20%;" alt="Cover historical plate 3" /></div>
       </div>
 

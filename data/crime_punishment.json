@@ -1822,30 +1822,81 @@
             "heading": "Tithings & Hue and Cry",
             "date": "Males Aged 12+",
             "img": "/units/ks2_crime_and_punishment/assets/medieval_horn_hue_and_cry.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "10 Free Men Per Tithing",
             "html": "Local communities policed themselves via ten-man <strong>tithings</strong>, compulsory horn-blown pursuits under <strong>the hue and cry</strong>, and the county <strong>shire reeve</strong>.",
-            "spoken": "Local communities policed themselves through ten-man tithings, compulsory pursuits under the hue and cry, and the county shire reeve."
+            "spoken": "Local communities policed themselves through ten-man tithings, compulsory pursuits under the hue and cry, and the county shire reeve.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "SAXON SELF-POLICING CHAIN",
+              "steps": [
+                {
+                  "label": "10-Man Tithing",
+                  "sub1": "Free males 12+",
+                  "sub2": "share legal duty",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Hue and Cry",
+                  "sub1": "Horn blown for",
+                  "sub2": "village pursuit",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Shire Reeve",
+                  "sub1": "County official",
+                  "sub2": "tracks fugitives",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Oaths & Trial by Ordeal",
             "date": "Hundred Courts & Church",
             "img": "/units/ks2_crime_and_punishment/assets/anglo_saxon_escomb_stone_church.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "3-Day Bandage Inspection",
             "html": "Trusted villagers used <strong>oath-helpers</strong>, while disputed cases went to church for <strong>trial by ordeal</strong> using <strong>hot iron</strong>, boiling water, or cold water.",
-            "spoken": "Trusted villagers cleared their names through oath-helpers, while disputed cases went to church for trial by ordeal using hot iron, boiling water, or cold water."
+            "spoken": "Trusted villagers cleared their names through oath-helpers, while disputed cases went to church for trial by ordeal using hot iron, boiling water, or cold water.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Hundred Court",
+              "leftRole": "Clear Evidence",
+              "leftNeed": "Trusted villagers",
+              "leftGive": "Swear oath-helpers",
+              "rightTitle": "Church Ordeal",
+              "rightRole": "Disputed Cases",
+              "rightNeed": "Hot iron or water",
+              "rightGive": "3-day wound check",
+              "centerLabel": "TRIAL",
+              "bottomNote": "God judged disputed guilt when community oaths could not"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "The Saxon Wergild",
             "date": "Ending Blood Feuds",
             "img": "/units/ks2_crime_and_punishment/assets/anglo_saxon_law_code_manuscript.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1,200s Thane vs 200s Ceorl",
             "html": "To stop violent <strong>blood feuds</strong>, offenders paid the <strong>Saxon Wergild</strong> (\"man-price\") directly to victims’ kin—scaled steeply by social status.",
-            "spoken": "To stop violent blood feuds, offenders paid the Saxon Wergild directly to victims’ families, pricing a noble thane six times higher than a peasant ceorl."
+            "spoken": "To stop violent blood feuds, offenders paid the Saxon Wergild directly to victims’ families, pricing a noble thane six times higher than a peasant ceorl.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "6x",
+              "gaugeLabel": "RANK GAP",
+              "ringColor": "#0284c7",
+              "fromTitle": "NOBLE THANE (1,200s)",
+              "fromSub": "High man-price paid to kin",
+              "toTitle": "PEASANT CEORL (200s)",
+              "toSub": "Lower Wergild stops feuds"
+            }
           },
           {
             "badge": "Stage 5",
@@ -1862,10 +1913,35 @@
             "heading": "Exam Link: Continuity Ahead",
             "date": "Paper 1 • Section B",
             "img": "/units/ks2_crime_and_punishment/assets/anglo_saxon_silver_pennies_hoard.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Baseline for 1066 Change",
             "html": "When William I conquered England in <strong>1066</strong>, he kept Saxon <strong>tithings and the hue and cry</strong>—but scrapped the <strong>Saxon Wergild</strong> so fines flowed to the Crown.",
-            "spoken": "When William the Conqueror seized England in 1066, he kept Saxon tithings and the hue and cry, but ended the Saxon Wergild so fines went straight to the king."
+            "spoken": "When William the Conqueror seized England in 1066, he kept Saxon tithings and the hue and cry, but ended the Saxon Wergild so fines went straight to the king.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SAXON CONTINUITY",
+              "leftItems": [
+                {
+                  "title": "10-Man Tithings",
+                  "sub": "Kept by William in 1066"
+                },
+                {
+                  "title": "Hue and Cry",
+                  "sub": "Village pursuit stayed"
+                }
+              ],
+              "rightHeader": "1066 ROYAL CHANGE",
+              "rightItems": [
+                {
+                  "title": "Wergild Scrapped",
+                  "sub": "Kin compensation ended"
+                },
+                {
+                  "title": "Fines to Crown",
+                  "sub": "Paid to King’s treasury"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Anglo-Saxon justice blended collective village self-policing (tithings and the hue and cry), Christian trials by ordeal, unequal Wergild compensation, and harsh physical deterrence.",
@@ -3089,20 +3165,44 @@
             "heading": "William I’s Forest Laws",
             "date": "c1079 • Social Crime",
             "img": "/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Nearly 30% of England",
             "html": "<strong>William I’s Forest Laws</strong> banned deer hunting and wood-cutting, turning <strong>poaching</strong> into a resented <strong>‘social’ crime</strong> sheltered by villagers.",
-            "spoken": "William the First’s Forest Laws banned deer hunting and wood-cutting across nearly thirty percent of England, turning poaching into a social crime."
+            "spoken": "William the First’s Forest Laws banned deer hunting and wood-cutting across nearly thirty percent of England, turning poaching into a social crime.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 30,
+              "statText": "30%",
+              "gaugeLabel": "ENGLAND",
+              "ringColor": "#d97706",
+              "fromTitle": "OPEN SAXON WOODS",
+              "fromSub": "Villagers hunted & cut wood",
+              "toTitle": "FOREST LAWS (c1079)",
+              "toSub": "Poaching made social crime"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Frankpledge & Combat",
             "date": "Continuity + Duel",
             "img": "/images/crime_punishment/atlas/cp_hook_kt1_medieval_1000_1500.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Tithings + Hue & Cry Stay",
             "html": "Normans kept Saxon <strong>tithings (frankpledge)</strong>, <strong>the hue and cry</strong>, and ordeal, while adding Norman sheriffs and noble <strong>trial by combat</strong>.",
-            "spoken": "Normans kept Anglo-Saxon tithings under frankpledge, the hue and cry, and trial by ordeal, while adding sheriffs and noble trial by combat."
+            "spoken": "Normans kept Anglo-Saxon tithings under frankpledge, the hue and cry, and trial by ordeal, while adding sheriffs and noble trial by combat.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Saxon Village",
+              "leftRole": "Local Continuity",
+              "leftNeed": "Frankpledge kept",
+              "leftGive": "Hue & cry + ordeal",
+              "rightTitle": "Norman Elite",
+              "rightRole": "New Impositions",
+              "rightNeed": "Norman sheriffs",
+              "rightGive": "Trial by combat",
+              "centerLabel": "BLEND",
+              "bottomNote": "Normans kept village policing but added noble combat duels"
+            }
           },
           {
             "badge": "Stage 4",
@@ -3119,20 +3219,72 @@
             "heading": "Mutilation & Outlaws",
             "date": "1069–1100 Deterrence",
             "img": "/units/ks2_crime_and_punishment/assets/tower_of_london_traitors_gate.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Blinding, Hanging & Outlawry",
             "html": "The <strong>Harrying of the North</strong>, <strong>blinding</strong> poachers, hanging rebels, and declaring fugitives <strong>outlaws</strong> intensified royal deterrence.",
-            "spoken": "The Harrying of the North, blinding poachers, hanging rebels, and declaring fugitives outlaws intensified royal deterrence."
+            "spoken": "The Harrying of the North, blinding poachers, hanging rebels, and declaring fugitives outlaws intensified royal deterrence.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "NORMAN ROYAL DETERRENCE",
+              "steps": [
+                {
+                  "label": "North Harried",
+                  "sub1": "1069–70 scorched",
+                  "sub2": "rebels crushed",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Harsh Maiming",
+                  "sub1": "Poachers blinded",
+                  "sub2": "rebels hanged",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Outlawry Rule",
+                  "sub1": "Fugitives lose",
+                  "sub2": "all law shelter",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Q5 Exam Verdict",
             "date": "Top-Down vs Village",
             "img": "/units/ks2_crime_and_punishment/assets/medieval_horn_hue_and_cry.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Elite Change • Parish Continuity",
             "html": "<strong>Change</strong> transformed royal authority (Forest Laws, Murdrum, Wergild ended), whereas everyday village policing kept strong <strong>Anglo-Saxon continuity</strong>.",
-            "spoken": "Change transformed royal authority through Forest Laws, Murdrum fines, and ending Wergild, whereas everyday village policing kept strong Anglo-Saxon continuity."
+            "spoken": "Change transformed royal authority through Forest Laws, Murdrum fines, and ending Wergild, whereas everyday village policing kept strong Anglo-Saxon continuity.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TOP-DOWN CHANGE",
+              "leftItems": [
+                {
+                  "title": "Forest & Murdrum",
+                  "sub": "Protected Norman elite"
+                },
+                {
+                  "title": "Wergild Ended",
+                  "sub": "Fines went to the King"
+                }
+              ],
+              "rightHeader": "VILLAGE CONTINUITY",
+              "rightItems": [
+                {
+                  "title": "Frankpledge Duty",
+                  "sub": "Ten-man tithings stayed"
+                },
+                {
+                  "title": "Hue and Cry",
+                  "sub": "Local chase unchanged"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Shifting crime definitions after the Norman Conquest transformed royal law enforcement—adding Forest Laws, Murdrum fines, trial by combat, and ending the Saxon Wergild—while keeping village tithings and the hue and cry.",
@@ -4354,10 +4506,37 @@
             "heading": "Coroners & Parish Constable",
             "date": "1194 & 1285 Winchester",
             "img": "/units/ks2_crime_and_punishment/assets/ki_henry_ii.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1-Year Unpaid Duty",
             "html": "Royal <strong>coroners (1194)</strong> investigated sudden deaths, while the 1285 Statute of Winchester formalised <strong>the parish constable</strong> and night gate watchmen.",
-            "spoken": "Royal coroners from 1194 investigated sudden deaths, while the 1285 Statute of Winchester formalised the unpaid parish constable and night watchmen."
+            "spoken": "Royal coroners from 1194 investigated sudden deaths, while the 1285 Statute of Winchester formalised the unpaid parish constable and night watchmen.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "CROWN + PARISH ENFORCEMENT",
+              "steps": [
+                {
+                  "label": "1194 Coroners",
+                  "sub1": "Royal officers",
+                  "sub2": "probe deaths",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1285 Statute",
+                  "sub1": "Winchester sets",
+                  "sub2": "parish duties",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Parish & Watch",
+                  "sub1": "1-year unpaid",
+                  "sub2": "night gate guard",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -4374,30 +4553,79 @@
             "heading": "Wage & Heresy Statutes",
             "date": "1351 & 1401 Laws",
             "img": "/units/ks2_crime_and_punishment/assets/medieval_tudor_ducking_stool.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Post-Plague Social Control",
             "html": "Parliament’s <strong>1351 Statute of Labourers</strong> criminalised demanding higher post-plague wages, while the <strong>1401 Heresy Act</strong> burned Lollards at the stake.",
-            "spoken": "Parliament’s 1351 Statute of Labourers criminalised demanding higher wages, while the 1401 Heresy Act burned Lollard heretics at the stake."
+            "spoken": "Parliament’s 1351 Statute of Labourers criminalised demanding higher wages, while the 1401 Heresy Act burned Lollard heretics at the stake.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "1351 Statute",
+              "leftRole": "Labourers Law",
+              "leftNeed": "Post-plague curb",
+              "leftGive": "Bans higher pay",
+              "rightTitle": "1401 Heresy",
+              "rightRole": "Church & Crown",
+              "rightNeed": "Crushes Lollards",
+              "rightGive": "Burned at stake",
+              "centerLabel": "LAWS",
+              "bottomNote": "Parliament & Church used new laws to guard social order"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "1351 High Treason Act",
             "date": "Ultimate Deterrence",
             "img": "/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Hanged, Drawn & Quartered",
             "html": "Edward III’s <strong>1351 Treason Act</strong> codified <strong>high treason</strong> and petty treason, punishing male traitors by being <strong>hanged, drawn, and quartered</strong>.",
-            "spoken": "Edward the Third’s 1351 Treason Act codified high treason and punished male traitors by being hanged, drawn, and quartered."
+            "spoken": "Edward the Third’s 1351 Treason Act codified high treason and punished male traitors by being hanged, drawn, and quartered.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "1351",
+              "gaugeLabel": "TREASON",
+              "ringColor": "#dc2626",
+              "fromTitle": "UNCODIFIED TREASON",
+              "fromSub": "Vague royal definitions",
+              "toTitle": "1351 TREASON ACT",
+              "toSub": "Hanged, drawn & quartered"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Exam Link: Central + Local",
             "date": "Paper 1 • Q4 Synthesis",
             "img": "/images/crime_punishment/atlas/cp_hook_kt1_medieval_1000_1500.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Crown Rules • Unpaid Hands",
             "html": "Later medieval England blended <strong>royal centralisation</strong> (judges, coroners, JPs) with <strong>unpaid local communities</strong> (parish constables and hue and cry).",
-            "spoken": "Later medieval England blended royal centralisation through judges, coroners, and JPs with unpaid local communities through parish constables and the hue and cry."
+            "spoken": "Later medieval England blended royal centralisation through judges, coroners, and JPs with unpaid local communities through parish constables and the hue and cry.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ROYAL CENTRAL POWER",
+              "leftItems": [
+                {
+                  "title": "Assize Judges",
+                  "sub": "One national Common Law"
+                },
+                {
+                  "title": "Coroners & JPs",
+                  "sub": "Gentry Quarter Sessions"
+                }
+              ],
+              "rightHeader": "LOCAL UNPAID DUTY",
+              "rightItems": [
+                {
+                  "title": "Parish Constable",
+                  "sub": "Unpaid 1-year villager"
+                },
+                {
+                  "title": "Hue and Cry",
+                  "sub": "Compulsory neighbour aid"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Between 1154 and 1500, monarchs centralised courts through Henry II’s 1166 Assize, 1194 coroners, 1285 parish constables, and 1361 JPs while using 1351–1401 laws to protect elite authority.",
@@ -5609,10 +5837,23 @@
             "heading": "Separate Church Courts",
             "date": "1170 Becket Aftermath",
             "img": "/images/crime_punishment/kt1_becket_martyrdom_manuscript.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Zero Death Sentences",
             "html": "Owning a fifth of England’s wealth, the <strong>Church</strong> ran separate courts focused on moral sin and <strong>rehabilitation</strong>—surviving intact after <strong>Thomas Becket’s</strong> 1170 murder.",
-            "spoken": "Owning a fifth of England’s wealth, the Church ran separate courts focused on moral sin and rehabilitation, surviving intact after Thomas Becket’s murder in 1170."
+            "spoken": "Owning a fifth of England’s wealth, the Church ran separate courts focused on moral sin and rehabilitation, surviving intact after Thomas Becket’s murder in 1170.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Church Courts",
+              "leftRole": "Moral Reform",
+              "leftNeed": "Tries clergy/sin",
+              "leftGive": "Zero hangings",
+              "rightTitle": "Royal Courts",
+              "rightRole": "Henry II Clash",
+              "rightNeed": "1170 Becket dead",
+              "rightGive": "Concedes privilege",
+              "centerLabel": "CLASH",
+              "bottomNote": "Becket’s 1170 murder preserved separate Church courts"
+            }
           },
           {
             "badge": "Stage 2",
@@ -5629,10 +5870,21 @@
             "heading": "Benefit of Clergy",
             "date": "Psalm 51 \"Neck Verse\"",
             "img": "/images/crime_punishment/atlas/cp_atlas_era_1_medieval_1000_1500.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Women Excluded Completely",
             "html": "Men escaped hanging via <strong>Benefit of Clergy</strong> by reading Latin Psalm 51 (the <strong>‘neck verse’</strong>)—a literacy loophole closed completely to <strong>women</strong>.",
-            "spoken": "Men escaped hanging through Benefit of Clergy by reading the Latin Psalm 51 neck verse, an unequal loophole closed completely to women."
+            "spoken": "Men escaped hanging through Benefit of Clergy by reading the Latin Psalm 51 neck verse, an unequal loophole closed completely to women.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 51,
+              "statText": "Ps 51",
+              "gaugeLabel": "LOOPHOLE",
+              "ringColor": "#7c3aed",
+              "fromTitle": "LITERATE MEN",
+              "fromSub": "Read Latin to escape noose",
+              "toTitle": "ALL WOMEN EXCLUDED",
+              "toSub": "Barred from priesthood"
+            }
           },
           {
             "badge": "Stage 4",
@@ -5649,20 +5901,72 @@
             "heading": "1219 Petty Trial Juries",
             "date": "Secular Replacement",
             "img": "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "12 Local Freemen Judge",
             "html": "In <strong>1219</strong>, Henry III ordered circuit judges to replace abolished ordeals with twelve-man local <strong>petty juries</strong> weighing human evidence.",
-            "spoken": "In 1219, Henry the Third ordered circuit judges to replace abolished ordeals with twelve-man local petty juries weighing human evidence."
+            "spoken": "In 1219, Henry the Third ordered circuit judges to replace abolished ordeals with twelve-man local petty juries weighing human evidence.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1215–1219 BIRTH OF TRIAL JURIES",
+              "steps": [
+                {
+                  "label": "1215 Papal Ban",
+                  "sub1": "Pope stops",
+                  "sub2": "priest blessings",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1219 King Writ",
+                  "sub1": "Henry III guides",
+                  "sub2": "circuit judges",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "12-Man Juries",
+                  "sub1": "Petty juries",
+                  "sub2": "weigh evidence",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Institutional Factor Link",
             "date": "Paper 1 • Q4 & Q5/6",
             "img": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Mercy vs Royal Gallows",
             "html": "The early thirteenth-century <strong>Church</strong> softened royal retribution through <strong>Sanctuary and Benefit of Clergy</strong> while accidentally birthing English <strong>trial by jury</strong>.",
-            "spoken": "The early thirteenth-century Church softened royal retribution through Sanctuary and Benefit of Clergy while accidentally birthing English trial by jury."
+            "spoken": "The early thirteenth-century Church softened royal retribution through Sanctuary and Benefit of Clergy while accidentally birthing English trial by jury.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "CHURCH MERCY",
+              "leftItems": [
+                {
+                  "title": "40-Day Sanctuary",
+                  "sub": "Trial or abjure realm"
+                },
+                {
+                  "title": "Benefit of Clergy",
+                  "sub": "Psalm 51 spared readers"
+                }
+              ],
+              "rightHeader": "SECULAR SHIFT",
+              "rightItems": [
+                {
+                  "title": "1215 Ordeal Ends",
+                  "sub": "Papal ban halted ritual"
+                },
+                {
+                  "title": "1219 Petty Juries",
+                  "sub": "12 locals judged proof"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "In the early thirteenth century, the Catholic Church checked royal gallows power through separate courts, 40-day Sanctuary, and Benefit of Clergy—while Pope Innocent III’s 1215 ban ended trial by ordeal and birthed trial by jury.",
@@ -6891,40 +7195,116 @@
             "heading": "Elizabethan Recusants",
             "date": "1559–1603 Treason Shift",
             "img": "/units/ks2_crime_and_punishment/assets/tudor_timber_street_england.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£20 Fines & 1585 Priest Act",
             "html": "Elizabeth I fined Catholic <strong>recusants</strong> and, after the <strong>1570 Papal Bull</strong>, executed Jesuit priests and helpers like <strong>Margaret Clitherow</strong> for treason.",
-            "spoken": "Elizabeth the First fined Catholic recusants and, after the 1570 Papal Bull, executed missionary priests and helpers like Margaret Clitherow for treason."
+            "spoken": "Elizabeth the First fined Catholic recusants and, after the 1570 Papal Bull, executed missionary priests and helpers like Margaret Clitherow for treason.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "ELIZABETHAN TREASON ESCALATION",
+              "steps": [
+                {
+                  "label": "1559 Recusants",
+                  "sub1": "Moderate start",
+                  "sub2": "recusant fines",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1570 Pope Bull",
+                  "sub1": "Pope urges plot",
+                  "sub2": "against Queen",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1585 Jesuits",
+                  "sub1": "Priests & aid",
+                  "sub2": "made treason",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Sanctuary Ended (1623)",
             "date": "Closing Church Loopholes",
             "img": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Thumb Branding (M / T)",
             "html": "After closing monastic sanctuaries (1536–40) and branding <strong>Benefit of Clergy</strong> thumbs, King James I <strong>abolished Sanctuary completely in 1623</strong>.",
-            "spoken": "After closing monastic sanctuaries and branding Benefit of Clergy thumbs, King James the First abolished Sanctuary completely in 1623."
+            "spoken": "After closing monastic sanctuaries and branding Benefit of Clergy thumbs, King James the First abolished Sanctuary completely in 1623.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Tudor Reforms",
+              "leftRole": "1536–40 Curbs",
+              "leftNeed": "Abbeys closed",
+              "leftGive": "Thumb M/T brand",
+              "rightTitle": "James I Act",
+              "rightRole": "1623 Abolition",
+              "rightNeed": "Ends Sanctuary",
+              "rightGive": "One royal law",
+              "centerLabel": "CURBS",
+              "bottomNote": "Crown closed medieval Church loopholes completely by 1623"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Poaching & Smuggling",
             "date": "1671 Game Act & Duties",
             "img": "/images/crime_punishment/atlas/cp_hook_kt2_early_modern_1500_1700.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "£100 Landed Hunting Bar",
             "html": "Rural <strong>enclosures</strong> and the <strong>1671 Game Act</strong> fuelled poaching, while new seventeenth-century import taxes launched coastal <strong>smuggling</strong>.",
-            "spoken": "Rural enclosures and the 1671 Game Act fuelled poaching, while new seventeenth-century import taxes launched coastal smuggling."
+            "spoken": "Rural enclosures and the 1671 Game Act fuelled poaching, while new seventeenth-century import taxes launched coastal smuggling.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 90,
+              "statText": "£100",
+              "gaugeLabel": "GAME BAR",
+              "ringColor": "#059669",
+              "fromTitle": "1671 GAME ACT",
+              "fromSub": "Only £100 gentry may hunt",
+              "toTitle": "SOCIAL CRIMES RISE",
+              "toSub": "Poaching & coastal smuggling"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Exam Link: Authority Peak",
             "date": "Paper 1 • Q3 & Q4",
             "img": "/units/ks2_crime_and_punishment/assets/ki_guy_fawkes_conspirators.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Crown Controls Both Altars & Courts",
             "html": "Across c1500–c1700, <strong>crimes against authority</strong> surged whenever religious division and foreign plots threatened Tudor and Stuart monarchs.",
-            "spoken": "Across 1500 to 1700, crimes against authority surged whenever religious division and foreign plots threatened Tudor and Stuart monarchs."
+            "spoken": "Across 1500 to 1700, crimes against authority surged whenever religious division and foreign plots threatened Tudor and Stuart monarchs.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "AUTHORITY CRIMES",
+              "leftItems": [
+                {
+                  "title": "Heresy & Treason",
+                  "sub": "Surged under Tudors"
+                },
+                {
+                  "title": "Religious Swings",
+                  "sub": "Monarchs policed belief"
+                }
+              ],
+              "rightHeader": "SOCIAL CRIMES",
+              "rightItems": [
+                {
+                  "title": "1671 Poaching",
+                  "sub": "Enclosed woods resented"
+                },
+                {
+                  "title": "Tax Smuggling",
+                  "sub": "Locals bought duty-free"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "After Henry VIII’s 1534 Break with Rome, dynastic religious swings and foreign Catholic plots turned heresy and treason into major crimes against authority while James I abolished Sanctuary in 1623.",
@@ -8133,10 +8513,37 @@
             "heading": "Why Vagabondage Rose",
             "date": "2.4m → 4.1m Population",
             "img": "/images/crime_punishment/atlas/cp_hook_kt2_early_modern_1500_1700.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Enclosures + Abbeys Shut",
             "html": "Sixteenth-century <strong>vagabondage</strong> surged as population hit 4.1m, sheep <strong>enclosures</strong> evicted tenants, and closing monasteries (1536–40) ended church charity.",
-            "spoken": "Sixteenth-century vagabondage surged as population hit 4.1 million, sheep enclosures evicted tenants, and closing monasteries ended church charity."
+            "spoken": "Sixteenth-century vagabondage surged as population hit 4.1 million, sheep enclosures evicted tenants, and closing monasteries ended church charity.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "WHY TUDOR VAGABONDAGE SURGED",
+              "steps": [
+                {
+                  "label": "Pop. Hits 4.1m",
+                  "sub1": "Rising prices &",
+                  "sub2": "falling wages",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Land Enclosed",
+                  "sub1": "Tenants evicted",
+                  "sub2": "for sheep farms",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Abbeys Closed",
+                  "sub1": "1536–40 ended",
+                  "sub2": "monastic charity",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -8163,30 +8570,79 @@
             "heading": "Town Watchmen & Constables",
             "date": "Bell, Lantern & Staff",
             "img": "/units/ks2_crime_and_punishment/assets/english_village_wooden_stocks.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Unpaid Civic Duty",
             "html": "<strong>Authorities and local communities</strong> policed towns via unpaid <strong>parish constables</strong> and night <strong>town watchmen</strong>—though rich citizens paid substitutes.",
-            "spoken": "Authorities and local communities policed towns through unpaid parish constables and night town watchmen, though rich citizens paid substitutes."
+            "spoken": "Authorities and local communities policed towns through unpaid parish constables and night town watchmen, though rich citizens paid substitutes.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Parish Constable",
+              "leftRole": "Daytime Order",
+              "leftNeed": "Unpaid 1-yr post",
+              "leftGive": "Rich pay deputies",
+              "rightTitle": "Town Watchmen",
+              "rightRole": "Night Curfew",
+              "rightNeed": "Bell & lantern",
+              "rightGive": "Patrol dark lanes",
+              "centerLabel": "DUTY",
+              "bottomNote": "Local unpaid policing continued from medieval England"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Urban Strain & Thief-Takers",
             "date": "London Passes 500,000",
             "img": "/units/ks2_crime_and_punishment/assets/newgate_prison_london_engraving.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£40 Rewards & Jonathan Wild",
             "html": "Crowded London anonymity weakened <strong>the hue and cry</strong>, spawning reward-hunting private <strong>thief-takers</strong> such as corrupt gang-boss <strong>Jonathan Wild</strong>.",
-            "spoken": "Crowded London anonymity weakened the hue and cry, spawning reward-hunting private thief-takers such as corrupt gang-boss Jonathan Wild."
+            "spoken": "Crowded London anonymity weakened the hue and cry, spawning reward-hunting private thief-takers such as corrupt gang-boss Jonathan Wild.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "500k+",
+              "gaugeLabel": "LONDON",
+              "ringColor": "#dc2626",
+              "fromTitle": "CROWDED ANONYMITY",
+              "fromSub": "Weakens old hue and cry",
+              "toTitle": "£40 THIEF-TAKERS",
+              "toSub": "Corrupt boss Jonathan Wild"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Exam Link: Bridewell Legacy",
             "date": "Paper 1 • Q3 & Q4",
             "img": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Custodial Hard Labour Begins",
             "html": "Tudor <strong>Houses of Correction</strong> pioneered using confinement and hard labour to reform behaviour—foreshadowing nineteenth-century prisons.",
-            "spoken": "Tudor Houses of Correction pioneered using confinement and hard labour to reform behaviour, foreshadowing nineteenth-century prisons."
+            "spoken": "Tudor Houses of Correction pioneered using confinement and hard labour to reform behaviour, foreshadowing nineteenth-century prisons.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "DESERVING POOR",
+              "leftItems": [
+                {
+                  "title": "1601 Poor Rate",
+                  "sub": "Local tax funded relief"
+                },
+                {
+                  "title": "Sick & Elderly",
+                  "sub": "Given parish outdoor aid"
+                }
+              ],
+              "rightHeader": "STURDY BEGGARS",
+              "rightItems": [
+                {
+                  "title": "Whipped & Bored",
+                  "sub": "Harsh physical penalties"
+                },
+                {
+                  "title": "Bridewell Labour",
+                  "sub": "Confined to reform work"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Economic upheaval and print media turned sixteenth-century vagabondage into a feared crime tackled via the 1601 Poor Law and Bridewells, while unpaid town watchmen and constables strained in growing cities.",
@@ -9418,40 +9874,116 @@
             "heading": "1606 Spectacle & Laws",
             "date": "30–31 January 1606",
             "img": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1606 Popish Recusants Act",
             "html": "Eight plotters were <strong>hanged, drawn, and quartered</strong>, followed by annual 5 November services and the harsh <strong>1606 Popish Recusants Act</strong>.",
-            "spoken": "Eight plotters were hanged, drawn, and quartered, followed by annual fifth of November services and the harsh 1606 Popish Recusants Act."
+            "spoken": "Eight plotters were hanged, drawn, and quartered, followed by annual fifth of November services and the harsh 1606 Popish Recusants Act.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "JAN 1606 PUNISHMENT & LAWS",
+              "steps": [
+                {
+                  "label": "1606 Execution",
+                  "sub1": "8 plotters hung,",
+                  "sub2": "drawn, quartered",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "5 Nov Services",
+                  "sub1": "Annual national",
+                  "sub2": "sermon memory",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1606 Recusants",
+                  "sub1": "Oath, fines &",
+                  "sub2": "public post bans",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Virginia Transportation",
             "date": "Introduced c1615",
             "img": "/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "50k–80k Sent to N. America",
             "html": "<strong>Introducing transportation</strong> shipped reprieved felons to <strong>North America</strong> (Virginia & Maryland) for <strong>7 or 14 years’</strong> plantation labour.",
-            "spoken": "Introducing transportation from 1615 shipped reprieved felons to North America for seven or fourteen years of plantation labour."
+            "spoken": "Introducing transportation from 1615 shipped reprieved felons to North America for seven or fourteen years of plantation labour.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 70,
+              "statText": "50–80k",
+              "gaugeLabel": "EXILED",
+              "ringColor": "#0284c7",
+              "fromTitle": "DEATH SENTENCE",
+              "fromSub": "No national prison system",
+              "toTitle": "VIRGINIA & MARYLAND",
+              "toSub": "7 or 14 yrs colony labour"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Start of the Bloody Code",
             "date": "1688 • ~50 Capital Crimes",
             "img": "/images/crime_punishment/kt2_guy_fawkes_signature_torture.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "5-Shilling Shoplifting = Death",
             "html": "From <strong>1688</strong>, wealthy landowner and merchant MPs launched the <strong>start of the Bloody Code</strong>, multiplying capital property laws.",
-            "spoken": "From 1688, wealthy landowner and merchant MPs launched the start of the Bloody Code, multiplying capital laws to protect property."
+            "spoken": "From 1688, wealthy landowner and merchant MPs launched the start of the Bloody Code, multiplying capital laws to protect property.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Landowner MPs",
+              "leftRole": "From 1688 (~50)",
+              "leftNeed": "Guard property",
+              "leftGive": "Pass capital laws",
+              "rightTitle": "Petty Thieves",
+              "rightRole": "Harsh Deterrence",
+              "rightNeed": "5s shoplifting",
+              "rightGive": "Faces gallows",
+              "centerLabel": "CODE",
+              "bottomNote": "Wealthy MPs launched the Bloody Code to terrify the poor"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Exam Link: Deterrence + Exile",
             "date": "Paper 1 • Q3 & Q4",
             "img": "/images/crime_punishment/atlas/cp_atlas_era_2_early_modern_1500_1700.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "North America ≠ Australia!",
             "html": "Remember: <strong>1615–1776 transportation</strong> went to <strong>North America</strong>—switching to Australia only in <strong>1787</strong> after US independence.",
-            "spoken": "Remember in exams: seventeenth-century transportation went to North America, switching to Australia only in 1787 after American independence."
+            "spoken": "Remember in exams: seventeenth-century transportation went to North America, switching to Australia only in 1787 after American independence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1615–1776 EXILE",
+              "leftItems": [
+                {
+                  "title": "North America",
+                  "sub": "Virginia & Maryland"
+                },
+                {
+                  "title": "50k–80k Shipped",
+                  "sub": "Halted by 1776 US War"
+                }
+              ],
+              "rightHeader": "1787–1868 EXILE",
+              "rightItems": [
+                {
+                  "title": "Australia Fleet",
+                  "sub": "New South Wales & VDL"
+                },
+                {
+                  "title": "160k+ Shipped",
+                  "sub": "Replaced US colonies"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "The 1605 Gunpowder Plot showed supreme public treason deterrence, while c1615 transportation to North America and the 1688 start of the Bloody Code reshaped felony punishment.",
@@ -10673,10 +11205,21 @@
             "heading": "Reasons for Intensity",
             "date": "1642–47 East Anglia",
             "img": "/images/crime_punishment/atlas/cp_atlas_era_2_early_modern_1500_1700.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "80%+ Suspects Poor Women",
             "html": "<strong>English Civil War</strong> assize breakdown, <strong>Puritan</strong> fear of Satan, and wartime poverty turned elderly <strong>widows</strong> into village scapegoats.",
-            "spoken": "English Civil War court breakdown, Puritan fear of Satan, and wartime poverty turned poor elderly widows into village scapegoats."
+            "spoken": "English Civil War court breakdown, Puritan fear of Satan, and wartime poverty turned poor elderly widows into village scapegoats.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 82,
+              "statText": "80%+",
+              "gaugeLabel": "WOMEN",
+              "ringColor": "#7c3aed",
+              "fromTitle": "1642–47 CIVIL WAR",
+              "fromSub": "No assize judges + Puritan fear",
+              "toTitle": "POOR WIDOW TARGETS",
+              "toSub": "Blamed when charity refused"
+            }
           },
           {
             "badge": "Stage 3",
@@ -10693,30 +11236,95 @@
             "heading": "Punishment: Hanging!",
             "date": "Aug 1645 Bury St Edmunds",
             "img": "/units/ks2_crime_and_punishment/assets/trial_by_ordeal_medieval_manuscript.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "112–200 Hanged (NOT Burned)",
             "html": "In England, <strong>the punishment of those convicted</strong> of witchcraft was <strong>hanging on the gallows</strong>—claiming ~112–200 lives (18 in one day at Bury St Edmunds).",
-            "spoken": "In England, the punishment of those convicted of witchcraft was hanging on the gallows, claiming between 112 and 200 lives in East Anglia."
+            "spoken": "In England, the punishment of those convicted of witchcraft was hanging on the gallows, claiming between 112 and 200 lives in East Anglia.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "HOPKINS TRIAL TO GALLOWS (1645)",
+              "steps": [
+                {
+                  "label": "Sleep Deprived",
+                  "sub1": "Pricked & swum",
+                  "sub2": "for confessions",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Secular Assize",
+                  "sub1": "Tried as capital",
+                  "sub2": "1604 felony",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Gallows Rope",
+                  "sub1": "112–200 hanged",
+                  "sub2": "never burned!",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Gaule & 1660 Royal Society",
             "date": "1646–1685 Decline",
             "img": "/units/ks2_crime_and_punishment/assets/tudor_timber_street_england.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Last English Hanging: 1685",
             "html": "Vicar <strong>John Gaule’s</strong> 1646 critique, returning judges, and the <strong>1660 Royal Society</strong> promoted rational proof—ending witch hangings by 1685.",
-            "spoken": "Vicar John Gaule’s 1646 critique, returning judges, and the 1660 Royal Society promoted rational proof, ending witch hangings by 1685."
+            "spoken": "Vicar John Gaule’s 1646 critique, returning judges, and the 1660 Royal Society promoted rational proof, ending witch hangings by 1685.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "John Gaule",
+              "leftRole": "1646 Sermon",
+              "leftNeed": "Condemns torture",
+              "leftGive": "Assizes return",
+              "rightTitle": "Royal Society",
+              "rightRole": "Founded 1660",
+              "rightNeed": "Demands proof",
+              "rightGive": "Ends 1685 trials",
+              "centerLabel": "PROOF",
+              "bottomNote": "Restored courts & scientific scepticism ended hangings"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Q6 Exam Verdict",
             "date": "Spark vs Preconditions",
             "img": "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Heresy = Burned • Witch = Hanged",
             "html": "<strong>Exam Rule:</strong> Heretics (KT2.1) were <strong>burned</strong>; English witches (KT2.4) were <strong>hanged</strong>! Hopkins was the spark inside a Civil War tinderbox.",
-            "spoken": "Crucial exam rule: heretics were burned, whereas English witches were hanged. Hopkins was the spark inside a Civil War tinderbox."
+            "spoken": "Crucial exam rule: heretics were burned, whereas English witches were hanged. Hopkins was the spark inside a Civil War tinderbox.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "HERESY (KT 2.1)",
+              "leftItems": [
+                {
+                  "title": "Religious Crime",
+                  "sub": "Defying monarch’s Church"
+                },
+                {
+                  "title": "Burned at Stake",
+                  "sub": "Smithfield stake pyres"
+                }
+              ],
+              "rightHeader": "WITCHCRAFT (KT 2.4)",
+              "rightItems": [
+                {
+                  "title": "1604 Secular Law",
+                  "sub": "Pact with evil spirits"
+                },
+                {
+                  "title": "Hanged on Gallows",
+                  "sub": "Executed like felons"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Between 1645 and 1647, Civil War court breakdown, Puritanism, poverty, and Matthew Hopkins’s paid sleep-deprivation tour sent 112–200 convicted witches to the gallows by hanging.",
@@ -11938,10 +12546,37 @@
             "heading": "Why Highwaymen Vanished",
             "date": "1805 Patrol • Last Case 1831",
             "img": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Banks, Fences & Steam Trains",
             "html": "Enclosed commons, traceable <strong>banknotes</strong>, the <strong>1805 Bow Street Horse Patrol</strong>, and 1830s <strong>railways</strong> ended highway robbery by 1831.",
-            "spoken": "Enclosed commons, traceable banknotes, the 1805 Bow Street Horse Patrol, and 1830s railways ended highway robbery by 1831."
+            "spoken": "Enclosed commons, traceable banknotes, the 1805 Bow Street Horse Patrol, and 1830s railways ended highway robbery by 1831.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "WHY HIGHWAY ROBBERY ENDED BY 1831",
+              "steps": [
+                {
+                  "label": "Enclosed Roads",
+                  "sub1": "Fenced heaths &",
+                  "sub2": "banknotes used",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1805 Patrols",
+                  "sub1": "Armed Bow Street",
+                  "sub2": "Horse Patrol",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1830s Railways",
+                  "sub1": "Fast mail trains",
+                  "sub2": "last case 1831",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -11958,30 +12593,79 @@
             "heading": "1723 Waltham Black Act",
             "date": "50+ New Capital Crimes",
             "img": "/images/crime_punishment/kt3_dick_turpin_engraving.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Blackened Face = Hanging",
             "html": "To crush disguised deer-poachers, landowner MPs passed the <strong>1723 Waltham Black Act</strong>—yet villagers still sheltered <strong>poaching</strong>.",
-            "spoken": "To crush disguised deer-poachers, landowner MPs passed the 1723 Waltham Black Act, yet villagers still sheltered poaching as a social crime."
+            "spoken": "To crush disguised deer-poachers, landowner MPs passed the 1723 Waltham Black Act, yet villagers still sheltered poaching as a social crime.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "1723 Black Act",
+              "leftRole": "Landowner MPs",
+              "leftNeed": "50+ death crimes",
+              "leftGive": "Bans soot disguise",
+              "rightTitle": "Rural Poachers",
+              "rightRole": "Social Crime",
+              "rightNeed": "Resent game laws",
+              "rightGive": "Villagers shelter",
+              "centerLabel": "CLASH",
+              "bottomNote": "Harsh capital laws failed because locals backed poachers"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Bloody Code Flaws",
             "date": "\"Pious Perjury\" by Juries",
             "img": "/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Juries Undervalue Stolen Goods",
             "html": "Viewing hanging as disproportionate, <strong>juries</strong> acquitted neighbours or undervalued stolen goods—proving deterrence without policing failed.",
-            "spoken": "Viewing hanging as disproportionate, juries acquitted neighbours or undervalued stolen goods, proving deterrence without policing failed."
+            "spoken": "Viewing hanging as disproportionate, juries acquitted neighbours or undervalued stolen goods, proving deterrence without policing failed.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 20,
+              "statText": "222",
+              "gaugeLabel": "CAPITALS",
+              "ringColor": "#dc2626",
+              "fromTitle": "HARSH BLOODY CODE",
+              "fromSub": "Death for minor property theft",
+              "toTitle": "PIOUS PERJURY",
+              "toSub": "Juries acquit or undervalue"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Exam Link: Prevention Wins",
             "date": "Paper 1 • Q3 & Q4",
             "img": "/images/crime_punishment/atlas/cp_hook_kt3_industrial_1700_1900.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Patrols & Tax Cuts Beat Noose",
             "html": "Across KT3.1, <strong>practical changes</strong> (1784 tax cuts, 1805 Horse Patrol, banks, railways) cut crime where <strong>Bloody Code</strong> hangings failed.",
-            "spoken": "Across Key Topic 3.1, practical changes like 1784 tax cuts, the 1805 Horse Patrol, banks, and railways cut crime where Bloody Code hangings failed."
+            "spoken": "Across Key Topic 3.1, practical changes like 1784 tax cuts, the 1805 Horse Patrol, banks, and railways cut crime where Bloody Code hangings failed.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "PRACTICAL ACTION",
+              "leftItems": [
+                {
+                  "title": "1784 Tea Tax Cut",
+                  "sub": "119% to 12.5% hit gangs"
+                },
+                {
+                  "title": "1805 Horse Patrol",
+                  "sub": "Stopped coach hold-ups"
+                }
+              ],
+              "rightHeader": "BLOODY CODE NOOSE",
+              "rightItems": [
+                {
+                  "title": "1723 Black Act",
+                  "sub": "Failed to stop poaching"
+                },
+                {
+                  "title": "Jury Reluctance",
+                  "sub": "Acquitted neighbours"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Turnpikes, high import duties, and enclosures drove eighteenth-century highway robbery, smuggling, and Black Act poaching—all curbed by practical tax, banking, transport, and policing changes rather than Bloody Code hangings.",
@@ -13190,10 +13874,23 @@
             "heading": "1736 Witchcraft Repeal",
             "date": "Enlightenment & Science",
             "img": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Max Penalty: 1 Yr for Fraud",
             "html": "Guided by the <strong>Enlightenment</strong> and Royal Society, the <strong>1736 Witchcraft Act</strong> ended witch trials and downgraded claimed magic to <strong>petty fraud</strong>.",
-            "spoken": "Guided by the Enlightenment and Royal Society, the 1736 Witchcraft Act ended witch trials and downgraded claimed magic to petty fraud."
+            "spoken": "Guided by the Enlightenment and Royal Society, the 1736 Witchcraft Act ended witch trials and downgraded claimed magic to petty fraud.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "1604 Statute",
+              "leftRole": "Superstition Era",
+              "leftNeed": "Fears Satan pact",
+              "leftGive": "Capital hanging",
+              "rightTitle": "1736 Repeal",
+              "rightRole": "Enlightenment",
+              "rightNeed": "Rejects magic",
+              "rightGive": "Max 1 yr fraud",
+              "centerLabel": "SHIFT",
+              "bottomNote": "Educated MPs decriminalised witchcraft as superstition"
+            }
           },
           {
             "badge": "Stage 2",
@@ -13220,30 +13917,93 @@
             "heading": "Copenhagen Fields & Press",
             "date": "1834–36 Mass Campaign",
             "img": "/images/crime_punishment/atlas/cp_hook_kt3_industrial_1700_1900.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "100k Marchers • 800k Signatures",
             "html": "Press outrage, <strong>100,000 marchers at Copenhagen Fields</strong>, and 800,000 petitioners forced Lord John Russell to grant <strong>full pardons in March 1836</strong>.",
-            "spoken": "Press outrage, 100,000 marchers at Copenhagen Fields, and 800,000 petitioners forced Lord John Russell to grant full pardons in March 1836."
+            "spoken": "Press outrage, 100,000 marchers at Copenhagen Fields, and 800,000 petitioners forced Lord John Russell to grant full pardons in March 1836.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 92,
+              "statText": "800k",
+              "gaugeLabel": "PETITION",
+              "ringColor": "#059669",
+              "fromTitle": "1834 TRANSPORTATION",
+              "fromSub": "6 Dorset union men exiled",
+              "toTitle": "MARCH 1836 PARDONS",
+              "toSub": "100k march forces U-turn"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Australia Return & Legacy",
             "date": "1837–39 Homecoming",
             "img": "/units/ks2_crime_and_punishment/assets/convict_leg_irons_transportation.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "5 Settled in Ontario, Canada",
             "html": "After chained labour in New South Wales and <strong>Van Diemen’s Land</strong>, the pardoned <strong>Tolpuddle Martyrs</strong> returned—proving public opinion’s new power.",
-            "spoken": "After chained labour in New South Wales and Van Diemen’s Land, the pardoned Tolpuddle Martyrs returned home, proving public opinion’s new power."
+            "spoken": "After chained labour in New South Wales and Van Diemen’s Land, the pardoned Tolpuddle Martyrs returned home, proving public opinion’s new power.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "TOLPUDDLE EXILE TO HOMECOMING",
+              "steps": [
+                {
+                  "label": "1834 Convicts",
+                  "sub1": "Chained work in",
+                  "sub2": "NSW & Tasmania",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1836 Pardoned",
+                  "sub1": "John Russell MP",
+                  "sub2": "bows to protest",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1837–39 Return",
+                  "sub1": "Hailed heroes;",
+                  "sub2": "5 farm in Canada",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Exam Link: Shifting Crime",
             "date": "Paper 1 • Q3 & Q4",
             "img": "/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Science + Class + Democracy",
             "html": "<strong>1736</strong> ended a supernatural crime via <strong>science</strong>; <strong>1834–36</strong> created—and overturned—a political union prosecution via <strong>public opinion</strong>.",
-            "spoken": "1736 ended a supernatural crime through science, while 1834 to 1836 created and overturned a political union prosecution through public opinion."
+            "spoken": "1736 ended a supernatural crime through science, while 1834 to 1836 created and overturned a political union prosecution through public opinion.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1736 WITCH ACT",
+              "leftItems": [
+                {
+                  "title": "Science & Reason",
+                  "sub": "Elite attitudes shifted"
+                },
+                {
+                  "title": "Crime Abolished",
+                  "sub": "Downgraded to 1-yr fraud"
+                }
+              ],
+              "rightHeader": "1834–36 TOLPUDDLE",
+              "rightItems": [
+                {
+                  "title": "1797 Oath Misused",
+                  "sub": "Crushed 7s farm union"
+                },
+                {
+                  "title": "Public Opinion",
+                  "sub": "Rallies won 1836 pardon"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Enlightenment science ended witchcraft prosecutions in 1736, while landowner fear of unions transported the Tolpuddle Martyrs in 1834 until mass peaceful public protest won their 1836 pardon.",
@@ -14468,10 +15228,21 @@
             "heading": "Peel’s Penal Reforms",
             "date": "Home Secretary (1822–27)",
             "img": "/images/crime_punishment/kt3_henry_fielding_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "100+ Capital Laws Repealed",
             "html": "<strong>Robert Peel’s contribution to penal reform</strong> repealed over 100 Bloody Code offences and passed the <strong>1823 Gaols Act</strong> (salaried warders & matrons).",
-            "spoken": "Robert Peel’s contribution to penal reform repealed over 100 Bloody Code offences and passed the 1823 Gaols Act."
+            "spoken": "Robert Peel’s contribution to penal reform repealed over 100 Bloody Code offences and passed the 1823 Gaols Act.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 75,
+              "statText": "100+",
+              "gaugeLabel": "REPEALED",
+              "ringColor": "#2563eb",
+              "fromTitle": "222 CAPITAL LAWS",
+              "fromSub": "Unpaid chaotic gaols",
+              "toTitle": "PEEL (1822–27)",
+              "toSub": "1823 Gaols Act: paid staff"
+            }
           },
           {
             "badge": "Stage 3",
@@ -14488,30 +15259,95 @@
             "heading": "1856 Compulsory Act",
             "date": "After 1835/39 Optional Laws",
             "img": "/units/ks2_crime_and_punishment/assets/victorian_peeler_top_hat_bobby.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "HM Inspectors + 25% Grant",
             "html": "Following patchy 1835–39 laws, the <strong>1856 County and Borough Police Act</strong> made forces compulsory across Britain with 25% Treasury grants.",
-            "spoken": "Following patchy voluntary laws, the 1856 County and Borough Police Act made police forces compulsory across Britain."
+            "spoken": "Following patchy voluntary laws, the 1856 County and Borough Police Act made police forces compulsory across Britain.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "LONDON MET TO NATIONAL POLICE",
+              "steps": [
+                {
+                  "label": "1829 Met Act",
+                  "sub1": "1,000 unarmed",
+                  "sub2": "London Peelers",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1835–39 Acts",
+                  "sub1": "Optional laws",
+                  "sub2": "leave rural gaps",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1856 Force Act",
+                  "sub1": "Compulsory +",
+                  "sub2": "25% Crown grant",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "1878 Rise of CID",
             "date": "Howard Vincent • Plain-Clothes",
             "img": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "250 → 800 CID Detectives",
             "html": "After an 1877 scandal hit the 1842 branch, Howard Vincent led the <strong>rise of CID (1878)</strong>—plain-clothes detectives aided by electric telegraph.",
-            "spoken": "After an 1877 scandal hit the 1842 branch, Howard Vincent led the rise of CID in 1878 with plain-clothes detectives."
+            "spoken": "After an 1877 scandal hit the 1842 branch, Howard Vincent led the rise of CID in 1878 with plain-clothes detectives.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "1842 Detective",
+              "leftRole": "Small Unit (8)",
+              "leftNeed": "Plain clothes",
+              "leftGive": "1877 bribe trial",
+              "rightTitle": "1878 New CID",
+              "rightRole": "Howard Vincent",
+              "rightNeed": "250 → 800 staff",
+              "rightGive": "Uses telegraph",
+              "centerLabel": "REFORM",
+              "bottomNote": "Vincent rebuilt plain-clothes detection at Scotland Yard"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Q5 Exam Verdict",
             "date": "Blueprint vs Institution",
             "img": "/images/crime_punishment/atlas/cp_atlas_era_3_industrial_1700_1900.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1829 Excludes City Square Mile!",
             "html": "The Fieldings created the <strong>1749 blueprint</strong>; <strong>Robert Peel (1829)</strong> built the permanent unarmed model made national in <strong>1856</strong>.",
-            "spoken": "The Fieldings created the 1749 blueprint, whereas Sir Robert Peel in 1829 built the permanent unarmed model made national in 1856."
+            "spoken": "The Fieldings created the 1749 blueprint, whereas Sir Robert Peel in 1829 built the permanent unarmed model made national in 1856.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1749 FIELDINGS",
+              "leftItems": [
+                {
+                  "title": "6 Paid Runners",
+                  "sub": "First detective model"
+                },
+                {
+                  "title": "Hue & Cry Paper",
+                  "sub": "Shared crime notices"
+                }
+              ],
+              "rightHeader": "1829 PEEL’S MET",
+              "rightItems": [
+                {
+                  "title": "1,000 Constables",
+                  "sub": "Tax-funded prevention"
+                },
+                {
+                  "title": "1856 Compulsory",
+                  "sub": "Extended across Britain"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "From the Fielding brothers’ 1749 Bow Street Runners, Sir Robert Peel reformed penal laws (1823) and built the unarmed 1829 Metropolitan Police—made compulsory nationwide in 1856 and joined by plain-clothes CID in 1878.",
@@ -15736,10 +16572,37 @@
             "heading": "Australia Ends (1787–1868)",
             "date": "160,000+ Convicts Shipped",
             "img": "/units/ks2_crime_and_punishment/assets/banner_l5_old_bailey_newgate_georgian.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Settlers + 1851 Gold Rush",
             "html": "Started after US independence, <strong>transportation</strong> to Australia ended in <strong>1868</strong> due to settler protests, costs, and the 1851 gold rush.",
-            "spoken": "Started after American independence, transportation to Australia ended in 1868 due to settler protests, costs, and the 1851 gold rush."
+            "spoken": "Started after American independence, transportation to Australia ended in 1868 due to settler protests, costs, and the 1851 gold rush.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "WHY AUSTRALIA EXILE ENDED (1868)",
+              "steps": [
+                {
+                  "label": "1787 Convicts",
+                  "sub1": "160,000+ sent to",
+                  "sub2": "Australian penal",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1851 Gold Rush",
+                  "sub1": "Free settlers &",
+                  "sub2": "shipping costs",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1868 Abolished",
+                  "sub1": "Prisons become",
+                  "sub2": "main punishment",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -15756,30 +16619,79 @@
             "heading": "Pentonville (1842) Case Study",
             "date": "520-Cell Separate System",
             "img": "/images/crime_punishment/kt3_pentonville_chapel_1862.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Clean Plumbing vs Insanity",
             "html": "<strong>Pentonville built in mid-19th century</strong>: radial cells ended typhus & gang schooling (<strong>strengths</strong>), yet masks & solitude caused madness/suicides (<strong>weaknesses</strong>).",
-            "spoken": "Pentonville was built in 1842 with 520 single cells. Sanitary plumbing ended typhus, yet masks and total solitude caused mental breakdowns and suicides."
+            "spoken": "Pentonville was built in 1842 with 520 single cells. Sanitary plumbing ended typhus, yet masks and total solitude caused mental breakdowns and suicides.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "PENTONVILLE AIMS",
+              "leftItems": [
+                {
+                  "title": "520 Radial Cells",
+                  "sub": "Clean water ended typhus"
+                },
+                {
+                  "title": "Stopped Gangs",
+                  "sub": "Chapel & trade lessons"
+                }
+              ],
+              "rightHeader": "SEPARATE COSTS",
+              "rightItems": [
+                {
+                  "title": "23-Hr Solitude",
+                  "sub": "Masks & total isolation"
+                },
+                {
+                  "title": "Mental Breakdown",
+                  "sub": "Madness & suicides rose"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "1865 Silent System",
             "date": "Hard Labour, Fare & Board",
             "img": "/units/ks2_crime_and_punishment/assets/victorian_prison_treadwheel_engraving.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Treadwheel, Crank & Oakum",
             "html": "The <strong>1865 Prisons Act</strong> (nationalised 1877) swung back to harsh deterrence via the <strong>Silent System</strong>, plank beds, and the <strong>treadwheel</strong>.",
-            "spoken": "The 1865 Prisons Act swung back to harsh deterrence through the Silent System, plank beds, cell cranks, and the treadwheel."
+            "spoken": "The 1865 Prisons Act swung back to harsh deterrence through the Silent System, plank beds, cell cranks, and the treadwheel.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 90,
+              "statText": "1865",
+              "gaugeLabel": "PRISONS",
+              "ringColor": "#dc2626",
+              "fromTitle": "REFORM OPTIMISM",
+              "fromSub": "1840s Christian reflection",
+              "toTitle": "SILENT SYSTEM",
+              "toSub": "Hard labour, plank & crank"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Q6 Exam Verdict",
             "date": "Reformers vs Necessity",
             "img": "/units/ks2_crime_and_punishment/assets/pentonville_prison_interior_1842.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1868 = Double Turning Point",
             "html": "Howard & Fry shaped early hygiene, yet losing the <strong>Bloody Code</strong> and <strong>Australia (1868)</strong> forced prisons to dominate nineteenth-century punishment.",
-            "spoken": "Howard and Fry shaped early hygiene, yet losing the Bloody Code and Australia by 1868 forced prisons to dominate nineteenth-century punishment."
+            "spoken": "Howard and Fry shaped early hygiene, yet losing the Bloody Code and Australia by 1868 forced prisons to dominate nineteenth-century punishment.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Howard & Fry",
+              "leftRole": "Moral Reformers",
+              "leftNeed": "Clean 1823 gaols",
+              "leftGive": "Schools & matrons",
+              "rightTitle": "1868 Necessity",
+              "rightRole": "State Pressure",
+              "rightNeed": "Noose & exile end",
+              "rightGive": "1877 state prisons",
+              "centerLabel": "CAUSE",
+              "bottomNote": "Ending Bloody Code & Australia forced mass prison building"
+            }
           }
         ],
         "takeaway": "With the Bloody Code dismantled and both public execution and Australian transportation ending in 1868, prisons—shaped first by Howard, Fry, and Pentonville’s 1842 Separate System and hardened by the 1865 Silent System—became Britain’s main punishment.",
@@ -16990,20 +17902,60 @@
             "heading": "New Forms of Theft",
             "date": "Cars, Cards & Cybercrime",
             "img": "/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Phishing, Hacking & Fraud",
             "html": "<strong>New forms of theft</strong> reshaped crimes against the person, property and authority—from car crime and <strong>shoplifting</strong> to global <strong>cybercrime</strong>.",
-            "spoken": "New forms of theft reshaped crimes against the person, property and authority, from car crime and shoplifting to global internet cybercrime."
+            "spoken": "New forms of theft reshaped crimes against the person, property and authority, from car crime and shoplifting to global internet cybercrime.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "EVOLUTION OF MODERN THEFT",
+              "steps": [
+                {
+                  "label": "Self-Service",
+                  "sub1": "Supermarkets &",
+                  "sub2": "car theft boom",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Plastic Cards",
+                  "sub1": "Contactless &",
+                  "sub2": "identity fraud",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Cybercrime",
+                  "sub1": "Global phishing",
+                  "sub2": "& ransomware",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "New Forms of Smuggling",
             "date": "Tobacco, Drugs & Trafficking",
             "img": "/images/crime_punishment/kt4_neighbourhood_watch_sign_uk.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Social Crime vs Exploitation",
             "html": "<strong>New forms of smuggling</strong> span untaxed cigarettes/alcohol alongside international <strong>drug</strong> cartels and ruthless <strong>people-trafficking</strong>.",
-            "spoken": "New forms of smuggling span untaxed cigarettes and alcohol alongside international drug cartels and ruthless people-trafficking."
+            "spoken": "New forms of smuggling span untaxed cigarettes and alcohol alongside international drug cartels and ruthless people-trafficking.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Duty Dodging",
+              "leftRole": "Old Social View",
+              "leftNeed": "Cheap tobacco",
+              "leftGive": "Jet & lorry runs",
+              "rightTitle": "Cartel Gangs",
+              "rightRole": "Grave Harm",
+              "rightNeed": "Class A drugs",
+              "rightGive": "People smuggling",
+              "centerLabel": "SPLIT",
+              "bottomNote": "Public tolerates cheap duty-free goods, never trafficking"
+            }
           },
           {
             "badge": "Stage 3",
@@ -17030,20 +17982,56 @@
             "heading": "Race, Drugs & 1967 Laws",
             "date": "1967–2006 Legal Shifts",
             "img": "/images/crime_punishment/atlas/cp_atlas_era_4_modern_1900_present.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Hate Laws vs 1967 Reforms",
             "html": "Parliament outlawed <strong>race crimes</strong> (1968/2005–06) and <strong>drug crimes</strong> (1971), while <strong>1967</strong> Acts decriminalised homosexuality and abortion.",
-            "spoken": "Parliament outlawed race crimes and 1971 Class A to C drug crimes, while 1967 Acts decriminalised male homosexuality and medical abortion."
+            "spoken": "Parliament outlawed race crimes and 1971 Class A to C drug crimes, while 1967 Acts decriminalised male homosexuality and medical abortion.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 67,
+              "statText": "1967",
+              "gaugeLabel": "LAW SHIFT",
+              "ringColor": "#7c3aed",
+              "fromTitle": "NEW STATUTE CRIMES",
+              "fromSub": "1968 Race & 1971 Drug Acts",
+              "toTitle": "1967 DECRIMINALISED",
+              "toSub": "Homosexuality & abortion"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 4.1 Big Takeaway",
             "date": "Continuity vs Change",
             "img": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Old Motives + New Boundaries",
             "html": "<strong>Changing definitions of crime</strong> in <strong>modern Britain</strong> reflect both new machines (cars, internet) and evolving multicultural, liberal values.",
-            "spoken": "Changing definitions of crime in modern Britain reflect both new machines like cars and the internet and evolving social values."
+            "spoken": "Changing definitions of crime in modern Britain reflect both new machines like cars and the internet and evolving social values.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TECH CONTINUITY",
+              "leftItems": [
+                {
+                  "title": "Same Old Motives",
+                  "sub": "Greed, tax & politics"
+                },
+                {
+                  "title": "New Digital Tools",
+                  "sub": "Cars, jets & internet"
+                }
+              ],
+              "rightHeader": "SOCIAL ATTITUDES",
+              "rightItems": [
+                {
+                  "title": "Hate & Drug Bans",
+                  "sub": "Guarded diverse Britain"
+                },
+                {
+                  "title": "1967 Liberal Laws",
+                  "sub": "Ended moral prosecutions"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "While cybercrime, car theft, and trafficking gave ancient motives global reach, mass motoring and shifting post-war attitudes created driving offences, race crimes, and drug crimes—and decriminalised homosexuality and abortion in 1967.",
@@ -18288,20 +19276,44 @@
             "heading": "Neighbourhood Watch (1982)",
             "date": "Mollington • 2002 PCSOs",
             "img": "/images/crime_punishment/kt4_neighbourhood_watch_sign_uk.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Volunteers + Foot Patrols",
             "html": "<strong>Authorities and local communities in law enforcement</strong> partner via <strong>Neighbourhood Watch</strong> (Mollington, 1982) and 2002 <strong>PCSOs</strong>.",
-            "spoken": "Authorities and local communities in law enforcement partner through voluntary Neighbourhood Watch from 1982 and salaried PCSOs from 2002."
+            "spoken": "Authorities and local communities in law enforcement partner through voluntary Neighbourhood Watch from 1982 and salaried PCSOs from 2002.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Local Watch",
+              "leftRole": "Mollington 1982",
+              "leftNeed": "Resident eyes",
+              "leftGive": "Report suspects",
+              "rightTitle": "2002 PCSOs",
+              "rightRole": "Paid Civilians",
+              "rightNeed": "Foot patrols",
+              "rightGive": "Tackle disorder",
+              "centerLabel": "TEAM",
+              "bottomNote": "Modern communities assist police instead of Saxon tithings"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Increasing Specialisation",
             "date": "1919 Women • NCA & Cyber",
             "img": "/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Fraud, Armed, Dogs & Terror",
             "html": "<strong>Changes within the police force</strong> brought women officers (1919) and <strong>increasing specialisation</strong>: Fraud, Cyber, Armed, Dogs, Special Branch, and NCA.",
-            "spoken": "Changes within the police force brought women officers in 1919 and increasing specialisation across Fraud, Cyber, Armed, Dog, Special Branch, and NCA squads."
+            "spoken": "Changes within the police force brought women officers in 1919 and increasing specialisation across Fraud, Cyber, Armed, Dog, Special Branch, and NCA squads.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 88,
+              "statText": "1919+",
+              "gaugeLabel": "UNITS",
+              "ringColor": "#2563eb",
+              "fromTitle": "GENERAL FOOT BEAT",
+              "fromSub": "All-male generalist bobbies",
+              "toTitle": "SPECIALIST SQUADS",
+              "toSub": "Women, Cyber, Armed & NCA"
+            }
           },
           {
             "badge": "Stage 3",
@@ -18328,20 +19340,72 @@
             "heading": "Move Towards Prevention",
             "date": "Security, E-Safety & Prevent",
             "img": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Stopping Crime Upfront",
             "html": "Modern policing prioritises <strong>the move towards prevention</strong> via car immobilisers, home security advice, e-safety, and the <strong>Prevent</strong> programme.",
-            "spoken": "Modern policing prioritises the move towards prevention through car immobilisers, home security advice, e-safety, and the Prevent counter-extremism programme."
+            "spoken": "Modern policing prioritises the move towards prevention through car immobilisers, home security advice, e-safety, and the Prevent counter-extremism programme.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "PROACTIVE CRIME PREVENTION",
+              "steps": [
+                {
+                  "label": "Target Harden",
+                  "sub1": "Car immobilisers",
+                  "sub2": "& home alarms",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Cyber Advice",
+                  "sub1": "School & bank",
+                  "sub2": "e-safety alerts",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Prevent Duty",
+                  "sub1": "Multi-agency",
+                  "sub2": "anti-extremism",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Q5 Evaluation Link",
             "date": "Tech + Human Expertise",
             "img": "/units/ks2_crime_and_punishment/assets/fingerprint_whorl_forensic_card.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Interlocking Engine",
             "html": "<strong>DNA</strong> and the <strong>PNC</strong> revolutionised proof, yet Pitchfork’s capture proved high-tech forensics still relies on skilled specialist detectives and public tips.",
-            "spoken": "DNA and the Police National Computer revolutionised proof, yet Colin Pitchfork’s capture proved technology still relies on skilled detectives and public tips."
+            "spoken": "DNA and the Police National Computer revolutionised proof, yet Colin Pitchfork’s capture proved technology still relies on skilled detectives and public tips.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "FORENSIC SCIENCE",
+              "leftItems": [
+                {
+                  "title": "1984 DNA & 1995",
+                  "sub": "Caught Pitchfork (1988)"
+                },
+                {
+                  "title": "1974 PNC & ANPR",
+                  "sub": "Fast national tracking"
+                }
+              ],
+              "rightHeader": "HUMAN POLICING",
+              "rightItems": [
+                {
+                  "title": "Specialist Units",
+                  "sub": "CID interviews & raids"
+                },
+                {
+                  "title": "Public Vigilance",
+                  "sub": "Pub tip caught Pitchfork"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Since 1900, British policing has combined community prevention (1982 Neighbourhood Watch, 2002 PCSOs, Prevent) with specialist units (women officers, Cyber, Armed, NCA) and transformative science and technology—above all 1901 fingerprints, the 1974 PNC, CCTV/ANPR, and 1984 DNA profiling.",
@@ -19562,20 +20626,60 @@
             "heading": "WWII COs (1939–45)",
             "date": "59,000+ • Civilian Tribunals",
             "img": "/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Farms & Blitz Civil Defence",
             "html": "<strong>Treatment of Conscientious Objectors in the First and Second World Wars</strong> shifted in 1939 as fairer <strong>civilian tribunals</strong> assigned farm or Blitz work, though public abuse lingered.",
-            "spoken": "Official treatment of Conscientious Objectors shifted in 1939 as fairer civilian tribunals assigned farm or Blitz rescue work, though public hostility lingered."
+            "spoken": "Official treatment of Conscientious Objectors shifted in 1939 as fairer civilian tribunals assigned farm or Blitz rescue work, though public hostility lingered.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "WWI (1916–18)",
+              "leftRole": "~16,000 Men",
+              "leftNeed": "Army tribunals",
+              "leftGive": "Harsh work camps",
+              "rightTitle": "WWII (1939–45)",
+              "rightRole": "59,000+ Objectors",
+              "rightNeed": "Civilian panels",
+              "rightGive": "Farms & Blitz aid",
+              "centerLabel": "SHIFT",
+              "bottomNote": "State tribunals grew fairer by 1939; press stayed hostile"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Open Prisons (1933)",
             "date": "Paterson • 1948 Act",
             "img": "/images/crime_punishment/atlas/cp_atlas_era_4_modern_1900_present.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Hard Labour Ends 1948",
             "html": "<strong>Changes to prisons</strong> under <strong>Alexander Paterson</strong> ended silent rules/hard labour (1948) and launched <strong>open prisons</strong> (1933 New Hall, Ford).",
-            "spoken": "Changes to prisons under Alexander Paterson ended silent rules and hard labour by 1948 and launched unlocked open prisons from 1933."
+            "spoken": "Changes to prisons under Alexander Paterson ended silent rules and hard labour by 1948 and launched unlocked open prisons from 1933.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "PATERSON & MODERN PRISON REFORM",
+              "steps": [
+                {
+                  "label": "1922 Reforms",
+                  "sub1": "No shaved heads",
+                  "sub2": "or broad arrows",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1933 New Hall",
+                  "sub1": "1st open prison:",
+                  "sub2": "trust & training",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1948 Penal Act",
+                  "sub1": "Abolishes hard",
+                  "sub2": "labour & lash",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -19592,20 +20696,56 @@
             "heading": "Non-Custodial Sentences",
             "date": "1907 Probation • 1990s Tags",
             "img": "/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "CSOs (1972), ASBOs & RJ",
             "html": "Overcrowding drove <strong>the development of non-custodial alternatives to prison</strong>: <strong>1907 Probation</strong>, 1967 Parole, <strong>1972 Community Service</strong>, and <strong>electronic tagging</strong>.",
-            "spoken": "Overcrowding drove the development of non-custodial alternatives to prison: 1907 Probation, 1967 Parole, 1972 Community Service, and electronic tagging."
+            "spoken": "Overcrowding drove the development of non-custodial alternatives to prison: 1907 Probation, 1967 Parole, 1972 Community Service, and electronic tagging.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "85k+",
+              "gaugeLabel": "INMATES",
+              "ringColor": "#059669",
+              "fromTitle": "OVERCROWDED GAOLS",
+              "fromSub": "High cost & reoffending",
+              "toTitle": "NON-CUSTODIAL CARE",
+              "toSub": "Probation, CSOs & tags"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Case Study Verdict",
             "date": "State vs Public Opinion",
             "img": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Rehabilitation Leads Policy",
             "html": "Across both WWII <strong>Conscientious Objectors</strong> and modern <strong>open/non-custodial</strong> reforms, government policy grew more liberal faster than popular newspapers.",
-            "spoken": "Across both Second World War Conscientious Objectors and modern penal reforms, government policy grew more rehabilitative faster than popular newspapers."
+            "spoken": "Across both Second World War Conscientious Objectors and modern penal reforms, government policy grew more rehabilitative faster than popular newspapers.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "LIBERAL POLICY",
+              "leftItems": [
+                {
+                  "title": "WWII Tribunals",
+                  "sub": "Avoided WWI camp deaths"
+                },
+                {
+                  "title": "Borstals & YOIs",
+                  "sub": "Split youths (age 10+)"
+                }
+              ],
+              "rightHeader": "PUBLIC TENSION",
+              "rightItems": [
+                {
+                  "title": "Wartime Hostility",
+                  "sub": "Sacks & abuse for COs"
+                },
+                {
+                  "title": "Tabloid Criticism",
+                  "sub": "Calls open gaols soft"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "While authorities shifted from harsh 1916 military tribunals and quarry camps to fairer 1939 civilian tribunals for Conscientious Objectors, peacetime penal policy replaced silent hard labour with Borstals (1902), open prisons (1933), and non-custodial probation, Community Service, and electronic tagging.",
@@ -20850,20 +21990,60 @@
             "heading": "Early Curbs & Evans (1950)",
             "date": "1908/1933 • Christie 1953",
             "img": "/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Innocent Man Hanged",
             "html": "After under-18 curbs (<strong>1933</strong>), <strong>Timothy Evans</strong> was hanged in <strong>1950</strong> for Rillington Place murders committed by witness <strong>John Christie</strong> (exposed 1953).",
-            "spoken": "After under-eighteen curbs in 1933, Timothy Evans was hanged in 1950 for murders actually committed by witness John Christie."
+            "spoken": "After under-eighteen curbs in 1933, Timothy Evans was hanged in 1950 for murders actually committed by witness John Christie.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "EARLY CURBS & EVANS INJUSTICE",
+              "steps": [
+                {
+                  "label": "1933 Youth Ban",
+                  "sub1": "Ends hanging for",
+                  "sub2": "all under-18s",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1950 T. Evans",
+                  "sub1": "Hanged at 10",
+                  "sub2": "Rillington Place",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1953 Christie",
+                  "sub1": "True killer",
+                  "sub2": "exposed in flat",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "The Derek Bentley Case",
             "date": "Nov–Dec 1952 • Croydon",
             "img": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Mental Age ~10 • Unarmed",
             "html": "<strong>The Derek Bentley case</strong>: unarmed Bentley (19, mental age 10) was under arrest when 16-year-old <strong>Craig</strong> shot <strong>PC Miles</strong> after <em>\"Let him have it, Chris\"</em>.",
-            "spoken": "Unarmed nineteen-year-old Derek Bentley, with a mental age of ten, was under arrest when sixteen-year-old Christopher Craig shot PC Sidney Miles."
+            "spoken": "Unarmed nineteen-year-old Derek Bentley, with a mental age of ten, was under arrest when sixteen-year-old Christopher Craig shot PC Sidney Miles.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Chris Craig (16)",
+              "leftRole": "Fired Revolver",
+              "leftNeed": "Killed PC Miles",
+              "leftGive": "Too young to hang",
+              "rightTitle": "D. Bentley (19)",
+              "rightRole": "Mental Age ~10",
+              "rightNeed": "Already arrested",
+              "rightGive": "Hanged Jan 1953",
+              "centerLabel": "JOINT",
+              "bottomNote": "\"Let him have it, Chris\" led to joint-enterprise hanging"
+            }
           },
           {
             "badge": "Stage 3",
@@ -20880,10 +22060,21 @@
             "heading": "1957 & 1965–69 Abolition",
             "date": "Sydney Silverman MP",
             "img": "/images/crime_punishment/atlas/cp_atlas_era_4_modern_1900_present.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Last UK Hanging: Aug 1964",
             "html": "After the <strong>1957 Homicide Act</strong> (5 categories) created anomalies, <strong>Sydney Silverman’s 1965 Act</strong> achieved <strong>abolition of the death penalty</strong> for murder (permanent <strong>1969</strong>).",
-            "spoken": "After the 1957 Homicide Act created anomalies, Sydney Silverman’s 1965 Act suspended and in 1969 permanently ended hanging for murder."
+            "spoken": "After the 1957 Homicide Act created anomalies, Sydney Silverman’s 1965 Act suspended and in 1969 permanently ended hanging for murder.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "1965",
+              "gaugeLabel": "ABOLISHED",
+              "ringColor": "#0284c7",
+              "fromTitle": "1957 HOMICIDE ACT",
+              "fromSub": "5 capital murder anomalies",
+              "toTitle": "SILVERMAN’S 1965 ACT",
+              "toSub": "Made permanent in Dec 1969"
+            }
           },
           {
             "badge": "Stage 5",
@@ -20900,10 +22091,35 @@
             "heading": "Q6 Exam Verdict",
             "date": "Catalyst + Liberal MPs",
             "img": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "12-Year Gap (1953 → 1965)",
             "html": "<strong>Bentley</strong> (with Evans and Ellis) discredited mandatory hanging, yet <strong>1965 abolition</strong> required the failed 1957 Act and liberal MPs led by <strong>Silverman</strong>.",
-            "spoken": "Bentley, Evans, and Ellis discredited mandatory hanging, yet 1965 abolition also required the failed 1957 Act and liberal MPs led by Sydney Silverman."
+            "spoken": "Bentley, Evans, and Ellis discredited mandatory hanging, yet 1965 abolition also required the failed 1957 Act and liberal MPs led by Sydney Silverman.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "CASE CATALYSTS",
+              "leftItems": [
+                {
+                  "title": "Evans & Bentley",
+                  "sub": "Proved grave injustice"
+                },
+                {
+                  "title": "Ruth Ellis (1955)",
+                  "sub": "Shocked jury & 200 MPs"
+                }
+              ],
+              "rightHeader": "PARLIAMENT VOTE",
+              "rightItems": [
+                {
+                  "title": "Failed 1957 Split",
+                  "sub": "Exposed moral lottery"
+                },
+                {
+                  "title": "Silverman (1965)",
+                  "sub": "Free MP vote led polls"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Alongside Timothy Evans (1950) and Ruth Ellis (1955), the 1953 hanging of vulnerable, unarmed Derek Bentley exposed the cruelty of joint enterprise and the reprieve lottery—helping Sydney Silverman and liberal MPs pass the 1965–69 Murder Abolition Acts, followed in 1998 by complete abolition and Bentley’s posthumous acquittal.",
@@ -22206,20 +23422,58 @@
             "heading": "1881 Peabody Estate",
             "date": "1875 Act • 286 Flats",
             "img": "/images/crime_punishment/kt5_peabody_buildings_whitechapel.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "3s–6s Rent Priced Out Poorest",
             "html": "<strong>Attempts to improve housing</strong> at <strong>the Peabody Estate</strong> (1881) built 286 sanitary flats, yet 3s–6s rents displaced casual poor into doss-houses.",
-            "spoken": "Attempts to improve housing at the Peabody Estate in 1881 built 286 sanitary flats, yet 3 to 6 shilling rents displaced casual poor."
+            "spoken": "Attempts to improve housing at the Peabody Estate in 1881 built 286 sanitary flats, yet 3 to 6 shilling rents displaced casual poor.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Peabody (1881)",
+              "leftRole": "286 Model Flats",
+              "leftNeed": "Brick & laundries",
+              "leftGive": "3s–6s weekly rent",
+              "rightTitle": "Casual Poor",
+              "rightRole": "Evicted Tenants",
+              "rightNeed": "Daily penny pay",
+              "rightGive": "Cram doss-houses",
+              "centerLabel": "GAP",
+              "bottomNote": "Slum clearance priced out poorest families into alleys"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Whitechapel Workhouses",
             "date": "Baker’s Row • Barnardo 1870",
             "img": "/images/crime_punishment/kt5_whitechapel_workhouse_casual_ward.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Oakum-Picking vs Barnardo’s",
             "html": "<strong>Provision for the poor in the Whitechapel workhouses</strong> split families and enforced oakum-picking, while Barnardo’s homes sheltered orphans.",
-            "spoken": "Provision for the poor in the Whitechapel workhouses split families and enforced oakum-picking, while Barnardo’s homes sheltered orphans."
+            "spoken": "Provision for the poor in the Whitechapel workhouses split families and enforced oakum-picking, while Barnardo’s homes sheltered orphans.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "WORKHOUSE DETERRENCE",
+              "leftItems": [
+                {
+                  "title": "Families Split Up",
+                  "sub": "Uniforms & silent wards"
+                },
+                {
+                  "title": "Oakum & Stone",
+                  "sub": "Punishing casual tasks"
+                }
+              ],
+              "rightHeader": "BARNARDO CHARITY",
+              "rightItems": [
+                {
+                  "title": "1870 Stepney Home",
+                  "sub": "No poor child turned out"
+                },
+                {
+                  "title": "Skills & School",
+                  "sub": "Trained East End orphans"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -22236,20 +23490,58 @@
             "heading": "Environment & Crime Links",
             "date": "4d Bed Money • ~1,200 Women",
             "img": "/images/crime_punishment/kt5_punch_nemesis_of_neglect_1888.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Theft, Prostitution & Alleys",
             "html": "Clear <strong>links between the environment and crime</strong> saw 4d bed fees drive theft and prostitution while dark rookery alleys hid muggers.",
-            "spoken": "Clear links between the environment and crime saw fourpenny bed fees drive theft and prostitution while dark rookery alleys hid muggers."
+            "spoken": "Clear links between the environment and crime saw fourpenny bed fees drive theft and prostitution while dark rookery alleys hid muggers.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "HOW ROOKERY ENVIRONMENT FED CRIME",
+              "steps": [
+                {
+                  "label": "4d Doss-House",
+                  "sub1": "Nightly bed cash",
+                  "sub2": "needed by dusk",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Survival Crime",
+                  "sub1": "Petty theft &",
+                  "sub2": "~1,200 women",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Maze Escape",
+                  "sub1": "Unlit courts &",
+                  "sub2": "fog hide flight",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Paper 1 Section A Focus",
             "date": "Q1 (4m) • Q2a (8m) • Q2b (4m)",
             "img": "/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Booth Map + Census Follow-Up",
             "html": "Pair <strong>Charles Booth’s survey</strong> with <strong>workhouse records</strong>, sanitary reports, and 1891 <strong>census returns</strong> in Section A source enquiries.",
-            "spoken": "Pair Charles Booth’s survey with workhouse records, sanitary reports, and 1891 census returns in Section A source enquiries."
+            "spoken": "Pair Charles Booth’s survey with workhouse records, sanitary reports, and 1891 census returns in Section A source enquiries.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 36,
+              "statText": "35.7%",
+              "gaugeLabel": "POVERTY",
+              "ringColor": "#d97706",
+              "fromTitle": "BOOTH 1889 SURVEY",
+              "fromSub": "Black streets = vicious crime",
+              "toTitle": "SECTION A FOLLOW-UP",
+              "toSub": "Pair census & workhouse logs"
+            }
           }
         ],
         "takeaway": "Overcrowded rookeries, unaffordable 3s–6s Peabody rents, deterrent workhouse casual wards, and sweated trades trapped 35.7% of East Londoners in poverty, forging direct links between Whitechapel’s environment and survival crime.",
@@ -23562,40 +24854,116 @@
             "heading": "Irish Migrants & Fenians",
             "date": "1840s+ • Special Branch 1883",
             "img": "/images/crime_punishment/atlas/cp_atlas_era_5_whitechapel_1870_1900.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Dockers, Navvies & Surveillance",
             "html": "<strong>Changing patterns of migration</strong> began with the <strong>settlement of migrants from Ireland</strong> as dockers and navvies amid 1880s Fenian fears.",
-            "spoken": "Changing patterns of migration began with the settlement of migrants from Ireland as dockers and navvies amid 1880s Fenian fears."
+            "spoken": "Changing patterns of migration began with the settlement of migrants from Ireland as dockers and navvies amid 1880s Fenian fears.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "IRISH MIGRATION & FENIAN TENSION",
+              "steps": [
+                {
+                  "label": "1840s+ Arrival",
+                  "sub1": "Irish dockers &",
+                  "sub2": "canal navvies",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Lodging Crowds",
+                  "sub1": "Saturday drink &",
+                  "sub2": "dock competition",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1883 Yard Unit",
+                  "sub1": "Fenian bombs ->",
+                  "sub2": "Special Branch",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "1880s Jewish Refugees",
             "date": "1881 Pogroms • >30,000 Arrivals",
             "img": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Up to 95% in Spitalfields Streets",
             "html": "Persecution in <strong>Eastern Europe</strong> drove an <strong>increase in Jewish migration during the 1880s</strong> (>30,000 refugees aided by the Jewish Board of Guardians).",
-            "spoken": "Persecution in Eastern Europe drove an increase in Jewish migration during the 1880s, with over 30,000 refugees aided by the Jewish Board of Guardians."
+            "spoken": "Persecution in Eastern Europe drove an increase in Jewish migration during the 1880s, with over 30,000 refugees aided by the Jewish Board of Guardians.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "30k+",
+              "gaugeLabel": "REFUGEES",
+              "ringColor": "#2563eb",
+              "fromTitle": "1881 TSARIST POGROMS",
+              "fromSub": "Fleeing Russian persecution",
+              "toTitle": "SPITALFIELDS (95%)",
+              "toSub": "Jewish Board of Guardians"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Radicalism & Antisemitism",
             "date": "Berner St • Arbeter Fraint",
             "img": "/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Sweatshop Rivalry & 1888 Riots",
             "html": "Sweatshop wage rivalry, Sabbath clashes, Berner Street socialism/anarchism, and 1888 rumours fuelled <strong>attacks on Jewish people</strong>.",
-            "spoken": "Sweatshop wage rivalry, Sabbath clashes, Berner Street socialism and anarchism, and 1888 rumours fuelled attacks on Jewish people."
+            "spoken": "Sweatshop wage rivalry, Sabbath clashes, Berner Street socialism and anarchism, and 1888 rumours fuelled attacks on Jewish people.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "New Arrivals",
+              "leftRole": "Yiddish & Sabbath",
+              "leftNeed": "Sweatshop jobs",
+              "leftGive": "Berner St clubs",
+              "rightTitle": "Hostile Press",
+              "rightRole": "1888 Scapegoats",
+              "rightNeed": "Wage resentment",
+              "rightGive": "Leather Apron lie",
+              "centerLabel": "CLASH",
+              "bottomNote": "H Division guarded streets to stop antisemitic riots"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Paper 1 Section A Focus",
             "date": "Hoare 1888 + H Division Logs",
             "img": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Follow-Up Local Police Records",
             "html": "Cross-reference Hoare’s 1888 lodging-house account with <strong>local police records</strong>, <strong>employment records</strong>, and <strong>census returns</strong>.",
-            "spoken": "Cross-reference Hoare’s 1888 lodging-house account with local police records, employment records, and census returns."
+            "spoken": "Cross-reference Hoare’s 1888 lodging-house account with local police records, employment records, and census returns.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TRANSIENT POPULATION",
+              "leftItems": [
+                {
+                  "title": "200+ Doss-Houses",
+                  "sub": "~8,500 nightly 4d beds"
+                },
+                {
+                  "title": "Nicknames Only",
+                  "sub": "Weakened witness tracing"
+                }
+              ],
+              "rightHeader": "ARCHIVE FOLLOW-UP",
+              "rightItems": [
+                {
+                  "title": "H Division Logs",
+                  "sub": "Thames Court charge logs"
+                },
+                {
+                  "title": "1891 Census Rows",
+                  "sub": "Birthplaces & sweatshops"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Irregular dock and sweatshop labour, 8,500 nightly doss-house beds, Irish Fenian fears, and >30,000 Yiddish-speaking Jewish refugees fleeing post-1881 pogroms created a fluctuating, tense East End community.",
@@ -24898,20 +26266,44 @@
             "heading": "Warren & Bloody Sunday",
             "date": "13 November 1887 Clash",
             "img": "/images/crime_punishment/kt5_bloody_sunday_1887_trafalgar_square.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "4,000 Police & Cavalry Deployed",
             "html": "Control by the <strong>Home Secretary and of Sir Charles Warren</strong> soured <strong>public attitudes towards the police</strong> on 1887 Bloody Sunday.",
-            "spoken": "Control by the Home Secretary and of Sir Charles Warren soured public attitudes towards the police on 1887 Bloody Sunday."
+            "spoken": "Control by the Home Secretary and of Sir Charles Warren soured public attitudes towards the police on 1887 Bloody Sunday.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Gen. C. Warren",
+              "leftRole": "Home Office Boss",
+              "leftNeed": "Military drills",
+              "leftGive": "4,000 troops/Met",
+              "rightTitle": "Working Poor",
+              "rightRole": "13 Nov 1887",
+              "rightNeed": "Trafalgar rally",
+              "rightGive": "Distrust police",
+              "centerLabel": "CLASH",
+              "bottomNote": "Bloody Sunday (1887) soured East End trust in the Met"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "H Division Beat Constables",
             "date": "Leman St HQ • ~575 Officers",
             "img": "/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Truncheon, Whistle & Lantern",
             "html": "<strong>Organisation of policing in Whitechapel</strong> centred on the <strong>‘beat constable’</strong> and the preventative <strong>work of H division</strong>.",
-            "spoken": "Organisation of policing in Whitechapel centred on the beat constable and the preventative work of H division."
+            "spoken": "Organisation of policing in Whitechapel centred on the beat constable and the preventative work of H division.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 45,
+              "statText": "~575",
+              "gaugeLabel": "OFFICERS",
+              "ringColor": "#0284c7",
+              "fromTitle": "76,000+ INHABITANTS",
+              "fromSub": "1 constable per ~300 residents",
+              "toTitle": "LEMAN ST FIXED BEATS",
+              "toSub": "Whistle, truncheon & lantern"
+            }
           },
           {
             "badge": "Stage 4",
@@ -24928,20 +26320,72 @@
             "heading": "Gangs, Rackets & Disorder",
             "date": "Bessarabian Tigers • ~1,200 Women",
             "img": "/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Witness Fear & Yiddish Barrier",
             "html": "<strong>Problems of policing caused by crime and antisocial behaviour</strong> included <strong>alcohol, prostitution, protection rackets, gangs, violent demonstrations and attacks on Jewish people</strong>.",
-            "spoken": "Problems of policing caused by crime and antisocial behaviour included alcohol, prostitution, protection rackets, gangs, violent demonstrations, and attacks on Jewish people."
+            "spoken": "Problems of policing caused by crime and antisocial behaviour included alcohol, prostitution, protection rackets, gangs, violent demonstrations, and attacks on Jewish people.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "CRIME, GANGS & POLICING BARRIERS",
+              "steps": [
+                {
+                  "label": "Pubs & Rackets",
+                  "sub1": "45+ pubs/mile &",
+                  "sub2": "Bessarabian gang",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Witness Fear",
+                  "sub1": "Intimidation &",
+                  "sub2": "anti-police bias",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Yiddish Gap",
+                  "sub1": "Zero Yiddish",
+                  "sub2": "officers in 1888",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "Paper 1 Section A Focus",
             "date": "Punch + Leman St Logs",
             "img": "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Satire vs Operational Records",
             "html": "Contrast national <strong>Punch cartoons</strong> (\"Blind-Man’s Buff\") with <strong>local police records</strong> from Leman Street and Thames Police Court.",
-            "spoken": "Contrast national Punch cartoons like Blind-Man’s Buff with local police records from Leman Street and Thames Police Court."
+            "spoken": "Contrast national Punch cartoons like Blind-Man’s Buff with local police records from Leman Street and Thames Police Court.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "NATIONAL SATIRE",
+              "leftItems": [
+                {
+                  "title": "Punch Cartoons",
+                  "sub": "Blind-Man’s Buff (1888)"
+                },
+                {
+                  "title": "Middle-Class View",
+                  "sub": "Mocks Met incompetence"
+                }
+              ],
+              "rightHeader": "LOCAL POLICE LOGS",
+              "rightItems": [
+                {
+                  "title": "Leman St Books",
+                  "sub": "Beat & arrest timings"
+                },
+                {
+                  "title": "Thames Court",
+                  "sub": "Daily assault & thefts"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Thin manpower, Sir Charles Warren’s 1887 Bloody Sunday crackdown, unlit rookery alleys, and entrenched alcohol, prostitution, protection rackets, and antisemitic tensions made Whitechapel extraordinarily hard for H Division to police.",
@@ -26247,40 +27691,116 @@
             "heading": "Met, City & Yard Rivalry",
             "date": "30 Sept 1888 Double Event",
             "img": "/images/crime_punishment/atlas/cp_atlas_era_5_whitechapel_1870_1900.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Mitre Sq & Goulston St Chalk",
             "html": "Mitre Square exposed <strong>problems caused by the need for cooperation between the Metropolitan Police, the City of London Police and Scotland Yard</strong>.",
-            "spoken": "Mitre Square exposed problems caused by the need for cooperation between the Metropolitan Police, the City of London Police, and Scotland Yard."
+            "spoken": "Mitre Square exposed problems caused by the need for cooperation between the Metropolitan Police, the City of London Police, and Scotland Yard.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Met & Yard",
+              "leftRole": "Warren (Met Chief)",
+              "leftNeed": "Erases chalk clue",
+              "leftGive": "Fears race riot",
+              "rightTitle": "City Police",
+              "rightRole": "Smith (Mitre Sq)",
+              "rightNeed": "Wants photo kept",
+              "rightGive": "Withholds tips",
+              "centerLabel": "RIVAL",
+              "bottomNote": "30 Sept 1888 Double Event exposed Met vs City boundary gap"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Media Hoaxes & Lusk",
             "date": "300+ Letters • 10 Sept 1888",
             "img": "/images/crime_punishment/kt5_illustrated_police_news_1888_whitechapel.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "\"Dear Boss\" & Vigilance Patrols",
             "html": "<strong>Dealing with the crimes of Jack the Ripper</strong> faced <strong>added problems caused by the media reporting of the ‘Ripper’ murders</strong> and <strong>The Whitechapel Vigilance Committee</strong>.",
-            "spoken": "Dealing with the crimes of Jack the Ripper faced added problems caused by the media reporting of the Ripper murders and the Whitechapel Vigilance Committee."
+            "spoken": "Dealing with the crimes of Jack the Ripper faced added problems caused by the media reporting of the Ripper murders and the Whitechapel Vigilance Committee.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "PRESS SENSATIONALISM & HOAX FLOOD",
+              "steps": [
+                {
+                  "label": "Penny Papers",
+                  "sub1": "Lurid woodcuts",
+                  "sub2": "stir mass panic",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "300+ Hoaxes",
+                  "sub1": "Dear Boss & Lusk",
+                  "sub2": "swamp detectives",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Vigilance Club",
+                  "sub1": "Noisy patrols &",
+                  "sub2": "false reward tip",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "8 Local Source Types",
             "date": "Census • Booth • Coroner",
             "img": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Evaluating Strengths & Limits",
             "html": "Master <strong>local source types: housing and employment records, council records and census returns, Charles Booth’s survey, workhouse records, local police records, coroners’ reports, photographs and London newspapers</strong>—<strong>evaluating source strengths and limitations for historical enquiries</strong>.",
-            "spoken": "Master local source types including housing and employment records, council records and census returns, Charles Booth’s survey, workhouse records, local police records, coroners’ reports, photographs, and London newspapers, evaluating source strengths and limitations for historical enquiries."
+            "spoken": "Master local source types including housing and employment records, council records and census returns, Charles Booth’s survey, workhouse records, local police records, coroners’ reports, photographs, and London newspapers, evaluating source strengths and limitations for historical enquiries.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "8",
+              "gaugeLabel": "LOCAL SRC",
+              "ringColor": "#059669",
+              "fromTitle": "SINGLE SOURCE LIMIT",
+              "fromSub": "Biased or incomplete alone",
+              "toTitle": "8 LOCAL ARCHIVES",
+              "toSub": "Census, Booth, coroner & H Div"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "4 National Source Types",
             "date": "MEPO 3 • Old Bailey • Punch",
             "img": "/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Targeted Q2(b) Follow-Up",
             "html": "Use <strong>national source types: national newspapers, records of crimes and police investigations, Old Bailey records of trials and Punch cartoons</strong>—<strong>formulating targeted follow-up questions for historical enquiries</strong> and <strong>selecting relevant archival sources for follow-up investigations</strong>.",
-            "spoken": "Use national source types including national newspapers, records of crimes and police investigations, Old Bailey records of trials, and Punch cartoons, formulating targeted follow-up questions for historical enquiries and selecting relevant archival sources for follow-up investigations."
+            "spoken": "Use national source types including national newspapers, records of crimes and police investigations, Old Bailey records of trials, and Punch cartoons, formulating targeted follow-up questions for historical enquiries and selecting relevant archival sources for follow-up investigations.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "LOCAL ARCHIVES",
+              "leftItems": [
+                {
+                  "title": "Census & Booth",
+                  "sub": "Street housing & poverty"
+                },
+                {
+                  "title": "Coroner & H Div",
+                  "sub": "Forensics & beat logs"
+                }
+              ],
+              "rightHeader": "NATIONAL ARCHIVES",
+              "rightItems": [
+                {
+                  "title": "MEPO 3 & Bailey",
+                  "sub": "CID & Old Bailey files"
+                },
+                {
+                  "title": "Press & Punch",
+                  "sub": "Wider public attitudes"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
