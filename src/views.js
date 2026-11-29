@@ -78,16 +78,17 @@ export function renderDashboard() {
       <!-- Single-Row Curriculum Filter Bar (Replaces competing stage + jump + sub-filter bars) -->
       <div class="homepage-nav-toolbar" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; background: var(--bg-card, #ffffff); border: 1.5px solid var(--border-glass, #e2e8f0); border-radius: 12px; padding: 8px 14px; margin-bottom: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
         <div class="unified-course-filter-group" style="display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap;">
-          <button type="button" class="course-filter-pill active" data-filter="all" style="background: #0f172a; color: #ffffff; border: 1px solid #0f172a; border-radius: 7px; padding: 5px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">All Courses</button>
-          <button type="button" class="course-filter-pill" data-filter="ks2" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 11px; font-size: 0.76rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS2</button>
-          <button type="button" class="course-filter-pill" data-filter="ks3" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 11px; font-size: 0.76rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3 All</button>
-          <button type="button" class="course-filter-pill" data-filter="ks3-early" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 11px; font-size: 0.76rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Medieval &amp; Tudors</button>
-          <button type="button" class="course-filter-pill" data-filter="ks3-empire" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 11px; font-size: 0.76rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Empire &amp; Industry</button>
-          <button type="button" class="course-filter-pill" data-filter="ks3-modern" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 11px; font-size: 0.76rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Modern World</button>
-          <button type="button" class="course-filter-pill" data-filter="p1" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 11px; font-size: 0.76rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">GCSE Paper 1</button>
-          <button type="button" class="course-filter-pill" data-filter="p2" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 11px; font-size: 0.76rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">GCSE Paper 2</button>
-          <button type="button" class="course-filter-pill" data-filter="p3" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 11px; font-size: 0.76rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">GCSE Paper 3</button>
-          <button type="button" class="course-filter-pill" data-filter="ocr-ancient" style="background: #fff7ed; color: #9a3412; border: 1px solid #fdba74; border-radius: 7px; padding: 5px 11px; font-size: 0.76rem; font-weight: 800; cursor: pointer; transition: all 0.15s ease;">OCR Ancient History</button>
+          <button type="button" class="course-filter-pill active" data-filter="all" style="background: #0f172a; color: #ffffff; border: 1px solid #0f172a; border-radius: 7px; padding: 5px 11px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">All Courses</button>
+          <button type="button" class="course-filter-pill" data-filter="ks2" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS2</button>
+          <button type="button" class="course-filter-pill" data-filter="ks3" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3 All</button>
+          <button type="button" class="course-filter-pill" data-filter="ks3-early" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Medieval &amp; Tudors</button>
+          <button type="button" class="course-filter-pill" data-filter="ks3-empire" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Empire &amp; Industry</button>
+          <button type="button" class="course-filter-pill" data-filter="ks3-modern" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">KS3: Modern World</button>
+          <button type="button" class="course-filter-pill" data-filter="p1" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">Edexcel P1</button>
+          <button type="button" class="course-filter-pill" data-filter="p2" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">Edexcel P2</button>
+          <button type="button" class="course-filter-pill" data-filter="p3" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">Edexcel P3</button>
+          <button type="button" class="course-filter-pill" data-filter="aqa-gcse" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">AQA GCSE</button>
+          <button type="button" class="course-filter-pill" data-filter="ocr-ancient" style="background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; border-radius: 7px; padding: 5px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease;">OCR Ancient</button>
         </div>
         <div style="display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;">
           <button type="button" onclick="window.switchView && window.switchView('mock-exams', null, false, { preservePupilTab: true })" style="background: #eef2ff; color: #3730a3; border: 1px solid #a5b4fc; border-radius: 7px; padding: 5px 11px; font-size: 0.75rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Open Year 11 GCSE Paper Blueprint, Quick Questions, Grade 9 Answers & Interactive Spec Mind Map">
@@ -316,33 +317,48 @@ export function renderDashboard() {
     const bgPos = unit.cover_image_position || positionFallbacks[unit.id] || 'center';
 
     const isGcse = meta.stage === 'gcse';
+    const isAqaGcse = meta.stage === 'aqa-gcse';
     const isOcrAncient = meta.stage === 'ocr-ancient';
     const isKs2 = meta.stage === 'ks2';
     const badgeText = isOcrAncient
       ? (meta.paperBadge || 'OCR J198')
-      : isGcse
-        ? (meta.paperBadge || 'Edexcel Paper')
-        : isKs2
-          ? (meta.eraBadge || meta.stageLabel || 'Key Stage 2')
-          : (meta.eraBadge || meta.stageLabel || 'Key Stage 3');
+      : isAqaGcse
+        ? (meta.paperBadge || 'AQA 8145')
+        : isGcse
+          ? (meta.paperBadge || 'Edexcel Paper')
+          : isKs2
+            ? (meta.eraBadge || meta.stageLabel || 'Key Stage 2')
+            : (meta.eraBadge || meta.stageLabel || 'Key Stage 3');
 
     const cardTopBorder = isOcrAncient
-      ? 'border-top: 3.5px solid #9a3412;'
-      : isGcse
-        ? 'border-top: 3.5px solid #f59e0b;'
-        : isKs2
-          ? 'border-top: 3.5px solid #4f46e5;'
-          : 'border-top: 3.5px solid #2563eb;';
+      ? 'border-top: 3.5px solid #c2410c;'
+      : isAqaGcse
+        ? 'border-top: 3.5px solid #7c3aed;'
+        : isGcse
+          ? 'border-top: 3.5px solid #d97706;'
+          : isKs2
+            ? 'border-top: 3.5px solid #4f46e5;'
+            : 'border-top: 3.5px solid #2563eb;';
     const cardBadgeBg = isOcrAncient
-      ? 'rgba(154, 52, 18, 0.94)'
-      : isGcse
-        ? 'rgba(180, 83, 9, 0.92)'
-        : isKs2
-          ? (meta.badgeBg || 'rgba(67, 56, 202, 0.92)')
-          : 'rgba(30, 58, 138, 0.92)';
-    const launchColor = isOcrAncient ? '#9a3412' : isKs2 ? '#4f46e5' : '#2563eb';
+      ? 'rgba(154, 52, 18, 0.92)'
+      : isAqaGcse
+        ? 'rgba(107, 33, 168, 0.92)'
+        : isGcse
+          ? 'rgba(180, 83, 9, 0.92)'
+          : isKs2
+            ? (meta.badgeBg || 'rgba(67, 56, 202, 0.92)')
+            : 'rgba(30, 58, 138, 0.92)';
+    const launchColor = isOcrAncient
+      ? '#9a3412'
+      : isAqaGcse
+        ? '#6b21a8'
+        : isGcse
+          ? '#b45309'
+          : isKs2
+            ? '#4f46e5'
+            : '#2563eb';
 
-    const imgLoadingAttr = meta.stage === 'gcse' || isOcrAncient || index >= 8 ? ' loading="lazy" decoding="async"' : ' decoding="async"';
+    const imgLoadingAttr = isGcse || isAqaGcse || isOcrAncient || index >= 8 ? ' loading="lazy" decoding="async"' : ' decoding="async"';
     const cardImgHtml = imageUrl
       ? `
         <div class="module-card-img" style="position: relative; height: 130px; overflow: hidden; background: #0a101f; margin: -12px -12px 10px -12px; border-bottom: 1px solid var(--border-glass, #e2e8f0); flex-shrink: 0;">
@@ -448,7 +464,7 @@ export function renderDashboard() {
     html += `</div></div>`;
   }
 
-  // GCSE Section (Continuous 5-Unit Grid + GCSE Spec Tracker Showcase)
+  // Edexcel GCSE History (1HI0) — Standardized GCSE Exam Board Section
   if (gcseUnits.length > 0) {
     html += `
       <div class="dashboard-curriculum-block stage-block-gcse" id="block-gcse" style="margin-bottom: 24px;">
@@ -460,13 +476,13 @@ export function renderDashboard() {
         <div id="paper3-section" style="position: relative; top: -14px;"></div>
 
         <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
-          <div style="display: flex; align-items: center; gap: 10px;">
-            <span style="background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">GCSE (9–1)</span>
+          <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+            <span style="background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Edexcel GCSE &bull; 1HI0</span>
             <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
-              Edexcel GCSE History (Papers 1–3)
+              Edexcel GCSE History (Papers 1&ndash;3)
             </h3>
           </div>
-          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">${gcseUnits.length} Specification Units</span>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">Specification 1HI0 &bull; ${gcseUnits.length} ${gcseUnits.length === 1 ? 'Unit' : 'Units'}</span>
         </div>
 
         <div class="modules-grid gcse-modules-grid" style="margin-bottom: 1.5rem;">
@@ -481,22 +497,22 @@ export function renderDashboard() {
     `;
   }
 
-  // AQA GCSE History (8145) — Dedicated Section Underneath Edexcel (auto-hidden when 0 AQA units exist)
+  // AQA GCSE History (8145) — Standardized GCSE Exam Board Section (auto-hidden when 0 AQA units exist)
   if (aqaGcseUnits.length > 0) {
     html += `
-      <div class="dashboard-curriculum-block stage-block-aqa-gcse" id="block-aqa-gcse" style="margin-top: 28px; margin-bottom: 24px; padding: 18px 20px 8px 20px; background: linear-gradient(180deg, rgba(245,243,255,0.78) 0%, rgba(255,255,255,0.96) 100%); border: 1.5px solid #ddd6fe; border-radius: 16px; box-shadow: 0 4px 16px rgba(91, 33, 182, 0.06);">
+      <div class="dashboard-curriculum-block stage-block-aqa-gcse" id="block-aqa-gcse" style="margin-bottom: 24px;">
         <div id="aqa-gcse-section" style="position: relative; top: -14px;"></div>
-        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1.5px solid #ddd6fe;">
+        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
           <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-            <span style="background: #5b21b6; color: #ffffff; border: 1px solid #4c1d95; padding: 3px 10px; border-radius: 6px; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;">AQA GCSE • 8145</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.24rem; font-weight: 800; color: #2e1065;">
-              AQA GCSE History (Papers 1 &amp; 2 + Historic Environment)
+            <span style="background: #f3e8ff; color: #6b21a8; border: 1px solid #d8b4fe; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">AQA GCSE &bull; 8145</span>
+            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+              AQA GCSE History (Papers 1 &amp; 2)
             </h3>
           </div>
-          <span style="font-size: 0.75rem; font-weight: 700; color: #5b21b6;">Specification 8145 • ${aqaGcseUnits.length} Unit${aqaGcseUnits.length === 1 ? '' : 's'}</span>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">Specification 8145 &bull; ${aqaGcseUnits.length} ${aqaGcseUnits.length === 1 ? 'Unit' : 'Units'}</span>
         </div>
 
-        <div class="modules-grid aqa-gcse-modules-grid" style="margin-bottom: 1rem;">
+        <div class="modules-grid aqa-gcse-modules-grid" style="margin-bottom: 1.5rem;">
           ${aqaGcseUnits
             .map((u, idx) => {
               const meta = aqaGcseMeta[u.id] || { stage: 'aqa-gcse', paperBadge: 'AQA 8145' };
@@ -508,22 +524,22 @@ export function renderDashboard() {
     `;
   }
 
-  // Cambridge OCR GCSE (9–1) Ancient History (J198) — Dedicated Separate Bottom Area Underneath Edexcel
+  // OCR GCSE (9–1) Ancient History (J198) — Standardized GCSE Exam Board Section
   if (ocrAncientUnits.length > 0) {
     html += `
-      <div class="dashboard-curriculum-block stage-block-ocr-ancient" id="block-ocr-ancient" style="margin-top: 28px; margin-bottom: 24px; padding: 18px 20px 8px 20px; background: linear-gradient(180deg, rgba(255,247,237,0.72) 0%, rgba(255,255,255,0.95) 100%); border: 1.5px solid #fed7aa; border-radius: 16px; box-shadow: 0 4px 16px rgba(154, 52, 18, 0.06);">
+      <div class="dashboard-curriculum-block stage-block-ocr-ancient" id="block-ocr-ancient" style="margin-bottom: 24px;">
         <div id="ocr-ancient-section" style="position: relative; top: -14px;"></div>
-        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1.5px solid #fed7aa;">
+        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
           <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-            <span style="background: #9a3412; color: #ffffff; border: 1px solid #7c2d12; padding: 3px 10px; border-radius: 6px; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;">Cambridge OCR • J198</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.24rem; font-weight: 800; color: #431407;">
-              OCR GCSE (9–1) Ancient History (Greece, Persia, Rome &amp; Egypt)
+            <span style="background: #ffedd5; color: #9a3412; border: 1px solid #fdba74; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">OCR GCSE &bull; J198</span>
+            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+              OCR GCSE Ancient History (Components 1 &amp; 2)
             </h3>
           </div>
-          <span style="font-size: 0.75rem; font-weight: 700; color: #9a3412;">Components J198/01 &amp; J198/02 • ${ocrAncientUnits.length} Units</span>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">Specification J198 &bull; ${ocrAncientUnits.length} ${ocrAncientUnits.length === 1 ? 'Unit' : 'Units'}</span>
         </div>
 
-        <div class="modules-grid ocr-ancient-modules-grid" style="margin-bottom: 1rem;">
+        <div class="modules-grid ocr-ancient-modules-grid" style="margin-bottom: 1.5rem;">
           ${ocrAncientUnits
             .map((u, idx) => {
               const meta = ocrAncientMeta[u.id] || { stage: 'ocr-ancient', paperBadge: 'OCR J198' };
@@ -644,6 +660,7 @@ function attachDashboardStageFilter(container) {
   const ks2Blocks = container.querySelectorAll('.stage-block-ks2');
   const ks3Blocks = container.querySelectorAll('.stage-block-ks3');
   const gcseBlocks = container.querySelectorAll('.stage-block-gcse');
+  const aqaBlocks = container.querySelectorAll('.stage-block-aqa-gcse');
   const ocrBlocks = container.querySelectorAll('.stage-block-ocr-ancient');
   const ks3Cards = container.querySelectorAll('.ks3-modules-grid .module-card');
   const gcseCards = container.querySelectorAll('.gcse-modules-grid .module-card');
@@ -651,29 +668,37 @@ function attachDashboardStageFilter(container) {
   const applyUnifiedFilter = (mode) => {
     filterBtns.forEach((b) => {
       const isAct = b.dataset.filter === mode;
-      const isOcrBtn = b.dataset.filter === 'ocr-ancient';
       b.classList.toggle('active', isAct);
-      b.style.background = isAct ? (isOcrBtn ? '#9a3412' : '#0f172a') : isOcrBtn ? '#fff7ed' : '#f8fafc';
-      b.style.color = isAct ? '#ffffff' : isOcrBtn ? '#9a3412' : '#475569';
-      b.style.borderColor = isAct ? (isOcrBtn ? '#7c2d12' : '#0f172a') : isOcrBtn ? '#fdba74' : '#e2e8f0';
+      b.style.background = isAct ? '#0f172a' : '#f8fafc';
+      b.style.color = isAct ? '#ffffff' : '#475569';
+      b.style.borderColor = isAct ? '#0f172a' : '#e2e8f0';
     });
 
     if (mode === 'all') {
       ks2Blocks.forEach((el) => (el.style.display = ''));
       ks3Blocks.forEach((el) => (el.style.display = ''));
       gcseBlocks.forEach((el) => (el.style.display = ''));
+      aqaBlocks.forEach((el) => (el.style.display = ''));
       ocrBlocks.forEach((el) => (el.style.display = ''));
       ks3Cards.forEach((c) => (c.style.display = ''));
       gcseCards.forEach((c) => (c.style.display = ''));
+    } else if (mode === 'aqa-gcse') {
+      ks2Blocks.forEach((el) => (el.style.display = 'none'));
+      ks3Blocks.forEach((el) => (el.style.display = 'none'));
+      gcseBlocks.forEach((el) => (el.style.display = 'none'));
+      aqaBlocks.forEach((el) => (el.style.display = ''));
+      ocrBlocks.forEach((el) => (el.style.display = 'none'));
     } else if (mode === 'ocr-ancient') {
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
+      aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = ''));
     } else if (mode === 'ks2') {
       ks2Blocks.forEach((el) => (el.style.display = ''));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
+      aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
     } else if (
       mode === 'ks3' ||
@@ -689,6 +714,7 @@ function attachDashboardStageFilter(container) {
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = ''));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
+      aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
       ks3Cards.forEach((c) => {
         const show =
@@ -702,6 +728,7 @@ function attachDashboardStageFilter(container) {
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = ''));
+      aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
       gcseCards.forEach((c) => (c.style.display = pNum === 'all' || c.dataset.paper === pNum ? '' : 'none'));
     }
