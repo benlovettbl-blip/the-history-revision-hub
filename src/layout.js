@@ -440,6 +440,7 @@ export function bindEvents() {
       'ocr_alexander',
       'ocr_foundations_of_rome',
       'ocr_cleopatra',
+      'aqa_germany',
     ]);
     const ks2Units = getOrderedUnits([
       'ks2_stone_to_iron_age',

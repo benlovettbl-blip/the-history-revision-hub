@@ -153,6 +153,42 @@
       flex-shrink: 0; display: flex; align-items: center; justify-content: center;
     }
     .card-visual.light-matte { background: #f8fafc; padding: 3px; }
+    .card-visual.caviglioli-visual { background: #f8fafc; padding: 0; height: 122px; border-bottom: 1px solid #e2e8f0; }
+    .caviglioli-svg { width: 100%; height: 100%; display: block; }
+    .caviglioli-svg g { opacity: 1 !important; }
+    .action-btn.test-me-btn {
+      background: #065f46; border-color: #10b981; color: #ecfdf5;
+    }
+    .action-btn.test-me-btn.is-active {
+      background: #10b981; border-color: #6ee7b7; color: #052e16;
+    }
+    body.qs-test-me-active .qs-blank {
+      color: #92400e !important;
+      background: #fef3c7 !important;
+      border: 1.5px dashed #d97706 !important;
+      border-radius: 4px;
+      padding: 0 5px !important;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      cursor: pointer !important;
+      user-select: none;
+      transition: all 0.16s ease;
+    }
+    body.qs-test-me-active .qs-blank.qs-revealed {
+      color: #065f46 !important;
+      background: #d1fae5 !important;
+      border: 1.5px solid #10b981 !important;
+      letter-spacing: normal;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall {
+      filter: blur(4.2px);
+      cursor: pointer;
+      transition: filter 0.18s ease;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall.qs-revealed {
+      filter: none;
+      fill: #065f46 !important;
+    }
     .card-visual .bg-blur {
       position: absolute; inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px);
       object-fit: cover; filter: blur(10px) brightness(0.42); pointer-events: none;
@@ -244,11 +280,14 @@
         <div class="eyebrow-row">
           <span class="pill-kt"></span>
           <span class="pill-dates">1933–1945</span>
-          <span class="eyebrow-brand">1-Page Visual Story Sheet • Tap Any Stage to Listen</span>
+          <span class="eyebrow-brand">1-Page Quick Story • Tap Any Stage to Listen</span>
         </div>
         <h1 class="sheet-title" style="font-size:17.2px;">Economic Changes &amp; the Impact of the Second World War (1933–1945)</h1>
       </div>
       <div class="header-actions no-print">
+        <button type="button" class="action-btn test-me-btn" id="btn-test-me" onclick="toggleQuickStoryTestMe()" title="Hide key dates, words &amp; causal links — tap any blank to check your memory">
+          <span id="test-me-icon">🧠</span> <span id="test-me-label">Test Me</span>
+        </button>
         <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()">
           <span id="read-icon">🎙️</span> <span id="read-label">Listen to Story</span>
         </button>
@@ -663,6 +702,71 @@
         playStepAt(Math.max(0, currentStepIdx - 1), true);
       }
     });
+
+    let qsTestMeActive = false;
+    function makeFirstLetterCue(str) {
+      const words = String(str || '').trim().split(/\s+/).filter(Boolean);
+      return words
+        .map((w) => {
+          const clean = w.replace(/^[^A-Za-z0-9]+/, '');
+          const prefix = w.slice(0, w.length - clean.length);
+          if (!clean) return w;
+          if (/^\d/.test(clean)) return prefix + clean[0] + '•••';
+          if (clean.length <= 2) return w;
+          return prefix + clean[0] + '•••';
+        })
+        .join(' ');
+    }
+    function setQuickStoryTestMe(enabled) {
+      qsTestMeActive = Boolean(enabled);
+      document.body.classList.toggle('qs-test-me-active', qsTestMeActive);
+      const btn = document.getElementById('btn-test-me');
+      const lbl = document.getElementById('test-me-label');
+      const ico = document.getElementById('test-me-icon');
+      if (btn) btn.classList.toggle('is-active', qsTestMeActive);
+      if (lbl) lbl.textContent = qsTestMeActive ? 'Show All' : 'Test Me';
+      if (ico) ico.textContent = qsTestMeActive ? '👁️' : '🧠';
+
+      document.querySelectorAll('.story-card').forEach((card) => {
+        const terms = Array.from(card.querySelectorAll('.story-text strong, .story-text b'));
+        terms.forEach((el, idx) => {
+          if (!el.dataset.qsOrig) el.dataset.qsOrig = el.textContent;
+          if (qsTestMeActive && idx < 2) {
+            el.classList.add('qs-blank');
+            el.classList.remove('qs-revealed');
+            el.textContent = makeFirstLetterCue(el.dataset.qsOrig);
+          } else {
+            el.classList.remove('qs-blank', 'qs-revealed');
+            el.textContent = el.dataset.qsOrig;
+          }
+        });
+      });
+      if (!qsTestMeActive) {
+        document.querySelectorAll('.svg-recall.qs-revealed').forEach((el) => el.classList.remove('qs-revealed'));
+      }
+    }
+    function toggleQuickStoryTestMe() {
+      setQuickStoryTestMe(!qsTestMeActive);
+    }
+    window.setQuickStoryTestMe = setQuickStoryTestMe;
+
+    document.addEventListener('click', (ev) => {
+      if (!qsTestMeActive) return;
+      const blank = ev.target.closest('.qs-blank');
+      if (blank) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        const nowRevealed = blank.classList.toggle('qs-revealed');
+        blank.textContent = nowRevealed ? blank.dataset.qsOrig : makeFirstLetterCue(blank.dataset.qsOrig);
+        return;
+      }
+      const svgRec = ev.target.closest('.svg-recall');
+      if (svgRec) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        svgRec.classList.toggle('qs-revealed');
+      }
+    }, true);
 
     window.addEventListener('beforeunload', stopAllAudio);
   </script>

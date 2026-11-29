@@ -64,6 +64,10 @@ const STAGE_MAP = {
     'ocr_alexander',
     'ocr_cleopatra',
     'ocr_foundations_of_rome',
+    'aqa_germany',
+    'aqa_conflict_interwar',
+    'aqa_health_people',
+    'aqa_elizabethan_england',
   ],
 };
 

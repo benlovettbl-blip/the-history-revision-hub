@@ -207,6 +207,18 @@ export const unitSynopses = {
       'The Spanish Armada (1588)',
     ],
   },
+  aqa_germany: {
+    period: '1890 – 1945 (AQA 8145/1A/B)',
+    synopsis:
+      'Trace half a century of dramatic political upheaval across Germany—from Kaiser Wilhelm II’s rapid industrialisation, socialist growth, and Prussian militarism through the First World War, the fragile Weimar Republic, and Stresemann’s fragile recovery; then examine how the Great Depression propelled Adolf Hitler to power and how economic policy, propaganda, terror, racial persecution, the Second World War, and courageous resistance reshaped German lives through 1945.',
+    tags: [
+      'Kaiser Wilhelm II, SPD & Navy Laws (1890–1914)',
+      'Weimar Republic, Hyperinflation & Stresemann',
+      'Depression, Backstairs Intrigue & Dictatorship',
+      'DAF, Women, Youth, Religion & Persecution',
+      'Total War, Allied Bombing & Resistance (1939–45)',
+    ],
+  },
   migrants_britain: {
     period: 'c800 – Present & Notting Hill (c1948–70)',
     synopsis:

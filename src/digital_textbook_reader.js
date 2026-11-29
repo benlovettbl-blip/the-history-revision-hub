@@ -485,6 +485,40 @@ export const TEXTBOOK_CATALOG = {
   // =========================================================================
   // GCSE / KEY STAGE 4 (COURSES & BOOKLETS)
   // =========================================================================
+  aqa_germany: {
+    unitTitle: 'Germany, 1890–1945: Democracy and Dictatorship',
+    shortTitle: 'AQA Germany (1890–1945)',
+    unitCode: 'AQA Paper 1 Sec A (8145/1A/B)',
+    badgeColor: '#5b21b6',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: Germany and the Growth of Democracy (1890–1929)',
+        shortTitle: 'Part 1: 1890–1929 (12p)',
+        period: '1890–1929',
+        htmlUrl: '/units/aqa_germany/textbook_KT1.html',
+        pdfUrl: '/pdfs/aqa_germany_textbook_KT1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: Germany and the Depression (1929–1934)',
+        shortTitle: 'Part 2: 1929–1934 (12p)',
+        period: '1929–1934',
+        htmlUrl: '/units/aqa_germany/textbook_KT2.html',
+        pdfUrl: '/pdfs/aqa_germany_textbook_KT2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: Experiences of Germans under the Nazis (1933–1945)',
+        shortTitle: 'Part 3: 1933–1945 (12p)',
+        period: '1933–1945',
+        htmlUrl: '/units/aqa_germany/textbook_KT3.html',
+        pdfUrl: '/pdfs/aqa_germany_textbook_KT3.pdf',
+      },
+    },
+  },
+
   migrants_britain: {
     unitTitle: 'Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
     shortTitle: 'Migrants in Britain',

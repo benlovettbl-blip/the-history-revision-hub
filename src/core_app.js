@@ -1103,7 +1103,7 @@ function assignQuestionNumbers(lesson, targetUnitId) {
   let globalQNum = 1;
   const isGCSE = ['cme_new', 'american_west', 'anglo_saxon_norman', 'henry_viii_ministers', 'gcse_cold_war', 'crime_punishment', 'edexcel_medicine', 'migrants_britain', 'eee', 'weimar_nazi_germany', 'usa'].includes(
     unit,
-  );
+  ) || String(unit || '').startsWith('aqa_') || String(unit || '').startsWith('ocr_');
   const isGreatWar = unit === 'great_war' || unit === 'great_war_part2';
   const hasNarrativeBlocks = Boolean(lesson.narrative_blocks && lesson.narrative_blocks.length > 0);
 

@@ -57,6 +57,7 @@ export const OCR_RETRIEVAL_UNITS = [
   { id: 'ocr_alexander', label: 'Alexander', title: 'OCR Paper 1: Alexander the Great, 356–323 BC', bg: '#fffbeb', border: '#fde68a', text: '#b45309' },
   { id: 'ocr_foundations_of_rome', label: 'Foundations of Rome', title: 'OCR Paper 2: Foundations of Rome, 753–440 BC', bg: '#fef2f2', border: '#fecaca', text: '#b91c1c' },
   { id: 'ocr_cleopatra', label: 'Cleopatra', title: 'OCR Paper 2: Cleopatra — Rome & Egypt, 69–30 BC', bg: '#f5f3ff', border: '#ddd6fe', text: '#6d28d9' },
+  { id: 'aqa_germany', label: 'AQA Germany', title: 'AQA Paper 1A: Germany, 1890–1945 — Democracy & Dictatorship', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
 ];
 
 export const ALL_RETRIEVAL_UNITS = [...GCSE_RETRIEVAL_UNITS, ...OCR_RETRIEVAL_UNITS, ...KS3_RETRIEVAL_UNITS];
@@ -95,7 +96,7 @@ export function isKs3Unit(unit, unitId = '') {
   if (isKs2Unit(unit, unitId)) return false;
   const uid = unitId || unit?.id || (typeof window !== 'undefined' ? window.currentUnitId : '');
   if (unit?.key_stage === 'KS3' || unit?.category === 'KS3') return true;
-  if (['cme_new', 'usa', 'weimar_nazi_germany', 'crime_punishment', 'edexcel_medicine', 'migrants_britain', 'eee', 'american_west', 'anglo_saxon_norman', 'henry_viii_ministers'].includes(uid)) return false;
+  if (['cme_new', 'usa', 'weimar_nazi_germany', 'crime_punishment', 'edexcel_medicine', 'migrants_britain', 'eee', 'american_west', 'anglo_saxon_norman', 'henry_viii_ministers', 'aqa_germany'].includes(uid) || String(uid || '').startsWith('aqa_')) return false;
   if (String(uid).startsWith('gcse_') || unit?.category === 'GCSE' || unit?.key_stage === 'KS4' || unit?.isGCSE) return false;
   return true;
 }

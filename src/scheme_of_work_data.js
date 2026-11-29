@@ -3116,6 +3116,150 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "aqa_germany": {
+    "unitId": "aqa_germany",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "AQA Paper 1 Sec A (8145/1A/B): Germany, 1890–1945 — Democracy and Dictatorship",
+    "subtitle": "Kaiser Wilhelm II, Weimar Republic, Great Depression, Nazi Dictatorship & WWII (1890–1945)",
+    "overarchingEnquiry": "How and why did Germany move from an autocratic Empire to a fragile democracy and then into a totalitarian Nazi dictatorship between 1890 and 1945?",
+    "textbookPdf": "/pdfs/aqa_germany_textbook.pdf",
+    "workbookPdf": "/pdfs/aqa_germany_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Kaiser Wilhelm II, Industrialisation, Socialism & the Navy Laws (1890–1914)",
+        "enquiryQuestion": "Why was Imperial Germany so difficult for Kaiser Wilhelm II to govern between 1890 and 1914?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Kaiser Wilhelm II on His \"Place in the Sun\" (1901); Krupp Cast-Steel Siege Gun & Heavy Industry; August Bebel Addresses the Reichstag for the SPD (1911)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 1: Germany and the Growth of Democracy (1890–1929)",
+        "vocabulary": []
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Impact of the First World War, Abdication & Birth of the Weimar Republic (1914–1919)",
+        "enquiryQuestion": "How did the First World War destroy the Kaiser’s empire and give birth to the Weimar Republic?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Proclamation of Kaiser Wilhelm II’s Abdication (9 Nov 1918); A Berlin Mother’s Diary During the Turnip Winter (1917); Signing the Armistice at Compiègne (11 November 1918)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 1: Germany and the Growth of Democracy (1890–1929)",
+        "vocabulary": []
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Weimar Democracy, Treaty of Versailles, Uprisings & Hyperinflation (1919–1923)",
+        "enquiryQuestion": "Why did the Weimar Republic almost collapse during the crisis years of 1919 to 1923?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Berlin Crowd Protesting the Treaty of Versailles (May 1919); Article 48 of the Weimar Constitution (11 August 1919); Freikorps Troops Entering Berlin During the Kapp Putsch (March 1920)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 1: Germany and the Growth of Democracy (1890–1929)",
+        "vocabulary": []
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Stresemann’s Recovery, Dawes & Young Plans, Diplomacy & Weimar Culture (1924–1929)",
+        "enquiryQuestion": "How far were the years 1924 to 1929 a genuine \"Golden Age\" for the Weimar Republic?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Gustav Stresemann Warns of \"Dancing on a Volcano\" (1929); Stresemann Arriving in Paris for the Kellogg-Briand Pact (Aug 1928); A Conservative Critic Attacks Berlin Cabaret & Modernism (1927)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 1: Germany and the Growth of Democracy (1890–1929)",
+        "vocabulary": []
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Wall Street Crash, Mass Unemployment & Collapse of Weimar Governments (1929–1932)",
+        "enquiryQuestion": "How did the Wall Street Crash and Great Depression destroy faith in Weimar democracy?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "A British Journalist Describes Berlin’s Homeless in Winter 1931; Unemployed SA Men at a Berlin Nazi Soup Kitchen (1932); Reichstag Laws vs Article 48 Presidential Decrees (1930–1932)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 2: Germany and the Depression (1929–1934)",
+        "vocabulary": []
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Appeal of Hitler, Nazi Propaganda, SA Violence & Fear of Communism (1929–1932)",
+        "enquiryQuestion": "Why did millions of Germans from different social groups vote for Adolf Hitler by 1932?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Nazi Election Poster: \"Our Last Hope: Hitler\" (1932); A North German Farmer Explains His Vote for Hitler (1932); Nazi Election Poster: \"Work, Freedom and Bread!\" (1932)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 2: Germany and the Depression (1929–1934)",
+        "vocabulary": []
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Backstairs Intrigue: Von Papen, Hindenburg & Hitler’s Appointment as Chancellor (Jan 1933)",
+        "enquiryQuestion": "Why was Adolf Hitler appointed Chancellor in January 1933 when Nazi votes were actually falling?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Reichstag Election Results: The 1930–1932 Deadlock; British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933); Franz von Papen’s Infamous Boast About Controlling Hitler (Jan 1933)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 2: Germany and the Depression (1929–1934)",
+        "vocabulary": []
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Establishing Dictatorship: Reichstag Fire, Enabling Act, Night of the Long Knives & Führer (1933–1934)",
+        "enquiryQuestion": "How did Adolf Hitler transform a fragile coalition into an absolute dictatorship in just eighteen months?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "The Reichstag Fire Decree (Reichsgesetzblatt, 28 February 1933); SPD Leader Otto Wels Defies the Enabling Act (23 March 1933); Marinus van der Lubbe at the Leipzig Reichstag Fire Trial (1933)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 2: Germany and the Depression (1929–1934)",
+        "vocabulary": []
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Economic Changes & the Impact of the Second World War (1933–1945)",
+        "enquiryQuestion": "Did Nazi economic policies genuinely improve German living standards between 1933 and 1945?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Hermann Göring’s \"Guns Before Butter\" Speech (1936); KdF-Wagen (\"People’s Car\") Weekly Savings Stamp Card (1939); Sopade Exiled SPD Report on Factory Workers’ Mood (1938)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 3: Experiences of Germans under the Nazis (1933–1945)",
+        "vocabulary": []
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Social Policy: Women, Youth, Education & Religion (1933–1945)",
+        "enquiryQuestion": "How successfully did the Nazis reshape family life, young minds, and Christian churches?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Nazi Welfare Poster: \"Mother and Child\" (1934); A Nazi School Maths Problem (c. 1936); Hitler Youth Ideological Exhibition & Training Hall (1930s)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 3: Experiences of Germans under the Nazis (1933–1945)",
+        "vocabulary": []
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Racial Policy & Persecution: Eugenics, Nuremberg Laws, Kristallnacht & the Final Solution (1933–1945)",
+        "enquiryQuestion": "How did Nazi racial persecution escalate from discrimination in 1933 to mass murder in the Final Solution?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Law for the Prevention of Hereditarily Diseased Offspring (1933); Official Racial Chart Explaining the Nuremberg Laws (1935); Shattered Jewish Storefront in Berlin After Kristallnacht (10 Nov 1938)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 3: Experiences of Germans under the Nazis (1933–1945)",
+        "vocabulary": []
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Control, Propaganda, Terror & Opposition (1933–1945)",
+        "enquiryQuestion": "How did the Nazis keep control of Germany—and why was organised opposition so difficult?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Gestapo Headquarters on Prinz-Albrecht-Straße, Berlin (1933); The Volksempfänger VE301 \"People’s Receiver\" Radio (1933); Prisoners’ Graffiti Inside Cologne Gestapo Cells (EL-DE Haus)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 3: Experiences of Germans under the Nazis (1933–1945)",
+        "vocabulary": []
+      }
+    ]
+  },
   "migrants_britain": {
     "unitId": "migrants_britain",
     "yearGroup": "GCSE (9–1)",

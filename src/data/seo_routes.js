@@ -69,6 +69,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_germany',
+    slug: 'aqa-gcse-germany-1890-1945',
+    aliases: ['aqa-germany-democracy-dictatorship', 'aqa-8145-germany'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 1 Sec A • 8145/1A/B)',
+    heading: 'Germany, 1890–1945: Democracy and Dictatorship',
+    seoTitle:
+      'AQA GCSE Germany (1890–1945): Democracy & Dictatorship | Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 1 Section A (8145/1A/B) revision and classroom lessons for Germany, 1890–1945: Kaiser Wilhelm II, Navy Laws, Weimar Republic, Depression, Hitler’s dictatorship, Nazi economy, youth, persecution, WWII impact, and resistance.',
+    priority: '0.9',
+  },
+  {
     unitId: 'migrants_britain',
     slug: 'gcse-migrants-in-britain-notting-hill',
     aliases: ['edexcel-migrants-in-britain', 'migrants-in-britain-c800-present'],

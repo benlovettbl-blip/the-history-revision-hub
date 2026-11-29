@@ -22,6 +22,32 @@ export const UNIT_LESSON_MOCK_QUESTIONS = {
   ...MOCK_BANK_CRIME_PUNISHMENT,
 };
 
+// AQA 8145 unseen mock banks are lazy-loaded per unit so exam-bank chunks stay strictly < 500 kB.
+const aqaBankPromises = new Map();
+
+export function ensureAqaMockBank(unitId) {
+  const uid = String(unitId || '');
+  if (!uid.startsWith('aqa_')) return Promise.resolve(UNIT_LESSON_MOCK_QUESTIONS);
+  if (aqaBankPromises.has(uid)) return aqaBankPromises.get(uid);
+  let loader = null;
+  if (uid === 'aqa_germany') {
+    loader = () => import('./mock_exam_bank_aqa_germany.js').then((m) => m.MOCK_BANK_AQA_GERMANY);
+  }
+  if (!loader) return Promise.resolve(UNIT_LESSON_MOCK_QUESTIONS);
+  const p = loader()
+    .then((bank) => {
+      if (bank) Object.assign(UNIT_LESSON_MOCK_QUESTIONS, bank);
+      return UNIT_LESSON_MOCK_QUESTIONS;
+    })
+    .catch((err) => {
+      aqaBankPromises.delete(uid);
+      console.warn('AQA mock bank failed to load', uid, err);
+      return UNIT_LESSON_MOCK_QUESTIONS;
+    });
+  aqaBankPromises.set(uid, p);
+  return p;
+}
+
 // OCR J198 (Ancient History) unseen bank is lazy-loaded so it never sits in the main bundle.
 let ocrBankLoaded = false;
 let ocrBankPromise = null;
@@ -49,8 +75,9 @@ export function ensureOcrMockBank() {
 
 export function getLessonMockQuestions(unitId, lessonId) {
   if (!unitId || !lessonId) return [];
-  // Kick off the lazy OCR load in the background; later lesson views pick it up.
+  // Kick off the lazy OCR / AQA load in the background; later lesson views pick it up.
   if (!ocrBankLoaded && String(unitId).startsWith('ocr_')) ensureOcrMockBank();
+  if (String(unitId).startsWith('aqa_') && !UNIT_LESSON_MOCK_QUESTIONS[unitId]) ensureAqaMockBank(unitId);
   const unitMap = UNIT_LESSON_MOCK_QUESTIONS[unitId];
   if (!unitMap) return [];
   return unitMap[lessonId] || [];

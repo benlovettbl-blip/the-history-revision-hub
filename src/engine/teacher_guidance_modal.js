@@ -23,6 +23,7 @@ const GCSE_UNIT_IDS = new Set([
   'anglo_saxon_norman',
   'henry_viii_ministers',
   'migrants_britain',
+  'aqa_germany',
   'american_west',
   'gcse_cold_war',
   'crime_punishment',

@@ -171,8 +171,7 @@
       "examBoard": "AQA GCSE (9-1) History (8145)",
       "code": "8145/1A/B",
       "specFile": "aqa_8145_germany.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "aqa_conflict_interwar": {
       "examBoard": "AQA GCSE (9-1) History (8145)",

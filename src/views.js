@@ -3407,6 +3407,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       unitId === 'cold_war' ||
       unitId === 'crime_punishment' ||
       unitId === 'migrants_britain' ||
+      String(unitId || '').startsWith('aqa_') ||
       (unitId === 'edexcel_medicine' && mock.id !== 'mock_2025_clone'),
     );
     const msFileName =
@@ -3645,7 +3646,7 @@ export async function renderReadingView(options = {}) {
   const unitId = state.selectedUnitId || window.currentUnitId || 'great_war_part2';
   const unitData = state.activeUnitData || {};
 
-  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)) {
+  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('ocr_')) {
     if (container) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">

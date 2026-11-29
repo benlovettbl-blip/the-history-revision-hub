@@ -1,5 +1,4 @@
-// Auto-generated unit module for aqa_germany (AQA Paper 1 Sec A: 8145/1A/B)
-export default {
+window.UNIT_DATA = {
   "id": "aqa_germany",
   "title": "Germany, 1890–1945: Democracy and Dictatorship",
   "subtitle": "AQA GCSE (9–1) Paper 1 Section A • Period Study Option AB (8145/1A/B)",
@@ -567,7 +566,7 @@ export default {
           "date": "1888–1890",
           "para_ref": "[1.1–1.2]",
           "title": "Kaiser Wilhelm II & the Imperial Constitution",
-          "heading": "Kaiser Wilhelm II & the Imperial Constitution",
+          "heading": "How did the imperial constitution support Kaiser Wilhelm II’s personal rule?",
           "question": "How did the imperial constitution support Kaiser Wilhelm II’s personal rule?",
           "questionHeading": "How did the imperial constitution support Kaiser Wilhelm II’s personal rule?",
           "actor": "Kaiser Wilhelm II, Chancellor, Bundesrat & Reichstag",
@@ -583,7 +582,7 @@ export default {
           "date": "1890–1914",
           "para_ref": "[2.1–2.2]",
           "title": "Rapid Industrialisation & Social Tensions",
-          "heading": "Rapid Industrialisation & Social Tensions",
+          "heading": "How did rapid industrialisation transform German society between 1890 and 1914?",
           "question": "How did rapid industrialisation transform German society between 1890 and 1914?",
           "questionHeading": "How did rapid industrialisation transform German society between 1890 and 1914?",
           "actor": "Factory Workers, Krupp Industrialists & Junkers",
@@ -599,7 +598,7 @@ export default {
           "date": "1890–1912",
           "para_ref": "[3.1–3.2]",
           "title": "Growth of Parliamentary Government & the SPD",
-          "heading": "Growth of Parliamentary Government & the SPD",
+          "heading": "Why did the growth of the SPD alarm Kaiser Wilhelm II by 1912?",
           "question": "Why did the growth of the SPD alarm Kaiser Wilhelm II by 1912?",
           "questionHeading": "Why did the growth of the SPD alarm Kaiser Wilhelm II by 1912?",
           "actor": "August Bebel, Social Democratic Party (SPD) & Trade Unions",
@@ -615,7 +614,7 @@ export default {
           "date": "1890–1911",
           "para_ref": "[4.1–4.2]",
           "title": "Prussian Militarism & Weltpolitik",
-          "heading": "Prussian Militarism & Weltpolitik",
+          "heading": "Why did Wilhelm II embrace Prussian militarism and Weltpolitik?",
           "question": "Why did Wilhelm II embrace Prussian militarism and Weltpolitik?",
           "questionHeading": "Why did Wilhelm II embrace Prussian militarism and Weltpolitik?",
           "actor": "Prussian Army Officers, Kaiser Wilhelm II & Nationalist Leagues",
@@ -631,7 +630,7 @@ export default {
           "date": "1898–1912",
           "para_ref": "[5.1–5.2]",
           "title": "Tirpitz & the Navy Laws",
-          "heading": "Tirpitz & the Navy Laws",
+          "heading": "What were the domestic and foreign consequences of the Navy Laws?",
           "question": "What were the domestic and foreign consequences of the Navy Laws?",
           "questionHeading": "What were the domestic and foreign consequences of the Navy Laws?",
           "actor": "Admiral Alfred von Tirpitz, Navy League & Reichstag",
@@ -935,8 +934,44 @@ export default {
             "question": "Which rival European power controlled the world’s largest overseas empire and Royal Navy in 1890?",
             "answer": "Britain",
             "explanation": "Britain’s global empire and Royal Navy inspired Kaiser Wilhelm II’s envy and naval ambitions."
+          },
+          {
+            "id": "aqa_germany_l1_dn6",
+            "stage": 1,
+            "question": "What is the difference between a democracy and a dictatorship?",
+            "answer": "Voters elect leaders in a democracy; one ruler holds total power in a dictatorship",
+            "explanation": "Understanding democracy versus dictatorship is the central theme of AQA Germany, 1890–1945."
+          },
+          {
+            "id": "aqa_germany_l1_dn7",
+            "stage": 2,
+            "question": "What is a parliament in a European constitutional state?",
+            "answer": "An elected assembly of representatives that debates laws and government taxes",
+            "explanation": "Parliaments allow elected representatives to scrutinise governments and vote on taxation and laws."
+          },
+          {
+            "id": "aqa_germany_l1_dn8",
+            "stage": 3,
+            "question": "What major nineteenth-century economic change shifted European workers from farms into cities and factories?",
+            "answer": "Industrialisation",
+            "explanation": "Rapid industrialisation created huge urban working classes across Britain and Europe in the nineteenth century."
+          },
+          {
+            "id": "aqa_germany_l1_dn9",
+            "stage": 4,
+            "question": "What is a trade union?",
+            "answer": "An organisation of workers campaigning together for better pay and working conditions",
+            "explanation": "Trade unions gave factory workers collective bargaining power during the industrial era."
+          },
+          {
+            "id": "aqa_germany_l1_dn10",
+            "stage": 5,
+            "question": "Which country had the largest overseas empire and strongest navy in the world in 1890?",
+            "answer": "Britain",
+            "explanation": "Britain dominated global sea trade with the Royal Navy and a vast overseas empire."
           }
-        ]
+        ],
+        "is_baseline": true
       },
       "quiz": [
         {
@@ -991,11 +1026,11 @@ export default {
           "q": "Who could vote in elections for the Imperial Reichstag before 1914?",
           "options": [
             "Only Prussian aristocrats",
-            "All German men aged 25 and over",
+            "Every man over twenty-five",
             "All men and women aged 20 and over",
             "Only army officers"
           ],
-          "answer": "All German men aged 25 and over",
+          "answer": "Every man over twenty-five",
           "a": "All German men aged 25 and over",
           "explanation": "Universal male suffrage over age 25 gave the Reichstag a democratic mandate, even though its power was limited."
         },
@@ -1107,15 +1142,15 @@ export default {
         {
           "id": "aqa_germany_l1_q12",
           "stage": 3,
-          "question": "How did the Reichstag still limit the Kaiser’s government despite being unable to appoint ministers?",
+          "question": "What historic breakthrough did the SPD achieve in the 1912 Reichstag elections?",
           "q": "How did the Reichstag still limit the Kaiser’s government despite being unable to appoint ministers?",
           "options": [
-            "It had to approve national budgets and new tax bills",
-            "It commanded the Prussian cavalry",
-            "It appointed the Kaiser’s successor",
-            "It ran the colonial fleet directly"
+            "110 seats, making it the largest party in the Reichstag",
+            "A ban on Kaiser Wilhelm II appointing chancellors",
+            "Control of the Prussian Bundesrat council",
+            "Immediate creation of a German republic"
           ],
-          "answer": "It had to approve national budgets and new tax bills",
+          "answer": "110 seats, making it the largest party in the Reichstag",
           "a": "It had to approve national budgets and new tax bills",
           "explanation": "Because the Reichstag controlled budget approval, Chancellors had to bargain over military and naval taxes."
         },
@@ -1126,11 +1161,11 @@ export default {
           "q": "What did Kaiser Wilhelm II’s foreign policy of \"Weltpolitik\" aim to achieve?",
           "options": [
             "Complete isolation from overseas trade",
-            "Overseas colonies and global status—a German \"place in the sun\"",
+            "African and Pacific colonies and Germany’s \"place in the sun\"",
             "Disbanding the German army in 1898",
             "Uniting Germany peacefully with France"
           ],
-          "answer": "Overseas colonies and global status—a German \"place in the sun\"",
+          "answer": "African and Pacific colonies and Germany’s \"place in the sun\"",
           "a": "Overseas colonies and global status—a German \"place in the sun\"",
           "explanation": "Weltpolitik pursued overseas colonies and naval prestige to rival Britain and unite voters at home."
         },
@@ -1140,12 +1175,12 @@ export default {
           "question": "What did the 1913 Zabern Affair in Alsace expose about Imperial Germany?",
           "q": "What did the 1913 Zabern Affair in Alsace expose about Imperial Germany?",
           "options": [
-            "Prussian army officers remained above civilian law and Reichstag control",
+            "Army officers could insult civilians in Alsace and rely on the Kaiser’s protection",
             "The SPD had overthrown the Kaiser",
             "Britain had purchased the High Seas Fleet",
             "Industrialisation had ended in the Ruhr"
           ],
-          "answer": "Prussian army officers remained above civilian law and Reichstag control",
+          "answer": "Army officers could insult civilians in Alsace and rely on the Kaiser’s protection",
           "a": "Prussian army officers remained above civilian law and Reichstag control",
           "explanation": "Despite a 293–54 Reichstag vote condemning the Chancellor, the Kaiser backed the army officers."
         },
@@ -1170,12 +1205,12 @@ export default {
           "question": "Why did conservative German leaders view Weltpolitik as useful in domestic politics?",
           "q": "Why did conservative German leaders view Weltpolitik as useful in domestic politics?",
           "options": [
-            "They hoped patriotic pride in empire would draw working-class voters away from socialism",
+            "Patriotic pride would unite Germans behind the throne against socialist demands",
             "It lowered food prices overnight",
             "It ended military conscription",
             "It gave women the vote in 1899"
           ],
-          "answer": "They hoped patriotic pride in empire would draw working-class voters away from socialism",
+          "answer": "Patriotic pride would unite Germans behind the throne against socialist demands",
           "a": "They hoped patriotic pride in empire would draw working-class voters away from socialism",
           "explanation": "Elites hoped nationalism and empire-building would distract workers from SPD demands for reform."
         },
@@ -1230,12 +1265,12 @@ export default {
           "question": "Why did German heavy industrialists welcome Tirpitz’s Navy Laws?",
           "q": "Why did German heavy industrialists welcome Tirpitz’s Navy Laws?",
           "options": [
-            "Building battleships guaranteed huge state contracts for steel and armaments firms",
+            "Naval expansion authorising dozens of battleships delighted heavy steelmakers like Krupp",
             "The laws abolished all corporate taxes permanently",
             "They reduced working hours to six hours a day",
             "They opened free trade with Canada"
           ],
-          "answer": "Building battleships guaranteed huge state contracts for steel and armaments firms",
+          "answer": "Naval expansion authorising dozens of battleships delighted heavy steelmakers like Krupp",
           "a": "Building battleships guaranteed huge state contracts for steel and armaments firms",
           "explanation": "Warship construction generated enormous orders for Ruhr steelmakers and shipyards."
         }
@@ -1880,7 +1915,7 @@ export default {
           "date": "1914–1918",
           "para_ref": "[1.1–1.2]",
           "title": "War Weariness, Blockade & Economic Collapse",
-          "heading": "War Weariness, Blockade & Economic Collapse",
+          "heading": "How did the First World War and British naval blockade devastate Germany?",
           "question": "How did the First World War and British naval blockade devastate Germany?",
           "questionHeading": "How did the First World War and British naval blockade devastate Germany?",
           "actor": "German Civilians, Soldiers & Allied Navies",
@@ -1896,7 +1931,7 @@ export default {
           "date": "October–November 1918",
           "para_ref": "[2.1–2.2]",
           "title": "The 1918 Kiel Mutiny & German Revolution",
-          "heading": "The 1918 Kiel Mutiny & German Revolution",
+          "heading": "How did the October 1918 Kiel Mutiny spark a nationwide revolution?",
           "question": "How did the October 1918 Kiel Mutiny spark a nationwide revolution?",
           "questionHeading": "How did the October 1918 Kiel Mutiny spark a nationwide revolution?",
           "actor": "Kiel Sailors, Workers’ Councils & Soldiers",
@@ -1912,7 +1947,7 @@ export default {
           "date": "9 November 1918",
           "para_ref": "[3.1–3.2]",
           "title": "Abdication of Kaiser Wilhelm II & End of Monarchy",
-          "heading": "Abdication of Kaiser Wilhelm II & End of Monarchy",
+          "heading": "Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?",
           "question": "Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?",
           "questionHeading": "Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?",
           "actor": "Kaiser Wilhelm II, Prince Max von Baden & Philipp Scheidemann",
@@ -1928,7 +1963,7 @@ export default {
           "date": "11 November 1918",
           "para_ref": "[4.1–4.2]",
           "title": "The Armistice & the \"Stab in the Back\" Myth",
-          "heading": "The Armistice & the \"Stab in the Back\" Myth",
+          "heading": "Why did the November 1918 armistice fuel the \"stab in the back\" myth?",
           "question": "Why did the November 1918 armistice fuel the \"stab in the back\" myth?",
           "questionHeading": "Why did the November 1918 armistice fuel the \"stab in the back\" myth?",
           "actor": "Matthias Erzberger, German Army Generals & Right-Wing Nationalists",
@@ -1944,7 +1979,7 @@ export default {
           "date": "January–February 1919",
           "para_ref": "[5.1–5.2]",
           "title": "Creation of the Weimar Republic",
-          "heading": "Creation of the Weimar Republic",
+          "heading": "How was the Weimar Republic created amidst the chaos of early 1919?",
           "question": "How was the Weimar Republic created amidst the chaos of early 1919?",
           "questionHeading": "How was the Weimar Republic created amidst the chaos of early 1919?",
           "actor": "Friedrich Ebert, National Assembly & German Voters",
@@ -2216,39 +2251,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l2_dn1",
             "stage": 1,
-            "question": "Under Germany’s imperial constitution before 1918, who alone appointed and dismissed the Chancellor?",
-            "answer": "Kaiser Wilhelm II",
-            "explanation": "The Kaiser held personal rule over ministers, foreign policy, and the armed forces."
+            "question": "In which year did Kaiser Wilhelm II dismiss Chancellor Otto von Bismarck to begin his personal rule?",
+            "answer": "1890",
+            "explanation": "Wilhelm II dismissed Bismarck in 1890 to direct German government and foreign policy himself."
           },
           {
-            "id": "aqa_germany_l2_dn2",
             "stage": 2,
-            "question": "Which political party won 110 Reichstag seats in 1912 to become the largest party in Germany?",
-            "answer": "The Social Democratic Party (SPD)",
-            "explanation": "Backed by industrial workers and trade unions, the SPD demanded genuine parliamentary government."
+            "question": "By 1914, how did German steel production compare with Britain’s output?",
+            "answer": "Germany produced twice as much steel as Britain",
+            "explanation": "Rapid industrialisation in the Ruhr enabled Germany to overtake Britain in steel, chemicals, and electricals."
           },
           {
-            "id": "aqa_germany_l2_dn3",
             "stage": 3,
-            "question": "What name was given to Kaiser Wilhelm II’s ambitious foreign policy seeking overseas colonies?",
-            "answer": "Weltpolitik (\"world policy\")",
-            "explanation": "Weltpolitik pursued a German \"place in the sun\" and alarmed Britain, France, and Russia."
+            "question": "Which political party became the largest single party in the Reichstag after the 1912 election?",
+            "answer": "The Social Democratic Party (SPD)",
+            "explanation": "The SPD won 110 seats and a third of the vote in 1912, alarming conservative elites."
           },
           {
-            "id": "aqa_germany_l2_dn4",
             "stage": 4,
-            "question": "Who guided five Navy Laws through the Reichstag between 1898 and 1912?",
-            "answer": "Grand Admiral Alfred von Tirpitz",
-            "explanation": "Tirpitz built the High Seas Fleet to challenge British naval supremacy."
+            "question": "What did Kaiser Wilhelm II’s foreign policy of \"Weltpolitik\" aim to achieve?",
+            "answer": "African and Pacific colonies and Germany’s \"place in the sun\"",
+            "explanation": "Weltpolitik pursued overseas colonies and naval prestige to rival Britain and unite voters at home."
           },
           {
-            "id": "aqa_germany_l2_dn5",
             "stage": 5,
-            "question": "Roughly how high had Imperial German government debt risen by 1913 due to naval and military spending?",
-            "answer": "Five billion marks",
-            "explanation": "Huge warship debts sparked intense clashes over new property taxes in the Reichstag."
+            "question": "Who orchestrated Germany’s five Navy Laws between 1898 and 1912?",
+            "answer": "Grand Admiral Alfred von Tirpitz",
+            "explanation": "Admiral Tirpitz led the Imperial Naval Office and pushed five Navy Laws through the Reichstag."
+          },
+          {
+            "stage": 1,
+            "question": "Who had sole authority to appoint and dismiss the Imperial Chancellor under Germany’s constitution?",
+            "answer": "The Kaiser",
+            "explanation": "Under the imperial constitution, the Chancellor answered exclusively to the Kaiser, not to parliament."
+          },
+          {
+            "stage": 2,
+            "question": "Which famous industrial firm in Essen symbolised Germany’s heavy steel and armaments boom?",
+            "answer": "Krupp",
+            "explanation": "The Krupp cast-steel works in Essen became Europe’s largest industrial armaments manufacturer."
+          },
+          {
+            "stage": 3,
+            "question": "What core political reform did the Social Democratic Party (SPD) campaign for before 1914?",
+            "answer": "Genuine parliamentary government where ministers answered to the Reichstag",
+            "explanation": "The SPD sought fairer wealth distribution and constitutional ministers accountable to elected deputies."
+          },
+          {
+            "stage": 4,
+            "question": "What did the 1913 Zabern Affair in Alsace expose about Imperial Germany?",
+            "answer": "Army officers could insult civilians in Alsace and rely on the Kaiser’s protection",
+            "explanation": "Despite a 293–54 Reichstag vote condemning the Chancellor, the Kaiser backed the army officers."
+          },
+          {
+            "stage": 5,
+            "question": "What new class of British battleship launched in 1906 intensified the Anglo-German naval race?",
+            "answer": "HMS Dreadnought",
+            "explanation": "HMS Dreadnought made older battleships obsolete, forcing Germany into a hugely expensive shipbuilding race."
           }
         ]
       },
@@ -2275,11 +2335,11 @@ export default {
           "q": "What caused Germany’s notorious \"Turnip Winter\" of 1916–17?",
           "options": [
             "A boycott by German farmers",
-            "The British naval blockade cutting off food imports alongside a failed potato harvest",
+            "The British naval blockade cutting off overseas food and fertiliser imports",
             "A sudden volcanic eruption in Bavaria",
             "Hyperinflation printing worthless marks"
           ],
-          "answer": "The British naval blockade cutting off food imports alongside a failed potato harvest",
+          "answer": "The British naval blockade cutting off overseas food and fertiliser imports",
           "a": "The British naval blockade cutting off food imports alongside a failed potato harvest",
           "explanation": "The British blockade starved Germany of food and fertiliser, forcing civilians to eat cattle turnips."
         },
@@ -2424,12 +2484,12 @@ export default {
           "question": "Why could Kaiser Wilhelm II not crush the November 1918 revolution using the German army?",
           "q": "Why could Kaiser Wilhelm II not crush the November 1918 revolution using the German army?",
           "options": [
-            "Senior generals warned him that exhausted frontline soldiers would refuse to fight for him",
+            "Generals warned soldiers would no longer march on Berlin to save his crown",
             "Germany had no army left at all",
             "The army had already joined the SPD",
             "Britain occupied Berlin in October"
           ],
-          "answer": "Senior generals warned him that exhausted frontline soldiers would refuse to fight for him",
+          "answer": "Generals warned soldiers would no longer march on Berlin to save his crown",
           "a": "Senior generals warned him that exhausted frontline soldiers would refuse to fight for him",
           "explanation": "General Groener bluntly told Wilhelm at Spa that the army no longer stood behind the Emperor."
         },
@@ -2484,12 +2544,12 @@ export default {
           "question": "Why did many ordinary Germans find the Dolchstoss myth believable in 1918–19?",
           "q": "Why did many ordinary Germans find the Dolchstoss myth believable in 1918–19?",
           "options": [
-            "No Allied troops had entered German territory and wartime censorship had hidden battlefield defeats",
+            "Allied armies had not invaded German soil, and generals hid their military failure",
             "Germany had captured Paris in October 1918",
             "Every German soldier supported communism",
             "The press had published daily casualty totals"
           ],
-          "answer": "No Allied troops had entered German territory and wartime censorship had hidden battlefield defeats",
+          "answer": "Allied armies had not invaded German soil, and generals hid their military failure",
           "a": "No Allied troops had entered German territory and wartime censorship had hidden battlefield defeats",
           "explanation": "Years of rosy military censorship left civilians stunned when surrender arrived suddenly."
         },
@@ -2529,12 +2589,12 @@ export default {
           "question": "Why did Germany’s newly elected National Assembly meet in the town of Weimar instead of Berlin in February 1919?",
           "q": "Why did Germany’s newly elected National Assembly meet in the town of Weimar instead of Berlin in February 1919?",
           "options": [
-            "Berlin was too dangerous due to armed street fighting and revolutionary unrest",
+            "Street violence still gripped Berlin, so the National Assembly met in quiet Weimar",
             "Berlin’s Reichstag had burned down in 1918",
             "Weimar was the largest industrial port in Germany",
             "The Allies banned politicians from entering Berlin"
           ],
-          "answer": "Berlin was too dangerous due to armed street fighting and revolutionary unrest",
+          "answer": "Street violence still gripped Berlin, so the National Assembly met in quiet Weimar",
           "a": "Berlin was too dangerous due to armed street fighting and revolutionary unrest",
           "explanation": "Weimar offered calm security and humanist cultural prestige away from Berlin’s barricades."
         },
@@ -3346,7 +3406,7 @@ export default {
           "date": "August 1919",
           "para_ref": "[1.1–1.2]",
           "title": "Weimar Constitution: Strengths & Weaknesses",
-          "heading": "Weimar Constitution: Strengths & Weaknesses",
+          "heading": "What were the main strengths and weaknesses of the Weimar Constitution?",
           "question": "What were the main strengths and weaknesses of the Weimar Constitution?",
           "questionHeading": "What were the main strengths and weaknesses of the Weimar Constitution?",
           "actor": "President Ebert, Reichstag Coalition Cabinets & Voters",
@@ -3362,7 +3422,7 @@ export default {
           "date": "June 1919",
           "para_ref": "[2.1–2.2]",
           "title": "Impact of the Treaty of Versailles (1919)",
-          "heading": "Impact of the Treaty of Versailles (1919)",
+          "heading": "Why did the terms of the Treaty of Versailles outrage Germans in 1919?",
           "question": "Why did the terms of the Treaty of Versailles outrage Germans in 1919?",
           "questionHeading": "Why did the terms of the Treaty of Versailles outrage Germans in 1919?",
           "actor": "Allied Big Three & German Delegation",
@@ -3378,7 +3438,7 @@ export default {
           "date": "1919–1920",
           "para_ref": "[3.1–3.2]",
           "title": "Spartacist Uprising (1919) & Kapp Putsch (1920)",
-          "heading": "Spartacist Uprising (1919) & Kapp Putsch (1920)",
+          "heading": "How did the Spartacist Uprising and Kapp Putsch threaten the republic?",
           "question": "How did the Spartacist Uprising and Kapp Putsch threaten the republic?",
           "questionHeading": "How did the Spartacist Uprising and Kapp Putsch threaten the republic?",
           "actor": "Rosa Luxemburg, Karl Liebknecht, Freikorps & Wolfgang Kapp",
@@ -3394,7 +3454,7 @@ export default {
           "date": "January–November 1923",
           "para_ref": "[4.1–4.2]",
           "title": "Occupation of the Ruhr & Hyperinflation Crisis",
-          "heading": "Occupation of the Ruhr & Hyperinflation Crisis",
+          "heading": "How did the 1923 Occupation of the Ruhr cause the hyperinflation crisis?",
           "question": "How did the 1923 Occupation of the Ruhr cause the hyperinflation crisis?",
           "questionHeading": "How did the 1923 Occupation of the Ruhr cause the hyperinflation crisis?",
           "actor": "French Troops, Ruhr Workers & Middle-Class Savers",
@@ -3410,7 +3470,7 @@ export default {
           "date": "8–9 November 1923",
           "para_ref": "[5.1–5.2]",
           "title": "Adolf Hitler & the Munich Putsch (1923)",
-          "heading": "Adolf Hitler & the Munich Putsch (1923)",
+          "heading": "Why did the 1923 Munich Putsch fail, yet still benefit Adolf Hitler?",
           "question": "Why did the 1923 Munich Putsch fail, yet still benefit Adolf Hitler?",
           "questionHeading": "Why did the 1923 Munich Putsch fail, yet still benefit Adolf Hitler?",
           "actor": "Adolf Hitler, Erich Ludendorff, SA & Bavarian Police",
@@ -3682,39 +3742,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l3_dn1",
             "stage": 1,
-            "question": "Which British wartime measure cut off Germany’s food imports and caused the 1916–17 Turnip Winter?",
-            "answer": "The British naval blockade",
-            "explanation": "The blockade caused severe civilian malnutrition and over 400,000 deaths by 1918."
+            "question": "Approximately how many German soldiers were killed during the First World War (1914–1918)?",
+            "answer": "Over two million",
+            "explanation": "Over two million German soldiers died and four million were wounded in the war."
           },
           {
-            "id": "aqa_germany_l3_dn2",
             "stage": 2,
-            "question": "Which naval base saw mutinous sailors ignite the German Revolution in late October 1918?",
-            "answer": "Kiel (following refusal at Wilhelmshaven)",
-            "explanation": "The Kiel Mutiny spread workers’ and soldiers’ councils across Germany within days."
+            "question": "Why did German sailors at Wilhelmshaven and Kiel mutiny in late October 1918?",
+            "answer": "Admirals ordered them out for a suicidal last battle against the British Royal Navy",
+            "explanation": "Knowing the war was already lost, sailors refused to sacrifice their lives for admirals’ honour."
           },
           {
-            "id": "aqa_germany_l3_dn3",
             "stage": 3,
-            "question": "On what date was Kaiser Wilhelm II’s abdication announced in Berlin?",
-            "answer": "9 November 1918",
-            "explanation": "Prince Max von Baden announced the abdication and handed power to SPD leader Friedrich Ebert."
+            "question": "What happened to Kaiser Wilhelm II on 9–10 November 1918?",
+            "answer": "His abdication was announced and he fled into exile in the Netherlands",
+            "explanation": "Abandoned by his generals and facing mass strikes, Wilhelm fled to neutral Holland."
           },
           {
-            "id": "aqa_germany_l3_dn4",
             "stage": 4,
-            "question": "What German word describes the false \"stab in the back\" myth blamed on Weimar politicians?",
-            "answer": "Dolchstoss",
-            "explanation": "Generals spread the Dolchstoss myth to hide their own battlefield defeat."
+            "question": "Which civilian politician signed the Armistice on 11 November 1918 on Germany’s behalf?",
+            "answer": "Matthias Erzberger",
+            "explanation": "Centre Party leader Matthias Erzberger signed the armistice at Compiègne after generals stepped aside."
           },
           {
-            "id": "aqa_germany_l3_dn5",
             "stage": 5,
-            "question": "Why did the newly elected German National Assembly meet in Weimar in February 1919?",
-            "answer": "Berlin was gripped by violent street fighting and unrest",
-            "explanation": "Weimar offered relative calm and safety for drafting the new democratic constitution."
+            "question": "What did the secret November 1918 Ebert-Groener Pact agree?",
+            "answer": "The army would protect Ebert’s government against communists if Ebert kept traditional officers in command",
+            "explanation": "The pact saved the young republic from left-wing overthrow but preserved an anti-democratic officer corps."
+          },
+          {
+            "stage": 1,
+            "question": "What caused Germany’s notorious \"Turnip Winter\" of 1916–17?",
+            "answer": "The British naval blockade cutting off overseas food and fertiliser imports",
+            "explanation": "The British blockade starved Germany of food and fertiliser, forcing civilians to eat cattle turnips."
+          },
+          {
+            "stage": 2,
+            "question": "Which institutions seized control of German cities like Hamburg, Cologne, and Munich in November 1918?",
+            "answer": "Workers’ and soldiers’ councils",
+            "explanation": "Inspired partly by events in Russia, local workers’ and soldiers’ councils took over town halls rapidly."
+          },
+          {
+            "stage": 3,
+            "question": "Why did Philipp Scheidemann hurriedly proclaim a German Republic from a Reichstag window on 9 November 1918?",
+            "answer": "To pre-empt radical communist Karl Liebknecht declaring a Soviet republic",
+            "explanation": "Scheidemann acted two hours before Liebknecht to keep Germany on a moderate democratic path."
+          },
+          {
+            "stage": 4,
+            "question": "What did the \"stab in the back\" myth (Dolchstoss) falsely claim?",
+            "answer": "Germany’s undefeated army had been betrayed by socialists, communists, and Jews at home",
+            "explanation": "Generals invented the myth to shift blame for military defeat onto democratic politicians."
+          },
+          {
+            "stage": 5,
+            "question": "What major democratic milestone occurred during the January 1919 National Assembly elections?",
+            "answer": "German women voted nationally for the first time alongside high 83% turnout",
+            "explanation": "Universal suffrage for men and women aged 20+ produced 37 female deputies in 1919."
           }
         ]
       },
@@ -3800,12 +3885,12 @@ export default {
           "question": "What did Article 231 of the Treaty of Versailles force Germany to accept?",
           "q": "What did Article 231 of the Treaty of Versailles force Germany to accept?",
           "options": [
-            "Sole \"war guilt\" for starting the First World War",
+            "Sole war guilt, justifying £6.6 billion in reparations",
             "Joining the League of Nations immediately",
             "Uniting permanently with Austria",
             "Doubling the size of the High Seas Fleet"
           ],
-          "answer": "Sole \"war guilt\" for starting the First World War",
+          "answer": "Sole war guilt, justifying £6.6 billion in reparations",
           "a": "Sole \"war guilt\" for starting the First World War",
           "explanation": "The war guilt clause provided the legal justification for charging Germany heavy reparations."
         },
@@ -3887,15 +3972,15 @@ export default {
         {
           "id": "aqa_germany_l3_q12",
           "stage": 3,
-          "question": "What political bias did Weimar courts display after left-wing and right-wing uprisings in 1919–23?",
+          "question": "What collapsed Wolfgang Kapp’s right-wing Freikorps putsch in Berlin after four days in March 1920?",
           "q": "What political bias did Weimar courts display after left-wing and right-wing uprisings in 1919–23?",
           "options": [
-            "Conservative judges punished left-wing rebels harshly while giving right-wing extremists lenient sentences",
-            "Judges jailed all army generals for life",
-            "Courts banned nationalist newspapers immediately",
-            "No trials were ever held in Germany"
+            "A Berlin workers’ general strike shutting off power and water",
+            "Regular German army generals firing on the Freikorps",
+            "An immediate French military invasion of Berlin",
+            "A Reichstag vote arresting Kapp’s leaders"
           ],
-          "answer": "Conservative judges punished left-wing rebels harshly while giving right-wing extremists lenient sentences",
+          "answer": "A Berlin workers’ general strike shutting off power and water",
           "a": "Conservative judges punished left-wing rebels harshly while giving right-wing extremists lenient sentences",
           "explanation": "Imperial-era judges sympathised with nationalists, weakening protection of the democratic republic."
         },
@@ -3905,12 +3990,12 @@ export default {
           "question": "Why did French and Belgian troops occupy the Ruhr industrial region in January 1923?",
           "q": "Why did French and Belgian troops occupy the Ruhr industrial region in January 1923?",
           "options": [
-            "Germany had fallen behind on reparations deliveries of coal and timber",
+            "Germany fell behind on timber and coal reparations",
             "Germany had invaded Belgium",
             "Hitler had seized Berlin",
             "Britain ordered France to occupy Berlin"
           ],
-          "answer": "Germany had fallen behind on reparations deliveries of coal and timber",
+          "answer": "Germany fell behind on timber and coal reparations",
           "a": "Germany had fallen behind on reparations deliveries of coal and timber",
           "explanation": "France and Belgium aimed to seize raw materials and factory goods directly as reparations."
         },
@@ -4010,12 +4095,12 @@ export default {
           "question": "What major tactical lesson did Hitler draw from the failure of the 1923 Munich Putsch?",
           "q": "What major tactical lesson did Hitler draw from the failure of the 1923 Munich Putsch?",
           "options": [
-            "The Nazis must win power legally through elections rather than violent armed coups",
+            "Hitler decided to win power legally through ballots",
             "The Nazis should merge with the German Communist Party",
             "The Nazis should disband the SA permanently",
             "The Nazis should support the Treaty of Versailles"
           ],
-          "answer": "The Nazis must win power legally through elections rather than violent armed coups",
+          "answer": "Hitler decided to win power legally through ballots",
           "a": "The Nazis must win power legally through elections rather than violent armed coups",
           "explanation": "Hitler realised he could not defeat the German army in the streets and had to win Reichstag votes."
         }
@@ -4660,7 +4745,7 @@ export default {
           "date": "Autumn 1923",
           "para_ref": "[1.1–1.2]",
           "title": "Gustav Stresemann & the Rentenmark",
-          "heading": "Gustav Stresemann & the Rentenmark",
+          "heading": "How did Gustav Stresemann end hyperinflation in late 1923?",
           "question": "How did Gustav Stresemann end hyperinflation in late 1923?",
           "questionHeading": "How did Gustav Stresemann end hyperinflation in late 1923?",
           "actor": "Gustav Stresemann & Hjalmar Schacht",
@@ -4676,7 +4761,7 @@ export default {
           "date": "1924 & 1929",
           "para_ref": "[2.1–2.2]",
           "title": "The Dawes Plan (1924) & Young Plan (1929)",
-          "heading": "The Dawes Plan (1924) & Young Plan (1929)",
+          "heading": "Why were the Dawes and Young Plans both a triumph and a risk?",
           "question": "Why were the Dawes and Young Plans both a triumph and a risk?",
           "questionHeading": "Why were the Dawes and Young Plans both a triumph and a risk?",
           "actor": "Gustav Stresemann, Charles Dawes & US Banks",
@@ -4692,7 +4777,7 @@ export default {
           "date": "1925–1928",
           "para_ref": "[3.1–3.2]",
           "title": "International Rehabilitation: Locarno, League & Kellogg-Briand",
-          "heading": "International Rehabilitation: Locarno, League & Kellogg-Briand",
+          "heading": "How did Stresemann achieve international rehabilitation from 1925 to 1928?",
           "question": "How did Stresemann achieve international rehabilitation from 1925 to 1928?",
           "questionHeading": "How did Stresemann achieve international rehabilitation from 1925 to 1928?",
           "actor": "Gustav Stresemann, Aristide Briand & League of Nations",
@@ -4708,7 +4793,7 @@ export default {
           "date": "1924–1929",
           "para_ref": "[4.1–4.2]",
           "title": "Weimar Culture: Bauhaus, Cinema & Cabaret",
-          "heading": "Weimar Culture: Bauhaus, Cinema & Cabaret",
+          "heading": "How did Weimar culture transform architecture, cinema, and nightlife?",
           "question": "How did Weimar culture transform architecture, cinema, and nightlife?",
           "questionHeading": "How did Weimar culture transform architecture, cinema, and nightlife?",
           "actor": "Walter Gropius, Fritz Lang, Marlene Dietrich & Otto Dix",
@@ -4724,7 +4809,7 @@ export default {
           "date": "1925–1929",
           "para_ref": "[5.1–5.2]",
           "title": "Traditionalist Opposition & Hidden Cracks",
-          "heading": "Traditionalist Opposition & Hidden Cracks",
+          "heading": "Why did traditionalist opposition and economic cracks threaten Weimar by 1929?",
           "question": "Why did traditionalist opposition and economic cracks threaten Weimar by 1929?",
           "questionHeading": "Why did traditionalist opposition and economic cracks threaten Weimar by 1929?",
           "actor": "Rural Conservatives, Farmers, DNVP & Paul von Hindenburg",
@@ -4996,39 +5081,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l4_dn1",
             "stage": 1,
-            "question": "Which clause of the Weimar Constitution let the President pass emergency laws without parliament?",
-            "answer": "Article 48",
-            "explanation": "Article 48 allowed the President to suspend rights and govern by decree in a crisis."
+            "question": "At what age did both men and women gain the right to vote under the 1919 Weimar Constitution?",
+            "answer": "Twenty years old",
+            "explanation": "Universal suffrage at age twenty made Weimar one of the most democratic systems in Europe."
           },
           {
-            "id": "aqa_germany_l4_dn2",
             "stage": 2,
-            "question": "Which Versailles clause forced Germany to accept sole blame for starting the First World War?",
-            "answer": "Article 231 (the War Guilt Clause)",
-            "explanation": "Article 231 justified charging Germany £6.6 billion in reparations."
+            "question": "What did Germans call the Treaty of Versailles because they were barred from negotiating its terms?",
+            "answer": "A \"Diktat\" (dictated peace)",
+            "explanation": "Allied powers threatened renewed invasion unless Germany signed the treaty unaltered."
           },
           {
-            "id": "aqa_germany_l4_dn3",
             "stage": 3,
-            "question": "How did Berlin workers defeat the right-wing Kapp Putsch in March 1920?",
-            "answer": "By launching a citywide general strike",
-            "explanation": "Shutting off electricity, transport, and water collapsed Wolfgang Kapp’s coup in four days."
+            "question": "Who led the January 1919 communist Spartacist Uprising in Berlin?",
+            "answer": "Rosa Luxemburg and Karl Liebknecht",
+            "explanation": "Both Spartacist leaders were arrested and murdered by Freikorps troops in January 1919."
           },
           {
-            "id": "aqa_germany_l4_dn4",
             "stage": 4,
-            "question": "Which industrial region did French and Belgian troops occupy in January 1923?",
-            "answer": "The Ruhr",
-            "explanation": "Berlin’s funding of passive resistance in the Ruhr sparked the 1923 hyperinflation crisis."
+            "question": "Why did French and Belgian troops occupy the Ruhr industrial region in January 1923?",
+            "answer": "Germany fell behind on timber and coal reparations",
+            "explanation": "France and Belgium aimed to seize raw materials and factory goods directly as reparations."
           },
           {
-            "id": "aqa_germany_l4_dn5",
             "stage": 5,
-            "question": "What tactical change did Adolf Hitler adopt after the failed November 1923 Munich Putsch?",
-            "answer": "Winning power legally through elections instead of violent coups",
-            "explanation": "Hitler decided in Landsberg Prison to enter the Reichstag legally and dismantle democracy from inside."
+            "question": "Which famous First World War general marched alongside Adolf Hitler in the November 1923 Munich Putsch?",
+            "answer": "General Erich Ludendorff",
+            "explanation": "Hitler recruited Ludendorff hoping his wartime prestige would win over Bavarian soldiers."
+          },
+          {
+            "stage": 1,
+            "question": "Why did proportional representation make Weimar governments unstable?",
+            "answer": "It let dozens of small parties win seats, forcing fragile coalitions that collapsed frequently",
+            "explanation": "No single party ever won an outright Reichstag majority, causing nine coalitions to fall in 1919–23."
+          },
+          {
+            "stage": 2,
+            "question": "What did Article 231 of the Treaty of Versailles force Germany to accept?",
+            "answer": "Sole war guilt, justifying £6.6 billion in reparations",
+            "explanation": "The war guilt clause provided the legal justification for charging Germany heavy reparations."
+          },
+          {
+            "stage": 3,
+            "question": "Which force did President Ebert rely on to crush the Spartacist Uprising in January 1919?",
+            "answer": "Right-wing Freikorps ex-soldiers",
+            "explanation": "Using anti-democratic Freikorps veterans saved Berlin from communism but alienated radical workers."
+          },
+          {
+            "stage": 4,
+            "question": "How did the Weimar government tell Ruhr workers to respond to the French occupation?",
+            "answer": "\"Passive resistance\" — striking peacefully while Berlin continued paying their wages",
+            "explanation": "Paying striking workers while losing Ruhr output forced Berlin to print worthless paper money."
+          },
+          {
+            "stage": 5,
+            "question": "Why did the Munich Putsch collapse on 9 November 1923?",
+            "answer": "Bavarian leaders Kahr and Lossow withdrew support and armed police fired on the Nazi march",
+            "explanation": "Bavarian police killed sixteen Nazis near the Odeonsplatz and arrested Hitler two days later."
           }
         ]
       },
@@ -5054,12 +5164,12 @@ export default {
           "question": "What backed the value of the new Rentenmark introduced in November 1923?",
           "q": "What backed the value of the new Rentenmark introduced in November 1923?",
           "options": [
-            "German land and industrial assets",
+            "German land and factories",
             "Captured French gold",
             "British railway shares",
             "Soviet oil reserves"
           ],
-          "answer": "German land and industrial assets",
+          "answer": "German land and factories",
           "a": "German land and industrial assets",
           "explanation": "Restricting supply and backing the Rentenmark with land and industry restored public trust."
         },
@@ -5114,12 +5224,12 @@ export default {
           "question": "What key concession did France make as part of the 1924 Dawes Plan?",
           "q": "What key concession did France make as part of the 1924 Dawes Plan?",
           "options": [
-            "Withdrawing French and Belgian troops from the Ruhr",
+            "French troops agreed to leave the Ruhr",
             "Returning Alsace-Lorraine to Germany",
             "Cancelling all reparations forever",
             "Dissolving the French army"
           ],
-          "answer": "Withdrawing French and Belgian troops from the Ruhr",
+          "answer": "French troops agreed to leave the Ruhr",
           "a": "Withdrawing French and Belgian troops from the Ruhr",
           "explanation": "Removing occupying troops restored Germany’s industrial engine to full production."
         },
@@ -5189,12 +5299,12 @@ export default {
           "question": "What did sixty-two nations—including Germany—promise in the 1928 Kellogg-Briand Pact?",
           "q": "What did sixty-two nations—including Germany—promise in the 1928 Kellogg-Briand Pact?",
           "options": [
-            "Not to use war as an instrument of national policy",
+            "Renouncing war as an instrument of policy",
             "To share a single European currency",
             "To abolish the Treaty of Versailles",
             "To ban American loans in Europe"
           ],
-          "answer": "Not to use war as an instrument of national policy",
+          "answer": "Renouncing war as an instrument of policy",
           "a": "Not to use war as an instrument of national policy",
           "explanation": "Signing the pact alongside the USA, Britain, and France crowned Stresemann’s peaceful diplomacy."
         },
@@ -5264,12 +5374,12 @@ export default {
           "question": "Why did Berlin cabaret attract both enthusiastic audiences and furious critics?",
           "q": "Why did Berlin cabaret attract both enthusiastic audiences and furious critics?",
           "options": [
-            "It staged daring political satire, modern jazz, and bold social themes",
+            "Satirical cabaret clubs hosted biting comedy, American jazz, and stars like Marlene Dietrich",
             "It praised Kaiser Wilhelm II nightly",
             "It banned all women from attending",
             "It only performed silent medieval plays"
           ],
-          "answer": "It staged daring political satire, modern jazz, and bold social themes",
+          "answer": "Satirical cabaret clubs hosted biting comedy, American jazz, and stars like Marlene Dietrich",
           "a": "It staged daring political satire, modern jazz, and bold social themes",
           "explanation": "Satirical cabaret celebrated free speech but shocked conservative churchgoers and nationalists."
         },
@@ -6202,7 +6312,7 @@ export default {
           "date": "October 1929",
           "para_ref": "[1.1–1.2]",
           "title": "The Wall Street Crash & US Loan Recalls",
-          "heading": "The Wall Street Crash & US Loan Recalls",
+          "heading": "Why did the October 1929 Wall Street Crash hit Germany harder than most nations?",
           "question": "Why did the October 1929 Wall Street Crash hit Germany harder than most nations?",
           "questionHeading": "Why did the October 1929 Wall Street Crash hit Germany harder than most nations?",
           "actor": "Wall Street Banks, German Industry & Workers",
@@ -6218,7 +6328,7 @@ export default {
           "date": "1930–1932",
           "para_ref": "[2.1–2.2]",
           "title": "Bank Failures, 6 Million Unemployed & Homelessness",
-          "heading": "Bank Failures, 6 Million Unemployed & Homelessness",
+          "heading": "How did bank failures and mass unemployment affect German families by 1932?",
           "question": "How did bank failures and mass unemployment affect German families by 1932?",
           "questionHeading": "How did bank failures and mass unemployment affect German families by 1932?",
           "actor": "Unemployed Workers, Homeless Families & Small Savers",
@@ -6234,7 +6344,7 @@ export default {
           "date": "March 1930–May 1932",
           "para_ref": "[3.1–3.2]",
           "title": "Collapse of Müller & Brüning’s \"Hunger\" Rule",
-          "heading": "Collapse of Müller & Brüning’s \"Hunger\" Rule",
+          "heading": "Why did the governments of Müller and Brüning fail to solve the Depression?",
           "question": "Why did the governments of Müller and Brüning fail to solve the Depression?",
           "questionHeading": "Why did the governments of Müller and Brüning fail to solve the Depression?",
           "actor": "Chancellor Hermann Müller, Chancellor Heinrich Brüning & SPD",
@@ -6250,7 +6360,7 @@ export default {
           "date": "1930–1932",
           "para_ref": "[4.1–4.2]",
           "title": "Growing Reliance on Article 48 Decrees",
-          "heading": "Growing Reliance on Article 48 Decrees",
+          "heading": "How did reliance on Article 48 weaken democracy from 1930 to 1932?",
           "question": "How did reliance on Article 48 weaken democracy from 1930 to 1932?",
           "questionHeading": "How did reliance on Article 48 weaken democracy from 1930 to 1932?",
           "actor": "President Paul von Hindenburg, Brüning & Franz von Papen",
@@ -6266,7 +6376,7 @@ export default {
           "date": "1930–1932",
           "para_ref": "[5.1–5.2]",
           "title": "Political Polarisation & Rise of Extremists",
-          "heading": "Political Polarisation & Rise of Extremists",
+          "heading": "Why did the failure of Weimar governments push voters toward extreme parties?",
           "question": "Why did the failure of Weimar governments push voters toward extreme parties?",
           "questionHeading": "Why did the failure of Weimar governments push voters toward extreme parties?",
           "actor": "Desperate Voters, NSDAP & KPD",
@@ -6537,39 +6647,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l5_dn1",
             "stage": 1,
-            "question": "Which new currency introduced by Gustav Stresemann in November 1923 ended hyperinflation?",
-            "answer": "The Rentenmark",
-            "explanation": "Tightly controlled and backed by German land and industry, the Rentenmark restored price stability."
+            "question": "What crucial unpopular step did Gustav Stresemann take in September 1923 to begin ending hyperinflation?",
+            "answer": "Calling off passive resistance in the Ruhr and resuming reparations negotiations",
+            "explanation": "Ending the Ruhr strike halted the massive drain of government paper money."
           },
           {
-            "id": "aqa_germany_l5_dn2",
             "stage": 2,
-            "question": "Which 1924 agreement brought 800 million gold marks in US loans into Germany?",
-            "answer": "The Dawes Plan",
-            "explanation": "American credit revived German factories yet created dangerous dependence on Wall Street."
+            "question": "How much did American banks initially lend Germany under the 1924 Dawes Plan?",
+            "answer": "800 million gold marks",
+            "explanation": "The initial 800 million mark loan opened the door to over 25 billion marks in foreign investment by 1928."
           },
           {
-            "id": "aqa_germany_l5_dn3",
             "stage": 3,
             "question": "What did Germany voluntarily accept in the 1925 Locarno Pact?",
-            "answer": "Its western borders with France and Belgium",
-            "explanation": "Locarno built European trust and helped Germany join the League of Nations in 1926."
+            "answer": "Its western borders with France and Belgium as fixed by Versailles",
+            "explanation": "Accepting western borders voluntarily built European trust while leaving eastern borders open to future talks."
           },
           {
-            "id": "aqa_germany_l5_dn4",
             "stage": 4,
-            "question": "Which famous modernist German architecture and design school was founded by Walter Gropius?",
-            "answer": "The Bauhaus",
-            "explanation": "Bauhaus pioneered clean glass, steel, and concrete designs that thrilled modernists and angered traditionalists."
+            "question": "Who founded the pioneering modernist Bauhaus school of architecture and design?",
+            "answer": "Walter Gropius",
+            "explanation": "Gropius united fine art with modern industrial engineering in Weimar and Dessau."
           },
           {
-            "id": "aqa_germany_l5_dn5",
             "stage": 5,
-            "question": "How many Reichstag seats did the Nazi Party hold in May 1928 before the Great Depression?",
-            "answer": "Only 12 seats (2.6% of the vote)",
-            "explanation": "During Stresemann’s calm years, extremists remained tiny fringes."
+            "question": "Which groups led traditionalist opposition against Weimar’s modernist culture?",
+            "answer": "Rural conservatives, churches, nationalists (DNVP), and Nazis",
+            "explanation": "Traditionalists attacked Berlin nightlife and modern art as corrupt and un-German."
+          },
+          {
+            "stage": 1,
+            "question": "What backed the value of the new Rentenmark introduced in November 1923?",
+            "answer": "German land and factories",
+            "explanation": "Restricting supply and backing the Rentenmark with land and industry restored public trust."
+          },
+          {
+            "stage": 2,
+            "question": "What key concession did France make as part of the 1924 Dawes Plan?",
+            "answer": "French troops agreed to leave the Ruhr",
+            "explanation": "Removing occupying troops restored Germany’s industrial engine to full production."
+          },
+          {
+            "stage": 3,
+            "question": "What international milestone did Germany achieve in September 1926?",
+            "answer": "Joining the League of Nations with a permanent Council seat",
+            "explanation": "Admission to the League Council confirmed Germany’s return as an accepted great power."
+          },
+          {
+            "stage": 4,
+            "question": "Which famous 1927 German science-fiction film showcased Weimar cinema’s international brilliance?",
+            "answer": "Metropolis (directed by Fritz Lang)",
+            "explanation": "Made at Berlin’s UFA studios, Metropolis pioneered special effects and futuristic design."
+          },
+          {
+            "stage": 5,
+            "question": "Who was elected President of the Weimar Republic in 1925 after Friedrich Ebert’s death?",
+            "answer": "Field Marshal Paul von Hindenburg",
+            "explanation": "Electing an elderly Imperial monarchist showed deep conservative nostalgia beneath Weimar’s calm."
           }
         ]
       },
@@ -6685,12 +6820,12 @@ export default {
           "question": "Why did the 1931 banking crisis hit middle-class German trust in Weimar especially hard?",
           "q": "Why did the 1931 banking crisis hit middle-class German trust in Weimar especially hard?",
           "options": [
-            "Many middle-class savers lost their financial security for the second time in eight years after 1923",
+            "Middle-class Germans watched their remaining security vanish a second time after 1923",
             "Middle-class citizens were barred from voting",
             "Banks only existed in Bavaria",
             "Only industrialists held bank accounts"
           ],
-          "answer": "Many middle-class savers lost their financial security for the second time in eight years after 1923",
+          "answer": "Middle-class Germans watched their remaining security vanish a second time after 1923",
           "a": "Many middle-class savers lost their financial security for the second time in eight years after 1923",
           "explanation": "Suffering ruin in both 1923 and 1931 convinced many middle-class voters democracy could not protect them."
         },
@@ -6715,12 +6850,12 @@ export default {
           "question": "Why did Chancellor Heinrich Brüning avoid borrowing or printing money to create jobs in 1930–32?",
           "q": "Why did Chancellor Heinrich Brüning avoid borrowing or printing money to create jobs in 1930–32?",
           "options": [
-            "He feared triggering a return of 1923 hyperinflation and wanted to balance the budget",
+            "Terrified of triggering a second 1923 hyperinflation, Brüning pushed harsh spending cuts",
             "He wanted unemployment to reach ten million",
             "He planned to join the Communist Party",
             "He lacked access to the Reichsbank"
           ],
-          "answer": "He feared triggering a return of 1923 hyperinflation and wanted to balance the budget",
+          "answer": "Terrified of triggering a second 1923 hyperinflation, Brüning pushed harsh spending cuts",
           "a": "He feared triggering a return of 1923 hyperinflation and wanted to balance the budget",
           "explanation": "Brüning’s deflationary cuts deepened the slump by reducing consumer spending."
         },
@@ -6835,12 +6970,12 @@ export default {
           "question": "Which two anti-democratic extremist parties together won over half the Reichstag in July 1932?",
           "q": "Which two anti-democratic extremist parties together won over half the Reichstag in July 1932?",
           "options": [
-            "The Nazi Party (230 seats) and the German Communist Party KPD (89 seats)",
+            "Anti-democratic Nazis and Communists",
             "The SPD and Centre Party",
             "The Bauhaus and Navy League",
             "The Freikorps and Locarno League"
           ],
-          "answer": "The Nazi Party (230 seats) and the German Communist Party KPD (89 seats)",
+          "answer": "Anti-democratic Nazis and Communists",
           "a": "The Nazi Party (230 seats) and the German Communist Party KPD (89 seats)",
           "explanation": "With anti-democratic extremes holding a majority, normal parliamentary coalitions became impossible."
         },
@@ -6850,12 +6985,12 @@ export default {
           "question": "How did the Great Depression affect street violence across German towns in 1930–32?",
           "q": "How did the Great Depression affect street violence across German towns in 1930–32?",
           "options": [
-            "Regular bloody street clashes broke out between Nazi SA stormtroopers and Communist fighters",
+            "Street fighting erupted weekly between Nazi SA stormtroopers and Communist Red Front fighters",
             "All political militias disbanded peacefully",
             "Only peaceful marches took place",
             "The British army patrolled Berlin streets"
           ],
-          "answer": "Regular bloody street clashes broke out between Nazi SA stormtroopers and Communist fighters",
+          "answer": "Street fighting erupted weekly between Nazi SA stormtroopers and Communist Red Front fighters",
           "a": "Regular bloody street clashes broke out between Nazi SA stormtroopers and Communist fighters",
           "explanation": "Violent clashes created an atmosphere of chaos that made many voters crave strong order."
         },
@@ -6865,12 +7000,12 @@ export default {
           "question": "Why did the failure of Müller, Brüning, Papen, and Schleicher make Hitler’s rise much easier?",
           "q": "Why did the failure of Müller, Brüning, Papen, and Schleicher make Hitler’s rise much easier?",
           "options": [
-            "It convinced millions of voters and elites that Weimar democracy had already failed and could not govern",
+            "Public trust in moderate democratic parties disintegrated after four cabinets failed",
             "All four Chancellors joined the Nazi Party",
             "They banned the KPD in 1929",
             "They abolished the presidency in 1931"
           ],
-          "answer": "It convinced millions of voters and elites that Weimar democracy had already failed and could not govern",
+          "answer": "Public trust in moderate democratic parties disintegrated after four cabinets failed",
           "a": "It convinced millions of voters and elites that Weimar democracy had already failed and could not govern",
           "explanation": "Reliance on Article 48 and endless failed cabinets destroyed public belief in parliamentary democracy."
         }
@@ -7515,7 +7650,7 @@ export default {
           "date": "1920–1932",
           "para_ref": "[1.1–1.2]",
           "title": "Appeal of Adolf Hitler & the 25-Point Programme",
-          "heading": "Appeal of Adolf Hitler & the 25-Point Programme",
+          "heading": "What made Adolf Hitler and the 25-Point Programme appealing to angry voters?",
           "question": "What made Adolf Hitler and the 25-Point Programme appealing to angry voters?",
           "questionHeading": "What made Adolf Hitler and the 25-Point Programme appealing to angry voters?",
           "actor": "Adolf Hitler & NSDAP Strategists",
@@ -7531,7 +7666,7 @@ export default {
           "date": "1929–1932",
           "para_ref": "[2.1–2.2]",
           "title": "Modern Propaganda Under Joseph Goebbels",
-          "heading": "Modern Propaganda Under Joseph Goebbels",
+          "heading": "How did Joseph Goebbels modernise Nazi propaganda after 1929?",
           "question": "How did Joseph Goebbels modernise Nazi propaganda after 1929?",
           "questionHeading": "How did Joseph Goebbels modernise Nazi propaganda after 1929?",
           "actor": "Joseph Goebbels & Regional Gauleiters",
@@ -7547,7 +7682,7 @@ export default {
           "date": "1930–1932",
           "para_ref": "[3.1–3.2]",
           "title": "The Role of the SA (Stormtroopers)",
-          "heading": "The Role of the SA (Stormtroopers)",
+          "heading": "How did the SA help the Nazis win support and silence rivals?",
           "question": "How did the SA help the Nazis win support and silence rivals?",
           "questionHeading": "How did the SA help the Nazis win support and silence rivals?",
           "actor": "Ernst Röhm & 400,000 Brownshirt SA Stormtroopers",
@@ -7563,7 +7698,7 @@ export default {
           "date": "1930–1932",
           "para_ref": "[4.1–4.2]",
           "title": "Why Different Social Groups Backed the Nazis",
-          "heading": "Why Different Social Groups Backed the Nazis",
+          "heading": "Why did different social groups back the Nazis by 1932?",
           "question": "Why did different social groups back the Nazis by 1932?",
           "questionHeading": "Why did different social groups back the Nazis by 1932?",
           "actor": "Middle Classes, Farmers, Industrialists & Unemployed Workers",
@@ -7579,7 +7714,7 @@ export default {
           "date": "1929–1932",
           "para_ref": "[5.1–5.2]",
           "title": "Growth of the KPD & Fear of Communism",
-          "heading": "Growth of the KPD & Fear of Communism",
+          "heading": "How did the growth of the KPD and fear of Communism help the Nazis?",
           "question": "How did the growth of the KPD and fear of Communism help the Nazis?",
           "questionHeading": "How did the growth of the KPD and fear of Communism help the Nazis?",
           "actor": "Ernst Thälmann, KPD, SPD & Conservative Property Owners",
@@ -7850,39 +7985,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l6_dn1",
             "stage": 1,
-            "question": "Why did the October 1929 Wall Street Crash hit Germany’s economy almost immediately?",
-            "answer": "US banks recalled short-term Dawes Plan loans within 90 days",
-            "explanation": "German factories and councils lost vital American credit overnight."
+            "question": "In which month and year did the Wall Street Crash strike the United States?",
+            "answer": "October 1929",
+            "explanation": "The New York stock market crashed in late October 1929, weeks after Stresemann’s death."
           },
           {
-            "id": "aqa_germany_l6_dn2",
             "stage": 2,
-            "question": "Approximately how many Germans were registered unemployed by early 1932?",
-            "answer": "Six million (around one in three workers)",
-            "explanation": "Mass unemployment caused severe poverty, breadlines, and homelessness."
+            "question": "What major financial shock struck Germany in July 1931?",
+            "answer": "Major bank failures including the collapse of the giant Danat Bank",
+            "explanation": "Bank runs wiped out credit and destroyed thousands of small businesses and savings."
           },
           {
-            "id": "aqa_germany_l6_dn3",
             "stage": 3,
-            "question": "Why did Chancellor Hermann Müller’s Grand Coalition resign in March 1930?",
-            "answer": "Coalition parties split over cutting or funding unemployment benefits",
-            "explanation": "Müller’s resignation ended the last Weimar government backed by a Reichstag majority."
+            "question": "Why did Chancellor Hermann Müller’s Grand Coalition collapse in March 1930?",
+            "answer": "Partners split bitterly over whether to raise employer contributions or cut unemployment benefits",
+            "explanation": "Müller’s resignation ended the last Weimar cabinet supported by a working Reichstag majority."
           },
           {
-            "id": "aqa_germany_l6_dn4",
             "stage": 4,
-            "question": "Which Chancellor became known as the \"Hunger Chancellor\" for raising taxes and cutting benefits?",
-            "answer": "Heinrich Brüning",
-            "explanation": "Brüning cut spending via Article 48 decrees to avoid hyperinflation, deepening hardship."
+            "question": "How did the number of Article 48 presidential decrees change between 1930 and 1932?",
+            "answer": "It jumped from 5 decrees in 1930 to 66 decrees in 1932",
+            "explanation": "Heavy reliance on Article 48 replaced parliamentary debate with presidential decree rule."
           },
           {
-            "id": "aqa_germany_l6_dn5",
             "stage": 5,
-            "question": "How many emergency decrees did President Hindenburg issue under Article 48 in 1932?",
-            "answer": "66 decrees (while the Reichstag passed only 5 laws)",
-            "explanation": "By 1932, presidential decree rule had sidelined Germany’s parliament."
+            "question": "How many Reichstag seats did the Nazi Party win in the snap election of September 1930?",
+            "answer": "107 seats (up from 12 in 1928)",
+            "explanation": "Brüning’s gamble on snap elections backfired catastrophically, making the Nazis the second largest party."
+          },
+          {
+            "stage": 1,
+            "question": "Why did the Wall Street Crash damage Germany faster than almost any other European state?",
+            "answer": "German industry depended heavily on short-term American loans under the Dawes Plan",
+            "explanation": "Panicked US banks recalled 90-day loans immediately, draining capital out of German firms."
+          },
+          {
+            "stage": 2,
+            "question": "How high did official German unemployment rise by early 1932?",
+            "answer": "Around 6 million (one in three workers)",
+            "explanation": "Six million registered unemployed—plus millions more unregistered—created catastrophic misery."
+          },
+          {
+            "stage": 3,
+            "question": "Why did Chancellor Heinrich Brüning avoid borrowing or printing money to create jobs in 1930–32?",
+            "answer": "Terrified of triggering a second 1923 hyperinflation, Brüning pushed harsh spending cuts",
+            "explanation": "Brüning’s deflationary cuts deepened the slump by reducing consumer spending."
+          },
+          {
+            "stage": 4,
+            "question": "On how few days did the German Reichstag actually meet during the whole of 1932?",
+            "answer": "Only 13 days",
+            "explanation": "By 1932, the elected parliament had been almost completely sidelined by Hindenburg’s decrees."
+          },
+          {
+            "stage": 5,
+            "question": "Which two anti-democratic extremist parties together won over half the Reichstag in July 1932?",
+            "answer": "Anti-democratic Nazis and Communists",
+            "explanation": "With anti-democratic extremes holding a majority, normal parliamentary coalitions became impossible."
           }
         ]
       },
@@ -7893,12 +8053,12 @@ export default {
           "question": "How did Adolf Hitler present himself in Depression-era speeches to stand out from Weimar ministers?",
           "q": "How did Adolf Hitler present himself in Depression-era speeches to stand out from Weimar ministers?",
           "options": [
-            "As a passionate ordinary war veteran offering strong decisive leadership above squabbling parties",
+            "An ordinary First World War veteran speaking with fierce emotion and promising national revival",
             "As a loyal supporter of the Treaty of Versailles",
             "As a retired Prussian aristocrat defending the Kaiser",
             "As a cautious banker backing Brüning’s cuts"
           ],
-          "answer": "As a passionate ordinary war veteran offering strong decisive leadership above squabbling parties",
+          "answer": "An ordinary First World War veteran speaking with fierce emotion and promising national revival",
           "a": "As a passionate ordinary war veteran offering strong decisive leadership above squabbling parties",
           "explanation": "Hitler’s emotional oratory contrasted sharply with stiff, cautious Weimar politicians."
         },
@@ -7923,12 +8083,12 @@ export default {
           "question": "Why did Hitler quietly soften socialist points in the 25-Point Programme around 1928?",
           "q": "Why did Hitler quietly soften socialist points in the 25-Point Programme around 1928?",
           "options": [
-            "To reassure wealthy industrialists and landowners that he would protect private property",
+            "To calm wealthy donors worried about seizing land without pay",
             "To merge with the Communist Party",
             "Because Stresemann ordered him to",
             "To join the League of Nations"
           ],
-          "answer": "To reassure wealthy industrialists and landowners that he would protect private property",
+          "answer": "To calm wealthy donors worried about seizing land without pay",
           "a": "To reassure wealthy industrialists and landowners that he would protect private property",
           "explanation": "Clarifying that land confiscation targeted only Jewish speculators unlocked conservative and business donations."
         },
@@ -7983,27 +8143,27 @@ export default {
           "question": "Why did Goebbels keep Nazi propaganda slogans deliberately broad and flexible?",
           "q": "Why did Goebbels keep Nazi propaganda slogans deliberately broad and flexible?",
           "options": [
-            "So different classes and regions could hear tailored promises without noticing contradictions",
+            "Goebbels kept Nazi promises vague so each audience heard what it wanted",
             "Because the Nazis had no printing presses",
             "Because radio was illegal before 1933",
             "To follow Brüning’s instructions"
           ],
-          "answer": "So different classes and regions could hear tailored promises without noticing contradictions",
+          "answer": "Goebbels kept Nazi promises vague so each audience heard what it wanted",
           "a": "So different classes and regions could hear tailored promises without noticing contradictions",
           "explanation": "Vague promises of renewal allowed industrialists, farmers, and workers to project their own hopes onto Hitler."
         },
         {
           "id": "aqa_germany_l6_q8",
           "stage": 2,
-          "question": "How many millions of German voters backed the Nazi Party at its free-election peak in July 1932?",
+          "question": "How many cities did Hitler visit during Goebbels’s 1932 \"Hitler Over Germany\" tour?",
           "q": "How many millions of German voters backed the Nazi Party at its free-election peak in July 1932?",
           "options": [
-            "Around 13.7 million voters (37.3%)",
-            "Under one million voters",
-            "Over thirty million voters",
-            "Exactly five million voters"
+            "Fifty cities in fifteen days by chartered plane",
+            "Ten cities in two months by steam train",
+            "Five Prussian cities by open motorcade",
+            "Twenty coastal ports by battleship"
           ],
-          "answer": "Around 13.7 million voters (37.3%)",
+          "answer": "Fifty cities in fifteen days by chartered plane",
           "a": "Around 13.7 million voters (37.3%)",
           "explanation": "With 13.7 million votes and 230 seats, the NSDAP became Germany’s largest party."
         },
@@ -8013,12 +8173,12 @@ export default {
           "question": "Roughly how large had the brown-shirted SA grown by 1932?",
           "q": "Roughly how large had the brown-shirted SA grown by 1932?",
           "options": [
-            "Around 400,000 members",
+            "Four hundred thousand brownshirts",
             "Around 5,000 members",
             "Around 20,000 members",
             "Over five million members"
           ],
-          "answer": "Around 400,000 members",
+          "answer": "Four hundred thousand brownshirts",
           "a": "Around 400,000 members",
           "explanation": "Unemployed young men poured into the SA for free uniforms, hot meals, and purpose."
         },
@@ -8043,12 +8203,12 @@ export default {
           "question": "How did the SA help attract anxious middle-class voters despite its brutal street violence?",
           "q": "How did the SA help attract anxious middle-class voters despite its brutal street violence?",
           "options": [
-            "Disciplined uniformed marches made the Nazis look strong enough to crush Communist chaos",
+            "Marching in crisp formations projected strength and order against Communist gangs",
             "The SA defended Communist meetings",
             "The SA disbanded voluntarily in 1931",
             "The SA wore democratic Weimar sashes"
           ],
-          "answer": "Disciplined uniformed marches made the Nazis look strong enough to crush Communist chaos",
+          "answer": "Marching in crisp formations projected strength and order against Communist gangs",
           "a": "Disciplined uniformed marches made the Nazis look strong enough to crush Communist chaos",
           "explanation": "To fearful conservatives, uniformed SA parades projected order amidst street turmoil."
         },
@@ -8058,12 +8218,12 @@ export default {
           "question": "What violent role did the SA play during the 1932 election campaigns?",
           "q": "What violent role did the SA play during the 1932 election campaigns?",
           "options": [
-            "Breaking up Communist and SPD rallies, tearing down posters, and intimidating opponents",
+            "SA stormtroopers smashed Communist and SPD meetings, ripped down posters, and beat voters",
             "Protecting Reichstag deputies peacefully",
             "Enforcing League of Nations treaties",
             "Collecting reparations for France"
           ],
-          "answer": "Breaking up Communist and SPD rallies, tearing down posters, and intimidating opponents",
+          "answer": "SA stormtroopers smashed Communist and SPD meetings, ripped down posters, and beat voters",
           "a": "Breaking up Communist and SPD rallies, tearing down posters, and intimidating opponents",
           "explanation": "Brutal SA attacks disrupted rival campaigns and killed dozens of political opponents."
         },
@@ -8088,12 +8248,12 @@ export default {
           "question": "Why did wealthy industrialists like Fritz Thyssen give financial backing to the Nazi Party?",
           "q": "Why did wealthy industrialists like Fritz Thyssen give financial backing to the Nazi Party?",
           "options": [
-            "They feared a Communist revolution and wanted Hitler to smash powerful trade unions",
+            "Hitler promised to crush unions and protect private factories",
             "Hitler promised to nationalise all steel mills",
             "They wanted Germany to pay higher reparations",
             "They backed the SPD’s welfare state"
           ],
-          "answer": "They feared a Communist revolution and wanted Hitler to smash powerful trade unions",
+          "answer": "Hitler promised to crush unions and protect private factories",
           "a": "They feared a Communist revolution and wanted Hitler to smash powerful trade unions",
           "explanation": "Business donors saw the Nazis as a useful bulwark against Marxism and union wage demands."
         },
@@ -8103,12 +8263,12 @@ export default {
           "question": "Why did German farmers support the Nazis strongly in rural Protestant areas?",
           "q": "Why did German farmers support the Nazis strongly in rural Protestant areas?",
           "options": [
-            "Falling crop prices since 1927 left farms indebted, and Nazis promised debt relief and tariffs",
+            "Hitler praised rural life as blood and soil and promised tariffs to raise crop prices",
             "Hitler promised to ban tractors",
             "The Nazis vowed to collectivise all farms",
             "Farmers wanted cheaper foreign food imports"
           ],
-          "answer": "Falling crop prices since 1927 left farms indebted, and Nazis promised debt relief and tariffs",
+          "answer": "Hitler praised rural life as blood and soil and promised tariffs to raise crop prices",
           "a": "Falling crop prices since 1927 left farms indebted, and Nazis promised debt relief and tariffs",
           "explanation": "Nazi \"Blood and Soil\" propaganda flattered rural traditions and promised higher food prices."
         },
@@ -8163,12 +8323,12 @@ export default {
           "question": "Why did the growth of the KPD indirectly boost support for Adolf Hitler?",
           "q": "Why did the growth of the KPD indirectly boost support for Adolf Hitler?",
           "options": [
-            "Fear of a Russian-style Communist takeover drove property owners, farmers, and bosses to Hitler",
+            "Fear of Communism recalling Russia’s violent 1917 revolution drove voters to Hitler",
             "The KPD told its members to vote Nazi",
             "The KPD joined Hitler’s coalition cabinet",
             "Communists funded Goebbels’s aeroplane tour"
           ],
-          "answer": "Fear of a Russian-style Communist takeover drove property owners, farmers, and bosses to Hitler",
+          "answer": "Fear of Communism recalling Russia’s violent 1917 revolution drove voters to Hitler",
           "a": "Fear of a Russian-style Communist takeover drove property owners, farmers, and bosses to Hitler",
           "explanation": "Anti-Communism united diverse conservative groups behind Hitler as a perceived protector."
         },
@@ -8178,12 +8338,12 @@ export default {
           "question": "Why did the SPD and KPD fail to unite to stop the Nazis in 1932 despite holding 221 combined seats?",
           "q": "Why did the SPD and KPD fail to unite to stop the Nazis in 1932 despite holding 221 combined seats?",
           "options": [
-            "Ordered by Moscow, the KPD branded the SPD \"social fascists\" and remembered the 1919 Spartacist bloodshed",
+            "Ordered by Moscow to call the SPD \"social fascists\", the KPD refused to unite",
             "Both parties had already been banned in 1930",
             "The SPD supported Adolf Hitler for Chancellor",
             "Neither party sat in the Reichstag"
           ],
-          "answer": "Ordered by Moscow, the KPD branded the SPD \"social fascists\" and remembered the 1919 Spartacist bloodshed",
+          "answer": "Ordered by Moscow to call the SPD \"social fascists\", the KPD refused to unite",
           "a": "Ordered by Moscow, the KPD branded the SPD \"social fascists\" and remembered the 1919 Spartacist bloodshed",
           "explanation": "Bitter mutual distrust left the German left fatally divided against fascism."
         }
@@ -9018,7 +9178,7 @@ export default {
           "date": "1930–July 1932",
           "para_ref": "[1.1–1.2]",
           "title": "Electoral Breakthroughs of 1930 & 1932",
-          "heading": "Electoral Breakthroughs of 1930 & 1932",
+          "heading": "What did the electoral breakthroughs of 1930 and 1932 achieve for Hitler?",
           "question": "What did the electoral breakthroughs of 1930 and 1932 achieve for Hitler?",
           "questionHeading": "What did the electoral breakthroughs of 1930 and 1932 achieve for Hitler?",
           "actor": "Adolf Hitler, President Hindenburg & German Voters",
@@ -9034,7 +9194,7 @@ export default {
           "date": "July–November 1932",
           "para_ref": "[2.1–2.2]",
           "title": "Political Deadlock in the Reichstag & Nazi Setback",
-          "heading": "Political Deadlock in the Reichstag & Nazi Setback",
+          "heading": "Why did political deadlock grip the Reichstag despite November 1932 losses?",
           "question": "Why did political deadlock grip the Reichstag despite November 1932 losses?",
           "questionHeading": "Why did political deadlock grip the Reichstag despite November 1932 losses?",
           "actor": "Franz von Papen, Reichstag Deputies & Nazi Party",
@@ -9050,7 +9210,7 @@ export default {
           "date": "December 1932–January 1933",
           "para_ref": "[3.1–3.2]",
           "title": "Kurt von Schleicher’s Failed Chancellorship",
-          "heading": "Kurt von Schleicher’s Failed Chancellorship",
+          "heading": "Why did Kurt von Schleicher’s government collapse in January 1933?",
           "question": "Why did Kurt von Schleicher’s government collapse in January 1933?",
           "questionHeading": "Why did Kurt von Schleicher’s government collapse in January 1933?",
           "actor": "General Kurt von Schleicher, Gregor Strasser & President Hindenburg",
@@ -9066,7 +9226,7 @@ export default {
           "date": "4–29 January 1933",
           "para_ref": "[4.1–4.2]",
           "title": "Backstairs Intrigue: Papen’s Fatal Deal to \"Box Hitler In\"",
-          "heading": "Backstairs Intrigue: Papen’s Fatal Deal to \"Box Hitler In\"",
+          "heading": "Why did Franz von Papen and conservative elites agree to make Hitler Chancellor?",
           "question": "Why did Franz von Papen and conservative elites agree to make Hitler Chancellor?",
           "questionHeading": "Why did Franz von Papen and conservative elites agree to make Hitler Chancellor?",
           "actor": "Franz von Papen, Oskar von Hindenburg, Industrialists & Adolf Hitler",
@@ -9082,7 +9242,7 @@ export default {
           "date": "30 January 1933",
           "para_ref": "[5.1–5.2]",
           "title": "Hitler Appointed Chancellor (30 January 1933)",
-          "heading": "Hitler Appointed Chancellor (30 January 1933)",
+          "heading": "Why did the terms of Hitler’s January 1933 appointment fail to contain him?",
           "question": "Why did the terms of Hitler’s January 1933 appointment fail to contain him?",
           "questionHeading": "Why did the terms of Hitler’s January 1933 appointment fail to contain him?",
           "actor": "Adolf Hitler, Hermann Göring, Wilhelm Frick & SA Crowds",
@@ -9353,39 +9513,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l7_dn1",
             "stage": 1,
-            "question": "What 1920 document listed the Nazi Party’s core nationalist and social demands?",
-            "answer": "The 25-Point Programme",
-            "explanation": "It vowed to tear up Versailles, deny Jews citizenship, and deliver jobs and welfare."
+            "question": "How did Adolf Hitler present himself in Depression-era speeches to stand out from Weimar ministers?",
+            "answer": "An ordinary First World War veteran speaking with fierce emotion and promising national revival",
+            "explanation": "Hitler’s emotional oratory contrasted sharply with stiff, cautious Weimar politicians."
           },
           {
-            "id": "aqa_germany_l7_dn2",
             "stage": 2,
-            "question": "Who pioneered the 1932 \"Hitler Over Germany\" aeroplane campaign?",
+            "question": "Who directed the Nazi Party’s modern propaganda machine from 1929 onwards?",
             "answer": "Joseph Goebbels",
-            "explanation": "Goebbels flew Hitler to fifty German cities in fifteen days to project dynamic leadership."
+            "explanation": "Goebbels mastered posters, loudspeakers, cinema, newspapers, and visual choreography."
           },
           {
-            "id": "aqa_germany_l7_dn3",
             "stage": 3,
-            "question": "Roughly how many men served in the Nazi brownshirt SA by 1932?",
-            "answer": "Around 400,000 men",
-            "explanation": "Led by Ernst Röhm, the SA projected order to conservatives while attacking left-wing rivals."
+            "question": "Roughly how large had the brown-shirted SA grown by 1932?",
+            "answer": "Four hundred thousand brownshirts",
+            "explanation": "Unemployed young men poured into the SA for free uniforms, hot meals, and purpose."
           },
           {
-            "id": "aqa_germany_l7_dn4",
             "stage": 4,
-            "question": "Why did many northern German farmers vote heavily for the Nazis by 1932?",
-            "answer": "Falling crop prices and debt led them to trust Nazi promises of tariffs and debt relief",
-            "explanation": "Farmers also feared the Communist KPD would confiscate private family land."
+            "question": "Which social group formed the single strongest electoral core of Nazi voters by 1932?",
+            "answer": "Protestant middle classes (shopkeepers, clerks, teachers) and northern farmers",
+            "explanation": "Protestant Mittelstand and rural farmers swung dramatically toward Hitler in 1930–32."
           },
           {
-            "id": "aqa_germany_l7_dn5",
             "stage": 5,
-            "question": "Why did the SPD and KPD fail to form a united anti-Nazi alliance in 1932?",
-            "answer": "The KPD branded the SPD \"social fascists\" and recalled the 1919 Spartacist bloodshed",
-            "explanation": "Dividing the German left left democratic resistance fractured despite holding 221 combined seats."
+            "question": "Who led the German Communist Party (KPD) during the Great Depression?",
+            "answer": "Ernst Thälmann",
+            "explanation": "Thälmann led the KPD to 100 Reichstag seats by November 1932 before the Nazis arrested him in 1933."
+          },
+          {
+            "stage": 1,
+            "question": "Which famous 1920 document set out the Nazi Party’s core nationalist and social demands?",
+            "answer": "The 25-Point Programme",
+            "explanation": "The 25-Point Programme vowed to scrap Versailles, bar Jews from citizenship, and provide jobs and pensions."
+          },
+          {
+            "stage": 2,
+            "question": "What made the 1932 \"Hitler Over Germany\" campaign innovative in European politics?",
+            "answer": "Goebbels chartered an aeroplane to fly Hitler to fifty German cities in fifteen days",
+            "explanation": "Flying from rally to rally projected modern speed, dynamism, and unstoppable momentum."
+          },
+          {
+            "stage": 3,
+            "question": "Who led the Nazi SA stormtroopers during the early 1930s?",
+            "answer": "Ernst Röhm",
+            "explanation": "Former army captain Ernst Röhm built the SA into a massive street-fighting army."
+          },
+          {
+            "stage": 4,
+            "question": "Why did wealthy industrialists like Fritz Thyssen give financial backing to the Nazi Party?",
+            "answer": "Hitler promised to crush unions and protect private factories",
+            "explanation": "Business donors saw the Nazis as a useful bulwark against Marxism and union wage demands."
+          },
+          {
+            "stage": 5,
+            "question": "How many Reichstag seats did the KPD win in November 1932?",
+            "answer": "100 seats (nearly six million votes)",
+            "explanation": "Rising KPD strength alarmed conservative property owners and industrialists across Germany."
           }
         ]
       },
@@ -9411,12 +9596,12 @@ export default {
           "question": "Who defeated Adolf Hitler in the April 1932 German Presidential Election?",
           "q": "Who defeated Adolf Hitler in the April 1932 German Presidential Election?",
           "options": [
-            "Field Marshal Paul von Hindenburg (19.3 million votes to Hitler’s 13.4 million)",
+            "President Hindenburg (nineteen million votes to Hitler’s thirteen million)",
             "Gustav Stresemann",
             "Franz von Papen",
             "Ernst Thälmann"
           ],
-          "answer": "Field Marshal Paul von Hindenburg (19.3 million votes to Hitler’s 13.4 million)",
+          "answer": "President Hindenburg (nineteen million votes to Hitler’s thirteen million)",
           "a": "Field Marshal Paul von Hindenburg (19.3 million votes to Hitler’s 13.4 million)",
           "explanation": "Even moderate SPD voters backed elderly conservative Hindenburg as the lesser evil to stop Hitler."
         },
@@ -9486,12 +9671,12 @@ export default {
           "question": "What internal crisis struck the Nazi Party immediately after the November 1932 election?",
           "q": "What internal crisis struck the Nazi Party immediately after the November 1932 election?",
           "options": [
-            "The party was nearly bankrupt and leaders like Goebbels feared momentum was dying",
+            "The Nazis dropped to 196 seats, bankrupt and divided, and Goebbels saw dark prospects",
             "Hitler resigned as party leader",
             "The SA merged with the Communist KPD",
             "Hindenburg banned the party"
           ],
-          "answer": "The party was nearly bankrupt and leaders like Goebbels feared momentum was dying",
+          "answer": "The Nazis dropped to 196 seats, bankrupt and divided, and Goebbels saw dark prospects",
           "a": "The party was nearly bankrupt and leaders like Goebbels feared momentum was dying",
           "explanation": "Running four costly national campaigns in 1932 had emptied Nazi coffers."
         },
@@ -9501,12 +9686,12 @@ export default {
           "question": "Why did the November 1932 drop in Nazi votes still fail to restore stable Weimar democracy?",
           "q": "Why did the November 1932 drop in Nazi votes still fail to restore stable Weimar democracy?",
           "options": [
-            "Nazis (196) and Communists (100) still blocked any moderate pro-democracy majority in the Reichstag",
+            "Nazis and Communists still held over half the Reichstag, keeping deadlock unbroken",
             "Hindenburg resigned immediately",
             "The SPD disbanded voluntarily",
             "France occupied Berlin"
           ],
-          "answer": "Nazis (196) and Communists (100) still blocked any moderate pro-democracy majority in the Reichstag",
+          "answer": "Nazis and Communists still held over half the Reichstag, keeping deadlock unbroken",
           "a": "Nazis (196) and Communists (100) still blocked any moderate pro-democracy majority in the Reichstag",
           "explanation": "With anti-democratic parties holding nearly half the seats, parliament remained deadlocked."
         },
@@ -9561,12 +9746,12 @@ export default {
           "question": "Why did Kurt von Schleicher resign as Chancellor on 28 January 1933?",
           "q": "Why did Kurt von Schleicher resign as Chancellor on 28 January 1933?",
           "options": [
-            "He had no Reichstag majority and Hindenburg refused him emergency military dictatorship powers",
+            "Hindenburg denied Schleicher emergency military powers",
             "He was elected President",
             "He defeated Hitler in an election",
             "He signed a pact with the KPD"
           ],
-          "answer": "He had no Reichstag majority and Hindenburg refused him emergency military dictatorship powers",
+          "answer": "Hindenburg denied Schleicher emergency military powers",
           "a": "He had no Reichstag majority and Hindenburg refused him emergency military dictatorship powers",
           "explanation": "Schleicher’s 57-day Chancellorship ended in failure, opening the door for Papen’s deal."
         },
@@ -9666,12 +9851,12 @@ export default {
           "question": "What boastful prediction by Franz von Papen quickly proved catastrophically wrong?",
           "q": "What boastful prediction by Franz von Papen quickly proved catastrophically wrong?",
           "options": [
-            "That conservatives had \"hired\" Hitler and would push him into a corner \"until he squeaks\" within two months",
+            "Papen’s boast about boxing Hitler in with only three Nazi cabinet seats",
             "That Hitler would resign within one week",
             "That the SPD would join Hitler’s cabinet",
             "That France would pay German debts"
           ],
-          "answer": "That conservatives had \"hired\" Hitler and would push him into a corner \"until he squeaks\" within two months",
+          "answer": "Papen’s boast about boxing Hitler in with only three Nazi cabinet seats",
           "a": "That conservatives had \"hired\" Hitler and would push him into a corner \"until he squeaks\" within two months",
           "explanation": "Within two months Hitler had passed the Enabling Act and sidelined Papen completely."
         },
@@ -10331,7 +10516,7 @@ export default {
           "date": "27–28 February 1933",
           "para_ref": "[1.1–1.2]",
           "title": "The Reichstag Fire & Reichstag Fire Decree",
-          "heading": "The Reichstag Fire & Reichstag Fire Decree",
+          "heading": "How did the February 1933 Reichstag Fire help Hitler attack his opponents?",
           "question": "How did the February 1933 Reichstag Fire help Hitler attack his opponents?",
           "questionHeading": "How did the February 1933 Reichstag Fire help Hitler attack his opponents?",
           "actor": "Marinus van der Lubbe, Hitler, Göring & President Hindenburg",
@@ -10347,7 +10532,7 @@ export default {
           "date": "23 March 1933",
           "para_ref": "[2.1–2.2]",
           "title": "The Enabling Act (March 1933)",
-          "heading": "The Enabling Act (March 1933)",
+          "heading": "How did Hitler secure the passing of the Enabling Act in March 1933?",
           "question": "How did Hitler secure the passing of the Enabling Act in March 1933?",
           "questionHeading": "How did Hitler secure the passing of the Enabling Act in March 1933?",
           "actor": "Adolf Hitler, SA/SS Guards, Centre Party & SPD Deputies",
@@ -10363,7 +10548,7 @@ export default {
           "date": "April–July 1933",
           "para_ref": "[3.1–3.2]",
           "title": "Gleichschaltung: Banning Trade Unions & Political Parties",
-          "heading": "Gleichschaltung: Banning Trade Unions & Political Parties",
+          "heading": "How did Gleichschaltung turn Germany into a one-party state by July 1933?",
           "question": "How did Gleichschaltung turn Germany into a one-party state by July 1933?",
           "questionHeading": "How did Gleichschaltung turn Germany into a one-party state by July 1933?",
           "actor": "Robert Ley, Nazi Gauleiters, Trade Unions & Rival Parties",
@@ -10379,7 +10564,7 @@ export default {
           "date": "30 June 1934",
           "para_ref": "[4.1–4.2]",
           "title": "The Night of the Long Knives (June 1934)",
-          "heading": "The Night of the Long Knives (June 1934)",
+          "heading": "Why did Hitler order the Night of the Long Knives in June 1934?",
           "question": "Why did Hitler order the Night of the Long Knives in June 1934?",
           "questionHeading": "Why did Hitler order the Night of the Long Knives in June 1934?",
           "actor": "Adolf Hitler, Ernst Röhm, Heinrich Himmler’s SS & German Army",
@@ -10395,7 +10580,7 @@ export default {
           "date": "2 August 1934",
           "para_ref": "[5.1–5.2]",
           "title": "Death of Hindenburg & the Army Oath to the Führer",
-          "heading": "Death of Hindenburg & the Army Oath to the Führer",
+          "heading": "How did the death of Hindenburg complete Hitler’s dictatorship in August 1934?",
           "question": "How did the death of Hindenburg complete Hitler’s dictatorship in August 1934?",
           "questionHeading": "How did the death of Hindenburg complete Hitler’s dictatorship in August 1934?",
           "actor": "Adolf Hitler, German Armed Forces & German Citizens",
@@ -10666,39 +10851,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l8_dn1",
             "stage": 1,
-            "question": "What happened to Nazi Reichstag seats between July 1932 and November 1932?",
-            "answer": "They dropped from 230 seats down to 196 seats",
-            "explanation": "The Nazis lost two million votes and faced bankruptcy before Papen’s deal rescued them."
+            "question": "How many seats did the Nazi Party win at its free-election peak in July 1932?",
+            "answer": "230 seats (37.3%)",
+            "explanation": "Winning 230 seats made the Nazis Germany’s largest party, though still short of an outright majority."
           },
           {
-            "id": "aqa_germany_l8_dn2",
             "stage": 2,
-            "question": "Who served as Germany’s final Weimar Chancellor for 57 days before resigning in late January 1933?",
-            "answer": "General Kurt von Schleicher",
-            "explanation": "Schleicher failed to split the Nazis via Gregor Strasser or win a Reichstag majority."
+            "question": "What humiliating vote suffered by Chancellor Franz von Papen in September 1932 proved Reichstag deadlock?",
+            "answer": "A 512–42 vote of no confidence",
+            "explanation": "Papen’s aristocratic Cabinet of Barons had virtually no support inside parliament."
           },
           {
-            "id": "aqa_germany_l8_dn3",
             "stage": 3,
-            "question": "Where did Franz von Papen meet Adolf Hitler secretly on 4 January 1933?",
-            "answer": "At banker Kurt von Schröder’s house in Cologne",
-            "explanation": "Secret backstairs intrigue cleared Nazi debts and planned a Hitler–Papen government."
+            "question": "Why did President Hindenburg replace Franz von Papen with General Kurt von Schleicher in December 1932?",
+            "answer": "Schleicher warned that keeping unpopular Papen risked civil war the small army could not win",
+            "explanation": "Hindenburg reluctantly appointed Schleicher hoping an army general could calm the crisis."
           },
           {
-            "id": "aqa_germany_l8_dn4",
             "stage": 4,
-            "question": "How many Nazis sat in Adolf Hitler’s initial twelve-man cabinet on 30 January 1933?",
-            "answer": "Only three Nazis out of twelve ministers",
-            "explanation": "Papen boasted arrogantly that nine conservative ministers would \"box Hitler in\"."
+            "question": "Where did Franz von Papen meet Adolf Hitler secretly on 4 January 1933 to plot Schleicher’s downfall?",
+            "answer": "At banker Kurt von Schröder’s house in Cologne",
+            "explanation": "Bankers cleared Nazi debts while Papen proposed making Hitler Chancellor with himself as Vice-Chancellor."
           },
           {
-            "id": "aqa_germany_l8_dn5",
             "stage": 5,
-            "question": "Which vital security force did Nazi minister Hermann Göring take control of on 30 January 1933?",
-            "answer": "The Prussian police",
-            "explanation": "Controlling Prussia’s police gave the Nazis armed authority over two-thirds of Germany."
+            "question": "On what exact date was Adolf Hitler sworn in as Chancellor of Germany?",
+            "answer": "30 January 1933",
+            "explanation": "Hindenburg legally appointed Hitler Chancellor on 30 January 1933 under the Weimar Constitution."
+          },
+          {
+            "stage": 1,
+            "question": "Who defeated Adolf Hitler in the April 1932 German Presidential Election?",
+            "answer": "President Hindenburg (nineteen million votes to Hitler’s thirteen million)",
+            "explanation": "Even moderate SPD voters backed elderly conservative Hindenburg as the lesser evil to stop Hitler."
+          },
+          {
+            "stage": 2,
+            "question": "What happened to Nazi electoral support in the November 1932 Reichstag election?",
+            "answer": "The Nazis lost two million votes and dropped from 230 seats down to 196",
+            "explanation": "Voter fatigue, SA violence, and slight economic stabilisation caused a sharp Nazi dip."
+          },
+          {
+            "stage": 3,
+            "question": "Which prominent Nazi official did Schleicher try to recruit as Vice-Chancellor to split the Nazi Party?",
+            "answer": "Gregor Strasser",
+            "explanation": "Hitler swiftly isolated Strasser and forced him out of the party, crushing Schleicher’s plan."
+          },
+          {
+            "stage": 4,
+            "question": "What role did Franz von Papen take inside Adolf Hitler’s January 1933 government?",
+            "answer": "Vice-Chancellor",
+            "explanation": "Papen insisted on being Vice-Chancellor and attending Hitler’s meetings with Hindenburg to keep him in check."
+          },
+          {
+            "stage": 5,
+            "question": "Which two Nazis joined Hitler inside his first cabinet and controlled Germany’s vital police forces?",
+            "answer": "Wilhelm Frick (Interior Minister) and Hermann Göring (Prussian police)",
+            "explanation": "Controlling the police of Prussia—two-thirds of Germany—gave the Nazis immediate coercive power."
           }
         ]
       },
@@ -10829,12 +11039,12 @@ export default {
           "question": "What does the German term \"Gleichschaltung\" mean?",
           "q": "What does the German term \"Gleichschaltung\" mean?",
           "options": [
-            "\"Coordination\" or bringing every institution of German society into line under Nazi control",
+            "Bringing into line every German institution under the Nazis",
             "\"Stab in the back\"",
             "\"Self-sufficiency\"",
             "\"World policy\""
           ],
-          "answer": "\"Coordination\" or bringing every institution of German society into line under Nazi control",
+          "answer": "Bringing into line every German institution under the Nazis",
           "a": "\"Coordination\" or bringing every institution of German society into line under Nazi control",
           "explanation": "Gleichschaltung nazified state governments, courts, unions, clubs, and political life in 1933."
         },
@@ -10904,12 +11114,12 @@ export default {
           "question": "Which Nazi organisation carried out the arrests and executions during the Night of the Long Knives (30 June 1934)?",
           "q": "Which Nazi organisation carried out the arrests and executions during the Night of the Long Knives (30 June 1934)?",
           "options": [
-            "Heinrich Himmler’s SS",
+            "Hitler’s SS under Himmler",
             "The Hitler Youth",
             "The Reich Labour Service",
             "The German Labour Front"
           ],
-          "answer": "Heinrich Himmler’s SS",
+          "answer": "Hitler’s SS under Himmler",
           "a": "Heinrich Himmler’s SS",
           "explanation": "Executing the SA leadership elevated Himmler’s black-uniformed SS into an independent elite power."
         },
@@ -10919,12 +11129,12 @@ export default {
           "question": "Besides Ernst Röhm and SA officers, which old political rivals did Hitler have murdered during the June 1934 purge?",
           "q": "Besides Ernst Röhm and SA officers, which old political rivals did Hitler have murdered during the June 1934 purge?",
           "options": [
-            "Former Chancellor Kurt von Schleicher, Gregor Strasser, and aides of Franz von Papen",
+            "Schleicher, Strasser, and Papen’s aides",
             "President Hindenburg and Gustav Stresemann",
             "Joseph Goebbels and Hermann Göring",
             "Kaiser Wilhelm II"
           ],
-          "answer": "Former Chancellor Kurt von Schleicher, Gregor Strasser, and aides of Franz von Papen",
+          "answer": "Schleicher, Strasser, and Papen’s aides",
           "a": "Former Chancellor Kurt von Schleicher, Gregor Strasser, and aides of Franz von Papen",
           "explanation": "Hitler used the purge to settle old scores and warn conservatives like Papen into silent obedience."
         },
@@ -10934,12 +11144,12 @@ export default {
           "question": "What crucial support did Hitler secure by sacrificing Ernst Röhm in the Night of the Long Knives?",
           "q": "What crucial support did Hitler secure by sacrificing Ernst Röhm in the Night of the Long Knives?",
           "options": [
-            "The firm loyalty and backing of the German Army generals and President Hindenburg",
+            "The regular professional German army generals and President Hindenburg",
             "An alliance with the Soviet Union",
             "Support from the banned SPD",
             "Peace with the League of Nations"
           ],
-          "answer": "The firm loyalty and backing of the German Army generals and President Hindenburg",
+          "answer": "The regular professional German army generals and President Hindenburg",
           "a": "The firm loyalty and backing of the German Army generals and President Hindenburg",
           "explanation": "Generals were delighted to see the rival SA broken and quickly backed Hitler’s rise to Führer."
         },
@@ -10949,12 +11159,12 @@ export default {
           "question": "What event on 2 August 1934 removed the last constitutional check on Adolf Hitler?",
           "q": "What event on 2 August 1934 removed the last constitutional check on Adolf Hitler?",
           "options": [
-            "The death of President Paul von Hindenburg at age eighty-six",
+            "The death of Hindenburg on 2 August 1934",
             "The burning of the Kroll Opera House",
             "The signing of the Young Plan",
             "The invasion of Poland"
           ],
-          "answer": "The death of President Paul von Hindenburg at age eighty-six",
+          "answer": "The death of Hindenburg on 2 August 1934",
           "a": "The death of President Paul von Hindenburg at age eighty-six",
           "explanation": "Until his death, Hindenburg remained Head of State and Commander-in-Chief with power to dismiss Hitler."
         },
@@ -11834,7 +12044,7 @@ export default {
           "date": "1933–1936",
           "para_ref": "[1.1–1.2]",
           "title": "Public Works, RAD & Schacht’s New Plan",
-          "heading": "Public Works, RAD & Schacht’s New Plan",
+          "heading": "How did public works, the RAD, and Schacht’s New Plan cut unemployment?",
           "question": "How did public works, the RAD, and Schacht’s New Plan cut unemployment?",
           "questionHeading": "How did public works, the RAD, and Schacht’s New Plan cut unemployment?",
           "actor": "Hjalmar Schacht, RAD Conscripts & Unemployed Men",
@@ -11850,7 +12060,7 @@ export default {
           "date": "1935–1939",
           "para_ref": "[2.1–2.2]",
           "title": "Rearmament & Göring’s Four-Year Plan (1936)",
-          "heading": "Rearmament & Göring’s Four-Year Plan (1936)",
+          "heading": "Why did Göring’s Four-Year Plan (1936) focus on rearmament and \"autarky\"?",
           "question": "Why did Göring’s Four-Year Plan (1936) focus on rearmament and \"autarky\"?",
           "questionHeading": "Why did Göring’s Four-Year Plan (1936) focus on rearmament and \"autarky\"?",
           "actor": "Hermann Göring, Wehrmacht Conscripts & Armaments Firms",
@@ -11866,7 +12076,7 @@ export default {
           "date": "1933–1939",
           "para_ref": "[3.1–3.2]",
           "title": "Workers Under the DAF, Strength Through Joy & Beauty of Labour",
-          "heading": "Workers Under the DAF, Strength Through Joy & Beauty of Labour",
+          "heading": "How did the DAF, Strength Through Joy, and Beauty of Labour change workers’ lives?",
           "question": "How did the DAF, Strength Through Joy, and Beauty of Labour change workers’ lives?",
           "questionHeading": "How did the DAF, Strength Through Joy, and Beauty of Labour change workers’ lives?",
           "actor": "Robert Ley, Factory Workers & Nazi Labour Front",
@@ -11882,7 +12092,7 @@ export default {
           "date": "1939–1943",
           "para_ref": "[4.1–4.2]",
           "title": "Impact of the Second World War: Rationing & Total War",
-          "heading": "Impact of the Second World War: Rationing & Total War",
+          "heading": "How did the Second World War bring rationing and total war to Germany?",
           "question": "How did the Second World War bring rationing and total war to Germany?",
           "questionHeading": "How did the Second World War bring rationing and total war to Germany?",
           "actor": "German Civilians, Albert Speer & Joseph Goebbels",
@@ -11898,7 +12108,7 @@ export default {
           "date": "1943–May 1945",
           "para_ref": "[5.1–5.2]",
           "title": "Allied Bombing, Refugees & Total Collapse",
-          "heading": "Allied Bombing, Refugees & Total Collapse",
+          "heading": "How did Allied bombing and refugee crises shatter life in Germany by 1945?",
           "question": "How did Allied bombing and refugee crises shatter life in Germany by 1945?",
           "questionHeading": "How did Allied bombing and refugee crises shatter life in Germany by 1945?",
           "actor": "German Civilians, Bombed Families & Eastern Refugees",
@@ -12169,39 +12379,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l9_dn1",
             "stage": 1,
-            "question": "Which emergency decree signed on 28 February 1933 suspended civil freedoms across Germany?",
-            "answer": "The Reichstag Fire Decree",
-            "explanation": "It let Nazi police arrest over 4,000 Communists and censor press indefinitely."
+            "question": "Who was arrested inside the burning Reichstag building on the night of 27 February 1933?",
+            "answer": "Dutch council communist Marinus van der Lubbe",
+            "explanation": "Hitler instantly blamed a nationwide Communist conspiracy to extract emergency powers from Hindenburg."
           },
           {
-            "id": "aqa_germany_l9_dn2",
             "stage": 2,
-            "question": "Which March 1933 law allowed Adolf Hitler to pass laws for four years without parliament?",
-            "answer": "The Enabling Act",
-            "explanation": "Passed 444–94 at the Kroll Opera House, only 94 SPD deputies bravely voted no."
+            "question": "Where did Reichstag deputies meet on 23 March 1933 to vote on the Enabling Act?",
+            "answer": "The Kroll Opera House in Berlin",
+            "explanation": "Because the Reichstag chamber was gutted by fire, deputies met in the SA-ringed Kroll Opera House."
           },
           {
-            "id": "aqa_germany_l9_dn3",
             "stage": 3,
-            "question": "What German term describes the 1933 Nazi \"coordination\" of state governments, unions, and parties?",
-            "answer": "Gleichschaltung",
-            "explanation": "Under Gleichschaltung, trade unions were banned in May 1933 and rival parties in July 1933."
+            "question": "What does the German term \"Gleichschaltung\" mean?",
+            "answer": "Bringing into line every German institution under the Nazis",
+            "explanation": "Gleichschaltung nazified state governments, courts, unions, clubs, and political life in 1933."
           },
           {
-            "id": "aqa_germany_l9_dn4",
             "stage": 4,
-            "question": "Who was the chief target eliminated by Himmler’s SS during the Night of the Long Knives (June 1934)?",
-            "answer": "SA leader Ernst Röhm",
-            "explanation": "Taming the rival SA secured the backing of the German Army generals."
+            "question": "Why did SA leader Ernst Röhm pose a growing danger to Hitler by spring 1934?",
+            "answer": "Röhm’s three-million-man SA wanted a radical \"second revolution\" and to absorb the regular German Army",
+            "explanation": "Army generals threatened martial law unless Hitler curbed Röhm’s rival paramilitary force."
           },
           {
-            "id": "aqa_germany_l9_dn5",
             "stage": 5,
-            "question": "What personal vow did every German soldier swear after President Hindenburg died in August 1934?",
-            "answer": "The Army Oath of unconditional obedience to Adolf Hitler as Führer",
-            "explanation": "Merging President and Chancellor plus the personal Army Oath completed Hitler’s dictatorship."
+            "question": "What event on 2 August 1934 removed the last constitutional check on Adolf Hitler?",
+            "answer": "The death of Hindenburg on 2 August 1934",
+            "explanation": "Until his death, Hindenburg remained Head of State and Commander-in-Chief with power to dismiss Hitler."
+          },
+          {
+            "stage": 1,
+            "question": "What sweeping powers did the Reichstag Fire Decree of 28 February 1933 grant Hitler’s government?",
+            "answer": "Suspension of free speech, press, assembly, and authority to arrest opponents without trial",
+            "explanation": "Issued under Article 48, the decree let Nazis jail 4,000 Communists before the March election."
+          },
+          {
+            "stage": 2,
+            "question": "What did the March 1933 Enabling Act empower Adolf Hitler to do?",
+            "answer": "Pass any law for four years without needing Reichstag approval or President Hindenburg’s signature",
+            "explanation": "The Enabling Act legally destroyed parliamentary democracy and formed the bedrock of Nazi dictatorship."
+          },
+          {
+            "stage": 3,
+            "question": "When Hitler banned independent trade unions on 2 May 1933, what Nazi organisation replaced them?",
+            "answer": "The German Labour Front (DAF) led by Robert Ley",
+            "explanation": "The DAF outlawed strikes and collective wage bargaining while placing workers under Nazi supervision."
+          },
+          {
+            "stage": 4,
+            "question": "Which Nazi organisation carried out the arrests and executions during the Night of the Long Knives (30 June 1934)?",
+            "answer": "Hitler’s SS under Himmler",
+            "explanation": "Executing the SA leadership elevated Himmler’s black-uniformed SS into an independent elite power."
+          },
+          {
+            "stage": 5,
+            "question": "How did Hitler reorganise Germany’s highest political offices hours after Hindenburg died?",
+            "answer": "He merged President and Chancellor into one supreme office: Führer and Reich Chancellor",
+            "explanation": "Combining both roles placed executive, legislative, and supreme military power solely in Hitler’s hands."
           }
         ]
       },
@@ -12332,12 +12567,12 @@ export default {
           "question": "How did average weekly working hours for German industrial workers change between 1933 and 1939 under the DAF?",
           "q": "How did average weekly working hours for German industrial workers change between 1933 and 1939 under the DAF?",
           "options": [
-            "They lengthened from around 43 hours to 49 hours per week while wages stayed tightly controlled",
+            "Average working weeks stretched from forty-three to forty-nine hours while wages stayed frozen",
             "They dropped from 43 hours down to 25 hours",
             "Workers gained a four-day week",
             "Trade unions negotiated double pay"
           ],
-          "answer": "They lengthened from around 43 hours to 49 hours per week while wages stayed tightly controlled",
+          "answer": "Average working weeks stretched from forty-three to forty-nine hours while wages stayed frozen",
           "a": "They lengthened from around 43 hours to 49 hours per week while wages stayed tightly controlled",
           "explanation": "Workers gained steady jobs but worked longer hours with no right to strike."
         },
@@ -12362,12 +12597,12 @@ export default {
           "question": "What happened to the 336,000 workers who saved weekly stamps for a KdF-Wagen (\"People’s Car\")?",
           "q": "What happened to the 336,000 workers who saved weekly stamps for a KdF-Wagen (\"People’s Car\")?",
           "options": [
-            "Zero civilian cars were delivered because the factory switched to military vehicles in 1939",
+            "Zero civilian cars arrived once war began",
             "Every saver received a free car by 1940",
             "All savers were refunded in gold in 1942",
             "Only trade union leaders got cars"
           ],
-          "answer": "Zero civilian cars were delivered because the factory switched to military vehicles in 1939",
+          "answer": "Zero civilian cars arrived once war began",
           "a": "Zero civilian cars were delivered because the factory switched to military vehicles in 1939",
           "explanation": "The savings scheme effectively collected 280 million Reichsmarks that aided rearmament."
         },
@@ -12377,12 +12612,12 @@ export default {
           "question": "What did the Nazi scheme \"Beauty of Labour\" (Schönheit der Arbeit) aim to improve?",
           "q": "What did the Nazi scheme \"Beauty of Labour\" (Schönheit der Arbeit) aim to improve?",
           "options": [
-            "Factory lighting, washrooms, ventilation, and hot canteens (often built unpaid by workers)",
+            "Factory washrooms and canteens, though workers often built upgrades unpaid",
             "Rural church architecture",
             "Military uniforms for the SS",
             "Berlin nightclub cabarets"
           ],
-          "answer": "Factory lighting, washrooms, ventilation, and hot canteens (often built unpaid by workers)",
+          "answer": "Factory washrooms and canteens, though workers often built upgrades unpaid",
           "a": "Factory lighting, washrooms, ventilation, and hot canteens (often built unpaid by workers)",
           "explanation": "Better physical workplaces sought to boost productivity and pride without raising wages."
         },
@@ -12437,12 +12672,12 @@ export default {
           "question": "How did Nazi Germany fill massive wartime factory labour shortages between 1942 and 1945?",
           "q": "How did Nazi Germany fill massive wartime factory labour shortages between 1942 and 1945?",
           "options": [
-            "By drafting three million German women into war work and enslaving over seven million foreign workers and POWs",
+            "Three million German women entered war work alongside seven million enslaved foreign workers",
             "By ending military conscription",
             "By importing American factory volunteers",
             "By shutting down all steel mills"
           ],
-          "answer": "By drafting three million German women into war work and enslaving over seven million foreign workers and POWs",
+          "answer": "Three million German women entered war work alongside seven million enslaved foreign workers",
           "a": "By drafting three million German women into war work and enslaving over seven million foreign workers and POWs",
           "explanation": "Brutal forced foreign labour became essential to keeping Nazi armaments factories running."
         },
@@ -13147,7 +13382,7 @@ export default {
           "date": "1933–1939",
           "para_ref": "[1.1–1.2]",
           "title": "Women & the Family: Kinder, Küche, Kirche",
-          "heading": "Women & the Family: Kinder, Küche, Kirche",
+          "heading": "How did the Nazis try to reshape women and family life from 1933?",
           "question": "How did the Nazis try to reshape women and family life from 1933?",
           "questionHeading": "How did the Nazis try to reshape women and family life from 1933?",
           "actor": "German Women, Gertrud Scholtz-Klink & Nazi Family Planners",
@@ -13163,7 +13398,7 @@ export default {
           "date": "1937–1945",
           "para_ref": "[2.1–2.2]",
           "title": "Limits & Wartime Reversal of Policies on Women",
-          "heading": "Limits & Wartime Reversal of Policies on Women",
+          "heading": "Why did Nazi policies toward women undergo a major wartime reversal?",
           "question": "Why did Nazi policies toward women undergo a major wartime reversal?",
           "questionHeading": "Why did Nazi policies toward women undergo a major wartime reversal?",
           "actor": "Female Munitions Workers, Factory Bosses & Nazi Planners",
@@ -13179,7 +13414,7 @@ export default {
           "date": "1933–1945",
           "para_ref": "[3.1–3.2]",
           "title": "Education: Teachers & the Nazi Curriculum",
-          "heading": "Education: Teachers & the Nazi Curriculum",
+          "heading": "How did the Nazis control teachers and rewrite the school curriculum?",
           "question": "How did the Nazis control teachers and rewrite the school curriculum?",
           "questionHeading": "How did the Nazis control teachers and rewrite the school curriculum?",
           "actor": "Bernhard Rust, Nazi Teachers’ League & Schoolchildren",
@@ -13195,7 +13430,7 @@ export default {
           "date": "1933–1945",
           "para_ref": "[4.1–4.2]",
           "title": "Hitler Youth & the League of German Maidens (BDM)",
-          "heading": "Hitler Youth & the League of German Maidens (BDM)",
+          "heading": "How did the Hitler Youth and League of German Maidens prepare boys and girls?",
           "question": "How did the Hitler Youth and League of German Maidens prepare boys and girls?",
           "questionHeading": "How did the Hitler Youth and League of German Maidens prepare boys and girls?",
           "actor": "Baldur von Schirach, Hitler Youth Boys & BDM Girls",
@@ -13211,7 +13446,7 @@ export default {
           "date": "1933–1945",
           "para_ref": "[5.1–5.2]",
           "title": "Control of Religion: Concordat, Reich Church & Confessional Church",
-          "heading": "Control of Religion: Concordat, Reich Church & Confessional Church",
+          "heading": "How did the Nazis try to control Catholic and Protestant churches?",
           "question": "How did the Nazis try to control Catholic and Protestant churches?",
           "questionHeading": "How did the Nazis try to control Catholic and Protestant churches?",
           "actor": "Pope Pius XI, Ludwig Müller & Pastor Martin Niemöller",
@@ -13483,39 +13718,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l10_dn1",
             "stage": 1,
-            "question": "Which 1935 scheme required young German men aged 18–25 to perform six months of manual labour?",
-            "answer": "The Reich Labour Service (RAD)",
-            "explanation": "RAD conscripts built roads, drained marshes, and lowered official unemployment figures."
+            "question": "Which famous public works project symbolised early Nazi job creation after 1933?",
+            "answer": "Building seven thousand kilometres of modern autobahns (motorways)",
+            "explanation": "Autobahns created construction jobs, boosted propaganda, and aided rapid military transport."
           },
           {
-            "id": "aqa_germany_l10_dn2",
             "stage": 2,
-            "question": "Who directed Germany’s 1936 Four-Year Plan pushing rearmament and self-sufficiency?",
-            "answer": "Hermann Göring",
-            "explanation": "Göring replaced cautious Hjalmar Schacht and put \"guns before butter\"."
+            "question": "What event in 1935 drastically reduced unemployment by expanding Germany’s armed forces toward 1.4 million?",
+            "answer": "Hitler’s open reintroduction of military conscription and mass rearmament",
+            "explanation": "Conscription and huge weapons orders drove Germany to full employment by 1939."
           },
           {
-            "id": "aqa_germany_l10_dn3",
             "stage": 3,
-            "question": "What did the German Labour Front’s \"Strength Through Joy\" (KdF) scheme offer obedient workers?",
-            "answer": "Cheap concerts, hikes, sports, subsidised cruises, and a Volkswagen savings card",
-            "explanation": "KdF sought to keep workers loyal after independent trade unions were banned."
+            "question": "How did average weekly working hours for German industrial workers change between 1933 and 1939 under the DAF?",
+            "answer": "Average working weeks stretched from forty-three to forty-nine hours while wages stayed frozen",
+            "explanation": "Workers gained steady jobs but worked longer hours with no right to strike."
           },
           {
-            "id": "aqa_germany_l10_dn4",
             "stage": 4,
-            "question": "Which military disaster in February 1943 pushed Joseph Goebbels to declare \"Total War\"?",
-            "answer": "The Battle of Stalingrad",
-            "explanation": "Total War shut non-essential shops and drew three million German women and seven million forced workers into war plants."
+            "question": "What immediate daily hardship hit German civilians as soon as the Second World War began in September 1939?",
+            "answer": "Strict rationing of food, meat, soap, and clothing using paper coupons",
+            "explanation": "Rationing started immediately in 1939, though plundered Western Europe eased pressure until 1941–42."
           },
           {
-            "id": "aqa_germany_l10_dn5",
             "stage": 5,
-            "question": "Roughly how many German civilians were killed by Allied bombing raids between 1942 and 1945?",
-            "answer": "Around 500,000 civilians (with 3.6 million homes destroyed)",
-            "explanation": "Firestorms in cities like Hamburg and Dresden devastated the German home front."
+            "question": "Which two German cities suffered catastrophic firestorms during Allied bombing raids in 1943 and 1945?",
+            "answer": "Hamburg (July 1943) and Dresden (February 1945)",
+            "explanation": "Intensive RAF and USAAF raids killed around 500,000 civilians and destroyed 3.6 million homes."
+          },
+          {
+            "stage": 1,
+            "question": "What did the Reich Labour Service (RAD) require from young German men aged 18–25 from 1935?",
+            "answer": "Six compulsory months of manual labour living in camps with basic pocket money",
+            "explanation": "RAD conscripts drained marshes, planted forests, and marched with spades while lowering jobless counts."
+          },
+          {
+            "stage": 2,
+            "question": "Who took charge of the 1936 Four-Year Plan after cautious Hjalmar Schacht warned against overspending?",
+            "answer": "Hermann Göring",
+            "explanation": "Göring pushed rapid war readiness regardless of debt or consumer shortages."
+          },
+          {
+            "stage": 3,
+            "question": "What was the purpose of the Strength Through Joy (KdF) organisation?",
+            "answer": "To win worker loyalty through cheap concerts, hikes, sports, and subsidised holidays",
+            "explanation": "KdF rewarded obedient workers with affordable leisure activities previously reserved for the wealthy."
+          },
+          {
+            "stage": 4,
+            "question": "Which catastrophic military defeat in February 1943 pushed Joseph Goebbels to proclaim \"Total War\"?",
+            "answer": "The Battle of Stalingrad in the Soviet Union",
+            "explanation": "Losing the Sixth Army at Stalingrad forced Germany to close non-essential shops and mobilise everything."
+          },
+          {
+            "stage": 5,
+            "question": "What desperate refugee crisis overwhelmed Germany during the freezing winter of 1944–1945?",
+            "answer": "Millions of German civilians fled westward from advancing Soviet Red Army forces",
+            "explanation": "Treks of freezing refugees collided with shattered railways and bombed-out towns."
           }
         ]
       },
@@ -13541,12 +13801,12 @@ export default {
           "question": "How did the Nazi 1,000-Reichsmark marriage loan scheme encourage larger families?",
           "q": "How did the Nazi 1,000-Reichsmark marriage loan scheme encourage larger families?",
           "options": [
-            "One-quarter of the loan was cancelled for each child born, clearing the debt after four babies",
+            "Each baby cancelled one-quarter of the loan, clearing the debt after four children",
             "Couples paid double interest if they had children",
             "Only women working in banks could apply",
             "The loan paid for university tuition"
           ],
-          "answer": "One-quarter of the loan was cancelled for each child born, clearing the debt after four babies",
+          "answer": "Each baby cancelled one-quarter of the loan, clearing the debt after four children",
           "a": "One-quarter of the loan was cancelled for each child born, clearing the debt after four babies",
           "explanation": "Initially, brides also had to give up paid employment to qualify for the marriage loan."
         },
@@ -13586,12 +13846,12 @@ export default {
           "question": "Why did the Nazis drop the marriage-loan ban on women working as early as 1937?",
           "q": "Why did the Nazis drop the marriage-loan ban on women working as early as 1937?",
           "options": [
-            "Rapid military rearmament and conscription created acute labour shortages in factories",
+            "Rapid rearmament drained male workers into the army",
             "Hitler converted to feminism",
             "German births had dropped to zero",
             "Trade unions went on strike"
           ],
-          "answer": "Rapid military rearmament and conscription created acute labour shortages in factories",
+          "answer": "Rapid rearmament drained male workers into the army",
           "a": "Rapid military rearmament and conscription created acute labour shortages in factories",
           "explanation": "Economic needs forced Nazi planners to pull women back into factories even before war began."
         },
@@ -13613,15 +13873,15 @@ export default {
         {
           "id": "aqa_germany_l10_q7",
           "stage": 2,
-          "question": "What was the compulsory \"Duty Year\" introduced for young German women in 1938–39?",
+          "question": "What major wartime reversal forced German women into munitions plants and fields from January 1943?",
           "q": "What was the compulsory \"Duty Year\" introduced for young German women in 1938–39?",
           "options": [
-            "A year of unpaid farm or domestic housework service before entering paid jobs",
-            "One year of front-line tank training",
-            "A free cruise aboard a KdF liner",
-            "One year studying at Bauhaus"
+            "Women aged seventeen to forty-five had to register for war work",
+            "Women were banned from all factories and farms permanently",
+            "The regime abolished marriage loans and Mother’s Cross medals",
+            "Women were conscripted into frontline infantry battalions"
           ],
-          "answer": "A year of unpaid farm or domestic housework service before entering paid jobs",
+          "answer": "Women aged seventeen to forty-five had to register for war work",
           "a": "A year of unpaid farm or domestic housework service before entering paid jobs",
           "explanation": "The Duty Year helped fill rural farm labour shortages while training girls domestically."
         },
@@ -13631,12 +13891,12 @@ export default {
           "question": "How did Germany’s birth rate change during the 1930s and the Second World War?",
           "q": "How did Germany’s birth rate change during the 1930s and the Second World War?",
           "options": [
-            "It rose from 970,000 in 1933 to 1.41 million in 1939, then fell sharply during the war",
+            "German births rose from 970,000 in 1933 to 1.41 million by 1939",
             "It stayed completely flat for twelve years",
             "It tripled during Allied bombing",
             "It fell every year from 1933 to 1939"
           ],
-          "answer": "It rose from 970,000 in 1933 to 1.41 million in 1939, then fell sharply during the war",
+          "answer": "German births rose from 970,000 in 1933 to 1.41 million by 1939",
           "a": "It rose from 970,000 in 1933 to 1.41 million in 1939, then fell sharply during the war",
           "explanation": "Economic recovery and incentives raised pre-war births, but millions of men at the front reversed the trend."
         },
@@ -13766,12 +14026,12 @@ export default {
           "question": "What did the July 1933 Concordat between Adolf Hitler and the Catholic Church agree?",
           "q": "What did the July 1933 Concordat between Adolf Hitler and the Catholic Church agree?",
           "options": [
-            "The Church would stay out of politics in return for Nazi promises to respect Catholic schools and youth clubs",
+            "The Vatican agreed to avoid politics if Hitler protected Catholic schools and clubs",
             "The Pope would join the Nazi Party",
             "All Catholic churches would convert to the Reich Church",
             "Catholic priests would lead the SA"
           ],
-          "answer": "The Church would stay out of politics in return for Nazi promises to respect Catholic schools and youth clubs",
+          "answer": "The Vatican agreed to avoid politics if Hitler protected Catholic schools and clubs",
           "a": "The Church would stay out of politics in return for Nazi promises to respect Catholic schools and youth clubs",
           "explanation": "Hitler swiftly broke the Concordat by closing Catholic youth groups and schools and arresting priests."
         },
@@ -13781,12 +14041,12 @@ export default {
           "question": "How did Pope Pius XI protest against Hitler’s broken Concordat promises in 1937?",
           "q": "How did Pope Pius XI protest against Hitler’s broken Concordat promises in 1937?",
           "options": [
-            "He issued the encyclical letter \"With Burning Anxiety\" (Mit brennender Sorge), read secretly in German churches",
+            "Pope Pius XI’s 1937 protest letter \"With Burning Anxiety\"",
             "He signed a second Concordat",
             "He moved the Vatican to Berlin",
             "He backed the Reich Church"
           ],
-          "answer": "He issued the encyclical letter \"With Burning Anxiety\" (Mit brennender Sorge), read secretly in German churches",
+          "answer": "Pope Pius XI’s 1937 protest letter \"With Burning Anxiety\"",
           "a": "He issued the encyclical letter \"With Burning Anxiety\" (Mit brennender Sorge), read secretly in German churches",
           "explanation": "Smuggled into Germany and read from pulpits in March 1937, the letter condemned Nazi racism and broken pledges."
         },
@@ -14651,7 +14911,7 @@ export default {
           "date": "1933–1941",
           "para_ref": "[1.1–1.2]",
           "title": "Nazi Racial Ideology, Eugenics & Persecuted Minorities",
-          "heading": "Nazi Racial Ideology, Eugenics & Persecuted Minorities",
+          "heading": "How did Nazi racial ideology target disabled people, Roma and Sinti, and gay men?",
           "question": "How did Nazi racial ideology target disabled people, Roma and Sinti, and gay men?",
           "questionHeading": "How did Nazi racial ideology target disabled people, Roma and Sinti, and gay men?",
           "actor": "Disabled Citizens, Roma and Sinti, Gay Men & Nazi Doctors",
@@ -14667,7 +14927,7 @@ export default {
           "date": "1933–1935",
           "para_ref": "[2.1–2.2]",
           "title": "Escalating Persecution of Jews: 1933 Boycotts & Nuremberg Laws (1935)",
-          "heading": "Escalating Persecution of Jews: 1933 Boycotts & Nuremberg Laws (1935)",
+          "heading": "How did the 1933 boycotts and Nuremberg Laws strip German Jews of rights?",
           "question": "How did the 1933 boycotts and Nuremberg Laws strip German Jews of rights?",
           "questionHeading": "How did the 1933 boycotts and Nuremberg Laws strip German Jews of rights?",
           "actor": "German Jewish Citizens, SA Pickets & Nazi Lawmakers",
@@ -14683,7 +14943,7 @@ export default {
           "date": "9–10 November 1938",
           "para_ref": "[3.1–3.2]",
           "title": "Kristallnacht (Night of Broken Glass, November 1938)",
-          "heading": "Kristallnacht (Night of Broken Glass, November 1938)",
+          "heading": "Why was Kristallnacht in November 1938 a devastating turning point?",
           "question": "Why was Kristallnacht in November 1938 a devastating turning point?",
           "questionHeading": "Why was Kristallnacht in November 1938 a devastating turning point?",
           "actor": "SA/SS Mobs, Joseph Goebbels & German Jewish Communities",
@@ -14699,7 +14959,7 @@ export default {
           "date": "1939–1941",
           "para_ref": "[4.1–4.2]",
           "title": "Wartime Escalation: Ghettos & Einsatzgruppen",
-          "heading": "Wartime Escalation: Ghettos & Einsatzgruppen",
+          "heading": "How did war escalate Nazi persecution in 1939–1941?",
           "question": "How did war escalate Nazi persecution in 1939–1941?",
           "questionHeading": "How did war escalate Nazi persecution in 1939–1941?",
           "actor": "Polish & Soviet Jews, SS Police & Einsatzgruppen Squads",
@@ -14715,7 +14975,7 @@ export default {
           "date": "January 1942–1945",
           "para_ref": "[5.1–5.2]",
           "title": "The Wannsee Conference (1942) & the \"Final Solution\"",
-          "heading": "The Wannsee Conference (1942) & the \"Final Solution\"",
+          "heading": "What was coordinated at the January 1942 Wannsee Conference?",
           "question": "What was coordinated at the January 1942 Wannsee Conference?",
           "questionHeading": "What was coordinated at the January 1942 Wannsee Conference?",
           "actor": "Reinhard Heydrich, SS Bureaucrats & Six Million Victims",
@@ -14988,39 +15248,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l11_dn1",
             "stage": 1,
-            "question": "What three German words summarised Nazi ideal expectations for women and family life?",
-            "answer": "Kinder, Küche, Kirche (Children, Kitchen, Church)",
-            "explanation": "Marriage loans and the Mother’s Cross aimed to boost \"Aryan\" births before wartime reversal."
+            "question": "What did the traditional Nazi slogan \"Kinder, Küche, Kirche\" stand for?",
+            "answer": "Children, Kitchen, Church",
+            "explanation": "The slogan summed up Nazi belief that women’s primary duty lay in motherhood and home."
           },
           {
-            "id": "aqa_germany_l11_dn2",
             "stage": 2,
-            "question": "How did the Second World War force a reversal of Nazi policy on women’s work?",
-            "answer": "From 1943 women aged 17–45 had to register for war work, bringing 3 million more women into factories and farms",
-            "explanation": "Manpower losses at the front overrode early Nazi gender ideology."
+            "question": "Why did the Nazis drop the marriage-loan ban on women working as early as 1937?",
+            "answer": "Rapid rearmament drained male workers into the army",
+            "explanation": "Economic needs forced Nazi planners to pull women back into factories even before war began."
           },
           {
-            "id": "aqa_germany_l11_dn3",
             "stage": 3,
-            "question": "Which new compulsory subject was added to biology under the Nazi school curriculum?",
-            "answer": "Race Studies (Eugenics)",
-            "explanation": "Race Studies taught false \"Aryan\" superiority and antisemitism to schoolchildren."
+            "question": "Roughly what proportion of German schoolteachers belonged to the Nazi Teachers’ League by 1937?",
+            "answer": "Ninety-seven per cent (after Jewish and anti-Nazi teachers were purged)",
+            "explanation": "Controlling teachers ensured Nazi propaganda shaped every school day."
           },
           {
-            "id": "aqa_germany_l11_dn4",
             "stage": 4,
-            "question": "What was the official English name of the BDM youth organisation for teenage German girls?",
-            "answer": "The League of German Maidens",
-            "explanation": "It trained girls in physical fitness, cooking, and childcare alongside the boys’ Hitler Youth."
+            "question": "Who served as Reich Youth Leader overseeing the Hitler Youth and BDM?",
+            "answer": "Baldur von Schirach",
+            "explanation": "Schirach absorbed or banned rival youth groups until eight million children belonged by 1939."
           },
           {
-            "id": "aqa_germany_l11_dn5",
             "stage": 5,
-            "question": "Which independent Protestant church did Pastor Martin Niemöller found in 1934?",
-            "answer": "The Confessional Church",
-            "explanation": "Around 6,000 pastors joined the Confessional Church to resist the Nazi Reich Church."
+            "question": "What did the July 1933 Concordat between Adolf Hitler and the Catholic Church agree?",
+            "answer": "The Vatican agreed to avoid politics if Hitler protected Catholic schools and clubs",
+            "explanation": "Hitler swiftly broke the Concordat by closing Catholic youth groups and schools and arresting priests."
+          },
+          {
+            "stage": 1,
+            "question": "How did the Nazi 1,000-Reichsmark marriage loan scheme encourage larger families?",
+            "answer": "Each baby cancelled one-quarter of the loan, clearing the debt after four children",
+            "explanation": "Initially, brides also had to give up paid employment to qualify for the marriage loan."
+          },
+          {
+            "stage": 2,
+            "question": "What happened to female employment during the Second World War under Total War?",
+            "answer": "Three million additional German women entered munitions factories, transport, farms, and air defence",
+            "explanation": "Wartime manpower losses forced a complete wartime reversal of early Nazi gender policy."
+          },
+          {
+            "stage": 3,
+            "question": "Which new subject became compulsory in Nazi biology classes?",
+            "answer": "Race Studies (Eugenics), teaching false \"Aryan\" racial superiority and antisemitism",
+            "explanation": "Schools used pseudo-scientific skulls and charts to indoctrinate racial hatred."
+          },
+          {
+            "stage": 4,
+            "question": "What activities formed the core of training for boys aged 14–18 inside the Hitler Youth?",
+            "answer": "Marching, camping, sports, map-reading, digging trenches, and firing small-calibre rifles",
+            "explanation": "Hitler Youth deliberately moulded boys into obedient, physically hardened future soldiers."
+          },
+          {
+            "stage": 5,
+            "question": "How did Pope Pius XI protest against Hitler’s broken Concordat promises in 1937?",
+            "answer": "Pope Pius XI’s 1937 protest letter \"With Burning Anxiety\"",
+            "explanation": "Smuggled into Germany and read from pulpits in March 1937, the letter condemned Nazi racism and broken pledges."
           }
         ]
       },
@@ -15061,12 +15346,12 @@ export default {
           "question": "Which courageous Catholic bishop’s 1941 public sermons helped force Hitler to officially halt T4 gassings inside Germany?",
           "q": "Which courageous Catholic bishop’s 1941 public sermons helped force Hitler to officially halt T4 gassings inside Germany?",
           "options": [
-            "Bishop Clemens August von Galen of Münster",
+            "Bishop von Galen",
             "Reich Bishop Ludwig Müller",
             "Franz von Papen",
             "Reinhard Heydrich"
           ],
-          "answer": "Bishop Clemens August von Galen of Münster",
+          "answer": "Bishop von Galen",
           "a": "Bishop Clemens August von Galen of Münster",
           "explanation": "Fearing public anger during wartime, Hitler halted official T4 gas operations, though secret killings continued."
         },
@@ -15166,12 +15451,12 @@ export default {
           "question": "What scale of destruction occurred across Germany and Austria during Kristallnacht (November 1938)?",
           "q": "What scale of destruction occurred across Germany and Austria during Kristallnacht (November 1938)?",
           "options": [
-            "Nearly 100 Jews murdered, over 250 synagogues burned, 7,500 shops smashed, and 30,000 Jewish men jailed in camps",
+            "Nearly one hundred Jews murdered, over two hundred fifty synagogues burned, and thirty thousand arrested",
             "Only three shop windows broken in Munich",
             "Zero arrests took place",
             "All synagogues were protected by police"
           ],
-          "answer": "Nearly 100 Jews murdered, over 250 synagogues burned, 7,500 shops smashed, and 30,000 Jewish men jailed in camps",
+          "answer": "Nearly one hundred Jews murdered, over two hundred fifty synagogues burned, and thirty thousand arrested",
           "a": "Nearly 100 Jews murdered, over 250 synagogues burned, 7,500 shops smashed, and 30,000 Jewish men jailed in camps",
           "explanation": "Kristallnacht marked the brutal crossing from discrimination into open mass state violence."
         },
@@ -15181,12 +15466,12 @@ export default {
           "question": "What cruel financial punishment did Hermann Göring impose on Germany’s Jewish community immediately after Kristallnacht?",
           "q": "What cruel financial punishment did Hermann Göring impose on Germany’s Jewish community immediately after Kristallnacht?",
           "options": [
-            "A collective fine of one billion Reichsmarks while insurance payouts went to the state",
+            "Göring fined the Jewish community one billion Reichsmarks to pay for the damage",
             "Free compensation for damaged synagogues",
             "Tax exemption for five years",
             "A loan to rebuild shops"
           ],
-          "answer": "A collective fine of one billion Reichsmarks while insurance payouts went to the state",
+          "answer": "Göring fined the Jewish community one billion Reichsmarks to pay for the damage",
           "a": "A collective fine of one billion Reichsmarks while insurance payouts went to the state",
           "explanation": "Jewish children were also expelled from state schools and remaining Jewish businesses seized."
         },
@@ -15196,12 +15481,12 @@ export default {
           "question": "How did roughly ten thousand Jewish children escape Nazi territory to Britain between December 1938 and August 1939?",
           "q": "How did roughly ten thousand Jewish children escape Nazi territory to Britain between December 1938 and August 1939?",
           "options": [
-            "Aboard the Kindertransport rescue trains and ferries",
+            "Roughly ten thousand unaccompanied children escaped to Britain via the Kindertransport",
             "Via the League of Nations airlift",
             "Through the Berlin Olympics",
             "Under the Concordat"
           ],
-          "answer": "Aboard the Kindertransport rescue trains and ferries",
+          "answer": "Roughly ten thousand unaccompanied children escaped to Britain via the Kindertransport",
           "a": "Aboard the Kindertransport rescue trains and ferries",
           "explanation": "After Kristallnacht, British rescue schemes admitted unaccompanied children before war sealed borders."
         },
@@ -15211,12 +15496,12 @@ export default {
           "question": "How did the September 1939 invasion of Poland dramatically change Nazi anti-Jewish policy?",
           "q": "How did the September 1939 invasion of Poland dramatically change Nazi anti-Jewish policy?",
           "options": [
-            "Three million Polish Jews fell under Nazi rule and were trapped inside walled, starving urban ghettos",
+            "Three million Polish Jews came under Nazi control inside walled, overcrowded ghettos",
             "Persecution paused during the war",
             "Poland’s Jews were granted full German citizenship",
             "All Jews emigrated freely to Britain"
           ],
-          "answer": "Three million Polish Jews fell under Nazi rule and were trapped inside walled, starving urban ghettos",
+          "answer": "Three million Polish Jews came under Nazi control inside walled, overcrowded ghettos",
           "a": "Three million Polish Jews fell under Nazi rule and were trapped inside walled, starving urban ghettos",
           "explanation": "Starvation, overcrowding, and typhus killed tens of thousands inside ghettos like Warsaw and Łódź."
         },
@@ -15226,27 +15511,27 @@ export default {
           "question": "Who were the Einsatzgruppen deployed following the June 1941 invasion of the Soviet Union?",
           "q": "Who were the Einsatzgruppen deployed following the June 1941 invasion of the Soviet Union?",
           "options": [
-            "Mobile SS killing squads that rounded up and shot over one million Jewish civilians, Roma, and Soviet officials",
+            "Four mobile SS killing squads that shot over one million victims in the East",
             "Factory safety inspectors",
             "Youth hiking leaders",
             "Allied bombing pilots"
           ],
-          "answer": "Mobile SS killing squads that rounded up and shot over one million Jewish civilians, Roma, and Soviet officials",
+          "answer": "Four mobile SS killing squads that shot over one million victims in the East",
           "a": "Mobile SS killing squads that rounded up and shot over one million Jewish civilians, Roma, and Soviet officials",
           "explanation": "Mass shootings at sites like Babi Yar marked the transition to systematic genocide."
         },
         {
           "id": "aqa_germany_l11_q15",
           "stage": 4,
-          "question": "What compulsory identifying mark were German Jews forced to sew onto outer clothing from September 1941?",
+          "question": "At which infamous ravine near Kyiv did Einsatzgruppen killing squads shoot tens of thousands of victims?",
           "q": "What compulsory identifying mark were German Jews forced to sew onto outer clothing from September 1941?",
           "options": [
-            "A yellow Star of David badge marked \"Jude\"",
-            "A blue ribbon",
-            "A bronze cross",
-            "No mark was required in Germany"
+            "Babi Yar near Kyiv",
+            "Wannsee near Berlin",
+            "Dachau near Munich",
+            "Landsberg in Bavaria"
           ],
-          "answer": "A yellow Star of David badge marked \"Jude\"",
+          "answer": "Babi Yar near Kyiv",
           "a": "A yellow Star of David badge marked \"Jude\"",
           "explanation": "The yellow star isolated Jewish Germans publicly ahead of mass deportations east."
         },
@@ -15256,12 +15541,12 @@ export default {
           "question": "What were daily food rations restricted to inside major occupied Polish ghettos like Warsaw?",
           "q": "What were daily food rations restricted to inside major occupied Polish ghettos like Warsaw?",
           "options": [
-            "Starvation levels under 300 calories per day",
+            "Under three hundred calories a day",
             "Normal German wartime rations",
             "Over 2,500 calories per day",
             "Unlimited Red Cross parcels"
           ],
-          "answer": "Starvation levels under 300 calories per day",
+          "answer": "Under three hundred calories a day",
           "a": "Starvation levels under 300 calories per day",
           "explanation": "Deliberate starvation and disease killed roughly 80,000–100,000 residents inside Warsaw Ghetto alone."
         },
@@ -15928,7 +16213,7 @@ export default {
           "date": "1933–1945",
           "para_ref": "[1.1–1.2]",
           "title": "The Police State: SS, Gestapo, Camps & Nazi Courts",
-          "heading": "The Police State: SS, Gestapo, Camps & Nazi Courts",
+          "heading": "How did the SS, Gestapo, concentration camps, and Nazi courts enforce fear?",
           "question": "How did the SS, Gestapo, concentration camps, and Nazi courts enforce fear?",
           "questionHeading": "How did the SS, Gestapo, concentration camps, and Nazi courts enforce fear?",
           "actor": "Heinrich Himmler, SS, Gestapo & Roland Freisler",
@@ -15944,7 +16229,7 @@ export default {
           "date": "1933–1945",
           "para_ref": "[2.1–2.2]",
           "title": "Propaganda & Censorship: Goebbels, Rallies, Radio, Press & Cinema",
-          "heading": "Propaganda & Censorship: Goebbels, Rallies, Radio, Press & Cinema",
+          "heading": "How did Goebbels use rallies, radio, press, and cinema to control public opinion?",
           "question": "How did Goebbels use rallies, radio, press, and cinema to control public opinion?",
           "questionHeading": "How did Goebbels use rallies, radio, press, and cinema to control public opinion?",
           "actor": "Joseph Goebbels, Albert Speer & Leni Riefenstahl",
@@ -15960,7 +16245,7 @@ export default {
           "date": "1933–1939",
           "para_ref": "[3.1–3.2]",
           "title": "1936 Berlin Olympics & Nazi Culture",
-          "heading": "1936 Berlin Olympics & Nazi Culture",
+          "heading": "How did the 1936 Berlin Olympics and Nazi cultural policies serve the regime?",
           "question": "How did the 1936 Berlin Olympics and Nazi cultural policies serve the regime?",
           "questionHeading": "How did the 1936 Berlin Olympics and Nazi cultural policies serve the regime?",
           "actor": "Jesse Owens, Nazi Cultural Chambers & Banned Artists",
@@ -15976,7 +16261,7 @@ export default {
           "date": "1936–1945",
           "para_ref": "[4.1–4.2]",
           "title": "Youth & Church Opposition: Edelweiss Pirates, Swing Youth & Bonhoeffer",
-          "heading": "Youth & Church Opposition: Edelweiss Pirates, Swing Youth & Bonhoeffer",
+          "heading": "How did Edelweiss Pirates, Swing Youth, and Bonhoeffer show resistance?",
           "question": "How did Edelweiss Pirates, Swing Youth, and Bonhoeffer show resistance?",
           "questionHeading": "How did Edelweiss Pirates, Swing Youth, and Bonhoeffer show resistance?",
           "actor": "Edelweiss Pirates, Swing Youth & Pastor Dietrich Bonhoeffer",
@@ -15992,7 +16277,7 @@ export default {
           "date": "1942–1944",
           "para_ref": "[5.1–5.2]",
           "title": "The White Rose Group & the July Bomb Plot (1944)",
-          "heading": "The White Rose Group & the July Bomb Plot (1944)",
+          "heading": "Why did the White Rose and July Bomb Plot (1944) fail to stop Hitler?",
           "question": "Why did the White Rose and July Bomb Plot (1944) fail to stop Hitler?",
           "questionHeading": "Why did the White Rose and July Bomb Plot (1944) fail to stop Hitler?",
           "actor": "Sophie & Hans Scholl and Colonel Claus von Stauffenberg",
@@ -16265,39 +16550,64 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "id": "aqa_germany_l12_dn1",
             "stage": 1,
-            "question": "What secret Nazi programme from 1939 murdered over 70,000 disabled adults and 5,000 children?",
-            "answer": "The T4 programme",
-            "explanation": "Pioneered under eugenics, T4 gas chambers were later expanded for the Final Solution."
+            "question": "Approximately how many disabled German citizens were forcibly sterilised under the July 1933 Sterilisation Law?",
+            "answer": "Over 350,000 citizens",
+            "explanation": "Nazi Hereditary Health Courts ordered mass forced sterilisations as part of eugenic policy."
           },
           {
-            "id": "aqa_germany_l12_dn2",
             "stage": 2,
-            "question": "What did the September 1935 Nuremberg Laws strip from German Jewish citizens?",
-            "answer": "German citizenship, voting rights, and the right to marry non-Jews",
-            "explanation": "Ancestry charts defined Jewishness strictly by grandparents’ bloodlines."
+            "question": "What happened across Germany on 1 April 1933 to begin state-backed anti-Jewish persecution?",
+            "answer": "SA stormtroopers staged a nationwide one-day boycott outside Jewish-owned shops",
+            "explanation": "Boycott pickets painted Stars of David on windows and intimidated German customers."
           },
           {
-            "id": "aqa_germany_l12_dn3",
             "stage": 3,
-            "question": "What happened during Kristallnacht on 9–10 November 1938?",
-            "answer": "Nazi mobs burned 250+ synagogues, smashed 7,500 shops, killed nearly 100 Jews, and jailed 30,000 men",
-            "explanation": "Kristallnacht marked the brutal crossing from discrimination to open mass state violence."
+            "question": "What pretext did Joseph Goebbels use to unleash Kristallnacht on 9–10 November 1938?",
+            "answer": "A young Jewish refugee shooting a German embassy diplomat in Paris",
+            "explanation": "Goebbels ordered SA and SS units in plain clothes to stage nationwide attacks disguised as public anger."
           },
           {
-            "id": "aqa_germany_l12_dn4",
             "stage": 4,
-            "question": "Who were the mobile SS killing squads that shot over one million victims in the USSR from June 1941?",
-            "answer": "The Einsatzgruppen",
-            "explanation": "Operating behind advancing German armies, they carried out mass open-air shootings like Babi Yar."
+            "question": "How did the September 1939 invasion of Poland dramatically change Nazi anti-Jewish policy?",
+            "answer": "Three million Polish Jews came under Nazi control inside walled, overcrowded ghettos",
+            "explanation": "Starvation, overcrowding, and typhus killed tens of thousands inside ghettos like Warsaw and Łódź."
           },
           {
-            "id": "aqa_germany_l12_dn5",
             "stage": 5,
-            "question": "What was coordinated by Reinhard Heydrich at the January 1942 Wannsee Conference?",
-            "answer": "The continent-wide \"Final Solution\" deporting European Jews to extermination camps",
-            "explanation": "Six million European Jews were murdered in death camps like Auschwitz-Birkenau by 1945."
+            "question": "Who chaired the Wannsee Conference on 20 January 1942 in Berlin?",
+            "answer": "Reinhard Heydrich (SS deputy to Heinrich Himmler)",
+            "explanation": "Heydrich brought together fifteen SS and government officials to coordinate continental mass murder."
+          },
+          {
+            "stage": 1,
+            "question": "Who were the primary victims murdered under the secret Nazi T4 programme from 1939?",
+            "answer": "Over 70,000 disabled adults and 5,000 disabled children",
+            "explanation": "T4 pioneered lethal gas chambers later expanded in the extermination camps."
+          },
+          {
+            "stage": 2,
+            "question": "What did the Reich Citizenship Law—part of the September 1935 Nuremberg Laws—do to German Jews?",
+            "answer": "Stripped Jews of German citizenship and voting rights, reducing them to second-class subjects",
+            "explanation": "Alongside the Blood Protection Law, the Nuremberg Laws legalised total racial exclusion."
+          },
+          {
+            "stage": 3,
+            "question": "What scale of destruction occurred across Germany and Austria during Kristallnacht (November 1938)?",
+            "answer": "Nearly one hundred Jews murdered, over two hundred fifty synagogues burned, and thirty thousand arrested",
+            "explanation": "Kristallnacht marked the brutal crossing from discrimination into open mass state violence."
+          },
+          {
+            "stage": 4,
+            "question": "Who were the Einsatzgruppen deployed following the June 1941 invasion of the Soviet Union?",
+            "answer": "Four mobile SS killing squads that shot over one million victims in the East",
+            "explanation": "Mass shootings at sites like Babi Yar marked the transition to systematic genocide."
+          },
+          {
+            "stage": 5,
+            "question": "What Nazi code-phrase agreed at Wannsee stood for the systematic extermination of Europe’s Jews?",
+            "answer": "The \"Final Solution\"",
+            "explanation": "Officials planned to deport eleven million European Jews to industrial death camps across occupied Poland."
           }
         ]
       },
@@ -16323,12 +16633,12 @@ export default {
           "question": "Why was the Gestapo secret police so deeply feared despite having fewer than 30,000 officers nationwide?",
           "q": "Why was the Gestapo secret police so deeply feared despite having fewer than 30,000 officers nationwide?",
           "options": [
-            "Because thousands of block wardens and ordinary citizens voluntarily informed on neighbours, and arrests needed no warrant",
+            "Nazi block wardens and ordinary citizens denouncing neighbours, plus protective custody without warrants",
             "Because every street corner had ten armed Gestapo tanks",
             "Because they wore bright red uniforms",
             "Because they held public jury trials"
           ],
-          "answer": "Because thousands of block wardens and ordinary citizens voluntarily informed on neighbours, and arrests needed no warrant",
+          "answer": "Nazi block wardens and ordinary citizens denouncing neighbours, plus protective custody without warrants",
           "a": "Because thousands of block wardens and ordinary citizens voluntarily informed on neighbours, and arrests needed no warrant",
           "explanation": "Fear of neighbour denunciations made ordinary citizens police themselves."
         },
@@ -16353,12 +16663,12 @@ export default {
           "question": "Roughly how many Germans were imprisoned in concentration camps for political offences before 1939?",
           "q": "Roughly how many Germans were imprisoned in concentration camps for political offences before 1939?",
           "options": [
-            "Over 225,000 political prisoners",
+            "Over two hundred and twenty-five thousand Germans jailed for political crimes",
             "Under 500 prisoners",
             "Zero German citizens—only foreigners",
             "Ten million prisoners"
           ],
-          "answer": "Over 225,000 political prisoners",
+          "answer": "Over two hundred and twenty-five thousand Germans jailed for political crimes",
           "a": "Over 225,000 political prisoners",
           "explanation": "Camps like Dachau, Buchenwald, and Sachsenhausen terrified potential political opponents into silence."
         },
@@ -16383,12 +16693,12 @@ export default {
           "question": "How did Joseph Goebbels control Germany’s newspapers and press after 1933?",
           "q": "How did Joseph Goebbels control Germany’s newspapers and press after 1933?",
           "options": [
-            "Shutting over 1,600 opposition papers and issuing daily orders dictating exactly what editors printed",
+            "Goebbels told the press what to print, shutting over sixteen hundred opposition papers",
             "Encouraging free debate between rival papers",
             "Banning all newspapers completely",
             "Allowing British papers to print freely"
           ],
-          "answer": "Shutting over 1,600 opposition papers and issuing daily orders dictating exactly what editors printed",
+          "answer": "Goebbels told the press what to print, shutting over sixteen hundred opposition papers",
           "a": "Shutting over 1,600 opposition papers and issuing daily orders dictating exactly what editors printed",
           "explanation": "Total press censorship eliminated independent journalism across Germany."
         },
@@ -16398,12 +16708,12 @@ export default {
           "question": "What visual spectacle did architect Albert Speer design for the annual Nuremberg Party Rallies?",
           "q": "What visual spectacle did architect Albert Speer design for the annual Nuremberg Party Rallies?",
           "options": [
-            "The \"Cathedral of Light\" using 150 vertical anti-aircraft searchlights illuminating massed columns",
+            "Speer’s dazzling searchlight \"Cathedral of Light\" at the Nuremberg Rallies",
             "A giant glass Bauhaus tower",
             "An underwater submarine show",
             "A silent silent-film theatre"
           ],
-          "answer": "The \"Cathedral of Light\" using 150 vertical anti-aircraft searchlights illuminating massed columns",
+          "answer": "Speer’s dazzling searchlight \"Cathedral of Light\" at the Nuremberg Rallies",
           "a": "The \"Cathedral of Light\" using 150 vertical anti-aircraft searchlights illuminating massed columns",
           "explanation": "Dazzling staging created emotional awe and a powerful illusion of national unity."
         },
@@ -16413,12 +16723,12 @@ export default {
           "question": "How did Goebbels make Nazi cinema effective propaganda for ordinary filmgoers?",
           "q": "How did Goebbels make Nazi cinema effective propaganda for ordinary filmgoers?",
           "options": [
-            "Mixing entertaining comedies and dramas with mandatory Nazi newsreels and targeted political films",
+            "Goebbels mixed light comedies with mandatory Nazi newsreels and propaganda films",
             "Showing strictly six-hour silent lectures",
             "Banning music and actors from cinema",
             "Closing all cinemas after 1935"
           ],
-          "answer": "Mixing entertaining comedies and dramas with mandatory Nazi newsreels and targeted political films",
+          "answer": "Goebbels mixed light comedies with mandatory Nazi newsreels and propaganda films",
           "a": "Mixing entertaining comedies and dramas with mandatory Nazi newsreels and targeted political films",
           "explanation": "Subtle entertainment kept audiences returning while absorbing Nazi values."
         },
@@ -16488,12 +16798,12 @@ export default {
           "question": "Who were the Edelweiss Pirates in Nazi Germany?",
           "q": "Who were the Edelweiss Pirates in Nazi Germany?",
           "options": [
-            "Working-class youth gangs in Rhineland cities who rejected Hitler Youth, mocked Nazi songs, and later aided deserters",
+            "Working-class youths in Cologne who mocked songs, fought Hitler Youth, and sheltered deserters",
             "Elite SS naval commandos",
             "Wealthy Berlin bank owners",
             "Pro-Nazi university lecturers"
           ],
-          "answer": "Working-class youth gangs in Rhineland cities who rejected Hitler Youth, mocked Nazi songs, and later aided deserters",
+          "answer": "Working-class youths in Cologne who mocked songs, fought Hitler Youth, and sheltered deserters",
           "a": "Working-class youth gangs in Rhineland cities who rejected Hitler Youth, mocked Nazi songs, and later aided deserters",
           "explanation": "In November 1944, the Gestapo publicly hanged twelve Cologne resisters including teenage Pirates."
         },
@@ -16503,12 +16813,12 @@ export default {
           "question": "How did the middle-class \"Swing Youth\" in cities like Hamburg defy Nazi conformity?",
           "q": "How did the middle-class \"Swing Youth\" in cities like Hamburg defy Nazi conformity?",
           "options": [
-            "Listening and dancing to banned American jazz, wearing long hair and English styles, and welcoming Jewish friends",
+            "Defied strict rules through American jazz, English fashions, and long hair",
             "Launching armed attacks on Berlin",
             "Joining the German Labour Front",
             "Distributing Communist newspapers"
           ],
-          "answer": "Listening and dancing to banned American jazz, wearing long hair and English styles, and welcoming Jewish friends",
+          "answer": "Defied strict rules through American jazz, English fashions, and long hair",
           "a": "Listening and dancing to banned American jazz, wearing long hair and English styles, and welcoming Jewish friends",
           "explanation": "Though largely cultural defiance, Gestapo crackdowns jailed hundreds of Swing Youth during the war."
         },
@@ -16530,15 +16840,15 @@ export default {
         {
           "id": "aqa_germany_l12_q16",
           "stage": 4,
-          "question": "Why did many Germans avoid joining active resistance even if they privately disliked aspects of Nazi rule?",
+          "question": "How did Lutheran theologian Dietrich Bonhoeffer move beyond religious protest into active political resistance?",
           "q": "Why did many Germans avoid joining active resistance even if they privately disliked aspects of Nazi rule?",
           "options": [
-            "Fear of Gestapo informers and concentration camps, plus genuine approval of jobs and foreign successes",
-            "Because Hitler held free elections every year",
-            "Because opposition was legally encouraged",
-            "Because the Gestapo was disbanded in 1936"
+            "Helped smuggle Jewish citizens to Switzerland and joined military intelligence plotters",
+            "Led the Edelweiss Pirates street patrols across Cologne",
+            "Distributed White Rose leaflets inside Munich University",
+            "Planted the suitcase bomb at the Wolf’s Lair in July 1944"
           ],
-          "answer": "Fear of Gestapo informers and concentration camps, plus genuine approval of jobs and foreign successes",
+          "answer": "Helped smuggle Jewish citizens to Switzerland and joined military intelligence plotters",
           "a": "Fear of Gestapo informers and concentration camps, plus genuine approval of jobs and foreign successes",
           "explanation": "A potent mix of terror, propaganda, and economic relief kept opposition fragmented and small."
         },
@@ -17260,4 +17570,4 @@ export default {
       }
     }
   ]
-}
+};

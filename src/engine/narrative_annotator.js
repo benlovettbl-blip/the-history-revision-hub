@@ -891,7 +891,7 @@ export function initDossierPopover() {
 
     const isGcseDossierUnit = ['cme_new', 'american_west', 'anglo_saxon_norman', 'henry_viii_ministers', 'migrants_britain', 'gcse_cold_war', 'crime_punishment', 'eee', 'edexcel_medicine', 'usa', 'weimar_nazi_germany'].includes(
       String(entity.unitId || '').toLowerCase(),
-    );
+    ) || String(entity.unitId || '').toLowerCase().startsWith('aqa_') || String(entity.unitId || '').toLowerCase().startsWith('ocr_');
     const distinctionLabel = isGcseDossierUnit ? 'Exam Distinction:' : 'Key Distinction:';
     const distinctionHtml = entity.key_distinction
       ? `<div class="dossier-pop-distinction"><strong>${distinctionLabel}</strong> ${fmtDossierRichText(entity.key_distinction)}</div>`

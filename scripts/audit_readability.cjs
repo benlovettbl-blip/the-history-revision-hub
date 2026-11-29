@@ -179,7 +179,7 @@ function isExemptProperNounBold(spanText, words) {
 
 function getCohort(unitId) {
   if (unitId.startsWith('ks2_')) return 'KS2';
-  if (unitId.startsWith('ocr_') || GCSE_IDS.has(unitId)) return 'GCSE';
+  if (unitId.startsWith('ocr_') || unitId.startsWith('aqa_') || GCSE_IDS.has(unitId)) return 'GCSE';
   return 'KS3';
 }
 
