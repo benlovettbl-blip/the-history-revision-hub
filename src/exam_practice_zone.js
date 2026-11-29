@@ -80,6 +80,60 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     }
   }
 
+  // 0b. AQA GCSE (9-1) History (8145) Structure Strips
+  if (String(unitId || '').startsWith('aqa_')) {
+    if (qType.includes('aqa_interp_diff') || (marks === 4 && /how does interpretation/i.test(qText))) {
+      return `<strong>4-Mark AQA Interpretation Difference Strip (8145 Paper 1A Q1):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Content Contrast Only [4 Marks]:</strong> Focus strictly on <em>what</em> Interpretations A and B say (do NOT discuss provenance here).</li>
+  <li><strong>Quote &amp; Contrast:</strong> Identify 2 clear differences in content/viewpoint, backed by brief quotes from both A and B.</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_interp_why') || (marks === 4 && /why might the authors of interpretations/i.test(qText))) {
+      return `<strong>4-Mark AQA Provenance / Why Interpretations Differ Strip (8145 Paper 1A Q2):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Author Provenance [4 Marks]:</strong> Compare the <em>time, place, status, motive, and audience</em> of both authors (A and B).</li>
+  <li><strong>Explain the Difference:</strong> Explicitly link each author's background to why their judgement differs.</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_convincing') || (marks === 8 && /convincing/i.test(qText))) {
+      return `<strong>8-Mark AQA 'How Convincing' Evaluation Strip (8145 Paper 1A Q3 / Paper 2B Q1):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Test Claims Against Knowledge [1–6 Marks]:</strong> Evaluate what the interpretation(s) say against precise contextual knowledge (what is accurate vs what is exaggerated or omitted).</li>
+  <li><strong>Sustained Judgement [7–8 Marks]:</strong> Reach a clear verdict on <em>how convincing</em> (or <em>which interpretation is more convincing</em>) with specific factual proof.</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_source_support') || (marks === 4 && /how do you know/i.test(qText))) {
+      return `<strong>4-Mark AQA Source Support / Opposition Strip (8145 Paper 1B Q1):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Visual/Text Detail [2 Marks]:</strong> Pick 1–2 literal details from Source A that support or oppose the statement.</li>
+  <li><strong>Contextual Knowledge [2 Marks]:</strong> Explain those details using precise historical context from the period.</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_utility_12') || (marks === 12 && /how useful/i.test(qText))) {
+      return `<strong>12-Mark AQA Two-Source Utility Strip (8145 Paper 1B Q2):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Source B (Content + Provenance + Context) [5–6 Marks]:</strong> Judge what Source B reveals, test against own knowledge, and evaluate its author, date, and purpose.</li>
+  <li><strong>Source C (Content + Provenance + Context) [5–6 Marks]:</strong> Repeat for Source C, then finish with a brief comparative judgement on both sources together.</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_account_8') || (marks === 8 && /write an account/i.test(qText))) {
+      return `<strong>8-Mark AQA Analytical Account Strip (8145 Paper 1B Q3 / Paper 2B Q3):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Cause → Turning Point → Consequence [8 Marks]:</strong> Sequence events chronologically while explicitly explaining <em>how and why</em> each step caused wider tension, change, or crisis.</li>
+</ul>`;
+    }
+    if (qType.includes('aqa_historic_env_16') || (marks === 16 && (String(unitId).includes('elizabethan') || String(unitId).includes('norman')))) {
+      return `<strong>16-Mark AQA Historic Environment Essay Strip (8145 Paper 2B Q4 · 0 SPaG):</strong>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Avoid the "Tour-Guide Trap":</strong> Every physical feature of the site MUST be linked directly to wider historical context (politics, wealth, religion, poverty, or warfare).</li>
+  <li><strong>Paragraph 1 (Supports Statement):</strong> Use 2–3 concrete physical site details proving the named factor in the statement.</li>
+  <li><strong>Paragraphs 2–3 (Other Factors Shown by the Site):</strong> Analyse 2 alternative factors revealed by the site's design, location, function, or key people.</li>
+  <li><strong>Conclusion (Level 4 Verdict):</strong> Make a sustained judgement weighing how far the site supports the statement.</li>
+</ul>`;
+    }
+  }
+
   // 1a. Paper 2 Booklet B1/B3 Two Features Question (4 Marks: 2 × 2m in Anglo-Saxon & Norman / Henry VIII Q4a)
   if (
     (unitId === 'anglo_saxon_norman' || unitId === 'henry_viii_ministers') &&
@@ -342,6 +396,15 @@ export function getPacingMinutes(marks, unitId = '', qType = '', qText = '') {
   const normUnit = (unitId || '').toLowerCase();
   const normText = (qText || '').toLowerCase();
   const normType = (qType || '').toLowerCase();
+
+  // AQA GCSE History (8145)
+  if (normUnit.startsWith('aqa_')) {
+    if (marks === 4) return 5;
+    if (marks === 8) return 10;
+    if (marks === 12) return 15;
+    if (marks === 16) return 22;
+    return Math.max(4, Math.round(marks * 1.25));
+  }
 
   // Period Study (Paper 2: CME & Cold War)
   if (normUnit.includes('cme') || normUnit.includes('cold_war')) {

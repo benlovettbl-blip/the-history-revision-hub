@@ -1,0 +1,147 @@
+{
+  "id": "aqa_8145_conflict_interwar",
+  "code": "8145/1B/B",
+  "examBoard": "AQA GCSE (9–1) History (8145)",
+  "paper": "Paper 1 Section B (Wider World Depth Study)",
+  "paperType": "AQA Wider World Depth Study",
+  "title": "Hub GCSE History Topic Checklist (Aligned to AQA 8145)",
+  "subtitle": "Option 1B/B: Conflict and tension: the inter-war years, 1918–1939",
+  "shortTitle": "Conflict & Tension, 1918–39 (AQA)",
+  "exam_structure": {
+    "paper_code": "8145/1B/B",
+    "paper_name": "Paper 1 Section B: Wider World Depth Study (1918–1939)",
+    "total_marks": 44,
+    "duration_minutes": 60,
+    "weighting": "25% of total GCSE (40m + 4 SPaG)",
+    "overview": "Q1 Source A supports/opposes statement — how do you know? (4m), Q2 How useful are Sources B and C? (12m), Q3 Write an account of how X led to international crisis (8m), Q4 Statement evaluation essay (16m + 4 SPaG)."
+  },
+  "stats": {
+    "sectionsCount": 3,
+    "topicsCount": 12,
+    "pointsCount": 28
+  },
+  "sections": [
+    {
+      "id": "part-1",
+      "keyTopicNumber": 1,
+      "title": "Part one: Peacemaking, 1918–1919",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The Armistice and aims of the peacemakers",
+          "points": [
+            "The November 1918 Armistice and the devastated state of Europe",
+            "Aims of the ‘Big Three’ at Paris: Woodrow Wilson (Fourteen Points), Georges Clemenceau, and David Lloyd George",
+            "Clashes and compromises between the Big Three"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The Treaty of Versailles: main terms",
+          "points": [
+            "Diktat, territorial losses (Alsace-Lorraine, Polish Corridor, Saar, colonies), and ban on Anschluss",
+            "Military restrictions (100,000 army, no air force/submarines, Rhineland demilitarised), Article 231 War Guilt, and £6.6 billion reparations"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Reactions and satisfaction of the Allies and Germany",
+          "points": [
+            "German outrage and impact on the Weimar Republic",
+            "Mixed Allied reactions: why Clemenceau, Lloyd George, and Wilson were each partly satisfied and partly dissatisfied"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The wider settlement and fairness of Versailles",
+          "points": [
+            "Other peace treaties (Saint-Germain, Trianon, Neuilly, Sèvres) and the creation of new European states",
+            "Debating how fair and workable the Treaty of Versailles was in the context of 1919"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "keyTopicNumber": 2,
+      "title": "Part two: The League of Nations and international peace, 1920–1939",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Formation, structure, and early membership of the League",
+          "points": [
+            "Covenant aims: collective security, disarmament, improving living conditions, and upholding Versailles",
+            "Structure and powers: Assembly, Council, Permanent Court of International Justice, Secretariat, moral condemnation, and economic sanctions",
+            "Structural weaknesses: absence of the USA, USSR, and Germany, unanimity rule, and lack of a standing army"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The League in the 1920s: successes, failures, and diplomacy",
+          "points": [
+            "Successes: Aaland Islands (1921), Upper Silesia (1921), Bulgaria (1925), and humanitarian commissions (refugees, health, slavery, ILO)",
+            "Failures: Vilna (1920), Corfu (1923), and diplomacy outside the League (Locarno Treaties 1925, Kellogg-Briand Pact 1928)"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. The Depression and the Manchurian Crisis, 1931–1933",
+          "points": [
+            "Impact of the Great Depression on international cooperation and aggression",
+            "Mukden Incident (1931), Japanese invasion of Manchuria, the Lytton Report (1932), and Japan leaving the League (1933)"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The Abyssinian Crisis and collapse of the League, 1935–1936",
+          "points": [
+            "Mussolini’s invasion of Abyssinia (1935), Haile Selassie’s appeal, and failure to close the Suez Canal or ban oil",
+            "The Hoare-Laval Pact (December 1935), Rome-Berlin Axis (1936), and why the League failed as a peacekeeping body"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "keyTopicNumber": 3,
+      "title": "Part three: The origins and outbreak of the Second World War, 1933–1939",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Hitler’s foreign policy aims and early challenges, 1933–1936",
+          "points": [
+            "Hitler’s aims: overturning Versailles, Lebensraum, Grossdeutschland, and destroying Communism",
+            "German rearmament, leaving the Disarmament Conference (1933), the Dollfuss Affair (1934), Saar Plebiscite (1935), and Anglo-German Naval Agreement (1935)",
+            "Remilitarisation of the Rhineland (March 1936) and Allied inaction"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Alliances, the Spanish Civil War, and Anschluss, 1936–1938",
+          "points": [
+            "Spanish Civil War (Guernica), Rome-Berlin Axis, and Anti-Comintern Pact (1936–37)",
+            "Anschluss with Austria (March 1938): Schuschnigg, plebiscite, and British/French reactions"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. The Sudeten Crisis, Munich Agreement, and Appeasement, 1938",
+          "points": [
+            "Neville Chamberlain’s policy of Appeasement: arguments for and against",
+            "The Sudetenland Crisis, Munich Conference (September 1938), and exclusion of Czechoslovakia and the USSR",
+            "Occupation of the rest of Czechoslovakia (March 1939) and the end of Appeasement"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The Nazi-Soviet Pact and the outbreak of war, August–September 1939",
+          "points": [
+            "British and French guarantee to Poland and breakdown of Anglo-French-Soviet talks",
+            "The Nazi-Soviet Pact (August 1939): motives of Stalin and Hitler and secret Polish partition",
+            "Invasion of Poland (1 September 1939) and British/French declarations of war (3 September 1939)"
+          ]
+        }
+      ]
+    }
+  ]
+}

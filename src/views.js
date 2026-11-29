@@ -205,7 +205,47 @@ export function renderDashboard() {
     ocr_alexander: 'Alexander the Great (356–323 BC)',
     ocr_foundations_of_rome: 'The Foundations of Rome (753–440 BC)',
     ocr_cleopatra: 'Cleopatra: Rome & Egypt (69–30 BC)',
+    aqa_germany: 'Germany: Democracy & Dictatorship (1890–1945)',
+    aqa_conflict_interwar: 'Conflict & Tension: Inter-War Years (1918–1939)',
+    aqa_health_people: 'Britain: Health & the People (c1000–Present)',
+    aqa_elizabethan_england: 'Elizabethan England (c1568–1603)',
   };
+
+  // AQA GCSE History (8145) Grouping — Auto-Displayed Only When AQA Units Are Present
+  const aqaGcseMeta = {
+    aqa_germany: {
+      paper: '8145/1A/B',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 1A • Period Study',
+      stageLabel: 'AQA Paper 1 (Sec A)',
+    },
+    aqa_conflict_interwar: {
+      paper: '8145/1B/B',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 1B • Wider World',
+      stageLabel: 'AQA Paper 1 (Sec B)',
+    },
+    aqa_health_people: {
+      paper: '8145/2A/A',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 2A • Thematic',
+      stageLabel: 'AQA Paper 2 (Sec A)',
+    },
+    aqa_elizabethan_england: {
+      paper: '8145/2B/C',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 2B • British Depth + HE',
+      stageLabel: 'AQA Paper 2 (Sec B)',
+    },
+  };
+  const aqaGcseOrder = Object.keys(aqaGcseMeta);
+  const aqaGcseUnits = units
+    .filter((u) => aqaGcseOrder.includes(u.id) || String(u.id || '').startsWith('aqa_'))
+    .sort((a, b) => {
+      const ia = aqaGcseOrder.indexOf(a.id);
+      const ib = aqaGcseOrder.indexOf(b.id);
+      return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+    });
 
   // Cambridge OCR GCSE (9–1) Ancient History (J198) Grouping — Separate Bottom Section
   const ocrAncientMeta = {
@@ -436,6 +476,33 @@ export function renderDashboard() {
       html += renderUnitCard(u, idx, meta);
     });
     html += `
+        </div>
+      </div>
+    `;
+  }
+
+  // AQA GCSE History (8145) — Dedicated Section Underneath Edexcel (auto-hidden when 0 AQA units exist)
+  if (aqaGcseUnits.length > 0) {
+    html += `
+      <div class="dashboard-curriculum-block stage-block-aqa-gcse" id="block-aqa-gcse" style="margin-top: 28px; margin-bottom: 24px; padding: 18px 20px 8px 20px; background: linear-gradient(180deg, rgba(245,243,255,0.78) 0%, rgba(255,255,255,0.96) 100%); border: 1.5px solid #ddd6fe; border-radius: 16px; box-shadow: 0 4px 16px rgba(91, 33, 182, 0.06);">
+        <div id="aqa-gcse-section" style="position: relative; top: -14px;"></div>
+        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1.5px solid #ddd6fe;">
+          <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+            <span style="background: #5b21b6; color: #ffffff; border: 1px solid #4c1d95; padding: 3px 10px; border-radius: 6px; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;">AQA GCSE • 8145</span>
+            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.24rem; font-weight: 800; color: #2e1065;">
+              AQA GCSE History (Papers 1 &amp; 2 + Historic Environment)
+            </h3>
+          </div>
+          <span style="font-size: 0.75rem; font-weight: 700; color: #5b21b6;">Specification 8145 • ${aqaGcseUnits.length} Unit${aqaGcseUnits.length === 1 ? '' : 's'}</span>
+        </div>
+
+        <div class="modules-grid aqa-gcse-modules-grid" style="margin-bottom: 1rem;">
+          ${aqaGcseUnits
+            .map((u, idx) => {
+              const meta = aqaGcseMeta[u.id] || { stage: 'aqa-gcse', paperBadge: 'AQA 8145' };
+              return renderUnitCard(u, idx, meta);
+            })
+            .join('')}
         </div>
       </div>
     `;

@@ -52,6 +52,14 @@ export function getCanonicalGcsePaperCode(unitId) {
       return 'Component 2 Sec A (J198/02)';
     case 'ocr_cleopatra':
       return 'Component 2 Sec C (J198/02)';
+    case 'aqa_germany':
+      return 'AQA Paper 1A (8145/1A/B)';
+    case 'aqa_conflict_interwar':
+      return 'AQA Paper 1B (8145/1B/B)';
+    case 'aqa_health_people':
+      return 'AQA Paper 2A (8145/2A/A)';
+    case 'aqa_elizabethan_england':
+      return 'AQA Paper 2B (8145/2B/C)';
     default:
       return 'Pearson Edexcel GCSE (9–1)';
   }
@@ -565,7 +573,7 @@ export function initLessonExamPractice(unitId, lesson) {
     const paperCode = q.paperCode || getCanonicalGcsePaperCode(unitId);
 
     const isOcrUnit = String(unitId || '').startsWith('ocr_');
-    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'weimar_nazi_germany', 'usa'].includes(unitId);
+    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'weimar_nazi_germany', 'usa', 'aqa_conflict_interwar', 'aqa_health_people'].includes(unitId);
     const hasSpag =
       isSpagPaper &&
       (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(`${q.type || ''} ${q.marksDisplay || ''}`) ||

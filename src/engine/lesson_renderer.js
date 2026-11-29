@@ -1876,6 +1876,20 @@ export function renderLesson(lesson) {
       `;
     }
 
+    if (lesson.aqa_historic_environment) {
+      const mountId = `aqa-he-studio-mount-${lesson.id || 'current'}`;
+      htmlNarrative += `<div id="${mountId}" class="aqa-he-lesson-mount"></div>`;
+      window.postRenderHooks.push(() => {
+        const el = document.getElementById(mountId);
+        if (el && typeof window.mountAqaHistoricEnvironment === 'function') {
+          window.mountAqaHistoricEnvironment(el, {
+            unitId,
+            ...(lesson.aqa_historic_environment || {}),
+          });
+        }
+      });
+    }
+
     if (lesson.note_scaffold) {
       htmlNarrative += renderLessonNoteScaffold(lesson, unitId);
       window.postRenderHooks.push(() => {

@@ -265,6 +265,28 @@ const CANONICAL_KT_TITLES = {
     KT3: 'Cleopatra & Mark Antony: Tarsus to Donations, 42–34 BC',
     KT4: 'Propaganda War, Actium & Suicide, 33–30 BC',
   },
+  aqa_germany: {
+    KT1: 'Part 1: Germany and the Growth of Democracy, 1890–1929',
+    KT2: 'Part 2: Germany and the Depression, 1929–1934',
+    KT3: 'Part 3: The Experiences of Germans under the Nazis, 1933–1945',
+  },
+  aqa_conflict_interwar: {
+    KT1: 'Part 1: Peacemaking, 1918–1919',
+    KT2: 'Part 2: The League of Nations and International Peace, 1920–1936',
+    KT3: 'Part 3: The Origins and Outbreak of the Second World War, 1933–1939',
+  },
+  aqa_health_people: {
+    KT1: 'Part 1: Medicine Stands Still (Medieval, c1000–c1500)',
+    KT2: 'Part 2: The Beginnings of Change (Renaissance & 18th Century)',
+    KT3: 'Part 3: A Revolution in Medicine (19th Century)',
+    KT4: 'Part 4: Modern Medicine (20th Century to Present)',
+  },
+  aqa_elizabethan_england: {
+    KT1: 'Part 1: Elizabeth’s Court and Parliament, c1568–1603',
+    KT2: 'Part 2: Life in Elizabethan Times',
+    KT3: 'Part 3: Troubles at Home and Abroad',
+    KT4: 'Part 4: The Historic Environment of Elizabethan England (2027–2029)',
+  },
 };
 
 const directoryCache = new Map();
@@ -470,6 +492,137 @@ export function normalizeExamTariff(qObj = {}) {
       minsSuggested: 6,
       family: isAccuracy ? 'ocr_accuracy_5' : isLearn ? 'ocr_learn_5' : 'ocr_discrete_5',
     };
+  }
+
+  // AQA 8145 Question Families (explicitly prefixed aqa_* so Edexcel classification is 100% untouched)
+  if (rawType.startsWith('aqa_')) {
+    if (rawType.includes('aqa_historic_env_16')) {
+      return {
+        marks: 16,
+        rawMarks: 16,
+        spagMarks: 0,
+        tariffKey: '16m',
+        badgeLabel: '16m Historic Environment (AO1+AO2)',
+        minsSuggested: 25,
+        family: 'aqa_historic_env_16',
+      };
+    }
+    if (rawType.includes('aqa_factors_16_spag') || rawType.includes('aqa_essay_16_spag')) {
+      return {
+        marks: 16,
+        rawMarks: 16,
+        spagMarks: 4,
+        tariffKey: '16m',
+        badgeLabel: rawType.includes('factors') ? '16m (+4 SPaG) Factors Essay' : '16m (+4 SPaG) Essay',
+        minsSuggested: 24,
+        family: rawType.includes('factors') ? 'aqa_factors_16_spag' : 'aqa_essay_16_spag',
+      };
+    }
+    if (rawType.includes('aqa_utility_12')) {
+      return {
+        marks: 12,
+        rawMarks: 12,
+        spagMarks: 0,
+        tariffKey: '12m',
+        badgeLabel: '12m Two-Source Utility (AO3)',
+        minsSuggested: 15,
+        family: 'aqa_utility_12',
+      };
+    }
+    if (rawType.includes('aqa_two_bullets_12')) {
+      return {
+        marks: 12,
+        rawMarks: 12,
+        spagMarks: 0,
+        tariffKey: '12m',
+        badgeLabel: '12m Two-Bullet Evaluation',
+        minsSuggested: 15,
+        family: 'aqa_two_bullets_12',
+      };
+    }
+    if (rawType.includes('aqa_interp_convincing_8')) {
+      return {
+        marks: 8,
+        rawMarks: 8,
+        spagMarks: 0,
+        tariffKey: '8m',
+        badgeLabel: '8m Convincing Interpretation (AO4)',
+        minsSuggested: 10,
+        family: 'aqa_interp_convincing_8',
+      };
+    }
+    if (rawType.includes('aqa_utility_8')) {
+      return {
+        marks: 8,
+        rawMarks: 8,
+        spagMarks: 0,
+        tariffKey: '8m',
+        badgeLabel: '8m Source Utility (AO3)',
+        minsSuggested: 10,
+        family: 'aqa_utility_8',
+      };
+    }
+    if (rawType.includes('aqa_account_8')) {
+      return {
+        marks: 8,
+        rawMarks: 8,
+        spagMarks: 0,
+        tariffKey: '8m',
+        badgeLabel: '8m Analytical Account',
+        minsSuggested: 10,
+        family: 'aqa_account_8',
+      };
+    }
+    if (rawType.includes('aqa_significance_8') || rawType.includes('aqa_importance_8') || rawType.includes('aqa_compare_8') || rawType.includes('aqa_in_what_ways_8')) {
+      const fam = rawType.includes('significance')
+        ? 'aqa_significance_8'
+        : rawType.includes('importance')
+          ? 'aqa_importance_8'
+          : rawType.includes('compare')
+            ? 'aqa_compare_8'
+            : 'aqa_in_what_ways_8';
+      return {
+        marks: 8,
+        rawMarks: 8,
+        spagMarks: 0,
+        tariffKey: '8m',
+        badgeLabel:
+          fam === 'aqa_significance_8'
+            ? '8m Significance'
+            : fam === 'aqa_importance_8'
+              ? '8m Importance'
+              : fam === 'aqa_compare_8'
+                ? '8m Similarity / Difference'
+                : '8m In What Ways',
+        minsSuggested: 10,
+        family: fam,
+      };
+    }
+    if (rawType.includes('aqa_interp_diff_4') || rawType.includes('aqa_interp_why_4') || rawType.includes('aqa_source_know_4') || rawType.includes('aqa_describe_4')) {
+      const fam = rawType.includes('interp_diff')
+        ? 'aqa_interp_diff_4'
+        : rawType.includes('interp_why')
+          ? 'aqa_interp_why_4'
+          : rawType.includes('source_know')
+            ? 'aqa_source_know_4'
+            : 'aqa_describe_4';
+      return {
+        marks: 4,
+        rawMarks: 4,
+        spagMarks: 0,
+        tariffKey: '4m',
+        badgeLabel:
+          fam === 'aqa_interp_diff_4'
+            ? '4m How Interpretations Differ'
+            : fam === 'aqa_interp_why_4'
+              ? '4m Why Interpretations Differ'
+              : fam === 'aqa_source_know_4'
+                ? '4m Source How Do You Know'
+                : '4m Describe Two Features',
+        minsSuggested: 5,
+        family: fam,
+      };
+    }
   }
 
   // 16-mark Judgement / Interpretation Essay

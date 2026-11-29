@@ -1,0 +1,182 @@
+{
+  "id": "aqa_8145_health_people",
+  "code": "8145/2A/A",
+  "examBoard": "AQA GCSE (9–1) History (8145)",
+  "paper": "Paper 2 Section A (Thematic Study)",
+  "paperType": "AQA Thematic Study",
+  "title": "Hub GCSE History Topic Checklist (Aligned to AQA 8145)",
+  "subtitle": "Option 2A/A: Britain: Health and the people: c1000 to the present day",
+  "shortTitle": "Health & the People, c1000–Present (AQA)",
+  "exam_structure": {
+    "paper_code": "8145/2A/A",
+    "paper_name": "Paper 2 Section A: Thematic Study (Health and the People)",
+    "total_marks": 44,
+    "duration_minutes": 60,
+    "weighting": "25% of total GCSE (40m + 4 SPaG)",
+    "overview": "Q1 How useful is Source A to a historian studying...? (8m), Q2 Explain the significance of X in the development of medicine (8m), Q3 Compare X in two periods — in what ways were they similar/different? (8m), Q4 Factor evaluation essay across eras (16m + 4 SPaG)."
+  },
+  "stats": {
+    "sectionsCount": 4,
+    "topicsCount": 16,
+    "pointsCount": 36
+  },
+  "sections": [
+    {
+      "id": "part-1",
+      "keyTopicNumber": 1,
+      "title": "Part one: Medicine stands still, c1000–c1500",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Medieval medicine: natural, supernatural, and Islamic influences",
+          "points": [
+            "Approaches including natural, supernatural, ideas of Hippocratic and Galenic methods and treatments",
+            "Medieval doctors: training, beliefs about cause of illness (Four Humours, miasma, astrology, God)",
+            "Contribution of Christianity to medical progress and hospitals; nature and importance of Islamic medicine and surgery (Rhazes, Avicenna, Abulcasis)"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Medieval surgery and medical practitioners",
+          "points": [
+            "Surgery in medieval times: ideas and techniques (barber-surgeons, John of Arderne, cauterisation, wound men)",
+            "Role of apothecaries, wise women, and herbal remedies"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Public health in the Middle Ages",
+          "points": [
+            "Towns and monasteries: sanitation, water supplies, cesspits, rakers, and monastic hygiene systems",
+            "Limits of medieval town councils and king’s ordinances on street cleanliness"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The Black Death in Britain, 1348–1349",
+          "points": [
+            "Beliefs about causes of the Black Death (God, planets, miasma, humours)",
+            "Treatments, prevention attempts (flagellants, quarantine, herbal posies), and social/public health impact"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "keyTopicNumber": 2,
+      "title": "Part two: The beginnings of change, c1500–c1800",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The impact of the Renaissance on Britain",
+          "points": [
+            "Challenge to medical authority in anatomy, physiology, and surgery: Andreas Vesalius, Ambroise Paré, and William Harvey",
+            "Role of the printing press, Royal Society, and scientific method in spreading ideas"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Dealing with disease and the Great Plague of 1665",
+          "points": [
+            "Traditional and new methods of treatments; quackery and patent medicines",
+            "The Great Plague of London (1665): beliefs about causes, plague doctors, and Lord Mayor’s orders"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Growth of hospitals and John Hunter",
+          "points": [
+            "Changes to the training and status of surgeons and physicians; founding of voluntary hospitals (e.g. Guy’s, Foundling Hospital)",
+            "Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Prevention of disease: inoculation and Edward Jenner",
+          "points": [
+            "Smallpox inoculation (Lady Mary Wortley Montagu) and Edward Jenner’s 1796 cowpox vaccination",
+            "Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "keyTopicNumber": 3,
+      "title": "Part three: A revolution in medicine, c1800–c1900",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The development of Germ Theory and its impact on Britain",
+          "points": [
+            "Louis Pasteur’s Germ Theory (1861) and its challenge to spontaneous generation and miasma",
+            "Robert Koch’s microbe hunting (anthrax, TB, cholera), Paul Ehrlich’s magic bullets, and British vaccines"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. A revolution in surgery: anaesthetics and antiseptics",
+          "points": [
+            "Anaesthetics: James Simpson and chloroform (1847), Hannah Greener, Queen Victoria, and John Snow’s inhaler",
+            "Antiseptics and aseptic surgery: Joseph Lister (carbolic acid, 1865), opposition to Lister, and aseptic operating theatres"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Industrial cities, cholera, and Edwin Chadwick",
+          "points": [
+            "Public health problems in industrial Britain: overcrowding, back-to-back housing, cholera epidemics, and laissez-faire attitudes",
+            "Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The Great Stink, Joseph Bazalgette, and the 1875 Public Health Act",
+          "points": [
+            "The Great Stink (1858) and Joseph Bazalgette’s London sewer network",
+            "The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "keyTopicNumber": 4,
+      "title": "Part four: Modern medicine, c1900–present",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Modern treatment of disease: penicillin and pharmaceuticals",
+          "points": [
+            "Discovery and development of penicillin: Alexander Fleming (1928), Howard Florey, Ernst Chain, and US wartime mass production",
+            "Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The impact of war and technology on surgery and health",
+          "points": [
+            "First and Second World Wars: plastic surgery (Harold Gillies, Archibald McIndoe), blood transfusions, X-rays, and shell shock",
+            "Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Liberal Social Reforms and the Beveridge Report",
+          "points": [
+            "Booth and Rowntree’s poverty surveys, Boer War fitness crisis, and the Liberal Social Reforms (1906–11: Free School Meals, Old Age Pensions, 1911 National Insurance)",
+            "Impact of the Second World War, the 1942 Beveridge Report (Five Giants), and changing expectations of state welfare"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The NHS and modern public health challenges",
+          "points": [
+            "Creation of the National Health Service (1948) under Aneurin Bevan and opposition from the BMA",
+            "Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns (smoking, obesity, epidemics)"
+          ]
+        }
+      ]
+    }
+  ]
+}

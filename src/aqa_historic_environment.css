@@ -1,0 +1,823 @@
+/* AQA GCSE History (8145) — Historic Environment 2-Mode Studio */
+
+.aqa-he-studio {
+  --he-ink: #0f172a;
+  --he-muted: #475569;
+  --he-accent: #5b21b6;
+  --he-accent-dark: #3b0764;
+  --he-accent-soft: #f5f3ff;
+  --he-gold: #b45309;
+  --he-gold-soft: #fffbeb;
+  --he-emerald: #047857;
+  --he-emerald-soft: #ecfdf5;
+  --he-border: #e2e8f0;
+  --he-surface: #ffffff;
+  --he-bg: #f8fafc;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--he-ink);
+  background: var(--he-surface);
+  border: 1.5px solid #ddd6fe;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(46, 16, 101, 0.08);
+  margin: 22px 0;
+}
+
+.aqa-he-header {
+  background: linear-gradient(135deg, #2e1065 0%, #4c1d95 58%, #5b21b6 100%);
+  color: #ffffff;
+  padding: 18px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.aqa-he-header-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.aqa-he-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.aqa-he-title {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.42rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.aqa-he-subtitle {
+  margin: 4px 0 0 0;
+  font-size: 0.86rem;
+  color: #e9d5ff;
+  line-height: 1.4;
+}
+
+.aqa-he-year-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  background: rgba(15, 23, 42, 0.28);
+  padding: 4px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.aqa-he-year-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #e9d5ff;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.aqa-he-year-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.aqa-he-year-btn.is-active {
+  background: #ffffff;
+  color: #2e1065;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.25);
+}
+
+.aqa-he-mode-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #f5f3ff;
+  border-bottom: 1.5px solid #ddd6fe;
+  padding: 10px 18px;
+}
+
+.aqa-he-mode-switch {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.aqa-he-mode-btn {
+  appearance: none;
+  border: 1.5px solid #c4b5fd;
+  background: #ffffff;
+  color: #3b0764;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 9px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: all 0.15s ease;
+}
+
+.aqa-he-mode-btn.is-active {
+  background: #5b21b6;
+  border-color: #4c1d95;
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(91, 33, 182, 0.25);
+}
+
+.aqa-he-pack-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #4c1d95;
+  background: #ffffff;
+  border: 1.5px solid #c4b5fd;
+  border-radius: 8px;
+  padding: 7px 12px;
+  text-decoration: none;
+}
+
+.aqa-he-pack-link:hover {
+  background: #ede9fe;
+}
+
+/* Main Split Workspace (Viewport + Detail / Challenge) */
+.aqa-he-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 0;
+  border-bottom: 1.5px solid var(--he-border);
+}
+
+.aqa-he-viewport-col {
+  background: #0f172a;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 360px;
+}
+
+.aqa-he-phase-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 14px;
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+.aqa-he-phase-btn {
+  appearance: none;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #cbd5e1;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 11px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.aqa-he-phase-btn.is-active {
+  background: #7c3aed;
+  border-color: #a78bfa;
+  color: #ffffff;
+}
+
+.aqa-he-stage-wrap {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 330px;
+  padding: 10px;
+  background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+}
+
+.aqa-he-canvas-inner {
+  position: relative;
+  width: 100%;
+  max-width: 780px;
+  transform-origin: center center;
+  transition: transform 0.2s ease;
+}
+
+.aqa-he-visual-img {
+  width: 100%;
+  height: auto;
+  max-height: 460px;
+  object-fit: contain;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #f8fafc;
+}
+
+.aqa-he-svg-fallback {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%);
+  border-radius: 8px;
+  border: 1.5px dashed #a78bfa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #4c1d95;
+  padding: 18px;
+  text-align: center;
+}
+
+/* Clickable Hotspot Pins (Zero Hover Auto-Audio) */
+.aqa-he-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2.5px solid #ffffff;
+  background: #5b21b6;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.5);
+  transition: transform 0.16s ease, background 0.16s ease;
+  z-index: 4;
+}
+
+.aqa-he-pin:hover,
+.aqa-he-pin:focus-visible {
+  transform: translate(-50%, -50%) scale(1.16);
+  outline: 3px solid #ddd6fe;
+  z-index: 6;
+}
+
+.aqa-he-pin.is-active {
+  background: #d97706;
+  transform: translate(-50%, -50%) scale(1.22);
+  box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.35);
+  z-index: 7;
+}
+
+.aqa-he-pin.is-sealed {
+  background: #059669;
+}
+
+.aqa-he-zoom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 14px;
+  background: #0f172a;
+  border-top: 1px solid #334155;
+  color: #cbd5e1;
+  font-size: 0.76rem;
+}
+
+.aqa-he-zoom-btns {
+  display: inline-flex;
+  gap: 5px;
+}
+
+.aqa-he-zoom-btn {
+  appearance: none;
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Right Detail / Tour / Challenge Pane */
+.aqa-he-detail-col {
+  padding: 18px 20px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 380px;
+}
+
+.aqa-he-stop-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #5b21b6;
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  padding: 3px 9px;
+  border-radius: 999px;
+  align-self: flex-start;
+}
+
+.aqa-he-stop-title {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--he-ink);
+}
+
+.aqa-he-split-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.aqa-he-card-feature {
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-left: 4px solid #334155;
+  border-radius: 10px;
+  padding: 11px 13px;
+}
+
+.aqa-he-card-context {
+  background: #f5f3ff;
+  border: 1.5px solid #ddd6fe;
+  border-left: 4px solid #5b21b6;
+  border-radius: 10px;
+  padding: 11px 13px;
+}
+
+.aqa-he-card-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.aqa-he-card-feature .aqa-he-card-label {
+  color: #334155;
+}
+
+.aqa-he-card-context .aqa-he-card-label {
+  color: #5b21b6;
+}
+
+.aqa-he-card-body {
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.52;
+  color: #1e293b;
+}
+
+.aqa-he-audio-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid var(--he-border);
+}
+
+.aqa-he-btn-primary {
+  appearance: none;
+  border: 1.5px solid #4c1d95;
+  background: #5b21b6;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: 9px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.aqa-he-btn-primary:hover {
+  background: #4c1d95;
+}
+
+.aqa-he-btn-secondary {
+  appearance: none;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.aqa-he-btn-secondary:hover {
+  background: #f1f5f9;
+}
+
+/* Mode 2: Site Inspector Challenge (5 Curator Seals) */
+.aqa-he-seals-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.aqa-he-seal-pill {
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  color: #64748b;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.aqa-he-seal-pill.is-unlocked {
+  background: #ecfdf5;
+  border-color: #6ee7b7;
+  color: #047857;
+}
+
+.aqa-he-seal-pill.is-current {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  color: #92400e;
+}
+
+.aqa-he-challenge-clue {
+  background: #fffbeb;
+  border: 1.5px solid #fde68a;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #451a03;
+}
+
+.aqa-he-option-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.aqa-he-option-btn {
+  appearance: none;
+  text-align: left;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  padding: 10px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.aqa-he-option-btn:hover {
+  border-color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.aqa-he-option-btn.is-correct {
+  background: #ecfdf5;
+  border-color: #10b981;
+  color: #065f46;
+  font-weight: 600;
+}
+
+.aqa-he-option-btn.is-wrong {
+  background: #fef2f2;
+  border-color: #ef4444;
+  color: #991b1b;
+}
+
+/* Bottom 3-Tab Revision Workbench */
+.aqa-he-workbench {
+  padding: 18px 20px 22px 20px;
+  background: #f8fafc;
+}
+
+.aqa-he-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1.5px solid #e2e8f0;
+  padding-bottom: 10px;
+}
+
+.aqa-he-tab-btn {
+  appearance: none;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 9px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.aqa-he-tab-btn.is-active {
+  background: #1e293b;
+  border-color: #0f172a;
+  color: #ffffff;
+}
+
+/* 5-Lens Single-Card Stepper */
+.aqa-he-lens-stepper {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.aqa-he-lens-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.aqa-he-lens-pill {
+  appearance: none;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 11px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.aqa-he-lens-pill.is-active {
+  background: #5b21b6;
+  border-color: #4c1d95;
+  color: #ffffff;
+}
+
+.aqa-he-lens-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+}
+
+.aqa-he-lens-card h4 {
+  margin: 0 0 6px 0;
+  font-size: 1rem;
+  color: #2e1065;
+}
+
+.aqa-he-lens-card p {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.58;
+  color: #1e293b;
+}
+
+/* Feature -> Big Picture 1-Tap Linker Drill */
+.aqa-he-linker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.aqa-he-linker-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.aqa-he-linker-card {
+  appearance: none;
+  text-align: left;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 0.88rem;
+  line-height: 1.42;
+  padding: 11px 13px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.aqa-he-linker-card.is-selected {
+  border-color: #5b21b6;
+  background: #f5f3ff;
+  box-shadow: 0 0 0 3px rgba(91, 33, 182, 0.16);
+}
+
+.aqa-he-linker-card.is-matched {
+  border-color: #10b981;
+  background: #ecfdf5;
+  color: #065f46;
+  opacity: 0.85;
+  cursor: default;
+}
+
+/* 16-Mark Q4 Statement Sandbox */
+.aqa-he-statement-select {
+  width: 100%;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 9px;
+  border: 1.5px solid #c4b5fd;
+  background: #ffffff;
+  color: #0f172a;
+  margin-bottom: 14px;
+}
+
+.aqa-he-sort-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.aqa-he-sort-row {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.aqa-he-sort-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.aqa-he-sort-pill {
+  appearance: none;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.aqa-he-sort-pill.is-picked {
+  background: #5b21b6;
+  border-color: #4c1d95;
+  color: #ffffff;
+}
+
+.aqa-he-wagoll-box {
+  margin-top: 14px;
+  background: #ecfdf5;
+  border: 1.5px solid #6ee7b7;
+  border-radius: 11px;
+  padding: 14px 16px;
+}
+
+.aqa-he-wagoll-box h4 {
+  margin: 0 0 6px 0;
+  color: #065f46;
+  font-size: 0.96rem;
+}
+
+.aqa-he-wagoll-box p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: #064e3b;
+}
+
+.aqa-he-feedback-banner {
+  padding: 10px 13px;
+  border-radius: 9px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.aqa-he-feedback-banner.is-ok {
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  color: #065f46;
+}
+
+.aqa-he-feedback-banner.is-err {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+}
+
+/* Modal Wrapper */
+.aqa-he-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  background: rgba(15, 23, 42, 0.76);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 20px 14px 48px 14px;
+}
+
+.aqa-he-modal-shell {
+  width: 100%;
+  max-width: 1120px;
+  position: relative;
+}
+
+.aqa-he-modal-close {
+  position: sticky;
+  top: 8px;
+  float: right;
+  z-index: 12;
+  appearance: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  background: #1e293b;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 7px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  margin: 8px 10px -42px 0;
+}
+
+@media (max-width: 860px) {
+  .aqa-he-workspace {
+    grid-template-columns: 1fr;
+  }
+  .aqa-he-linker-grid {
+    grid-template-columns: 1fr;
+  }
+  .aqa-he-header {
+    padding: 14px 14px;
+  }
+  .aqa-he-detail-col,
+  .aqa-he-workbench {
+    padding: 14px 12px;
+  }
+  .aqa-he-title {
+    font-size: 1.2rem;
+  }
+}

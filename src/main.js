@@ -51,6 +51,14 @@ registerLiveWarRoomGlobals();
 registerLiveThinkingLabGlobals();
 if (typeof window !== 'undefined') {
   window.openUnifiedTeacherGuidance = openUnifiedTeacherGuidance;
+  window.mountAqaHistoricEnvironment = async (container, config) => {
+    const mod = await import('./aqa_historic_environment.js');
+    return mod.renderAqaHistoricEnvironmentStudio(container, config);
+  };
+  window.openAqaHistoricEnvironmentModal = async (config) => {
+    const mod = await import('./aqa_historic_environment.js');
+    return mod.openAqaHistoricEnvironmentModal(config);
+  };
   // Auto-recover stale Safari/PWA tabs if a deploy rotates lazy Vite chunk hashes (never reload while offline!)
   window.addEventListener('vite:preloadError', (event) => {
     try {

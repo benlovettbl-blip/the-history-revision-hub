@@ -1,0 +1,153 @@
+{
+  "id": "aqa_8145_germany",
+  "code": "8145/1A/B",
+  "examBoard": "AQA GCSE (9–1) History (8145)",
+  "paper": "Paper 1 Section A (Period Study)",
+  "paperType": "AQA Period Study",
+  "title": "Hub GCSE History Topic Checklist (Aligned to AQA 8145)",
+  "subtitle": "Option 1A/B: Germany, 1890–1945: Democracy and dictatorship",
+  "shortTitle": "Germany, 1890–1945 (AQA)",
+  "exam_structure": {
+    "paper_code": "8145/1A/B",
+    "paper_name": "Paper 1 Section A: Period Study (Germany, 1890–1945)",
+    "total_marks": 40,
+    "duration_minutes": 60,
+    "weighting": "25% of total GCSE",
+    "overview": "Q1 How do Interpretations A and B differ? (4m), Q2 Why do Interpretations A and B differ? (4m), Q3 Which interpretation is more convincing? (8m), Q4 Describe two problems/features (4m), Q5 In what ways were lives affected? (8m), Q6 Bullet-point evaluation essay (12m)."
+  },
+  "stats": {
+    "sectionsCount": 3,
+    "topicsCount": 12,
+    "pointsCount": 31
+  },
+  "sections": [
+    {
+      "id": "part-1",
+      "keyTopicNumber": 1,
+      "title": "Part one: Germany and the growth of democracy, 1890–1929",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Kaiser Wilhelm II and the difficulties of ruling Germany",
+          "points": [
+            "Kaiser Wilhelm II: character, personal rule, and the imperial constitution (Kaiser, Chancellor, Bundesrat, Reichstag)",
+            "Rapid industrialisation, social reform, and the growth of parliamentary government and the Social Democratic Party (SPD)",
+            "Prussian militarism, Weltpolitik, and the Navy Laws (1898–1912)"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Impact of the First World War on Germany",
+          "points": [
+            "War weariness, economic problems, British naval blockade, and the 1918 Kiel Mutiny and revolution",
+            "Abdication of Kaiser Wilhelm II, the November 1918 armistice, and the ‘stab in the back’ myth (Dolchstoss)",
+            "End of the monarchy and creation of the Weimar Republic"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Weimar democracy: political change and unrest, 1919–1923",
+          "points": [
+            "Weimar Constitution: strengths and weaknesses (proportional representation, Article 48, President and Chancellor)",
+            "Impact of the Treaty of Versailles (1919): territorial, military, war guilt, and reparations terms",
+            "Political uprisings: Spartacist Uprising (1919), Kapp Putsch (1920), and Munich Putsch (1923)",
+            "Occupation of the Ruhr (1923) and the hyperinflation crisis"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Stresemann era: recovery and Weimar culture, 1924–1929",
+          "points": [
+            "Economic recovery under Gustav Stresemann: Rentenmark, Dawes Plan (1924), and Young Plan (1929)",
+            "International rehabilitation: Locarno Pact (1925), League of Nations (1926), and Kellogg-Briand Pact (1928)",
+            "Weimar culture: Bauhaus architecture, cinema, cabaret, and traditionalist opposition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "keyTopicNumber": 2,
+      "title": "Part two: Germany and the Depression, 1929–1934",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The impact of the Wall Street Crash and Great Depression",
+          "points": [
+            "US loan recalls, bank failures, mass unemployment reaching 6 million, and homelessness",
+            "Failure of Weimar governments (Müller, Brüning, Papen, Schleicher) to deal with the Depression and reliance on Article 48"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The growth in support for the Nazi Party and Communism",
+          "points": [
+            "Appeal of Adolf Hitler and the Nazi Party: 25-Point Programme, propaganda under Goebbels, and role of the SA",
+            "Why different social groups (middle classes, farmers, industrialists, unemployed workers) backed the Nazis",
+            "Growth of the German Communist Party (KPD) and fear of Communism"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. How Hitler became Chancellor in January 1933",
+          "points": [
+            "Electoral breakthroughs of 1930 and 1932 and political deadlock in the Reichstag",
+            "Backstairs intrigue: roles of President Hindenburg, Franz von Papen, and Kurt von Schleicher"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The elimination of democracy and establishment of dictatorship, 1933–1934",
+          "points": [
+            "The Reichstag Fire (February 1933) and the Reichstag Fire Decree",
+            "The Enabling Act (March 1933), banning of trade unions and political parties (Gleichschaltung)",
+            "Night of the Long Knives (June 1934), death of Hindenburg, and the Army Oath to the Führer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "keyTopicNumber": 3,
+      "title": "Part three: The experiences of Germans under the Nazis, 1933–1945",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Economic changes and the impact of war",
+          "points": [
+            "Nazi economic policies: public works (autobahns), Reich Labour Service (RAD), rearmament, and Schacht’s New Plan",
+            "Göring’s Four-Year Plan (1936), self-sufficiency (autarky), German Labour Front (DAF), Strength Through Joy (KdF), and Beauty of Labour",
+            "Impact of the Second World War (1939–1945): rationing, total war, Allied bombing, refugees, and labour shortages"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Social policy and practice: women, youth, and religion",
+          "points": [
+            "Women and the family: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and wartime reversal",
+            "Youth and education: Nazi curriculum, teachers, Hitler Youth, and League of German Maidens (BDM)",
+            "Control of religion: Concordat with the Catholic Church, Reich Church, and Confessional Church (Martin Niemöller)"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Racial policy and persecution, 1933–1945",
+          "points": [
+            "Nazi racial ideology: ‘Aryan’ master race, persecution of disabled people (T4 programme), Roma and Sinti, and gay men",
+            "Persecution of Jews: 1933 boycotts, Nuremberg Laws (1935), and Kristallnacht (November 1938)",
+            "Wartime escalation: ghettos, Einsatzgruppen, the Wannsee Conference (1942), and the ‘Final Solution’"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Control, propaganda, terror, and opposition",
+          "points": [
+            "The police state: SS (Himmler), Gestapo, concentration camps, and Nazi courts",
+            "Propaganda and censorship: Goebbels, rallies, radio, press, cinema, 1936 Berlin Olympics, and Nazi culture",
+            "Opposition and resistance: Edelweiss Pirates, Swing Youth, White Rose group (Sophie and Hans Scholl), Dietrich Bonhoeffer, and the July Bomb Plot (1944)"
+          ]
+        }
+      ]
+    }
+  ]
+}

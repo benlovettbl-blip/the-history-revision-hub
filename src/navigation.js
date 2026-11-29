@@ -2211,6 +2211,8 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   let ksLabel = 'KS3 HISTORY';
   if (unitId.startsWith('ocr_')) {
     ksLabel = 'OCR ANCIENT HISTORY (J198)';
+  } else if (unitId.startsWith('aqa_')) {
+    ksLabel = 'AQA GCSE (8145)';
   } else if (
     unitId.startsWith('gcse_') ||
     unitId === 'american_west' ||
@@ -2542,9 +2544,11 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   }
 
   const isOcrUnitNav = String(unitId || '').startsWith('ocr_');
+  const isAqaUnitNav = String(unitId || '').startsWith('aqa_');
   const isGcseUnitNav =
     ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId) ||
-    isOcrUnitNav;
+    isOcrUnitNav ||
+    isAqaUnitNav;
 
   // GCSE Exam Practice (visible only on GCSE assessment units)
   const hasMockExams = Boolean(

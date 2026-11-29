@@ -82,9 +82,18 @@ export const OCR_GCSE_CANONICAL_UNITS = [
   'ocr_foundations_of_rome',
   'ocr_cleopatra',
 ];
+export const AQA_GCSE_CANONICAL_UNITS = [
+  'aqa_germany',
+  'aqa_conflict_interwar',
+  'aqa_health_people',
+  'aqa_elizabethan_england',
+];
 
 export const isGCSEInteractiveUnit = (uId) =>
-  GCSE_CANONICAL_UNITS.includes(uId) || OCR_GCSE_CANONICAL_UNITS.includes(uId);
+  GCSE_CANONICAL_UNITS.includes(uId) ||
+  OCR_GCSE_CANONICAL_UNITS.includes(uId) ||
+  AQA_GCSE_CANONICAL_UNITS.includes(uId) ||
+  String(uId || '').startsWith('aqa_');
 
 export function getWbThinStripStylesHTML() {
   return `

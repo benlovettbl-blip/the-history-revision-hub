@@ -888,8 +888,9 @@ export function openPinUnitsModal(options = {}) {
     } catch (e) {}
   }
 
-  const renderGroup = (groupKey, groupTitle) => {
-    const list = CANONICAL_COURSES.filter((c) => c.group === groupKey);
+  const renderGroup = (groupKey, groupTitle, filterFn = null) => {
+    const list = CANONICAL_COURSES.filter((c) => (filterFn ? filterFn(c) : c.group === groupKey));
+    if (list.length === 0) return '';
     return `
       <div class="hh-modal-group-title">
         <span>${escapeHtml(groupTitle)}</span>
@@ -913,6 +914,12 @@ export function openPinUnitsModal(options = {}) {
       </div>
     `;
   };
+  const renderAllGcseBoardGroups = () =>
+    [
+      renderGroup('gcse', 'Pearson Edexcel GCSE (9–1) — 1HI0', (c) => c.group === 'gcse' && !c.id.startsWith('ocr_') && !c.id.startsWith('aqa_')),
+      renderGroup('gcse', 'AQA GCSE (9–1) — 8145', (c) => c.id.startsWith('aqa_')),
+      renderGroup('gcse', 'OCR GCSE Ancient History (9–1) — J198', (c) => c.id.startsWith('ocr_')),
+    ].join('');
 
   const backdrop = document.createElement('div');
   backdrop.id = 'hh-pin-units-modal';
@@ -939,8 +946,8 @@ export function openPinUnitsModal(options = {}) {
       <div class="hh-modal-body">
         ${
           isKs2ActiveContext()
-            ? `${renderGroup('ks2', 'Key Stage 2 — Primary History')}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderGroup('gcse', 'Edexcel GCSE (9–1) — Years 10 & 11')}`
-            : `${renderGroup('gcse', 'Edexcel GCSE (9–1) — Years 10 & 11')}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderGroup('ks2', 'Key Stage 2 — Primary History')}`
+            ? `${renderGroup('ks2', 'Key Stage 2 — Primary History')}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderAllGcseBoardGroups()}`
+            : `${renderAllGcseBoardGroups()}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderGroup('ks2', 'Key Stage 2 — Primary History')}`
         }
         <div id="hh-modal-qr-slot"></div>
       </div>

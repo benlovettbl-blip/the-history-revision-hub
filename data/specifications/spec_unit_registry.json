@@ -166,6 +166,34 @@
       "specFile": "ocr_j198_britannia.json",
       "skipLesson0": false,
       "futureOption": true
+    },
+    "aqa_germany": {
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "code": "8145/1A/B",
+      "specFile": "aqa_8145_germany.json",
+      "skipLesson0": false,
+      "futureOption": true
+    },
+    "aqa_conflict_interwar": {
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "code": "8145/1B/B",
+      "specFile": "aqa_8145_conflict_interwar.json",
+      "skipLesson0": false,
+      "futureOption": true
+    },
+    "aqa_health_people": {
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "code": "8145/2A/A",
+      "specFile": "aqa_8145_health_people.json",
+      "skipLesson0": false,
+      "futureOption": true
+    },
+    "aqa_elizabethan_england": {
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "code": "8145/2B/C",
+      "specFile": "aqa_8145_elizabethan_england.json",
+      "skipLesson0": false,
+      "futureOption": true
     }
   }
 }

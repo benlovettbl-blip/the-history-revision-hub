@@ -1,0 +1,163 @@
+{
+  "id": "aqa_8145_elizabethan_england",
+  "code": "8145/2B/C",
+  "examBoard": "AQA GCSE (9–1) History (8145)",
+  "paper": "Paper 2 Section B (British Depth Study)",
+  "paperType": "AQA British Depth Study & Historic Environment",
+  "title": "Hub GCSE History Topic Checklist (Aligned to AQA 8145)",
+  "subtitle": "Option 2B/C: Elizabethan England, c1568–1603",
+  "shortTitle": "Elizabethan England, c1568–1603 (AQA)",
+  "exam_structure": {
+    "paper_code": "8145/2B/C",
+    "paper_name": "Paper 2 Section B: British Depth Study (Elizabethan England, c1568–1603)",
+    "total_marks": 40,
+    "duration_minutes": 60,
+    "weighting": "25% of total GCSE (incl. 16m Historic Environment = 10% of GCSE)",
+    "overview": "Q1 How convincing is Interpretation A about...? (8m), Q2 Explain what was important about... (8m), Q3 Write an account of... (8m), Q4 Historic Environment essay linking physical features of the specified site to wider Elizabethan context (16m, 0 SPaG)."
+  },
+  "historicEnvironmentYears": [
+    { "year": 2027, "siteId": "aqa_he_elizabeth_2027_spanish_armada", "title": "The Spanish Armada (1588)", "mode": "battle" },
+    { "year": 2028, "siteId": "aqa_he_elizabeth_2028_kenilworth_castle", "title": "Kenilworth Castle, Warwickshire", "mode": "building" },
+    { "year": 2029, "siteId": "aqa_he_elizabeth_2029_burghleys_almshouses", "title": "Burghley’s Almshouses, Stamford", "mode": "building" }
+  ],
+  "stats": {
+    "sectionsCount": 4,
+    "topicsCount": 13,
+    "pointsCount": 31
+  },
+  "sections": [
+    {
+      "id": "part-1",
+      "keyTopicNumber": 1,
+      "title": "Part one: Elizabeth’s court and Parliament, c1568–1603",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Elizabeth I and her court: background, character, and patronage",
+          "points": [
+            "Elizabeth I’s background and character; court life including patronage and royal progresses",
+            "Key ministers: William Cecil (Lord Burghley), Sir Francis Walsingham, Robert Dudley (Earl of Leicester), and Sir Christopher Hatton"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The Privy Council, Parliament, and local government",
+          "points": [
+            "Relations between Elizabeth I, the Privy Council, and Parliament (monopolies, taxation, freedom of speech)",
+            "Role of Lords Lieutenant and Justices of the Peace (JPs) in local government"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. The difficulties of a female ruler: marriage and succession",
+          "points": [
+            "Marriage suitors (Philip II, Robert Dudley, Duke of Anjou) and the succession crisis",
+            "Strength of Elizabeth’s authority at the end of her reign, including Essex’s Rebellion (1601)"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Factional rivalry and the late Elizabethan court",
+          "points": [
+            "Rivalry between Robert Cecil and Robert Devereux (Earl of Essex) in the 1590s",
+            "Declining prestige, monopolies crisis, and the 1601 Golden Speech"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "keyTopicNumber": 2,
+      "title": "Part two: Life in Elizabethan times",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. A ‘Golden Age’: living standards and fashions",
+          "points": [
+            "Growing prosperity and the rise of the gentry; Elizabethan country houses (Hardwick Hall, Bess of Hardwick, Robert Smythson)",
+            "Fashions, food, and the gap between the wealthy elite and the labouring poor"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Elizabethan theatre and culture",
+          "points": [
+            "Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting companies, and patrons",
+            "Attitudes towards theatre: support from court vs opposition from Puritans and London authorities"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. The poor: reasons for poverty and Elizabethan responses",
+          "points": [
+            "Reasons for the increase in poverty: population growth, inflation, bad harvests, enclosure, and dissolution legacy",
+            "Attitudes and responses to poverty: deserving vs idle poor, local schemes (Norwich, Ipswich), and the 1601 Elizabethan Poor Law"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. English sailors: Hawkins, Drake, and Raleigh",
+          "points": [
+            "Voyages of discovery, privateering, trade, and early involvement in the transatlantic slave trade (John Hawkins)",
+            "Sir Francis Drake’s circumnavigation (1577–80), Sir Walter Raleigh’s Roanoke colony, and the East India Company (1600)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "keyTopicNumber": 3,
+      "title": "Part three: Troubles at home and abroad, c1568–1603",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Religious matters: the Middle Way, Catholics, and Puritans",
+          "points": [
+            "The Religious Settlement (‘Middle Way’) and challenges from Catholics (Northern Rebellion 1569, 1570 Papal Bull, Jesuits, Edmund Campion)",
+            "The Puritan threat: prophesyings, Archbishop Grindal, Archbishop Whitgift, and recusancy laws"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Mary Queen of Scots: arrival, plots, and execution",
+          "points": [
+            "Background and arrival of Mary Queen of Scots in England (1568) and her dynastic threat to Elizabeth",
+            "Catholic plots (Ridolfi 1571, Throckmorton 1583, Babington 1586), Walsingham’s spy network, trial, and execution (1587)"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Conflict with Spain: causes and naval rivalry",
+          "points": [
+            "Reasons for conflict with Philip II’s Spain: religion, politics, Netherlands intervention, and Drake’s raids (Cadiz 1587)",
+            "Naval warfare: English race-built galleons vs Spanish galleons, tactics, and leadership"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The Spanish Armada (1588): defeat and consequences",
+          "points": [
+            "Course of the Armada: Channel crescent formation, Calais fireships, Battle of Gravelines, and storms",
+            "Reasons for English victory and the political/religious significance of defeat for Elizabeth’s reign"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "keyTopicNumber": 4,
+      "title": "Part four: The historic environment of Elizabethan England (Rotating Specified Site)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Specified Site Enquiry (5 AQA Lenses: Location, Function, Structure, People, Culture)",
+          "points": [
+            "Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Spanish Armada; 2028 Kenilworth Castle; 2029 Burghley’s Almshouses)",
+            "Key people connected with the site and how its physical features reflect Elizabethan politics, wealth, religion, poverty, or warfare",
+            "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements"
+          ]
+        }
+      ]
+    }
+  ]
+}
