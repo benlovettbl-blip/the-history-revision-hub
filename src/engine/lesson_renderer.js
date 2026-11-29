@@ -9004,8 +9004,201 @@ export function renderLesson(lesson) {
             qText.includes('source utility') ||
             (qTariff.includes('8 mark') && !isCme && !isImportance && !isNarrative));
 
+        const isAqaQuestion =
+          String(unitId || '').startsWith('aqa_') || qType.startsWith('aqa_');
+
         let stampHtml = '';
-        if (isConsequence) {
+        if (isAqaQuestion) {
+          const aqaSpec = (() => {
+            if (qType.includes('aqa_interp_diff_4')) {
+              return {
+                title: 'AQA 4-Mark ‘How Do Interpretations Differ?’ Structure Strip (Paper 1A Q1)',
+                badge: '4 marks • 5 mins • Content ONLY',
+                rows: [
+                  ['A', '<strong>Interpretation A View [1–2m]:</strong> State what Interpretation A says about the topic, supported with a short direct quote.'],
+                  ['B', '<strong>Contrast with Interpretation B [3–4m]:</strong> Explicitly contrast what Interpretation B says instead (<em>"Whereas Interpretation A argues..., Interpretation B disagrees by claiming..."</em>).'],
+                ],
+                tip: 'Compare CONTENT ONLY (what the two extracts actually say). Zero marks for provenance, author background, or own knowledge on Q1 — save those for Q2 and Q3!',
+              };
+            }
+            if (qType.includes('aqa_interp_why_4')) {
+              return {
+                title: 'AQA 4-Mark ‘Why Might Authors Differ?’ Structure Strip (Paper 1A Q2)',
+                badge: '4 marks • 5 mins • Provenance ONLY',
+                rows: [
+                  ['P1', '<strong>Author &amp; Context of Interpretation A [2m]:</strong> Explain how Author A’s background, date, audience, or purpose shaped their view.'],
+                  ['P2', '<strong>Contrast with Author B’s Provenance [2m]:</strong> Contrast directly with Author B’s different position, time period, or motive to explain why their accounts diverge.'],
+                ],
+                tip: 'Focus strictly on PROVENANCE (who wrote each extract, when, and why). Do not simply repeat what they say from Q1.',
+              };
+            }
+            if (qType.includes('aqa_interp_convincing_8')) {
+              const isPaper2B = String(unitId || '').includes('elizabethan') || String(unitId || '').includes('norman');
+              return {
+                title: isPaper2B
+                  ? 'AQA 8-Mark ‘How Convincing Is Interpretation A?’ Structure Strip (Paper 2B Q1)'
+                  : 'AQA 8-Mark ‘Which Interpretation Is More Convincing?’ Structure Strip (Paper 1A Q3)',
+                badge: '8 marks • 10 mins • Own Knowledge (AO4)',
+                rows: isPaper2B
+                  ? [
+                      ['C1', '<strong>Convincing Claims [3–4m]:</strong> Pick 2 specific claims in Interpretation A and test them against precise own contextual knowledge that confirms them.'],
+                      ['C2', '<strong>Limits &amp; Overall Verdict [3–4m]:</strong> Explain what Interpretation A exaggerates or omits using own knowledge, then finish with a clear judgement on how convincing it is overall.'],
+                    ]
+                  : [
+                      ['A', '<strong>Test Interpretation A [3m]:</strong> Measure specific claims in Interpretation A against accurate own contextual knowledge (what it gets right and what it leaves out).'],
+                      ['B', '<strong>Test Interpretation B [3m]:</strong> Measure Interpretation B against precise own knowledge in the same way.'],
+                      ['V', '<strong>Decisive Verdict [2m]:</strong> State clearly which interpretation is more convincing overall and explain why.'],
+                    ],
+                tip: 'Test historical accuracy using OWN CONTEXTUAL KNOWLEDGE — zero marks for author provenance or bias on this question!',
+              };
+            }
+            if (qType.includes('aqa_describe_4')) {
+              return {
+                title: 'AQA 4-Mark ‘Describe Two Problems / Features’ Structure Strip (Paper 1A Q4)',
+                badge: '4 marks • 5 mins • 2 × 2m',
+                rows: [
+                  ['P1', '<strong>Point 1 [2 Marks]:</strong> Identify one distinct problem, feature, or consequence [1m] + add a crisp sentence of specific factual detail (names, dates, figures, or laws) [1m].'],
+                  ['P2', '<strong>Point 2 [2 Marks]:</strong> Identify a second distinct point [1m] + develop it with accurate historical evidence [1m].'],
+                ],
+                tip: 'Keep it crisp and factual: two short, separate paragraphs with concrete names and dates earn full 4/4 marks in 5 minutes.',
+              };
+            }
+            if (qType.includes('aqa_in_what_ways_8')) {
+              return {
+                title: 'AQA 8-Mark ‘In What Ways Were Lives Affected?’ Structure Strip (Paper 1A Q5)',
+                badge: '8 marks • 10 mins • Complexity (AO1+AO2)',
+                rows: [
+                  ['G1', '<strong>Impact / Group 1 [3m]:</strong> Explain one major way lives changed (or one social group’s experience) backed by concrete historical evidence.'],
+                  ['G2', '<strong>Impact / Group 2 [3m]:</strong> Explain a second distinct impact or a contrasting group (e.g. workers vs middle classes, or urban vs rural).'],
+                  ['L4', '<strong>Level 4 Complexity Link [2m]:</strong> Show how impact changed over time (early vs late) or affected different groups in opposite ways.'],
+                ],
+                tip: 'Level 4 (7–8m) rewards COMPLEXITY: explicitly compare contrasting social groups or show how impact shifted across time.',
+              };
+            }
+            if (qType.includes('aqa_two_bullets_12')) {
+              return {
+                title: 'AQA 12-Mark Two-Bullet Essay Structure Strip (Paper 1A Q6 • 0 SPaG)',
+                badge: '12 marks • 15 mins • Both Bullets + Verdict',
+                rows: [
+                  ['B1', '<strong>Bullet Point 1 [4m]:</strong> Explain how the first printed bullet point caused the outcome using precise dates, events, and causal links.'],
+                  ['B2', '<strong>Bullet Point 2 [4m]:</strong> Analyse the second printed bullet point in equal depth with concrete contextual knowledge.'],
+                  ['V', '<strong>Interaction &amp; Verdict [4m]:</strong> Explain how the two bullets interacted and deliver a decisive judgement on which was more important.'],
+                ],
+                tip: 'Stick strictly to the TWO printed bullet points — never waste time inventing a third unprinted factor on Paper 1A Q6 (0 SPaG marks).',
+              };
+            }
+            if (qType.includes('aqa_source_know_4')) {
+              return {
+                title: 'AQA 4-Mark ‘Source A Supports / Opposes — How Do You Know?’ Strip (Paper 1B Q1)',
+                badge: '4 marks • 5 mins • Detail + Context',
+                rows: [
+                  ['S', '<strong>Source Detail [2m]:</strong> Pick 1–2 concrete visual or written details directly from Source A showing its attitude.'],
+                  ['K', '<strong>Contextual Knowledge [2m]:</strong> Explain what those details refer to using precise historical knowledge from the period.'],
+                ],
+                tip: 'Always pair what you literally SEE/READ in Source A with your own historical knowledge of that event.',
+              };
+            }
+            if (qType.includes('aqa_utility_12') || qType.includes('aqa_utility_8')) {
+              const is12 = qType.includes('12');
+              return {
+                title: is12
+                  ? 'AQA 12-Mark Two-Source Utility Structure Strip (Paper 1B Q2)'
+                  : 'AQA 8-Mark Source Utility Structure Strip (Paper 2A Q1)',
+                badge: is12 ? '12 marks • 15 mins • Sources B & C' : '8 marks • 10 mins • Source A',
+                rows: is12
+                  ? [
+                      ['B', '<strong>Source B (Content + Provenance + Context) [5–6m]:</strong> Evaluate what Source B reveals, check against own knowledge, and judge author, date, and purpose.'],
+                      ['C', '<strong>Source C + Combined Verdict [5–6m]:</strong> Repeat for Source C, then finish with a brief comparative judgement on both sources together.'],
+                    ]
+                  : [
+                      ['C', '<strong>Content + Own Knowledge [4m]:</strong> Explain what Source A shows and verify it against your contextual knowledge.'],
+                      ['P', '<strong>Provenance (Author, Date &amp; Purpose) [4m]:</strong> Evaluate how the origin and purpose affect usefulness and finish with an overall verdict.'],
+                    ],
+                tip: 'Top-band utility answers combine what the source says (Content), who made it and why (Provenance), and accurate own knowledge.',
+              };
+            }
+            if (qType.includes('aqa_account_8')) {
+              return {
+                title: 'AQA 8-Mark ‘Write an Account’ Structure Strip (Paper 1B Q3 / Paper 2B Q3)',
+                badge: '8 marks • 10 mins • Analytical Narrative',
+                rows: [
+                  ['1', '<strong>Catalyst / Cause [2–3m]:</strong> Explain how the event or crisis began with precise factual detail.'],
+                  ['2', '<strong>Turning Point &amp; Escalation [3m]:</strong> Sequence key developments chronologically while showing <em>how and why</em> each triggered the next.'],
+                  ['3', '<strong>Wider Consequence [2–3m]:</strong> Link the outcome directly to wider international tension or national change.'],
+                ],
+                tip: 'Never just tell a story — explain CAUSATION and wider historical consequence at every step.',
+              };
+            }
+            if (qType.includes('aqa_significance_8') || qType.includes('aqa_importance_8') || qType.includes('aqa_compare_8')) {
+              const label = qType.includes('significance')
+                ? 'AQA 8-Mark Significance Structure Strip (Paper 2A Q2)'
+                : qType.includes('compare')
+                  ? 'AQA 8-Mark Similarity / Difference Structure Strip (Paper 2A Q3)'
+                  : 'AQA 8-Mark ‘Explain What Was Important’ Structure Strip (Paper 2B Q2)';
+              return {
+                title: label,
+                badge: '8 marks • 10 mins • 2 Developed Paragraphs',
+                rows: [
+                  ['P1', '<strong>Developed Point 1 [4m]:</strong> Explain your first major point/comparison (or short-term impact) with precise named evidence.'],
+                  ['P2', '<strong>Developed Point 2 [4m]:</strong> Develop a second distinct point/comparison (or long-term impact across time) to reach Level 4.'],
+                ],
+                tip: 'Two sharply explained, evidence-rich paragraphs showing change or significance across time earn Level 4 (7–8m).',
+              };
+            }
+            if (qType.includes('aqa_historic_env_16')) {
+              return {
+                title: 'AQA 16-Mark Historic Environment Essay Structure Strip (Paper 2B Q4 • 0 SPaG)',
+                badge: '16 marks • 25 mins • Site + Wider Context',
+                rows: [
+                  ['S1', '<strong>Named Factor (Physical Feature &rarr; Wider Context) [5m]:</strong> Use 2–3 concrete physical details of the site to prove the named factor in the statement.'],
+                  ['S2', '<strong>Alternative Factors Shown by Site [7m]:</strong> Analyse 2 other factors revealed by the site’s design, location, function, or key people.'],
+                  ['V', '<strong>Sustained Level 4 Verdict [4m]:</strong> Weigh how far the site supports the statement overall.'],
+                ],
+                tip: 'Avoid the Tour-Guide Trap: every physical feature of the site MUST be linked directly to wider historical context!',
+              };
+            }
+            return {
+              title: 'AQA 16-Mark (+4 SPaG) Extended Essay Structure Strip (Paper 1B Q4 / Paper 2A Q4)',
+              badge: '16 marks + 4 SPaG • 24 mins',
+              rows: [
+                ['F1', '<strong>Named Factor [5m]:</strong> Evaluate the factor named in the statement with rich factual evidence and direct links to the question.'],
+                ['F2', '<strong>Two Alternative Factors [7m]:</strong> Analyse two other major factors (spanning 3+ eras on Health &amp; the People) and explain how factors interacted.'],
+                ['V', '<strong>Sustained Judgement (+4 SPaG) [4m]:</strong> Deliver a decisive, well-written conclusion weighing the main factor overall.'],
+              ],
+              tip: 'Write with accurate spelling, punctuation, and specialist historical vocabulary to secure all +4 SPaG bonus marks!',
+            };
+          })();
+
+          stampHtml = `
+            <div class="aqa-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #5b21b6; border-radius: 8px; background: #faf5ff; padding: 12px 16px;">
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; border-bottom: 1.5px solid #ddd6fe; padding-bottom: 6px;">
+                <span style="font-weight: 800; font-size: 0.9rem; color: #4c1d95; text-transform: uppercase; letter-spacing: 0.4px;"><i class="fa-solid fa-graduation-cap" style="margin-right: 6px;"></i> ${aqaSpec.title}</span>
+                <span style="background: #5b21b6; color: white; font-size: 0.76rem; font-weight: 700; padding: 2px 9px; border-radius: 12px;">[${aqaSpec.badge}]</span>
+              </div>
+              <div style="display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; font-size: 0.88rem; line-height: 1.42; color: #0f172a;">
+                ${aqaSpec.rows
+                  .map(
+                    ([code, body]) => `
+                  <span style="background: #5b21b6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">${code}</span>
+                  <div>${body}</div>`
+                  )
+                  .join('')}
+                <div style="grid-column: 1 / -1; margin-top: 6px; padding: 7px 10px; background: #ede9fe; border-left: 3px solid #5b21b6; border-radius: 4px; font-size: 0.81rem; color: #4c1d95; font-weight: 600;">
+                  <i class="fa-solid fa-lightbulb"></i> <strong>AQA Strategy Tip:</strong> ${aqaSpec.tip}
+                </div>
+                ${
+                  q.examiner_tip
+                    ? `
+                  <div style="grid-column: 1 / -1; margin-top: 4px; padding: 6px 10px; background: #fff1f2; border-left: 3px solid #e11d48; border-radius: 4px; font-size: 0.8rem; color: #9f1239; font-weight: 600;">
+                    <i class="fa-solid fa-triangle-exclamation"></i> <strong>Topic Trap Alert:</strong> ${q.examiner_tip}
+                  </div>
+                `
+                    : ''
+                }
+              </div>
+            </div>
+          `;
+        } else if (isConsequence) {
           stampHtml = `
             <div class="edexcel-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #0284c7; border-radius: 8px; background: #f0f9ff; padding: 12px 16px;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; border-bottom: 1.5px solid #bae6fd; padding-bottom: 6px;">
