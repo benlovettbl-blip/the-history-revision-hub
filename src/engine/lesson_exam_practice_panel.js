@@ -36,6 +36,8 @@ export function getCanonicalGcsePaperCode(unitId) {
       return 'Option B4 (1HI0/B4)';
     case 'crime_punishment':
       return 'Option 10 (1HI0/10)';
+    case 'migrants_britain':
+      return 'Option 13 (1HI0/13)';
     case 'edexcel_medicine':
       return 'Option 11 (1HI0/11)';
     case 'weimar_nazi_germany':
@@ -563,7 +565,7 @@ export function initLessonExamPractice(unitId, lesson) {
     const paperCode = q.paperCode || getCanonicalGcsePaperCode(unitId);
 
     const isOcrUnit = String(unitId || '').startsWith('ocr_');
-    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'weimar_nazi_germany', 'usa'].includes(unitId);
+    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'weimar_nazi_germany', 'usa'].includes(unitId);
     const hasSpag =
       isSpagPaper &&
       (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(`${q.type || ''} ${q.marksDisplay || ''}`) ||

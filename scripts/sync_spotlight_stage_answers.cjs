@@ -36,6 +36,7 @@ const CANONICAL_UNITS = [
   'american_west',
   'anglo_saxon_norman',
   'henry_viii_ministers',
+  'migrants_britain',
   'australia',
   'cme_new',
   'cold_war',

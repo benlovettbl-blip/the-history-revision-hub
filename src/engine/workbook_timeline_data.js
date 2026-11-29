@@ -1892,6 +1892,628 @@ export const WORKBOOK_TIMELINE_DATA = {
       "fullMissionText": "Turn to Centrefold • Pages 8–9. Complete the synoptic causal synthesis linking Science, Engineering, and Government Reform across 1800–1900."
     }
   ],
+  "migrants_britain": [
+      {
+          "lessonIndex": 0,
+          "lessonId": "lesson_1",
+          "milestoneBadge": "KT 1.1 (c800–present)",
+          "date": "c800–present",
+          "title": "Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Fertile Soil, Silver & the Great Heathen Army",
+              "📌 Duke William’s Invasion & Elite Conquest",
+              "📌 Two Contrasting Blueprints of Medieval Migration"
+          ],
+          "conceptTitle": "Vikings & Normans — Conquest, La",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Fertile Soil, Silver & the Great Heathen Army"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Duke William’s Invasion & Elite Conquest"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Two Contrasting Blueprints of Medieval Migration"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100."
+      },
+      {
+          "lessonIndex": 1,
+          "lessonId": "lesson_2",
+          "milestoneBadge": "KT 1.2 (c800–present)",
+          "date": "c800–present",
+          "title": "Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Usury Bans & the Need for Royal Finance",
+              "📌 Lombard Merchant-Bankers & Royal Credit",
+              "📌 England Inside Catholic Christendom"
+          ],
+          "conceptTitle": "Royal Finance, Jewish Communitie",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Usury Bans & the Need for Royal Finance"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Lombard Merchant-Bankers & Royal Credit"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "England Inside Catholic Christendom"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500."
+      },
+      {
+          "lessonIndex": 2,
+          "lessonId": "lesson_3",
+          "milestoneBadge": "KT 1.3 (c800–present)",
+          "date": "c800–present",
+          "title": "‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Blood Libels, Tallages & the 1290 Edict of Expulsion",
+              "📌 Legal Status of ‘Alien’, Denization & the 1440 Subsidy",
+              "📌 Impact on Culture, Language, Trade & Stone"
+          ],
+          "conceptTitle": "‘Alien’ Status, the 1290 Expulsi",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Blood Libels, Tallages & the 1290 Edict of Expulsion"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Legal Status of ‘Alien’, Denization & the 1440 Subsidy"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Impact on Culture, Language, Trade & Stone"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500."
+      },
+      {
+          "lessonIndex": 3,
+          "lessonId": "lesson_4",
+          "milestoneBadge": "KT 1.4 (c800–present)",
+          "date": "c800–present",
+          "title": "KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066",
+          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+          "desc": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Capture of Eoforwic & Strategic River Crossroads",
+              "📌 Global Trade Links from Dublin to Samarkand",
+              "📌 Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy"
+          ],
+          "conceptTitle": "KT 1.3 Case Study: The City of Y",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Capture of Eoforwic & Strategic River Crossroads"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Global Trade Links from Dublin to Samarkand"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066."
+      },
+      {
+          "lessonIndex": 4,
+          "lessonId": "lesson_5",
+          "milestoneBadge": "KT 2.1 (c800–present)",
+          "date": "c800–present",
+          "title": "Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Protestant England & Continental Religious Refugees",
+              "📌 Privateering, Global Trading Companies & Asian Sailors",
+              "📌 Settlement Patterns Across Ports & Textile Towns"
+          ],
+          "conceptTitle": "Protestant England, Global Tradi",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Protestant England & Continental Religious Refugees"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Privateering, Global Trading Companies & Asian Sailors"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Settlement Patterns Across Ports & Textile Towns"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700."
+      },
+      {
+          "lessonIndex": 5,
+          "lessonId": "lesson_6",
+          "milestoneBadge": "KT 2.2 (c800–present)",
+          "date": "c800–present",
+          "title": "Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Evil May Day, Guild Jealousy & Closing the Steelyard",
+              "📌 Cornelius Vermuyden & Fenland Agriculture",
+              "📌 Printing, Court Art, Science & the Bank of England"
+          ],
+          "conceptTitle": "Authorities, Hostility & Migrant",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Evil May Day, Guild Jealousy & Closing the Steelyard"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Cornelius Vermuyden & Fenland Agriculture"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Printing, Court Art, Science & the Bank of England"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700."
+      },
+      {
+          "lessonIndex": 6,
+          "lessonId": "lesson_7",
+          "milestoneBadge": "KT 2.3 (c800–present)",
+          "date": "c800–present",
+          "title": "KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Silted Harbour & the 1561 Sandwich Invitation",
+              "📌 Local Guild Friction & Retail Bans in Sandwich",
+              "📌 Mutual Benefit, Patriotism & Gradual Integration"
+          ],
+          "conceptTitle": "KT 2.3 Case Study: Flemish & Wal",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Silted Harbour & the 1561 Sandwich Invitation"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Local Guild Friction & Retail Bans in Sandwich"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Mutual Benefit, Patriotism & Gradual Integration"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury."
+      },
+      {
+          "lessonIndex": 7,
+          "lessonId": "lesson_8",
+          "milestoneBadge": "KT 2.4 (c800–present)",
+          "date": "c800–present",
+          "title": "KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England",
+          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Dragonnades & Revocation of the Edict of Nantes",
+              "📌 Spitalfields Silk, Soho Luxury & Provincial Hubs",
+              "📌 Mild Friction & Rapid Protestant Assimilation"
+          ],
+          "conceptTitle": "KT 2.3 Case Study: The Experienc",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Dragonnades & Revocation of the Edict of Nantes"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Spitalfields Silk, Soho Luxury & Provincial Hubs"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Mild Friction & Rapid Protestant Assimilation"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England."
+      },
+      {
+          "lessonIndex": 8,
+          "lessonId": "lesson_9",
+          "milestoneBadge": "KT 3.1 (c800–present)",
+          "date": "c800–present",
+          "title": "Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 The Industrial Revolution, Urbanisation & Mass Labour",
+              "📌 Growth of the British Empire — Lascars, Ayahs & Pioneers",
+              "📌 Patterns of Settlement Across Ports, Mills & Quarters"
+          ],
+          "conceptTitle": "Industrialisation, Empire, Trans",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "The Industrial Revolution, Urbanisation & Mass Labour"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Growth of the British Empire — Lascars, Ayahs & Pioneers"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Patterns of Settlement Across Ports, Mills & Quarters"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900."
+      },
+      {
+          "lessonIndex": 9,
+          "lessonId": "lesson_10",
+          "milestoneBadge": "KT 3.2 (c800–present)",
+          "date": "c800–present",
+          "title": "Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Hostile Press, Anti-Irish Riots & Imperial Orientalism",
+              "📌 Trade and Industry — Navvies, Chemists, Retail & Finance",
+              "📌 Reshaping the Urban Environment Across Britain"
+          ],
+          "conceptTitle": "Migrant Experience & Impact — Ho",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Hostile Press, Anti-Irish Riots & Imperial Orientalism"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Trade and Industry — Navvies, Chemists, Retail & Finance"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Reshaping the Urban Environment Across Britain"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900."
+      },
+      {
+          "lessonIndex": 10,
+          "lessonId": "lesson_11",
+          "milestoneBadge": "KT 3.3 (c800–present)",
+          "date": "c800–present",
+          "title": "KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Liverpool’s Global Docks & Dual Role in Migration",
+              "📌 Cellar Slums, Typhus, Casual Dock Stands & Sectarianism",
+              "📌 Evaluating Liverpool’s Transformation by 1900"
+          ],
+          "conceptTitle": "KT 3.3 Case Study: Liverpool in ",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Liverpool’s Global Docks & Dual Role in Migration"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Cellar Slums, Typhus, Casual Dock Stands & Sectarianism"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Evaluating Liverpool’s Transformation by 1900"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration."
+      },
+      {
+          "lessonIndex": 11,
+          "lessonId": "lesson_12",
+          "milestoneBadge": "KT 3.4 (c800–present)",
+          "date": "c800–present",
+          "title": "KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900",
+          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+          "desc": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Tsarist Pogroms, the May Laws & Whitechapel Arrival",
+              "📌 Garret ‘Sweating’ Workshops — Tailoring, Boots & Strikes",
+              "📌 Rent Tensions, the British Brothers’ League & Royal Commission"
+          ],
+          "conceptTitle": "KT 3.3 Case Study: Jewish Migran",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Tsarist Pogroms, the May Laws & Whitechapel Arrival"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Garret ‘Sweating’ Workshops — Tailoring, Boots & Strikes"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Rent Tensions, the British Brothers’ League & Royal Commission"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900."
+      },
+      {
+          "lessonIndex": 12,
+          "lessonId": "lesson_13",
+          "milestoneBadge": "KT 4.1 (c800–present)",
+          "date": "c800–present",
+          "title": "World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present",
+          "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Ending the Open Door — The Aliens Act (1905)",
+              "📌 From Open CUKC Citizenship (1948) to Restrictive Gatekeeping",
+              "📌 EU Membership, Brexit & Global Refugees and Asylum Seekers"
+          ],
+          "conceptTitle": "World Wars, Decolonisation, EU M",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Ending the Open Door — The Aliens Act (1905)"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "From Open CUKC Citizenship (1948) to Restrictive Gatekeeping"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "EU Membership, Brexit & Global Refugees and Asylum Seekers"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present."
+      },
+      {
+          "lessonIndex": 13,
+          "lessonId": "lesson_14",
+          "milestoneBadge": "KT 4.2 (c800–present)",
+          "date": "c800–present",
+          "title": "Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present",
+          "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+          "desc": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Building the NHS, Public Services & the Post-War Economy",
+              "📌 Equal Rights Movements & the Race Relations Acts (1965–1976)",
+              "📌 Reshaping Culture & the Urban Environment Across Modern Britain"
+          ],
+          "conceptTitle": "Experience & Impact — Public Ser",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Building the NHS, Public Services & the Post-War Economy"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Equal Rights Movements & the Race Relations Acts (1965–1976)"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Reshaping Culture & the Urban Environment Across Modern Britain"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present."
+      },
+      {
+          "lessonIndex": 14,
+          "lessonId": "lesson_15",
+          "milestoneBadge": "KT 4.3 (c800–present)",
+          "date": "c800–present",
+          "title": "KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott",
+          "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+          "desc": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Post-War Recruitment, Housing Bars & St Paul’s Community",
+              "📌 WIDC, Paul Stephenson & Guy Bailey’s Test Interview",
+              "📌 Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy"
+          ],
+          "conceptTitle": "KT 4.3 Case Study: Bristol in th",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Post-War Recruitment, Housing Bars & St Paul’s Community"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "WIDC, Paul Stephenson & Guy Bailey’s Test Interview"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott."
+      },
+      {
+          "lessonIndex": 15,
+          "lessonId": "lesson_16",
+          "milestoneBadge": "KT 4.4 (c800–present)",
+          "date": "c800–present",
+          "title": "KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945",
+          "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+          "desc": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945 on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Post-War Hosiery & Foundry Labour in Highfields",
+              "📌 Imperial Typewriters Strike (1974) & Defeating the National Front",
+              "📌 Diwali, Keith Vaz MP & Britain’s Plural City"
+          ],
+          "conceptTitle": "KT 4.3 Case Study: Experience of",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Post-War Hosiery & Foundry Labour in Highfields"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Imperial Typewriters Strike (1974) & Defeating the National Front"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Diwali, Keith Vaz MP & Britain’s Plural City"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945."
+      },
+      {
+          "lessonIndex": 16,
+          "lessonId": "lesson_17",
+          "milestoneBadge": "KT 5.1 (c800–present)",
+          "date": "c800–present",
+          "title": "Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
+          "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Post-War Reconstruction, Commonwealth Links & Notting Hill Context",
+              "📌 The 1957 Rent Act & Slum Landlord Peter Rachman",
+              "📌 Development of Portobello Road Market & Everyday W11"
+          ],
+          "conceptTitle": "Post-War Notting Hill — Caribbea",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Post-War Reconstruction, Commonwealth Links & Notting Hill Context"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "The 1957 Rent Act & Slum Landlord Peter Rachman"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Development of Portobello Road Market & Everyday W11"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road."
+      },
+      {
+          "lessonIndex": 17,
+          "lessonId": "lesson_18",
+          "milestoneBadge": "KT 5.2 (c800–present)",
+          "date": "c800–present",
+          "title": "Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
+          "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
+          "desc": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Caribbean Food, Shops, Markets & Early Cafes",
+              "📌 Basement Shebeens, Blues Parties, Nightclubs & Police Friction",
+              "📌 Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes"
+          ],
+          "conceptTitle": "Caribbean Culture in Notting Hil",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Caribbean Food, Shops, Markets & Early Cafes"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Basement Shebeens, Blues Parties, Nightclubs & Police Friction"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes."
+      },
+      {
+          "lessonIndex": 18,
+          "lessonId": "lesson_19",
+          "milestoneBadge": "KT 5.3 (c800–present)",
+          "date": "c800–present",
+          "title": "Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
+          "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
+          "desc": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Racism, ‘Sus’ Policing & Far-Right Agitation in W11",
+              "📌 Justice Salmon’s Sentences & Official Denial vs Reality",
+              "📌 Oswald Mosley’s Union Movement & the 1959 Election Defeat"
+          ],
+          "conceptTitle": "Racism, Policing, the 1958 Notti",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Racism, ‘Sus’ Policing & Far-Right Agitation in W11"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "Justice Salmon’s Sentences & Official Denial vs Reality"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Oswald Mosley’s Union Movement & the 1959 Election Defeat"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign."
+      },
+      {
+          "lessonIndex": 19,
+          "lessonId": "lesson_20",
+          "milestoneBadge": "KT 5.4 (c800–present)",
+          "date": "c800–present",
+          "title": "KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources",
+          "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
+          "desc": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources on your Centrefold Mind-Map Canvas",
+          "sketchIdeas": [
+              "📌 Claudia Jones, the West Indian Gazette & ‘A People’s Art’",
+              "📌 The British Black Panthers & Police Raids on the Mangrove",
+              "📌 Investigating Notting Hill Using Local & National Archival Sources"
+          ],
+          "conceptTitle": "KT 5.1–5.2: Black Activism & Enq",
+          "branches": [
+              {
+                  "label": "Catalyst",
+                  "value": "Claudia Jones, the West Indian Gazette & ‘A People’s Art’"
+              },
+              {
+                  "label": "Turning Point",
+                  "value": "The British Black Panthers & Police Raids on the Mangrove"
+              },
+              {
+                  "label": "Consequence",
+                  "value": "Investigating Notting Hill Using Local & National Archival Sources"
+              }
+          ],
+          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources."
+      }
+  ],
   "henry_viii_ministers": [
       {
           "lessonIndex": 0,

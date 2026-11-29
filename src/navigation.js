@@ -999,6 +999,7 @@ export function updateBreadcrumbs(customTrail = null) {
     if (id === 'gcse_cold_war') return 'Superpower Relations & the Cold War (1941–1991)';
     if (id === 'crime_punishment') return 'Crime & Punishment in Britain (c1000–present)';
     if (id === 'edexcel_medicine') return 'Medicine Through Time';
+    if (id === 'migrants_britain') return 'Migrants in Britain (c800–Present)';
     if (id === 'eee') return 'Early Elizabethan England (1558–1588)';
     if (id === 'weimar_nazi_germany') return 'Weimar and Nazi Germany (1918–1939)';
     if (id === 'usa') return 'Conflict at Home and Abroad: USA (1954–75)';
@@ -2219,6 +2220,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     unitId === 'weimar_nazi_germany' ||
     unitId === 'crime_punishment' ||
     unitId === 'edexcel_medicine' ||
+    unitId === 'migrants_britain' ||
     unitId === 'eee' ||
     unitId === 'usa'
   ) {
@@ -2541,7 +2543,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
   const isOcrUnitNav = String(unitId || '').startsWith('ocr_');
   const isGcseUnitNav =
-    ['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId) ||
+    ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId) ||
     isOcrUnitNav;
 
   // GCSE Exam Practice (visible only on GCSE assessment units)

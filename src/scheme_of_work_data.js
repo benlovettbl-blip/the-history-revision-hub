@@ -3116,6 +3116,398 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "migrants_britain": {
+    "unitId": "migrants_britain",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Edexcel Paper 1 (Option 13): Migrants in Britain, c800–present & Notting Hill, c1948–c1970",
+    "subtitle": "Medieval Vikings & Jews, Early Modern Refugees, Industrial Ports, Commonwealth Britain & Notting Hill (1HI0/13)",
+    "overarchingEnquiry": "Why have people migrated to Britain from c800 to the present day, how have their experiences varied, and how have migrants shaped British society?",
+    "textbookPdf": "/pdfs/migrants_britain_textbook_medieval.pdf",
+    "workbookPdf": "/pdfs/migrants_britain_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100",
+        "enquiryQuestion": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Silver Penny Struck for Viking King Cnut of Jorvik (c895–903); Source B: The Anglo-Saxon Chronicle Records Viking Ploughing (876); Source C: Conquered English Voices in the Peterborough Chronicle (1087)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Medieval England (c800–c1500)",
+        "vocabulary": [
+          "Great Heathen Army",
+          "Danelaw",
+          "Five Boroughs",
+          "Christendom",
+          "Tenants-in-chief",
+          "Landownership",
+          "Domesday Book"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.1: Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500",
+        "enquiryQuestion": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: King Edward III’s Letter of Protection to John Kempe (1331); Source B: Clifford’s Tower on the Royal Castle Mound at York; Source C: Royal Grant Rewarding Licoricia of Winchester’s Finance (1250s)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Medieval England (c800–c1500)",
+        "vocabulary": [
+          "Usury",
+          "Royal finance",
+          "Tallage",
+          "Wool industry",
+          "Flemish weavers",
+          "Lombard bankers",
+          "Hanseatic League"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.2: ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500",
+        "enquiryQuestion": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Reference Map — Medieval Settlement Zones & Urban Centres; Source B: Chronicler Thomas Walsingham on the 1381 Massacre of Flemings; Source C: Painted Westminster Retable Panel (c1270s)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Medieval England (c800–c1500)",
+        "vocabulary": [
+          "Blood libel",
+          "Statute of Jewry (1275)",
+          "Edict of Expulsion (1290)",
+          "Black Death",
+          "Peasants’ Revolt (1381)",
+          "Alien",
+          "Letters of Denization"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066",
+        "enquiryQuestion": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Excavated Viking-Age Pottery & Domestic Finds in the Yorkshire Museum; Source B: Byrhtferth of Ramsey Describes Thriving Anglo-Danish York (c995–1005); Source C: Simeon of Durham on the 866 Viking Seizure of York",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT1: Medieval England (c800–c1500)",
+        "vocabulary": [
+          "Eoforwic",
+          "Jorvik",
+          "Coppergate",
+          "King Guthfrith",
+          "Eric Bloodaxe",
+          "Samarkand dirham",
+          "Hogback tombstones"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700",
+        "enquiryQuestion": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Westminster Tournament Roll Depicting Royal Trumpeter John Blanke (1511); Source B: Baptismal Entry for Mary Fillis of Morisco at St Botolph’s Aldgate (1597); Source C: Royal African Company ‘Elephant and Castle’ Gold Guinea of James II (1686)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Early Modern England (c1500–c1700)",
+        "vocabulary": [
+          "Protestant Reformation",
+          "St Bartholomew’s Day Massacre (1572)",
+          "Black Tudors",
+          "East India Company (1600)",
+          "Royal African Company (1672)",
+          "Ayahs and lascars",
+          "Egyptians Act (1530)"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700",
+        "enquiryQuestion": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: The Dutch Church at Austin Friars in the City of London; Source B: Edward Hall’s Chronicle on London’s Evil May Day Riot (1517); Source C: Protest Ballad of the ‘Powte’s Complaint’ Against Fen Drainage (c1630s)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Early Modern England (c1500–c1700)",
+        "vocabulary": [
+          "Evil May Day (1517)",
+          "Stranger Churches",
+          "New draperies",
+          "Cornelius Vermuyden",
+          "Fen Tigers",
+          "Wynkyn de Worde",
+          "Keswick German miners"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury",
+        "enquiryQuestion": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Queen Elizabeth I’s Letters Patent for Sandwich Strangers (6 July 1561); Source B: Sixteenth-Century Flemish Brickwork Along King Street, Sandwich; Source C: Canterbury’s 1575 Articles Granting Privileges to Walloon Refugees",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Early Modern England (c1500–c1700)",
+        "vocabulary": [
+          "Strangers",
+          "Walloons",
+          "Letters Patent (1561)",
+          "Bays and says",
+          "Teasels",
+          "Canterbury Cathedral crypt",
+          "Bombazine"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England",
+        "enquiryQuestion": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Contemporary Dutch Print Depicting the Dragonnades in France (1686); Source B: Diarist John Evelyn Responds to the Revocation of the Edict of Nantes (3 November 1685); Source C: Memoir of Huguenot Refugee Jacques Fontaine Escaping to Barnstaple (1685)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT2: Early Modern England (c1500–c1700)",
+        "vocabulary": [
+          "Huguenots",
+          "Dragonnades",
+          "Revocation of the Edict of Nantes (1685)",
+          "Refugee",
+          "Royal Bounty",
+          "Spitalfields",
+          "Royal Lustring Company (1692)"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900",
+        "enquiryQuestion": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Reference Map: Industrial Britain, Imperial Shipping Lanes & Migrant Settlement Hubs (c1700–c1900); Source B: Olaudah Equiano Recalls Reaching England and Campaigning Against Slavery (1789); Source C: South Asian Nannies Photographed at the Hackney Ayahs’ Home (c1900–20)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: 18th & 19th C. Britain (c1700–c1900)",
+        "vocabulary": [
+          "Industrial Revolution",
+          "urbanisation",
+          "transatlantic slavery",
+          "Somerset Case (1772)",
+          "lascars",
+          "ayahs",
+          "civil liberties"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900",
+        "enquiryQuestion": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Mary Seacole Recalls War Office Rejection & Opening the ‘British Hotel’ (1857); Source B: Daguerreotype of the Great Chartist Rally on Kennington Common (10 April 1848); Source C: William Cuffay’s Speech Before Sentencing at the Old Bailey (September 1848)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: 18th & 19th C. Britain (c1700–c1900)",
+        "vocabulary": [
+          "Orientalism",
+          "Irish navvies",
+          "Chartists",
+          "Stockport riots (1852)",
+          "Little Italy (Clerkenwell)",
+          "Little Germany (Bradford)",
+          "Merchant Shipping Act (1823)"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration",
+        "enquiryQuestion": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Brick Maritime Warehouses & Enclosed Dock Basins at Canning and Albert Docks, Liverpool; Source B: Dr William Henry Duncan Reports on Vauxhall Cellar Dwellings (1847); Source C: Liverpool Stipendiary Magistrate Edward Rushton Writes to the Home Secretary (April 1847)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: 18th & 19th C. Britain (c1700–c1900)",
+        "vocabulary": [
+          "An Gorta Mór",
+          "transshipment port",
+          "Dr William Henry Duncan",
+          "Kitty Wilkinson",
+          "T.P. O’Connor",
+          "Kru sailors",
+          "Pitt Street Chinatown"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900",
+        "enquiryQuestion": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Social Investigator Beatrice Potter Works Undercover in an East End Coat Workshop (1888); Source B: Interior Wash Drawing of the Pavilion Theatre, 85 Whitechapel Road; Source C: Inspectors’ Report on the Jews’ Free School (JFS), Bell Lane, Spitalfields (1895)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT3: 18th & 19th C. Britain (c1700–c1900)",
+        "vocabulary": [
+          "pogroms",
+          "Pale of Settlement",
+          "Jewish Board of Guardians",
+          "Jews’ Free School (JFS)",
+          "sweating system",
+          "Israel Zangwill",
+          "British Brothers’ League"
+        ]
+      },
+      {
+        "num": 13,
+        "title": "KT 4.1: World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present",
+        "enquiryQuestion": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Jewish Refugee Children Disembarking at Harwich on the Kindertransport (December 1938); Source B: Definition of an ‘Undesirable Immigrant’ in the Aliens Act (11 August 1905); Source C: Official Board of Trade Passenger List for M.V. Empire Windrush at Tilbury (22 June 1948)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT4: Modern Britain (c1900–present)",
+        "vocabulary": [
+          "Aliens Act (1905)",
+          "Kindertransport",
+          "Polish Resettlement Act (1947)",
+          "British Nationality Act (1948)",
+          "Windrush generation",
+          "Commonwealth Immigrants Acts (1962 & 1968)",
+          "decolonisation"
+        ]
+      },
+      {
+        "num": 14,
+        "title": "KT 4.2: Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present",
+        "enquiryQuestion": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Convalescent Indian Soldiers in Wheelchairs at Brighton Royal Pavilion (1915); Source B: Barbadian Nurse Recalls Arriving to Train in an NHS Hospital (Late 1950s); Source C: Scope & Exemptions of the First Race Relations Act (8 November 1965)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT4: Modern Britain (c1900–present)",
+        "vocabulary": [
+          "Race Relations Act (1965)",
+          "Race Relations Acts (1968 & 1976)",
+          "colour bar",
+          "Grunwick Strike (1976–78)",
+          "Rock Against Racism",
+          "institutional racism",
+          "Windrush Scandal (2018)"
+        ]
+      },
+      {
+        "num": 15,
+        "title": "KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott",
+        "enquiryQuestion": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Bristol Omnibus General Manager Ian Patey Defends the Colour Bar (30 April 1963); Source B: 50th-Anniversary Historical Inscription Plaque at Bristol Bus & Coach Station; Source C: Bristol South East MP Tony Benn Pledges Solidarity With the Boycott (May 1963)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT4: Modern Britain (c1900–present)",
+        "vocabulary": [
+          "St Paul’s (Bristol)",
+          "Bristol Bus Boycott (1963)",
+          "West Indian Development Council",
+          "Paul Stephenson",
+          "Guy Bailey",
+          "Raghbir Singh",
+          "St Paul’s Carnival"
+        ]
+      },
+      {
+        "num": 16,
+        "title": "KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945",
+        "enquiryQuestion": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+        "disciplinaryFocus": "Paper 1 Section B Thematic (Q3 4m Compare, Q4 12m Explain Why, Q5/Q6 16m+4 SPaG)",
+        "sources": "Source A: Leicester City Council’s Warning Notice Published in the Uganda Argus (15 September 1972); Source B: Belgrave Neighbourhood Centre Illuminated for Diwali With Hindu Om & Sikh Khanda Symbols; Source C: Bulletin of the Imperial Typewriters Strike Committee, Leicester (June 1974)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT4: Modern Britain (c1900–present)",
+        "vocabulary": [
+          "Highfields",
+          "Ugandan Asians (1972)",
+          "Uganda Argus advert (1972)",
+          "Imperial Typewriters Strike (1974)",
+          "Belgrave Road (‘Golden Mile’)",
+          "National Front",
+          "Diwali (Leicester)"
+        ]
+      },
+      {
+        "num": 17,
+        "title": "KT 5.1: Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
+        "enquiryQuestion": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+        "disciplinaryFocus": "Paper 1 Section A Notting Hill (Q1 4m, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: Brick Entrance of Ladbroke Grove Underground Station at the Heart of Notting Hill (W11); Source B: Social Researcher Pearl Jephcott Surveys Multi-Occupied Houses in North Kensington (1964); Source C: Multi-Storey Victorian Terraces & Street Market Along Portobello Road, Notting Hill (W11)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT5: Historic Environment — Notting Hill (c1948–c1970)",
+        "vocabulary": [
+          "Houses in Multiple Occupation (HMOs)",
+          "Rent Act (1957)",
+          "Peter Rachman",
+          "Bruce Kenrick",
+          "Notting Hill Housing Trust (NHHT)",
+          "Portobello Road market",
+          "Colville & Golborne"
+        ]
+      },
+      {
+        "num": 18,
+        "title": "KT 5.1: Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
+        "enquiryQuestion": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+        "disciplinaryFocus": "Paper 1 Section A Notting Hill (Q1 4m, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: Jamaican London Transport Conductor Explains Throwing a Weekly ‘Pardner’ Hand (c1962); Source B: All Saints Church Viewed From Portobello Road & All Saints Road Junction, W11; Source C: Notting Hill Police Officer’s Report on Basement ‘Blues Parties’ & Cafes (1961)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT5: Historic Environment — Notting Hill (c1948–c1970)",
+        "vocabulary": [
+          "All Saints Road",
+          "shebeens",
+          "pardner schemes",
+          "Lord Kitchener (Aldwyn Roberts)",
+          "Russ Henderson",
+          "Count Suckle (Wilbert Campbell)",
+          "El Rio & Mangrove"
+        ]
+      },
+      {
+        "num": 19,
+        "title": "KT 5.1: Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
+        "enquiryQuestion": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+        "disciplinaryFocus": "Paper 1 Section A Notting Hill (Q1 4m, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: Mr Justice Cyril Salmon’s Sentencing Remarks at the Old Bailey (15 September 1958); Source B: Post-War Council Redevelopment at Trellick Tower & Kensal Town Replacing Southam Street Slums; Source C: Internal Police Report vs West Indian Gazette on Kelso Cochrane’s Murder (May–June 1959)",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT5: Historic Environment — Notting Hill (c1948–c1970)",
+        "vocabulary": [
+          "‘sus’ law (1824 Vagrancy Act)",
+          "Teddy Boys",
+          "Notting Hill Riots (1958)",
+          "Mr Justice Cyril Salmon",
+          "Kelso Cochrane",
+          "White Defence League",
+          "Oswald Mosley’s Union Movement"
+        ]
+      },
+      {
+        "num": 20,
+        "title": "KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources",
+        "enquiryQuestion": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+        "disciplinaryFocus": "Paper 1 Section A Notting Hill (Q1 4m, Q2a 8m Utility, Q2b 4m Follow-Up)",
+        "sources": "Source A: Evidentiary Photograph From the 9 August 1970 ‘Hands Off the Mangrove’ March (TNA CRIM 1/5261); Source B: Black Panther Movement Leaflet Mobilising Support Outside the Old Bailey (Autumn 1970); Source C: Claudia Jones Explains Why She Organised the 1959 Caribbean Carnival",
+        "keyFigure": "Migrant Communities & Reformers",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "KT5: Historic Environment — Notting Hill (c1948–c1970)",
+        "vocabulary": [
+          "Claudia Jones",
+          "West Indian Gazette",
+          "Notting Hill Carnival",
+          "British Black Panthers",
+          "Mangrove Nine",
+          "Altheia Jones-LeCointe & Darcus Howe",
+          "local and national source types"
+        ]
+      }
+    ]
+  },
   "henry_viii_ministers": {
     "unitId": "henry_viii_ministers",
     "yearGroup": "GCSE (9–1)",

@@ -68,6 +68,12 @@ const UNIT_SPEC_MAP = {
     titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option P4',
     defaultCols: 3,
   },
+  migrants_britain: {
+    file: 'paper1_13_migrants_britain.json',
+    code: '1HI0/13',
+    titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option 13',
+    defaultCols: 3,
+  },
   henry_viii_ministers: {
     file: 'paper2_b3_henry_viii_ministers.json',
     code: '1HI0/B3',

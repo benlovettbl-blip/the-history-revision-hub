@@ -226,6 +226,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
 
   if (
     currentUnitId === 'crime_punishment' ||
+    currentUnitId === 'migrants_britain' ||
     currentUnitId === 'edexcel_medicine' ||
     currentUnitId === 'cme_new' ||
     currentUnitId === 'weimar_nazi_germany' ||
@@ -237,7 +238,60 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'gcse_cold_war'
   ) {
     let periods = [];
-    if (currentUnitId === 'crime_punishment') {
+    if (currentUnitId === 'migrants_britain') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: Migration in Medieval England, c800–c1500',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+          border: '#dc2626',
+          image: '/images/migrants_britain/l04_banner_york_city_walls_monk_bar.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Why did Vikings, Normans, Jews, and European craftspeople settle in medieval England, and how did they transform York and English life?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: Migration in Early Modern England, c1500–c1700',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #78350f, #d97706)',
+          border: '#d97706',
+          image: '/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Protestant refuge and global trade bring Flemish, Walloon, Huguenot, and African migrants to early modern England?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: Migration in 18th- & 19th-Century Britain, c1700–c1900',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#2563eb',
+          image: '/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did industrialisation, Empire, and persecution reshape Irish Liverpool and London’s Jewish East End?',
+        },
+        {
+          id: 'KT4',
+          title: 'Key Topic 4: Migration in Modern Britain, c1900–present',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #0f766e, #0d9488)',
+          border: '#0d9488',
+          image: '/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did decolonisation, immigration laws, Bristol’s 1963 Bus Boycott, and Asian communities in Leicester reshape modern Britain?',
+        },
+        {
+          id: 'KT5',
+          title: 'Section A Historic Environment: Notting Hill, c1948–c1970',
+          prefix: 'KT 5',
+          gradient: 'linear-gradient(135deg, #4c1d95, #7c3aed)',
+          border: '#7c3aed',
+          image: '/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Caribbean communities build vibrant culture, confront racism and policing, and pioneer activism in Notting Hill?',
+        },
+      ];
+    } else if (currentUnitId === 'crime_punishment') {
       periods = [
         {
           id: 'KT1',

@@ -485,6 +485,56 @@ export const TEXTBOOK_CATALOG = {
   // =========================================================================
   // GCSE / KEY STAGE 4 (COURSES & BOOKLETS)
   // =========================================================================
+  migrants_britain: {
+    unitTitle: 'Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
+    shortTitle: 'Migrants in Britain',
+    unitCode: 'Option 13 (Paper 1 • 1HI0/13)',
+    badgeColor: '#0f766e',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'KT1: Medieval England (c800–c1500)',
+        shortTitle: 'KT1: Medieval (12p)',
+        period: 'c800–c1500',
+        htmlUrl: '/units/migrants_britain/textbook_medieval.html',
+        pdfUrl: '/pdfs/migrants_britain_textbook_medieval.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'KT2: Early Modern England (c1500–c1700)',
+        shortTitle: 'KT2: Early Modern (12p)',
+        period: 'c1500–c1700',
+        htmlUrl: '/units/migrants_britain/textbook_early_modern.html',
+        pdfUrl: '/pdfs/migrants_britain_textbook_early_modern.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'KT3: 18th & 19th C. Britain (c1700–c1900)',
+        shortTitle: 'KT3: 18th–19th C. (12p)',
+        period: 'c1700–c1900',
+        htmlUrl: '/units/migrants_britain/textbook_18th_19th.html',
+        pdfUrl: '/pdfs/migrants_britain_textbook_18th_19th.pdf',
+      },
+      KT4: {
+        id: 'KT4',
+        title: 'KT4: Modern Britain (c1900–present)',
+        shortTitle: 'KT4: Modern (12p)',
+        period: 'c1900–present',
+        htmlUrl: '/units/migrants_britain/textbook_modern.html',
+        pdfUrl: '/pdfs/migrants_britain_textbook_modern.pdf',
+      },
+      KT5: {
+        id: 'KT5',
+        title: 'Sec A: Notting Hill (c1948–c1970)',
+        shortTitle: 'KT5: Notting Hill (12p)',
+        period: 'c1948–c1970',
+        htmlUrl: '/units/migrants_britain/textbook_notting_hill.html',
+        pdfUrl: '/pdfs/migrants_britain_textbook_notting_hill.pdf',
+      },
+    },
+  },
+
   crime_punishment: {
     unitTitle: 'Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900',
     shortTitle: 'Crime & Punishment in Britain',

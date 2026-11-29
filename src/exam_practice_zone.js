@@ -100,7 +100,7 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     qType.includes('feature') ||
     /describe (?:one|two) feature/i.test(qText) ||
     ((qNum.startsWith('Q1(A)') || qNum.startsWith('Q1(B)')) &&
-      (unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'eee'))
+      (unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain' || unitId === 'eee'))
   ) {
     return `<strong>2-Mark Feature Structure Strip:</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Section A (Historic Environment) &amp; Paper 2 (Early Elizabethan England) specification format: 2 marks per feature.</div>
@@ -114,12 +114,14 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   if (
     qType.includes('follow') ||
     /follow up|how could you follow up/i.test(qText) ||
-    (qNum.includes('2(B)') && (unitId === 'edexcel_medicine' || unitId === 'crime_punishment'))
+    (qNum.includes('2(B)') && (unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain'))
   ) {
     const recordExamples =
-      unitId === 'crime_punishment'
-        ? 'H Division occurrence book at Leman Street, 1891 Whitechapel Census return, Coroner Wynne Baxter inquest transcript, Old Bailey session paper, Common Lodging Houses Inspector register'
-        : 'RAMC war diary, casualty clearing station admission register, medical officer report, trench logbook';
+      unitId === 'migrants_britain'
+        ? 'West Indian Gazette issues, Kensington & Chelsea housing/rent tribunal files, Metropolitan Police Notting Hill files, 1951/1961 Census returns, local Kensington News reports, resident oral memoirs'
+        : unitId === 'crime_punishment'
+          ? 'H Division occurrence book at Leman Street, 1891 Whitechapel Census return, Coroner Wynne Baxter inquest transcript, Old Bailey session paper, Common Lodging Houses Inspector register'
+          : 'RAMC war diary, casualty clearing station admission register, medical officer report, trench logbook';
     return `<strong>4-Mark Follow-Up Enquiry Structure Strip (Edexcel Paper 1 Section A Q2b):</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Historic Environment 4-step archival enquiry method.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
@@ -208,7 +210,7 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   if (
     qType.includes('similarity') ||
     (marks === 4 && (qType.includes('difference') || /similar|difference/i.test(qText))) ||
-    (qNum === 'Q3' && (unitId === 'edexcel_medicine' || unitId === 'crime_punishment'))
+    (qNum === 'Q3' && (unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain'))
   ) {
     return `<strong>4-Mark Similarity / Difference Structure Strip (Edexcel Paper 1 Section B Q3):</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Section B thematic comparison across time periods.</div>
@@ -358,8 +360,8 @@ export function getPacingMinutes(marks, unitId = '', qType = '', qText = '') {
     return Math.max(3, Math.round(marks * 1.5));
   }
 
-  // Medicine Through Time (Paper 1)
-  if (normUnit.includes('medicine')) {
+  // Medicine Through Time, Crime & Punishment, and Migrants in Britain (Paper 1)
+  if (normUnit.includes('medicine') || normUnit === 'crime_punishment' || normUnit === 'migrants_britain') {
     if (marks === 2) return 3; // 2m Feature
     if (marks === 4) {
       if (normType.includes('follow') || normText.includes('follow')) return 5;

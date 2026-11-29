@@ -18,6 +18,7 @@ import { GCSE_COLD_WAR_CORNERS } from './arena_corners/gcse_cold_war.js';
 import { AMERICAN_WEST_CORNERS } from './arena_corners/american_west.js';
 import { ANGLO_SAXON_NORMAN_CORNERS } from './arena_corners/anglo_saxon_norman.js';
 import { HENRY_VIII_MINISTERS_CORNERS } from './arena_corners/henry_viii_ministers.js';
+import { MIGRANTS_BRITAIN_CORNERS } from './arena_corners/migrants_britain.js';
 import { THE_SHOAH_CORNERS } from './arena_corners/the_shoah.js';
 import { COLD_WAR_CORNERS } from './arena_corners/cold_war.js';
 import { WEIMAR_NAZI_GERMANY_CORNERS } from './arena_corners/weimar_nazi_germany.js';
@@ -58,6 +59,7 @@ export const ARENA_CORNERS_REGISTRY = {
   american_west: AMERICAN_WEST_CORNERS,
   anglo_saxon_norman: ANGLO_SAXON_NORMAN_CORNERS,
   henry_viii_ministers: HENRY_VIII_MINISTERS_CORNERS,
+  migrants_britain: MIGRANTS_BRITAIN_CORNERS,
   the_shoah: THE_SHOAH_CORNERS,
   cold_war: COLD_WAR_CORNERS,
   weimar_nazi_germany: WEIMAR_NAZI_GERMANY_CORNERS,

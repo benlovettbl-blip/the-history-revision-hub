@@ -6685,5 +6685,407 @@
         "Stage 6: KT 3.4 Exam Link"
       ]
     }
+  ],
+  "migrants_britain": [
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_1",
+      "slug": "mb_l01_visual_story_sheet",
+      "title": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+      "topic": "KT 1.1: Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l01_b1_cnut_silver_penny_obv.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Fertile Soil, Silver & the Great H",
+        "Stage 2: Patterns of Settlement Across the",
+        "Stage 3: Duke William’s Invasion & Elite Co",
+        "Stage 4: Feudal Landownership, Castles & Ur",
+        "Stage 5: Two Contrasting Blueprints of Medi",
+        "Stage 6: KT 1.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_2",
+      "slug": "mb_l02_visual_story_sheet",
+      "title": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+      "topic": "KT 1.1: Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Usury Bans & the Need for Royal Fi",
+        "Stage 2: England’s Wool Industry & Flemish",
+        "Stage 3: Lombard Merchant-Bankers & Royal C",
+        "Stage 4: German Hanseatic Merchants at the",
+        "Stage 5: England Inside Catholic Christendom",
+        "Stage 6: KT 1.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_3",
+      "slug": "mb_l03_visual_story_sheet",
+      "title": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+      "topic": "KT 1.2: ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l03_b1_steep_hill_lincoln_stone.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Blood Libels, Tallages & the 1290",
+        "Stage 2: Impact of the Black Death & Urban",
+        "Stage 3: Legal Status of ‘Alien’, Denizatio",
+        "Stage 4: Everyday Integration Recorded in t",
+        "Stage 5: Impact on Culture, Language, Trade",
+        "Stage 6: KT 1.2 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_4",
+      "slug": "mb_l04_visual_story_sheet",
+      "title": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+      "topic": "KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Capture of Eoforwic & Strategic Ri",
+        "Stage 2: Population Surge & Coppergate’s Pl",
+        "Stage 3: Global Trade Links from Dublin to",
+        "Stage 4: Christian Conversion, Coinage & Hy",
+        "Stage 5: Eric Bloodaxe’s Fall & Jorvik’s En",
+        "Stage 6: KT 1.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_5",
+      "slug": "mb_l05_visual_story_sheet",
+      "title": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+      "topic": "KT 2.1: Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l05_b1_st_bartholomew_massacre_dubois.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Protestant England & Continental R",
+        "Stage 2: Changing Social Structures & Free",
+        "Stage 3: Privateering, Global Trading Compa",
+        "Stage 4: Romani Gypsies & Cromwell’s 1656 R",
+        "Stage 5: Settlement Patterns Across Ports &",
+        "Stage 6: KT 2.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_6",
+      "slug": "mb_l06_visual_story_sheet",
+      "title": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+      "topic": "KT 2.2: Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Evil May Day, Guild Jealousy & Clo",
+        "Stage 2: Stranger Churches & Protective Aut",
+        "Stage 3: Cornelius Vermuyden & Fenland Agri",
+        "Stage 4: New Draperies, German Miners, Iron",
+        "Stage 5: Printing, Court Art, Science & the",
+        "Stage 6: KT 2.2 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_7",
+      "slug": "mb_l07_visual_story_sheet",
+      "title": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+      "topic": "KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l07_b1_old_dutch_house_sandwich.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Silted Harbour & the 1561 Sandwich",
+        "Stage 2: Bays, Says, Market Gardens & Sandw",
+        "Stage 3: Local Guild Friction & Retail Bans",
+        "Stage 4: Walloon Silk Weavers & Canterbury",
+        "Stage 5: Mutual Benefit, Patriotism & Gradu",
+        "Stage 6: KT 2.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_8",
+      "slug": "mb_l08_visual_story_sheet",
+      "title": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+      "topic": "KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_08_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Dragonnades & Revocation of the Ed",
+        "Stage 2: Free Denization, Public Sympathy &",
+        "Stage 3: Spitalfields Silk, Soho Luxury & P",
+        "Stage 4: Transforming Silk, Silver, Science",
+        "Stage 5: Mild Friction & Rapid Protestant A",
+        "Stage 6: KT 2.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_9",
+      "slug": "mb_l09_visual_story_sheet",
+      "title": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+      "topic": "KT 3.1: Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_09_visual_story.html",
+      "keyPoints": [
+        "Stage 1: The Industrial Revolution, Urbanis",
+        "Stage 2: Transatlantic Slavery, Somerset (1",
+        "Stage 3: Growth of the British Empire — Las",
+        "Stage 4: Expanding Civil Liberties & Europe",
+        "Stage 5: Patterns of Settlement Across Port",
+        "Stage 6: KT 3.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_10",
+      "slug": "mb_l10_visual_story_sheet",
+      "title": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+      "topic": "KT 3.2: Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_10_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Hostile Press, Anti-Irish Riots &",
+        "Stage 2: Political Impact — Cuffay, O’Conno",
+        "Stage 3: Trade and Industry — Navvies, Chem",
+        "Stage 4: Cultural Impact — Food, Nursing, M",
+        "Stage 5: Reshaping the Urban Environment Ac",
+        "Stage 6: KT 3.2 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_11",
+      "slug": "mb_l11_visual_story_sheet",
+      "title": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+      "topic": "KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l11_b1_pier_head_mersey_liverpool.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Liverpool’s Global Docks & Dual Ro",
+        "Stage 2: An Gorta Mór & 300,000 Irish Arriv",
+        "Stage 3: Cellar Slums, Typhus, Casual Dock",
+        "Stage 4: Kru Seamen, Pitt Street Chinatown,",
+        "Stage 5: Evaluating Liverpool’s Transformat",
+        "Stage 6: KT 3.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_12",
+      "slug": "mb_l12_visual_story_sheet",
+      "title": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+      "topic": "KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_12_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Tsarist Pogroms, the May Laws & Wh",
+        "Stage 2: Self-Help, Charity & Anglicisation",
+        "Stage 3: Garret ‘Sweating’ Workshops — Tail",
+        "Stage 4: Yiddish Theatre, Brick Lane Shtieb",
+        "Stage 5: Rent Tensions, the British Brother",
+        "Stage 6: KT 3.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_13",
+      "slug": "mb_l13_visual_story_sheet",
+      "title": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+      "topic": "KT 4.1: World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l13_b1_arthur_balfour_1905.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_13_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Ending the Open Door — The Aliens",
+        "Stage 2: Two World Wars — Belgians, Kindert",
+        "Stage 3: From Open CUKC Citizenship (1948)",
+        "Stage 4: Decolonisation, the Commonwealth &",
+        "Stage 5: EU Membership, Brexit & Global Ref",
+        "Stage 6: KT 4.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_14",
+      "slug": "mb_l14_visual_story_sheet",
+      "title": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+      "topic": "KT 4.2: Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l14_b1_london_transport_putney_garage_1966.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_14_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Building the NHS, Public Services",
+        "Stage 2: Anti-Immigration Hostility, Media,",
+        "Stage 3: Equal Rights Movements & the Race",
+        "Stage 4: Political Impact — Jayaben Desai,",
+        "Stage 5: Reshaping Culture & the Urban Envi",
+        "Stage 6: KT 4.2 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_15",
+      "slug": "mb_l15_visual_story_sheet",
+      "title": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+      "topic": "KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l15_b1_grosvenor_road_st_pauls_bristol.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_15_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Post-War Recruitment, Housing Bars",
+        "Stage 2: The Bristol Omnibus Company & TGWU",
+        "Stage 3: WIDC, Paul Stephenson & Guy Bailey",
+        "Stage 4: Victory on 28 August 1963 & Conduc",
+        "Stage 5: Impact on Society — The 1965 Act,",
+        "Stage 6: KT 4.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_16",
+      "slug": "mb_l16_visual_story_sheet",
+      "title": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+      "topic": "KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l16_b1_golden_mile_belgrave_leicester.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_16_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Post-War Hosiery & Foundry Labour",
+        "Stage 2: Idi Amin’s Expulsion & Leicester C",
+        "Stage 3: Imperial Typewriters Strike (1974)",
+        "Stage 4: Entrepreneurial Revival — Belgrave",
+        "Stage 5: Diwali, Keith Vaz MP & Britain’s P",
+        "Stage 6: KT 4.3 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_17",
+      "slug": "mb_l17_visual_story_sheet",
+      "title": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+      "topic": "KT 5.1: Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l17_b1_colville_terrace_notting_hill.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_17_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Post-War Reconstruction, Commonwea",
+        "Stage 2: Houses of Multiple Occupation (HMO",
+        "Stage 3: The 1957 Rent Act & Slum Landlord",
+        "Stage 4: Bruce Kenrick, the Notting Hill Ho",
+        "Stage 5: Development of Portobello Road Mar",
+        "Stage 6: KT 5.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_18",
+      "slug": "mb_l18_visual_story_sheet",
+      "title": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+      "topic": "KT 5.1: Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l18_b1_westbourne_park_road_w11.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_18_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Caribbean Food, Shops, Markets & E",
+        "Stage 2: The Development of All Saints Road",
+        "Stage 3: Basement Shebeens, Blues Parties,",
+        "Stage 4: Calypso, Steel Pan, Ska & Island R",
+        "Stage 5: Mutual Self-Help Organisations & ‘",
+        "Stage 6: KT 5.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_19",
+      "slug": "mb_l19_visual_story_sheet",
+      "title": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+      "topic": "KT 5.1: Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l19_b1_notting_hill_police_station_ladbroke_rd.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_19_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Racism, ‘Sus’ Policing & Far-Right",
+        "Stage 2: The Notting Hill Riots (August–Sep",
+        "Stage 3: Justice Salmon’s Sentences & Offic",
+        "Stage 4: The Murder of Kelso Cochrane & Rea",
+        "Stage 5: Oswald Mosley’s Union Movement & t",
+        "Stage 6: KT 5.1 Exam Link"
+      ]
+    },
+    {
+      "unit": "migrants_britain",
+      "lessonId": "lesson_20",
+      "slug": "mb_l20_visual_story_sheet",
+      "title": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+      "topic": "KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l20_b1_claudia_jones_plaque_w11.jpg",
+      "interactiveUrl": "/units/migrants_britain/visual_sheets/lesson_20_visual_story.html",
+      "keyPoints": [
+        "Stage 1: Claudia Jones, the West Indian Gaz",
+        "Stage 2: From the 1959 Caribbean Carnival t",
+        "Stage 3: The British Black Panthers & Polic",
+        "Stage 4: The Trial of the ‘Mangrove Nine’ a",
+        "Stage 5: Investigating Notting Hill Using L",
+        "Stage 6: KT 5.1 & 5.2 Exam Link"
+      ]
+    }
   ]
 }

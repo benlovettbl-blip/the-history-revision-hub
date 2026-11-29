@@ -357,6 +357,7 @@ async function runSync(preferDataJs = false) {
     'american_west',
     'anglo_saxon_norman',
     'henry_viii_ministers',
+    'migrants_britain',
     'cme_new',
     'crime_punishment',
     'edexcel_medicine',
@@ -474,6 +475,17 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
         execSync(`node scripts/render_gcse_cold_war_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'migrants_britain') {
+        console.log(`\n📚 Compiling 16-page Golden double-page workbooks, 80p Master & Mark Schemes for [migrants_britain]...`);
+        execSync(`node scripts/render_migrants_britain_workbooks.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_migrants_britain_workbook_markschemes.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

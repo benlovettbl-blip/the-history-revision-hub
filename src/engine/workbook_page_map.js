@@ -98,6 +98,168 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonIndex": 11
     }
   },
+  "migrants_britain": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Medieval Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Medieval Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Medieval Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Medieval Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Early Modern Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Early Modern Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Early Modern Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Early Modern Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "18th & 19th C. Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "18th & 19th C. Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "18th & 19th C. Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "18th & 19th C. Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 11
+    },
+    "lesson_13": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Modern Britain Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 12
+    },
+    "lesson_14": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Modern Britain Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 13
+    },
+    "lesson_15": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Modern Britain Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 14
+    },
+    "lesson_16": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Modern Britain Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 15
+    },
+    "lesson_17": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Notting Hill Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 16
+    },
+    "lesson_18": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Notting Hill Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 17
+    },
+    "lesson_19": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Notting Hill Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 18
+    },
+    "lesson_20": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Notting Hill Booklet (16p)",
+      "unitId": "migrants_britain",
+      "lessonIndex": 19
+    }
+  },
   "henry_viii_ministers": {
     "lesson_1": {
       "page": 2,

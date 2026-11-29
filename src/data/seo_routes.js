@@ -69,6 +69,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'migrants_britain',
+    slug: 'gcse-migrants-in-britain-notting-hill',
+    aliases: ['edexcel-migrants-in-britain', 'migrants-in-britain-c800-present'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 1 • Option 13)',
+    heading: 'Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
+    seoTitle:
+      'Migrants in Britain (c800–Present) & Notting Hill | Edexcel GCSE History Paper 1 | The History Revision Hub',
+    metaDescription:
+      'Complete Pearson Edexcel GCSE (9–1) History Paper 1 Option 13 revision and classroom lessons for Migrants in Britain, c800–present and Notting Hill, c1948–c1970: Viking York, Flemish & Walloon weavers, Huguenots, Irish Liverpool, Jewish East End, Bristol Bus Boycott, Leicester, Windrush, Claudia Jones, and the Mangrove Nine.',
+    priority: '0.9',
+  },
+  {
     unitId: 'henry_viii_ministers',
     slug: 'gcse-henry-viii-and-his-ministers-1509-1540',
     aliases: ['edexcel-henry-viii-ministers', 'henry-viii-and-his-ministers-1509-40'],

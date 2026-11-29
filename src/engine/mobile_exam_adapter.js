@@ -26,6 +26,14 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'Option P5 (1HI0/P5)',
   },
   {
+    id: 'migrants_britain',
+    pillLabel: 'Migrants',
+    shortTitle: 'Migrants in Britain',
+    fullTitle: 'Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
+    paperLabel: 'Paper 1 · Thematic & Historic Env.',
+    optionCode: 'Option 13 (1HI0/13)',
+  },
+  {
     id: 'crime_punishment',
     pillLabel: 'Crime & Punishment',
     shortTitle: 'Crime & Punishment in Britain',
@@ -158,6 +166,8 @@ const GCSE_UNIT_ALIASES = {
   gcse_crime_punishment: 'crime_punishment',
   crime_and_punishment: 'crime_punishment',
   whitechapel: 'crime_punishment',
+  migrants: 'migrants_britain',
+  notting_hill: 'migrants_britain',
   weimar: 'weimar_nazi_germany',
   germany: 'weimar_nazi_germany',
   gcse_elizabethan_england: 'eee',
@@ -172,6 +182,13 @@ const CANONICAL_KT_TITLES = {
     KT1: 'The Birth of Israel, 1945–57',
     KT2: 'Escalating Conflict, 1957–73',
     KT3: 'Attempts at Peace, 1973–95',
+  },
+  migrants_britain: {
+    KT1: 'Migration in Medieval England, c800–c1500',
+    KT2: 'Migration in Early Modern England, c1500–c1700',
+    KT3: 'Migration in 18th- & 19th-Century Britain, c1700–c1900',
+    KT4: 'Migration in Modern Britain, c1900–present',
+    KT5: 'Historic Environment: Notting Hill, c1948–c1970',
   },
   crime_punishment: {
     KT1: 'Crime & Punishment in Medieval England, c1000–c1500',

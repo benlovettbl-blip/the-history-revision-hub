@@ -425,6 +425,7 @@ export function bindEvents() {
     const gcseUnits = getOrderedUnits([
       'crime_punishment',
       'edexcel_medicine',
+      'migrants_britain',
       'anglo_saxon_norman',
       'henry_viii_ministers',
       'eee',

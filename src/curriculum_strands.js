@@ -90,6 +90,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'eee', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Early Elizabethan England (1558–1588)' },
   { unitId: 'anglo_saxon_norman', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Anglo-Saxon & Norman England (c1060–88)' },
   { unitId: 'henry_viii_ministers', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Henry VIII & his Ministers (1509–40)' },
+  { unitId: 'migrants_britain', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Migrants in Britain (c800–Present & Notting Hill)' },
   { unitId: 'american_west', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'The American West (c1835–c1895)' },
   { unitId: 'gcse_cold_war', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Superpower Relations & Cold War (1941–1991)' },
   { unitId: 'cme_new', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Conflict in the Middle East (1945–1995)' },
@@ -1034,6 +1035,37 @@ export const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Rosa Parks, Greensboro sit-ins, Freedom Riders & Selma → Student, draft-resistance, Kent State & veteran peace movements (KT1, KT2, KT4)',
       lessonsCovered: [1, 2, 4],
+    },
+  ],
+
+  migrants_britain: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Royal Charters, Alien Status, Nationality Laws & Equal Rights',
+      color: '#1e3a8a',
+      trajectory: 'Medieval royal protections & ‘alien’ status → Tudor/Stuart letters of denization → 1905 Aliens Act, 1948/1962/1971 Nationality & Immigration Acts, and 1965 Race Relations Act (L2, L3, L6, L13, L14)',
+      lessonsCovered: [2, 3, 6, 13, 14],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Trade, Guild Crafts, Industrial Ports & Post-War Public Services',
+      color: '#0369a1',
+      trajectory: 'Jorvik North Sea crafts & Flemish/Huguenot silk weaving → Liverpool Atlantic trade & East End tailoring → NHS, transport reconstruction & Leicester commerce (L1, L4, L5, L7, L8, L9, L11, L12, L16)',
+      lessonsCovered: [1, 4, 5, 7, 8, 9, 11, 12, 16],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Refuge, Persecution, Media Narratives & Cultural Transformation',
+      color: '#b91c1c',
+      trajectory: 'Protestant Huguenot & Russian Jewish refugees → 19th/20th-century press & anti-immigration campaigns → Caribbean music, food, Portobello Road & Notting Hill Carnival (L5, L8, L10, L12, L14, L18)',
+      lessonsCovered: [5, 8, 10, 12, 14, 18],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Mutual Self-Help, Civil Rights & Black Activism in Britain',
+      color: '#15803d',
+      trajectory: 'John Blanke, Equiano & Mary Seacole → 1963 Bristol Bus Boycott → Notting Hill ‘pardner’ schemes, Claudia Jones, West Indian Gazette, British Black Panthers & the 1970 Mangrove Nine (L5, L9, L15, L17, L18, L19, L20)',
+      lessonsCovered: [5, 9, 15, 17, 18, 19, 20],
     },
   ],
 

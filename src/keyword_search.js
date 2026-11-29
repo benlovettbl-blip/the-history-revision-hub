@@ -141,6 +141,7 @@ function getCleanUnitTitle(unitId, unitData) {
     post_war_britain: 'Post-War Britain (1945–Present)',
     crime_punishment: 'Crime & Punishment in Britain (c1000–present)',
     edexcel_medicine: 'Medicine Through Time (c.1250–present)',
+    migrants_britain: 'Migrants in Britain (c800–present & Notting Hill)',
     anglo_saxon_norman: 'Anglo-Saxon & Norman England (c1060–88)',
     henry_viii_ministers: 'Henry VIII & his Ministers (1509–40)',
     eee: 'Early Elizabethan England (1558–1588)',
@@ -175,7 +176,7 @@ function getYearStageBadge(unitId) {
     ].includes(unitId)
   )
     return 'Key Stage 3';
-  if (['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'weimar_nazi_germany', 'cme_new', 'usa'].includes(unitId))
+  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'weimar_nazi_germany', 'cme_new', 'usa'].includes(unitId))
     return 'GCSE';
   return 'Curriculum';
 }

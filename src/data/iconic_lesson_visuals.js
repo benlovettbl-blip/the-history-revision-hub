@@ -1254,6 +1254,88 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Jubilant Berliners helping one another climb atop the graffiti-covered Berlin Wall following the opening of the East German border (10 November 1989)",
     },
   },
+  migrants_britain: {
+    0: {
+      cardImage: '/images/migrants_britain/l01_banner_gokstad_viking_ship.jpg',
+      heroCameo: '/images/migrants_britain/l01_b1_cnut_silver_penny_obv.jpg',
+    },
+    1: {
+      cardImage: '/images/migrants_britain/l02_banner_jews_house_lincoln.jpg',
+      heroCameo: '/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg',
+    },
+    2: {
+      cardImage: '/images/migrants_britain/l03_banner_durham_cathedral_nave.jpg',
+      heroCameo: '/images/migrants_britain/l03_b1_steep_hill_lincoln_stone.jpg',
+    },
+    3: {
+      cardImage: '/images/migrants_britain/l04_banner_york_city_walls_monk_bar.jpg',
+      heroCameo: '/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg',
+    },
+    4: {
+      cardImage: '/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg',
+      heroCameo: '/images/migrants_britain/l05_b1_st_bartholomew_massacre_dubois.jpg',
+    },
+    5: {
+      cardImage: '/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg',
+      heroCameo: '/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg',
+    },
+    6: {
+      cardImage: '/images/migrants_britain/l07_banner_fisher_gate_sandwich.jpg',
+      heroCameo: '/images/migrants_britain/l07_b1_old_dutch_house_sandwich.jpg',
+    },
+    7: {
+      cardImage: '/images/migrants_britain/l08_banner_christ_church_fournier_st.jpg',
+      heroCameo: '/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg',
+    },
+    8: {
+      cardImage: '/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg',
+      heroCameo: '/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg',
+    },
+    9: {
+      cardImage: '/images/migrants_britain/l10_banner_st_peters_italian_church_clerkenwell.jpg',
+      heroCameo: '/images/migrants_britain/l10_banner_st_peters_italian_church_clerkenwell.jpg',
+    },
+    10: {
+      cardImage: '/images/migrants_britain/l11_banner_liverpool_dockside_mersey.jpg',
+      heroCameo: '/images/migrants_britain/l11_b1_pier_head_mersey_liverpool.jpg',
+    },
+    11: {
+      cardImage: '/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg',
+      heroCameo: '/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg',
+    },
+    12: {
+      cardImage: '/images/migrants_britain/l13_banner_303_polish_squadron_raf_1940.jpg',
+      heroCameo: '/images/migrants_britain/l13_b1_arthur_balfour_1905.jpg',
+    },
+    13: {
+      cardImage: '/images/migrants_britain/l14_banner_bevan_nhs_launch_july_1948.jpg',
+      heroCameo: '/images/migrants_britain/l14_b1_london_transport_putney_garage_1966.jpg',
+    },
+    14: {
+      cardImage: '/images/migrants_britain/l15_banner_bristol_lodekka_1961_bus.jpg',
+      heroCameo: '/images/migrants_britain/l15_b1_grosvenor_road_st_pauls_bristol.jpg',
+    },
+    15: {
+      cardImage: '/images/migrants_britain/l16_banner_belgrave_road_diwali_leicester.jpg',
+      heroCameo: '/images/migrants_britain/l16_b1_golden_mile_belgrave_leicester.jpg',
+    },
+    16: {
+      cardImage: '/images/migrants_britain/l17_banner_portobello_road_market_notting_hill.jpg',
+      heroCameo: '/images/migrants_britain/l17_b1_colville_terrace_notting_hill.jpg',
+    },
+    17: {
+      cardImage: '/images/migrants_britain/l18_banner_all_saints_road_48_50_w11.jpg',
+      heroCameo: '/images/migrants_britain/l18_b1_westbourne_park_road_w11.jpg',
+    },
+    18: {
+      cardImage: '/images/migrants_britain/l19_banner_kensal_green_cemetery_avenue.jpg',
+      heroCameo: '/images/migrants_britain/l19_b1_notting_hill_police_station_ladbroke_rd.jpg',
+    },
+    19: {
+      cardImage: '/images/migrants_britain/l20_banner_notting_hill_carnival_1989.jpg',
+      heroCameo: '/images/migrants_britain/l20_b1_claudia_jones_plaque_w11.jpg',
+    },
+  },
   henry_viii_ministers: {
     0: {
       cardImage: '/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg',

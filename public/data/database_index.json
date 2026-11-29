@@ -4822,5 +4822,266 @@
         }
       ]
     }
+  },
+  "migrants_britain": {
+    "_isIndexStub": true,
+    "data": {
+      "id": "migrants_britain",
+      "title": "Paper 1: Migrants in Britain, c800–present & Notting Hill, c1948–c1970",
+      "subtitle": "Pearson Edexcel GCSE (9–1) History • Option 13 (1HI0/13)",
+      "desc": "Paper 1 (Option 13)",
+      "category": "GCSE",
+      "keyStage": "GCSE",
+      "key_stage": "GCSE",
+      "yearGroup": "GCSE (9–1)",
+      "year_group": "GCSE (9–1)",
+      "edition": "2026 Gold Standard Edition",
+      "enquiry": "Why have people migrated to Britain from c800 to the present day, how have their experiences varied, and how have migrants shaped British society?",
+      "enquiry_question": "Why have people migrated to Britain from c800 to the present day, how have their experiences varied, and how have migrants shaped British society?",
+      "cover_image": "/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg",
+      "homepage_background": "/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg",
+      "lessons": [
+        {
+          "id": "lesson_1",
+          "slug": "migrants_britain_lesson_1",
+          "alias_ids": [
+            "lesson_1_1",
+            "mb_l1"
+          ],
+          "title": "KT 1.1: Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100",
+          "enquiry": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+          "enquiry_question": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+          "enquiryQuestion": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?"
+        },
+        {
+          "id": "lesson_2",
+          "slug": "migrants_britain_lesson_2",
+          "alias_ids": [
+            "lesson_1_2",
+            "mb_l2"
+          ],
+          "title": "KT 1.1: Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500",
+          "enquiry": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+          "enquiry_question": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+          "enquiryQuestion": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?"
+        },
+        {
+          "id": "lesson_3",
+          "slug": "migrants_britain_lesson_3",
+          "alias_ids": [
+            "lesson_1_3",
+            "mb_l3"
+          ],
+          "title": "KT 1.2: ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500",
+          "enquiry": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+          "enquiry_question": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+          "enquiryQuestion": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?"
+        },
+        {
+          "id": "lesson_4",
+          "slug": "migrants_britain_lesson_4",
+          "alias_ids": [
+            "lesson_1_4",
+            "mb_l4"
+          ],
+          "title": "KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066",
+          "enquiry": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+          "enquiry_question": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+          "enquiryQuestion": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?"
+        },
+        {
+          "id": "lesson_5",
+          "slug": "migrants_britain_lesson_5",
+          "alias_ids": [
+            "lesson_2_1",
+            "mb_l5"
+          ],
+          "title": "KT 2.1: Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700",
+          "enquiry": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+          "enquiry_question": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+          "enquiryQuestion": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?"
+        },
+        {
+          "id": "lesson_6",
+          "slug": "migrants_britain_lesson_6",
+          "alias_ids": [
+            "lesson_2_2",
+            "mb_l6"
+          ],
+          "title": "KT 2.2: Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700",
+          "enquiry": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+          "enquiry_question": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+          "enquiryQuestion": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?"
+        },
+        {
+          "id": "lesson_7",
+          "slug": "migrants_britain_lesson_7",
+          "alias_ids": [
+            "lesson_2_3",
+            "mb_l7"
+          ],
+          "title": "KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury",
+          "enquiry": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+          "enquiry_question": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+          "enquiryQuestion": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?"
+        },
+        {
+          "id": "lesson_8",
+          "slug": "migrants_britain_lesson_8",
+          "alias_ids": [
+            "lesson_2_4",
+            "mb_l8"
+          ],
+          "title": "KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England",
+          "enquiry": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+          "enquiry_question": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+          "enquiryQuestion": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?"
+        },
+        {
+          "id": "lesson_9",
+          "slug": "migrants_britain_lesson_9",
+          "alias_ids": [
+            "lesson_3_1",
+            "mb_l9"
+          ],
+          "title": "KT 3.1: Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900",
+          "enquiry": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+          "enquiry_question": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+          "enquiryQuestion": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?"
+        },
+        {
+          "id": "lesson_10",
+          "slug": "migrants_britain_lesson_10",
+          "alias_ids": [
+            "lesson_3_2",
+            "mb_l10"
+          ],
+          "title": "KT 3.2: Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900",
+          "enquiry": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+          "enquiry_question": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+          "enquiryQuestion": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?"
+        },
+        {
+          "id": "lesson_11",
+          "slug": "migrants_britain_lesson_11",
+          "alias_ids": [
+            "lesson_3_3a",
+            "mb_l11"
+          ],
+          "title": "KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration",
+          "enquiry": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+          "enquiry_question": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+          "enquiryQuestion": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?"
+        },
+        {
+          "id": "lesson_12",
+          "slug": "migrants_britain_lesson_12",
+          "alias_ids": [
+            "lesson_3_3b",
+            "mb_l12"
+          ],
+          "title": "KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900",
+          "enquiry": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+          "enquiry_question": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+          "enquiryQuestion": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?"
+        },
+        {
+          "id": "lesson_13",
+          "slug": "migrants_britain_lesson_13",
+          "alias_ids": [
+            "lesson_4_1",
+            "mb_l13"
+          ],
+          "title": "KT 4.1: World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present",
+          "enquiry": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+          "enquiry_question": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+          "enquiryQuestion": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?"
+        },
+        {
+          "id": "lesson_14",
+          "slug": "migrants_britain_lesson_14",
+          "alias_ids": [
+            "lesson_4_2",
+            "mb_l14"
+          ],
+          "title": "KT 4.2: Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present",
+          "enquiry": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+          "enquiry_question": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+          "enquiryQuestion": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?"
+        },
+        {
+          "id": "lesson_15",
+          "slug": "migrants_britain_lesson_15",
+          "alias_ids": [
+            "lesson_4_3a",
+            "mb_l15"
+          ],
+          "title": "KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott",
+          "enquiry": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+          "enquiry_question": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+          "enquiryQuestion": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?"
+        },
+        {
+          "id": "lesson_16",
+          "slug": "migrants_britain_lesson_16",
+          "alias_ids": [
+            "lesson_4_3b",
+            "mb_l16"
+          ],
+          "title": "KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945",
+          "enquiry": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+          "enquiry_question": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+          "enquiryQuestion": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?"
+        },
+        {
+          "id": "lesson_17",
+          "slug": "migrants_britain_lesson_17",
+          "alias_ids": [
+            "lesson_5_1",
+            "mb_l17"
+          ],
+          "title": "KT 5.1: Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
+          "enquiry": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+          "enquiry_question": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+          "enquiryQuestion": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?"
+        },
+        {
+          "id": "lesson_18",
+          "slug": "migrants_britain_lesson_18",
+          "alias_ids": [
+            "lesson_5_2",
+            "mb_l18"
+          ],
+          "title": "KT 5.1: Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
+          "enquiry": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+          "enquiry_question": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+          "enquiryQuestion": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?"
+        },
+        {
+          "id": "lesson_19",
+          "slug": "migrants_britain_lesson_19",
+          "alias_ids": [
+            "lesson_5_3",
+            "mb_l19"
+          ],
+          "title": "KT 5.1: Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
+          "enquiry": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+          "enquiry_question": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+          "enquiryQuestion": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?"
+        },
+        {
+          "id": "lesson_20",
+          "slug": "migrants_britain_lesson_20",
+          "alias_ids": [
+            "lesson_5_4",
+            "mb_l20"
+          ],
+          "title": "KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources",
+          "enquiry": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+          "enquiry_question": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+          "enquiryQuestion": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?"
+        }
+      ]
+    }
   }
 }

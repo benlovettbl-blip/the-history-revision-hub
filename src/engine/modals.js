@@ -3513,6 +3513,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
       group: 'GCSE History',
     },
     {
+      id: 'migrants_britain',
+      title: 'Paper 1: Migrants in Britain (c800–Present & Notting Hill)',
+      group: 'GCSE History',
+    },
+    {
       id: 'henry_viii_ministers',
       title: 'Paper 2: Henry VIII and his Ministers (1509–40)',
       group: 'GCSE History',

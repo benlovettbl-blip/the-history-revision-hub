@@ -207,6 +207,18 @@ export const unitSynopses = {
       'The Spanish Armada (1588)',
     ],
   },
+  migrants_britain: {
+    period: 'c800 – Present & Notting Hill (c1948–70)',
+    synopsis:
+      'Across more than twelve centuries, migration continually reshaped Britain’s economy, cities, law, and identity. Trace Viking Jorvik, medieval Jewish communities, Flemish and Walloon weavers in Sandwich and Canterbury, Spitalfields Huguenots, nineteenth-century Irish Liverpool, London’s Jewish East End, Bristol’s 1963 Bus Boycott, and East African Asian communities in Leicester—alongside an in-depth Historic Environment enquiry into post-war Caribbean culture, housing, policing, Claudia Jones’s Carnival, and the Mangrove Nine in Notting Hill (c1948–c1970).',
+    tags: [
+      'Viking York, Normans & Medieval ‘Aliens’',
+      'Flemish, Walloon & Huguenot Refugees',
+      'Irish Liverpool & Jewish East End',
+      'Bristol (1963), Leicester & Immigration Acts',
+      'Notting Hill (c1948–70): Carnival & Mangrove Nine',
+    ],
+  },
   henry_viii_ministers: {
     period: '1509 – 1540',
     synopsis:

@@ -1959,7 +1959,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         model: q3.model || q3.model_tiers?.tier_16m?.text || q3.model_tiers?.tier_8m?.text || null,
       });
     }
-  } else if (unitId === 'crime_punishment') {
+  } else if (unitId === 'crime_punishment' || unitId === 'migrants_britain') {
     const q1 = rawQuestions.find(
       (q) =>
         q.type === 'similarity_difference_4m' ||

@@ -58,7 +58,9 @@
       "code": "13",
       "specFile": "paper1_13_migrants_britain.json",
       "skipLesson0": false,
-      "futureOption": true
+      "metaSkillTopics": [
+        "KT5:2"
+      ]
     },
     "anglo_saxon_norman": {
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",

@@ -61,6 +61,7 @@ const ALL_SECONDARY_UNITS = [
   'american_west',
   'anglo_saxon_norman',
   'henry_viii_ministers',
+  'migrants_britain',
   'cme_new',
   'eee',
   'gcse_cold_war',
@@ -249,6 +250,20 @@ const UNIT_META = {
   },
 
   // --- PEARSON EDEXCEL GCSE (9–1) ---
+  migrants_britain: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 1 Thematic & Historic Environment Option 13 (1HI0/13)',
+    accent: '#0f766e',
+    accentDark: '#134e4a',
+    accentSoft: '#f0fdfa',
+    accentBorder: '#99f6e4',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 1 Option 13: Migrants in Britain, c800–present & Notting Hill, c1948–c1970 (KT1 Medieval; KT2 Early Modern; KT3 18th–19th C.; KT4 Modern; KT5 Notting Hill Historic Environment).',
+    disciplinaryThreads:
+      'Paper 1 Tariffs: Section A Notting Hill Q1 (4m), Q2(a) Source Utility (8m), Q2(b) Follow-Up (4m); Section B Thematic Q3 Similarity/Difference (4m), Q4 Explain Why (12m), Q5/Q6 Essay (16m + 4 SPaG).',
+    summaryFallback:
+      'Structures all twenty canonical enquiries across KT1–KT5 spanning Viking York, medieval Jewish communities, Flemish/Walloon & Huguenot refugees, Irish Liverpool, London’s Jewish East End, Bristol’s 1963 Bus Boycott, Asian communities in Leicester, and Notting Hill (c1948–c1970).',
+  },
   henry_viii_ministers: {
     stage: 'GCSE',
     cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 British Depth Study Option B3 (1HI0/B3)',
