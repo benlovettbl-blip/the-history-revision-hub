@@ -1,0 +1,1303 @@
+{
+  "unitId": "aqa_conflict_interwar",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Conflict and Tension: The Inter-War Years, 1918–1939",
+  "eyebrow": "AQA GCSE 8145/1B/B (PAPER 1B) • CHRONOLOGICAL & 4-STRAND THEMATIC TIMELINE • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Cause",
+    "turningPoint": "2. Key Crisis / Turning Point",
+    "impact": "3. International Consequence (Q3/Q4)",
+    "bridgeBadge": "🔗 Chronological Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "peacemaking_1919",
+      "label": "Peacemaking & Treaties (1918–23)"
+    },
+    {
+      "id": "league_collective",
+      "label": "League of Nations & Crises (1920–36)"
+    },
+    {
+      "id": "appeasement_expansion",
+      "label": "Hitler’s Expansion (1933–38)"
+    },
+    {
+      "id": "road_to_war",
+      "label": "Munich, Pact & Outbreak (1938–39)"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "Part 1",
+      "badge": "PART 1 (KT1)",
+      "pillLabel": "Part 1: Peacemaking (1918–1919)",
+      "title": "Part 1: Peacemaking, 1918–1919",
+      "color": "#1d4ed8",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt2",
+      "code": "Part 2",
+      "badge": "PART 2 (KT2)",
+      "pillLabel": "Part 2: League (1920–1936)",
+      "title": "Part 2: The League of Nations & International Peace, 1920–1936",
+      "color": "#047857",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    },
+    {
+      "id": "kt3",
+      "code": "Part 3",
+      "badge": "PART 3 (KT3)",
+      "pillLabel": "Part 3: Road to WWII (1933–1939)",
+      "title": "Part 3: The Origins & Outbreak of the Second World War, 1933–1939",
+      "color": "#b91c1c",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aqa_conflict_interwar_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "kt1",
+      "stream": "peacemaking_1919",
+      "date": "11 Nov 1918",
+      "shortDate": "Nov 1918",
+      "shortTitle": "Armistice & Ruined Europe",
+      "title": "November 1918 Armistice & the Devastated State of Europe",
+      "specTag": "Part 1.1 • Armistice",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_interwar/l01_b1_compiegne_armistice_1918.jpg",
+      "image": "/images/aqa_conflict_interwar/l01_b1_compiegne_armistice_1918.jpg",
+      "caption": "Marshal Foch and Allied officers standing outside the Compiègne railway carriage where the November 1918 Armistice was signed (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
+      "mapCaption": "Reference Map: Treaty of Versailles, Alsace-Lorraine, Saar, Rhineland, Polish Corridor & Successor States (1918–1920).",
+      "catalyst": "Four years of industrial trench warfare killed ten million soldiers and collapsed four European empires.",
+      "turningPoint": "German delegates signed the November 1918 Armistice inside Marshal Foch’s railway carriage at Compiègne.",
+      "impact": "Victorious leaders faced ruined French farmland, famine, Spanish flu, and urgent public calls for lasting security.",
+      "bridgeToNext": "Thirty-two Allied nations converged on Paris in January 1919.",
+      "keyAgents": [
+        "Allied Powers",
+        "German Delegates",
+        "European Civilians"
+      ],
+      "keyTerms": [
+        {
+          "term": "Armistice",
+          "definition": "A formal agreement to stop fighting; Germany signed the November 1918 Armistice on 11 November 1918."
+        },
+        {
+          "term": "Big Three",
+          "definition": "The three dominant Allied leaders at the 1919 Paris Peace Conference: Woodrow Wilson, Georges Clemenceau, and David Lloyd George."
+        }
+      ],
+      "vocabTerms": [
+        "Armistice",
+        "Big Three"
+      ],
+      "stageQuestion": "Why did Europe’s condition in November 1918 make peacemaking so urgent?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "kt1",
+      "stream": "peacemaking_1919",
+      "date": "Jan–Jun 1919",
+      "shortDate": "Spring 1919",
+      "shortTitle": "Big Three Clashes & Deals",
+      "title": "Clashes & Compromises of Wilson, Clemenceau & Lloyd George at Paris",
+      "specTag": "Part 1.1 • Big Three",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
+      "image": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
+      "caption": "Detail of Sir William Orpen’s painting of the Paris peacemakers in the Hall of Mirrors, capturing the strained negotiations among the Allies (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
+      "mapCaption": "Reference Map: Treaty of Versailles, Alsace-Lorraine, Saar, Rhineland, Polish Corridor & Successor States (1918–1920).",
+      "catalyst": "Wilson championed Fourteen Points idealism, Clemenceau demanded French border security, and Lloyd George guarded trade and navy.",
+      "turningPoint": "Five months of fierce clashes forced compromises: a demilitarised Rhineland, League mandates, and the League Covenant inside Versailles.",
+      "impact": "Excluded from every talk, defeated Germany waited to face a stitched-together settlement that satisfied nobody completely.",
+      "bridgeToNext": "The finished 440-clause treaty was handed to Germany in May 1919.",
+      "keyAgents": [
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George"
+      ],
+      "keyTerms": [
+        {
+          "term": "Big Three",
+          "definition": "The three dominant Allied leaders at the 1919 Paris Peace Conference: Woodrow Wilson, Georges Clemenceau, and David Lloyd George."
+        },
+        {
+          "term": "Fourteen Points",
+          "definition": "Woodrow Wilson’s January 1918 peace blueprint advocating self-determination, disarmament, free trade, and a League of Nations."
+        },
+        {
+          "term": "Compromise",
+          "definition": "A settlement reached when rival leaders give up parts of their original demands to secure a workable agreement."
+        }
+      ],
+      "vocabTerms": [
+        "Big Three",
+        "Fourteen Points",
+        "Compromise"
+      ],
+      "stageQuestion": "How did clashes between the Big Three force painful compromises at Paris?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "kt1",
+      "stream": "peacemaking_1919",
+      "date": "28 Jun 1919",
+      "shortDate": "Jun 1919",
+      "shortTitle": "Diktat, Art. 231 & £6.6bn",
+      "title": "Treaty of Versailles Signed: Diktat, Article 231 War Guilt & £6.6bn Reparations",
+      "specTag": "Part 1.2 • Versailles Terms",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
+      "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
+      "caption": "Sir William Orpen, \"The Signing of Peace in the Hall of Mirrors\" (1919), showing German delegates seated opposite Wilson, Clemenceau, and Lloyd George (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
+      "mapCaption": "Reference Map: Treaty of Versailles, Alsace-Lorraine, Saar, Rhineland, Polish Corridor & Successor States (1918–1920).",
+      "catalyst": "Barred from Paris talks and threatened with Allied invasion, German ministers signed Versailles in the Hall of Mirrors.",
+      "turningPoint": "Article 231 pinned sole War Guilt onto Germany, providing the legal hook for £6.6 billion in reparations set in 1921.",
+      "impact": "Germans across the political spectrum condemned the Diktat as a humiliating national insult designed to bankrupt them.",
+      "bridgeToNext": "Territorial and military clauses deepened German fury immediately.",
+      "keyAgents": [
+        "Allied Peacemakers",
+        "German Delegates",
+        "Reparations Commission"
+      ],
+      "keyTerms": [
+        {
+          "term": "Diktat",
+          "definition": "German term meaning \"dictated peace\", condemning Versailles because Germany was barred from negotiating its terms."
+        },
+        {
+          "term": "Article 231",
+          "definition": "The War Guilt clause forcing Germany and its allies to accept full legal responsibility for starting the First World War."
+        }
+      ],
+      "vocabTerms": [
+        "Diktat",
+        "Article 231"
+      ],
+      "stageQuestion": "How did Article 231 War Guilt link directly to £6.6 billion in reparations?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "kt1",
+      "stream": "peacemaking_1919",
+      "date": "1919–1920",
+      "shortDate": "1919–1920",
+      "shortTitle": "Lost Lands & 100,000 Army",
+      "title": "Territorial Losses, Ban on Anschluss & Severe Military Restrictions",
+      "specTag": "Part 1.2 • Land & Disarmament",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_interwar/l02_b4_german_weapons_destroyed_1919.jpg",
+      "image": "/images/aqa_conflict_interwar/l02_b4_german_weapons_destroyed_1919.jpg",
+      "caption": "A surrendered German submarine beached near Portsmouth in 1919, illustrating the strict disarmament clauses stripping Germany’s U-boat fleet (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
+      "mapCaption": "Reference Map: Treaty of Versailles, Alsace-Lorraine, Saar, Rhineland, Polish Corridor & Successor States (1918–1920).",
+      "catalyst": "France demanded permanent protection while Poland sought Baltic Sea access and Wilson compromised on colonies.",
+      "turningPoint": "Germany lost 13% of land (Alsace-Lorraine, Polish Corridor, Saar, colonies), Anschluss was banned, the army cut to 100,000, and the Rhineland demilitarised.",
+      "impact": "Six million German speakers lived outside Germany while Allies stayed armed, feeding bitter charges of double standards.",
+      "bridgeToNext": "Outrage shook Weimar democracy and split the wartime Allies.",
+      "keyAgents": [
+        "German Reichswehr",
+        "France & Poland",
+        "League Free City Danzig"
+      ],
+      "keyTerms": [
+        {
+          "term": "Alsace-Lorraine",
+          "definition": "Rich border territory seized by Germany in 1871 and returned to France under the 1919 Treaty of Versailles."
+        },
+        {
+          "term": "Polish Corridor",
+          "definition": "A strip of former German land granted to reborn Poland for Baltic Sea access, separating East Prussia from Germany."
+        },
+        {
+          "term": "Anschluss",
+          "definition": "Political union between Germany and German-speaking Austria, strictly forbidden by the Treaty of Versailles."
+        },
+        {
+          "term": "Rhineland",
+          "definition": "Germany’s strategic western border region along the River Rhine, permanently demilitarised under the Treaty of Versailles."
+        }
+      ],
+      "vocabTerms": [
+        "Alsace-Lorraine",
+        "Polish Corridor",
+        "Anschluss",
+        "Rhineland"
+      ],
+      "stageQuestion": "How did Versailles’s military restrictions leave Germany feeling defenceless?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "kt1",
+      "stream": "peacemaking_1919",
+      "date": "1919–1923",
+      "shortDate": "1919–1923",
+      "shortTitle": "German Outrage & Ruhr Crisis",
+      "title": "Weimar Backlash, US Senate Rejection & 1923 Ruhr Hyperinflation Crisis",
+      "specTag": "Part 1.3 • Reactions",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_interwar/l03_b2_ruhr_occupation_1923.jpg",
+      "image": "/images/aqa_conflict_interwar/l03_b2_ruhr_occupation_1923.jpg",
+      "caption": "French soldiers marching through the Ruhr industrial heartland in 1923 after Germany fell behind on Versailles reparations (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
+      "mapCaption": "Reference Map: Treaty of Versailles, Alsace-Lorraine, Saar, Rhineland, Polish Corridor & Successor States (1918–1920).",
+      "catalyst": "Nationalists smeared democrats as \"November Criminals\", sparking the 1920 Kapp Putsch, while the US Senate rejected Versailles.",
+      "turningPoint": "When Germany fell behind on reparations in January 1923, 60,000 French and Belgian troops occupied the Ruhr, triggering 200-billion-mark hyperinflation.",
+      "impact": "Middle-class savings vanished, Britain split from French harshness, and Hitler attempted his failed Munich Putsch.",
+      "bridgeToNext": "Four sister treaties simultaneously redrew central Europe and the Middle East.",
+      "keyAgents": [
+        "Weimar Republic",
+        "French & Belgian Troops",
+        "US Senate"
+      ],
+      "keyTerms": [
+        {
+          "term": "Weimar Republic",
+          "definition": "Germany’s post-war parliamentary democracy (1919–1933), unfairly blamed by nationalists for signing the Armistice and Versailles."
+        },
+        {
+          "term": "Kapp Putsch",
+          "definition": "An attempted March 1920 right-wing coup in Berlin led by angry Freikorps veterans furious over Versailles army cuts."
+        },
+        {
+          "term": "Hyperinflation",
+          "definition": "Extreme runaway price rises in Germany during 1923 caused by printing paper money during the French Ruhr occupation."
+        },
+        {
+          "term": "Isolationism",
+          "definition": "The American policy of avoiding European alliances and wars, leading the US Senate to reject Versailles and the League."
+        }
+      ],
+      "vocabTerms": [
+        "Weimar Republic",
+        "Kapp Putsch",
+        "Hyperinflation",
+        "Isolationism"
+      ],
+      "stageQuestion": "How did unpaid reparations trigger Germany’s 1923 Ruhr and hyperinflation crisis?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "kt1",
+      "stream": "peacemaking_1919",
+      "date": "1919–1920",
+      "shortDate": "1919–1920",
+      "shortTitle": "Wider Treaties & New States",
+      "title": "Saint-Germain, Trianon, Neuilly, Sèvres & Birth of New European States",
+      "specTag": "Part 1.4 • Wider Settlement",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_interwar/l03_b4_masaryk_czechoslovakia_1918.jpg",
+      "image": "/images/aqa_conflict_interwar/l03_b4_masaryk_czechoslovakia_1918.jpg",
+      "caption": "Czech citizens proclaiming national independence in Prague (1918), symbolising the birth of new European states from the shattered Austro-Hungarian Empire (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
+      "mapCaption": "Reference Map: Treaty of Versailles, Alsace-Lorraine, Saar, Rhineland, Polish Corridor & Successor States (1918–1920).",
+      "catalyst": "Defeated Austria-Hungary, Bulgaria, and the Ottoman Empire required separate Paris peace treaties.",
+      "turningPoint": "Saint-Germain, Trianon, Neuilly, and Sèvres dismantled fallen empires and confirmed reborn Poland, Czechoslovakia, and Yugoslavia.",
+      "impact": "Millions gained national freedom, yet placing three million Sudeten Germans in Czechoslovakia and Hungarians abroad left explosive minority flashpoints.",
+      "bridgeToNext": "Economists and historians immediately debated whether Versailles was fair or flawed.",
+      "keyAgents": [
+        "Tomáš Masaryk",
+        "Mustafa Kemal",
+        "Austria & Hungary"
+      ],
+      "keyTerms": [
+        {
+          "term": "Treaty of Saint-Germain",
+          "definition": "The September 1919 peace treaty with Austria that dismantled Austria-Hungary and barred union with Germany."
+        },
+        {
+          "term": "Treaty of Trianon",
+          "definition": "The June 1920 peace treaty with Hungary that stripped over two-thirds of Hungarian territory and three million Hungarians."
+        },
+        {
+          "term": "Treaty of Neuilly",
+          "definition": "The November 1919 peace treaty with Bulgaria that cut its army to 20,000 men and removed its Aegean coastline."
+        },
+        {
+          "term": "Treaty of Sèvres",
+          "definition": "The August 1920 treaty dismantling the Ottoman Empire, overturned by Turkish nationalists and replaced by Lausanne in 1923."
+        }
+      ],
+      "vocabTerms": [
+        "Treaty of Saint-Germain",
+        "Treaty of Trianon",
+        "Treaty of Neuilly",
+        "Treaty of Sèvres"
+      ],
+      "stageQuestion": "How did the other peace treaties punish Germany’s defeated wartime allies?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "kt1",
+      "stream": "peacemaking_1919",
+      "date": "Dec 1919",
+      "shortDate": "Dec 1919",
+      "shortTitle": "Keynes vs Brest-Litovsk",
+      "title": "Keynes’s \"Carthaginian Peace\" Critique Tested Against Brest-Litovsk",
+      "specTag": "Part 1.4 • Fairness Debate",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_interwar/ki_john_maynard_keynes.jpg",
+      "image": "/images/aqa_conflict_interwar/ki_john_maynard_keynes.jpg",
+      "caption": "British Treasury adviser John Maynard Keynes, whose bestselling 1919 book branded the Treaty of Versailles economically disastrous (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
+      "mapCaption": "Reference Map: Treaty of Versailles, Alsace-Lorraine, Saar, Rhineland, Polish Corridor & Successor States (1918–1920).",
+      "catalyst": "Resigning from the British delegation, John Maynard Keynes published a bestseller warning Versailles would starve central Europe.",
+      "turningPoint": "Defenders countered with Germany’s harsher March 1918 Treaty of Brest-Litovsk (54% of Russian industry) and impossible 1919 voter pressures.",
+      "impact": "Keynes’s critique bred two decades of British guilt over Versailles, softening London’s response to Hitler in the 1930s.",
+      "bridgeToNext": "Yet 1924–29 recovery suggested the peace was workable until 1929.",
+      "keyAgents": [
+        "John Maynard Keynes",
+        "Will Dyson",
+        "Georges Clemenceau"
+      ],
+      "keyTerms": [
+        {
+          "term": "Carthaginian peace",
+          "definition": "A term used by John Maynard Keynes to describe a brutal peace intended to crush a defeated enemy permanently."
+        },
+        {
+          "term": "Treaty of Brest-Litovsk",
+          "definition": "The harsh March 1918 treaty imposed by Germany on defeated Russia, stripping 34% of its people and 54% of its industry."
+        },
+        {
+          "term": "John Maynard Keynes",
+          "definition": "Influential British economist who resigned from the Paris Peace Conference and condemned Versailles in 1919."
+        }
+      ],
+      "vocabTerms": [
+        "Carthaginian peace",
+        "Treaty of Brest-Litovsk",
+        "John Maynard Keynes"
+      ],
+      "stageQuestion": "Why did economist John Maynard Keynes argue Versailles was unfair and unworkable?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "kt1",
+      "stream": "peacemaking_1919",
+      "date": "1924–1929",
+      "shortDate": "1924–1929",
+      "shortTitle": "1920s Workability Verdict",
+      "title": "Dawes Plan, Young Plan & Modern Historians’ Verdict on Versailles",
+      "specTag": "Part 1.4 • Workability",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
+      "image": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
+      "caption": "German Foreign Minister Gustav Stresemann addressing the League of Nations in 1926, demonstrating that peaceful recovery under revised Versailles terms was possible (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
+      "mapCaption": "Reference Map: Treaty of Versailles, Alsace-Lorraine, Saar, Rhineland, Polish Corridor & Successor States (1918–1920).",
+      "catalyst": "US loans under the 1924 Dawes Plan and 1929 Young Plan slashed yearly reparations and rebuilt German trade.",
+      "turningPoint": "German industry beat 1913 levels and Nazi seats fell to 12 in 1928—showing Versailles could be revised peacefully.",
+      "impact": "Modern historians note Versailles sat awkwardly in the middle—too harsh to reconcile yet too mild to restrain—making 1930s peacekeeping vital.",
+      "bridgeToNext": "All hopes now rested on Woodrow Wilson’s brand-new League of Nations.",
+      "keyAgents": [
+        "Gustav Stresemann",
+        "Margaret MacMillan",
+        "US Bankers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Dawes Plan",
+          "definition": "The 1924 American-backed agreement providing US loans and lower yearly reparations that sparked Weimar’s 1924–29 recovery."
+        },
+        {
+          "term": "Young Plan",
+          "definition": "The 1929 revision slashing Germany’s total reparations bill from £6.6 billion down to £2 billion."
+        },
+        {
+          "term": "Workable peace",
+          "definition": "A settlement capable of sustaining stability and peaceful revision over time rather than triggering immediate collapse."
+        }
+      ],
+      "vocabTerms": [
+        "Dawes Plan",
+        "Young Plan",
+        "Workable peace"
+      ],
+      "stageQuestion": "What evidence from 1924–1929 suggests Versailles was actually workable?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "kt2",
+      "stream": "league_collective",
+      "date": "Jan 1920",
+      "shortDate": "Jan 1920",
+      "shortTitle": "League Opens in Geneva",
+      "title": "League of Nations Covenant, Assembly, Council & Permanent Court",
+      "specTag": "Part 2.1 • Structure",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
+      "image": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
+      "caption": "Palais Wilson on Lake Geneva, the original headquarters of the League of Nations named in honour of Woodrow Wilson (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
+      "mapCaption": "Reference Map: Geneva HQ, Aaland Islands, Vilna, Corfu, Bulgaria, Suez Canal, Abyssinia & Manchuria (1920–1936).",
+      "catalyst": "Embedded inside Versailles, forty-two founding nations opened the League in neutral Geneva.",
+      "turningPoint": "The Covenant pledged collective security, disarmament, better living conditions, and upholding Versailles through the Assembly, Council, Court, and Secretariat.",
+      "impact": "Without a standing army, Article 16 relied strictly on moral condemnation and voluntary economic sanctions.",
+      "bridgeToNext": "Missing world powers weakened Geneva from day one.",
+      "keyAgents": [
+        "42 Founding States",
+        "Britain, France, Italy & Japan",
+        "Hague Judges"
+      ],
+      "keyTerms": [
+        {
+          "term": "Covenant",
+          "definition": "The founding constitution of twenty-six articles setting out the aims, rules, and powers of the League of Nations."
+        },
+        {
+          "term": "Collective security",
+          "definition": "The principle that all League members would unite diplomatically, economically, or militarily to deter an attack on any single state."
+        },
+        {
+          "term": "Assembly",
+          "definition": "The annual parliament of the League of Nations where every member state held one equal vote."
+        },
+        {
+          "term": "Council",
+          "definition": "The smaller executive committee of the League, led by permanent members Britain, France, Italy, and Japan, handling urgent crises."
+        }
+      ],
+      "vocabTerms": [
+        "Covenant",
+        "Collective security",
+        "Assembly",
+        "Council"
+      ],
+      "stageQuestion": "What four core aims did the League of Nations Covenant set out in 1920?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "kt2",
+      "stream": "league_collective",
+      "date": "1920",
+      "shortDate": "1920",
+      "shortTitle": "Missing USA & Unanimity",
+      "title": "Absence of the USA, USSR & Germany Plus the Paralysing Unanimity Rule",
+      "specTag": "Part 2.1 • Weaknesses",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
+      "image": "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
+      "caption": "President Woodrow Wilson (1919): despite designing the League of Nations, he could not persuade the US Senate to let America join (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
+      "mapCaption": "Reference Map: Geneva HQ, Aaland Islands, Vilna, Corfu, Bulgaria, Suez Canal, Abyssinia & Manchuria (1920–1936).",
+      "catalyst": "The isolationist US Senate rejected Versailles, while Germany (until 1926) and Communist USSR (until 1934) were barred.",
+      "turningPoint": "Missing the USA hollowed out economic sanctions, while annual Assembly sessions, the unanimity rule, and Council vetoes slowed crisis action.",
+      "impact": "War-weary Britain and France carried the League alone—frequently putting national empires before collective security.",
+      "bridgeToNext": "Early 1920s disputes immediately tested Geneva’s real strength.",
+      "keyAgents": [
+        "US Senate",
+        "Britain & France",
+        "Weimar Germany & USSR"
+      ],
+      "keyTerms": [
+        {
+          "term": "Moral condemnation",
+          "definition": "Public formal disapproval issued by the League to shame an aggressive nation in front of world opinion."
+        },
+        {
+          "term": "Economic sanctions",
+          "definition": "Coordinated bans on trade, loans, and supplies imposed under Article 16 to pressure an aggressor to back down."
+        },
+        {
+          "term": "Unanimity rule",
+          "definition": "The voting rule requiring every member in the Assembly or Council to agree, allowing a single vote to block action."
+        }
+      ],
+      "vocabTerms": [
+        "Moral condemnation",
+        "Economic sanctions",
+        "Unanimity rule"
+      ],
+      "stageQuestion": "Why did the absence of the USA, USSR, and Germany weaken the League from birth?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "kt2",
+      "stream": "league_collective",
+      "date": "1920–1921",
+      "shortDate": "1920–1921",
+      "shortTitle": "Aaland, Silesia vs Vilna",
+      "title": "Border Successes in Aaland & Upper Silesia Contrasted With Vilna Failure",
+      "specTag": "Part 2.2 • Early Disputes",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_interwar/l05_b3_peace_palace_hague.jpg",
+      "image": "/images/aqa_conflict_interwar/l05_b3_peace_palace_hague.jpg",
+      "caption": "International arbitration championed by the League helped resolve both the Aaland Islands and Upper Silesia disputes peacefully in 1921 (CC BY-SA 3.0).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
+      "mapCaption": "Reference Map: Geneva HQ, Aaland Islands, Vilna, Corfu, Bulgaria, Suez Canal, Abyssinia & Manchuria (1920–1936).",
+      "catalyst": "Post-war border flashpoints erupted across the Baltic and central Europe.",
+      "turningPoint": "In 1921 Geneva peacefully settled the Aaland Islands and partitioned Upper Silesia—yet let French ally Poland keep Lithuania’s capital Vilna (1920).",
+      "impact": "Proved arbitration worked when states cooperated, yet exposed Anglo-French self-interest when strategic allies defied Geneva.",
+      "bridgeToNext": "Fascist Italy soon challenged the League directly in the Mediterranean.",
+      "keyAgents": [
+        "Sweden & Finland",
+        "Germany & Poland",
+        "Lithuania"
+      ],
+      "keyTerms": [
+        {
+          "term": "Aaland Islands",
+          "definition": "Baltic islands disputed by Sweden and Finland; peacefully awarded to Finland by the League in 1921."
+        },
+        {
+          "term": "Upper Silesia",
+          "definition": "Industrial German-Polish borderland peacefully partitioned by the League following a 1921 plebiscite."
+        },
+        {
+          "term": "Vilna",
+          "definition": "Lithuania’s historic capital seized by Polish troops in 1920 while the League failed to force Poland out."
+        }
+      ],
+      "vocabTerms": [
+        "Aaland Islands",
+        "Upper Silesia",
+        "Vilna"
+      ],
+      "stageQuestion": "How did the League resolve Aaland Islands and Upper Silesia in 1921?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "kt2",
+      "stream": "league_collective",
+      "date": "1923–1929",
+      "shortDate": "1923–1929",
+      "shortTitle": "Corfu, Bulgaria & Welfare",
+      "title": "Corfu (1923), Bulgaria (1925) & Unsung Humanitarian Commission Triumphs",
+      "specTag": "Part 2.2 • Corfu & Agencies",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_interwar/l06_b5_nansen_passport_refugees.jpg",
+      "image": "/images/aqa_conflict_interwar/l06_b5_nansen_passport_refugees.jpg",
+      "caption": "An official League of Nations \"Nansen Passport\", created by Fridtjof Nansen to allow hundreds of thousands of stateless refugees to travel and rebuild lives (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
+      "mapCaption": "Reference Map: Geneva HQ, Aaland Islands, Vilna, Corfu, Bulgaria, Suez Canal, Abyssinia & Manchuria (1920–1936).",
+      "catalyst": "Mussolini shelled Corfu (1923) and forced 50m lire via Paris, whereas Geneva swiftly halted Greece in Bulgaria (1925).",
+      "turningPoint": "Meanwhile, Fridtjof Nansen’s Passports aided 400,000+ prisoners and refugees, Dame Rachel Crowdy curbed trafficking, 200,000 slaves were freed, and the ILO improved labour.",
+      "impact": "Humanitarian agencies achieved lasting global good even as Corfu taught dictators that great powers could bully Geneva.",
+      "bridgeToNext": "Late-1920s statesmen sought peace through major treaties outside the League.",
+      "keyAgents": [
+        "Benito Mussolini",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy"
+      ],
+      "keyTerms": [
+        {
+          "term": "Corfu Incident",
+          "definition": "August 1923 crisis in which Mussolini bombarded Greek Corfu and bypassed Geneva to extract 50 million lire."
+        },
+        {
+          "term": "Bulgarian Crisis",
+          "definition": "October 1925 border conflict swiftly ended when the League ordered invading Greek troops out of Bulgaria."
+        },
+        {
+          "term": "Nansen Passport",
+          "definition": "Internationally recognised travel identity document invented by Fridtjof Nansen for stateless inter-war refugees."
+        },
+        {
+          "term": "ILO",
+          "definition": "International Labour Organisation—the League agency campaigning for eight-hour days, safer workplaces, and banning white lead paint."
+        }
+      ],
+      "vocabTerms": [
+        "Corfu Incident",
+        "Bulgarian Crisis",
+        "Nansen Passport",
+        "ILO"
+      ],
+      "stageQuestion": "What did the League’s humanitarian commissions and ILO achieve?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "kt2",
+      "stream": "league_collective",
+      "date": "1925–1928",
+      "shortDate": "1925–1928",
+      "shortTitle": "Locarno & Kellogg-Briand",
+      "title": "Diplomacy Outside the League: Locarno Treaties (1925) & Kellogg-Briand (1928)",
+      "specTag": "Part 2.2 • Outside Diplomacy",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
+      "image": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
+      "caption": "Gustav Stresemann addressing the League Assembly in September 1926 after the Locarno Treaties welcomed Germany back into European diplomacy (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
+      "mapCaption": "Reference Map: Geneva HQ, Aaland Islands, Vilna, Corfu, Bulgaria, Suez Canal, Abyssinia & Manchuria (1920–1936).",
+      "catalyst": "Stresemann, Briand, and Austen Chamberlain sought direct reconciliation outside Geneva.",
+      "turningPoint": "Locarno (1925) confirmed Germany’s western borders and brought 1926 League entry, while 65 states signed the 1928 Kellogg-Briand Pact renouncing war.",
+      "impact": "Optimism peaked, yet Locarno ignored eastern borders, Kellogg-Briand had zero sanctions, and bypassing Geneva subtly weakened the League.",
+      "bridgeToNext": "Weeks after Stresemann died, Wall Street crashed.",
+      "keyAgents": [
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Austen Chamberlain"
+      ],
+      "keyTerms": [
+        {
+          "term": "Locarno Treaties",
+          "definition": "October 1925 agreements signed outside the League in which Germany accepted its western borders and entered the League in 1926."
+        },
+        {
+          "term": "Kellogg-Briand Pact",
+          "definition": "August 1928 treaty signed by 65 nations renouncing war as national policy, yet containing zero enforcement powers."
+        },
+        {
+          "term": "Spirit of Locarno",
+          "definition": "The brief wave of late-1920s European optimism sparked by Franco-German cooperation between Briand and Stresemann."
+        }
+      ],
+      "vocabTerms": [
+        "Locarno Treaties",
+        "Kellogg-Briand Pact",
+        "Spirit of Locarno"
+      ],
+      "stageQuestion": "What did the 1925 Locarno Treaties achieve, and what dangerous gap remained?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "kt2",
+      "stream": "league_collective",
+      "date": "Oct 1929–33",
+      "shortDate": "1929–1933",
+      "shortTitle": "Crash, Extremism & Disarm",
+      "title": "Great Depression Shatters Cooperation & Dooms World Disarmament Talks",
+      "specTag": "Part 2.3 • Depression Impact",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_conflict_interwar/l07_b4_wall_street_crash_1929.jpg",
+      "image": "/images/aqa_conflict_interwar/l07_b4_wall_street_crash_1929.jpg",
+      "caption": "Anxious crowds packing Wall Street outside the New York Stock Exchange in October 1929 as the Great Depression began (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
+      "mapCaption": "Reference Map: Geneva HQ, Aaland Islands, Vilna, Corfu, Bulgaria, Suez Canal, Abyssinia & Manchuria (1920–1936).",
+      "catalyst": "The October 1929 Wall Street Crash recalled US loans, halved world trade behind tariffs, and spread mass unemployment.",
+      "turningPoint": "Depression drove Japan toward China, propelled Hitler to power (Jan 1933), cut Allied budgets, and doomed the 1932–33 World Disarmament Conference when Hitler walked out.",
+      "impact": "International goodwill collapsed into economic nationalism and an unstoppable 1930s arms race.",
+      "bridgeToNext": "Japan and Italy now put collective security to its fatal test.",
+      "keyAgents": [
+        "US Banks",
+        "Adolf Hitler",
+        "60 Geneva Delegates"
+      ],
+      "keyTerms": [
+        {
+          "term": "Great Depression",
+          "definition": "Global economic slump triggered by the October 1929 Wall Street Crash, causing mass unemployment, tariffs, and extremism."
+        },
+        {
+          "term": "Economic nationalism",
+          "definition": "Selfish Depression-era policy of raising import tariffs and protecting domestic jobs at the expense of international trade."
+        },
+        {
+          "term": "Wall Street Crash",
+          "definition": "The October 1929 collapse of the US stock market that led American banks to recall vital loans from Europe."
+        },
+        {
+          "term": "World Disarmament Conference",
+          "definition": "Long-delayed 1932–33 Geneva talks that collapsed over French security fears and Hitler’s October 1933 walkout."
+        }
+      ],
+      "vocabTerms": [
+        "Great Depression",
+        "Economic nationalism",
+        "Wall Street Crash",
+        "World Disarmament Conference"
+      ],
+      "stageQuestion": "How did the 1929 Great Depression shatter international cooperation?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "kt2",
+      "stream": "league_collective",
+      "date": "Sep 1931–33",
+      "shortDate": "1931–1933",
+      "shortTitle": "Manchuria & Lytton Failure",
+      "title": "Mukden Incident (1931), Lytton Report (1932) & Japan Leaving the League (1933)",
+      "specTag": "Part 2.3 • Manchuria",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_interwar/l08_b3_matsuoka_league_walkout_1933.jpg",
+      "image": "/images/aqa_conflict_interwar/l08_b3_matsuoka_league_walkout_1933.jpg",
+      "caption": "Japanese chief delegate Yosuke Matsuoka walking out of the League Assembly in 1933 after Geneva approved the Lytton Report (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
+      "mapCaption": "Reference Map: Geneva HQ, Aaland Islands, Vilna, Corfu, Bulgaria, Suez Canal, Abyssinia & Manchuria (1920–1936).",
+      "catalyst": "Hit by Depression tariffs, Japan’s Kwantung Army staged the September 1931 Mukden railway blast to conquer Manchuria and set up puppet Manchukuo.",
+      "turningPoint": "The year-late October 1932 Lytton Report condemned Japan (42–1 vote), yet brought zero sanctions; Yosuke Matsuoka simply walked out in March 1933.",
+      "impact": "Proved to Mussolini and Hitler that Geneva was too slow, distant, and timid to stop great-power aggression.",
+      "bridgeToNext": "Mussolini soon struck right on Europe’s doorstep in Africa.",
+      "keyAgents": [
+        "Japanese Kwantung Army",
+        "Lord Victor Lytton",
+        "Yosuke Matsuoka"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mukden Incident",
+          "definition": "September 1931 staged railway explosion used by Japan’s Kwantung Army as a pretext to invade Chinese Manchuria."
+        },
+        {
+          "term": "Manchukuo",
+          "definition": "The Japanese puppet state set up in conquered Chinese Manchuria in February 1932 under deposed emperor Pu Yi."
+        },
+        {
+          "term": "Lytton Report",
+          "definition": "October 1932 League inquiry that took a year to condemn Japan’s invasion of Manchuria, yet led to zero sanctions."
+        }
+      ],
+      "vocabTerms": [
+        "Mukden Incident",
+        "Manchukuo",
+        "Lytton Report"
+      ],
+      "stageQuestion": "Why did the 1932 Lytton Report fail to stop Japanese aggression in Manchuria?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "kt2",
+      "stream": "league_collective",
+      "date": "1935–1936",
+      "shortDate": "1935–1936",
+      "shortTitle": "Abyssinia & Hoare-Laval",
+      "title": "Invasion of Abyssinia (1935), Haile Selassie’s Appeal, Hoare-Laval & Axis",
+      "specTag": "Part 2.4 • Abyssinia",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+      "image": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+      "caption": "Japanese Kwantung Army troops entering Shenyang (Mukden) in September 1931 after staging the Mukden Incident to invade Chinese Manchuria (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
+      "mapCaption": "Reference Map: Geneva HQ, Aaland Islands, Vilna, Corfu, Bulgaria, Suez Canal, Abyssinia & Manchuria (1920–1936).",
+      "catalyst": "Mussolini invaded independent Ethiopia in October 1935 using bombers and mustard gas while Britain left Suez open and refused an oil ban.",
+      "turningPoint": "The leaked December 1935 Hoare-Laval Pact exposed Anglo-French betrayal; despite Haile Selassie’s June 1936 plea, Mussolini won and formed the Rome-Berlin Axis.",
+      "impact": "Killed the League as a peacekeeping body permanently—leaving Britain and France facing Hitler alone.",
+      "bridgeToNext": "Hitler had already begun smashing Versailles step by step.",
+      "keyAgents": [
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Hoare & Laval"
+      ],
+      "keyTerms": [
+        {
+          "term": "Abyssinia",
+          "definition": "Historical name for Ethiopia—an independent African League member invaded by Mussolini’s Italy in October 1935."
+        },
+        {
+          "term": "Haile Selassie",
+          "definition": "Emperor of Ethiopia whose famous June 1936 speech to the League Assembly warned \"It is us today. It will be you tomorrow.\""
+        },
+        {
+          "term": "Suez Canal",
+          "definition": "Vital British-French controlled shipping route to East Africa left open to Italian troopships throughout the Abyssinian Crisis."
+        },
+        {
+          "term": "Hoare-Laval Pact",
+          "definition": "Leaked December 1935 secret Anglo-French deal offering Mussolini two-thirds of Abyssinia behind the League’s back."
+        },
+        {
+          "term": "Rome-Berlin Axis",
+          "definition": "The autumn 1936 political alliance forged between Fascist Italy and Nazi Germany after Abyssinia alienated Mussolini from Britain and France."
+        }
+      ],
+      "vocabTerms": [
+        "Abyssinia",
+        "Haile Selassie",
+        "Suez Canal",
+        "Hoare-Laval Pact",
+        "Rome-Berlin Axis"
+      ],
+      "stageQuestion": "How did the Hoare-Laval Pact destroy the League and backfire?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "kt3",
+      "stream": "appeasement_expansion",
+      "date": "1933–1935",
+      "shortDate": "1933–1935",
+      "shortTitle": "Aims, Dollfuss, Saar & Navy",
+      "title": "Hitler’s Aims, Dollfuss Setback (1934), Saar Vote & Naval Pact (1935)",
+      "specTag": "Part 3.1 • Early Challenges",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_conflict_interwar/l09_b3_saar_plebiscite_1935.jpg",
+      "image": "/images/aqa_conflict_interwar/l09_b3_saar_plebiscite_1935.jpg",
+      "caption": "Crowds celebrating during the January 1935 Saar Plebiscite, in which 90 per cent of voters legally chose reunion with Germany (CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "mapCaption": "Reference Map: Saar, Rhineland, Guernica, Austria, Munich, Prague, Moscow Pact & Poland Invasion (1935–1939).",
+      "catalyst": "Aiming to smash Versailles, build Grossdeutschland, and seize Lebensraum, Hitler quit Geneva (1933) yet retreated when Mussolini blocked his 1934 Dollfuss coup.",
+      "turningPoint": "After 90% voted German in the legal January 1935 Saar Plebiscite, Hitler unveiled the Luftwaffe and conscription (March) before Britain signed the June Naval Agreement.",
+      "impact": "Britain unilaterally broke Versailles’s naval limits, infuriating France and shattering the Stresa Front.",
+      "bridgeToNext": "Exploiting Abyssinia, Hitler took his biggest gamble on the Rhine.",
+      "keyAgents": [
+        "Adolf Hitler",
+        "Benito Mussolini",
+        "British Admiralty"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lebensraum",
+          "definition": "Nazi policy meaning \"living space\"—conquering vast fertile land across Poland and the USSR for German settlement."
+        },
+        {
+          "term": "Grossdeutschland",
+          "definition": "Hitler’s aim of uniting all ethnic German speakers in Austria, Czechoslovakia, and Poland inside one Greater Germany."
+        },
+        {
+          "term": "Dollfuss Affair",
+          "definition": "July 1934 murder of Austrian Chancellor Dollfuss by Austrian Nazis; Mussolini moved troops to force Hitler to back down."
+        },
+        {
+          "term": "Saar Plebiscite",
+          "definition": "January 1935 League-supervised vote in which 90 per cent of Saarlanders legally voted to rejoin Germany."
+        },
+        {
+          "term": "Anglo-German Naval Agreement",
+          "definition": "June 1935 bilateral treaty letting Germany build warships up to 35% of the Royal Navy, angering France and breaking Stresa."
+        }
+      ],
+      "vocabTerms": [
+        "Lebensraum",
+        "Grossdeutschland",
+        "Dollfuss Affair",
+        "Saar Plebiscite",
+        "Anglo-German Naval Agreement"
+      ],
+      "stageQuestion": "How did the 1935 Saar Plebiscite and open rearmament boost Hitler’s confidence?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "kt3",
+      "stream": "appeasement_expansion",
+      "date": "7 Mar 1936",
+      "shortDate": "Mar 1936",
+      "shortTitle": "Rhineland Remilitarised",
+      "title": "Remilitarisation of the Rhineland (March 1936) & Complete Allied Inaction",
+      "specTag": "Part 3.1 • Rhineland",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "image": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "caption": "Reference Map: Hitler’s expansion steps from the Saar (1935) and Rhineland (March 1936) through Austria, Munich, and Poland (Hub GIS Studio).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "mapCaption": "Reference Map: Saar, Rhineland, Guernica, Austria, Munich, Prague, Moscow Pact & Poland Invasion (1935–1939).",
+      "catalyst": "With Britain and France distracted by Abyssinia, Hitler sent 22,000 troops across the Rhine bridges with orders to retreat if France fought.",
+      "turningPoint": "Paralysed by elections and British \"own backyard\" sympathy, France and Britain offered zero military resistance.",
+      "impact": "Hitler fortified Germany’s western frontier, silenced doubting generals, and concluded democracies lacked the nerve to stop him.",
+      "bridgeToNext": "Fascist cooperation in Spain soon opened the road to Vienna.",
+      "keyAgents": [
+        "Adolf Hitler",
+        "Lord Lothian",
+        "Pierre-Étienne Flandin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Remilitarisation",
+          "definition": "Moving soldiers, weapons, and fortifications back into a zone—such as Hitler’s March 1936 march into the Rhineland."
+        },
+        {
+          "term": "Stresa Front",
+          "definition": "Short-lived April 1935 agreement between Britain, France, and Italy to oppose Hitler’s breaches of Versailles."
+        }
+      ],
+      "vocabTerms": [
+        "Remilitarisation",
+        "Stresa Front"
+      ],
+      "stageQuestion": "Why was the March 1936 Remilitarisation of the Rhineland a turning point?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "kt3",
+      "stream": "appeasement_expansion",
+      "date": "1936–1937",
+      "shortDate": "1936–1937",
+      "shortTitle": "Guernica & Axis Blocs",
+      "title": "Spanish Civil War (Guernica), Rome-Berlin Axis & Anti-Comintern Pact",
+      "specTag": "Part 3.2 • Spain & Axis",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_interwar/l10_b1_guernica_ruins_1937.jpg",
+      "image": "/images/aqa_conflict_interwar/l10_b1_guernica_ruins_1937.jpg",
+      "caption": "The shattered ruins of Guernica after German Condor Legion bombers flattened the Spanish market town on 26 April 1937 (CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "mapCaption": "Reference Map: Saar, Rhineland, Guernica, Austria, Munich, Prague, Moscow Pact & Poland Invasion (1935–1939).",
+      "catalyst": "Hitler and Mussolini ignored non-intervention to arm General Franco’s rebels in the Spanish Civil War.",
+      "turningPoint": "The Luftwaffe Condor Legion flattened Guernica (April 1937) while the Axis and Anti-Comintern Pact united Germany, Italy, and Japan.",
+      "impact": "Aerial terror hardened British and French fear of war, while Mussolini dropped his 1934 protection of Austrian independence.",
+      "bridgeToNext": "With Italy aligned, Hitler moved directly against Austria.",
+      "keyAgents": [
+        "Condor Legion",
+        "Franco, Hitler & Mussolini",
+        "Imperial Japan"
+      ],
+      "keyTerms": [
+        {
+          "term": "Spanish Civil War",
+          "definition": "Brutal 1936–39 war in which Hitler and Mussolini backed rebel General Franco while Britain and France stayed neutral."
+        },
+        {
+          "term": "Guernica",
+          "definition": "Undefended Basque market town flattened by Germany’s Luftwaffe Condor Legion in April 1937, shocking democracies."
+        },
+        {
+          "term": "Anti-Comintern Pact",
+          "definition": "1936–37 anti-Communist alliance uniting Nazi Germany, Imperial Japan, and Fascist Italy into a global Axis bloc."
+        },
+        {
+          "term": "Condor Legion",
+          "definition": "Elite German Luftwaffe air unit sent secretly by Hitler to test Blitzkrieg dive-bombing in Spain."
+        }
+      ],
+      "vocabTerms": [
+        "Spanish Civil War",
+        "Guernica",
+        "Anti-Comintern Pact",
+        "Condor Legion"
+      ],
+      "stageQuestion": "Why was Hitler’s intervention in Spain and Guernica so significant?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "kt3",
+      "stream": "appeasement_expansion",
+      "date": "Mar 1938",
+      "shortDate": "Mar 1938",
+      "shortTitle": "Anschluss & Czech Trap",
+      "title": "Anschluss with Austria (March 1938) & Rise of the Sudetenland Crisis",
+      "specTag": "Part 3.2 • Anschluss",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
+      "image": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
+      "caption": "Vienna crowds under swastika banners during the April 1938 plebiscite campaign following Hitler’s March 1938 Anschluss with Austria (CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "mapCaption": "Reference Map: Saar, Rhineland, Guernica, Austria, Munich, Prague, Moscow Pact & Poland Invasion (1935–1939).",
+      "catalyst": "Hitler bullied Chancellor Kurt Schuschnigg and blocked his free independence plebiscite with an invasion ultimatum.",
+      "turningPoint": "German troops marched into Vienna on 12 March 1938 (followed by a rigged 99.7% April ballot) amid mild British and French protests.",
+      "impact": "Hitler gained Austrian gold, iron, and 100,000 soldiers—surrounding democratic Czechoslovakia on three sides as Sudeten agitation began.",
+      "bridgeToNext": "Europe hurtled toward the dramatic September 1938 Munich Crisis.",
+      "keyAgents": [
+        "Kurt Schuschnigg",
+        "Adolf Hitler",
+        "Edvard Beneš"
+      ],
+      "keyTerms": [
+        {
+          "term": "Kurt Schuschnigg",
+          "definition": "Austrian Chancellor bullied by Hitler and forced to resign in March 1938 when he called a free independence vote."
+        },
+        {
+          "term": "Plebiscite",
+          "definition": "A direct public vote on a major national question—rigged by Nazis in April 1938 to deliver a 99.7% Anschluss vote."
+        },
+        {
+          "term": "Sudetenland",
+          "definition": "Mountainous western border region of Czechoslovakia home to over three million German speakers and key frontier forts."
+        },
+        {
+          "term": "Edvard Beneš",
+          "definition": "Democratic President of Czechoslovakia whose republic was outflanked by Anschluss and threatened by Hitler in 1938."
+        }
+      ],
+      "vocabTerms": [
+        "Kurt Schuschnigg",
+        "Plebiscite",
+        "Sudetenland",
+        "Edvard Beneš"
+      ],
+      "stageQuestion": "How did Hitler achieve Anschluss, and how did Britain and France react?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "kt3",
+      "stream": "road_to_war",
+      "date": "29–30 Sep 1938",
+      "shortDate": "Sep 1938",
+      "shortTitle": "Munich & Appeasement",
+      "title": "Munich Conference (September 1938): \"Peace for Our Time\" & Excluded Allies",
+      "specTag": "Part 3.3 • Munich",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
+      "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
+      "caption": "Neville Chamberlain at Heston Aerodrome on 30 September 1938 holding the Anglo-German peace paper—declaring \"peace for our time\" to cheering crowds (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "mapCaption": "Reference Map: Saar, Rhineland, Guernica, Austria, Munich, Prague, Moscow Pact & Poland Invasion (1935–1939).",
+      "catalyst": "Fearing Guernica-style bombing and needing RAF fighter and radar time, Neville Chamberlain flew three times to Germany.",
+      "turningPoint": "Excluding Czechoslovakia and the USSR, Britain, France, Germany, and Italy handed the Sudetenland to Hitler at Munich.",
+      "impact": "Bought twelve months for radar and Spitfires—yet stripped Czech forts, drew Churchill and Rathbone’s condemnation, and alienated Stalin.",
+      "bridgeToNext": "Hitler’s Munich promise lasted less than six months.",
+      "keyAgents": [
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ],
+      "keyTerms": [
+        {
+          "term": "Appeasement",
+          "definition": "British and French 1930s policy led by Neville Chamberlain of granting Hitler limited concessions to avoid European war."
+        },
+        {
+          "term": "Neville Chamberlain",
+          "definition": "British Prime Minister (1937–40) who championed Appeasement, signed the Munich Agreement, and later declared war in 1939."
+        },
+        {
+          "term": "Munich Conference",
+          "definition": "September 1938 four-power meeting (Britain, France, Germany, Italy) that ceded Czechoslovakia’s Sudetenland to Hitler."
+        },
+        {
+          "term": "Winston Churchill",
+          "definition": "Outspoken British MP who fiercely opposed Appeasement throughout the 1930s and warned Munich was a total defeat."
+        },
+        {
+          "term": "Peace for our time",
+          "definition": "Chamberlain’s famous 30 September 1938 phrase at Heston Aerodrome—shattered less than six months later in Prague."
+        }
+      ],
+      "vocabTerms": [
+        "Appeasement",
+        "Neville Chamberlain",
+        "Munich Conference",
+        "Winston Churchill",
+        "Peace for our time"
+      ],
+      "stageQuestion": "What happened during the September 1938 Sudetenland Crisis and Munich Conference?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "kt3",
+      "stream": "road_to_war",
+      "date": "15 Mar 1939",
+      "shortDate": "Mar 1939",
+      "shortTitle": "Prague & End of Appeasement",
+      "title": "Occupation of the Rest of Czechoslovakia (March 1939) Ends Appeasement",
+      "specTag": "Part 3.3 • Prague",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_interwar/l11_b5_german_troops_prague_1939.jpg",
+      "image": "/images/aqa_conflict_interwar/l11_b5_german_troops_prague_1939.jpg",
+      "caption": "German Panzer tanks rolling into Prague on 15 March 1939, shattering the Munich Agreement and bringing Britain’s policy of Appeasement to an abrupt end (Public Domain).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "mapCaption": "Reference Map: Saar, Rhineland, Guernica, Austria, Munich, Prague, Moscow Pact & Poland Invasion (1935–1939).",
+      "catalyst": "With its mountain border forts stripped away at Munich, democratic Czechoslovakia stood helpless.",
+      "turningPoint": "German Panzer tanks rolled into Prague on 15 March 1939, absorbing non-German Czechs and capturing the massive Škoda arms works.",
+      "impact": "Exposed Hitler’s drive for total European domination, ending Appeasement permanently and prompting Britain’s guarantee to Poland.",
+      "bridgeToNext": "All eyes turned to Moscow and Warsaw during the tense summer of 1939.",
+      "keyAgents": [
+        "Wehrmacht",
+        "Neville Chamberlain",
+        "Czech Citizens"
+      ],
+      "keyTerms": [
+        {
+          "term": "Radar",
+          "definition": "New British early-warning air-defence technology rapidly constructed during the twelve months bought after Munich."
+        },
+        {
+          "term": "Škoda works",
+          "definition": "Massive Czechoslovak armaments factories captured intact by Hitler during the March 1939 occupation of Prague."
+        }
+      ],
+      "vocabTerms": [
+        "Radar",
+        "Škoda works"
+      ],
+      "stageQuestion": "Why did the March 1939 occupation of Czechoslovakia mark the end of Appeasement?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "kt3",
+      "stream": "road_to_war",
+      "date": "23 Aug 1939",
+      "shortDate": "Aug 1939",
+      "shortTitle": "Nazi-Soviet Pact Shock",
+      "title": "Failed Moscow Talks & the Shock Nazi-Soviet Pact (23 August 1939)",
+      "specTag": "Part 3.4 • Nazi-Soviet Pact",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+      "image": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+      "caption": "Joseph Stalin smiling alongside German Foreign Minister Joachim von Ribbentrop in the Kremlin on 23 August 1939 as the Nazi-Soviet Pact stunned the world (CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "mapCaption": "Reference Map: Saar, Rhineland, Guernica, Austria, Munich, Prague, Moscow Pact & Poland Invasion (1935–1939).",
+      "catalyst": "After Britain’s March guarantee to Poland, slow Anglo-French-Soviet talks collapsed over mutual distrust and Polish fears of Soviet troops.",
+      "turningPoint": "Sworn enemies Hitler and Stalin signed the 23 August 1939 Nazi-Soviet Pact—complete with a secret protocol partitioning Poland.",
+      "impact": "Freed Hitler from a 1914-style two-front war while buying Stalin time to rebuild his purged Red Army.",
+      "bridgeToNext": "Eight days later, German forces struck Poland at dawn.",
+      "keyAgents": [
+        "Joseph Stalin",
+        "Adolf Hitler",
+        "Molotov & Ribbentrop"
+      ],
+      "keyTerms": [
+        {
+          "term": "Polish Guarantee",
+          "definition": "The 31 March 1939 pledge by Britain and France to declare war immediately if Hitler attacked Poland."
+        },
+        {
+          "term": "Nazi-Soviet Pact",
+          "definition": "Shock 23 August 1939 non-aggression treaty between Hitler and Stalin containing a secret protocol to partition Poland."
+        },
+        {
+          "term": "Secret protocol",
+          "definition": "Hidden clause inside the August 1939 Nazi-Soviet Pact dividing Poland in half and granting Stalin the Baltic states."
+        },
+        {
+          "term": "Two-front war",
+          "definition": "Fighting simultaneously in east and west—Imperial Germany’s fatal 1914 trap that Hitler avoided via the Nazi-Soviet Pact."
+        }
+      ],
+      "vocabTerms": [
+        "Polish Guarantee",
+        "Nazi-Soviet Pact",
+        "Secret protocol",
+        "Two-front war"
+      ],
+      "stageQuestion": "Why did Stalin and Hitler sign the August 1939 Nazi-Soviet Pact?"
+    },
+    {
+      "id": "aqa_conflict_interwar_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "kt3",
+      "stream": "road_to_war",
+      "date": "1–3 Sep 1939",
+      "shortDate": "Sep 1939",
+      "shortTitle": "Poland & Outbreak of WWII",
+      "title": "Invasion of Poland (1 Sep 1939) & British/French Declarations of War (3 Sep)",
+      "specTag": "Part 3.4 • Outbreak of WWII",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_interwar/l12_b4_britain_declares_war_1939.jpg",
+      "image": "/images/aqa_conflict_interwar/l12_b4_britain_declares_war_1939.jpg",
+      "caption": "Neville Chamberlain (seated centre) and Winston Churchill (newly recalled to the Admiralty) in Britain’s 1939 War Cabinet after declaring war on Germany (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
+      "mapCaption": "Reference Map: Saar, Rhineland, Guernica, Austria, Munich, Prague, Moscow Pact & Poland Invasion (1935–1939).",
+      "catalyst": "Convinced Britain would retreat again without Russia, Hitler launched Blitzkrieg against Westerplatte and Poland on 1 September 1939.",
+      "turningPoint": "Honouring their March guarantee after Hitler ignored Britain’s 11 a.m. ultimatum, Britain and France declared war on 3 September 1939.",
+      "impact": "Stunning Berlin, twenty-one years of inter-war peacemaking ended as Europe plunged into the Second World War.",
+      "bridgeToNext": "Synthesise responsibility across Versailles, Depression, League, Appeasement, Stalin, and Hitler.",
+      "keyAgents": [
+        "Polish Defenders",
+        "Neville Chamberlain",
+        "Winston Churchill"
+      ],
+      "keyTerms": [
+        {
+          "term": "Blitzkrieg",
+          "definition": "German \"lightning war\" combining fast Panzer tanks, Stuka dive-bombers, and infantry to crush Poland rapidly."
+        },
+        {
+          "term": "Westerplatte",
+          "definition": "Polish military garrison in Danzig shelled by the German battleship Schleswig-Holstein at dawn on 1 September 1939."
+        },
+        {
+          "term": "Ultimatum",
+          "definition": "Britain’s final 3 September 1939 deadline demanding German withdrawal from Poland by 11:00 a.m. or war."
+        },
+        {
+          "term": "Red Army",
+          "definition": "The armed forces of the Soviet Union, weakened by Stalin’s 1937–38 officer purges before invading eastern Poland on 17 September 1939."
+        }
+      ],
+      "vocabTerms": [
+        "Blitzkrieg",
+        "Westerplatte",
+        "Ultimatum",
+        "Red Army"
+      ],
+      "stageQuestion": "Why did Britain and France finally declare war on Germany on 3 September 1939?"
+    }
+  ]
+}

@@ -1,0 +1,2969 @@
+{
+  "unit_id": "aqa_conflict_interwar",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "November 1918 Armistice",
+            "bullet": "November 1918 Armistice → November 1918 Armistice, ending four years of industrial slaughter across Europe"
+          },
+          {
+            "hint": "devastated state of Europe",
+            "bullet": "devastated state of Europe → At eleven in the morning on 11 November 1918, the guns along the Western Front finally fell silent"
+          },
+          {
+            "hint": "famine",
+            "bullet": "famine → Inside a quiet railway carriage in Compiègne Forest, German civilian delegates signed the November 1918 Armistice, agreeing to"
+          },
+          {
+            "hint": "collapsed empires",
+            "bullet": "collapsed empires → Left thirty-two victorious nations facing a shattered continent demanding security, food, and lasting peace"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Woodrow Wilson & the Fourteen Points → What did Woodrow Wilson hope to achieve through his Fourteen Points?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 1.1",
+            "bullet": "Anchor specific names and dates from Nov 1918 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside Nov 1918 and link November 1918 Armistice directly to international tension with exact dates",
+        "prose_hash": "22f996e9b0",
+        "prose_fp": "b58a388f",
+        "question_hash": "8f09f25110"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Paris",
+            "bullet": "Paris → Fourteen Points, proposing self-determination and a League of Nations"
+          },
+          {
+            "hint": "Big Three",
+            "bullet": "Big Three → When the victorious leaders gathered in Paris in January 1919, three statesmen dominated decisions: the Big Three"
+          },
+          {
+            "hint": "Woodrow Wilson",
+            "bullet": "Woodrow Wilson → American President Woodrow Wilson arrived as a passionate idealist determined to build a lasting peace"
+          },
+          {
+            "hint": "Fourteen Points",
+            "bullet": "Fourteen Points → Put forward an idealistic blueprint for a fair peace that clashed with European demands for revenge"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Georges Clemenceau & French Security → Why did Georges Clemenceau demand a harsh peace against Germany?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Armistice & Devastated Europe → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside Jan 1919 and link Paris directly to international tension with exact dates",
+        "prose_hash": "5256501dd4",
+        "prose_fp": "9ff00f8b",
+        "question_hash": "cfe1948e4d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Georges Clemenceau",
+            "bullet": "Georges Clemenceau → French Invasion Fear, after two German invasions in 1870 and 1914"
+          },
+          {
+            "hint": "French security",
+            "bullet": "French security → French Prime Minister Georges Clemenceau, nicknamed \"The Tiger\", viewed Wilson’s idealism with fierce suspicion"
+          },
+          {
+            "hint": "heavy reparations",
+            "bullet": "heavy reparations → Germany had invaded France twice within living memory, in 1870 and 1914"
+          },
+          {
+            "hint": "cripple Germany",
+            "bullet": "cripple Germany → Pushed relentlessly to cripple German military and economic strength so France could never be invaded again"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "David Lloyd George & British Realism → Why did David Lloyd George seek a middle ground between Wilson and Clemenceau?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Woodrow Wilson & the Fourteen Points → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside Jan–Mar 1919 and link Georges Clemenceau directly to international tension with exact dates",
+        "prose_hash": "3c8d757b41",
+        "prose_fp": "0ef73d2e",
+        "question_hash": "c00ef96516"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "David Lloyd George",
+            "bullet": "David Lloyd George → Fontainebleau Memorandum, warning a harsh peace would spark another war"
+          },
+          {
+            "hint": "British Empire",
+            "bullet": "British Empire → British Prime Minister David Lloyd George stood awkwardly between Wilson and Clemenceau"
+          },
+          {
+            "hint": "naval supremacy",
+            "bullet": "naval supremacy → Britain had lost over 750,000 servicemen across the empire, and British newspapers roared \"Make Germany Pay\" and \"Hang"
+          },
+          {
+            "hint": "German trade recovery",
+            "bullet": "German trade recovery → Caught between British voters crying \"Make Germany Pay\" and Britain’s need for a stable European trading partner"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Clashes & Compromises in Paris → How did clashes between the Big Three force painful compromises at Paris?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Georges Clemenceau & French Security → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside Jan–Mar 1919 and link David Lloyd George directly to international tension with exact dates",
+        "prose_hash": "34b820d2e9",
+        "prose_fp": "797ac7bd",
+        "question_hash": "ffb52dc6ce"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "clashes",
+            "bullet": "clashes → Horse-Trading Compromises, leaving every leader partly frustrated by June 1919"
+          },
+          {
+            "hint": "compromises",
+            "bullet": "compromises → Throughout spring 1919, heated clashes repeatedly threatened to break up the Paris Peace Conference"
+          },
+          {
+            "hint": "Rhineland compromise",
+            "bullet": "Rhineland compromise → Clemenceau mocked Wilson’s Fourteen Points, joking that God Almighty had only needed ten commandments"
+          },
+          {
+            "hint": "League Covenant",
+            "bullet": "League Covenant → Produced a stitched-together treaty that barred German negotiators and satisfied none of the Big Three completely"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.2",
+            "bullet": "KT 1.2 → Why did the terms of the Treaty of Versailles shock Germany so profoundly in June 1919?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to David Lloyd George & British Realism → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside Mar–Jun 1919 and link clashes directly to international tension with exact dates",
+        "prose_hash": "161b4120f4",
+        "prose_fp": "e0633821",
+        "question_hash": "c00344a1e3"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Diktat",
+            "bullet": "Diktat → 28 June 1919 Ultimatum, forcing Germany to sign without negotiation"
+          },
+          {
+            "hint": "Hall of Mirrors",
+            "bullet": "Hall of Mirrors → On 28 June 1919—exactly five years after the assassination that triggered war—two nervous German ministers stepped inside the"
+          },
+          {
+            "hint": "440 clauses",
+            "bullet": "440 clauses → Allied leaders had chosen the room deliberately, because the German Empire had been proclaimed there after defeating France"
+          },
+          {
+            "hint": "threat of renewed Allied",
+            "bullet": "threat of renewed Allied → Stamped the entire treaty with bitter German resentment before a single clause took effect"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Article 231 War Guilt & £6.6bn → How did Article 231 War Guilt link directly to £6.6 billion in reparations?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 1.2",
+            "bullet": "Anchor specific names and dates from 28 Jun 1919 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside 28 Jun 1919 and link Diktat directly to international tension with exact dates",
+        "prose_hash": "390a2ab7c2",
+        "prose_fp": "20b070ed",
+        "question_hash": "57022905b9"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Article 231",
+            "bullet": "Article 231 → Article 231 War Guilt, legally justifying £6.6 billion in reparations"
+          },
+          {
+            "hint": "War Guilt",
+            "bullet": "War Guilt → No single clause enraged Germans more fiercely than Article 231, known as the War Guilt clause"
+          },
+          {
+            "hint": "£6.6 billion reparations",
+            "bullet": "£6.6 billion reparations → It forced Germany and its allies to accept full legal responsibility for causing all the loss and damage"
+          },
+          {
+            "hint": "economic strain",
+            "bullet": "economic strain → Pinning total moral blame onto Germany created the legal hook for staggering financial repayments"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "European Territorial Losses & Ban on → Which key European territories and union rights did Germany lose at Versailles?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Diktat in the Hall of → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1921 and link Article 231 directly to international tension with exact dates",
+        "prose_hash": "e862125998",
+        "prose_fp": "0c297a31",
+        "question_hash": "cdfbff199b"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "territorial losses",
+            "bullet": "territorial losses → 13% Land Loss, splitting East Prussia via the Polish Corridor"
+          },
+          {
+            "hint": "Alsace-Lorraine",
+            "bullet": "Alsace-Lorraine → Under Versailles, Germany’s territorial losses stripped away 13 per cent of its European land, 10 per cent of"
+          },
+          {
+            "hint": "Saar",
+            "bullet": "Saar → In the west, Alsace-Lorraine returned to France, while the rich Saar coalfields came under League of Nations control"
+          },
+          {
+            "hint": "Polish Corridor",
+            "bullet": "Polish Corridor → Separated six million German speakers from Germany and stripped vital coal, iron, and farmland"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Severe Military Restrictions & Demilitarisation → How did Versailles’s military restrictions leave Germany feeling defenceless?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Article 231 War Guilt & £6.6bn → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1920 and link territorial losses directly to international tension with exact dates",
+        "prose_hash": "26a8aa99a3",
+        "prose_fp": "c42c2d66",
+        "question_hash": "7dd7e90ae9"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "military restrictions",
+            "bullet": "military restrictions → 100,000 Army Cap, banning conscription, tanks, submarines, and any air force"
+          },
+          {
+            "hint": "100,000 army",
+            "bullet": "100,000 army → To calm French terror of another invasion, Versailles imposed sweeping military restrictions"
+          },
+          {
+            "hint": "air force",
+            "bullet": "air force → Germany was limited to a small volunteer 100,000 army with conscription completely banned"
+          },
+          {
+            "hint": "submarines",
+            "bullet": "submarines → Stripped Germany of the proud military tradition that had defined Prussian identity for generations"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The League Covenant & Double Standards → Why did Germans see the League clause inside Versailles as hypocritical?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to European Territorial Losses & Ban on → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1920 and link military restrictions directly to international tension with exact dates",
+        "prose_hash": "906912c2e8",
+        "prose_fp": "6115cbd5",
+        "question_hash": "5483922ac8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "League Covenant",
+            "bullet": "League Covenant → German Exclusion from the League, confirming resentment of double standards"
+          },
+          {
+            "hint": "Germany barred",
+            "bullet": "Germany barred → Woodrow Wilson insisted that the Covenant of the League of Nations form the very first twenty-six articles of"
+          },
+          {
+            "hint": "self-determination gap",
+            "bullet": "self-determination gap → He hoped the new organisation would gradually smooth out any unfair borders once wartime anger cooled"
+          },
+          {
+            "hint": "lasting grievance",
+            "bullet": "lasting grievance → Embedded Germany’s grievances into the same treaty that created the new international peacekeeping order"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.3",
+            "bullet": "KT 1.3 → Why did the Treaty of Versailles and the wider peace settlements leave Europe bitterly divided?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Severe Military Restrictions & Demilitarisation → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside Jun 1919 and link League Covenant directly to international tension with exact dates",
+        "prose_hash": "8245499982",
+        "prose_fp": "62384af1",
+        "question_hash": "8c07722fab"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "German outrage",
+            "bullet": "German outrage → Dolchstoss Myth, smearing democratic ministers as \"November Criminals\""
+          },
+          {
+            "hint": "Weimar Republic",
+            "bullet": "Weimar Republic → News of the signed treaty sparked an explosion of German outrage from left to right"
+          },
+          {
+            "hint": "Kapp Putsch",
+            "bullet": "Kapp Putsch → Crowds packed streets outside the Berlin Reichstag waving black-bordered protest banners, while newspapers swore never to forget the"
+          },
+          {
+            "hint": "political assassinations",
+            "bullet": "political assassinations → Poisoned Germany’s brand-new democracy from birth and fuelled right-wing violence in the streets"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Reparations Default, Ruhr Crisis & Hyperinflation → How did unpaid reparations trigger Germany’s 1923 Ruhr and hyperinflation crisis?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 1.3",
+            "bullet": "Anchor specific names and dates from 1919–1920 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1920 and link German outrage directly to international tension with exact dates",
+        "prose_hash": "12b6436f54",
+        "prose_fp": "5754209a",
+        "question_hash": "2b21534010"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "reparations crisis",
+            "bullet": "reparations crisis → January 1923 Ruhr Occupation, when Germany fell behind on reparations"
+          },
+          {
+            "hint": "French Ruhr occupation",
+            "bullet": "French Ruhr occupation → Tensions over reparations erupted dramatically in January 1923"
+          },
+          {
+            "hint": "passive resistance",
+            "bullet": "passive resistance → Struggling with post-war debts, Germany fell behind on coal and timber deliveries owed to France"
+          },
+          {
+            "hint": "hyperinflation",
+            "bullet": "hyperinflation → Demonstrated how Versailles’s financial terms could push central Europe to the brink of collapse"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Mixed Allied Reactions Among the Big → Why were Clemenceau, Lloyd George, and Wilson each only partly satisfied?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to German Outrage & Blow to the → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside 1923 and link reparations crisis directly to international tension with exact dates",
+        "prose_hash": "bfdb3426dc",
+        "prose_fp": "284f781f",
+        "question_hash": "27dd66970f"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "mixed Allied reactions",
+            "bullet": "mixed Allied reactions → US Senate Rejection, refusing to ratify Versailles or join the League"
+          },
+          {
+            "hint": "partly satisfied",
+            "bullet": "partly satisfied → Surprisingly, the treaty also produced mixed Allied reactions: Clemenceau, Lloyd George, and Wilson were each partly satisfied and"
+          },
+          {
+            "hint": "partly dissatisfied",
+            "bullet": "partly dissatisfied → Georges Clemenceau celebrated regaining Alsace-Lorraine, Saar coal, and a tiny German army"
+          },
+          {
+            "hint": "US Senate rejection",
+            "bullet": "US Senate rejection → Left the wartime alliance fractured, with the USA retreating into isolation and Britain questioning French harshness"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Other Peace Treaties: Saint-Germain, Trianon → How did the other peace treaties punish Germany’s defeated wartime allies?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Reparations Default, Ruhr Crisis & Hyperinflation → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1920 and link mixed Allied reactions directly to international tension with exact dates",
+        "prose_hash": "255b1509e2",
+        "prose_fp": "87210ef6",
+        "question_hash": "99a5868cb3"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "other peace treaties",
+            "bullet": "other peace treaties → Four Sister Treaties, dismantling Germany’s defeated wartime allies"
+          },
+          {
+            "hint": "Saint-Germain",
+            "bullet": "Saint-Germain → Versailles was only the first of five other peace treaties drafted in Paris suburbs to settle the wider"
+          },
+          {
+            "hint": "Trianon",
+            "bullet": "Trianon → The Treaty of Saint-Germain formally broke up the Austro-Hungarian Empire, shrinking Austria to a tiny landlocked state with"
+          },
+          {
+            "hint": "Neuilly",
+            "bullet": "Neuilly → Applied Versailles’s harsh template across central Europe, the Balkans, and the Middle East"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "New European States & Unresolved Minority → Why did the creation of new European states still leave dangerous tensions?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Mixed Allied Reactions Among the Big → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1920 and link other peace treaties directly to international tension with exact dates",
+        "prose_hash": "c027ef8b8d",
+        "prose_fp": "43bf1262",
+        "question_hash": "c7ab0946c2"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "new European states",
+            "bullet": "new European states → Patchwork Borders, leaving millions of minorities inside fragile new states"
+          },
+          {
+            "hint": "Czechoslovakia",
+            "bullet": "Czechoslovakia → Out of the wreckage of four fallen empires, the Paris peacemakers confirmed the birth of new European states"
+          },
+          {
+            "hint": "Yugoslavia",
+            "bullet": "Yugoslavia → Poland returned to the map after more than a century of partition, while Czechoslovakia and Yugoslavia emerged as"
+          },
+          {
+            "hint": "minority tensions",
+            "bullet": "minority tensions → Created vibrant democratic hopes alongside ethnic flashpoints—like the Sudetenland—that dictators later exploited"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.4",
+            "bullet": "KT 1.4 → Was the Treaty of Versailles a disastrous failure or the best workable peace possible in 1919?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Other Peace Treaties: Saint-Germain, Trianon → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1923 and link new European states directly to international tension with exact dates",
+        "prose_hash": "dab516bc35",
+        "prose_fp": "de24b890",
+        "question_hash": "7b35ec88a6"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "debating",
+            "bullet": "debating → Keynes’s 1919 Book, condemning Versailles as a \"Carthaginian Peace\""
+          },
+          {
+            "hint": "Treaty of Versailles",
+            "bullet": "Treaty of Versailles → Historians and politicians began debating whether the Treaty of Versailles was fair or workable almost before the ink"
+          },
+          {
+            "hint": "fair",
+            "bullet": "fair → Its most influential early critic was British Treasury adviser John Maynard Keynes, who resigned from the Paris delegation"
+          },
+          {
+            "hint": "workable",
+            "bullet": "workable → Shaped British and American guilt for two decades—making later appeasement seem reasonable"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Brest-Litovsk Comparison → How does Brest-Litovsk challenge claims that Versailles was uniquely harsh?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 1.4",
+            "bullet": "Anchor specific names and dates from 1919 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside 1919 and link debating directly to international tension with exact dates",
+        "prose_hash": "de8880ca3c",
+        "prose_fp": "a753cc9d",
+        "question_hash": "ca5695a651"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Treaty of Brest-Litovsk",
+            "bullet": "Treaty of Brest-Litovsk → Treaty of Brest-Litovsk, proving Germany imposed far harsher terms"
+          },
+          {
+            "hint": "34% Russian population",
+            "bullet": "34% Russian population → Defenders of the peacemakers point to a stark comparison: the Treaty of Brest-Litovsk, imposed by Germany on Russia"
+          },
+          {
+            "hint": "harsher German precedent",
+            "bullet": "harsher German precedent → Under Brest-Litovsk, Germany stripped away 34 per cent of Russia’s population and 32 per cent of its farmland"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Challenged German claims of unfairness by showing how ruthlessly Germany treated defeated Russia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Context of 1919: Impossible Pressures → Why does the context of 1919 make the peacemakers’ choices easier to understand?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Case Against Versailles: Keynes & → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside Mar 1918 vs Jun 1919 and link Treaty of Brest-Litovsk directly to international tension with exact dates",
+        "prose_hash": "1398f9773b",
+        "prose_fp": "e5b9aaa7",
+        "question_hash": "c3dcd73ee7"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "context of 1919",
+            "bullet": "context of 1919 → Extreme 1919 Urgency, forcing decisions in months amid famine and revolution"
+          },
+          {
+            "hint": "starving Europe",
+            "bullet": "starving Europe → Modern historians stress that Versailles must be judged strictly in the context of 1919, not with hindsight from"
+          },
+          {
+            "hint": "Bolshevik fear",
+            "bullet": "Bolshevik fear → Unlike nineteenth-century kings who bargained calmly in private, Wilson, Clemenceau, and Lloyd George led mass democracies"
+          },
+          {
+            "hint": "democratic voters",
+            "bullet": "democratic voters → Reminds historians to judge the Big Three by 1919 realities rather than 1939 hindsight"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Was Versailles Workable? The 1920s Recovery → What evidence from 1924–1929 suggests Versailles was actually workable?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to The Brest-Litovsk Comparison → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside Jan–Jun 1919 and link context of 1919 directly to international tension with exact dates",
+        "prose_hash": "6c5081b63c",
+        "prose_fp": "d39dbaf2",
+        "question_hash": "0e38f5696b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Dawes Plan",
+            "bullet": "Dawes Plan → Dawes Plan & Locarno, proving peaceful revision was possible"
+          },
+          {
+            "hint": "Locarno",
+            "bullet": "Locarno → Was the Treaty of Versailles genuinely unworkable"
+          },
+          {
+            "hint": "Young Plan",
+            "bullet": "Young Plan → Events between 1924 and 1929 strongly challenge Keynes’s bleak prediction"
+          },
+          {
+            "hint": "German recovery",
+            "bullet": "German recovery → Showed Versailles did not automatically cause World War II—until the 1929 Depression shattered trust"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The Fatal Flaw: Too Harsh to → Why do historians judge Versailles flawed yet not the only cause of war?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Context of 1919: Impossible Pressures → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1924–1929 and link Dawes Plan directly to international tension with exact dates",
+        "prose_hash": "6c8db5dd9a",
+        "prose_fp": "30a922db",
+        "question_hash": "3d125acef1"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "modern historical debate",
+            "bullet": "modern historical debate → Middle-Ground Trap, uniting German resentment with unbroken German power"
+          },
+          {
+            "hint": "fair vs flawed",
+            "bullet": "fair vs flawed → Modern historians such as Margaret MacMillan argue the Big Three made reasonable compromises under impossible 1919 pressures"
+          },
+          {
+            "hint": "enforcement failure",
+            "bullet": "enforcement failure → Yet Versailles suffered one dangerous structural flaw"
+          },
+          {
+            "hint": "legacy",
+            "bullet": "legacy → Explains why Versailles left Europe balancing on a knife-edge that depended entirely on the new League of Nations"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.1",
+            "bullet": "KT 2.1 → Was the League of Nations fatally flawed in its membership and structure from the day it"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Was Versailles Workable? The 1920s Recovery → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside 1919 Verdict and link modern historical debate directly to international tension with exact dates",
+        "prose_hash": "adc9a88c8f",
+        "prose_fp": "c89385a5",
+        "question_hash": "85a179733c"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Covenant",
+            "bullet": "Covenant → League Covenant, pledging collective security to prevent future wars"
+          },
+          {
+            "hint": "collective security",
+            "bullet": "collective security → In January 1920, diplomats from forty-two founding nations gathered beside Lake Geneva in neutral Switzerland to open the"
+          },
+          {
+            "hint": "disarmament",
+            "bullet": "disarmament → Written into the Treaty of Versailles as its founding charter, the League Covenant promised a bold new approach"
+          },
+          {
+            "hint": "improving living conditions",
+            "bullet": "improving living conditions → Set ambitious global goals for peace and human welfare while tying the League tightly to the 1919 treaties"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Assembly, Council, Court & Secretariat → How did the main bodies inside the League of Nations share responsibilities?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 2.1",
+            "bullet": "Anchor specific names and dates from Jan 1920 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside Jan 1920 and link Covenant directly to international tension with exact dates",
+        "prose_hash": "ae723c38e0",
+        "prose_fp": "7259e625",
+        "question_hash": "d9394c71dc"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Assembly",
+            "bullet": "Assembly → Four Core Bodies, balancing democratic debate with great-power control"
+          },
+          {
+            "hint": "Council",
+            "bullet": "Council → The League was organised around four central institutions"
+          },
+          {
+            "hint": "Permanent Court of International",
+            "bullet": "Permanent Court of International → The Assembly functioned as the world parliament, where every member state held one equal vote on budgets and"
+          },
+          {
+            "hint": "Secretariat",
+            "bullet": "Secretariat → Shared League work across the Assembly, Council, Permanent Court in The Hague, and Secretariat"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Powers of Enforcement: Moral Pressure & → What powers could the League use to stop an aggressor, and what was missing?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Birth of the League & the → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1920 and link Assembly directly to international tension with exact dates",
+        "prose_hash": "39575913ec",
+        "prose_fp": "8201a09b",
+        "question_hash": "e01eb52344"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "moral condemnation",
+            "bullet": "moral condemnation → Article 16 Sanctions, relying on moral shame and trade bans rather than troops"
+          },
+          {
+            "hint": "economic sanctions",
+            "bullet": "economic sanctions → To deter aggression, Article 16 of the Covenant gave the League a staged ladder of powers"
+          },
+          {
+            "hint": "standing army",
+            "bullet": "standing army → First, the Council could bring warring nations to Geneva for mediation or issue public moral condemnation, warning an"
+          },
+          {
+            "hint": "lack of a standing",
+            "bullet": "lack of a standing → Worked only when rival governments cared about world opinion and feared trade boycotts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Missing Great Powers: USA, USSR & → Why did the absence of the USA, USSR, and Germany weaken the League from birth?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Assembly, Council, Court & Secretariat → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside 1920 and link moral condemnation directly to international tension with exact dates",
+        "prose_hash": "30e829cf51",
+        "prose_fp": "717a6ac4",
+        "question_hash": "cf0e2631d9"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "absence of the USA",
+            "bullet": "absence of the USA → Absence of the USA, leaving Britain and France to carry the League alone"
+          },
+          {
+            "hint": "Germany",
+            "bullet": "Germany → The League’s deepest birth defect was who sat outside its doors"
+          },
+          {
+            "hint": "USSR",
+            "bullet": "USSR → Most devastating was the absence of the USA"
+          },
+          {
+            "hint": "Anglo-French self-interest",
+            "bullet": "Anglo-French self-interest → Drained the League of global financial muscle and painted it as a biased Anglo-French club"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The Unanimity Rule & Paralysing Structural → How did the unanimity rule and voting structure paralyse the League?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Powers of Enforcement: Moral Pressure & → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1926 and link absence of the USA directly to international tension with exact dates",
+        "prose_hash": "cad68b3a50",
+        "prose_fp": "ae258f67",
+        "question_hash": "5d8ae875f8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "structural weaknesses",
+            "bullet": "structural weaknesses → Unanimity Rule & Council Veto, allowing a single vote to block decisive action"
+          },
+          {
+            "hint": "unanimity rule",
+            "bullet": "unanimity rule → Beyond missing members, built-in structural weaknesses slowed the League to a crawl"
+          },
+          {
+            "hint": "permanent veto",
+            "bullet": "permanent veto → Both the Assembly and the Council operated under the unanimity rule, meaning major decisions required every single voting"
+          },
+          {
+            "hint": "slow decisions",
+            "bullet": "slow decisions → Meant the League was built for polite peacetime debate rather than fast resistance against ruthless dictators"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.2",
+            "bullet": "KT 2.2 → How successful was the League of Nations in keeping peace and improving lives during the early"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Missing Great Powers: USA, USSR & → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside 1920 and link structural weaknesses directly to international tension with exact dates",
+        "prose_hash": "0349e6e5a2",
+        "prose_fp": "3f7d3b1d",
+        "question_hash": "89da5ecc5d"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Aaland Islands",
+            "bullet": "Aaland Islands → Peaceful Rulings, proving small and medium nations could accept League verdicts"
+          },
+          {
+            "hint": "Upper Silesia",
+            "bullet": "Upper Silesia → During its opening years, the League scored genuine peacekeeping triumphs when rival nations agreed to respect arbitration"
+          },
+          {
+            "hint": "plebiscite",
+            "bullet": "plebiscite → In 1921, Sweden and Finland came close to fighting over the strategic Aaland Islands in the Baltic Sea"
+          },
+          {
+            "hint": "peaceful arbitration",
+            "bullet": "peaceful arbitration → Gave early supporters real proof that calm mediation could settle tense post-war border rows"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "First Failure: The Polish Seizure of → Why did the League fail to reverse Poland’s seizure of Vilna in 1920?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 2.2",
+            "bullet": "Anchor specific names and dates from 1921 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside 1921 and link Aaland Islands directly to international tension with exact dates",
+        "prose_hash": "bb52e457e1",
+        "prose_fp": "c18880a2",
+        "question_hash": "5fd4adec72"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Vilna",
+            "bullet": "Vilna → Polish Occupation of Vilna, ignored by France to keep a Polish ally"
+          },
+          {
+            "hint": "Polish seizure",
+            "bullet": "Polish seizure → Yet whenever major Allied interests clashed with justice, the League stumbled badly"
+          },
+          {
+            "hint": "Anglo-French inaction",
+            "bullet": "Anglo-French inaction → In October 1920, a Polish army marched into Vilna —the historic capital of newly independent Lithuania, though home"
+          },
+          {
+            "hint": "double standards",
+            "bullet": "double standards → Exposed right away that Britain and France would overlook aggression by a useful strategic ally"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Corfu Incident: Mussolini Bullies Geneva → Why was the 1923 Corfu Crisis such a damaging failure for the League?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Border Successes: Aaland Islands & Upper → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside 1920 and link Vilna directly to international tension with exact dates",
+        "prose_hash": "0ac4e1adc3",
+        "prose_fp": "35aa078e",
+        "question_hash": "d71f4bcbcf"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Corfu",
+            "bullet": "Corfu → Corfu Bombardment, showing a great-power dictator could bypass the League"
+          },
+          {
+            "hint": "Benito Mussolini",
+            "bullet": "Benito Mussolini → An even sharper humiliation struck at Corfu in August 1923"
+          },
+          {
+            "hint": "Conference of Ambassadors",
+            "bullet": "Conference of Ambassadors → When an Italian general mapping the Greek-Albanian border was murdered on Greek soil, Italy’s new Fascist dictator Benito"
+          },
+          {
+            "hint": "50 million lire",
+            "bullet": "50 million lire → Taught ruthless leaders a dangerous lesson: threaten force and Britain and France would cave in"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Bulgarian Crisis: Swift Success—With Double → Why did the League succeed in Bulgaria in 1925, yet still face criticism?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to First Failure: The Polish Seizure of → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside Aug–Sep 1923 and link Corfu directly to international tension with exact dates",
+        "prose_hash": "caf0b62f5d",
+        "prose_fp": "d38cde6b",
+        "question_hash": "443307635e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Bulgaria",
+            "bullet": "Bulgaria → October 1925 Border Clash, swiftly halted by League observers and threat of sanctions"
+          },
+          {
+            "hint": "swift ceasefire",
+            "bullet": "swift ceasefire → Two years later, Geneva won back prestige during the border clash with Bulgaria in October 1925"
+          },
+          {
+            "hint": "sanctions threat",
+            "bullet": "sanctions threat → After Greek sentries were killed on the frontier, Greek forces invaded Bulgarian territory"
+          },
+          {
+            "hint": "double standards",
+            "bullet": "double standards → Proved the League could halt war in days—yet only when the aggressor was a small country"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Unsung Triumphs: Humanitarian Commissions & the → What did the League’s humanitarian commissions and ILO achieve?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Corfu Incident: Mussolini Bullies Geneva → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside Oct 1925 and link Bulgaria directly to international tension with exact dates",
+        "prose_hash": "0a0c477707",
+        "prose_fp": "3b38a38b",
+        "question_hash": "17df3535f7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "humanitarian commissions",
+            "bullet": "humanitarian commissions → Nansen Passports & Health/Slavery Campaigns, saving millions of ordinary lives"
+          },
+          {
+            "hint": "refugees",
+            "bullet": "refugees → Even critics agreed that the League’s humanitarian commissions achieved extraordinary everyday good"
+          },
+          {
+            "hint": "health",
+            "bullet": "health → Led by Norwegian explorer Fridtjof Nansen, the refugees committee returned over 400,000 stranded prisoners of war home"
+          },
+          {
+            "hint": "slavery",
+            "bullet": "slavery → Delivered lasting global achievements that outlived the League’s later political collapse"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.3",
+            "bullet": "KT 2.3 → Why did the hopeful diplomacy of the late 1920s collapse so quickly after the 1929 Great"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Bulgarian Crisis: Swift Success—With Double → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and link humanitarian commissions directly to international tension with exact dates",
+        "prose_hash": "3b9f0435fb",
+        "prose_fp": "f9b0f6c6",
+        "question_hash": "b233b07ba4"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "diplomacy outside the League",
+            "bullet": "diplomacy outside the League → Locarno Treaties, voluntarily confirming Germany’s western borders"
+          },
+          {
+            "hint": "Locarno Treaties 1925",
+            "bullet": "Locarno Treaties 1925 → By 1925, European tension appeared to melt away—yet the biggest breakthroughs came from diplomacy outside the League rather"
+          },
+          {
+            "hint": "western borders",
+            "bullet": "western borders → In October 1925, Germany’s Gustav Stresemann, France’s Aristide Briand, and Britain’s Austen Chamberlain met at the Swiss lakeside"
+          },
+          {
+            "hint": "eastern silence",
+            "bullet": "eastern silence → Created warm European reconciliation while quietly leaving Germany’s eastern borders open to future challenge"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Kellogg-Briand Pact: Noble Promise, Zero → Why did the 1928 Kellogg-Briand Pact prove symbolic rather than effective?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 2.3",
+            "bullet": "Anchor specific names and dates from Oct 1925 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside Oct 1925 and link diplomacy outside the League directly to international tension with exact dates",
+        "prose_hash": "4a5feeb7b6",
+        "prose_fp": "09642695",
+        "question_hash": "b74b648ec2"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Kellogg-Briand Pact 1928",
+            "bullet": "Kellogg-Briand Pact 1928 → Kellogg-Briand Pact, renouncing war as national policy with zero enforcement"
+          },
+          {
+            "hint": "65 nations",
+            "bullet": "65 nations → Optimism climbed even higher in August 1928 with the Kellogg-Briand Pact 1928, proposed by French Foreign Minister Aristide"
+          },
+          {
+            "hint": "renounced war",
+            "bullet": "renounced war → Sixty-five countries—including Germany, Japan, Italy, and the non-League United States—solemnly signed a treaty renouncing war as an instrument"
+          },
+          {
+            "hint": "no enforcement",
+            "bullet": "no enforcement → Raised public hopes of permanent peace while creating no penalties if any nation broke its word"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Wall Street Crash & Impact → How did the 1929 Great Depression shatter international cooperation?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Locarno Treaties & the \"Spirit → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside Aug 1928 and link Kellogg-Briand Pact 1928 directly to international tension with exact dates",
+        "prose_hash": "9ffdeee2a4",
+        "prose_fp": "6e73c2a2",
+        "question_hash": "98ff554416"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Great Depression",
+            "bullet": "Great Depression → October 1929 Wall Street Crash, spreading mass unemployment and trade wars globally"
+          },
+          {
+            "hint": "international cooperation",
+            "bullet": "international cooperation → Weeks after Gustav Stresemann died in October 1929, the New York stock market collapsed in the Wall Street"
+          },
+          {
+            "hint": "US loan recalls",
+            "bullet": "US loan recalls → Panicked American banks instantly demanded repayment of the short-term Dawes Plan loans that had funded European recovery"
+          },
+          {
+            "hint": "trade tariffs",
+            "bullet": "trade tariffs → Destroyed the 1920s prosperity on which international goodwill had quietly depended"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Depression Drives Extremism & Military Aggression → Why did the Great Depression fuel aggression in Japan, Italy, and Germany?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to The Kellogg-Briand Pact: Noble Promise, Zero → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside Oct 1929–1932 and link Great Depression directly to international tension with exact dates",
+        "prose_hash": "d59bcd37f8",
+        "prose_fp": "8a88b772",
+        "question_hash": "13b7afa3c0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "aggression",
+            "bullet": "aggression → Mass Despair, propelling extremists and militarists toward conquest"
+          },
+          {
+            "hint": "Japanese silk collapse",
+            "bullet": "Japanese silk collapse → Across Europe and Asia, economic despair directly fuelled military aggression"
+          },
+          {
+            "hint": "German unemployment",
+            "bullet": "German unemployment → In Japan, American tariffs destroyed vital silk exports, leaving factory workers hungry; ambitious Japanese army commanders argued that"
+          },
+          {
+            "hint": "territorial expansion",
+            "bullet": "territorial expansion → Turned economic misery directly into violent empire-building across Asia and Europe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Failure of the World Disarmament Conference → Why did the League’s 1932–1933 World Disarmament Conference end in total failure?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Wall Street Crash & Impact → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside 1930–1933 and link aggression directly to international tension with exact dates",
+        "prose_hash": "e7c4aab074",
+        "prose_fp": "9d768a69",
+        "question_hash": "18169e3d54"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "World Disarmament Conference",
+            "bullet": "World Disarmament Conference → Hitler’s October 1933 Walkout, ending the League’s last hope of disarmament"
+          },
+          {
+            "hint": "French fear",
+            "bullet": "French fear → The League’s Covenant had promised global disarmament in 1920, yet it took twelve years of bickering before the"
+          },
+          {
+            "hint": "German equality demand",
+            "bullet": "German equality demand → By then, Depression fear and Japan’s recent attack on Manchuria had poisoned the room"
+          },
+          {
+            "hint": "1933 walkout",
+            "bullet": "1933 walkout → Ended the Covenant’s dream of disarmament and opened the 1930s European arms race"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.4",
+            "bullet": "KT 2.4 → Why did the Manchurian and Abyssinian Crises destroy the League of Nations as a peacekeeping body?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Depression Drives Extremism & Military Aggression → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside 1932–1933 and link World Disarmament Conference directly to international tension with exact dates",
+        "prose_hash": "99ef0b8632",
+        "prose_fp": "f072ccce",
+        "question_hash": "ff5677b323"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Mukden Incident",
+            "bullet": "Mukden Incident → Mukden Incident, staging a railway blast to seize Chinese Manchuria"
+          },
+          {
+            "hint": "Japanese invasion of Manchuria",
+            "bullet": "Japanese invasion of Manchuria → In September 1931, collective security faced its first great-power test in north-east China"
+          },
+          {
+            "hint": "Manchukuo",
+            "bullet": "Manchukuo → Struggling with Depression tariffs and eager for coal, iron, and farmland, officers of Japan’s Kwantung Army secretly blew"
+          },
+          {
+            "hint": "Chinese appeal",
+            "bullet": "Chinese appeal → Presented the League with its first major test against a permanent Council member committing barefaced conquest"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Lytton Report & Japan Leaving → Why did the 1932 Lytton Report fail to stop Japanese aggression in Manchuria?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 2.4",
+            "bullet": "Anchor specific names and dates from Sep 1931–Feb 1932 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside Sep 1931–Feb 1932 and link Mukden Incident directly to international tension with exact dates",
+        "prose_hash": "7cdcbf940c",
+        "prose_fp": "3c46e2c4",
+        "question_hash": "9ee2027073"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Lytton Report",
+            "bullet": "Lytton Report → Lytton Report, arriving a full year late with zero sanctions attached"
+          },
+          {
+            "hint": "Japan leaving the League",
+            "bullet": "Japan leaving the League → Instead of imposing immediate sanctions, the League sent British nobleman Lord Victor Lytton to travel by ship to"
+          },
+          {
+            "hint": "12-month delay",
+            "bullet": "12-month delay → Taking a whole year, the Lytton Report finally concluded in October 1932 that Japan had acted illegally and"
+          },
+          {
+            "hint": "zero sanctions",
+            "bullet": "zero sanctions → Proved to watching European dictators that Geneva moved slowly, refused sanctions, and could not stop conquest"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Mussolini’s Invasion of Abyssinia & Haile → Why did refusing to close Suez or ban oil doom Abyssinia?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Mukden Incident & Japanese Invasion → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside Oct 1932–Mar 1933 and link Lytton Report directly to international tension with exact dates",
+        "prose_hash": "9628261a6d",
+        "prose_fp": "0366effb",
+        "question_hash": "90ab846105"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Mussolini",
+            "bullet": "Mussolini → October 1935 Invasion of Abyssinia, testing the League right on Europe’s doorstep"
+          },
+          {
+            "hint": "invasion of Abyssinia",
+            "bullet": "invasion of Abyssinia → Encouraged by Geneva’s weakness over Manchuria, Mussolini used a December 1934 border clash at Walwal to launch the"
+          },
+          {
+            "hint": "Haile Selassie",
+            "bullet": "Haile Selassie → Abyssinia was Africa’s oldest independent League member"
+          },
+          {
+            "hint": "appeal",
+            "bullet": "appeal → Removed every geographic excuse Britain and France had used in distant Manchuria"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Hoare-Laval Pact & Birth of → How did the Hoare-Laval Pact destroy the League and backfire?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to The Lytton Report & Japan Leaving → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside Oct 1935–Jun 1936 and link Mussolini directly to international tension with exact dates",
+        "prose_hash": "6b5a773aca",
+        "prose_fp": "06438d34",
+        "question_hash": "77f98b77bb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Hoare-Laval Pact",
+            "bullet": "Hoare-Laval Pact → Hoare-Laval Pact, secretly offering Mussolini two-thirds of Abyssinia"
+          },
+          {
+            "hint": "Rome-Berlin Axis",
+            "bullet": "Rome-Berlin Axis → Worse than half-hearted sanctions was outright betrayal"
+          },
+          {
+            "hint": "secret betrayal",
+            "bullet": "secret betrayal → Britain and France dreaded losing Italy as an anti-Hitler partner from the April 1935 Stresa Front"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Exposed Anglo-French hypocrisy to the entire world and still drove Mussolini straight into Hitler’s camp"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Why the League Failed as a → Why did the League of Nations ultimately fail as a peacekeeping body by 1936?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Mussolini’s Invasion of Abyssinia & Haile → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside Dec 1935–Nov 1936 and link Hoare-Laval Pact directly to international tension with exact dates",
+        "prose_hash": "6a8e5206a8",
+        "prose_fp": "d777a3f2",
+        "question_hash": "0e7e7ff771"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "peacekeeping body",
+            "bullet": "peacekeeping body → Death of Collective Security, forcing nations to rearm or appease"
+          },
+          {
+            "hint": "self-interest",
+            "bullet": "self-interest → By summer 1936, the League of Nations was finished as a credible peacekeeping body"
+          },
+          {
+            "hint": "absence of USA",
+            "bullet": "absence of USA → In July 1936, Geneva quietly lifted its toothless sanctions against Italy, and smaller countries like Belgium and Switzerland"
+          },
+          {
+            "hint": "Great Depression",
+            "bullet": "Great Depression → Ended the era of collective security and cleared the road directly toward Appeasement and World War II"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.1",
+            "bullet": "KT 3.1 → How did Adolf Hitler dismantle the military limits of Versailles between 1933 and March 1936 without"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Hoare-Laval Pact & Birth of → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside 1936 Verdict and link peacekeeping body directly to international tension with exact dates",
+        "prose_hash": "3dda3463b2",
+        "prose_fp": "20ef5c31",
+        "question_hash": "28cf810ecd"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "overturning Versailles",
+            "bullet": "overturning Versailles → Four Interlocking Goals, aiming to smash Versailles and conquer eastern Europe"
+          },
+          {
+            "hint": "Grossdeutschland",
+            "bullet": "Grossdeutschland → When Adolf Hitler became Chancellor in January 1933, his foreign policy blueprint was no secret—he had already published"
+          },
+          {
+            "hint": "Lebensraum",
+            "bullet": "Lebensraum → First, he vowed to achieve popularity at home by overturning Versailles, tearing up its hated army limits, reparations"
+          },
+          {
+            "hint": "destroying Communism",
+            "bullet": "destroying Communism → Put Nazi Germany on a direct collision course with the 1919 peace settlement and the Soviet Union"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Leaving Disarmament Talks & the Dollfuss → What happened in Hitler’s 1933 exit and the 1934 Dollfuss Affair?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 3.1",
+            "bullet": "Anchor specific names and dates from 1933 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside 1933 and link overturning Versailles directly to international tension with exact dates",
+        "prose_hash": "b9e9836e64",
+        "prose_fp": "063ebe49",
+        "question_hash": "17b51edf54"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Disarmament Conference",
+            "bullet": "Disarmament Conference → Dollfuss Affair, forcing Hitler to back down when Mussolini moved troops"
+          },
+          {
+            "hint": "Dollfuss Affair",
+            "bullet": "Dollfuss Affair → In 1933, Germany’s army was still tiny, so Hitler moved cautiously while posing as a man of peace"
+          },
+          {
+            "hint": "Mussolini blocks Hitler",
+            "bullet": "Mussolini blocks Hitler → In October 1933, he walked out of the Disarmament Conference and the League of Nations, claiming France had"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Showed Hitler that firm resistance still stopped him—while convincing him he needed Italy as an ally"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Saar Plebiscite & Open German → How did the 1935 Saar Plebiscite and open rearmament boost Hitler’s confidence?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Hitler’s Foreign Policy Aims in Mein → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1934 and link Disarmament Conference directly to international tension with exact dates",
+        "prose_hash": "3febc71953",
+        "prose_fp": "7b2736b1",
+        "question_hash": "fdb74162ea"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Saar Plebiscite",
+            "bullet": "Saar Plebiscite → 90% Saar Vote & March 1935 Conscription, openly tearing up Versailles’s army cap"
+          },
+          {
+            "hint": "German rearmament",
+            "bullet": "German rearmament → January 1935 brought Hitler a perfectly legal propaganda triumph"
+          },
+          {
+            "hint": "Luftwaffe",
+            "bullet": "Luftwaffe → As promised by Versailles’s fifteen-year rule, the League held the Saar Plebiscite so residents of the coal-rich Saar"
+          },
+          {
+            "hint": "conscription",
+            "bullet": "conscription → Handed Hitler huge domestic prestige and shattered the 100,000-man Versailles ceiling in broad daylight"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Anglo-German Naval Agreement: Splitting the → Why did the June 1935 Anglo-German Naval Agreement shock France and help Hitler?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Leaving Disarmament Talks & the Dollfuss → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside Jan–Mar 1935 and link Saar Plebiscite directly to international tension with exact dates",
+        "prose_hash": "c0313a721b",
+        "prose_fp": "c21eaf40",
+        "question_hash": "848b48cf7d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Anglo-German Naval Agreement",
+            "bullet": "Anglo-German Naval Agreement → Anglo-German Naval Agreement, letting Germany build warships legally"
+          },
+          {
+            "hint": "35% Royal Navy",
+            "bullet": "35% Royal Navy → Just two months after protesting conscription at Stresa, London signed the Anglo-German Naval Agreement in June"
+          },
+          {
+            "hint": "45% submarines",
+            "bullet": "45% submarines → Negotiated privately without consulting France or Italy, it let Germany build warships up to 35 per cent of"
+          },
+          {
+            "hint": "French fury",
+            "bullet": "French fury → Broke the Stresa Front apart and showed Britain was willing to bypass Versailles privately"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Remilitarisation of the Rhineland & Allied → Why was the March 1936 Remilitarisation of the Rhineland a turning point?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Saar Plebiscite & Open German → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside Jun 1935 and link Anglo-German Naval Agreement directly to international tension with exact dates",
+        "prose_hash": "7922017667",
+        "prose_fp": "f7c733e7",
+        "question_hash": "b7e35056d4"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Remilitarisation of the Rhineland",
+            "bullet": "Remilitarisation of the Rhineland → March 1936 Rhineland Gamble, succeeding completely due to Allied inaction"
+          },
+          {
+            "hint": "Allied inaction",
+            "bullet": "Allied inaction → On 7 March 1936, Adolf Hitler took the biggest gamble of his career: the Remilitarisation of the Rhineland"
+          },
+          {
+            "hint": "turning point",
+            "bullet": "turning point → Using a new Franco-Soviet defence pact as his excuse—and knowing Britain and France were distracted by Abyssinia—he sent"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Handed Hitler Germany’s western shield and convinced him Britain and France lacked the nerve to fight"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.2",
+            "bullet": "KT 3.2 → How did fascist alliances, the Spanish Civil War, and the 1938 Anschluss bring Europe to the"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Anglo-German Naval Agreement: Splitting the → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside 7 Mar 1936 and link Remilitarisation of the Rhineland directly to international tension with exact dates",
+        "prose_hash": "2911c83cce",
+        "prose_fp": "ea3449f5",
+        "question_hash": "c663e9a85c"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Spanish Civil War",
+            "bullet": "Spanish Civil War → Bombing of Guernica, terrifying Europe with Blitzkrieg air power"
+          },
+          {
+            "hint": "Guernica",
+            "bullet": "Guernica → In July 1936, civil war erupted in Spain between the elected Republic and right-wing nationalist rebels led by"
+          },
+          {
+            "hint": "Condor Legion",
+            "bullet": "Condor Legion → Britain and France stayed neutral under a Non-Intervention Agreement"
+          },
+          {
+            "hint": "Blitzkrieg rehearsal",
+            "bullet": "Blitzkrieg rehearsal → Gave Hitler combat practice and terrified British and French voters about future air raids"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Rome-Berlin Axis & Anti-Comintern Pact → How did the Axis and Anti-Comintern Pact shift power in 1936–37?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 3.2",
+            "bullet": "Anchor specific names and dates from 1936–1939 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside 1936–1939 and link Spanish Civil War directly to international tension with exact dates",
+        "prose_hash": "b57ca9d9b0",
+        "prose_fp": "81f00891",
+        "question_hash": "f688b20177"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Rome-Berlin Axis",
+            "bullet": "Rome-Berlin Axis → Rome-Berlin Axis & Anti-Comintern Pact, uniting three aggressors"
+          },
+          {
+            "hint": "Anti-Comintern Pact",
+            "bullet": "Anti-Comintern Pact → Fighting side by side in Spain cemented an ominous bond between Hitler and Mussolini"
+          },
+          {
+            "hint": "Italy drops Austria",
+            "bullet": "Italy drops Austria → In autumn 1936, the two dictators announced the Rome-Berlin Axis, pledging diplomatic cooperation across Europe"
+          },
+          {
+            "hint": "global threat",
+            "bullet": "global threat → Cleared Italy out of Austria’s defence and confronted Britain with three enemies across Europe and Asia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Pressure on Schuschnigg & the Rigged → How did Hitler corner Austrian Chancellor Kurt Schuschnigg in early 1938?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Spanish Civil War & the → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1936–1937 and link Rome-Berlin Axis directly to international tension with exact dates",
+        "prose_hash": "b812bb2a72",
+        "prose_fp": "95f93761",
+        "question_hash": "59690b74f2"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Schuschnigg",
+            "bullet": "Schuschnigg → Schuschnigg’s Independence Plebiscite, provoking Hitler’s invasion threat"
+          },
+          {
+            "hint": "plebiscite",
+            "bullet": "plebiscite → With Mussolini now his Axis partner, Hitler turned directly to his birthplace, Austria, aiming to smash Versailles’s ban"
+          },
+          {
+            "hint": "Austrian Nazis",
+            "bullet": "Austrian Nazis → In February 1938, Hitler summoned Austrian Chancellor Kurt Schuschnigg to his mountain retreat at Berchtesgaden"
+          },
+          {
+            "hint": "German ultimatum",
+            "bullet": "German ultimatum → Exposed how Hitler used local Nazi agitation and threats of invasion to topple neighbouring governments"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Anschluss with Austria & British/French Reactions → How did Hitler achieve Anschluss, and how did Britain and France react?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to The Rome-Berlin Axis & Anti-Comintern Pact → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside Feb–Mar 1938 and link Schuschnigg directly to international tension with exact dates",
+        "prose_hash": "3aeef5c6d2",
+        "prose_fp": "1ef5d0e7",
+        "question_hash": "94be1d766d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Anschluss with Austria",
+            "bullet": "Anschluss with Austria → Anschluss, absorbing Austria under cheering crowds and silent Allies"
+          },
+          {
+            "hint": "British/French reactions",
+            "bullet": "British/French reactions → On 12 March 1938, German forces rolled across the frontier to complete the Anschluss with Austria —despite many"
+          },
+          {
+            "hint": "rigged 99.7% plebiscite",
+            "bullet": "rigged 99.7% plebiscite → Cheering crowds welcomed Hitler in Vienna’s Heldenplatz, while Gestapo squads swiftly arrested seventy thousand political opponents and began"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Handed Hitler Austria’s gold, iron, and 100,000 soldiers while surrounding Czechoslovakia on three sides"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Czechoslovakia Surrounded: Rise of the Sudetenland → Why was Czechoslovakia’s Sudetenland Hitler’s immediate next target after Austria?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Pressure on Schuschnigg & the Rigged → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside Mar–Apr 1938 and link Anschluss with Austria directly to international tension with exact dates",
+        "prose_hash": "26fa7427d2",
+        "prose_fp": "12febb65",
+        "question_hash": "828d82934b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Sudetenland Crisis",
+            "bullet": "Sudetenland Crisis → Sudeten German Unrest, engineered to break democratic Czechoslovakia"
+          },
+          {
+            "hint": "3 million Germans",
+            "bullet": "3 million Germans → Studying the map after Anschluss, Czech President Edvard Beneš knew his country stood in mortal peril"
+          },
+          {
+            "hint": "Czech defences",
+            "bullet": "Czech defences → Czechoslovakia was central Europe’s sole surviving parliamentary democracy, armed with a well-trained army, modern mountain forts, and the"
+          },
+          {
+            "hint": "Škoda arms works",
+            "bullet": "Škoda arms works → Set the stage for the dramatic September 1938 confrontation at Munich"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.3",
+            "bullet": "KT 3.3 → Was Neville Chamberlain’s policy of Appeasement at Munich a cowardly betrayal or a vital buy-time gamble?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Anschluss with Austria & British/French Reactions → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside Apr–Sep 1938 and link Sudetenland Crisis directly to international tension with exact dates",
+        "prose_hash": "b59201cf3d",
+        "prose_fp": "a2c37860",
+        "question_hash": "b8cec13b6b"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Neville Chamberlain",
+            "bullet": "Neville Chamberlain → Appeasement Strategy, trading concessions to buy rearmament time and avoid slaughter"
+          },
+          {
+            "hint": "Appeasement",
+            "bullet": "Appeasement → Becoming British Prime Minister in May 1937, Neville Chamberlain actively pursued Appeasement —granting Hitler limited concessions to preserve"
+          },
+          {
+            "hint": "arguments for and against",
+            "bullet": "arguments for and against → Understanding the arguments for and against Appeasement requires looking through 1938 eyes"
+          },
+          {
+            "hint": "arguments for",
+            "bullet": "arguments for → Reflected sincere, widely supported British hopes that reasonable concessions could avert another world war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Critics of Appeasement: Churchill, Rathbone & → Why did Churchill and Eleanor Rathbone fiercely oppose Appeasement?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 3.3",
+            "bullet": "Anchor specific names and dates from 1937–1938 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside 1937–1938 and link Neville Chamberlain directly to international tension with exact dates",
+        "prose_hash": "fafac918f4",
+        "prose_fp": "58183c0f",
+        "question_hash": "3ae5ba10bc"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Winston Churchill",
+            "bullet": "Winston Churchill → Anti-Appeasement Warnings, arguing Hitler’s appetite only grew with every concession"
+          },
+          {
+            "hint": "Eleanor Rathbone",
+            "bullet": "Eleanor Rathbone → Yet outspoken critics—including Conservative rebel Winston Churchill, Foreign Secretary Anthony Eden, and Independent MP Eleanor Rathbone—condemned Appeasement fiercely"
+          },
+          {
+            "hint": "arguments against",
+            "bullet": "arguments against → They pointed straight to Mein Kampf and Hitler’s broken promises"
+          },
+          {
+            "hint": "emboldened Hitler",
+            "bullet": "emboldened Hitler → Exposed the central flaw of trusting a dictator whose aims in Mein Kampf went far beyond Versailles"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Sudetenland Crisis & the Munich → What happened during the September 1938 Sudetenland Crisis and Munich Conference?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Neville Chamberlain & Arguments For Appeasement → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside 1938 and link Winston Churchill directly to international tension with exact dates",
+        "prose_hash": "90a08452d7",
+        "prose_fp": "b1a7da34",
+        "question_hash": "99a49ffa36"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Sudetenland Crisis",
+            "bullet": "Sudetenland Crisis → Munich Conference, handing the Sudetenland to Germany to save peace"
+          },
+          {
+            "hint": "Munich Conference",
+            "bullet": "Munich Conference → By September 1938, the Sudetenland Crisis pushed Europe to the edge of war"
+          },
+          {
+            "hint": "Peace for our time",
+            "bullet": "Peace for our time → Londoners dug air-raid trenches in Hyde Park and fitted children with gas masks as Hitler threatened to invade"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Prevented war in autumn 1938—but only by carving up a sovereign democracy behind closed doors"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Exclusion of Czechoslovakia & the USSR → Why was the exclusion of Czechoslovakia and the USSR at Munich so disastrous?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Critics of Appeasement: Churchill, Rathbone & → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside Sep 1938 and link Sudetenland Crisis directly to international tension with exact dates",
+        "prose_hash": "7cb28de096",
+        "prose_fp": "54982cb1",
+        "question_hash": "2fc14440fc"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "exclusion of Czechoslovakia",
+            "bullet": "exclusion of Czechoslovakia → Exclusion of Prague & Moscow, crippling Czech defences and convincing Stalin Britain was untrustworthy"
+          },
+          {
+            "hint": "USSR",
+            "bullet": "USSR → The darkest scandal of Munich was the deliberate exclusion of Czechoslovakia and the USSR from the conference room"
+          },
+          {
+            "hint": "lost mountain forts",
+            "bullet": "lost mountain forts → Czechoslovak diplomats waited helplessly in a Munich hotel while Britain and France gave away their homeland"
+          },
+          {
+            "hint": "Stalins distrust",
+            "bullet": "Stalins distrust → Shattered the last chance of a united West-Soviet front against Nazi Germany"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Occupation of Prague & the End → Why did the March 1939 occupation of Czechoslovakia mark the end of Appeasement?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Sudetenland Crisis & the Munich → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside Sep 1938 and link exclusion of Czechoslovakia directly to international tension with exact dates",
+        "prose_hash": "b0c5b5022f",
+        "prose_fp": "180fe21e",
+        "question_hash": "2812154d1d"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "occupation",
+            "bullet": "occupation → March 1939 Invasion of Prague, proving Hitler sought European domination, not justice"
+          },
+          {
+            "hint": "Czechoslovakia",
+            "bullet": "Czechoslovakia → Chamberlain’s \"peace for our time\" lasted less than six months"
+          },
+          {
+            "hint": "end of Appeasement",
+            "bullet": "end of Appeasement → On 15 March 1939, German Panzer tanks rolled through falling snow into Prague during the occupation of the"
+          },
+          {
+            "hint": "occupation of the rest",
+            "bullet": "occupation of the rest → Shattered every remaining excuse for trusting Hitler and forced Britain to guarantee Poland"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.4",
+            "bullet": "KT 3.4 → Why did the Nazi-Soviet Pact trigger the Second World War in September 1939, and who bore"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Exclusion of Czechoslovakia & the USSR → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 15 Mar 1939 and link occupation directly to international tension with exact dates",
+        "prose_hash": "42fe58d0a4",
+        "prose_fp": "b1475e69",
+        "question_hash": "f55cbecbd6"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "British and French guarantee",
+            "bullet": "British and French guarantee → Breakdown of Anglo-French-Soviet Talks, leaving Stalin open to Berlin"
+          },
+          {
+            "hint": "breakdown of Anglo-French-Soviet talks",
+            "bullet": "breakdown of Anglo-French-Soviet talks → Shocked by Prague’s fall, Chamberlain drew a firm red line"
+          },
+          {
+            "hint": "mutual distrust",
+            "bullet": "mutual distrust → On 31 March 1939, London and Paris issued the British and French guarantee to Poland, pledging to fight"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Drew a clear red line in Poland while failing to secure the one eastern ally capable of defending"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Nazi-Soviet Pact: Motives & Secret → Why did Stalin and Hitler sign the August 1939 Nazi-Soviet Pact?"
+          },
+          {
+            "hint": "AQA Paper 1B KT 3.4",
+            "bullet": "Anchor specific names and dates from Mar–Aug 1939 for top AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, leaders in Britain and France"
+          },
+          {
+            "badge": "DIPLOMATIC SHIFT",
+            "stem": "By combining ____________ with ____________, aggressors gained"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined peace by"
+          }
+        ],
+        "watch_out": "Stay inside Mar–Aug 1939 and link British and French guarantee directly to international tension with exact dates",
+        "prose_hash": "2b4cbd0028",
+        "prose_fp": "6457dfd0",
+        "question_hash": "86224a95dc"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Nazi-Soviet Pact",
+            "bullet": "Nazi-Soviet Pact → Nazi-Soviet Pact, stunning the world with a secret plan to split Poland"
+          },
+          {
+            "hint": "secret Polish partition",
+            "bullet": "secret Polish partition → On 23 August 1939, Europe gasped in shock as sworn enemies Nazi Germany and the Communist USSR signed"
+          },
+          {
+            "hint": "motives of Stalin and",
+            "bullet": "motives of Stalin and → Publicly, both dictators promised ten years of non-aggression"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Removed Hitler’s fear of a two-front war and made the invasion of Poland practically certain"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Invasion of Poland Begins → How did Hitler launch the Invasion of Poland on 1 September 1939?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Polish Guarantee & Breakdown of → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central weakness of ____________ was ____________, which"
+          },
+          {
+            "badge": "ENFORCEMENT TEST",
+            "stem": "Faced with ____________, the League responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For smaller nations like ____________, this meant"
+          }
+        ],
+        "watch_out": "Stay inside 23 Aug 1939 and link Nazi-Soviet Pact directly to international tension with exact dates",
+        "prose_hash": "dc6b4f271c",
+        "prose_fp": "b1ffa710",
+        "question_hash": "1616a83395"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Invasion of Poland",
+            "bullet": "Invasion of Poland → Invasion of Poland, launching Blitzkrieg across Europe"
+          },
+          {
+            "hint": "Danzig & Westerplatte",
+            "bullet": "Danzig & Westerplatte → Free from Soviet danger, Hitler staged a fake attack on a German radio station at Gleiwitz and demanded"
+          },
+          {
+            "hint": "Blitzkrieg",
+            "bullet": "Blitzkrieg → At dawn on 1 September 1939, the German battleship Schleswig-Holstein opened fire on the Polish garrison at Westerplatte"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Put Britain and France’s March 1939 guarantee to the ultimate test"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "British & French Declarations of War → Why did Britain and France finally declare war on Germany on 3 September 1939?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to The Nazi-Soviet Pact: Motives & Secret → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, ____________ gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1 Sep 1939 and link Invasion of Poland directly to international tension with exact dates",
+        "prose_hash": "f668a2c93b",
+        "prose_fp": "cee74c8f",
+        "question_hash": "d53d9f654f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "British/French declarations of war",
+            "bullet": "British/French declarations of war → British/French Declarations of War, beginning WWII in Europe"
+          },
+          {
+            "hint": "Hitler stunned",
+            "bullet": "Hitler stunned → This time, Adolf Hitler had badly miscalculated"
+          },
+          {
+            "hint": "WWII begins",
+            "bullet": "WWII begins → After angry MPs in Parliament demanded immediate action, Britain handed Berlin a final ultimatum at nine o’clock on"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Shattered Hitler’s gamble of a short local war and plunged Europe into six years of global conflict"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Historical Responsibility for the Outbreak of → How do historians weigh responsibility for war breaking out in 1939?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Invasion of Poland Begins → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, European diplomats chose to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, international stability"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ heightened global tension by"
+          }
+        ],
+        "watch_out": "Stay inside 3 Sep 1939 and link British/French declarations of war directly to international tension with exact dates",
+        "prose_hash": "f9f6a37228",
+        "prose_fp": "734fcf40",
+        "question_hash": "ddfb5debac"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "responsibility for WWII",
+            "bullet": "responsibility for WWII → Interlocking Responsibility, linking 1919 roots, 1929 Depression, and Hitler’s drive"
+          },
+          {
+            "hint": "Hitlers aggression",
+            "bullet": "Hitlers aggression → Looking back across twenty-one years from 1918 to 1939, historians weigh five interconnected causes of the Second World"
+          },
+          {
+            "hint": "Appeasement",
+            "bullet": "Appeasement → Long-term roots lay in the flawed Treaty of Versailles, which left Germany resentful yet intact"
+          },
+          {
+            "hint": "League collapse",
+            "bullet": "League collapse → Unites all three Parts of the course into a sustained Grade 9 judgement on why inter-war peace failed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Course Synthesis",
+            "bullet": "Completes the arc from the 1918 Armistice and Versailles to the outbreak of war in September 1939"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to British & French Declarations of War → trace how one crisis escalated into the next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ pushed for ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, collective security rapidly"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by proving"
+          }
+        ],
+        "watch_out": "Stay inside 1918–1939 Synthesis and link responsibility for WWII directly to international tension with exact dates",
+        "prose_hash": "567022715c",
+        "prose_fp": "80a36994",
+        "question_hash": "b9587fd3d6"
+      }
+    ]
+  }
+}

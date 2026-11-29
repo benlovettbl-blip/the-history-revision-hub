@@ -1,0 +1,2322 @@
+{
+  "unitId": "aqa_conflict_interwar",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "8145/1B/B",
+  "paperType": "AQA Paper 1B",
+  "paperLabel": "AQA Paper 1 · Section B (Wider World Depth Study)",
+  "courseTitle": "Conflict and Tension: The Inter-War Years, 1918–1939",
+  "examDateBoundary": "1918–1939",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/B). Independent educational resource — not endorsed by AQA.",
+  "contextBoundaryNote": "Covers international diplomacy from the November 1918 Armistice through the Treaty of Versailles, the League of Nations, Appeasement, and the outbreak of the Second World War on 3 September 1939.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Conflict & Tension 1918–39",
+    "subLabel": "AQA 8145/1B/B",
+    "dateChip": "1918–1939",
+    "gloss": "Twenty-one turbulent years from the Paris Peace Conference and Treaty of Versailles through the rise and collapse of the League of Nations to Hitler’s expansion, Munich Appeasement, the Nazi-Soviet Pact, and the outbreak of World War II.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#1d4ed8",
+        "label": "Part 1: Peacemaking 1918–19",
+        "dateChip": "1918–1919",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Versailles",
+        "gloss": "Part one: Peacemaking, 1918–1919 — The Armistice and aims of the peacemakers: The November 1918 Armistice and the devastated state of Europe; Aims of the ‘Big Three’ at Paris: Woodrow Wilson Fourteen Points, Georges Clemenceau, and David Lloyd George; Clashes and compromises between the Big Three | The Treaty of Versailles: main terms: Diktat, territorial losses Alsace-Lorraine, Polish Corridor, Saar, colonies, and ban on Anschluss; Military restrictions 100,000 army, no air force/submarines, Rhineland demilitarised, Article 231 War Guilt, and £6.6 billion reparations | Reactions and satisfaction of the Allies and Germany: German outrage and impact on the Weimar Republic; Mixed Allied reactions: why Clemenceau, Lloyd George, and Wilson were each partly satisfied and partly dissatisfied | The wider settlement and fairness of Versailles: Other peace treaties Saint-Germain, Trianon, Neuilly, Sèvres and the creation of new European states; Debating how fair and workable the Treaty of Versailles was in the context of 1919",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1 The Armistice and aims of the",
+            "dateChip": "1918–1919",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Armistice",
+            "q2Chain": "The Armistice & Devastat → Woodrow Wilson & the → Georges Clemenceau &",
+            "gloss": "The Armistice and aims of the peacemakers: The November 1918 Armistice and the devastated state of Europe; Aims of the ‘Big Three’ at Paris: Woodrow Wilson Fourteen Points, Georges Clemenceau, and David Lloyd George; Clashes and compromises between the Big Three",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "The Armistice & Devastated Europe &",
+                "dateChip": "Nov 1918",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Armistice",
+                "gloss": "When the November 1918 Armistice ended fighting, Europe faced over ten million dead soldiers, flattened French farmland, Spanish flu, and four collapsed empires, creating urgent demands for security and recovery. Woodrow Wilson aimed to prevent future wars without punishing Germany too harshly, using his Fourteen Points to champion national self-determination, disarmament, free trade, and a League of Nations.",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "November 1918 Armistice → devastated state of",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "November 1918 Armistice",
+                    "gloss": "November 1918 Armistice, ending four years of industrial slaughter across Europe. Left thirty-two victorious nations facing a shattered continent demanding security, food, and lasting peace.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "November 1918 Armistice: November 1918",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "November 1918 Armistice",
+                        "gloss": "November 1918 Armistice: November 1918"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "devastated state of Europe: Left thirty-two",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "devastated state of Europe",
+                        "gloss": "devastated state of Europe: Left thirty-two"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Woodrow Wilson & the Fourteen Points",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Paris",
+                    "gloss": "Fourteen Points, proposing self-determination and a League of Nations. Put forward an idealistic blueprint for a fair peace that clashed with European demands for revenge.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Woodrow Wilson: Fourteen Points",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Paris",
+                        "gloss": "Woodrow Wilson: Fourteen Points"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Fourteen Points: Put forward an idealistic",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Big Three",
+                        "gloss": "Fourteen Points: Put forward an idealistic"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Georges Clemenceau & French Security to",
+                "dateChip": "Jan–Mar 1919",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Armistice",
+                "gloss": "Having suffered two German invasions since 1870, 1.4 million dead soldiers, and ruined north-eastern farmland and coalmines, Georges Clemenceau demanded heavy reparations and German disarmament to guarantee permanent French security. David Lloyd George wanted to protect Britain’s Royal Navy and empire while satisfying voters demanding punishment, yet he feared crippling Germany would ruin British trade and spread Russian Communism. Because Wilson, Clemenceau, and Lloyd George held incompatible goals, fierce clashes forced compromises: Clemenceau dropped an independent Rhineland for demilitarisation, while Wilson accepted harsher German penalties to save his League.",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Georges Clemenceau → French security",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Georges Clemenceau",
+                    "gloss": "French Invasion Fear, after two German invasions in 1870 and 1914. Pushed relentlessly to cripple German military and economic strength so France could never be invaded again.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Georges Clemenceau: French Invasion Fear",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Georges Clemenceau",
+                        "gloss": "Georges Clemenceau: French Invasion Fear"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "French security: Pushed relentlessly to",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Georges Clemenceau",
+                        "gloss": "French security: Pushed relentlessly to"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "David Lloyd George & British Realism",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "David Lloyd George",
+                    "gloss": "Fontainebleau Memorandum, warning a harsh peace would spark another war. Caught between British voters crying \"Make Germany Pay\" and Britain’s need for a stable European trading partner.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "David Lloyd George: Fontainebleau Memorandum",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "David Lloyd George",
+                        "gloss": "David Lloyd George: Fontainebleau Memorandum"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "British Empire: Caught between British",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "David Lloyd George",
+                        "gloss": "British Empire: Caught between British"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Clashes & Compromises in Paris",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "clashes",
+                    "gloss": "Horse-Trading Compromises, leaving every leader partly frustrated by June 1919. Produced a stitched-together treaty that barred German negotiators and satisfied none of the Big Three completely.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "clashes: Horse-Trading Compromises",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "clashes",
+                        "gloss": "clashes: Horse-Trading Compromises"
+                      },
+                      {
+                        "id": "kt1_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "compromises: Produced a stitched-together",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "compromises",
+                        "gloss": "compromises: Produced a stitched-together"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "2 The Treaty of Versailles: main terms",
+            "dateChip": "June 1919",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Diktat",
+            "q2Chain": "The Diktat in the Hall → Article 231 War Guilt & → European Territorial",
+            "gloss": "The Treaty of Versailles: main terms: Diktat, territorial losses Alsace-Lorraine, Polish Corridor, Saar, colonies, and ban on Anschluss; Military restrictions 100,000 army, no air force/submarines, Rhineland demilitarised, Article 231 War Guilt, and £6.6 billion reparations",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "The Diktat in the Hall of Mirrors &",
+                "dateChip": "28 Jun 1919",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Diktat",
+                "gloss": "Germans called Versailles a \"Diktat\" (dictated peace) because Allied leaders barred Germany from negotiations and gave German ministers days to sign all 440 clauses under threat of renewed invasion. Article 231 forced Germany to accept sole War Guilt for causing the war, providing the legal foundation for the Allies to set £6.6 billion in reparations in 1921—payments stretching until 1984.",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Diktat → Hall of Mirrors",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Diktat",
+                    "gloss": "28 June 1919 Ultimatum, forcing Germany to sign without negotiation. Stamped the entire treaty with bitter German resentment before a single clause took effect.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Diktat: 28 June 1919 Ultimatum",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Diktat",
+                        "gloss": "Diktat: 28 June 1919 Ultimatum"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Hall of Mirrors: Stamped the entire treaty",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Diktat",
+                        "gloss": "Hall of Mirrors: Stamped the entire treaty"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Article 231 War Guilt & £6.6bn Reparations",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Article 231",
+                    "gloss": "Article 231 War Guilt, legally justifying £6.6 billion in reparations. Pinning total moral blame onto Germany created the legal hook for staggering financial repayments.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Article 231: Article 231 War Guilt",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Article 231",
+                        "gloss": "Article 231: Article 231 War Guilt"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "War Guilt: Pinning total moral blame onto",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "War Guilt",
+                        "gloss": "War Guilt: Pinning total moral blame onto"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "European Territorial Losses & Ban on",
+                "dateChip": "1919–1920",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Diktat",
+                "gloss": "Germany lost 13% of its European land—including Alsace-Lorraine to France, the Polish Corridor and Danzig to Poland, and the Saar coalfields to League control for 15 years—alongside a strict ban on Anschluss with Austria. Versailles cut Germany to a 100,000-man volunteer army with no conscription, tanks, submarines, or air force, capped the navy at six battleships, and kept the Rhineland permanently demilitarised. Although the League Covenant formed the opening articles of Versailles to uphold peace, Germany was barred from joining until it proved peaceful, reinforcing German anger that Versailles enforced victors’ justice.",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "territorial losses → Alsace-Lorraine",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "territorial losses",
+                    "gloss": "13% Land Loss, splitting East Prussia via the Polish Corridor. Separated six million German speakers from Germany and stripped vital coal, iron, and farmland.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "territorial losses: 13% Land Loss",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "territorial losses",
+                        "gloss": "territorial losses: 13% Land Loss"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Alsace-Lorraine: Separated six million",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Alsace-Lorraine",
+                        "gloss": "Alsace-Lorraine: Separated six million"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Severe Military Restrictions &",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "military restrictions",
+                    "gloss": "100,000 Army Cap, banning conscription, tanks, submarines, and any air force. Stripped Germany of the proud military tradition that had defined Prussian identity for generations.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "military restrictions: 100",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "military restrictions",
+                        "gloss": "military restrictions: 100"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "100,000 army: Stripped Germany of the proud",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "100,000 army",
+                        "gloss": "100,000 army: Stripped Germany of the proud"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "The League Covenant & Double Standards",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "League Covenant",
+                    "gloss": "German Exclusion from the League, confirming resentment of double standards. Embedded Germany’s grievances into the same treaty that created the new international peacekeeping order.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "League Covenant: German Exclusion from the",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "The League Covenant & Double Standards",
+                        "gloss": "League Covenant: German Exclusion from the"
+                      },
+                      {
+                        "id": "kt1_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Germany barred: Embedded Germany’s",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "The League Covenant & Double Standards",
+                        "gloss": "Germany barred: Embedded Germany’s"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "3 Reactions and satisfaction of the",
+            "dateChip": "1919–1923",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Weimar Republic",
+            "q2Chain": "German Outrage & Blow → Reparations Default → Mixed Allied Reactions",
+            "gloss": "Reactions and satisfaction of the Allies and Germany: German outrage and impact on the Weimar Republic; Mixed Allied reactions: why Clemenceau, Lloyd George, and Wilson were each partly satisfied and partly dissatisfied",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "German Outrage & Blow to the Weimar",
+                "dateChip": "1919–1920",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Weimar Republic",
+                "gloss": "German outrage smeared Weimar democrats as \"November Criminals\", sparking protests, the 1920 Kapp Putsch by angry Freikorps veterans, and hundreds of right-wing political assassinations. When Germany fell behind on reparations in January 1923, French and Belgian troops occupied the industrial Ruhr; Weimar funded striking workers by printing banknotes, triggering devastating hyperinflation.",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "German outrage → Weimar Republic",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "German outrage",
+                    "gloss": "Dolchstoss Myth, smearing democratic ministers as \"November Criminals\". Poisoned Germany’s brand-new democracy from birth and fuelled right-wing violence in the streets.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "German outrage: Dolchstoss Myth",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "German outrage",
+                        "gloss": "German outrage: Dolchstoss Myth"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Weimar Republic: Poisoned Germany’s",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Weimar Republic",
+                        "gloss": "Weimar Republic: Poisoned Germany’s"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Reparations Default, Ruhr Crisis &",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "reparations crisis",
+                    "gloss": "January 1923 Ruhr Occupation, when Germany fell behind on reparations. Demonstrated how Versailles’s financial terms could push central Europe to the brink of collapse.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "reparations crisis: January 1923 Ruhr",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Reparations Default, Ruhr Crisis & Hyperinflation",
+                        "gloss": "reparations crisis: January 1923 Ruhr"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "French Ruhr occupation: Demonstrated how",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Reparations Default, Ruhr Crisis & Hyperinflation",
+                        "gloss": "French Ruhr occupation: Demonstrated how"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "Mixed Allied Reactions Among the Big",
+                "dateChip": "1919–1920",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Weimar Republic",
+                "gloss": "Each leader had mixed Allied reactions: Clemenceau gained Alsace-Lorraine yet lost an independent Rhineland; Lloyd George saved the Royal Navy yet feared a harsh peace; Wilson won his League yet the US Senate rejected Versailles. Four other peace treaties broke up Germany’s allies: Saint-Germain (Austria) and Trianon (Hungary) dismantled Austria-Hungary, Neuilly trimmed Bulgaria, and Sèvres broke apart the Ottoman Empire until Turkey forced Lausanne in 1923. Although new European states like Poland, Czechoslovakia, and Yugoslavia fulfilled self-determination for millions, mixed populations left over three million Germans in Czechoslovakia’s Sudetenland and Hungarians abroad, breeding border disputes.",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "mixed Allied reactions → partly satisfied",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "mixed Allied reactions",
+                    "gloss": "US Senate Rejection, refusing to ratify Versailles or join the League. Left the wartime alliance fractured, with the USA retreating into isolation and Britain questioning French harshness.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "mixed Allied reactions: US Senate Rejection",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "mixed Allied reactions",
+                        "gloss": "mixed Allied reactions: US Senate Rejection"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "partly satisfied: Left the wartime alliance",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "partly satisfied",
+                        "gloss": "partly satisfied: Left the wartime alliance"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "The Other Peace Treaties: Saint-Germain",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "other peace treaties",
+                    "gloss": "Four Sister Treaties, dismantling Germany’s defeated wartime allies. Applied Versailles’s harsh template across central Europe, the Balkans, and the Middle East.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "other peace treaties: Four Sister Treaties",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "other peace treaties",
+                        "gloss": "other peace treaties: Four Sister Treaties"
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Saint-Germain: Applied Versailles’s harsh",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Saint-Germain",
+                        "gloss": "Saint-Germain: Applied Versailles’s harsh"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "New European States & Unresolved Minority",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "new European states",
+                    "gloss": "Patchwork Borders, leaving millions of minorities inside fragile new states. Created vibrant democratic hopes alongside ethnic flashpoints—like the Sudetenland—that dictators later exploited.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "new European states: Patchwork Borders",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "new European states",
+                        "gloss": "new European states: Patchwork Borders"
+                      },
+                      {
+                        "id": "kt1_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Czechoslovakia: Created vibrant democratic",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "new European states",
+                        "gloss": "Czechoslovakia: Created vibrant democratic"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "4 The wider settlement and fairness",
+            "dateChip": "1919 Context",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Carthaginian peace",
+            "q2Chain": "The Case Against Versail → The Brest-Litovsk Compar → The Context of 1919",
+            "gloss": "The wider settlement and fairness of Versailles: Other peace treaties Saint-Germain, Trianon, Neuilly, Sèvres and the creation of new European states; Debating how fair and workable the Treaty of Versailles was in the context of 1919",
+            "children": [
+              {
+                "id": "kt1_4_s1",
+                "tier": 3,
+                "label": "The Case Against Versailles: Keynes &",
+                "dateChip": "1919",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Carthaginian peace",
+                "gloss": "John Maynard Keynes resigned from the British delegation in 1919 and argued Versailles was an unworkable \"Carthaginian peace\" whose £6.6 billion reparations and land losses would bankrupt Germany and drag all Europe into crisis. In March 1918 Germany forced Soviet Russia to sign the Treaty of Brest-Litovsk, taking 34% of Russia’s population, 32% of its farmland, and 54% of its industry—far harsher than Versailles’s 13% German land loss.",
+                "children": [
+                  {
+                    "id": "kt1_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "debating → John Maynard Keynes",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "debating",
+                    "gloss": "Keynes’s 1919 Book, condemning Versailles as a \"Carthaginian Peace\". Shaped British and American guilt for two decades—making later appeasement seem reasonable.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "debating: Keynes’s 1919 Book",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "debating",
+                        "gloss": "debating: Keynes’s 1919 Book"
+                      },
+                      {
+                        "id": "kt1_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "John Maynard Keynes: Shaped British and",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Treaty of Versailles",
+                        "gloss": "John Maynard Keynes: Shaped British and"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The Brest-Litovsk Comparison",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Treaty of Brest-Litovsk",
+                    "gloss": "Treaty of Brest-Litovsk, proving Germany imposed far harsher terms. Challenged German claims of unfairness by showing how ruthlessly Germany treated defeated Russia.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Treaty of Brest-Litovsk: Treaty of",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "The Brest-Litovsk Comparison (1918)",
+                        "gloss": "Treaty of Brest-Litovsk: Treaty of"
+                      },
+                      {
+                        "id": "kt1_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "34% Russian population: Challenged German",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "The Brest-Litovsk Comparison (1918)",
+                        "gloss": "34% Russian population: Challenged German"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s2",
+                "tier": 3,
+                "label": "The Context of 1919: Impossible",
+                "dateChip": "Jan–Jun 1919",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Carthaginian peace",
+                "gloss": "In the context of 1919, the Big Three worked at breakneck speed amid famine, Spanish flu, revolutions, and grieving democratic electorates while empires had already collapsed on the ground. Between 1924 and 1929, the Dawes Plan, Locarno Treaties, Germany’s 1926 League entry, and the 1929 Young Plan cut reparations and restored German industry past 1913 levels, proving Versailles could be revised peacefully. Many historians argue Versailles was neither completely fair nor monstrous: its real flaw was sitting awkwardly in the middle—harsh enough to fuel German resentment yet leaving Germany intact and strong—while war ultimately depended on 1930s failures.",
+                "children": [
+                  {
+                    "id": "kt1_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "context of 1919 → starving Europe",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "context of 1919",
+                    "gloss": "Extreme 1919 Urgency, forcing decisions in months amid famine and revolution. Reminds historians to judge the Big Three by 1919 realities rather than 1939 hindsight.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "context of 1919: Extreme 1919 Urgency",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "context of 1919",
+                        "gloss": "context of 1919: Extreme 1919 Urgency"
+                      },
+                      {
+                        "id": "kt1_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "starving Europe: Reminds historians to",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "context of 1919",
+                        "gloss": "starving Europe: Reminds historians to"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Was Versailles Workable? The 1920s Recovery",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Dawes Plan",
+                    "gloss": "Dawes Plan & Locarno, proving peaceful revision was possible. Showed Versailles did not automatically cause World War II—until the 1929 Depression shattered trust.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Dawes Plan: Dawes Plan & Locarno",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Was Versailles Workable? The 1920s Recovery Test",
+                        "gloss": "Dawes Plan: Dawes Plan & Locarno"
+                      },
+                      {
+                        "id": "kt1_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Locarno: Showed Versailles did not",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Was Versailles Workable? The 1920s Recovery Test",
+                        "gloss": "Locarno: Showed Versailles did not"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "The Fatal Flaw: Too Harsh to Reconcile, Too",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "modern historical debate",
+                    "gloss": "Middle-Ground Trap, uniting German resentment with unbroken German power. Explains why Versailles left Europe balancing on a knife-edge that depended entirely on the new League of Nations.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "modern historical debate: Middle-Ground Trap",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain",
+                        "gloss": "modern historical debate: Middle-Ground Trap"
+                      },
+                      {
+                        "id": "kt1_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "fair vs flawed: Explains why Versailles",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain",
+                        "gloss": "fair vs flawed: Explains why Versailles"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#047857",
+        "label": "Part 2: League of Nations 1920–36",
+        "dateChip": "1920–1936",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "League",
+        "gloss": "Part two: The League of Nations and international peace, 1920–1939 — Formation, structure, and early membership of the League: Covenant aims: collective security, disarmament, improving living conditions, and upholding Versailles; Structure and powers: Assembly, Council, Permanent Court of International Justice, Secretariat, moral condemnation, and economic sanctions; Structural weaknesses: absence of the USA, USSR, and Germany, unanimity rule, and lack of a standing army | The League in the 1920s: successes, failures, and diplomacy: Successes: Aaland Islands 1921, Upper Silesia 1921, Bulgaria 1925, and humanitarian commissions refugees, health, slavery, ILO; Failures: Vilna 1920, Corfu 1923, and diplomacy outside the League Locarno Treaties 1925, Kellogg-Briand Pact 1928 | The Depression and the Manchurian Crisis, 1931–1933: Impact of the Great Depression on international cooperation and aggression; Mukden Incident 1931, Japanese invasion of Manchuria, the Lytton Report 1932, and Japan leaving the League 1933 | The Abyssinian Crisis and collapse of the League, 1935–1936: Mussolini’s invasion of Abyssinia 1935, Haile Selassie’s appeal, and failure to close the Suez Canal or ban oil; The Hoare-Laval Pact December 1935, Rome-Berlin Axis 1936, and why the League failed as a peacekeeping body",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "1 Formation, structure, and early",
+            "dateChip": "1920",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Covenant",
+            "q2Chain": "Birth of the League & → Assembly, Council, Court → Powers of Enforcement",
+            "gloss": "Formation, structure, and early membership of the League: Covenant aims: collective security, disarmament, improving living conditions, and upholding Versailles; Structure and powers: Assembly, Council, Permanent Court of International Justice, Secretariat, moral condemnation, and economic sanctions; Structural weaknesses: absence of the USA, USSR, and Germany, unanimity rule, and lack of a standing army",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "Birth of the League & the Covenant Aims",
+                "dateChip": "Jan 1920",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Covenant",
+                "gloss": "Opened in Geneva in January 1920, the League Covenant set four aims: preventing aggression through collective security, encouraging disarmament, improving living conditions worldwide, and upholding Versailles. The Assembly met yearly with one vote per nation, the smaller Council (led by Britain, France, Italy, and Japan) handled emergencies, the Permanent Court judged legal disputes in The Hague, and the Secretariat ran daily administration.",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Covenant aims → collective security",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Covenant",
+                    "gloss": "League Covenant, pledging collective security to prevent future wars. Set ambitious global goals for peace and human welfare while tying the League tightly to the 1919 treaties.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Covenant aims: League Covenant",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Covenant",
+                        "gloss": "Covenant aims: League Covenant"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "collective security: Set ambitious global",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "collective security",
+                        "gloss": "collective security: Set ambitious global"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Assembly, Council, Court & Secretariat",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Assembly",
+                    "gloss": "Four Core Bodies, balancing democratic debate with great-power control. Shared League work across the Assembly, Council, Permanent Court in The Hague, and Secretariat.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Assembly: Four Core Bodies",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Assembly",
+                        "gloss": "Assembly: Four Core Bodies"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Council: Shared League work across the",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Council",
+                        "gloss": "Council: Shared League work across the"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Powers of Enforcement: Moral Pressure &",
+                "dateChip": "1920",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Covenant",
+                "gloss": "Under Article 16, the League could issue moral condemnation and impose economic sanctions to cut off an aggressor’s trade, yet it lacked a standing army of its own to enforce decisions by force. The absence of the USA robbed the League of the world’s richest economy and crippled economic sanctions, while excluding Germany (until 1926) and Communist USSR (until 1934) made it look like a biased victors’ club. Because the Assembly met only once a year and decisions in both Assembly and Council required the unanimity rule—plus permanent Council vetoes—a single nation could stall or block emergency action.",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "moral condemnation → economic sanctions",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "moral condemnation",
+                    "gloss": "Article 16 Sanctions, relying on moral shame and trade bans rather than troops. Worked only when rival governments cared about world opinion and feared trade boycotts.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "moral condemnation: Article 16 Sanctions",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "moral condemnation",
+                        "gloss": "moral condemnation: Article 16 Sanctions"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "economic sanctions: Worked only when rival",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "economic sanctions",
+                        "gloss": "economic sanctions: Worked only when rival"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Missing Great Powers: USA, USSR & Germany",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "absence of the USA",
+                    "gloss": "Absence of the USA, leaving Britain and France to carry the League alone. Drained the League of global financial muscle and painted it as a biased Anglo-French club.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "absence of the USA: Absence of the USA",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "absence of the USA",
+                        "gloss": "absence of the USA: Absence of the USA"
+                      },
+                      {
+                        "id": "kt2_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "USSR: Drained the League of global",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Germany",
+                        "gloss": "USSR: Drained the League of global"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The Unanimity Rule & Paralysing Structural",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "structural weaknesses",
+                    "gloss": "Unanimity Rule & Council Veto, allowing a single vote to block decisive action. Meant the League was built for polite peacetime debate rather than fast resistance against ruthless dictators.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "structural weaknesses: Unanimity Rule &",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "structural weaknesses",
+                        "gloss": "structural weaknesses: Unanimity Rule &"
+                      },
+                      {
+                        "id": "kt2_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "unanimity rule: Meant the League was built",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "unanimity rule",
+                        "gloss": "unanimity rule: Meant the League was built"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2 The League in the 1920s: successes",
+            "dateChip": "1920–1925",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Aaland Islands",
+            "q2Chain": "Border Successes: Aaland → First Failure: The Polis → The Corfu Incident",
+            "gloss": "The League in the 1920s: successes, failures, and diplomacy: Successes: Aaland Islands 1921, Upper Silesia 1921, Bulgaria 1925, and humanitarian commissions refugees, health, slavery, ILO; Failures: Vilna 1920, Corfu 1923, and diplomacy outside the League Locarno Treaties 1925, Kellogg-Briand Pact 1928",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "Border Successes: Aaland Islands &",
+                "dateChip": "1921",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Aaland Islands",
+                "gloss": "In 1921 the League awarded the Aaland Islands to Finland with Swedish minority protections—which Sweden accepted—and partitioned Upper Silesia between Germany and Poland after a supervised plebiscite. When a Polish army seized Lithuania’s capital Vilna in 1920, the League protested but took no action because France wanted Poland as an eastern ally against Germany and Britain refused to send troops alone.",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Aaland Islands → Upper Silesia",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Aaland Islands",
+                    "gloss": "Peaceful Rulings, proving small and medium nations could accept League verdicts. Gave early supporters real proof that calm mediation could settle tense post-war border rows.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Aaland Islands: Peaceful Rulings",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Aaland Islands",
+                        "gloss": "Aaland Islands: Peaceful Rulings"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Upper Silesia: Gave early supporters real",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Upper Silesia",
+                        "gloss": "Upper Silesia: Gave early supporters real"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "First Failure: The Polish Seizure of Vilna",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Vilna",
+                    "gloss": "Polish Occupation of Vilna, ignored by France to keep a Polish ally. Exposed right away that Britain and France would overlook aggression by a useful strategic ally.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Vilna: Polish Occupation of Vilna",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Vilna",
+                        "gloss": "Vilna: Polish Occupation of Vilna"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Polish seizure: Exposed right away that",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Vilna",
+                        "gloss": "Polish seizure: Exposed right away that"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "The Corfu Incident: Mussolini Bullies",
+                "dateChip": "Aug–Sep 1923",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Aaland Islands",
+                "gloss": "When Italian dictator Mussolini bombarded and occupied Greek Corfu in 1923 after an Italian general’s murder, Britain and France bypassed the League via the Conference of Ambassadors and forced Greece to apologise and pay 50 million lire. When Greek troops invaded Bulgaria in October 1925 after border sentries were shot, the League swiftly ordered a ceasefire, sent observers, and fined Greece—yet Greeks bitterly complained of double standards compared with Italy at Corfu. The League’s humanitarian commissions freed 200,000 enslaved people in Sierra Leone, repatriated 400,000 prisoners and aided refugees via Nansen Passports, fought malaria and leprosy via the Health Committee, and improved working hours through the ILO.",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Corfu → Benito Mussolini",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Corfu",
+                    "gloss": "Corfu Bombardment, showing a great-power dictator could bypass the League. Taught ruthless leaders a dangerous lesson: threaten force and Britain and France would cave in.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Corfu: Corfu Bombardment",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Corfu",
+                        "gloss": "Corfu: Corfu Bombardment"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Benito Mussolini: Taught ruthless leaders a",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Corfu",
+                        "gloss": "Benito Mussolini: Taught ruthless leaders a"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The Bulgarian Crisis: Swift Success—With",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Bulgaria",
+                    "gloss": "October 1925 Border Clash, swiftly halted by League observers and threat of sanctions. Proved the League could halt war in days—yet only when the aggressor was a small country.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Bulgaria: October 1925 Border Clash",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Bulgaria",
+                        "gloss": "Bulgaria: October 1925 Border Clash"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "swift ceasefire: Proved the League could",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Bulgaria",
+                        "gloss": "swift ceasefire: Proved the League could"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Unsung Triumphs: Humanitarian Commissions &",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "humanitarian commissions",
+                    "gloss": "Nansen Passports & Health/Slavery Campaigns, saving millions of ordinary lives. Delivered lasting global achievements that outlived the League’s later political collapse.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "humanitarian commissions: Nansen Passports",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "humanitarian commissions",
+                        "gloss": "humanitarian commissions: Nansen Passports"
+                      },
+                      {
+                        "id": "kt2_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "refugees: Delivered lasting global",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "refugees",
+                        "gloss": "refugees: Delivered lasting global"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "3 The Depression and the Manchurian",
+            "dateChip": "1925–1933",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Locarno Treaties",
+            "q2Chain": "The Locarno Treaties & → The Kellogg-Briand Pact → The Wall Street Crash &",
+            "gloss": "The Depression and the Manchurian Crisis, 1931–1933: Impact of the Great Depression on international cooperation and aggression; Mukden Incident 1931, Japanese invasion of Manchuria, the Lytton Report 1932, and Japan leaving the League 1933",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "The Locarno Treaties & the \"Spirit of",
+                "dateChip": "Oct 1925",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Locarno Treaties",
+                "gloss": "Negotiated as diplomacy outside the League, the Locarno Treaties 1925 saw Germany voluntarily accept its western borders with France and Belgium and paved the way for 1926 League entry—yet gave no guarantee for Germany’s eastern borders with Poland or Czechoslovakia. Signed by 65 nations including the USA, the Kellogg-Briand Pact 1928 pledged never to use war to settle disputes, yet contained zero sanctions or enforcement machinery to punish any state that broke it.",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "diplomacy outside the League → Locarno",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "diplomacy outside the League",
+                    "gloss": "Locarno Treaties, voluntarily confirming Germany’s western borders. Created warm European reconciliation while quietly leaving Germany’s eastern borders open to future challenge.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "diplomacy outside the League: Locarno",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "diplomacy outside the League",
+                        "gloss": "diplomacy outside the League: Locarno"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Locarno Treaties 1925: Created warm",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Locarno Treaties 1925",
+                        "gloss": "Locarno Treaties 1925: Created warm"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "The Kellogg-Briand Pact: Noble Promise, Zero",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Kellogg-Briand Pact 1928",
+                    "gloss": "Kellogg-Briand Pact, renouncing war as national policy with zero enforcement. Raised public hopes of permanent peace while creating no penalties if any nation broke its word.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Kellogg-Briand Pact 1928: Kellogg-Briand",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Kellogg-Briand Pact 1928",
+                        "gloss": "Kellogg-Briand Pact 1928: Kellogg-Briand"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "65 nations: Raised public hopes of",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Kellogg-Briand Pact 1928",
+                        "gloss": "65 nations: Raised public hopes of"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "The Wall Street Crash & Impact of the",
+                "dateChip": "Oct 1929–1932",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Locarno Treaties",
+                "gloss": "After the October 1929 Wall Street Crash, US banks recalled foreign loans, world trade plunged by over half, and countries erected tariff walls—replacing international cooperation with selfish economic nationalism. Depression despair drove voters and generals toward aggression: Japan’s silk export collapse pushed army leaders to eye Manchuria’s resources, Mussolini sought colonial glory to distract from poverty, and six million jobless Germans propelled Hitler to power in 1933. Opening late in 1932 amid Depression suspicion, the Disarmament Conference collapsed because France refused to disarm without security guarantees, Germany demanded equal weapons, and Hitler walked out of both the conference and the League in October 1933.",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Great Depression → US loan recalls",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Great Depression",
+                    "gloss": "October 1929 Wall Street Crash, spreading mass unemployment and trade wars globally. Destroyed the 1920s prosperity on which international goodwill had quietly depended.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Great Depression: October 1929 Wall Street",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "Great Depression",
+                        "gloss": "Great Depression: October 1929 Wall Street"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "US loan recalls: Destroyed the 1920s",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "international cooperation",
+                        "gloss": "US loan recalls: Destroyed the 1920s"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Depression Drives Extremism & Military",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "aggression",
+                    "gloss": "Mass Despair, propelling extremists and militarists toward conquest. Turned economic misery directly into violent empire-building across Asia and Europe.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "aggression: Mass Despair",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "aggression",
+                        "gloss": "aggression: Mass Despair"
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Japanese silk collapse: Turned economic",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "aggression",
+                        "gloss": "Japanese silk collapse: Turned economic"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Failure of the World Disarmament Conference",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "World Disarmament Conference",
+                    "gloss": "Hitler’s October 1933 Walkout, ending the League’s last hope of disarmament. Ended the Covenant’s dream of disarmament and opened the 1930s European arms race.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "World Disarmament Conference: Hitler’s",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Failure of the World Disarmament Conference",
+                        "gloss": "World Disarmament Conference: Hitler’s"
+                      },
+                      {
+                        "id": "kt2_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "French fear: Ended the Covenant’s dream of",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Failure of the World Disarmament Conference",
+                        "gloss": "French fear: Ended the Covenant’s dream of"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "4 The Abyssinian Crisis and collapse",
+            "dateChip": "1931–1936",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Mukden Incident",
+            "q2Chain": "The Mukden Incident & → The Lytton Report & → Mussolini’s Invasion of",
+            "gloss": "The Abyssinian Crisis and collapse of the League, 1935–1936: Mussolini’s invasion of Abyssinia 1935, Haile Selassie’s appeal, and failure to close the Suez Canal or ban oil; The Hoare-Laval Pact December 1935, Rome-Berlin Axis 1936, and why the League failed as a peacekeeping body",
+            "children": [
+              {
+                "id": "kt2_4_s1",
+                "tier": 3,
+                "label": "The Mukden Incident & Japanese Invasion",
+                "dateChip": "Sep 1931–Feb 1932",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Mukden Incident",
+                "gloss": "Hit hard by Depression tariffs, Japan’s Kwantung Army staged a minor railway explosion in the September 1931 Mukden Incident as a pretext for the Japanese invasion of Manchuria, creating puppet state Manchukuo while China begged Geneva for help. Taking a full year to report, the October 1932 Lytton Report condemned Japanese aggression yet triggered zero economic sanctions or military action; Japan simply defied the 42–1 Assembly vote by leaving the League in March 1933.",
+                "children": [
+                  {
+                    "id": "kt2_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Mukden Incident → Japanese invasion of",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Mukden Incident",
+                    "gloss": "Mukden Incident, staging a railway blast to seize Chinese Manchuria. Presented the League with its first major test against a permanent Council member committing barefaced conquest.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Mukden Incident: Mukden Incident",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Mukden Incident",
+                        "gloss": "Mukden Incident: Mukden Incident"
+                      },
+                      {
+                        "id": "kt2_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Japanese invasion of Manchuria: Presented",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Japanese invasion of Manchuria",
+                        "gloss": "Japanese invasion of Manchuria: Presented"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The Lytton Report & Japan Leaving the League",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Lytton Report",
+                    "gloss": "Lytton Report, arriving a full year late with zero sanctions attached. Proved to watching European dictators that Geneva moved slowly, refused sanctions, and could not stop conquest.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Lytton Report: Lytton Report",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Lytton Report",
+                        "gloss": "Lytton Report: Lytton Report"
+                      },
+                      {
+                        "id": "kt2_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "12-month delay: Proved to watching European",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Japan leaving the League",
+                        "gloss": "12-month delay: Proved to watching European"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s2",
+                "tier": 3,
+                "label": "Mussolini’s Invasion of Abyssinia &",
+                "dateChip": "Oct 1935–Jun 1936",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Mukden Incident",
+                "gloss": "When Mussolini launched the invasion of Abyssinia in October 1935 using planes and poison gas, Emperor Haile Selassie’s appeal begged for help—yet Britain and France refused to close the Suez Canal or ban oil for fear of war with Italy. Leaked in December 1935, the secret Hoare-Laval Pact showed Britain and France scheming to hand Mussolini two-thirds of Abyssinia behind the League’s back—shattering Geneva’s credibility while Mussolini still conquered all Abyssinia and signed the 1936 Rome-Berlin Axis. By 1936 the League had failed as a peacekeeping body because missing great powers (especially the USA), zero standing army, Great Depression poverty, Anglo-French self-interest (Hoare-Laval), and ruthless dictators combined to kill collective security.",
+                "children": [
+                  {
+                    "id": "kt2_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Mussolini → invasion of Abyssinia",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Mussolini",
+                    "gloss": "October 1935 Invasion of Abyssinia, testing the League right on Europe’s doorstep. Removed every geographic excuse Britain and France had used in distant Manchuria.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Mussolini: October 1935 Invasion of",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Mussolini",
+                        "gloss": "Mussolini: October 1935 Invasion of"
+                      },
+                      {
+                        "id": "kt2_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "invasion of Abyssinia: Removed every",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "invasion of Abyssinia",
+                        "gloss": "invasion of Abyssinia: Removed every"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "The Hoare-Laval Pact & Birth of the",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Hoare-Laval Pact",
+                    "gloss": "Hoare-Laval Pact, secretly offering Mussolini two-thirds of Abyssinia. Exposed Anglo-French hypocrisy to the entire world and still drove Mussolini straight into Hitler’s camp.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Hoare-Laval Pact: Hoare-Laval Pact",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Hoare-Laval Pact",
+                        "gloss": "Hoare-Laval Pact: Hoare-Laval Pact"
+                      },
+                      {
+                        "id": "kt2_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "secret betrayal: Exposed Anglo-French",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Rome-Berlin Axis",
+                        "gloss": "secret betrayal: Exposed Anglo-French"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Why the League Failed as a Peacekeeping Body",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "peacekeeping body",
+                    "gloss": "Death of Collective Security, forcing nations to rearm or appease. Ended the era of collective security and cleared the road directly toward Appeasement and World War II.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "peacekeeping body: Death of Collective",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "peacekeeping body",
+                        "gloss": "peacekeeping body: Death of Collective"
+                      },
+                      {
+                        "id": "kt2_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "self-interest: Ended the era of collective",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "peacekeeping body",
+                        "gloss": "self-interest: Ended the era of collective"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#b91c1c",
+        "label": "Part 3: Road to WWII 1933–39",
+        "dateChip": "1933–1939",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Appeasement",
+        "gloss": "Part three: The origins and outbreak of the Second World War, 1933–1939 — Hitler’s foreign policy aims and early challenges, 1933–1936: Hitler’s aims: overturning Versailles, Lebensraum, Grossdeutschland, and destroying Communism; German rearmament, leaving the Disarmament Conference 1933, the Dollfuss Affair 1934, Saar Plebiscite 1935, and Anglo-German Naval Agreement 1935; Remilitarisation of the Rhineland March 1936 and Allied inaction | Alliances, the Spanish Civil War, and Anschluss, 1936–1938: Spanish Civil War Guernica, Rome-Berlin Axis, and Anti-Comintern Pact 1936–37; Anschluss with Austria March 1938: Schuschnigg, plebiscite, and British/French reactions | The Sudeten Crisis, Munich Agreement, and Appeasement, 1938: Neville Chamberlain’s policy of Appeasement: arguments for and against; The Sudetenland Crisis, Munich Conference September 1938, and exclusion of Czechoslovakia and the USSR; Occupation of the rest of Czechoslovakia March 1939 and the end of Appeasement | The Nazi-Soviet Pact and the outbreak of war, August–September 1939: British and French guarantee to Poland and breakdown of Anglo-French-Soviet talks; The Nazi-Soviet Pact August 1939: motives of Stalin and Hitler and secret Polish partition; Invasion of Poland 1 September 1939 and British/French declarations of war 3 September 1939",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "1 Hitler’s foreign policy aims and",
+            "dateChip": "1933–1936",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Lebensraum",
+            "q2Chain": "Hitler’s Foreign Policy → Leaving Disarmament → The Saar Plebiscite &",
+            "gloss": "Hitler’s foreign policy aims and early challenges, 1933–1936: Hitler’s aims: overturning Versailles, Lebensraum, Grossdeutschland, and destroying Communism; German rearmament, leaving the Disarmament Conference 1933, the Dollfuss Affair 1934, Saar Plebiscite 1935, and Anglo-German Naval Agreement 1935; Remilitarisation of the Rhineland March 1936 and Allied inaction",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "Hitler’s Foreign Policy Aims in Mein",
+                "dateChip": "1933",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Lebensraum",
+                "gloss": "Hitler pursued four interlocking aims: overturning Versailles, uniting all German speakers into Grossdeutschland, conquering eastern Lebensraum (\"living space\") in Poland and the USSR, and destroying Communism. Hitler quit the Disarmament Conference and League in October 1933 to rearm secretly, yet suffered a sharp setback in the July 1934 Dollfuss Affair when Mussolini moved Italian troops to the Austrian border to block an Austrian Nazi coup.",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "overturning Versailles → Lebensraum",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "overturning Versailles",
+                    "gloss": "Four Interlocking Goals, aiming to smash Versailles and conquer eastern Europe. Put Nazi Germany on a direct collision course with the 1919 peace settlement and the Soviet Union.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "overturning Versailles: Four Interlocking",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "overturning Versailles",
+                        "gloss": "overturning Versailles: Four Interlocking"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Lebensraum: Put Nazi Germany on a direct",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "Grossdeutschland",
+                        "gloss": "Lebensraum: Put Nazi Germany on a direct"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Leaving Disarmament Talks & the Dollfuss",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Disarmament Conference",
+                    "gloss": "Dollfuss Affair, forcing Hitler to back down when Mussolini moved troops. Showed Hitler that firm resistance still stopped him—while convincing him he needed Italy as an ally.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Disarmament Conference: Dollfuss Affair",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "Disarmament Conference",
+                        "gloss": "Disarmament Conference: Dollfuss Affair"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Dollfuss Affair: Showed Hitler that firm",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "Dollfuss Affair",
+                        "gloss": "Dollfuss Affair: Showed Hitler that firm"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "The Saar Plebiscite & Open German",
+                "dateChip": "Jan–Mar 1935",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Lebensraum",
+                "gloss": "In January 1935, 90% of Saarlanders voted legally in the Saar Plebiscite to rejoin Germany, handing Hitler a propaganda triumph; two months later he openly unveiled the Luftwaffe and conscription, pushing German rearmament past 550,000 troops. Signed without consulting France or Italy, the June 1935 Anglo-German Naval Agreement let Germany build a navy up to 35% of Britain’s fleet and 45% of its submarines—officially accepting German breaches of Versailles and wrecking the Stresa Front. In the March 1936 Remilitarisation of the Rhineland, Hitler sent just 22,000 lightly armed troops with orders to retreat if France resisted—yet Allied inaction let him fortify Germany’s western border and convinced him Britain and France were weak.",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Saar Plebiscite → German rearmament",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Saar Plebiscite",
+                    "gloss": "90% Saar Vote & March 1935 Conscription, openly tearing up Versailles’s army cap. Handed Hitler huge domestic prestige and shattered the 100,000-man Versailles ceiling in broad daylight.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Saar Plebiscite: 90% Saar Vote & March 1935",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "Saar Plebiscite",
+                        "gloss": "Saar Plebiscite: 90% Saar Vote & March 1935"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "German rearmament: Handed Hitler huge",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "German rearmament",
+                        "gloss": "German rearmament: Handed Hitler huge"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "The Anglo-German Naval Agreement: Splitting",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "Anglo-German Naval Agreement",
+                    "gloss": "Anglo-German Naval Agreement, letting Germany build warships legally. Broke the Stresa Front apart and showed Britain was willing to bypass Versailles privately.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Anglo-German Naval Agreement: Anglo-German",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "Anglo-German Naval Agreement",
+                        "gloss": "Anglo-German Naval Agreement: Anglo-German"
+                      },
+                      {
+                        "id": "kt3_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "35% Royal Navy: Broke the Stresa Front",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "Anglo-German Naval Agreement",
+                        "gloss": "35% Royal Navy: Broke the Stresa Front"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Remilitarisation of the Rhineland & Allied",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "Remilitarisation of the Rhineland",
+                    "gloss": "March 1936 Rhineland Gamble, succeeding completely due to Allied inaction. Handed Hitler Germany’s western shield and convinced him Britain and France lacked the nerve to fight.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Remilitarisation of the Rhineland: March",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "Remilitarisation of the Rhineland",
+                        "gloss": "Remilitarisation of the Rhineland: March"
+                      },
+                      {
+                        "id": "kt3_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Allied inaction: Handed Hitler Germany’s",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "Allied inaction",
+                        "gloss": "Allied inaction: Handed Hitler Germany’s"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "2 Alliances, the Spanish Civil War",
+            "dateChip": "1936–1938",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Spanish Civil War",
+            "q2Chain": "The Spanish Civil War & → The Rome-Berlin Axis & → Pressure on Schuschnigg",
+            "gloss": "Alliances, the Spanish Civil War, and Anschluss, 1936–1938: Spanish Civil War Guernica, Rome-Berlin Axis, and Anti-Comintern Pact 1936–37; Anschluss with Austria March 1938: Schuschnigg, plebiscite, and British/French reactions",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "The Spanish Civil War & the Bombing of",
+                "dateChip": "1936–1939",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Spanish Civil War",
+                "gloss": "Backing fascist General Franco in the Spanish Civil War let Germany’s Luftwaffe Condor Legion test Blitzkrieg dive-bombing—destroying the Basque town of Guernica in April 1937—while terrifying democracies into avoiding war. Fighting together in Spain forged the November 1936 Rome-Berlin Axis, while the Anti-Comintern Pact (1936–37) united Germany, Japan, and Italy against Soviet Communism—removing Mussolini’s 1934 protection of Austria and stretching Britain’s empire thin.",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Spanish Civil War → Guernica",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Spanish Civil War",
+                    "gloss": "Bombing of Guernica, terrifying Europe with Blitzkrieg air power. Gave Hitler combat practice and terrified British and French voters about future air raids.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Spanish Civil War: Bombing of Guernica",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Spanish Civil War",
+                        "gloss": "Spanish Civil War: Bombing of Guernica"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Guernica: Gave Hitler combat practice and",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Guernica",
+                        "gloss": "Guernica: Gave Hitler combat practice and"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "The Rome-Berlin Axis & Anti-Comintern Pact",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Rome-Berlin Axis",
+                    "gloss": "Rome-Berlin Axis & Anti-Comintern Pact, uniting three aggressors. Cleared Italy out of Austria’s defence and confronted Britain with three enemies across Europe and Asia.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Rome-Berlin Axis: Rome-Berlin Axis &",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "Rome-Berlin Axis",
+                        "gloss": "Rome-Berlin Axis: Rome-Berlin Axis &"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Anti-Comintern Pact: Cleared Italy out of",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "Anti-Comintern Pact",
+                        "gloss": "Anti-Comintern Pact: Cleared Italy out of"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "Pressure on Schuschnigg & the Rigged",
+                "dateChip": "Feb–Mar 1938",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Spanish Civil War",
+                "gloss": "After bullying Chancellor Schuschnigg into putting Austrian Nazis in his cabinet, Hitler threatened immediate invasion when Schuschnigg announced a free plebiscite on Austrian independence—forcing Schuschnigg to resign on 11 March 1938. German troops marched unopposed into Austria on 12 March 1938, securing a rigged 99.7% plebiscite under SS terror; British and French reactions stayed limited to verbal protests because both viewed union as self-determination and feared war. Surrounded on three sides after Anschluss, democratic Czechoslovakia held over three million German speakers in the mountainous Sudetenland—alongside its frontier forts and huge Škoda arms factories—making it Hitler’s ideal next target.",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Schuschnigg → Austrian Nazis",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Schuschnigg",
+                    "gloss": "Schuschnigg’s Independence Plebiscite, provoking Hitler’s invasion threat. Exposed how Hitler used local Nazi agitation and threats of invasion to topple neighbouring governments.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Schuschnigg: Schuschnigg’s Independence",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "Schuschnigg",
+                        "gloss": "Schuschnigg: Schuschnigg’s Independence"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Austrian Nazis: Exposed how Hitler used",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "plebiscite",
+                        "gloss": "Austrian Nazis: Exposed how Hitler used"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Anschluss with Austria & British/French",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "Anschluss with Austria",
+                    "gloss": "Anschluss, absorbing Austria under cheering crowds and silent Allies. Handed Hitler Austria’s gold, iron, and 100,000 soldiers while surrounding Czechoslovakia on three sides.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Anschluss with Austria: Anschluss",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Anschluss with Austria",
+                        "gloss": "Anschluss with Austria: Anschluss"
+                      },
+                      {
+                        "id": "kt3_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "rigged 99.7% plebiscite: Handed Hitler",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "British/French reactions",
+                        "gloss": "rigged 99.7% plebiscite: Handed Hitler"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Czechoslovakia Surrounded: Rise of the",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "Sudetenland Crisis",
+                    "gloss": "Sudeten German Unrest, engineered to break democratic Czechoslovakia. Set the stage for the dramatic September 1938 confrontation at Munich.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Sudetenland Crisis: Sudeten German Unrest",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Sudetenland Crisis",
+                        "gloss": "Sudetenland Crisis: Sudeten German Unrest"
+                      },
+                      {
+                        "id": "kt3_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "3 million Germans: Set the stage for the",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Sudetenland Crisis",
+                        "gloss": "3 million Germans: Set the stage for the"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3 The Sudeten Crisis, Munich",
+            "dateChip": "1938–Mar 1939",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Appeasement",
+            "q2Chain": "Neville Chamberlain & → Critics of Appeasement → The Sudetenland Crisis",
+            "gloss": "The Sudeten Crisis, Munich Agreement, and Appeasement, 1938: Neville Chamberlain’s policy of Appeasement: arguments for and against; The Sudetenland Crisis, Munich Conference September 1938, and exclusion of Czechoslovakia and the USSR; Occupation of the rest of Czechoslovakia March 1939 and the end of Appeasement",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "Neville Chamberlain & Arguments For",
+                "dateChip": "1937–1938",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Appeasement",
+                "gloss": "Supporters of Neville Chamberlain’s Appeasement argued it avoided repeating WWI slaughter and Guernica bombing, bought vital time for Britain to build RAF Spitfires and radar, addressed genuine Versailles grievances, and kept Germany as a buffer against Soviet Communism. Critics such as Winston Churchill and Independent MP Eleanor Rathbone argued Appeasement was morally cowardly and strategically suicidal: every concession convinced Hitler the democracies were weak, encouraged bigger demands, and sacrificed loyal allies.",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Neville Chamberlain → Appeasement",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Neville Chamberlain",
+                    "gloss": "Appeasement Strategy, trading concessions to buy rearmament time and avoid slaughter. Reflected sincere, widely supported British hopes that reasonable concessions could avert another world war.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Neville Chamberlain: Appeasement Strategy",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Neville Chamberlain",
+                        "gloss": "Neville Chamberlain: Appeasement Strategy"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Appeasement: Reflected sincere",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Appeasement",
+                        "gloss": "Appeasement: Reflected sincere"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Critics of Appeasement: Churchill, Rathbone &",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Winston Churchill",
+                    "gloss": "Anti-Appeasement Warnings, arguing Hitler’s appetite only grew with every concession. Exposed the central flaw of trusting a dictator whose aims in Mein Kampf went far beyond Versailles.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Winston Churchill: Anti-Appeasement Warnings",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "Critics of Appeasement: Churchill, Rathbone & Moral Danger",
+                        "gloss": "Winston Churchill: Anti-Appeasement Warnings"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Eleanor Rathbone: Exposed the central flaw",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "Critics of Appeasement: Churchill, Rathbone & Moral Danger",
+                        "gloss": "Eleanor Rathbone: Exposed the central flaw"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "The Sudetenland Crisis & the Munich",
+                "dateChip": "Sep 1938",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Appeasement",
+                "gloss": "As war loomed during the Sudetenland Crisis, Chamberlain flew to Germany three times before signing the Munich Conference deal (September 1938) with Hitler, Daladier, and Mussolini—handing the Sudetenland to Germany in return for Hitler’s promise of peace. The exclusion of Czechoslovakia stripped Prague of its mountain forts and 35-division army without consent, while excluding the USSR convinced Stalin that Britain and France hoped to steer Hitler’s aggression eastward toward Russia. Hitler’s March 1939 occupation of the rest of Czechoslovakia smashed his Munich pledge, seized non-German Czechs and the Škoda arms works, proved he wanted European conquest rather than Versailles fairness, and triggered the end of Appeasement.",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Sudetenland Crisis → Munich Conference",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Sudetenland Crisis",
+                    "gloss": "Munich Conference, handing the Sudetenland to Germany to save peace. Prevented war in autumn 1938—but only by carving up a sovereign democracy behind closed doors.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Sudetenland Crisis: Munich Conference",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Sudetenland Crisis",
+                        "gloss": "Sudetenland Crisis: Munich Conference"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Munich Conference: Prevented war in autumn",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Munich Conference",
+                        "gloss": "Munich Conference: Prevented war in autumn"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Exclusion of Czechoslovakia & the USSR",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "exclusion of Czechoslovakia",
+                    "gloss": "Exclusion of Prague & Moscow, crippling Czech defences and convincing Stalin Britain was untrustworthy. Shattered the last chance of a united West-Soviet front against Nazi Germany.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "exclusion of Czechoslovakia: Exclusion of",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "exclusion of Czechoslovakia",
+                        "gloss": "exclusion of Czechoslovakia: Exclusion of"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "USSR: Shattered the last chance of a united",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "USSR",
+                        "gloss": "USSR: Shattered the last chance of a united"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Occupation of Prague & the End of Appeasement",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "occupation",
+                    "gloss": "March 1939 Invasion of Prague, proving Hitler sought European domination, not justice. Shattered every remaining excuse for trusting Hitler and forced Britain to guarantee Poland.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "occupation of the rest of Czechoslovakia",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "occupation",
+                        "gloss": "occupation of the rest of Czechoslovakia"
+                      },
+                      {
+                        "id": "kt3_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "end of Appeasement: Shattered every",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "Czechoslovakia",
+                        "gloss": "end of Appeasement: Shattered every"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "4 The Nazi-Soviet Pact and the",
+            "dateChip": "Mar–Sep 1939",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Polish Guarantee",
+            "q2Chain": "The Polish Guarantee & → The Nazi-Soviet Pact → The Invasion of Poland",
+            "gloss": "The Nazi-Soviet Pact and the outbreak of war, August–September 1939: British and French guarantee to Poland and breakdown of Anglo-French-Soviet talks; The Nazi-Soviet Pact August 1939: motives of Stalin and Hitler and secret Polish partition; Invasion of Poland 1 September 1939 and British/French declarations of war 3 September 1939",
+            "children": [
+              {
+                "id": "kt3_4_s1",
+                "tier": 3,
+                "label": "The Polish Guarantee & Breakdown of",
+                "dateChip": "Mar–Aug 1939",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Polish Guarantee",
+                "gloss": "After issuing the March 1939 British and French guarantee to Poland, Anglo-French-Soviet talks broke down because Britain sent low-ranking officials slowly by boat, Poland refused to let Red Army troops cross its soil, and Stalin doubted Britain would actually fight. Despite being bitter ideological enemies, the August 1939 Nazi-Soviet Pact served cynical motives: Hitler avoided a two-front war to crush Poland freely, while Stalin bought time to rebuild his purged Red Army and gained eastern Poland through a secret Polish partition.",
+                "children": [
+                  {
+                    "id": "kt3_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "British and French guarantee to Poland →",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "British and French guarantee to Poland",
+                    "gloss": "Breakdown of Anglo-French-Soviet Talks, leaving Stalin open to Berlin. Drew a clear red line in Poland while failing to secure the one eastern ally capable of defending it.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "British and French guarantee to Poland",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "British and French guarantee to Poland",
+                        "gloss": "British and French guarantee to Poland"
+                      },
+                      {
+                        "id": "kt3_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "breakdown of Anglo-French-Soviet talks",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "breakdown of Anglo-French-Soviet talks",
+                        "gloss": "breakdown of Anglo-French-Soviet talks"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The Nazi-Soviet Pact: Motives & Secret Polish",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Nazi-Soviet Pact",
+                    "gloss": "Nazi-Soviet Pact, stunning the world with a secret plan to split Poland. Removed Hitler’s fear of a two-front war and made the invasion of Poland practically certain.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Nazi-Soviet Pact: Nazi-Soviet Pact",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Nazi-Soviet Pact",
+                        "gloss": "Nazi-Soviet Pact: Nazi-Soviet Pact"
+                      },
+                      {
+                        "id": "kt3_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "motives of Stalin and Hitler: Removed",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "secret Polish partition",
+                        "gloss": "motives of Stalin and Hitler: Removed"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s2",
+                "tier": 3,
+                "label": "The Invasion of Poland Begins to",
+                "dateChip": "1 Sep 1939",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Polish Guarantee",
+                "gloss": "Using a staged border incident as pretext and convinced Britain would back down, Hitler launched the Invasion of Poland on 1 September 1939 as German warships shelled Westerplatte and 1.5 million Blitzkrieg troops stormed across Polish borders. After Hitler ignored a final British ultimatum demanding withdrawal from Poland, Neville Chamberlain and France honoured their March guarantee with British/French declarations of war on 3 September 1939—leaving a stunned Hitler facing a major European war. While Versailles grievances, the 1929 Great Depression, League collapse, Chamberlain’s Appeasement, and Stalin’s August 1939 pact all created the openings for war, most historians place primary responsibility squarely on Adolf Hitler’s relentless expansionist aims.",
+                "children": [
+                  {
+                    "id": "kt3_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Invasion of Poland → Danzig & Westerplatte",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Invasion of Poland",
+                    "gloss": "Invasion of Poland, launching Blitzkrieg across Europe. Put Britain and France’s March 1939 guarantee to the ultimate test.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Invasion of Poland: Invasion of Poland",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Invasion of Poland",
+                        "gloss": "Invasion of Poland: Invasion of Poland"
+                      },
+                      {
+                        "id": "kt3_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Danzig & Westerplatte: Put Britain and",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Invasion of Poland",
+                        "gloss": "Danzig & Westerplatte: Put Britain and"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "British & French Declarations of War",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "British/French declarations of war",
+                    "gloss": "British/French Declarations of War, beginning WWII in Europe. Shattered Hitler’s gamble of a short local war and plunged Europe into six years of global conflict.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "British/French declarations of war",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "British/French declarations of war",
+                        "gloss": "British/French declarations of war"
+                      },
+                      {
+                        "id": "kt3_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Hitler stunned: Shattered Hitler’s gamble",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "British/French declarations of war",
+                        "gloss": "Hitler stunned: Shattered Hitler’s gamble"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Historical Responsibility for the Outbreak of",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "responsibility for WWII",
+                    "gloss": "Interlocking Responsibility, linking 1919 roots, 1929 Depression, and Hitler’s drive. Unites all three Parts of the course into a sustained Grade 9 judgement on why inter-war peace failed.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "responsibility for WWII: Interlocking",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Historical Responsibility for the Outbreak of War",
+                        "gloss": "responsibility for WWII: Interlocking"
+                      },
+                      {
+                        "id": "kt3_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Hitler’s aggression: Unites all three Parts",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Historical Responsibility for the Outbreak of War",
+                        "gloss": "Hitler’s aggression: Unites all three Parts"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

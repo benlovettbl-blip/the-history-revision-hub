@@ -1,0 +1,1950 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <title>The League of Nations (1920–1936) · Classroom Textbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&amp;family=Inter:wght@400;500;600;700;800;900&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4 portrait; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    :root {
+      --acc: #047857;
+      --acc-dark: #064e3b;
+      --acc-soft: #d1fae5;
+      --acc-tint: #ecfdf5;
+      --sec: #b45309;
+      --navy: #0f172a;
+      --ink: #1e293b;
+    }
+    html, body { background: #cbd5e1; font-family: 'Inter', 'Segoe UI', Arial, sans-serif; color: var(--navy); }
+    .page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 0 auto 8mm auto;
+      padding: 9.5mm 12.5mm 8.5mm 12.5mm;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .page:last-of-type {
+      page-break-after: avoid !important;
+      break-after: avoid !important;
+    }
+    @media print {
+      html, body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .ftr {
+      height: 19px;
+      flex: 0 0 19px;
+      border-top: 1.5px solid var(--navy);
+      padding-top: 3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.4pt;
+      color: #475569;
+      font-weight: 600;
+    }
+    .ftr > span:first-child { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ftr .pg { font-weight: 800; color: var(--navy); white-space: nowrap; flex-shrink: 0; margin-left: 10px; }
+
+    /* ================= PAGE 1: COVER ================= */
+    .cover-body-wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 12px; min-height: 0; }
+    .cover-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.2pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--acc-dark);
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 4px;
+      margin-bottom: 9px;
+      text-transform: uppercase;
+    }
+    .cover-hero-grid {
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 11px;
+      height: 92mm;
+      margin-bottom: 11px;
+    }
+    .cover-wide-title {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 11px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 4px solid var(--acc);
+      margin-bottom: 8px;
+    }
+    .cover-wide-art {
+      background: var(--navy);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1.5px solid var(--navy);
+      margin-bottom: 10px;
+    }
+    .cover-wide-img-wrap {
+      width: 100%;
+      height: 68mm;
+      background: #0b1120;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .cover-wide-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      display: block;
+    }
+    .cover-title-card {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 15px 17px 13px 17px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 4px solid var(--acc);
+    }
+    .cover-kicker {
+      font-size: 7.4pt;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      color: #fbbf24;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+    .cover-h1 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 22pt;
+      font-weight: 900;
+      line-height: 1.08;
+      color: #ffffff;
+    }
+    .cover-period {
+      font-size: 15pt;
+      font-weight: 900;
+      color: #38bdf8;
+      margin-top: 4px;
+    }
+    .cover-sub {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.6pt;
+      line-height: 1.36;
+      color: #e2e8f0;
+      margin-top: 7px;
+    }
+    .cover-meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 8px;
+    }
+    .meta-chip {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.22);
+      color: #f8fafc;
+      font-size: 6.9pt;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 4px;
+    }
+    .cover-art-card {
+      background: var(--navy);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1.5px solid var(--navy);
+    }
+    .cover-art-frame {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .cover-art-frame img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .cover-art-cap {
+      background: var(--navy);
+      color: #e2e8f0;
+      font-size: 6.9pt;
+      line-height: 1.32;
+      padding: 5.5px 9px;
+      border-top: 2px solid var(--acc);
+    }
+
+    .cover-synopsis-card {
+      background: #fdfbf7;
+      border: 1.5px solid #e2d9cc;
+      border-left: 4.5px solid var(--acc);
+      border-radius: 6px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+    .syn-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    .syn-kicker {
+      font-size: 7.6pt;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      color: var(--acc-dark);
+      text-transform: uppercase;
+    }
+    .syn-tag { font-size: 7.1pt; font-weight: 700; color: #64748b; }
+    .syn-body {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 10.6pt;
+      line-height: 1.5;
+      color: var(--ink);
+      text-align: justify;
+    }
+
+    .cover-dir-wrap {
+      border: 1.5px solid var(--navy);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .dir-banner {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 6px 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.6pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+    .dir-sub-note { font-size: 7.0pt; font-weight: 600; letter-spacing: 0; color: #cbd5e1; }
+
+    .dir-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+    }
+    .dir-table th {
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 7.1pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 5.5px 10px;
+      text-align: left;
+      border-bottom: 1.5px solid #cbd5e1;
+    }
+    .dir-table td {
+      padding: 11px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: middle;
+    }
+    .dir-table.dir-table-dense td { padding: 7px 9px; }
+    .dir-table tr:last-child td { border-bottom: none; }
+    .dir-table tr:nth-child(even) td { background: #f8fafc; }
+    .code-pill {
+      display: inline-block;
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 7.2pt;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      padding: 2.5px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .dir-title {
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.24;
+    }
+    .dir-table-dense .dir-title { font-size: 8.9pt; }
+    .dir-eq {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.5pt;
+      color: #475569;
+      margin-top: 2px;
+      line-height: 1.28;
+    }
+    .dir-table-dense .dir-eq { font-size: 8.0pt; }
+    .dir-date {
+      font-size: 7.8pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      white-space: nowrap;
+    }
+    .dir-pg {
+      font-size: 8.6pt;
+      font-weight: 900;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    /* Compact 2-Column TOC for 11-Lesson KS2 */
+    .dir-compact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #ffffff;
+    }
+    .dir-compact-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      border-right: 1px solid #e2e8f0;
+    }
+    .dir-compact-item:nth-child(2n) { border-right: none; }
+    .dir-compact-tt {
+      flex: 1;
+      font-size: 8.4pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    .dir-compact-pg {
+      font-size: 8.0pt;
+      font-weight: 900;
+      color: var(--acc-dark);
+      white-space: nowrap;
+    }
+
+    /* ================= SUBPAGE HEADERS ================= */
+    .subpage-hdr {
+      display: flex;
+      align-items: stretch;
+      gap: 9px;
+      margin-bottom: 6px;
+    }
+    .subpage-num {
+      width: 60px;
+      background: var(--acc);
+      color: #ffffff;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 2px;
+      flex-shrink: 0;
+    }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
+    .subpage-tt {
+      flex: 1;
+      border-bottom: 3px solid var(--acc);
+      padding-bottom: 3px;
+    }
+    .subpage-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--acc-dark);
+      text-transform: uppercase;
+    }
+    .subpage-tt h2 {
+      font-size: 13.8pt;
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.18;
+      margin-top: 1px;
+    }
+    .subpage-pill {
+      align-self: center;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 8.0pt;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* ================= PAGE 2: CHRONOLOGY SPINE ================= */
+    .spine-main, .ref-main, .quiz-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .spine-lead {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.9pt;
+      color: #475569;
+      margin-bottom: 7px;
+    }
+    .ms-list {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      min-height: 0;
+      padding: 2px 0;
+    }
+    .ms-line {
+      position: absolute;
+      left: 108px;
+      top: 12px;
+      bottom: 12px;
+      width: 2.5px;
+      background: var(--acc);
+      z-index: 1;
+    }
+    .ms-row {
+      display: flex;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+    .ms-date-col {
+      width: 96px;
+      text-align: right;
+      padding-right: 8px;
+      flex-shrink: 0;
+    }
+    .ms-date-pill {
+      display: inline-block;
+      background: var(--acc-soft);
+      color: var(--acc-dark);
+      font-size: 7.0pt;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--acc);
+    }
+    .ms-dot-col {
+      width: 26px;
+      display: flex;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .ms-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 7.0pt;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 0 1.5px var(--acc);
+    }
+    .ms-card {
+      flex: 1;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 6px 10px;
+      margin-left: 6px;
+    }
+    .ms-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+    .ms-title { font-size: 9.3pt; font-weight: 800; color: var(--navy); }
+    .ms-stage-tag {
+      font-size: 6.9pt;
+      font-weight: 800;
+      color: var(--sec);
+      background: #e0f2fe;
+      padding: 1px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .ms-desc {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.0pt;
+      line-height: 1.35;
+      color: #334155;
+    }
+
+    /* ================= LESSON PAGES ================= */
+    .lesson-top { flex: 0 0 auto; margin-bottom: 8px; }
+    .hdr { display: flex; align-items: stretch; gap: 9px; }
+    .hdr-num {
+      width: 54px;
+      border-radius: 6px;
+      background: var(--acc);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 0;
+      flex-shrink: 0;
+    }
+    .hdr-num small { font-size: 6.1pt; letter-spacing: 0.1em; font-weight: 800; opacity: 0.92; }
+    .hdr-num span { font-size: 18pt; font-weight: 900; line-height: 1.1; }
+    .hdr-tt {
+      flex: 1;
+      min-width: 0;
+      border-bottom: 3px solid var(--acc);
+      padding-bottom: 3px;
+    }
+    .hdr-kt {
+      font-size: 6.9pt;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--acc-dark);
+    }
+    .hdr-h2 {
+      font-size: 13.8pt;
+      line-height: 1.16;
+      font-weight: 900;
+      color: var(--navy);
+      margin-top: 1px;
+    }
+    .hdr-dt {
+      align-self: center;
+      font-size: 8.0pt;
+      font-weight: 800;
+      background: var(--acc);
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .flow {
+      display: grid;
+      gap: 4px;
+      margin-top: 6px;
+    }
+    .flow-st {
+      background: #f1f5f9;
+      border-top: 2.8px solid var(--acc);
+      border-radius: 3px;
+      padding: 4px 6px 4.5px 6px;
+      min-width: 0;
+    }
+    .flow-st:nth-child(even) { background: #e8eef6; }
+    .flow-kicker {
+      font-size: 6.1pt;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      color: var(--acc-dark);
+      text-transform: uppercase;
+      line-height: 1.18;
+    }
+    .flow-lbl {
+      font-size: 7.0pt;
+      font-weight: 700;
+      line-height: 1.22;
+      color: var(--navy);
+      margin-top: 1.5px;
+    }
+
+    .eq-bar {
+      margin-top: 5px;
+      background: var(--acc-tint);
+      border: 1px solid var(--acc-soft);
+      border-left: 3.5px solid var(--acc);
+      border-radius: 4px;
+      padding: 3.5px 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .eq-pill {
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 6.3pt;
+      font-weight: 900;
+      letter-spacing: 0.07em;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .eq-txt {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 9.0pt;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .prose-wrap {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .prose-columns {
+      column-count: 2;
+      column-gap: 18px;
+      column-rule: 1px solid #e2e8f0;
+      column-fill: balance;
+    }
+    /* KS2 Single Wide-Margin Column Standard */
+    .prose-single-wide {
+      width: 100%;
+      max-width: 164mm;
+      margin: 2px auto 0 auto;
+    }
+    .block-section {
+      break-inside: auto;
+      margin-bottom: 8px;
+    }
+    .block-hdr {
+      break-after: avoid;
+      break-inside: avoid;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1.2px solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-bottom: 3.5px;
+    }
+    .stage-pill {
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 6.8pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .block-title {
+      font-size: 8.6pt;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.18;
+      flex: 1;
+    }
+    .page-lesson-ks2 .block-title { font-size: 10.0pt; }
+    .block-date {
+      font-size: 6.8pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      background: var(--acc-soft);
+      padding: 1px 5px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .spread-stage-q {
+      break-after: avoid;
+      break-inside: avoid;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 9.2pt;
+      color: var(--acc-dark);
+      margin-bottom: 4.5px;
+      line-height: 1.28;
+    }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
+    .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
+      font-size: 8.15pt;
+      line-height: 1.22;
+      margin-bottom: 3px;
+    }
+    .page-lesson-ks2 .spread-stage-q {
+      font-size: 9.4pt;
+      line-height: 1.28;
+      margin-bottom: 4px;
+    }
+    .block-prose .prose-p {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 11.2pt;
+      line-height: 1.52;
+      color: var(--ink);
+      margin-bottom: 5px;
+      text-align: justify;
+      hyphens: auto;
+    }
+    .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
+    .block-prose strong { font-weight: 700; color: #0b1324; }
+
+    /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
+    .ref-sec-label {
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 7.4pt;
+      font-weight: 900;
+      letter-spacing: 0.09em;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 7px;
+      margin-top: 4px;
+    }
+    .ref-figs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .ref-fig-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 8px 10px;
+    }
+    .ref-fig-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+    .ref-fig-name { font-size: 9.2pt; font-weight: 800; color: var(--navy); }
+    .ref-fig-role {
+      font-size: 6.9pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      background: var(--acc-soft);
+      padding: 1px 5px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .ref-fig-desc {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 8.8pt;
+      line-height: 1.38;
+      color: #334155;
+    }
+    .ref-terms-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      flex: 1;
+      align-content: start;
+    }
+    .ref-term-row {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 2.5px solid var(--sec);
+      border-radius: 4px;
+      padding: 7px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .ref-term-k { font-size: 8.8pt; font-weight: 800; color: var(--navy); }
+    .ref-term-v { font-family: 'Lora', Georgia, serif; font-size: 8.5pt; line-height: 1.35; color: #334155; }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .vocab-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 7.5px 10px;
+    }
+    .vocab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2px;
+    }
+    .vocab-word { font-size: 9.6pt; font-weight: 800; color: var(--navy); }
+    .vocab-loc {
+      font-size: 7.0pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      background: var(--acc-soft);
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+    .vocab-def {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.0pt;
+      line-height: 1.36;
+      color: var(--ink);
+    }
+
+    /* ================= QUIZ PAGES ================= */
+    .quiz-inst {
+      background: var(--acc-tint);
+      border: 1px solid var(--acc-soft);
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 6px 10px;
+      font-size: 8.0pt;
+      line-height: 1.38;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .quiz-grid {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 9px;
+    }
+    .quiz-grid.quiz-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .quiz-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--acc);
+      border-radius: 5px;
+      padding: 9px 12px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .quiz-card-hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3.5px;
+      margin-bottom: 5px;
+    }
+    .quiz-card-tt {
+      font-size: 9.0pt;
+      font-weight: 800;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .quiz-e-pill {
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 7.0pt;
+      font-weight: 900;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+    .quiz-card-loc {
+      font-size: 7.4pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      white-space: nowrap;
+    }
+    .quiz-ol {
+      padding-left: 19px;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 10.2pt;
+      line-height: 1.46;
+      color: var(--ink);
+    }
+    .quiz-ol li { margin-bottom: 3px; }
+    .quiz-ol li:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+
+  <section class="page textbook-page page-cover" id="page-1" data-page="1">
+    <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
+      <div class="cover-top-bar">
+        <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
+        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+      </div>
+
+      
+      <div class="cover-wide-title">
+        <div>
+          <div class="cover-kicker">AQA GCSE (9–1) HISTORY · PAPER 1B (8145/1B/B) · PART 2</div>
+          <h1 class="cover-h1" style="font-size:21pt;">The League of Nations <span style="color:#38bdf8; font-family:'Inter',sans-serif; font-size:15pt;">1920–1936</span></h1>
+          <p class="cover-sub" style="margin-top:3px;">Covenant, Structure, 1920s Disputes, Commissions, Locarno, Depression, Manchuria &amp; Abyssinia</p>
+        </div>
+        <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
+          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">20 Recall Questions</span>
+        </div>
+      </div>
+      <div class="cover-wide-art">
+        <div class="cover-wide-img-wrap" style="background: rgb(15, 23, 42); height: 72mm;">
+          <img src="data:image/jpeg;base64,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" alt="The League of Nations">
+        </div>
+        <div class="cover-art-cap">Delegates gathered at the opening Assembly of the League of Nations in Geneva (Public Domain) — humanity’s first great experiment in collective security.</div>
+      </div>
+
+      <div class="cover-synopsis-card" style="">
+        <div class="syn-head">
+          <span class="syn-kicker">THE BIG STORY · 1920–1936</span>
+          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+        </div>
+        <p class="syn-body" style="font-size: 10.79pt;">Assess the Covenant, organs, and missing great powers of the League of Nations; weigh 1920s peacekeeping and humanitarian triumphs against Vilna and Corfu; trace Locarno, Kellogg-Briand, and the 1929 Depression; and explain how Manchuria and Abyssinia destroyed collective security.</p>
+      </div>
+
+      
+      <div class="cover-dir-wrap">
+        <div class="dir-banner">
+          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+        </div>
+        <table class="dir-table ">
+          <thead>
+            <tr>
+              <th style="width:86px;">ENQUIRY</th>
+              <th>ENQUIRY TITLE &amp; KEY HISTORICAL QUESTION</th>
+              <th style="width:98px;">PERIOD</th>
+              <th style="width:66px; text-align:right;">PAGES</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+          <tr>
+            <td class="dir-code" style="padding: 14.8px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 14.8px 10px;">
+              <div class="dir-title">Formation, Covenant, Structure &amp; Weaknesses of the League of Nations</div>
+              <div class="dir-eq">Was the League of Nations fatally flawed in its membership and structure from the day it opened?</div>
+            </td>
+            <td class="dir-date" style="padding: 14.8px 10px;">1920</td>
+            <td class="dir-pg" style="text-align: right; padding: 14.8px 10px;">pp. 4–5</td>
+          </tr>
+
+          <tr>
+            <td class="dir-code" style="padding: 14.8px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 14.8px 10px;">
+              <div class="dir-title">Early 1920s Successes &amp; Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria &amp; Commissions</div>
+              <div class="dir-eq">How successful was the League of Nations in keeping peace and improving lives during the early 1920s?</div>
+            </td>
+            <td class="dir-date" style="padding: 14.8px 10px;">1920–1925</td>
+            <td class="dir-pg" style="text-align: right; padding: 14.8px 10px;">pp. 6–7</td>
+          </tr>
+
+          <tr>
+            <td class="dir-code" style="padding: 14.8px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 14.8px 10px;">
+              <div class="dir-title">Diplomacy Outside the League: Locarno, Kellogg-Briand &amp; the Great Depression</div>
+              <div class="dir-eq">Why did the hopeful diplomacy of the late 1920s collapse so quickly after the 1929 Great Depression?</div>
+            </td>
+            <td class="dir-date" style="padding: 14.8px 10px;">1925–1933</td>
+            <td class="dir-pg" style="text-align: right; padding: 14.8px 10px;">pp. 8–9</td>
+          </tr>
+
+          <tr>
+            <td class="dir-code" style="padding: 14.8px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 14.8px 10px;">
+              <div class="dir-title">Collapse of Collective Security: Manchurian Crisis (1931–33) &amp; Abyssinian Crisis</div>
+              <div class="dir-eq">Why did the Manchurian and Abyssinian Crises destroy the League of Nations as a peacekeeping body?</div>
+            </td>
+            <td class="dir-date" style="padding: 14.8px 10px;">1935–36</td>
+            <td class="dir-pg" style="text-align: right; padding: 14.8px 10px;">pp. 10–11</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Independent Publication for AQA GCSE 8145/1B/B (Not Endorsed by AQA)</span>
+      <span class="pg">Page 1 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-ref" id="page-2" data-page="2">
+    <div class="ref-main">
+      <div class="subpage-hdr">
+        <div class="subpage-num">
+          <small>DOSSIER</small>
+          <span>REF</span>
+        </div>
+        <div class="subpage-tt">
+          <div class="subpage-kicker">SPECIFICATION DOSSIER · KEY INDIVIDUALS &amp; CORE TERMINOLOGY (KT2)</div>
+          <h2>Key Historical Figures &amp; Core Concepts (1920–1936)</h2>
+        </div>
+        <div class="subpage-pill">1920–1936</div>
+      </div>
+
+      <div class="ref-sec-label">KEY HISTORICAL INDIVIDUALS &amp; ACTORS</div>
+      <div class="ref-figs-grid">
+        
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Fridtjof Nansen</span>
+          <span class="ref-fig-role">Norwegian Explorer &amp; Leagu</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Proved that the League of Nations delivered extraordinary humanitarian achievements even when its political peacekeeping faltered.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Dame Rachel Crowdy</span>
+          <span class="ref-fig-role">Chief of the League Secret</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Demonstrates the vital female leadership behind the League’s unsung social and humanitarian triumphs.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Gustav Stresemann</span>
+          <span class="ref-fig-role">Weimar German Foreign Mini</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Anchored the peaceful "Spirit of Locarno" before his October 1929 death coincided with the Wall Street Crash.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Aristide Briand</span>
+          <span class="ref-fig-role">French Foreign Minister &amp;</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Represented the peak of late-1920s diplomatic optimism—yet bypassed Geneva with treaties lacking enforcement teeth.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Lord Victor Lytton</span>
+          <span class="ref-fig-role">Chair of the League of Nat</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">His report proved Geneva could establish moral truth yet lacked speed, muscle, and great-power will to reverse conquest.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Emperor Haile Selassie I</span>
+          <span class="ref-fig-role">Emperor of Ethiopia (Abyss</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Exposed European colonial double standards and became the unforgettable moral witness to the death of collective security.</p>
+      </div>
+      </div>
+
+      <div class="ref-sec-label" style="margin-top:10px;">ESSENTIAL DISCIPLINARY CONCEPTS &amp; TERMINOLOGY</div>
+      <div class="ref-terms-grid">
+        
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Covenant</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">The founding constitution of twenty-six articles setting out the aims, rules, and powers of the League of Nations.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Collective security</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">The principle that all League members would unite diplomatically, economically, or militarily to deter an attack on any single state.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Aaland Islands</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Baltic islands disputed by Sweden and Finland; peacefully awarded to Finland by the League in 1921.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Upper Silesia</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Industrial German-Polish borderland peacefully partitioned by the League following a 1921 plebiscite.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Locarno Treaties</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">October 1925 agreements signed outside the League in which Germany accepted its western borders and entered the League in 1926.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Kellogg-Briand Pact</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">August 1928 treaty signed by 65 nations renouncing war as national policy, yet containing zero enforcement powers.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Mukden Incident</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">September 1931 staged railway explosion used by Japan’s Kwantung Army as a pretext to invade Chinese Manchuria.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Manchukuo</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">The Japanese puppet state set up in conquered Chinese Manchuria in February 1932 under deposed emperor Pu Yi.</span>
+      </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · The League of Nations · Key Figures &amp; Terminology Dossier</span>
+      <span class="pg">Page 2 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-spine" id="page-3" data-page="3">
+    <div class="spine-main">
+      <div class="subpage-hdr">
+        <div class="subpage-num">
+          <small>TIMELINE</small>
+          <span>8</span>
+        </div>
+        <div class="subpage-tt">
+          <div class="subpage-kicker">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936)</div>
+          <h2>Eight Defining Turning Points of Part 2 (1920–1936)</h2>
+        </div>
+        <div class="subpage-pill">1920–1936</div>
+      </div>
+      <p class="spine-lead">Covenant, Structure, 1920s Disputes, Commissions, Locarno, Depression, Manchuria &amp; Abyssinia</p>
+
+      <div class="ms-list">
+        <div class="ms-line"></div>
+        
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">10 Jan 1920</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">1</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Birth of the League of Nations &amp; US Senate Refusal</span>
+            <span class="ms-stage-tag">Enquiry 1</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">The League opens in Geneva under its Covenant, yet US isolationism leaves it without America, Germany, or the USSR, and with no standing army.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1920–1925</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">2</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Early 1920s Successes (Aaland, Silesia, Bulgaria) &amp; Corfu Blow</span>
+            <span class="ms-stage-tag">Enquiry 1</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">The League settles small-nation disputes and Nansen aids 400,000 refugees, yet Mussolini’s 1923 Corfu bombardment exposes great-power hypocrisy.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1925–1928</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">3</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Locarno Treaties, Germany Joins League &amp; Kellogg-Briand Pact</span>
+            <span class="ms-stage-tag">Enquiry 2</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Stresemann and Briand guarantee western borders at Locarno (1925) and sixty-five nations renounce war (1928)—yet both treaties bypass Geneva.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">Oct 1929</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">4</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">The Wall Street Crash &amp; Global Great Depression</span>
+            <span class="ms-stage-tag">Enquiry 2</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Collapsing world trade ruins jobs and tariffs soar; governments cut defence budgets and abandon costly sanctions while extremist dictators gain power.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1931–1933</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">5</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Japanese Invasion of Manchuria &amp; the Lytton Report</span>
+            <span class="ms-stage-tag">Enquiry 3</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">After the Mukden Incident, Japan conquers Manchuria; the League takes a year to publish the Lytton Report, imposes zero sanctions, and Japan walks out.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1935–1936</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">6</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Italian Invasion of Abyssinia &amp; the Hoare-Laval Pact</span>
+            <span class="ms-stage-tag">Enquiry 3</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Mussolini uses mustard gas against Ethiopia; Britain and France keep the Suez Canal open, leak the secret Hoare-Laval carve-up, and kill the League.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1921–1925</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">7</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Nansen Passports, Crowdy &amp; Humanitarian Commissions</span>
+            <span class="ms-stage-tag">Enquiry 4</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Fridtjof Nansen helps 400,000 refugees while Dame Rachel Crowdy and the Health, Slavery, and ILO bodies transform millions of lives.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">30 Jun 1936</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">8</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Emperor Haile Selassie Addresses Geneva Assembly</span>
+            <span class="ms-stage-tag">Enquiry 4</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Standing before 52 nations after Italy’s mustard-gas conquest, Ethiopia’s Emperor warns: “It is us today. It will be you tomorrow.”</p>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · The League of Nations · Master Chronological Spine</span>
+      <span class="pg">Page 3 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-4" data-page="4">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>01</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936)</div>
+          <h2 class="hdr-h2">Formation, Covenant, Structure &amp; Weaknesses of the League of Nations</h2>
+        </div>
+        <div class="hdr-dt">1920</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">Jan 1920</div>
+          <div class="flow-lbl">Birth of the League &amp; the Covenant Aims</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1920</div>
+          <div class="flow-lbl">Assembly, Council, Court &amp; Secretariat</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1920</div>
+          <div class="flow-lbl">Powers of Enforcement: Moral Pressure &amp; Sanctions</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1920–1926</div>
+          <div class="flow-lbl">Missing Great Powers: USA, USSR &amp; Germany</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1920</div>
+          <div class="flow-lbl">Unanimity Rule &amp; Paralysing Structural Weaknesses</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“Was the League of Nations fatally flawed in its membership and structure from the day it opened?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">Birth of the League &amp; the Covenant Aims</span>
+              <span class="block-date">Jan 1920</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">In January 1920, diplomats from forty-two founding nations gathered beside Lake Geneva in neutral Switzerland to open the League of Nations. Written into the Treaty of Versailles as its founding charter, the League <strong>Covenant</strong> promised a bold new approach to world affairs. Instead of secret alliances, nations vowed to settle quarrels openly through law and negotiation.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">The Covenant rested on four ambitious goals. First, members promised <strong>collective security</strong>—standing together so an attack on one state meant an attack on all. Second, it urged worldwide <strong>disarmament</strong> to shrink dangerous armies. Third, it committed nations to <strong>improving living conditions</strong> by fighting disease, poverty, and slavery. Fourth, it tasked the League with <strong>upholding Versailles</strong> and the wider Paris borders.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What four core aims did the League of Nations Covenant set out in 1920?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">Assembly, Council, Court &amp; Secretariat</span>
+              <span class="block-date">1920</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">The League was organised around four central institutions. The <strong>Assembly</strong> functioned as the world parliament, where every member state held one equal vote on budgets and new members—though it met only once a year in September. Urgent crises were handled by the smaller <strong>Council</strong>, which met several times a year and was led by four permanent great powers: Britain, France, Italy, and Japan.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Alongside them sat the <strong>Permanent Court of International Justice</strong> at the Peace Palace in The Hague. Its fifteen expert judges settled legal border disputes, though they could not force nations to obey verdicts. Behind the scenes, an underfunded civil service called the <strong>Secretariat</strong> translated documents, kept records, and coordinated specialist humanitarian commissions.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did the main bodies inside the League of Nations share responsibilities?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 01: Formation, Covenant, Structure &amp; Weaknesses of the League of Nations</span>
+      <span class="pg">Page 4 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-5" data-page="5">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>01</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936)</div>
+          <h2 class="hdr-h2">Formation, Covenant, Structure &amp; Weaknesses of the League of Nations — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1920</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Powers of Enforcement: Moral Pressure &amp; Sanctions</span>
+              <span class="block-date">1920</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">To deter aggression, Article 16 of the Covenant gave the League a staged ladder of powers. First, the Council could bring warring nations to Geneva for mediation or issue public <strong>moral condemnation</strong>, warning an aggressor that world opinion stood against it. For small European states dependent on goodwill, diplomatic shame could be persuasive.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">If words failed, members were meant to impose <strong>economic sanctions</strong>—cutting off trade, loans, and raw materials to starve an aggressor’s war machine. Crucially, however, the League had no <strong>standing army</strong> of its own. Military force depended entirely on Britain and France volunteering their own troops—something war-weary voters refused to risk for distant disputes.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What powers could the League use to stop an aggressor, and what was missing?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">Missing Great Powers: USA, USSR &amp; Germany</span>
+              <span class="block-date">1920–1926</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">The League’s deepest birth defect was who sat outside its doors. Most devastating was the <strong>absence of the USA</strong>. Even though President Wilson had designed the League, the Republican US Senate voted against joining in 1919–20. Without the world’s wealthiest industrial giant, League economic sanctions lost their bite, because sanctioned aggressors could simply keep trading with American businesses.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Two other European giants were barred at the start. Defeated <strong>Germany</strong> was excluded until 1926, reinforcing resentment that Geneva was a "victors’ club". Meanwhile, Western leaders refused to admit the Communist <strong>USSR</strong> until 1934. That left exhausted Britain and France to lead the League—two rivals who disagreed constantly over whether to rebuild or restrain Germany.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did the absence of the USA, USSR, and Germany weaken the League from birth?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">The Unanimity Rule &amp; Paralysing Structural Weaknesses</span>
+              <span class="block-date">1920</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Beyond missing members, built-in <strong>structural weaknesses</strong> slowed the League to a crawl. Both the Assembly and the Council operated under the <strong>unanimity rule</strong>, meaning major decisions required every single voting member to agree. On top of that, each permanent Council member—Britain, France, Italy, and Japan—held a veto that could block resolutions threatening its own interests.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Because the Assembly met just once a year and the underfunded Secretariat could not mount rapid investigations, determined aggressors could seize territory long before Geneva agreed a response. Even worse, Britain and France frequently prioritised their own empires and economies over collective security. Yet during the calmer 1920s, hopes remained high that patient cooperation could still make Wilson’s dream work.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the unanimity rule and voting structure paralyse the League?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 01: Formation, Covenant, Structure &amp; Weaknesses of the League of Nations</span>
+      <span class="pg">Page 5 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-6" data-page="6">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>02</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936)</div>
+          <h2 class="hdr-h2">Early 1920s Successes &amp; Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria &amp; Commissions</h2>
+        </div>
+        <div class="hdr-dt">1920–1925</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">1921</div>
+          <div class="flow-lbl">Border Successes: Aaland Islands &amp; Upper Silesia</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1920</div>
+          <div class="flow-lbl">First Failure: The Polish Seizure of Vilna</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">Aug–Sep 1923</div>
+          <div class="flow-lbl">Corfu Incident: Mussolini Bullies Geneva</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">Oct 1925</div>
+          <div class="flow-lbl">Bulgarian Crisis: Swift Success—With Double Standards</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1920–1929</div>
+          <div class="flow-lbl">Unsung Triumphs: Humanitarian Commissions &amp; the ILO</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“How successful was the League of Nations in keeping peace and improving lives during the early 1920s?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12.7px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">Border Successes: Aaland Islands &amp; Upper Silesia</span>
+              <span class="block-date">1921</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">During its opening years, the League scored genuine peacekeeping triumphs when rival nations agreed to respect arbitration. In 1921, Sweden and Finland came close to fighting over the strategic <strong>Aaland Islands</strong> in the Baltic Sea. Both countries invited the League to decide. Geneva awarded the islands to Finland on condition that Swedish-speaking islanders kept their language and no forts were built—and Sweden accepted the verdict.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">That same year, the League tackled <strong>Upper Silesia</strong>, a vital coal-and-steel borderland disputed between Germany and Poland. British and French troops oversaw a peaceful plebiscite in 1921. The League then split the region along voting lines: rural areas went to Germany and industrial towns to Poland, with shared rail and water safeguards. Both sides accepted the border for eighteen years.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did the League resolve Aaland Islands and Upper Silesia in 1921?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">First Failure: The Polish Seizure of Vilna</span>
+              <span class="block-date">1920</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">Yet whenever major Allied interests clashed with justice, the League stumbled badly. In October 1920, a Polish army marched into <strong>Vilna</strong>—the historic capital of newly independent Lithuania, though home to a large Polish population. Lithuania appealed urgently to Geneva under Article 10, expecting collective security to reverse an illegal invasion.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Although the League protested and ordered Poland to withdraw, Warsaw simply refused. France had no desire to punish Poland, viewing a strong Polish army as a vital eastern ally to contain Germany and Soviet Russia. Unwilling to send British troops alone to eastern Europe, London backed down too. Poland kept Vilna until 1939—the League’s first warning that self-interest could override the Covenant.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did the League fail to reverse Poland’s seizure of Vilna in 1920?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 02: Early 1920s Successes &amp; Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria &amp; Commissions</span>
+      <span class="pg">Page 6 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-7" data-page="7">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>02</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936)</div>
+          <h2 class="hdr-h2">Early 1920s Successes &amp; Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria &amp; Commissions — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1923–1929</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">The Corfu Incident: Mussolini Bullies Geneva</span>
+              <span class="block-date">Aug–Sep 1923</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 5.5px;">An even sharper humiliation struck at <strong>Corfu</strong> in August 1923. When an Italian general mapping the Greek-Albanian border was murdered on Greek soil, Italy’s new Fascist dictator Benito Mussolini blamed Greece without proof. Demanding huge compensation, Mussolini ordered Italian warships to bombard and occupy the Greek island of Corfu, killing fifteen civilians—many of them refugees.</p>
+<p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 0px;">Greece appealed to Geneva, and the League Council initially condemned Italy’s aggression. Yet Mussolini furious threatened to walk out of the League and instead leaned on the Conference of Ambassadors—a separate panel of Allied diplomats in Paris. Eager not to alienate Italy while France was busy occupying the Ruhr, Britain and France sided with Mussolini, forcing Greece to apologise and pay fifty million lire before Italy left.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why was the 1923 Corfu Crisis such a damaging failure for the League?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">The Bulgarian Crisis: Swift Success—With Double Standards</span>
+              <span class="block-date">Oct 1925</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 5.5px;">Two years later, Geneva won back prestige during the border clash with <strong>Bulgaria</strong> in October 1925. After Greek sentries were killed on the frontier, Greek forces invaded Bulgarian territory. Bulgaria instantly wired the League and ordered its own soldiers to offer only token resistance so international peacekeepers could intervene.</p>
+<p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 0px;">Acting with rare speed, the League Council telegraphed both capitals ordering an immediate ceasefire, dispatched neutral military observers within days, and threatened economic sanctions if Greece failed to withdraw. Greece obeyed, pulled out its army, and paid £45,000 in compensation. Yet Athens protested bitterly: the League appeared tough against small states like Greece, yet timid toward great powers like Mussolini’s Italy.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did the League succeed in Bulgaria in 1925, yet still face criticism?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Unsung Triumphs: Humanitarian Commissions &amp; the ILO</span>
+              <span class="block-date">1920–1929</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 5.5px;">Even critics agreed that the League’s <strong>humanitarian commissions</strong> achieved extraordinary everyday good. Led by Norwegian explorer Fridtjof Nansen, the <strong>refugees</strong> committee returned over 400,000 stranded prisoners of war home. Nansen also invented the famous "Nansen Passport" so stateless refugees from Russia and Turkey could cross borders legally. Meanwhile, Dame Rachel Crowdy headed the Social Questions committee curbing illegal opium and human trafficking.</p>
+<p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 0px;">Across global <strong>health</strong>, League doctors vaccinated millions against typhus, tracked global epidemics, and worked to stamp out malaria and leprosy. The Slavery Commission helped abolish <strong>slavery</strong> for 200,000 people in Sierra Leone and cut death rates on the Tanganyika railway from fifty per cent to four per cent. Finally, the International Labour Organisation (<strong>ILO</strong>) banned poisonous white lead in paint and campaigned for eight-hour working days.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What did the League’s humanitarian commissions and ILO achieve?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 02: Early 1920s Successes &amp; Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria &amp; Commissions</span>
+      <span class="pg">Page 7 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-8" data-page="8">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>03</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936)</div>
+          <h2 class="hdr-h2">Diplomacy Outside the League: Locarno, Kellogg-Briand &amp; the Great Depression</h2>
+        </div>
+        <div class="hdr-dt">1925–1933</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">Oct 1925</div>
+          <div class="flow-lbl">Locarno Treaties &amp; the "Spirit of Locarno"</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">Aug 1928</div>
+          <div class="flow-lbl">Kellogg-Briand Pact: Noble Promise, Zero Teeth</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">Oct 1929–1932</div>
+          <div class="flow-lbl">Wall Street Crash &amp; Impact of the Great Depression</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1930–1933</div>
+          <div class="flow-lbl">Depression Drives Extremism &amp; Military Aggression</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1932–1933</div>
+          <div class="flow-lbl">Failure of the World Disarmament Conference</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“Why did the hopeful diplomacy of the late 1920s collapse so quickly after the 1929 Great Depression?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 11.8px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">The Locarno Treaties &amp; the "Spirit of Locarno"</span>
+              <span class="block-date">Oct 1925</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.72; margin-bottom: 11.2px;">By 1925, European tension appeared to melt away—yet the biggest breakthroughs came from <strong>diplomacy outside the League</strong> rather than inside Geneva. In October 1925, Germany’s Gustav Stresemann, France’s Aristide Briand, and Britain’s Austen Chamberlain met at the Swiss lakeside resort of Locarno. Under the <strong>Locarno Treaties 1925</strong>, Germany voluntarily accepted its western Versailles borders with France and Belgium and promised to keep the Rhineland demilitarised.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.72; margin-bottom: 0px;">Europe hailed the "Locarno Spirit", awarding Stresemann, Briand, and Chamberlain Nobel Peace Prizes and welcoming Germany onto the League Council in September 1926. Yet Locarno hid a dangerous flaw. Stresemann carefully refused to guarantee Germany’s eastern borders with Poland and Czechoslovakia—quietly signalling that Berlin still hoped to revise the Polish Corridor and Danzig later.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What did the 1925 Locarno Treaties achieve, and what dangerous gap remained?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">The Kellogg-Briand Pact: Noble Promise, Zero Teeth</span>
+              <span class="block-date">Aug 1928</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.72; margin-bottom: 11.2px;">Optimism climbed even higher in August 1928 with the <strong>Kellogg-Briand Pact 1928</strong>, proposed by French Foreign Minister Aristide Briand and US Secretary of State Frank Kellogg. Sixty-five countries—including Germany, Japan, Italy, and the non-League United States—solemnly signed a treaty renouncing war as an instrument of national policy and promising to resolve every dispute peacefully.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.72; margin-bottom: 0px;">Newspapers celebrated the pact as the dawn of a warless age, yet shrewd diplomats recognised its emptiness. Signed completely outside the League of Nations, the Kellogg-Briand Pact contained no sanctions, no military penalties, and a huge loophole permitting "self-defence". Worse still, bypassing Geneva on both Locarno and Kellogg-Briand subtly taught nations that real diplomacy happened in private great-power clubs, not inside the League.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did the 1928 Kellogg-Briand Pact prove symbolic rather than effective?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 03: Diplomacy Outside the League: Locarno, Kellogg-Briand &amp; the Great Depression</span>
+      <span class="pg">Page 8 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-9" data-page="9">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>03</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936)</div>
+          <h2 class="hdr-h2">Diplomacy Outside the League: Locarno, Kellogg-Briand &amp; the Great Depression — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1929–1933</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">The Wall Street Crash &amp; Impact of the Great Depression</span>
+              <span class="block-date">Oct 1929–1932</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Weeks after Gustav Stresemann died in October 1929, the New York stock market collapsed in the Wall Street Crash, triggering the global <strong>Great Depression</strong>. Panicked American banks instantly demanded repayment of the short-term Dawes Plan loans that had funded European recovery. Factories closed from Berlin to Tokyo, banks failed, and tens of millions of workers lost their livelihoods.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Economic panic destroyed <strong>international cooperation</strong> overnight. Instead of working together, desperate governments threw up high import tariffs to shield their own farms and factories—causing world trade to shrink by more than half. Britain and France slashed defence budgets and grew terrified of imposing League economic sanctions that might cost their own remaining export jobs.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the 1929 Great Depression shatter international cooperation?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">Depression Drives Extremism &amp; Military Aggression</span>
+              <span class="block-date">1930–1933</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Across Europe and Asia, economic despair directly fuelled military <strong>aggression</strong>. In Japan, American tariffs destroyed vital silk exports, leaving factory workers hungry; ambitious Japanese army commanders argued that only seizing coal-rich, fertile land in neighbouring China could save Japan. In Italy, Mussolini boosted arms spending and dreamed of African conquest to distract citizens from falling wages.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">In Germany, recalled American credit pushed unemployment to six million by 1932, shattering Weimar democracy and opening the door for Adolf Hitler to become Chancellor in January 1933. Hitler openly vowed to tear up the Treaty of Versailles, rearm Germany, and conquer new territory. At the exact moment dictators grew bolder, depression-struck democracies grew weaker and more inward-looking.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did the Great Depression fuel aggression in Japan, Italy, and Germany?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Failure of the World Disarmament Conference</span>
+              <span class="block-date">1932–1933</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">The League’s Covenant had promised global disarmament in 1920, yet it took twelve years of bickering before the World Disarmament Conference finally opened in Geneva in February 1932. By then, Depression fear and Japan’s recent attack on Manchuria had poisoned the room. Delegates passed polite resolutions banning chemical warfare and bombing civilians, yet refused to scrap their own tanks or warships.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">The fatal deadlock pitted Germany against France. Germany demanded that either rival nations cut their armies to its 100,000-man Versailles level or let Germany rearm equally. Terrified of a resurgent neighbour, France flatly refused to disarm. In October 1933, Chancellor Adolf Hitler seized the excuse to storm out of both the Disarmament Conference and the League itself—turning the 1930s into an unstoppable arms race.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did the League’s 1932–1933 World Disarmament Conference end in total failure?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 03: Diplomacy Outside the League: Locarno, Kellogg-Briand &amp; the Great Depression</span>
+      <span class="pg">Page 9 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-10" data-page="10">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>04</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936)</div>
+          <h2 class="hdr-h2">Collapse of Collective Security: Manchurian Crisis (1931–33) &amp; Abyssinian Crisis</h2>
+        </div>
+        <div class="hdr-dt">1935–36</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">Sep 1931–Feb 1932</div>
+          <div class="flow-lbl">Mukden Incident &amp; Japanese Invasion of Manchuria</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">Oct 1932–Mar 1933</div>
+          <div class="flow-lbl">Lytton Report &amp; Japan Leaving the League</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">Oct 1935–Jun 1936</div>
+          <div class="flow-lbl">Mussolini’s Invasion of Abyssinia &amp; Haile Selassie’s Appeal</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">Dec 1935–Nov 1936</div>
+          <div class="flow-lbl">Hoare-Laval Pact &amp; Birth of the Rome-Berlin Axis</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1936 Verdict</div>
+          <div class="flow-lbl">Why the League Failed as a Peacekeeping Body</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“Why did the Manchurian and Abyssinian Crises destroy the League of Nations as a peacekeeping body?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12.7px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">The Mukden Incident &amp; Japanese Invasion of Manchuria</span>
+              <span class="block-date">Sep 1931–Feb 1932</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">In September 1931, collective security faced its first great-power test in north-east China. Struggling with Depression tariffs and eager for coal, iron, and farmland, officers of Japan’s Kwantung Army secretly blew up a short stretch of the Japanese-owned South Manchuria Railway. Blaming Chinese saboteurs in what became the <strong>Mukden Incident (1931)</strong>, Japanese commanders launched a full-scale <strong>Japanese invasion of Manchuria</strong> without even waiting for Tokyo’s civilian ministers.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">By February 1932, Japanese troops had conquered the entire province and set up a puppet state called Manchukuo under deposed Chinese emperor Pu Yi. China appealed urgently to Geneva under Article 16. Yet Japan was a permanent Council member thousands of miles away—and Depression-hit Britain and France dreaded losing Asian trade or fighting a distant Pacific war.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did the 1931 Mukden Incident spark the Manchurian Crisis?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">The Lytton Report &amp; Japan Leaving the League</span>
+              <span class="block-date">Oct 1932–Mar 1933</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">Instead of imposing immediate sanctions, the League sent British nobleman Lord Victor Lytton to travel by ship to Manchuria to investigate. Taking a whole year, the <strong>Lytton Report (1932)</strong> finally concluded in October 1932 that Japan had acted illegally and should return Manchuria to China. In February 1933, the League Assembly voted 42 to 1 to approve Lytton’s verdict.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Yet moral condemnation meant nothing without force. Because the USA was absent and Britain feared risking its Asian colonies like Singapore and Hong Kong, Geneva imposed zero economic sanctions and sent no ships. Japanese delegate Yosuke Matsuoka simply smiled, marched out of the chamber, and announced <strong>Japan leaving the League (1933)</strong>. Days later, Japanese troops pushed deeper into China while Hitler and Mussolini watched closely.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did the 1932 Lytton Report fail to stop Japanese aggression in Manchuria?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 04: Collapse of Collective Security: Manchurian Crisis (1931–33) &amp; Abyssinian Crisis</span>
+      <span class="pg">Page 10 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-11" data-page="11">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>04</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936)</div>
+          <h2 class="hdr-h2">Collapse of Collective Security: Manchurian Crisis (1931–33) &amp; Abyssinian Crisis — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1935–1936</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Mussolini’s Invasion of Abyssinia &amp; Haile Selassie’s Appeal</span>
+              <span class="block-date">Oct 1935–Jun 1936</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Encouraged by Geneva’s weakness over Manchuria, <strong>Mussolini</strong> used a December 1934 border clash at Walwal to launch the <strong>invasion of Abyssinia (1935)</strong>. Abyssinia (modern Ethiopia) was Africa’s oldest independent League member. Seeking a glorious empire and revenge for Italy’s 1896 defeat at Adowa, Mussolini sent modern bombers, tanks, and illegal mustard gas against lightly armed Ethiopian defenders.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Emperor <strong>Haile Selassie</strong> issued a dignified <strong>appeal</strong> to the League Assembly in Geneva, warning world leaders: "It is us today. It will be you tomorrow." Unlike distant Manchuria, Britain and France held decisive weapons right beside Italy. Yet they refused to close the <strong>Suez Canal</strong> to Italian troopships or <strong>ban oil</strong> exports, fearing war with Mussolini.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did refusing to close Suez or ban oil doom Abyssinia?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 12px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">The Hoare-Laval Pact &amp; Birth of the Rome-Berlin Axis</span>
+              <span class="block-date">Dec 1935–Nov 1936</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Worse than half-hearted sanctions was outright betrayal. Britain and France dreaded losing Italy as an anti-Hitler partner from the April 1935 Stresa Front. British Foreign Secretary Samuel Hoare and French Prime Minister Pierre Laval therefore drafted the secret <strong>Hoare-Laval Pact (December 1935)</strong>. Behind the League’s back, they offered Mussolini two-thirds of Abyssinia’s richest land to halt the war.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">When French journalists leaked the secret deal, public fury across Britain and France forced both Hoare and Laval to resign. Yet the damage was permanent. Mussolini took Addis Ababa in May 1936 and formed the <strong>Rome-Berlin Axis (1936)</strong> with Hitler. Meanwhile, Hitler exploited the Abyssinian distraction to march into the Rhineland in March 1936.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did the Hoare-Laval Pact destroy the League and backfire?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Why the League Failed as a Peacekeeping Body</span>
+              <span class="block-date">1936 Verdict</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">By summer 1936, the League of Nations was finished as a credible <strong>peacekeeping body</strong>. In July 1936, Geneva quietly lifted its toothless sanctions against Italy, and smaller countries like Belgium and Switzerland scrambled back into neutrality rather than trusting Article 16. Though the League’s health and refugee committees continued helpful work, nobody ever turned to Geneva again during the Rhineland, Austrian, Czech, or Polish crises.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Historians see the collapse as an interlocking chain. The League’s structural flaws—missing the USA, lacking a standing army, and slow unanimity—might have been survived in calm times. Yet when the Great Depression fuelled ruthless aggression in Japan, Italy, and Germany, Britain and France repeatedly put national self-interest above collective security. With Geneva broken, Europe’s democracies were left facing Hitler alone.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did the League of Nations ultimately fail as a peacekeeping body by 1936?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 04: Collapse of Collective Security: Manchurian Crisis (1931–33) &amp; Abyssinian Crisis</span>
+      <span class="pg">Page 11 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-quiz" id="page-12" data-page="12">
+    <div class="quiz-main">
+      <div class="subpage-hdr">
+        <div class="subpage-num">
+          <small>QUIZ BANK</small>
+          <span>20</span>
+        </div>
+        <div class="subpage-tt">
+          <div class="subpage-kicker">CONFLICT &amp; TENSION, 1918–1939 · KT2 (1920–1936) · ACTIVE RECALL</div>
+          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+        </div>
+        <div class="subpage-pill">Partner / Solo</div>
+      </div>
+
+      <div class="quiz-inst">
+        <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
+      </div>
+
+      <div class="quiz-grid " style="gap: 11.2px;">
+        
+        <div class="quiz-card" style="padding: 12.1px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Formation, Covenant, Structure &amp; Weaknesses of the League of Nations</span>
+            <span class="quiz-card-loc">pp. 4–5</span>
+          </div>
+          <ol class="quiz-ol" start="1" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">In which neutral European city was the headquarters of the League of Nations located?</li><li style="margin-bottom: 5.5px;">What was the name of the founding charter setting out the League’s rules and aims?</li><li style="margin-bottom: 5.5px;">What did the League aim of "collective security" mean?</li><li style="margin-bottom: 5.5px;">Besides stopping war and encouraging disarmament, what social aim was written into the Covenant?</li><li style="margin-bottom: 0px;">How often did the League of Nations Assembly meet each year?</li>
+          </ol>
+        </div>
+
+        <div class="quiz-card" style="padding: 12.1px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Early 1920s Successes &amp; Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria &amp; Commissions</span>
+            <span class="quiz-card-loc">pp. 6–7</span>
+          </div>
+          <ol class="quiz-ol" start="6" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Which two Nordic countries asked the League to settle ownership of the Aaland Islands in 1921?</li><li style="margin-bottom: 5.5px;">How did the League decide how to divide industrial Upper Silesia in 1921?</li><li style="margin-bottom: 5.5px;">What crucial condition protected islanders when Finland was awarded the Aaland Islands?</li><li style="margin-bottom: 5.5px;">For roughly how many years did the 1921 Upper Silesia border settlement hold peacefully?</li><li style="margin-bottom: 0px;">Which country’s troops seized Lithuania’s historic capital Vilna in October 1920?</li>
+          </ol>
+        </div>
+
+        <div class="quiz-card" style="padding: 12.1px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Diplomacy Outside the League: Locarno, Kellogg-Briand &amp; the Great Depression</span>
+            <span class="quiz-card-loc">pp. 8–9</span>
+          </div>
+          <ol class="quiz-ol" start="11" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Which three statesmen negotiated the Locarno Treaties in October 1925?</li><li style="margin-bottom: 5.5px;">Which borders did Germany voluntarily accept under the Locarno Treaties of 1925?</li><li style="margin-bottom: 5.5px;">What major diplomatic reward did Germany gain in September 1926 after Locarno?</li><li style="margin-bottom: 5.5px;">What dangerous omission did Gustav Stresemann deliberately leave out of the Locarno Treaties?</li><li style="margin-bottom: 0px;">How many nations signed the Kellogg-Briand Pact in August 1928?</li>
+          </ol>
+        </div>
+
+        <div class="quiz-card" style="padding: 12.1px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Collapse of Collective Security: Manchurian Crisis (1931–33) &amp; Abyssinian Crisis</span>
+            <span class="quiz-card-loc">pp. 10–11</span>
+          </div>
+          <ol class="quiz-ol" start="16" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">What staged September 1931 event gave Japan’s Kwantung Army its pretext to invade Manchuria?</li><li style="margin-bottom: 5.5px;">What name did Japan give the puppet state it established in conquered Manchuria in 1932?</li><li style="margin-bottom: 5.5px;">Why did Japanese army commanders target Chinese Manchuria in 1931?</li><li style="margin-bottom: 5.5px;">Why were Britain and France reluctant to intervene militarily in Manchuria?</li><li style="margin-bottom: 0px;">Who chaired the League commission that investigated the Japanese invasion of Manchuria?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · The League of Nations · Knowledge Retrieval Quiz</span>
+      <span class="pg">Page 12 / 12</span>
+    </footer>
+  </section>
+
+</body></html>

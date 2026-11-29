@@ -1,0 +1,954 @@
+{
+  "unitId": "aqa_conflict_interwar",
+  "optionCode": "8145/1B/B",
+  "paperLabel": "AQA Paper 1 · Section B (Wider World Depth Study)",
+  "courseTitle": "Conflict and Tension: The Inter-War Years, 1918–1939",
+  "examDateBoundary": "1918–1939",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/B). Independent educational resource — not endorsed by AQA.",
+  "nonExaminedContextNote": "First World War alliances (1914–18) provide essential baseline context; Second World War battles after 3 September 1939 lie outside AQA Option 1B/B.",
+  "rescueTop10": [
+    {
+      "year": "Nov 1918–Jun 1919",
+      "event": "Armistice, Aims of the Big Three & Compromises at Paris",
+      "significance": "Wilson’s Fourteen Points clashed with Clemenceau’s French security demands and Lloyd George’s trade/naval realism, producing tense compromises without German delegates."
+    },
+    {
+      "year": "28 Jun 1919",
+      "event": "Treaty of Versailles: Diktat, War Guilt, £6.6bn & Disarmament",
+      "significance": "Article 231 pinned War Guilt onto Germany for £6.6bn reparations; Germany lost 13% of land (Alsace-Lorraine, Polish Corridor, Saar, colonies), Anschluss was banned, army cut to 100,000, and Rhineland demilitarised."
+    },
+    {
+      "year": "1919–1923",
+      "event": "German Outrage, US Rejection & Wider Paris Treaties",
+      "significance": "German fury sparked the Kapp Putsch and 1923 Ruhr hyperinflation; the US Senate rejected Versailles; Saint-Germain, Trianon, Neuilly, and Sèvres created new states with explosive minorities."
+    },
+    {
+      "year": "Jan 1920",
+      "event": "League of Nations Covenant, Structure & Structural Flaws",
+      "significance": "Opened in Geneva for collective security and disarmament, yet crippled from birth by US absence, excluded Germany/USSR, unanimity rule, Council vetoes, and zero standing army."
+    },
+    {
+      "year": "1920–1928",
+      "event": "1920s Disputes, Humanitarian Agencies, Locarno & Kellogg-Briand",
+      "significance": "Solved Aaland, Upper Silesia, and Bulgaria plus major refugee/health/ILO gains, yet failed at Vilna (1920) and Corfu (1923) while Locarno (1925) and Kellogg-Briand (1928) bypassed Geneva."
+    },
+    {
+      "year": "1929–1933",
+      "event": "Great Depression, Manchurian Crisis & Disarmament Collapse",
+      "significance": "Wall Street Crash wrecked cooperation via tariffs; Japan staged Mukden (1931), ignored the year-late Lytton Report (1932), and quit (1933) just before Hitler quit Geneva in Oct 1933."
+    },
+    {
+      "year": "1935–1936",
+      "event": "Abyssinian Crisis, Hoare-Laval Pact & Collapse of the League",
+      "significance": "Mussolini invaded Ethiopia with mustard gas; Britain kept Suez open, omitted oil, and leaked the secret Hoare-Laval Pact—killing Geneva and forging the 1936 Rome-Berlin Axis."
+    },
+    {
+      "year": "1933–1936",
+      "event": "Hitler’s Aims, Saar, Rearmament, Naval Pact & Rhineland",
+      "significance": "After the 1934 Dollfuss setback, Hitler won the 90% Saar vote (1935), unveiled the Luftwaffe/conscription, split Allies via the Naval Pact, and remilitarised the Rhineland unopposed (Mar 1936)."
+    },
+    {
+      "year": "1936–1939",
+      "event": "Guernica, Anschluss (Mar 38), Munich (Sep 38) & Prague (Mar 39)",
+      "significance": "Spanish Civil War air terror and the Axis cleared Anschluss (Mar 1938); Chamberlain’s Munich deal ceded Sudetenland excluding Prague and Moscow until March 1939 Prague ended Appeasement."
+    },
+    {
+      "year": "Aug–Sep 1939",
+      "event": "Nazi-Soviet Pact (23 Aug), Poland Invaded (1 Sep) & War (3 Sep)",
+      "significance": "After failed Moscow talks, Hitler and Stalin signed the Nazi-Soviet Pact secretly partitioning Poland; Blitzkrieg struck on 1 September and Britain and France declared war on 3 September 1939."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Part one: Peacemaking, 1918–1919",
+      "dateFence": "1918–1920",
+      "outsideFenceWarning": "Part 1 focuses strictly on Peacemaking (Armistice, Big Three aims, Versailles terms, Allied/German reactions, sister treaties, and 1919 fairness debate).",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "The Armistice and aims of the peacemakers",
+          "dateFence": "1918–1919",
+          "outsideFenceTrap": "Part 1 focuses strictly on Peacemaking (Armistice, Big Three aims, Versailles terms, Allied/German reactions, sister treaties, and 1919 fairness debate).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "The Armistice & Devastated Europe & Woodrow Wilson & the Fourteen Points",
+              "dateTag": "Nov 1918",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did Europe’s condition in November 1918 make peacemaking so urgent?",
+              "facts": [
+                "When the November 1918 Armistice ended fighting, Europe faced over ten million dead soldiers, flattened French farmland, Spanish flu, and four collapsed empires, creating urgent demands for security and recovery.",
+                "Woodrow Wilson aimed to prevent future wars without punishing Germany too harshly, using his Fourteen Points to champion national self-determination, disarmament, free trade, and a League of Nations.",
+                "Specification focus: The November 1918 Armistice and the devastated state of Europe; Aims of the ‘Big Three’ at Paris: Woodrow Wilson Fourteen Points, Georges Clemenceau, and David Lloyd George."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on the armistice & devastated europe."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "armistice"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Georges Clemenceau & French Security, David Lloyd George & British Realism & Clashes & Compromises in Paris",
+              "dateTag": "Jan–Mar 1919",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did David Lloyd George seek a middle ground between Wilson and Clemenceau?",
+              "facts": [
+                "Having suffered two German invasions since 1870, 1.4 million dead soldiers, and ruined north-eastern farmland and coalmines, Georges Clemenceau demanded heavy reparations and German disarmament to guarantee permanent French security.",
+                "David Lloyd George wanted to protect Britain’s Royal Navy and empire while satisfying voters demanding punishment, yet he feared crippling Germany would ruin British trade and spread Russian Communism.",
+                "Because Wilson, Clemenceau, and Lloyd George held incompatible goals, fierce clashes forced compromises: Clemenceau dropped an independent Rhineland for demilitarisation, while Wilson accepted harsher German penalties to save his League. (Clashes and compromises between the Big Three)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1918–1919 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "fourteen points"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "The Treaty of Versailles: main terms",
+          "dateFence": "June 1919",
+          "outsideFenceTrap": "Part 1 focuses strictly on Peacemaking (Armistice, Big Three aims, Versailles terms, Allied/German reactions, sister treaties, and 1919 fairness debate).",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "The Diktat in the Hall of Mirrors & Article 231 War Guilt & £6.6bn Reparations",
+              "dateTag": "28 Jun 1919",
+              "lessonIndex": 1,
+              "recallPrompt": "Why did Germans brand the Treaty of Versailles a \"Diktat\"?",
+              "facts": [
+                "Germans called Versailles a \"Diktat\" (dictated peace) because Allied leaders barred Germany from negotiations and gave German ministers days to sign all 440 clauses under threat of renewed invasion.",
+                "Article 231 forced Germany to accept sole War Guilt for causing the war, providing the legal foundation for the Allies to set £6.6 billion in reparations in 1921—payments stretching until 1984.",
+                "Specification focus: Diktat, territorial losses Alsace-Lorraine, Polish Corridor, Saar, colonies, and ban on Anschluss."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on the diktat in the hall of mirrors."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "diktat"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "European Territorial Losses & Ban on Anschluss, Severe Military Restrictions & Demilitarisation & The League Covenant & Double Standards",
+              "dateTag": "1919–1920",
+              "lessonIndex": 1,
+              "recallPrompt": "How did Versailles’s military restrictions leave Germany feeling defenceless?",
+              "facts": [
+                "Germany lost 13% of its European land—including Alsace-Lorraine to France, the Polish Corridor and Danzig to Poland, and the Saar coalfields to League control for 15 years—alongside a strict ban on Anschluss with Austria.",
+                "Versailles cut Germany to a 100,000-man volunteer army with no conscription, tanks, submarines, or air force, capped the navy at six battleships, and kept the Rhineland permanently demilitarised.",
+                "Although the League Covenant formed the opening articles of Versailles to uphold peace, Germany was barred from joining until it proved peaceful, reinforcing German anger that Versailles enforced victors’ justice. (Military restrictions 100,000 army, no air force/submarines, Rhineland demilitarised, Article 231 War Guilt, and £6.6 billion reparations)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across June 1919 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "alsace-lorraine"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "Reactions and satisfaction of the Allies and Germany",
+          "dateFence": "1919–1923",
+          "outsideFenceTrap": "Part 1 focuses strictly on Peacemaking (Armistice, Big Three aims, Versailles terms, Allied/German reactions, sister treaties, and 1919 fairness debate).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "German Outrage & Blow to the Weimar Republic & Reparations Default, Ruhr Crisis & Hyperinflation",
+              "dateTag": "1919–1920",
+              "lessonIndex": 2,
+              "recallPrompt": "How did German outrage over Versailles damage the young Weimar Republic?",
+              "facts": [
+                "German outrage smeared Weimar democrats as \"November Criminals\", sparking protests, the 1920 Kapp Putsch by angry Freikorps veterans, and hundreds of right-wing political assassinations.",
+                "When Germany fell behind on reparations in January 1923, French and Belgian troops occupied the industrial Ruhr; Weimar funded striking workers by printing banknotes, triggering devastating hyperinflation.",
+                "Specification focus: German outrage and impact on the Weimar Republic."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on german outrage & blow to the weimar republic."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "weimar republic"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "Mixed Allied Reactions Among the Big Three, The Other Peace Treaties: Saint-Germain, Trianon, Neuilly & Sèvres & New European States & Unresolved Minority Flashpoints",
+              "dateTag": "1919–1920",
+              "lessonIndex": 2,
+              "recallPrompt": "How did the other peace treaties punish Germany’s defeated wartime allies?",
+              "facts": [
+                "Each leader had mixed Allied reactions: Clemenceau gained Alsace-Lorraine yet lost an independent Rhineland; Lloyd George saved the Royal Navy yet feared a harsh peace; Wilson won his League yet the US Senate rejected Versailles.",
+                "Four other peace treaties broke up Germany’s allies: Saint-Germain (Austria) and Trianon (Hungary) dismantled Austria-Hungary, Neuilly trimmed Bulgaria, and Sèvres broke apart the Ottoman Empire until Turkey forced Lausanne in 1923.",
+                "Although new European states like Poland, Czechoslovakia, and Yugoslavia fulfilled self-determination for millions, mixed populations left over three million Germans in Czechoslovakia’s Sudetenland and Hungarians abroad, breeding border disputes. (Mixed Allied reactions: why Clemenceau, Lloyd George, and Wilson were each partly satisfied and partly dissatisfied)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1919–1923 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "hyperinflation"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "The wider settlement and fairness of Versailles",
+          "dateFence": "1919 Context",
+          "outsideFenceTrap": "Part 1 focuses strictly on Peacemaking (Armistice, Big Three aims, Versailles terms, Allied/German reactions, sister treaties, and 1919 fairness debate).",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "The Case Against Versailles: Keynes & Economic Ruin & The Brest-Litovsk Comparison (1918)",
+              "dateTag": "1919",
+              "lessonIndex": 3,
+              "recallPrompt": "Why did economist John Maynard Keynes argue Versailles was unfair and unworkable?",
+              "facts": [
+                "John Maynard Keynes resigned from the British delegation in 1919 and argued Versailles was an unworkable \"Carthaginian peace\" whose £6.6 billion reparations and land losses would bankrupt Germany and drag all Europe into crisis.",
+                "In March 1918 Germany forced Soviet Russia to sign the Treaty of Brest-Litovsk, taking 34% of Russia’s population, 32% of its farmland, and 54% of its industry—far harsher than Versailles’s 13% German land loss.",
+                "Specification focus: Other peace treaties Saint-Germain, Trianon, Neuilly, Sèvres and the creation of new European states."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on the case against versailles: keynes & economic ruin."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "carthaginian peace"
+            },
+            {
+              "id": "kt1_4_a2",
+              "title": "The Context of 1919: Impossible Pressures on the Peacemakers, Was Versailles Workable? The 1920s Recovery Test & The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain",
+              "dateTag": "1924–1929",
+              "lessonIndex": 3,
+              "recallPrompt": "What evidence from 1924–1929 suggests Versailles was actually workable?",
+              "facts": [
+                "In the context of 1919, the Big Three worked at breakneck speed amid famine, Spanish flu, revolutions, and grieving democratic electorates while empires had already collapsed on the ground.",
+                "Between 1924 and 1929, the Dawes Plan, Locarno Treaties, Germany’s 1926 League entry, and the 1929 Young Plan cut reparations and restored German industry past 1913 levels, proving Versailles could be revised peacefully.",
+                "Many historians argue Versailles was neither completely fair nor monstrous: its real flaw was sitting awkwardly in the middle—harsh enough to fuel German resentment yet leaving Germany intact and strong—while war ultimately depended on 1930s failures. (Debating how fair and workable the Treaty of Versailles was in the context of 1919)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1919 Context to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "john maynard keynes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Part two: The League of Nations and international peace, 1920–1939",
+      "dateFence": "1920–1936",
+      "outsideFenceWarning": "Part 2 tracks the League of Nations from its 1920 Covenant and 1920s disputes/diplomacy through the 1929 Depression, Manchuria (1931–33), and Abyssinia (1935–36).",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "Formation, structure, and early membership of the League",
+          "dateFence": "1920",
+          "outsideFenceTrap": "Part 2 tracks the League of Nations from its 1920 Covenant and 1920s disputes/diplomacy through the 1929 Depression, Manchuria (1931–33), and Abyssinia (1935–36).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Birth of the League & the Covenant Aims & Assembly, Council, Court & Secretariat",
+              "dateTag": "Jan 1920",
+              "lessonIndex": 4,
+              "recallPrompt": "What four core aims did the League of Nations Covenant set out in 1920?",
+              "facts": [
+                "Opened in Geneva in January 1920, the League Covenant set four aims: preventing aggression through collective security, encouraging disarmament, improving living conditions worldwide, and upholding Versailles.",
+                "The Assembly met yearly with one vote per nation, the smaller Council (led by Britain, France, Italy, and Japan) handled emergencies, the Permanent Court judged legal disputes in The Hague, and the Secretariat ran daily administration.",
+                "Specification focus: Covenant aims: collective security, disarmament, improving living conditions, and upholding Versailles; Structure and powers: Assembly, Council, Permanent Court of International Justice, Secretariat, moral condemnation, and economic sanctions."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on birth of the league & the covenant aims."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "covenant"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "Powers of Enforcement: Moral Pressure & Sanctions, Missing Great Powers: USA, USSR & Germany & The Unanimity Rule & Paralysing Structural Weaknesses",
+              "dateTag": "1920–1926",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did the absence of the USA, USSR, and Germany weaken the League from birth?",
+              "facts": [
+                "Under Article 16, the League could issue moral condemnation and impose economic sanctions to cut off an aggressor’s trade, yet it lacked a standing army of its own to enforce decisions by force.",
+                "The absence of the USA robbed the League of the world’s richest economy and crippled economic sanctions, while excluding Germany (until 1926) and Communist USSR (until 1934) made it look like a biased victors’ club.",
+                "Because the Assembly met only once a year and decisions in both Assembly and Council required the unanimity rule—plus permanent Council vetoes—a single nation could stall or block emergency action. (Structural weaknesses: absence of the USA, USSR, and Germany, unanimity rule, and lack of a standing army)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1920 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "assembly"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "The League in the 1920s: successes, failures, and diplomacy",
+          "dateFence": "1920–1925",
+          "outsideFenceTrap": "Part 2 tracks the League of Nations from its 1920 Covenant and 1920s disputes/diplomacy through the 1929 Depression, Manchuria (1931–33), and Abyssinia (1935–36).",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Border Successes: Aaland Islands & Upper Silesia & First Failure: The Polish Seizure of Vilna",
+              "dateTag": "1921",
+              "lessonIndex": 5,
+              "recallPrompt": "How did the League resolve Aaland Islands and Upper Silesia in 1921?",
+              "facts": [
+                "In 1921 the League awarded the Aaland Islands to Finland with Swedish minority protections—which Sweden accepted—and partitioned Upper Silesia between Germany and Poland after a supervised plebiscite.",
+                "When a Polish army seized Lithuania’s capital Vilna in 1920, the League protested but took no action because France wanted Poland as an eastern ally against Germany and Britain refused to send troops alone.",
+                "Specification focus: Successes: Aaland Islands 1921, Upper Silesia 1921, Bulgaria 1925, and humanitarian commissions refugees, health, slavery, ILO."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on border successes: aaland islands & upper silesia."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "aaland islands"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "The Corfu Incident: Mussolini Bullies Geneva, The Bulgarian Crisis: Swift Success—With Double Standards & Unsung Triumphs: Humanitarian Commissions & the ILO",
+              "dateTag": "Oct 1925",
+              "lessonIndex": 5,
+              "recallPrompt": "Why did the League succeed in Bulgaria in 1925, yet still face criticism?",
+              "facts": [
+                "When Italian dictator Mussolini bombarded and occupied Greek Corfu in 1923 after an Italian general’s murder, Britain and France bypassed the League via the Conference of Ambassadors and forced Greece to apologise and pay 50 million lire.",
+                "When Greek troops invaded Bulgaria in October 1925 after border sentries were shot, the League swiftly ordered a ceasefire, sent observers, and fined Greece—yet Greeks bitterly complained of double standards compared with Italy at Corfu.",
+                "The League’s humanitarian commissions freed 200,000 enslaved people in Sierra Leone, repatriated 400,000 prisoners and aided refugees via Nansen Passports, fought malaria and leprosy via the Health Committee, and improved working hours through the ILO. (Failures: Vilna 1920, Corfu 1923, and diplomacy outside the League Locarno Treaties 1925, Kellogg-Briand Pact 1928)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1920–1925 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "vilna"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "The Depression and the Manchurian Crisis, 1931–1933",
+          "dateFence": "1925–1933",
+          "outsideFenceTrap": "Part 2 tracks the League of Nations from its 1920 Covenant and 1920s disputes/diplomacy through the 1929 Depression, Manchuria (1931–33), and Abyssinia (1935–36).",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "The Locarno Treaties & the \"Spirit of Locarno\" & The Kellogg-Briand Pact: Noble Promise, Zero Teeth",
+              "dateTag": "Oct 1925",
+              "lessonIndex": 6,
+              "recallPrompt": "What did the 1925 Locarno Treaties achieve, and what dangerous gap remained?",
+              "facts": [
+                "Negotiated as diplomacy outside the League, the Locarno Treaties 1925 saw Germany voluntarily accept its western borders with France and Belgium and paved the way for 1926 League entry—yet gave no guarantee for Germany’s eastern borders with Poland or Czechoslovakia.",
+                "Signed by 65 nations including the USA, the Kellogg-Briand Pact 1928 pledged never to use war to settle disputes, yet contained zero sanctions or enforcement machinery to punish any state that broke it.",
+                "Specification focus: Impact of the Great Depression on international cooperation and aggression."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on the locarno treaties & the \"spirit of locarno\"."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "locarno treaties"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "The Wall Street Crash & Impact of the Great Depression, Depression Drives Extremism & Military Aggression & Failure of the World Disarmament Conference",
+              "dateTag": "1930–1933",
+              "lessonIndex": 6,
+              "recallPrompt": "Why did the Great Depression fuel aggression in Japan, Italy, and Germany?",
+              "facts": [
+                "After the October 1929 Wall Street Crash, US banks recalled foreign loans, world trade plunged by over half, and countries erected tariff walls—replacing international cooperation with selfish economic nationalism.",
+                "Depression despair drove voters and generals toward aggression: Japan’s silk export collapse pushed army leaders to eye Manchuria’s resources, Mussolini sought colonial glory to distract from poverty, and six million jobless Germans propelled Hitler to power in 1933.",
+                "Opening late in 1932 amid Depression suspicion, the Disarmament Conference collapsed because France refused to disarm without security guarantees, Germany demanded equal weapons, and Hitler walked out of both the conference and the League in October 1933. (Mukden Incident 1931, Japanese invasion of Manchuria, the Lytton Report 1932, and Japan leaving the League 1933)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1925–1933 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "great depression"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "The Abyssinian Crisis and collapse of the League, 1935–1936",
+          "dateFence": "1931–1936",
+          "outsideFenceTrap": "Part 2 tracks the League of Nations from its 1920 Covenant and 1920s disputes/diplomacy through the 1929 Depression, Manchuria (1931–33), and Abyssinia (1935–36).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "The Mukden Incident & Japanese Invasion of Manchuria & The Lytton Report & Japan Leaving the League",
+              "dateTag": "Sep 1931–Feb 1932",
+              "lessonIndex": 7,
+              "recallPrompt": "How did the 1931 Mukden Incident spark the Manchurian Crisis?",
+              "facts": [
+                "Hit hard by Depression tariffs, Japan’s Kwantung Army staged a minor railway explosion in the September 1931 Mukden Incident as a pretext for the Japanese invasion of Manchuria, creating puppet state Manchukuo while China begged Geneva for help.",
+                "Taking a full year to report, the October 1932 Lytton Report condemned Japanese aggression yet triggered zero economic sanctions or military action; Japan simply defied the 42–1 Assembly vote by leaving the League in March 1933.",
+                "Specification focus: Mussolini’s invasion of Abyssinia 1935, Haile Selassie’s appeal, and failure to close the Suez Canal or ban oil."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on the mukden incident & japanese invasion of manchuria."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "mukden incident"
+            },
+            {
+              "id": "kt2_4_a2",
+              "title": "Mussolini’s Invasion of Abyssinia & Haile Selassie’s Appeal, The Hoare-Laval Pact & Birth of the Rome-Berlin Axis & Why the League Failed as a Peacekeeping Body",
+              "dateTag": "Dec 1935–Nov 1936",
+              "lessonIndex": 7,
+              "recallPrompt": "How did the Hoare-Laval Pact destroy the League and backfire?",
+              "facts": [
+                "When Mussolini launched the invasion of Abyssinia in October 1935 using planes and poison gas, Emperor Haile Selassie’s appeal begged for help—yet Britain and France refused to close the Suez Canal or ban oil for fear of war with Italy.",
+                "Leaked in December 1935, the secret Hoare-Laval Pact showed Britain and France scheming to hand Mussolini two-thirds of Abyssinia behind the League’s back—shattering Geneva’s credibility while Mussolini still conquered all Abyssinia and signed the 1936 Rome-Berlin Axis.",
+                "By 1936 the League had failed as a peacekeeping body because missing great powers (especially the USA), zero standing army, Great Depression poverty, Anglo-French self-interest (Hoare-Laval), and ruthless dictators combined to kill collective security. (The Hoare-Laval Pact December 1935, Rome-Berlin Axis 1936, and why the League failed as a peacekeeping body)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1931–1936 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "lytton report"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Part three: The origins and outbreak of the Second World War, 1933–1939",
+      "dateFence": "1933–3 Sep 1939",
+      "outsideFenceWarning": "Part 3 ends cleanly with the British and French declarations of war on 3 September 1939—do not drift into 1940–45 WWII campaigns!",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "Hitler’s foreign policy aims and early challenges, 1933–1936",
+          "dateFence": "1933–1936",
+          "outsideFenceTrap": "Part 3 ends cleanly with the British and French declarations of war on 3 September 1939—do not drift into 1940–45 WWII campaigns!",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Hitler’s Foreign Policy Aims in Mein Kampf & Leaving Disarmament Talks & the Dollfuss Affair",
+              "dateTag": "1933",
+              "lessonIndex": 8,
+              "recallPrompt": "What four core foreign policy aims drove Adolf Hitler from 1933?",
+              "facts": [
+                "Hitler pursued four interlocking aims: overturning Versailles, uniting all German speakers into Grossdeutschland, conquering eastern Lebensraum (\"living space\") in Poland and the USSR, and destroying Communism.",
+                "Hitler quit the Disarmament Conference and League in October 1933 to rearm secretly, yet suffered a sharp setback in the July 1934 Dollfuss Affair when Mussolini moved Italian troops to the Austrian border to block an Austrian Nazi coup.",
+                "Specification focus: Hitler’s aims: overturning Versailles, Lebensraum, Grossdeutschland, and destroying Communism; German rearmament, leaving the Disarmament Conference 1933, the Dollfuss Affair 1934, Saar Plebiscite 1935, and Anglo-German Naval Agreement 1935."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on hitler’s foreign policy aims in mein kampf."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "lebensraum"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "The Saar Plebiscite & Open German Rearmament, The Anglo-German Naval Agreement: Splitting the Allies & Remilitarisation of the Rhineland & Allied Inaction",
+              "dateTag": "Jun 1935",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did the June 1935 Anglo-German Naval Agreement shock France and help Hitler?",
+              "facts": [
+                "In January 1935, 90% of Saarlanders voted legally in the Saar Plebiscite to rejoin Germany, handing Hitler a propaganda triumph; two months later he openly unveiled the Luftwaffe and conscription, pushing German rearmament past 550,000 troops.",
+                "Signed without consulting France or Italy, the June 1935 Anglo-German Naval Agreement let Germany build a navy up to 35% of Britain’s fleet and 45% of its submarines—officially accepting German breaches of Versailles and wrecking the Stresa Front.",
+                "In the March 1936 Remilitarisation of the Rhineland, Hitler sent just 22,000 lightly armed troops with orders to retreat if France resisted—yet Allied inaction let him fortify Germany’s western border and convinced him Britain and France were weak. (Remilitarisation of the Rhineland March 1936 and Allied inaction)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1933–1936 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "dollfuss affair"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "Alliances, the Spanish Civil War, and Anschluss, 1936–1938",
+          "dateFence": "1936–1938",
+          "outsideFenceTrap": "Part 3 ends cleanly with the British and French declarations of war on 3 September 1939—do not drift into 1940–45 WWII campaigns!",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "The Spanish Civil War & the Bombing of Guernica & The Rome-Berlin Axis & Anti-Comintern Pact",
+              "dateTag": "1936–1939",
+              "lessonIndex": 9,
+              "recallPrompt": "Why was Hitler’s intervention in Spain and Guernica so significant?",
+              "facts": [
+                "Backing fascist General Franco in the Spanish Civil War let Germany’s Luftwaffe Condor Legion test Blitzkrieg dive-bombing—destroying the Basque town of Guernica in April 1937—while terrifying democracies into avoiding war.",
+                "Fighting together in Spain forged the November 1936 Rome-Berlin Axis, while the Anti-Comintern Pact (1936–37) united Germany, Japan, and Italy against Soviet Communism—removing Mussolini’s 1934 protection of Austria and stretching Britain’s empire thin.",
+                "Specification focus: Spanish Civil War Guernica, Rome-Berlin Axis, and Anti-Comintern Pact 1936–37."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on the spanish civil war & the bombing of guernica."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "spanish civil war"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Pressure on Schuschnigg & the Rigged Plebiscite, Anschluss with Austria & British/French Reactions & Czechoslovakia Surrounded: Rise of the Sudetenland Crisis",
+              "dateTag": "Mar–Apr 1938",
+              "lessonIndex": 9,
+              "recallPrompt": "How did Hitler achieve Anschluss, and how did Britain and France react?",
+              "facts": [
+                "After bullying Chancellor Schuschnigg into putting Austrian Nazis in his cabinet, Hitler threatened immediate invasion when Schuschnigg announced a free plebiscite on Austrian independence—forcing Schuschnigg to resign on 11 March 1938.",
+                "German troops marched unopposed into Austria on 12 March 1938, securing a rigged 99.7% plebiscite under SS terror; British and French reactions stayed limited to verbal protests because both viewed union as self-determination and feared war.",
+                "Surrounded on three sides after Anschluss, democratic Czechoslovakia held over three million German speakers in the mountainous Sudetenland—alongside its frontier forts and huge Škoda arms factories—making it Hitler’s ideal next target. (Anschluss with Austria March 1938: Schuschnigg, plebiscite, and British/French reactions)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1936–1938 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "anti-comintern pact"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "The Sudeten Crisis, Munich Agreement, and Appeasement, 1938",
+          "dateFence": "1938–Mar 1939",
+          "outsideFenceTrap": "Part 3 ends cleanly with the British and French declarations of war on 3 September 1939—do not drift into 1940–45 WWII campaigns!",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Neville Chamberlain & Arguments For Appeasement & Critics of Appeasement: Churchill, Rathbone & Moral Danger",
+              "dateTag": "1937–1938",
+              "lessonIndex": 10,
+              "recallPrompt": "What were the main arguments for Neville Chamberlain’s policy of Appeasement?",
+              "facts": [
+                "Supporters of Neville Chamberlain’s Appeasement argued it avoided repeating WWI slaughter and Guernica bombing, bought vital time for Britain to build RAF Spitfires and radar, addressed genuine Versailles grievances, and kept Germany as a buffer against Soviet Communism.",
+                "Critics such as Winston Churchill and Independent MP Eleanor Rathbone argued Appeasement was morally cowardly and strategically suicidal: every concession convinced Hitler the democracies were weak, encouraged bigger demands, and sacrificed loyal allies.",
+                "Specification focus: Neville Chamberlain’s policy of Appeasement: arguments for and against; The Sudetenland Crisis, Munich Conference September 1938, and exclusion of Czechoslovakia and the USSR."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on neville chamberlain & arguments for appeasement."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "appeasement"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "The Sudetenland Crisis & the Munich Conference, Exclusion of Czechoslovakia & the USSR: Fateful Consequences & Occupation of Prague & the End of Appeasement",
+              "dateTag": "Sep 1938",
+              "lessonIndex": 10,
+              "recallPrompt": "Why was the exclusion of Czechoslovakia and the USSR at Munich so disastrous?",
+              "facts": [
+                "As war loomed during the Sudetenland Crisis, Chamberlain flew to Germany three times before signing the Munich Conference deal (September 1938) with Hitler, Daladier, and Mussolini—handing the Sudetenland to Germany in return for Hitler’s promise of peace.",
+                "The exclusion of Czechoslovakia stripped Prague of its mountain forts and 35-division army without consent, while excluding the USSR convinced Stalin that Britain and France hoped to steer Hitler’s aggression eastward toward Russia.",
+                "Hitler’s March 1939 occupation of the rest of Czechoslovakia smashed his Munich pledge, seized non-German Czechs and the Škoda arms works, proved he wanted European conquest rather than Versailles fairness, and triggered the end of Appeasement. (Occupation of the rest of Czechoslovakia March 1939 and the end of Appeasement)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1938–Mar 1939 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "munich conference"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "The Nazi-Soviet Pact and the outbreak of war, August–September 1939",
+          "dateFence": "Mar–Sep 1939",
+          "outsideFenceTrap": "Part 3 ends cleanly with the British and French declarations of war on 3 September 1939—do not drift into 1940–45 WWII campaigns!",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "The Polish Guarantee & Breakdown of Anglo-French-Soviet Talks & The Nazi-Soviet Pact: Motives & Secret Polish Partition",
+              "dateTag": "Mar–Aug 1939",
+              "lessonIndex": 11,
+              "recallPrompt": "Why did the Anglo-French-Soviet talks break down in summer 1939?",
+              "facts": [
+                "After issuing the March 1939 British and French guarantee to Poland, Anglo-French-Soviet talks broke down because Britain sent low-ranking officials slowly by boat, Poland refused to let Red Army troops cross its soil, and Stalin doubted Britain would actually fight.",
+                "Despite being bitter ideological enemies, the August 1939 Nazi-Soviet Pact served cynical motives: Hitler avoided a two-front war to crush Poland freely, while Stalin bought time to rebuild his purged Red Army and gained eastern Poland through a secret Polish partition.",
+                "Specification focus: British and French guarantee to Poland and breakdown of Anglo-French-Soviet talks; The Nazi-Soviet Pact August 1939: motives of Stalin and Hitler and secret Polish partition."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on the polish guarantee & breakdown of anglo-french-soviet talks."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "polish guarantee"
+            },
+            {
+              "id": "kt3_4_a2",
+              "title": "The Invasion of Poland Begins, British & French Declarations of War & Historical Responsibility for the Outbreak of War",
+              "dateTag": "3 Sep 1939",
+              "lessonIndex": 11,
+              "recallPrompt": "Why did Britain and France finally declare war on Germany on 3 September 1939?",
+              "facts": [
+                "Using a staged border incident as pretext and convinced Britain would back down, Hitler launched the Invasion of Poland on 1 September 1939 as German warships shelled Westerplatte and 1.5 million Blitzkrieg troops stormed across Polish borders.",
+                "After Hitler ignored a final British ultimatum demanding withdrawal from Poland, Neville Chamberlain and France honoured their March guarantee with British/French declarations of war on 3 September 1939—leaving a stunned Hitler facing a major European war.",
+                "While Versailles grievances, the 1929 Great Depression, League collapse, Chamberlain’s Appeasement, and Stalin’s August 1939 pact all created the openings for war, most historians place primary responsibility squarely on Adolf Hitler’s relentless expansionist aims. (Invasion of Poland 1 September 1939 and British/French declarations of war 3 September 1939)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/B)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon purpose seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across Mar–Sep 1939 to wider crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "secret protocol"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

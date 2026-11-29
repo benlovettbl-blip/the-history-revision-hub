@@ -1,0 +1,310 @@
+{
+  "unit_id": "aqa_conflict_interwar",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 1 Section B Option BB: Conflict and Tension: The Inter-War Years, 1918–1939 (8145/1B/B).",
+    "disciplinary_threads": "Strict AQA Paper 1B Tariffs (40 marks + 4 SPaG = 44 marks, 60 mins): Q1 Source A supports/opposes — How do you know? (4m), Q2 How useful are Sources B and C? (12m), Q3 Write an account of how X caused international crisis (8m), Q4 Statement evaluation essay (16m + 4 SPaG).",
+    "non_specialist_summary": "AQA Option 1B/B traces international diplomacy across twenty-one inter-war years: Part 1 Peacemaking (Armistice, Big Three, Treaty of Versailles, reactions & sister treaties), Part 2 The League of Nations (Covenant, structure, 1920s successes/failures, Locarno, Great Depression, Manchuria & Abyssinia), and Part 3 Origins & Outbreak of WWII (Hitler’s aims, Rhineland, Spain/Axis, Anschluss, Munich Appeasement, Prague, Nazi-Soviet Pact & Poland)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 The Armistice and aims of the peacemakers: The November 1918 Armistice and the devastated state of Europe; Aims of the Big Three at Paris: Woodrow Wilson (Fourteen Points), Georges Clemenceau, and David Lloyd George; Clashes and compromises between the Big Three. (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the Big Three clash so sharply when peacemaking began in Paris in 1919?",
+      "discussion_guidance": "Because Wilson, Clemenceau, and Lloyd George held incompatible goals, fierce clashes forced compromises: Clemenceau dropped an independent Rhineland for demilitarisation, while Wilson accepted harsher German penalties to save his League.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1918–1919 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the Big Three clash so sharply when peacemaking began in Paris in 1919?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Wilson’s speech convinced many Germans in October 1918 that signing an armistice would lead to a moderate peace based on fairness rather than punishment. Class Discussion: Why did Wilson’s promise of protection for \"great and small states alike\" alarm European imperial powers like Britain and France?",
+        "Source B": "Germany had invaded France in both 1870 and 1914, leaving French politicians terrified that Germany’s larger population would quickly recover and strike again. Class Discussion: Was Clemenceau being vengeful in Source B, or simply realistic about France’s geography?",
+        "Source C": "Published in March 1919 while the Big Three argued in Paris, British commentators doubted whether Wilson’s untested League could keep peace without real armed power. Class Discussion: Why is a British satirical magazine from March 1919 valuable to a historian studying European doubts about Wilson?",
+        "Source D": "Lloyd George retreated to Fontainebleau with close advisers in March 1919 to urge Clemenceau to soften territorial demands before Germany turned to revolution. Class Discussion: Why did Lloyd George share this warning in a confidential memorandum rather than a public newspaper interview?",
+        "Source E": "Although commissions studied borders and economics, major deadlocks were settled behind closed doors by Wilson, Clemenceau, and Lloyd George—with defeated nations excluded altogether. Class Discussion: How did excluding defeated powers and side-lining smaller delegations shape reactions to the final treaties?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "1.2 The Treaty of Versailles: main terms: Diktat, territorial losses (Alsace-Lorraine, Polish Corridor, Saar, colonies), and ban on Anschluss; Military restrictions (100,000 army, no air force/submarines, Rhineland demilitarised), Article 231 War Guilt, and £6.6 billion reparations. (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the terms of the Treaty of Versailles shock Germany so profoundly in June 1919?",
+      "discussion_guidance": "Although the League Covenant formed the opening articles of Versailles to uphold peace, Germany was barred from joining until it proved peaceful, reinforcing German anger that Versailles enforced victors’ justice.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across June 1919 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the terms of the Treaty of Versailles shock Germany so profoundly in June 1919?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "American legal advisers originally drafted Article 231 to establish financial liability, but Germans translated it bitterly as the Kriegsschuldfrage (War Guilt Clause). Class Discussion: Why did Article 231 hurt German national pride even more deeply than the loss of overseas colonies?",
+        "Source B": "Brockdorff-Rantzau remained seated while speaking to the Allies—an act Clemenceau viewed as arrogant defiance—before resigning rather than signing the treaty. Class Discussion: How useful is Brockdorff-Rantzau’s speech to a historian studying why the Weimar Republic struggled to defend Versailles?",
+        "Source C": "In June 1919, most British and French newspapers greeted the military clauses with relief rather than sympathy for defeated Germany. Class Discussion: Compare Sources B and C: why did German and British audiences judge the exact same treaty so differently in June 1919?",
+        "Source D": "German army commanders secretly evaded parts of these clauses during the 1920s by training pilots and tank crews inside Soviet Russia under the 1922 Treaty of Rapallo. Class Discussion: Why did restricting Germany to a 100,000-man army while neighbours kept large armies become a powerful propaganda weapon for German nationalists?",
+        "Source E": "Danzig’s status as a Free City remained one of the sharpest territorial flashpoints of the inter-war years—and became Hitler’s pretext for invading Poland in September 1939. Class Discussion: Why was it impossible for the Big Three to give Poland sea access without angering German speakers in Danzig and East Prussia?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "1.3 Reactions and satisfaction of the Allies and Germany; 1.4 Wider settlement: German outrage and impact on the Weimar Republic; Mixed Allied reactions: why Clemenceau, Lloyd George, and Wilson were each partly satisfied and partly dissatisfied; Other peace treaties (Saint-Germain, Trianon, Neuilly, Sèvres) and the creation of new European states. (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the Treaty of Versailles and the wider peace settlements leave Europe bitterly divided?",
+      "discussion_guidance": "Although new European states like Poland, Czechoslovakia, and Yugoslavia fulfilled self-determination for millions, mixed populations left over three million Germans in Czechoslovakia’s Sudetenland and Hungarians abroad, breeding border disputes.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1919–1923 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the Treaty of Versailles and the wider peace settlements leave Europe bitterly divided?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Right-wing German newspapers and veteran groups immediately targeted Weimar democrats as traitors, creating fertile ground for extremist movements. Class Discussion: How does Source A help explain why Hitler’s later promise to smash Versailles appealed to many conservative Germans?",
+        "Source B": "Many French citizens agreed with Foch; they blamed Clemenceau for compromising with Wilson and Lloyd George and voted Clemenceau out of office in January 1920. Class Discussion: How does Foch’s complaint prove that Germans were not the only Europeans dissatisfied with Versailles in 1919?",
+        "Source C": "Despite Woodrow Wilson’s exhausting nationwide speaking tour, the Republican-led Senate rejected the Treaty of Versailles in November 1919 and again in March 1920. Class Discussion: How did the US Senate’s rejection weaken BOTH French security and the newly created League of Nations?",
+        "Source D": "Revisionist anger over Trianon later pushed Hungary into alliance with Fascist Italy and Nazi Germany during the 1930s. Class Discussion: Why do historians warn students never to focus solely on Versailles when explaining inter-war European instability?",
+        "Source E": "Czechoslovakia remained the only functioning parliamentary democracy in central Europe throughout the 1930s until its dismemberment at Munich in 1938. Class Discussion: How does reading Source E alongside Sources A and D complicate any simple judgement that the Paris treaties were a total failure?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "1.4 Evaluating the fairness and workability of Versailles: Debating how fair and workable the Treaty of Versailles was in the context of 1919 (John Maynard Keynes vs modern historians; comparison with Brest-Litovsk; time pressures and public passions). (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Was the Treaty of Versailles a disastrous failure or the best workable peace possible in 1919?",
+      "discussion_guidance": "Many historians argue Versailles was neither completely fair nor monstrous: its real flaw was sitting awkwardly in the middle—harsh enough to fuel German resentment yet leaving Germany intact and strong—while war ultimately depended on 1930s failures.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1919 Context to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Was the Treaty of Versailles a disastrous failure or the best workable peace possible in 1919?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Keynes’s book became hugely influential in Britain and the USA, convincing many voters and politicians in the 1920s and 1930s that Germany had genuine grievances. Class Discussion: Why did Keynes’s economic critique carry far more weight in Britain than in France?",
+        "Source B": "Published in the left-wing Daily Herald six weeks before signing, Dyson’s prophetic cartoon predicted the outbreak of the Second World War almost to the exact year. Class Discussion: What makes Will Dyson’s May 1919 cartoon such a striking piece of evidence for evaluating contemporary reactions to Versailles?",
+        "Source C": "Over 750,000 French homes and 20,000 factories were damaged or destroyed during the fighting in northern France. Class Discussion: Whose argument feels more convincing in the immediate context of 1919–20—Keynes in Source A or Clemenceau in Source C?",
+        "Source D": "Allied leaders frequently cited Brest-Litovsk in 1919 when rejecting German complaints that Versailles violated Wilson’s principles. Class Discussion: Does Germany’s harsh treatment of Russia in 1918 justify imposing harsh terms on Germany’s new democratic republic in 1919?",
+        "Source E": "Modern scholarship has largely moved away from Keynes’s 1919 condemnation, noting that Europe recovered well in 1924–29 before the Wall Street Crash. Class Discussion: How does Source E show that historical judgements on Versailles have changed since 1919?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 Formation, structure, and early membership of the League: Covenant aims (collective security, disarmament, improving living conditions, upholding Versailles); Structure and powers (Assembly, Council, Permanent Court of International Justice, Secretariat, moral condemnation, economic sanctions); Structural weaknesses (absence of the USA, USSR, and Germany, unanimity rule, lack of a standing army). (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Was the League of Nations fatally flawed in its membership and structure from the day it opened?",
+      "discussion_guidance": "Because the Assembly met only once a year and decisions in both Assembly and Council required the unanimity rule—plus permanent Council vetoes—a single nation could stall or block emergency action.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1920 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Was the League of Nations fatally flawed in its membership and structure from the day it opened?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Article 10 was the exact clause US Senator Henry Cabot Lodge attacked most fiercely, claiming it could drag American soldiers into foreign wars without Congress approving. Class Discussion: Why was there such a huge gap between the tough wording of Article 16 on paper and how Britain and France actually behaved in crises?",
+        "Source B": "Published weeks after the US Senate first rejected the Treaty of Versailles in November 1919, this iconic cartoon captured European shock at American withdrawal. Class Discussion: Why is the image of a missing \"keystone\" such an effective metaphor for the USA’s absence from the League of Nations?",
+        "Source C": "In 1920, following the horror of WWI, many liberal politicians genuinely hoped public opinion and open diplomacy would deter aggression. Class Discussion: Why did Balfour’s faith in \"moral judgement\" work against small democracies in the 1920s but fail against dictators in the 1930s?",
+        "Source D": "British commentators felt deeply let down because Wilson had insisted on shaping Versailles around his League before America walked away. Class Discussion: Compare Sources B and D: how do both 1919 British cartoons reflect different emotions—fear versus mockery—about US withdrawal?",
+        "Source E": "Because France distrusted the League’s lack of a standing army, Paris signed separate military alliances with Poland (1921) and Czechoslovakia (1924)—bypassing Geneva. Class Discussion: How did Britain’s and France’s differing priorities inside the Council weaken the League right from 1920?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "2.2 The League in the 1920s: successes and failures: Successes: Aaland Islands (1921), Upper Silesia (1921), Bulgaria (1925), and humanitarian commissions (refugees, health, slavery, ILO); Failures: Vilna (1920) and Corfu (1923). (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How successful was the League of Nations in keeping peace and improving lives during the early 1920s?",
+      "discussion_guidance": "The League’s humanitarian commissions freed 200,000 enslaved people in Sierra Leone, repatriated 400,000 prisoners and aided refugees via Nansen Passports, fought malaria and leprosy via the Health Committee, and improved working hours through the ILO.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1920–1925 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: How successful was the League of Nations in keeping peace and improving lives during the early 1920s?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Fridtjof Nansen won the 1922 Nobel Peace Prize for repatriating 400,000 prisoners of war and assisting stateless Russian, Armenian, and Greek refugees. Class Discussion: Why do historians argue that the League’s humanitarian commissions were far more successful than its political peacekeeping?",
+        "Source B": "With domestic strikes and rising living costs (\"H.C.L.\") gripping America in autumn 1919, most US voters preferred returning to \"normalcy\" rather than policing European borders like Vilna or Corfu. Class Discussion: How does Source B help explain why Britain and France were left handling 1920s crises like Vilna and Corfu without American support?",
+        "Source C": "The contrast between Corfu (1923) and Bulgaria (1925) revealed that collective security depended on whether an aggressor sat on the permanent Council. Class Discussion: Does Source C prove the League’s 1925 intervention in Bulgaria was not a true triumph?",
+        "Source D": "Dame Rachel Crowdy was the only woman to head a section of the League Secretariat, pioneering modern international public-health and anti-trafficking standards. Class Discussion: Why were governments far more willing to cooperate with the League on health, slavery, and trafficking than on disarmament?",
+        "Source E": "Mussolini’s triumph at Corfu in 1923 emboldened him twelve years later when he invaded Abyssinia in 1935. Class Discussion: Looking at Source E, why was the Corfu Crisis a dark omen for the 1930s even though the 1920s seemed peaceful?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "2.2–2.3 Diplomacy outside the League & the Depression: Diplomacy outside the League (Locarno Treaties 1925, Kellogg-Briand Pact 1928); Impact of the Great Depression on international cooperation and aggression (economic nationalism, rearmament, rise of extremists, failure of the World Disarmament Conference). (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the hopeful diplomacy of the late 1920s collapse so quickly after the 1929 Great Depression?",
+      "discussion_guidance": "Opening late in 1932 amid Depression suspicion, the Disarmament Conference collapsed because France refused to disarm without security guarantees, Germany demanded equal weapons, and Hitler walked out of both the conference and the League in October 1933.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1925–1933 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the hopeful diplomacy of the late 1920s collapse so quickly after the 1929 Great Depression?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Stresemann’s warm partnership with French Foreign Minister Aristide Briand won both statesmen the 1926 Nobel Peace Prize. Class Discussion: Why did Stresemann’s private letters admit he still hoped to revise Germany’s eastern borders with Poland even while making this peaceful speech?",
+        "Source B": "One US Senator sarcastically dismissed the Kellogg-Briand Pact in 1928 as \"an international kiss\" because nothing forced countries to keep their promise. Class Discussion: Why did signing major treaties like Locarno and Kellogg-Briand outside Geneva weaken the League’s long-term authority?",
+        "Source C": "British unemployment peaked near three million in 1932, pushing the National Government to cut defence spending and avoid foreign entanglements. Class Discussion: How did economic suffering inside democratic Britain indirectly help aggressive dictatorships abroad?",
+        "Source D": "Millions of ordinary citizens worldwide sent peace petitions with over eight million signatures to Geneva in February 1932, only to watch governments deadlock. Class Discussion: Why was 1932 the worst possible year to finally attempt global disarmament?",
+        "Source E": "Nine months after becoming Chancellor, Hitler held a domestic plebiscite in November 1933 where 95 per cent of voters backed leaving the League. Class Discussion: Why did British public opinion initially feel some sympathy for the argument Hitler used in Source E?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "2.3–2.4 Manchurian & Abyssinian Crises: Mukden Incident (1931), Japanese invasion of Manchuria, the Lytton Report (1932), and Japan leaving the League (1933); Mussolini’s invasion of Abyssinia (1935), Haile Selassie’s appeal, and failure to close the Suez Canal or ban oil; The Hoare-Laval Pact (December 1935), Rome-Berlin Axis (1936), and why the League failed as a peacekeeping body. (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the Manchurian and Abyssinian Crises destroy the League of Nations as a peacekeeping body?",
+      "discussion_guidance": "By 1936 the League had failed as a peacekeeping body because missing great powers (especially the USA), zero standing army, Great Depression poverty, Anglo-French self-interest (Hoare-Laval), and ruthless dictators combined to kill collective security.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1931–1936 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the Manchurian and Abyssinian Crises destroy the League of Nations as a peacekeeping body?",
+      "safeguarding_impartiality": "Present the Abyssinian Crisis with dignified attention to Ethiopian sovereignty, Emperor Haile Selassie’s Geneva appeal, and resistance—interrogating European colonial double standards.",
+      "source_context": {
+        "Source A": "Japan ignored the report completely, walked out of the League in March 1933, and kept Manchukuo until 1945. Class Discussion: Why did taking a whole year to publish Source A practically guarantee that Japan would keep Manchuria?",
+        "Source B": "Italian journalists jeered from the gallery as Haile Selassie spoke in Amharic, warning Europe: \"God and history will remember your judgement. It is us today. It will be you tomorrow.\" Class Discussion: How did Haile Selassie’s prophecy—\"It is us today. It will be you tomorrow\"—prove devastatingly accurate between 1936 and 1939?",
+        "Source C": "Despite loud applause in Geneva, Britain and France voted in July 1936 to abandon all sanctions against Italy. Class Discussion: Why did British and French leaders treat an African member state of the League so differently from how they spoke about European security?",
+        "Source D": "Ethiopian patriots continued guerrilla resistance against Italian occupation throughout 1936–41 until Ethiopian and Allied forces liberated Addis Ababa. Class Discussion: Why is it essential for historians of the Abyssinian Crisis to include Ethiopian voices and evidence alongside European diplomats?",
+        "Source E": "Although public anger forced Hoare to resign, his argument shows why British leaders prioritised deterring Nazi Germany over saving collective security in Africa. Class Discussion: Compare Sources C and E: was British policy over Abyssinia cowardly betrayal or realistic crisis management?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "3.1 Hitler’s foreign policy aims and early challenges, 1933–1936: Hitler’s aims (overturning Versailles, Lebensraum, Grossdeutschland, destroying Communism); German rearmament, leaving the Disarmament Conference (1933), the Dollfuss Affair (1934), Saar Plebiscite (1935), and Anglo-German Naval Agreement (1935); Remilitarisation of the Rhineland (March 1936) and Allied inaction. (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did Adolf Hitler dismantle the military limits of Versailles between 1933 and March 1936 without triggering war?",
+      "discussion_guidance": "In the March 1936 Remilitarisation of the Rhineland, Hitler sent just 22,000 lightly armed troops with orders to retreat if France resisted—yet Allied inaction let him fortify Germany’s western border and convinced him Britain and France were weak.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1933–1936 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: How did Adolf Hitler dismantle the military limits of Versailles between 1933 and March 1936 without triggering war?",
+      "safeguarding_impartiality": "Teach Nazi foreign aggression, Guernica civilian bombing, Anschluss Gestapo persecution, and the betrayal of Czech refugees with solemn historical dignity and zero dictator roleplay.",
+      "source_context": {
+        "Source A": "Written eight years before he took power, Mein Kampf warned clearly that appeasing Hitler over Versailles would never satisfy his eastern expansionist goals. Class Discussion: Why did so many British and French statesmen in the mid-1930s fail to take the clear warning in Source A seriously?",
+        "Source B": "In March 1936, Britain’s military chiefs also warned the cabinet that British forces were stretched thin across the Mediterranean due to the Abyssinian Crisis. Class Discussion: Why did French citizens react with horror to the casual British attitude expressed in Source B?",
+        "Source C": "Hitler routinely followed aggressive moves like March 1935 conscription or March 1936 Rhineland with soothing offers of 25-year non-aggression pacts. Class Discussion: How did Hitler’s mix of polite diplomacy and sudden shocks keep Britain and France off balance between 1933 and 1936?",
+        "Source D": "Had Hitler suffered a humiliating retreat in March 1936, conservative German generals might well have removed him from power. Class Discussion: Why did French intelligence overestimate German troop strength in March 1936 and hesitate to call Hitler’s bluff?",
+        "Source E": "Once Hitler built the Siegfried Line fortifications along the Rhine, France could no longer easily march into western Germany to rescue eastern allies like Czechoslovakia or Poland. Class Discussion: Why was the March 1936 Rhineland Crisis arguably a bigger turning point than even the 1938 Munich Conference?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "3.2 Alliances, the Spanish Civil War, and Anschluss, 1936–1938: Spanish Civil War (Guernica), Rome-Berlin Axis, and Anti-Comintern Pact (1936–37); Anschluss with Austria (March 1938): Schuschnigg, plebiscite, and British/French reactions; Emergence of the Sudetenland Crisis. (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did fascist alliances, the Spanish Civil War, and the 1938 Anschluss bring Europe to the brink of war?",
+      "discussion_guidance": "Surrounded on three sides after Anschluss, democratic Czechoslovakia held over three million German speakers in the mountainous Sudetenland—alongside its frontier forts and huge Škoda arms factories—making it Hitler’s ideal next target.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1936–1938 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: How did fascist alliances, the Spanish Civil War, and the 1938 Anschluss bring Europe to the brink of war?",
+      "safeguarding_impartiality": "Teach Nazi foreign aggression, Guernica civilian bombing, Anschluss Gestapo persecution, and the betrayal of Czech refugees with solemn historical dignity and zero dictator roleplay.",
+      "source_context": {
+        "Source A": "British planners estimated in 1937–38 that Luftwaffe raids on London could kill 600,000 civilians in the first weeks of war—a major reason Neville Chamberlain pursued Appeasement. Class Discussion: Why did Nazi Germany’s bombing of Guernica simultaneously intimidate democracies AND reveal the brutality of Hitler’s regime?",
+        "Source B": "Schuschnigg was promptly arrested by the Gestapo and imprisoned in Nazi concentration camps—including Dachau—until liberated in 1945. Class Discussion: Why did Hitler’s propaganda films show cheering crowds in Vienna while silencing voices like Schuschnigg’s?",
+        "Source C": "Conducted a month after German troops and Gestapo had already occupied Vienna, the ballot produced an implausible 99.7 per cent \"Ja\" result. Class Discussion: Why did Hitler bother staging a rigged plebiscite in Source C when his army already controlled Austria?",
+        "Source D": "Behind the scenes, however, Anschluss shocked Chamberlain into accelerating British RAF fighter production and radar construction. Class Discussion: Was Chamberlain being sensible or dangerously short-sighted in Source D when Czechoslovakia lay directly next in line?",
+        "Source E": "Edvard Beneš actually offered sweeping autonomy to Sudeten Germans in summer 1938, only for Henlein—following Hitler’s secret orders—to reject every compromise. Class Discussion: If Neville Chamberlain had been able to read Source E in summer 1938, how might British policy at Munich have changed?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "3.3 The Sudeten Crisis, Munich Agreement, and Appeasement, 1938: Neville Chamberlain’s policy of Appeasement (arguments for and against); The Sudetenland Crisis, Munich Conference (September 1938), and exclusion of Czechoslovakia and the USSR; Occupation of the rest of Czechoslovakia (March 1939) and the end of Appeasement. (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Was Neville Chamberlain’s policy of Appeasement at Munich a cowardly betrayal or a vital buy-time gamble?",
+      "discussion_guidance": "Hitler’s March 1939 occupation of the rest of Czechoslovakia smashed his Munich pledge, seized non-German Czechs and the Škoda arms works, proved he wanted European conquest rather than Versailles fairness, and triggered the end of Appeasement.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across 1938–Mar 1939 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Was Neville Chamberlain’s policy of Appeasement at Munich a cowardly betrayal or a vital buy-time gamble?",
+      "safeguarding_impartiality": "Teach Nazi foreign aggression, Guernica civilian bombing, Anschluss Gestapo persecution, and the betrayal of Czech refugees with solemn historical dignity and zero dictator roleplay.",
+      "source_context": {
+        "Source A": "Millions of relieved British listeners wrote thousands of thank-you letters and sent gifts to Downing Street after Chamberlain returned from Munich. Class Discussion: Why did describing Czechoslovakia as a \"far-away country\" haunt Chamberlain’s reputation after March 1939?",
+        "Source B": "In October 1938, Churchill was shouted down by many Conservative MPs who still cheered Chamberlain; five months later Prague’s fall proved Churchill right. Class Discussion: Why was Churchill’s voice largely ignored in October 1938 even though his warning proved completely accurate?",
+        "Source C": "Privately, Hitler mocked Chamberlain and Daladier after Munich as \"little worms\" who lacked the courage to fight. Class Discussion: How does knowing what Hitler said privately after Munich change how a historian reads Source C?",
+        "Source D": "Eleanor Rathbone worked tirelessly in 1938–39 to secure British visas and funds rescuing thousands of Czech and German refugees fleeing Nazi rule. Class Discussion: Why does Source D add an essential human dimension beyond military maps when judging Appeasement?",
+        "Source E": "In May 1939, Stalin dismissed pro-Western Jewish Foreign Minister Maxim Litvinov and replaced him with Vyacheslav Molotov—signalling Moscow’s readiness to deal directly with Hitler. Class Discussion: How directly did the Munich Conference in September 1938 cause the Nazi-Soviet Pact eleven months later?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "3.4 The Nazi-Soviet Pact and the outbreak of war, August–September 1939: British and French guarantee to Poland and breakdown of Anglo-French-Soviet talks; The Nazi-Soviet Pact (August 1939): motives of Stalin and Hitler and secret Polish partition; Invasion of Poland (1 September 1939) and British/French declarations of war (3 September 1939). (AQA Paper 1 Sec B 8145/1B/B: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the Nazi-Soviet Pact trigger the Second World War in September 1939, and who bore the main responsibility?",
+      "discussion_guidance": "While Versailles grievances, the 1929 Great Depression, League collapse, Chamberlain’s Appeasement, and Stalin’s August 1939 pact all created the openings for war, most historians place primary responsibility squarely on Adolf Hitler’s relentless expansionist aims.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1919–1938 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just funny\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Punch/newspaper cartoons as serious political commentary."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a bare chronological story without explaining how events escalated wider international tension.",
+          "correction": "Anchor every phase across Mar–Sep 1939 to explicit cause-and-effect links showing why international tension deepened."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural diplomatic weaknesses interacted with individual leadership choices in: Why did the Nazi-Soviet Pact trigger the Second World War in September 1939, and who bore the main responsibility?",
+      "safeguarding_impartiality": "Teach Nazi foreign aggression, Guernica civilian bombing, Anschluss Gestapo persecution, and the betrayal of Czech refugees with solemn historical dignity and zero dictator roleplay.",
+      "source_context": {
+        "Source A": "Published just after Germany and the USSR partitioned Poland in September 1939, Berryman rightly doubted the pact would last—Hitler betrayed Stalin and invaded the USSR less than two years later in June 1941. Class Discussion: Why did the Nazi-Soviet Pact shock communists, fascists, and democrats across the entire world equally in August 1939?",
+        "Source B": "The Soviet government denied the existence of this secret protocol for fifty years until 1989. Class Discussion: How does Source B undermine Stalin’s claim that he signed the pact purely for peaceful self-defence?",
+        "Source C": "Stalin’s 1937–38 Great Purges had executed tens of thousands of senior Red Army officers, leaving Soviet forces genuinely unprepared for a 1939 war against Germany. Class Discussion: Compare Sources B and C: was Stalin a reluctant realist buying time, or an opportunistic aggressor grabbing eastern Europe?",
+        "Source D": "Minutes after Chamberlain finished speaking, air-raid sirens wailed across London in a false alarm as families rushed into shelters. Class Discussion: Why did Chamberlain sound heartbroken in Source D—yet receive united backing from both Parliament and the British Empire?",
+        "Source E": "Most modern historians combine both views: Hitler held fixed long-term goals (overturning Versailles and Lebensraum) while acting flexibly and opportunistically whenever democracies hesitated. Class Discussion: Even if Hitler miscalculated Britain’s reaction in September 1939, does that reduce his responsibility for starting the war?"
+      }
+    }
+  }
+}
