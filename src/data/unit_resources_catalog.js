@@ -1289,6 +1289,16 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'KS3_Crown_Church_Parliament_Retrieval_Companion.pdf',
       printSpec: PRINT_SPEC_A3,
     },
+    quickStoryPack: {
+      title: 'Crown, Church & Parliament Guided Quick Story Pack (8p)',
+      label: 'Guided Quick Story Pack',
+      pages: '8 Pages',
+      desc: 'Saddle-stitch Listen & Fill-In revision pack across all 5 enquiries (1517–1689) with bare-bones word diagrams, first-letter blanks, Answer Key & 3-Step Checklist.',
+      htmlUrl: '/pdfs/monarchy_religion_power/monarchy_religion_power_Guided_Quick_Story_Pack.pdf',
+      pdfUrl: '/pdfs/monarchy_religion_power/monarchy_religion_power_Guided_Quick_Story_Pack.pdf',
+      downloadName: 'KS3_Crown_Church_Parliament_Guided_Quick_Story_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
     literaryAnthology: {
       title: 'Crown, Church & Parliament Literary Companion Anthology',
       label: 'Literary Companion Anthology',

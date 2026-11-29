@@ -2035,36 +2035,98 @@
             "heading": "Desperate for a Male Tudor Heir",
             "date": "1525–1527",
             "img": "/units/eee/assets/portraits/anne_boleyn.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Only One Daughter Mary; Henry Wants Anne Boleyn",
             "html": "With <strong>Catherine of Aragon</strong> past forty and no surviving son, Henry feared civil war. Loving <strong>Anne Boleyn</strong>, he asked the Pope for a royal <strong>annulment</strong>.",
             "spoken": "Ten years later, a family crisis changed Henry’s mind completely. <short pause> With Catherine of Aragon past forty and no surviving son, Henry feared civil war. Loving Anne Boleyn , he asked the Pope for a royal annulment .",
             "paired_prose_hash": "ff01aaef2a",
-            "connective": "Ten years later, a family crisis changed Henry’s mind completely."
+            "connective": "Ten years later, a family crisis changed Henry’s mind completely.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Tudor dynasty fear compared with Henry VIII annulment quest",
+              "leftHeader": "TUDOR DYNASTY FEAR",
+              "rightHeader": "ANNULMENT QUEST",
+              "leftItems": [
+                {
+                  "title": "No Male Heir",
+                  "sub": "Only daughter Mary"
+                },
+                {
+                  "title": "Civil War Risk",
+                  "sub": "Rival nobles looming"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Anne Boleyn",
+                  "sub": "Henry wants new wife"
+                },
+                {
+                  "title": "Papal Appeal",
+                  "sub": "Asks Pope to end vow"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Prisoner Pope Blocks the Divorce",
             "date": "1527–1529",
             "img": "/images/cardinal_wolsey.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1527: Emperor Charles V Traps Pope Clement VII",
             "html": "Captured in Rome by Catherine’s nephew <strong>Emperor Charles V</strong>, <strong>Pope Clement VII</strong> dared not end her marriage—cancelling London’s court and ruining <strong>Cardinal Wolsey</strong>.",
             "spoken": "European power politics trapped the Pope in Rome. <short pause> Captured in Rome by Catherine’s nephew Emperor Charles V , Pope Clement VII dared not end her marriage, cancelling London’s court and ruining Cardinal Wolsey .",
             "paired_prose_hash": "392bae3483",
-            "connective": "European power politics trapped the Pope in Rome."
+            "connective": "European power politics trapped the Pope in Rome.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Emperor Charles V trapping Pope Clement VII in Rome",
+              "leftTitle": "Emperor Charles V",
+              "leftRole": "Catherine's Nephew",
+              "leftNeed": "Captures Rome 1527",
+              "leftGive": "Blocks royal divorce",
+              "centerLabel": "TRAPPED",
+              "rightTitle": "Pope Clement VII",
+              "rightRole": "Prisoner in Rome",
+              "rightNeed": "Fears Charles' army",
+              "rightGive": "Cancels London court",
+              "bottomNote": "1529: Papal court fails; Cardinal Wolsey ruined"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Cromwell Cuts Rome’s Power",
             "date": "1529–1533",
             "img": "/images/ks3_mrp/mrp_l1_s3_great_bible_frontispiece_1539.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1533 Act Bans Appeals to Rome; Anne Crowned",
             "html": "Clever lawyer <strong>Thomas Cromwell</strong> used <strong>Parliamentary laws</strong> to stop taxes and legal appeals to Rome, letting Archbishop Cranmer crown <strong>Anne Boleyn</strong> in 1533.",
             "spoken": "Royal lawyer Thomas Cromwell soon found a way through. <short pause> Clever lawyer Thomas Cromwell used Parliamentary laws to stop taxes and legal appeals to Rome, letting Archbishop Cranmer crown Anne Boleyn in 1533.",
             "paired_prose_hash": "5bccfdfe69",
-            "connective": "Royal lawyer Thomas Cromwell soon found a way through."
+            "connective": "Royal lawyer Thomas Cromwell soon found a way through.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Thomas Cromwell breaking Roman power through Parliament",
+              "kicker": "1529–1533 • BREAKING ROME'S HOLD",
+              "steps": [
+                {
+                  "label": "Cromwell Plan",
+                  "sub1": "Uses Parliament",
+                  "sub2": "Writes statute law"
+                },
+                {
+                  "label": "No Appeals",
+                  "sub1": "Ends Rome taxes",
+                  "sub2": "Cuts papal courts"
+                },
+                {
+                  "label": "Anne Crowned",
+                  "sub1": "Cranmer rules",
+                  "sub2": "Queen in 1533"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
@@ -2084,11 +2146,23 @@
             "heading": "Richer Crown, Stronger MPs",
             "date": "By 1547",
             "img": "/images/family_of_henry_viii_c1545.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Papal Rule Ended; Monastery Lands Sold to Gentry",
             "html": "Henry’s <strong>Break with Rome</strong> ended papal control, filled royal chests with <strong>monastery wealth</strong>, and made <strong>Parliament’s statute laws</strong> central to ruling England.",
             "spoken": "Henry’s quest for a son transformed church and state alike. <short pause> Henry’s Break with Rome ended papal control, filled royal chests with monastery wealth , and made Parliament’s statute laws central to ruling England.",
-            "connective": "Henry’s quest for a son transformed church and state alike."
+            "connective": "Henry’s quest for a son transformed church and state alike.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 800 monasteries closed transferring wealth to Crown and gentry",
+              "statText": "800+",
+              "percent": 85,
+              "ringColor": "#1e40af",
+              "gaugeLabel": "ABBEYS",
+              "fromTitle": "BEFORE 1534",
+              "fromSub": "Pope & abbeys hold vast wealth",
+              "toTitle": "BY 1547",
+              "toSub": "Crown richer; MPs gain law power"
+            }
           }
         ],
         "takeaway": "Blocked from divorcing Catherine by a trapped Pope, Henry VIII used Cromwell’s Parliament to break with Rome, crown himself Supreme Head, and seize monastery wealth.",
@@ -3819,12 +3893,24 @@
             "heading": "A Kingdom Torn by Religion",
             "date": "1558–1559",
             "img": "/images/monarchy_religion_power/latimer_ridley_oxford_1555.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Nearly 300 Protestants Burned Under Mary I",
             "html": "Inheriting the throne in 1558 after Mary I burned nearly <strong>300 Protestant martyrs</strong>, young <strong>Elizabeth I</strong> faced bitter anger between <strong>Catholics and strict Puritans</strong>.",
             "spoken": "How did Elizabeth the First steer England through religious turmoil? <short pause> Inheriting the throne in 1558 after Mary I burned nearly 300 Protestant martyrs , young Elizabeth I faced bitter anger between Catholics and strict Puritans .",
             "paired_prose_hash": "1e000dbc3c",
-            "connective": "How did Elizabeth the First steer England through religious turmoil?"
+            "connective": "How did Elizabeth the First steer England through religious turmoil?",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Nearly 300 Protestants burned under Mary I leaving a divided kingdom",
+              "statText": "300",
+              "percent": 80,
+              "ringColor": "#991b1b",
+              "gaugeLabel": "MARTYRS",
+              "fromTitle": "MARY I'S REIGN",
+              "fromSub": "Nearly 300 Protestants burned",
+              "toTitle": "1558 REALITY",
+              "toSub": "Catholics & Puritans bitterly split"
+            }
           },
           {
             "badge": "Stage 2",
@@ -3843,24 +3929,72 @@
             "heading": "One Prayer Book for Every Parish",
             "date": "May 1559",
             "img": "/images/book_of_common_prayer_1559_authentic.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "12-Pence Sunday Fine for Catholic Recusants",
             "html": "Her 1559 <strong>Act of Uniformity</strong> built a <strong>Middle Way</strong> around one shared <strong>English Prayer Book</strong>, fining Catholic recusants twelve pence if they skipped Sunday church.",
             "spoken": "Alongside royal supremacy came a shared national service book. <short pause> Her 1559 Act of Uniformity built a Middle Way around one shared English Prayer Book , fining Catholic recusants twelve pence if they skipped Sunday church.",
             "paired_prose_hash": "5b37bb19d6",
-            "connective": "Alongside royal supremacy came a shared national service book."
+            "connective": "Alongside royal supremacy came a shared national service book.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Catholic features and Protestant core of the 1559 Middle Way",
+              "leftHeader": "CATHOLIC FEATURES",
+              "rightHeader": "PROTESTANT CORE",
+              "leftItems": [
+                {
+                  "title": "Vestments Kept",
+                  "sub": "Bishops & robes stay"
+                },
+                {
+                  "title": "12d Fine",
+                  "sub": "Small Sunday penalty"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "English Bible",
+                  "sub": "Shared Prayer Book"
+                },
+                {
+                  "title": "Royal Rule",
+                  "sub": "Act of Uniformity"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Northern Revolt and Papal Curse",
             "date": "1569–1570",
             "img": "/images/regnans_in_excelsis_1570.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1570: Pope Pius V Excommunicates Elizabeth I",
             "html": "After Catholic <strong>Northern Earls</strong> rebelled in 1569, <strong>Pope Pius V</strong> excommunicated Elizabeth in 1570—telling loyal Catholics it was lawful to <strong>overthrow their queen</strong>.",
             "spoken": "Calm shattered in 1569 when northern earls rebelled. <short pause> After Catholic Northern Earls rebelled in 1569, Pope Pius V excommunicated Elizabeth in 1570, telling loyal Catholics it was lawful to overthrow their queen .",
             "paired_prose_hash": "63d8d29638",
-            "connective": "Calm shattered in 1569 when northern earls rebelled."
+            "connective": "Calm shattered in 1569 when northern earls rebelled.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Northern Earls revolt and 1570 papal excommunication",
+              "kicker": "1569–1570 • CATHOLIC CHALLENGE",
+              "steps": [
+                {
+                  "label": "Northern Earls",
+                  "sub1": "1569 revolt",
+                  "sub2": "Catholics rise"
+                },
+                {
+                  "label": "Papal Bull",
+                  "sub1": "1570 Pius V",
+                  "sub2": "Curses Elizabeth"
+                },
+                {
+                  "label": "Plot Danger",
+                  "sub1": "Catholics told",
+                  "sub2": "Depose the Queen"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
@@ -3880,12 +4014,26 @@
             "heading": "The Middle Way Saves England",
             "date": "By 1588",
             "img": "/images/elizabeth_procession_1601.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "centre 25%",
             "stat": "45-Year Reign Anchors Moderate Protestant Church",
             "html": "Blending <strong>moderate Church laws</strong> with sharp <strong>intelligence spies</strong>, Elizabeth’s <strong>Via Media</strong> spared England religious war and rooted a lasting Protestant identity.",
             "spoken": "While religious wars tore Europe apart, Elizabeth’s settlement held firm. <short pause> Blending moderate Church laws with sharp intelligence spies , Elizabeth’s Via Media spared England religious war and rooted a lasting Protestant identity.",
-            "connective": "While religious wars tore Europe apart, Elizabeth’s settlement held firm."
+            "connective": "While religious wars tore Europe apart, Elizabeth’s settlement held firm.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Moderate Church laws and spy network protecting Elizabeth I",
+              "leftTitle": "Moderate Church",
+              "leftRole": "1559 Via Media",
+              "leftNeed": "Calms most parishes",
+              "leftGive": "Avoids civil war",
+              "centerLabel": "SHIELD",
+              "rightTitle": "Spy Network",
+              "rightRole": "Walsingham's Web",
+              "rightNeed": "Cracks plot codes",
+              "rightGive": "Guards the Crown",
+              "bottomNote": "By 1588: Middle Way & sharp spies keep England safe"
+            }
           }
         ],
         "takeaway": "Elizabeth I calmed religious fury with her 1559 Middle Way settlement while using Walsingham’s spies to defeat Catholic plots and protect Protestant England.",
@@ -5628,24 +5776,72 @@
             "heading": "Philip’s Holy Fleet Sets Sail",
             "date": "1585–1587",
             "img": "/images/philip_ii.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "130 Ships Sent to Escort Parma’s Flanders Army",
             "html": "Angered by <strong>Francis Drake’s</strong> treasure raids, English help for Dutch rebels, and Mary Stuart’s execution, <strong>Philip II</strong> launched a Catholic <strong>Armada</strong> to conquer England.",
             "spoken": "Why was King Philip the Second’s mighty Spanish Armada defeated in 1588? <short pause> Angered by Francis Drake’s treasure raids, English help for Dutch rebels, and Mary Stuart’s execution, Philip II launched a Catholic Armada to conquer England.",
             "paired_prose_hash": "955e962330",
-            "connective": "Why was King Philip the Second’s mighty Spanish Armada defeated in 1588?"
+            "connective": "Why was King Philip the Second’s mighty Spanish Armada defeated in 1588?",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Spanish grievances and the 1588 Armada invasion plan",
+              "leftHeader": "SPANISH GRIEVANCES",
+              "rightHeader": "ARMADA PLAN",
+              "leftItems": [
+                {
+                  "title": "Drake's Raids",
+                  "sub": "Gold & Dutch aid"
+                },
+                {
+                  "title": "Mary Executed",
+                  "sub": "Catholic fury 1587"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "130 Warships",
+                  "sub": "Huge Catholic fleet"
+                },
+                {
+                  "title": "Parma's Army",
+                  "sub": "Invade from Flanders"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Singeing the King’s Beard",
             "date": "April 1587",
             "img": "/images/ks3_mrp/mrp_l3_s1_drake_cadiz_attack_1587.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "30 Ships & Seasoned Food-Barrel Staves Burned",
             "html": "Drake raided <strong>Cadiz harbour</strong> in 1587, burning thirty ships and barrel wood—delaying Spain a year so <strong>damp new casks</strong> rotted the Armada’s <strong>food and water</strong>.",
             "spoken": "Before Spain sailed, Francis Drake struck Cadiz harbour. <short pause> Drake raided Cadiz harbour in 1587, burning thirty ships and barrel wood, delaying Spain a year so damp new casks rotted the Armada’s food and water .",
             "paired_prose_hash": "7ce1314c3c",
-            "connective": "Before Spain sailed, Francis Drake struck Cadiz harbour."
+            "connective": "Before Spain sailed, Francis Drake struck Cadiz harbour.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Drake raid on Cadiz rotting Armada rations",
+              "kicker": "APRIL 1587 • SINGEING THE KING'S BEARD",
+              "steps": [
+                {
+                  "label": "Cadiz Raid",
+                  "sub1": "Drake burns",
+                  "sub2": "30 Spanish ships"
+                },
+                {
+                  "label": "Oak Destroyed",
+                  "sub1": "Seasoned wood",
+                  "sub2": "Barrel staves lost"
+                },
+                {
+                  "label": "Rotting Food",
+                  "sub1": "Damp new casks",
+                  "sub2": "Spoil 1588 rations"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -5664,24 +5860,50 @@
             "heading": "Midnight Fireships at Calais",
             "date": "7–8 Aug 1588",
             "img": "/images/battle_of_gravelines_1588.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "8 Blazing Ships Break Spain’s Defensive Crescent",
             "html": "Anchored off <strong>Calais</strong> awaiting troops, Spanish crews panicked at midnight when England sent in <strong>eight blazing fireships</strong>—cutting anchors and breaking their <strong>crescent shape</strong>.",
             "spoken": "Waiting in open water at Calais proved fatal. <short pause> Anchored off Calais awaiting troops, Spanish crews panicked at midnight when England sent in eight blazing fireships, cutting anchors and breaking their crescent shape .",
             "paired_prose_hash": "bc80e5a439",
-            "connective": "Waiting in open water at Calais proved fatal."
+            "connective": "Waiting in open water at Calais proved fatal.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "English fireships breaking the Spanish crescent off Calais",
+              "leftTitle": "English Fireships",
+              "leftRole": "8 Blazing Hulks",
+              "leftNeed": "Sent at midnight",
+              "leftGive": "Drift into Calais",
+              "centerLabel": "PANIC",
+              "rightTitle": "Spanish Crescent",
+              "rightRole": "Tight Battle Line",
+              "rightNeed": "Cuts anchor ropes",
+              "rightGive": "Formation shatters",
+              "bottomNote": "7–8 Aug 1588: Blazing fireships break Spain's defence"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Gravelines Guns & Stormy Rocks",
             "date": "Aug–Sept 1588",
             "img": "/images/spanish_armada.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Only 67 Battered Ships Limp Back to Spain",
             "html": "Smashed close-up at <strong>Gravelines</strong>, the Armada fled north around <strong>Scotland and Ireland</strong>, where fierce <strong>Atlantic gales</strong> wrecked dozens of ships on jagged rocks.",
             "spoken": "Scattered Spanish warships could no longer protect one another. <short pause> Smashed close-up at Gravelines , the Armada fled north around Scotland and Ireland , where fierce Atlantic gales wrecked dozens of ships on jagged rocks.",
             "paired_prose_hash": "ba618a8c2f",
-            "connective": "Scattered Spanish warships could no longer protect one another."
+            "connective": "Scattered Spanish warships could no longer protect one another.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Only 67 of 130 Armada ships survived Gravelines and Atlantic gales",
+              "statText": "67",
+              "percent": 52,
+              "ringColor": "#1e40af",
+              "gaugeLabel": "RETURNED",
+              "fromTitle": "130 SHIPS SAILED",
+              "fromSub": "Smashed close-up at Gravelines",
+              "toTitle": "67 LIMPED HOME",
+              "toSub": "Atlantic gales wreck half the fleet"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -7287,24 +7509,72 @@
             "heading": "Failed Raid Starts Civil War",
             "date": "1640–Aug 1642",
             "img": "/images/archbishop_laud.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Jan 1642: Five MPs Escape Charles’s Armed Guards",
             "html": "Forced by Scottish war to recall MPs, Charles marched guards into the Commons to <strong>arrest Five MPs</strong> in 1642—then raised his <strong>war flag</strong> at Nottingham.",
             "spoken": "Scottish war forced a bankrupt king to recall MPs. <short pause> Forced by Scottish war to recall MPs, Charles marched guards into the Commons to arrest Five MPs in 1642, then raised his war flag at Nottingham.",
             "paired_prose_hash": "c5230e450e",
-            "connective": "Scottish war forced a bankrupt king to recall MPs."
+            "connective": "Scottish war forced a bankrupt king to recall MPs.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Scottish war and Five MPs raid leading to Civil War",
+              "kicker": "1640–1642 • SLIDE TO CIVIL WAR",
+              "steps": [
+                {
+                  "label": "Scots War",
+                  "sub1": "Charles needs tax",
+                  "sub2": "Recalls MPs 1640"
+                },
+                {
+                  "label": "Five MPs Raid",
+                  "sub1": "Guards storm in",
+                  "sub2": "MPs escape 1642"
+                },
+                {
+                  "label": "War Begins",
+                  "sub1": "Royal flag raised",
+                  "sub2": "Nottingham 1642"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "New Model Army Wins Naseby",
             "date": "June 1645",
             "img": "/images/monarchy_religion_power/battle_of_naseby_1645.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "1645: Cromwell’s Cavalry Crush Royalist Forces",
             "html": "Parliament created the full-time <strong>New Model Army</strong>, promoted on skill not noble birth. Under Fairfax and <strong>Oliver Cromwell</strong>, it crushed Charles at <strong>Naseby</strong>.",
             "spoken": "To win the war, Parliament built a brand-new professional army. <short pause> Parliament created the full-time New Model Army , promoted on skill not noble birth. Under Fairfax and Oliver Cromwell , it crushed Charles at Naseby .",
             "paired_prose_hash": "096a152790",
-            "connective": "To win the war, Parliament built a brand-new professional army."
+            "connective": "To win the war, Parliament built a brand-new professional army.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "New Model Army compared with Royalist forces at Naseby",
+              "leftHeader": "NEW MODEL ARMY",
+              "rightHeader": "ROYALIST FORCE",
+              "leftItems": [
+                {
+                  "title": "Skill Promotion",
+                  "sub": "Not noble birth"
+                },
+                {
+                  "title": "Full-Time Pay",
+                  "sub": "Disciplined troops"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Cavalier Split",
+                  "sub": "Loose command"
+                },
+                {
+                  "title": "Naseby Defeat",
+                  "sub": "Crushed June 1645"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -7323,12 +7593,26 @@
             "heading": "The Glorious Revolution",
             "date": "1660–1688",
             "img": "/images/william_landing_1688.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Nov 1688: William of Orange Lands at Torbay",
             "html": "Monarchy returned in 1660, but fears over Catholic <strong>James II</strong> led nobles to invite Dutch prince <strong>William of Orange</strong> over in the <strong>1688 Glorious Revolution</strong>.",
             "spoken": "Even after the Crown was restored, religious suspicions soon reignited. <short pause> Monarchy returned in 1660, but fears over Catholic James II led nobles to invite Dutch prince William of Orange over in the 1688 Glorious Revolution .",
             "paired_prose_hash": "9268d95a57",
-            "connective": "Even after the Crown was restored, religious suspicions soon reignited."
+            "connective": "Even after the Crown was restored, religious suspicions soon reignited.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "English nobles inviting William of Orange in 1688",
+              "leftTitle": "English Nobles",
+              "leftRole": "Fear Catholic Rule",
+              "leftNeed": "Reject James II",
+              "leftGive": "Invite Dutch help",
+              "centerLabel": "1688",
+              "rightTitle": "William of Orange",
+              "rightRole": "Dutch Prince",
+              "rightNeed": "Lands at Torbay",
+              "rightGive": "Takes Crown safely",
+              "bottomNote": "Nov 1688: Glorious Revolution replaces James II"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -7336,11 +7620,23 @@
             "heading": "Bound by the Bill of Rights",
             "date": "Dec 1689",
             "img": "/images/bill_of_rights.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1689: No Royal Taxes or Vetoed Laws Without MPs",
             "html": "William and Mary accepted the <strong>1689 Bill of Rights</strong>, ending absolute rule forever: monarchs could never <strong>tax or cancel laws</strong> without <strong>Parliament’s vote</strong>.",
             "spoken": "A century of bloodshed ended with a clear written deal. <short pause> William and Mary accepted the 1689 Bill of Rights , ending absolute rule forever: monarchs could never tax or cancel laws without Parliament’s vote .",
-            "connective": "A century of bloodshed ended with a clear written deal."
+            "connective": "A century of bloodshed ended with a clear written deal.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "1689 Bill of Rights ending absolute monarchy",
+              "statText": "1689",
+              "percent": 100,
+              "ringColor": "#1e40af",
+              "gaugeLabel": "LAW RULE",
+              "fromTitle": "DIVINE RIGHT",
+              "fromSub": "King taxes & cancels laws alone",
+              "toTitle": "BILL OF RIGHTS",
+              "toSub": "No tax or veto without MPs' vote"
+            }
           }
         ],
         "takeaway": "Charles I’s belief in Divine Right sparked civil war and his 1649 execution, paving the way for the 1689 Bill of Rights to place Parliament above the Crown.",
@@ -9078,37 +9374,99 @@
             "heading": "Henry Uses MPs to Break Rome",
             "date": "1517–1547",
             "img": "/images/ks3_mrp/mrp_l1_s2_henry_viii_walker_holbein.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1534: Statute Law Ends Papal Rule in England",
             "html": "<strong>Henry VIII</strong> ended the Pope’s power in England, yet passing Reformation changes through <strong>Parliamentary statutes</strong> and selling monastery land strengthened <strong>MPs</strong>.",
             "spoken": "How did power shift from Crown and Church to Parliament by 1689? <short pause> Henry VIII ended the Pope’s power in England, yet passing Reformation changes through Parliamentary statutes and selling monastery land strengthened MPs .",
             "paired_prose_hash": "67954c94e9",
-            "connective": "How did power shift from Crown and Church to Parliament by 1689?"
+            "connective": "How did power shift from Crown and Church to Parliament by 1689?",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Henry VIII Reformation statutes strengthening Parliament",
+              "kicker": "1517–1547 • TUDOR STATUTE SHIFT",
+              "steps": [
+                {
+                  "label": "Break w/ Rome",
+                  "sub1": "Henry cuts Pope",
+                  "sub2": "1534 Supremacy"
+                },
+                {
+                  "label": "MPs Pass Laws",
+                  "sub1": "Parliament votes",
+                  "sub2": "Reformation acts"
+                },
+                {
+                  "label": "Land Sold",
+                  "sub1": "Abbeys to gentry",
+                  "sub2": "MPs grow richer"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Elizabeth Unites a Nation",
             "date": "1558–1603",
             "img": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "centre 20%",
             "stat": "1559 Settlement & Armada Forge National Pride",
             "html": "<strong>Elizabeth I’s</strong> moderate 1559 <strong>Religious Settlement</strong> and the <strong>1588 Armada victory</strong> united Crown and Parliament behind a shared Protestant national identity.",
             "spoken": "Under Queen Elizabeth, Crown and Parliament mostly pulled together. <short pause> Elizabeth I’s moderate 1559 Religious Settlement and the 1588 Armada victory united Crown and Parliament behind a shared Protestant national identity.",
             "paired_prose_hash": "9dcd99b9ad",
-            "connective": "Under Queen Elizabeth, Crown and Parliament mostly pulled together."
+            "connective": "Under Queen Elizabeth, Crown and Parliament mostly pulled together.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Elizabeth I and Parliament working in partnership",
+              "leftTitle": "Elizabeth I",
+              "leftRole": "Moderate Queen",
+              "leftNeed": "1559 Middle Way",
+              "leftGive": "Rallies nation",
+              "centerLabel": "UNITY",
+              "rightTitle": "Parliament",
+              "rightRole": "Protestant MPs",
+              "rightNeed": "Backs Armada war",
+              "rightGive": "Shares identity",
+              "bottomNote": "1558–1603: Crown & Parliament work in partnership"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Stuarts Claim Divine Right",
             "date": "1603–1640",
             "img": "/images/james_i.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "James I & Charles I Clash With MPs Over Taxes",
             "html": "Tudor teamwork broke when Stuart kings <strong>James I and Charles I</strong> preached <strong>Divine Right</strong>—collecting illegal <strong>Ship Money</strong> without MPs until Scots rebelled.",
             "spoken": "Tudor teamwork shattered once Stuart kings took power. <short pause> Tudor teamwork broke when Stuart kings James I and Charles I preached Divine Right, collecting illegal Ship Money without MPs until Scots rebelled.",
             "paired_prose_hash": "45d6a7511a",
-            "connective": "Tudor teamwork shattered once Stuart kings took power."
+            "connective": "Tudor teamwork shattered once Stuart kings took power.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Stuart Divine Right claims versus Parliament pushback",
+              "leftHeader": "STUART CLAIMS",
+              "rightHeader": "MP PUSHBACK",
+              "leftItems": [
+                {
+                  "title": "Divine Right",
+                  "sub": "God-given power"
+                },
+                {
+                  "title": "Ship Money",
+                  "sub": "Tax without MPs"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Law Above King",
+                  "sub": "MPs block taxes"
+                },
+                {
+                  "title": "Scots Revolt",
+                  "sub": "Forces 1640 recall"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -9127,13 +9485,25 @@
             "heading": "A Crown Offered on Conditions",
             "date": "1688–1689",
             "img": "/images/william_mary_declaration_of_rights_1689.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "centre 25%",
             "stat": "Feb 1689: William & Mary Accept Parliament’s Law",
             "html": "In 1689, MPs handed the crown to <strong>William III and Mary II</strong> under the <strong>Bill of Rights</strong>—banning royal taxes or cancelled laws without <strong>Parliament’s vote</strong>.",
             "spoken": "Forty years later, the Glorious Revolution settled the question permanently. <short pause> In 1689, MPs handed the crown to William III and Mary II under the Bill of Rights, banning royal taxes or cancelled laws without Parliament’s vote .",
             "paired_prose_hash": "f3528cc95d",
-            "connective": "Forty years later, the Glorious Revolution settled the question permanently."
+            "connective": "Forty years later, the Glorious Revolution settled the question permanently.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "1689 constitutional limits on the monarchy",
+              "statText": "1689",
+              "percent": 100,
+              "ringColor": "#1e40af",
+              "gaugeLabel": "CROWN LAW",
+              "fromTitle": "1517 ABSOLUTISM",
+              "fromSub": "Pope & monarch hold supreme rule",
+              "toTitle": "1689 PARLIAMENT",
+              "toSub": "William & Mary accept MPs' limits"
+            }
           },
           {
             "badge": "⚡ Outcome",
