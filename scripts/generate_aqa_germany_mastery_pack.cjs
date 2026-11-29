@@ -72,8 +72,8 @@ const BARCODE_SVG = `
       <rect x="200" y="0" width="2" height="26" fill="#000000"/>
       <rect x="206" y="0" width="4" height="26" fill="#000000"/>
     </svg>
-    <div style="font-family: 'Courier New', monospace; font-size: 7.2pt; font-weight: bold; letter-spacing: 2px;">
-      H R H - 8 1 4 5 - 1 A B - M O C K
+    <div style="font-family: 'Courier New', monospace; font-size: 6.8pt; font-weight: bold; letter-spacing: 1.4px;">
+      INDEPENDENT PRACTICE PAPER &bull; NOT ENDORSED BY AQA
     </div>
   </div>`;
 
@@ -327,8 +327,11 @@ function buildMockQuestionBookletHtml(mock) {
           </tr>
         </table>
 
-        <div style="border: 2px solid #000; padding: 14px 16px; margin-bottom: 14px;">
-          <div style="font-size: 10pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px;">GCSE (9–1) History Practice Examination &bull; ${esc(mock.seriesLabel)}</div>
+        <div style="border: 2px solid #000; padding: 12px 16px; margin-bottom: 14px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
+            <span style="font-size: 9.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">GCSE (9–1) History Practice Examination &bull; ${esc(mock.seriesLabel)}</span>
+            <span style="font-size: 7.8pt; font-weight: 700; text-transform: uppercase; border: 1.2px solid #000; padding: 1.5px 6px; letter-spacing: 0.4px;">Independent Practice Paper &bull; Not Endorsed by AQA</span>
+          </div>
           <h1 style="font-size: 20pt; margin: 6px 0 4px 0;">Paper 1 Section A: Period Study</h1>
           <div style="font-size: 13pt; font-weight: 700; margin-bottom: 6px;">Option AB: Germany, 1890–1945: Democracy and dictatorship</div>
           <div style="font-size: 9.5pt; color: #222;">Focus: ${esc(mock.subtitle)}</div>
@@ -550,7 +553,7 @@ function buildMockMarkSchemeHtml(mock) {
 <body>
   <div class="banner" data-department-name="The History Department">
     <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fcd34d; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme &amp; Level 4 WAGOLLs
+      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Practice Paper (Not Endorsed by AQA)
     </div>
     <h1 style="margin: 4px 0; font-size: 1.35rem;">${esc(mock.seriesLabel)} &mdash; AQA Paper 1A (8145/1A/B)</h1>
     <div style="font-size: 0.86rem; color: #e2e8f0;">Germany, 1890–1945: Democracy and Dictatorship &bull; 40 Marks Total (0 SPaG) &bull; ${esc(mock.subtitle)}</div>
