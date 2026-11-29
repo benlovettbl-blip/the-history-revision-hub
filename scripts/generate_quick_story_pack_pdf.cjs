@@ -145,24 +145,36 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
     .join('');
 
   // Dynamically build 2–4 Key Topic / Specification Checklist cards for the Front Cover
+  const isMegaUnit = lessons.length > 18;
   const groups = [];
-  const chunkSize = lessons.length <= 8 ? Math.ceil(lessons.length / 2) : Math.ceil(lessons.length / 4);
-  for (let i = 0; i < lessons.length; i += chunkSize) {
-    const slice = lessons.slice(i, i + chunkSize);
-    const startPg = i + 2;
-    const endPg = i + slice.length + 1;
+  const groupCount = lessons.length <= 8 ? 2 : 4;
+  for (let gIdx = 0; gIdx < groupCount; gIdx++) {
+    const startIdx = isMegaUnit
+      ? Math.round((gIdx * lessons.length) / groupCount)
+      : gIdx * Math.ceil(lessons.length / groupCount);
+    const endIdx = isMegaUnit
+      ? Math.round(((gIdx + 1) * lessons.length) / groupCount)
+      : Math.min(lessons.length, startIdx + Math.ceil(lessons.length / groupCount));
+    const slice = lessons.slice(startIdx, endIdx);
+    if (slice.length === 0) continue;
+    const startPg = startIdx + 2;
+    const endPg = startIdx + slice.length + 1;
     const firstKt = String(slice[0]?.visual_story_sheet?.ktBadge || `Part ${groups.length + 1}`).split('•')[0].trim();
     groups.push({
       tag: `Part ${groups.length + 1}`,
       pagesLabel: startPg === endPg ? `Page ${startPg}` : `Pages ${startPg}–${endPg}`,
       heading: slice[0]?.key_topic_title || firstKt,
-      items: slice.map((l, j) => `${i + j + 1}. ${String(l.title || l.visual_story_sheet?.title || '').replace(/^Enquiry\s+\d+:\s*/i, '')}`),
+      items: slice.map((l, j) => {
+        const raw = String(l.title || l.visual_story_sheet?.title || '').replace(/^Enquiry\s+\d+:\s*/i, '');
+        const clean = isMegaUnit ? raw.replace(/\s*\([^)]*\)\s*$/, '') : raw;
+        return `${startIdx + j + 1}. ${clean}`;
+      }),
     });
   }
 
   // Saddle-stitch multiple-of-4 page budget:
-  // 1 Cover + N Lessons + (1 or 2 Answer Key pages) + (optional 0–2 Revision Notes pages) + 1 Back Cover
-  const ansPageCount = lessons.length <= 8 ? 1 : 2;
+  // 1 Cover + N Lessons + (1, 2, or 4 Answer Key pages) + (optional 0–2 Revision Notes pages) + 1 Back Cover
+  const ansPageCount = lessons.length <= 8 ? 1 : isMegaUnit ? 4 : 2;
   const basePages = 1 + lessons.length + ansPageCount + 1;
   const padNotesCount = (4 - (basePages % 4)) % 4;
   const totalPages = basePages + padNotesCount;
@@ -170,7 +182,17 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
   const ansEndPg = ansStartPg + ansPageCount - 1;
   const backCoverPageNum = totalPages;
 
-  const ansGroups = ansPageCount === 1 ? [allAnswers] : [allAnswers.slice(0, Math.ceil(allAnswers.length / 2)), allAnswers.slice(Math.ceil(allAnswers.length / 2))];
+  const ansGroups =
+    ansPageCount === 1
+      ? [allAnswers]
+      : ansPageCount === 2
+        ? [allAnswers.slice(0, Math.ceil(allAnswers.length / 2)), allAnswers.slice(Math.ceil(allAnswers.length / 2))]
+        : Array.from({ length: ansPageCount }, (_, g) =>
+            allAnswers.slice(
+              Math.round((g * allAnswers.length) / ansPageCount),
+              Math.round(((g + 1) * allAnswers.length) / ansPageCount),
+            ),
+          );
   const answerKeyPagesHtml = ansGroups
     .map((group, gIdx) => {
       const pageNum = ansStartPg + gIdx;
@@ -423,12 +445,44 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
       display: flex; justify-content: space-between; font-size: 7pt; font-weight: 700;
       color: #64748b; padding-top: 4px; border-top: 0.8px solid #cbd5e1; margin-top: 4px; flex-shrink: 0;
     }
+
+    /* Compact calibration strictly for >18-lesson units (e.g. 26-lesson Edexcel Medicine) */
+    body.mega-unit .cover-top { padding: 13px 18px; }
+    body.mega-unit .cover-title { font-size: 21pt; margin-bottom: 4px; }
+    body.mega-unit .cover-sub { font-size: 10.5pt; }
+    body.mega-unit .cover-photo-strip { height: 32mm; gap: 8px; }
+    body.mega-unit .pupil-box { padding: 8px 14px; gap: 12px; }
+    body.mega-unit .pupil-field { font-size: 8.8pt; gap: 5px; }
+    body.mega-unit .pupil-line { height: 13px; }
+    body.mega-unit .step-card-cover { padding: 7px 10px; }
+    body.mega-unit .step-num-pill { width: 18px; height: 18px; font-size: 8.5pt; margin-bottom: 3px; }
+    body.mega-unit .step-card-cover h3 { font-size: 9.6pt; margin-bottom: 2px; }
+    body.mega-unit .step-card-cover p { font-size: 8.1pt; line-height: 1.3; }
+    body.mega-unit .kt-directory { padding: 9px 12px; }
+    body.mega-unit .kt-dir-title { font-size: 8.8pt; padding-bottom: 4px; margin-bottom: 6px; }
+    body.mega-unit .kt-cards-grid { gap: 7px; }
+    body.mega-unit .kt-card { padding: 5px 8px; gap: 2px; }
+    body.mega-unit .kt-card-top { font-size: 7pt; }
+    body.mega-unit .kt-card-name { font-size: 8.8pt; padding-bottom: 2px; margin-bottom: 1px; }
+    body.mega-unit .kt-spec-list { gap: 2px; }
+    body.mega-unit .kt-spec-list li { font-size: 7.2pt; line-height: 1.18; gap: 4px; }
+    body.mega-unit .kt-spec-box { font-size: 8pt; }
+    body.mega-unit .kt-extra-row { margin-top: 6px; padding-top: 5px; font-size: 8.2pt; }
+    body.mega-unit .ans-grid { grid-template-rows: repeat(4, 1fr); gap: 7px; }
+    body.mega-unit .ans-card { padding: 6px 9px; }
+    body.mega-unit .ans-card-title { font-size: 8.5pt; padding-bottom: 3px; margin-bottom: 3px; }
+    body.mega-unit .ans-row { font-size: 8pt; line-height: 1.34; margin-bottom: 1.5px; }
+    body.mega-unit .tracker-table { font-size: 7.8pt; margin-top: 4px; }
+    body.mega-unit .tracker-table th, body.mega-unit .tracker-table td { padding: 3px 7px; line-height: 1.16; }
+    body.mega-unit .tracker-table th { font-size: 7.4pt; }
+    body.mega-unit .rag-cell { font-size: 9.2pt; }
+    body.mega-unit .back-footer-box { padding: 7px 12px; font-size: 8.4pt; line-height: 1.38; margin-top: 6px; }
   </style>
 </head>
-<body>
+<body${isMegaUnit ? ' class="mega-unit"' : ''}>
   <!-- PAGE 1: MASTER COVER (CALM, SIMPLE SEND DESIGN) -->
   <section class="a4-page cover-page">
-    <div style="display:flex; flex-direction:column; gap:13px; flex:1;">
+    <div style="display:flex; flex-direction:column; gap:${isMegaUnit ? '7px' : '13px'}; flex:1;">
       <div class="cover-top">
         <div class="cover-brand">The History Revision Hub • <span class="school-brand-target">The History Department</span></div>
         <h1 class="cover-title">${escHtml(unitTitle)}</h1>
@@ -460,7 +514,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
         <div class="step-card-cover">
           <div class="step-num-pill">3</div>
           <h3>Check &amp; Tick</h3>
-          <p>Check your answers at the back (pp. ${lessons.length + 2}–${lessons.length + 3}) and tick your checklist.</p>
+          <p>Check your answers at the back (${ansStartPg === ansEndPg ? `p. ${ansStartPg}` : `pp. ${ansStartPg}–${ansEndPg}`}) and tick your checklist.</p>
         </div>
       </div>
 
@@ -510,16 +564,18 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
         </thead>
         <tbody>
           ${lessons
-            .map(
-              (l, i) => `
+            .map((l, i) => {
+              const rawTitle = String(l.title || l.visual_story_sheet?.title || '');
+              const dispTitle = isMegaUnit ? rawTitle.replace(/\s*\([^)]*\)\s*$/, '') : rawTitle;
+              return `
             <tr>
               <td><strong>L${i + 1}</strong></td>
-              <td>${escHtml(l.title || l.visual_story_sheet?.title)}</td>
+              <td>${escHtml(dispTitle)}</td>
               <td class="rag-cell">☐</td>
               <td class="rag-cell">☐</td>
               <td class="rag-cell">☐</td>
-            </tr>`,
-            )
+            </tr>`;
+            })
             .join('')}
         </tbody>
       </table>
@@ -548,10 +604,11 @@ async function main() {
   const lessons = (unitData.lessons || []).filter((l) => l.visual_story_sheet && Array.isArray(l.visual_story_sheet.cards));
   const unitTitle = unitData.title || unitId;
   const dateRange = unitData.dateRange || '1918–1939';
-  const ansPageCount = lessons.length <= 8 ? 1 : 2;
+  const ansPageCount = lessons.length <= 8 ? 1 : lessons.length > 18 ? 4 : 2;
   const basePages = 1 + lessons.length + ansPageCount + 1;
   const padNotesCount = (4 - (basePages % 4)) % 4;
   const expectedPages = basePages + padNotesCount;
+  const ansStartPg = lessons.length + 2;
 
   const html = buildBookletHtml(unitId, unitTitle, dateRange, lessons);
   const outDir = path.join(ROOT, 'public', 'pdfs', unitId);
@@ -609,7 +666,7 @@ async function main() {
       const previewDir = process.argv[previewIdx + 1];
       fs.mkdirSync(previewDir, { recursive: true });
       const pages = await page.$$('.a4-page');
-      const toShot = [0, 1, 6, lessons.length + 1, lessons.length + 3]; // Cover, L1 (Kiel), L6 (Landsberg), AnsKey1, BackCover
+      const toShot = [0, 1, 6, ansStartPg - 1, expectedPages - 1]; // Cover, L1, L6, AnsKey1, BackCover
       for (const pIdx of toShot) {
         if (pages[pIdx]) {
           await pages[pIdx].screenshot({ path: path.join(previewDir, `pdf_page_${String(pIdx + 1).padStart(2, '0')}.png`) });
