@@ -435,12 +435,17 @@ export function bindEvents() {
       'weimar_nazi_germany',
       'usa',
     ]);
+    const aqaGcseUnits = getOrderedUnits([
+      'aqa_germany',
+      'aqa_conflict_interwar',
+      'aqa_health_people',
+      'aqa_elizabethan_england',
+    ]);
     const ocrAncientUnits = getOrderedUnits([
       'ocr_persian_empire',
       'ocr_alexander',
       'ocr_foundations_of_rome',
       'ocr_cleopatra',
-      'aqa_germany',
     ]);
     const ks2Units = getOrderedUnits([
       'ks2_stone_to_iron_age',
@@ -461,7 +466,10 @@ export function bindEvents() {
       renderAccordionGroup('Key Stage 2 (Primary)', ks2Units, isInitialKs2Unit);
     }
     renderAccordionGroup('Key Stage 3 (KS3)', ks3Units, false);
-    renderAccordionGroup('GCSE (9–1)', gcseUnits, false);
+    renderAccordionGroup('Edexcel GCSE (1HI0)', gcseUnits, false);
+    if (aqaGcseUnits.length > 0) {
+      renderAccordionGroup('AQA GCSE (8145)', aqaGcseUnits, false);
+    }
     if (ocrAncientUnits.length > 0) {
       renderAccordionGroup('OCR Ancient History (J198)', ocrAncientUnits, false);
     }
