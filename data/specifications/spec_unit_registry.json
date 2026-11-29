@@ -177,8 +177,7 @@
       "examBoard": "AQA GCSE (9-1) History (8145)",
       "code": "8145/1B/B",
       "specFile": "aqa_8145_conflict_interwar.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "aqa_health_people": {
       "examBoard": "AQA GCSE (9-1) History (8145)",

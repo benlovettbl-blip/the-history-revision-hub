@@ -32,6 +32,8 @@ export function ensureAqaMockBank(unitId) {
   let loader = null;
   if (uid === 'aqa_germany') {
     loader = () => import('./mock_exam_bank_aqa_germany.js').then((m) => m.MOCK_BANK_AQA_GERMANY);
+  } else if (uid === 'aqa_conflict_interwar') {
+    loader = () => import('./mock_exam_bank_aqa_conflict_interwar.js').then((m) => m.MOCK_BANK_AQA_CONFLICT_INTERWAR);
   }
   if (!loader) return Promise.resolve(UNIT_LESSON_MOCK_QUESTIONS);
   const p = loader()

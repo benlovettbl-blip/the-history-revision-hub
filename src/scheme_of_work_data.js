@@ -3116,6 +3116,186 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "aqa_conflict_interwar": {
+    "unitId": "aqa_conflict_interwar",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Conflict and Tension: The Inter-War Years, 1918–1939",
+    "specCode": "AQA Paper 1 Sec B (8145/1B/B)",
+    "overarchingEnquiry": "Why did international peacemaking collapse from Versailles into global war between 1918 and 1939?",
+    "textbookPdf": "/pdfs/aqa_conflict_interwar_textbook.pdf",
+    "workbookPdf": "/pdfs/aqa_conflict_interwar_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The Armistice & Aims of the Big Three: Clemenceau, Lloyd George & Wilson (1918–1919)",
+        "enquiryQuestion": "Why did the Big Three clash so sharply when peacemaking began in Paris in 1919?",
+        "keyTopic": "Part 1 (KT1): Peacemaking, 1918–1919",
+        "stages": [
+          "The Armistice & Devastated Europe",
+          "Woodrow Wilson & the Fourteen Points",
+          "Georges Clemenceau & French Security",
+          "David Lloyd George & British Realism",
+          "Clashes & Compromises in Paris"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: The Treaty of Versailles: Territorial Losses, War Guilt, Reparations & Disarmament (1919)",
+        "enquiryQuestion": "Why did the terms of the Treaty of Versailles shock Germany so profoundly in June 1919?",
+        "keyTopic": "Part 1 (KT1): Peacemaking, 1918–1919",
+        "stages": [
+          "The Diktat in the Hall of Mirrors",
+          "Article 231 War Guilt & £6.6bn Reparations",
+          "European Territorial Losses & Ban on Anschluss",
+          "Severe Military Restrictions & Demilitarisation",
+          "The League Covenant & Double Standards"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Reactions to Versailles: German Outrage, Allied Disagreements & Wider Treaties (1919–1923)",
+        "enquiryQuestion": "Why did the Treaty of Versailles and the wider peace settlements leave Europe bitterly divided?",
+        "keyTopic": "Part 1 (KT1): Peacemaking, 1918–1919",
+        "stages": [
+          "German Outrage & Blow to the Weimar Republic",
+          "Reparations Default, Ruhr Crisis & Hyperinflation",
+          "Mixed Allied Reactions Among the Big Three",
+          "The Other Peace Treaties: Saint-Germain, Trianon, Neuilly & Sèvres",
+          "New European States & Unresolved Minority Flashpoints"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Evaluating the Peacemakers: Was the Treaty of Versailles Fair, Flawed, or Inevitable? (1919)",
+        "enquiryQuestion": "Was the Treaty of Versailles a disastrous failure or the best workable peace possible in 1919?",
+        "keyTopic": "Part 1 (KT1): Peacemaking, 1918–1919",
+        "stages": [
+          "The Case Against Versailles: Keynes & Economic Ruin",
+          "The Brest-Litovsk Comparison (1918)",
+          "The Context of 1919: Impossible Pressures on the Peacemakers",
+          "Was Versailles Workable? The 1920s Recovery Test",
+          "The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Formation, Covenant, Structure & Weaknesses of the League of Nations (1920)",
+        "enquiryQuestion": "Was the League of Nations fatally flawed in its membership and structure from the day it opened?",
+        "keyTopic": "Part 2 (KT2): The League of Nations and International Peace, 1920–1936",
+        "stages": [
+          "Birth of the League & the Covenant Aims",
+          "Assembly, Council, Court & Secretariat",
+          "Powers of Enforcement: Moral Pressure & Sanctions",
+          "Missing Great Powers: USA, USSR & Germany",
+          "The Unanimity Rule & Paralysing Structural Weaknesses"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Early 1920s Successes & Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria & Commissions (1920–1925)",
+        "enquiryQuestion": "How successful was the League of Nations in keeping peace and improving lives during the early 1920s?",
+        "keyTopic": "Part 2 (KT2): The League of Nations and International Peace, 1920–1936",
+        "stages": [
+          "Border Successes: Aaland Islands & Upper Silesia",
+          "First Failure: The Polish Seizure of Vilna",
+          "The Corfu Incident: Mussolini Bullies Geneva",
+          "The Bulgarian Crisis: Swift Success—With Double Standards",
+          "Unsung Triumphs: Humanitarian Commissions & the ILO"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Diplomacy Outside the League: Locarno, Kellogg-Briand & the Great Depression (1925–1933)",
+        "enquiryQuestion": "Why did the hopeful diplomacy of the late 1920s collapse so quickly after the 1929 Great Depression?",
+        "keyTopic": "Part 2 (KT2): The League of Nations and International Peace, 1920–1936",
+        "stages": [
+          "The Locarno Treaties & the \"Spirit of Locarno\"",
+          "The Kellogg-Briand Pact: Noble Promise, Zero Teeth",
+          "The Wall Street Crash & Impact of the Great Depression",
+          "Depression Drives Extremism & Military Aggression",
+          "Failure of the World Disarmament Conference"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Collapse of Collective Security: Manchurian Crisis (1931–33) & Abyssinian Crisis (1935–36)",
+        "enquiryQuestion": "Why did the Manchurian and Abyssinian Crises destroy the League of Nations as a peacekeeping body?",
+        "keyTopic": "Part 2 (KT2): The League of Nations and International Peace, 1920–1936",
+        "stages": [
+          "The Mukden Incident & Japanese Invasion of Manchuria",
+          "The Lytton Report & Japan Leaving the League",
+          "Mussolini’s Invasion of Abyssinia & Haile Selassie’s Appeal",
+          "The Hoare-Laval Pact & Birth of the Rome-Berlin Axis",
+          "Why the League Failed as a Peacekeeping Body"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Hitler’s Foreign Policy Aims, Rearmament, Saar Plebiscite & Rhineland (1933–1936)",
+        "enquiryQuestion": "How did Adolf Hitler dismantle the military limits of Versailles between 1933 and March 1936 without triggering war?",
+        "keyTopic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
+        "stages": [
+          "Hitler’s Foreign Policy Aims in Mein Kampf",
+          "Leaving Disarmament Talks & the Dollfuss Affair",
+          "The Saar Plebiscite & Open German Rearmament",
+          "The Anglo-German Naval Agreement: Splitting the Allies",
+          "Remilitarisation of the Rhineland & Allied Inaction"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Alliances, the Spanish Civil War, Anschluss & the Sudetenland Crisis (1936–1938)",
+        "enquiryQuestion": "How did fascist alliances, the Spanish Civil War, and the 1938 Anschluss bring Europe to the brink of war?",
+        "keyTopic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
+        "stages": [
+          "The Spanish Civil War & the Bombing of Guernica",
+          "The Rome-Berlin Axis & Anti-Comintern Pact",
+          "Pressure on Schuschnigg & the Rigged Plebiscite",
+          "Anschluss with Austria & British/French Reactions",
+          "Czechoslovakia Surrounded: Rise of the Sudetenland Crisis"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Appeasement & the Munich Agreement (1938): Arguments, Critics & Prague (1938–1939)",
+        "enquiryQuestion": "Was Neville Chamberlain’s policy of Appeasement at Munich a cowardly betrayal or a vital buy-time gamble?",
+        "keyTopic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
+        "stages": [
+          "Neville Chamberlain & Arguments For Appeasement",
+          "Critics of Appeasement: Churchill, Rathbone & Moral Danger",
+          "The Sudetenland Crisis & the Munich Conference",
+          "Exclusion of Czechoslovakia & the USSR: Fateful Consequences",
+          "Occupation of Prague & the End of Appeasement"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: The Road to War: Nazi-Soviet Pact (Aug 1939), Invasion of Poland & Responsibility for WWII (1939)",
+        "enquiryQuestion": "Why did the Nazi-Soviet Pact trigger the Second World War in September 1939, and who bore the main responsibility?",
+        "keyTopic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
+        "stages": [
+          "The Polish Guarantee & Breakdown of Anglo-French-Soviet Talks",
+          "The Nazi-Soviet Pact: Motives & Secret Polish Partition",
+          "The Invasion of Poland Begins",
+          "British & French Declarations of War",
+          "Historical Responsibility for the Outbreak of War"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — How Do You Know? (4m) • AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      }
+    ]
+  },
   "aqa_germany": {
     "unitId": "aqa_germany",
     "yearGroup": "GCSE (9–1)",

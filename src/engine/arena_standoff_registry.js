@@ -54,6 +54,7 @@ import { OCR_ALEXANDER_STANDOFFS } from './arena_standoffs/ocr_alexander.js';
 import { OCR_FOUNDATIONS_OF_ROME_STANDOFFS } from './arena_standoffs/ocr_foundations_of_rome.js';
 import { OCR_CLEOPATRA_STANDOFFS } from './arena_standoffs/ocr_cleopatra.js';
 import { AQA_GERMANY_STANDOFFS } from './arena_standoffs/aqa_germany.js';
+import { AQA_CONFLICT_INTERWAR_STANDOFFS } from './arena_standoffs/aqa_conflict_interwar.js';
 
 export const ARENA_STANDOFF_REGISTRY = {
   cme_new: CME_NEW_STANDOFFS,
@@ -96,6 +97,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   ocr_foundations_of_rome: OCR_FOUNDATIONS_OF_ROME_STANDOFFS,
   ocr_cleopatra: OCR_CLEOPATRA_STANDOFFS,
   aqa_germany: AQA_GERMANY_STANDOFFS,
+  aqa_conflict_interwar: AQA_CONFLICT_INTERWAR_STANDOFFS,
 };
 
 /**

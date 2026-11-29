@@ -73,6 +73,7 @@ const CANONICAL_UNITS = [
   'ocr_cleopatra',
   'ocr_foundations_of_rome',
   'aqa_germany',
+  'aqa_conflict_interwar',
 ];
 
 function stripHtmlNormalized(html) {

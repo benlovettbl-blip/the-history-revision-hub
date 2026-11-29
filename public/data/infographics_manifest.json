@@ -7329,5 +7329,247 @@
         "Stage 6 (AQA 8145/1A/B • KT 3.4): KT 3.4 Exam Link — AQA 1A • Q1–Q3 Interps + Q4 (4m) + Q6 (12m)"
       ]
     }
+  ],
+  "aqa_conflict_interwar": [
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_1",
+      "slug": "aqa_conflict_interwar_l01_visual_story_sheet",
+      "title": "The Armistice & Aims of the Big Three: Clemenceau, Lloyd George & Wilson (1918–1919) (1918–1919)",
+      "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Nov 1918): The Armistice & Devastated Europe — 11 Nov 1918 • 10m+ Soldiers Dead",
+        "Stage 2 (Jan 1919): Woodrow Wilson & the Fourteen Points — 14 Points • Self-Determination & League",
+        "Stage 3 (Jan–Mar 1919): Georges Clemenceau & French Security — 1.4m French Dead • Invaded Twice",
+        "Stage 4 (Jan–Mar 1919): David Lloyd George & British Realism — Middle Ground • Trade & Royal Navy",
+        "Stage 5 (Mar–Jun 1919): Clashes & Compromises in Paris — 5 Months of Clashes • Fragile Compromises",
+        "Stage 6 (AQA 8145/1B/B • KT 1.1): KT 1.1 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_2",
+      "slug": "aqa_conflict_interwar_l02_visual_story_sheet",
+      "title": "The Treaty of Versailles: Territorial Losses, War Guilt, Reparations & Disarmament (1919) (June 1919)",
+      "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (28 Jun 1919): The Diktat in the Hall of Mirrors — 28 June 1919 • 440 Dictated Clauses",
+        "Stage 2 (1919–1921): War Guilt & £6.6bn Reparations — Article 231 • £6.6 Billion (Set 1921)",
+        "Stage 3 (1919–1920): European Territorial Losses & Ban — 13% Land • 48% Iron • Ban on Anschluss",
+        "Stage 4 (1919–1920): Severe Military Restrictions — 100,000 Army • 0 Planes/Subs • Rhineland",
+        "Stage 5 (Jun 1919): League Covenant & Double Standards — League Tied to Versailles • Germany Barred",
+        "Stage 6 (AQA 8145/1B/B • KT 1.2): KT 1.2 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_3",
+      "slug": "aqa_conflict_interwar_l03_visual_story_sheet",
+      "title": "Reactions to Versailles: German Outrage, Allied Disagreements & Wider Treaties (1919–1923) (1919–1923)",
+      "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l03_banner_paris_treaties_1919.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1919–1920): German Outrage & Weimar’s Blow — 1920 Kapp Putsch • \"November Criminals\"",
+        "Stage 2 (1923): Reparations Default, Ruhr Crisis — Jan 1923 Ruhr • 200bn-Mark Bread",
+        "Stage 3 (1919–1920): Mixed Allied Reactions — Clemenceau Voted Out • US Senate Rejects",
+        "Stage 4 (1919–1920): Wider Peace Treaties (1919–20) — 4 Sister Treaties • Empires Dismantled",
+        "Stage 5 (1919–1923): New States & Minority Tensions — 9 New States • 3m Sudeten Germans",
+        "Stage 6 (AQA 8145/1B/B • KT 1.3): KT 1.3 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_4",
+      "slug": "aqa_conflict_interwar_l04_visual_story_sheet",
+      "title": "Evaluating the Peacemakers: Was the Treaty of Versailles Fair, Flawed, or Inevitable? (1919) (1919 Context)",
+      "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1919): The Case Against Versailles: Keynes — Keynes (1919) • \"Carthaginian Peace\"",
+        "Stage 2 (Mar 1918 vs Jun 1919): The Brest-Litovsk Comparison (1918) — Brest-Litovsk: 54% Industry vs Versailles 13% Land",
+        "Stage 3 (Jan–Jun 1919): 1919 Context: Impossible Pressures — Context of 1919 • Famine, Voters & Speed",
+        "Stage 4 (1924–1929): Workable Peace? 1920s Recovery — 1924–29 Recovery • Broken by 1929 Crash",
+        "Stage 5 (1919 Verdict): Fatal Flaw: Harsh Yet Enforceable? — Too Harsh to Heal • Too Mild to Cripple",
+        "Stage 6 (AQA 8145/1B/B • KT 1.4): KT 1.4 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_5",
+      "slug": "aqa_conflict_interwar_l05_visual_story_sheet",
+      "title": "Formation, Covenant, Structure & Weaknesses of the League of Nations (1920) (1920)",
+      "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Jan 1920): Birth of the League & Covenant — Jan 1920 • 42 Founding Members in Geneva",
+        "Stage 2 (1920): Assembly, Council & World Court — Assembly • Council • Hague Court • Secretariat",
+        "Stage 3 (1920): Enforcement: Moral & Trade Powers — Moral Condemnation • Sanctions • No Army",
+        "Stage 4 (1920–1926): Missing Powers: USA, USSR, Germany — USA Never Joined • Germany (1926) • USSR (1934)",
+        "Stage 5 (1920): Unanimity Rule & Weak Structure — Unanimity Rule • Permanent Council Veto",
+        "Stage 6 (AQA 8145/1B/B • KT 2.1): KT 2.1 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_6",
+      "slug": "aqa_conflict_interwar_l06_visual_story_sheet",
+      "title": "Early 1920s Successes & Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria & Commissions (1920–1925) (1920–1925)",
+      "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l06_banner_upper_silesia_plebiscite_1921.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1921): Successes: Aaland & Upper Silesia — 1921 • Aaland Islands & Upper Silesia Solved",
+        "Stage 2 (1920): First Failure: Seizure of Vilna — 1920 Vilna • Strategic Self-Interest Won",
+        "Stage 3 (Aug–Sep 1923): Corfu (1923): Mussolini Defies League — Aug 1923 Corfu • 50m Lire Paid to Italy",
+        "Stage 4 (Oct 1925): Bulgaria (1925): Quick Yet Unequal — Oct 1925 Bulgaria • Halted in Days",
+        "Stage 5 (1920–1929): Humanitarian Commissions Succeed — 400k Prisoners • 200k Freed • Nansen Passports",
+        "Stage 6 (AQA 8145/1B/B • KT 2.2): KT 2.2 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_7",
+      "slug": "aqa_conflict_interwar_l07_visual_story_sheet",
+      "title": "Diplomacy Outside the League: Locarno, Kellogg-Briand & the Great Depression (1925–1933) (1925–1933)",
+      "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Oct 1925): The Locarno Treaties & the \"Spirit — Oct 1925 Locarno • 1926 German League Seat",
+        "Stage 2 (Aug 1928): Kellogg-Briand: Noble Yet Toothless — Aug 1928 • 65 Nations • Zero Sanctions",
+        "Stage 3 (Oct 1929–1932): 1929 Crash & Great Depression — Oct 1929 Crash • World Trade Halved",
+        "Stage 4 (1930–1933): Depression Fuels Extremism — Japan, Germany & Italy Turn to Conquest",
+        "Stage 5 (1932–1933): Disarmament Conference Fails (1932) — 1932–33 Geneva Talks • Hitler Walks Out",
+        "Stage 6 (AQA 8145/1B/B • KT 2.3): KT 2.3 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_8",
+      "slug": "aqa_conflict_interwar_l08_visual_story_sheet",
+      "title": "Collapse of Collective Security: Manchurian Crisis (1931–33) & Abyssinian Crisis (1935–36) (1931–1936)",
+      "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_08_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Sep 1931–Feb 1932): Mukden Incident & Manchuria (1931) — Sep 1931 Mukden • Manchukuo Puppet State",
+        "Stage 2 (Oct 1932–Mar 1933): Lytton Report & Japan Exits League — 12-Month Delay • 42–1 Vote • Japan Walks Out",
+        "Stage 3 (Oct 1935–Jun 1936): Abyssinia & Haile Selassie (1935–36) — Oct 1935 Invasion • No Oil Ban • Suez Open",
+        "Stage 4 (Dec 1935–Nov 1936): The Hoare-Laval Pact & Birth of — Dec 1935 Hoare-Laval • 1936 Rome-Berlin Axis",
+        "Stage 5 (1936 Verdict): Why the League Failed to Keep Peace — 1936 • Collective Security Dead",
+        "Stage 6 (AQA 8145/1B/B • KT 2.4): KT 2.4 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_9",
+      "slug": "aqa_conflict_interwar_l09_visual_story_sheet",
+      "title": "Hitler’s Foreign Policy Aims, Rearmament, Saar Plebiscite & Rhineland (1933–1936) (1933–1936)",
+      "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_09_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1933): Hitler’s Aims in Mein Kampf — 4 Core Aims • Smash Versailles & Expand East",
+        "Stage 2 (1933–1934): Geneva Exit & Dollfuss Affair (1934) — 1933 Geneva Exit • 1934 Dollfuss Setback",
+        "Stage 3 (Jan–Mar 1935): Saar Plebiscite & Rearmament (1935) — 90% Saar Vote (Jan 1935) • 550k Army (Mar 1935)",
+        "Stage 4 (Jun 1935): Anglo-German Naval Agreement (1935) — Jun 1935 • 35% Fleet & 45% U-Boats Allowed",
+        "Stage 5 (7 Mar 1936): Rhineland Gamble & Allied Inaction — 7 Mar 1936 • 22k Troops • Zero Resistance",
+        "Stage 6 (AQA 8145/1B/B • KT 3.1): KT 3.1 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_10",
+      "slug": "aqa_conflict_interwar_l10_visual_story_sheet",
+      "title": "Alliances, the Spanish Civil War, Anschluss & the Sudetenland Crisis (1936–1938) (1936–1938)",
+      "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_10_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1936–1939): The Spanish Civil War & the Bombing — Apr 1937 Guernica • Blitzkrieg Tested",
+        "Stage 2 (1936–1937): Rome-Berlin Axis & Anti-Comintern — 1936–37 • Germany + Italy + Japan United",
+        "Stage 3 (Feb–Mar 1938): Pressure on Schuschnigg & the Rigged — Feb–Mar 1938 • Schuschnigg Forced Out",
+        "Stage 4 (Mar–Apr 1938): Anschluss with Austria (March 1938) — 12 Mar 1938 Anschluss • 99.7% Rigged Vote",
+        "Stage 5 (Apr–Sep 1938): Czechoslovakia Surrounded: Rise of — 3m Sudeten Germans • Frontier Forts & Škoda",
+        "Stage 6 (AQA 8145/1B/B • KT 3.2): KT 3.2 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_11",
+      "slug": "aqa_conflict_interwar_l11_visual_story_sheet",
+      "title": "Appeasement & the Munich Agreement (1938): Arguments, Critics & Prague (1938–1939) (1938–Mar 1939)",
+      "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1937–1938): Neville Chamberlain & Arguments — Buy Time • Avoid War • Versailles Guilt",
+        "Stage 2 (1938): Critics: Churchill & Rathbone — Churchill & Rathbone Warn Against Feeding Hitler",
+        "Stage 3 (Sep 1938): The Sudetenland Crisis & the Munich — 29–30 Sep 1938 • \"Peace For Our Time\"",
+        "Stage 4 (Sep 1938): Czechs & USSR Excluded at Munich — Prague & Moscow Excluded • Stalin Distrusts West",
+        "Stage 5 (15 Mar 1939): Occupation of Prague & the End — 15 Mar 1939 Prague • Appeasement Dies",
+        "Stage 6 (AQA 8145/1B/B • KT 3.3): KT 3.3 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_interwar",
+      "lessonId": "lesson_12",
+      "slug": "aqa_conflict_interwar_l12_visual_story_sheet",
+      "title": "The Road to War: Nazi-Soviet Pact (Aug 1939), Invasion of Poland & Responsibility for WWII (1939) (Mar–Sep 1939)",
+      "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+      "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_12_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Mar–Aug 1939): The Polish Guarantee & Breakdown — Mar 1939 Polish Guarantee • Aug 1939 Talks Fail",
+        "Stage 2 (23 Aug 1939): Nazi-Soviet Pact & Secret Protocol — 23 Aug 1939 • Secret Polish Partition",
+        "Stage 3 (1 Sep 1939): The Invasion of Poland Begins — 1 Sep 1939 • 1.5m German Troops Invade",
+        "Stage 4 (3 Sep 1939): British & French Declarations of War — 3 Sep 1939 • 11:15 AM Broadcast • WWII Begins",
+        "Stage 5 (1918–1939 Synthesis): Who Caused the Outbreak of WWII? — 1918–1939 Synthesis • Primary vs Enabling Causes",
+        "Stage 6 (AQA 8145/1B/B • KT 3.4): KT 3.4 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    }
   ]
 }

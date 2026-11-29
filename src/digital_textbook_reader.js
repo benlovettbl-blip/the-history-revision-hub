@@ -519,6 +519,40 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  aqa_conflict_interwar: {
+    unitTitle: 'Conflict and Tension: The Inter-War Years, 1918–1939',
+    shortTitle: 'AQA Inter-War Conflict (1918–1939)',
+    unitCode: 'AQA Paper 1 Sec B (8145/1B/B)',
+    badgeColor: '#5b21b6',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: Peacemaking (1918–1919)',
+        shortTitle: 'Part 1: 1918–1919 (12p)',
+        period: '1918–1919',
+        htmlUrl: '/units/aqa_conflict_interwar/textbook_KT1.html',
+        pdfUrl: '/pdfs/aqa_conflict_interwar_textbook_KT1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: The League of Nations & International Peace (1920–1936)',
+        shortTitle: 'Part 2: 1920–1936 (12p)',
+        period: '1920–1936',
+        htmlUrl: '/units/aqa_conflict_interwar/textbook_KT2.html',
+        pdfUrl: '/pdfs/aqa_conflict_interwar_textbook_KT2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: The Origins & Outbreak of the Second World War (1933–1939)',
+        shortTitle: 'Part 3: 1933–1939 (12p)',
+        period: '1933–1939',
+        htmlUrl: '/units/aqa_conflict_interwar/textbook_KT3.html',
+        pdfUrl: '/pdfs/aqa_conflict_interwar_textbook_KT3.pdf',
+      },
+    },
+  },
+
   migrants_britain: {
     unitTitle: 'Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
     shortTitle: 'Migrants in Britain',

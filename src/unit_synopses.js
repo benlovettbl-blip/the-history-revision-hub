@@ -219,6 +219,18 @@ export const unitSynopses = {
       'Total War, Allied Bombing & Resistance (1939–45)',
     ],
   },
+  aqa_conflict_interwar: {
+    period: '1918 – 1939 (AQA 8145/1B/B)',
+    synopsis:
+      'Trace twenty-one dramatic years from the hope of the November 1918 Armistice to the outbreak of the Second World War—examining the clashing aims of Clemenceau, Lloyd George, and Woodrow Wilson at Versailles, the humanitarian triumphs and structural limits of the League of Nations, the fatal shocks of the Great Depression, Manchuria, and Abyssinia, and Hitler’s step-by-step march through the Rhineland, Anschluss, Munich Appeasement, and the Nazi-Soviet Pact.',
+    tags: [
+      'Big Three, Versailles & Wider Peace Treaties (1918–19)',
+      'League of Nations, Humanitarian Work & Corfu (1920s)',
+      'Great Depression, Manchuria & Abyssinia Crises',
+      'Hitler’s Aims, Rhineland, Spain & Anschluss (1933–38)',
+      'Appeasement, Munich, Nazi-Soviet Pact & War (1938–39)',
+    ],
+  },
   migrants_britain: {
     period: 'c800 – Present & Notting Hill (c1948–70)',
     synopsis:

@@ -58,6 +58,7 @@ export const OCR_RETRIEVAL_UNITS = [
   { id: 'ocr_foundations_of_rome', label: 'Foundations of Rome', title: 'OCR Paper 2: Foundations of Rome, 753–440 BC', bg: '#fef2f2', border: '#fecaca', text: '#b91c1c' },
   { id: 'ocr_cleopatra', label: 'Cleopatra', title: 'OCR Paper 2: Cleopatra — Rome & Egypt, 69–30 BC', bg: '#f5f3ff', border: '#ddd6fe', text: '#6d28d9' },
   { id: 'aqa_germany', label: 'AQA Germany', title: 'AQA Paper 1A: Germany, 1890–1945 — Democracy & Dictatorship', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
+  { id: 'aqa_conflict_interwar', label: 'AQA Inter-War', title: 'AQA Paper 1B: Conflict & Tension — The Inter-War Years, 1918–1939', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
 ];
 
 export const ALL_RETRIEVAL_UNITS = [...GCSE_RETRIEVAL_UNITS, ...OCR_RETRIEVAL_UNITS, ...KS3_RETRIEVAL_UNITS];

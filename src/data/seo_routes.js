@@ -82,6 +82,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_conflict_interwar',
+    slug: 'aqa-gcse-conflict-interwar-1918-1939',
+    aliases: ['aqa-conflict-and-tension-1918-1939', 'aqa-8145-conflict-interwar'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 1 Sec B • 8145/1B/B)',
+    heading: 'Conflict and Tension: The Inter-War Years, 1918–1939',
+    seoTitle:
+      'AQA GCSE Conflict & Tension (1918–1939): Inter-War Years | Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 1 Section B (8145/1B/B) revision and classroom lessons for Conflict and Tension, 1918–1939: Big Three peacemaking, Treaty of Versailles, League of Nations, Manchuria, Abyssinia, Hitler’s foreign policy, Appeasement, Munich Agreement, and the Nazi-Soviet Pact.',
+    priority: '0.9',
+  },
+  {
     unitId: 'migrants_britain',
     slug: 'gcse-migrants-in-britain-notting-hill',
     aliases: ['edexcel-migrants-in-britain', 'migrants-in-britain-c800-present'],
