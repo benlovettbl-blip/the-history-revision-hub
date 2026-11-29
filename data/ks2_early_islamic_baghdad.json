@@ -955,12 +955,24 @@
             "heading": "Baghdad vs Anglo-Saxon Towns",
             "date": "c. AD 900",
             "img": "/units/ks2_early_islamic_baghdad/assets/abbasid_palace_muqarnas_arch_baghdad.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Nearly 1,000,000 Citizens vs 10,000 in London",
             "connective": "Markets and gardens soon spilled far beyond the original circular walls.",
             "html": "By <strong>AD 900</strong>, paved streets, canals, and libraries served nearly <strong>one million people</strong> in Baghdad. Meanwhile, smoky timber towns in <strong>Anglo-Saxon Britain</strong> held only 5,000 to 10,000 residents.",
             "paired_prose_hash": "551663a713",
-            "spoken": "Markets and gardens soon spilled far beyond the original circular walls. <short pause> By AD 900 , paved streets, canals, and libraries served nearly one million people in Baghdad. Meanwhile, smoky timber towns in Anglo-Saxon Britain held only 5,000 to 10,000 residents."
+            "spoken": "Markets and gardens soon spilled far beyond the original circular walls. <short pause> By AD 900 , paved streets, canals, and libraries served nearly one million people in Baghdad. Meanwhile, smoky timber towns in Anglo-Saxon Britain held only 5,000 to 10,000 residents.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Baghdad grew to nearly one million citizens compared with small Anglo-Saxon towns",
+              "percent": 95,
+              "statText": "1M",
+              "gaugeLabel": "CITIZENS",
+              "ringColor": "#059669",
+              "fromTitle": "ANGLO-SAXON TOWNS",
+              "fromSub": "5,000–10,000 in timber towns",
+              "toTitle": "BAGHDAD (c. AD 900)",
+              "toSub": "Paved streets, canals & books"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -968,12 +980,40 @@
             "heading": "Crossroads of Three Continents",
             "date": "c. AD 900",
             "img": "/units/ks2_early_islamic_baghdad/assets/bab_al_wastani_medieval_baghdad_gate.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "One of Earth's Largest & Richest Cities",
             "connective": "Clever planning and river waterways turned Baghdad into a world capital.",
             "html": "Linked by <strong>river canals</strong> and desert trails, the <strong>City of Peace</strong> outgrew tiny European towns. Its bustling gates welcomed traders, craftworkers, and <strong>scholars</strong> from three continents.",
-            "spoken": "Clever planning and river waterways turned Baghdad into a world capital. <short pause> Linked by river canals and desert trails, the City of Peace outgrew tiny European towns. Its bustling gates welcomed traders, craftworkers, and scholars from three continents."
+            "spoken": "Clever planning and river waterways turned Baghdad into a world capital. <short pause> Linked by river canals and desert trails, the City of Peace outgrew tiny European towns. Its bustling gates welcomed traders, craftworkers, and scholars from three continents.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How river planning and circular walls turned Baghdad into a world crossroads",
+              "kicker": "AD 762–900 • CITY OF PEACE",
+              "steps": [
+                {
+                  "label": "River Tigris",
+                  "sub1": "Canals watered",
+                  "sub2": "green crops",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Round City",
+                  "sub1": "4 iron gates &",
+                  "sub2": "double walls",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "World Hub",
+                  "sub1": "3 continents",
+                  "sub2": "came to trade",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Founded by Caliph al-Mansur beside the River Tigris in AD 762, circular Baghdad grew to nearly one million people—dwarfing Anglo-Saxon towns in Britain.",
@@ -1855,12 +1895,26 @@
             "heading": "Translating Ancient Scrolls",
             "date": "c. AD 830–900",
             "img": "/units/ks2_early_islamic_baghdad/assets/hunayn_ibn_ishaq_galen_manuscript.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Greek, Persian & Sanskrit Texts into Arabic",
             "connective": "Inside the academy, scholars of different faiths worked side by side.",
             "html": "Muslim, Christian, and Jewish thinkers led the <strong>Translation Movement</strong> into <strong>Arabic</strong>. Star doctor <strong>Hunayn ibn Ishaq</strong> translated medical scrolls while scholars tested old claims and fixed mistakes.",
             "paired_prose_hash": "a939116ae7",
-            "spoken": "Inside the academy, scholars of different faiths worked side by side. <short pause> Muslim, Christian, and Jewish thinkers led the Translation Movement into Arabic . Star doctor Hunayn ibn Ishaq translated medical scrolls while scholars tested old claims and fixed mistakes."
+            "spoken": "Inside the academy, scholars of different faiths worked side by side. <short pause> Muslim, Christian, and Jewish thinkers led the Translation Movement into Arabic . Star doctor Hunayn ibn Ishaq translated medical scrolls while scholars tested old claims and fixed mistakes.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Scholars of different faiths translating ancient scrolls into Arabic in Baghdad",
+              "leftTitle": "Ancient Scrolls",
+              "leftRole": "Greek & Sanskrit",
+              "leftNeed": "Fragile old texts",
+              "leftGive": "Risked being lost",
+              "rightTitle": "Baghdad Thinkers",
+              "rightRole": "All Faiths United",
+              "rightNeed": "Copied into Arabic",
+              "rightGive": "Tested & fixed ideas",
+              "centerLabel": "SHARE",
+              "bottomNote": "Muslim, Christian & Jewish scholars saved world books"
+            }
           },
           {
             "badge": "Stage 3",
@@ -1880,12 +1934,38 @@
             "heading": "World Knowledge Saved & Tested",
             "date": "Golden Age",
             "img": "/images/upgraded/ks2-world/baghdad_l2_banner_mustansiriya_madrasah.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Libraries, Colleges & Shared Scientific Truth",
             "connective": "Together, cheap paper, translators, and patrons sparked a Golden Age.",
             "html": "Instead of letting fragile scrolls crumble, Baghdad's <strong>paper mills</strong> and <strong>House of Wisdom</strong> rescued ancient learning. Testing every idea carefully launched bold <strong>new science</strong>.",
-            "spoken": "Together, cheap paper, translators, and patrons sparked a Golden Age. <short pause> Instead of letting fragile scrolls crumble, Baghdad's paper mills and House of Wisdom rescued ancient learning. Testing every idea carefully launched bold new science ."
+            "spoken": "Together, cheap paper, translators, and patrons sparked a Golden Age. <short pause> Instead of letting fragile scrolls crumble, Baghdad's paper mills and House of Wisdom rescued ancient learning. Testing every idea carefully launched bold new science .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Baghdad cheap rag paper and bookshops compared with costly European parchment",
+              "leftHeader": "✓ BAGHDAD PAPER",
+              "rightHeader": "✗ COSTLY PARCHMENT",
+              "leftItems": [
+                {
+                  "title": "100+ Bookshops",
+                  "sub": "Cheap rag paper mills"
+                },
+                {
+                  "title": "Ideas Tested",
+                  "sub": "Saved & checked science"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Scraped Skins",
+                  "sub": "Slow & costly to make"
+                },
+                {
+                  "title": "Very Few Copies",
+                  "sub": "Old scrolls could rot"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Cheap rag paper, Baghdad's House of Wisdom translators, and patrons like Fatima al-Fihri rescued ancient scrolls and sparked fresh Golden Age discoveries.",
@@ -2869,24 +2949,64 @@
             "heading": "Light Tests & Free Hospitals",
             "date": "c. AD 965–1040",
             "img": "/units/ks2_early_islamic_baghdad/assets/nuri_bimaristan_hospital_portal.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Pinhole Camera Obscura & Free Clean Wards",
             "connective": "Scientists also tested how human eyes see and opened hospitals for all.",
             "html": "Using a dark pinhole <strong>camera obscura</strong>, <strong>Ibn al-Haytham</strong> proved light travels straight into our eyes. Cities also built free <strong>bimaristan hospitals</strong> with clean wards and pharmacies.",
             "paired_prose_hash": "ad47647d1c",
-            "spoken": "Scientists also tested how human eyes see and opened hospitals for all. <short pause> Using a dark pinhole camera obscura , Ibn al-Haytham proved light travels straight into our eyes. Cities also built free bimaristan hospitals with clean wards and pharmacies."
+            "spoken": "Scientists also tested how human eyes see and opened hospitals for all. <short pause> Using a dark pinhole camera obscura , Ibn al-Haytham proved light travels straight into our eyes. Cities also built free bimaristan hospitals with clean wards and pharmacies.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How Ibn al-Haytham tested light and cities built free clean hospitals",
+              "kicker": "TESTING LIGHT & FREE CARE",
+              "steps": [
+                {
+                  "label": "Dark Box Test",
+                  "sub1": "Pinhole camera",
+                  "sub2": "tests sunlight",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "How We See",
+                  "sub1": "Light travels",
+                  "sub2": "into our eyes",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Free Wards",
+                  "sub1": "Clean hospitals",
+                  "sub2": "open for all",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Doctors Al-Razi & Al-Zahrawi",
             "date": "c. AD 900–1013",
             "img": "/units/ks2_early_islamic_baghdad/assets/dioscorides_honey_medicine_baghdad.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "200+ Surgical Tools & Dissolving Stitches",
             "connective": "Careful bedside notes and clever new tools helped sick patients heal.",
             "html": "Chief doctor <strong>al-Razi</strong> picked Baghdad's cleanest air and told measles apart from smallpox. In Spain, surgeon <strong>al-Zahrawi</strong> drew <strong>200 surgical tools</strong> and discovered dissolving catgut stitches.",
             "paired_prose_hash": "a15f20fd9e",
-            "spoken": "Careful bedside notes and clever new tools helped sick patients heal. <short pause> Chief doctor al-Razi picked Baghdad's cleanest air and told measles apart from smallpox. In Spain, surgeon al-Zahrawi drew 200 surgical tools and discovered dissolving catgut stitches."
+            "spoken": "Careful bedside notes and clever new tools helped sick patients heal. <short pause> Chief doctor al-Razi picked Baghdad's cleanest air and told measles apart from smallpox. In Spain, surgeon al-Zahrawi drew 200 surgical tools and discovered dissolving catgut stitches.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Surgeon al-Zahrawi drew over 200 surgical tools alongside al-Razi’s medical notes",
+              "percent": 88,
+              "statText": "200+",
+              "gaugeLabel": "TOOLS",
+              "ringColor": "#0284c7",
+              "fromTitle": "OLD GUESSWORK",
+              "fromSub": "Measles & smallpox confused",
+              "toTitle": "CAREFUL DOCTORS",
+              "toSub": "Clean air & dissolving stitches"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -3781,12 +3901,40 @@
             "heading": "Bazaars & Silk Road Caravans",
             "date": "c. AD 850–1000",
             "img": "/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Walled Caravanserai Inns Every 30 Kilometres",
             "connective": "How did Baghdad's traders connect the world all the way to Britain?",
             "html": "Shaded <strong>bazaars</strong> gleamed with Chinese silk, Indian spices, and blown glass carried by camel caravans. Every thirty kilometres, walled <strong>caravanserai inns</strong> sheltered traders safely along the <strong>Silk Road</strong>.",
             "paired_prose_hash": "b7b37bc289",
-            "spoken": "How did Baghdad's traders connect the world all the way to Britain? <short pause> Shaded bazaars gleamed with Chinese silk, Indian spices, and blown glass carried by camel caravans. Every thirty kilometres, walled caravanserai inns sheltered traders safely along the Silk Road ."
+            "spoken": "How did Baghdad's traders connect the world all the way to Britain? <short pause> Shaded bazaars gleamed with Chinese silk, Indian spices, and blown glass carried by camel caravans. Every thirty kilometres, walled caravanserai inns sheltered traders safely along the Silk Road .",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How camel caravans carried goods safely along the Silk Road to Baghdad’s bazaars",
+              "kicker": "SILK ROAD TRADE CHAIN",
+              "steps": [
+                {
+                  "label": "Asia Goods",
+                  "sub1": "Silk, spices &",
+                  "sub2": "blown glass",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Safe Inns",
+                  "sub1": "Walled stops",
+                  "sub2": "every 30 km",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "City Bazaars",
+                  "sub1": "Shaded markets",
+                  "sub2": "in Baghdad",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -3819,12 +3967,26 @@
             "heading": "From China Right to Britain",
             "date": "c. AD 850–1000",
             "img": "/images/upgraded/ks2-world/baghdad_l4_banner_desert_camel_caravan.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "Three Continents Linked by Ships & Caravans",
             "connective": "Overland trails, ocean sails, and river routes wove a giant trading web.",
             "html": "Baghdad's <strong>caravans, dhow ships</strong>, and trusted <strong>silver dirhams</strong> linked Asia, Africa, and Europe. Goods, banking ideas, and coins reached all the way to <strong>medieval Britain</strong>.",
-            "spoken": "Overland trails, ocean sails, and river routes wove a giant trading web. <short pause> Baghdad's caravans, dhow ships , and trusted silver dirhams linked Asia, Africa, and Europe. Goods, banking ideas, and coins reached all the way to medieval Britain ."
+            "spoken": "Overland trails, ocean sails, and river routes wove a giant trading web. <short pause> Baghdad's caravans, dhow ships , and trusted silver dirhams linked Asia, Africa, and Europe. Goods, banking ideas, and coins reached all the way to medieval Britain .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "How Baghdad’s silver dirhams and trade linked all the way to Viking Britain",
+              "leftTitle": "Baghdad Trade",
+              "leftRole": "Caravans & Dhows",
+              "leftNeed": "Pure silver coins",
+              "leftGive": "Signed sakk cheques",
+              "rightTitle": "Viking Britain",
+              "rightRole": "York & Mercia",
+              "rightNeed": "Silver coin hoards",
+              "rightGive": "Offa’s gold coin",
+              "centerLabel": "TRADE",
+              "bottomNote": "Ships, rivers & caravans linked Baghdad to Britain"
+            }
           }
         ],
         "takeaway": "Camel caravans, stitched Indian Ocean dhows, paper sakk cheques, and trusted silver dirhams connected Baghdad's markets from China all the way to Viking Britain.",
@@ -4707,13 +4869,39 @@
             "heading": "Windcatchers & Clean Hammams",
             "date": "c. AD 900",
             "img": "/units/ks2_early_islamic_baghdad/assets/courtyard_house_windcatcher_tower.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 40%",
             "stat": "Rooftop Cooling Towers & Rosewater Soap",
             "connective": "What was everyday family life like in Baghdad around AD 900?",
             "html": "Rooftop <strong>windcatcher towers</strong> scooped breezes into shaded fountain <strong>courtyards</strong> during hot summers. Neighbours also washed with olive-oil soap and sweet rosewater inside tiled public <strong>hammams</strong>.",
             "paired_prose_hash": "a475ce87de",
-            "spoken": "What was everyday family life like in Baghdad around AD 900? <short pause> Rooftop windcatcher towers scooped breezes into shaded fountain courtyards during hot summers. Neighbours also washed with olive-oil soap and sweet rosewater inside tiled public hammams ."
+            "spoken": "What was everyday family life like in Baghdad around AD 900? <short pause> Rooftop windcatcher towers scooped breezes into shaded fountain courtyards during hot summers. Neighbours also washed with olive-oil soap and sweet rosewater inside tiled public hammams .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "How Baghdad homes and hammams solved hot summer weather with clever design",
+              "leftHeader": "✓ CLEVER DESIGN",
+              "rightHeader": "✗ SUMMER HEAT",
+              "leftItems": [
+                {
+                  "title": "Windcatchers",
+                  "sub": "Cool courtyard breezes"
+                },
+                {
+                  "title": "Clean Hammams",
+                  "sub": "Olive soap & rosewater"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Baking Sun",
+                  "sub": "Hot summer afternoons"
+                },
+                {
+                  "title": "Dusty Air",
+                  "sub": "Needed shade & washing"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -4746,12 +4934,24 @@
             "heading": "Comfort, Beauty & Clever Craft",
             "date": "c. AD 900",
             "img": "/images/upgraded/ks2-world/baghdad_l5_banner_islamic_courtyard_coste.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Natural Cooling, Hygiene, Orchards & Art",
             "connective": "Science, trade, and skilled craft made daily life comfortable and vibrant.",
             "html": "From <strong>breezy courtyard homes</strong> and steamed hammams to <strong>star mosaics and chess</strong>, Baghdad blended beauty with clever design. Many foods and games reached <strong>homes worldwide</strong>.",
-            "spoken": "Science, trade, and skilled craft made daily life comfortable and vibrant. <short pause> From breezy courtyard homes and steamed hammams to star mosaics and chess , Baghdad blended beauty with clever design. Many foods and games reached homes worldwide ."
+            "spoken": "Science, trade, and skilled craft made daily life comfortable and vibrant. <short pause> From breezy courtyard homes and steamed hammams to star mosaics and chess , Baghdad blended beauty with clever design. Many foods and games reached homes worldwide .",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Around AD 900 Baghdad blended cool homes, lush orchards, star tiles, and chess",
+              "percent": 90,
+              "statText": "AD 900",
+              "gaugeLabel": "DAILY LIFE",
+              "ringColor": "#d97706",
+              "fromTitle": "EVERYDAY NEEDS",
+              "fromSub": "Cool air, water & clean homes",
+              "toTitle": "BEAUTY & CRAFT",
+              "toSub": "Orchards, star tiles & chess"
+            }
           }
         ],
         "takeaway": "Around AD 900, Baghdad families enjoyed windcatcher-cooled courtyards, clean hammam bathhouses, citrus foods, geometric star tilework, and shatranj chess.",
@@ -5659,12 +5859,26 @@
             "heading": "Arabic Words & Maths Today",
             "date": "Today",
             "img": "/units/ks2_early_islamic_baghdad/assets/alhambra_carved_stucco_courtyard.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "0–9 Digits, Cameras, Zero, Sugar & Sofa",
             "connective": "Those rescued books helped spark Europe's Renaissance and shape our world today.",
             "html": "Every sum using <strong>digits 0 to 9</strong>, phone <strong>algorithm</strong>, and camera lens builds on Golden Age science. Everyday English words like <strong>zero, sugar, lemon, and sofa</strong> come from Arabic.",
             "paired_prose_hash": "80c3cd03af",
-            "spoken": "Those rescued books helped spark Europe's Renaissance and shape our world today. <short pause> Every sum using digits 0 to 9 , phone algorithm , and camera lens builds on Golden Age science. Everyday English words like zero, sugar, lemon, and sofa come from Arabic."
+            "spoken": "Those rescued books helped spark Europe's Renaissance and shape our world today. <short pause> Every sum using digits 0 to 9 , phone algorithm , and camera lens builds on Golden Age science. Everyday English words like zero, sugar, lemon, and sofa come from Arabic.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "How Golden Age maths and Arabic words still shape everyday life today",
+              "leftTitle": "Golden Age",
+              "leftRole": "Baghdad & Spain",
+              "leftNeed": "Digits 0 to 9",
+              "leftGive": "Optics & key words",
+              "rightTitle": "Life Today",
+              "rightRole": "Around the World",
+              "rightNeed": "Phone algorithms",
+              "rightGive": "Zero, sugar & sofa",
+              "centerLabel": "LINK",
+              "bottomNote": "Rescued Arabic science & words still enrich life today"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -5672,12 +5886,38 @@
             "heading": "Walls Fell, Wisdom Lived On",
             "date": "1258 – Today",
             "img": "/images/upgraded/ks2-world/baghdad_l6_banner_cordoba_bridge_mezquita.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "Shared Books Outlasted Empire Walls",
             "connective": "Copying books onto paper meant no single siege could erase human learning.",
             "html": "Although <strong>Mongol trebuchets</strong> broke Baghdad's walls in 1258, libraries from Cairo to <strong>Spain</strong> kept its discoveries safe. Early Islamic <strong>science and words</strong> still enrich daily life.",
-            "spoken": "Copying books onto paper meant no single siege could erase human learning. <short pause> Although Mongol trebuchets broke Baghdad's walls in 1258, libraries from Cairo to Spain kept its discoveries safe. Early Islamic science and words still enrich daily life."
+            "spoken": "Copying books onto paper meant no single siege could erase human learning. <short pause> Although Mongol trebuchets broke Baghdad's walls in 1258, libraries from Cairo to Spain kept its discoveries safe. Early Islamic science and words still enrich daily life.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Baghdad’s 1258 siege loss compared with the books and ideas that survived",
+              "leftHeader": "WISDOM LIVED ON",
+              "rightHeader": "✗ 1258 SIEGE LOSS",
+              "leftItems": [
+                {
+                  "title": "70+ Libraries",
+                  "sub": "Safe in Cairo & Spain"
+                },
+                {
+                  "title": "Latin Copies",
+                  "sub": "Shared across Europe"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Walls Broken",
+                  "sub": "Mongol wood trebuchets"
+                },
+                {
+                  "title": "Canals Ruined",
+                  "sub": "Abbasid rule ended"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Hulagu Khan's Mongol siege destroyed Baghdad in 1258, yet paper copies in Cairo, Córdoba, and Toledo saved Islamic maths, medicine, and words for today.",

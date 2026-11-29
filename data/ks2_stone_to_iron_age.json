@@ -956,12 +956,40 @@
             "heading": "Sinking of Green Doggerland",
             "date": "c. 6500 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/prehistoric_britain_doggerland_map_ks2.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Melting Ice Floods the North Sea Land Bridge",
             "connective": "For thousands of years, families could still walk dry-footed from Europe.",
             "html": "Hunters camped across <strong>Doggerland</strong>, a wide green land bridge linking Britain to Europe. Around <strong>6500 BC</strong>, melting ice sheets flooded those low marshes under the <strong>North Sea</strong>.",
             "paired_prose_hash": "74fed1802d",
-            "spoken": "For thousands of years, families could still walk dry-footed from Europe. <short pause> Hunters camped across Doggerland , a wide green land bridge linking Britain to Europe. Around 6500 BC , melting ice sheets flooded those low marshes under the North Sea ."
+            "spoken": "For thousands of years, families could still walk dry-footed from Europe. <short pause> Hunters camped across Doggerland , a wide green land bridge linking Britain to Europe. Around 6500 BC , melting ice sheets flooded those low marshes under the North Sea .",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Melting ice floods Doggerland under the North Sea",
+              "kicker": "C. 6500 BC • FLOODING DOGGERLAND",
+              "steps": [
+                {
+                  "label": "Green Bridge",
+                  "sub1": "Land joins",
+                  "sub2": "Britain & Europe",
+                  "fill": "#f0fdf4",
+                  "stroke": "#16a34a"
+                },
+                {
+                  "label": "Ice Melts",
+                  "sub1": "Warm seas rise",
+                  "sub2": "around 6500 BC",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "North Sea",
+                  "sub1": "Low marshes",
+                  "sub2": "sink underwater",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -969,12 +997,38 @@
             "heading": "Britain Becomes an Island",
             "date": "By 4000 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/woolly_mammoth_reconstruction.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "Mammoth Teeth Dredged from the Sea Floor",
             "connective": "Rising waves changed Britain's map and Stone Age life forever.",
             "html": "Flooding <strong>Doggerland</strong> cut Britain off from mainland Europe as an <strong>island</strong>. Clever <strong>Stone Age families</strong> had survived freezing ice, warming forests, and rising seas.",
-            "spoken": "Rising waves changed Britain's map and Stone Age life forever. <short pause> Flooding Doggerland cut Britain off from mainland Europe as an island . Clever Stone Age families had survived freezing ice, warming forests, and rising seas."
+            "spoken": "Rising waves changed Britain's map and Stone Age life forever. <short pause> Flooding Doggerland cut Britain off from mainland Europe as an island . Clever Stone Age families had survived freezing ice, warming forests, and rising seas.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Britain before and after Doggerland flooded",
+              "leftHeader": "BEFORE 6500 BC",
+              "rightHeader": "BY 4000 BC",
+              "leftItems": [
+                {
+                  "title": "Walk to Europe",
+                  "sub": "Crossed green Doggerland"
+                },
+                {
+                  "title": "Freezing Ice Age",
+                  "sub": "Hunted woolly mammoths"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Island Britain",
+                  "sub": "Cut off by the North Sea"
+                },
+                {
+                  "title": "Clever Survivors",
+                  "sub": "Adapted to woods & sea"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Stone Age hunter-gatherers survived the Ice Age with chipped flint tools before melting ice flooded Doggerland around 6500 BC and turned Britain into an island.",
@@ -1854,12 +1908,40 @@
             "heading": "Boats Bring the First Farms",
             "date": "c. 4000 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/neolithic_thatched_farmhouses.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Wheat, Sheep & Polished Stone Axes Arrive",
             "connective": "How did farming and stone villages change Stone Age life?",
             "html": "Around 4000 BC, newcomers sailed wooden boats to Britain with tame sheep, cattle, and <strong>wheat seeds</strong>. Using <strong>polished stone axes</strong> and flint sickles, <strong>Neolithic farmers</strong> cleared woods for crops.",
             "paired_prose_hash": "3a96c9d655",
-            "spoken": "How did farming and stone villages change Stone Age life? <short pause> Around 4000 BC, newcomers sailed wooden boats to Britain with tame sheep, cattle, and wheat seeds . Using polished stone axes and flint sickles, Neolithic farmers cleared woods for crops."
+            "spoken": "How did farming and stone villages change Stone Age life? <short pause> Around 4000 BC, newcomers sailed wooden boats to Britain with tame sheep, cattle, and wheat seeds . Using polished stone axes and flint sickles, Neolithic farmers cleared woods for crops.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Wooden boats bring farming to Britain around 4000 BC",
+              "kicker": "C. 4000 BC • FIRST FARMERS ARRIVE",
+              "steps": [
+                {
+                  "label": "Wooden Boats",
+                  "sub1": "Sail with sheep",
+                  "sub2": "cattle & wheat",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Stone Axes",
+                  "sub1": "Clear thick",
+                  "sub2": "British woods",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "First Crops",
+                  "sub1": "Harvest grain",
+                  "sub2": "with flint tools",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -1891,11 +1973,37 @@
             "heading": "From Roaming Camps to Villages",
             "date": "By 2500 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_dresser_hero.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Year-Round Villages, Pottery & Ancestor Tombs",
             "connective": "Farming transformed how families lived, ate, and worked together.",
             "html": "Instead of moving camp every season, <strong>Neolithic families</strong> lived in permanent <strong>villages</strong> all year. Growing crops, making <strong>clay pottery</strong>, and building barrows rooted communities to their land.",
-            "spoken": "Farming transformed how families lived, ate, and worked together. <short pause> Instead of moving camp every season, Neolithic families lived in permanent villages all year. Growing crops, making clay pottery , and building barrows rooted communities to their land."
+            "spoken": "Farming transformed how families lived, ate, and worked together. <short pause> Instead of moving camp every season, Neolithic families lived in permanent villages all year. Growing crops, making clay pottery , and building barrows rooted communities to their land.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Roaming Stone Age hunters compared with settled Neolithic farmers",
+              "leftHeader": "ROAMING HUNTERS",
+              "rightHeader": "SETTLED FARMERS",
+              "leftItems": [
+                {
+                  "title": "Moved Every Season",
+                  "sub": "Followed deer & rivers"
+                },
+                {
+                  "title": "Temporary Camps",
+                  "sub": "Caves & light shelters"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Year-Round Homes",
+                  "sub": "Stone & thatch villages"
+                },
+                {
+                  "title": "Rooted to Land",
+                  "sub": "Crops, pots & barrows"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Around 4000 BC, Neolithic farming let families settle in year-round villages, raise ancestor tombs like West Kennet Long Barrow, and build stone-furnished homes at Skara Brae.",
@@ -2772,12 +2880,24 @@
             "heading": "Sarsen Arches & Feast Village",
             "date": "c. 2500 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/durrington_walls_builders_village.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "25-Tonne Sarsens Locked into Tall Trilithons",
             "connective": "Next, builders dragged even bigger grey sandstone boulders across Wiltshire.",
             "html": "Without wheels or cranes, crews pulled <strong>25-tonne sarsens</strong> on wooden sledges and locked them into three-stone <strong>trilithons</strong>. Nearby at <strong>Durrington Walls</strong>, builders shared huge winter pork feasts.",
             "paired_prose_hash": "008c4c221d",
-            "spoken": "Next, builders dragged even bigger grey sandstone boulders across Wiltshire. <short pause> Without wheels or cranes, crews pulled 25-tonne sarsens on wooden sledges and locked them into three-stone trilithons . Nearby at Durrington Walls , builders shared huge winter pork feasts."
+            "spoken": "Next, builders dragged even bigger grey sandstone boulders across Wiltshire. <short pause> Without wheels or cranes, crews pulled 25-tonne sarsens on wooden sledges and locked them into three-stone trilithons . Nearby at Durrington Walls , builders shared huge winter pork feasts.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "25-tonne sarsen stones pulled on sledges to build Stonehenge",
+              "percent": 82,
+              "statText": "25t",
+              "gaugeLabel": "SARSENS",
+              "ringColor": "#d97706",
+              "fromTitle": "NO WHEELS OR CRANES",
+              "fromSub": "Pulled rocks on wooden sledges",
+              "toTitle": "LOCKED STONE ARCHES",
+              "toSub": "Tall trilithons & pork feasts"
+            }
           },
           {
             "badge": "Stage 3",
@@ -2797,11 +2917,25 @@
             "heading": "Giant Stone Calendar & Shrine",
             "date": "By 2200 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/stonehenge_sarsen_trilithons.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Built Over Centuries Without Metal or Wheels",
             "connective": "Hundreds of years of teamwork left an unforgettable monument.",
             "html": "Working without metal tools, <strong>Neolithic communities</strong> united thousands of helpers across Britain. Together they raised <strong>Stonehenge</strong> as a sacred <strong>solar calendar</strong> and gathering place for ancestors.",
-            "spoken": "Hundreds of years of teamwork left an unforgettable monument. <short pause> Working without metal tools, Neolithic communities united thousands of helpers across Britain. Together they raised Stonehenge as a sacred solar calendar and gathering place for ancestors."
+            "spoken": "Hundreds of years of teamwork left an unforgettable monument. <short pause> Working without metal tools, Neolithic communities united thousands of helpers across Britain. Together they raised Stonehenge as a sacred solar calendar and gathering place for ancestors.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Communities across Britain unite to build Stonehenge",
+              "leftTitle": "Stone Builders",
+              "leftRole": "No Metal Tools",
+              "leftNeed": "Used antler picks",
+              "leftGive": "Worked for centuries",
+              "rightTitle": "Many Helpers",
+              "rightRole": "Across Britain",
+              "rightNeed": "Shared big feasts",
+              "rightGive": "Hauled giant stones",
+              "centerLabel": "UNITED",
+              "bottomNote": "By 2200 BC: Stonehenge stood as a sacred sun shrine"
+            }
           }
         ],
         "takeaway": "Using antler picks, wooden sledges, and huge teamwork, Stone Age builders hauled Welsh bluestones and 25-tonne sarsens to align Stonehenge with the solstice sun.",
@@ -3652,12 +3786,24 @@
             "heading": "Mining & Casting Tough Bronze",
             "date": "c. 2100–1900 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/stone_bronze_iron_tools_comparison_ks2.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "9 Parts Copper + 1 Part Tin in Stone Moulds",
             "connective": "Pure copper bent too easily, so miners and smiths searched for a stronger blend.",
             "html": "Miners dug copper at <strong>Great Orme</strong> and tin in <strong>Cornwall</strong>, then smiths smelted nine parts copper with one part tin. Poured into <strong>two-piece moulds</strong>, bronze axes cleared woodland fast and could be recast.",
             "paired_prose_hash": "01ba49b646",
-            "spoken": "Pure copper bent too easily, so miners and smiths searched for a stronger blend. <short pause> Miners dug copper at Great Orme and tin in Cornwall, then smiths smelted nine parts copper with one part tin. Poured into two-piece moulds , bronze axes cleared woodland fast and could be recast."
+            "spoken": "Pure copper bent too easily, so miners and smiths searched for a stronger blend. <short pause> Miners dug copper at Great Orme and tin in Cornwall, then smiths smelted nine parts copper with one part tin. Poured into two-piece moulds , bronze axes cleared woodland fast and could be recast.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Nine parts copper and one part tin cast into tough bronze",
+              "percent": 90,
+              "statText": "9:1",
+              "gaugeLabel": "BRONZE MIX",
+              "ringColor": "#d97706",
+              "fromTitle": "COPPER + TIN ORES",
+              "fromSub": "Great Orme & Cornwall mines",
+              "toTitle": "TOUGH CAST BRONZE",
+              "toSub": "Cast in moulds & easy to recast"
+            }
           },
           {
             "badge": "Stage 3",
@@ -3677,11 +3823,25 @@
             "heading": "Trade Routes End the Stone Age",
             "date": "By 1500 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/bell_beaker_pottery_vessels.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Metal Axes, Wider Farmland & European Trade",
             "connective": "Shining bronze tools and long trade links reshaped island Britain.",
             "html": "Recyclable <strong>bronze tools</strong> felled thick forests for wider sunny farms across Britain. Guarding <strong>copper, tin, and gold</strong> routes connected British chieftains to distant <strong>European traders</strong>.",
-            "spoken": "Shining bronze tools and long trade links reshaped island Britain. <short pause> Recyclable bronze tools felled thick forests for wider sunny farms across Britain. Guarding copper, tin, and gold routes connected British chieftains to distant European traders ."
+            "spoken": "Shining bronze tools and long trade links reshaped island Britain. <short pause> Recyclable bronze tools felled thick forests for wider sunny farms across Britain. Guarding copper, tin, and gold routes connected British chieftains to distant European traders .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "British chieftains trade metals with European traders",
+              "leftTitle": "British Chiefs",
+              "leftRole": "Mine Guardians",
+              "leftNeed": "Guard metal routes",
+              "leftGive": "Copper, tin & gold",
+              "rightTitle": "Europe Traders",
+              "rightRole": "Sea Partners",
+              "rightNeed": "Trade across sea",
+              "rightGive": "New skills & goods",
+              "centerLabel": "TRADE",
+              "bottomNote": "By 1500 BC: Bronze axes cleared wider sunny farms"
+            }
           }
         ],
         "takeaway": "Beaker newcomers introduced metalworking around 2400 BC, and mixing Welsh copper with Cornish tin gave Bronze Age Britain tough cast axes and rich trade links.",
@@ -4590,12 +4750,24 @@
             "heading": "Porridge Spoons & Oldest Wheel",
             "date": "c. 900 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/flag_fen_wetland_causeway.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "1-Metre Ash Wheel, Cloth & Wicker Eel Traps",
             "connective": "Deep wet mud stopped fragile wood, food, and cloth from rotting.",
             "html": "Archaeologists uncovered bowls of <strong>charred porridge</strong> with a wooden spoon, fine woven cloth, and <strong>wicker eel traps</strong>. Beside marshy Flag Fen lay a one-metre <strong>wooden wheel</strong>, Britain's oldest!",
             "paired_prose_hash": "2de0f1a378",
-            "spoken": "Deep wet mud stopped fragile wood, food, and cloth from rotting. <short pause> Archaeologists uncovered bowls of charred porridge with a wooden spoon, fine woven cloth, and wicker eel traps . Beside marshy Flag Fen lay a one-metre wooden wheel , Britain's oldest!"
+            "spoken": "Deep wet mud stopped fragile wood, food, and cloth from rotting. <short pause> Archaeologists uncovered bowls of charred porridge with a wooden spoon, fine woven cloth, and wicker eel traps . Beside marshy Flag Fen lay a one-metre wooden wheel , Britain's oldest!",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "One-metre wooden wheel and everyday goods saved in Must Farm mud",
+              "percent": 88,
+              "statText": "1m",
+              "gaugeLabel": "ASH WHEEL",
+              "ringColor": "#2563eb",
+              "fromTitle": "AIRLESS RIVER MUD",
+              "fromSub": "Saved porridge bowl & fine cloth",
+              "toTitle": "BRITAIN’S OLDEST WHEEL",
+              "toSub": "Found at Flag Fen with eel traps"
+            }
           },
           {
             "badge": "Stage 3",
@@ -4615,11 +4787,25 @@
             "heading": "A Snapshot of Bronze Age Life",
             "date": "Late Bronze Age",
             "img": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_age_roundhouse.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Skilled Carpenters, Weavers & Sea Traders",
             "connective": "Must Farm froze one ordinary Bronze Age day in amazing detail.",
             "html": "Preserved timbers, <strong>wooden wheels</strong>, and cosy roundhouse goods proved Bronze Age families were skilled <strong>carpenters and weavers</strong>. Seagoing <strong>oak boats</strong> linked British villages straight to Europe.",
-            "spoken": "Must Farm froze one ordinary Bronze Age day in amazing detail. <short pause> Preserved timbers, wooden wheels , and cosy roundhouse goods proved Bronze Age families were skilled carpenters and weavers . Seagoing oak boats linked British villages straight to Europe."
+            "spoken": "Must Farm froze one ordinary Bronze Age day in amazing detail. <short pause> Preserved timbers, wooden wheels , and cosy roundhouse goods proved Bronze Age families were skilled carpenters and weavers . Seagoing oak boats linked British villages straight to Europe.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Bronze Age makers at home and oak boat traders across the sea",
+              "leftTitle": "Village Makers",
+              "leftRole": "Skilled Crafts",
+              "leftNeed": "Carved oak wheels",
+              "leftGive": "Wove cosy cloth",
+              "rightTitle": "Sea Sailors",
+              "rightRole": "Channel Boats",
+              "rightNeed": "Stitched oak planks",
+              "rightGive": "Linked to Europe",
+              "centerLabel": "LINKS",
+              "bottomNote": "Must Farm proves Bronze Age life was skilled & linked"
+            }
           }
         ],
         "takeaway": "Sealed in wet river mud around 900 BC, Must Farm preserved stilt roundhouses, charred porridge, woven cloth, and Britain's oldest complete wooden wheel.",
@@ -5593,12 +5779,40 @@
             "heading": "Iron Ploughs & Roundhouses",
             "date": "c. 800–400 BC",
             "img": "/units/ks2_stone_to_iron_age/assets/castell_henllys_hillfort_roundhouse.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Blacksmith Furnaces, Querns & Thatch Homes",
             "connective": "How did iron tools and giant hillforts shape Celtic Britain?",
             "html": "From 800 BC, <strong>blacksmiths</strong> heated local iron ore to hammer tough <strong>iron ploughshares</strong> that sliced heavy clay soil. Celtic families ground flour on <strong>rotary querns</strong> inside thatched roundhouses.",
             "paired_prose_hash": "64879897fe",
-            "spoken": "How did iron tools and giant hillforts shape Celtic Britain? <short pause> From 800 BC, blacksmiths heated local iron ore to hammer tough iron ploughshares that sliced heavy clay soil. Celtic families ground flour on rotary querns inside thatched roundhouses."
+            "spoken": "How did iron tools and giant hillforts shape Celtic Britain? <short pause> From 800 BC, blacksmiths heated local iron ore to hammer tough iron ploughshares that sliced heavy clay soil. Celtic families ground flour on rotary querns inside thatched roundhouses.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Blacksmiths make iron ploughs to farm heavy clay soil",
+              "kicker": "C. 800 BC • IRON CHANGES FARMING",
+              "steps": [
+                {
+                  "label": "Hot Furnace",
+                  "sub1": "Smiths heat",
+                  "sub2": "local iron ore",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Iron Ploughs",
+                  "sub1": "Hammer tough",
+                  "sub2": "iron blades",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "More Grain",
+                  "sub1": "Slice heavy clay",
+                  "sub2": "grind on querns",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -5617,12 +5831,38 @@
             "heading": "Gold Torcs, Coins & AD 43",
             "date": "100 BC–AD 43",
             "img": "/units/ks2_stone_to_iron_age/assets/uffington_white_horse_hillfort.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Snettisham Great Torc & Claudius's Legions",
             "connective": "Skilled Celtic smiths and traders soon caught the eye of Rome.",
             "html": "Wise <strong>Druids</strong> memorised laws while smiths twisted gold ropes into the <strong>Snettisham Great Torc</strong> and minted horse coins. In <strong>AD 43</strong>, Emperor Claudius invaded with four Roman legions.",
             "paired_prose_hash": "706e259c97",
-            "spoken": "Skilled Celtic smiths and traders soon caught the eye of Rome. <short pause> Wise Druids memorised laws while smiths twisted gold ropes into the Snettisham Great Torc and minted horse coins. In AD 43 , Emperor Claudius invaded with four Roman legions."
+            "spoken": "Skilled Celtic smiths and traders soon caught the eye of Rome. <short pause> Wise Druids memorised laws while smiths twisted gold ropes into the Snettisham Great Torc and minted horse coins. In AD 43 , Emperor Claudius invaded with four Roman legions.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Celtic Britain meets the Roman invasion in AD 43",
+              "leftHeader": "CELTIC BRITAIN",
+              "rightHeader": "AD 43 INVASION",
+              "leftItems": [
+                {
+                  "title": "Druids & Torcs",
+                  "sub": "Laws & twisted gold"
+                },
+                {
+                  "title": "Celtic Coins",
+                  "sub": "Minted horse coins"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Emperor Claudius",
+                  "sub": "Sends 4 Roman legions"
+                },
+                {
+                  "title": "End of Prehistory",
+                  "sub": "Written history begins"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",

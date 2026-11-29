@@ -875,26 +875,66 @@
             "heading": "Brunel & Railway Mania",
             "date": "1838–1850",
             "img": "/units/ks2_victorian_britain/assets/queen_victoria_coronation_1838_hayter.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Box Tunnel • Clifton Bridge • SS Great Britain",
             "connective": "Confident investors and navvies laid 6,000 miles of track.",
             "html": "<strong>Isambard Kingdom Brunel</strong> engineered the <strong>Great Western Railway</strong>, <strong>Clifton Suspension Bridge</strong>, and iron steamship <strong>SS Great Britain</strong>.",
             "paired_prose_hash": "becab0c224",
-            "spoken": "Confident investors and navvies laid 6,000 miles of track. <short pause> Isambard Kingdom Brunel engineered the Great Western Railway, Clifton Suspension Bridge, and iron steamship SS Great Britain."
+            "spoken": "Confident investors and navvies laid 6,000 miles of track. <short pause> Isambard Kingdom Brunel engineered the Great Western Railway, Clifton Suspension Bridge, and iron steamship SS Great Britain.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Isambard Kingdom Brunel engineering the Great Western Railway, Clifton Bridge, and SS Great Britain",
+              "kicker": "1838–1850 • BRUNEL & RAILWAY MANIA",
+              "steps": [
+                {
+                  "label": "Great Western",
+                  "sub1": "Box Tunnel &",
+                  "sub2": "6,000 mi track",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Clifton Bridge",
+                  "sub1": "Spans Bristol",
+                  "sub2": "Avon Gorge",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Great Britain",
+                  "sub1": "Iron steamship",
+                  "sub2": "built by Brunel",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Railway Time & Penny Black",
             "date": "1840–1855",
             "img": "/units/ks2_victorian_britain/assets/brunel_clifton_suspension_bridge_bristol.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Greenwich Time & 1d Stamp (May 1840)",
             "connective": "Fast trains united Britain’s clocks and carried cheap mail.",
             "html": "Stations adopted shared <strong>Railway Time</strong>, while <strong>Rowland Hill’s 1840 Penny Black</strong> and red <strong>V.R.</strong> boxes carried letters for one penny.",
             "paired_prose_hash": "51ac4dbd68",
-            "spoken": "Fast trains united Britain’s clocks and carried cheap mail. <short pause> Stations adopted shared Railway Time, while Rowland Hill’s 1840 Penny Black and red V.R. boxes carried letters for one penny."
+            "spoken": "Fast trains united Britain’s clocks and carried cheap mail. <short pause> Stations adopted shared Railway Time, while Rowland Hill’s 1840 Penny Black and red V.R. boxes carried letters for one penny.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "1840 Penny Black stamp and Greenwich Railway Time connecting Victorian Britain",
+              "percent": 90,
+              "statText": "1d",
+              "gaugeLabel": "1d STAMP",
+              "ringColor": "#1e40af",
+              "fromTitle": "BEFORE MAY 1840",
+              "fromSub": "Local town clocks & costly mail",
+              "toTitle": "RAILWAY TIME & 1d",
+              "toSub": "Shared clocks & red V.R. boxes"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -1809,13 +1849,39 @@
             "heading": "Trappers & Hurriers Underground",
             "date": "1837–1842",
             "img": "/units/ks2_victorian_britain/assets/south_wales_pithead_colliery_winding_gear.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Age 8 in the Dark • Chained Coal Corves",
             "connective": "Even younger children worked deep inside pitch-black coal mines.",
             "html": "Eight-year-old <strong>trappers</strong> like <strong>Sarah Gooder</strong> sat in pitch darkness while chained <strong>hurriers</strong> dragged coal <strong>corves</strong> past <strong>firedamp</strong> gas.",
             "paired_prose_hash": "139bbd6384",
-            "spoken": "Even younger children worked deep inside pitch-black coal mines. <short pause> Eight-year-old trappers like Sarah Gooder sat in pitch darkness while chained hurriers dragged coal corves past firedamp gas."
+            "spoken": "Even younger children worked deep inside pitch-black coal mines. <short pause> Eight-year-old trappers like Sarah Gooder sat in pitch darkness while chained hurriers dragged coal corves past firedamp gas.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing dangers for Victorian child workers in cotton mills and coal mines",
+              "leftHeader": "MILL CHILDREN",
+              "rightHeader": "COAL MINE CHILDREN",
+              "leftItems": [
+                {
+                  "title": "Mill Piecers",
+                  "sub": "Twist snapped threads"
+                },
+                {
+                  "title": "Scavengers",
+                  "sub": "Crawl under looms"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Trappers (Age 8)",
+                  "sub": "Sit alone in darkness"
+                },
+                {
+                  "title": "Chained Hurriers",
+                  "sub": "Drag heavy coal tubs"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -1823,12 +1889,40 @@
             "heading": "Shocking Truth Reaches London",
             "date": "1837–1850",
             "img": "/units/ks2_victorian_britain/assets/banner_l2_manchester_cottonopolis_mills.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1842 Royal Commission Exposes Pits",
             "connective": "Printed drawings of chained children soon sparked fierce reform.",
             "html": "Twelve-hour danger for <strong>mill scavengers</strong> and <strong>coal-mine trappers</strong> shocked MPs when the <strong>1842 Royal Commission</strong> published pit woodcuts.",
-            "spoken": "Printed drawings of chained children soon sparked fierce reform. <short pause> Twelve-hour danger for mill scavengers and coal-mine trappers shocked MPs when the 1842 Royal Commission published pit woodcuts."
+            "spoken": "Printed drawings of chained children soon sparked fierce reform. <short pause> Twelve-hour danger for mill scavengers and coal-mine trappers shocked MPs when the 1842 Royal Commission published pit woodcuts.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Twelve-hour child labour exposed by 1842 Royal Commission pit woodcuts",
+              "kicker": "1837–1850 • EXPOSING CHILD LABOUR",
+              "steps": [
+                {
+                  "label": "12-Hour Shifts",
+                  "sub1": "Mills & dark",
+                  "sub2": "coal pits",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "1842 Report",
+                  "sub1": "Pit woodcuts",
+                  "sub2": "printed in UK",
+                  "fill": "#ffffff",
+                  "stroke": "#64748b"
+                },
+                {
+                  "label": "MPs Shocked",
+                  "sub1": "Calls grow",
+                  "sub2": "for new laws",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Between 1837 and 1850, booming mills and coal pits placed poor children in daily danger as barefoot loom scavengers, piecers, dark-tunnel trappers, and chained coal hurriers.",
@@ -2796,13 +2890,27 @@
             "heading": "Shaftesbury’s Mines & Mill Laws",
             "date": "1833–1853",
             "img": "/units/ks2_victorian_britain/assets/saltaire_model_village_yorkshire.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1842 Mines Act: Under-10s Banned",
             "connective": "Shocked MPs passed tough laws backed by paid inspectors.",
             "html": "<strong>Lord Shaftesbury’s 1842 Mines Act</strong> banned females and boys under ten underground, while <strong>Factory Inspectors</strong> and <strong>Titus Salt</strong> improved mills.",
             "paired_prose_hash": "b74927db0d",
-            "spoken": "Shocked MPs passed tough laws backed by paid inspectors. <short pause> Lord Shaftesbury’s 1842 Mines Act banned females and boys under ten underground, while Factory Inspectors and Titus Salt improved mills."
+            "spoken": "Shocked MPs passed tough laws backed by paid inspectors. <short pause> Lord Shaftesbury’s 1842 Mines Act banned females and boys under ten underground, while Factory Inspectors and Titus Salt improved mills.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Lord Shaftesbury laws working with Factory Inspectors and Titus Salt to protect children",
+              "leftTitle": "Shaftesbury",
+              "leftRole": "1842 Mines Act",
+              "leftNeed": "Bans all females",
+              "leftGive": "Bans boys under 10",
+              "rightTitle": "Inspectors",
+              "rightRole": "Checking Mills",
+              "rightNeed": "Inspectors check",
+              "rightGive": "Titus Salt improves",
+              "centerLabel": "LAWS",
+              "bottomNote": "1842 Mines Act & paid inspectors cut child pit dangers"
+            }
           },
           {
             "badge": "Stage 3",
@@ -2823,12 +2931,24 @@
             "heading": "Law & Charity Protect Children",
             "date": "1834–1880",
             "img": "/units/ks2_victorian_britain/assets/banner_l3_ragged_school_workhouse_london.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Under-10s Out of Pits • 60,000+ Sheltered",
             "connective": "Saving children from pits raised one big question: where should they go all day?",
             "html": "Together, <strong>Dickens</strong>, <strong>Lord Shaftesbury’s laws</strong>, <strong>Ragged Schools</strong>, and <strong>Dr Barnardo</strong> paved the way for <strong>universal schooling</strong>!",
-            "spoken": "Saving children from pits raised one big question: where should they go all day? <short pause> Together, Dickens, Lord Shaftesbury’s laws, Ragged Schools, and Dr Barnardo paved the way for universal schooling!"
+            "spoken": "Saving children from pits raised one big question: where should they go all day? <short pause> Together, Dickens, Lord Shaftesbury’s laws, Ragged Schools, and Dr Barnardo paved the way for universal schooling!",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 60,000 children sheltered and under-10s banned from pits by 1880",
+              "percent": 88,
+              "statText": "60k+",
+              "gaugeLabel": "SAFE KIDS",
+              "ringColor": "#1e40af",
+              "fromTitle": "1834 HARDSHIP",
+              "fromSub": "Workhouses, dark pits & streets",
+              "toTitle": "LAW & CHARITY (1880)",
+              "toSub": "Mine bans, schools & safe homes"
+            }
           }
         ],
         "takeaway": "Between 1834 and 1880, Dickens exposed grim workhouses, Lord Shaftesbury’s 1842 Mines Act and Factory Inspectors protected working children, and Ragged Schools plus Dr Barnardo rescued street orphans.",
@@ -3705,13 +3825,41 @@
             "heading": "1870–1891 School Laws",
             "date": "1870–1891",
             "img": "/units/ks2_victorian_britain/assets/london_board_school_building_1870s.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1870 Built • 1880 Compulsory • 1891 Free",
             "connective": "What was daily life really like inside a strict Victorian classroom?",
             "html": "<strong>Forster’s 1870 Act</strong> built red-brick <strong>Board Schools</strong>, <strong>1880</strong> made attendance compulsory to age ten, and <strong>1891</strong> ended weekly penny fees!",
             "paired_prose_hash": "0ae424d5e7",
-            "spoken": "What was daily life really like inside a strict Victorian classroom? <short pause> Forster’s 1870 Act built red-brick Board Schools, 1880 made attendance compulsory to age ten, and 1891 ended weekly penny fees!"
+            "spoken": "What was daily life really like inside a strict Victorian classroom? <short pause> Forster’s 1870 Act built red-brick Board Schools, 1880 made attendance compulsory to age ten, and 1891 ended weekly penny fees!",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "School laws from 1870 Board Schools to 1880 compulsory attendance and 1891 free schooling",
+              "kicker": "1870–1891 • SCHOOL FOR EVERY CHILD",
+              "steps": [
+                {
+                  "label": "1870 Act",
+                  "sub1": "Forster builds",
+                  "sub2": "Board Schools",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1880 Law",
+                  "sub1": "Compulsory",
+                  "sub2": "to age ten",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1891 Free",
+                  "sub1": "Weekly penny",
+                  "sub2": "fees ended",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -3745,12 +3893,24 @@
             "heading": "A Nation of Readers by 1900",
             "date": "1870–1901",
             "img": "/units/ks2_victorian_britain/assets/banner_l4_victorian_board_school_hall.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Literacy Climbs Above 95% by 1900",
             "connective": "Strict Board Schools gave millions the power to read and count.",
             "html": "Replacing child pit shifts with <strong>free compulsory Board Schools</strong> turned late-Victorian Britain into an almost universally <strong>literate society</strong>!",
-            "spoken": "Strict Board Schools gave millions the power to read and count. <short pause> Replacing child pit shifts with free compulsory Board Schools turned late-Victorian Britain into an almost universally literate society!"
+            "spoken": "Strict Board Schools gave millions the power to read and count. <short pause> Replacing child pit shifts with free compulsory Board Schools turned late-Victorian Britain into an almost universally literate society!",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Literacy climbs above 95 percent by 1900 after free Board Schools",
+              "percent": 95,
+              "statText": "95%+",
+              "gaugeLabel": "LITERACY",
+              "ringColor": "#1e40af",
+              "fromTitle": "BEFORE 1870",
+              "fromSub": "Child pit shifts & paid schools",
+              "toTitle": "BY 1900",
+              "toSub": "Free Board Schools teach Britain"
+            }
           }
         ],
         "takeaway": "Between 1870 and 1901, Board Schools brought free compulsory education to every child through strict rows of sixty, Welsh slates, copperplate ink, cane discipline, and the Three Rs.",
@@ -4653,13 +4813,27 @@
             "heading": "Ada Lovelace & Mary Seacole",
             "date": "1843–1881",
             "img": "/units/ks2_victorian_britain/assets/babbage_analytical_engine_science_museum.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1843 First Algorithm • 1855 British Hotel",
             "connective": "Pioneering women expanded computing science and frontline care.",
             "html": "<strong>Ada Lovelace</strong> wrote the first computer <strong>algorithm (1843)</strong> for Babbage, and <strong>Mary Seacole</strong> nursed wounded soldiers in <strong>1855</strong>.",
             "paired_prose_hash": "247def0209",
-            "spoken": "Pioneering women expanded computing science and frontline care. <short pause> Ada Lovelace wrote the first computer algorithm (1843) for Babbage, and Mary Seacole nursed wounded soldiers in 1855."
+            "spoken": "Pioneering women expanded computing science and frontline care. <short pause> Ada Lovelace wrote the first computer algorithm (1843) for Babbage, and Mary Seacole nursed wounded soldiers in 1855.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Pioneering Victorian women Ada Lovelace in computing and Mary Seacole in nursing",
+              "leftTitle": "Ada Lovelace",
+              "leftRole": "1843 Computing",
+              "leftNeed": "1st algorithm",
+              "leftGive": "Babbage engine",
+              "rightTitle": "Mary Seacole",
+              "rightRole": "1855 Frontline",
+              "rightNeed": "British Hotel",
+              "rightGive": "Nursed soldiers",
+              "centerLabel": "FIRSTS",
+              "bottomNote": "Pioneering women expanded computing science & care"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4667,12 +4841,38 @@
             "heading": "Blueprints of Our Modern World",
             "date": "1851–1901",
             "img": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Electricity + Phones + Flushing Hygiene + Code",
             "connective": "From lightbulbs to algorithms, Victorians wired the modern age.",
             "html": "The <strong>Workshop of the World</strong> gave modern homes <strong>electric light</strong>, <strong>telephones</strong>, <strong>photography</strong>, and <strong>computing logic</strong>!",
-            "spoken": "From lightbulbs to algorithms, Victorians wired the modern age. <short pause> The Workshop of the World gave modern homes electric light, telephones, photography, and computing logic!"
+            "spoken": "From lightbulbs to algorithms, Victorians wired the modern age. <short pause> The Workshop of the World gave modern homes electric light, telephones, photography, and computing logic!",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing new Victorian inventions with older limits they replaced",
+              "leftHeader": "VICTORIAN GIFTS",
+              "rightHeader": "OLD LIMITS ENDED",
+              "leftItems": [
+                {
+                  "title": "Electric Light",
+                  "sub": "Brighter safer homes"
+                },
+                {
+                  "title": "Phones & Logic",
+                  "sub": "Fast news & early code"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Dim Gas Streets",
+                  "sub": "Smoky dark rooms"
+                },
+                {
+                  "title": "Slow Messages",
+                  "sub": "Days to send news"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Between 1851 and 1901, Hyde Park’s Crystal Palace, electric telegraphs, Bell’s telephone, Joseph Swan’s lightbulb, Mary Seacole, and Ada Lovelace’s 1843 algorithm reshaped the world.",
@@ -5634,13 +5834,27 @@
             "heading": "1871 Bank Holidays & Bikes",
             "date": "1871–1895",
             "img": "/units/ks2_victorian_britain/assets/victorian_seaside_bathing_machines_beach.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Piers • 1871 FA Cup • 1885 Safety Bike",
             "connective": "Shorter hours and cheap trains unlocked joyful seaside and Saturday leisure.",
             "html": "<strong>1871 Bank Holidays</strong> packed <strong>Blackpool</strong> and <strong>Margate</strong> piers, Saturday crowds cheered the <strong>FA Cup</strong>, and <strong>safety bicycles</strong> replaced penny-farthings.",
             "paired_prose_hash": "a0984fb6ab",
-            "spoken": "Shorter hours and cheap trains unlocked joyful seaside and Saturday leisure. <short pause> 1871 Bank Holidays packed Blackpool and Margate piers, Saturday crowds cheered the FA Cup, and safety bicycles replaced penny-farthings."
+            "spoken": "Shorter hours and cheap trains unlocked joyful seaside and Saturday leisure. <short pause> 1871 Bank Holidays packed Blackpool and Margate piers, Saturday crowds cheered the FA Cup, and safety bicycles replaced penny-farthings.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Shorter hours and cheap trains creating seaside holidays, FA Cup crowds, and cycling",
+              "leftTitle": "New Free Time",
+              "leftRole": "1871 Bank Holidays",
+              "leftNeed": "Shorter work hours",
+              "leftGive": "Saturday half-days",
+              "rightTitle": "Fun & Travel",
+              "rightRole": "Seaside & Sport",
+              "rightNeed": "Blackpool piers",
+              "rightGive": "FA Cup & bikes",
+              "centerLabel": "PLAY",
+              "bottomNote": "Bank Holidays & trains unlocked seaside and sport"
+            }
           },
           {
             "badge": "Stage 3",
@@ -5661,12 +5875,38 @@
             "heading": "Huge Progress, Unfinished Fairness",
             "date": "1837–1901",
             "img": "/units/ks2_victorian_britain/assets/banner_l6_blackpool_brighton_seaside_pier.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Railways + Free Schools vs Slum Courts",
             "connective": "Historians weigh dazzling Victorian progress alongside enduring poverty.",
             "html": "By <strong>1901</strong>, children had won <strong>mine bans</strong> and <strong>free schools</strong> in an electric railway nation—though <strong>back-to-back poverty</strong> remained to solve!",
-            "spoken": "Historians weigh dazzling Victorian progress alongside enduring poverty. <short pause> By 1901, children had won mine bans and free schools in an electric railway nation—though back-to-back poverty remained to solve!"
+            "spoken": "Historians weigh dazzling Victorian progress alongside enduring poverty. <short pause> By 1901, children had won mine bans and free schools in an electric railway nation—though back-to-back poverty remained to solve!",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Weighing Victorian progress by 1901 alongside unfinished poverty",
+              "leftHeader": "PROGRESS BY 1901",
+              "rightHeader": "STILL TO SOLVE",
+              "leftItems": [
+                {
+                  "title": "Child Protection",
+                  "sub": "Mine bans & free school"
+                },
+                {
+                  "title": "Modern Links",
+                  "sub": "Railways & electricity"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Slum Courts",
+                  "sub": "Crowded back-to-backs"
+                },
+                {
+                  "title": "Shared Yard Taps",
+                  "sub": "Poor families struggled"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "By Queen Victoria’s death in January 1901, steam railways, free schools, 1871 Bank Holidays, FA Cup football, and safety bicycles had transformed Britain—even though rich villas still contrasted sharply with back-to-back terraces.",

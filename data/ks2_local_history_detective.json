@@ -953,13 +953,41 @@
             "heading": "1880s Ordnance Survey Maps",
             "date": "1791–1900",
             "img": "/units/ks2_local_history_detective/assets/l1_p2_chester_roman_fortress_wall.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Founded 1791 • Detailed 1880s Plans",
             "connective": "Centuries later, scientific map-makers drew every street and field.",
             "html": "Comparing <strong>1880s Ordnance Survey</strong> sheets with modern maps reveals <strong>vanished mills</strong>, lost railways, and green fields now beneath houses.",
             "paired_prose_hash": "5ac0c7f63f",
-            "spoken": "Centuries later, scientific map-makers drew every street and field. <short pause> Comparing 1880s Ordnance Survey sheets with modern maps reveals vanished mills, lost railways, and green fields now beneath houses."
+            "spoken": "Centuries later, scientific map-makers drew every street and field. <short pause> Comparing 1880s Ordnance Survey sheets with modern maps reveals vanished mills, lost railways, and green fields now beneath houses.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Ordnance Survey founded in 1791, detailed 1880s maps compared with today to spot vanished mills",
+              "kicker": "1791–1900 • 1880s OS MAP DETECTIVE",
+              "steps": [
+                {
+                  "label": "Founded 1791",
+                  "sub1": "Map-makers draw",
+                  "sub2": "every street",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1880s Maps",
+                  "sub1": "Show mills &",
+                  "sub2": "green fields",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Compare Now",
+                  "sub1": "Spot vanished",
+                  "sub2": "rails & farms",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -980,12 +1008,24 @@
             "heading": "Every Street Sign Tells a Story",
             "date": "AD 43–Present",
             "img": "/units/ks2_local_history_detective/assets/banner_l1_ordnance_survey_landscape.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Names + Old Maps + Wall Marks",
             "connective": "Combining place-names and historic maps unlocks any British neighbourhood.",
             "html": "Any UK pupil can decode <strong>settler endings</strong>, compare <strong>1880s maps</strong>, and spot real <strong>Ordnance Survey marks</strong> outdoors.",
-            "spoken": "Combining place-names and historic maps unlocks any British neighbourhood. <short pause> Any UK pupil can decode settler endings, compare 1880s maps, and spot real Ordnance Survey marks outdoors."
+            "spoken": "Combining place-names and historic maps unlocks any British neighbourhood. <short pause> Any UK pupil can decode settler endings, compare 1880s maps, and spot real Ordnance Survey marks outdoors.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 13,000 places in the 1086 Domesday Book unlocked with old maps and wall marks",
+              "percent": 86,
+              "statText": "13k+",
+              "gaugeLabel": "PLACES",
+              "ringColor": "#1e40af",
+              "fromTitle": "IN ARCHIVES",
+              "fromSub": "1086 names & 1880s OS maps",
+              "toTitle": "OUTDOORS TODAY",
+              "toSub": "Spot signs, arrows & pillars"
+            }
           }
         ],
         "takeaway": "Place-name endings, the 1086 Domesday Book, 1880s Ordnance Survey maps, and carved benchmarks reveal over a thousand years of settlement on any UK doorstep.",
@@ -1946,13 +1986,39 @@
             "heading": "Georgian Sash vs Victorian Brick",
             "date": "1714–1901",
             "img": "/units/ks2_local_history_detective/assets/l2_p2_georgian_sash_terrace_bath.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1714–1837 Sash • 1837–1901 Red Brick",
             "connective": "Brick, stone, and railway transport reshaped town streets.",
             "html": "<strong>Georgian</strong> terraces lined up calm <strong>sliding sash windows</strong>, while <strong>Victorian railways</strong> brought fiery <strong>red brick</strong> and terracotta.",
             "paired_prose_hash": "351f46c670",
-            "spoken": "Brick, stone, and railway transport reshaped town streets. <short pause> Georgian terraces lined up calm sliding sash windows, while Victorian railways brought fiery red brick and terracotta."
+            "spoken": "Brick, stone, and railway transport reshaped town streets. <short pause> Georgian terraces lined up calm sliding sash windows, while Victorian railways brought fiery red brick and terracotta.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing Georgian sash-window terraces with Victorian red-brick buildings",
+              "leftHeader": "GEORGIAN (1714+)",
+              "rightHeader": "VICTORIAN (1837+)",
+              "leftItems": [
+                {
+                  "title": "Calm Symmetry",
+                  "sub": "Neat stone terraces"
+                },
+                {
+                  "title": "Sash Windows",
+                  "sub": "Sliding glass panes"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Fiery Red Brick",
+                  "sub": "Carried by railways"
+                },
+                {
+                  "title": "Terracotta Trim",
+                  "sub": "Bold roof patterns"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -1973,12 +2039,40 @@
             "heading": "A Living Timeline Above Our Heads",
             "date": "1485–Present",
             "img": "/units/ks2_local_history_detective/assets/banner_l2_british_high_street_buildings.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "500 Years Visible From One Pavement",
             "connective": "Every British high street mixes chapters from different centuries.",
             "html": "Looking upwards turns any walk to the shops into a detective hunt across <strong>Tudor</strong>, <strong>Georgian</strong>, and <strong>Victorian</strong> Britain.",
-            "spoken": "Every British high street mixes chapters from different centuries. <short pause> Looking upwards turns any walk to the shops into a detective hunt across Tudor, Georgian, and Victorian Britain."
+            "spoken": "Every British high street mixes chapters from different centuries. <short pause> Looking upwards turns any walk to the shops into a detective hunt across Tudor, Georgian, and Victorian Britain.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "High street timeline from Tudor oak timber to Georgian sash and Victorian red brick",
+              "kicker": "1485–1901 • LOOK ABOVE SHOP SIGNS",
+              "steps": [
+                {
+                  "label": "Tudor 1485+",
+                  "sub1": "Oak timber &",
+                  "sub2": "upper jetties",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Georgian",
+                  "sub1": "Sliding sash",
+                  "sub2": "stone fronts",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Victorian",
+                  "sub1": "Red brick &",
+                  "sub2": "V.R. postboxes",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Looking above modern shopfronts—and checking V.R. postboxes, datestones, and brick ghost signs—lets detectives date Tudor, Georgian, and Victorian streets anywhere in Britain.",
@@ -2867,13 +2961,27 @@
             "heading": "1538 Parish Books & Headstones",
             "date": "1538–1801",
             "img": "/units/ks2_local_history_detective/assets/l3_p2_parish_church_font_interior.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Baptisms, Marriages & Burials (1538+)",
             "connective": "To trace families before 1801, detectives check the parish church.",
             "html": "Handwritten <strong>parish registers</strong> and carved churchyard <strong>headstones</strong> link local parents, children, and trades across centuries.",
             "paired_prose_hash": "f7be865646",
-            "spoken": "To trace families before 1801, detectives check the parish church. <short pause> Handwritten parish registers and carved churchyard headstones link local parents, children, and trades across centuries."
+            "spoken": "To trace families before 1801, detectives check the parish church. <short pause> Handwritten parish registers and carved churchyard headstones link local parents, children, and trades across centuries.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Parish church registers from 1538 working alongside churchyard headstones",
+              "leftTitle": "Parish Books",
+              "leftRole": "Started in 1538",
+              "leftNeed": "Baptisms & weddings",
+              "leftGive": "Local burial lists",
+              "rightTitle": "Headstones",
+              "rightRole": "Carved in Stone",
+              "rightNeed": "Names & family dates",
+              "rightGive": "Clues to old trades",
+              "centerLabel": "CHURCH",
+              "bottomNote": "Before 1801 Censuses, church records trace local families"
+            }
           },
           {
             "badge": "Stage 3",
@@ -2891,15 +2999,27 @@
           {
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "heading": "Meeting Ordinary Neighbours by Name",
+            "heading": "Meeting Local Neighbours by Name",
             "date": "1538–1921",
             "img": "/units/ks2_local_history_detective/assets/banner_l3_parish_church_schoolhouse.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Censuses + Registers + Logbooks",
             "connective": "Paper and stone records rescue everyday working families from silence.",
             "html": "Linking <strong>Census sheets</strong>, <strong>parish books</strong>, and <strong>School Logbooks</strong> reveals real children and workers at any address.",
-            "spoken": "Paper and stone records rescue everyday working families from silence. <short pause> Linking Census sheets, parish books, and School Logbooks reveals real children and workers at any address."
+            "spoken": "Paper and stone records rescue everyday working families from silence. <short pause> Linking Census sheets, parish books, and School Logbooks reveals real children and workers at any address.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Ten-year census paired with parish books and school logbooks revealing real neighbours",
+              "percent": 90,
+              "statText": "10 yrs",
+              "gaugeLabel": "CENSUS",
+              "ringColor": "#1e40af",
+              "fromTitle": "THREE RECORDS",
+              "fromSub": "Censuses, parish & school books",
+              "toTitle": "REAL FAMILIES",
+              "toSub": "Names, ages & jobs at any house"
+            }
           }
         ],
         "takeaway": "Every-ten-year UK Censuses, 1538 parish registers, churchyard headstones, and 1862 School Logbooks let detectives meet ordinary families and schoolchildren at any local address.",
@@ -3795,13 +3915,41 @@
             "heading": "Steam Stations & Street Clues",
             "date": "1830–1965",
             "img": "/units/ks2_local_history_detective/assets/l4_p3_preserved_british_steam_station.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1830s Steam Boom • 1960s Closures",
             "connective": "Railways linked every town—and left clues even where lines closed.",
             "html": "Victorian <strong>steam railways</strong> sped milk and coal into red-brick stations, echoed today in cycle paths, <strong>Station Road</strong>, and <strong>Mill Lane</strong> signs.",
             "paired_prose_hash": "2e74c2aa69",
-            "spoken": "Railways linked every town—and left clues even where lines closed. <short pause> Victorian steam railways sped milk and coal into red-brick stations, echoed today in cycle paths, Station Road, and Mill Lane signs."
+            "spoken": "Railways linked every town—and left clues even where lines closed. <short pause> Victorian steam railways sped milk and coal into red-brick stations, echoed today in cycle paths, Station Road, and Mill Lane signs.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Local work evolving from market crosses to canals and Victorian steam stations",
+              "kicker": "1600–1965 • HOW TOWNS EARNED PAY",
+              "steps": [
+                {
+                  "label": "Markets",
+                  "sub1": "Farm stalls &",
+                  "sub2": "road milestones",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Canals",
+                  "sub1": "Narrowboats &",
+                  "sub2": "wooden locks",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Steam Rail",
+                  "sub1": "Brick stations",
+                  "sub2": "& Station Rd",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -3809,12 +3957,38 @@
             "heading": "Landscape Clues to Everyday Work",
             "date": "1600–Present",
             "img": "/units/ks2_local_history_detective/assets/banner_l4_british_canal_viaduct_industry.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Markets + Canals + Rails + Road Names",
             "connective": "Every bridge, wharf, and street sign explains how a town grew.",
             "html": "Tracing <strong>milestones</strong>, <strong>locks</strong>, <strong>mills</strong>, and <strong>street names</strong> reveals how communities across Britain earned their living.",
-            "spoken": "Every bridge, wharf, and street sign explains how a town grew. <short pause> Tracing milestones, locks, mills, and street names reveals how communities across Britain earned their living."
+            "spoken": "Every bridge, wharf, and street sign explains how a town grew. <short pause> Tracing milestones, locks, mills, and street names reveals how communities across Britain earned their living.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Landscape clues from early roads and canals alongside railway and street clues",
+              "leftHeader": "ROADS & WATER",
+              "rightHeader": "RAIL & STREETS",
+              "leftItems": [
+                {
+                  "title": "Market Crosses",
+                  "sub": "Farm stalls & tolls"
+                },
+                {
+                  "title": "Canals & Mills",
+                  "sub": "30-tonne coal boats"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Steam Stations",
+                  "sub": "Fast milk & coal"
+                },
+                {
+                  "title": "Street Signs",
+                  "sub": "Mill Lane & footpaths"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Market halls, turnpike milestones, canal locks, watermills, steam stations, and street names like Mill Lane or Station Road reveal how any UK town earned its living.",
@@ -4716,13 +4890,27 @@
             "heading": "From Stone Cross to Home Street",
             "date": "1919–Today",
             "img": "/units/ks2_local_history_detective/assets/l5_p3_ww1_british_war_victory_medals.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "CWGC + Plaques + Medals + 1911 Census",
             "connective": "Four archives reconnect a carved surname to a real childhood home.",
             "html": "Matching free <strong>CWGC registers</strong>, bronze <strong>Memorial Plaques</strong>, medals, and the <strong>1911 Census</strong> traces one soldier back to a local street.",
             "paired_prose_hash": "1244f26c48",
-            "spoken": "Four archives reconnect a carved surname to a real childhood home. <short pause> Matching free CWGC registers, bronze Memorial Plaques, medals, and the 1911 Census traces one soldier back to a local street."
+            "spoken": "Four archives reconnect a carved surname to a real childhood home. <short pause> Matching free CWGC registers, bronze Memorial Plaques, medals, and the 1911 Census traces one soldier back to a local street.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Matching CWGC war records and plaques with the 1911 Census to trace one local soldier",
+              "leftTitle": "War Records",
+              "leftRole": "CWGC & Plaques",
+              "leftNeed": "Free grave rolls",
+              "leftGive": "Medals & plaques",
+              "rightTitle": "1911 Census",
+              "rightRole": "Home Street",
+              "rightNeed": "Lists family home",
+              "rightGive": "Shows boyhood job",
+              "centerLabel": "TRACE",
+              "bottomNote": "Four archives reconnect a carved surname to a real home"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4730,12 +4918,24 @@
             "heading": "World History on One Local Street",
             "date": "1914–Present",
             "img": "/units/ks2_local_history_detective/assets/banner_l5_british_war_memorial_avenue.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Every Carved Name Was a Neighbour",
             "connective": "Local memorials link giant world events to real families next door.",
             "html": "Respectful detective work turns carved stone initials back into <strong>real sons, daughters, and neighbours</strong>.",
-            "spoken": "Local memorials link giant world events to real families next door. <short pause> Respectful detective work turns carved stone initials back into real sons, daughters, and neighbours."
+            "spoken": "Local memorials link giant world events to real families next door. <short pause> Respectful detective work turns carved stone initials back into real sons, daughters, and neighbours.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 100,000 UK war memorials remembering local neighbours",
+              "percent": 92,
+              "statText": "100k+",
+              "gaugeLabel": "UK SITES",
+              "ringColor": "#334155",
+              "fromTitle": "CARVED INITIALS",
+              "fromSub": "Surnames & brothers in stone",
+              "toTitle": "REAL NEIGHBOURS",
+              "toSub": "Honoured as sons & daughters"
+            }
           }
         ],
         "takeaway": "Local War Memorials, Sir Fabian Ware’s equal 1917 Portland stone headstones, bronze plaques, and the 1911 Census let pupils trace one carved name back to a real street.",
@@ -5625,13 +5825,27 @@
             "heading": "Octavia Hill, Plaques & Listing",
             "date": "1866–1947",
             "img": "/units/ks2_local_history_detective/assets/l6_p2_traditional_british_high_street_shops.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1866 Plaques • 1895 Trust • 1947 Listing",
             "connective": "Charities, markers, and laws protect historic places from bulldozers.",
             "html": "<strong>Octavia Hill’s National Trust (1895)</strong>, ceramic <strong>Blue Plaques</strong>, and <strong>1947 Listed Building</strong> laws safeguard UK heritage.",
             "paired_prose_hash": "7b6e5dcf38",
-            "spoken": "Charities, markers, and laws protect historic places from bulldozers. <short pause> Octavia Hill’s National Trust (1895), ceramic Blue Plaques, and 1947 Listed Building laws safeguard UK heritage."
+            "spoken": "Charities, markers, and laws protect historic places from bulldozers. <short pause> Octavia Hill’s National Trust (1895), ceramic Blue Plaques, and 1947 Listed Building laws safeguard UK heritage.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "National Trust charity working alongside Blue Plaques and 1947 Listed Building laws",
+              "leftTitle": "National Trust",
+              "leftRole": "Octavia Hill 1895",
+              "leftNeed": "Charity care",
+              "leftGive": "Saves green places",
+              "rightTitle": "Heritage Laws",
+              "rightRole": "Plaques & Listing",
+              "rightNeed": "1866 Blue Plaques",
+              "rightGive": "1947 Listed Homes",
+              "centerLabel": "GUARD",
+              "bottomNote": "Charities, Blue Plaques & 1947 laws save local heritage"
+            }
           },
           {
             "badge": "Stage 3",
@@ -5652,12 +5866,38 @@
             "heading": "Guardians of Our Community Story",
             "date": "AD 43–Future",
             "img": "/units/ks2_local_history_detective/assets/banner_l6_heritage_conservation_britain.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Every UK Doorstep Holds Deep History",
             "connective": "Young historians do not just read history—they help preserve it.",
             "html": "With your <strong>Local History Detective Toolkit</strong>, every walk in Britain reveals centuries of <strong>real human lives</strong>.",
-            "spoken": "Young historians do not just read history—they help preserve it. <short pause> With your Local History Detective Toolkit, every walk in Britain reveals centuries of real human lives."
+            "spoken": "Young historians do not just read history—they help preserve it. <short pause> With your Local History Detective Toolkit, every walk in Britain reveals centuries of real human lives.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Local History Detective Toolkit combining paper records with street clues",
+              "leftHeader": "MAPS & RECORDS",
+              "rightHeader": "STREETS & STONE",
+              "leftItems": [
+                {
+                  "title": "Old OS Maps",
+                  "sub": "Spot vanished mills"
+                },
+                {
+                  "title": "Census & Memory",
+                  "sub": "Stories since 1945"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "High St Clues",
+                  "sub": "Tudor to Victorian"
+                },
+                {
+                  "title": "War Memorials",
+                  "sub": "Real local lives"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Oral history interviews, archive photos, Octavia Hill’s 1895 National Trust, Blue Plaques, and 1947 Listed Buildings empower pupils to protect and share local heritage anywhere in Britain.",

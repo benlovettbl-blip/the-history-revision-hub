@@ -869,13 +869,39 @@
             "heading": "No Police & Unequal Ranks",
             "date": "AD 43–300",
             "img": "/units/ks2_crime_and_punishment/assets/roman_centurion_tombstone_britain.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Citizens Fined vs Enslaved Workers Whipped",
             "connective": "Yet Roman soldiers did not investigate everyday stolen property.",
             "html": "Victims had to catch thieves themselves while <strong>vigiles</strong> watched for fires. Wealthy <strong>Roman citizens</strong> paid fines, whereas <strong>enslaved people</strong> faced harsh whipping.",
             "paired_prose_hash": "9344262a43",
-            "spoken": "Yet Roman soldiers did not investigate everyday stolen property. <short pause> Victims had to catch thieves themselves while vigiles watched for fires. Wealthy Roman citizens paid fines, whereas enslaved people faced harsh whipping."
+            "spoken": "Yet Roman soldiers did not investigate everyday stolen property. <short pause> Victims had to catch thieves themselves while vigiles watched for fires. Wealthy Roman citizens paid fines, whereas enslaved people faced harsh whipping.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Unequal Roman punishments between free citizens and enslaved workers",
+              "leftHeader": "ROMAN CITIZENS",
+              "rightHeader": "ENSLAVED PEOPLE",
+              "leftItems": [
+                {
+                  "title": "Money Fines",
+                  "sub": "Paid for smaller crimes"
+                },
+                {
+                  "title": "Basilica Courts",
+                  "sub": "Witness proof weighed"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Few Legal Rights",
+                  "sub": "Treated very unequally"
+                },
+                {
+                  "title": "Harsh Penalties",
+                  "sub": "Much stricter discipline"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -896,12 +922,40 @@
             "heading": "Written Rules Without Detectives",
             "date": "AD 43–410",
             "img": "/units/ks2_crime_and_punishment/assets/roman_forum_basilica_law_court.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Stone Courts Above, Sacred Curses Below",
             "connective": "Rome proved written laws mattered, even though rank and luck shaped justice.",
             "html": "Roman Britain combined clear <strong>written courts</strong> and honest market scales with unequal <strong>slave punishments</strong> and supernatural <strong>Bath curses</strong>.",
-            "spoken": "Rome proved written laws mattered, even though rank and luck shaped justice. <short pause> Roman Britain combined clear written courts and honest market scales with unequal slave punishments and supernatural Bath curses."
+            "spoken": "Rome proved written laws mattered, even though rank and luck shaped justice. <short pause> Roman Britain combined clear written courts and honest market scales with unequal slave punishments and supernatural Bath curses.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How Roman Britain combined written law codes with self-policing and Bath curse tablets",
+              "kicker": "AD 43–410 • ROMAN JUSTICE SYSTEM",
+              "steps": [
+                {
+                  "label": "12 Tables",
+                  "sub1": "First written",
+                  "sub2": "laws in Britain",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "No Police",
+                  "sub1": "Victims caught",
+                  "sub2": "thieves alone",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Courts & Pleas",
+                  "sub1": "Stone basilicas",
+                  "sub2": "& Bath tablets",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Roman Britain introduced written laws and basilica magistrates, yet without police detectives victims caught thieves themselves or dropped lead curse tablets into Bath’s spring.",
@@ -1845,13 +1899,25 @@
             "heading": "Tithings & The Hue and Cry",
             "date": "AD 410–900",
             "img": "/units/ks2_crime_and_punishment/assets/west_stow_anglo_saxon_village.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "10 Neighbours Aged 12+ Kept Order",
             "connective": "Were Anglo-Saxon laws fair community rules or painful superstitions?",
             "html": "With zero police or prisons, every boy aged twelve joined a ten-person <strong>tithing</strong>. Shouting the <strong>Hue and Cry</strong> forced the whole village to chase thieves.",
             "paired_prose_hash": "6de56efbe6",
-            "spoken": "Were Anglo-Saxon laws fair community rules or painful superstitions? <short pause> With zero police or prisons, every boy aged twelve joined a ten-person tithing. Shouting the Hue and Cry forced the whole village to chase thieves."
+            "spoken": "Were Anglo-Saxon laws fair community rules or painful superstitions? <short pause> With zero police or prisons, every boy aged twelve joined a ten-person tithing. Shouting the Hue and Cry forced the whole village to chase thieves.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Anglo-Saxon ten-person tithings and the Hue and Cry kept village order",
+              "percent": 80,
+              "statText": "10",
+              "gaugeLabel": "TITHING",
+              "ringColor": "#0284c7",
+              "fromTitle": "NO POLICE OR PRISON",
+              "fromSub": "Small Saxon farming villages",
+              "toTitle": "TITHING & CHASE",
+              "toSub": "Boys 12+ answer Hue and Cry"
+            }
           },
           {
             "badge": "Stage 2",
@@ -1885,12 +1951,26 @@
             "heading": "Community Peace Mixed With Faith",
             "date": "AD 410–1066",
             "img": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Neighbours Policed Daily Village Life",
             "connective": "Teamwork and compensation kept most villages calm without prisons.",
             "html": "Anglo-Saxon justice blended smart <strong>neighbour tithings</strong> and peacemaking <strong>silver wergild</strong> with superstitious last-resort <strong>church ordeals</strong>.",
-            "spoken": "Teamwork and compensation kept most villages calm without prisons. <short pause> Anglo-Saxon justice blended smart neighbour tithings and peacemaking silver wergild with superstitious last-resort church ordeals."
+            "spoken": "Teamwork and compensation kept most villages calm without prisons. <short pause> Anglo-Saxon justice blended smart neighbour tithings and peacemaking silver wergild with superstitious last-resort church ordeals.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Anglo-Saxon justice combined community tithings with King Alfred’s wergild laws",
+              "leftTitle": "Villagers",
+              "leftRole": "Ten-Man Tithing",
+              "leftNeed": "Shout Hue and Cry",
+              "leftGive": "Swear court oaths",
+              "rightTitle": "King’s Laws",
+              "rightRole": "Wergild System",
+              "rightNeed": "Silver stops feuds",
+              "rightGive": "Church tests truth",
+              "centerLabel": "PEACE",
+              "bottomNote": "AD 410–1066: Tithings & silver wergild kept village order"
+            }
           }
         ],
         "takeaway": "Anglo-Saxon villages kept peace without police using ten-person tithings, Hue and Cry chases, and silver wergild fines, turning to church Trials by Ordeal only when witnesses disagreed.",
@@ -2774,13 +2854,39 @@
             "heading": "Norman Forest Laws",
             "date": "1066–1150",
             "img": "/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Poaching Royal Deer Harshly Punished",
             "connective": "How did Norman kings and medieval royal judges change English justice after 1066?",
             "html": "After <strong>1066</strong>, William I kept tithings yet took court fines for the Crown. Strict <strong>Forest Laws</strong> made peasant deer hunting a crime called <strong>poaching</strong>.",
             "paired_prose_hash": "fdd13684df",
-            "spoken": "How did Norman kings and medieval royal judges change English justice after 1066? <short pause> After 1066, William I kept tithings yet took court fines for the Crown. Strict Forest Laws made peasant deer hunting a crime called poaching."
+            "spoken": "How did Norman kings and medieval royal judges change English justice after 1066? <short pause> After 1066, William I kept tithings yet took court fines for the Crown. Strict Forest Laws made peasant deer hunting a crime called poaching.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Norman Forest Laws gave hunting rights to the Crown and made peasant hunting poaching",
+              "leftHeader": "CROWN FORESTS",
+              "rightHeader": "VILLAGE IMPACT",
+              "leftItems": [
+                {
+                  "title": "Royal Deer Land",
+                  "sub": "Reserved for William I"
+                },
+                {
+                  "title": "Crown Court Fines",
+                  "sub": "Money went to the King"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Poaching Crime",
+                  "sub": "No hunting for food"
+                },
+                {
+                  "title": "Strict Forest Laws",
+                  "sub": "Deeply resented rules"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -2814,12 +2920,40 @@
             "heading": "Birth of the English Jury Trial",
             "date": "1066–1485",
             "img": "/units/ks2_crime_and_punishment/assets/banner_l3_westminster_hall_medieval.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Common Law & Magna Carta Endure Today",
             "connective": "Out of harsh Norman control grew lasting fair-trial protections.",
             "html": "Though <strong>Forest Laws</strong> were harsh, medieval England replaced hot-iron ordeals with <strong>Common Law judges</strong>, <strong>twelve-person juries</strong>, and <strong>Magna Carta</strong>.",
-            "spoken": "Out of harsh Norman control grew lasting fair-trial protections. <short pause> Though Forest Laws were harsh, medieval England replaced hot-iron ordeals with Common Law judges, twelve-person juries, and Magna Carta."
+            "spoken": "Out of harsh Norman control grew lasting fair-trial protections. <short pause> Though Forest Laws were harsh, medieval England replaced hot-iron ordeals with Common Law judges, twelve-person juries, and Magna Carta.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How Common Law, Magna Carta, and the 1215 ordeal ban created English jury trials",
+              "kicker": "1066–1485 • BIRTH OF JURY TRIALS",
+              "steps": [
+                {
+                  "label": "Common Law",
+                  "sub1": "Henry II sends",
+                  "sub2": "royal judges",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1215 Change",
+                  "sub1": "Magna Carta &",
+                  "sub2": "ordeals banned",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "12-Person Jury",
+                  "sub1": "Fair evidence",
+                  "sub2": "decides truth",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Norman kings introduced harsh Forest Laws, yet medieval England also created lasting justice through Henry II’s Common Law, twelve-person juries, and 1215 Magna Carta.",
@@ -3702,13 +3836,41 @@
             "heading": "Witch Trials Ended by Science",
             "date": "1645–1736",
             "img": "/units/ks2_crime_and_punishment/assets/medieval_tudor_ducking_stool.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Hopkins (1645–47) → 1660 Royal Society",
             "connective": "Wartime superstition peaked in 1645 before science changed minds.",
             "html": "Civil War chaos let <strong>Matthew Hopkins</strong> accuse East Anglian women, until post-<strong>1660 science</strong>, strict judges, and the <strong>1736 Act</strong> ended witch trials.",
             "paired_prose_hash": "2d78d12f1c",
-            "spoken": "Wartime superstition peaked in 1645 before science changed minds. <short pause> Civil War chaos let Matthew Hopkins accuse East Anglian women, until post-1660 science, strict judges, and the 1736 Act ended witch trials."
+            "spoken": "Wartime superstition peaked in 1645 before science changed minds. <short pause> Civil War chaos let Matthew Hopkins accuse East Anglian women, until post-1660 science, strict judges, and the 1736 Act ended witch trials.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How growing scientific proof and strict judges ended witchcraft trials by 1736",
+              "kicker": "1645–1736 • SCIENCE ENDS FEAR",
+              "steps": [
+                {
+                  "label": "1645–47 Panic",
+                  "sub1": "Civil War fear",
+                  "sub2": "sparks claims",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1660 Science",
+                  "sub1": "Royal Society",
+                  "sub2": "demands proof",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1736 Law Act",
+                  "sub1": "Witch trials",
+                  "sub2": "ended forever",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -3716,12 +3878,38 @@
             "heading": "From Superstition Toward Reason",
             "date": "1485–1736",
             "img": "/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Real Courtroom Proof Defeated Magic Claims",
             "connective": "Early modern fear brought harsh deterrence, yet science ended witch hunts.",
             "html": "Without police, rulers whipped <strong>vagabonds</strong> and punished <strong>1605 treason</strong>, while growing <strong>scientific reason</strong> banished witchcraft trials forever.",
-            "spoken": "Early modern fear brought harsh deterrence, yet science ended witch hunts. <short pause> Without police, rulers whipped vagabonds and punished 1605 treason, while growing scientific reason banished witchcraft trials forever."
+            "spoken": "Early modern fear brought harsh deterrence, yet science ended witch hunts. <short pause> Without police, rulers whipped vagabonds and punished 1605 treason, while growing scientific reason banished witchcraft trials forever.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing rising courtroom reason with Tudor harshness and superstition",
+              "leftHeader": "COURTROOM REASON",
+              "rightHeader": "TUDOR HARSHNESS",
+              "leftItems": [
+                {
+                  "title": "Real Proof Needed",
+                  "sub": "Judges rejected magic"
+                },
+                {
+                  "title": "1601 Local Aid",
+                  "sub": "Helped sick & elderly"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "No Police Force",
+                  "sub": "Relied on strict rules"
+                },
+                {
+                  "title": "Fear of Strangers",
+                  "sub": "Harsh vagrant laws"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Fear of poverty, religious treason, and Civil War drove harsh Tudor-Stuart vagrancy, 1605 treason, and witch laws—until peace and 1660s science ended witch trials.",
@@ -4606,13 +4794,25 @@
             "heading": "The 220-Crime Bloody Code",
             "date": "1688–1820",
             "img": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Over 220 Hangings — Yet Juries Rebelled!",
             "connective": "Refusing to fund police, Georgian MPs relied on gallows terror.",
             "html": "By 1810, stealing <strong>five shillings</strong> meant hanging under the <strong>Bloody Code</strong> — until sympathetic <strong>twelve-person juries</strong> refused to convict petty thieves.",
             "paired_prose_hash": "0bcfac1d14",
-            "spoken": "Refusing to fund police, Georgian MPs relied on gallows terror. <short pause> By 1810, stealing five shillings meant hanging under the Bloody Code — until sympathetic twelve-person juries refused to convict petty thieves."
+            "spoken": "Refusing to fund police, Georgian MPs relied on gallows terror. <short pause> By 1810, stealing five shillings meant hanging under the Bloody Code — until sympathetic twelve-person juries refused to convict petty thieves.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 220 harsh crimes under the Bloody Code failed as merciful juries pushed back",
+              "percent": 85,
+              "statText": "220+",
+              "gaugeLabel": "CODE LAWS",
+              "ringColor": "#b45309",
+              "fromTitle": "THE BLOODY CODE",
+              "fromSub": "Small thefts faced harsh rules",
+              "toTitle": "JURIES REBELLED",
+              "toSub": "Refused to convict petty thieves"
+            }
           },
           {
             "badge": "Stage 3",
@@ -4633,12 +4833,26 @@
             "heading": "Harsh Gallows Deterrence Failed",
             "date": "1700–1823",
             "img": "/units/ks2_crime_and_punishment/assets/banner_l5_old_bailey_newgate_georgian.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Merciful Juries & Reformers Forced Change",
             "connective": "Cruel laws collapsed when ordinary jurors and reformers demanded fairness.",
             "html": "Reluctant <strong>English juries</strong>, Australian <strong>transportation</strong>, and <strong>Elizabeth Fry’s schooling</strong> paved the way for Peel’s 1820s reforms.",
-            "spoken": "Cruel laws collapsed when ordinary jurors and reformers demanded fairness. <short pause> Reluctant English juries, Australian transportation, and Elizabeth Fry’s schooling paved the way for Peel’s 1820s reforms."
+            "spoken": "Cruel laws collapsed when ordinary jurors and reformers demanded fairness. <short pause> Reluctant English juries, Australian transportation, and Elizabeth Fry’s schooling paved the way for Peel’s 1820s reforms.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Merciful juries and prison reformer Elizabeth Fry paved the way for 1820s reform",
+              "leftTitle": "English Juries",
+              "leftRole": "12 Local Citizens",
+              "leftNeed": "Disliked harsh code",
+              "leftGive": "Spared petty thieves",
+              "rightTitle": "Elizabeth Fry",
+              "rightRole": "Newgate Reformer",
+              "rightNeed": "1817 prison school",
+              "rightGive": "Proved reform works",
+              "centerLabel": "REFORM",
+              "bottomNote": "1700–1823: Juries & reformers paved the way for Peel"
+            }
           }
         ],
         "takeaway": "High taxes and unlit roads sparked smuggling and highwaymen, yet Georgian MPs’ 220-crime Bloody Code failed when juries balked—leading to Australian transportation and Elizabeth Fry’s prison reforms.",
@@ -5602,13 +5816,25 @@
             "heading": "Pentonville to Ending Hanging",
             "date": "1842–1965",
             "img": "/units/ks2_crime_and_punishment/assets/pentonville_prison_interior_1842.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1842 Separate System → 1965 Abolition",
             "connective": "Prisons replaced transportation and eventually ended executions.",
             "html": "Victorian <strong>Pentonville (1842)</strong> used solitary cells and treadwheels. Later Britain abolished murder executions in <strong>1965</strong> to focus on <strong>rehabilitation</strong>.",
             "paired_prose_hash": "0bb03dfe7a",
-            "spoken": "Prisons replaced transportation and eventually ended executions. <short pause> Victorian Pentonville (1842) used solitary cells and treadwheels. Later Britain abolished murder executions in 1965 to focus on rehabilitation."
+            "spoken": "Prisons replaced transportation and eventually ended executions. <short pause> Victorian Pentonville (1842) used solitary cells and treadwheels. Later Britain abolished murder executions in 1965 to focus on rehabilitation.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Prison reform from 1842 Pentonville to ending executions in 1965 and rehabilitation",
+              "percent": 90,
+              "statText": "1965",
+              "gaugeLabel": "REFORM",
+              "ringColor": "#0f766e",
+              "fromTitle": "1842 PENTONVILLE",
+              "fromSub": "Strict silent separate cells",
+              "toTitle": "REHABILITATION",
+              "toSub": "1965 law ended executions"
+            }
           },
           {
             "badge": "Stage 3",
@@ -5629,12 +5855,26 @@
             "heading": "Science, Prevention & Fair Rights",
             "date": "AD 43–Present",
             "img": "/units/ks2_crime_and_punishment/assets/banner_l6_new_scotland_yard_victorian.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Juries + Unarmed Police + DNA Forensics",
             "connective": "Two thousand years combined medieval jury rights with modern science.",
             "html": "Modern Britain pairs <strong>twelve-person juries</strong> and <strong>unarmed policing</strong> with <strong>rehabilitation</strong> and <strong>DNA forensics</strong>.",
-            "spoken": "Two thousand years combined medieval jury rights with modern science. <short pause> Modern Britain pairs twelve-person juries and unarmed policing with rehabilitation and DNA forensics."
+            "spoken": "Two thousand years combined medieval jury rights with modern science. <short pause> Modern Britain pairs twelve-person juries and unarmed policing with rehabilitation and DNA forensics.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Modern British justice pairs unarmed policing by consent with forensic science",
+              "leftTitle": "Unarmed Police",
+              "leftRole": "Peel’s 1829 Model",
+              "leftNeed": "Prevent crime early",
+              "leftGive": "Work with public",
+              "rightTitle": "Forensic Science",
+              "rightRole": "Courts & Evidence",
+              "rightNeed": "1901 prints & DNA",
+              "rightGive": "Clear the innocent",
+              "centerLabel": "RIGHTS",
+              "bottomNote": "AD 43–Present: Juries, unarmed police & DNA protect rights"
+            }
           }
         ],
         "takeaway": "Since 1829, Peel’s unarmed Bobbies, prison reform ending hanging in 1965, 1901 fingerprints, and 1984 Leicester DNA profiling have transformed British justice.",

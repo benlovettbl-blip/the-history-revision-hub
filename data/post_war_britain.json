@@ -1906,13 +1906,39 @@
             "heading": "Fawcett’s Peaceful Suffragists",
             "date": "1897–1903",
             "img": "/images/post_war_britain/millicent_fawcett_portrait.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1897: NUWSS Unites Over 50,000 Lawful Members",
             "html": "Led by <strong>Millicent Fawcett</strong>, over 50,000 peaceful <strong>NUWSS Suffragists</strong> used lawful petitions and parliamentary lobbying to prove women were <strong>responsible voters</strong>.",
             "spoken": "Were the peaceful Suffragists or the militant Suffragettes more effective in winning the vote? <short pause> Led by Millicent Fawcett , over 50,000 peaceful NUWSS Suffragists used lawful petitions and parliamentary lobbying to prove women were responsible voters .",
             "paired_prose_hash": "46199e8d0f",
             "connective": "Were the peaceful Suffragists or the militant Suffragettes more effective in winning the vote?",
-            "prose_hash": "46199e8d0f"
+            "prose_hash": "46199e8d0f",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Peaceful NUWSS Suffragists versus militant WSPU Suffragettes",
+              "leftHeader": "NUWSS SUFFRAGISTS",
+              "leftItems": [
+                {
+                  "title": "Millicent Fawcett",
+                  "sub": "50,000+ lawful members"
+                },
+                {
+                  "title": "Petitions & MPs",
+                  "sub": "Peaceful persuasion"
+                }
+              ],
+              "rightHeader": "WSPU SUFFRAGETTES",
+              "rightItems": [
+                {
+                  "title": "Emmeline Pankhurst",
+                  "sub": "Founded WSPU in 1903"
+                },
+                {
+                  "title": "'Deeds, Not Words'",
+                  "sub": "Direct militant protest"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -1932,26 +1958,68 @@
             "heading": "Hunger Strikes & Forced Feeding",
             "date": "1909–1914",
             "img": "/images/post_war_britain/wspu_hunger_strike_medal.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1913: ‘Cat and Mouse Act’ Sparks Outrage",
             "html": "Jailed Suffragettes staged <strong>hunger strikes</strong>. Brutal <strong>forced tube-feeding</strong> and the 1913 <strong>'Cat and Mouse Act'</strong> shocked the public and won sympathy.",
             "spoken": "Inside Holloway Prison, Suffragettes turned jail into a protest stage. <short pause> Jailed Suffragettes staged hunger strikes . Brutal forced tube-feeding and the 1913 'Cat and Mouse Act' shocked the public and won sympathy.",
             "paired_prose_hash": "e3f674d8af",
             "connective": "Inside Holloway Prison, Suffragettes turned jail into a protest stage.",
-            "prose_hash": "e3f674d8af"
+            "prose_hash": "e3f674d8af",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Prison hunger strikes and Cat and Mouse Act",
+              "kicker": "1909–1913 • PRISON HUNGER STRIKES",
+              "steps": [
+                {
+                  "label": "Hunger Strike",
+                  "sub1": "Jailed WSPU",
+                  "sub2": "refuse all food",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Force-Feeding",
+                  "sub1": "Brutal tubes &",
+                  "sub2": "Cat & Mouse Act",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Public Outrage",
+                  "sub1": "Harsh treatment",
+                  "sub2": "wins sympathy",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Jiu-Jitsu & Epsom Martyrdom",
             "date": "1910–1914",
             "img": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "30-Woman Bodyguard • June 1913 Epsom Derby",
             "html": "<strong>Edith Garrud</strong> trained a Suffragette Bodyguard in <strong>jiu-jitsu</strong> against police batons, while <strong>Emily Davison</strong> died under the King’s horse at Epsom in 1913.",
             "spoken": "Street clashes with police grew increasingly physical by 1913. <short pause> Edith Garrud trained a Suffragette Bodyguard in jiu-jitsu against police batons, while Emily Davison died under the King’s horse at Epsom in 1913.",
             "paired_prose_hash": "0cc1fe98a4",
             "connective": "Street clashes with police grew increasingly physical by 1913.",
-            "prose_hash": "0cc1fe98a4"
+            "prose_hash": "0cc1fe98a4",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Edith Garrud bodyguard and Emily Davison at Epsom",
+              "leftTitle": "Edith Garrud",
+              "leftRole": "Bodyguard Trainer",
+              "leftNeed": "30-woman unit",
+              "leftGive": "Jiu-jitsu defence",
+              "rightTitle": "Emily Davison",
+              "rightRole": "June 1913 Derby",
+              "rightNeed": "Steps before horse",
+              "rightGive": "Martyrdom shocks UK",
+              "centerLabel": "1913",
+              "bottomNote": "1910–14: Militant sacrifice kept votes on the front pages"
+            }
           },
           {
             "badge": "Stage 5",
@@ -1973,11 +2041,23 @@
             "heading": "Combined Pressure Wins Reform",
             "date": "1918–1928",
             "img": "/images/suffragettes_kenney_pankhurst.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Suffragist Persuasion + Suffragette Headlines",
             "html": "<strong>Suffragettes</strong> kept the issue on front pages, <strong>Suffragists</strong> won MPs’ trust, and <strong>wartime service</strong> clinched the historic 1918 democratic breakthrough.",
             "spoken": "Victory belonged to pre-war campaigning and wartime service combined. <short pause> Suffragettes kept the issue on front pages, Suffragists won MPs’ trust, and wartime service clinched the historic 1918 democratic breakthrough.",
-            "connective": "Victory belonged to pre-war campaigning and wartime service combined."
+            "connective": "Victory belonged to pre-war campaigning and wartime service combined.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "8.4 million women win the vote in February 1918",
+              "percent": 84,
+              "statText": "8.4M",
+              "gaugeLabel": "VOTERS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "COMBINED CAMPAIGNS",
+              "fromSub": "NUWSS trust + WSPU headlines",
+              "toTitle": "1918 REFORM ACT",
+              "toSub": "Women 30+ win vote after WWI"
+            }
           }
         ],
         "takeaway": "Peaceful Suffragist lobbying, bold Suffragette publicity, and vital First World War munitions work combined to win the 1918 vote for 8.4 million women over thirty.",
@@ -3777,39 +3857,105 @@
             "heading": "Slaying the Five Giants",
             "date": "Dec 1942",
             "img": "/images/post_war_britain/william_beveridge_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Dec 1942: 630,000 Copies of Beveridge Report",
             "html": "<strong>William Beveridge’s</strong> best-selling 1942 report promised <strong>'cradle to grave'</strong> welfare to slay five social giants: <strong>Want, Disease</strong>, Ignorance, Squalor, and Idleness.",
             "spoken": "In December 1942, Beveridge’s report turned hope into a blueprint. <short pause> William Beveridge’s best-selling 1942 report promised 'cradle to grave' welfare to slay five social giants: Want, Disease , Ignorance, Squalor, and Idleness.",
             "paired_prose_hash": "ce1e380701",
             "connective": "In December 1942, Beveridge’s report turned hope into a blueprint.",
-            "prose_hash": "ce1e380701"
+            "prose_hash": "ce1e380701",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "1942 Beveridge Report and the Five Giants",
+              "kicker": "DEC 1942 • THE BEVERIDGE REPORT",
+              "steps": [
+                {
+                  "label": "Five Giants",
+                  "sub1": "Want, Disease,",
+                  "sub2": "Squalor & more",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "630k Sold",
+                  "sub1": "Public queues",
+                  "sub2": "for 1942 plan",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Cradle-Grave",
+                  "sub1": "Universal state",
+                  "sub2": "safety net",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Attlee’s 1945 Labour Landslide",
             "date": "July 1945",
             "img": "/images/upgraded/ks3-modern/pwb_l2_src_c_clement_attlee_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "July 1945: 146-Seat Majority for Labour",
             "html": "Rejecting pre-war unemployment, voters gave <strong>Clement Attlee’s Labour Party</strong> a <strong>146-seat landslide</strong> in July 1945 to build the <strong>Welfare State</strong> and nationalise industry.",
             "spoken": "When peace came in 1945, voters backed bold social change. <short pause> Rejecting pre-war unemployment, voters gave Clement Attlee’s Labour Party a 146-seat landslide in July 1945 to build the Welfare State and nationalise industry.",
             "paired_prose_hash": "5f59ec0c58",
             "connective": "When peace came in 1945, voters backed bold social change.",
-            "prose_hash": "5f59ec0c58"
+            "prose_hash": "5f59ec0c58",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Attlee 146-seat Labour landslide in July 1945",
+              "percent": 80,
+              "statText": "146",
+              "gaugeLabel": "SEATS",
+              "ringColor": "#dc2626",
+              "fromTitle": "1930s SLUMP MEMORY",
+              "fromSub": "Voters reject pre-war poverty",
+              "toTitle": "JULY 1945 LANDSLIDE",
+              "toSub": "Attlee elected to build NHS"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Ending Victorian Workhouses",
             "date": "1946–1948",
             "img": "/images/nhs_established.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1946 Insurance Act • 1948 Ends Poor Law",
             "html": "The 1946 <strong>National Insurance Act</strong> funded universal sick pay and pensions, while the 1948 <strong>National Assistance Act</strong> abolished <strong>Victorian workhouses</strong> forever.",
             "spoken": "Attlee’s government swiftly passed laws to protect every citizen. <short pause> The 1946 National Insurance Act funded universal sick pay and pensions, while the 1948 National Assistance Act abolished Victorian workhouses forever.",
             "paired_prose_hash": "be4b2fdcaa",
             "connective": "Attlee’s government swiftly passed laws to protect every citizen.",
-            "prose_hash": "be4b2fdcaa"
+            "prose_hash": "be4b2fdcaa",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Victorian Poor Law versus 1946-48 Welfare State Acts",
+              "leftHeader": "OLD POOR LAW ERA",
+              "leftItems": [
+                {
+                  "title": "Harsh Workhouses",
+                  "sub": "Stigma of pauper relief"
+                },
+                {
+                  "title": "Private Doctor Fees",
+                  "sub": "Poor feared falling ill"
+                }
+              ],
+              "rightHeader": "1946–48 WELFARE ACTS",
+              "rightItems": [
+                {
+                  "title": "National Insurance",
+                  "sub": "Sick pay & state pension"
+                },
+                {
+                  "title": "Assistance Act 1948",
+                  "sub": "Abolished workhouses"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
@@ -3831,11 +3977,25 @@
             "heading": "Healthcare Becomes a Right",
             "date": "From 1948",
             "img": "/images/post_war_britain/nhs_spectacles_wellcome.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Millions Gain Free Doctors, Glasses & Teeth",
             "html": "Born from <strong>wartime solidarity</strong>, Labour’s reforms turned healthcare and <strong>social security</strong> from private luxuries into universal <strong>citizenship rights</strong> across Britain.",
             "spoken": "Overnight, millions received free doctors, spectacles, and dental care. <short pause> Born from wartime solidarity , Labour’s reforms turned healthcare and social security from private luxuries into universal citizenship rights across Britain.",
-            "connective": "Overnight, millions received free doctors, spectacles, and dental care."
+            "connective": "Overnight, millions received free doctors, spectacles, and dental care.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Bevan NHS settlement making healthcare a citizenship right",
+              "leftTitle": "Aneurin Bevan",
+              "leftRole": "Health Minister",
+              "leftNeed": "Tax-funded hospitals",
+              "leftGive": "Allows pay-beds",
+              "rightTitle": "British Public",
+              "rightRole": "From 5 July 1948",
+              "rightNeed": "Free GP & hospitals",
+              "rightGive": "Free glasses & care",
+              "centerLabel": "NHS",
+              "bottomNote": "5 July 1948: Free healthcare becomes a right for everyone"
+            }
           }
         ],
         "takeaway": "Shared Blitz sacrifice, Beveridge’s 1942 blueprint, and Attlee’s 1945 landslide abolished Victorian workhouses and launched free universal NHS healthcare in 1948.",
@@ -5772,27 +5932,67 @@
             "heading": "Urgent Post-War Staff Shortage",
             "date": "1945–1948",
             "img": "/images/med_banner_kt4_3_nhs_1948_ward.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "1945–48: NHS, Railways & Buses Need Workers",
             "html": "Exhausted after war, Britain urgently recruited <strong>Commonwealth workers</strong> from the Caribbean and South Asia to rebuild cities and staff the <strong>new NHS</strong> and <strong>railways</strong>.",
             "spoken": "Why did Britain invite Commonwealth citizens after 1945, and what did they face? <short pause> Exhausted after war, Britain urgently recruited Commonwealth workers from the Caribbean and South Asia to rebuild cities and staff the new NHS and railways .",
             "paired_prose_hash": "ae3e6929c6",
             "connective": "Why did Britain invite Commonwealth citizens after 1945, and what did they face?",
-            "prose_hash": "ae3e6929c6"
+            "prose_hash": "ae3e6929c6",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Post-war labour shortage and Commonwealth recruitment",
+              "kicker": "1945–1948 • BRITAIN CALLS WORKERS",
+              "steps": [
+                {
+                  "label": "War Exhaustion",
+                  "sub1": "Bombed cities &",
+                  "sub2": "labour shortage",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Active Drive",
+                  "sub1": "NHS & railways",
+                  "sub2": "recruit abroad",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Pioneers Come",
+                  "sub1": "Caribbean &",
+                  "sub2": "South Asian aid",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Equal Citizens Under 1948 Law",
             "date": "1948",
             "img": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1948 Nationality Act: 800m Full UK Subjects",
             "html": "The <strong>British Nationality Act 1948</strong> gave 800 million Empire subjects full <strong>UK citizenship</strong>, with the legal right to settle, work, and <strong>vote in Britain</strong>.",
             "spoken": "Parliament also confirmed their full legal rights as British subjects. <short pause> The British Nationality Act 1948 gave 800 million Empire subjects full UK citizenship , with the legal right to settle, work, and vote in Britain .",
             "paired_prose_hash": "5e8330e29f",
             "connective": "Parliament also confirmed their full legal rights as British subjects.",
-            "prose_hash": "5e8330e29f"
+            "prose_hash": "5e8330e29f",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "British Nationality Act 1948 grants equal citizenship to 800 million subjects",
+              "percent": 90,
+              "statText": "800M",
+              "gaugeLabel": "UK LAW",
+              "ringColor": "#1d4ed8",
+              "fromTitle": "1948 NATIONALITY ACT",
+              "fromSub": "Shared Empire & UK status",
+              "toTitle": "FULL LEGAL RIGHTS",
+              "toSub": "Right to settle, work & vote"
+            }
           },
           {
             "badge": "Stage 3",
@@ -5813,13 +6013,39 @@
             "heading": "Housing Bans & ‘Pardner’ Clubs",
             "date": "1950s",
             "img": "/images/post_war_britain/lord_kitchener_1945.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Cooperative ‘Pardner’ Savings Buy Homes",
             "html": "Shut out by racist landlords’ <strong>colour bar signs</strong> and bank refusals, Caribbean families pooled weekly cash in <strong>'pardner' savings clubs</strong> to buy <strong>their own homes</strong>.",
             "spoken": "Despite equal citizenship, newcomers met an ugly informal colour bar. <short pause> Shut out by racist landlords’ colour bar signs and bank refusals, Caribbean families pooled weekly cash in 'pardner' savings clubs to buy their own homes .",
             "paired_prose_hash": "88da747f89",
             "connective": "Despite equal citizenship, newcomers met an ugly informal colour bar.",
-            "prose_hash": "88da747f89"
+            "prose_hash": "88da747f89",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Racist housing colour bar versus pardner savings clubs",
+              "leftHeader": "RACIST COLOUR BAR",
+              "leftItems": [
+                {
+                  "title": "Landlord Refusals",
+                  "sub": "Hostile room-let signs"
+                },
+                {
+                  "title": "Bank Loan Denials",
+                  "sub": "Blocked from mortgages"
+                }
+              ],
+              "rightHeader": "COMMUNITY RESILIENCE",
+              "rightItems": [
+                {
+                  "title": "'Pardner' Savings",
+                  "sub": "Pooled weekly cash pot"
+                },
+                {
+                  "title": "Home Ownership",
+                  "sub": "Families bought houses"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
@@ -5840,11 +6066,25 @@
             "heading": "Founders of Modern Britain",
             "date": "Post-1948",
             "img": "/images/post_war_britain_cover.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "NHS, Transport & Culture Reshaped Forever",
             "html": "Despite harsh racism, the <strong>Windrush Generation</strong> rebuilt Britain’s hospitals and transport while transforming British music, journalism, and <strong>multicultural life</strong> forever.",
             "spoken": "Through resilience and pride, Caribbean pioneers reshaped British society forever. <short pause> Despite harsh racism, the Windrush Generation rebuilt Britain’s hospitals and transport while transforming British music, journalism, and multicultural life forever.",
-            "connective": "Through resilience and pride, Caribbean pioneers reshaped British society forever."
+            "connective": "Through resilience and pride, Caribbean pioneers reshaped British society forever.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Windrush Generation legacy in public services and culture",
+              "leftTitle": "Public Services",
+              "leftRole": "Rebuilding Britain",
+              "leftNeed": "Staffed NHS wards",
+              "leftGive": "Ran buses & trains",
+              "rightTitle": "Cultural Renewal",
+              "rightRole": "Press & Carnival",
+              "rightNeed": "West Indian Gazette",
+              "rightGive": "1959 Carnival pride",
+              "centerLabel": "LEGACY",
+              "bottomNote": "Post-1948: Windrush pioneers reshaped British life forever"
+            }
           }
         ],
         "takeaway": "Invited as full British citizens to rebuild post-war hospitals and transport, Windrush pioneers overcame housing racism and riots to shape multicultural Britain.",
@@ -7620,13 +7860,39 @@
             "heading": "Bristol’s Bus ‘Colour Bar’",
             "date": "Early 1963",
             "img": "/images/post_war_britain/bristol_bus_boycott_plaque.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1963: 200 Staff Short Yet Black Crews Banned",
             "html": "Despite lacking 200 staff, the <strong>Bristol Omnibus Company</strong> and local <strong>TGWU union</strong> enforced a racist <strong>colour bar</strong> banning Black drivers and conductors.",
             "spoken": "How did the 1963 Bristol Bus Boycott win Britain’s first civil rights laws? <short pause> Despite lacking 200 staff, the Bristol Omnibus Company and local TGWU union enforced a racist colour bar banning Black drivers and conductors.",
             "paired_prose_hash": "166106dd48",
             "connective": "How did the 1963 Bristol Bus Boycott win Britain’s first civil rights laws?",
-            "prose_hash": "166106dd48"
+            "prose_hash": "166106dd48",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Bristol bus staff shortage versus racist colour bar",
+              "leftHeader": "STAFF SHORTAGE",
+              "leftItems": [
+                {
+                  "title": "200 Crew Vacancies",
+                  "sub": "City routes understaffed"
+                },
+                {
+                  "title": "Qualified Applicants",
+                  "sub": "Skilled Black residents"
+                }
+              ],
+              "rightHeader": "RACIST COLOUR BAR",
+              "rightItems": [
+                {
+                  "title": "Bristol Omnibus Co.",
+                  "sub": "Refused Black crews"
+                },
+                {
+                  "title": "Local TGWU Branch",
+                  "sub": "Backed racist hiring ban"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -7661,27 +7927,69 @@
             "heading": "Students, Benn & Wilson Unite",
             "date": "Summer 1963",
             "img": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Students March • Wilson Pledges New Laws",
             "html": "<strong>Bristol students</strong> marched with placards while local MP <strong>Tony Benn</strong> backed the protest and Labour leader <strong>Harold Wilson</strong> promised anti-racism laws.",
             "spoken": "City protests soon drew powerful support from students and Parliament. <short pause> Bristol students marched with placards while local MP Tony Benn backed the protest and Labour leader Harold Wilson promised anti-racism laws.",
             "paired_prose_hash": "c8e6047da6",
             "connective": "City protests soon drew powerful support from students and Parliament.",
-            "prose_hash": "c8e6047da6"
+            "prose_hash": "c8e6047da6",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Coalition of Bristol activists, students, Tony Benn and Harold Wilson",
+              "leftTitle": "Bristol Activists",
+              "leftRole": "Hackett & Students",
+              "leftNeed": "4-month bus boycott",
+              "leftGive": "Street marches",
+              "rightTitle": "Benn & Wilson",
+              "rightRole": "Labour Allies",
+              "rightNeed": "National spotlight",
+              "rightGive": "Pledge anti-bias law",
+              "centerLabel": "UNITE",
+              "bottomNote": "Summer 1963: Local protest and MPs unite against racism"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "28 August: Colour Bar Broken",
             "date": "28 Aug 1963",
             "img": "/units/usa/assets/sources/mlk-dream-speech-1963.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "28 Aug 1963: Ban Ends • Raghbir Singh Hired",
             "html": "On <strong>28 August 1963</strong>—the day of King’s Washington speech—the company surrendered, hiring <strong>Raghbir Singh</strong> as Bristol’s first non-white <strong>bus conductor</strong>.",
             "spoken": "After four months of lost fares, the company surrendered. <short pause> On the twenty-eighth of August 1963, the day of King’s Washington speech, the company surrendered, hiring Raghbir Singh as Bristol’s first non-white bus conductor .",
             "paired_prose_hash": "6868e2dd54",
             "connective": "After four months of lost fares, the company surrendered.",
-            "prose_hash": "6868e2dd54"
+            "prose_hash": "6868e2dd54",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Bristol bus boycott victory on 28 August 1963",
+              "kicker": "APR–AUG 1963 • VICTORY IN BRISTOL",
+              "steps": [
+                {
+                  "label": "Fares Plunge",
+                  "sub1": "Boycott starves",
+                  "sub2": "bus ticket cash",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "28 Aug 1963",
+                  "sub1": "Company drops",
+                  "sub2": "the colour bar",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "First Crews",
+                  "sub1": "Raghbir Singh",
+                  "sub2": "hired on buses",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -7689,11 +7997,23 @@
             "heading": "Britain’s Civil Rights Laws",
             "date": "1965–1968",
             "img": "/images/post_war_britain/harold_wilson_1967.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1965 & 1968: Race Relations Acts Passed",
             "html": "Bristol’s peaceful victory pushed <strong>Harold Wilson’s government</strong> to pass the <strong>1965 and 1968 Race Relations Acts</strong>, outlawing discrimination in jobs and <strong>housing</strong>.",
             "spoken": "Bristol’s bus victory soon changed laws across all Britain. <short pause> Bristol’s peaceful victory pushed Harold Wilson’s government to pass the 1965 and 1968 Race Relations Acts , outlawing discrimination in jobs and housing .",
-            "connective": "Bristol’s bus victory soon changed laws across all Britain."
+            "connective": "Bristol’s bus victory soon changed laws across all Britain.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "1965 and 1968 Race Relations Acts",
+              "percent": 100,
+              "statText": "1965",
+              "gaugeLabel": "UK LAW",
+              "ringColor": "#0369a1",
+              "fromTitle": "BRISTOL BOYCOTT (1963)",
+              "fromSub": "Peaceful protest defeats ban",
+              "toTitle": "RACE RELATIONS ACTS",
+              "toSub": "1965 & 1968 ban job & home bias"
+            }
           }
         ],
         "takeaway": "Non-violent community boycotting in Bristol broke the 1963 bus colour bar and directly inspired Britain’s landmark 1965 and 1968 Race Relations Acts.",
@@ -9566,27 +9886,69 @@
             "heading": "Britain Builds the H-Bomb",
             "date": "1952–1957",
             "img": "/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1952 Atomic Test • 1957 Pacific H-Bomb",
             "html": "Seeking superpower status and <strong>nuclear deterrence</strong>, Britain tested its first atomic bomb in <strong>1952</strong> and a megaton <strong>hydrogen bomb</strong> in May 1957.",
             "spoken": "How did Cold War nuclear fear shape British popular culture and protest? <short pause> Seeking superpower status and nuclear deterrence , Britain tested its first atomic bomb in 1952 and a megaton hydrogen bomb in May 1957.",
             "paired_prose_hash": "ac54a86b68",
             "connective": "How did Cold War nuclear fear shape British popular culture and protest?",
-            "prose_hash": "ac54a86b68"
+            "prose_hash": "ac54a86b68",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "British atomic and hydrogen bomb tests spark fallout fear",
+              "kicker": "1952–1957 • UK NUCLEAR ARSENAL",
+              "steps": [
+                {
+                  "label": "1952 A-Bomb",
+                  "sub1": "First British",
+                  "sub2": "atomic blast",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1957 H-Bomb",
+                  "sub1": "Megaton test",
+                  "sub2": "in the Pacific",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Fallout Fear",
+                  "sub1": "Radiation alarm",
+                  "sub2": "sparks protest",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "CND & Holtom’s Peace Sign",
             "date": "Feb 1958",
             "img": "/images/post_war_britain/cnd_symbol_design.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Feb 1958: Semaphore ‘N’ + ‘D’ Forms Logo",
             "html": "Horrified by fallout, campaigners founded <strong>CND</strong> in 1958. Designer <strong>Gerald Holtom</strong> blended naval semaphore letters N and D into the iconic <strong>peace symbol</strong>.",
             "spoken": "Fear of radioactive fallout quickly sparked a mass peace movement. <short pause> Horrified by fallout, campaigners founded CND in 1958. Designer Gerald Holtom blended naval semaphore letters N and D into the iconic peace symbol .",
             "paired_prose_hash": "1fb0b71007",
             "connective": "Fear of radioactive fallout quickly sparked a mass peace movement.",
-            "prose_hash": "1fb0b71007"
+            "prose_hash": "1fb0b71007",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Gerald Holtom CND peace symbol semaphore N and D",
+              "leftTitle": "Semaphore 'N'",
+              "leftRole": "Nuclear",
+              "leftNeed": "Two angled flags",
+              "leftGive": "Sloping down lines",
+              "rightTitle": "Semaphore 'D'",
+              "rightRole": "Disarmament",
+              "rightNeed": "Vertical mast line",
+              "rightGive": "Framed in a circle",
+              "centerLabel": "CND",
+              "bottomNote": "Feb 1958: Gerald Holtom creates the iconic CND peace badge"
+            }
           },
           {
             "badge": "Stage 3",
@@ -9607,27 +9969,65 @@
             "heading": "Secret Bunkers for Officials",
             "date": "1961–1970",
             "img": "/images/york_cold_war_bunker.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1961 York Bunker: 60 Staff Sealed 30 Days",
             "html": "Ordinary families had no bunkers, yet the state built secret bases like the 1961 <strong>York Cold War Bunker</strong> where 60 <strong>Observer Corps</strong> officers tracked <strong>fallout</strong>.",
             "spoken": "Meanwhile, the government quietly prepared secret underground rooms for officials. <short pause> Ordinary families had no bunkers, yet the state built secret bases like the 1961 York Cold War Bunker where 60 Observer Corps officers tracked fallout .",
             "paired_prose_hash": "b0f448969c",
             "connective": "Meanwhile, the government quietly prepared secret underground rooms for officials.",
-            "prose_hash": "b0f448969c"
+            "prose_hash": "b0f448969c",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Official Cold War bunkers versus ordinary British families",
+              "leftHeader": "OFFICIAL BUNKERS",
+              "leftItems": [
+                {
+                  "title": "1961 York Bunker",
+                  "sub": "60 staff sealed 30 days"
+                },
+                {
+                  "title": "Observer Corps",
+                  "sub": "Tracked nuclear fallout"
+                }
+              ],
+              "rightHeader": "ORDINARY FAMILIES",
+              "rightItems": [
+                {
+                  "title": "No Public Shelters",
+                  "sub": "Left exposed at home"
+                },
+                {
+                  "title": "4-Minute Warning",
+                  "sub": "Minimal defence plans"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "‘Protect and Survive’ Mocked",
             "date": "1980–1982",
             "img": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1980 Booklet: Hide Under Doors & Mattresses",
             "html": "In 1980, <strong>Protect and Survive</strong> told families to shelter behind <strong>wooden doors</strong> after a four-minute warning, inspiring <strong>30,000 women</strong> to encircle Greenham Common.",
             "spoken": "Public anger boiled over at official 1980 survival advice. <short pause> In 1980, Protect and Survive told families to shelter behind wooden doors after a four-minute warning, inspiring 30,000 women to encircle Greenham Common.",
             "paired_prose_hash": "43be511640",
             "connective": "Public anger boiled over at official 1980 survival advice.",
-            "prose_hash": "43be511640"
+            "prose_hash": "43be511640",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Protect and Survive booklet mocked and 30,000 women at Greenham Common",
+              "percent": 88,
+              "statText": "30K",
+              "gaugeLabel": "WOMEN",
+              "ringColor": "#7c3aed",
+              "fromTitle": "1980 BOOKLET MOCKED",
+              "fromSub": "Hide behind wooden doors advice",
+              "toTitle": "GREENHAM CAMP (1982)",
+              "toSub": "30,000 women encircle airbase"
+            }
           },
           {
             "badge": "⚡ Outcome",
