@@ -18,6 +18,7 @@ import {
 } from './exam_guide_content.js';
 import { renderCoverSourcesHTML } from './cover_sources.js';
 import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
+import { resolveAudioUrl } from './engine/assets.js';
 
 window.examTimers = {};
 
@@ -156,6 +157,9 @@ function updateTimerDisplay(cardId) {
 
 export function getAssetUrl(path) {
   if (!path) return path;
+  if (typeof path === 'string' && (path.startsWith('/audio/') || path.startsWith('audio/'))) {
+    return resolveAudioUrl(path);
+  }
   if (path.startsWith('http') || path.startsWith('/')) return path;
   if (window.currentUnitId) {
     return `/units/${window.currentUnitId}/${path}`;

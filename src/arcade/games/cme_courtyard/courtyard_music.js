@@ -17,6 +17,7 @@
  */
 
 import { AVAILABLE_ENGLISH_VO } from './vo_manifest.js';
+import { resolveAudioUrl } from '../../../engine/assets.js';
 
 export class CourtyardMusicEngine {
   constructor() {
@@ -553,9 +554,9 @@ export class CourtyardVoiceEngine {
   resolveUrl(clipName) {
     const rel = `/audio/arcade/cme/${clipName}.mp3`;
     if (typeof window !== 'undefined' && typeof window.resolveAppUrl === 'function') {
-      return window.resolveAppUrl(rel);
+      return resolveAudioUrl(window.resolveAppUrl(rel));
     }
-    return rel;
+    return resolveAudioUrl(rel);
   }
 
   hasFullEnglishVo(voiceId) {

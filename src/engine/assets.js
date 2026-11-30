@@ -1,3 +1,31 @@
+const RAW_AUDIO_CDN_URL = import.meta.env?.VITE_AUDIO_CDN_URL;
+export const AUDIO_CDN_ORIGIN =
+  (typeof RAW_AUDIO_CDN_URL === 'string' && RAW_AUDIO_CDN_URL.trim().replace(/\/+$/, '')) ||
+  'https://media.historyrevisionhub.co.uk';
+
+export function resolveAudioUrl(path) {
+  if (!path || typeof path !== 'string') return '';
+  const trimmed = path.trim();
+  if (!trimmed) return '';
+  if (
+    /^https?:\/\//i.test(trimmed) ||
+    trimmed.startsWith('blob:') ||
+    trimmed.startsWith('data:')
+  ) {
+    return trimmed;
+  }
+  const normalized = trimmed.startsWith('/audio/')
+    ? trimmed
+    : trimmed.startsWith('audio/')
+      ? `/${trimmed}`
+      : trimmed;
+
+  if (import.meta.env.PROD && normalized.startsWith('/audio/')) {
+    return `${AUDIO_CDN_ORIGIN}${normalized}`;
+  }
+  return normalized;
+}
+
 export function getAssetUrl(path, explicitUnitId = null) {
   if (!path) return '';
   if (typeof path === 'object' && path !== null) {
@@ -10,6 +38,9 @@ export function getAssetUrl(path, explicitUnitId = null) {
     else return '';
   }
   if (typeof path !== 'string') return '';
+  if (path.startsWith('/audio/') || path.startsWith('audio/')) {
+    return resolveAudioUrl(path);
+  }
   if (path.startsWith('http') || path.startsWith('/')) return path;
   const resolvedUnitId = explicitUnitId || window.currentUnitId;
   if (resolvedUnitId) {

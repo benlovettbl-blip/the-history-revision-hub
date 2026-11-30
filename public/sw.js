@@ -133,6 +133,11 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Never intercept Cloudflare R2 audio CDN or /audio/* streams so native HTMLAudioElement can stream HTTP 206 byte ranges cleanly
+  if (url.hostname === 'media.historyrevisionhub.co.uk' || url.pathname.startsWith('/audio/')) {
+    return;
+  }
+
   // 1. Navigation Requests (HTML SPA Pages): Network-First
   // Guarantees online pupils always get the fresh index.html pointing to current Vite asset hashes.
   // Falls back to cached index.html only when truly offline (e.g. coach trip with no signal).
