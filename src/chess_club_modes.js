@@ -48,6 +48,22 @@ export function playClubSound(kind = 'tap') {
       tone(880, 0.25, 0.35, 'square', 0.18);
       tone(660, 0.55, 0.35, 'square', 0.18);
       tone(880, 0.85, 0.55, 'triangle', 0.28);
+    } else if (kind === 'check') {
+      // Urgent 2-tone Check alert chime (distinct from win fanfare!)
+      tone(880, 0, 0.11, 'triangle', 0.26);
+      tone(659.25, 0.09, 0.18, 'triangle', 0.26);
+      tone(987.77, 0.2, 0.22, 'sine', 0.22);
+    } else if (kind === 'draw') {
+      // Neutral balanced cadence for Stalemate / Draw
+      tone(523.25, 0, 0.14, 'triangle', 0.2);
+      tone(440, 0.13, 0.16, 'triangle', 0.2);
+      tone(523.25, 0.28, 0.28, 'sine', 0.2);
+    } else if (kind === 'premove') {
+      // Crisp light tactile pop when queuing a pre-move
+      tone(740, 0, 0.045, 'sine', 0.14);
+    } else if (kind === 'capture') {
+      tone(420, 0, 0.06, 'triangle', 0.2);
+      tone(300, 0.035, 0.07, 'sine', 0.18);
     } else if (kind === 'wrong') {
       tone(240, 0, 0.18, 'sawtooth', 0.2);
       tone(180, 0.15, 0.28, 'sawtooth', 0.2);

@@ -560,18 +560,42 @@ export async function joinOnlineDuelRoom(payload) {
   }
 }
 
-export async function pollOnlineDuelRoom(roomCode) {
+export async function pollOnlineDuelRoom(roomCode, side = '') {
   if (!roomCode || isAirgapModeActive()) return { ok: false };
   try {
+    const sideParam = side === 'w' || side === 'b' ? `&side=${side}` : '';
     const res = await fetch(
-      buildActionUrl('duel_poll', `roomCode=${encodeURIComponent(roomCode)}`),
+      buildActionUrl('duel_poll', `roomCode=${encodeURIComponent(roomCode)}${sideParam}`),
       { method: 'GET', cache: 'no-store' },
     );
     const data = await res.json().catch(() => ({}));
-    if (!res.ok) return { ok: false, status: res.status, error: data.error };
+    if (!res.ok) {
+      return {
+        ok: false,
+        status: res.status,
+        expired: Boolean(data.expired || res.status === 410 || res.status === 404),
+        error: data.error,
+      };
+    }
     return { ok: true, room: data.room };
   } catch {
     return { ok: false, offline: true };
+  }
+}
+
+export async function leaveOnlineDuelRoom(payload) {
+  if (!payload || !payload.roomCode || isAirgapModeActive()) return { ok: false };
+  try {
+    const res = await fetch(buildActionUrl('duel_leave'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      keepalive: true,
+      body: JSON.stringify({ action: 'duel_leave', ...payload }),
+    });
+    const data = await res.json().catch(() => ({}));
+    return { ok: res.ok, ...data };
+  } catch {
+    return { ok: false };
   }
 }
 

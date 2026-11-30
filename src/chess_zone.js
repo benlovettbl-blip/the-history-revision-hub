@@ -599,6 +599,7 @@ let chessState = {
   showAdjudicationModal: false,
   whiteboardMode: false,
   whiteboardFitMode: true,
+  chessFullscreen: false,
   bracketFullscreen: false,
   bracketZoom: 100,
   bracketTierFilter: 'all',
@@ -912,18 +913,35 @@ if (typeof window !== 'undefined' && !window.__historyKeydownBound) {
         }
         return;
       }
+      if (chessState && chessState.chessFullscreen) {
+        if (typeof window.toggleChessClubFullscreen === 'function') {
+          window.toggleChessClubFullscreen(false);
+        }
+        return;
+      }
     }
 
     if (
       (e.key === 'f' || e.key === 'F') &&
-      chessState &&
-      (chessState.activeTab === 'knockout' || chessState.bracketFullscreen) &&
-      chessState.knockoutBracket
+      !e.ctrlKey &&
+      !e.metaKey &&
+      !e.altKey &&
+      chessState
     ) {
-      if (typeof window.toggleBracketFullscreen === 'function') {
+      if (
+        (chessState.activeTab === 'knockout' || chessState.bracketFullscreen) &&
+        chessState.knockoutBracket &&
+        typeof window.toggleBracketFullscreen === 'function'
+      ) {
+        e.preventDefault();
         window.toggleBracketFullscreen();
+        return;
       }
-      return;
+      if (typeof window.toggleChessClubFullscreen === 'function') {
+        e.preventDefault();
+        window.toggleChessClubFullscreen();
+        return;
+      }
     }
 
     if (
@@ -962,10 +980,19 @@ if (typeof window !== 'undefined' && !window.__historyKeydownBound) {
   });
 
   document.addEventListener('fullscreenchange', () => {
-    if (!document.fullscreenElement && chessState && chessState.bracketFullscreen && chessState.__nativeFsRequested) {
-      chessState.__nativeFsRequested = false;
-      chessState.bracketFullscreen = false;
-      if (isChessViewActive()) renderChessHubView();
+    if (!document.fullscreenElement && chessState) {
+      let changed = false;
+      if (chessState.bracketFullscreen && chessState.__nativeFsRequested) {
+        chessState.__nativeFsRequested = false;
+        chessState.bracketFullscreen = false;
+        changed = true;
+      }
+      if (chessState.chessFullscreen && chessState.__nativeClubFsRequested) {
+        chessState.__nativeClubFsRequested = false;
+        chessState.chessFullscreen = false;
+        changed = true;
+      }
+      if (changed && isChessViewActive()) renderChessHubView();
     }
   });
 }
@@ -1546,9 +1573,11 @@ export function renderChessHubView() {
   ).length;
 
   const isFirstChessMount = !document.getElementById('chess-hub-root');
+  const isClubFs = Boolean(chessState.chessFullscreen);
 
   let html = `
-    <div id="chess-hub-root" style="max-width: 1140px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 0 12px 24px 12px; ${isFirstChessMount ? 'animation: fadeInUp 0.2s ease-out;' : ''} font-family: 'Outfit', sans-serif;">
+    ${isClubFs ? `<div id="chess-club-fullscreen-shell" style="position: fixed; inset: 0; z-index: 99992; background: #f1f5f9; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 8px 14px 24px 14px; box-sizing: border-box;">` : ''}
+    <div id="chess-hub-root" style="max-width: ${isClubFs ? '1340px' : '1140px'}; width: 100%; box-sizing: border-box; margin: 0 auto; padding: ${isClubFs ? '0' : '0 12px 24px 12px'}; ${isFirstChessMount && !isClubFs ? 'animation: fadeInUp 0.2s ease-out;' : ''} font-family: 'Outfit', sans-serif;">
       
       ${
         chessState.isPupilPreview
@@ -1600,8 +1629,12 @@ export function renderChessHubView() {
             .join('')}
         </div>
 
-        <!-- Discrete Teacher Controls -->
-        <div style="display: flex; align-items: center; gap: 6px;">
+        <!-- Full-Screen Toggle + Discrete Teacher Controls -->
+        <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+          <button id="btn-chess-club-fullscreen" type="button" onclick="window.toggleChessClubFullscreen()" style="background: ${isClubFs ? '#dc2626' : '#0f172a'}; color: #ffffff; border: 1px solid ${isClubFs ? '#ef4444' : '#0f172a'}; font-weight: 800; font-size: 0.75rem; padding: 5px 11px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; box-shadow: 0 1px 4px rgba(15,23,42,0.14);" title="${isClubFs ? 'Exit Full Screen (F or Esc)' : 'Toggle Full Screen Mode (Shortcut: F)'}">
+            <i class="fa-solid ${isClubFs ? 'fa-compress' : 'fa-expand'}"></i>
+            <span>${isClubFs ? 'Exit Full Screen' : 'Full Screen'}</span>
+          </button>
           ${
             chessState.userRole === 'teacher'
               ? `
@@ -1701,6 +1734,7 @@ export function renderChessHubView() {
 
       ${renderAdjudicationModalOverlay()}
     </div>
+    ${isClubFs ? `</div>` : ''}
   `;
 
   container.innerHTML = html;
@@ -4570,6 +4604,30 @@ if (typeof window !== 'undefined') {
 
   window.setBracketTierFilter = function (tier) {
     chessState.bracketTierFilter = tier || 'all';
+    renderChessHubView();
+  };
+
+  window.toggleChessClubFullscreen = function (forceState) {
+    const next =
+      typeof forceState === 'boolean' ? forceState : !Boolean(chessState.chessFullscreen);
+    chessState.chessFullscreen = next;
+
+    if (next) {
+      if (
+        document.documentElement &&
+        document.documentElement.requestFullscreen &&
+        !document.fullscreenElement
+      ) {
+        chessState.__nativeClubFsRequested = true;
+        document.documentElement.requestFullscreen().catch(() => {
+          chessState.__nativeClubFsRequested = false;
+        });
+      }
+    } else if (document.fullscreenElement && document.exitFullscreen) {
+      chessState.__nativeClubFsRequested = false;
+      document.exitFullscreen().catch(() => {});
+    }
+
     renderChessHubView();
   };
 

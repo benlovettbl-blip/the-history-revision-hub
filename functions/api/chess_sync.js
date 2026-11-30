@@ -129,6 +129,23 @@ function pickUniqueRoomCallsign(preferred, existingPupils, myId) {
 }
 
 const DAILY_CLOUD_XP_CAP = 150;
+const DUEL_HOST_HEARTBEAT_TIMEOUT_MS = 45 * 1000; // Auto-close waiting lobby 45s after host closes tab/leaves
+const DUEL_WAITING_MAX_TTL_MS = 5 * 60 * 1000; // Auto-close unjoined waiting lobby after 5 mins max
+const DUEL_PLAYING_IDLE_TIMEOUT_MS = 12 * 60 * 1000; // Auto-close abandoned active game after 12 mins idle
+
+function isDuelRoomExpiredOrAbandoned(room, now = Date.now()) {
+  if (!room || room.status === 'closed' || room.status === 'abandoned') return true;
+  if (room.status === 'waiting') {
+    const createdAge = now - Number(room.createdAt || room.updatedAt || now);
+    const lastHostSeen = Number(room.hostLastSeenAt || room.updatedAt || room.createdAt || now);
+    if (createdAge > DUEL_WAITING_MAX_TTL_MS) return true;
+    if (now - lastHostSeen > DUEL_HOST_HEARTBEAT_TIMEOUT_MS) return true;
+  } else if (room.status === 'playing') {
+    const lastSeen = Number(room.lastPlayerSeenAt || room.updatedAt || now);
+    if (now - lastSeen > DUEL_PLAYING_IDLE_TIMEOUT_MS) return true;
+  }
+  return false;
+}
 
 function sanitizeLabel(str, maxLen = 48) {
   return String(str || '')
@@ -289,14 +306,39 @@ export async function handleChessSyncRequest(request, env) {
   async function pruneAndReadActiveDuels() {
     const box = await readStoreOrMemory(kv, activeDuelsKey, { rooms: [] });
     const now = Date.now();
-    const list = (Array.isArray(box?.rooms) ? box.rooms : []).filter((r) => {
+    const rawRooms = Array.isArray(box?.rooms) ? box.rooms : [];
+    const list = rawRooms.filter((r) => {
       if (!r || !r.roomCode) return false;
+      if (r.status === 'closed' || r.status === 'abandoned') return false;
       const age = now - Number(r.updatedAt || 0);
-      if (r.status === 'playing') return age < 25 * 60 * 1000;
-      if (r.status === 'waiting') return age < 12 * 60 * 1000;
+      if (r.status === 'waiting') {
+        const createdAge = now - Number(r.createdAt || r.updatedAt || 0);
+        const hostAge = now - Number(r.hostLastSeenAt || r.updatedAt || 0);
+        return createdAge < DUEL_WAITING_MAX_TTL_MS && hostAge < DUEL_HOST_HEARTBEAT_TIMEOUT_MS;
+      }
+      if (r.status === 'playing') return age < DUEL_PLAYING_IDLE_TIMEOUT_MS;
       return age < 3 * 60 * 1000; // Finished games linger 3 mins for spectator climax
     });
+    if (list.length !== rawRooms.length) {
+      await writeStoreAndMemory(kv, activeDuelsKey, { rooms: list }, 3600);
+    }
     return list;
+  }
+
+  async function closeAndPurgeDuelRoom(duelCode, duelKey) {
+    memoryFallbackMap.delete(duelKey);
+    if (kv && typeof kv.delete === 'function') {
+      try {
+        await kv.delete(duelKey);
+      } catch {
+        // Ignore KV delete errors
+      }
+    }
+    const list = await pruneAndReadActiveDuels();
+    const nextList = list.filter((x) => x.roomCode !== duelCode);
+    if (nextList.length !== list.length) {
+      await writeStoreAndMemory(kv, activeDuelsKey, { rooms: nextList }, 3600);
+    }
   }
 
   async function upsertActiveDuelSummary(roomObj) {
@@ -319,10 +361,14 @@ export async function handleChessSyncRequest(request, env) {
       timeControlMins: roomObj.timeControlMins || 0,
       whiteTimeSecs: roomObj.whiteTimeSecs || 0,
       blackTimeSecs: roomObj.blackTimeSecs || 0,
+      createdAt: roomObj.createdAt || Date.now(),
+      hostLastSeenAt: roomObj.hostLastSeenAt || Date.now(),
       updatedAt: Date.now(),
     };
     const filtered = list.filter((x) => x.roomCode !== summary.roomCode);
-    filtered.unshift(summary);
+    if (summary.status !== 'closed' && summary.status !== 'abandoned') {
+      filtered.unshift(summary);
+    }
     filtered.sort((a, b) => {
       const aLive = a.status === 'playing' ? 1 : 0;
       const bLive = b.status === 'playing' ? 1 : 0;
@@ -431,9 +477,10 @@ export async function handleChessSyncRequest(request, env) {
   }
 
   if (request.method === 'GET') {
-    // Fast-path polling for a Live 2-Device Online Duel Room
+    // Fast-path polling for a Live 2-Device Online Duel Room (with Host Heartbeat & Idle Auto-Shutdown)
     if (actionParam === 'duel_poll') {
       const duelCode = normalizeDuelCode(urlObj.searchParams.get('roomCode'));
+      const pollSide = urlObj.searchParams.get('side') || '';
       if (!duelCode) {
         return new Response(JSON.stringify({ ok: false, error: 'Invalid duel room code' }), {
           status: 400,
@@ -442,12 +489,38 @@ export async function handleChessSyncRequest(request, env) {
       }
       const duelKey = scopedKey(`duel_room_${duelCode}`, roomParam);
       const room = await readStoreOrMemory(kv, duelKey, null);
-      if (!room) {
-        return new Response(JSON.stringify({ ok: false, error: 'Room not found or expired' }), {
-          status: 404,
-          headers: secHeaders,
-        });
+      const now = Date.now();
+      if (!room || isDuelRoomExpiredOrAbandoned(room, now)) {
+        if (room) {
+          await closeAndPurgeDuelRoom(duelCode, duelKey);
+        }
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            expired: true,
+            error: `Room ${duelCode} closed automatically due to inactivity.`,
+          }),
+          {
+            status: 410,
+            headers: secHeaders,
+          },
+        );
       }
+
+      if (pollSide === 'w' || pollSide === 'b') {
+        if (room.status === 'waiting') {
+          room.hostLastSeenAt = now;
+        }
+        room.lastPlayerSeenAt = now;
+        memoryFallbackMap.set(duelKey, room);
+        if (now - Number(room.lastHeartbeatPersistedAt || 0) >= 15000) {
+          room.lastHeartbeatPersistedAt = now;
+          const ttl = room.status === 'waiting' ? 600 : 7200;
+          await writeStoreAndMemory(kv, duelKey, room, ttl);
+          await upsertActiveDuelSummary(room);
+        }
+      }
+
       return new Response(JSON.stringify({ ok: true, room }), {
         status: 200,
         headers: secHeaders,
@@ -1074,12 +1147,16 @@ export async function handleChessSyncRequest(request, env) {
         blackTimeSecs: timeControlMins * 60,
         lastReaction: null,
         drawOfferBy: null,
+        hostSide,
         createdAt: Date.now(),
+        hostLastSeenAt: Date.now(),
+        lastPlayerSeenAt: Date.now(),
+        lastHeartbeatPersistedAt: Date.now(),
         updatedAt: Date.now(),
       };
 
       const duelKey = scopedKey(`duel_room_${duelCode}`, roomParam);
-      await writeStoreAndMemory(kv, duelKey, room, 86400);
+      await writeStoreAndMemory(kv, duelKey, room, 600);
       await upsertActiveDuelSummary(room);
       return new Response(JSON.stringify({ ok: true, room }), {
         status: 200,
@@ -1104,9 +1181,16 @@ export async function handleChessSyncRequest(request, env) {
 
       const duelKey = scopedKey(`duel_room_${duelCode}`, roomParam);
       const room = await readStoreOrMemory(kv, duelKey, null);
-      if (!room) {
+      if (!room || isDuelRoomExpiredOrAbandoned(room)) {
+        if (room) {
+          await closeAndPurgeDuelRoom(duelCode, duelKey);
+        }
         return new Response(
-          JSON.stringify({ error: `Room ${duelCode} was not found. Check the code with your opponent!` }),
+          JSON.stringify({
+            error: room
+              ? `Room ${duelCode} closed because the host left or it timed out.`
+              : `Room ${duelCode} was not found. Check the code with your opponent!`,
+          }),
           { status: 404, headers: secHeaders },
         );
       }
@@ -1175,11 +1259,72 @@ export async function handleChessSyncRequest(request, env) {
       room.status = 'playing';
       room.seq = (room.seq || 1) + 1;
       room.startedAt = Date.now();
+      room.lastPlayerSeenAt = Date.now();
+      room.lastHeartbeatPersistedAt = Date.now();
       room.updatedAt = Date.now();
 
-      await writeStoreAndMemory(kv, duelKey, room, 86400);
+      await writeStoreAndMemory(kv, duelKey, room, 7200);
       await upsertActiveDuelSummary(room);
       return new Response(JSON.stringify({ ok: true, room, assignedSide }), {
+        status: 200,
+        headers: secHeaders,
+      });
+    }
+
+    if (effectiveAction === 'duel_leave') {
+      const duelCode = normalizeDuelCode(parsedPayload.roomCode);
+      const leavingSide = parsedPayload.side === 'b' ? 'b' : 'w';
+      if (!duelCode) {
+        return new Response(JSON.stringify({ ok: false, error: 'Invalid room code' }), {
+          status: 400,
+          headers: secHeaders,
+        });
+      }
+      const duelKey = scopedKey(`duel_room_${duelCode}`, roomParam);
+      const room = await readStoreOrMemory(kv, duelKey, null);
+      if (!room) {
+        await closeAndPurgeDuelRoom(duelCode, duelKey);
+        return new Response(JSON.stringify({ ok: true, closed: true }), {
+          status: 200,
+          headers: secHeaders,
+        });
+      }
+
+      // If still waiting for an opponent (or zero moves played), shut down and delete the room immediately
+      if (
+        room.status === 'waiting' ||
+        (room.status === 'playing' && (!Array.isArray(room.moveLog) || room.moveLog.length < 2))
+      ) {
+        if (room.status === 'playing') {
+          // Briefly notify the connected opponent that the room was cancelled before moves started
+          room.status = 'abandoned';
+          room.abandonedBy = leavingSide;
+          room.seq = (room.seq || 1) + 1;
+          room.updatedAt = Date.now();
+          await writeStoreAndMemory(kv, duelKey, room, 120);
+          await upsertActiveDuelSummary(room);
+        } else {
+          await closeAndPurgeDuelRoom(duelCode, duelKey);
+        }
+        return new Response(JSON.stringify({ ok: true, closed: true }), {
+          status: 200,
+          headers: secHeaders,
+        });
+      }
+
+      // If an active match (>= 2 plies) is abandoned via Leave Room, award win to remaining player
+      if (room.status === 'playing') {
+        room.status = 'resigned';
+        room.winner = leavingSide === 'w' ? 'b' : 'w';
+        room.abandonedBy = leavingSide;
+        room.drawOfferBy = null;
+        room.seq = (room.seq || 1) + 1;
+        room.updatedAt = Date.now();
+        await writeStoreAndMemory(kv, duelKey, room, 600);
+        await upsertActiveDuelSummary(room);
+      }
+
+      return new Response(JSON.stringify({ ok: true, room }), {
         status: 200,
         headers: secHeaders,
       });
@@ -1258,8 +1403,10 @@ export async function handleChessSyncRequest(request, env) {
       }
 
       room.seq = (room.seq || 1) + 1;
+      room.lastPlayerSeenAt = Date.now();
+      room.lastHeartbeatPersistedAt = Date.now();
       room.updatedAt = Date.now();
-      await writeStoreAndMemory(kv, duelKey, room, 86400);
+      await writeStoreAndMemory(kv, duelKey, room, 7200);
       await upsertActiveDuelSummary(room);
       return new Response(JSON.stringify({ ok: true, room }), {
         status: 200,
