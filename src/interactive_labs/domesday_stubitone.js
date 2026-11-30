@@ -754,7 +754,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     setSpeech(
       'salty',
       'Salty the Solent Seagull • 1086 Tour Guide',
-      'Squawk! Fresh parchment unrolled! Tap any glowing gold spot on the cover—or press BEGIN 1086 ROYAL AUDIT!',
+      'Squawk! Eyes front! I’m Salty the Solent Seagull—your unofficial 1086 tour guide! Tap the glowing gold spots to annoy the locals, or hit Begin Royal Audit!',
       'cover_salty_intro',
     );
     mountedSceneSignature = '';
@@ -928,14 +928,14 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       setSpeech(
         'salty',
         'Salty the Solent Seagull • 1086 Tour Guide',
-        'Squawk! Tap any glowing gold spot on the cover—or press BEGIN 1086 ROYAL AUDIT!',
+        'Squawk! Eyes front! I’m Salty the Solent Seagull—your unofficial 1086 tour guide! Tap the glowing gold spots to annoy the locals, or hit Begin Royal Audit!',
         'cover_salty_intro',
       );
     } else if (nextStep === 'beat0') {
       setSpeech(
         'salty',
         'Salty the Solent Seagull • Stage 1 of 7',
-        'Stage One! Tap any two coastal places on the map (or town buttons below) to see whose house survives in 1086!',
+        'Stage One! Tap any two coastal places on the map to rewind nine hundred and forty years—let’s see whose town survives and whose house lands in freezing mud!',
         'beat0_salty_guide',
       );
     } else if (nextStep === 'beat1') {
@@ -950,7 +950,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         setSpeech(
           'odo',
           'Sweating Reeve Odo • Stage 2 of 7',
-          'I swear on Saint Swithin’s holy bones, my Lord—barely two squeaky little watermills in all of Fareham! Click the glowing spots to check if I’m lying!',
+          'I swear on Saint Swithin’s holy bones, my Lord, barely two squeaky little watermills in all of Fareham! Please ignore that loud splashing behind the bushes!',
           'beat1_odo_oath',
         );
       }
@@ -958,28 +958,28 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       setSpeech(
         'salty',
         'Salty the Solent Seagull • Stage 3 of 7',
-        'Squawk! Stage Three—the 1066 Wipeout! Drag the golden X-Ray bar across the Solent map and crack our 3 detective clues!',
+        'Squawk! Stage Three—the 1066 Wipeout! Drag the golden X-Ray bar across the Solent map and crack our three detective clues!',
         'beat2_salty_xray',
       );
     } else if (nextStep === 'beat3') {
       setSpeech(
         'villager',
         'Wulf of Fareham • Stage 4 of 7 (Royal Courtroom)',
-        'Tap the witnesses in the torch-lit hall to hear both sides—then pick your 2 Royal Rulings and SLAM THE GAVEL!',
+        'My Lord Commissioner, King Edward cut Fareham’s tax from thirty hides to twenty because Viking raiders attacked us from the sea! Now Norman Bishop Walkelin demands £20 when our whole town only makes £16!',
         'beat3_villager_plea',
       );
     } else if (nextStep === 'beat4') {
       setSpeech(
         'monk',
         'Brother Aldwin • Stage 5 of 7 (Edith’s Hut #3)',
-        'Domesday says Stubbington has "9 households"—tap inside Hut #3 to count how many REAL human beings are hiding in just ONE household!',
+        'In my chronicle I complained that not one single ox, cow, or pig was left out of William’s shameful book. Tap inside Stubbington Hut Three to count who the scribes REALLY missed!',
         'beat4_monk_myth',
       );
     } else if (nextStep === 'beat5') {
       setSpeech(
         'monk',
         'Great Domesday Folio 46v • Stage 6 of 7 (Crack the Latin)',
-        'Behold Stubbington’s genuine 1086 entry! Use the Scribe Key on the right to tap the 3 matching Latin lines!',
+        'Behold Stubbington’s genuine 1086 entry on Folio 46: Hugo de Port tenet de rege Stubitone. Use the Scribe Key to tap the three matching Latin lines!',
         'beat5_stubitone_latin',
       );
     } else if (nextStep === 'beat6') {
@@ -992,14 +992,14 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         setSpeech(
           'guy',
           'Royal Audit Complete — You Beat the Game! 🏆',
-          'Every village figure you investigated comes straight from the real 1086 Domesday Book—claim or print your Official Royal Warrant below!',
+          'Royal Audit complete—you beat the game! Every village statistic you investigated comes straight from the real 1086 Domesday Book, while characters like Bennet, Edith, and Odo give voice to the nameless locals whom King William’s clerks left out.',
           'beat5_debrief_historian',
         );
       } else {
         setSpeech(
           'salty',
           'Salty the Solent Seagull • Stage 7 of 7 (Final Boss!)',
-          'Final challenge! Stamp these 3 claims Real 1086 or Comedy Cast to slam King William’s Great Seal and beat the game!',
+          'Final challenge! Stamp these three claims Real or Comedy Cast to slam King William’s Great Wax Seal and unlock your final Domesday rank!',
           'beat6_salty_finale',
         );
       }
@@ -1134,17 +1134,62 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   // PARTIAL HTML FRAGMENT BUILDERS
   // =========================================================================
   function getStageMicroHint() {
-    if (state.step === 'beat0') return '🧩 Rebuild 3×3 Charter + 📍 Test 2 map towns';
-    if (state.step === 'beat1')
-      return state.beat1SubMode === 'servi'
-        ? '⚖️ Answer Gyrth’s quick check'
-        : '🔐 Read Slips A–C & dial 5–13–10';
-    if (state.step === 'beat2') return '🗺️ Drag X-Ray bar & solve 3 clues';
-    if (state.step === 'beat3') return '⚖️ Pick 2 rulings & slam gavel';
-    if (state.step === 'beat4') return '🏠 Tap 4 hut spots & solve headcount';
-    if (state.step === 'beat5') return '📜 Use Scribe Key to tap 3 Latin lines';
-    if (state.step === 'beat6') return '🔨 Stamp all 3 claims to beat the game!';
-    return '✨ Tap labelled items in scene';
+    if (state.step === 'beat0') {
+      if (!state.charterSolved) {
+        return '🎯 Step 1/2: Tap 2 tiles to swap & rebuild the 3×3 Torn Charter';
+      }
+      if (state.testedPinIds.size < 2) {
+        return `🎯 Step 2/2: Tap ${2 - state.testedPinIds.size} more town${2 - state.testedPinIds.size === 1 ? '' : 's'} on the Solent map to rewind to 1086`;
+      }
+      return '✅ Stage 1 Complete — click the gold Next Stage button!';
+    }
+    if (state.step === 'beat1') {
+      if (state.beat1SubMode === 'servi') {
+        return state.serviQuizAnswer === 'no_land'
+          ? '✅ Stage 2 Complete — click the gold Next Stage button!'
+          : '🎯 Answer Gyrth’s quick check below to unlock Stage 3';
+      }
+      if (!state.vaultUnlocked) {
+        return '🎯 Read Evidence Slips A–C, set the 3 brass dials (Mills / Pigs / Servi), then click Unlock';
+      }
+      return '✅ Vault cracked! Click Part B (Dawn Plough) to meet Gyrth';
+    }
+    if (state.step === 'beat2') {
+      const done = [state.b2q1, state.b2q2, state.b2q3].filter(Boolean).length;
+      if (done < 3) {
+        return `🎯 Drag the 1066↔1086 X-Ray bar on the map, then answer the 3 clues (${done}/3 solved)`;
+      }
+      return '✅ Stage 3 Complete — click the gold Next Stage button!';
+    }
+    if (state.step === 'beat3') {
+      if (state.assizeVerdictRevealed) return '✅ Verdict revealed — click Next Stage!';
+      if (!state.rulingVikings || !state.rulingBishop) {
+        return '🎯 Tap witnesses to hear both sides, pick BOTH Royal Rulings, then Slam the Gavel';
+      }
+      return '🎯 Both rulings picked — click SLAM THE GAVEL now!';
+    }
+    if (state.step === 'beat4') {
+      const found = state.hutPeopleGroups.size - 1; // exclude husband_head
+      if (found < 3) {
+        return `🎯 Step 1/2: Tap the hidden family members inside Hut #3 (${found}/3 found)`;
+      }
+      if (state.hutQuizAnswer !== 'about45') {
+        return '🎯 Step 2/2: Answer the real Stubbington headcount question below';
+      }
+      return '✅ Stage 5 Complete — click the gold Next Stage button!';
+    }
+    if (state.step === 'beat5') {
+      if (state.b5SolvedClues.size < 3) {
+        return `🎯 Read the Scribe Key, then TAP the matching Latin line on the parchment (${state.b5SolvedClues.size}/3 cracked)`;
+      }
+      return '✅ All 3 Latin clues cracked — click Final Stage!';
+    }
+    if (state.step === 'beat6') {
+      const stamped = Object.keys(state.stampAnswers).length;
+      if (stamped < 3) return `🎯 Stamp all 3 claims Real 1086 or Comedy Cast (${stamped}/3 done)`;
+      return '🏆 Royal Audit Complete — print your Warrant or watch the Ending!';
+    }
+    return '🎯 Tap glowing gold spots or press Begin 1086 Royal Audit';
   }
 
   function renderMissionBannerHTML(text, progressText, isDone) {
@@ -1235,9 +1280,13 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
                </button>`
             : ''
         }
-        <button type="button" class="dst-icon-btn ${!audio.muted ? 'is-active' : ''}" data-dst-action="mute" title="Soundtrack: ${audio.getActiveTrackTitle()} — Click to Mute/Unmute" aria-label="Toggle Audio">
-          <i class="fa-solid ${audio.muted ? 'fa-volume-xmark' : 'fa-music'}"></i>
-          <span class="dst-btn-lbl">${audio.muted ? 'Muted' : 'Audio'}</span>
+        <button type="button" class="dst-icon-btn ${audio.musicEnabled && !audio.muted ? 'is-active' : ''}" data-dst-action="music" title="Background Music: ${audio.getActiveTrackTitle()} — Click to toggle music while keeping character voices" aria-label="Toggle Background Music">
+          <i class="fa-solid fa-music"></i>
+          <span class="dst-btn-lbl">${audio.musicEnabled && !audio.muted ? 'Music On' : 'Music Off'}</span>
+        </button>
+        <button type="button" class="dst-icon-btn ${!audio.muted ? 'is-active' : ''}" data-dst-action="mute" title="${audio.muted ? 'Unmute All Audio & Voices' : 'Mute All Audio & Voices'}" aria-label="Toggle All Audio">
+          <i class="fa-solid ${audio.muted ? 'fa-volume-xmark' : 'fa-volume-high'}"></i>
+          <span class="dst-btn-lbl">${audio.muted ? 'Muted' : 'Voices'}</span>
         </button>
         <button type="button" id="dst-fs-btn" class="dst-icon-btn ${state.isFullscreen ? 'is-active' : ''}" data-dst-action="fs" title="Toggle Full-Screen View" aria-label="Toggle Full Screen">
           <i class="fa-solid ${state.isFullscreen ? 'fa-compress' : 'fa-expand'}"></i>
@@ -1256,6 +1305,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
   function renderSpeechInnerHTML() {
     const av = SPEAKER_AVATARS[state.avatarKey] || SPEAKER_AVATARS.salty;
+    const objectiveLine = getStageMicroHint();
     return `
       <div class="dst-avatar-medallion"
            style="background:${av.bg};border:2px solid ${av.border};display:flex;align-items:center;justify-content:center;font-size:1.35rem;line-height:1;"
@@ -1265,10 +1315,12 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           <span>🎙️ ${state.speakerName}</span>
           <span style="display:inline-flex;align-items:center;gap:6px;">
             ${renderVoControlsHTML()}
-            <span class="dst-speech-hint-chip">${getStageMicroHint()}</span>
           </span>
         </div>
         <p class="dst-speech-text">&ldquo;${state.speechText}&rdquo;</p>
+        <div class="dst-objective-strip" style="margin-top:6px;padding:5px 10px;border-radius:7px;background:rgba(251,191,36,0.14);border:1px solid rgba(251,191,36,0.42);color:#fef3c7;font-size:0.78rem;font-weight:800;line-height:1.35;">
+          ${objectiveLine}
+        </div>
       </div>
     `;
   }
@@ -3105,7 +3157,16 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       const topAct = e.target.closest('[data-dst-action]');
       if (topAct) {
         const act = topAct.dataset.dstAction;
-        if (act === 'mute') {
+        if (act === 'music') {
+          if (audio.muted) {
+            audio.toggleMute();
+            cinemaVoice.setMuted(false);
+            if (!audio.musicEnabled) audio.toggleMusicOnly();
+          } else {
+            audio.toggleMusicOnly();
+          }
+          syncHudOnly();
+        } else if (act === 'mute') {
           const isMuted = audio.toggleMute();
           cinemaVoice.setMuted(isMuted);
           syncHudOnly();
@@ -3363,8 +3424,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
                 setSpeech(
                   'bennet',
                   'Bennet Luvet • Charter Reassembled!',
-                  'Brilliant! You pieced King William’s 1086 Bayeux charter back together! Now tap 2 coastal places on the Solent map to unlock Room 2.',
-                  'beat0_survived_village',
+                  'Brilliant! You pieced King William’s 1086 Bayeux charter back together! Now tap 2 coastal places on the Solent map to unlock Stage 2.',
+                  null,
                 );
               }
               syncCurrentStagePanelsInPlace();
@@ -3396,8 +3457,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
             setSpeech(
               'bennet',
               'Bennet Luvet • Charter Reassembled!',
-              'Brilliant! You pieced King William’s 1086 Bayeux charter back together! Now tap 2 coastal places on the Solent map to unlock Room 2.',
-              'beat0_survived_village',
+              'Brilliant! You pieced King William’s 1086 Bayeux charter back together! Now tap 2 coastal places on the Solent map to unlock Stage 2.',
+              null,
             );
           } else {
             audio.waxSealSlam();
@@ -3436,7 +3497,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           setSpeech(
             'odo',
             'Sweating Reeve Odo • Vault Cracked!',
-            'Oh, ruined! All three Fareham figures exposed—5 watermills, 13 woodland pigs, and 10 enslaved workers! Now step into Part B to meet Gyrth.',
+            'Oh, ruined! All three Fareham money-makers uncovered—watermills, woodland pigs, and forty-one meadow acres! Now step into the dawn fields to see who pulled the Bishop’s ploughs.',
             'beat1_mills_caught',
           );
           syncCurrentStagePanelsInPlace();
@@ -3466,13 +3527,18 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         if (pin) {
           if (!pin.existed1086) {
             audio.mudSquelch();
-            setSpeech('guy', `1086 Rewind • ${pin.modernName}`, pin.verdict, 'beat0_swamp_splash');
+            setSpeech(
+              'guy',
+              `1086 Rewind • ${pin.modernName}`,
+              'Splash! Congratulations! In 1086 that town doesn’t exist yet! Your bedroom is knee-deep salt marsh, three seagulls, and Bennet Luvet!',
+              'beat0_swamp_splash',
+            );
           } else {
             audio.chimeSuccess();
             setSpeech(
               'guy',
               `1086 Rewind • ${pin.modernName}`,
-              pin.verdict,
+              'Aha! That settlement DOES stand in 1086! Look sharp: its households, ploughlands, and new Norman overlord are already written in the King’s book!',
               'beat0_survived_village',
             );
           }
@@ -3488,7 +3554,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         setSpeech(
           'bennet',
           'Bennet Luvet • Gosport Marsh',
-          'Welcome to 1086 Gosport—bring your wellies!',
+          'Lovely bit of swamp, this! Zero roads, zero shops, pouring sideways rain. Stick a ferry here in nine hundred years, maybe it’ll catch on!',
           'beat0_bennet_swamp',
         );
         render();
@@ -3626,7 +3692,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
             'gyrth',
             'Historical Evidence Locked',
             'Thank you for remembering us. Ten enslaved people were recorded in Fareham without names—yet history remembers we stood here.',
-            'beat1_gyrth_servi',
+            null,
           );
           syncCurrentStagePanelsInPlace();
           nudgeNextButtonIntoViewIfOffscreen();
@@ -3688,7 +3754,9 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           setSpeech(
             'guy',
             'Caught! 1 Church, 90 Households & 41 Meadow Acres!',
-            'Got him! With 90 households and 41 acres of hay-meadow, Fareham ranks in the largest 20% of towns in 1086 England!',
+            state.foundFarehamAssets.size >= 3
+              ? 'Oh, ruined! All three Fareham money-makers uncovered—watermills, woodland pigs, and forty-one meadow acres! Now step into the dawn fields to see who pulled the Bishop’s ploughs.'
+              : 'Got him! One stone parish church, ninety households, and forty-one acres of hay-meadow, making Fareham one of the largest towns on the coast!',
             state.foundFarehamAssets.size >= 3 ? 'beat1_mills_caught' : 'beat1_church_spot',
           );
           activeFx?.burst(20, 22, 'gold');
@@ -3853,7 +3921,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           setSpeech(
             'villager',
             'Wulf of Fareham • Sworn Witness',
-            'King Edward cut Fareham’s tax from 30 hides to 20 because Viking raiders attacked us from the sea! Now Norman Bishop Walkelin demands £20 when our whole town only makes £16!',
+            'My Lord Commissioner, King Edward cut Fareham’s tax from thirty hides to twenty because Viking raiders attacked us from the sea! Now Norman Bishop Walkelin demands £20 when our whole town only makes £16!',
             'beat3_villager_plea',
           );
         } else if (sp === 'shield') {
@@ -3944,7 +4012,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           setSpeech(
             'edith',
             'Five Stubbington Children • +5 Invisible Kids Found!',
-            'Count ’em yourself! One toddler by the pot, two sharing pottage, and two stacking logs! Zero children are listed anywhere in your Domesday Book!',
+            'Count them yourself! One toddler by the pot, two sharing pottage, and two stacking logs! Zero children are listed anywhere in your Domesday Book!',
             'beat4_five_kids',
           );
           activeFx?.burst(52, 56, 'gold');
@@ -3997,7 +4065,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
             'edith',
             'Edith of Stubbington • Bullseye!',
             'That’s more like it! Nine husbands on the parchment meant around forty-five real villagers living, cooking, and working in Stubbington!',
-            'beat4_edith_door',
+            null,
           );
           syncCurrentStagePanelsInPlace();
           if (isStepTrulyComplete('beat4')) nudgeNextButtonIntoViewIfOffscreen();

@@ -14,6 +14,7 @@
 
 const MODE_STORAGE_KEY = 'hh_laptop_mode_enabled';
 const WORK_STORAGE_KEY = 'hh_laptop_work_v1';
+const SCHEMAS_STORAGE_KEY = 'hh_laptop_lesson_schemas_v1';
 const META_STORAGE_KEY = 'hh_laptop_pupil_meta_v1';
 const LAST_BACKUP_KEY = 'hh_laptop_last_backup_at_v1';
 const BACKUP_NUDGE_DISMISSED_KEY = 'hh_laptop_backup_nudge_dismissed_v1';
@@ -127,8 +128,12 @@ function syncHeaderControls() {
     jumpBtn.style.display = enabled && drawerExists ? 'inline-flex' : 'none';
     const jumpLbl = document.getElementById('laptop-export-jump-label');
     if (jumpLbl && enabled && drawerExists) {
-      const lessonCount = getRecordsForScope('lesson').length;
-      jumpLbl.textContent = `Export Work (${lessonCount})`;
+      const items = getExportItemsForScope('lesson');
+      const reqItems = items.filter((i) => i.required !== false);
+      const answeredReq = reqItems.filter((i) => i.answerText && i.answerText.trim()).length;
+      const totalReq = reqItems.length;
+      jumpLbl.textContent =
+        totalReq > 0 ? `Export Work (${answeredReq}/${totalReq})` : `Export Work (${items.length})`;
     }
   }
 }
@@ -258,6 +263,191 @@ export function saveLaptopWorkRecord(record) {
   return savedObj;
 }
 
+function getLessonSchemasStore() {
+  try {
+    const raw = localStorage.getItem(SCHEMAS_STORAGE_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch (_) {
+    return {};
+  }
+}
+
+function saveLessonSchema(ctx, questions) {
+  if (!ctx?.unitId || !ctx?.lessonId || !Array.isArray(questions)) return;
+  try {
+    const schemas = getLessonSchemasStore();
+    const sKey = `${ctx.unitId}::${ctx.lessonId}`;
+    schemas[sKey] = {
+      unitId: ctx.unitId,
+      unitTitle: ctx.unitTitle || ctx.unitId,
+      lessonNum: Number(ctx.lessonNum) || 1,
+      lessonId: String(ctx.lessonId),
+      lessonTitle: ctx.lessonTitle || `Lesson ${ctx.lessonNum || 1}`,
+      updatedAt: new Date().toISOString(),
+      questions: questions.map((q) => ({
+        questionId: q.questionId,
+        questionType: q.questionType === 'exam' ? 'exam' : 'check',
+        questionLabel: q.questionLabel,
+        questionText: q.questionText,
+        required: q.required !== false,
+      })),
+    };
+    localStorage.setItem(SCHEMAS_STORAGE_KEY, JSON.stringify(schemas));
+  } catch (_) {}
+}
+
+function buildQuestionDeepLink(item) {
+  const origin =
+    typeof window !== 'undefined' &&
+    window.location?.origin &&
+    /^https?:\/\//i.test(window.location.origin)
+      ? window.location.origin
+      : 'https://historyrevisionhub.co.uk';
+  const params = new URLSearchParams();
+  if (item.unitId) params.set('unit', item.unitId);
+  params.set('view', 'lessons');
+  if (item.lessonNum) params.set('lesson', String(item.lessonNum));
+  params.set('laptop', '1');
+  if (item.questionId) params.set('q', item.questionId);
+  return `${origin}/?${params.toString()}`;
+}
+
+function buildLessonExportItems(lessonSchema, savedByKey) {
+  const items = [];
+  const seenKeys = new Set();
+
+  if (lessonSchema && Array.isArray(lessonSchema.questions)) {
+    lessonSchema.questions.forEach((q, idx) => {
+      const key = buildRecordKey(lessonSchema.unitId, lessonSchema.lessonId, q.questionId);
+      const saved = savedByKey.get(key);
+      const hasAnswer = Boolean(saved && saved.answerText && saved.answerText.trim());
+      // Always export required questions (Stages 1-5 + Green Workbook tasks), even if blank!
+      // Optional Blue Extra Practice questions are exported ONLY if the pupil actually typed an answer.
+      if (q.required === false && !hasAnswer) return;
+      seenKeys.add(key);
+      items.push({
+        unitId: lessonSchema.unitId,
+        unitTitle: lessonSchema.unitTitle,
+        lessonNum: lessonSchema.lessonNum,
+        lessonId: lessonSchema.lessonId,
+        lessonTitle: lessonSchema.lessonTitle,
+        questionId: q.questionId,
+        questionType: q.questionType === 'exam' ? 'exam' : 'check',
+        questionLabel: q.questionLabel,
+        questionText: q.questionText,
+        required: q.required !== false,
+        answerText: hasAnswer ? saved.answerText : '',
+        updatedAt: saved?.updatedAt || '',
+        orderIdx: idx,
+      });
+    });
+  }
+
+  // Also preserve any previously saved records for this lesson that aren't in the schema
+  savedByKey.forEach((rec, key) => {
+    if (seenKeys.has(key)) return;
+    if (
+      lessonSchema &&
+      rec.unitId === lessonSchema.unitId &&
+      String(rec.lessonId) === String(lessonSchema.lessonId)
+    ) {
+      items.push({
+        ...rec,
+        required: true,
+        orderIdx: 999,
+      });
+    }
+  });
+
+  return items;
+}
+
+function getExportItemsForScope(scope = 'lesson') {
+  const store = getLaptopWorkStore();
+  const schemas = getLessonSchemasStore();
+  const ctx = activeContext || {};
+  const todayKey = getLocalDateKey(new Date());
+
+  const savedByKey = new Map();
+  Object.entries(store).forEach(([k, r]) => {
+    if (r && typeof r.answerText === 'string' && r.answerText.trim()) {
+      savedByKey.set(k, r);
+    }
+  });
+
+  if (scope === 'lesson') {
+    if (!ctx.unitId || !ctx.lessonId) return getRecordsForScope('lesson');
+    const curSchema = {
+      unitId: ctx.unitId,
+      unitTitle: ctx.unitTitle || ctx.unitId,
+      lessonNum: ctx.lessonNum || 1,
+      lessonId: String(ctx.lessonId),
+      lessonTitle: ctx.lessonTitle || `Lesson ${ctx.lessonNum || 1}`,
+      questions: Array.isArray(ctx.questions) ? ctx.questions : [],
+    };
+    return buildLessonExportItems(curSchema, savedByKey);
+  }
+
+  // For 'today' or 'unit', collect all touched lessons in that scope and expand each to its full required question list
+  const lessonMap = new Map();
+  const addLesson = (unitId, lessonId, fallbackMeta) => {
+    const lKey = `${unitId}::${lessonId}`;
+    if (lessonMap.has(lKey)) return;
+    const savedSchema = schemas[lKey];
+    if (savedSchema) {
+      lessonMap.set(lKey, savedSchema);
+    } else if (ctx.unitId === unitId && String(ctx.lessonId) === String(lessonId)) {
+      lessonMap.set(lKey, {
+        unitId: ctx.unitId,
+        unitTitle: ctx.unitTitle || ctx.unitId,
+        lessonNum: ctx.lessonNum || 1,
+        lessonId: String(ctx.lessonId),
+        lessonTitle: ctx.lessonTitle || `Lesson ${ctx.lessonNum || 1}`,
+        questions: Array.isArray(ctx.questions) ? ctx.questions : [],
+      });
+    } else if (fallbackMeta) {
+      lessonMap.set(lKey, {
+        unitId: fallbackMeta.unitId,
+        unitTitle: fallbackMeta.unitTitle || fallbackMeta.unitId,
+        lessonNum: fallbackMeta.lessonNum || 1,
+        lessonId: String(fallbackMeta.lessonId),
+        lessonTitle: fallbackMeta.lessonTitle || `Lesson ${fallbackMeta.lessonNum || 1}`,
+        questions: [],
+      });
+    }
+  };
+
+  savedByKey.forEach((r) => {
+    if (scope === 'today' && getLocalDateKey(r.updatedAt) === todayKey) {
+      addLesson(r.unitId, r.lessonId, r);
+    } else if (scope === 'unit' && r.unitId === ctx.unitId) {
+      addLesson(r.unitId, r.lessonId, r);
+    }
+  });
+
+  // Always include the currently open lesson in 'unit' (and in 'today' if schemas updated today)
+  if (ctx.unitId && ctx.lessonId) {
+    if (scope === 'unit') {
+      addLesson(ctx.unitId, ctx.lessonId, ctx);
+    } else if (scope === 'today' && lessonMap.size === 0) {
+      addLesson(ctx.unitId, ctx.lessonId, ctx);
+    }
+  }
+
+  const orderedLessons = Array.from(lessonMap.values()).sort((a, b) => {
+    if (a.unitId !== b.unitId) return String(a.unitId).localeCompare(String(b.unitId));
+    return (a.lessonNum || 0) - (b.lessonNum || 0);
+  });
+
+  const out = [];
+  orderedLessons.forEach((lSchema) => {
+    out.push(...buildLessonExportItems(lSchema, savedByKey));
+  });
+  return out;
+}
+
 function getRecordsForScope(scope = 'lesson') {
   const store = getLaptopWorkStore();
   const all = Object.values(store).filter(
@@ -347,10 +537,15 @@ function buildPlainTextExport(scope, records) {
     month: 'long',
     year: 'numeric',
   });
+  const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
+  const gapCount = records.length - answeredCount;
   const lines = [];
   lines.push(title.toUpperCase());
   lines.push(
     `Name: ${meta.name || '____________________'}   |   Class: ${meta.className || '__________'}   |   Date: ${dateStr}`,
+  );
+  lines.push(
+    `Progress: ${answeredCount} of ${records.length} answered${gapCount > 0 ? ` (${gapCount} gap${gapCount === 1 ? '' : 's'} remaining)` : ' (All complete!)'}`,
   );
   lines.push('================================================================');
   lines.push('');
@@ -364,8 +559,14 @@ function buildPlainTextExport(scope, records) {
     g.items.forEach((item, idx) => {
       const tag =
         item.questionLabel || (item.questionType === 'exam' ? 'Exam Task' : `Question ${idx + 1}`);
+      const trimmed = String(item.answerText || '').trim();
       lines.push(`${tag}: ${item.questionText}`);
-      lines.push(item.answerText.trim());
+      if (trimmed) {
+        lines.push(trimmed);
+      } else {
+        lines.push('[NOT ANSWERED YET — GAP TO COMPLETE]');
+        lines.push(`Jump to question: ${buildQuestionDeepLink(item)}`);
+      }
       lines.push('');
     });
   });
@@ -383,18 +584,49 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false } = {}) {
     year: 'numeric',
   });
   const groups = groupRecordsByLesson(records);
+  const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
+  const gapCount = records.length - answeredCount;
 
   const sectionsHtml = groups
     .map((g) => {
       const itemsHtml = g.items
         .map((item) => {
-          const paras = escHtml(item.answerText.trim()).replace(/\n+/g, '<br>');
+          const trimmed = String(item.answerText || '').trim();
+          const isBlank = !trimmed;
           const label = escHtml(
             item.questionLabel || (item.questionType === 'exam' ? 'Exam Task' : 'Check Question'),
           );
+          const deepLink = buildQuestionDeepLink(item);
+          const qTextEsc = escHtml(item.questionText);
+          const qHeadingHtml = forWord
+            ? `<a href="${escHtml(deepLink)}" style="color:#000000;text-decoration:none;">${qTextEsc}</a>`
+            : qTextEsc;
+
+          if (isBlank) {
+            const boxMinH = item.questionType === 'exam' ? '105px' : '56px';
+            const innerBlankHtml = forWord
+              ? `<p style="margin:0;color:#b45309;font-size:9.5pt;font-weight:700;">Not answered yet (Gap)</p>
+                 <p style="margin:4px 0 0 0;font-size:9.5pt;"><a href="${escHtml(deepLink)}" style="color:#1d4ed8;text-decoration:underline;font-weight:700;">Ctrl+Click here to jump straight to this question in The History Revision Hub &#8599;</a></p>`
+              : `<span class="qa-blank-hint">Not answered yet — complete in space below or on laptop</span>`;
+            return `
+              <div class="qa-item qa-item-blank">
+                <div class="qa-q">
+                  <span class="qa-tag">${label}</span>
+                  <span class="qa-gap-badge">GAP</span>
+                  ${qHeadingHtml}
+                </div>
+                <div class="qa-a-blank" style="min-height:${boxMinH};">${innerBlankHtml}</div>
+              </div>
+            `;
+          }
+
+          const paras = escHtml(trimmed).replace(/\n+/g, '<br>');
+          const editLinkHtml = forWord
+            ? ` <a href="${escHtml(deepLink)}" style="font-size:8.5pt;color:#4338ca;text-decoration:underline;font-weight:400;margin-left:6px;">Open in Hub &#8599;</a>`
+            : '';
           return `
             <div class="qa-item">
-              <div class="qa-q"><span class="qa-tag">${label}</span> ${escHtml(item.questionText)}</div>
+              <div class="qa-q"><span class="qa-tag">${label}</span> ${qHeadingHtml}${editLinkHtml}</div>
               <div class="qa-a">${paras}</div>
             </div>
           `;
@@ -501,6 +733,30 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false } = {}) {
       font-size: 10.8pt;
       color: #111827;
     }
+    .qa-gap-badge {
+      display: inline-block;
+      border: 1px solid #b45309;
+      background: #fef3c7;
+      color: #92400e;
+      padding: 0 5px;
+      font-size: 8pt;
+      font-weight: 700;
+      margin-right: 5px;
+      text-transform: uppercase;
+    }
+    .qa-a-blank {
+      margin-left: 4px;
+      margin-top: 4px;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      background: #f8fafc;
+      border-radius: 4px;
+    }
+    .qa-blank-hint {
+      font-size: 9pt;
+      color: #64748b;
+      font-style: italic;
+    }
     .footer-note {
       margin-top: 16px;
       padding-top: 6px;
@@ -528,7 +784,7 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false } = {}) {
     </div>
     ${sectionsHtml}
     <div class="footer-note">
-      Total written responses: ${records.length} &bull; Total words: ${records.reduce((s, r) => s + countWords(r.answerText), 0)}
+      Completed: ${answeredCount} of ${records.length} question${records.length === 1 ? '' : 's'}${gapCount > 0 ? ` &bull; ${gapCount} gap${gapCount === 1 ? '' : 's'} remaining` : ' &bull; All complete'} &bull; Total words: ${records.reduce((s, r) => s + countWords(r.answerText), 0)}
     </div>
   </div>
 </body>
@@ -548,11 +804,13 @@ function showDrawerStatus(msg, tone = 'success') {
 }
 
 function handlePrintExport(scope) {
-  const records = getRecordsForScope(scope);
+  const records = getExportItemsForScope(scope);
   if (records.length === 0) {
-    showDrawerStatus('Type at least one answer first before printing.', 'warn');
+    showDrawerStatus('No lesson questions found to print for this scope yet.', 'warn');
     return;
   }
+  const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
+  const gapCount = records.length - answeredCount;
   const html = buildPrintableOrWordHtml(scope, records, { forWord: false });
   const win = window.open('', '_blank', 'width=860,height=900');
   if (!win) {
@@ -569,17 +827,19 @@ function handlePrintExport(scope) {
     } catch (_) {}
   }, 260);
   showDrawerStatus(
-    `Opened ink-light print sheet (${records.length} answer${records.length === 1 ? '' : 's'}).`,
+    `Opened ink-light print sheet (${answeredCount}/${records.length} answered${gapCount > 0 ? `, ${gapCount} gap${gapCount === 1 ? '' : 's'} shown` : ''}).`,
     'success',
   );
 }
 
 async function handleCopyExport(scope) {
-  const records = getRecordsForScope(scope);
+  const records = getExportItemsForScope(scope);
   if (records.length === 0) {
-    showDrawerStatus('Type at least one answer first before copying.', 'warn');
+    showDrawerStatus('No lesson questions found to copy for this scope yet.', 'warn');
     return;
   }
+  const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
+  const gapCount = records.length - answeredCount;
   const plain = buildPlainTextExport(scope, records);
   try {
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -595,7 +855,7 @@ async function handleCopyExport(scope) {
       ta.remove();
     }
     showDrawerStatus(
-      `Copied ${records.length} answer${records.length === 1 ? '' : 's'} cleanly — ready to paste into Teams, Google Classroom, or OneNote.`,
+      `Copied ${answeredCount}/${records.length} answers${gapCount > 0 ? ` (+ ${gapCount} gap${gapCount === 1 ? '' : 's'} with links)` : ''} — ready to paste into Teams, Google Classroom, or OneNote.`,
       'success',
     );
   } catch (_) {
@@ -604,11 +864,13 @@ async function handleCopyExport(scope) {
 }
 
 function handleWordExport(scope) {
-  const records = getRecordsForScope(scope);
+  const records = getExportItemsForScope(scope);
   if (records.length === 0) {
-    showDrawerStatus('Type at least one answer first before downloading.', 'warn');
+    showDrawerStatus('No lesson questions found to export for this scope yet.', 'warn');
     return;
   }
+  const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
+  const gapCount = records.length - answeredCount;
   const docHtml = buildPrintableOrWordHtml(scope, records, { forWord: true });
   const blob = new Blob(['\ufeff', docHtml], { type: 'application/msword;charset=utf-8' });
   const ctx = activeContext || {};
@@ -627,7 +889,7 @@ function handleWordExport(scope) {
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1500);
   showDrawerStatus(
-    `Downloaded ${fileBase}.doc (${records.length} answer${records.length === 1 ? '' : 's'}).`,
+    `Downloaded ${fileBase}.doc (${answeredCount}/${records.length} answered${gapCount > 0 ? `, ${gapCount} gap${gapCount === 1 ? '' : 's'} with clickable Hub links` : ''}).`,
     'success',
   );
 }
@@ -767,22 +1029,28 @@ function updateExportDrawerSummary() {
   const summaryEl = document.getElementById('hh-laptop-scope-summary');
   if (summaryEl) {
     const scope = getActiveScope();
-    const records = getRecordsForScope(scope);
-    const totalWords = records.reduce((sum, r) => sum + countWords(r.answerText), 0);
+    const items = getExportItemsForScope(scope);
+    const totalWords = items.reduce((sum, r) => sum + countWords(r.answerText), 0);
+    const answeredCount = items.filter((r) => r.answerText && r.answerText.trim()).length;
+    const gapCount = items.length - answeredCount;
 
-    if (records.length === 0) {
+    if (items.length === 0) {
       const emptyMsg =
         scope === 'today'
           ? 'No answers saved today yet.'
           : scope === 'unit'
             ? 'No answers saved in this unit yet.'
-            : 'No answers typed in this lesson yet — start typing in any box above.';
+            : 'No required questions found on this page.';
       summaryEl.innerHTML = `<span style="color:#64748b;">${emptyMsg}</span>`;
     } else {
-      const lessonCount = groupRecordsByLesson(records).length;
+      const lessonCount = groupRecordsByLesson(items).length;
       const lessonText =
         scope === 'lesson' ? '' : ` across ${lessonCount} lesson${lessonCount === 1 ? '' : 's'}`;
-      summaryEl.innerHTML = `<strong style="color:#0f172a;">${records.length} answer${records.length === 1 ? '' : 's'}</strong>${lessonText} &bull; <strong style="color:#1d4ed8;">${totalWords} words</strong> ready to export`;
+      const gapBadge =
+        gapCount > 0
+          ? ` &bull; <strong style="color:#b45309;">${gapCount} gap${gapCount === 1 ? '' : 's'} remaining</strong> <span style="color:#64748b;">(included in export with Word jump links)</span>`
+          : ` &bull; <strong style="color:#15803d;">All complete!</strong>`;
+      summaryEl.innerHTML = `<strong style="color:#0f172a;">${answeredCount} of ${items.length} answered</strong>${lessonText}${gapBadge} &bull; <strong style="color:#1d4ed8;">${totalWords} words</strong>`;
     }
   }
   syncHeaderControls();
@@ -1177,6 +1445,8 @@ function ensureLaptopModeStyles() {
 function wireTextareaAutoSave(textarea, meta) {
   const key = buildRecordKey(meta.unitId, meta.lessonId, meta.questionId);
   textarea.setAttribute('data-hh-laptop-key', key);
+  textarea.setAttribute('data-hh-question-id', String(meta.questionId || ''));
+  textarea.setAttribute('data-hh-required', meta.required === false ? '0' : '1');
 
   const store = getLaptopWorkStore();
   const existing = store[key];
@@ -1247,10 +1517,35 @@ function createCollapsibleTypingBox(meta, placeholder) {
   return details;
 }
 
+function attachSyncBarToExistingTextarea(ta, meta) {
+  const wrap = ta.parentElement;
+  if (wrap) {
+    wrap.classList.add('hh-laptop-exam-sync-wrap');
+    const syncBar = document.createElement('div');
+    syncBar.className = 'hh-laptop-exam-sync-bar hh-laptop-only-flex';
+    syncBar.innerHTML = `
+      <span class="hh-laptop-save-status"><i class="fa-solid fa-laptop"></i> Linked to Export My Work${meta.required === false ? ' (Optional Extra Practice)' : ''}</span>
+      <span class="hh-laptop-word-count">0 words</span>
+    `;
+    ta.insertAdjacentElement('afterend', syncBar);
+  }
+  wireTextareaAutoSave(ta, meta);
+}
+
 function injectTypingBoxes(container, ctx) {
   container.querySelectorAll('.hh-laptop-box, .hh-laptop-exam-sync-bar').forEach((el) => el.remove());
 
   const stages = Array.isArray(ctx.lesson?.workbook_stages) ? ctx.lesson.workbook_stages : [];
+  const registeredQuestions = [];
+  const registerQ = (meta) => {
+    registeredQuestions.push({
+      questionId: meta.questionId,
+      questionType: meta.questionType === 'exam' ? 'exam' : 'check',
+      questionLabel: meta.questionLabel,
+      questionText: meta.questionText,
+      required: meta.required !== false,
+    });
+  };
 
   // A. OCR Ancient History Check Questions (inside .ocr-beat-station)
   const ocrStations = container.querySelectorAll('article.ocr-beat-station');
@@ -1264,14 +1559,17 @@ function injectTypingBoxes(container, ctx) {
       const checkDetails = Array.from(station.querySelectorAll(':scope > details')).find((d) =>
         /Check Beat/i.test(d.textContent || ''),
       );
+      const qMeta = {
+        ...ctx,
+        questionId: `check_${stageNum}`,
+        questionType: 'check',
+        questionLabel: `Check Beat ${stageNum}`,
+        questionText: qText,
+        required: true,
+      };
+      registerQ(qMeta);
       const box = createCollapsibleTypingBox(
-        {
-          ...ctx,
-          questionId: `check_${stageNum}`,
-          questionType: 'check',
-          questionLabel: `Check Beat ${stageNum}`,
-          questionText: qText,
-        },
+        qMeta,
         `Type your answer to Check Beat ${stageNum} here...`,
       );
       if (checkDetails) {
@@ -1293,27 +1591,20 @@ function injectTypingBoxes(container, ctx) {
           .replace(/\s+/g, ' ')
           .trim();
 
-        const wrap = ta.parentElement;
-        if (wrap) {
-          wrap.classList.add('hh-laptop-exam-sync-wrap');
-          const syncBar = document.createElement('div');
-          syncBar.className = 'hh-laptop-exam-sync-bar hh-laptop-only-flex';
-          syncBar.innerHTML = `
-            <span class="hh-laptop-save-status"><i class="fa-solid fa-laptop"></i> Linked to Export My Work</span>
-            <span class="hh-laptop-word-count">0 words</span>
-          `;
-          ta.insertAdjacentElement('afterend', syncBar);
-        }
-
-        wireTextareaAutoSave(ta, {
+        const qMeta = {
           ...ctx,
           questionId: `exam_${idx + 1}`,
           questionType: 'exam',
           questionLabel: `Exam Task ${idx + 1}`,
           questionText: cleanQ,
-        });
+          required: true,
+        };
+        registerQ(qMeta);
+        attachSyncBarToExistingTextarea(ta, qMeta);
       });
     }
+    ctx.questions = registeredQuestions;
+    saveLessonSchema(ctx, registeredQuestions);
     return;
   }
 
@@ -1327,41 +1618,98 @@ function injectTypingBoxes(container, ctx) {
       stages[stageNum - 1]?.question ||
       `Stage ${stageNum} Question`;
 
+    const qMeta = {
+      ...ctx,
+      questionId: `check_${stageNum}`,
+      questionType: 'check',
+      questionLabel: `Stage ${stageNum}`,
+      questionText: qText,
+      required: true,
+    };
+    registerQ(qMeta);
     const box = createCollapsibleTypingBox(
-      {
-        ...ctx,
-        questionId: `check_${stageNum}`,
-        questionType: 'check',
-        questionLabel: `Stage ${stageNum}`,
-        questionText: qText,
-      },
+      qMeta,
       `Type your Stage ${stageNum} notes or answer here...`,
     );
     banner.insertAdjacentElement('afterend', box);
   });
 
   // C. Standard Exam / Workbook Tasks (details.wb-question-strip)
+  // Green Workbook strips (wb-strip-green) are REQUIRED (exported even when blank).
+  // Blue Extra Practice strips (wb-strip-blue) are OPTIONAL (exported only when answered).
+  const wiredExistingTas = new Set();
   const wbStrips = container.querySelectorAll('details.wb-question-strip');
   wbStrips.forEach((strip, idx) => {
     const workspace = strip.querySelector('.wb-writing-workspace') || strip.querySelector('.wb-strip-body');
     if (!workspace) return;
+    const isBlueExtra = strip.classList.contains('wb-strip-blue');
     const tariff = strip.querySelector('.wb-tariff-pill')?.textContent?.trim() || '';
     const stem =
       strip.querySelector('.wb-stem-preview')?.textContent?.trim() || `Exam Task ${idx + 1}`;
-    const label = tariff ? `Exam Task ${idx + 1} (${tariff})` : `Exam Task ${idx + 1}`;
+    const label = tariff
+      ? `${isBlueExtra ? 'Extra Practice' : 'Workbook Task'} ${idx + 1} (${tariff})`
+      : `${isBlueExtra ? 'Extra Practice' : 'Workbook Task'} ${idx + 1}`;
 
-    const box = createCollapsibleTypingBox(
-      {
-        ...ctx,
-        questionId: `exam_${idx + 1}`,
-        questionType: 'exam',
-        questionLabel: label,
-        questionText: stem,
-      },
-      'Draft your full exam answer here — auto-saves every keystroke on this laptop...',
-    );
-    workspace.prepend(box);
+    const qMeta = {
+      ...ctx,
+      questionId: `exam_${idx + 1}`,
+      questionType: 'exam',
+      questionLabel: label,
+      questionText: stem,
+      required: !isBlueExtra,
+    };
+    registerQ(qMeta);
+
+    const existingTa = workspace.querySelector('textarea.student-answer-input');
+    if (existingTa) {
+      wiredExistingTas.add(existingTa);
+      attachSyncBarToExistingTextarea(existingTa, qMeta);
+    } else {
+      const box = createCollapsibleTypingBox(
+        qMeta,
+        'Draft your full written answer here — auto-saves every keystroke on this laptop...',
+      );
+      workspace.prepend(box);
+    }
   });
+
+  // D. Standalone Extended Writing / Written Assessments outside wb-question-strip
+  // Strictly skip anything inside primary source drawers (.cme-source-drawer / .source-card / .primary-source-card)
+  const standaloneBoxes = container.querySelectorAll(
+    '.extended-writing-box, .extended-writing-task-card',
+  );
+  let extIdx = 0;
+  standaloneBoxes.forEach((card) => {
+    if (card.closest('details.wb-question-strip')) return;
+    if (card.closest('.cme-source-drawer, .source-card, .primary-source-card')) return;
+    extIdx += 1;
+    const promptEl = card.querySelector('.extended-writing-prompt, h4, h3, p');
+    const stem = (promptEl?.textContent || `Extended Writing Task ${extIdx}`).replace(/\s+/g, ' ').trim();
+    const qMeta = {
+      ...ctx,
+      questionId: `ext_${extIdx}`,
+      questionType: 'exam',
+      questionLabel: `Written Assessment ${extIdx}`,
+      questionText: stem,
+      required: true,
+    };
+    registerQ(qMeta);
+
+    const existingTa = card.querySelector('textarea.student-answer-input');
+    if (existingTa && !wiredExistingTas.has(existingTa)) {
+      wiredExistingTas.add(existingTa);
+      attachSyncBarToExistingTextarea(existingTa, qMeta);
+    } else if (!existingTa) {
+      const box = createCollapsibleTypingBox(
+        qMeta,
+        'Type your extended written response here — auto-saves on this laptop...',
+      );
+      card.appendChild(box);
+    }
+  });
+
+  ctx.questions = registeredQuestions;
+  saveLessonSchema(ctx, registeredQuestions);
 }
 
 function injectExportDrawer(container) {
@@ -1518,6 +1866,55 @@ function injectExportDrawer(container) {
   updateExportDrawerSummary();
 }
 
+function handleDeepLinkFromUrl(container) {
+  if (typeof window === 'undefined' || !container) return;
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const wantsLaptop = params.get('laptop') === '1';
+    const targetQ = params.get('q');
+    if (!wantsLaptop && !targetQ) return;
+
+    if (wantsLaptop && !isLaptopModeEnabled()) {
+      setLaptopModeEnabled(true);
+    }
+
+    if (targetQ) {
+      const safeQ = targetQ.replace(/[^a-zA-Z0-9_-]/g, '');
+      const ta = container.querySelector(`[data-hh-question-id="${safeQ}"]`);
+      if (ta) {
+        let cur = ta.parentElement;
+        while (cur && cur !== container) {
+          if (cur.tagName === 'DETAILS') cur.open = true;
+          cur = cur.parentElement;
+        }
+        requestAnimationFrame(() => {
+          const highlightHost = ta.closest('.hh-laptop-box, .wb-question-strip, .extended-writing-box') || ta;
+          highlightHost.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          highlightHost.classList.remove('hh-laptop-pulse');
+          void highlightHost.offsetWidth;
+          highlightHost.classList.add('hh-laptop-pulse');
+          if (ta.classList.contains('hh-laptop-textarea')) autoResizeTextarea(ta);
+          setTimeout(() => {
+            try {
+              ta.focus({ preventScroll: true });
+            } catch (_) {
+              ta.focus();
+            }
+          }, 320);
+        });
+      }
+    }
+
+    // Clean deep-link params so refresh doesn't repeatedly hijack scroll
+    if (window.history?.replaceState) {
+      const cleaned = new URL(window.location.href);
+      cleaned.searchParams.delete('q');
+      cleaned.searchParams.delete('laptop');
+      window.history.replaceState(window.history.state, '', cleaned.toString());
+    }
+  } catch (_) {}
+}
+
 export function initLaptopModeForLesson({ container, unitData, unitId, lesson, lessonIndex }) {
   if (typeof document === 'undefined' || !container || !lesson) return;
   initGlobalLaptopModeHeader();
@@ -1533,11 +1930,13 @@ export function initLaptopModeForLesson({ container, unitData, unitId, lesson, l
     lessonId: String(lesson.id || `lesson_${Number(lessonIndex) + 1}`),
     lessonTitle: String(lesson.title || `Lesson ${Number(lessonIndex) + 1}`),
     lesson,
+    questions: [],
   };
 
   injectTypingBoxes(container, activeContext);
   injectExportDrawer(container);
   syncHeaderControls();
+  handleDeepLinkFromUrl(container);
 }
 
 if (typeof window !== 'undefined') {

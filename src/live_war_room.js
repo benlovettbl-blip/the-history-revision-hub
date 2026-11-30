@@ -255,6 +255,215 @@ async function apiPoll(roomCode) {
   return res.json();
 }
 
+const WARROOM_SESSION_KEY = 'hh_warroom_active_session_v1';
+
+// ============================================================================
+// QUIZLET-STYLE WEB AUDIO GROOVE & CLASSROOM SFX DIRECTOR (Host Projector)
+// ============================================================================
+const WR_MUSIC_MELODY = [
+  // Bar 1 (C major upbeat marimba)
+  523.25, 0, 659.25, 587.33, 659.25, 0, 783.99, 0,
+  659.25, 587.33, 523.25, 0, 587.33, 0, 0, 0,
+  // Bar 2 (A minor bouncy)
+  440.0, 0, 523.25, 659.25, 587.33, 0, 523.25, 0,
+  493.88, 0, 440.0, 392.0, 440.0, 0, 0, 0,
+  // Bar 3 (F major lift)
+  349.23, 0, 440.0, 523.25, 659.25, 0, 587.33, 523.25,
+  587.33, 0, 523.25, 440.0, 392.0, 0, 0, 0,
+  // Bar 4 (G7 -> C turnaround)
+  392.0, 0, 493.88, 587.33, 659.25, 0, 783.99, 659.25,
+  587.33, 0, 493.88, 587.33, 523.25, 0, 0, 0,
+];
+const WR_MUSIC_BASS = [
+  130.81, 0, 0, 130.81, 196.0, 0, 130.81, 0, 130.81, 0, 0, 196.0, 146.83, 0, 196.0, 0,
+  110.0, 0, 0, 110.0, 164.81, 0, 110.0, 0, 110.0, 0, 0, 164.81, 110.0, 0, 164.81, 0,
+  87.31, 0, 0, 87.31, 130.81, 0, 87.31, 0, 87.31, 0, 0, 130.81, 98.0, 0, 130.81, 0,
+  98.0, 0, 0, 98.0, 146.83, 0, 98.0, 0, 98.0, 0, 146.83, 0, 130.81, 0, 0, 0,
+];
+
+class WarRoomAudioDirector {
+  constructor() {
+    this.ctx = null;
+    this.musicEnabled = true;
+    this.sfxEnabled = true;
+    this.timerId = null;
+    this.step = 0;
+    this.mode = 'lobby'; // 'lobby' | 'round'
+  }
+
+  ensureCtx() {
+    if (typeof window === 'undefined') return null;
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return null;
+    if (!this.ctx) {
+      this.ctx = new AudioCtx();
+      window.__hhRegisterAudioCtx?.(this.ctx);
+    }
+    if (this.ctx.state === 'suspended') {
+      this.ctx.resume().catch(() => {});
+    }
+    return this.ctx;
+  }
+
+  startMusic(mode = 'lobby') {
+    this.mode = mode;
+    if (!this.musicEnabled) return;
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    if (this.timerId) clearInterval(this.timerId);
+    const stepMs = mode === 'round' ? 195 : 230;
+    this.timerId = setInterval(() => {
+      if (typeof document !== 'undefined' && document.hidden) return;
+      if (!this.musicEnabled || !this.ctx || this.ctx.state !== 'running') return;
+      this.playStep(this.step++);
+    }, stepMs);
+  }
+
+  setMode(mode) {
+    if (this.mode === mode && this.timerId) return;
+    this.mode = mode;
+    if (this.musicEnabled && this.timerId) {
+      this.startMusic(mode);
+    }
+  }
+
+  stopMusic() {
+    if (this.timerId) {
+      clearInterval(this.timerId);
+      this.timerId = null;
+    }
+  }
+
+  toggleMusic() {
+    this.musicEnabled = !this.musicEnabled;
+    if (this.musicEnabled) {
+      this.startMusic(this.mode);
+    } else {
+      this.stopMusic();
+    }
+    return this.musicEnabled;
+  }
+
+  toggleSfx() {
+    this.sfxEnabled = !this.sfxEnabled;
+    if (this.sfxEnabled) this.ensureCtx();
+    return this.sfxEnabled;
+  }
+
+  playStep(idx) {
+    const ctx = this.ctx;
+    if (!ctx) return;
+    const now = ctx.currentTime;
+    const mel = WR_MUSIC_MELODY[idx % WR_MUSIC_MELODY.length];
+    const bass = WR_MUSIC_BASS[idx % WR_MUSIC_BASS.length];
+    if (mel) this.tone(mel, 'triangle', now, 0.16, 0.055);
+    if (bass) this.tone(bass, 'sine', now, 0.22, 0.07);
+    if (idx % 4 === 0) this.kick(now, 0.055);
+    else if (idx % 4 === 2) this.hat(now, 0.02);
+  }
+
+  tone(freq, type, start, dur, vol) {
+    const ctx = this.ctx;
+    if (!ctx) return;
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, start);
+    g.gain.setValueAtTime(0.0008, start);
+    g.gain.linearRampToValueAtTime(vol, start + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0008, start + dur);
+    osc.connect(g);
+    g.connect(ctx.destination);
+    osc.start(start);
+    osc.stop(start + dur + 0.02);
+  }
+
+  kick(start, vol) {
+    const ctx = this.ctx;
+    if (!ctx) return;
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(128, start);
+    osc.frequency.exponentialRampToValueAtTime(48, start + 0.09);
+    g.gain.setValueAtTime(vol, start);
+    g.gain.exponentialRampToValueAtTime(0.0008, start + 0.1);
+    osc.connect(g);
+    g.connect(ctx.destination);
+    osc.start(start);
+    osc.stop(start + 0.11);
+  }
+
+  hat(start, vol) {
+    const ctx = this.ctx;
+    if (!ctx) return;
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = 'square';
+    osc.frequency.setValueAtTime(1900, start);
+    g.gain.setValueAtTime(vol, start);
+    g.gain.exponentialRampToValueAtTime(0.0005, start + 0.03);
+    osc.connect(g);
+    g.connect(ctx.destination);
+    osc.start(start);
+    osc.stop(start + 0.04);
+  }
+
+  playJoinPop() {
+    if (!this.sfxEnabled) return;
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    const now = ctx.currentTime;
+    this.tone(587.33, 'sine', now, 0.09, 0.08);
+    this.tone(880.0, 'sine', now + 0.06, 0.12, 0.08);
+  }
+
+  playTick() {
+    if (!this.sfxEnabled) return;
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    this.tone(980, 'triangle', ctx.currentTime, 0.055, 0.07);
+  }
+
+  playRevealChord() {
+    if (!this.sfxEnabled) return;
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    const now = ctx.currentTime;
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+      this.tone(f, 'triangle', now + i * 0.055, 0.32, 0.085);
+    });
+  }
+
+  playPodiumFanfare() {
+    if (!this.sfxEnabled) return;
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    const now = ctx.currentTime;
+    [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) => {
+      this.tone(f, 'triangle', now + i * 0.09, 0.45, 0.1);
+    });
+  }
+}
+
+const wrAudio = new WarRoomAudioDirector();
+
+function saveActivePupilSession(data) {
+  try {
+    if (!data) sessionStorage.removeItem(WARROOM_SESSION_KEY);
+    else sessionStorage.setItem(WARROOM_SESSION_KEY, JSON.stringify(data));
+  } catch {}
+}
+
+function loadActivePupilSession() {
+  try {
+    const raw = sessionStorage.getItem(WARROOM_SESSION_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
 // Live in-memory UI state
 const wrState = {
   role: null, // 'host' | 'pupil' | null
@@ -264,12 +473,15 @@ const wrState = {
   pupils: [],
   pollTimer: null,
   tickTimer: null,
+  prevPupilCount: 0,
+  lastTickSec: -1,
   // Pupil local state
   pupilId: '',
   selectedCallsign: MEDIEVAL_CALLSIGNS[0],
   selectedFaction: 'wessex',
   joinCodeInput: '',
   joinError: '',
+  localAnswers: [null, null, null, null],
   localSliderVal: 50,
   localSliderTouched: false,
   localEvidenceIdx: 0,
@@ -379,7 +591,8 @@ function renderHostProjectorHtml() {
   const round = scenario.rounds[rIdx] || scenario.rounds[0];
 
   const elapsedSecs = ctrl.roundStartedAt ? Math.floor((Date.now() - ctrl.roundStartedAt) / 1000) : 0;
-  const remainingSecs = Math.max(0, (ctrl.timerSecs || 45) - elapsedSecs);
+  const timerBudget = ctrl.timerSecs || 30;
+  const remainingSecs = Math.max(0, timerBudget - elapsedSecs);
 
   const standings = computeTeamStandings(
     scenario,
@@ -438,6 +651,21 @@ function renderHostProjectorHtml() {
                   </button>
                 </div>
               </div>
+
+              <div>
+                <div style="font-size: 0.68rem; font-weight: 800; color: #94a3b8; text-transform: uppercase; margin-bottom: 5px;">⏱️ Answer Timer per Round:</div>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;">
+                  ${[20, 30, 45]
+                    .map(
+                      (secs) => `
+                    <button type="button" onclick="window.hostSetWarRoomConfig({ timerSecs: ${secs} })" style="background: ${timerBudget === secs ? '#10b981' : '#1e293b'}; color: ${timerBudget === secs ? '#052e16' : '#cbd5e1'}; border: 1px solid ${timerBudget === secs ? '#34d399' : '#334155'}; border-radius: 8px; padding: 6px 8px; font-size: 0.76rem; font-weight: 900; cursor: pointer;">
+                      ${secs}s${secs === 30 ? ' ★' : ''}
+                    </button>
+                  `,
+                    )
+                    .join('')}
+                </div>
+              </div>
             </div>
           </div>
 
@@ -448,12 +676,12 @@ function renderHostProjectorHtml() {
 
         <!-- Right: 4 Medieval Realms Live Roster Muster -->
         <div style="background: rgba(15,23,42,0.82); border: 1.5px solid #334155; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 12px;">
-          <div style="display: flex; justify-content: space-between; align-items: center;">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
             <h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.3rem; color: #ffffff;">
               🛡️ Realm Muster Roll (${pupils.length} Joined · Zero Personal Data)
             </h3>
             <span style="background: rgba(16,185,129,0.16); color: #6ee7b7; border: 1px solid rgba(110,231,183,0.35); border-radius: 999px; padding: 3px 10px; font-size: 0.72rem; font-weight: 800;">
-              🔒 100% Callsign-Safe
+              🔒 Callsign-Safe · Tap any name to remove
             </span>
           </div>
 
@@ -473,7 +701,7 @@ function renderHostProjectorHtml() {
                         ? members
                             .map(
                               (m) =>
-                                `<span style="background: rgba(15,23,42,0.85); color: #f8fafc; border: 1px solid rgba(255,255,255,0.18); border-radius: 6px; padding: 3px 8px; font-size: 0.73rem; font-weight: 700;">${esc(m.callsign)}</span>`,
+                                `<button type="button" title="Tap to remove ${esc(m.callsign)} from the room" onclick="window.hostKickWarRoomPupil('${esc(m.id)}', '${esc(m.callsign).replace(/'/g, '&#39;')}')" style="background: rgba(15,23,42,0.88); color: #f8fafc; border: 1px solid rgba(255,255,255,0.22); border-radius: 6px; padding: 3px 8px; font-size: 0.73rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;"><span>${esc(m.callsign)}</span><span style="color:#f87171;font-weight:900;">&times;</span></button>`,
                             )
                             .join('')
                         : `<span style="font-size: 0.75rem; color: #94a3b8; font-style: italic;">Awaiting recruits…</span>`
@@ -601,25 +829,80 @@ function renderHostProjectorHtml() {
             }
           </div>
         `
-            : `
-          <div style="background: rgba(15,23,42,0.85); border: 1px solid #334155; border-radius: 14px; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
-            <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
-              <span style="font-size: 0.76rem; font-weight: 800; color: #94a3b8;">🛡️ Realm Lock-In (Choices hidden until Reveal):</span>
+            : (() => {
+                const votedPupils = pupils.filter(
+                  (p) => p.answers?.[rIdx] !== null && p.answers?.[rIdx] !== undefined,
+                );
+                const waitingPupils = pupils.filter(
+                  (p) => p.answers?.[rIdx] === null || p.answers?.[rIdx] === undefined,
+                );
+                const everyoneVoted = pupils.length > 0 && waitingPupils.length === 0;
+                const teamIconMap = new Map(teams.map((t) => [t.id, t.icon]));
+                return `
+          <!-- Two-Box Live Voting Tracker: Waiting to Vote vs Voted (Tap any name to remove) -->
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div style="background: rgba(15,23,42,0.88); border: 1.5px solid ${waitingPupils.length > 0 ? '#f59e0b' : '#334155'}; border-radius: 13px; padding: 11px 14px;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 7px;">
+                <span style="font-size: 0.78rem; font-weight: 900; color: #fbbf24; text-transform: uppercase; letter-spacing: 0.04em;">
+                  ⏳ Waiting to Vote (${waitingPupils.length})
+                </span>
+                <span style="font-size: 0.68rem; color: #94a3b8; font-weight: 700;">Tap name to kick</span>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 5px; min-height: 28px; align-items: center;">
+                ${
+                  waitingPupils.length > 0
+                    ? waitingPupils
+                        .map(
+                          (m) =>
+                            `<button type="button" title="Tap to remove ${esc(m.callsign)} from the room" onclick="window.hostKickWarRoomPupil('${esc(m.id)}', '${esc(m.callsign).replace(/'/g, '&#39;')}')" style="background: rgba(245,158,11,0.16); color: #fef3c7; border: 1px solid rgba(251,191,36,0.45); border-radius: 6px; padding: 3px 8px; font-size: 0.73rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;"><span>${teamIconMap.get(m.faction) || '🛡️'} ${esc(m.callsign)}</span><span style="color:#f87171;">&times;</span></button>`,
+                        )
+                        .join('')
+                    : `<span style="font-size: 0.78rem; color: #4ade80; font-weight: 800;">🎉 All pupils have locked in!</span>`
+                }
+              </div>
+            </div>
+
+            <div style="background: rgba(6,78,59,0.28); border: 1.5px solid #10b981; border-radius: 13px; padding: 11px 14px;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 7px;">
+                <span style="font-size: 0.78rem; font-weight: 900; color: #4ade80; text-transform: uppercase; letter-spacing: 0.04em;">
+                  ✅ Voted (${votedPupils.length})
+                </span>
+                <span style="font-size: 0.68rem; color: #a7f3d0; font-weight: 700;">Choices hidden until Reveal</span>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 5px; min-height: 28px; align-items: center;">
+                ${
+                  votedPupils.length > 0
+                    ? votedPupils
+                        .map(
+                          (m) =>
+                            `<button type="button" title="Tap to remove ${esc(m.callsign)} from the room" onclick="window.hostKickWarRoomPupil('${esc(m.id)}', '${esc(m.callsign).replace(/'/g, '&#39;')}')" style="background: rgba(16,185,129,0.22); color: #ecfdf5; border: 1px solid rgba(52,211,153,0.55); border-radius: 6px; padding: 3px 8px; font-size: 0.73rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;"><span>✓ ${teamIconMap.get(m.faction) || '🛡️'} ${esc(m.callsign)}</span><span style="color:#fca5a5;">&times;</span></button>`,
+                        )
+                        .join('')
+                    : `<span style="font-size: 0.75rem; color: #94a3b8; font-style: italic;">Votes will move here live…</span>`
+                }
+              </div>
+            </div>
+          </div>
+
+          <div style="background: rgba(15,23,42,0.85); border: 1px solid ${everyoneVoted ? '#22c55e' : '#334155'}; border-radius: 14px; padding: 11px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+              <span style="font-size: 0.74rem; font-weight: 800; color: #94a3b8;">🛡️ Realm Totals:</span>
               ${teams
                 .map((t) => {
                   const m = pupils.filter((p) => p.faction === t.id);
                   const done = m.filter(
                     (p) => p.answers?.[rIdx] !== null && p.answers?.[rIdx] !== undefined,
                   ).length;
-                  return `<span style="background: ${t.bg}; border: 1px solid ${t.border}; color: #ffffff; padding: 3px 10px; border-radius: 999px; font-size: 0.76rem; font-weight: 800;">${t.icon} ${esc(t.name)}: ${done}/${m.length}</span>`;
+                  return `<span style="background: ${t.bg}; border: 1px solid ${t.border}; color: #ffffff; padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 800;">${t.icon} ${esc(t.name)}: ${done}/${m.length}</span>`;
                 })
                 .join('')}
             </div>
-            <button id="btn-warroom-reveal" type="button" onclick="window.hostAdvanceWarRoom('reveal', ${rIdx})" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #0f172a; border: none; border-radius: 10px; padding: 11px 18px; font-size: 0.92rem; font-weight: 900; cursor: pointer;">
-              ✨ Reveal Historical Outcome Now
+            <button id="btn-warroom-reveal" type="button" onclick="window.hostAdvanceWarRoom('reveal', ${rIdx})" style="background: ${everyoneVoted ? 'linear-gradient(135deg, #22c55e 0%, #16a34a 100%)' : 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)'}; color: ${everyoneVoted ? '#ffffff' : '#0f172a'}; border: ${everyoneVoted ? '2px solid #86efac' : 'none'}; border-radius: 10px; padding: 11px 18px; font-size: 0.92rem; font-weight: 900; cursor: pointer; box-shadow: ${everyoneVoted ? '0 0 20px rgba(34,197,94,0.45)' : 'none'};">
+              ${everyoneVoted ? `✅ Everyone Voted (${votedPupils.length}/${pupils.length}) — Reveal Outcome Now!` : '✨ Reveal Historical Outcome Now'}
             </button>
           </div>
-        `
+        `;
+              })()
         }
       </div>
     `;
@@ -826,6 +1109,12 @@ function renderHostProjectorHtml() {
           <span style="background: #030712; border: 1.5px solid #38bdf8; color: #7dd3fc; font-family: monospace; font-size: 0.88rem; font-weight: 900; padding: 4px 12px; border-radius: 8px;">
             CODE: ${esc(ctrl.roomCode)}
           </span>
+          <button type="button" onclick="window.toggleWarRoomMusic()" title="Toggle Quizlet-style Classroom Music" style="background: ${wrAudio.musicEnabled ? 'rgba(16,185,129,0.22)' : 'rgba(255,255,255,0.08)'}; color: ${wrAudio.musicEnabled ? '#6ee7b7' : '#94a3b8'}; border: 1px solid ${wrAudio.musicEnabled ? '#34d399' : 'rgba(255,255,255,0.2)'}; border-radius: 8px; padding: 6px 10px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">
+            ${wrAudio.musicEnabled ? '🎵 Music On' : '🔇 Music Off'}
+          </button>
+          <button type="button" onclick="window.toggleWarRoomSfx()" title="Toggle Sound Effects (Join / Countdown / Reveal)" style="background: ${wrAudio.sfxEnabled ? 'rgba(56,189,248,0.18)' : 'rgba(255,255,255,0.08)'}; color: ${wrAudio.sfxEnabled ? '#7dd3fc' : '#94a3b8'}; border: 1px solid ${wrAudio.sfxEnabled ? '#38bdf8' : 'rgba(255,255,255,0.2)'}; border-radius: 8px; padding: 6px 10px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">
+            ${wrAudio.sfxEnabled ? '🔊 SFX' : '🔇 SFX'}
+          </button>
           <button type="button" onclick="window.closeLiveWarRoom()" style="background: rgba(255,255,255,0.1); color: #f8fafc; border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; padding: 6px 12px; font-size: 0.8rem; font-weight: 800; cursor: pointer;">
             ✕ Exit
           </button>
@@ -914,8 +1203,12 @@ function renderPupilLaptopHtml() {
   const phase = ctrl.phase;
   const rIdx = ctrl.roundIdx || 0;
   const round = scenario.rounds[rIdx] || scenario.rounds[0];
-  const myChoice = me.answers?.[rIdx];
+  const myChoice = me.answers?.[rIdx] ?? wrState.localAnswers?.[rIdx] ?? null;
   const optionLetters = ['A', 'B', 'C', 'D'];
+  const timerBudget = ctrl.timerSecs || 30;
+  const elapsedSecs = ctrl.roundStartedAt ? Math.floor((Date.now() - ctrl.roundStartedAt) / 1000) : 0;
+  const remainingSecs = Math.max(0, timerBudget - elapsedSecs);
+  const pctLeft = Math.max(0, Math.min(100, Math.round((remainingSecs / timerBudget) * 100)));
 
   let stageContent = '';
 
@@ -933,8 +1226,16 @@ function renderPupilLaptopHtml() {
   } else if (phase === 'round') {
     stageContent = `
       <div style="display: flex; flex-direction: column; gap: 10px;">
-        <div style="font-size: 0.72rem; font-weight: 900; color: #0284c7; text-transform: uppercase;">
-          Round ${rIdx + 1} · ${esc(round.date)}
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+          <div style="font-size: 0.72rem; font-weight: 900; color: #0284c7; text-transform: uppercase;">
+            Round ${rIdx + 1} · ${esc(round.date)}
+          </div>
+          <div id="warroom-pupil-clock" style="font-family: monospace; font-size: 0.9rem; font-weight: 900; color: ${remainingSecs <= 8 ? '#dc2626' : '#0f172a'}; background: ${remainingSecs <= 8 ? '#fef2f2' : '#f1f5f9'}; border: 1px solid ${remainingSecs <= 8 ? '#fca5a5' : '#cbd5e1'}; padding: 2px 8px; border-radius: 999px;">
+            ⏱️ ${remainingSecs}s
+          </div>
+        </div>
+        <div style="height: 6px; background: #e2e8f0; border-radius: 999px; overflow: hidden;">
+          <div id="warroom-pupil-bar" style="width: ${pctLeft}%; height: 100%; background: ${remainingSecs <= 8 ? '#ef4444' : '#0284c7'}; transition: width 0.45s linear;"></div>
         </div>
         <div style="font-size: 0.98rem; font-weight: 800; color: #0f172a; line-height: 1.38;">
           ${esc(round.prompt)}
@@ -1075,9 +1376,53 @@ function startWarRoomPolling() {
         const prevPhase = wrState.ctrl?.phase;
         const prevRound = wrState.ctrl?.roundIdx;
         wrState.ctrl = res.ctrl;
-        wrState.pupils = res.pupils || [];
+
+        // If teacher kicked this pupil, cleanly return them to the join screen
+        if (
+          wrState.role === 'pupil' &&
+          Array.isArray(res.ctrl.kickedIds) &&
+          res.ctrl.kickedIds.includes(wrState.pupilId)
+        ) {
+          stopTimers();
+          saveActivePupilSession(null);
+          wrState.roomCode = '';
+          wrState.ctrl = null;
+          wrState.pupils = [];
+          wrState.localAnswers = [null, null, null, null];
+          wrState.joinError = 'You were removed from the room by your teacher.';
+          renderWarRoomOverlay();
+          return;
+        }
+
+        const incomingPupils = res.pupils || [];
+        // Preserve this pupil's just-clicked local answer so eventual consistency never wipes it
+        if (wrState.role === 'pupil') {
+          const meIn = incomingPupils.find((p) => p.id === wrState.pupilId);
+          if (meIn) {
+            meIn.answers = Array.isArray(meIn.answers) ? [...meIn.answers] : [null, null, null, null];
+            for (let i = 0; i < 4; i++) {
+              if (
+                (meIn.answers[i] === null || meIn.answers[i] === undefined) &&
+                wrState.localAnswers[i] !== null &&
+                wrState.localAnswers[i] !== undefined
+              ) {
+                meIn.answers[i] = wrState.localAnswers[i];
+              }
+            }
+          }
+        }
+        wrState.pupils = incomingPupils;
+
+        if (wrState.role === 'host') {
+          if (incomingPupils.length > wrState.prevPupilCount) {
+            wrAudio.playJoinPop();
+          }
+          wrState.prevPupilCount = incomingPupils.length;
+        }
+
         if (prevPhase !== res.ctrl.phase || prevRound !== res.ctrl.roundIdx) {
           wrState.localSliderTouched = false;
+          wrState.lastTickSec = -1;
         }
         // Avoid wiping pupil text input while still on join screen
         const activeId = document.activeElement?.id || '';
@@ -1086,19 +1431,38 @@ function startWarRoomPolling() {
         }
       }
     } catch {}
-  }, 1300);
+  }, 1200);
 
-  if (wrState.role === 'host') {
-    wrState.tickTimer = setInterval(() => {
+  wrState.tickTimer = setInterval(() => {
+    if (wrState.ctrl?.phase !== 'round' || !wrState.ctrl.roundStartedAt) return;
+    const budget = wrState.ctrl.timerSecs || 30;
+    const elapsed = Math.floor((Date.now() - wrState.ctrl.roundStartedAt) / 1000);
+    const rem = Math.max(0, budget - elapsed);
+
+    if (wrState.role === 'host') {
       const clockEl = document.getElementById('warroom-host-clock');
-      if (clockEl && wrState.ctrl?.phase === 'round' && wrState.ctrl.roundStartedAt) {
-        const elapsed = Math.floor((Date.now() - wrState.ctrl.roundStartedAt) / 1000);
-        const rem = Math.max(0, (wrState.ctrl.timerSecs || 45) - elapsed);
+      if (clockEl) {
         clockEl.textContent = `${rem}s`;
-        clockEl.style.color = rem <= 10 ? '#f87171' : '#4ade80';
+        clockEl.style.color = rem <= 8 ? '#f87171' : '#4ade80';
       }
-    }, 500);
-  }
+      if (rem > 0 && rem <= 5 && rem !== wrState.lastTickSec) {
+        wrState.lastTickSec = rem;
+        wrAudio.playTick();
+      }
+    } else if (wrState.role === 'pupil') {
+      const pClock = document.getElementById('warroom-pupil-clock');
+      const pBar = document.getElementById('warroom-pupil-bar');
+      if (pClock) {
+        pClock.textContent = `⏱️ ${rem}s`;
+        pClock.style.color = rem <= 8 ? '#dc2626' : '#0f172a';
+      }
+      if (pBar) {
+        const pct = Math.max(0, Math.min(100, Math.round((rem / budget) * 100)));
+        pBar.style.width = `${pct}%`;
+        pBar.style.background = rem <= 8 ? '#ef4444' : '#0284c7';
+      }
+    }
+  }, 500);
 }
 
 // ============================================================================
@@ -1157,6 +1521,9 @@ export function registerLiveWarRoomGlobals() {
     wrState.hostToken = res.hostToken;
     wrState.ctrl = res.ctrl;
     wrState.pupils = [];
+    wrState.prevPupilCount = 0;
+    wrState.lastTickSec = -1;
+    wrAudio.startMusic('lobby');
     renderWarRoomOverlay();
     startWarRoomPolling();
   };
@@ -1171,8 +1538,41 @@ export function registerLiveWarRoomGlobals() {
     });
     if (res?.ok && res.ctrl) {
       wrState.ctrl = res.ctrl;
+      if (Array.isArray(res.pupils)) wrState.pupils = res.pupils;
       renderWarRoomOverlay();
     }
+  };
+
+  window.hostKickWarRoomPupil = async function (pupilId, callsign = '') {
+    if (wrState.role !== 'host' || !wrState.roomCode || !pupilId) return;
+    const label = callsign ? `"${callsign}"` : 'this pupil';
+    if (typeof window.confirm === 'function' && !window.confirm(`Remove ${label} from the War Room?`)) {
+      return;
+    }
+    wrState.pupils = (wrState.pupils || []).filter((p) => p.id !== pupilId);
+    renderWarRoomOverlay();
+    const res = await apiPost({
+      action: 'warroom_host',
+      roomCode: wrState.roomCode,
+      hostToken: wrState.hostToken,
+      kickPupilId: pupilId,
+    });
+    if (res?.ok && res.ctrl) {
+      wrState.ctrl = res.ctrl;
+      if (Array.isArray(res.pupils)) wrState.pupils = res.pupils;
+      wrState.prevPupilCount = wrState.pupils.length;
+      renderWarRoomOverlay();
+    }
+  };
+
+  window.toggleWarRoomMusic = function () {
+    wrAudio.toggleMusic();
+    renderWarRoomOverlay();
+  };
+
+  window.toggleWarRoomSfx = function () {
+    wrAudio.toggleSfx();
+    renderWarRoomOverlay();
   };
 
   window.hostAdvanceWarRoom = async function (phase, roundIdx = 0) {
@@ -1186,6 +1586,22 @@ export function registerLiveWarRoomGlobals() {
     });
     if (res?.ok && res.ctrl) {
       wrState.ctrl = res.ctrl;
+      // Immediately apply fresh pupils returned by warroom_host so early Reveal logs every vote!
+      if (Array.isArray(res.pupils)) {
+        wrState.pupils = res.pupils;
+      }
+      if (phase === 'round') {
+        wrState.lastTickSec = -1;
+        wrAudio.setMode('round');
+      } else if (phase === 'reveal') {
+        wrAudio.setMode('lobby');
+        wrAudio.playRevealChord();
+      } else if (phase === 'podium') {
+        wrAudio.stopMusic();
+        wrAudio.playPodiumFanfare();
+      } else {
+        wrAudio.setMode('lobby');
+      }
       renderWarRoomOverlay();
     }
   };
@@ -1201,6 +1617,7 @@ export function registerLiveWarRoomGlobals() {
 
   window.openLiveWarRoomJoin = async function (prefillCode = '') {
     stopTimers();
+    const savedSess = loadActivePupilSession();
     wrState.role = 'pupil';
     wrState.roomCode = '';
     wrState.pupilId = getOrCreatePupilDeviceId();
@@ -1208,11 +1625,16 @@ export function registerLiveWarRoomGlobals() {
     wrState.submitting = false;
     wrState.ctrl = null;
     wrState.pupils = [];
+    wrState.localAnswers = [null, null, null, null];
     wrState.selectedCallsign =
+      savedSess?.callsign ||
       MEDIEVAL_CALLSIGNS[Math.floor(Math.random() * MEDIEVAL_CALLSIGNS.length)];
     const factions = ['wessex', 'normandy', 'mercia', 'northumbria'];
-    wrState.selectedFaction = factions[Math.floor(Math.random() * factions.length)];
-    wrState.joinCodeInput = prefillCode ? String(prefillCode).trim().toUpperCase() : '';
+    wrState.selectedFaction =
+      savedSess?.faction || factions[Math.floor(Math.random() * factions.length)];
+    wrState.joinCodeInput = prefillCode
+      ? String(prefillCode).trim().toUpperCase()
+      : savedSess?.roomCode || '';
     renderWarRoomOverlay();
 
     if (wrState.joinCodeInput) {
@@ -1310,6 +1732,12 @@ export function registerLiveWarRoomGlobals() {
       wrState.roomCode = code;
       wrState.ctrl = res.ctrl;
       if (res.pupil?.callsign) wrState.selectedCallsign = res.pupil.callsign;
+      if (Array.isArray(res.pupil?.answers)) wrState.localAnswers = [...res.pupil.answers];
+      saveActivePupilSession({
+        roomCode: code,
+        callsign: wrState.selectedCallsign,
+        faction: res.pupil?.faction || wrState.selectedFaction,
+      });
       const pollRes = await apiPoll(code);
       if (pollRes?.ok) {
         wrState.ctrl = pollRes.ctrl;
@@ -1329,15 +1757,14 @@ export function registerLiveWarRoomGlobals() {
   window.submitWarRoomRoundChoice = async function (choiceIdx) {
     if (wrState.role !== 'pupil' || !wrState.roomCode || !wrState.ctrl) return;
     const rIdx = wrState.ctrl.roundIdx || 0;
+    wrState.localAnswers[rIdx] = choiceIdx;
     const me = (wrState.pupils || []).find((p) => p.id === wrState.pupilId);
-    let fullAnswers = [null, null, null, null];
+    let fullAnswers = [...wrState.localAnswers];
     if (me) {
       me.answers = me.answers || [null, null, null, null];
       me.answers[rIdx] = choiceIdx;
       fullAnswers = [...me.answers];
       renderWarRoomOverlay();
-    } else {
-      fullAnswers[rIdx] = choiceIdx;
     }
     const res = await apiPost({
       action: 'warroom_pupil',
@@ -1347,6 +1774,16 @@ export function registerLiveWarRoomGlobals() {
       choiceIdx,
       answers: fullAnswers,
     });
+    if (res?.kicked) {
+      stopTimers();
+      saveActivePupilSession(null);
+      wrState.roomCode = '';
+      wrState.ctrl = null;
+      wrState.pupils = [];
+      wrState.joinError = 'You were removed from the room by your teacher.';
+      renderWarRoomOverlay();
+      return;
+    }
     if (res?.ok && res.pupil) {
       const idx = (wrState.pupils || []).findIndex((p) => p.id === wrState.pupilId);
       if (idx >= 0) wrState.pupils[idx] = res.pupil;
@@ -1387,10 +1824,12 @@ export function registerLiveWarRoomGlobals() {
 
   window.closeLiveWarRoom = function () {
     stopTimers();
+    wrAudio.stopMusic();
     wrState.role = null;
     wrState.roomCode = '';
     wrState.ctrl = null;
     wrState.pupils = [];
+    wrState.localAnswers = [null, null, null, null];
     renderWarRoomOverlay();
   };
 }
