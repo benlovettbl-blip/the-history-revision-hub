@@ -67,20 +67,18 @@ export function resolveLessonCardImage(lesson, unitIdOverride = '') {
 
   // 0. Curated Iconic Visual Registry (prioritises high-recognition portraits/artefacts over generic skylines)
   const activeUnitId =
-    unitIdOverride || (typeof window !== 'undefined' && window.currentUnitId) || '';
+    unitIdOverride ||
+    lesson.unitId ||
+    lesson.unit_id ||
+    (typeof window !== 'undefined' && window.currentUnitId) ||
+    '';
   const iconic = getIconicLessonVisuals(activeUnitId, lesson);
   if (iconic && iconic.cardImage && isValidCardPhoto(iconic.cardImage)) {
     return iconic.cardImage;
   }
 
-  // 1. Mandatory hardcoded historical protections for high-stakes GCSE turning points
-  const isCME =
-    activeUnitId.startsWith('cme') ||
-    (lesson.title &&
-      (lesson.title.includes('Oslo') ||
-        lesson.title.includes('Munich') ||
-        lesson.title.includes('British Mandate') ||
-        lesson.title.includes('Arab-Israeli')));
+  // 1. Mandatory hardcoded historical protections for Conflict in the Middle East (strictly unit-scoped)
+  const isCME = activeUnitId === 'cme_new' || activeUnitId === 'cme' || activeUnitId.startsWith('cme_');
 
   if (
     isCME &&
@@ -172,6 +170,9 @@ export function resolveLessonCardImage(lesson, unitIdOverride = '') {
 }
 
 export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitData) {
+  if (!currentUnitId && unitData?.id) {
+    currentUnitId = unitData.id;
+  }
   let lessonsHTML = `
       <style>
         .premium-banner {
@@ -978,7 +979,10 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
 
             if (imgUrl.includes('edward_jenner')) {
               cardPos = 'center 15%';
-            } else if (imgUrl.includes('oslo_handshake') || lesson.id === 'lesson_11' || lesson.id === 'lesson_13') {
+            } else if (
+              imgUrl.includes('oslo_handshake') ||
+              (currentUnitId === 'cme_new' && (lesson.id === 'lesson_11' || lesson.id === 'lesson_13'))
+            ) {
               cardPos = 'center 20%';
             }
             cardPos = String(cardPos || 'center 22%').replace(/\bcentre\b/gi, 'center');
@@ -1087,7 +1091,10 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
 
           if (imgUrl.includes('edward_jenner')) {
             cardPos = 'center 15%';
-          } else if (imgUrl.includes('oslo_handshake') || lesson.id === 'lesson_13') {
+          } else if (
+            imgUrl.includes('oslo_handshake') ||
+            (currentUnitId === 'cme_new' && (lesson.id === 'lesson_11' || lesson.id === 'lesson_13'))
+          ) {
             cardPos = 'center 20%';
           }
 

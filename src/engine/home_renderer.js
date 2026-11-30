@@ -23,8 +23,8 @@ export function renderHomepage() {
 
   let lessonsHTML = renderKeyTopicLessonsHTML(
     unitData,
-    window.currentUnitId,
-    window.currentUnitData,
+    activeUnitId,
+    window.currentUnitData || unitData,
   );
 
   let topSectionHTML = '';
