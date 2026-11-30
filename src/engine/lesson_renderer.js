@@ -1103,6 +1103,53 @@ export function renderLesson(lesson) {
     formatBoldFn: formatBold,
   });
 
+  const cleanArchivalDrawerTitle = (rawTitle, fallback = 'Archival Evidence') => {
+    if (!rawTitle || !String(rawTitle).trim()) return fallback;
+    let t = String(rawTitle)
+      .trim()
+      .replace(/^(?:Source|Map|Diagram)\s+[A-Z0-9]+\s*(?:\([^)]+\))?\s*[:–—-]*\s*/i, '')
+      .replace(/^\([^)]{2,60}\)\s*[:–—-]+\s*/, '')
+      .trim();
+    // If 3+ parentheticals remain (e.g. "Articles 231 (War Guilt) & 232 (Reparations) (1919)"), unwrap inline glosses first
+    if ((t.match(/\(/g) || []).length >= 3) {
+      t = t.replace(/\s*\((War Guilt|Reparations)\)/gi, '');
+    }
+    // Convert back-to-back ") (1919)" or ") (June 1948)" into "), 1919"
+    t = t.replace(
+      /\)\s+\(((?:c\.\s*)?(?:[A-Z][a-z]+\s+|\d{1,2}\s+[A-Z][a-z]+\s+)?\d{4}(?:[–-]\d{2,4})?)\)\s*$/,
+      '), $1',
+    );
+    return t.replace(/\s{2,}/g, ' ').trim() || fallback;
+  };
+
+  const shouldRenderVoicePill = (voiceLabel, cleanedTitle) => {
+    if (!voiceLabel || !String(voiceLabel).trim()) return false;
+    const stop = new Set(['the', 'and', 'for', 'from', 'with', 'art', 'articles', 'article', 'source']);
+    const tok = (s) =>
+      String(s || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, ' ')
+        .split(' ')
+        .filter((w) => w.length >= 3 && !stop.has(w));
+    const vTokens = tok(voiceLabel);
+    if (vTokens.length === 0) return false;
+    const tSet = new Set(tok(cleanedTitle));
+    const overlap = vTokens.filter((w) => tSet.has(w)).length / vTokens.length;
+    return overlap < 0.5;
+  };
+
+  const stripCatalogueShelfmarksForPupil = (rawStr) => {
+    if (!rawStr) return '';
+    return String(rawStr)
+      .replace(/\bTreaty\s+Series\s+No\.\s*\d+\s*(?:\([^)]*\))?\s*\/\s*/gi, '')
+      .replace(/\s*\((?:FO|WO|CAB|HO|CO|ADM|SP|PREM|AIR|KV|MEPO|LAB|BT|T|PRO)\s*[0-9A-Z/._\s-]+\)/g, '')
+      .replace(/\s*\((?:IWM|NARA|USHMM|LoC|BL)\s+[0-9A-Z/._\s:-]+\)/gi, '')
+      .replace(/\s*\((?:\d{4},\s*)?Cmd?\.?\s*\d+\)/gi, '')
+      .replace(/\s+([.,;:])/g, '$1')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
+  };
+
   // Note: Teacher Guidance, Pedagogical Primers, and Hinge Questions
   // are routed to the Departmental Portal (?view=department-portal) for staff lesson planning.
 
@@ -1156,9 +1203,10 @@ export function renderLesson(lesson) {
         unitId === 'great_war_part2' ||
         window.currentUnitId === 'great_war_part2'
       ) {
-        const displayTitle = source.title
-          ? source.title.replace(/^(?:Source|Map|Diagram)\s+[A-Z0-9]+[:\s-]*/i, '').trim()
-          : source.caption || 'Archival Evidence';
+        const displayTitle = cleanArchivalDrawerTitle(
+          source.title,
+          source.caption || 'Archival Evidence',
+        );
         const rawSrc = source.image || source.src || source.source;
         const sourceImgUrl = rawSrc ? getAssetUrl(rawSrc) : '';
         const sourceText = (source.text || source.content || '').trim();
@@ -1210,7 +1258,7 @@ export function renderLesson(lesson) {
           ? ` data-studio-source-audio="${String(source.studio_audio).replace(/"/g, '&quot;')}" data-studio-voice-label="${String(source.studio_voice_label || 'Living Archive').replace(/"/g, '&quot;')}"`
           : '';
         const standaloneVoicePill =
-          source.studio_audio && source.studio_voice_label
+          source.studio_audio && shouldRenderVoicePill(source.studio_voice_label, displayTitle)
             ? `<span class="living-archive-voice-pill" style="font-size: 0.67rem; font-weight: 700; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 2px 7px; border-radius: 999px; white-space: nowrap;">${String(source.studio_voice_label).replace(/</g, '&lt;')}</span>`
             : '';
 
@@ -1237,7 +1285,13 @@ export function renderLesson(lesson) {
             </summary>
             <div class="eee-source-content" style="padding: 10px 14px; background: #ffffff; border-top: 1px solid #e2e8f0;">
               ${(() => {
-                const provStr = String(citationText || contextText || displayTitle || '').trim();
+                const cleanCit = stripCatalogueShelfmarksForPupil(citationText);
+                const cleanCtx = stripCatalogueShelfmarksForPupil(contextText);
+                const provStr = String(
+                  cleanCit && cleanCtx && !cleanCtx.toLowerCase().includes(cleanCit.toLowerCase())
+                    ? `${cleanCit.replace(/[.]+$/, '')}. ${cleanCtx}`
+                    : cleanCtx || cleanCit || displayTitle || '',
+                ).trim();
                 const shortProv = (provStr.match(/[^.!?]+[.!?]+(?:\s+[^.!?]+[.!?]+)?/) || [provStr])[0].trim();
                 const formattedShortProv = formatKs2SourceProvenanceHtml(
                   typeof window !== 'undefined' && window.formatBold ? window.formatBold(shortProv) : shortProv,
@@ -4472,20 +4526,21 @@ export function renderLesson(lesson) {
           }
         }
 
-        const displayTitleForStrip = rawSource.title
-          ? rawSource.title.replace(/^(?:Source|Map|Diagram)\s+[A-Z0-9]+[:\s-]*/i, '').trim()
-          : rawSource.caption || 'Archival Primary Record';
+        const displayTitleForStrip = cleanArchivalDrawerTitle(
+          rawSource.title,
+          rawSource.caption || 'Archival Primary Record',
+        );
 
         // Build clean 1–2 sentence Edexcel-style Top Provenance & Context Strip (zero repeated titles or spoilers)
         const buildTopProvenanceStripHtml = () => {
-          const provRaw = String(
-            rawSource.provenance || rawSource.citation || rawSource.attribution || '',
-          ).trim();
-          const ctxRaw = String(
-            cleanContextVal || rawSource.intro || rawSource.caption || '',
-          )
-            .replace(/\s+/g, ' ')
-            .trim();
+          const provRaw = stripCatalogueShelfmarksForPupil(
+            String(rawSource.provenance || rawSource.citation || rawSource.attribution || '').trim(),
+          );
+          const ctxRaw = stripCatalogueShelfmarksForPupil(
+            String(cleanContextVal || rawSource.intro || rawSource.caption || '')
+              .replace(/\s+/g, ' ')
+              .trim(),
+          );
 
           const takeTwoSentences = (s) => {
             if (!s) return '';
@@ -4787,9 +4842,10 @@ export function renderLesson(lesson) {
 
         if (isAccordionUnit) {
           const sLetter = bLetter;
-          const displayTitle = rawSource.title
-            ? rawSource.title.replace(/^(?:Source|Map|Diagram)\s+[A-Z0-9]+[:\s-]*/i, '').trim()
-            : rawSource.caption || 'Archival Primary Record';
+          const displayTitle = cleanArchivalDrawerTitle(
+            rawSource.title,
+            rawSource.caption || 'Archival Primary Record',
+          );
 
           const drawerPillLabel = hasPerspectivePair
             ? sLetter
@@ -4803,7 +4859,7 @@ export function renderLesson(lesson) {
             ? ` data-studio-source-audio="${String(rawSource.studio_audio).replace(/"/g, '&quot;')}" data-studio-voice-label="${String(rawSource.studio_voice_label || 'Living Archive').replace(/"/g, '&quot;')}"`
             : '';
           const studioSrcVoicePill =
-            rawSource.studio_audio && rawSource.studio_voice_label
+            rawSource.studio_audio && shouldRenderVoicePill(rawSource.studio_voice_label, displayTitle)
               ? `<span class="living-archive-voice-pill" style="font-size: 0.67rem; font-weight: 700; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 2px 7px; border-radius: 999px; white-space: nowrap;">${String(rawSource.studio_voice_label).replace(/</g, '&lt;')}</span>`
               : '';
 
@@ -6944,18 +7000,26 @@ export function renderLesson(lesson) {
                 : isLocalKs3
                   ? 'Enquiry Writing Task'
                   : 'Task 4: Analytical Synthesis & Historical Essay');
+            const isEvaluativeKs3 = /how\s+far|to\s+what\s+extent|agree|evaluative|capstone\s+verdict/i.test(
+              `${task.type || ''} ${task.title || ''} ${task.topic || ''} ${task.question || ''}`,
+            );
+            const isShortSingleParaKs3 =
+              !isEvaluativeKs3 &&
+              /explain\s+one\s+(?:consequence|way|difference|similarity)|1\s*paragraph|short\s+historical\s+explanation/i.test(
+                `${task.type || ''} ${task.tariff || ''} ${task.title || ''} ${task.topic || ''} ${task.question || ''}`,
+              );
             const badgeText =
               task.badge ||
               (isLocalKs2
                 ? 'Key Stage 2 Historian Challenge'
                 : isLocalKs3
                   ? task.type === 'narrative_account' || task.type === 'narrative_account_8m'
-                    ? 'KS3 CHRONOLOGICAL NARRATIVE &bull; 3 PARAGRAPHS'
-                    : /how\s+far|agree|evaluative/i.test(
-                          `${task.type || ''} ${task.topic || ''} ${task.question || ''}`,
-                        )
-                      ? 'KS3 EVALUATIVE ESSAY &bull; BALANCED JUDGEMENT'
-                      : 'KS3 ENQUIRY WRITING &bull; CAUSAL EXPLANATION'
+                    ? 'KS3 CHRONOLOGICAL NARRATIVE &bull; 3 STEPS'
+                    : isEvaluativeKs3
+                      ? 'KS3 JUDGEMENT ESSAY &bull; 2 PEELs + VERDICT'
+                      : isShortSingleParaKs3
+                        ? 'KS3 SHORT EXPLANATION &bull; 1 PEEL PARAGRAPH'
+                        : 'KS3 ENQUIRY WRITING &bull; 2 PEEL PARAGRAPHS'
                   : 'GCSE Analytical Masterclass');
             const questionPrompt = task.question || task.text || task.prompt || '';
             const hints = Array.isArray(task.hints) ? task.hints : [];
@@ -6972,13 +7036,21 @@ export function renderLesson(lesson) {
               (task.scaffolding && task.scaffolding.connective_bank) ||
               (isKs2
                 ? ks2Connectives
-                : [
-                  'To a large extent, it can be argued that...',
-                  'In particular, a decisive factor was...',
-                  'Furthermore, this created severe consequences because...',
-                  'On the other hand, an alternative perspective is that...',
-                  'In conclusion, the decisive reason why...',
-                ]);
+                : isEvaluativeKs3
+                  ? [
+                      'On the one hand...',
+                      'For example...',
+                      'This meant that...',
+                      'On the other hand...',
+                      'Overall, I mostly...',
+                    ]
+                  : [
+                      'For example...',
+                      'This meant that...',
+                      'As a result...',
+                      'Furthermore...',
+                      'Therefore...',
+                    ]);
 
             const taskScaf = task.scaffolding || {};
             const structureStrip = Array.isArray(taskScaf.structure_strip) ? taskScaf.structure_strip : [];
@@ -7022,23 +7094,41 @@ export function renderLesson(lesson) {
                 ? 'Historical Interpretations for This Enquiry:'
                 : isSourceStimulus
                   ? 'Primary Sources for This Enquiry:'
-                  : 'You may use the following in your answer:';
+                  : isLocalKs3 || isLocalKs2
+                    ? 'Suggested Ideas from This Enquiry:'
+                    : 'You may use the following in your answer:';
               const stimFooter = isPureInterpDiff
                 ? 'Support your comparison with specific details from both interpretations.'
                 : isInterpStimulus
-                  ? 'Explain your answer using the interpretations and your contextual historical knowledge.'
+                  ? 'Support your answer using details from both interpretations and your own knowledge from the lesson.'
                   : isSourceStimulus
-                    ? 'Evaluate both content and provenance using your contextual historical knowledge.'
-                    : 'You must also use information of your own.';
-              stimulusHtml = `
-                <div class="edexcel-stimulus-bullet-box" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-left: 4px solid #0284c7; border-radius: 6px; padding: 10px 14px; margin: 0 0 12px 0; font-size: 0.88rem; color: #0c4a6e;">
-                  <strong style="text-transform: uppercase; font-size: 0.74rem; letter-spacing: 0.5px; color: #0284c7; display: block; margin-bottom: 5px;"><i class="fa-solid ${isInterpStimulus || isSourceStimulus ? 'fa-scroll' : 'fa-list-check'}" style="margin-right: 5px;"></i> ${stimHeader}</strong>
-                  <ul style="margin: 0; padding-left: 20px; line-height: 1.5;">
-                    ${stimulusList.map((st) => `<li style="margin-bottom: ${isInterpStimulus || isSourceStimulus ? '6px' : '2px'};">${formatBold ? formatBold(st) : st}</li>`).join('')}
-                  </ul>
-                  <span style="display: block; font-size: 0.78rem; font-style: italic; color: #64748b; margin-top: 4px;">${stimFooter}</span>
-                </div>
-              `;
+                    ? 'Support your answer using details from the sources and your own knowledge from the lesson.'
+                    : isLocalKs3 || isLocalKs2
+                      ? 'Use these ideas alongside specific evidence from the lesson.'
+                      : 'You must also use information of your own.';
+              if (isLocalKs3 && !isInterpStimulus && !isSourceStimulus) {
+                stimulusHtml = `
+                  <details class="ks3-factor-ideas-drawer" style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 3.5px solid #0284c7; border-radius: 6px; padding: 7px 12px; margin: 0 0 10px 0; font-size: 0.85rem; color: #0c4a6e;">
+                    <summary style="cursor: pointer; font-weight: 700; color: #0369a1; font-size: 0.8rem; display: flex; align-items: center; gap: 6px; user-select: none;">
+                      <i class="fa-regular fa-lightbulb" style="color: #0284c7;"></i>
+                      <span>Need Factor Ideas? <span style="font-weight: 500; color: #64748b;">(Optional — choose any factors from your lesson notes)</span></span>
+                    </summary>
+                    <ul style="margin: 8px 0 2px 0; padding-left: 20px; line-height: 1.5; color: #1e293b;">
+                      ${stimulusList.map((st) => `<li style="margin-bottom: 3px;">${formatBold ? formatBold(st) : st}</li>`).join('')}
+                    </ul>
+                  </details>
+                `;
+              } else {
+                stimulusHtml = `
+                  <div class="edexcel-stimulus-bullet-box" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-left: 4px solid #0284c7; border-radius: 6px; padding: 10px 14px; margin: 0 0 12px 0; font-size: 0.88rem; color: #0c4a6e;">
+                    <strong style="text-transform: uppercase; font-size: 0.74rem; letter-spacing: 0.5px; color: #0284c7; display: block; margin-bottom: 5px;"><i class="fa-solid ${isInterpStimulus || isSourceStimulus ? 'fa-scroll' : 'fa-list-check'}" style="margin-right: 5px;"></i> ${stimHeader}</strong>
+                    <ul style="margin: 0; padding-left: 20px; line-height: 1.5;">
+                      ${stimulusList.map((st) => `<li style="margin-bottom: ${isInterpStimulus || isSourceStimulus ? '6px' : '2px'};">${formatBold ? formatBold(st) : st}</li>`).join('')}
+                    </ul>
+                    <span style="display: block; font-size: 0.78rem; font-style: italic; color: #64748b; margin-top: 4px;">${stimFooter}</span>
+                  </div>
+                `;
+              }
             }
 
             let peelHtml = '';
@@ -7130,20 +7220,121 @@ export function renderLesson(lesson) {
 
             let scaffoldingItemsHtml = '';
 
-            // 1. Structure Strip or PEEL Hints
+            // 1. KS3 Writing Target Banner (1-line content-neutral structure rule)
+            if (isLocalKs3 && structureStrip.length > 0) {
+              const stripRawJson = JSON.stringify(structureStrip);
+              const isNarrativeKs3 = task.type === 'narrative_account' || task.type === 'narrative_account_8m';
+              const targetSummary = isEvaluativeKs3 && structureStrip.length === 3
+                ? '<strong>Writing Target:</strong> Write <strong>1 Agree PEEL</strong> + <strong>1 Disagree PEEL</strong> + a <strong>2–3 sentence Final Verdict</strong> (come off the 50/50 fence — no introduction needed).'
+                : structureStrip.length === 2 && /PEEL/i.test(stripRawJson)
+                  ? '<strong>Writing Target:</strong> Choose <strong>any 2 factors</strong> from your lesson notes and write <strong>2 PEEL paragraphs</strong> (Point, Evidence, Explain, Link — no intro or conclusion).'
+                  : isNarrativeKs3
+                    ? '<strong>Writing Target:</strong> Write <strong>3 short chronological paragraphs</strong> (Beginning &rarr; Turning Point &rarr; Outcome) using causal links.'
+                    : isShortSingleParaKs3
+                      ? '<strong>Writing Target:</strong> Write <strong>1 crisp PEEL paragraph</strong> with specific evidence from the lesson.'
+                      : '<strong>Writing Target:</strong> Structure your answer cleanly using specific evidence from the lesson.';
+              scaffoldingItemsHtml += `
+                <div style="background: #f0f9ff; border: 1px solid #bae6fd; border-left: 4px solid #0284c7; border-radius: 6px; padding: 8px 12px; font-size: 0.85rem; color: #0c4a6e; line-height: 1.45;">
+                  <i class="fa-solid fa-bullseye" style="color: #0284c7; margin-right: 6px;"></i> ${targetSummary}
+                </div>
+              `;
+            }
+
+            // 2. Sentence Starters (Content-Neutral PEEL Stems — Visible First)
+            if (sentenceStarters.length > 0) {
+              scaffoldingItemsHtml += `
+                <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 10px 14px;">
+                  <strong style="display: block; font-size: 0.78rem; text-transform: uppercase; color: #1d4ed8; letter-spacing: 0.5px; margin-bottom: 6px;">
+                    <i class="fa-solid fa-pen-fancy" style="margin-right: 6px;"></i> Sentence Starters
+                  </strong>
+                  <ul style="margin: 0; padding-left: 18px; font-size: 0.86rem; color: #1e40af; line-height: 1.55;">
+                    ${sentenceStarters.map((s) => `<li style="margin-bottom: 4px;">${formatBold ? formatBold(s) : s}</li>`).join('')}
+                  </ul>
+                </div>
+              `;
+            }
+
+            // 3. Analytical Connectives Bank (Tap to Cross Off)
+            if (essayConnectives.length > 0) {
+              scaffoldingItemsHtml += `
+                <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px;">
+                  <div style="font-size: 0.78rem; font-weight: 700; color: #0369a1; text-transform: uppercase; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i> ${isKs2 ? 'Helpful Sentence Starters:' : task.type === 'narrative_account' ? 'Chronological &amp; Causal Connectives:' : 'Analytical Connectives:'}
+                  </div>
+                  <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+                    ${essayConnectives.map((c) => `<span class="wb-interactive-chip" data-action="toggle-wb-chip" role="button" tabindex="0" title="Tap to cross off once used" style="background: #ffffff; border: 1px solid #bfdbfe; color: #1e40af; padding: 3px 10px; border-radius: 12px; font-size: 0.8rem; font-weight: 600;">${c}</span>`).join('')}
+                  </div>
+                </div>
+              `;
+            }
+
+            // 4. Optional Auto-Collapsed Paragraph Clue Drawers (We Do -> You Do: Teacher/Pupil Unpacks One Only)
             if (structureStrip.length > 0) {
+              const stripHeading = isLocalKs2
+                ? 'Historian Paragraph Plan'
+                : 'Optional Paragraph Clues <span style="font-weight: 500; text-transform: none; letter-spacing: 0; color: #64748b;">(Collapsed by default &mdash; click one to unpack if needed)</span>';
               scaffoldingItemsHtml += `
                 <div>
-                  <div style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; color: #0284c7; letter-spacing: 0.5px; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
-                    <i class="fa-solid fa-layer-group"></i> Analytical Structure Strip (Paragraph Progression)
+                  <div style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; color: #0284c7; letter-spacing: 0.5px; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+                    <i class="fa-solid fa-layer-group"></i> <span>${stripHeading}</span>
                   </div>
-                  <div style="display: flex; flex-direction: column; gap: 7px;">
+                  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 9px; align-items: start;">
                     ${structureStrip
-                  .map((step) => {
-                    const stepText = typeof step === 'string' ? step : (step.prompt || step.text || '');
+                  .map((step, sIdx) => {
+                    let colLabel = '';
+                    let bodyText = '';
+                    let stepStarter = '';
+                    if (typeof step === 'object' && step !== null) {
+                      colLabel = String(step.col || step.label || step.step || '').replace(/^\*\*|\*\*$/g, '').trim();
+                      bodyText = String(step.prompt || step.text || '').trim();
+                      stepStarter = String(step.starter || '').trim();
+                    } else {
+                      const rawStr = String(step || '').trim();
+                      const boldLead = rawStr.match(/^\*\*([^*]+)\*\*\s*(?:[:—–-]\s*)?([\s\S]*)$/);
+                      const colonLead = !boldLead ? rawStr.match(/^([^:]{3,65}):\s+([\s\S]+)$/) : null;
+                      const dashLead = !boldLead && !colonLead ? rawStr.match(/^([^—–]{3,65})\s+[—–]\s+([\s\S]+)$/) : null;
+                      const m = boldLead || colonLead || dashLead;
+                      if (m) {
+                        colLabel = m[1].trim();
+                        bodyText = m[2].trim();
+                      } else {
+                        colLabel = `Step ${sIdx + 1}`;
+                        bodyText = rawStr;
+                      }
+                    }
+                    const isVerdictStep = /verdict|judg(?:e)?ment|conclusion/i.test(colLabel);
+                    const isDisagreeStep = /disagree|against|counter|other\s+hand|view\s*2|interpretation\s*2|source\s*[bd]/i.test(colLabel);
+                    const accentColor = isVerdictStep
+                      ? '#7c3aed'
+                      : isDisagreeStep
+                        ? '#d97706'
+                        : sIdx === 0
+                          ? '#0284c7'
+                          : sIdx === 1
+                            ? '#059669'
+                            : '#0284c7';
+                    const bgTint = isVerdictStep ? '#faf5ff' : '#ffffff';
+                    if (isLocalKs3) {
+                      return `
+                        <details class="ks3-clue-step-drawer" style="background: ${bgTint}; border: 1px solid #cbd5e1; border-left: 4px solid ${accentColor}; border-radius: 6px; padding: 8px 11px; font-size: 0.85rem; color: #1e293b; line-height: 1.5;">
+                          <summary style="cursor: pointer; font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: ${accentColor}; letter-spacing: 0.3px; user-select: none; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 6px;">
+                            <span>${formatBold ? formatBold(colLabel) : colLabel}</span>
+                            <span style="font-size: 0.7rem; font-weight: 600; text-transform: none; color: #64748b; white-space: nowrap;">Unpack &#9662;</span>
+                          </summary>
+                          <div style="margin-top: 8px; padding-top: 7px; border-top: 1px dashed #e2e8f0; color: #334155;">
+                            ${formatBold ? formatBold(bodyText) : bodyText}
+                          </div>
+                          ${stepStarter ? `<div style="font-size: 0.79rem; font-style: italic; color: #475569; border-top: 1px dashed #cbd5e1; padding-top: 5px; margin-top: 6px;">&ldquo;${formatBold ? formatBold(stepStarter) : stepStarter}&rdquo;</div>` : ''}
+                        </details>
+                      `;
+                    }
                     return `
-                        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0284c7; border-radius: 4px; padding: 8px 12px; font-size: 0.86rem; color: #1e293b; line-height: 1.5;">
-                          ${formatBold ? formatBold(stepText) : stepText}
+                        <div style="background: ${bgTint}; border: 1px solid #cbd5e1; border-left: 4px solid ${accentColor}; border-radius: 6px; padding: 10px 12px; font-size: 0.86rem; color: #1e293b; line-height: 1.5; display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+                          <div>
+                            ${colLabel ? `<div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: ${accentColor}; letter-spacing: 0.3px; margin-bottom: 4px;">${formatBold ? formatBold(colLabel) : colLabel}</div>` : ''}
+                            <div>${formatBold ? formatBold(bodyText) : bodyText}</div>
+                          </div>
+                          ${stepStarter ? `<div style="font-size: 0.79rem; font-style: italic; color: #475569; border-top: 1px dashed #cbd5e1; padding-top: 5px; margin-top: 2px;">&ldquo;${formatBold ? formatBold(stepStarter) : stepStarter}&rdquo;</div>` : ''}
                         </div>
                       `;
                   })
@@ -7162,7 +7353,7 @@ export function renderLesson(lesson) {
               `;
             }
 
-            // 2. Evaluative Criteria & Evidence Checklist (if present)
+            // 5. Evaluative Criteria & Evidence Checklist (if present)
             if (criteria.length > 0) {
               scaffoldingItemsHtml += `
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px;">
@@ -7172,34 +7363,6 @@ export function renderLesson(lesson) {
                   <ul style="margin: 0; padding-left: 18px; font-size: 0.85rem; color: #334155; line-height: 1.5;">
                     ${criteria.map((c) => `<li style="margin-bottom: 4px;">${formatBold ? formatBold(c) : c}</li>`).join('')}
                   </ul>
-                </div>
-              `;
-            }
-
-            // 3. Sentence Starters Bank (if present)
-            if (sentenceStarters.length > 0) {
-              scaffoldingItemsHtml += `
-                <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 10px 14px;">
-                  <strong style="display: block; font-size: 0.78rem; text-transform: uppercase; color: #1d4ed8; letter-spacing: 0.5px; margin-bottom: 6px;">
-                    <i class="fa-solid fa-pen-fancy" style="margin-right: 6px;"></i> Sentence Starters Bank (${sentenceStarters.length} prompts)
-                  </strong>
-                  <ul style="margin: 0; padding-left: 18px; font-size: 0.86rem; color: #1e40af; line-height: 1.55;">
-                    ${sentenceStarters.map((s) => `<li style="margin-bottom: 4px;">${formatBold ? formatBold(s) : s}</li>`).join('')}
-                  </ul>
-                </div>
-              `;
-            }
-
-            // 4. Analytical Connectives Bank (Tap to Cross Off)
-            if (essayConnectives.length > 0) {
-              scaffoldingItemsHtml += `
-                <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px;">
-                  <div style="font-size: 0.78rem; font-weight: 700; color: #0369a1; text-transform: uppercase; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
-                    <i class="fa-solid fa-arrow-right-arrow-left"></i> ${isKs2 ? 'Helpful Sentence Starters:' : task.type === 'narrative_account' ? 'Chronological &amp; Causal Connectives:' : 'Analytical Connectives:'}
-                  </div>
-                  <div style="display: flex; flex-wrap: wrap; gap: 6px;">
-                    ${essayConnectives.map((c) => `<span class="wb-interactive-chip" data-action="toggle-wb-chip" role="button" tabindex="0" title="Tap to cross off once used" style="background: #ffffff; border: 1px solid #bfdbfe; color: #1e40af; padding: 3px 10px; border-radius: 12px; font-size: 0.8rem; font-weight: 600;">${c}</span>`).join('')}
-                  </div>
                 </div>
               `;
             }
@@ -7285,7 +7448,8 @@ export function renderLesson(lesson) {
             `;
 
             const ks3ModelDrawerHtml = modelAnswer
-              ? `<div id="ks3-model-${ks3TaskUid}" class="scaffold-box model-box" style="display: none; margin-top: 8px; padding: 14px 16px; background: #f8fafc; border-left: 4px solid #0284c7; border-radius: 6px; font-size: 0.95rem; color: #1e293b; line-height: 1.65; border: 1px solid #e2e8f0; font-family: 'Georgia', serif;">
+              ? `<div id="ks3-model-${ks3TaskUid}" class="scaffold-box model-box" style="display: none; margin-top: 8px; padding: 14px 16px; background: #f8fafc; border-left: 4px solid #16a34a; border-radius: 6px; font-size: 0.95rem; color: #1e293b; line-height: 1.65; border: 1px solid #bbf7d0; font-family: 'Georgia', serif;">
+                  ${isLocalKs3 ? `<div style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #15803d; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 4px; padding: 4px 10px; margin-bottom: 10px; display: inline-flex; align-items: center; gap: 6px;"><i class="fa-solid fa-circle-check"></i> Model Answer (WAGOLL) &bull; For Green-Pen Review After Writing</div>` : ''}
                   ${modelAnswer.includes('\n\n')
                     ? modelAnswer
                         .split(/\n\s*\n/)

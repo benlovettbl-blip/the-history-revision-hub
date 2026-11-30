@@ -557,50 +557,43 @@ export default {
             "correction": "Concentrating neighbours, workmates, and teammates into single infantry units meant that one morning's heavy machine-gun fire—especially on 1 July 1916—could devastate an entire town or neighbourhood at once."
           }
         ],
-        "send_adaptation": "Pair Private Arthur Savage's oral testimony (Source E) with the four-paragraph structure strip in the Recto writing task so pupils can match one concrete reason (Belgium, Pals, regular pay/boots, White Feathers) to each scaffolded paragraph.",
+        "send_adaptation": "Pair Private Arthur Savage's oral testimony (Source E) with the two-paragraph PEEL structure strip in the Recto writing task so pupils can match one concrete reason (Belgium, Pals, regular pay/boots, White Feathers) to each scaffolded paragraph.",
         "stretch_challenge": "Compare the War Office Pals directive (Source C) with Jessie Pope's 'Who's for the Game?' (Source D): which exerted stronger psychological pressure on a hesitant nineteen-year-old clerk—positive loyalty to workmates or fear of public shame?"
       },
       "tasks": [
         {
           "id": "gw2_l1_q2_explain_why",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing Task [12 marks • 15 mins]",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "question": "Explain why young British men volunteered in such massive numbers in the autumn of 1914. [12 marks]",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why young British men volunteered in such massive numbers in the autumn of 1914.",
           "stimulus": [
             "The moral outrage surrounding the German invasion of Belgium (1914)",
             "The creation of civic Pals Battalions (e.g. Pompey Pals)"
           ],
           "scaffolding": {
             "structure_strip": [
-              "Introduction: Set the national context in August 1914: Britain’s small professional BEF (120,000 men) and the lack of peacetime conscription [1.1, 1.2]. State your primary argument: enlistment was driven by a powerful confluence of moral conviction, civic camaraderie, economic necessity, and psychological force.",
-              "PEE Paragraph 1 (Moral Outrage & Belgian Neutrality): Explain how Germany’s violation of the 1839 Treaty of London and reports of atrocities in Belgium galvanised volunteers into a righteous crusade to defend international law [2.1, 2.2].",
-              "PEE Paragraph 2 (Civic Pals Battalions & Peer Solidarity): Explain how General Rawlinson’s concept of \"Pals Battalions\" allowed workmates, sports clubs, and friends to enlist together (e.g. Pompey Pals), turning military service into an intoxicating communal adventure [3.1, 3.2].",
-              "PEE Paragraph 3 (Economic Pragmatism & The King’s Shilling): Explain how pre-war industrial poverty, low wages, and unemployment made guaranteed army pay (1s 2d per day), daily hot meals, sturdy boots, and family allowances an enticing practical opportunity [4.1, 4.2].",
-              "PEE Paragraph 4 (Social Pressure & Propaganda): Explain how government posters (\"Women of Britain Say GO!\") and the civilian White Feather movement weaponised shame and Victorian gender roles, making staying at home morally unbearable [5.1, 5.2].",
-              "Conclusion: Formulate a balanced historical verdict: synthesise whether volunteers were naive dupes deceived by propaganda or conscious actors responding to interlocking social, moral, and economic pressures [1.1–5.2]."
+              {
+                "col": "PEEL Paragraph 1: Outrage Over Belgium & Patriotism",
+                "prompt": "Explain how Germany invading neutral Belgium (breaking the 1839 Treaty of London) and Lord Kitchener’s campaign convinced men they had a moral duty to enlist [2.1, 2.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Pals Battalions, Pay & Social Pressure",
+                "prompt": "Choose a second factor—serving alongside friends in Pals Battalions (e.g. Pompey Pals), guaranteed daily army pay and boots, or White Feather shaming—and explain how it drove recruitment [3.1–5.2]."
+              }
             ],
             "sentence_starters": [
-              "In the autumn of 1914, Britain witnessed an unprecedented voluntary military mobilisation because...",
-              "One decisive catalyst driving enlistment was profound moral indignation over the German invasion of Belgium, which...",
-              "Under the 1839 Treaty of London, Britain had pledged to defend Belgian neutrality, meaning that when Germany attacked...",
-              "Furthermore, recruitment surged dramatically following the creation of civic \"Pals Battalions\", which ensured that...",
-              "In Hampshire, the formation of the Pompey Pals demonstrated how local pride and workplace camaraderie made...",
-              "Equally significant was what historian Gary Sheffield terms \"economic pragmatism\", as impoverished Edwardian youths...",
-              "The guaranteed daily wage of the \"King’s Shilling\", regular hot meals, and warm clothing provided...",
-              "Finally, voluntary enlistment was aggressively compelled by official propaganda and intense social shaming, particularly...",
-              "Civilian vigilante groups like the Order of the White Feather subjected men in civilian dress to...",
-              "In conclusion, British men volunteered in such massive numbers not from blind ignorance alone, but because moral outrage, peer solidarity, economic necessity, and unbearable social shame combined to make military service an irresistible national movement."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "First and foremost...",
-              "Consequently...",
-              "As highlighted in paragraph...",
+              "One key reason...",
+              "For example...",
+              "This meant that...",
               "Furthermore...",
-              "This was particularly evident in...",
-              "Equally decisive was...",
-              "In addition to economic necessity...",
-              "Ultimately, the evidence proves that..."
+              "Therefore..."
             ],
             "word_bank": [
               "Pals Battalions",
@@ -618,7 +611,13 @@ export default {
             ]
           },
           "model_answer": "A primary reason British men volunteered in huge numbers in autumn 1914 was powerful patriotic enthusiasm and anti-German propaganda. Lord Kitchener’s famous recruitment poster and newspaper reports of German atrocities in neutral Belgium convinced men it was their moral duty to defend King and country.<br><br>Furthermore, social pressure and 'Pals Battalions' drove mass enlistment. The War Office encouraged friends, sports teams, and factory workmates to join up together with the promise of serving side by side. Fearing public shame or being handed a white feather for cowardice, over 750,000 men enlisted by the end of September.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "hints": [
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+          ]
         }
       ],
       "vocab_cloze_text": "In August 1914, Britain entered the conflict with a small professional army known as the [British Expeditionary Force]. To meet the demand for millions of soldiers, War Secretary [Lord Kitchener] launched an unprecedented recruitment drive. Enthusiastic [Jingoism] swept the nation as entire towns formed [Pals Battalions] to fight side-by-side. Behind the patriotic fanfare, however, civilian groups weaponised social shame by handing out the [White Feather] to men out of uniform, while working-class recruits often volunteered out of economic [Pragmatism] to escape grinding factory poverty.",
@@ -1919,9 +1918,9 @@ export default {
         {
           "id": "gw2_l2_q1_describe_two_features",
           "type": "two_features",
-          "tariff": "Task A: Describe Two Features [4 marks • 5 mins]",
-          "title": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "question": "Describe two features of the trench defensive systems on the Western Front. [4 marks]",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "question": "Describe two features of the trench defensive systems on the Western Front.",
           "feature_1": {
             "prompt": "Feature 1: Identify one structural feature of the trench layout and provide supporting historical detail.",
             "starter": "One key feature of the trench defensive systems was... Specifically, this meant that...",
@@ -1932,43 +1931,43 @@ export default {
             "starter": "A second key feature was... This was designed to...",
             "model": "A second key feature was the zig-zag or traversed design of the trenches. This was designed so that trenches were never dug in straight lines; if an enemy raiding party entered a trench or an artillery shell exploded, the blast and shrapnel were confined to a single bay rather than killing soldiers down the entire length of the trench."
           },
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "model_answer": "One key feature of the trench defensive systems was the three-tier parallel layout. Specifically, this meant that armies constructed Frontline fire trenches, Support trenches (70–100 yards back), and Reserve trenches connected by perpendicular communication trenches, allowing troops, rations, and ammunition to be moved under cover without exposing men to enemy sniper fire. A second key feature was the zig-zag or traversed design of the trenches. This was designed so that trenches were never dug in straight lines; if an enemy raiding party entered a trench or an artillery shell exploded, the blast and shrapnel were confined to a single bay rather than killing soldiers down the entire length of the trench.",
           "model": "One key feature of the trench defensive systems was the three-tier parallel layout. Specifically, this meant that armies constructed Frontline fire trenches, Support trenches (70–100 yards back), and Reserve trenches connected by perpendicular communication trenches, allowing troops, rations, and ammunition to be moved under cover without exposing men to enemy sniper fire. A second key feature was the zig-zag or traversed design of the trenches. This was designed so that trenches were never dug in straight lines; if an enemy raiding party entered a trench or an artillery shell exploded, the blast and shrapnel were confined to a single bay rather than killing soldiers down the entire length of the trench."
         },
         {
           "id": "gw2_l2_q2_explain_why_somme",
           "type": "extended_writing",
-          "tariff": "Task B: Explain Why [8 marks • 10 mins]",
-          "title": "Extended Historical Writing • Causal Explanation (2 Paragraphs • 10 mins)",
-          "question": "Explain why the First Day of the Somme (1 July 1916) resulted in catastrophic British casualties. [8 marks]",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why the First Day of the Somme (1 July 1916) resulted in catastrophic British casualties.",
           "stimulus": [
             "The failure of the 7-day artillery bombardment to cut German barbed wire",
             "German soldiers sheltering in deep underground concrete dugouts"
           ],
           "scaffolding": {
             "structure_strip": [
-              "Introduction: State the context of 1 July 1916: General Haig’s offensive to relieve Verdun and break the Western Front deadlock. Define the catastrophe: 57,470 casualties on the opening day alone.",
-              "PEE Paragraph 1 (Artillery Failure & Uncut Wire): Explain how the 1.5 million-shell artillery barrage failed because a third were duds and shrapnel could not sever dense 30-foot barbed wire belts [4.1, 4.2].",
-              "PEE Paragraph 2 (Deep Concrete Bunkers & Machine-Gun Kill Zones): Explain how German defenders survived deep underground dugouts (Stollen) and manned Spandau Maxim machine guns as British infantry advanced in slow lines [2.2, 4.2].",
-              "Conclusion: Summarise how tactical miscalculations, rigid orders, and defensive technological dominance combined to produce the bloodiest day in British military history [4.2, 5.2]."
+              {
+                "col": "PEEL Paragraph 1: Failed Bombardment & Uncut Wire",
+                "prompt": "Explain why the 7-day British artillery barrage (1.5 million shells) failed—many shells were duds and shrapnel could not cut thick German barbed wire [4.1, 4.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Deep German Dugouts & Machine Guns",
+                "prompt": "Explain how German soldiers survived underground in deep concrete dugouts (Stollen) and emerged with Maxim machine guns as heavily laden British lines walked across No Man’s Land [2.2, 4.2]."
+              }
             ],
             "sentence_starters": [
-              "The First Day of the Somme resulted in catastrophic British casualties primarily because...",
-              "First and foremost, General Haig’s tactical plan relied on the assumption that a week-long artillery barrage would...",
-              "However, as highlighted in paragraph, this bombardment failed because...",
-              "Consequently, when British soldiers advanced across No Man's Land, they discovered that...",
-              "Furthermore, German defensive engineering neutralised the British artillery because...",
-              "German troops sheltered safely in concrete deep dugouts (Stollen) up to forty feet underground...",
-              "As soon as the bombardment lifted, German machine-gunners emerged to set up Maxim guns, firing into...",
-              "In conclusion, the catastrophe of 1 July 1916 was caused by the total failure of the artillery preparation, impenetrable barbed wire, and the lethal advantage held by entrenched machine-gun defenders."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "The primary cause of the catastrophic casualties was...",
-              "This proved fatal for advancing infantry because...",
-              "Furthermore, German defenders were able to...",
-              "Consequently, on 1 July 1916...",
-              "Ultimately, this demonstrates that..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "General Sir Douglas Haig",
@@ -1983,7 +1982,13 @@ export default {
             ]
           },
           "model_answer": "A primary reason the First Day of the Somme resulted in catastrophic casualties (57,470 British casualties, with 19,240 killed) was the complete failure of the preliminary artillery bombardment. The seven-day artillery barrage failed to cut the German barbed wire or destroy deep underground German concrete dugouts.<br><br>Furthermore, rigid British tactical orders proved disastrous. British soldiers were ordered to walk slowly in straight lines across No Man's Land burdened with 30kg of equipment. When the bombardment lifted, German machine gunners emerged from their deep shelters and mowed down advancing infantry in open daylight.",
-          "topic": "Extended Historical Writing • Causal Explanation (2 Paragraphs • 10 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "hints": [
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+          ]
         }
       ],
       "vocab_cloze_text": "Following the Battle of the Marne in 1914, both armies dug defensive trenches, creating an unbroken 400-mile [Stalemate]. Attacking troops faced devastating machine guns and massed [Artillery] across the shell-torn expanse of [No Man's Land]. In the damp trenches, men lived in filth, suffering agonising fungal rot called [Trench Foot] and debilitating psychological trauma known as [Shell Shock]. Believing in a war of [Attrition], British Commander-in-Chief [Field Marshal Douglas Haig] sought to bleed the enemy dry, eventually perfecting the [Creeping Barrage] to coordinate infantry with advancing curtains of artillery.",
@@ -4039,11 +4044,11 @@ export default {
         {
           "id": "gw2_l3_task_a_interp_diff",
           "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS • PART B",
-          "tariff": "Task A: Contrasting Interpretations [4 marks • 5 mins]",
-          "title": "Task A: Contrasting Interpretations [4 marks • 5 mins]",
-          "topic": "Comparing Historical Interpretations • Difference in Views (1 Paragraph • 5 mins)",
-          "question": "Task A: Explain how Interpretations 1 and 2 differ about the experiences of colonial troops. [4 marks]",
+          "badge": "HISTORICAL INTERPRETATIONS",
+          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "title": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "topic": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "question": "Explain how Interpretations 1 and 2 differ about the experiences of colonial troops.",
           "stimulus": [
             "Interpretation 1 • Lord Curzon, British War Cabinet Minister, Speech at Royal Albert Hall (1917): “The Indian Army and the troops from our dominions have rushed forward with magnificent devotion to defend the King-Emperor. Side by side with their British brothers-in-arms, they have shed their blood on the plains of Flanders, Gallipoli, and Egypt. This imperial brotherhood proves that the British Empire is held together not by force, but by mutual love, loyalty, and common sacrifice.”",
             "Interpretation 2 • David Olusoga, Modern British Historian, The World’s War (2014): “Over four million non-white men were mobilised as combatants and labourers by Britain. Yet their treatment was defined by systemic racism. Black and Asian soldiers were barred from becoming officers, paid a fraction of British wages, and subjected to brutal floggings. After 1918, the Imperial War Graves Commission deliberately refused to give African dead individual headstones. Their sacrifice was whitewashed from British national memory.”"
@@ -4055,14 +4060,24 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Overall Difference): State how Interpretations 1 and 2 disagree about the treatment and experiences of colonial troops.",
-              "Sentence 2 (Interpretation 1): Quote or summarise Lord Curzon (1917) on loyal “imperial brotherhood”.",
-              "Sentences 3–4 (Interpretation 2): Contrast with David Olusoga (2014) on systemic racism, unequal wages, and erased memorials."
+              {
+                "col": "Sentence 1 (Overall Difference)",
+                "prompt": "State how Interpretations 1 and 2 disagree about the treatment and experiences of colonial troops."
+              },
+              {
+                "col": "Sentence 2 (Interpretation 1)",
+                "prompt": "Quote or summarise Lord Curzon (1917) on loyal “imperial brotherhood”."
+              },
+              {
+                "col": "Sentences 3–4 (Interpretation 2)",
+                "prompt": "Contrast with David Olusoga (2014) on systemic racism, unequal wages, and erased memorials."
+              }
             ],
             "sentence_starters": [
-              "Interpretation 1 emphasises that colonial troops were treated with...",
-              "In contrast, Interpretation 2 argues that their service was characterised by...",
-              "Specifically, Interpretation 1 claims shared brotherhood, whereas Interpretation 2 reveals..."
+              "Interpretations 1 and 2 differ because Interpretation 1 argues that...",
+              "For example, Interpretation 1 highlights...",
+              "In contrast, Interpretation 2 suggests that...",
+              "This is a clear difference because..."
             ],
             "word_bank": [
               "Lord Curzon (1917)",
@@ -4074,10 +4089,11 @@ export default {
               "whitewashed memory"
             ],
             "connective_bank": [
-              "Interpretations 1 and 2 differ on...",
-              "Interpretation 1 emphasises that...",
-              "In contrast, Interpretation 2 argues that...",
-              "Specifically, whereas Interpretation 1 claims..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "Interpretations 1 and 2 differ fundamentally about how colonial troops experienced service in the British Empire’s war effort. Interpretation 1 (Lord Curzon) portrays an idealised “imperial brotherhood”, claiming Indian and Dominion soldiers fought willingly side by side with British troops out of mutual love and loyalty. In sharp contrast, Interpretation 2 (David Olusoga) argues that four million non-white personnel faced “systemic racism”—barred from becoming officers, paid lower wages, subjected to floggings, and denied individual headstones after 1918.",
@@ -4086,31 +4102,40 @@ export default {
         {
           "id": "gw2_l3_task_b_interp_why",
           "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS • PART C",
-          "tariff": "Task B: Why Interpretations Differ [4 marks • 5 mins]",
-          "title": "Task B: Why Interpretations Differ [4 marks • 5 mins]",
-          "topic": "Comparing Historical Interpretations • Explaining Why Views Differ (1 Paragraph • 5 mins)",
-          "question": "Task B: Suggest one reason why Interpretations 1 and 2 differ about the role of empire soldiers. [4 marks]",
+          "badge": "HISTORICAL INTERPRETATIONS",
+          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "title": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "topic": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "question": "Suggest one reason why Interpretations 1 and 2 differ about the role of empire soldiers.",
           "stimulus": [
             "Interpretation 1 • Lord Curzon, British War Cabinet Minister, Speech at Royal Albert Hall (1917): “The Indian Army and the troops from our dominions have rushed forward with magnificent devotion to defend the King-Emperor. Side by side with their British brothers-in-arms, they have shed their blood on the plains of Flanders, Gallipoli, and Egypt. This imperial brotherhood proves that the British Empire is held together not by force, but by mutual love, loyalty, and common sacrifice.”",
             "Interpretation 2 • David Olusoga, Modern British Historian, The World’s War (2014): “Over four million non-white men were mobilised as combatants and labourers by Britain. Yet their treatment was defined by systemic racism. Black and Asian soldiers were barred from becoming officers, paid a fraction of British wages, and subjected to brutal floggings. After 1918, the Imperial War Graves Commission deliberately refused to give African dead individual headstones. Their sacrifice was whitewashed from British national memory.”"
           ],
           "hints": [
             "Reason: Identify that the authors have completely contrasting wartime political motives versus modern archival purposes.",
-            "Lord Curzon (1917): Explain that Curzon was a senior British War Cabinet minister speaking at the Royal Albert Hall in 1917 to boost home-front morale and sustain recruitment across the Empire [3.1, 3.2].",
-            "David Olusoga (2014): Explain that Olusoga is a modern historian using declassified colonial files, soldiers’ censored letters, and Imperial War Graves Commission archives to uncover forgotten racial inequalities [3.4, 3.5]."
+            "Lord Curzon (1917): Explain that Curzon was a senior British War Cabinet minister speaking at the Royal Albert Hall in 1917 to boost home-front morale and sustain recruitment across the Empire.",
+            "David Olusoga (2014): Explain that Olusoga is a modern historian using declassified colonial files, soldiers’ censored letters, and Imperial War Graves Commission archives to uncover forgotten racial inequalities."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Identify Reason): State that the authors have different contexts, motives, and access to archival evidence.",
-              "Sentence 2 (Curzon’s Motive): Explain Curzon’s role in 1917 delivering public wartime propaganda to sustain Empire recruitment.",
-              "Sentences 3–4 (Olusoga’s Focus): Contrast with Olusoga writing at the 2014 centenary using declassified military and war-graves records."
+              {
+                "col": "Sentence 1 (Identify Reason)",
+                "prompt": "State that the authors have different contexts, motives, and access to archival evidence."
+              },
+              {
+                "col": "Sentence 2 (Curzon’s Motive)",
+                "prompt": "Explain Curzon’s role in 1917 delivering public wartime propaganda to sustain Empire recruitment."
+              },
+              {
+                "col": "Sentences 3–4 (Olusoga’s Focus)",
+                "prompt": "Contrast with Olusoga writing at the 2014 centenary using declassified military and war-graves records."
+              }
             ],
             "sentence_starters": [
-              "One reason why Interpretations 1 and 2 differ is because they have a different purpose and source base...",
-              "Specifically, Interpretation 1 was a public wartime speech in 1917 designed to...",
-              "In contrast, Interpretation 2 was written in 2014 using declassified records to...",
-              "As a result, the authors reach different conclusions because..."
+              "One key reason Interpretations 1 and 2 differ is their different focus or use of evidence...",
+              "Specifically, Interpretation 1 focuses on...",
+              "In contrast, Interpretation 2 emphasises...",
+              "As a result, the two historians reach different views because..."
             ],
             "word_bank": [
               "War Cabinet propaganda (1917)",
@@ -4121,10 +4146,11 @@ export default {
               "Unremembered Report"
             ],
             "connective_bank": [
-              "One reason why Interpretations 1 and 2 differ is because they have a different focus...",
-              "Specifically, Interpretation 1 focuses primarily on...",
-              "In contrast, Interpretation 2 focuses more on...",
-              "As a result, the authors reach different conclusions because..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "One primary reason why Interpretations 1 and 2 differ is that the authors write with completely different purposes and access to sources. Speaking at the Royal Albert Hall in 1917 at the height of total war, War Cabinet minister Lord Curzon delivered patriotic propaganda intended to boost morale and sustain imperial recruitment, so he deliberately praised loyal harmony. In contrast, writing in 2014 for the war’s centenary, historian David Olusoga examined declassified War Office files, censored Indian soldiers’ letters, and Imperial War Graves Commission records to expose racial inequalities hidden from wartime audiences.",
@@ -5488,34 +5514,39 @@ export default {
         {
           "id": "gw2_l4_q2_narrative_account",
           "type": "narrative_account",
-          "tariff": "Task A: Narrative Account [8 marks • 10 mins]",
-          "title": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing the key events leading from the Shell Crisis of 1915 to the introduction of compulsory conscription in 1916. [8 marks]",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "question": "Write a narrative account analysing the key events leading from the Shell Crisis of 1915 to the introduction of compulsory conscription in 1916.",
           "stimulus": [
             "The 1915 Shell Crisis and the Daily Mail headlines",
             "The passing of the Military Service Act in January 1916"
           ],
           "scaffolding": {
             "structure_strip": [
-              "Phase 1: The Crisis (May 1915) — Explain how severe artillery ammunition shortages at Aubers Ridge triggered the Daily Mail scandal and brought down Asquith's government.",
-              "Phase 2: The State Intervention (Summer 1915) — Explain how David Lloyd George established the Ministry of Munitions, nationalised factories, and introduced industrial dilution.",
-              "Phase 3: The Failure of Volunteering (Autumn 1915) — Explain how mounting casualties at Loos and Gallipoli exhausted voluntary recruitment, failing to provide reserves for the Somme.",
-              "Phase 4: The Outcome (January 1916) — Explain the passing of the Military Service Act, imposing conscription on unmarried men aged 18–41 and ending Britain's volunteer tradition."
+              {
+                "col": "Step 1 (Beginning — May 1915): The Shell Crisis",
+                "prompt": "Describe how high-explosive shell shortages at Aubers Ridge sparked the Daily Mail scandal and led Lloyd George to head the new Ministry of Munitions."
+              },
+              {
+                "col": "Step 2 (Turning Point — Late 1915): Volunteering Slows Down",
+                "prompt": "Explain how heavy Western Front and Gallipoli casualties outstripped volunteers, and why the 1915 National Registration Act and Derby Scheme fell short."
+              },
+              {
+                "col": "Step 3 (Outcome — Jan 1916): Compulsory Conscription",
+                "prompt": "Show how Parliament passed the January 1916 Military Service Act, conscripting single men aged 18–41 and ending Britain’s volunteer-only army."
+              }
             ],
             "sentence_starters": [
-              "The crisis began in May 1915 when General French leaked reports to the Daily Mail revealing that...",
-              "This ammunition shortage had immediate political consequences, forcing Prime Minister Asquith to...",
-              "In response, David Lloyd George was appointed head of the new Ministry of Munitions, where he...",
-              "However, by late 1915, the British military faced a parallel manpower crisis because...",
-              "The voluntary system was no longer sufficient to replace massive casualties on the Western Front, particularly as...",
-              "Consequently, on 27 January 1916, Parliament passed the Military Service Act, which..."
+              "First, the sequence of events began when...",
+              "This led directly to a key turning point when...",
+              "As a result, the final outcome was..."
             ],
             "connective_bank": [
-              "The crisis began in May 1915 when...",
-              "This led to immediate political consequences because...",
-              "In response, David Lloyd George established...",
-              "Crucially, by late 1915 the voluntary system failed to...",
-              "Consequently, in January 1916 Parliament passed..."
+              "First, ...",
+              "Following this...",
+              "This led directly to...",
+              "As a result...",
+              "Finally..."
             ],
             "word_bank": [
               "Shell Crisis",
@@ -5529,36 +5560,46 @@ export default {
             ]
           },
           "model_answer": "Initially, the May 1915 Battle of Aubers Ridge exposed a disastrous lack of high-explosive artillery ammunition, known as the 'Shell Crisis'. This scandal forced Prime Minister Asquith to form a wartime coalition and create the Ministry of Munitions under David Lloyd George.<br><br>As voluntary recruitment plunged while casualties soared on the Western Front, the government passed the National Registration Act (1915) and Derby Scheme, which failed to produce enough men.<br><br>Finally, the Military Service Act of January 1916 introduced compulsory conscription for single men aged 18 to 41, ending Britain's tradition of a volunteer army.",
-          "topic": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins)"
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "hints": [
+            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
+            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
+            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
+          ]
         },
         {
           "id": "gw2_l4_q3_explain_importance",
           "type": "extended_writing",
-          "tariff": "Task B: Explain Importance [8 marks • 10 mins]",
-          "title": "Extended Historical Explanation • Historical Importance (2 Paragraphs • 10 mins)",
-          "question": "Explain the importance of female munitions workers to the British war effort in the period 1915–1918. [8 marks]",
+          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "title": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "question": "Explain the importance of female munitions workers to the British war effort in the period 1915–1918.",
           "stimulus": [
             "The production of 80% of all British weaponry and shells",
             "The dangerous working conditions and toxic jaundice (\"Canary Girls\")"
           ],
           "scaffolding": {
             "structure_strip": [
-              "Point 1: Physical War Production — Explain how over 950,000 women manufactured 80% of all shells and weapons, solving the 1915 Shell Crisis and keeping front-line artillery firing.",
-              "Point 2: Sacrifice Under Deadly Hazards — Explain the extreme peril of TNT chemical poisoning (\"Canary Girls\") and catastrophic explosions like Silvertown and Chilwell.",
-              "Point 3: Long-term Social & Political Impact — Explain how female industrial competence shattered Victorian gender myths and contributed directly to the 1918 Representation of the People Act."
+              {
+                "col": "PEEL Paragraph 1: Solving the Shell Crisis",
+                "prompt": "Explain how nearly one million \"Munitionettes\" produced 80% of British shells despite deadly TNT poisoning (\"Canary Girls\") and factory explosions."
+              },
+              {
+                "col": "PEEL Paragraph 2: Changing Attitudes & Winning the Vote (1918)",
+                "prompt": "Explain how women’s skilled industrial war work disproved claims they were unfit for public life, helping secure votes for women over 30 in 1918."
+              }
             ],
             "sentence_starters": [
-              "The primary importance of female munitions workers was that they sustained the physical supply of weapons to the Western Front...",
-              "Without the mobilisation of nearly one million \"Munitionettes\", the British Army would have been unable to...",
-              "Furthermore, their contribution was crucial because they endured lethal industrial working conditions...",
-              "Handling toxic TNT powder caused toxic jaundice, turning their skin yellow (\"Canary Girls\")...",
-              "In the long term, the economic importance of female munitions workers transformed British society by proving that..."
+              "One reason this was important was that it...",
+              "For example, specific evidence from the lesson shows...",
+              "This mattered because it led to...",
+              "A second important impact was..."
             ],
             "connective_bank": [
-              "The primary importance of women munitions workers was...",
-              "This was vital to the frontlines because...",
-              "Furthermore, their courage under toxic conditions...",
-              "In the long term, their contribution proved that..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Canary Girls",
@@ -5571,7 +5612,13 @@ export default {
             ]
           },
           "model_answer": "Female munitions workers ('munitionettes') were of decisive importance because they sustained the essential flow of weapons and shells to the frontline after millions of men were conscripted. By 1918, nearly one million women worked in munitions factories, producing 80% of Britain’s shells and risking their lives handling toxic TNT powder, which turned their skin yellow ('canary girls').<br><br>Furthermore, their vital contribution transformed public attitudes toward female capability. Demonstrating industrial stamina shattered anti-suffrage arguments, leading directly to the Representation of the People Act 1918 granting voting rights to women over 30.",
-          "topic": "Extended Historical Explanation • Historical Importance (2 Paragraphs • 10 mins)"
+          "topic": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "hints": [
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+          ]
         }
       ],
       "prologue": "Total war transformed daily life in Britain. Under the Defence of the Realm Act (DORA), the government censored newspapers, watered down beer, rationed food, and took over munitions factories. As men fought in the trenches, women built shells and drove buses. How did a distant war completely control life at home?",
@@ -6959,40 +7006,40 @@ export default {
         {
           "id": "gw2_l5_q5_evaluative_essay",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing Task [12 marks • 15 mins]",
-          "title": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
-          "question": "‘The Treaty of Versailles was so harsh that it made another European war inevitable.’ How far do you agree with this statement? [12 marks]",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "question": "‘The Treaty of Versailles was so harsh that it made another European war inevitable.’ How far do you agree with this statement?",
           "stimulus": [
-            "Article 231 (the War Guilt Clause) and £6.6 billion reparations",
-            "Modern revisionist arguments regarding Allied failure to enforce the treaty (Margaret MacMillan)"
+            "Article 231 (the War Guilt Clause), £6.6 billion reparations, and lost territory",
+            "The Modern View: Germany stayed industrially strong, and Britain and France failed to enforce the treaty in the 1930s"
           ],
           "scaffolding": {
             "structure_strip": [
-              "Point 1 (Agreement: Resentment & Economic Crisis) — Explain how Article 231 (War Guilt) and £6.6bn reparations created deep national humiliation and economic chaos, fuelling the rise of Adolf Hitler [3.1, 4.1].",
-              "Point 2 (Disagreement: Revisionist View & German Strength) — Explain Margaret MacMillan’s revisionist argument: the treaty was less harsh than Brest-Litovsk, Germany remained the strongest industrial nation in Central Europe, and its economy recovered in the 1920s.",
-              "Point 3 (Judgment: Allied Failure to Enforce) — Explain that war only became inevitable because the Allies failed to enforce the treaty and chose appeasement when Hitler rearmed in the 1930s."
+              {
+                "col": "PEEL Paragraph 1 (Agree — The Traditional View)",
+                "prompt": "Explain how Article 231 (War Guilt), £6.6bn reparations, losing 13% of land, and the 100,000-man army limit humiliated Germany (\"Diktat\") and fuelled anger [3.1, 4.1]."
+              },
+              {
+                "col": "PEEL Paragraph 2 (Disagree — The Modern View)",
+                "prompt": "Challenge the statement: historians like Margaret MacMillan show Germany kept its Ruhr factories, recovered in the 1920s, and war only followed when Allies failed to stop Hitler in the 1930s."
+              },
+              {
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain why bitter terms alone did not make war automatic without 1930s Depression and Appeasement."
+              }
             ],
             "sentence_starters": [
-              "A central controversy in modern European history is whether the Treaty of Versailles was an unworkable \"Carthaginian Peace\" that directly spawned the Second World War...",
-              "On one hand, there is strong historical evidence that the harsh punishing terms made future conflict highly likely by creating profound national resentment...",
-              "First and foremost, Article 231 (the \"War Guilt Clause\") inflicted deep psychological humiliation on the German psyche, because...",
-              "Furthermore, the staggering financial reparations bill of £6.6 billion crippled the fledgling Weimar Republic, directly triggering...",
-              "This danger was recognised immediately in 1919 by contemporary critics like John Maynard Keynes and cartoonist Will Dyson, who predicted...",
-              "On the other hand, modern revisionist historians like Professor Margaret MacMillan argue that the treaty was neither uniquely vindictive nor doomed from its inception...",
-              "In reality, Germany remained the largest and most industrially advanced power in Central Europe, with its factories completely undamaged by war...",
-              "Crucially, MacMillan proves that the fatal flaw of Versailles was not the harshness of its text, but the failure of the victorious Allies to enforce it...",
-              "When Adolf Hitler openly breached the treaty by remilitarising the Rhineland in 1936, the Allies adopted appeasement rather than collective security...",
-              "In conclusion, I disagree that the Treaty of Versailles made another war inevitable on its own; rather, it created an unstable compromise that became fatal only when the Allies refused to enforce its terms."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "connective_bank": [
-              "On one hand, supporters of the statement argue that...",
-              "First and foremost, the primary catalyst for German resentment was...",
-              "As highlighted in paragraph...",
-              "Furthermore, contemporary critics like Keynes argued that...",
-              "On the other hand, modern revisionist historians fundamentally challenge this view by demonstrating that...",
-              "In contrast to traditional assumptions, Margaret MacMillan proves that...",
-              "Crucially, the decisive failure lay not in the treaty terms, but in...",
-              "Ultimately, weighing both sides of the historians' debate..."
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ],
             "word_bank": [
               "Article 231",
@@ -7010,8 +7057,13 @@ export default {
               "Appeasement"
             ]
           },
-          "model_answer": "On the one hand, the Treaty of Versailles was exceptionally harsh and humiliated Germany. Article 231 (War Guilt Clause) forced Germany to accept total blame, justifying crushing reparations of £6.6 billion. Germany lost 13% of its European territory, including Alsace-Lorraine and the Polish Corridor, while its military was slashed to 100,000 men with no air force or tanks. German citizens denounced it as a dictated peace ('Diktat') and sought revenge.<br><br>On the other hand, the treaty left Germany fundamentally intact as a major European industrial power. Unlike the Austro-Hungarian and Ottoman empires, which were completely dismantled, Germany retained its industrial heartlands in the Ruhr and Rhineland. Therefore, while its terms created intense political bitterness, the war was caused by the failure of Britain and France to enforce the treaty in the 1930s rather than the treaty terms alone.",
-          "topic": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)"
+          "model_answer": "On the one hand, the Treaty of Versailles was deeply humiliating and created bitter resentment across Germany. Article 231 (the War Guilt Clause) forced Germany to accept full blame for the war, justifying £6.6 billion in reparations, the loss of 13% of its territory including Alsace-Lorraine and the Polish Corridor, and an army capped at 100,000 men with no tanks or air force. Many Germans hated this \"Diktat\" (dictated peace), giving extremists like Adolf Hitler powerful grievances to exploit.<br><br>On the other hand, modern historians such as Margaret MacMillan argue that the treaty itself did not make a second war inevitable in 1919. Unlike Austria-Hungary, Germany kept its rich Ruhr factories undamaged, recovered economically during the mid-1920s, and had imposed harsher terms on Russia at Brest-Litovsk in 1918.<br><br>Overall, I mostly disagree that Versailles alone made war inevitable. While its harsh terms created dangerous anger, another European war only became unavoidable after the 1929 Great Depression and Britain and France’s failure to enforce the treaty when Hitler rearmed in the 1930s.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "hints": [
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
+          ]
         }
       ],
       "prologue": "In June 1919, European leaders gathered in the glittering Hall of Mirrors at Versailles to dictate peace terms to a defeated Germany. Blamed entirely for the catastrophe under Article 231, Germany was forced to sign away land and pay £6.6 billion in reparations. Did Versailles resolve the conflicts of 1914, or create 1939?",

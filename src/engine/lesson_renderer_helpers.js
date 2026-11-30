@@ -1297,7 +1297,9 @@ export function renderArchivalVerseHtml(text, source = {}, options = {}) {
  */
 export function renderArchivalSourceBody(text, source = {}, options = {}) {
   if (!text || !String(text).trim()) return '';
-  const clean = String(text).trim();
+  const clean = String(text)
+    .trim()
+    .replace(/\bArticle\s+(\d+)\s*\(([^)]{2,30})\)\s*:/g, '<strong style="font-style: normal; color: #0f172a;">Article $1 — $2:</strong>');
 
   if (isPoetryOrVerse(clean, source)) {
     return renderArchivalVerseHtml(clean, source, options);

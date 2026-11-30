@@ -1119,40 +1119,42 @@ export default {
         {
           "id": "sbe_l1_explain_why_navy",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why maritime naval supremacy and industrial dockyards were vital for sustaining the British Empire in the 19th century.",
           "stimulus": [
             "Portsmouth Royal Dockyard and ironclad technology like HMS Warrior",
             "The Two-Power Standard and imperial maritime trade routes"
           ],
           "hints": [
-            "Point: Explain how British naval dominance secured global sea routes and enforced \"Pax Britannica\" [1.1, 1.2].",
-            "Evidence: Cite the construction of HMS Warrior (1860) at Portsmouth and the 1889 Naval Defence Act establishing the Two-Power Standard [1.3, 1.4].",
-            "Explanation: Explain how industrial shipyards transformed naval warfare, ensuring no rival European fleet could challenge British commercial shipping.",
-            "Link: Connect naval power to the protection of vital choke points like the Suez Canal and the coaling station network."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Securing Global Trade & Pax Britannica): Explain how naval power protected merchant shipping and enforced the Two-Power Standard [1.1, 1.2].",
-              "PEEL 2 (Industrial Innovation & Portsmouth Dockyard): Explain how steam power, iron hulls, and HMS Warrior outclassed wooden navies [1.3, 1.4].",
-              "PEEL 3 (Global Coaling Stations & Choke Points): Explain how naval bases from Gibraltar to Singapore allowed continuous imperial power projection.",
-              "Conclusion: Weigh whether technological supremacy or global geopolitical positioning was most vital."
+              {
+                "col": "PEEL Paragraph 1: Guarding Global Trade & the Two-Power Standard",
+                "prompt": "Explain how the Royal Navy enforced \"Pax Britannica\", protecting merchant shipping routes and matching the next two largest fleets combined [1.1, 1.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Industrial Dockyards & Global Coaling Bases",
+                "prompt": "Explain how shipyards like Portsmouth built ironclads such as HMS Warrior (1860), supported by coaling stations from Gibraltar and Suez to Singapore [1.3–1.5]."
+              }
             ],
             "sentence_starters": [
-              "A primary reason why naval supremacy was vital for sustaining the British Empire was...",
-              "Under the Two-Power Standard established by Parliament, the Royal Navy was mandated to...",
-              "Industrial dockyards like Portsmouth were critical because they produced technological wonders such as...",
-              "Furthermore, the transition from sail to steam meant the Empire required a worldwide network of...",
-              "Consequently, control of maritime trade routes ensured that...",
-              "In conclusion, naval dominance was the foundation of imperial power because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A primary reason for this development was that...",
-              "In particular, a decisive factor was...",
-              "Furthermore, technological breakthroughs demonstrated that...",
-              "Crucially, an important turning point occurred when...",
-              "Consequently, this resulted in..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Portsmouth Dockyard",
@@ -1168,7 +1170,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason naval supremacy was vital for the British Empire was the protection of vital global trade routes. The Royal Navy enforced the 'Pax Britannica', guarding merchant ships carrying raw materials like cotton, tea, and sugar back to British factories. Royal dockyards like Portsmouth built and repaired steam-powered ironclads, ensuring Britain maintained a two-power standard.<br><br>Furthermore, industrial dockyards enabled rapid military force projection. Coaling stations at strategic choke points like Gibraltar, Malta, and Singapore allowed steam warships to patrol worldwide, deterring rival empires and securing Britain's global trade monopoly.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
@@ -2469,40 +2471,42 @@ export default {
         {
           "id": "sbe_l2_explain_why_deindustrialisation",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850.",
           "stimulus": [
             "British protective tariffs on imported Indian calicos and muslins",
             "Mass-produced cotton goods from steam-powered mills in Lancashire"
           ],
           "hints": [
-            "Point: Explain how British tariff legislation protected domestic manufacturers while dismantling Indian textile production [2.1, 2.2].",
-            "Evidence: Cite import duties of up to 70–80% placed on Indian textiles entering Britain, contrasted with one-way free trade forced upon India.",
-            "Explanation: Explain how steam-powered mechanised mills in Manchester and Lancashire flooded Indian bazaars with cheap machine-woven cloth.",
-            "Link: Show how millions of skilled Indian handloom weavers lost their livelihoods, turning India into a raw material exporter."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Unequal British Tariffs): Explain how British customs duties excluded Indian fine cloth while forcing Indian ports to accept British goods duty-free [2.1, 2.2].",
-              "PEEL 2 (Lancashire Steam Mechanisation): Explain how steam-driven spinning mules and power looms allowed Manchester to produce vast quantities of cheap cloth.",
-              "PEEL 3 (Collapse of Artisan Weaving Communities): Explain the devastation of traditional handloom centres like Dhaka and Murshidabad [2.4, 2.5].",
-              "Conclusion: Evaluate whether state tariff policy or mechanical industrialisation was the primary driver of de-industrialisation."
+              {
+                "col": "PEEL Paragraph 1: Unfair British Tariffs & One-Way Free Trade",
+                "prompt": "Explain how Parliament put heavy 70–80% import taxes on fine Indian muslins and calicos entering Britain while forcing Indian ports to take British cloth tax-free [2.1, 2.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Cheap Steam-Powered Lancashire Cloth",
+                "prompt": "Explain how mechanised cotton mills in Manchester and Lancashire flooded Indian markets with cheap factory cloth, ruining handloom weaving cities like Dhaka [2.3–2.5]."
+              }
             ],
             "sentence_starters": [
-              "One primary cause of the de-industrialisation of India’s textile industry was...",
-              "To protect its domestic textile industry, the British Parliament enacted...",
-              "Simultaneously, the British Industrial Revolution introduced steam-powered technologies such as...",
-              "This allowed Lancashire mills to mass-produce cheap cotton goods that...",
-              "As a direct consequence, traditional Indian weaving cities like Dhaka suffered...",
-              "In conclusion, the destruction of India’s textile industry was caused by... because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A primary reason for this was that...",
-              "In particular, tariff policy demonstrated that...",
-              "Furthermore, mechanised steam power meant that...",
-              "Consequently, traditional artisan communities...",
-              "In conclusion, this resulted in..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "de-industrialisation",
@@ -2518,7 +2522,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason for the rapid de-industrialisation of Indian textiles was the flood of cheap, machine-made British cloth. Following the Industrial Revolution, mills in Lancashire produced vast quantities of cheap cotton cloth using steam-powered looms, undercutting traditional Indian handloom weavers.<br><br>Furthermore, British colonial tariffs systematically dismantled local manufacturing. The East India Company and British Parliament placed heavy duties on Indian woven silk and calico entering Britain, while forcing India to import British manufactured goods duty-free. Consequently, millions of skilled Indian weavers lost their livelihoods, turning India into an exporter of raw cotton.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "How did East India Company rule ruin India’s world-leading textile industry?",
@@ -3959,40 +3963,42 @@ export default {
         {
           "id": "sbe_l3_explain_why_1857_rebellion",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why the 1857 Indian Rebellion broke out and spread rapidly across northern India.",
           "stimulus": [
             "Lord Dalhousie’s Doctrine of Lapse and the annexation of Awadh (1856)",
             "The introduction of Enfield rifle cartridges greased with animal fat"
           ],
           "hints": [
-            "Point: Explain how political annexations under the Doctrine of Lapse alienated Indian rulers and soldiers [3.1, 3.2].",
-            "Evidence: Cite the annexation of Awadh in 1856, where 75,000 Company sepoys originated, and the disinheritance of rulers like the Rani of Jhansi.",
-            "Explanation: Explain how the Enfield rifle grease rumours united Hindu and Muslim sepoys against perceived Christian forced conversion.",
-            "Link: Show how mutiny at Meerut sparked a widespread popular uprising across Delhi, Kanpur, and Lucknow."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Religious & Cultural Grievances): Enfield rifle cartridges greased with cow and pig fat violating Hindu and Muslim faith.",
-              "PEEL 2 (Political Annexations & the Doctrine of Lapse): Dalhousie’s seizure of princely states and the 1856 annexation of Awadh [3.1, 3.2].",
-              "PEEL 3 (Economic Exploitation & Feudal Discontent): High land taxation, impoverishment of peasants, and grievances of displaced nobility.",
-              "Conclusion: Evaluate whether religious panic or political annexation was the spark versus the structural cause."
+              {
+                "col": "PEEL Paragraph 1: Political Annexations & Heavy Land Taxes",
+                "prompt": "Explain how Lord Dalhousie’s Doctrine of Lapse seized states like Jhansi and Awadh (1856)—home to 75,000 Bengal sepoys—angering rulers, soldiers, and taxed peasants [3.1, 3.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Religious Spark — The Enfield Rifle Cartridges",
+                "prompt": "Explain how new Enfield paper cartridges rumoured to be greased with cow and pig fat outraged both Hindu and Muslim sepoys at Meerut, igniting wider rebellion [3.3, 3.4]."
+              }
             ],
             "sentence_starters": [
-              "The immediate catalyst that ignited the 1857 Indian Rebellion was...",
-              "Sepoys were deeply convinced that the new Enfield rifle cartridges were...",
-              "However, the rebellion was driven by deeper political grievances, notably...",
-              "Under the Doctrine of Lapse, Governor-General Dalhousie annexed states like Jhansi and...",
-              "Furthermore, the annexation of Awadh in 1856 outraged Company soldiers because...",
-              "In conclusion, while the greased cartridges sparked the revolt, the fundamental cause was... because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "The immediate spark for the uprising was...",
-              "In particular, religious violations caused...",
-              "Underlying this was widespread political fury at...",
-              "Furthermore, the annexation of Awadh meant that...",
-              "Consequently, when the mutiny began at Meerut..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Indian Rebellion (1857)",
@@ -4008,7 +4014,7 @@ export default {
             ]
           },
           "model_answer": "A primary cause of the 1857 Indian Rebellion was deep religious and cultural grievance among Indian sepoys. The immediate spark was the introduction of the new Enfield rifle cartridge, which was rumoured to be greased with cow and pig fat, violating both Hindu and Muslim religious laws. Sepoys feared the British East India Company was plotting to forcibly convert them to Christianity.<br><br>Furthermore, aggressive British annexation policies caused intense political resentment. Governor-General Dalhousie’s 'Doctrine of Lapse' allowed the Company to seize princely states like Awadh (Oudh) when rulers died without a natural heir, disinheriting traditional Indian royalty and provoking wide rebellion.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "Why did corporate military rule spark the 1857 Rebellion and establish the British Raj?",
@@ -5341,40 +5347,42 @@ export default {
         {
           "id": "sbe_l4_explain_why_scramble_africa",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why European powers were able to partition and conquer 90% of Africa between 1884 and 1914.",
           "stimulus": [
             "Technological superiority such as the Maxim machine gun and steam gunboats",
             "The Berlin Conference (1884–85) and the principle of effective occupation"
           ],
           "hints": [
-            "Point: Explain how technological and medical breakthroughs gave European armies overwhelming military advantages [4.1, 4.2].",
-            "Evidence: Cite Hiram Maxim’s machine gun (firing 600 rounds per minute), steam gunboats penetrating African river systems, and quinine treatment for malaria.",
-            "Explanation: Explain how the 1884–85 Berlin Conference established diplomatic ground rules between European rivals to partition the continent without warring against each other.",
-            "Link: Show how African kingdoms were often divided against each other and unable to resist mechanised European firepower."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Technological & Medical Superiority): The Maxim machine gun, steam gunboats, and quinine treatment against malaria [4.1, 4.2].",
-              "PEEL 2 (Diplomatic Consensus at Berlin Conference): The 1884–85 conference establishing \"effective occupation\" to avoid European war.",
-              "PEEL 3 (Economic Greed & Strategic Imperial Rivalry): Cecil Rhodes, King Leopold II, copper, rubber, gold, and securing the Cape-to-Cairo route [4.4, 4.5].",
-              "Conclusion: Weigh whether industrial military technology or imperial diplomatic coordination was most decisive."
+              {
+                "col": "PEEL Paragraph 1: Industrial Weapons, Steamboats & Quinine",
+                "prompt": "Explain how the Maxim machine gun (1884), river steamboats, and malaria-preventing quinine gave small European forces a huge military and medical edge [4.1, 4.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Berlin Conference Rules & Raw Material Greed",
+                "prompt": "Explain how the 1884–1885 Berlin Conference (\"effective occupation\") let rival European powers carve up African rubber, gold, and copper without fighting each other [4.3–4.5]."
+              }
             ],
             "sentence_starters": [
-              "A decisive reason why European powers conquered 90% of Africa was their overwhelming technological superiority, including...",
-              "In particular, the invention of the Maxim machine gun in 1884 created an insurmountable military gap because...",
-              "Furthermore, medical advances such as quinine allowed European forces to...",
-              "Diplomatically, the partition of Africa was coordinated through the 1884–85 Berlin Conference, where...",
-              "Consequently, European powers established rules of \"effective occupation\" that...",
-              "In conclusion, European powers succeeded because technological superiority enabled military conquest, while diplomatic treaties prevented European conflict."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A primary reason for this rapid conquest was...",
-              "In particular, technological superiority meant that...",
-              "Furthermore, diplomatic agreements ensured that...",
-              "Crucially, economic incentives such as...",
-              "Consequently, African kingdoms were unable to..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Scramble for Africa",
@@ -5390,7 +5398,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason European powers were able to partition Africa was overwhelming industrial and military superiority. The invention of the rapid-firing Maxim machine gun (1884) gave small European armies lethal firepower over African warriors equipped with traditional spears. Steamships allowed navigation of interior rivers, while the medical discovery of quinine protected European soldiers from deadly malaria.<br><br>Furthermore, diplomatic agreements at the 1884–85 Berlin Conference formalised partition. European powers agreed to the principle of 'effective occupation', enabling them to carve up the continent without going to war with each other, conquering 90% of Africa by 1914.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "How did European industrial powers partition Africa, and how was conquest justified?",
@@ -6629,40 +6637,42 @@ export default {
         {
           "id": "sbe_l5_explain_why_imperial_debate",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why the overall impact of the British Empire remains a subject of intense historical debate today.",
           "stimulus": [
-            "The \"Drain of Wealth\" theory, catastrophic famines, and partition violence",
-            "Global infrastructure, legal institutions, and the English language"
+            "The Traditional Pro-Empire View: railways, telegraph networks, and legal systems",
+            "The Modern Anti-Colonial View: Dadabhai Naoroji’s \"Drain of Wealth\", famines, and violent partition borders"
           ],
           "hints": [
-            "Point: Explain why imperialist/optimist historians argue that the British Empire modernised global infrastructure and rule of law [5.1, 5.2].",
-            "Evidence: Cite the construction of 25,000 miles of railways in India, common law judicial systems, and modern communications.",
-            "Explanation: Contrast this with the nationalist/pessimist argument led by Dadabhai Naoroji regarding the systematic \"Drain of Wealth\" and colonial famines [5.3, 5.4].",
-            "Link: Conclude by explaining why contrasting political perspectives and selective evidence make agreement impossible."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (The Imperialist / Optimist Perspective): Global railways, legal frameworks, parliamentary governance, and anti-slavery naval patrols [5.1, 5.2].",
-              "PEEL 2 (The Anti-Colonial / Pessimist Perspective): The Drain of Wealth, de-industrialisation, racial hierarchies, and lethal famines [5.3, 5.4].",
-              "PEEL 3 (The Legacy of Imperial Partition): Border drawing in the Middle East, Africa, and India leading to post-colonial conflicts.",
-              "Conclusion: Explain why modern identity, historical memory, and contrasting values continue this debate."
+              {
+                "col": "PEEL Paragraph 1: Contrasting Evidence of Infrastructure vs Extraction",
+                "prompt": "Explain how defenders point to 25,000 miles of Indian railways and courts, whereas critics like Dadabhai Naoroji proved taxes and raw materials drained wealth out to Britain [5.1–5.3]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Human Cost, Famines & Lasting Partition Borders",
+                "prompt": "Explain why severe colonial famines, racial inequality, and hastily drawn partition borders (such as 1947) make the Empire’s human legacy deeply painful and contested today [5.4, 5.5]."
+              }
             ],
             "sentence_starters": [
-              "The historical impact of the British Empire remains fiercely contested because historians evaluate conflicting evidence, such as...",
-              "From the imperialist or \"optimist\" perspective, Britain introduced transformative modernisation, including...",
-              "In stark contrast, anti-colonial and \"pessimist\" historians argue that the Empire was fundamentally an exploitative system that...",
-              "In particular, Dadabhai Naoroji formulated the \"Drain of Wealth\" theory, which demonstrated that...",
-              "Furthermore, arbitrary colonial borders drawn during decolonisation caused lasting catastrophe, such as...",
-              "In conclusion, the debate persists because it touches upon fundamental moral questions regarding whether infrastructure balances out human exploitation."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A primary reason for this fierce debate is that...",
-              "On the one hand, defenders of empire argue that...",
-              "On the other hand, critics demonstrate that...",
-              "Furthermore, economic evidence reveals that...",
-              "In conclusion, historians disagree because..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Drain of Wealth",
@@ -6678,7 +6688,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason the British Empire remains fiercely debated is the stark contrast between infrastructural modernisation and brutal colonial exploitation. Proponents highlight the construction of railways, legal systems, and modern education, arguing it laid the foundations for global commerce.<br><br>Conversely, critics emphasise the devastating economic destruction, racism, and violent repression inflicted on colonised peoples. Policies created man-made famines, such as the 1943 Bengal famine, and displaced indigenous cultures. Therefore, because the Empire brought technological advancement to some while causing immense human suffering and economic drain to millions, its legacy remains deeply contested today.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "How and why do historians disagree fiercely over the legacy of the British Empire?",

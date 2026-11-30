@@ -1172,38 +1172,44 @@
         {
           "id": "ws_l1_q2_explain_why",
           "type": "extended_writing",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why the Romans built sophisticated water supply and sanitation systems in Britain after AD 43.",
           "stimulus": [
             "The need for fresh water and hygiene in densely populated towns like Londinium",
             "Displaying imperial power, Romanitas, and luxury at sites like Fishbourne Palace"
           ],
           "scaffolding": {
-            "guidance": "Write a structured 3-paragraph PEEL response. Use the exact words from the question stem in your Point and in your Link for every paragraph.",
+            "guidance": "Write two clear PEEL paragraphs explaining two key reasons why the Romans built advanced water and sanitation systems in Britain.",
             "structure_strip": [
               {
-                "col": "1. URBAN DENSITY & HYGIENE",
-                "prompt": "Explain how founding crowded stone towns (Londinium, York) forced Romans to construct gravity aqueducts and flushing latrines to prevent devastating epidemics [1.1, 1.2].",
-                "starter": "A primary catalyst explaining why the Romans built sophisticated water supply systems was the urgent need to sustain dense urban populations..."
+                "col": "PEEL Paragraph 1: Supplying Clean Water to Crowded Towns & Forts",
+                "prompt": "Explain how building dense new towns (Londinium, Lincoln) and legionary forts required stone aqueducts, fountains, and flushing latrines to prevent disease [1.1, 1.2, 1.4]."
               },
               {
-                "col": "2. IMPERIAL POWER & ROMANITAS",
-                "prompt": "Explain how grand thermae, heated hypocausts, and luxury lead pipes at Fishbourne Palace were designed to display imperial supremacy (*romanitas*) [1.3, 1.5].",
-                "starter": "Furthermore, a decisive underlying motive explaining why the Romans built monumental bathhouses was the political desire to project imperial power..."
-              },
-              {
-                "col": "3. MILITARY READINESS & VERDICT",
-                "prompt": "Weigh whether practical military survival or imperial vanity was more decisive in driving Roman engineering [1.4, 1.5].",
-                "starter": "Ultimately, while imperial prestige was prominent, the decisive factor explaining why Roman water systems were constructed was military efficiency..."
+                "col": "PEEL Paragraph 2: Projecting Roman Power & Culture (Romanitas)",
+                "prompt": "Explain how grand heated bathhouses (thermae) and lead piping at palaces like Fishbourne showed off imperial engineering wealth and won over Celtic elites [1.3, 1.5]."
               }
+            ],
+            "sentence_starters": [
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
+            ],
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ]
           },
           "hints": [
-            "Point: State your factor clearly using the exact words from the question stem.",
-            "Evidence: Deploy specific historical details: aqueducts, downward gradients, castella, Fishbourne Palace lead pipes, hypocausts, and tersorium [1.2–1.4].",
-            "Explanation: Explain the causal connection: show how imperial conquest created urban concentrations that made rural Celtic cesspits unviable.",
-            "Link: Conclude with a sustained comparative judgment: evaluate whether practical health or imperial propaganda was the primary driver."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "model_answer": "A primary reason the Romans built sophisticated water systems was the need to supply clean drinking water to crowded new towns like Londinium. Engineers constructed stone aqueducts to channel fresh water from distant springs directly into public fountains, bathhouses, and flushing latrines. This prevented deadly water-borne diseases like dysentery in dense urban areas.<br><br>Furthermore, monumental bathhouses were built to project imperial power and spread Roman culture (Romanitas). Grand public baths with heated hypocausts encouraged Celtic Britons to adopt Roman hygiene and civilised daily habits, showing off the superior wealth and engineering of the Roman Empire.",
           "model": "A primary reason the Romans built sophisticated water systems was the need to supply clean drinking water to crowded new towns like Londinium. Engineers constructed stone aqueducts to channel fresh water from distant springs directly into public fountains, bathhouses, and flushing latrines. This prevented deadly water-borne diseases like dysentery in dense urban areas.<br><br>Furthermore, monumental bathhouses were built to project imperial power and spread Roman culture (Romanitas). Grand public baths with heated hypocausts encouraged Celtic Britons to adopt Roman hygiene and civilised daily habits, showing off the superior wealth and engineering of the Roman Empire."
@@ -3035,38 +3041,44 @@
         {
           "id": "ws_l2_q4_explain_why",
           "type": "extended_writing",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why living conditions and public health in medieval towns were so much worse than in medieval monasteries.",
           "stimulus": [
             "The design and funding of monastic water systems such as Canterbury Priory",
             "The rapid, unregulated growth of commercial towns and lack of central taxation"
           ],
           "scaffolding": {
-            "guidance": "Write a structured 3-paragraph PEEL response. Use the exact words from the question stem in your Point and in your Link for every paragraph.",
+            "guidance": "Write two clear PEEL paragraphs comparing why medieval towns suffered poor sanitation while monasteries stayed much cleaner.",
             "structure_strip": [
               {
-                "col": "1. TOWN SQUALOR & LACK OF INFRASTRUCTURE",
-                "prompt": "Explain how rapid population growth, unpaved streets, animal butchery, and leaking cesspits contaminated town water supplies [2.1, 2.2].",
-                "starter": "A decisive reason explaining why living conditions in medieval towns were so much worse than in monasteries was the chaotic, uncoordinated growth of urban centres..."
+                "col": "PEEL Paragraph 1: Overcrowded Towns & Leaking Cesspits",
+                "prompt": "Explain how rapid, unplanned town growth, butchers’ waste in streets, and porous cesspits seeping into wells contaminated urban drinking water [2.1, 2.2]."
               },
               {
-                "col": "2. MONASTIC WEALTH & HYDRAULIC PLANNING",
-                "prompt": "Explain how vast land endowments enabled monasteries (Canterbury, Titchfield) to construct settling tanks, lead conduits, and flushing reredorters.",
-                "starter": "In sharp contrast, public health was far superior in medieval monasteries because religious orders possessed immense wealth, land, and hydraulic planning..."
-              },
-              {
-                "col": "3. COMPARATIVE VERDICT",
-                "prompt": "Weigh whether financial wealth or geographical isolation was more decisive in explaining the health divide between towns and monasteries [2.3, 2.5].",
-                "starter": "Ultimately, the decisive factor explaining why living conditions in monasteries surpassed towns was the combination of religious wealth and long-term planning..."
+                "col": "PEEL Paragraph 2: Monastic Wealth, Rules & Piped Water",
+                "prompt": "Explain how rich land endowments and religious hygiene rules enabled monasteries like Canterbury Priory to build lead water pipes, settling tanks, and flushing reredorters [2.3–2.5]."
               }
+            ],
+            "sentence_starters": [
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
+            ],
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ]
           },
           "hints": [
-            "Point: State your factor clearly using the exact words from the question stem.",
-            "Evidence: Deploy specific historical details: Canterbury Priory (c.1165), 5 settling tanks, lead pipes, lavatorium, gong farmers, and Court Leet fines [2.2, 2.3].",
-            "Explanation: Explain the causal connection: show why crowded towns lacked the financial endowments and unified governance needed to build piped water networks.",
-            "Link: Conclude with a sustained comparative judgment: evaluate whether institutional wealth or urban density was the primary driver."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "model_answer": "A primary reason towns had worse public health was severe overcrowding and the lack of clean piped water. Towns like London had unpaved streets where butchers dumped animal waste, and porous cesspits frequently leaked sewage into drinking wells, causing deadly outbreaks of cholera and dysentery.<br><br>In contrast, wealthy monasteries were planned with advanced water systems. Priories like Canterbury had clean spring water piped through underground lead conduits into settling tanks and washbasins (lavatoria). Monks followed strict rules requiring cleanliness, while towns had no central planning, meaning urban waste was dumped into local rivers.",
           "model": "A primary reason towns had worse public health was severe overcrowding and the lack of clean piped water. Towns like London had unpaved streets where butchers dumped animal waste, and porous cesspits frequently leaked sewage into drinking wells, causing deadly outbreaks of cholera and dysentery.<br><br>In contrast, wealthy monasteries were planned with advanced water systems. Priories like Canterbury had clean spring water piped through underground lead conduits into settling tanks and washbasins (lavatoria). Monks followed strict rules requiring cleanliness, while towns had no central planning, meaning urban waste was dumped into local rivers."
@@ -4807,41 +4819,50 @@
         {
           "id": "ws_l3_q3_evaluative_statement",
           "type": "extended_writing",
-          "topic": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
-          "title": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
           "question": "‘Early Modern towns made substantial progress in water supply and sanitation between 1500 and 1700.’ How far do you agree?",
           "stimulus": [
             "Inventions and infrastructure like Harington’s water closet (1596) and Myddelton’s New River (1613)",
             "Domestic conditions documented by Samuel Pepys and the devastating Great Plague of 1665"
           ],
           "scaffolding": {
-            "guidance": "Write a structured 3-paragraph PEEL response. Use the exact words from the question stem in your Point and in your Link for every paragraph.",
+            "guidance": "Write 1 Agree PEEL paragraph, 1 Disagree PEEL paragraph, and a short 2–3 sentence Final Verdict.",
             "structure_strip": [
               {
-                "col": "1. TECHNOLOGICAL PROGRESS & INNOVATION",
-                "prompt": "Explain how Harington’s flush toilet (1596) and Myddelton’s New River (1613) demonstrated genuine engineering progress [3.2, 3.3].",
-                "starter": "On the one hand, it can be argued that early modern towns made substantial progress because groundbreaking engineering innovations emerged..."
+                "col": "PEEL Paragraph 1 (Agree): Clever New Water Engineering",
+                "prompt": "Explain genuine breakthroughs between 1500 and 1700, such as Peter Morris’s 1582 Thames waterwheel, Harington’s 1596 flush toilet, and Hugh Myddelton’s 38-mile New River (1613) [3.2, 3.3]."
               },
               {
-                "col": "2. POPULATION PRESSURE & SQUALOR",
-                "prompt": "Explain how explosive population growth, overflowing cesspits (Pepys), and the 1665 Great Plague proved ordinary conditions worsened [3.1, 3.4, 3.5].",
-                "starter": "On the other hand, it is far more accurate to argue that progress was severely limited because explosive population growth overwhelmed urban sanitation..."
+                "col": "PEEL Paragraph 2 (Disagree): Slum Filth, Cesspits & 1665 Plague",
+                "prompt": "Challenge the statement: clean piped water only reached rich homes that paid fees, while fast population growth left ordinary streets choked with overflowing cesspits (Pepys) and the 1665 Great Plague [3.1, 3.4, 3.5]."
               },
               {
-                "col": "3. SUSTAINED HISTORICAL VERDICT",
-                "prompt": "Weigh whether private elite breakthroughs or widespread public squalor defined the era.",
-                "starter": "In conclusion, I disagree that early modern towns made substantial progress; while elite engineering foundations were established, for the vast majority..."
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain why private inventions for the wealthy did not mean substantial progress for most town dwellers."
               }
+            ],
+            "sentence_starters": [
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
+            ],
+            "connective_bank": [
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ]
           },
           "hints": [
-            "Point: State clearly how far you agree using the exact wording from the question.",
-            "Evidence: Deploy specific historical details: Sir John Harington (1596), Sir Hugh Myddelton, New River (38 miles), Samuel Pepys’ cellar (1660), and the Great Plague (1665) [3.2–3.5].",
-            "Explanation: Contrast private technological success for the rich against the reality of unpaved, overcrowded slums for ordinary people [3.1, 3.3].",
-            "Link: Provide a balanced, comparative judgment: evaluate whether innovation outweighed squalor."
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
-          "model_answer": "On the one hand, significant engineering and commercial progress was achieved in urban water supply during the Early Modern period. In London, Peter Morris built an innovative waterwheel at London Bridge in 1582 that harnessed tidal Thames currents to pump water through wooden pipes directly into affluent private residences. Furthermore, in 1613, Sir Hugh Myddelton completed the ambitious 38-mile New River aqueduct, bringing clean spring water from Hertfordshire into North London, which substantially improved water purity for tens of thousands of citizens compared to medieval cisterns.<br><br>On the other hand, sanitation and waste disposal remained dangerously primitive for the overwhelming majority of town dwellers. Towns lacked subterranean sewer networks; waste from domestic privies drained into porous cesspools that constantly seeped into drinking wells, while industrial offal, human excrement, and rotting refuse were routinely dumped into open gutters and waterways like London's notorious Fleet Ditch. Municipal scavenging (\"rakers\") was hopelessly overwhelmed by explosive population growth, and without any scientific knowledge of Germ Theory or waterborne disease, contaminated water continued to trigger devastating outbreaks of typhus, dysentery, and cholera. Therefore, while water engineering advanced for the wealthy, sanitation infrastructure remained stagnant and lethal.",
-          "model": "On the one hand, significant engineering and commercial progress was achieved in urban water supply during the Early Modern period. In London, Peter Morris built an innovative waterwheel at London Bridge in 1582 that harnessed tidal Thames currents to pump water through wooden pipes directly into affluent private residences. Furthermore, in 1613, Sir Hugh Myddelton completed the ambitious 38-mile New River aqueduct, bringing clean spring water from Hertfordshire into North London, which substantially improved water purity for tens of thousands of citizens compared to medieval cisterns.<br><br>On the other hand, sanitation and waste disposal remained dangerously primitive for the overwhelming majority of town dwellers. Towns lacked subterranean sewer networks; waste from domestic privies drained into porous cesspools that constantly seeped into drinking wells, while industrial offal, human excrement, and rotting refuse were routinely dumped into open gutters and waterways like London's notorious Fleet Ditch. Municipal scavenging (\"rakers\") was hopelessly overwhelmed by explosive population growth, and without any scientific knowledge of Germ Theory or waterborne disease, contaminated water continued to trigger devastating outbreaks of typhus, dysentery, and cholera. Therefore, while water engineering advanced for the wealthy, sanitation infrastructure remained stagnant and lethal."
+          "model_answer": "On the one hand, clever private water engineering projects appeared in Early Modern London between 1500 and 1700. Peter Morris built a tidal waterwheel under London Bridge in 1582, Sir John Harington designed an early flush toilet in 1596, and in 1613 Sir Hugh Myddelton opened the 38-mile New River channel bringing fresh Hertfordshire spring water into North London.<br><br>On the other hand, sanitation for ordinary town dwellers stayed filthy and dangerous as London’s population boomed. Private companies piped New River water only to wealthy households that could afford subscription fees, while most families still shared overflowing cesspits—like the flooded neighbour’s cellar recorded by Samuel Pepys in 1660—and dumped waste into open ditches such as the Fleet, fuelling typhus, dysentery, and the 1665 Great Plague.<br><br>Overall, I mostly disagree with the statement. Although Early Modern engineers proved fresh water could be piped over long distances, progress was restricted to a wealthy minority while overcrowding made everyday town sanitation even dirtier.",
+          "model": "On the one hand, clever private water engineering projects appeared in Early Modern London between 1500 and 1700. Peter Morris built a tidal waterwheel under London Bridge in 1582, Sir John Harington designed an early flush toilet in 1596, and in 1613 Sir Hugh Myddelton opened the 38-mile New River channel bringing fresh Hertfordshire spring water into North London.<br><br>On the other hand, sanitation for ordinary town dwellers stayed filthy and dangerous as London’s population boomed. Private companies piped New River water only to wealthy households that could afford subscription fees, while most families still shared overflowing cesspits—like the flooded neighbour’s cellar recorded by Samuel Pepys in 1660—and dumped waste into open ditches such as the Fleet, fuelling typhus, dysentery, and the 1665 Great Plague.<br><br>Overall, I mostly disagree with the statement. Although Early Modern engineers proved fresh water could be piped over long distances, progress was restricted to a wealthy minority while overcrowding made everyday town sanitation even dirtier."
         }
       ],
       "teacher_notes": {
@@ -6348,43 +6369,47 @@
         {
           "id": "ws_l4_q2_explain_why",
           "type": "extended_writing",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why living conditions and public health in British boomtowns worsened dramatically during the Industrial Revolution.",
           "stimulus": [
             "The rapid construction of unventilated back-to-back housing and shared privy middens",
             "The arrival of Asiatic cholera in 1831 and the persistence of miasma theory"
           ],
           "scaffolding": {
-            "guidance": "Write a structured 3-paragraph PEEL response. Use the exact words from the question stem in your Point and in your Link for every paragraph.",
+            "guidance": "Write two clear PEEL paragraphs explaining two key reasons why public health worsened in Industrial Revolution boomtowns.",
             "structure_strip": [
               {
-                "col": "1. INDUSTRIAL URBANISATION & SQUALOR",
-                "prompt": "Explain how steam-powered factories caused population explosion and flimsy back-to-back tenements with zero municipal drainage.",
-                "starter": "A primary catalyst explaining why living conditions in British boomtowns worsened was rapid industrial urbanisation and speculative building..."
+                "col": "PEEL Paragraph 1: Rapid Urbanisation & Back-to-Back Slums",
+                "prompt": "Explain how factory migration packed workers into unventilated back-to-back houses with shared overflowing privies leaking straight into water pumps [4.1, 4.2]."
               },
               {
-                "col": "2. ASIATIC CHOLERA & MIASMA DOGMA",
-                "prompt": "Explain how the 1831 Asiatic cholera epidemic struck and why belief in airborne miasma delayed clean water interventions [4.2, 4.3].",
-                "starter": "Furthermore, a decisive reason explaining why public health deteriorated was the terrifying arrival of Asiatic cholera in 1831..."
-              },
-              {
-                "col": "3. LAISSEZ-FAIRE INERTIA & VERDICT",
-                "prompt": "Explain how ratepayer opposition and laissez-faire politics blocked Chadwick's 1848 Public Health Act until the 1858 Great Stink [4.3, 4.4].",
-                "starter": "Ultimately, the decisive underlying reason why squalor persisted was the prevailing government philosophy of laissez-faire..."
+                "col": "PEEL Paragraph 2: Miasma Beliefs & \"Leave-Alone\" Government",
+                "prompt": "Explain how doctors blaming \"bad air\" (miasma) and ratepayers blocking compulsory taxes under laissez-faire let cholera (from 1831) spread unchecked until 1858 [4.2–4.4]."
               }
             ],
             "sentence_starters": [
-              "A primary catalyst explaining why living conditions in British boomtowns worsened was...",
-              "Specifically, this meant that...",
-              "In particular, this was demonstrated when...",
-              "Consequently, this reveals that...",
-              "Ultimately, the decisive reason why public health deteriorated was... because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
-            "model_answer": "A primary catalyst explaining why living conditions in British boomtowns worsened was rapid industrial urbanisation and speculative building. Between 1780 and 1850, the Industrial Revolution concentrated millions of factory workers into northern cities like Manchester, which grew tenfold. Speculative landlords threw up unventilated back-to-back tenements sharing party walls on three sides, with raw sewage draining into unpaved streets from shared privy middens. Consequently, this explosive urban growth directly triggered lethal outbreaks of typhus and contaminated shallow drinking wells.\n\nFurthermore, a decisive reason explaining why public health deteriorated was the arrival of Asiatic cholera in 1831 combined with widespread medical ignorance. When cholera struck Sunderland in October 1831, killing over 52,000 Britons in months, doctors remained convinced that atmospheric miasma was the vector. Because authorities burned tar barrels rather than isolating water contamination, the disease spread unchecked through dense slums where privies leaked directly into drinking water sources.\n\nUltimately, the decisive underlying reason why squalor persisted was the prevailing government philosophy of laissez-faire. Although Edwin Chadwick's 1842 Report proved that filthy slums caused poverty and disease, wealthy ratepayers resisted paying municipal taxes for glazed sewer pipes. The resulting 1848 Public Health Act was permissive rather than compulsory, ensuring that until the 1858 Great Stink threatened Parliament directly, local councils refused to fund the infrastructure needed to save working-class lives."
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
+            ]
           },
           "model_answer": "A primary reason was the rapid, uncontrolled growth of industrial factory towns. Between 1800 and 1850, thousands of workers moved to cities like Manchester and Leeds. Greedy landlords built cramped, unventilated back-to-back houses with no piped water or drainage. Up to a hundred people often shared a single overflowing privy.<br><br>Furthermore, governments followed a strict laissez-faire policy, refusing to spend taxpayers' money on public sanitation. With no clean piped water, sewage seeped into local rivers and pump wells. Consequently, when cholera struck Britain in 1831, it spread rapidly through contaminated water, killing thousands of factory workers.",
-          "model": "A primary reason was the rapid, uncontrolled growth of industrial factory towns. Between 1800 and 1850, thousands of workers moved to cities like Manchester and Leeds. Greedy landlords built cramped, unventilated back-to-back houses with no piped water or drainage. Up to a hundred people often shared a single overflowing privy.<br><br>Furthermore, governments followed a strict laissez-faire policy, refusing to spend taxpayers' money on public sanitation. With no clean piped water, sewage seeped into local rivers and pump wells. Consequently, when cholera struck Britain in 1831, it spread rapidly through contaminated water, killing thousands of factory workers."
+          "model": "A primary reason was the rapid, uncontrolled growth of industrial factory towns. Between 1800 and 1850, thousands of workers moved to cities like Manchester and Leeds. Greedy landlords built cramped, unventilated back-to-back houses with no piped water or drainage. Up to a hundred people often shared a single overflowing privy.<br><br>Furthermore, governments followed a strict laissez-faire policy, refusing to spend taxpayers' money on public sanitation. With no clean piped water, sewage seeped into local rivers and pump wells. Consequently, when cholera struck Britain in 1831, it spread rapidly through contaminated water, killing thousands of factory workers.",
+          "hints": [
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+          ]
         }
       ],
       "teacher_notes": {
@@ -7927,43 +7952,47 @@
         {
           "id": "ws_l5_q2_explain_why",
           "type": "extended_writing",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why public health in Britain transformed dramatically between 1854 and 1900.",
           "stimulus": [
             "Dr John Snow's Soho investigation and spot map (1854)",
             "Louis Pasteur's Germ Theory and the 1875 Public Health Act"
           ],
           "scaffolding": {
-            "guidance": "Write a structured 3-paragraph PEEL response. Use the exact words from the question stem in your Point and in your Link for every paragraph.",
+            "guidance": "Write two clear PEEL paragraphs explaining two key reasons why British public health transformed between 1854 and 1900.",
             "structure_strip": [
               {
-                "col": "1. SCIENTIFIC EPIDEMIOLOGY (SNOW)",
-                "prompt": "Explain how Dr John Snow used spatial mapping around the Broad Street pump to prove cholera was an ingested waterborne poison [5.1, 5.2, 5.3].",
-                "starter": "A primary catalyst explaining why public health transformed was Dr John Snow's epidemiological breakthrough during the 1854 Soho cholera outbreak..."
+                "col": "PEEL Paragraph 1: Scientific Proof (John Snow & Germ Theory)",
+                "prompt": "Explain how John Snow’s 1854 Broad Street cholera map—later backed by Pasteur’s 1861 Germ Theory and Koch (1884)—proved dirty water, not miasma, spread deadly microbes [5.1–5.3]."
               },
               {
-                "col": "2. BACTERIOLOGY (PASTEUR & KOCH)",
-                "prompt": "Explain how Pasteur's Germ Theory (1861) and Koch's isolation of Vibrio cholerae (1884) permanently destroyed miasma dogma.",
-                "starter": "Furthermore, a decisive scientific development explaining why progress occurred was the laboratory confirmation of Germ Theory by Louis Pasteur and Robert Koch..."
-              },
-              {
-                "col": "3. COMPULSORY STATE REFORM (1875)",
-                "prompt": "Explain how the compulsory 1875 Public Health Act ended laissez-faire and forced all councils to provide clean water and sewers.",
-                "starter": "Ultimately, the decisive factor that transformed public health across Britain was the passage of the compulsory 1875 Public Health Act..."
+                "col": "PEEL Paragraph 2: Engineering & the Compulsory 1875 Public Health Act",
+                "prompt": "Explain how Bazalgette’s London sewers after the 1858 Great Stink and Disraeli’s compulsory 1875 Public Health Act forced every council to build sewers and supply clean water [5.4, 5.5]."
               }
             ],
             "sentence_starters": [
-              "A primary catalyst explaining why public health transformed was...",
-              "Specifically, this meant that...",
-              "In particular, this was demonstrated when...",
-              "Consequently, this reveals that...",
-              "Ultimately, the decisive reason why public health improved was... because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
-            "model_answer": "A primary catalyst explaining why public health transformed was Dr John Snow's epidemiological breakthrough during the 1854 Soho cholera outbreak. By mapping 616 cholera deaths and identifying that fatalities clustered around the Broad Street pump while exempt brewery workers drank only beer, Snow proved that cholera was an ingested waterborne pathogen rather than an airborne miasma. Snow's persuaded removal of the pump handle on 8 September 1854 provided the first empirical demonstration that public health could be protected through targeted water intervention.\n\nFurthermore, a decisive scientific development explaining why progress occurred was the laboratory confirmation of Germ Theory by Louis Pasteur and Robert Koch. In 1861, Pasteur disproved spontaneous generation using swan-neck flasks, establishing that invisible living microbes caused decay. When Robert Koch isolated the comma-shaped Vibrio cholerae bacterium in 1884, he provided the indisputable microscopic proof needed to convince sceptical politicians and ratepayers that water sanitation was a biological necessity rather than an optional municipal luxury.\n\nUltimately, the decisive factor that transformed public health across Britain was the passage of the compulsory 1875 Public Health Act. Under Benjamin Disraeli's government, permissive laissez-faire legislation was replaced with mandatory duties: every local authority was compelled to appoint a Medical Officer of Health, inspect food, pave streets, and supply clean piped water and covered sewers. This combination of epidemiological observation, laboratory science, and compulsory state power permanently conquered waterborne epidemics in Britain by 1900."
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
+            ]
           },
           "model_answer": "A primary reason was Dr John Snow’s discovery during the 1854 Soho cholera outbreak. By mapping deaths around the Broad Street pump, Snow proved cholera was a water-borne disease swallowed in contaminated water, not inhaled from miasma. Removing the pump handle ended the local epidemic and provided clear evidence that clean drinking water was vital.<br><br>Furthermore, the 1858 Great Stink forced Parliament to abandon laissez-faire. Joseph Bazalgette built 82 miles of underground brick sewers to carry London's sewage safely away from drinking supplies. Finally, the compulsory 1875 Public Health Act forced all councils to provide clean water and sewers, permanently conquering cholera.",
-          "model": "A primary reason was Dr John Snow’s discovery during the 1854 Soho cholera outbreak. By mapping deaths around the Broad Street pump, Snow proved cholera was a water-borne disease swallowed in contaminated water, not inhaled from miasma. Removing the pump handle ended the local epidemic and provided clear evidence that clean drinking water was vital.<br><br>Furthermore, the 1858 Great Stink forced Parliament to abandon laissez-faire. Joseph Bazalgette built 82 miles of underground brick sewers to carry London's sewage safely away from drinking supplies. Finally, the compulsory 1875 Public Health Act forced all councils to provide clean water and sewers, permanently conquering cholera."
+          "model": "A primary reason was Dr John Snow’s discovery during the 1854 Soho cholera outbreak. By mapping deaths around the Broad Street pump, Snow proved cholera was a water-borne disease swallowed in contaminated water, not inhaled from miasma. Removing the pump handle ended the local epidemic and provided clear evidence that clean drinking water was vital.<br><br>Furthermore, the 1858 Great Stink forced Parliament to abandon laissez-faire. Joseph Bazalgette built 82 miles of underground brick sewers to carry London's sewage safely away from drinking supplies. Finally, the compulsory 1875 Public Health Act forced all councils to provide clean water and sewers, permanently conquering cholera.",
+          "hints": [
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+          ]
         }
       ],
       "teacher_notes": {
@@ -9631,9 +9660,9 @@
         {
           "id": "ws_l6_q2_explain_why",
           "type": "extended_writing",
-          "topic": "Extended Enquiry Essay • Causal Explanation (3 Paragraphs • 30 mins)",
-          "title": "Extended Enquiry Essay • Causal Explanation (3 Paragraphs • 30 mins)",
-          "question": "Explain why there was rapid progress in Public Health between 1800 and 1900. [12 marks • 30 mins]",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 15 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 15 mins)",
+          "question": "Explain why there was rapid progress in public health in Britain between 1800 and 1900.",
           "stimulus": [
             "Dr John Snow and the Broad Street pump investigation (1854)",
             "Joseph Bazalgette and the London intercepting sewer network (1858–1865)",
@@ -9641,35 +9670,36 @@
             "The 1875 Public Health Act and compulsory government legislation"
           ],
           "scaffolding": {
-            "guidance": "Write a structured 3-paragraph PEEL response choosing 3 of the 4 factors above, followed by a sustained evaluative conclusion. Use your 1 sheet of A4 revision notes to deploy precise facts, statistics, and dates.",
+            "guidance": "Choose TWO key factors from the ideas above and write two clear PEEL paragraphs (Point, Evidence, Explain, Link). No introduction or conclusion is needed.",
             "structure_strip": [
               {
-                "col": "1. PARAGRAPH 1 (FACTOR 1)",
-                "prompt": "Deploy your first chosen factor (e.g. Dr John Snow & the 1854 Broad Street investigation). State your point clearly, explain the evidence (spot map, pump handle), and link directly to why it caused rapid progress.",
-                "starter": "A primary catalyst explaining why there was rapid progress in public health was Dr John Snow’s scientific breakthrough during the 1854 Soho cholera outbreak..."
+                "col": "PEEL Paragraph 1: Scientific Breakthroughs (Snow & Pasteur)",
+                "prompt": "Explain how John Snow’s 1854 Soho pump investigation and Louis Pasteur’s 1861 Germ Theory defeated miasma beliefs and proved clean water saved lives."
               },
               {
-                "col": "2. PARAGRAPH 2 (FACTOR 2)",
-                "prompt": "Deploy your second chosen factor (e.g. Sir Joseph Bazalgette & the Great Stink of 1858). Detail the 82 miles of brick intercepting sewers, Portland cement, and eliminating Thames pollution.",
-                "starter": "Furthermore, a decisive engineering factor explaining why rapid progress occurred was Sir Joseph Bazalgette’s construction of London’s underground sewer network..."
-              },
-              {
-                "col": "3. PARAGRAPH 3 (FACTOR 3)",
-                "prompt": "Deploy your third chosen factor (e.g. Louis Pasteur’s Germ Theory in 1861 OR the compulsory 1875 Public Health Act). Explain how biological proof or legal force destroyed laissez-faire [6.4, 6.5].",
-                "starter": "Additionally, a fundamental reason explaining why public health advanced rapidly was the passage of the landmark 1875 Public Health Act..."
-              },
-              {
-                "col": "4. CONCLUSION / EVALUATIVE LINK",
-                "prompt": "Weigh which factor was the true master catalyst. Explain how science, engineering, and government law combined to conquer water-borne disease.",
-                "starter": "In conclusion, while John Snow identified the cause and Bazalgette built the engineering solution, the most decisive factor was..."
+                "col": "PEEL Paragraph 2: Engineering & Compulsory Law (Bazalgette & 1875 Act)",
+                "prompt": "Explain how Joseph Bazalgette’s 82-mile London sewer network and the compulsory 1875 Public Health Act ended laissez-faire and forced councils nationwide to clean up towns."
               }
+            ],
+            "sentence_starters": [
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
+            ],
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ]
           },
           "hints": [
-            "Point: State your factor clearly using the exact wording from the question stem (\"A primary factor explaining why there was rapid progress in public health was...\").",
-            "Evidence: Include specific names, dates, and numbers: 1854, Broad Street pump, Soho spot map, 1858 Great Stink, 82 miles of sewers, 318 million bricks, 1861 Germ Theory, swan-neck flasks, 1875 Public Health Act.",
-            "Explain: Explain the cause-and-effect mechanism: show HOW the factor defeated miasma or forced politicians to abandon laissez-faire.",
-            "Link: Always conclude the paragraph by reinforcing how this specific factor drove rapid public health progress across the century."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "model_answer": "A primary factor driving rapid progress was scientific discovery. In 1854, Dr John Snow proved cholera was water-borne by mapping Soho deaths around the Broad Street pump. Later, Louis Pasteur’s 1861 Germ Theory proved microbes caused disease, convincing authorities that pure drinking water was essential for saving lives.<br><br>Furthermore, government attitudes shifted away from laissez-faire toward compulsory state action. After Bazalgette constructed London’s massive sewer network, Disraeli’s government passed the landmark 1875 Public Health Act. This forced local councils to provide clean piped water, collect rubbish, and build covered sewers, transforming medical knowledge into national sanitation.",
           "model": "A primary factor driving rapid progress was scientific discovery. In 1854, Dr John Snow proved cholera was water-borne by mapping Soho deaths around the Broad Street pump. Later, Louis Pasteur’s 1861 Germ Theory proved microbes caused disease, convincing authorities that pure drinking water was essential for saving lives.<br><br>Furthermore, government attitudes shifted away from laissez-faire toward compulsory state action. After Bazalgette constructed London’s massive sewer network, Disraeli’s government passed the landmark 1875 Public Health Act. This forced local councils to provide clean piped water, collect rubbish, and build covered sewers, transforming medical knowledge into national sanitation."

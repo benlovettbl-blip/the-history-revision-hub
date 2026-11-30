@@ -1119,40 +1119,42 @@ export default {
         {
           "id": "sbe_l1_explain_why_navy",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why maritime naval supremacy and industrial dockyards were vital for sustaining the British Empire in the 19th century.",
           "stimulus": [
             "Portsmouth Royal Dockyard and ironclad technology like HMS Warrior",
             "The Two-Power Standard and imperial maritime trade routes"
           ],
           "hints": [
-            "Point: Explain how British naval dominance secured global sea routes and enforced \"Pax Britannica\" [1.1, 1.2].",
-            "Evidence: Cite the construction of HMS Warrior (1860) at Portsmouth and the 1889 Naval Defence Act establishing the Two-Power Standard [1.3, 1.4].",
-            "Explanation: Explain how industrial shipyards transformed naval warfare, ensuring no rival European fleet could challenge British commercial shipping.",
-            "Link: Connect naval power to the protection of vital choke points like the Suez Canal and the coaling station network."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Securing Global Trade & Pax Britannica): Explain how naval power protected merchant shipping and enforced the Two-Power Standard [1.1, 1.2].",
-              "PEEL 2 (Industrial Innovation & Portsmouth Dockyard): Explain how steam power, iron hulls, and HMS Warrior outclassed wooden navies [1.3, 1.4].",
-              "PEEL 3 (Global Coaling Stations & Choke Points): Explain how naval bases from Gibraltar to Singapore allowed continuous imperial power projection.",
-              "Conclusion: Weigh whether technological supremacy or global geopolitical positioning was most vital."
+              {
+                "col": "PEEL Paragraph 1: Guarding Global Trade & the Two-Power Standard",
+                "prompt": "Explain how the Royal Navy enforced \"Pax Britannica\", protecting merchant shipping routes and matching the next two largest fleets combined [1.1, 1.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Industrial Dockyards & Global Coaling Bases",
+                "prompt": "Explain how shipyards like Portsmouth built ironclads such as HMS Warrior (1860), supported by coaling stations from Gibraltar and Suez to Singapore [1.3–1.5]."
+              }
             ],
             "sentence_starters": [
-              "A primary reason why naval supremacy was vital for sustaining the British Empire was...",
-              "Under the Two-Power Standard established by Parliament, the Royal Navy was mandated to...",
-              "Industrial dockyards like Portsmouth were critical because they produced technological wonders such as...",
-              "Furthermore, the transition from sail to steam meant the Empire required a worldwide network of...",
-              "Consequently, control of maritime trade routes ensured that...",
-              "In conclusion, naval dominance was the foundation of imperial power because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A primary reason for this development was that...",
-              "In particular, a decisive factor was...",
-              "Furthermore, technological breakthroughs demonstrated that...",
-              "Crucially, an important turning point occurred when...",
-              "Consequently, this resulted in..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Portsmouth Dockyard",
@@ -1168,7 +1170,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason naval supremacy was vital for the British Empire was the protection of vital global trade routes. The Royal Navy enforced the 'Pax Britannica', guarding merchant ships carrying raw materials like cotton, tea, and sugar back to British factories. Royal dockyards like Portsmouth built and repaired steam-powered ironclads, ensuring Britain maintained a two-power standard.<br><br>Furthermore, industrial dockyards enabled rapid military force projection. Coaling stations at strategic choke points like Gibraltar, Malta, and Singapore allowed steam warships to patrol worldwide, deterring rival empires and securing Britain's global trade monopoly.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
@@ -1367,13 +1369,40 @@ export default {
             "heading": "Mercantilism & Closed Trade",
             "date": "1783–1805",
             "img": "/images/east_india_house.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Navigation Acts Forced Trade on British Ships",
             "html": "Under <strong>mercantilism</strong>, strict <strong>Navigation Acts</strong> forced colonies to ship raw sugar and cotton only to British ports, enriching London merchants with <strong>gold profits</strong>.",
             "spoken": "How was the Second British Empire built and sustained through naval and industrial power? <short pause> Under mercantilism , strict Navigation Acts forced colonies to ship raw sugar and cotton only to British ports, enriching London merchants with gold profits .",
             "paired_prose_hash": "889f75fd83",
             "connective": "How was the Second British Empire built and sustained through naval and industrial power?",
-            "prose_hash": "74c27aa921"
+            "prose_hash": "74c27aa921",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1783–1805 • CLOSED MERCANTILE TRADE",
+              "steps": [
+                {
+                  "label": "Navigation Act",
+                  "sub1": "Forced trade on",
+                  "sub2": "British ships",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Raw Goods In",
+                  "sub1": "Sugar & cotton",
+                  "sub2": "sent to London",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Gold Profits",
+                  "sub1": "Closed system",
+                  "sub2": "enriched ports",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -1394,13 +1423,24 @@ export default {
             "heading": "Portsmouth Royal Dockyard",
             "date": "1800–1850",
             "img": "/images/first_fleet_portsmouth_1787.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "10,000+ Workers & 1803 Steam Pulley Block Mills",
             "html": "Over <strong>10,000 workers</strong> built and repaired fleets at <strong>Portsmouth Royal Dockyard</strong>. In <strong>1803</strong>, Marc Brunel’s steam block mills pioneered factory mass production.",
             "spoken": "Keeping that fleet afloat required a giant industrial dockyard. <short pause> Over 10,000 workers built and repaired fleets at Portsmouth Royal Dockyard . In 1803 , Marc Brunel’s steam block mills pioneered factory mass production.",
             "paired_prose_hash": "4ef3fecb80",
             "connective": "Keeping that fleet afloat required a giant industrial dockyard.",
-            "prose_hash": "77c26a5d91"
+            "prose_hash": "77c26a5d91",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "10k+",
+              "gaugeLabel": "WORKERS",
+              "ringColor": "#1e40af",
+              "fromTitle": "PORTSMOUTH DOCKYARD",
+              "fromSub": "Built & repaired royal warships",
+              "toTitle": "1803 STEAM BLOCK MILLS",
+              "toSub": "Brunel pioneered mass output"
+            }
           },
           {
             "badge": "Stage 4",
@@ -1421,13 +1461,26 @@ export default {
             "heading": "The 1889 Two-Power Standard",
             "date": "1889",
             "img": "/images/queen_victoria.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£21.5m Act Matched Next Two Fleets Combined",
             "html": "As Germany, France, and Russia grew, the <strong>1889 Naval Defence Act</strong> funded <strong>£21.5 million</strong> so Britain’s fleet matched the next <strong>two biggest navies</strong> combined.",
             "spoken": "Rival European navies soon forced Parliament to expand again. <short pause> As Germany, France, and Russia grew, the 1889 Naval Defence Act funded 21 pounds.5 million so Britain’s fleet matched the next two biggest navies combined.",
             "paired_prose_hash": "230c36132c",
             "connective": "Rival European navies soon forced Parliament to expand again.",
-            "prose_hash": "93bcc9e2ad"
+            "prose_hash": "93bcc9e2ad",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Rival Fleets",
+              "leftRole": "Germany, Fr., Rus.",
+              "leftNeed": "Build warships",
+              "leftGive": "Challenge sea rule",
+              "rightTitle": "1889 Naval Act",
+              "rightRole": "Britain (£21.5m)",
+              "rightNeed": "Match next 2 fleets",
+              "rightGive": "Two-Power Standard",
+              "centerLabel": "1889",
+              "bottomNote": "1889 Naval Defence Act: £21.5m matched next two navies"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -1435,11 +1488,36 @@ export default {
             "heading": "Maritime Engine of Empire",
             "date": "1783–1914",
             "img": "/images/imperial_federation_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Royal Navy Guarded Trade Across 1/4 of Earth",
             "html": "<strong>Portsmouth factories</strong>, steam ironclads, and <strong>Royal Navy</strong> sea lanes locked together. Maritime industrial muscle let a small island rule <strong>global trade</strong> until 1914.",
             "spoken": "Together, dockyard factories and iron warships sustained a worldwide empire. <short pause> Portsmouth factories , steam ironclads, and Royal Navy sea lanes locked together. Maritime industrial muscle let a small island rule global trade until 1914.",
-            "connective": "Together, dockyard factories and iron warships sustained a worldwide empire."
+            "connective": "Together, dockyard factories and iron warships sustained a worldwide empire.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "INDUSTRIAL ENGINE",
+              "leftItems": [
+                {
+                  "title": "Portsmouth Mills",
+                  "sub": "Mass-made ship blocks"
+                },
+                {
+                  "title": "Steam Ironclads",
+                  "sub": "Armoured fleet power"
+                }
+              ],
+              "rightHeader": "GLOBAL SEA LANES",
+              "rightItems": [
+                {
+                  "title": "Quarter of Earth",
+                  "sub": "Royal Navy guarded trade"
+                },
+                {
+                  "title": "Maritime Rule",
+                  "sub": "Held dominance to 1914"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Mercantilist trade laws, Nelson’s 1805 Trafalgar triumph, Portsmouth Dockyard’s mass production, and ironclads like HMS Warrior powered Britain’s global sea empire.",
@@ -2393,40 +2471,42 @@ export default {
         {
           "id": "sbe_l2_explain_why_deindustrialisation",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850.",
           "stimulus": [
             "British protective tariffs on imported Indian calicos and muslins",
             "Mass-produced cotton goods from steam-powered mills in Lancashire"
           ],
           "hints": [
-            "Point: Explain how British tariff legislation protected domestic manufacturers while dismantling Indian textile production [2.1, 2.2].",
-            "Evidence: Cite import duties of up to 70–80% placed on Indian textiles entering Britain, contrasted with one-way free trade forced upon India.",
-            "Explanation: Explain how steam-powered mechanised mills in Manchester and Lancashire flooded Indian bazaars with cheap machine-woven cloth.",
-            "Link: Show how millions of skilled Indian handloom weavers lost their livelihoods, turning India into a raw material exporter."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Unequal British Tariffs): Explain how British customs duties excluded Indian fine cloth while forcing Indian ports to accept British goods duty-free [2.1, 2.2].",
-              "PEEL 2 (Lancashire Steam Mechanisation): Explain how steam-driven spinning mules and power looms allowed Manchester to produce vast quantities of cheap cloth.",
-              "PEEL 3 (Collapse of Artisan Weaving Communities): Explain the devastation of traditional handloom centres like Dhaka and Murshidabad [2.4, 2.5].",
-              "Conclusion: Evaluate whether state tariff policy or mechanical industrialisation was the primary driver of de-industrialisation."
+              {
+                "col": "PEEL Paragraph 1: Unfair British Tariffs & One-Way Free Trade",
+                "prompt": "Explain how Parliament put heavy 70–80% import taxes on fine Indian muslins and calicos entering Britain while forcing Indian ports to take British cloth tax-free [2.1, 2.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Cheap Steam-Powered Lancashire Cloth",
+                "prompt": "Explain how mechanised cotton mills in Manchester and Lancashire flooded Indian markets with cheap factory cloth, ruining handloom weaving cities like Dhaka [2.3–2.5]."
+              }
             ],
             "sentence_starters": [
-              "One primary cause of the de-industrialisation of India’s textile industry was...",
-              "To protect its domestic textile industry, the British Parliament enacted...",
-              "Simultaneously, the British Industrial Revolution introduced steam-powered technologies such as...",
-              "This allowed Lancashire mills to mass-produce cheap cotton goods that...",
-              "As a direct consequence, traditional Indian weaving cities like Dhaka suffered...",
-              "In conclusion, the destruction of India’s textile industry was caused by... because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A primary reason for this was that...",
-              "In particular, tariff policy demonstrated that...",
-              "Furthermore, mechanised steam power meant that...",
-              "Consequently, traditional artisan communities...",
-              "In conclusion, this resulted in..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "de-industrialisation",
@@ -2442,7 +2522,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason for the rapid de-industrialisation of Indian textiles was the flood of cheap, machine-made British cloth. Following the Industrial Revolution, mills in Lancashire produced vast quantities of cheap cotton cloth using steam-powered looms, undercutting traditional Indian handloom weavers.<br><br>Furthermore, British colonial tariffs systematically dismantled local manufacturing. The East India Company and British Parliament placed heavy duties on Indian woven silk and calico entering Britain, while forcing India to import British manufactured goods duty-free. Consequently, millions of skilled Indian weavers lost their livelihoods, turning India into an exporter of raw cotton.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "How did East India Company rule ruin India’s world-leading textile industry?",
@@ -2641,26 +2721,50 @@ export default {
             "heading": "Mughal India’s Cloth Workshop",
             "date": "1650–1700",
             "img": "/images/siraj_ud_daulah.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Over 25% of World Cloth Woven in Mughal India",
             "html": "<strong>Mughal India</strong> wove over a <strong>quarter of world cloth</strong>. Skilled weavers in <strong>Bengal</strong> made fine silk and muslin, drawing European silver and gold into India.",
             "spoken": "Why did East India Company rule ruin India’s world-leading textile industry? <short pause> Mughal India wove over a quarter of world cloth . Skilled weavers in Bengal made fine silk and muslin, drawing European silver and gold into India.",
             "paired_prose_hash": "bbe719d5c6",
             "connective": "Why did East India Company rule ruin India’s world-leading textile industry?",
-            "prose_hash": "1cafd5a360"
+            "prose_hash": "1cafd5a360",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 27,
+              "statText": "25%+",
+              "gaugeLabel": "CLOTH",
+              "ringColor": "#7c3aed",
+              "fromTitle": "BENGAL SILK & MUSLIN",
+              "fromSub": "Wove over 1/4 of world cloth",
+              "toTitle": "SILVER & GOLD INFLOW",
+              "toSub": "European buyers paid in coin"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "The Protectionist Calico Acts",
             "date": "1700–1721",
             "img": "/images/east_india_house.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1700–1721 Laws Banned Indian Calico in Britain",
             "html": "Cheap Indian cottons alarmed London wool weavers. Parliament passed the <strong>1700 and 1721 Calico Acts</strong>, banning <strong>Indian printed cloth</strong> to protect British makers.",
             "spoken": "Alarmed British weavers soon demanded laws blocking Indian cloth. <short pause> Cheap Indian cottons alarmed London wool weavers. Parliament passed the 1700 and 1721 Calico Acts , banning Indian printed cloth to protect British makers.",
             "paired_prose_hash": "57230aa861",
             "connective": "Alarmed British weavers soon demanded laws blocking Indian cloth.",
-            "prose_hash": "b1a2a82adc"
+            "prose_hash": "b1a2a82adc",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Indian Cottons",
+              "leftRole": "Fine Printed Cloth",
+              "leftNeed": "Popular in London",
+              "leftGive": "Undercut local wool",
+              "rightTitle": "Calico Acts",
+              "rightRole": "MPs (1700–1721)",
+              "rightNeed": "Protect UK weavers",
+              "rightGive": "Ban Indian prints",
+              "centerLabel": "BAN",
+              "bottomNote": "1700 & 1721 Calico Acts: Banned Indian printed cottons"
+            }
           },
           {
             "badge": "Stage 3",
@@ -2694,13 +2798,40 @@ export default {
             "heading": "Collapse of Dhaka’s Weavers",
             "date": "1834–1850",
             "img": "/images/spinning_mule.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Weaving Cities Emptied Into Poor Farm Labour",
             "html": "Famous weaving cities like <strong>Dhaka</strong> emptied as exports collapsed, forcing starving families into <strong>poor farm labour</strong>. In <strong>1834</strong>, Bentinck mourned weavers’ ruin across India.",
             "spoken": "Within decades, India’s proud textile centres fell silent and hungry. <short pause> Famous weaving cities like Dhaka emptied as exports collapsed, forcing starving families into poor farm labour . In 1834 , Bentinck mourned weavers’ ruin across India.",
             "paired_prose_hash": "e031eb818b",
             "connective": "Within decades, India’s proud textile centres fell silent and hungry.",
-            "prose_hash": "16e7602b74"
+            "prose_hash": "16e7602b74",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1813–1850 • HANDLOOM RUIN IN INDIA",
+              "steps": [
+                {
+                  "label": "70% Tariffs",
+                  "sub1": "Taxed Indian",
+                  "sub2": "cloth exports",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Dhaka Empties",
+                  "sub1": "Duty-free mill",
+                  "sub2": "cotton floods in",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Farm Poverty",
+                  "sub1": "Starving weavers",
+                  "sub2": "lose livelihoods",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -2708,11 +2839,36 @@ export default {
             "heading": "De-Industrialising a Giant",
             "date": "By 1850",
             "img": "/images/robert_clive.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "India Shifted From Cloth Maker to Raw Supplier",
             "html": "Company taxes and <strong>unfair tariffs</strong> caused <strong>de-industrialisation</strong> across India, turning the world’s greatest cloth maker into a captive buyer for <strong>Lancashire mills</strong>.",
             "spoken": "British corporate power had completely reversed the global textile economy. <short pause> Company taxes and unfair tariffs caused de-industrialisation across India, turning the world’s greatest cloth maker into a captive buyer for Lancashire mills .",
-            "connective": "British corporate power had completely reversed the global textile economy."
+            "connective": "British corporate power had completely reversed the global textile economy.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "MUGHAL WORKSHOP",
+              "leftItems": [
+                {
+                  "title": "World Cloth Leader",
+                  "sub": "Skilled Bengal handlooms"
+                },
+                {
+                  "title": "Silver Inflow",
+                  "sub": "Earned global bullion"
+                }
+              ],
+              "rightHeader": "COLONIAL REVERSAL",
+              "rightItems": [
+                {
+                  "title": "De-Industrialised",
+                  "sub": "Ruined by unfair tariffs"
+                },
+                {
+                  "title": "Captive Market",
+                  "sub": "Bought Lancashire cotton"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Through the Calico Acts, the 1765 Bengal Diwani tax drain, and one-sided 70% tariffs, Britain de-industrialised India’s world-leading handloom cloth trade.",
@@ -3807,40 +3963,42 @@ export default {
         {
           "id": "sbe_l3_explain_why_1857_rebellion",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why the 1857 Indian Rebellion broke out and spread rapidly across northern India.",
           "stimulus": [
             "Lord Dalhousie’s Doctrine of Lapse and the annexation of Awadh (1856)",
             "The introduction of Enfield rifle cartridges greased with animal fat"
           ],
           "hints": [
-            "Point: Explain how political annexations under the Doctrine of Lapse alienated Indian rulers and soldiers [3.1, 3.2].",
-            "Evidence: Cite the annexation of Awadh in 1856, where 75,000 Company sepoys originated, and the disinheritance of rulers like the Rani of Jhansi.",
-            "Explanation: Explain how the Enfield rifle grease rumours united Hindu and Muslim sepoys against perceived Christian forced conversion.",
-            "Link: Show how mutiny at Meerut sparked a widespread popular uprising across Delhi, Kanpur, and Lucknow."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Religious & Cultural Grievances): Enfield rifle cartridges greased with cow and pig fat violating Hindu and Muslim faith.",
-              "PEEL 2 (Political Annexations & the Doctrine of Lapse): Dalhousie’s seizure of princely states and the 1856 annexation of Awadh [3.1, 3.2].",
-              "PEEL 3 (Economic Exploitation & Feudal Discontent): High land taxation, impoverishment of peasants, and grievances of displaced nobility.",
-              "Conclusion: Evaluate whether religious panic or political annexation was the spark versus the structural cause."
+              {
+                "col": "PEEL Paragraph 1: Political Annexations & Heavy Land Taxes",
+                "prompt": "Explain how Lord Dalhousie’s Doctrine of Lapse seized states like Jhansi and Awadh (1856)—home to 75,000 Bengal sepoys—angering rulers, soldiers, and taxed peasants [3.1, 3.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Religious Spark — The Enfield Rifle Cartridges",
+                "prompt": "Explain how new Enfield paper cartridges rumoured to be greased with cow and pig fat outraged both Hindu and Muslim sepoys at Meerut, igniting wider rebellion [3.3, 3.4]."
+              }
             ],
             "sentence_starters": [
-              "The immediate catalyst that ignited the 1857 Indian Rebellion was...",
-              "Sepoys were deeply convinced that the new Enfield rifle cartridges were...",
-              "However, the rebellion was driven by deeper political grievances, notably...",
-              "Under the Doctrine of Lapse, Governor-General Dalhousie annexed states like Jhansi and...",
-              "Furthermore, the annexation of Awadh in 1856 outraged Company soldiers because...",
-              "In conclusion, while the greased cartridges sparked the revolt, the fundamental cause was... because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "The immediate spark for the uprising was...",
-              "In particular, religious violations caused...",
-              "Underlying this was widespread political fury at...",
-              "Furthermore, the annexation of Awadh meant that...",
-              "Consequently, when the mutiny began at Meerut..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Indian Rebellion (1857)",
@@ -3856,7 +4014,7 @@ export default {
             ]
           },
           "model_answer": "A primary cause of the 1857 Indian Rebellion was deep religious and cultural grievance among Indian sepoys. The immediate spark was the introduction of the new Enfield rifle cartridge, which was rumoured to be greased with cow and pig fat, violating both Hindu and Muslim religious laws. Sepoys feared the British East India Company was plotting to forcibly convert them to Christianity.<br><br>Furthermore, aggressive British annexation policies caused intense political resentment. Governor-General Dalhousie’s 'Doctrine of Lapse' allowed the Company to seize princely states like Awadh (Oudh) when rulers died without a natural heir, disinheriting traditional Indian royalty and provoking wide rebellion.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "Why did corporate military rule spark the 1857 Rebellion and establish the British Raj?",
@@ -4055,13 +4213,40 @@ export default {
             "heading": "Doctrine of Lapse & Awadh",
             "date": "1848–1856",
             "img": "/images/lord_dalhousie.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Jhansi, Nagpur & Awadh Seized by the Company",
             "html": "<strong>Lord Dalhousie’s</strong> <strong>Doctrine of Lapse</strong> seized Indian kingdoms without a natural male heir, including Jhansi. Annexing rich <strong>Awadh in 1856</strong> outraged royal families and sepoys.",
             "spoken": "Why did East India Company rule spark the 1857 Rebellion and create the British Raj? <short pause> Lord Dalhousie’s Doctrine of Lapse seized Indian kingdoms without a natural male heir, including Jhansi. Annexing rich Awadh in 1856 outraged royal families and sepoys.",
             "paired_prose_hash": "de8e54a4b2",
             "connective": "Why did East India Company rule spark the 1857 Rebellion and create the British Raj?",
-            "prose_hash": "46c810b13d"
+            "prose_hash": "46c810b13d",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1848–1856 • DOCTRINE OF LAPSE",
+              "steps": [
+                {
+                  "label": "Lapse Rule",
+                  "sub1": "No male heir",
+                  "sub2": "meant seizure",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Jhansi Seized",
+                  "sub1": "Dalhousie grabs",
+                  "sub2": "Indian kingdoms",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Awadh (1856)",
+                  "sub1": "Seizure sparks",
+                  "sub2": "sepoy outrage",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -4081,13 +4266,26 @@ export default {
             "heading": "Meerut Mutiny & Delhi March",
             "date": "May 1857",
             "img": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "10 May 1857 Revolt United Rebels in Delhi",
             "html": "On <strong>10 May 1857</strong>, <strong>Meerut sepoys</strong> freed jailed comrades and marched to <strong>Delhi</strong>, uniting Hindu and Muslim rebels behind Mughal Emperor Bahadur Shah II.",
             "spoken": "Open armed rebellion erupted in northern India that May. <short pause> On the tenth of May 1857 , Meerut sepoys freed jailed comrades and marched to Delhi , uniting Hindu and Muslim rebels behind Mughal Emperor Bahadur Shah II.",
             "paired_prose_hash": "26a47194d9",
             "connective": "Open armed rebellion erupted in northern India that May.",
-            "prose_hash": "9990bc01ab"
+            "prose_hash": "9990bc01ab",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Meerut Sepoys",
+              "leftRole": "10 May 1857 Revolt",
+              "leftNeed": "Free jailed men",
+              "leftGive": "March to Delhi",
+              "rightTitle": "Bahadur Shah II",
+              "rightRole": "Mughal Emperor",
+              "rightNeed": "Royal leadership",
+              "rightGive": "Unites Hindu-Muslim",
+              "centerLabel": "1857",
+              "bottomNote": "10 May 1857: Meerut mutiny united rebels in Delhi"
+            }
           },
           {
             "badge": "Stage 4",
@@ -4107,13 +4305,38 @@ export default {
             "heading": "1858 Act & The British Raj",
             "date": "Aug 1858",
             "img": "/images/queen_victoria.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Company Abolished for Direct Crown Rule in 1858",
             "html": "After crushing the revolt, Parliament’s <strong>1858 Government of India Act</strong> abolished the Company. <strong>Queen Victoria</strong> promised religious respect under a royal <strong>Viceroy</strong>.",
             "spoken": "After brutal fighting, Parliament abolished Company rule forever. <short pause> After crushing the revolt, Parliament’s 1858 Government of India Act abolished the Company. Queen Victoria promised religious respect under a royal Viceroy .",
             "paired_prose_hash": "d5f68ae8ba",
             "connective": "After brutal fighting, Parliament abolished Company rule forever.",
-            "prose_hash": "87d575bbcd"
+            "prose_hash": "87d575bbcd",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ABOLISHED IN 1858",
+              "leftItems": [
+                {
+                  "title": "East India Company",
+                  "sub": "Ended by 1858 Act"
+                },
+                {
+                  "title": "Corporate Rule",
+                  "sub": "Blamed for 1857 revolt"
+                }
+              ],
+              "rightHeader": "NEW BRITISH RAJ",
+              "rightItems": [
+                {
+                  "title": "Direct Crown Rule",
+                  "sub": "Ruled via Royal Viceroy"
+                },
+                {
+                  "title": "Religious Pledge",
+                  "sub": "1858 promise of respect"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4121,12 +4344,23 @@ export default {
             "heading": "Authoritarian Crown Rule",
             "date": "1858–1947",
             "img": "/images/gw_indian_army.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "centre 20%",
             "stat": "90 Years of British Raj Backed by Armed Force",
             "html": "The 1857 uprising ended private corporate rule, yet the new <strong>British Raj</strong> tightened <strong>military control</strong> and racial hierarchy until Indian independence in <strong>1947</strong>.",
             "spoken": "The great rebellion ended corporate greed, yet hardened imperial control. <short pause> The 1857 uprising ended private corporate rule, yet the new British Raj tightened military control and racial hierarchy until Indian independence in 1947 .",
-            "connective": "The great rebellion ended corporate greed, yet hardened imperial control."
+            "connective": "The great rebellion ended corporate greed, yet hardened imperial control.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 90,
+              "statText": "90 Yrs",
+              "gaugeLabel": "THE RAJ",
+              "ringColor": "#334155",
+              "fromTitle": "1858 CROWN TAKEOVER",
+              "fromSub": "Ended private corporate rule",
+              "toTitle": "ARMED BRITISH RAJ",
+              "toSub": "Tightened control until 1947"
+            }
           }
         ],
         "takeaway": "Dalhousie’s land seizures and greased Enfield cartridges sparked the 1857 Rebellion led by heroes like Rani Lakshmibai, ending Company rule for the Crown’s British Raj.",
@@ -5113,40 +5347,42 @@ export default {
         {
           "id": "sbe_l4_explain_why_scramble_africa",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why European powers were able to partition and conquer 90% of Africa between 1884 and 1914.",
           "stimulus": [
             "Technological superiority such as the Maxim machine gun and steam gunboats",
             "The Berlin Conference (1884–85) and the principle of effective occupation"
           ],
           "hints": [
-            "Point: Explain how technological and medical breakthroughs gave European armies overwhelming military advantages [4.1, 4.2].",
-            "Evidence: Cite Hiram Maxim’s machine gun (firing 600 rounds per minute), steam gunboats penetrating African river systems, and quinine treatment for malaria.",
-            "Explanation: Explain how the 1884–85 Berlin Conference established diplomatic ground rules between European rivals to partition the continent without warring against each other.",
-            "Link: Show how African kingdoms were often divided against each other and unable to resist mechanised European firepower."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Technological & Medical Superiority): The Maxim machine gun, steam gunboats, and quinine treatment against malaria [4.1, 4.2].",
-              "PEEL 2 (Diplomatic Consensus at Berlin Conference): The 1884–85 conference establishing \"effective occupation\" to avoid European war.",
-              "PEEL 3 (Economic Greed & Strategic Imperial Rivalry): Cecil Rhodes, King Leopold II, copper, rubber, gold, and securing the Cape-to-Cairo route [4.4, 4.5].",
-              "Conclusion: Weigh whether industrial military technology or imperial diplomatic coordination was most decisive."
+              {
+                "col": "PEEL Paragraph 1: Industrial Weapons, Steamboats & Quinine",
+                "prompt": "Explain how the Maxim machine gun (1884), river steamboats, and malaria-preventing quinine gave small European forces a huge military and medical edge [4.1, 4.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Berlin Conference Rules & Raw Material Greed",
+                "prompt": "Explain how the 1884–1885 Berlin Conference (\"effective occupation\") let rival European powers carve up African rubber, gold, and copper without fighting each other [4.3–4.5]."
+              }
             ],
             "sentence_starters": [
-              "A decisive reason why European powers conquered 90% of Africa was their overwhelming technological superiority, including...",
-              "In particular, the invention of the Maxim machine gun in 1884 created an insurmountable military gap because...",
-              "Furthermore, medical advances such as quinine allowed European forces to...",
-              "Diplomatically, the partition of Africa was coordinated through the 1884–85 Berlin Conference, where...",
-              "Consequently, European powers established rules of \"effective occupation\" that...",
-              "In conclusion, European powers succeeded because technological superiority enabled military conquest, while diplomatic treaties prevented European conflict."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A primary reason for this rapid conquest was...",
-              "In particular, technological superiority meant that...",
-              "Furthermore, diplomatic agreements ensured that...",
-              "Crucially, economic incentives such as...",
-              "Consequently, African kingdoms were unable to..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Scramble for Africa",
@@ -5162,7 +5398,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason European powers were able to partition Africa was overwhelming industrial and military superiority. The invention of the rapid-firing Maxim machine gun (1884) gave small European armies lethal firepower over African warriors equipped with traditional spears. Steamships allowed navigation of interior rivers, while the medical discovery of quinine protected European soldiers from deadly malaria.<br><br>Furthermore, diplomatic agreements at the 1884–85 Berlin Conference formalised partition. European powers agreed to the principle of 'effective occupation', enabling them to carve up the continent without going to war with each other, conquering 90% of Africa by 1914.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "How did European industrial powers partition Africa, and how was conquest justified?",
@@ -5388,39 +5624,102 @@ export default {
             "heading": "Quinine & The Maxim Gun",
             "date": "1885–1898",
             "img": "/images/ks3_sbe/sbe_l4_s1_maxim_machine_gun_1895.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "600 Rounds/Min Killed 10,000 at Omdurman (1898)",
             "html": "<strong>Quinine medicine</strong> protected invading troops from malaria. Firing <strong>600 bullets a minute</strong>, the <strong>Maxim gun</strong> killed over 10,000 Sudanese fighters at Omdurman in 1898.",
             "spoken": "Medicine and machine guns gave invaders an overwhelming edge. <short pause> Quinine medicine protected invading troops from malaria. Firing 600 bullets a minute , the Maxim gun killed over 10,000 Sudanese fighters at Omdurman in 1898.",
             "paired_prose_hash": "b1c967c752",
             "connective": "Medicine and machine guns gave invaders an overwhelming edge.",
-            "prose_hash": "8052d446fa"
+            "prose_hash": "8052d446fa",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 92,
+              "statText": "600/m",
+              "gaugeLabel": "ROUNDS",
+              "ringColor": "#991b1b",
+              "fromTitle": "QUININE & MAXIM GUN",
+              "fromSub": "Stopped malaria; 600 shots/min",
+              "toTitle": "OMDURMAN (1898)",
+              "toSub": "10,000+ Sudanese fighters killed"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Kipling’s Imperial Myth",
             "date": "1899",
             "img": "/images/rudyard_kipling.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1899 Poem Masked Conquest Behind Moral Slogans",
             "html": "In <strong>1899</strong>, poet <strong>Rudyard Kipling</strong> wrote <em>The White Man’s Burden</em>. Racist propaganda disguised violent land grabs as a noble <strong>“civilising mission”</strong> overseas.",
             "spoken": "Writers and advertisers used racist propaganda to excuse violent conquest. <short pause> In 1899 , poet Rudyard Kipling wrote The White Man’s Burden . Racist propaganda disguised violent land grabs as a noble “civilising mission” overseas.",
             "paired_prose_hash": "95032de165",
             "connective": "Writers and advertisers used racist propaganda to excuse violent conquest.",
-            "prose_hash": "71153e9d16"
+            "prose_hash": "71153e9d16",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1899 IMPERIAL MYTH",
+              "leftItems": [
+                {
+                  "title": "Kipling’s Poem",
+                  "sub": "White Man’s Burden"
+                },
+                {
+                  "title": "Moral Slogans",
+                  "sub": "Claimed civilising duty"
+                }
+              ],
+              "rightHeader": "VIOLENT REALITY",
+              "rightItems": [
+                {
+                  "title": "Armed Land Grabs",
+                  "sub": "Maxim guns & garrisons"
+                },
+                {
+                  "title": "Racist Propaganda",
+                  "sub": "Disguised conquest"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Rubber Plunder & Congo Terror",
             "date": "1900–1908",
             "img": "/images/pears_soap_white_mans_burden.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Forced Rubber Quotas Cost Millions of Lives",
             "html": "Behind fine words lay <strong>forced labour</strong> for diamonds and rubber. In <strong>King Leopold II’s Congo</strong>, missed rubber quotas brought village burnings and <strong>millions of deaths</strong>.",
             "spoken": "Behind those slogans lay ruthless theft of raw materials. <short pause> Behind fine words lay forced labour for diamonds and rubber. In King Leopold II’s Congo , missed rubber quotas brought village burnings and millions of deaths .",
             "paired_prose_hash": "e52ce7a588",
             "connective": "Behind those slogans lay ruthless theft of raw materials.",
-            "prose_hash": "ca7360b54a"
+            "prose_hash": "ca7360b54a",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1900–1908 • LEOPOLD II’S CONGO",
+              "steps": [
+                {
+                  "label": "Forced Quotas",
+                  "sub1": "Villagers forced",
+                  "sub2": "to tap rubber",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Brutal Terror",
+                  "sub1": "Missed quotas",
+                  "sub2": "burned villages",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Millions Died",
+                  "sub1": "Deadly human",
+                  "sub2": "toll of plunder",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -5428,11 +5727,24 @@ export default {
             "heading": "90% of Africa Partitioned",
             "date": "By 1914",
             "img": "/images/rhodes_colossus.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Over 90% of Africa Ruled by Europe by 1914",
             "html": "Between 1884 and 1914, European empires seized <strong>over 90% of Africa</strong>. Artificial colonial borders and <strong>resource plunder</strong> left deep scars long after independence.",
             "spoken": "Within thirty years, Europe had carved Africa apart. <short pause> Between 1884 and 1914, European empires seized over 90% of Africa . Artificial colonial borders and resource plunder left deep scars long after independence.",
-            "connective": "Within thirty years, Europe had carved Africa apart."
+            "connective": "Within thirty years, Europe had carved Africa apart.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "European Powers",
+              "leftRole": "1884–1914 Empires",
+              "leftNeed": "Rubber & diamonds",
+              "leftGive": "Artificial borders",
+              "rightTitle": "African States",
+              "rightRole": "Kingdoms Invaded",
+              "rightNeed": "Defend homelands",
+              "rightGive": "90%+ land taken",
+              "centerLabel": "90%+",
+              "bottomNote": "By 1914: Over 90% of Africa ruled by European empires"
+            }
           }
         ],
         "takeaway": "Armed with quinine, Maxim machine guns, and racist “civilising” myths, European powers carved up over 90% of Africa after the 1884 Berlin Conference to plunder resources.",
@@ -6325,40 +6637,42 @@ export default {
         {
           "id": "sbe_l5_explain_why_imperial_debate",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why the overall impact of the British Empire remains a subject of intense historical debate today.",
           "stimulus": [
-            "The \"Drain of Wealth\" theory, catastrophic famines, and partition violence",
-            "Global infrastructure, legal institutions, and the English language"
+            "The Traditional Pro-Empire View: railways, telegraph networks, and legal systems",
+            "The Modern Anti-Colonial View: Dadabhai Naoroji’s \"Drain of Wealth\", famines, and violent partition borders"
           ],
           "hints": [
-            "Point: Explain why imperialist/optimist historians argue that the British Empire modernised global infrastructure and rule of law [5.1, 5.2].",
-            "Evidence: Cite the construction of 25,000 miles of railways in India, common law judicial systems, and modern communications.",
-            "Explanation: Contrast this with the nationalist/pessimist argument led by Dadabhai Naoroji regarding the systematic \"Drain of Wealth\" and colonial famines [5.3, 5.4].",
-            "Link: Conclude by explaining why contrasting political perspectives and selective evidence make agreement impossible."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (The Imperialist / Optimist Perspective): Global railways, legal frameworks, parliamentary governance, and anti-slavery naval patrols [5.1, 5.2].",
-              "PEEL 2 (The Anti-Colonial / Pessimist Perspective): The Drain of Wealth, de-industrialisation, racial hierarchies, and lethal famines [5.3, 5.4].",
-              "PEEL 3 (The Legacy of Imperial Partition): Border drawing in the Middle East, Africa, and India leading to post-colonial conflicts.",
-              "Conclusion: Explain why modern identity, historical memory, and contrasting values continue this debate."
+              {
+                "col": "PEEL Paragraph 1: Contrasting Evidence of Infrastructure vs Extraction",
+                "prompt": "Explain how defenders point to 25,000 miles of Indian railways and courts, whereas critics like Dadabhai Naoroji proved taxes and raw materials drained wealth out to Britain [5.1–5.3]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Human Cost, Famines & Lasting Partition Borders",
+                "prompt": "Explain why severe colonial famines, racial inequality, and hastily drawn partition borders (such as 1947) make the Empire’s human legacy deeply painful and contested today [5.4, 5.5]."
+              }
             ],
             "sentence_starters": [
-              "The historical impact of the British Empire remains fiercely contested because historians evaluate conflicting evidence, such as...",
-              "From the imperialist or \"optimist\" perspective, Britain introduced transformative modernisation, including...",
-              "In stark contrast, anti-colonial and \"pessimist\" historians argue that the Empire was fundamentally an exploitative system that...",
-              "In particular, Dadabhai Naoroji formulated the \"Drain of Wealth\" theory, which demonstrated that...",
-              "Furthermore, arbitrary colonial borders drawn during decolonisation caused lasting catastrophe, such as...",
-              "In conclusion, the debate persists because it touches upon fundamental moral questions regarding whether infrastructure balances out human exploitation."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A primary reason for this fierce debate is that...",
-              "On the one hand, defenders of empire argue that...",
-              "On the other hand, critics demonstrate that...",
-              "Furthermore, economic evidence reveals that...",
-              "In conclusion, historians disagree because..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Drain of Wealth",
@@ -6374,7 +6688,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason the British Empire remains fiercely debated is the stark contrast between infrastructural modernisation and brutal colonial exploitation. Proponents highlight the construction of railways, legal systems, and modern education, arguing it laid the foundations for global commerce.<br><br>Conversely, critics emphasise the devastating economic destruction, racism, and violent repression inflicted on colonised peoples. Policies created man-made famines, such as the 1943 Bengal famine, and displaced indigenous cultures. Therefore, because the Empire brought technological advancement to some while causing immense human suffering and economic drain to millions, its legacy remains deeply contested today.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "enquiry_question": "How and why do historians disagree fiercely over the legacy of the British Empire?",
@@ -6573,39 +6887,102 @@ export default {
             "heading": "1851 Great Exhibition Pride",
             "date": "May 1851",
             "img": "/images/queen_victoria.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "6m Visitors & The Seized Koh-i-Noor Diamond",
             "html": "In <strong>1851</strong>, six million visited London’s <strong>Crystal Palace</strong> to hail Britain as “Workshop of the World”, displaying steam engines beside India’s seized <strong>Koh-i-Noor diamond</strong>.",
             "spoken": "How do historians judge the Second British Empire: global progress or colonial exploitation? <short pause> In 1851 , six million visited London’s Crystal Palace to hail Britain as “Workshop of the World”, displaying steam engines beside India’s seized Koh-i-Noor diamond .",
             "paired_prose_hash": "1a8002e19f",
             "connective": "How do historians judge the Second British Empire: global progress or colonial exploitation?",
-            "prose_hash": "79caf9d33d"
+            "prose_hash": "79caf9d33d",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1851 EXHIBITION",
+              "leftItems": [
+                {
+                  "title": "Crystal Palace",
+                  "sub": "6m visitors in London"
+                },
+                {
+                  "title": "Steam Workshop",
+                  "sub": "Celebrated UK machines"
+                }
+              ],
+              "rightHeader": "IMPERIAL PLUNDER",
+              "rightItems": [
+                {
+                  "title": "Koh-i-Noor Gem",
+                  "sub": "Seized diamond displayed"
+                },
+                {
+                  "title": "Colonial Wealth",
+                  "sub": "Extracted from India"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "25,000 Miles of Indian Rail",
             "date": "1853–1900",
             "img": "/images/isambard_kingdom_brunel.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "25,000 Rail Miles Built for Crops & Fast Troops",
             "html": "British engineers built <strong>25,000 miles of railways</strong>, canals, and telegraphs across India. Yet lines mainly moved <strong>export crops</strong> to ports and rushed <strong>troops</strong> to crush unrest.",
             "spoken": "Supporters of empire pointed proudly to giant new transport networks. <short pause> British engineers built 25,000 miles of railways , canals, and telegraphs across India. Yet lines mainly moved export crops to ports and rushed troops to crush unrest.",
             "paired_prose_hash": "7bb25ced25",
             "connective": "Supporters of empire pointed proudly to giant new transport networks.",
-            "prose_hash": "82d46ad089"
+            "prose_hash": "82d46ad089",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "25,000",
+              "gaugeLabel": "MILES",
+              "ringColor": "#1e40af",
+              "fromTitle": "INDIAN RAILWAYS BUILT",
+              "fromSub": "Canals, rails & telegraphs",
+              "toTitle": "CROPS & FAST TROOPS",
+              "toSub": "Moved exports & crushed unrest"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Famines & Grain Exports",
             "date": "1876–1878",
             "img": "/images/madras_famine_1877.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Millions Starved While Wheat Shipped to Britain",
             "html": "When rains failed in <strong>1876</strong>, <strong>Viceroy Lytton’s</strong> free-market rules kept shipping Indian wheat to Britain. Starving peasants worked in hard camps as <strong>millions died</strong>.",
             "spoken": "When terrible droughts struck, free-market dogma caused a human catastrophe. <short pause> When rains failed in 1876 , Viceroy Lytton’s free-market rules kept shipping Indian wheat to Britain. Starving peasants worked in hard camps as millions died .",
             "paired_prose_hash": "c48a2b35d2",
             "connective": "When terrible droughts struck, free-market dogma caused a human catastrophe.",
-            "prose_hash": "6d7edc51ce"
+            "prose_hash": "6d7edc51ce",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1876–1878 • FAMINE & GRAIN EXPORTS",
+              "steps": [
+                {
+                  "label": "1876 Drought",
+                  "sub1": "Monsoon rains",
+                  "sub2": "failed in India",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Wheat Shipped",
+                  "sub1": "Lytton exports",
+                  "sub2": "grain to Britain",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Millions Die",
+                  "sub1": "Hard camps &",
+                  "sub2": "mass starvation",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -6625,13 +7002,26 @@ export default {
             "heading": "Delhi Durbar & Swadeshi Protest",
             "date": "1905–1914",
             "img": "/images/rhodes_colossus.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1911 Royal Pageant vs Swaraj Boycotts",
             "html": "In 1911, <strong>King George V</strong> staged the grand <strong>Delhi Durbar</strong>. Yet after Bengal’s 1905 partition, <strong>Swadeshi</strong> boycotts and <strong>Congress</strong> demands for <strong>Swaraj</strong> grew rapidly by 1914.",
             "spoken": "Imperial pageantry could not silence rising protest in India. <short pause> In 1911 , King George V staged the grand Delhi Durbar . Yet after Bengal’s 1905 partition , Swadeshi boycotts and Congress demands for Swaraj grew rapidly by 1914.",
             "paired_prose_hash": "a14953a35b",
             "connective": "Imperial pageantry could not silence rising protest in India.",
-            "prose_hash": "a14953a35b"
+            "prose_hash": "a14953a35b",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "1911 Durbar",
+              "leftRole": "King George V",
+              "leftNeed": "Display Crown awe",
+              "leftGive": "Grand Delhi show",
+              "rightTitle": "Swadeshi & INC",
+              "rightRole": "Swaraj Movement",
+              "rightNeed": "Bengal protest",
+              "rightGive": "Boycott UK goods",
+              "centerLabel": "1911",
+              "bottomNote": "1905–1914: Swadeshi boycotts & Congress Swaraj grew fast"
+            }
           },
           {
             "badge": "⚡ Outcome",

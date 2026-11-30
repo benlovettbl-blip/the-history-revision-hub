@@ -2405,15 +2405,15 @@ function extractTopicExamQuestions(lesson, unitId, item) {
       results.push({
         id: t.id || `task_${idx + 1}`,
         pillLabel: pillText,
-        badge: 'Key Stage 3 • Right Page Writing Task',
+        badge: 'Key Stage 3 • Enquiry Writing Task',
         tariff: 'Writing Clues & Scaffolding',
         prompt: cleanQuestion || t.question,
         stimulus: stimulusFormatted ? `<strong>Key Themes:</strong> ${stimulusFormatted}` : null,
         formulaTitle: 'Writing Clues & Sentence Starters',
         formula: hintsFormatted
           ? `<ul style="margin: 4px 0 0 16px; padding: 0; font-size: 0.76rem; color: #cbd5e1;">${hintsFormatted}</ul>`
-          : 'Follow the 3-Tier Clue Ladder (Bronze Starter -> Silver Evidence Checklist -> Gold Explanation).',
-        tip: '<div style="margin-top: 6px; font-weight: 600; color: #38bdf8;"><i class="fa-solid fa-lightbulb"></i> Tip: Use your 3 Word Boxes on your left workbook page to complete your write-up.</div>',
+          : 'Use PEEL structure: Point -> Evidence from your lesson notes -> Explain how/why -> Link back to the question.',
+        tip: '<div style="margin-top: 6px; font-weight: 600; color: #38bdf8;"><i class="fa-solid fa-lightbulb"></i> Tip: Use specific names, dates, and evidence from your lesson notes to support your answer.</div>',
         model: t.model_answer || t.model || null,
         isKS3: true,
       });
@@ -2451,8 +2451,8 @@ function extractTopicExamQuestions(lesson, unitId, item) {
       prompt: `Explain why the key developments occurred in ${topicTitle}.`,
       stimulus: null,
       formulaTitle: 'Writing Clues & Sentence Starters',
-      formula: 'Follow the 3-Tier Clue Ladder: 1. Sentence Starter (Bronze) -> 2. Left Page Word Box Checklist (Silver) -> 3. Historian\'s Explanation (Gold).',
-      tip: '<div style="margin-top: 6px; font-weight: 600; color: #38bdf8;"><i class="fa-solid fa-lightbulb"></i> Tip: Review your left workbook page to find historical evidence for your answer.</div>',
+      formula: 'Use PEEL structure: Point -> Evidence from your lesson notes -> Explain how/why -> Link back to the question.',
+      tip: '<div style="margin-top: 6px; font-weight: 600; color: #38bdf8;"><i class="fa-solid fa-lightbulb"></i> Tip: Review your lesson notes to select specific historical evidence for your answer.</div>',
       model: item.modelAnswer || 'Deploy precise historical vocabulary from the left-hand page to explain why this outcome happened.',
       isKS3: true,
     });

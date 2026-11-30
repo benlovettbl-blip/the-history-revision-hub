@@ -276,6 +276,10 @@ async function runSync(preferDataJs = false) {
         stdio: 'inherit',
         cwd: ROOT_DIR,
       });
+      execSync(`node scripts/audit_ks3_writing_engine.cjs ${unitId}`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
     } catch (err) {
       console.error(
         `❌ Fatal: KS3 workbook stage synchronization audit failed for ${unitId}. Build aborted.`,

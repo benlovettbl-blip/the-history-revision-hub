@@ -1943,9 +1943,9 @@ export default {
         {
           "id": "cold_war_l1_two_features_ideology",
           "type": "two_features",
-          "tariff": "Question 1: Describe Two Features [4 marks • 5 mins]",
-          "title": "Question 1: Describe Two Features [4 marks • 5 mins]",
-          "question": "Describe two features of the ideological differences between the USA and the USSR in 1945. [4 marks]",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "question": "Describe two features of the ideological differences between the USA and the USSR in 1945.",
           "feature_1": {
             "prompt": "Feature 1: Identify one fundamental political or economic characteristic of the American system in 1945.",
             "starter": "One key ideological feature was that the United States operated on... Specifically, this meant that...",
@@ -1956,7 +1956,7 @@ export default {
             "starter": "A second fundamental feature was that the Soviet Union was based on... In particular, this meant that...",
             "model": "A second fundamental feature was that the Soviet Union was a Marxist-Leninist one-party dictatorship with a command economy. In particular, all political opposition was suppressed by the state, and the government owned and planned all factories, farmland, and resources in the name of the proletariat."
           },
-          "topic": "Question 1: Describe Two Features [4 marks • 5 mins]",
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "word_bank": [
             "liberal democracy",
             "free-market capitalism",
@@ -1964,14 +1964,16 @@ export default {
             "Marxist-Leninist",
             "one-party state",
             "command economy"
-          ]
+          ],
+          "model_answer": "One key ideological feature was that the United States was a liberal democracy founded upon free-market capitalism. Specifically, citizens elected multiple political parties through open elections, and economic production was driven by private enterprise, the profit motive, and individual liberty. A second fundamental feature was that the Soviet Union was a Marxist-Leninist one-party dictatorship with a command economy. In particular, all political opposition was suppressed by the state, and the government owned and planned all factories, farmland, and resources in the name of the proletariat.",
+          "model": "One key ideological feature was that the United States was a liberal democracy founded upon free-market capitalism. Specifically, citizens elected multiple political parties through open elections, and economic production was driven by private enterprise, the profit motive, and individual liberty. A second fundamental feature was that the Soviet Union was a Marxist-Leninist one-party dictatorship with a command economy. In particular, all political opposition was suppressed by the state, and the government owned and planned all factories, farmland, and resources in the name of the proletariat."
         },
         {
           "id": "cold_war_l1_consequence_atomic_bomb",
           "type": "extended_writing",
-          "tariff": "Question 2: Explain One Consequence [4 marks • 5 mins]",
-          "title": "Question 2: Explain One Consequence [4 marks • 5 mins]",
-          "question": "Explain one consequence of the American development of the atomic bomb for superpower relations in 1945. [4 marks]",
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "question": "Explain one consequence of the American development of the atomic bomb for superpower relations in 1945.",
           "hints": [
             "Point: State how Truman’s nuclear monopoly created acute Soviet insecurity and accelerated an atomic arms race.",
             "Evidence: Reference the Trinity test, Hiroshima (6 August 1945), and Truman informing Stalin at Potsdam.",
@@ -1979,21 +1981,26 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Point: State the consequence—the introduction of an atomic monopoly that transformed diplomatic negotiations into nuclear intimidation.",
-              "Evidence: Cite the Trinity nuclear test (July 1945), the detonation at Hiroshima, and Klaus Fuchs' spy network.",
-              "Explanation: Explain why this compelled Stalin to launch an immediate crash nuclear programme and harden control over Eastern Europe."
+              {
+                "col": "Step 1: Point & Evidence",
+                "prompt": "State one clear consequence of the US atomic bomb (July–August 1945), citing the Trinity test, Hiroshima, and Truman at Potsdam."
+              },
+              {
+                "col": "Step 2: Explain & Link",
+                "prompt": "Explain how America’s nuclear monopoly deepened Stalin’s suspicion, triggering the Soviet crash nuclear programme (1949) and tighter control over Eastern Europe."
+              }
             ],
             "sentence_starters": [
-              "One significant consequence of the American development of the atomic bomb was...",
-              "At the Potsdam Conference in July 1945, President Truman attempted to use...",
-              "However, instead of intimidating Moscow, this development caused Stalin to...",
-              "Consequently, this accelerated a dangerous nuclear arms race and directly led to..."
+              "One important consequence was that...",
+              "For example, specific evidence from the lesson shows...",
+              "As a result, this mattered because..."
             ],
             "connective_bank": [
-              "One significant consequence was that...",
-              "In particular, this meant that...",
-              "As a direct result...",
-              "Consequently, the impact was..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "atomic monopoly",
@@ -2008,7 +2015,7 @@ export default {
             ]
           },
           "model_answer": "One significant consequence of the American development of the atomic bomb was that it shattered post-war diplomatic trust and ignited a high-stakes nuclear arms race between the superpowers. When President Truman successfully tested the plutonium bomb in the New Mexico desert (Trinity test) and deployed it against Hiroshima on 6 August 1945, the United States gained an absolute military monopoly. Truman attempted to use this atomic leverage at the Potsdam Conference to compel Soviet concessions in Eastern Europe. However, rather than backing down, Stalin viewed the bomb as direct capitalist blackmail. Consequently, Stalin ordered Soviet scientists to accelerate their own crash nuclear research programme—culminating in the USSR’s first atomic test in August 1949—while hardening the Red Army’s grip across Poland and Eastern Europe to create a physical buffer zone against Western attack.",
-          "topic": "Question 2: Explain One Consequence [4 marks • 5 mins]",
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
           "model": "One significant consequence of the American development of the atomic bomb was that it shattered post-war diplomatic trust and ignited a high-stakes nuclear arms race between the superpowers. When President Truman successfully tested the plutonium bomb in the New Mexico desert (Trinity test) and deployed it against Hiroshima on 6 August 1945, the United States gained an absolute military monopoly. Truman attempted to use this atomic leverage at the Potsdam Conference to compel Soviet concessions in Eastern Europe. However, rather than backing down, Stalin viewed the bomb as direct capitalist blackmail. Consequently, Stalin ordered Soviet scientists to accelerate their own crash nuclear research programme—culminating in the USSR’s first atomic test in August 1949—while hardening the Red Army’s grip across Poland and Eastern Europe to create a physical buffer zone against Western attack."
         }
       ],
@@ -3685,37 +3692,44 @@ export default {
         {
           "id": "cold_war_l2_narrative_account_1945",
           "type": "narrative_account",
-          "tariff": "Question 2: Narrative Account [8 marks • 12 mins]",
-          "title": "Question 2: Narrative Account [8 marks • 12 mins]",
-          "question": "Write a narrative account analysing how relations between the Grand Alliance deteriorated between February and August 1945. [8 marks]",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "question": "Write a narrative account analysing how relations between the Grand Alliance deteriorated between February and August 1945.",
           "stimulus": [
             "The agreements reached at the Yalta Conference (February 1945)",
             "The successful Trinity nuclear test and the Potsdam Conference (July–August 1945)"
           ],
           "hints": [
-            "Beginning: Explain the high point of wartime cooperation and compromise at Yalta (4 zones, UN Charter, Declaration on Liberated Europe).",
-            "Escalation: Detail the death of Roosevelt, Truman’s aggressive stance, Soviet arrest of non-communist Poles, and installation of the Lublin committee [2.2, 2.3].",
-            "Climax & Outcome: Explain how the Trinity test, Clement Attlee replacing Churchill, and disputes over reparations and borders at Potsdam cemented permanent division [2.4, 2.5]."
+            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
+            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
+            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Phase 1 (Yalta Consensus & Compromise): Four occupation zones, UN Charter, and free election pledges in the Declaration on Liberated Europe.",
-              "Phase 2 (The Polish Dispute & Leadership Changes): Death of FDR, Truman’s hardline diplomacy, and Soviet installation of the Lublin puppet regime [2.2, 2.3].",
-              "Phase 3 (Potsdam Deadlock & Atomic Leverage): Trinity test, Attlee replaces Churchill, and bitter deadlock over German reparations and Polish borders [2.4, 2.5]."
+              {
+                "col": "Step 1 (Beginning — Feb 1945): Yalta Cooperation",
+                "prompt": "Describe the wartime compromises reached by Churchill, Roosevelt, and Stalin at Yalta over four German zones, the UN, and free elections [2.1]."
+              },
+              {
+                "col": "Step 2 (Turning Point — Spring 1945): Poland & Truman",
+                "prompt": "Explain how Stalin installing the pro-Soviet Lublin regime in Poland and Truman replacing Roosevelt after April 1945 soured relations [2.2, 2.3]."
+              },
+              {
+                "col": "Step 3 (Outcome — July–Aug 1945): Potsdam Deadlock",
+                "prompt": "Show how the US Trinity atomic test and clashes over German reparations at Potsdam left Europe divided into rival camps [2.4, 2.5]."
+              }
             ],
             "sentence_starters": [
-              "Initially, at the Yalta Conference in February 1945, the Big Three reached broad agreement on...",
-              "Following this, relations began to sour rapidly over the political future of Poland when...",
-              "A decisive turning point occurred in April 1945 with the death of Roosevelt and the accession of...",
-              "Consequently, by the time the leaders assembled at Potsdam in July 1945, the atmosphere had become...",
-              "This breakdown culminated in bitter deadlock over German reparations, confirming that..."
+              "First, the sequence of events began when...",
+              "This led directly to a key turning point when...",
+              "As a result, the final outcome was..."
             ],
             "connective_bank": [
-              "Initially, at Yalta...",
-              "Following this initial compromise...",
-              "A decisive shift occurred when...",
-              "Consequently, at Potsdam...",
-              "This ultimately culminated in..."
+              "First, ...",
+              "Following this...",
+              "This led directly to...",
+              "As a result...",
+              "Finally..."
             ],
             "word_bank": [
               "Yalta Conference (Feb 1945)",
@@ -3730,9 +3744,9 @@ export default {
               "industrial reparations"
             ]
           },
-          "model_answer": "Between February and August 1945, relations between the Grand Alliance rapidly disintegrated from pragmatic wartime cooperation into bitter ideological suspicion. Initially, at the Yalta Conference in February 1945, Churchill, Roosevelt, and Stalin maintained a facade of unity. They agreed to divide Germany and Berlin into four occupation zones, establish the United Nations, and signed the Declaration on Liberated Europe promising democratic elections in liberated territories. In return, Stalin agreed to enter the war against Japan within three months of Germany’s surrender.<br><br>However, this diplomatic consensus collapsed almost immediately over the fate of Poland [2.2, 2.3]. Stalin violated the Yalta accords by refusing to allow free elections, arresting leaders of the non-communist London Polish government-in-exile, and installing the pro-Soviet Lublin puppet regime. Friction intensified sharply following the sudden death of President Roosevelt in April 1945. His successor, Harry S. Truman, adopted a confrontational stance, famously berating Soviet Foreign Minister Molotov at the White House and accusing Moscow of breaking its solemn agreements.<br><br>The final rupture occurred at the Potsdam Conference in July–August 1945 [2.4, 2.5]. The dynamic among the leaders had completely altered: Roosevelt was dead, and midway through the summit, Churchill was replaced by Labour leader Clement Attlee. Crucially, on the eve of the conference, the US successfully detonated the world’s first atomic weapon in New Mexico (the Trinity test). Armed with nuclear monopoly, Truman adopted an unyielding posture, refusing Stalin’s demands for $10 billion in industrial reparations from the Western German zones. Consequently, Potsdam ended without genuine agreement on Germany’s long-term future, cementing the division of Europe into hostile spheres of influence.",
-          "topic": "Question 2: Narrative Account [8 marks • 12 mins]",
-          "model": "Between February and August 1945, relations between the Grand Alliance rapidly disintegrated from pragmatic wartime cooperation into bitter ideological suspicion. Initially, at the Yalta Conference in February 1945, Churchill, Roosevelt, and Stalin maintained a facade of unity. They agreed to divide Germany and Berlin into four occupation zones, establish the United Nations, and signed the Declaration on Liberated Europe promising democratic elections in liberated territories. In return, Stalin agreed to enter the war against Japan within three months of Germany’s surrender.<br><br>However, this diplomatic consensus collapsed almost immediately over the fate of Poland [2.2, 2.3]. Stalin violated the Yalta accords by refusing to allow free elections, arresting leaders of the non-communist London Polish government-in-exile, and installing the pro-Soviet Lublin puppet regime. Friction intensified sharply following the sudden death of President Roosevelt in April 1945. His successor, Harry S. Truman, adopted a confrontational stance, famously berating Soviet Foreign Minister Molotov at the White House and accusing Moscow of breaking its solemn agreements.<br><br>The final rupture occurred at the Potsdam Conference in July–August 1945 [2.4, 2.5]. The dynamic among the leaders had completely altered: Roosevelt was dead, and midway through the summit, Churchill was replaced by Labour leader Clement Attlee. Crucially, on the eve of the conference, the US successfully detonated the world’s first atomic weapon in New Mexico (the Trinity test). Armed with nuclear monopoly, Truman adopted an unyielding posture, refusing Stalin’s demands for $10 billion in industrial reparations from the Western German zones. Consequently, Potsdam ended without genuine agreement on Germany’s long-term future, cementing the division of Europe into hostile spheres of influence."
+          "model_answer": "Between February and August 1945, relations between the Grand Alliance rapidly disintegrated from pragmatic wartime cooperation into bitter ideological suspicion. Initially, at the Yalta Conference in February 1945, Churchill, Roosevelt, and Stalin maintained a facade of unity. They agreed to divide Germany and Berlin into four occupation zones, establish the United Nations, and signed the Declaration on Liberated Europe promising democratic elections in liberated territories. In return, Stalin agreed to enter the war against Japan within three months of Germany’s surrender.<br><br>However, this diplomatic consensus collapsed almost immediately over the fate of Poland. Stalin violated the Yalta accords by refusing to allow free elections, arresting leaders of the non-communist London Polish government-in-exile, and installing the pro-Soviet Lublin puppet regime. Friction intensified sharply following the sudden death of President Roosevelt in April 1945. His successor, Harry S. Truman, adopted a confrontational stance, famously berating Soviet Foreign Minister Molotov at the White House and accusing Moscow of breaking its solemn agreements.<br><br>The final rupture occurred at the Potsdam Conference in July–August 1945. The dynamic among the leaders had completely altered: Roosevelt was dead, and midway through the summit, Churchill was replaced by Labour leader Clement Attlee. Crucially, on the eve of the conference, the US successfully detonated the world’s first atomic weapon in New Mexico (the Trinity test). Armed with nuclear monopoly, Truman adopted an unyielding posture, refusing Stalin’s demands for $10 billion in industrial reparations from the Western German zones. Consequently, Potsdam ended without genuine agreement on Germany’s long-term future, cementing the division of Europe into hostile spheres of influence.",
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "model": "Between February and August 1945, relations between the Grand Alliance rapidly disintegrated from pragmatic wartime cooperation into bitter ideological suspicion. Initially, at the Yalta Conference in February 1945, Churchill, Roosevelt, and Stalin maintained a facade of unity. They agreed to divide Germany and Berlin into four occupation zones, establish the United Nations, and signed the Declaration on Liberated Europe promising democratic elections in liberated territories. In return, Stalin agreed to enter the war against Japan within three months of Germany’s surrender.<br><br>However, this diplomatic consensus collapsed almost immediately over the fate of Poland. Stalin violated the Yalta accords by refusing to allow free elections, arresting leaders of the non-communist London Polish government-in-exile, and installing the pro-Soviet Lublin puppet regime. Friction intensified sharply following the sudden death of President Roosevelt in April 1945. His successor, Harry S. Truman, adopted a confrontational stance, famously berating Soviet Foreign Minister Molotov at the White House and accusing Moscow of breaking its solemn agreements.<br><br>The final rupture occurred at the Potsdam Conference in July–August 1945. The dynamic among the leaders had completely altered: Roosevelt was dead, and midway through the summit, Churchill was replaced by Labour leader Clement Attlee. Crucially, on the eve of the conference, the US successfully detonated the world’s first atomic weapon in New Mexico (the Trinity test). Armed with nuclear monopoly, Truman adopted an unyielding posture, refusing Stalin’s demands for $10 billion in industrial reparations from the Western German zones. Consequently, Potsdam ended without genuine agreement on Germany’s long-term future, cementing the division of Europe into hostile spheres of influence."
         }
       ],
       "teacher_notes": {
@@ -5457,9 +5471,9 @@ export default {
         {
           "id": "cold_war_l3_source_utility_berlin_blockade",
           "type": "extended_writing",
-          "tariff": "Question 3: Forensic Source Utility [8 marks • 10 mins]",
-          "title": "Question 3: Forensic Source Utility [8 marks • 10 mins]",
-          "question": "How useful are Sources A and B for an enquiry into the reasons for the Berlin Blockade and the Allied response (1948–1949)? [8 marks]",
+          "tariff": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
+          "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
+          "question": "How useful are Sources A and B for an enquiry into the reasons for the Berlin Blockade and the Allied response (1948–1949)?",
           "stimulus": [
             "Source A (British Foreign Secretary Ernest Bevin to the House of Commons, 30 June 1948): “The Soviet Government has severed all land and water communications to Berlin. They seek to starve two and a half million citizens into submission and force the Western Allies out. We will not be driven from Berlin. The people of Berlin will be fed and supplied by air. Every resource will be mobilised to sustain them.”",
             "Source B (British political cartoon by David Low in the Evening Standard, July 1948): Depicts a large Soviet bear sitting across railway tracks labelled ‘Berlin Autobahn Blockade’, glaring upward in frustration as American and British transport aircraft land continuously behind him at Tempelhof Airport."
@@ -5471,25 +5485,27 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Source A Content & Context: Bevin’s identification of Soviet starvation tactics and Allied determination to sustain Berlin via air.",
-              "Source A Provenance: Authoritative statement of British foreign policy in Parliament vs need to project public confidence.",
-              "Source B Content & Context: Low’s visual depiction of Soviet frustration at the endless skyway of cargo planes landing at Tempelhof.",
-              "Overall Judgment: Synthesise how both sources together provide valuable insight into Allied political resolve and logistical triumph."
+              {
+                "col": "Paragraph 1: Source A (Bevin’s Commons Speech)",
+                "prompt": "Explain what Ernest Bevin’s speech reveals about Stalin’s starvation blockade and Allied resolve, noting why a public parliamentary speech downplayed early risks."
+              },
+              {
+                "col": "Paragraph 2: Source B & Overall Usefulness",
+                "prompt": "Explain how David Low’s cartoon captures the success of the Tempelhof airlift (278,000 flights), and sum up why both sources together are useful."
+              }
             ],
             "sentence_starters": [
-              "Source A is highly useful because its content reveals the British government’s official resolve to...",
-              "From my own historical knowledge, I know that Stalin severed all road and rail access because...",
-              "Furthermore, the provenance of Source A adds significant value because it was delivered by...",
-              "However, a historian must recognise its limitations, such as...",
-              "Source B complements Source A by visually demonstrating...",
-              "In conclusion, both sources are extremely valuable for understanding how the airlift defeated Soviet pressure."
+              "Source A is useful for this enquiry because it shows...",
+              "From my own knowledge, this is supported by...",
+              "Source B is also useful because its content and origin reveal...",
+              "Taken together, both sources help a historian understand..."
             ],
             "connective_bank": [
-              "Source A is useful for showing...",
-              "This is corroborated by historical facts because...",
-              "Regarding provenance, Source A is valuable because...",
-              "Source B provides a complementary perspective by...",
-              "In conclusion, both sources are highly useful because..."
+              "Source A shows...",
+              "From my knowledge...",
+              "In contrast...",
+              "Because of its origin...",
+              "Taken together..."
             ],
             "word_bank": [
               "Berlin Blockade (1948–49)",
@@ -5503,10 +5519,10 @@ export default {
               "NATO (1949)"
             ]
           },
-          "model_answer": "Source A is exceptionally useful because it provides direct evidence of the British government’s official determination to resist Soviet pressure in Berlin without triggering armed conflict. Bevin explicitly identifies Stalin’s tactic—using the threatened starvation of 2.5 million West Berliners to force an Allied retreat following the introduction of the Deutsche Mark—and states Britain’s counter-strategy of supplying the city entirely by air. This is closely corroborated by historical facts: the Western Allies launched Operation Vittles, delivering over 2.3 million tons of food, fuel, and coal across 278,228 flights, ultimately forcing Stalin to lift the blockade in May 1949.<br><br>The provenance of Source A strongly enhances its utility as an authoritative statement of state policy. Delivered in the House of Commons by the British Foreign Secretary in June 1948, it reveals the immediate geopolitical calculation of the British Cabinet. However, an analytical limitation is its political purpose: Bevin is speaking publicly to maintain parliamentary and national morale, so he intentionally downplays the catastrophic logistical risks of the early airlift and genuine Allied fears of an accidental military clash.<br><br>Source B complements Source A by illustrating contemporary public perceptions of Soviet strategic failure. David Low’s cartoon visually captures the psychological defeat of the USSR: a frustrated Russian bear sits powerless on blocked rail tracks while transport planes land uninterrupted behind him. Overall, both sources are exceptionally useful for revealing both the official policy rationale and the symbolic victory of the Berlin Airlift.",
-          "topic": "Question 3: Forensic Source Utility [8 marks • 10 mins]",
+          "model_answer": "Source A is highly useful because it shows the British government’s firm decision to resist Stalin’s blockade without starting a shooting war. Foreign Secretary Ernest Bevin explains that Moscow cut road and rail links to starve 2.5 million West Berliners out, and pledges to supply the city by air—matching Operation Vittles, which delivered 2.3 million tons of supplies across 278,228 flights. Because Bevin was speaking in Parliament in June 1948 to keep morale high, he naturally downplayed early doubts about whether aircraft alone could feed a whole city through winter.<br><br>Source B complements Source A by showing how British newspapers viewed the airlift’s success. David Low’s cartoon depicts a frustrated Soviet bear sitting on blocked railway tracks while Allied cargo planes land non-stop at Tempelhof Airport behind him, capturing how the airlift defeated Stalin’s pressure peacefully by May 1949.",
+          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
           "badge": "FORENSIC SOURCE UTILITY",
-          "model": "Source A is exceptionally useful because it provides direct evidence of the British government’s official determination to resist Soviet pressure in Berlin without triggering armed conflict. Bevin explicitly identifies Stalin’s tactic—using the threatened starvation of 2.5 million West Berliners to force an Allied retreat following the introduction of the Deutsche Mark—and states Britain’s counter-strategy of supplying the city entirely by air. This is closely corroborated by historical facts: the Western Allies launched Operation Vittles, delivering over 2.3 million tons of food, fuel, and coal across 278,228 flights, ultimately forcing Stalin to lift the blockade in May 1949.<br><br>The provenance of Source A strongly enhances its utility as an authoritative statement of state policy. Delivered in the House of Commons by the British Foreign Secretary in June 1948, it reveals the immediate geopolitical calculation of the British Cabinet. However, an analytical limitation is its political purpose: Bevin is speaking publicly to maintain parliamentary and national morale, so he intentionally downplays the catastrophic logistical risks of the early airlift and genuine Allied fears of an accidental military clash.<br><br>Source B complements Source A by illustrating contemporary public perceptions of Soviet strategic failure. David Low’s cartoon visually captures the psychological defeat of the USSR: a frustrated Russian bear sits powerless on blocked rail tracks while transport planes land uninterrupted behind him. Overall, both sources are exceptionally useful for revealing both the official policy rationale and the symbolic victory of the Berlin Airlift."
+          "model": "Source A is highly useful because it shows the British government’s firm decision to resist Stalin’s blockade without starting a shooting war. Foreign Secretary Ernest Bevin explains that Moscow cut road and rail links to starve 2.5 million West Berliners out, and pledges to supply the city by air—matching Operation Vittles, which delivered 2.3 million tons of supplies across 278,228 flights. Because Bevin was speaking in Parliament in June 1948 to keep morale high, he naturally downplayed early doubts about whether aircraft alone could feed a whole city through winter.<br><br>Source B complements Source A by showing how British newspapers viewed the airlift’s success. David Low’s cartoon depicts a frustrated Soviet bear sitting on blocked railway tracks while Allied cargo planes land non-stop at Tempelhof Airport behind him, capturing how the airlift defeated Stalin’s pressure peacefully by May 1949."
         }
       ],
       "teacher_notes": {
@@ -7330,40 +7346,45 @@ export default {
         {
           "id": "cold_war_l4_evaluative_essay_cuban_crisis",
           "type": "extended_writing",
-          "tariff": "Question 4: Evaluative Statement Essay [12 marks • 15 mins]",
-          "title": "Question 4: Evaluative Statement Essay [12 marks • 15 mins]",
-          "question": "‘President Kennedy’s decisive leadership and naval quarantine were the main reasons the Cuban Missile Crisis was resolved peacefully.’ How far do you agree? [12 marks]",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "question": "‘President Kennedy’s decisive leadership and naval quarantine were the main reasons the Cuban Missile Crisis was resolved peacefully.’ How far do you agree?",
           "stimulus": [
             "The US naval blockade (quarantine) and secret deal over Jupiter missiles in Turkey",
             "Khrushchev’s decision to dismantle Soviet missile sites and the Moscow-Washington hotline"
           ],
           "hints": [
-            "Argument (Kennedy's Leadership): Explain how Kennedy resisted military pressure from ExComm hawks for airstrikes and chose a calibrated naval quarantine.",
-            "Counter-Argument (Soviet Concessions & Secret Diplomacy): Explain Khrushchev’s willingness to de-escalate and the secret removal of US Jupiter missiles from Turkey [4.4, 4.5].",
-            "Counter-Argument (Structural Fear of Nuclear Annihilation): Explain how Mutually Assured Destruction (MAD) and near-catastrophes (Submarine B-59) forced compromise.",
-            "Conclusion: Reach a balanced, sustained historical verdict."
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Kennedy’s Measured Crisis Management): Resisting airstrike hawks in ExComm, establishing the quarantine, and buying time for diplomacy.",
-              "PEEL 2 (Soviet Pragmatism & The Secret Jupiter Deal): Khrushchev’s letters, backchannel negotiations, and Robert Kennedy’s secret swap of Turkey missiles [4.4, 4.5].",
-              "PEEL 3 (The Shared Terror of Nuclear Annihilation): DEFCON 2, U-2 shootdown, and the realisation that conventional military escalation would cause global suicide.",
-              "Conclusion: Balanced judgment synthesising individual presidential leadership with mutual structural terror."
+              {
+                "col": "PEEL Paragraph 1 (Agree): Kennedy’s Naval Quarantine",
+                "prompt": "Explain how Kennedy overruled military chiefs demanding airstrikes on Cuba and chose a naval quarantine that bought vital time for talks [4.2, 4.3]."
+              },
+              {
+                "col": "PEEL Paragraph 2 (Disagree): Khrushchev & Secret Turkey Swap",
+                "prompt": "Challenge the statement by explaining Khrushchev’s willingness to pull back and Robert Kennedy’s secret deal removing US Jupiter missiles from Turkey, driven by shared fear of nuclear war [4.4, 4.5]."
+              },
+              {
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain WHY either Kennedy’s restraint or mutual compromise under nuclear fear mattered most."
+              }
             ],
             "sentence_starters": [
-              "On the one hand, Kennedy’s leadership was crucial because...",
-              "Within the secret ExComm meetings, Kennedy resisted intense pressure from the Joint Chiefs of Staff who demanded...",
-              "Instead, Kennedy opted for a calibrated naval quarantine, which successfully bought time for...",
-              "On the other hand, the peaceful resolution was equally dependent on Khrushchev’s willingness to...",
-              "Furthermore, backchannel diplomacy negotiated by Robert Kennedy and Soviet Ambassador Dobrynin resolved the crisis by secretly...",
-              "In conclusion, while Kennedy’s restraint averted an immediate invasion, the decisive factor was..."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "connective_bank": [
-              "One decisive reason was that...",
-              "On the one hand, Kennedy’s leadership was decisive because...",
-              "However, an alternative crucial factor was...",
-              "Furthermore, backchannel diplomacy proved essential when...",
-              "In conclusion, the primary reason was... because..."
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ],
             "word_bank": [
               "Cuban Missile Crisis (1962)",
@@ -7379,9 +7400,9 @@ export default {
               "Moscow-Washington Hotline"
             ]
           },
-          "model_answer": "To a significant extent, it can be argued that President John F. Kennedy’s disciplined crisis management and implementation of a naval quarantine were fundamental in resolving the Cuban Missile Crisis peacefully. However, claiming this was the sole reason overlooks the decisive role of Soviet leader Nikita Khrushchev’s pragmatism, secret backchannel diplomacy, and the shared existential terror of Mutually Assured Destruction (MAD).<br><br>On the one hand, Kennedy’s personal leadership was critical in preventing military escalation. When U-2 spy plane photographs revealed intermediate-range Soviet ballistic missile sites in Cuba in October 1962, the military Joint Chiefs of Staff in the Executive Committee (ExComm) aggressively lobbied for immediate surgical airstrikes followed by a full-scale amphibious invasion. Kennedy resisted this belligerent advice, recognising that bombing Soviet bases would trigger Red Army retaliation against West Berlin. Instead, Kennedy chose a calibrated naval blockade—termed a \"quarantine\" to circumvent international legal definitions of war. This naval barrier placed the onus of initiating violence directly on Moscow while buying critical diplomatic time for backchannel communication.<br><br>On the other hand, the peaceful outcome was equally dependent on Soviet willingness to compromise and reciprocal American concessions [4.4, 4.5]. Khrushchev recognised that placing missiles in Cuba had brought the superpowers to the edge of nuclear catastrophe. In emotional personal correspondence, Khrushchev appealed to Kennedy to de-escalate, warning that \"we and you ought not now to pull on the ends of the rope in which you have tied the knot of war.\" Crucially, resolution was only achieved when Attorney General Robert Kennedy met secretly with Soviet Ambassador Anatoly Dobrynin on 27 October, agreeing to Khrushchev’s private demand that the US dismantle its obsolete Jupiter nuclear missiles in Turkey within six months in exchange for the public removal of Soviet missiles from Cuba.<br><br>Ultimately, while Kennedy’s measured leadership prevented an immediate military strike, the overarching reason the crisis resolved peacefully was the mutual terror of thermonuclear annihilation. Once both leaders confronted the reality of 100 million immediate casualties, compromise became the only rational course.",
-          "topic": "Question 4: Evaluative Statement Essay [12 marks • 15 mins]",
-          "model": "To a significant extent, it can be argued that President John F. Kennedy’s disciplined crisis management and implementation of a naval quarantine were fundamental in resolving the Cuban Missile Crisis peacefully. However, claiming this was the sole reason overlooks the decisive role of Soviet leader Nikita Khrushchev’s pragmatism, secret backchannel diplomacy, and the shared existential terror of Mutually Assured Destruction (MAD).<br><br>On the one hand, Kennedy’s personal leadership was critical in preventing military escalation. When U-2 spy plane photographs revealed intermediate-range Soviet ballistic missile sites in Cuba in October 1962, the military Joint Chiefs of Staff in the Executive Committee (ExComm) aggressively lobbied for immediate surgical airstrikes followed by a full-scale amphibious invasion. Kennedy resisted this belligerent advice, recognising that bombing Soviet bases would trigger Red Army retaliation against West Berlin. Instead, Kennedy chose a calibrated naval blockade—termed a \"quarantine\" to circumvent international legal definitions of war. This naval barrier placed the onus of initiating violence directly on Moscow while buying critical diplomatic time for backchannel communication.<br><br>On the other hand, the peaceful outcome was equally dependent on Soviet willingness to compromise and reciprocal American concessions [4.4, 4.5]. Khrushchev recognised that placing missiles in Cuba had brought the superpowers to the edge of nuclear catastrophe. In emotional personal correspondence, Khrushchev appealed to Kennedy to de-escalate, warning that \"we and you ought not now to pull on the ends of the rope in which you have tied the knot of war.\" Crucially, resolution was only achieved when Attorney General Robert Kennedy met secretly with Soviet Ambassador Anatoly Dobrynin on 27 October, agreeing to Khrushchev’s private demand that the US dismantle its obsolete Jupiter nuclear missiles in Turkey within six months in exchange for the public removal of Soviet missiles from Cuba.<br><br>Ultimately, while Kennedy’s measured leadership prevented an immediate military strike, the overarching reason the crisis resolved peacefully was the mutual terror of thermonuclear annihilation. Once both leaders confronted the reality of 100 million immediate casualties, compromise became the only rational course."
+          "model_answer": "On the one hand, President Kennedy’s calm leadership and naval quarantine were vital in preventing an immediate shooting war in October 1962. When U-2 spy planes spotted Soviet missile sites in Cuba, American military chiefs urged airstrikes and invasion, which could have triggered Soviet retaliation against Berlin. By choosing a naval quarantine instead, Kennedy stopped further Soviet missile ships while giving diplomacy time to work.<br><br>On the other hand, Kennedy’s blockade could not have ended the crisis peacefully without Nikita Khrushchev’s willingness to compromise and secret American concessions. Both leaders were terrified by Mutually Assured Destruction, and peace was only sealed on 27 October when Robert Kennedy privately promised Ambassador Dobrynin that the USA would remove its Jupiter missiles from Turkey in return for Khrushchev dismantling the Cuban sites.<br><br>Overall, I mostly disagree that Kennedy’s quarantine alone was the main reason for peace. While Kennedy’s restraint bought crucial breathing space, it was mutual terror of nuclear war and a two-way compromise by both Moscow and Washington that actually ended the standoff.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "model": "On the one hand, President Kennedy’s calm leadership and naval quarantine were vital in preventing an immediate shooting war in October 1962. When U-2 spy planes spotted Soviet missile sites in Cuba, American military chiefs urged airstrikes and invasion, which could have triggered Soviet retaliation against Berlin. By choosing a naval quarantine instead, Kennedy stopped further Soviet missile ships while giving diplomacy time to work.<br><br>On the other hand, Kennedy’s blockade could not have ended the crisis peacefully without Nikita Khrushchev’s willingness to compromise and secret American concessions. Both leaders were terrified by Mutually Assured Destruction, and peace was only sealed on 27 October when Robert Kennedy privately promised Ambassador Dobrynin that the USA would remove its Jupiter missiles from Turkey in return for Khrushchev dismantling the Cuban sites.<br><br>Overall, I mostly disagree that Kennedy’s quarantine alone was the main reason for peace. While Kennedy’s restraint bought crucial breathing space, it was mutual terror of nuclear war and a two-way compromise by both Moscow and Washington that actually ended the standoff."
         }
       ],
       "teacher_notes": {
@@ -9095,38 +9116,44 @@ export default {
         {
           "id": "cold_war_l5_narrative_account_vietnam",
           "type": "narrative_account",
-          "tariff": "Question 2: Narrative Account [8 marks • 12 mins]",
-          "title": "Question 2: Narrative Account [8 marks • 12 mins]",
-          "question": "Write a narrative account analysing the key events in the escalation of American involvement in the Vietnam War between 1954 and 1968. [8 marks]",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "question": "Write a narrative account analysing the key events in the escalation of American involvement in the Vietnam War between 1954 and 1968.",
           "stimulus": [
             "The 1954 Geneva Accords and the division of Vietnam",
             "The Gulf of Tonkin Incident (1964) and the launch of Operation Rolling Thunder"
           ],
           "hints": [
-            "Beginning: French collapse at Dien Bien Phu (1954), Geneva Accords dividing Vietnam at the 17th Parallel, and Eisenhower’s Domino Theory.",
-            "Escalation: Kennedy sending 16,000 military advisers, overthrow of Ngo Dinh Diem, and the August 1964 Gulf of Tonkin incident giving President Johnson open authority [5.2, 5.3].",
-            "Climax & Outcome: 1965 Operation Rolling Thunder aerial blitz, deployment of 500,000 ground troops, search-and-destroy tactics, and the shock of the 1968 Tet Offensive [5.4, 5.5]."
+            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
+            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
+            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Phase 1 (1954–1960 Geneva Division & Domino Theory): French defeat, 17th Parallel division, and Eisenhower’s financial commitment to South Vietnam.",
-              "Phase 2 (1961–1964 Advisers & The Gulf of Tonkin Incident): Kennedy’s Green Berets, Diem assassination, Tonkin Resolution giving LBJ open war powers [5.2, 5.3].",
-              "Phase 3 (1965–1968 Operation Rolling Thunder & Ground Escalation): Air blitz, 500,000 US combat troops, search-and-destroy missions, and the 1968 Tet Offensive [5.4, 5.5]."
+              {
+                "col": "Step 1 (Beginning, 1954–1960): Geneva & Domino Theory",
+                "prompt": "Describe Vietnam’s division along the 17th Parallel in 1954 and why Eisenhower funded Ngo Dinh Diem in South Vietnam under the Domino Theory [5.1]."
+              },
+              {
+                "col": "Step 2 (Turning Point, 1961–1964): Advisers & Gulf of Tonkin",
+                "prompt": "Explain how Kennedy sent 16,000 military advisers and how the August 1964 Gulf of Tonkin Incident gave President Johnson open war powers [5.2, 5.3]."
+              },
+              {
+                "col": "Step 3 (Outcome, 1965–1968): Rolling Thunder & Ground War",
+                "prompt": "Show how Johnson launched Operation Rolling Thunder and sent over 500,000 US combat troops, culminating in the shock of the 1968 Tet Offensive [5.4, 5.5]."
+              }
             ],
             "sentence_starters": [
-              "Initially, following the French defeat at Dien Bien Phu in 1954, the Geneva Accords divided Vietnam along...",
-              "Fearing the spread of communism under the \"Domino Theory\", President Eisenhower committed millions in aid to...",
-              "Under President Kennedy, American involvement escalated significantly through the deployment of...",
-              "The decisive turning point occurred in August 1964 with the Gulf of Tonkin Incident, which prompted Congress to...",
-              "Consequently, in 1965 President Johnson launched Operation Rolling Thunder and committed the first...",
-              "This escalation culminated in 1968 with the massive communist Tet Offensive, which proved that..."
+              "First, the sequence of events began when...",
+              "This led directly to a key turning point when...",
+              "As a result, the final outcome was..."
             ],
             "connective_bank": [
-              "Initially, following the 1954 Geneva Accords...",
-              "Under the rationale of the Domino Theory...",
-              "A decisive turning point occurred in August 1964 when...",
-              "Consequently, in 1965...",
-              "This massive escalation ultimately culminated in..."
+              "First, ...",
+              "Following this...",
+              "This led directly to...",
+              "As a result...",
+              "Finally..."
             ],
             "word_bank": [
               "Geneva Accords (1954)",
@@ -9142,9 +9169,9 @@ export default {
               "Tet Offensive (1968)"
             ]
           },
-          "model_answer": "Between 1954 and 1968, American involvement in Vietnam escalated systematically from financial backing and military advisory missions into a massive, open-ended ground war. The origin of direct US engagement began following the catastrophic French defeat at Dien Bien Phu in 1954. The subsequent Geneva Accords temporarily partitioned Vietnam along the 17th Parallel, with Ho Chi Minh’s communist Viet Minh governing the North and Ngo Dinh Diem ruling the anti-communist South. Guided by President Eisenhower’s \"Domino Theory\"—the belief that if Vietnam fell to communism, neighbouring Southeast Asian nations would topple like dominoes—the US replaced France as the primary patron of South Vietnam, pouring in financial aid.<br><br>Under President John F. Kennedy, American involvement transitioned from financial support to direct military assistance [5.2, 5.3]. By 1963, Kennedy had increased the number of US military \"advisers\" from 900 to over 16,000 Green Berets and authorised covert counter-insurgency operations. The critical turning point occurred in August 1964 under President Lyndon B. Johnson with the Gulf of Tonkin Incident, where North Vietnamese patrol boats allegedly fired upon US destroyers. Johnson used this skirmish to push the Gulf of Tonkin Resolution through Congress, granting him sweeping executive authority to \"take all necessary measures\" without a formal declaration of war.<br><br>Armed with this congressional mandate, Johnson radically escalated the war in 1965 [5.4, 5.5]. Following a Viet Cong attack on Pleiku airbase, Johnson authorised Operation Rolling Thunder—a three-year strategic bombing campaign dropping more bomb tonnage on Vietnam than on all of Europe during World War Two. In March 1965, the first 3,500 US combat troops landed at Da Nang; by 1968, General Westmoreland commanded over 536,000 American soldiers conducting brutal \"search-and-destroy\" operations using napalm and Agent Orange. This phase of relentless escalation culminated in January 1968 with the Tet Offensive: although a military defeat for the Viet Cong, the surprise nationwide attacks shattered Washington’s claims of imminent victory and exposed the catastrophic limits of military containment.",
-          "topic": "Question 2: Narrative Account [8 marks • 12 mins]",
-          "model": "Between 1954 and 1968, American involvement in Vietnam escalated systematically from financial backing and military advisory missions into a massive, open-ended ground war. The origin of direct US engagement began following the catastrophic French defeat at Dien Bien Phu in 1954. The subsequent Geneva Accords temporarily partitioned Vietnam along the 17th Parallel, with Ho Chi Minh’s communist Viet Minh governing the North and Ngo Dinh Diem ruling the anti-communist South. Guided by President Eisenhower’s \"Domino Theory\"—the belief that if Vietnam fell to communism, neighbouring Southeast Asian nations would topple like dominoes—the US replaced France as the primary patron of South Vietnam, pouring in financial aid.<br><br>Under President John F. Kennedy, American involvement transitioned from financial support to direct military assistance [5.2, 5.3]. By 1963, Kennedy had increased the number of US military \"advisers\" from 900 to over 16,000 Green Berets and authorised covert counter-insurgency operations. The critical turning point occurred in August 1964 under President Lyndon B. Johnson with the Gulf of Tonkin Incident, where North Vietnamese patrol boats allegedly fired upon US destroyers. Johnson used this skirmish to push the Gulf of Tonkin Resolution through Congress, granting him sweeping executive authority to \"take all necessary measures\" without a formal declaration of war.<br><br>Armed with this congressional mandate, Johnson radically escalated the war in 1965 [5.4, 5.5]. Following a Viet Cong attack on Pleiku airbase, Johnson authorised Operation Rolling Thunder—a three-year strategic bombing campaign dropping more bomb tonnage on Vietnam than on all of Europe during World War Two. In March 1965, the first 3,500 US combat troops landed at Da Nang; by 1968, General Westmoreland commanded over 536,000 American soldiers conducting brutal \"search-and-destroy\" operations using napalm and Agent Orange. This phase of relentless escalation culminated in January 1968 with the Tet Offensive: although a military defeat for the Viet Cong, the surprise nationwide attacks shattered Washington’s claims of imminent victory and exposed the catastrophic limits of military containment."
+          "model_answer": "Between 1954 and 1968, American involvement in Vietnam escalated systematically from financial backing and military advisory missions into a massive, open-ended ground war. The origin of direct US engagement began following the catastrophic French defeat at Dien Bien Phu in 1954. The subsequent Geneva Accords temporarily partitioned Vietnam along the 17th Parallel, with Ho Chi Minh’s communist Viet Minh governing the North and Ngo Dinh Diem ruling the anti-communist South. Guided by President Eisenhower’s \"Domino Theory\"—the belief that if Vietnam fell to communism, neighbouring Southeast Asian nations would topple like dominoes—the US replaced France as the primary patron of South Vietnam, pouring in financial aid.<br><br>Under President John F. Kennedy, American involvement transitioned from financial support to direct military assistance. By 1963, Kennedy had increased the number of US military \"advisers\" from 900 to over 16,000 Green Berets and authorised covert counter-insurgency operations. The critical turning point occurred in August 1964 under President Lyndon B. Johnson with the Gulf of Tonkin Incident, where North Vietnamese patrol boats allegedly fired upon US destroyers. Johnson used this skirmish to push the Gulf of Tonkin Resolution through Congress, granting him sweeping executive authority to \"take all necessary measures\" without a formal declaration of war.<br><br>Armed with this congressional mandate, Johnson radically escalated the war in 1965. Following a Viet Cong attack on Pleiku airbase, Johnson authorised Operation Rolling Thunder—a three-year strategic bombing campaign dropping more bomb tonnage on Vietnam than on all of Europe during World War Two. In March 1965, the first 3,500 US combat troops landed at Da Nang; by 1968, General Westmoreland commanded over 536,000 American soldiers conducting brutal \"search-and-destroy\" operations using napalm and Agent Orange. This phase of relentless escalation culminated in January 1968 with the Tet Offensive: although a military defeat for the Viet Cong, the surprise nationwide attacks shattered Washington’s claims of imminent victory and exposed the catastrophic limits of military containment.",
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "model": "Between 1954 and 1968, American involvement in Vietnam escalated systematically from financial backing and military advisory missions into a massive, open-ended ground war. The origin of direct US engagement began following the catastrophic French defeat at Dien Bien Phu in 1954. The subsequent Geneva Accords temporarily partitioned Vietnam along the 17th Parallel, with Ho Chi Minh’s communist Viet Minh governing the North and Ngo Dinh Diem ruling the anti-communist South. Guided by President Eisenhower’s \"Domino Theory\"—the belief that if Vietnam fell to communism, neighbouring Southeast Asian nations would topple like dominoes—the US replaced France as the primary patron of South Vietnam, pouring in financial aid.<br><br>Under President John F. Kennedy, American involvement transitioned from financial support to direct military assistance. By 1963, Kennedy had increased the number of US military \"advisers\" from 900 to over 16,000 Green Berets and authorised covert counter-insurgency operations. The critical turning point occurred in August 1964 under President Lyndon B. Johnson with the Gulf of Tonkin Incident, where North Vietnamese patrol boats allegedly fired upon US destroyers. Johnson used this skirmish to push the Gulf of Tonkin Resolution through Congress, granting him sweeping executive authority to \"take all necessary measures\" without a formal declaration of war.<br><br>Armed with this congressional mandate, Johnson radically escalated the war in 1965. Following a Viet Cong attack on Pleiku airbase, Johnson authorised Operation Rolling Thunder—a three-year strategic bombing campaign dropping more bomb tonnage on Vietnam than on all of Europe during World War Two. In March 1965, the first 3,500 US combat troops landed at Da Nang; by 1968, General Westmoreland commanded over 536,000 American soldiers conducting brutal \"search-and-destroy\" operations using napalm and Agent Orange. This phase of relentless escalation culminated in January 1968 with the Tet Offensive: although a military defeat for the Viet Cong, the surprise nationwide attacks shattered Washington’s claims of imminent victory and exposed the catastrophic limits of military containment."
         }
       ],
       "teacher_notes": {
@@ -10798,41 +10825,45 @@ export default {
         {
           "id": "cold_war_l6_evaluative_essay_gorbachev",
           "type": "extended_writing",
-          "tariff": "Question 4: Evaluative Statement Essay [12 marks • 15 mins]",
-          "title": "Question 4: Evaluative Statement Essay [12 marks • 15 mins]",
-          "question": "‘The reform policies of Mikhail Gorbachev were the main reason for the collapse of Soviet power in Eastern Europe between 1985 and 1989.’ How far do you agree? [12 marks]",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "question": "‘The reform policies of Mikhail Gorbachev were the main reason for the collapse of Soviet power in Eastern Europe between 1985 and 1989.’ How far do you agree?",
           "stimulus": [
             "Glasnost, Perestroika, and the abandonment of the Brezhnev Doctrine (Sinatra Doctrine)",
             "Economic stagnation in the USSR and the rise of Solidarity in Poland"
           ],
           "hints": [
-            "Argument (Gorbachev's Reforms): Explain how Glasnost (free expression) and Perestroika (economic restructuring) unleashed uncontrollable popular demands.",
-            "Argument (Renunciation of the Brezhnev Doctrine): Crucially explain the \"Sinatra Doctrine\"—Gorbachev explicitly refusing to deploy the Red Army to crush protests.",
-            "Counter-Argument (Underlying Economic & Structural Failure): Detail chronic Soviet economic bankruptcy, consumer shortages, and the military spending burden of the Afghan war and arms race.",
-            "Counter-Argument (Popular Resistance & National Movements): Explain Poland’s Solidarity union led by Lech Wałęsa and Hungary cutting the Iron Curtain fence [6.4, 6.5].",
-            "Conclusion: Reach a nuanced verdict."
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Gorbachev’s Radical Reforms & The Sinatra Doctrine): Glasnost, Perestroika, and publicly refusing to use Soviet military force in Eastern Europe [6.1, 6.2].",
-              "PEEL 2 (Deep Structural Economic Stagnation): Chronic bankruptcy, food lines, the Afghan quagmire, and inability to match Reagan’s SDI military spending.",
-              "PEEL 3 (Grassroots Opposition & The Domino Effect): Solidarity in Poland, Hungarian border opening, and mass East German demonstrations opening the Wall [6.4, 6.5].",
-              "Conclusion: Balanced verdict arguing Gorbachev’s reforms were the indispensable catalyst that removed the military barrier holding back systemic failure."
+              {
+                "col": "PEEL Paragraph 1 (Agree): Gorbachev’s Reforms & Sinatra Doctrine",
+                "prompt": "Explain how Glasnost (\"openness\"), Perestroika (\"restructuring\"), and ending the Brezhnev Doctrine meant Soviet tanks no longer crushed Eastern European protests [6.1, 6.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2 (Disagree): Economic Bankruptcy & People Power",
+                "prompt": "Challenge the statement by showing how Soviet economic shortages, the costly Afghan war, and Poland’s Solidarity union had already hollowed out communist rule [6.3–6.5]."
+              },
+              {
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain how long-term weakness and Gorbachev’s choices interacted to topple the Berlin Wall in 1989."
+              }
             ],
             "sentence_starters": [
-              "On the one hand, Gorbachev’s reforms were the decisive turning point because...",
-              "Upon becoming General Secretary in 1985, Gorbachev introduced Glasnost (\"openness\") and Perestroika (\"restructuring\") to...",
-              "Most crucially, Gorbachev repudiated the Brezhnev Doctrine, introducing what became known as the...",
-              "On the other hand, historians argue that Soviet dominance was already doomed by decades of severe economic...",
-              "Furthermore, grassroots popular resistance—exemplified by Lech Wałęsa’s Solidarity movement in Poland—demonstrated that...",
-              "In conclusion, while economic stagnation and public dissent created the explosive material, Gorbachev was the primary cause because..."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "connective_bank": [
-              "One decisive reason was that...",
-              "On the one hand, Gorbachev’s policies were transformative because...",
-              "Crucially, the abandonment of the Brezhnev Doctrine meant that...",
-              "However, underlying structural factors also contributed, such as...",
-              "In conclusion, Gorbachev was the primary reason because... without his reforms..."
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ],
             "word_bank": [
               "Mikhail Gorbachev (1985)",
@@ -10848,9 +10879,9 @@ export default {
               "Fall of the Berlin Wall (9 Nov 1989)"
             ]
           },
-          "model_answer": "Overall, the reform policies introduced by Mikhail Gorbachev were the primary catalyst for the rapid collapse of Soviet dominion across Eastern Europe between 1985 and 1989. However, Gorbachev’s reforms did not act in isolation; they accelerated and unleashed deep structural economic insolvency, imperial overstretch, and decades of suppressed popular nationalism across the Warsaw Pact.<br><br>On the one hand, Gorbachev’s ideological departure from orthodox Soviet totalitarianism was indispensable [6.1, 6.2]. Becoming General Secretary in March 1985, Gorbachev inherited a sclerotic command economy. He introduced Glasnost (\"openness\") to encourage public debate and Perestroika (\"restructuring\") to inject market incentives. Crucially, Gorbachev realised that the USSR could no longer afford to subsidise or garrison Eastern Europe. At the UN in December 1988, he formally repudiated the Brezhnev Doctrine—the long-standing Soviet policy of using military tanks to crush anti-communist uprisings (as seen in Hungary 1956 and Prague 1968). By introducing the so-called \"Sinatra Doctrine\"—allowing satellite nations to determine their own internal politics \"their way\"—Gorbachev effectively notified Eastern European populations that the Red Army would not intervene to save local communist dictators.<br><br>On the other hand, profound structural economic failure and grassroots resistance made communist collapse inevitable once military intimidation was lifted [6.3, 6.4, 6.5]. By the mid-1980s, the Soviet economy was devastated by chronic industrial stagnation, catastrophic agricultural inefficiency, and the immense financial drain of the Afghanistan invasion (1979–1989). Compelled to spend 25% of its GDP on defence to counter President Reagan’s Strategic Defence Initiative (SDI), the USSR was essentially bankrupt. Concurrently, grassroots civil resistance eroded state legitimacy. In Poland, the independent trade union Solidarity (led by Lech Wałęsa) maintained mass underground defiance, forcing the regime into semi-free elections in June 1989. When Hungary opened its border with Austria in August 1989, thousands of East Germans fled to the West, sparking mass demonstrations that culminated in the accidental opening of the Berlin Wall on 9 November 1989.<br><br>In conclusion, while severe economic bankruptcy and resilient public resistance provided the dry timber of revolution, Mikhail Gorbachev’s refusal to deploy military violence was the primary and decisive reason Soviet power disintegrated so swiftly and bloodlessly in 1989.",
-          "topic": "Question 4: Evaluative Statement Essay [12 marks • 15 mins]",
-          "model": "Overall, the reform policies introduced by Mikhail Gorbachev were the primary catalyst for the rapid collapse of Soviet dominion across Eastern Europe between 1985 and 1989. However, Gorbachev’s reforms did not act in isolation; they accelerated and unleashed deep structural economic insolvency, imperial overstretch, and decades of suppressed popular nationalism across the Warsaw Pact.<br><br>On the one hand, Gorbachev’s ideological departure from orthodox Soviet totalitarianism was indispensable [6.1, 6.2]. Becoming General Secretary in March 1985, Gorbachev inherited a sclerotic command economy. He introduced Glasnost (\"openness\") to encourage public debate and Perestroika (\"restructuring\") to inject market incentives. Crucially, Gorbachev realised that the USSR could no longer afford to subsidise or garrison Eastern Europe. At the UN in December 1988, he formally repudiated the Brezhnev Doctrine—the long-standing Soviet policy of using military tanks to crush anti-communist uprisings (as seen in Hungary 1956 and Prague 1968). By introducing the so-called \"Sinatra Doctrine\"—allowing satellite nations to determine their own internal politics \"their way\"—Gorbachev effectively notified Eastern European populations that the Red Army would not intervene to save local communist dictators.<br><br>On the other hand, profound structural economic failure and grassroots resistance made communist collapse inevitable once military intimidation was lifted [6.3, 6.4, 6.5]. By the mid-1980s, the Soviet economy was devastated by chronic industrial stagnation, catastrophic agricultural inefficiency, and the immense financial drain of the Afghanistan invasion (1979–1989). Compelled to spend 25% of its GDP on defence to counter President Reagan’s Strategic Defence Initiative (SDI), the USSR was essentially bankrupt. Concurrently, grassroots civil resistance eroded state legitimacy. In Poland, the independent trade union Solidarity (led by Lech Wałęsa) maintained mass underground defiance, forcing the regime into semi-free elections in June 1989. When Hungary opened its border with Austria in August 1989, thousands of East Germans fled to the West, sparking mass demonstrations that culminated in the accidental opening of the Berlin Wall on 9 November 1989.<br><br>In conclusion, while severe economic bankruptcy and resilient public resistance provided the dry timber of revolution, Mikhail Gorbachev’s refusal to deploy military violence was the primary and decisive reason Soviet power disintegrated so swiftly and bloodlessly in 1989."
+          "model_answer": "On the one hand, Mikhail Gorbachev’s reforms were the decisive trigger that allowed Soviet control over Eastern Europe to collapse between 1985 and 1989. Through Glasnost (\"openness\") and Perestroika (\"restructuring\"), Gorbachev invited open criticism of communist rule, and in December 1988 he abandoned the Brezhnev Doctrine—making clear under the \"Sinatra Doctrine\" that Red Army tanks would no longer crush protests as they had in 1956 and 1968.<br><br>On the other hand, Gorbachev only attempted reform because Soviet power was already hollowed out by economic bankruptcy and popular defiance. Years of food shortages, heavy military spending in Afghanistan, and Reagan’s arms race had exhausted the USSR, while Lech Wałęsa’s Solidarity trade union in Poland and mass marches in East Germany drove the actual revolutions that opened the Berlin Wall on 9 November 1989.<br><br>Overall, I mostly agree with the statement. Economic decay and brave citizens like Solidarity built up the pressure for change, but Eastern European dictatorships only fell swiftly and peacefully in 1989 because Gorbachev refused to send in Soviet tanks.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "model": "On the one hand, Mikhail Gorbachev’s reforms were the decisive trigger that allowed Soviet control over Eastern Europe to collapse between 1985 and 1989. Through Glasnost (\"openness\") and Perestroika (\"restructuring\"), Gorbachev invited open criticism of communist rule, and in December 1988 he abandoned the Brezhnev Doctrine—making clear under the \"Sinatra Doctrine\" that Red Army tanks would no longer crush protests as they had in 1956 and 1968.<br><br>On the other hand, Gorbachev only attempted reform because Soviet power was already hollowed out by economic bankruptcy and popular defiance. Years of food shortages, heavy military spending in Afghanistan, and Reagan’s arms race had exhausted the USSR, while Lech Wałęsa’s Solidarity trade union in Poland and mass marches in East Germany drove the actual revolutions that opened the Berlin Wall on 9 November 1989.<br><br>Overall, I mostly agree with the statement. Economic decay and brave citizens like Solidarity built up the pressure for change, but Eastern European dictatorships only fell swiftly and peacefully in 1989 because Gorbachev refused to send in Soviet tanks."
         }
       ],
       "teacher_notes": {
@@ -12525,40 +12556,45 @@ export default {
         {
           "id": "cold_war_l7_evaluative_essay_synoptic",
           "type": "extended_writing",
-          "tariff": "Question 5: Synoptic Capstone Essay [12 marks • 15 mins]",
-          "title": "Question 5: Synoptic Capstone Essay [12 marks • 15 mins]",
-          "question": "‘The Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence.’ How far do you agree? [12 marks]",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "question": "‘The Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence.’ How far do you agree?",
           "stimulus": [
             "Proxy wars in Korea, Vietnam, and Afghanistan, and civilian casualties across the Global South",
             "Nuclear deterrence (MAD), arms limitation treaties (SALT, INF), and summit diplomacy"
           ],
           "hints": [
-            "Argument (Brutal Global Violence & Proxy Carnage): Detail the devastating proxy wars in Korea, Vietnam, and Afghanistan, civilian massacres, and CIA/KGB covert coups in the Global South [7.1, 7.2, 7.3].",
-            "Counter-Argument (The \"Long Peace\" & Superpower Deterrence): Detail how Mutually Assured Destruction (MAD), the Hotline, and arms treaties (SALT I 1972, INF 1987) averted World War Three in Europe.",
-            "Counter-Argument (Ideological & Cultural Competition): Space race, Olympics, espionage, and propaganda as non-violent arenas of competition.",
-            "Conclusion (The Eurocentric Myth): Reach a nuanced verdict demonstrating that the concept of a \"cold\" war is a Eurocentric illusion."
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (The Bloodshed of the Global South): Korea (3M dead), Vietnam (3.8M dead), Afghanistan (1.5M dead), and CIA/KGB proxy interventions [7.1, 7.2, 7.3].",
-              "PEEL 2 (Nuclear Deterrence & European Stability - The \"Long Peace\"): MAD, ExComm de-escalation, SALT I, INF Treaty, and avoiding direct superpower clashes.",
-              "PEEL 3 (Espionage, Ideological Rivalry & Covert Warfare): Propaganda, Space Race, sports boycotted, and domestic police states (Stasi, McCarthyism).",
-              "Conclusion (Deconstructing the Eurocentric Myth): Synthesising why the term \"Cold War\" is accurate only for Washington and Moscow, but completely false for the developing world."
+              {
+                "col": "PEEL Paragraph 1 (Agree): Deadly Proxy Wars Across the Globe",
+                "prompt": "Explain how superpower rivalry fuelled devastating wars in Korea (3m dead), Vietnam (3.8m dead), and Afghanistan (1.5m dead), plus covert coups across Asia, Africa, and Latin America [7.1–7.3]."
+              },
+              {
+                "col": "PEEL Paragraph 2 (Disagree): Nuclear Deterrence & Arms Treaties",
+                "prompt": "Challenge the statement by explaining how Mutually Assured Destruction (MAD), the 1963 Hotline, SALT I (1972), and the INF Treaty (1987) prevented World War Three between the USA and USSR [7.4, 7.5]."
+              },
+              {
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain why the war was only \"cold\" in Europe and North America while deadly hot across the wider world."
+              }
             ],
             "sentence_starters": [
-              "On the one hand, there is strong evidence for this view because while direct nuclear conflict between Washington and Moscow was avoided, violence was...",
-              "In peripheral theatres across the Global South, the superpowers waged intensely destructive proxy conflicts, including...",
-              "In the Korean War (1950–1953) and Vietnam War (1954–1975), over seven million civilians and combatants perished in...",
-              "On the other hand, historians of the \"Long Peace\" argue that the Cold War was fundamentally characterised by nuclear deterrence, which...",
-              "Through bilateral summit diplomacy and treaties like the 1972 SALT I and 1987 INF Treaty, the superpowers established...",
-              "In conclusion, the label \"Cold War\" is a profound Eurocentric misnomer: for populations across Asia, Africa, and Latin America, the era was defined by..."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "connective_bank": [
-              "One decisive reason was that...",
-              "In the Global South, the Cold War was intensely hot because...",
-              "On the other hand, proponents of the \"Long Peace\" emphasise that...",
-              "Furthermore, nuclear deterrence functioned to prevent...",
-              "In conclusion, the concept of a \"Cold\" war is an illusion because... for millions of people..."
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ],
             "word_bank": [
               "Eurocentric myth",
@@ -12574,9 +12610,9 @@ export default {
               "20 million proxy casualties"
             ]
           },
-          "model_answer": "Overall, the historical claim that the Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence is profoundly accurate. While historians often describe the era from 1945 to 1991 as the \"Long Peace\" because nuclear deterrence prevented World War Three in Europe, this represents an exclusionary, Eurocentric perspective. For populations across Asia, Africa, and Latin America, the Cold War was an era of catastrophic and unrelenting hot warfare.<br><br>On the one hand, the devastating violence of superpower proxy warfare was staggering in both scale and lethality [7.1, 7.2, 7.3]. Recognising that direct clash in Europe would trigger Mutually Assured Destruction (MAD), Washington and Moscow displaced their ideological competition into the developing world. In the Korean War (1950–1953), American carpet bombing and Chinese human-wave assaults claimed over three million lives. In the Vietnam War (1954–1975), nearly four million Vietnamese and 58,220 Americans died amidst the deployment of napalm, chemical defoliants, and free-fire zones. Similarly, the Soviet invasion of Afghanistan (1979–1989) killed over 1.5 million Afghans and displaced a third of the nation’s population. Beyond open wars, covert superpower interventions—such as CIA-orchestrated coups in Iran (1953), Guatemala (1954), and Chile (1973), alongside KGB support for brutal authoritarian regimes in Angola and Ethiopia—inflicted widespread atrocities and military dictatorships. In total, proxy warfare claimed over twenty million lives between 1945 and 1991.<br><br>On the other hand, proponents of the \"coexistence\" argument emphasise that the superpowers developed sophisticated mechanisms to prevent systemic collapse. When confronted with existential crises like the Berlin Blockade (1948) and the Cuban Missile Crisis (1962), leaders like Kennedy and Khrushchev ultimately prioritised survival over military victory. In the 1970s, the era of Détente produced the 1972 SALT I treaty, limiting anti-ballistic missiles, and the 1975 Helsinki Accords. In the late 1980s, summit diplomacy between Reagan and Gorbachev achieved the historic 1987 INF Treaty, eliminating an entire class of ground-launched nuclear missiles.<br><br>In conclusion, while nuclear deterrence successfully prevented direct military confrontation between the superpower capitals, this stability was purchased at the immense human cost of proxy warfare. The Cold War was \"cold\" only for citizens living in North America and Western Europe; for the Global South, it was one of the bloodiest eras in modern human history.",
-          "topic": "Question 5: Synoptic Capstone Essay [12 marks • 15 mins]",
-          "model": "Overall, the historical claim that the Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence is profoundly accurate. While historians often describe the era from 1945 to 1991 as the \"Long Peace\" because nuclear deterrence prevented World War Three in Europe, this represents an exclusionary, Eurocentric perspective. For populations across Asia, Africa, and Latin America, the Cold War was an era of catastrophic and unrelenting hot warfare.<br><br>On the one hand, the devastating violence of superpower proxy warfare was staggering in both scale and lethality [7.1, 7.2, 7.3]. Recognising that direct clash in Europe would trigger Mutually Assured Destruction (MAD), Washington and Moscow displaced their ideological competition into the developing world. In the Korean War (1950–1953), American carpet bombing and Chinese human-wave assaults claimed over three million lives. In the Vietnam War (1954–1975), nearly four million Vietnamese and 58,220 Americans died amidst the deployment of napalm, chemical defoliants, and free-fire zones. Similarly, the Soviet invasion of Afghanistan (1979–1989) killed over 1.5 million Afghans and displaced a third of the nation’s population. Beyond open wars, covert superpower interventions—such as CIA-orchestrated coups in Iran (1953), Guatemala (1954), and Chile (1973), alongside KGB support for brutal authoritarian regimes in Angola and Ethiopia—inflicted widespread atrocities and military dictatorships. In total, proxy warfare claimed over twenty million lives between 1945 and 1991.<br><br>On the other hand, proponents of the \"coexistence\" argument emphasise that the superpowers developed sophisticated mechanisms to prevent systemic collapse. When confronted with existential crises like the Berlin Blockade (1948) and the Cuban Missile Crisis (1962), leaders like Kennedy and Khrushchev ultimately prioritised survival over military victory. In the 1970s, the era of Détente produced the 1972 SALT I treaty, limiting anti-ballistic missiles, and the 1975 Helsinki Accords. In the late 1980s, summit diplomacy between Reagan and Gorbachev achieved the historic 1987 INF Treaty, eliminating an entire class of ground-launched nuclear missiles.<br><br>In conclusion, while nuclear deterrence successfully prevented direct military confrontation between the superpower capitals, this stability was purchased at the immense human cost of proxy warfare. The Cold War was \"cold\" only for citizens living in North America and Western Europe; for the Global South, it was one of the bloodiest eras in modern human history."
+          "model_answer": "On the one hand, the Cold War inflicted immense bloodshed across Asia, Africa, and Latin America through superpower proxy wars. Because direct war in Europe risked nuclear destruction, Washington and Moscow fought through allies instead: over three million people died in Korea (1950–1953), nearly four million in Vietnam (1954–1975), and 1.5 million in the Soviet-Afghan War (1979–1989), alongside CIA- and KGB-backed coups that killed millions more.<br><br>On the other hand, proponents of the \"Long Peace\" view point out that the USA and USSR avoided direct war with each other for forty-five years. Fear of Mutually Assured Destruction (MAD) forced Kennedy and Khrushchev back from the brink in 1962, and summit diplomacy produced the 1972 SALT I agreement and Reagan and Gorbachev’s 1987 INF Treaty banning intermediate nuclear missiles.<br><br>Overall, I mostly agree with the statement. Nuclear deterrence kept Europe free from World War Three, but that superpower peace came at the cost of over twenty million lives in proxy wars across the Global South.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "model": "On the one hand, the Cold War inflicted immense bloodshed across Asia, Africa, and Latin America through superpower proxy wars. Because direct war in Europe risked nuclear destruction, Washington and Moscow fought through allies instead: over three million people died in Korea (1950–1953), nearly four million in Vietnam (1954–1975), and 1.5 million in the Soviet-Afghan War (1979–1989), alongside CIA- and KGB-backed coups that killed millions more.<br><br>On the other hand, proponents of the \"Long Peace\" view point out that the USA and USSR avoided direct war with each other for forty-five years. Fear of Mutually Assured Destruction (MAD) forced Kennedy and Khrushchev back from the brink in 1962, and summit diplomacy produced the 1972 SALT I agreement and Reagan and Gorbachev’s 1987 INF Treaty banning intermediate nuclear missiles.<br><br>Overall, I mostly agree with the statement. Nuclear deterrence kept Europe free from World War Three, but that superpower peace came at the cost of over twenty million lives in proxy wars across the Global South."
         }
       ],
       "teacher_notes": {

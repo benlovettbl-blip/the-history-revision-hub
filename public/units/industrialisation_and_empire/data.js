@@ -1451,42 +1451,42 @@ export default {
         {
           "id": "ie_l1_explain_why_cort",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why Henry Cort achieved his metallurgical breakthrough in wrought iron production at Funtley in 1784.",
           "stimulus": [
             "The urgent naval demand for tough iron from Portsmouth Royal Dockyard",
             "The innovative combination of the puddling furnace and grooved rollers"
           ],
           "hints": [
-            "Point: State how Britain’s naval vulnerability and dependence on Swedish iron created an urgent national need for domestic wrought iron.",
-            "Evidence: Cite the Admiralty naval trials at Portsmouth Royal Dockyard and Britain importing 50,000 tons of Swedish Orgrounds iron annually.",
-            "Explanation: Explain how Cort’s puddling furnace kept pig iron separate from burning coal to burn off sulfur, and how his grooved rollers were 15 times faster than trip hammers [1.3, 1.4].",
-            "Link: Show how this metallurgical combination gave Britain complete naval independence and fuelled the Industrial Revolution."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Introduction: Outline Britain’s iron crisis—deforestation, brittle pig iron, and dangerous dependence on Swedish Orgrounds imports for the Royal Navy.",
-              "PEEL 1 (Strategic Naval Imperative): Explain how Portsmouth Royal Dockyard needed shatter-resistant iron for anchors, bolts, and cannons, prompting Admiralty trials [1.1, 1.5].",
-              "PEEL 2 (Technological Synthesis at Funtley): Explain how Cort combined the reverberatory puddling furnace with steam-powered grooved rollers to refine and roll iron 15 times faster [1.3, 1.4].",
-              "Conclusion: Evaluate Cort’s lasting significance—transforming Britain from an iron importer into the \"Workshop of the World\" and master of the seas."
+              {
+                "col": "PEEL Paragraph 1: Urgent Royal Navy Demand",
+                "prompt": "Explain how timber shortages and risky reliance on imported Swedish iron drove Portsmouth Royal Dockyard and the Admiralty to seek tough British wrought iron [1.1, 1.5]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Cort’s Funtley Technical Breakthrough",
+                "prompt": "Explain how Henry Cort combined his coal-fired puddling furnace (burning off impurities) with steam-powered grooved rollers to shape iron 15 times faster than hammers [1.3, 1.4]."
+              }
             ],
             "sentence_starters": [
-              "A primary reason why Henry Cort achieved his breakthrough was the desperate naval demand from Portsmouth Dockyard...",
-              "At the time, British ironmasters could only produce brittle pig iron because...",
-              "Consequently, the Royal Navy was dangerously dependent on imports of...",
-              "To overcome this bottleneck, Cort innovated at Funtley Ironworks by combining...",
-              "In his reverberatory puddling furnace, molten iron was stirred so that...",
-              "Furthermore, Cort replaced traditional trip hammers with grooved rollers, which...",
-              "As proved during the 1787 Portsmouth naval trials, Funtley iron was...",
-              "In conclusion, Cort’s achievement was decisive because it combined chemical refinement with mechanical speed, securing British naval supremacy."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "One decisive reason was that...",
-              "In particular, a decisive factor was...",
-              "Furthermore, this created severe consequences because...",
-              "On the other hand, an alternative perspective is that...",
-              "In conclusion, the decisive reason why..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Henry Cort",
@@ -1503,7 +1503,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was his innovative combination of the puddling furnace and grooved rollers. By stirring pig iron in a reverberatory furnace with iron oxide, Cort burned away impurities using coal instead of scarce charcoal, while grooved rollers squeezed out slag fifteen times faster than traditional hammering.<br><br>Furthermore, the Royal Navy provided huge commercial demand. Britain’s dockyards needed thousands of durable iron hoops, bolts, and anchors to maintain naval supremacy. Cort's ability to produce cheap, high-quality British iron freed the Admiralty from dependence on expensive Swedish and Russian imports.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "prologue": "In the late 1700s, Britain stood on the brink of an industrial transformation. Colossal Royal Navy warships and new factories demanded thousands of tons of tough wrought iron, but British blast furnaces produced only brittle pig iron. By mastering chemistry and steam power, inventors unlocked modern industry. How did iron reshape Britain’s global power?",
@@ -1646,53 +1646,133 @@ export default {
             "heading": "James Watt’s Rotary Steam",
             "date": "1769–1781",
             "img": "/images/ks3_ind/ind_l1_s1_james_watt_breda_1792.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1769 Separate Condenser Freed Mills from Rivers",
             "html": "In <strong>1769</strong>, <strong>James Watt</strong> cut coal waste with a separate condenser. With Matthew Boulton, his <strong>rotary steam engine</strong> freed factories from rivers.",
             "spoken": "A Scottish engineer then solved Britain’s power shortage. <short pause> In 1769 , James Watt cut coal waste with a separate condenser. With Matthew Boulton, his rotary steam engine freed factories from rivers.",
             "paired_prose_hash": "fac2b31874",
             "connective": "A Scottish engineer then solved Britain’s power shortage.",
-            "prose_hash": "c2daec2ae7"
+            "prose_hash": "c2daec2ae7",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Partnership of inventor James Watt and industrialist Matthew Boulton",
+              "leftTitle": "James Watt",
+              "leftRole": "Scottish Inventor",
+              "leftNeed": "1769 condenser",
+              "leftGive": "Rotary steam drive",
+              "rightTitle": "Matthew Boulton",
+              "rightRole": "Birmingham Backer",
+              "rightNeed": "Funds workshops",
+              "rightGive": "Scales factory use",
+              "centerLabel": "STEAM",
+              "bottomNote": "Rotary steam freed British mills from fast rural rivers"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Cort’s Puddling at Funtley",
             "date": "1775–1784",
             "img": "/images/ks3_ind/ind_l1_s2_reverberatory_puddling_furnace.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Stirring Molten Iron Burned Out Carbon & Sulphur",
             "html": "At <strong>Funtley</strong> near Fareham, <strong>Henry Cort</strong> kept coal smoke away from melted metal. Stirring the molten puddle turned brittle metal into tough <strong>wrought iron</strong>.",
             "spoken": "Next, a Hampshire ironmaster tackled the brittle metal crisis. <short pause> At Funtley near Fareham, Henry Cort kept coal smoke away from melted metal. Stirring the molten puddle turned brittle metal into tough wrought iron .",
             "paired_prose_hash": "8b257a32c4",
             "connective": "Next, a Hampshire ironmaster tackled the brittle metal crisis.",
-            "prose_hash": "2516ef40ef"
+            "prose_hash": "2516ef40ef",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Henry Cort reverberatory puddling process at Funtley Ironworks",
+              "kicker": "1784 FUNTLEY: PUDDLING PROCESS",
+              "steps": [
+                {
+                  "label": "Separate Fire",
+                  "sub1": "Coal smoke kept",
+                  "sub2": "off melted iron",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Stir Puddle",
+                  "sub1": "Rods burn out",
+                  "sub2": "carbon & sulphur",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Wrought Iron",
+                  "sub1": "Brittle pig iron",
+                  "sub2": "becomes tough",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Grooved Rollers Speed Output",
             "date": "1783–1784",
             "img": "/images/henry_cort.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "15x Faster Than Traditional Forge Trip-Hammers",
             "html": "In <strong>1783</strong>, Cort replaced slow hammers with steam-powered <strong>grooved rollers</strong>. Heavy rollers squeezed out waste and shaped iron bars <strong>fifteen times faster</strong>.",
             "spoken": "Cort soon added a second breakthrough to shape hot metal. <short pause> In 1783 , Cort replaced slow hammers with steam-powered grooved rollers . Heavy rollers squeezed out waste and shaped iron bars fifteen times faster .",
             "paired_prose_hash": "94769b54bc",
             "connective": "Cort soon added a second breakthrough to shape hot metal.",
-            "prose_hash": "c2fd041628"
+            "prose_hash": "c2fd041628",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cort grooved rollers shaping iron bars 15 times faster",
+              "percent": 94,
+              "statText": "15x",
+              "gaugeLabel": "FASTER",
+              "ringColor": "#0284c7",
+              "fromTitle": "SLOW TRIP-HAMMERS",
+              "fromSub": "1 ton forged in 12 hours",
+              "toTitle": "1783 GROOVED ROLLERS",
+              "toSub": "Squeezed slag & rolled 15 tons"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Portsmouth Dockyard Trials",
             "date": "1787",
             "img": "/images/battle_of_trafalgar_turner.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "centre 55%",
             "stat": "1787 Navy Tests Proved Funtley Iron Beat Sweden",
             "html": "In <strong>1787</strong>, <strong>Portsmouth Dockyard</strong> blacksmiths hammered and twisted Cort’s Funtley bars. They forged unbreakable <strong>anchors and bolts</strong>, ending reliance on Sweden.",
             "spoken": "The Royal Navy soon tested Cort’s local Hampshire iron. <short pause> In 1787 , Portsmouth Dockyard blacksmiths hammered and twisted Cort’s Funtley bars. They forged unbreakable anchors and bolts , ending reliance on Sweden.",
             "paired_prose_hash": "53420205b3",
             "connective": "The Royal Navy soon tested Cort’s local Hampshire iron.",
-            "prose_hash": "409ca7c257"
+            "prose_hash": "409ca7c257",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Britain iron supply before and after 1787 Portsmouth Dockyard trials",
+              "leftHeader": "BEFORE CORT",
+              "leftItems": [
+                {
+                  "title": "Brittle Pig Iron",
+                  "sub": "Cracked under strain"
+                },
+                {
+                  "title": "Swedish Imports",
+                  "sub": "Costly foreign supply"
+                }
+              ],
+              "rightHeader": "1787 NAVY TRIALS",
+              "rightItems": [
+                {
+                  "title": "Funtley Bar Iron",
+                  "sub": "Twisted & hammered"
+                },
+                {
+                  "title": "Navy Anchors",
+                  "sub": "Beat Swedish quality"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -2869,8 +2949,8 @@ export default {
         {
           "id": "ie_l2_two_features_child_labour",
           "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "question": "Describe two features of working conditions for child labourers in Victorian textile mills.",
           "feature_1": {
             "prompt": "Feature 1: Identify one dangerous physical hazard or task endured by child mill workers and provide supporting detail.",
@@ -2880,17 +2960,17 @@ export default {
           "feature_2": {
             "prompt": "Feature 2: Identify a second feature regarding working hours, fatigue, or draconian factory discipline.",
             "starter": "A second key feature was... For example, this meant that...",
-            "model": "A second key feature was the excessively long working hours enforced by corporal punishment [2.2, 2.4]. For example, child apprentices worked 14- to 16-hour shifts, and overlookers routinely beat them with leather straps if they slowed down."
+            "model": "A second key feature was the excessively long working hours enforced by corporal punishment. For example, child apprentices worked 14- to 16-hour shifts, and overlookers routinely beat them with leather straps if they slowed down."
           },
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "model_answer": "One key feature was the extreme physical danger of working around unguarded machinery. Specifically, young children employed as \"scavengers\" had to crawl beneath fast-moving spinning mules, risking crushed fingers and severe injuries. A second key feature was the excessively long working hours enforced by corporal punishment [2.2, 2.4]. For example, child apprentices worked 14- to 16-hour shifts, and overlookers routinely beat them with leather straps if they slowed down.",
-          "model": "One key feature was the extreme physical danger of working around unguarded machinery. Specifically, young children employed as \"scavengers\" had to crawl beneath fast-moving spinning mules, risking crushed fingers and severe injuries. A second key feature was the excessively long working hours enforced by corporal punishment [2.2, 2.4]. For example, child apprentices worked 14- to 16-hour shifts, and overlookers routinely beat them with leather straps if they slowed down."
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "model_answer": "One key feature was the extreme physical danger of working around unguarded machinery. Specifically, young children employed as \"scavengers\" had to crawl beneath fast-moving spinning mules, risking crushed fingers and severe injuries. A second key feature was the excessively long working hours enforced by corporal punishment. For example, child apprentices worked 14- to 16-hour shifts, and overlookers routinely beat them with leather straps if they slowed down.",
+          "model": "One key feature was the extreme physical danger of working around unguarded machinery. Specifically, young children employed as \"scavengers\" had to crawl beneath fast-moving spinning mules, risking crushed fingers and severe injuries. A second key feature was the excessively long working hours enforced by corporal punishment. For example, child apprentices worked 14- to 16-hour shifts, and overlookers routinely beat them with leather straps if they slowed down."
         },
         {
           "id": "ie_l2_consequence_factory_act",
           "type": "extended_writing",
-          "tariff": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
-          "title": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
           "question": "Explain one consequence of the 1833 Factory Act for working children in Britain.",
           "hints": [
             "Point: State how the 1833 Factory Act established the legal principle of state regulation over private manufacturing.",
@@ -2899,22 +2979,26 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Point: State the primary consequence—the introduction of statutory age/hour limits and government inspection.",
-              "Evidence: Cite the ban on under-nines, eight-hour limits for ages 9–13, and four factory inspectors.",
-              "Explanation: Explain how this broke laissez-faire and established state protection as a legal right."
+              {
+                "col": "Step 1: Point & Evidence",
+                "prompt": "State the key consequence of the 1833 Factory Act: banning mill work under age nine, capping ages 9–13 at eight hours, and appointing four factory inspectors."
+              },
+              {
+                "col": "Step 2: Explain & Link",
+                "prompt": "Explain why independent government inspectors mattered—ending \"leave-alone\" (laissez-faire) factory rule and proving the state could protect child workers."
+              }
             ],
             "sentence_starters": [
-              "One significant consequence of the 1833 Factory Act was...",
-              "Specifically, following the shocking testimonies delivered to the Sadler Committee, Parliament enacted...",
-              "This meant that for the first time in British history...",
-              "Furthermore, the Act appointed four statutory factory inspectors to...",
-              "Consequently, the long-term significance was that..."
+              "One important consequence was that...",
+              "For example, specific evidence from the lesson shows...",
+              "As a result, this mattered because..."
             ],
             "connective_bank": [
-              "A significant consequence was...",
-              "For instance, this meant that...",
-              "This directly led to...",
-              "As a direct result, ..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "1833 Factory Act",
@@ -2928,7 +3012,7 @@ export default {
             ]
           },
           "model_answer": "One significant consequence of the 1833 Factory Act was the introduction of statutory legal limits on child labour and independent factory inspectors. Specifically, the Act banned the employment of children under nine and limited nine- to thirteen-year-olds to an eight-hour workday. Crucially, appointing four independent government inspectors broke laissez-faire, establishing the legal principle that the state must protect vulnerable workers.",
-          "topic": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)"
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)"
         }
       ],
       "prologue": "Dawn breaks over Leeds in 1830 as factory horns pierce the darkness. In cold attics, eight-year-old children hurry awake, terrified of arriving late and facing the overseer's leather strap. Once, families spun wool peacefully at home; now, deafening steam powerlooms rule their lives. How did the factory system transform everyday working life?",
@@ -3118,13 +3202,25 @@ export default {
             "heading": "Clocks, Heat & Wage Fines",
             "date": "1800–1830",
             "img": "/images/spinning_mule.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "14-Hour Shifts in 80°F Choking Cotton Dust",
             "html": "Mill hands worked <strong>fourteen-hour shifts</strong> in stifling 80°F heat and choking <strong>cotton dust</strong>. Strict overseers docked <strong>lateness fines</strong> from tiny wages.",
             "spoken": "Inside the new mills, strict rules controlled every single minute. <short pause> Mill hands worked fourteen-hour shifts in stifling 80°F heat and choking cotton dust . Strict overseers docked lateness fines from tiny wages.",
             "paired_prose_hash": "b178f35372",
             "connective": "Inside the new mills, strict rules controlled every single minute.",
-            "prose_hash": "cd53f4cbab"
+            "prose_hash": "cd53f4cbab",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "14-hour daily factory mill shifts in 80 degree heat",
+              "percent": 88,
+              "statText": "14h",
+              "gaugeLabel": "SHIFTS",
+              "ringColor": "#dc2626",
+              "fromTitle": "80°F COTTON MILLS",
+              "fromSub": "Choking dust & roaring looms",
+              "toTitle": "STRICT CLOCK RULES",
+              "toSub": "Overseers dock lateness fines"
+            }
           },
           {
             "badge": "Stage 3",
@@ -3144,26 +3240,68 @@ export default {
             "heading": "Sadler Inquiry & Crabtree",
             "date": "1832",
             "img": "/images/capital_labour.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "16-Hour Shifts & Strap Beatings Exposed to MPs",
             "html": "In <strong>1832</strong>, former child worker <strong>Matthew Crabtree</strong> told MPs about 16-hour shifts from age eight. Exhausted children suffered <strong>strap beatings</strong> and bowed legs.",
             "spoken": "Shocking eyewitness accounts finally forced Parliament to listen. <short pause> In 1832 , former child worker Matthew Crabtree told MPs about 16-hour shifts from age eight. Exhausted children suffered strap beatings and bowed legs.",
             "paired_prose_hash": "2033aeed26",
             "connective": "Shocking eyewitness accounts finally forced Parliament to listen.",
-            "prose_hash": "5a02368426"
+            "prose_hash": "5a02368426",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "1832 Sadler Parliamentary Inquiry and Matthew Crabtree testimony",
+              "kicker": "1832: SADLER FACTORY INQUIRY",
+              "steps": [
+                {
+                  "label": "16-Hour Days",
+                  "sub1": "Crabtree worked",
+                  "sub2": "mills from age 8",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Strap & Injury",
+                  "sub1": "Beaten awake;",
+                  "sub2": "legs grew bowed",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "MPs Shocked",
+                  "sub1": "Sworn evidence",
+                  "sub2": "sparks reform",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Shaftesbury & 1833 Act",
             "date": "1833",
             "img": "/images/lord_shaftesbury.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Under-9s Banned & 4 Factory Inspectors Appointed",
             "html": "Backed by <strong>Lord Shaftesbury</strong>, the <strong>1833 Factory Act</strong> banned textile workers under nine. Four <strong>factory inspectors</strong> enforced eight-hour shifts and schooling.",
             "spoken": "Public outrage helped reformers win a landmark new law. <short pause> Backed by Lord Shaftesbury , the 1833 Factory Act banned textile workers under nine. Four factory inspectors enforced eight-hour shifts and schooling.",
             "paired_prose_hash": "2778be5761",
             "connective": "Public outrage helped reformers win a landmark new law.",
-            "prose_hash": "4d39398fc9"
+            "prose_hash": "4d39398fc9",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "1833 Factory Act rules enforced by four paid inspectors",
+              "leftTitle": "1833 Factory Act",
+              "leftRole": "Lord Shaftesbury",
+              "leftNeed": "Bans under-9s",
+              "leftGive": "Caps 9–13s at 8h",
+              "rightTitle": "4 Inspectors",
+              "rightRole": "State Enforcement",
+              "rightNeed": "Enter mill floors",
+              "rightGive": "Check age & school",
+              "centerLabel": "1833",
+              "bottomNote": "First effective law limiting private mill owners’ power"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -3171,11 +3309,37 @@ export default {
             "heading": "Booming Output, Human Cost",
             "date": "1780–1850",
             "img": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Cheap Cloth Enriched Britain at Heavy Human Cost",
             "html": "Factories made Britain rich with <strong>cheap cloth</strong>, yet early workers paid in <strong>broken health</strong>. The <strong>1833 Act</strong> began state limits on private owners.",
             "spoken": "Industrialisation therefore delivered both national wealth and terrible suffering. <short pause> Factories made Britain rich with cheap cloth , yet early workers paid in broken health . The 1833 Act began state limits on private owners.",
-            "connective": "Industrialisation therefore delivered both national wealth and terrible suffering."
+            "connective": "Industrialisation therefore delivered both national wealth and terrible suffering.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Industrial cloth output versus human cost on mill families",
+              "leftHeader": "ECONOMIC BOOM",
+              "leftItems": [
+                {
+                  "title": "Mass Cotton Cloth",
+                  "sub": "Sold across the world"
+                },
+                {
+                  "title": "Rising Profits",
+                  "sub": "Enriched mill owners"
+                }
+              ],
+              "rightHeader": "HUMAN COST",
+              "rightItems": [
+                {
+                  "title": "Broken Health",
+                  "sub": "Dust, injuries & fines"
+                },
+                {
+                  "title": "Child Exploitation",
+                  "sub": "Curbed slowly from 1833"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Steam mills boosted cloth output through harsh clocks, fines, and dangerous child labour until shocking 1832 testimony won the 1833 Factory Act.",
@@ -4332,8 +4496,8 @@ export default {
         {
           "id": "ie_l3_two_features_slums",
           "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "question": "Describe two features of back-to-back housing in 19th-century industrial towns.",
           "feature_1": {
             "prompt": "Feature 1: Identify one structural or architectural feature of back-to-back houses and describe its impact on living conditions.",
@@ -4345,15 +4509,15 @@ export default {
             "starter": "A second key feature was... For instance, this involved...",
             "model": "A second key feature was the primitive communal sanitation. For instance, up to a hundred residents shared a single outdoor cesspool privy, which frequently overflowed and contaminated local drinking water pumps."
           },
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "model_answer": "One key feature of back-to-back housing was the total lack of through-ventilation. Specifically, houses shared walls on three sides, meaning windows only opened onto a narrow court, trapping dampness and coal soot inside. A second key feature was the primitive communal sanitation. For instance, up to a hundred residents shared a single outdoor cesspool privy, which frequently overflowed and contaminated local drinking water pumps.",
           "model": "One key feature of back-to-back housing was the total lack of through-ventilation. Specifically, houses shared walls on three sides, meaning windows only opened onto a narrow court, trapping dampness and coal soot inside. A second key feature was the primitive communal sanitation. For instance, up to a hundred residents shared a single outdoor cesspool privy, which frequently overflowed and contaminated local drinking water pumps."
         },
         {
           "id": "ie_l3_consequence_great_stink",
           "type": "extended_writing",
-          "tariff": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
-          "title": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
           "question": "Explain one consequence of the 1858 Great Stink for public health in Victorian London.",
           "hints": [
             "Point: State how the intolerable midsummer stench of the Thames forced Parliament to abandon laissez-faire and fund Joseph Bazalgette’s sewer network.",
@@ -4362,22 +4526,26 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Point: State the decisive consequence—Parliament funded Sir Joseph Bazalgette’s monumental underground interceptor sewer network.",
-              "Evidence: Cite the midsummer heat of June 1858, chloride-soaked curtains at Westminster, and £3 million allocated in 18 days.",
-              "Explanation: Explain how intercepting London’s waste and pumping it downriver permanently eliminated cholera epidemics."
+              {
+                "col": "Step 1: Point & Evidence",
+                "prompt": "State the key consequence: MPs overwhelmed by the June 1858 Thames stench voted £3 million in just 18 days for Joseph Bazalgette’s sewer network."
+              },
+              {
+                "col": "Step 2: Explain & Link",
+                "prompt": "Explain how Bazalgette’s 82 miles of brick interceptor sewers carried waste downstream away from drinking water, ending cholera outbreaks in central London."
+              }
             ],
             "sentence_starters": [
-              "One decisive consequence of the 1858 Great Stink was...",
-              "During the blistering summer heat of June 1858, the River Thames became so choked with human sewage that...",
-              "Politicians in the House of Commons were overwhelmed by the putrid stench, prompting them to...",
-              "In just eighteen days, Parliament passed emergency legislation empowering engineer Joseph Bazalgette to...",
-              "As a result, London’s public health was transformed because..."
+              "One important consequence was that...",
+              "For example, specific evidence from the lesson shows...",
+              "As a result, this mattered because..."
             ],
             "connective_bank": [
-              "A significant consequence was...",
-              "For instance, this meant that...",
-              "This directly led to...",
-              "As a direct result, ..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Great Stink (1858)",
@@ -4391,7 +4559,7 @@ export default {
             ]
           },
           "model_answer": "One decisive consequence of the 1858 Great Stink was that Parliament abandoned laissez-faire and funded Sir Joseph Bazalgette’s underground interceptor sewer network. During the blistering summer of 1858, the putrid stench of raw sewage in the Thames forced MPs to flee Westminster. In just eighteen days, Parliament granted £3 million to build 82 miles of brick interceptor sewers, redirecting London’s waste away from drinking water and permanently eliminating waterborne cholera.",
-          "topic": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)"
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)"
         }
       ],
       "prologue": "In July 1858, a suffocating heatwave struck London. The River Thames, choked with raw sewage from three million residents, turned into a bubbling cesspool. The stench inside Parliament became so unbearable that MPs soaked curtains in lime to breathe. How did this environmental catastrophe force the greatest sewer engineering project in history?",
@@ -4586,52 +4754,132 @@ export default {
             "heading": "Overflowing Privies & Wells",
             "date": "1830–1840",
             "img": "/images/court_for_king_cholera.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Dozens of Families Shared One Outdoor Privy",
             "html": "Dozens of families shared one overflowing <strong>earth privy</strong> beside tall <strong>dunghills</strong>. Rain washed human waste straight into shallow <strong>drinking wells</strong>.",
             "spoken": "Town sanitation completely collapsed under this huge population surge. <short pause> Dozens of families shared one overflowing earth privy beside tall dunghills . Rain washed human waste straight into shallow drinking wells .",
             "paired_prose_hash": "191336ad24",
             "connective": "Town sanitation completely collapsed under this huge population surge.",
-            "prose_hash": "54d134aa44"
+            "prose_hash": "54d134aa44",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Shared slum privies and dunghills contaminating shallow drinking wells",
+              "kicker": "1830S SLUMS: POISONED WATER",
+              "steps": [
+                {
+                  "label": "Shared Privy",
+                  "sub1": "Dozens of homes",
+                  "sub2": "use 1 earth pit",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Rain Runoff",
+                  "sub1": "Dunghill waste",
+                  "sub2": "soaks into soil",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Tainted Wells",
+                  "sub1": "Shallow pumps",
+                  "sub2": "draw sewage in",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Cholera & Poisoned Pumps",
             "date": "1831–1854",
             "img": "/images/snow_cholera_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Deadly Waterborne Cholera Killed Within 12 Hours",
             "html": "From <strong>1831</strong>, deadly <strong>cholera</strong> spread through dirty water pumps, killing victims within hours. Frightened rich districts finally dropped <strong>laissez-faire</strong> neglect.",
             "spoken": "Deadly epidemic disease soon punished decades of neglect. <short pause> From 1831 , deadly cholera spread through dirty water pumps, killing victims within hours. Frightened rich districts finally dropped laissez-faire neglect.",
             "paired_prose_hash": "f62482338e",
             "connective": "Deadly epidemic disease soon punished decades of neglect.",
-            "prose_hash": "f4d0f2b488"
+            "prose_hash": "f4d0f2b488",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Laissez-faire neglect versus cholera panic across rich and poor districts",
+              "leftHeader": "LAISSEZ-FAIRE ERA",
+              "leftItems": [
+                {
+                  "title": "Hands-Off State",
+                  "sub": "Slums left to landlords"
+                },
+                {
+                  "title": "Low Town Rates",
+                  "sub": "Rich refused sewer tax"
+                }
+              ],
+              "rightHeader": "1831 CHOLERA SHOCK",
+              "rightItems": [
+                {
+                  "title": "12-Hour Deaths",
+                  "sub": "Spread by dirty pumps"
+                },
+                {
+                  "title": "No Class Border",
+                  "sub": "Scared rich districts"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Chadwick’s 1842 Report",
             "date": "1842",
             "img": "/images/chadwick.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "19 Years Average Worker Lifespan in Manchester",
             "html": "In <strong>1842</strong>, <strong>Edwin Chadwick</strong> proved Manchester workers lived just <strong>nineteen years</strong> on average, half of rural Rutland, urging clean piped water.",
             "spoken": "Hard statistical evidence soon proved that filth caused early death. <short pause> In 1842 , Edwin Chadwick proved Manchester workers lived just nineteen years on average, half of rural Rutland, urging clean piped water.",
             "paired_prose_hash": "60a3778eba",
             "connective": "Hard statistical evidence soon proved that filth caused early death.",
-            "prose_hash": "8ec0166ca4"
+            "prose_hash": "8ec0166ca4",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Edwin Chadwick 1842 report showing 19-year Manchester worker lifespan",
+              "percent": 50,
+              "statText": "19 YR",
+              "gaugeLabel": "LIFESPAN",
+              "ringColor": "#7c3aed",
+              "fromTitle": "RURAL RUTLAND (38 YRS)",
+              "fromSub": "Cleaner air & country water",
+              "toTitle": "MANCHESTER SLUMS (19)",
+              "toSub": "Chadwick urged piped sewers"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "1858 Great Stink & MPs",
             "date": "July 1858",
             "img": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Boiling Sewage Stench Forced Westminster Action",
             "html": "A hot <strong>July 1858</strong> heatwave turned the sewage-choked <strong>River Thames</strong> into the <strong>“Great Stink”</strong>, forcing choking MPs in Parliament to fund new sewers.",
             "spoken": "Parliament only acted when the stench reached Westminster itself. <short pause> A hot July 1858 heatwave turned the sewage-choked River Thames into the “Great Stink” , forcing choking MPs in Parliament to fund new sewers.",
             "paired_prose_hash": "ce3b817971",
             "connective": "Parliament only acted when the stench reached Westminster itself.",
-            "prose_hash": "61c1ab8b8c"
+            "prose_hash": "61c1ab8b8c",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "July 1858 Great Stink forcing Westminster MPs to fund London sewers",
+              "leftTitle": "River Thames",
+              "leftRole": "July 1858 Heatwave",
+              "leftNeed": "Open city sewer",
+              "leftGive": "Bakes foul stench",
+              "rightTitle": "Westminster MPs",
+              "rightRole": "Riverside Commons",
+              "rightNeed": "Choked in chamber",
+              "rightGive": "Vote sewer funds",
+              "centerLabel": "1858",
+              "bottomNote": "The Great Stink forced MPs to back Bazalgette’s sewer plan"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -5886,8 +6134,8 @@ export default {
         {
           "id": "ie_l4_two_features_swing_riots",
           "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "question": "Describe two features of the 1830 Hampshire Swing Riots.",
           "feature_1": {
             "prompt": "Feature 1: Identify the methods and tactics used by agricultural machine-breakers (e.g. nocturnal arson, sledgehammers, and threatening letters).",
@@ -5899,46 +6147,51 @@ export default {
             "starter": "A second key feature was... For example, this meant that...",
             "model": "A second key feature was the severe judicial retribution by the state at the Winchester Special Assizes. For example, special judges tried over 300 Hampshire farmworkers, hanging nineteen-year-old Henry Cook and transporting 101 men to penal colonies in Australia."
           },
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "model_answer": "One feature was the widespread destruction of agricultural machinery, where impoverished labourers smashed newly introduced threshing machines. Another feature was the delivery of threatening letters signed by the fictitious 'Captain Swing', warning landowners that their hayricks would be burned if wages were not raised.",
           "model": "One feature was the widespread destruction of agricultural machinery, where impoverished labourers smashed newly introduced threshing machines. Another feature was the delivery of threatening letters signed by the fictitious 'Captain Swing', warning landowners that their hayricks would be burned if wages were not raised."
         },
         {
           "id": "ie_l4_narrative_account_protest",
           "type": "narrative_account",
-          "tariff": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins)",
-          "title": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins)",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
           "question": "Write a narrative account analysing the key events leading from the Peterloo Massacre (1819) and Hampshire Swing Riots (1830) to the Tolpuddle Martyrs (1834).",
           "stimulus": [
             "The cavalry charge at St Peter’s Field, Manchester (1819)",
             "The destruction of threshing machines across Hampshire (1830)"
           ],
           "hints": [
-            "Beginning (1819 Peterloo): State how cavalry attacked 60,000 peaceful reformers at St Peter’s Field, leading to the repressive Six Acts.",
-            "Middle (1830 Swing Riots): Explain how winter starvation and threshing machines triggered Hampshire riots, meeting brutal retribution at Winchester [4.3, 4.4].",
-            "End (1834 Tolpuddle): Show how this repression convinced farmworkers to form peaceful trade unions, culminating in the Tolpuddle Martyrs."
+            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
+            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
+            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Beginning (Peterloo 1819): Manchester Yeomanry charge unarmed crowd; Six Acts passed to suppress political protest.",
-              "Middle (Hampshire Swing Riots 1830): Threshing machine destruction; Winchester Assizes sentences 101 men to transportation [4.3, 4.4].",
-              "End (Tolpuddle Martyrs 1834): Dorset farmworkers form friendly society; prosecution for secret oaths sparks national protests and pardons."
+              {
+                "col": "Step 1 (Beginning — 1819): Peterloo & the Six Acts",
+                "prompt": "Describe the cavalry charge on 60,000 peaceful reformers at St Peter’s Field, Manchester, and the repressive Six Acts that followed."
+              },
+              {
+                "col": "Step 2 (Turning Point — 1830): Hampshire Swing Riots",
+                "prompt": "Explain how winter hunger and threshing machines sparked \"Captain Swing\" machine-breaking, met by hangings and transportation at Winchester [4.3, 4.4]."
+              },
+              {
+                "col": "Step 3 (Outcome — 1834): The Tolpuddle Martyrs",
+                "prompt": "Show how harsh repression led Dorset farmworkers under George Loveless to form a peaceful union, whose transportation sparked mass petitions and full pardons."
+              }
             ],
             "sentence_starters": [
-              "The sequence of working-class protest began in August 1819 when...",
-              "In response, the government passed the repressive Six Acts, which drove protest underground until...",
-              "This state repression caused deep resentment to simmer, leading to a turning point in 1830 when...",
-              "Labourers smashed newly introduced threshing machines that stole winter wages, but at Winchester Castle...",
-              "Consequently, this brutal suppression convinced workers to form peaceful unions, culminating in 1834 when...",
-              "Six Dorset labourers were sentenced to penal transportation for secret oaths, sparking national protests that forced full pardons."
+              "First, the sequence of events began when...",
+              "This led directly to a key turning point when...",
+              "As a result, the final outcome was..."
             ],
             "connective_bank": [
-              "The sequence began in...",
-              "This state repression caused...",
-              "A decisive turning point occurred when...",
-              "This led to...",
-              "Consequently, this culminated in...",
-              "As a direct consequence..."
+              "First, ...",
+              "Following this...",
+              "This led directly to...",
+              "As a result...",
+              "Finally..."
             ],
             "word_bank": [
               "Peterloo Massacre (1819)",
@@ -5956,7 +6209,7 @@ export default {
             ]
           },
           "model_answer": "Initially, in August 1819, 60,000 peaceful protesters gathered at St Peter's Field in Manchester demanding parliamentary reform. Magistrates sent cavalry charging into the crowd, killing eighteen and injuring hundreds in the 'Peterloo Massacre'.<br><br>Following this, desperate agricultural labourers in southern England launched the 1830 Swing Riots, smashing threshing machines and burning ricks to protest starvation wages.<br><br>Finally, when six Dorset farm workers formed an agricultural trade union in 1834, the government prosecuted them as the 'Tolpuddle Martyrs' and transported them to Australia, triggering mass working-class protests that forced their pardon.",
-          "topic": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins)"
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)"
         }
       ],
       "prologue": "In 1830, threatening letters signed by the mysterious 'Captain Swing' arrived at manor houses across southern England. Starving farm labourers, displaced by mechanical threshing machines, assembled at midnight with hammers and firebrands. As burning hayricks lit the night sky, landowners panicked. Why did rural workers risk the gallows to smash farm machinery?",
@@ -6126,13 +6379,27 @@ export default {
             "heading": "General Ludd’s Loom Raids",
             "date": "1811–1816",
             "img": "/images/leader_of_the_luddites.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "12,000 Troops Sent & Frame-Breaking Made Fatal",
             "html": "Steam looms slashed weavers’ pay. Under <strong>“General Ned Ludd”</strong>, workers smashed frames at night until the <strong>1812 Frame-Breaking Act</strong> made it a <strong>hanging crime</strong>.",
             "spoken": "How did ordinary working people fight for fair wages and a political voice? <short pause> Steam looms slashed weavers’ pay. Under “General Ned Ludd” , workers smashed frames at night until the 1812 Frame-Breaking Act made it a hanging crime .",
             "paired_prose_hash": "8da1984d63",
             "connective": "How did ordinary working people fight for fair wages and a political voice?",
-            "prose_hash": "835c1656ac"
+            "prose_hash": "835c1656ac",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "1811 to 1816 clash between Luddite weavers and British state repression",
+              "leftTitle": "Luddite Weavers",
+              "leftRole": "“General Ned Ludd”",
+              "leftNeed": "Pay cut by looms",
+              "leftGive": "Smash mill frames",
+              "rightTitle": "British State",
+              "rightRole": "1812 Parliament",
+              "rightNeed": "Sends 12k troops",
+              "rightGive": "Hanging law passed",
+              "centerLabel": "1812",
+              "bottomNote": "1812 Act made smashing mill frames a hanging crime"
+            }
           },
           {
             "badge": "Stage 2",
@@ -6152,13 +6419,41 @@ export default {
             "heading": "Captain Swing Harvest Riots",
             "date": "Nov 1830",
             "img": "/images/captain_swing_portrait.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Hampshire Farmhands Demanded 2 Shillings a Day",
             "html": "In <strong>November 1830</strong>, starving southern farmhands signed letters from <strong>“Captain Swing”</strong>. Across Hampshire, they burned hayricks and smashed <strong>threshing machines</strong>.",
             "spoken": "Eleven years later, hunger sparked rebellion across southern English farms. <short pause> In November 1830 , starving southern farmhands signed letters from “Captain Swing” . Across Hampshire, they burned hayricks and smashed threshing machines .",
             "paired_prose_hash": "afc65c558e",
             "connective": "Eleven years later, hunger sparked rebellion across southern English farms.",
-            "prose_hash": "8a068791df"
+            "prose_hash": "8a068791df",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "November 1830 Captain Swing rural riots across Hampshire",
+              "kicker": "NOV 1830: CAPTAIN SWING RIOTS",
+              "steps": [
+                {
+                  "label": "Winter Hunger",
+                  "sub1": "Threshers cut",
+                  "sub2": "winter farm jobs",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Swing Letters",
+                  "sub1": "Demand 2s/day",
+                  "sub2": "living farm wage",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Threshers Hit",
+                  "sub1": "Hampshire ricks",
+                  "sub2": "& machines razed",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -6178,14 +6473,26 @@ export default {
             "heading": "The Tolpuddle Martyrs",
             "date": "1834–1836",
             "img": "/images/prison_hulks.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "centre 65%",
             "stat": "6 Dorset Union Men Pardoned After Giant Protests",
             "html": "In <strong>1834</strong>, six Dorset farmhands formed a <strong>trade union</strong> against wage cuts. Exiled for <strong>seven years</strong>, they won full pardons in 1836 after 100,000 marched.",
             "spoken": "Harsh repression soon backfired when farmworkers organised a peaceful union. <short pause> In 1834 , six Dorset farmhands formed a trade union against wage cuts. Exiled for seven years , they won full pardons in 1836 after 100,000 marched.",
             "paired_prose_hash": "654f2b8266",
             "connective": "Harsh repression soon backfired when farmworkers organised a peaceful union.",
-            "prose_hash": "5097508b99"
+            "prose_hash": "5097508b99",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "100,000 protesters marching to win 1836 pardon for the 6 Tolpuddle Martyrs",
+              "percent": 100,
+              "statText": "100k",
+              "gaugeLabel": "MARCH",
+              "ringColor": "#0284c7",
+              "fromTitle": "1834 DORSET EXILE",
+              "fromSub": "6 union men get 7 years exile",
+              "toTitle": "1836 FULL PARDON",
+              "toSub": "Giant peaceful protest wins"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -6193,11 +6500,37 @@ export default {
             "heading": "From Machine Raids to Unions",
             "date": "By 1836",
             "img": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Peaceful Unions & Marches Proved Stronger",
             "html": "Soldiers and courts crushed <strong>Luddite and Swing raids</strong>. Yet the <strong>Tolpuddle pardon</strong> proved disciplined <strong>trade unions</strong> and peaceful marches could win change.",
             "spoken": "Three decades of struggle taught British workers a vital lesson. <short pause> Soldiers and courts crushed Luddite and Swing raids . Yet the Tolpuddle pardon proved disciplined trade unions and peaceful marches could win change.",
-            "connective": "Three decades of struggle taught British workers a vital lesson."
+            "connective": "Three decades of struggle taught British workers a vital lesson.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Early machine-breaking raids versus organised peaceful trade unions",
+              "leftHeader": "MACHINE RAIDS",
+              "leftItems": [
+                {
+                  "title": "Luddites & Swing",
+                  "sub": "Smashed looms & frames"
+                },
+                {
+                  "title": "Crushed by Force",
+                  "sub": "Hangings & exile ships"
+                }
+              ],
+              "rightHeader": "PEACEFUL UNIONS",
+              "rightItems": [
+                {
+                  "title": "Tolpuddle Model",
+                  "sub": "Disciplined union oaths"
+                },
+                {
+                  "title": "Mass Petitions",
+                  "sub": "100,000 marched & won"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Though troops and courts crushed Luddite raids, Peterloo protesters, and Swing rioters, the 1836 Tolpuddle pardon proved peaceful unions could win.",
@@ -7404,42 +7737,45 @@ export default {
         {
           "id": "ie_l5_evaluative_essay_reform_act",
           "type": "extended_writing",
-          "tariff": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
-          "title": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
           "question": "“The 1832 Great Reform Act was passed because the ruling aristocracy feared violent revolution, rather than from a desire for democratic justice.” How far do you agree with this statement? Explain your answer.",
           "stimulus": [
             "The burning of Bristol and the \"Days of May\" run on the Bank of England (1831–1832)",
             "Earl Grey’s £10 property qualification deliberately excluding the working class"
           ],
           "hints": [
-            "Side 1 (Fear of Violent Revolution): Explain how the Bristol riots, the burning of Nottingham Castle, and the £1.5m gold bank run terrified ruling elites into passing reform.",
-            "Side 2 (Aristocratic Compromise & Preservation): Explain how Earl Grey standardised the £10 franchise to attach the wealthy middle class to the constitution while shutting out working men [5.1, 5.3].",
-            "Comparative Verdict: Weigh whether the Act was a reluctant aristocratic concession to preserve oligarchy or a vital stepping stone toward democracy."
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Introduction: Contextualize the 1832 Great Reform Act. Define the debate: was reform driven by existential terror of popular uprising, or by a calculated Whig strategy to preserve the aristocratic constitution?",
-              "PEEL 1 (Fear of Uprising & Economic Collapse): Analyse the Bristol riots, arson of Nottingham Castle, and Francis Place’s \"Days of May\" run on gold that paralysed Wellington.",
-              "PEEL 2 (Aristocratic Preservation & Working-Class Exclusion): Analyse Earl Grey’s conservative philosophy—\"reform in order to preserve\"—and how the £10 property qualification deliberately locked out working men.",
-              "Conclusion & Historical Verdict: Synthesise both arguments. Conclude whether fear was the immediate trigger while aristocratic self-preservation determined the actual conservative architecture of the Act."
+              {
+                "col": "PEEL Paragraph 1 (Agree): Fear of Riots & Bank Run",
+                "prompt": "Explain how the Bristol riots, burning Nottingham Castle, and the May 1832 \"Stop the Duke, Go for Gold!\" bank run terrified rulers into passing the Act [5.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2 (Disagree): Preserving Elite Power (\"£10 Vote\")",
+                "prompt": "Challenge the statement: Earl Grey aimed to \"reform in order to preserve\", giving middle-class £10 householders the vote to detach them from working-class radicals [5.1, 5.3]."
+              },
+              {
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain how fear of revolution triggered an Act deliberately shaped to protect landowner power, not full democracy."
+              }
             ],
             "sentence_starters": [
-              "One decisive reason was that the 1832 Great Reform Act was conceded primarily because the ruling aristocracy feared an armed revolution...",
-              "In particular, when the Tory House of Lords rejected the Reform Bill in October 1831, widespread violence erupted across Britain...",
-              "In Bristol, rioters sacked the Mansion House, burned the Bishop’s Palace, and destroyed three prisons...",
-              "Furthermore, during the \"Days of May\" in 1832, radical leader Francis Place weaponised economic panic with the slogan \"Stop the Duke, Go for Gold!\", triggering...",
-              "This £1.5 million run on the Bank of England convinced King William IV and the Duke of Wellington that military rule was impossible...",
-              "On the other hand, an alternative perspective is that the Whig leadership under Earl Grey was motivated by aristocratic self-preservation rather than fear alone...",
-              "Earl Grey famously declared that he aimed to \"reform in order to preserve\", enfranchising only the respectable middle class with a strict £10 borough qualification...",
-              "Consequently, working-class men who had fought for the Bill found themselves shut out from voting, leading them to denounce the Act as the \"Great Betrayal\"...",
-              "In conclusion, the decisive reason why the Act passed in 1832 was that imminent threat of revolution forced the Lords to yield, but the resulting legislation was designed to protect aristocratic power rather than advance democratic justice."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "connective_bank": [
-              "One decisive reason was that...",
-              "In particular, a decisive factor was...",
-              "Furthermore, this created severe consequences because...",
-              "On the other hand, an alternative perspective is that...",
-              "In conclusion, the decisive reason why..."
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ],
             "word_bank": [
               "Earl Grey",
@@ -7455,8 +7791,8 @@ export default {
               "Secret Ballot Act (1872)"
             ]
           },
-          "model_answer": "On the one hand, fear of violent revolution was the primary motive for passing the 1832 Great Reform Act. Following the 1830 French Revolution and the rejection of the bill by the House of Lords, riots erupted in Bristol, Nottingham, and Derby. Radical groups organised the 'Days of May' bank run ('Stop the Duke, go for gold'), convincing Earl Grey that reform was necessary to prevent revolution.<br><br>On the other hand, the Whigs passed the Act to protect the aristocratic constitution. By abolishing 56 rotten boroughs and granting votes to the industrial middle class (£10 householders), the Whigs detached wealthy factory owners from working-class radicals, securing political stability.",
-          "topic": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)"
+          "model_answer": "On the one hand, fear of violent revolution was the immediate force that broke resistance to the 1832 Great Reform Act. After the House of Lords rejected the bill in October 1831, furious crowds torched Nottingham Castle and rioted for three days in Bristol, while Francis Place’s May 1832 \"Stop the Duke, Go for Gold!\" £1.5 million bank run convinced King William IV and the Lords that blocking reform risked armed uprising.<br><br>On the other hand, Prime Minister Earl Grey shaped the Act through calculated self-preservation—\"reform in order to preserve\"—rather than democratic justice. By abolishing 56 rotten boroughs like Old Sarum and extending votes only to men occupying property worth £10 a year, the Whigs won over wealthy middle-class factory owners while deliberately locking working-class labourers out of the electorate.<br><br>Overall, I strongly agree with the statement. Threat of revolution forced the ruling elite to yield in 1832, and the strict £10 property bar proves the aristocracy acted to save their own system rather than grant fair democracy to ordinary workers.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)"
         }
       ],
       "prologue": "In May 1832, posters appeared across London: 'To stop the Duke, go for gold!' Middle-class reformers and working-class crowds united, demanding the vote and threatening financial ruin if Parliament refused reform. Staring into the abyss of revolution, King and peers surrendered. How did popular protest finally break the medieval electoral system?",
@@ -7626,39 +7962,105 @@ export default {
             "heading": "Rotten Boroughs & No MPs",
             "date": "1800–1830",
             "img": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Under 5% Voted While Manchester Had Zero MPs",
             "html": "Before 1832, <strong>under five percent</strong> of adults could vote. Empty <strong>rotten boroughs</strong> like Old Sarum had two MPs, while booming <strong>Manchester</strong> had none.",
             "spoken": "How did Britain move from rotten boroughs toward modern democracy? <short pause> Before 1832, under five percent of adults could vote. Empty rotten boroughs like Old Sarum had two MPs, while booming Manchester had none.",
             "paired_prose_hash": "d2f6f0e18f",
             "connective": "How did Britain move from rotten boroughs toward modern democracy?",
-            "prose_hash": "d7580885bf"
+            "prose_hash": "d7580885bf",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Under 5 percent of adults able to vote in pre-1832 Britain",
+              "percent": 5,
+              "statText": "<5%",
+              "gaugeLabel": "VOTED",
+              "ringColor": "#dc2626",
+              "fromTitle": "EMPTY OLD SARUM",
+              "fromSub": "Tiny hill sent 2 MPs to London",
+              "toTitle": "BOOMING MANCHESTER",
+              "toSub": "Industrial city had 0 MPs"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Bristol Riots & Days of May",
             "date": "1831–1832",
             "img": "/images/school_of_reform.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1832 Gold Bank Run Forced Tory Lords to Yield",
             "html": "When Lords blocked reform, crowds burned buildings in the <strong>Bristol riots</strong>. In <strong>May 1832</strong>, a nationwide <strong>gold bank run</strong> forced the Tory Lords to give way.",
             "spoken": "Furious public protests soon pushed Britain close to revolution. <short pause> When Lords blocked reform, crowds burned buildings in the Bristol riots . In May 1832 , a nationwide gold bank run forced the Tory Lords to give way.",
             "paired_prose_hash": "9487eeef4f",
             "connective": "Furious public protests soon pushed Britain close to revolution.",
-            "prose_hash": "b967821b27"
+            "prose_hash": "b967821b27",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "1831 Bristol riots and May 1832 gold run forcing Tory Lords to pass reform",
+              "kicker": "1831–1832: FORCING REFORM THROUGH",
+              "steps": [
+                {
+                  "label": "Lords Block",
+                  "sub1": "Tory peers kill",
+                  "sub2": "Reform Bill",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Bristol Riots",
+                  "sub1": "Angry crowds &",
+                  "sub2": "May gold run",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Peers Yield",
+                  "sub1": "Tory Lords step",
+                  "sub2": "aside June 1832",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "1832 Great Reform Act",
             "date": "June 1832",
             "img": "/images/earl_grey.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "56 Rotten Boroughs Cut, £10 Rule Shut Out Poor",
             "html": "Earl Grey’s <strong>1832 Great Reform Act</strong> scrapped 56 rotten boroughs and gave MPs to <strong>industrial cities</strong>. Yet a <strong>£10 property rule</strong> still shut out workers.",
             "spoken": "Earl Grey’s Reform Act changed Parliament, yet disappointed workers. <short pause> Earl Grey’s 1832 Great Reform Act scrapped 56 rotten boroughs and gave MPs to industrial cities . Yet a 10 pounds property rule still shut out workers.",
             "paired_prose_hash": "3e539301da",
             "connective": "Earl Grey’s Reform Act changed Parliament, yet disappointed workers.",
-            "prose_hash": "7107fc7651"
+            "prose_hash": "7107fc7651",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "1832 Great Reform Act gains for cities versus exclusion of workers",
+              "leftHeader": "1832 REFORM GAINS",
+              "leftItems": [
+                {
+                  "title": "56 Rotten Cut",
+                  "sub": "Empty boroughs scrapped"
+                },
+                {
+                  "title": "New City MPs",
+                  "sub": "Manchester wins seats"
+                }
+              ],
+              "rightHeader": "WORKERS SHUT OUT",
+              "rightItems": [
+                {
+                  "title": "£10 Property Rule",
+                  "sub": "Middle-class men only"
+                },
+                {
+                  "title": "Open Hustings",
+                  "sub": "Public votes & bribery"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -7692,11 +8094,25 @@ export default {
             "heading": "Five Chartist Points Won",
             "date": "1832–1928",
             "img": "/images/suffragettes_kenney_pankhurst.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Five of Six Chartist Points Later Became Law",
             "html": "MPs rejected Chartist petitions at first, yet <strong>five of six demands</strong> later became law. Reform Acts and <strong>women’s suffrage</strong> finally built full democracy by <strong>1928</strong>.",
             "spoken": "Step by step, ordinary Britons won their democratic voice. <short pause> MPs rejected Chartist petitions at first, yet five of six demands later became law. Reform Acts and women’s suffrage finally built full democracy by 1928 .",
-            "connective": "Step by step, ordinary Britons won their democratic voice."
+            "connective": "Step by step, ordinary Britons won their democratic voice.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Chartist 1838 Peoples Charter demands winning law status up to 1928",
+              "leftTitle": "1838 Charter",
+              "leftRole": "Working-Class Push",
+              "leftNeed": "3 giant petitions",
+              "leftGive": "6 bold vote rules",
+              "rightTitle": "1867–1928 Law",
+              "rightRole": "Modern Parliament",
+              "rightNeed": "5 of 6 points won",
+              "rightGive": "Equal votes 1928",
+              "centerLabel": "5 / 6",
+              "bottomNote": "Secret ballots, paid MPs & adult suffrage all became law"
+            }
           }
         ],
         "takeaway": "The 1832 Reform Act scrapped 56 rotten boroughs for middle-class voters, sparking Chartist campaigns that later won the 1872 Secret Ballot and wider suffrage.",

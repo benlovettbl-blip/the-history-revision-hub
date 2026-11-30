@@ -1341,9 +1341,18 @@
           "question": "Justify your largest slice: Explain why your chosen factor was the most decisive reason the East India Company seized Bengal between 1600 and 1765, and link it to at least one other slice.",
           "scaffolding": {
             "structure_strip": [
-              "**Step 1 — Name Your Biggest Slice:** State clearly which of the four factors ([A] Charter & Capital, [B] Mughal Fragmentation, [C] Sepoy Armies & Artillery, or [D] Plassey Bribery) earned your highest percentage and why.",
-              "**Step 2 — Prove With Specific Evidence:** Back up your choice with precise historical detail from Bengal (such as Jagat Seth bankers, Mir Jafar holding back 35,000 troops in June 1757, or the 1765 Diwani).",
-              "**Step 3 — Link Two Slices Together:** Show how your biggest slice could not have succeeded without at least one other factor (for example, bribery only worked because Mughal central authority had weakened after 1707)."
+              {
+                "col": "Step 1 — Name Your Biggest Slice:",
+                "prompt": "State clearly which of the four factors ([A] Charter & Capital, [B] Mughal Fragmentation, [C] Sepoy Armies & Artillery, or [D] Plassey Bribery) earned your highest percentage and why."
+              },
+              {
+                "col": "Step 2 — Prove With Specific Evidence:",
+                "prompt": "Back up your choice with precise historical detail from Bengal (such as Jagat Seth bankers, Mir Jafar holding back 35,000 troops in June 1757, or the 1765 Diwani)."
+              },
+              {
+                "col": "Step 3 — Link Two Slices Together:",
+                "prompt": "Show how your biggest slice could not have succeeded without at least one other factor (for example, bribery only worked because Mughal central authority had weakened after 1707)."
+              }
             ],
             "sentence_starters": [
               "The factor to which I awarded the largest percentage slice is...",
@@ -1359,9 +1368,22 @@
               "Mir Jafar",
               "Treaty of Allahabad",
               "Diwani (1765)"
+            ],
+            "connective_bank": [
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ]
           },
-          "model_answer": "The factor that deserves the largest slice of my pie chart (40%) is **Mughal political fragmentation after 1707**, because without regional divisions inside India a small London trading firm could never have challenged a superpower producing a quarter of the world’s goods. While Emperor Jahangir was strong in 1615, the East India Company could only trade humbly from coastal factories.\n\nCrucially, fragmentation worked directly alongside **Clive’s bribery and sepoy firepower at Plassey (1757)**. Autonomous succession rivalries in Bengal enabled Robert Clive and the Jagat Seth bankers to bribe commander **Mir Jafar** into holding back most of Siraj ud-Daulah’s army, unlocking the **1765 Diwani** tax revenues over twenty million Bengalis."
+          "model_answer": "The factor that deserves the largest slice of my pie chart (40%) is **Mughal political fragmentation after 1707**, because without regional divisions inside India a small London trading firm could never have challenged a superpower producing a quarter of the world’s goods. While Emperor Jahangir was strong in 1615, the East India Company could only trade humbly from coastal factories.\n\nCrucially, fragmentation worked directly alongside **Clive’s bribery and sepoy firepower at Plassey (1757)**. Autonomous succession rivalries in Bengal enabled Robert Clive and the Jagat Seth bankers to bribe commander **Mir Jafar** into holding back most of Siraj ud-Daulah’s army, unlocking the **1765 Diwani** tax revenues over twenty million Bengalis.",
+          "hints": [
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+          ]
         }
       ],
       "quiz": [
@@ -3425,9 +3447,18 @@
           ],
           "scaffolding": {
             "structure_strip": [
-              "**Step 1 — Quote & Unpack Language:** Quote two dehumanising phrases from Solicitor General John Lee’s speech (such as *\"chattels or goods\"* and *\"wood or horses\"*) and explain how they strip captive Africans of humanity.",
-              "**Step 2 — Connect to Context (1781–1783):** Explain what happened aboard the Liverpool slave ship *Zong*—why Captain Collingwood drowned 133 sick captives to claim £30-per-head marine cargo insurance.",
-              "**Step 3 — Explain What English Law Protected:** Conclude what it reveals about eighteenth-century British law that Lord Mansfield heard an insurance dispute over property while zero crewmen were ever prosecuted for murder."
+              {
+                "col": "Step 1 — Quote & Unpack Language:",
+                "prompt": "Quote two dehumanising phrases from Solicitor General John Lee’s speech (such as *\"chattels or goods\"* and *\"wood or horses\"*) and explain how they strip captive Africans of humanity."
+              },
+              {
+                "col": "Step 2 — Connect to Context (1781–1783):",
+                "prompt": "Explain what happened aboard the Liverpool slave ship *Zong*—why Captain Collingwood drowned 133 sick captives to claim £30-per-head marine cargo insurance."
+              },
+              {
+                "col": "Step 3 — Explain What English Law Protected:",
+                "prompt": "Conclude what it reveals about eighteenth-century British law that Lord Mansfield heard an insurance dispute over property while zero crewmen were ever prosecuted for murder."
+              }
             ],
             "sentence_starters": [
               "In the May 1783 appeal, Solicitor General John Lee dehumanises captive Africans by calling them “...” and comparing them to “...”",
@@ -3443,6 +3474,13 @@
               "Solicitor General John Lee",
               "Olaudah Equiano",
               "Granville Sharp"
+            ],
+            "connective_bank": [
+              "Source A shows...",
+              "From my knowledge...",
+              "In contrast...",
+              "Because of its origin...",
+              "Taken together..."
             ]
           },
           "model_answer": "In his May 1783 courtroom speech, Solicitor General John Lee systematically dehumanises captive Africans by declaring they *\"are goods and property\"* and claiming their drowning *\"is the same as if wood or horses had been thrown overboard.\"* This language stripped living men, women, and children of personhood under **chattel slavery**.\n\nHistorically, Captain Luke Collingwood had ordered **133 sick captives** thrown into the Caribbean Sea in 1781 because Liverpool insurers paid £30 per head for \"jettisoned cargo\" but nothing for natural deaths on the **Middle Passage**. Despite **Olaudah Equiano** and **Granville Sharp** exposing the transcript, not one sailor faced murder charges—proving eighteenth-century English law protected slave-trading profits over Black human life."
@@ -5199,9 +5237,18 @@
           ],
           "scaffolding": {
             "structure_strip": [
-              "**Step 1 — Contrast Both Historians:** Quote one phrase from Lowell Ragatz (who claims militias and the 1739 treaties kept enslaved people *\"tightly subordinated\"*) and contrast it with Hilary Beckles (who highlights *\"an unrelenting war of resistance\"* and Queen Nanny humbling British troops).",
-              "**Step 2 — Test Against Jamaican Evidence:** Weigh daily covert resistance (tool-breaking, cultural survival) and Windward Maroon guerrilla victories in the Blue Mountains against the painful runaway-return clause of the 1739 Peace Treaty.",
-              "**Step 3 — Justify Your [X] Score (0–10):** State your exact score on the 1739 Treaty bar and defend why it sits closer to a sovereign victory or a forced colonial compromise."
+              {
+                "col": "Step 1 — Contrast Both Historians:",
+                "prompt": "Quote one phrase from Lowell Ragatz (who claims militias and the 1739 treaties kept enslaved people *\"tightly subordinated\"*) and contrast it with Hilary Beckles (who highlights *\"an unrelenting war of resistance\"* and Queen Nanny humbling British troops)."
+              },
+              {
+                "col": "Step 2 — Test Against Jamaican Evidence:",
+                "prompt": "Weigh daily covert resistance (tool-breaking, cultural survival) and Windward Maroon guerrilla victories in the Blue Mountains against the painful runaway-return clause of the 1739 Peace Treaty."
+              },
+              {
+                "col": "Step 3 — Justify Your [X] Score (0–10):",
+                "prompt": "State your exact score on the 1739 Treaty bar and defend why it sits closer to a sovereign victory or a forced colonial compromise."
+              }
             ],
             "sentence_starters": [
               "Lowell Ragatz argues that enslaved people were kept “...”, whereas Hilary Beckles contends that Africans waged “...”",
@@ -5217,6 +5264,13 @@
               "Blue Mountains",
               "Guerrilla Warfare",
               "1739 Peace Treaty"
+            ],
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ]
           },
           "model_answer": "Ragatz and Beckles offer sharply opposing views of agency in Jamaica. Ragatz claims colonial militias kept enslaved labourers *\"tightly subordinated\"* and turned Maroons into *\"rural auxiliaries\"*, whereas Beckles argues Africans waged *\"an unrelenting war of resistance\"* in which **Queen Nanny** *\"forced an empire to sign sovereign land treaties on African terms.\"*\n\nI placed my **[X] at 7/10** toward a Maroon victory. Although Ragatz rightly notes the painful 1739 compromise requiring Maroons to return future plantation runaways, British regiments had failed to conquer the Blue Mountains after a decade of **guerrilla warfare**, forcing Governor Trelawny to recognise Maroon legal freedom and **1,500 acres** of autonomous land."
@@ -7332,9 +7386,18 @@
           "question": "Circle ONE point on your graph as the \"Point of No Return\". Explain why that specific event—more than the earlier stages—shattered trust between Britain and the Thirteen Colonies.",
           "scaffolding": {
             "structure_strip": [
-              "**Step 1 — Identify Your Circled Point of No Return:** Name the exact stage you circled on your landscape graph (most historians debate March 1770 Boston Massacre vs December 1773 Boston Tea Party & Coercive Acts).",
-              "**Step 2 — Explain Why Earlier Crises Were Still Reversible:** Briefly note why 1763 or the 1765 Stamp Act protests could still cool down when Parliament repealed taxes.",
-              "**Step 3 — Prove Why Trust Shattered Permanently:** Explain how your chosen turning point (e.g. 342 chests of East India tea dumped and King George III shutting Boston Port under the Coercive Acts) united all thirteen colonies toward armed confrontation."
+              {
+                "col": "Step 1 — Identify Your Circled Point of No Return:",
+                "prompt": "Name the exact stage you circled on your landscape graph (most historians debate March 1770 Boston Massacre vs December 1773 Boston Tea Party & Coercive Acts)."
+              },
+              {
+                "col": "Step 2 — Explain Why Earlier Crises Were Still Reversible:",
+                "prompt": "Briefly note why 1763 or the 1765 Stamp Act protests could still cool down when Parliament repealed taxes."
+              },
+              {
+                "col": "Step 3 — Prove Why Trust Shattered Permanently:",
+                "prompt": "Explain how your chosen turning point (e.g. 342 chests of East India tea dumped and King George III shutting Boston Port under the Coercive Acts) united all thirteen colonies toward armed confrontation."
+              }
             ],
             "sentence_starters": [
               "On my tension graph, I circled Stage ... (...) as the true Point of No Return.",
@@ -7350,9 +7413,22 @@
               "Boston Massacre (1770)",
               "Boston Tea Party (1773)",
               "Coercive Acts (1774)"
+            ],
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ]
           },
-          "model_answer": "On my tension graph, I circled **Stage 5 (the December 1773 Boston Tea Party and 1774 Coercive Acts)** at 10/10 as the true Point of No Return. Earlier disputes like the **1765 Stamp Act** and even the **1770 Boston Massacre** had still proved reversible whenever Westminster repealed unpopular taxes.\n\nOnce the **Sons of Liberty** dumped **342 chests** of East India Company tea into Boston Harbour, however, Parliament abandoned compromise. By shutting Boston Port and suspending Massachusetts self-government under the **Coercive Acts**, King George III accidentally convinced all thirteen colonies that their constitutional liberties were in danger, uniting them in the First Continental Congress."
+          "model_answer": "On my tension graph, I circled **Stage 5 (the December 1773 Boston Tea Party and 1774 Coercive Acts)** at 10/10 as the true Point of No Return. Earlier disputes like the **1765 Stamp Act** and even the **1770 Boston Massacre** had still proved reversible whenever Westminster repealed unpopular taxes.\n\nOnce the **Sons of Liberty** dumped **342 chests** of East India Company tea into Boston Harbour, however, Parliament abandoned compromise. By shutting Boston Port and suspending Massachusetts self-government under the **Coercive Acts**, King George III accidentally convinced all thirteen colonies that their constitutional liberties were in danger, uniting them in the First Continental Congress.",
+          "hints": [
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+          ]
         }
       ],
       "quiz": [
@@ -9352,9 +9428,18 @@
           "question": "Milestone Essay: “Britain lost the American War of Independence mainly because of French intervention after Saratoga rather than Patriot resistance.” How far do you agree?",
           "scaffolding": {
             "structure_strip": [
-              "**Paragraph 1 — Case FOR French Intervention (1778–1781):** Explain how France supplied crucial money, troops under Rochambeau, and Admiral de Grasse’s battleship fleet that sealed Chesapeake Bay and trapped Cornwallis at **Yorktown (October 1781)**.",
-              "**Paragraph 2 — Case FOR Patriot Resistance & Colonial Endurance (1775–1777):** Explain how Minutemen at Lexington, Paine’s *Common Sense*, Washington’s survival, and the Patriot victory over Burgoyne at **Saratoga (1777)** kept the revolution alive and *convinced* France to ally.",
-              "**Paragraph 3 — Sustained Verdict Linking Both:** Weigh how Patriot endurance created the opportunity, while French sea power turned a colonial rebellion into an unwinnable global war for Britain."
+              {
+                "col": "Paragraph 1 — Case FOR French Intervention (1778–1781):",
+                "prompt": "Explain how France supplied crucial money, troops under Rochambeau, and Admiral de Grasse’s battleship fleet that sealed Chesapeake Bay and trapped Cornwallis at **Yorktown (October 1781)**."
+              },
+              {
+                "col": "Paragraph 2 — Case FOR Patriot Resistance & Colonial Endurance (1775–1777):",
+                "prompt": "Explain how Minutemen at Lexington, Paine’s *Common Sense*, Washington’s survival, and the Patriot victory over Burgoyne at **Saratoga (1777)** kept the revolution alive and *convinced* France to ally."
+              },
+              {
+                "col": "Paragraph 3 — Sustained Verdict Linking Both:",
+                "prompt": "Weigh how Patriot endurance created the opportunity, while French sea power turned a colonial rebellion into an unwinnable global war for Britain."
+              }
             ],
             "evaluative_criteria": [
               "**Causal Link:** Would King Louis XVI have risked war against Britain in 1778 if Patriot soldiers had not first surrounded Burgoyne at Saratoga in 1777?",
@@ -9362,9 +9447,10 @@
               "**Wider Imperial Strain:** Mention how French entry forced Britain to defend sugar islands in the Caribbean and forts in India simultaneously."
             ],
             "sentence_starters": [
-              "On one hand, there is powerful evidence that French intervention after 1777 was decisive because...",
-              "On the other hand, Patriot resistance laid the essential foundation for victory because...",
-              "Overall, I agree to a large extent because while Patriot endurance prevented defeat, it was French naval power at Yorktown that..."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "word_bank": [
               "Lexington (1775)",
@@ -9376,9 +9462,21 @@
               "Siege of Yorktown (1781)",
               "Treaty of Paris (1783)",
               "Book of Negroes"
+            ],
+            "connective_bank": [
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ]
           },
-          "model_answer": "On one hand, French military and naval intervention after 1777 was the decisive blow that turned a colonial rebellion into a global defeat for Britain. Once King Louis XVI entered the war in 1778, Britain had to divert Royal Navy squadrons to protect prized Caribbean sugar islands like Jamaica. At the **Siege of Yorktown in October 1781**, French warships under Admiral de Grasse sealed Chesapeake Bay while Franco-American troops bombarded General Cornwallis on land, forcing 8,000 British soldiers to surrender.\n\nOn the other hand, French intervention only happened because **Patriot resistance** first proved the revolution could survive. From **Lexington and Concord (1775)** and Thomas Paine’s *Common Sense* to George Washington keeping the Continental Army intact across vast distances, colonists denied Britain a quick victory. Above all, it was the Patriot triumph over General Burgoyne at **Saratoga in October 1777**—combined with **Lord Dunmore’s Proclamation** driving southern slaveholders into Patriot ranks—that persuaded France to sign an alliance.\n\nOverall, I agree with the statement to a large extent. Patriot resilience made British reconquest painfully slow and earned French backing at Saratoga, but Britain possessed the wealth and fleet to fight on until **French sea power at Yorktown** stripped the Royal Navy of command of the coast and forced the **1783 Treaty of Paris**."
+          "model_answer": "On one hand, French military and naval intervention after 1777 was the decisive blow that turned a colonial rebellion into a global defeat for Britain. Once King Louis XVI entered the war in 1778, Britain had to divert Royal Navy squadrons to protect prized Caribbean sugar islands like Jamaica. At the **Siege of Yorktown in October 1781**, French warships under Admiral de Grasse sealed Chesapeake Bay while Franco-American troops bombarded General Cornwallis on land, forcing 8,000 British soldiers to surrender.\n\nOn the other hand, French intervention only happened because **Patriot resistance** first proved the revolution could survive. From **Lexington and Concord (1775)** and Thomas Paine’s *Common Sense* to George Washington keeping the Continental Army intact across vast distances, colonists denied Britain a quick victory. Above all, it was the Patriot triumph over General Burgoyne at **Saratoga in October 1777**—combined with **Lord Dunmore’s Proclamation** driving southern slaveholders into Patriot ranks—that persuaded France to sign an alliance.\n\nOverall, I agree with the statement to a large extent. Patriot resilience made British reconquest painfully slow and earned French backing at Saratoga, but Britain possessed the wealth and fleet to fight on until **French sea power at Yorktown** stripped the Royal Navy of command of the coast and forced the **1783 Treaty of Paris**.",
+          "hints": [
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
+          ]
         }
       ],
       "quiz": [
@@ -11573,9 +11671,18 @@
           "question": "Explain why you placed your #1 card at the peak of the pyramid, and explain how Caribbean resistance and British campaigning worked together to secure the 1807 Act.",
           "scaffolding": {
             "structure_strip": [
-              "**Step 1 — Defend Your #1 Peak Card:** Explain why your chosen driver (e.g. Toussaint Louverture & independent Haiti 1791–1804, or Equiano & the 300,000-household Sugar Boycott) sits at the top of your pyramid.",
-              "**Step 2 — Connect Caribbean Resistance to Westminster:** Show how losing 40,000 British soldiers in Saint-Domingue and the birth of free **Haiti (1804)** changed MPs’ minds by making fresh slave imports look like a military danger to Jamaica.",
-              "**Step 3 — Link to Grassroots & Parliamentary Action:** Explain how Clarkson’s *Brookes* posters, **Olaudah Equiano’s** 1789 testimony, women’s boycotts, and Stephen/Wilberforce’s 1806–1807 bills turned that crisis into law."
+              {
+                "col": "Step 1 — Defend Your #1 Peak Card:",
+                "prompt": "Explain why your chosen driver (e.g. Toussaint Louverture & independent Haiti 1791–1804, or Equiano & the 300,000-household Sugar Boycott) sits at the top of your pyramid."
+              },
+              {
+                "col": "Step 2 — Connect Caribbean Resistance to Westminster:",
+                "prompt": "Show how losing 40,000 British soldiers in Saint-Domingue and the birth of free **Haiti (1804)** changed MPs’ minds by making fresh slave imports look like a military danger to Jamaica."
+              },
+              {
+                "col": "Step 3 — Link to Grassroots & Parliamentary Action:",
+                "prompt": "Explain how Clarkson’s *Brookes* posters, **Olaudah Equiano’s** 1789 testimony, women’s boycotts, and Stephen/Wilberforce’s 1806–1807 bills turned that crisis into law."
+              }
             ],
             "sentence_starters": [
               "At the peak of my pyramid stands Card #... because...",
@@ -11593,9 +11700,22 @@
               "Haiti (1804)",
               "William Wilberforce",
               "1807 Abolition Act"
+            ],
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ]
           },
-          "model_answer": "At the peak of my pyramid stands **Toussaint Louverture and the Haitian Revolution (1791–1804)**, because for nearly twenty years Westminster MPs repeatedly voted down **William Wilberforce’s** moral bills while Caribbean slave trading remained profitable. When enslaved armies in **Saint-Domingue** defeated **40,000 British troops** and founded independent **Haiti in 1804**, British politicians suddenly feared that importing newly captured Africans into Jamaica would trigger another unstoppable revolution.\n\nCrucially, Caribbean resistance and British campaigning worked together. **Olaudah Equiano’s** 1789 memoir, **Thomas Clarkson’s** *Brookes* posters, and **300,000 British households** boycotting slave-grown sugar built overwhelming public pressure—allowing James Stephen and Wilberforce to align moral outrage with national security in the **25 March 1807 Slave Trade Abolition Act**."
+          "model_answer": "At the peak of my pyramid stands **Toussaint Louverture and the Haitian Revolution (1791–1804)**, because for nearly twenty years Westminster MPs repeatedly voted down **William Wilberforce’s** moral bills while Caribbean slave trading remained profitable. When enslaved armies in **Saint-Domingue** defeated **40,000 British troops** and founded independent **Haiti in 1804**, British politicians suddenly feared that importing newly captured Africans into Jamaica would trigger another unstoppable revolution.\n\nCrucially, Caribbean resistance and British campaigning worked together. **Olaudah Equiano’s** 1789 memoir, **Thomas Clarkson’s** *Brookes* posters, and **300,000 British households** boycotting slave-grown sugar built overwhelming public pressure—allowing James Stephen and Wilberforce to align moral outrage with national security in the **25 March 1807 Slave Trade Abolition Act**.",
+          "hints": [
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+          ]
         }
       ],
       "visual_story_sheet": {
@@ -13167,9 +13287,18 @@
           "question": "Capstone Verdict (1600–1838): Was emancipation in 1833–1838 mainly granted from above by Parliament, or forced from below by enslaved people and ordinary campaigners?",
           "scaffolding": {
             "structure_strip": [
-              "**Step 1 — Acknowledge Action From Above (Westminster):** Note that Parliament passed the legal **1833 Slavery Abolition Act** under Thomas Fowell Buxton after the **1832 Great Reform Act** stripped 56 rotten boroughs from sugar barons.",
-              "**Step 2 — Prove Pressure From Below Forced Westminster’s Hand:** Show how **Deacon Samuel Sharpe’s** 60,000-strong **1831–1832 Jamaican Baptist War**, alongside Elizabeth Heyrick’s women’s societies and **1.3 million petition signatures**, convinced MPs slavery could no longer be held by force.",
-              "**Step 3 — Expose the 1833 Terms & 1838 Finale:** Use the **£20 million** slaveholder bailout, unpaid **Apprenticeship** treadmills, and **James Williams’s** 1837 testimony to prove full freedom on **1 August 1838** had to be wrested from below."
+              {
+                "col": "Step 1 — Acknowledge Action From Above (Westminster):",
+                "prompt": "Note that Parliament passed the legal **1833 Slavery Abolition Act** under Thomas Fowell Buxton after the **1832 Great Reform Act** stripped 56 rotten boroughs from sugar barons."
+              },
+              {
+                "col": "Step 2 — Prove Pressure From Below Forced Westminster’s Hand:",
+                "prompt": "Show how **Deacon Samuel Sharpe’s** 60,000-strong **1831–1832 Jamaican Baptist War**, alongside Elizabeth Heyrick’s women’s societies and **1.3 million petition signatures**, convinced MPs slavery could no longer be held by force."
+              },
+              {
+                "col": "Step 3 — Expose the 1833 Terms & 1838 Finale:",
+                "prompt": "Use the **£20 million** slaveholder bailout, unpaid **Apprenticeship** treadmills, and **James Williams’s** 1837 testimony to prove full freedom on **1 August 1838** had to be wrested from below."
+              }
             ],
             "sentence_starters": [
               "At first glance, emancipation required parliamentary laws from above, such as...",
@@ -13187,6 +13316,13 @@
               "Apprenticeship",
               "James Williams",
               "1 August 1838"
+            ],
+            "connective_bank": [
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ]
           },
           "model_answer": "Although Parliament passed the legal statutes of 1833 and 1838 after the **1832 Great Reform Act** weakened the West India Lobby, emancipation was overwhelmingly **forced from below** by enslaved rebels and grassroots campaigners. In December 1831, **Deacon Samuel Sharpe** led **60,000 enslaved Jamaicans** in the **Baptist War**; the brutal hanging of 344 prisoners convinced missionary William Knibb and Cabinet ministers that plantation slavery could no longer be maintained by bayonets, while women-led anti-slavery societies delivered **1.3 million signatures** demanding immediate freedom.\n\nEven in 1833, Westminster protected slaveholders from above—borrowing **£20 million** to compensate 46,000 owners while giving enslaved people **not a penny** and binding them to unpaid **Apprenticeship** and prison treadmills. Only fresh Caribbean strikes and eighteen-year-old **James Williams’s** 1837 testimony forced colonial assemblies to grant full freedom two years early on **1 August 1838**."

@@ -1645,40 +1645,42 @@ export default {
         {
           "id": "aus_l1_explain_why_terra_nullius",
           "type": "extended_writing",
-          "tariff": "Question 2: Explain Why [12 marks • 15 mins]",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "question": "Explain why the British Empire claimed eastern Australia and declared it terra nullius between 1768 and 1788. [12 marks]",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why the British Empire claimed eastern Australia and declared it terra nullius between 1768 and 1788.",
           "stimulus": [
             "Secret Admiralty instructions to locate the Great Southern Land",
             "Joseph Banks’s reports of Botany Bay and European property law"
           ],
           "hints": [
-            "Point 1 (Imperial Rivalry): Explain how competition with France and naval strategy drove the British Crown to seek Pacific territory [1.1, 1.4].",
-            "Point 2 (Cartography & Surveying): Explain how maritime navigation, Indigenous guidance from Tupaia, and coastal charts identified Botany Bay [1.2, 1.3].",
-            "Point 3 (Legal Doctrine): Explain why British jurists dismissed Indigenous custodianship and classified the continent as terra nullius.",
-            "Link: Show how imperial ambition combined with European legal theories to justify claiming eastern Australia without a treaty."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "1. IMPERIAL RIVALRY: Explain how competition with France and naval strategy drove the British Crown to seek Pacific territory [1.1, 1.4].",
-              "2. CARTOGRAPHY & SURVEYING: Explain how maritime navigation, Indigenous guidance from Tupaia, and coastal charts identified Botany Bay [1.2, 1.3].",
-              "3. LEGAL DOCTRINE: Explain why British jurists dismissed Indigenous custodianship and classified the continent as terra nullius.",
-              "Conclusion: Reach a decisive judgement on which factor was most decisive in driving the imperial claim."
+              {
+                "col": "PEEL Paragraph 1: Naval Rivalry & Pacific Strategy",
+                "prompt": "Explain how competition with France, secret Admiralty orders, and Joseph Banks’s reports of Botany Bay drove Britain to claim a Pacific base [1.1–1.3]."
+              },
+              {
+                "col": "PEEL Paragraph 2: The Myth of Terra Nullius",
+                "prompt": "Explain how British officials ignored 65,000 years of First Nations land care because there were no European-style fences or stone towns, claiming the land as \"nobody’s land\" [1.4, 1.5]."
+              }
             ],
             "sentence_starters": [
-              "A primary reason the British Empire claimed eastern Australia was imperial rivalry and naval strategy, demonstrated when...",
-              "Guided by secret Admiralty instructions, Captain Cook was ordered to...",
-              "Furthermore, cartographic survey and Indigenous navigational mastery played a crucial role when Tupaia...",
-              "At Botany Bay, Joseph Banks recorded fertile soil and timber, convincing the Crown that...",
-              "Crucially, the British justified annexing eastern Australia without a treaty by declaring the legal fiction of terra nullius because...",
-              "In conclusion, imperial rivalry provided the strategic motive, while the doctrine of terra nullius provided the legal pretext for annexation."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A primary reason for this development was that...",
-              "In particular, a decisive factor was...",
-              "Furthermore, strategic naval factors demonstrated that...",
-              "Crucially, an important legal justification occurred when...",
-              "Consequently, this resulted in..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               {
@@ -1723,8 +1725,8 @@ export default {
               }
             ]
           },
-          "model_answer": "<span class=\"hl-bronze\">A primary reason Britain claimed eastern Australia in 1770 was strategic imperial rivalry with France.</span> <span class=\"hl-silver\">Following Captain Cook’s voyage, the British Admiralty sought naval bases in the Pacific to protect valuable Asian trade routes and supply vital timber and flax for naval masts and sails.</span><br><br><span class=\"hl-bronze\">Furthermore, the British declared Australia 'terra nullius' (nobody's land) because Indigenous Australians did not build European-style stone towns or cultivate fenced agricultural fields.</span> <span class=\"hl-gold\">By ignoring 65,000 years of Indigenous land management, British authorities justified seizing the continent without treaties, purchasing land, or recognising Aboriginal ownership.</span>",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "model_answer": "A primary reason Britain claimed eastern Australia in 1770 was strategic imperial rivalry with France. Following Captain Cook’s voyage, the British Admiralty sought naval bases in the Pacific to protect valuable Asian trade routes and supply vital timber and flax for naval masts and sails.<br><br>Furthermore, the British declared Australia 'terra nullius' (nobody's land) because Indigenous Australians did not build European-style stone towns or cultivate fenced agricultural fields. By ignoring 65,000 years of Indigenous land management, British authorities justified seizing the continent without treaties, purchasing land, or recognising Aboriginal ownership.",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "quiz": [
@@ -2031,14 +2033,41 @@ export default {
             "heading": "Secret Admiralty Orders",
             "date": "1768–1769",
             "img": "/images/james_cook.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "HMS Endeavour Carried Locked Royal Orders",
             "html": "In 1768, <strong>James Cook</strong> sailed on HMS Endeavour to observe Venus. Secret <strong>Admiralty orders</strong> told him to find and claim the <strong>Great Southern Land</strong>.",
             "spoken": "Why did Britain claim eastern Australia and call it terra nullius? <short pause> In 1768, James Cook sailed on HMS Endeavour to observe Venus. Secret Admiralty orders told him to find and claim the Great Southern Land .",
             "badge": "Stage 1",
             "paired_prose_hash": "708fb3bbde",
             "connective": "Why did Britain claim eastern Australia and call it terra nullius?",
-            "prose_hash": "708fb3bbde"
+            "prose_hash": "708fb3bbde",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1768–1769 • ENDEAVOUR’S TWO GOALS",
+              "steps": [
+                {
+                  "label": "Venus Transit",
+                  "sub1": "Public science",
+                  "sub2": "voyage to Tahiti",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Locked Orders",
+                  "sub1": "Secret Admiralty",
+                  "sub2": "instructions",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Southern Land",
+                  "sub1": "Find & claim",
+                  "sub2": "great continent",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "heading": "Tupaia’s Star Navigation",
@@ -2070,39 +2099,88 @@ export default {
             "heading": "Possession Island Claim",
             "date": "August 1770",
             "img": "/images/ks3_aus/aus_l1_s3_cook_endeavour_journal_august_1770.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Claimed Without First Nations Consent",
             "html": "In August 1770, Cook raised the Union Jack on <strong>Possession Island</strong> for <strong>King George III</strong>. He broke orders saying land needed <strong>Indigenous consent</strong>.",
             "spoken": "Four months later, Cook broke his own instructions. <short pause> In August 1770, Cook raised the Union Jack on Possession Island for King George III . He broke orders saying land needed Indigenous consent .",
             "badge": "Stage 4",
             "paired_prose_hash": "5dcf5e2d28",
             "connective": "Four months later, Cook broke his own instructions.",
-            "prose_hash": "5dcf5e2d28"
+            "prose_hash": "5dcf5e2d28",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Admiralty Rule",
+              "leftRole": "Secret Orders",
+              "leftNeed": "Local consent",
+              "leftGive": "Respect peoples",
+              "rightTitle": "Captain Cook",
+              "rightRole": "Aug 1770 Claim",
+              "rightNeed": "Claim for George III",
+              "rightGive": "Broke consent rule",
+              "centerLabel": "1770",
+              "bottomNote": "August 1770: Possession Island claimed with zero consent"
+            }
           },
           {
             "heading": "The Myth of Terra Nullius",
             "date": "1770–1788",
             "img": "/images/sir_william_blackstone_1774.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Zero Treaties Signed With Clan Elders",
             "html": "Seeing no European fences or ploughs, British lawyers called Australia <strong>terra nullius</strong>—nobody’s land—signing <strong>zero treaties</strong> and stripping <strong>Indigenous land rights</strong>.",
             "spoken": "British lawyers then turned false reports into law. <short pause> Seeing no European fences or ploughs, British lawyers called Australia terra nullius, nobody’s land, signing zero treaties and stripping Indigenous land rights .",
             "badge": "Stage 5",
             "paired_prose_hash": "d0bc61b685",
             "connective": "British lawyers then turned false reports into law.",
-            "prose_hash": "d0bc61b685"
+            "prose_hash": "d0bc61b685",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TERRA NULLIUS MYTH",
+              "leftItems": [
+                {
+                  "title": "No Euro Fences",
+                  "sub": "Ignored clan land care"
+                },
+                {
+                  "title": "Nobody’s Land",
+                  "sub": "False British legal myth"
+                }
+              ],
+              "rightHeader": "FIRST NATIONS COST",
+              "rightItems": [
+                {
+                  "title": "Zero Treaties",
+                  "sub": "No clan elders consulted"
+                },
+                {
+                  "title": "Rights Stripped",
+                  "sub": "Sovereignty denied"
+                }
+              ]
+            }
           },
           {
             "heading": "Two Centuries of Dispossession",
             "date": "From 1788",
             "img": "/images/botany_bay_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Over 250 First Nations Stripped of Sovereignty",
             "html": "That false <strong>terra nullius</strong> claim let Britain send convict ships in 1788 without permission. It began two centuries of <strong>Indigenous dispossession</strong> across <strong>ancestral country</strong>.",
             "spoken": "That legal lie shaped modern Australian history. <short pause> That false terra nullius claim let Britain send convict ships in 1788 without permission. It began two centuries of Indigenous dispossession across ancestral country .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "That legal lie shaped modern Australian history."
+            "connective": "That legal lie shaped modern Australian history.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "250+",
+              "gaugeLabel": "NATIONS",
+              "ringColor": "#991b1b",
+              "fromTitle": "FALSE TERRA NULLIUS",
+              "fromSub": "No permission sought in 1788",
+              "toTitle": "200 YRS DISPOSSESSION",
+              "toSub": "250+ First Nations lost land"
+            }
           }
         ],
         "takeaway": "Guided by Tupaia, Cook claimed eastern Australia without consent in 1770, and British lawyers used the myth of terra nullius to seize First Nations land.",
@@ -3590,9 +3668,9 @@ export default {
         {
           "id": "aus_l2_two_features_prison_hulks",
           "type": "two_features",
-          "tariff": "Question 1: Describe Two Features [4 marks • 5 mins]",
-          "title": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "question": "Describe two features of life on board the Thames prison hulks in the 1780s. [4 marks]",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "question": "Describe two features of life on board the Thames prison hulks in the 1780s.",
           "feature_1": {
             "prompt": "Feature 1: Identify one physical condition or sanitation hazard on the prison hulks.",
             "starter": "One key feature was... For instance, prisoners endured...",
@@ -3603,40 +3681,44 @@ export default {
             "starter": "A second key feature was... Specifically, convicts were forced to...",
             "model": "A second key feature was gruelling physical hard labour in leg irons. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash."
           },
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "model_answer": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates. A second key feature was gruelling physical hard labour in leg irons. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash.",
           "model": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates. A second key feature was gruelling physical hard labour in leg irons. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash."
         },
         {
           "id": "aus_l2_source_utility_sydney_cove",
           "type": "extended_writing",
-          "tariff": "Question 2: How Useful are Sources A and B [8 marks • 10 mins]",
-          "title": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 10 mins)",
-          "question": "How useful are Sources A and B for an enquiry into the challenges faced by convicts and colonial authorities during the founding of Sydney Cove (1780–1792)? [8 marks]",
+          "tariff": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
+          "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
+          "question": "How useful are Sources A and B for an enquiry into the challenges faced by convicts and colonial authorities during the founding of Sydney Cove (1780–1792)?",
           "hints": [
-            "Content: Evaluate what the sources reveal about starvation, poor soil, lack of farming tools, and conflict [2.3, 2.4].",
+            "Content: Evaluate what the sources reveal about starvation, poor soil, lack of farming tools, and conflict.",
             "Provenance: Consider the perspective of Governor Arthur Phillip and convict journal writers like Watkin Tench.",
             "Judgment: Explain why both sources are useful despite selective viewpoints in official reports."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Source A Evaluation: Analyse content, inferences, and utility regarding crop failures and food rationing.",
-              "Source B Evaluation: Analyse content, inferences, and utility regarding convict discipline and resistance.",
-              "Conclusion: Provide an evaluative judgment weighing the combined utility of both sources."
+              {
+                "col": "Paragraph 1: Source A (Food Shortages & Soil)",
+                "prompt": "Explain what Source A shows about crop failures, rocky soil, and starvation rations, considering Governor Arthur Phillip’s viewpoint [2.3, 2.4]."
+              },
+              {
+                "col": "Paragraph 2: Source B & Overall Usefulness",
+                "prompt": "Explain what Source B reveals about convict labour and harsh discipline, then sum up why both sources together are useful for a historian."
+              }
             ],
             "sentence_starters": [
-              "Source A is highly useful for investigating the challenges of founding Sydney Cove because it shows...",
-              "From Source A, it can be inferred that colonial authorities faced severe crises regarding...",
-              "The utility of Source A is strengthened by its provenance as...",
-              "In contrast, Source B provides valuable evidence regarding...",
-              "Taken together, both sources are extremely useful because..."
+              "Source A is useful for this enquiry because it shows...",
+              "From my own knowledge, this is supported by...",
+              "Source B is also useful because its content and origin reveal...",
+              "Taken together, both sources help a historian understand..."
             ],
             "connective_bank": [
-              "Source A is useful for investigating... because...",
-              "For instance, evidence indicates that...",
-              "However, its utility is limited by...",
-              "In contrast, Source B provides valuable evidence of...",
-              "Taken together, both sources..."
+              "Source A shows...",
+              "From my knowledge...",
+              "In contrast...",
+              "Because of its origin...",
+              "Taken together..."
             ],
             "word_bank": [
               {
@@ -3674,7 +3756,7 @@ export default {
             ]
           },
           "model_answer": "Source A is useful for an enquiry into the founding of Sydney Cove because it reveals the severe food shortages and poor soil confronting the First Fleet. Governor Arthur Phillip records how convicts lacked farming tools and struggled to clear dense eucalyptus bush, showing how close the settlement came to starvation.<br><br>Source B is useful because it shows the strict military discipline enforced by colonial authorities to prevent mutiny. Together, both sources are highly valuable for understanding the harsh physical struggles of convicts and officers between 1788 and 1792.",
-          "topic": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 10 mins)"
+          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)"
         }
       ],
       "quiz": [
@@ -3995,27 +4077,65 @@ export default {
             "heading": "Sailing the First Fleet",
             "date": "1787–1788",
             "img": "/images/first_fleet_portsmouth_1787.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "11 Ships, 750+ Convicts & 15,000 Miles",
             "html": "Governor <strong>Arthur Phillip</strong> led <strong>11 ships</strong> and over 750 convicts across 15,000 miles. Strict clean water and fresh air kept <strong>voyage deaths below fifty</strong>.",
             "spoken": "In May 1787, the First Fleet set sail. <short pause> Governor Arthur Phillip led 11 ships and over 750 convicts across 15,000 miles. Strict clean water and fresh air kept voyage deaths below fifty .",
             "badge": "Stage 2",
             "paired_prose_hash": "5d20351296",
             "connective": "In May 1787, the First Fleet set sail.",
-            "prose_hash": "5d20351296"
+            "prose_hash": "5d20351296",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 82,
+              "statText": "750+",
+              "gaugeLabel": "CONVICTS",
+              "ringColor": "#1e40af",
+              "fromTitle": "11 SHIPS • 15k MILES",
+              "fromSub": "Arthur Phillip led 1787 fleet",
+              "toTitle": "CLEAN WATER & AIR",
+              "toSub": "Kept voyage deaths below 50"
+            }
           },
           {
             "heading": "Moving to Sydney Cove",
             "date": "Jan 1788",
             "img": "/images/first_fleet_botany_bay_1788.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Flag Raised at Port Jackson on 26 Jan 1788",
             "html": "Botany Bay proved swampy, shallow, and unsafe. Phillip rowed north to <strong>Port Jackson</strong>, founding <strong>Sydney Cove</strong> beside fresh water on <strong>26 January 1788</strong>.",
             "spoken": "Yet Botany Bay was unfit for a town. <short pause> Botany Bay proved swampy, shallow, and unsafe. Phillip rowed north to Port Jackson , founding Sydney Cove beside fresh water on the twenty-sixth of January 1788 .",
             "badge": "Stage 3",
             "paired_prose_hash": "da43ded7de",
             "connective": "Yet Botany Bay was unfit for a town.",
-            "prose_hash": "da43ded7de"
+            "prose_hash": "da43ded7de",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "JAN 1788 • BOTANY BAY TO SYDNEY",
+              "steps": [
+                {
+                  "label": "Botany Bay",
+                  "sub1": "Swampy, shallow",
+                  "sub2": "& unsafe bay",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Port Jackson",
+                  "sub1": "Phillip rows",
+                  "sub2": "to deep harbour",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Sydney Cove",
+                  "sub1": "26 Jan 1788",
+                  "sub2": "by fresh stream",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "heading": "The Starvation Years",
@@ -4034,27 +4154,65 @@ export default {
             "heading": "The Lash & Land Grants",
             "date": "1788–1792",
             "img": "/images/arthur_phillip.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "30-Acre Land Grants Given to Freed Convicts",
             "html": "Guards flogged convicts with the <strong>cat-o’-nine-tails</strong>, yet Phillip gave freed <strong>emancipists</strong> 30-acre farms. Ex-convict <strong>James Ruse</strong> grew thriving wheat at Rose Hill.",
             "spoken": "Phillip combined harsh punishment with practical rewards. <short pause> Guards flogged convicts with the cat-o’-nine-tails , yet Phillip gave freed emancipists 30-acre farms. Ex-convict James Ruse grew thriving wheat at Rose Hill.",
             "badge": "Stage 5",
             "paired_prose_hash": "99238d3a09",
             "connective": "Phillip combined harsh punishment with practical rewards.",
-            "prose_hash": "99238d3a09"
+            "prose_hash": "99238d3a09",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "PENAL FLOGGINGS",
+              "leftItems": [
+                {
+                  "title": "Cat-o’-Nine-Tails",
+                  "sub": "Harsh convict discipline"
+                },
+                {
+                  "title": "Forced Labour",
+                  "sub": "Built early camp roads"
+                }
+              ],
+              "rightHeader": "EMANCIPIST FARMS",
+              "rightItems": [
+                {
+                  "title": "30-Acre Grants",
+                  "sub": "Given to freed convicts"
+                },
+                {
+                  "title": "James Ruse Wheat",
+                  "sub": "Thrived at Rose Hill"
+                }
+              ]
+            }
           },
           {
             "heading": "Open-Air Prison Becomes Colony",
             "date": "By 1792",
             "img": "/images/sydney_cove_1792.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 75%",
             "stat": "Self-Sufficient British Outpost on Eora Land",
             "html": "By 1792, convict sweat and <strong>emancipist farms</strong> saved New South Wales from collapse. Yet Britain’s growing survival pushed deeper onto <strong>Eora hunting and fishing lands</strong>.",
             "spoken": "By 1792, the struggling camp had survived. <short pause> By 1792, convict sweat and emancipist farms saved New South Wales from collapse. Yet Britain’s growing survival pushed deeper onto Eora hunting and fishing lands .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "By 1792, the struggling camp had survived."
+            "connective": "By 1792, the struggling camp had survived.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "NSW Colony",
+              "leftRole": "By 1792 Outpost",
+              "leftNeed": "Beat starvation",
+              "leftGive": "Expand grain farms",
+              "rightTitle": "Eora Country",
+              "rightRole": "Harbour Clans",
+              "rightNeed": "Hunting & fishing",
+              "rightGive": "Lands encroached",
+              "centerLabel": "1792",
+              "bottomNote": "By 1792: Convict & emancipist farms pushed onto Eora land"
+            }
           }
         ],
         "takeaway": "Sent to relieve Britain’s crowded prison hulks, First Fleet convicts survived near-starvation at Sydney Cove through harsh discipline and emancipist farms.",
@@ -5377,33 +5535,40 @@ export default {
         {
           "id": "aus_l3_narrative_account_resistance",
           "type": "narrative_account",
-          "tariff": "Question 2: Narrative Account [8 marks • 10 mins]",
-          "title": "Question 2: Narrative Account [8 marks • 10 mins]",
-          "question": "Write a narrative account analysing the key events of Indigenous resistance and frontier conflict in New South Wales between 1788 and 1802. [8 marks]",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "question": "Write a narrative account analysing the key events of Indigenous resistance and frontier conflict in New South Wales between 1788 and 1802.",
           "hints": [
-            "Beginning (1788–1790): Initial contact, the catastrophic smallpox epidemic wiping out over 50% of the coastal population, and Bennelong’s mediation [3.1, 3.2].",
-            "Middle (1792–1797): Pemulwuy’s guerrilla resistance in the Hawkesbury and Parramatta basins, including burning settler crops and the Battle of Parramatta.",
-            "End (1797–1802): Escalating colonial military expeditions, Pemulwuy’s death in 1802, and his symbolic status as a national resistance hero."
+            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
+            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
+            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Paragraph 1 (Initial Contact & Smallpox Outbreak - 1788–1790): Dispossession of coastal fishing grounds and the devastating 1789 smallpox epidemic [3.1, 3.2].",
-              "Paragraph 2 (Pemulwuy’s Armed Guerrilla Campaign - 1792–1797): Bidjigal warrior Pemulwuy leading coordinated raids and the 1797 Battle of Parramatta.",
-              "Paragraph 3 (Retaliation & Aftermath - 1797–1802): Governor King placing a bounty on Pemulwuy, his death in 1802, and the expansion of the frontier."
+              {
+                "col": "Step 1 (Beginning, 1788–1790): Land Loss & Smallpox",
+                "prompt": "Describe how British settlement cut off Eora fishing coves and how the 1789 smallpox outbreak devastated coastal clans [3.1, 3.2]."
+              },
+              {
+                "col": "Step 2 (Turning Point, 1790–1797): Pemulwuy’s Raids",
+                "prompt": "Explain how Bidjigal warrior Pemulwuy led guerrilla raids on settler crops, peaking at the 1797 Battle of Parramatta [3.3, 3.4]."
+              },
+              {
+                "col": "Step 3 (Outcome, 1797–1802): Colonial Retaliation",
+                "prompt": "Show how Governor King outlawed Pemulwuy, leading to his killing in 1802 and continued British expansion inland [3.4, 3.5]."
+              }
             ],
             "sentence_starters": [
-              "The frontier conflict began shortly after 1788 when British settlement dispossessed First Nations peoples of...",
-              "In 1789, the Indigenous population suffered a catastrophic blow when a mysterious smallpox epidemic...",
-              "Following this, Bidjigal warrior leader Pemulwuy launched a dedicated guerrilla resistance by...",
-              "The conflict escalated dramatically in 1797 at the Battle of Parramatta, where...",
-              "Ultimately, the resistance suffered a severe setback in 1802 when Pemulwuy was killed, resulting in..."
+              "First, the sequence of events began when...",
+              "This led directly to a key turning point when...",
+              "As a result, the final outcome was..."
             ],
             "connective_bank": [
-              "The conflict began when...",
-              "This caused immediate catastrophe because...",
-              "In response, resistance leaders launched...",
-              "Crucially, this culminated in...",
-              "Ultimately, the outcome was..."
+              "First, ...",
+              "Following this...",
+              "This led directly to...",
+              "As a result...",
+              "Finally..."
             ],
             "word_bank": [
               {
@@ -5445,29 +5610,37 @@ export default {
             ]
           },
           "model_answer": "Initially, relations between the Eora people and British settlers deteriorated in 1788 as colonists cleared land, felled trees, and cut off Aboriginal hunting grounds and fishing coves around Sydney.<br><br>Following this, widespread frontier violence erupted as Indigenous clans fiercely defended their homelands. From 1790, Bidjigal warrior Pemulwuy led a brilliant 12-year guerrilla campaign, ambushing settlers, burning crops, and raiding colonial outposts along the Hawkesbury River.<br><br>Finally, British troops mounted revenge military expeditions, using muskets to overwhelm Indigenous spears. After Pemulwuy was killed in 1802, British expansion continued inland, displacing Aboriginal nations through violent frontier conflict.",
-          "topic": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins)"
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)"
         },
         {
           "id": "aus_l3_q2_importance",
           "type": "extended_writing",
-          "tariff": "Question 3: Explain the Importance [8 marks • 10 mins]",
-          "title": "Question 3: Explain the Importance [8 marks • 10 mins]",
-          "topic": "Extended Historical Explanation • Historical Importance (2 Paragraphs • 10 mins)",
-          "question": "Explain the importance of Pemulwuy’s guerrilla campaign (1790–1802) for Indigenous resistance against British colonisation. [8 marks]",
+          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "title": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "topic": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "question": "Explain the importance of Pemulwuy’s guerrilla campaign (1790–1802) for Indigenous resistance against British colonisation.",
           "hints": [
-            "Impact 1 (Military Strategy & Multi-Clan Unity): Explain how Pemulwuy united Bidjigal, Dharug, and Eora warriors, raiding crops and exploiting slow British musket reloads from 1790 to the 1797 Battle of Parramatta [3.3, 3.4].",
-            "Impact 2 (Spiritual Symbol & Lasting Frontier Legacy): Explain how surviving seven gunshot wounds and escaping in leg-irons made Pemulwuy a powerful symbol of defiance, forcing Governor King’s 1801 outlaw order and inspiring later Indigenous resistance [3.4, 3.5]."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Paragraph 1 (Strategic Resistance & Clan Alliance): Analyse how Pemulwuy’s crop-burning raids and 1797 Battle of Parramatta challenged settler expansion and disproved passive settlement myths [3.3, 3.4].",
-              "Paragraph 2 (Enduring Cultural & Political Impact): Evaluate why his survival and twelve-year campaign forced official military proclamations under Governor King and inspired First Nations resistance [3.4, 3.5]."
+              {
+                "col": "PEEL Paragraph 1: Disrupting Colonial Expansion",
+                "prompt": "Explain how Pemulwuy united Sydney Basin clans in guerrilla raids on crops and livestock (1790–1797), proving First Nations actively defended Country [3.3, 3.4]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Lasting Symbol of Defiance",
+                "prompt": "Explain how surviving gunshot wounds at Parramatta and defying Governor King’s 1801 outlaw order made Pemulwuy an enduring inspiration for Indigenous resistance [3.4, 3.5]."
+              }
             ],
             "sentence_starters": [
-              "The primary importance of Pemulwuy’s guerrilla campaign was that...",
-              "In response to settler expansion, Pemulwuy united clans to...",
-              "Crucially, his survival after the 1797 Battle of Parramatta had the effect of...",
-              "Consequently, his twelve-year campaign mattered deeply because..."
+              "One reason this was important was that it...",
+              "For example, specific evidence from the lesson shows...",
+              "This mattered because it led to...",
+              "A second important impact was..."
             ],
             "word_bank": [
               "Pemulwuy",
@@ -5479,10 +5652,11 @@ export default {
               "frontier warfare"
             ],
             "connective_bank": [
-              "The primary importance of this campaign was that...",
-              "In response to settler expansion, resistance leaders were able to...",
-              "Crucially, this had the effect of...",
-              "Consequently, it challenged imperial authority because..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ]
           },
           "model_answer": "One reason Pemulwuy’s guerrilla campaign (1790–1802) was vitally important was that it united Sydney Basin clans in coordinated military resistance that seriously disrupted British colonial expansion. Recognising that British flintlock muskets were slow to reload, Bidjigal warrior Pemulwuy led raids burning settler maize fields and livestock across Parramatta and the Hawkesbury, culminating in the 1797 Battle of Parramatta. This proved that First Nations peoples actively defended Country rather than surrendering under terra nullius.<br><br>Furthermore, Pemulwuy’s twelve-year defiance became a powerful spiritual and political symbol of Indigenous survival. After surviving seven gunshot wounds in 1797 and escaping hospital with leg-irons still attached, many Eora people believed ancestral spirits protected him. His authority alarmed colonial officials so deeply that Governor King outlawed him in 1801, cementing Pemulwuy’s legacy as a pioneering leader of First Nations resistance.",
@@ -5793,20 +5967,45 @@ export default {
             "heading": "65,000 Years of Custodianship",
             "date": "Pre-1788",
             "img": "/images/eora_rock_art_sydney.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Over 250 Language Nations Across Australia",
             "html": "For over <strong>65,000 years</strong>, more than 250 First Nations cared for country. Clans used <strong>fire-stick farming</strong> to renew grass and followed sacred <strong>Songlines</strong>.",
             "spoken": "How did Eora and Bidjigal clans experience and resist British colonisation? <short pause> For over 65,000 years , more than 250 First Nations cared for country. Clans used fire-stick farming to renew grass and followed sacred Songlines .",
             "badge": "Stage 1",
             "paired_prose_hash": "b746579555",
             "connective": "How did Eora and Bidjigal clans experience and resist British colonisation?",
-            "prose_hash": "b746579555"
+            "prose_hash": "b746579555",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "65,000+ YEARS CARE",
+              "leftItems": [
+                {
+                  "title": "250+ First Nations",
+                  "sub": "Distinct language lands"
+                },
+                {
+                  "title": "Fire-Stick Farming",
+                  "sub": "Renewed grass & game"
+                }
+              ],
+              "rightHeader": "SACRED CUSTODIANS",
+              "rightItems": [
+                {
+                  "title": "Sacred Songlines",
+                  "sub": "Guided country & law"
+                },
+                {
+                  "title": "Clan Elders",
+                  "sub": "Protected ancestral lore"
+                }
+              ]
+            }
           },
           {
             "heading": "The 1789 Smallpox Disaster",
             "date": "April 1789",
             "img": "/images/sydney_cove_1792.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 75%",
             "stat": "50% to 70% of Sydney’s Eora People Died",
             "html": "In April 1789, <strong>smallpox</strong> swept through Sydney Harbour clans lacking immunity. Killing <strong>50–70% of Eora people</strong>, the epidemic wiped out elders and <strong>sacred law</strong>.",
@@ -5814,7 +6013,18 @@ export default {
             "badge": "Stage 2",
             "paired_prose_hash": "a213908345",
             "connective": "One year after British arrival, disaster struck.",
-            "prose_hash": "a213908345"
+            "prose_hash": "a213908345",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 70,
+              "statText": "~70%",
+              "gaugeLabel": "EORA LOST",
+              "ringColor": "#991b1b",
+              "fromTitle": "APRIL 1789 SMALLPOX",
+              "fromSub": "Harbour clans lacked immunity",
+              "toTitle": "ELDERS & SACRED LAW",
+              "toSub": "50–70% of Sydney Eora died"
+            }
           },
           {
             "heading": "Bennelong: Caught in Between",
@@ -5846,7 +6056,7 @@ export default {
             "heading": "Hawkesbury River Frontier War",
             "date": "1795–1802",
             "img": "/images/spearing_of_arthur_phillip_1790.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 40%",
             "stat": "Pemulwuy Ambushed and Killed in 1802",
             "html": "Settler farms along the <strong>Hawkesbury River</strong> seized Dharug yam beds. Governor King issued <strong>shoot-on-sight orders</strong>, and an ambush killed <strong>Pemulwuy in 1802</strong>.",
@@ -5854,19 +6064,59 @@ export default {
             "badge": "Stage 5",
             "paired_prose_hash": "e24700119e",
             "connective": "Fighting soon spread along the fertile Hawkesbury River.",
-            "prose_hash": "e24700119e"
+            "prose_hash": "e24700119e",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1795–1802 • HAWKESBURY RIVER WAR",
+              "steps": [
+                {
+                  "label": "Yam Beds Lost",
+                  "sub1": "Farms seize",
+                  "sub2": "Dharug lands",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Shoot Orders",
+                  "sub1": "Governor King",
+                  "sub2": "escalates force",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "1802 Ambush",
+                  "sub1": "Pemulwuy killed",
+                  "sub2": "after 12-yr war",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "heading": "Invasion Met Fierce Resistance",
             "date": "By 1802",
             "img": "/images/gweagal_encounter.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "12 Years of Guerrilla Defence Around Sydney",
             "html": "Colonisation was never peaceful settlement. Despite <strong>smallpox</strong> and British muskets, <strong>Pemulwuy’s twelve-year campaign</strong> proved First Nations fiercely <strong>defended country</strong>.",
             "spoken": "Taken together, these frontier battles shattered the myth of peaceful settlement. <short pause> Colonisation was never peaceful settlement. Despite smallpox and British muskets, Pemulwuy’s twelve-year campaign proved First Nations fiercely defended country .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Taken together, these frontier battles shattered the myth of peaceful settlement."
+            "connective": "Taken together, these frontier battles shattered the myth of peaceful settlement.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "British Forces",
+              "leftRole": "Muskets & Settlers",
+              "leftNeed": "Hold Sydney farms",
+              "leftGive": "Armed river raids",
+              "rightTitle": "Pemulwuy’s War",
+              "rightRole": "Bidjigal & Clans",
+              "rightNeed": "Defend country",
+              "rightGive": "12-yr guerrilla war",
+              "centerLabel": "12 YRS",
+              "bottomNote": "By 1802: Twelve years of fierce First Nations defence"
+            }
           }
         ],
         "takeaway": "After smallpox killed over half of Sydney’s Eora people in 1789, Bennelong tried diplomacy while Pemulwuy led twelve years of fierce guerrilla resistance.",
@@ -7261,11 +7511,11 @@ export default {
         {
           "id": "aus_l4_q1_interp_diff",
           "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS • PART B",
-          "tariff": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
-          "title": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
-          "topic": "Comparing Historical Interpretations • Difference in Views (1 Paragraph • 5 mins)",
-          "question": "Explain how Interpretations 1 and 2 differ on the nature and scale of frontier conflict in Australia. [4 marks]",
+          "badge": "HISTORICAL INTERPRETATIONS",
+          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "title": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "topic": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "question": "Explain how Interpretations 1 and 2 differ on the nature and scale of frontier conflict in Australia.",
           "stimulus": [
             "Interpretation 1 • Historian Henry Reynolds, The Other Side of the Frontier (1981): “The European occupation of Australia was resisted from the beginning by Indigenous peoples using guerrilla tactics. It was not a peaceful settlement, but a protracted, bloody war that cost the lives of at least 20,000 Aboriginal people defending their lands.”",
             "Interpretation 2 • Historian Keith Windschuttle, The Fabrication of Aboriginal History (2002): “There was no systematic warfare or frontier genocide in colonial Australia. The conflicts that occurred were uncoordinated, small-scale criminal skirmishes over stolen goods and sheep, and the death tolls cited by orthodox historians have been drastically fabricated without documentary proof.”"
@@ -7277,13 +7527,22 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Core Difference): Identify how Interpretations 1 and 2 disagree on the nature and scale of frontier conflict.",
-              "Sentence 2 (Interpretation 1): Quote or summarise Henry Reynolds (1981) on guerrilla warfare and 20,000 deaths.",
-              "Sentences 3–4 (Interpretation 2): Contrast directly with Keith Windschuttle (2002) denying systematic war."
+              {
+                "col": "Sentence 1 (Core Difference)",
+                "prompt": "Identify how Interpretations 1 and 2 disagree on the nature and scale of frontier conflict."
+              },
+              {
+                "col": "Sentence 2 (Interpretation 1)",
+                "prompt": "Quote or summarise Henry Reynolds (1981) on guerrilla warfare and 20,000 deaths."
+              },
+              {
+                "col": "Sentences 3–4 (Interpretation 2)",
+                "prompt": "Contrast directly with Keith Windschuttle (2002) denying systematic war."
+              }
             ],
             "sentence_starters": [
-              "Interpretations 1 and 2 differ fundamentally on...",
-              "Interpretation 1 argues that European occupation...",
+              "Interpretations 1 and 2 differ because Interpretation 1 argues that...",
+              "For example, Interpretation 1 highlights...",
               "In contrast, Interpretation 2 suggests that...",
               "This is a clear difference because..."
             ],
@@ -7297,10 +7556,11 @@ export default {
               "History Wars"
             ],
             "connective_bank": [
-              "Interpretations 1 and 2 differ on...",
-              "Interpretation 1 argues that...",
-              "In contrast, Interpretation 2 suggests that...",
-              "This is a difference because..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "Interpretations 1 and 2 differ fundamentally on both the nature and human scale of colonial frontier violence. Interpretation 1 (Henry Reynolds) argues that First Nations peoples fought an organised guerrilla war defending their lands in a “protracted, bloody war” that killed at least 20,000 Aboriginal people. In contrast, Interpretation 2 (Keith Windschuttle) denies that systematic warfare occurred at all, claiming clashes were merely “uncoordinated, small-scale criminal skirmishes” over livestock and alleging that high casualty figures were fabricated.",
@@ -7309,31 +7569,40 @@ export default {
         {
           "id": "aus_l4_q2_interp_why",
           "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS • PART C",
-          "tariff": "Question 3(c): Why Interpretations Differ [4 marks • 5 mins]",
-          "title": "Question 3(c): Why Interpretations Differ [4 marks • 5 mins]",
-          "topic": "Comparing Historical Interpretations • Explaining Why Views Differ (1 Paragraph • 5 mins)",
-          "question": "Suggest one reason why Interpretations 1 and 2 differ on the reality of the Frontier Wars. [4 marks]",
+          "badge": "HISTORICAL INTERPRETATIONS",
+          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "title": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "topic": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "question": "Suggest one reason why Interpretations 1 and 2 differ on the reality of the Frontier Wars.",
           "stimulus": [
             "Interpretation 1 • Historian Henry Reynolds, The Other Side of the Frontier (1981): “The European occupation of Australia was resisted from the beginning by Indigenous peoples using guerrilla tactics. It was not a peaceful settlement, but a protracted, bloody war that cost the lives of at least 20,000 Aboriginal people defending their lands.”",
             "Interpretation 2 • Historian Keith Windschuttle, The Fabrication of Aboriginal History (2002): “There was no systematic warfare or frontier genocide in colonial Australia. The conflicts that occurred were uncoordinated, small-scale criminal skirmishes over stolen goods and sheep, and the death tolls cited by orthodox historians have been drastically fabricated without documentary proof.”"
           ],
           "hints": [
             "Reason: State that the historians rely on different historical sources and methods during Australia’s “History Wars”.",
-            "Henry Reynolds (1981): Explain that Reynolds examines settler diaries, missionary letters, police dispatches, and First Nations oral histories because frontier killings were often concealed [4.2–4.5].",
+            "Henry Reynolds (1981): Explain that Reynolds examines settler diaries, missionary letters, police dispatches, and First Nations oral histories because frontier killings were often concealed.",
             "Keith Windschuttle (2002): Explain that Windschuttle accepts only formal British court and coroner body-counts, leading him to dismiss unrecorded frontier massacres."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Core Reason): State that the historians use contrasting source criteria and methods.",
-              "Sentence 2 (Reynolds’s Evidence): Explain how Reynolds uses settler letters, missionary diaries, and Indigenous oral testimony.",
-              "Sentences 3–4 (Windschuttle’s Evidence): Contrast with Windschuttle counting only official colonial court records."
+              {
+                "col": "Sentence 1 (Core Reason)",
+                "prompt": "State that the historians use contrasting source criteria and methods."
+              },
+              {
+                "col": "Sentence 2 (Reynolds’s Evidence)",
+                "prompt": "Explain how Reynolds uses settler letters, missionary diaries, and Indigenous oral testimony."
+              },
+              {
+                "col": "Sentences 3–4 (Windschuttle’s Evidence)",
+                "prompt": "Contrast with Windschuttle counting only official colonial court records."
+              }
             ],
             "sentence_starters": [
-              "One reason why Interpretations 1 and 2 differ is because they rely on different historical sources...",
-              "Specifically, Interpretation 1 uses settler letters, diaries, and First Nations oral testimony to...",
-              "In contrast, Interpretation 2 focuses strictly on official British court reports, which...",
-              "As a result, the authors reach different conclusions because..."
+              "One key reason Interpretations 1 and 2 differ is their different focus or use of evidence...",
+              "Specifically, Interpretation 1 focuses on...",
+              "In contrast, Interpretation 2 emphasises...",
+              "As a result, the two historians reach different views because..."
             ],
             "word_bank": [
               "History Wars",
@@ -7345,10 +7614,11 @@ export default {
               "Myall Creek Massacre (1838)"
             ],
             "connective_bank": [
-              "One reason why Interpretations 1 and 2 differ is because they rely on different historical sources...",
-              "Specifically, Interpretation 1 uses...",
-              "In contrast, Interpretation 2 focuses primarily on...",
-              "As a result, the authors reach different conclusions because..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "One main reason why Interpretations 1 and 2 differ is that the two historians apply completely different rules for historical evidence. Writing in 1981, Henry Reynolds drew upon private settler letters, missionary journals, governors’ martial-law dispatches, and First Nations oral histories, recognising that stockmen maintained a code of silence after frontier killings like Myall Creek. In contrast, writing in 2002, Keith Windschuttle insisted on counting only deaths formally certified in British colonial court or coroner files; because perpetrators rarely reported massacres to magistrates, his narrow source filter produces a far lower estimate.",
@@ -7659,14 +7929,41 @@ export default {
             "heading": "Invading Van Diemen’s Land",
             "date": "1803–1824",
             "img": "/images/first_fleet_portsmouth_1787.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1804 Risdon Cove Cannon Fired on Palawa Hunt",
             "html": "In 1803, Britain colonised <strong>Van Diemen’s Land</strong> (Tasmania), home to 6,000 <strong>Palawa people</strong>. Soldiers fired cannon at <strong>Risdon Cove in 1804</strong>, sparking frontier war.",
             "spoken": "How did sheep farming and pastoral expansion drive violent frontier wars? <short pause> In 1803, Britain colonised Van Diemen’s Land (Tasmania), home to 6,000 Palawa people . Soldiers fired cannon at Risdon Cove in 1804 , sparking frontier war.",
             "badge": "Stage 1",
             "paired_prose_hash": "963331a626",
             "connective": "How did sheep farming and pastoral expansion drive violent frontier wars?",
-            "prose_hash": "963331a626"
+            "prose_hash": "963331a626",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1803–1824 • VAN DIEMEN’S LAND",
+              "steps": [
+                {
+                  "label": "1803 Colony",
+                  "sub1": "Britain enters",
+                  "sub2": "Palawa country",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Risdon Cove",
+                  "sub1": "1804 cannon shot",
+                  "sub2": "on Palawa hunt",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Frontier War",
+                  "sub1": "Island conflict",
+                  "sub2": "engulfs Tasmania",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "heading": "Martial Law & The Black Line",
@@ -7685,14 +7982,25 @@ export default {
             "heading": "Truganini & Wybalenna Exile",
             "date": "1830–1835",
             "img": "/images/eora_rock_art_sydney.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Over 150 of 200 Exiled Palawa Died in Camp",
             "html": "Hoping to save her people, <strong>Truganini</strong> helped persuade surviving Palawa clans to accept protection. Betrayed and exiled to damp <strong>Wybalenna camp</strong>, over <strong>150 died</strong>.",
             "spoken": "False promises achieved what British soldiers could not. <short pause> Hoping to save her people, Truganini helped persuade surviving Palawa clans to accept protection. Betrayed and exiled to damp Wybalenna camp , over 150 died .",
             "badge": "Stage 3",
             "paired_prose_hash": "c5eb8a5fbc",
             "connective": "False promises achieved what British soldiers could not.",
-            "prose_hash": "c5eb8a5fbc"
+            "prose_hash": "c5eb8a5fbc",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 75,
+              "statText": "150+",
+              "gaugeLabel": "DIED",
+              "ringColor": "#991b1b",
+              "fromTitle": "FALSE PROTECTION OFFER",
+              "fromSub": "Truganini hoped to save clans",
+              "toTitle": "DAMP WYBALENNA CAMP",
+              "toSub": "Over 150 of 200 Palawa died"
+            }
           },
           {
             "heading": "Squatters & Merino Wool Boom",
@@ -7711,26 +8019,64 @@ export default {
             "heading": "The Myall Creek Verdict",
             "date": "1838",
             "img": "/images/sir_william_blackstone_1774.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "28 Wirrayaraay Murdered • 7 Stockmen Hanged",
             "html": "In June 1838, white stockmen murdered <strong>28 unarmed Wirrayaraay people</strong> at <strong>Myall Creek</strong>. Governor Gipps prosecuted the killers, and <strong>seven white men were hanged</strong>.",
             "spoken": "In 1838, one brutal massacre reached a colonial court. <short pause> In June 1838, white stockmen murdered 28 unarmed Wirrayaraay people at Myall Creek . Governor Gipps prosecuted the killers, and seven white men were hanged .",
             "badge": "Stage 5",
             "paired_prose_hash": "11e464580c",
             "connective": "In 1838, one brutal massacre reached a colonial court.",
-            "prose_hash": "11e464580c"
+            "prose_hash": "11e464580c",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Myall Creek",
+              "leftRole": "June 1838 Massacre",
+              "leftNeed": "28 Wirrayaraay",
+              "leftGive": "Unarmed murdered",
+              "rightTitle": "Gov. Gipps",
+              "rightRole": "Crown Courts",
+              "rightNeed": "Prosecute killers",
+              "rightGive": "7 stockmen hanged",
+              "centerLabel": "1838",
+              "bottomNote": "1838 Myall Creek: 7 white killers tried and hanged"
+            }
           },
           {
             "heading": "Wool Wealth & Rural Silence",
             "date": "After 1838",
             "img": "/images/imperial_federation_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Frontier Violence Hidden Behind Settler Secrecy",
             "html": "Furious squatters vowed never to testify against white neighbours again. Massive <strong>colonial wool wealth</strong> expanded behind a grim wall of <strong>hidden frontier massacres</strong>.",
             "spoken": "Instead of stopping violence, the hangings bred secrecy. <short pause> Furious squatters vowed never to testify against white neighbours again. Massive colonial wool wealth expanded behind a grim wall of hidden frontier massacres .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Instead of stopping violence, the hangings bred secrecy."
+            "connective": "Instead of stopping violence, the hangings bred secrecy.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "COLONIAL WOOL BOOM",
+              "leftItems": [
+                {
+                  "title": "Merino Millions",
+                  "sub": "Supplied Yorkshire mills"
+                },
+                {
+                  "title": "Vast Wool Wealth",
+                  "sub": "Squatters seized plains"
+                }
+              ],
+              "rightHeader": "WALL OF SILENCE",
+              "rightItems": [
+                {
+                  "title": "Settler Secrecy",
+                  "sub": "Refused court testimony"
+                },
+                {
+                  "title": "Hidden Massacres",
+                  "sub": "Frontier killings hushed"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Martial law devastated Tasmania’s Palawa clans, while mainland Merino squatters seized Indigenous country and hid killings after the 1838 Myall Creek trials.",
@@ -9063,40 +9409,45 @@ export default {
         {
           "id": "aus_l5_evaluative_essay_eureka",
           "type": "extended_writing",
-          "tariff": "Question 5: Evaluative Statement Essay [12 marks • 15 mins]",
-          "title": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
-          "question": "‘The discovery of gold and the Eureka Stockade were the most important turning points in 19th-century Australian history.’ How far do you agree? Explain your answer. [12 marks]",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "question": "‘The discovery of gold and the Eureka Stockade were the most important turning points in 19th-century Australian history.’ How far do you agree? Explain your answer.",
           "stimulus": [
             "The Ballarat gold rush, democratic manhood suffrage, and the Southern Cross flag",
             "Pastoral wool expansion, the Frontier Wars, and First Nations dispossession"
           ],
           "hints": [
-            "Point: Explain how the 1851 gold rushes and the 1854 Eureka Stockade sparked democratic reform and population explosion [5.1, 5.2].",
-            "Evidence: Cite the 30-shilling monthly licence fee, Peter Lalor leading 500 miners, and the subsequent abolition of licences in favour of manhood suffrage [5.2, 5.3].",
-            "Explanation: Contrast this with the pastoral wool boom and systematic frontier dispossession that defined 19th-century colonial expansion.",
-            "Link: Conclude by assessing whether democratic political rights or structural land theft was the defining turning point."
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Gold Rush & Democratic Revolution): Eureka Stockade (1854), the Southern Cross flag, secret ballot, and ending autocratic colonial rule [5.1, 5.2].",
-              "PEEL 2 (Economic & Demographic Transformation): Massive immigration trebling Australia’s population and creating Melbourne as a global financial metropolis.",
-              "PEEL 3 (The Darker Turning Point - Dispossession): Pastoral squatters claiming millions of acres and accelerating the Frontier Wars.",
-              "Conclusion: Reach a balanced judgment weighing political democracy against permanent First Nations dispossession."
+              {
+                "col": "PEEL Paragraph 1 (Agree): Gold Rush & Eureka Democracy",
+                "prompt": "Explain how the 1851 gold rush trebled population and how the 1854 Eureka Stockade rebellion won the vote for male miners and transformed Melbourne [5.1–5.3]."
+              },
+              {
+                "col": "PEEL Paragraph 2 (Disagree): Wool Boom & Dispossession",
+                "prompt": "Challenge the statement by explaining how squatter sheep stations and the Frontier Wars seized millions of acres of First Nations land across the whole century [4.1, 5.4]."
+              },
+              {
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain WHY either democratic reform or permanent Indigenous land loss was the deeper turning point."
+              }
             ],
             "sentence_starters": [
-              "A compelling argument supporting the view that gold and Eureka were the most important turning points is...",
-              "In December 1854, the rebellion at the Eureka Stockade in Ballarat was triggered by...",
-              "Consequently, the sacrifice of the diggers forced the British Crown to concede...",
-              "Furthermore, the gold rush transformed Australia demographically by...",
-              "On the other hand, an alternative perspective is that the pastoral wool boom and frontier dispossession were more significant because...",
-              "In conclusion, while the gold rush birthed Australian democracy, its significance must be balanced against..."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "connective_bank": [
-              "A compelling argument supporting this statement is that...",
-              "In particular, demographic and democratic changes were decisive because...",
-              "On the other hand, an alternative perspective is that...",
-              "Crucially, frontier and economic evidence demonstrates that...",
-              "In conclusion, the more significant development was... because..."
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ],
             "word_bank": [
               {
@@ -9145,8 +9496,8 @@ export default {
               }
             ]
           },
-          "model_answer": "On the one hand, the 1854 Eureka Stockade was a major turning point in Australian democracy. Frustrated by corrupt gold commissioners and expensive mining licence fees, Ballarat gold miners rebelled under the Southern Cross flag. Although British soldiers crushed the stockade, public outrage led the colonial government to abolish the licence fee and grant the vote and parliamentary representation to miners.<br><br>On the other hand, the massive 1850s Gold Rush itself was a far more transformative economic turning point. Gold tripled Australia’s population, attracted international immigrants, and funded modern railways, transforming Australia from a remote penal colony into a wealthy, modern society.",
-          "topic": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)"
+          "model_answer": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade were major political and economic turning points for colonial Australia. Anger over corrupt police raids and the 30-shilling monthly licence drove Ballarat miners under Peter Lalor to rebel beneath the Southern Cross flag; although troops stormed the stockade, public outrage abolished the licence and won manhood suffrage and the secret ballot, while gold trebled Australia’s settler population.<br><br>On the other hand, pastoral wool expansion and the Frontier Wars caused a deeper, more permanent transformation across the continent. Long before and after Eureka, wealthy British squatters occupied millions of acres of First Nations Country to graze merino sheep, driving violent dispossession that excluded Indigenous Australians from the new colonial democracy.<br><br>Overall, I mostly disagree that gold and Eureka were the single most important turning points. While Eureka reshaped settler voting rights and colonial wealth, the seizure of Indigenous land through pastoral expansion permanently remade ownership, law, and life across the entire continent.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)"
         }
       ],
       "quiz": [
@@ -9453,7 +9804,7 @@ export default {
             "heading": "Gold Fever Triples Population",
             "date": "1851–1853",
             "img": "/images/aus_gold_rush.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 60%",
             "stat": "Population Tripled to 1.2 Million in 10 Years",
             "html": "Rich 1851 gold strikes at <strong>Ballarat and Bendigo</strong> sparked mass migration, tripling Australia’s population to <strong>1.2 million</strong> and enriching grand <strong>Melbourne</strong>.",
@@ -9461,13 +9812,24 @@ export default {
             "badge": "Stage 1",
             "paired_prose_hash": "4e4e8bff1b",
             "connective": "How did the Gold Rush and Eureka Stockade reshape Australia, and who was left out?",
-            "prose_hash": "4e4e8bff1b"
+            "prose_hash": "4e4e8bff1b",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "1.2m",
+              "gaugeLabel": "PEOPLE",
+              "ringColor": "#b45309",
+              "fromTitle": "1851 GOLD RUSH STRIKES",
+              "fromSub": "Ballarat & Bendigo drew crowds",
+              "toTitle": "POPULATION TRIPLED",
+              "toSub": "1.2m people & rich Melbourne"
+            }
           },
           {
             "heading": "Hated 30-Shilling Licence Hunts",
             "date": "1853–1854",
             "img": "/images/ballarat_gold.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 65%",
             "stat": "30 Shillings Every Month — Gold or Empty Pit",
             "html": "Victoria forced every miner to pay a <strong>30-shilling monthly licence</strong> even if they found nothing. Armed police staged <strong>digger hunts</strong>, yet miners had <strong>no vote</strong>.",
@@ -9475,20 +9837,60 @@ export default {
             "badge": "Stage 2",
             "paired_prose_hash": "9cefe99c5d",
             "connective": "Angry miners soon clashed with colonial police.",
-            "prose_hash": "9cefe99c5d"
+            "prose_hash": "9cefe99c5d",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Gold Police",
+              "leftRole": "Victoria Colony",
+              "leftNeed": "30s monthly fee",
+              "leftGive": "Armed digger hunts",
+              "rightTitle": "Ballarat Miners",
+              "rightRole": "Taxed Diggers",
+              "rightNeed": "Pay on empty pits",
+              "rightGive": "Denied any vote",
+              "centerLabel": "30s",
+              "bottomNote": "1853–54: Hated 30-shilling monthly licence & zero vote"
+            }
           },
           {
             "heading": "The Eureka Stockade Rebellion",
             "date": "3 Dec 1854",
             "img": "/images/doudiet_southern_cross_eureka_1854.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "22 Diggers Killed • Secret Ballot & Votes Won",
             "html": "Ballarat miners built the <strong>Eureka Stockade</strong> under the <strong>Southern Cross flag</strong>. Redcoats crushed the camp in fifteen minutes, yet public fury won <strong>male voting rights</strong>.",
             "spoken": "At Ballarat, protest exploded into armed rebellion. <short pause> Ballarat miners built the Eureka Stockade under the Southern Cross flag . Redcoats crushed the camp in fifteen minutes, yet public fury won male voting rights .",
             "badge": "Stage 3",
             "paired_prose_hash": "e0074b6a82",
             "connective": "At Ballarat, protest exploded into armed rebellion.",
-            "prose_hash": "e0074b6a82"
+            "prose_hash": "e0074b6a82",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "3 DEC 1854 • EUREKA STOCKADE",
+              "steps": [
+                {
+                  "label": "Southern Cross",
+                  "sub1": "Miners build",
+                  "sub2": "Eureka Stockade",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "15-Min Storm",
+                  "sub1": "Redcoats kill",
+                  "sub2": "22 Ballarat men",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Votes Won",
+                  "sub1": "Public fury wins",
+                  "sub2": "male ballots",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "heading": "Chinese Miners & 1901 Ban",
@@ -9521,13 +9923,38 @@ export default {
             "heading": "Equal Votes & Native Title",
             "date": "Modern Legacy",
             "img": "/images/imperial_federation_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Over 200 Years From Terra Nullius to Mabo",
             "html": "Eureka won ballots for white men in 1854, while <strong>1901 Federation</strong> shut others out. Only Indigenous campaigning finally won <strong>citizenship</strong> and legal <strong>Native Title</strong>.",
             "spoken": "Australia’s struggle for equal rights took another century. <short pause> Eureka won ballots for white men in 1854, while 1901 Federation shut others out. Only Indigenous campaigning finally won citizenship and legal Native Title .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Australia’s struggle for equal rights took another century."
+            "connective": "Australia’s struggle for equal rights took another century.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1854–1901 LIMITS",
+              "leftItems": [
+                {
+                  "title": "White Male Votes",
+                  "sub": "Won after Eureka 1854"
+                },
+                {
+                  "title": "1901 Federation",
+                  "sub": "White Australia Policy"
+                }
+              ],
+              "rightHeader": "INDIGENOUS RIGHTS",
+              "rightItems": [
+                {
+                  "title": "Citizenship Won",
+                  "sub": "Decades of campaigning"
+                },
+                {
+                  "title": "1992 Mabo Ruling",
+                  "sub": "Recognised Native Title"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "The 1854 Eureka Stockade won votes for white men, while Chinese migrants faced the 1901 White Australia ban and First Nations fought until 1992 for Native Title.",
