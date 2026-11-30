@@ -330,6 +330,18 @@ const VISUAL_SHOWCASES = [
 
 const ARCADE_GAMES_CATALOG = [
   {
+    id: 'siege',
+    emoji: '🏰',
+    title: 'Siege Defense',
+    subtitle: 'Tower Defense • 10 Waves + Bosses',
+    accent: '#22c55e',
+    desc: 'Build Archers, Frost Spires, Cannons & Tesla Coils to stop 10 enemy waves. Answer rapid history questions to trigger Gold Rush drops!',
+    countFn: (p) => `${p.sprintPool.length} Questions`,
+    mount: lazyShowcaseMount(() =>
+      import('./arcade/games/siege_defense.js').then((m) => m.mountSiegeDefense),
+    ),
+  },
+  {
     id: 'tetris',
     emoji: '🧱',
     title: 'Keyword Stack',
@@ -599,7 +611,7 @@ export async function renderArcadeView(options = {}) {
     options.lessonScope !== undefined
       ? String(options.lessonScope)
       : options.lessonIndex !== undefined && options.lessonIndex !== null
-        ? String(options.lessonIndex)
+        ? `upto_${options.lessonIndex}`
         : urlParams?.get('arcadeLesson') ?? 'all';
 
   let currentGameId = options.game || urlParams?.get('game') || 'lobby';
@@ -692,17 +704,25 @@ export async function renderArcadeView(options = {}) {
 
     const scopeOptionsHtml = [
       `<option value="all" ${currentScope === 'all' ? 'selected' : ''}>📚 ${isKs2Context ? `Full Topic (${pools.lessonsList.length} Enquiries)` : `Full Unit Syllabus (${pools.lessonsList.length} Enquiries)`}</option>`,
+      `<optgroup label="📈 Cumulative (Enquiries 1 → Current — Recommended)">`,
       ...pools.lessonsList.map(
         (l) =>
-          `<option value="${l.index}" ${String(currentScope) === String(l.index) ? 'selected' : ''}>Enquiry ${l.index + 1}: ${l.title}</option>`,
+          `<option value="upto_${l.index}" ${String(currentScope) === `upto_${l.index}` ? 'selected' : ''}>Up to Enquiry ${l.index + 1} (Lessons 1–${l.index + 1}): ${l.title}</option>`,
       ),
+      `</optgroup>`,
+      `<optgroup label="🎯 Single Enquiry Only">`,
+      ...pools.lessonsList.map(
+        (l) =>
+          `<option value="${l.index}" ${String(currentScope) === String(l.index) ? 'selected' : ''}>Only Enquiry ${l.index + 1}: ${l.title}</option>`,
+      ),
+      `</optgroup>`,
     ].join('');
 
     const compactScopeOptionsHtml = [
       `<option value="all" ${currentScope === 'all' ? 'selected' : ''}>Full ${isKs2Context ? 'Topic' : 'Unit'} (${pools.lessonsList.length})</option>`,
       ...pools.lessonsList.map(
         (l) =>
-          `<option value="${l.index}" ${String(currentScope) === String(l.index) ? 'selected' : ''}>Enq ${l.index + 1}: ${l.title}</option>`,
+          `<option value="upto_${l.index}" ${String(currentScope) === `upto_${l.index}` ? 'selected' : ''}>Enq 1–${l.index + 1}: ${l.title}</option>`,
       ),
     ].join('');
 

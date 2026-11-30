@@ -52,6 +52,26 @@ const MASTER_CALLSIGN_POOL = [
 const ALLOWED_JOIN_CALLSIGNS = new Set(MASTER_CALLSIGN_POOL);
 
 const ALLOWED_HOUSES = new Set(['victory', 'warrior', 'dreadnought', 'invincible']);
+const ALLOWED_SIEGE_YEARS = new Set(['Y3', 'Y4', 'Y5', 'Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11']);
+
+// Strict 3-letter classroom safeguarding blocklist (profanity, slurs, anatomy, drugs, self-harm, hate symbols)
+const BLOCKED_THREE_INITIALS = new Set([
+  'ASS','ARS','AZS','ARSE','BUM','BUT','TIT','TTS','TITS','DIK','DIC','DIX','DCK','COK','COC','COX','KOK','KOC',
+  'PRK','PRC','NOB','KNB','BLJ','BJS','HJS','CUM','JIZ','JZZ','FAP','NUT','SEX','XXX','VAG','CLT','PUS','PSY',
+  'FUK','FCK','FUC','FUQ','FUX','FKK','PHK','SHT','SHZ','SHI','CNT','CUN','KNT','TWT','TWA','BCH','BTC','BIT',
+  'SLT','SLG','WHR','HOE','HOS','THO','PMP','PIS','PSS','PEE','POO','WEE','CRP','TRD','FRT','WNK','WAN','TOS',
+  'GIT','SOD','BGR','BUG','DAM','DMN','HEL','HLL','GOD','WTF','STF','FFS','OMF','LMA','SMD','KYS','DIE','KIL',
+  'RAP','PED','NON','KKK','NAZ','SSX','BNP','EDL','IRA','ISI','NIG','NGR','NGA','NGG','NEG','PAK','PKI','CHK',
+  'CNK','JAP','SPK','SPC','WOG','GOO','KYK','KIK','YID','JEW','GAY','FAG','FGT','FGG','DYK','LES','LEZ','TRN',
+  'RET','RTD','SPZ','SPA','MNG','LSD','THC','CBD','MDM','KET','PCP','DMT','MET','HER','VAP','POT','BNG',
+]);
+
+function validateSafeInitials(raw) {
+  const clean = String(raw || '').trim().toUpperCase().replace(/[^A-Z]/g, '');
+  if (clean.length !== 3) return null;
+  if (BLOCKED_THREE_INITIALS.has(clean)) return null;
+  return clean;
+}
 const ALLOWED_BOT_IDS = new Set([
   'henry_viii',
   'boudicca',
@@ -302,6 +322,7 @@ export async function handleChessSyncRequest(request, env) {
   const feedBlobKey = scopedKey('club_feed', roomParam);
   const botBlobKey = scopedKey('bot_stats', roomParam);
   const activeDuelsKey = scopedKey('active_duels', roomParam);
+  const siegeBoardKey = scopedKey('siege_leaderboard_v1', roomParam);
 
   async function pruneAndReadActiveDuels() {
     const box = await readStoreOrMemory(kv, activeDuelsKey, { rooms: [] });
@@ -604,6 +625,23 @@ export async function handleChessSyncRequest(request, env) {
     const pendingJoinRequests = Array.isArray(joinInbox?.requests) ? joinInbox.requests : [];
     const clubFeed = Array.isArray(feedBox?.items) ? feedBox.items : [];
     const botStats = botBox?.bots && typeof botBox.bots === 'object' ? botBox.bots : {};
+
+    if (actionParam === 'siege_leaderboard') {
+      const board = await readStoreOrMemory(kv, siegeBoardKey, {
+        entries: [],
+        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+        updatedAt: 0,
+      });
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          entries: Array.isArray(board.entries) ? board.entries.slice(0, 20) : [],
+          houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+          updatedAt: board.updatedAt || 0,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
 
     if (actionParam === 'xp_claims') {
       return new Response(
@@ -1759,6 +1797,152 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
+    // Public Safeguarding-Validated Siege Defense Season Ladder Submission (with 4-digit Claim PIN)
+    if (effectiveAction === 'siege_submit') {
+      const initials = validateSafeInitials(parsedPayload.initials);
+      const house = String(parsedPayload.house || '').trim().toLowerCase();
+      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
+      const score = Math.max(0, Math.min(250000, Math.round(Number(parsedPayload.score) || 0)));
+      const wave = Math.max(1, Math.min(60, Math.round(Number(parsedPayload.wave) || 1)));
+      const accuracy = Math.max(0, Math.min(100, Math.round(Number(parsedPayload.accuracy) || 0)));
+      const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
+
+      if (!initials) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please enter 3 valid letters for your initials.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!ALLOWED_HOUSES.has(house)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please choose a valid House.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!ALLOWED_SIEGE_YEARS.has(yearGroup)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please choose a valid Year group.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!/^\d{4}$/.test(rawPin)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Valid 4-digit Claim PIN required.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (accuracy < 60) {
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            error: 'Reach at least 60% quiz accuracy to earn Season Ladder & House Points!',
+          }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const maxPlausibleScore = wave * 4500 + 2500;
+      const clampedScore = Math.min(score, maxPlausibleScore);
+      const pinDigest = await computeDigest(`siege_pin:${initials}:${yearGroup}:${house}:${rawPin}`);
+      const pinTag = pinDigest.slice(0, 10);
+
+      const scholarMult = accuracy >= 85 ? 1.5 : 1.0;
+      const baseLadderPts = Math.min(450, Math.round(clampedScore / 12) + wave * 15);
+      const rawLadderPts = Math.round(baseLadderPts * scholarMult);
+      const rawHousePts =
+        (wave >= 12 ? 8 : wave >= 10 ? 5 : wave >= 6 ? 2 : wave >= 3 ? 1 : 1) +
+        (accuracy >= 85 ? 1 : 0);
+
+      const board = await readStoreOrMemory(kv, siegeBoardKey, {
+        entries: [],
+        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+        dailyRuns: {},
+        updatedAt: 0,
+      });
+
+      const entries = Array.isArray(board.entries) ? [...board.entries] : [];
+      const houseTotals = {
+        victory: Number(board.houseTotals?.victory) || 0,
+        warrior: Number(board.houseTotals?.warrior) || 0,
+        dreadnought: Number(board.houseTotals?.dreadnought) || 0,
+        invincible: Number(board.houseTotals?.invincible) || 0,
+      };
+      const dailyRuns = board.dailyRuns && typeof board.dailyRuns === 'object' ? { ...board.dailyRuns } : {};
+      const dayKey = new Date().toISOString().slice(0, 10);
+      for (const k of Object.keys(dailyRuns)) {
+        if (!k.startsWith(dayKey)) delete dailyRuns[k];
+      }
+      const runKey = `${dayKey}:${pinTag}`;
+      const runsToday = Number(dailyRuns[runKey]) || 0;
+      const dailyCapped = runsToday >= 3;
+      const grantedLadderPts = dailyCapped ? 0 : rawLadderPts;
+      const grantedHousePts = dailyCapped ? 0 : rawHousePts;
+
+      if (!dailyCapped) {
+        dailyRuns[runKey] = runsToday + 1;
+        houseTotals[house] = (houseTotals[house] || 0) + grantedHousePts;
+      }
+
+      const existingIdx = entries.findIndex((e) => e.pinTag === pinTag);
+      if (existingIdx >= 0) {
+        const prev = entries[existingIdx];
+        entries[existingIdx] = {
+          ...prev,
+          seasonPts: (Number(prev.seasonPts) || Number(prev.score) || 0) + grantedLadderPts,
+          bestScore: Math.max(Number(prev.bestScore) || Number(prev.score) || 0, clampedScore),
+          score: (Number(prev.seasonPts) || Number(prev.score) || 0) + grantedLadderPts,
+          wave: Math.max(Number(prev.wave) || 1, wave),
+          runs: (Number(prev.runs) || 1) + 1,
+          accuracy: Math.max(Number(prev.accuracy) || 0, accuracy),
+          unitId,
+          updatedAt: Date.now(),
+        };
+      } else {
+        entries.push({
+          id: `sd_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+          pinTag,
+          initials,
+          house,
+          yearGroup,
+          seasonPts: grantedLadderPts,
+          bestScore: clampedScore,
+          score: grantedLadderPts,
+          wave,
+          runs: 1,
+          accuracy,
+          unitId,
+          createdAt: Date.now(),
+          updatedAt: Date.now(),
+        });
+      }
+
+      entries.sort((a, b) => (b.seasonPts || b.score || 0) - (a.seasonPts || a.score || 0) || b.wave - a.wave);
+      const trimmedEntries = entries.slice(0, 30);
+
+      const nextBoard = {
+        entries: trimmedEntries,
+        houseTotals,
+        dailyRuns,
+        updatedAt: Date.now(),
+      };
+      await writeStoreAndMemory(kv, siegeBoardKey, nextBoard);
+
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          dailyCapped,
+          grantedLadderPts,
+          grantedHousePts,
+          runsToday: dailyRuns[runKey] || runsToday,
+          entries: trimmedEntries.slice(0, 20),
+          houseTotals,
+          updatedAt: nextBoard.updatedAt,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
     // =========================================================================
     // E. TEACHER-AUTHENTICATED ACTIONS
     // =========================================================================
@@ -1769,6 +1953,37 @@ export async function handleChessSyncRequest(request, env) {
         status: 401,
         headers: secHeaders,
       });
+    }
+
+    if (effectiveAction === 'siege_clear') {
+      const targetId = parsedPayload.entryId ? String(parsedPayload.entryId) : '';
+      const board = await readStoreOrMemory(kv, siegeBoardKey, {
+        entries: [],
+        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+        dailyLedger: {},
+        updatedAt: 0,
+      });
+      const nextBoard = targetId
+        ? {
+            ...board,
+            entries: (board.entries || []).filter((e) => e.id !== targetId),
+            updatedAt: Date.now(),
+          }
+        : {
+            entries: [],
+            houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+            dailyLedger: {},
+            updatedAt: Date.now(),
+          };
+      await writeStoreAndMemory(kv, siegeBoardKey, nextBoard);
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          entries: nextBoard.entries.slice(0, 20),
+          houseTotals: nextBoard.houseTotals,
+        }),
+        { status: 200, headers: secHeaders },
+      );
     }
 
     if (effectiveAction === 'clear_join_requests') {

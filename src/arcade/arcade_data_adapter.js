@@ -261,7 +261,13 @@ function normalizeLessonQuizItem(rawQ, unitId, lessonTitle) {
 
 export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all') {
   const allLessons = (unitData && (unitData.lessons || unitData.subtopics)) || [];
+  const rawScopeStr = String(scopeLesson ?? 'all');
+  const isCumulativeScope = rawScopeStr.startsWith('upto_');
+  const cumulativeIdx = isCumulativeScope ? parseInt(rawScopeStr.slice(5), 10) : -1;
+  const isValidCumulative = isCumulativeScope && !isNaN(cumulativeIdx) && Boolean(allLessons[cumulativeIdx]);
+
   const isSingleLesson =
+    !isValidCumulative &&
     scopeLesson !== 'all' &&
     scopeLesson !== null &&
     scopeLesson !== undefined &&
@@ -271,13 +277,18 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
   // On Pearson Edexcel Option P5 (`cme_new`), `lessons[0]` (`lesson_0`: 1915–39) is unexamined
   // background context. Exclude it from full-course (`scopeLesson = 'all'`) GCSE Arcade pools while
   // still allowing teachers/pupils to launch `scopeLesson = 0` explicitly from the dropdown.
-  const isExaminedPoolLesson = (idx) => !(unitId === 'cme_new' && !isSingleLesson && idx === 0);
+  const isExaminedPoolLesson = (idx) => !(unitId === 'cme_new' && !isSingleLesson && !isValidCumulative && idx === 0);
 
-  const selectedLessons = isSingleLesson
-    ? [{ lesson: allLessons[parseInt(scopeLesson, 10)], idx: parseInt(scopeLesson, 10) }]
-    : allLessons
+  const selectedLessons = isValidCumulative
+    ? allLessons
+        .slice(0, cumulativeIdx + 1)
         .map((lesson, idx) => ({ lesson, idx }))
-        .filter(({ idx }) => isExaminedPoolLesson(idx));
+        .filter(({ idx }) => !(unitId === 'cme_new' && cumulativeIdx > 0 && idx === 0))
+    : isSingleLesson
+      ? [{ lesson: allLessons[parseInt(scopeLesson, 10)], idx: parseInt(scopeLesson, 10) }]
+      : allLessons
+          .map((lesson, idx) => ({ lesson, idx }))
+          .filter(({ idx }) => isExaminedPoolLesson(idx));
 
   const unitWideVocab = [];
   allLessons.forEach((l, idx) => {
@@ -525,9 +536,30 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     .filter(Boolean);
 
   // =========================================================
-  // GAME 5 POOL: 60s BOSS SPRINT (SNAPPY <= 95 CHAR OPTIONS ONLY)
+  // GAME 5 POOL: 60s BOSS SPRINT & SIEGE DEFENSE (SNAPPY <= 95 CHAR OPTIONS + 3 DIFFICULTY TIERS)
   // =========================================================
-  const sprintPool = uniqueQuiz.filter((q) => q.options.every((o) => o.length <= 95));
+  const classifyQuestionTier = (qObj, isExamClinic = false) => {
+    if (isExamClinic) return 3;
+    const stem = String(qObj.q || '');
+    if (
+      /^(?:why|how did|what was the main (?:cause|reason|consequence|impact|significance)|which factor|explain)/i.test(stem) ||
+      stem.length >= 92
+    ) {
+      return 3;
+    }
+    if (stem.startsWith('Which key term') || stem.length <= 58) {
+      return 1;
+    }
+    return 2;
+  };
+
+  const sprintPool = uniqueQuiz
+    .filter((q) => q.options.every((o) => o.length <= 95))
+    .map((q) => ({
+      ...q,
+      tier: classifyQuestionTier(q, false),
+    }));
+
   uniqueVocab.forEach((v) => {
     if (v.coreTerm.length <= 32) {
       const wrongTerms = shuffleList(
@@ -544,10 +576,77 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
           options: [v.coreTerm, ...wrongTerms],
           explanation: `${v.term}: ${v.definition}`,
           source: v.lessonTitle,
+          lessonIdx: v.lessonIdx,
+          tier: 1,
         });
       }
     }
   });
+
+  // If pupil is only on Enquiry 1 (small scope < 38 Qs), enrich using ONLY their selected lesson's
+  // own vocab (reverse Term->Definition) & timeline_anchor years so zero untaught spoilers leak!
+  if (sprintPool.length < 38) {
+    uniqueVocab.forEach((v) => {
+      const shortDef = extractCompleteSentence(v.definition);
+      if (shortDef.length >= 12 && shortDef.length <= 92) {
+        const wrongDefs = shuffleList(
+          unitWideVocab
+            .filter((uv) => uv.coreTerm.toLowerCase() !== v.coreTerm.toLowerCase())
+            .map((uv) => extractCompleteSentence(uv.definition))
+            .filter((d) => d.length >= 12 && d.length <= 92 && d.toLowerCase() !== shortDef.toLowerCase()),
+        ).slice(0, 3);
+        if (wrongDefs.length === 3) {
+          sprintPool.push({
+            id: `${v.id}_rev`,
+            q: `What does "${v.coreTerm}" mean?`,
+            a: shortDef,
+            distractors: wrongDefs,
+            options: [shortDef, ...wrongDefs],
+            explanation: `${v.term}: ${v.definition}`,
+            source: v.lessonTitle,
+            lessonIdx: v.lessonIdx,
+            tier: 1,
+          });
+        }
+      }
+    });
+
+    const selectedYears = [];
+    selectedLessons.forEach(({ lesson, idx }) => {
+      const lTitle = cleanLessonTitle(lesson.title, idx);
+      (lesson.timeline_anchor || []).forEach((ta) => {
+        const parsed = parseHistoricalDate(ta.year || ta.date);
+        const title = maskDatesInText(ta.title || ta.event || '');
+        if (parsed && title && title.length >= 8 && title.length <= 75) {
+          selectedYears.push({ year: String(parsed.baseYear), title, lessonTitle: lTitle, lessonIdx: idx });
+        }
+      });
+    });
+    const uniqueYearNums = [...new Set(selectedYears.map((y) => y.year))];
+    selectedYears.forEach((sy) => {
+      const altYears = shuffleList(
+        [
+          ...uniqueYearNums.filter((y) => y !== sy.year),
+          String(Number(sy.year) - 12),
+          String(Number(sy.year) + 9),
+          String(Number(sy.year) + 23),
+        ].filter((y, i, a) => y !== sy.year && a.indexOf(y) === i),
+      ).slice(0, 3);
+      if (altYears.length === 3) {
+        sprintPool.push({
+          id: generateQuestionId(unitId, sy.lessonTitle, `year_${sy.year}_${sy.title}`),
+          q: `In which year did this happen: "${sy.title}"?`,
+          a: sy.year,
+          distractors: altYears,
+          options: [sy.year, ...altYears],
+          explanation: `${sy.year}: ${sy.title}`,
+          source: sy.lessonTitle,
+          lessonIdx: sy.lessonIdx,
+          tier: 1,
+        });
+      }
+    });
+  }
 
   // =========================================================
   // GAME 6 POOL: ARCHIVE DETECTIVE (ZERO MID-WORD TRUNCATION)
