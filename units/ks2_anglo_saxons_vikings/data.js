@@ -847,12 +847,38 @@ window.UNIT_DATA = {
             "heading": "North Sea Push & Pull Reasons",
             "date": "c. AD 410–500",
             "img": "/units/ks2_anglo_saxons_vikings/assets/nydam_oak_boat_migration.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Flooded Homelands Push; Rich British Farms Pull",
             "connective": "Why did Angles, Saxons, and Jutes cross the sea to settle in Britain?",
             "html": "Flooded North Sea marshes pushed <strong>Angles, Saxons, and Jutes</strong> from Denmark and northern Germany. Unguarded, <strong>fertile farmland</strong> in Britain pulled whole families across in long <strong>oak rowing boats</strong>.",
             "paired_prose_hash": "70aef22ab9",
-            "spoken": "Why did Angles, Saxons, and Jutes cross the sea to settle in Britain? <short pause> Flooded North Sea marshes pushed Angles, Saxons, and Jutes from Denmark and northern Germany. Unguarded, fertile farmland in Britain pulled whole families across in long oak rowing boats ."
+            "spoken": "Why did Angles, Saxons, and Jutes cross the sea to settle in Britain? <short pause> Flooded North Sea marshes pushed Angles, Saxons, and Jutes from Denmark and northern Germany. Unguarded, fertile farmland in Britain pulled whole families across in long oak rowing boats .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Push reasons from North Sea homelands versus pull reasons to settle in Britain",
+              "leftHeader": "PULL TO BRITAIN",
+              "rightHeader": "PUSH FROM HOME",
+              "leftItems": [
+                {
+                  "title": "Fertile Farmland",
+                  "sub": "Rich soil for crops"
+                },
+                {
+                  "title": "Unguarded Coast",
+                  "sub": "Easy oak boat landings"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Flooded Marshes",
+                  "sub": "North Sea storm tides"
+                },
+                {
+                  "title": "Crowded Homes",
+                  "sub": "Denmark & N. Germany"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -884,11 +910,39 @@ window.UNIT_DATA = {
             "heading": "A New Anglo-Saxon Culture",
             "date": "By AD 600",
             "img": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Language, Place-Names & Kingdoms Take Root",
             "connective": "Across eastern and southern Britain, a new way of life took root.",
             "html": "North Sea <strong>migration</strong> replaced Roman city rule with timber halls and seven kingdoms. Everyday <strong>English words</strong>, village names, and days of the week still echo those <strong>early settlers</strong>.",
-            "spoken": "Across eastern and southern Britain, a new way of life took root. <short pause> North Sea migration replaced Roman city rule with timber halls and seven kingdoms. Everyday English words , village names, and days of the week still echo those early settlers ."
+            "spoken": "Across eastern and southern Britain, a new way of life took root. <short pause> North Sea migration replaced Roman city rule with timber halls and seven kingdoms. Everyday English words , village names, and days of the week still echo those early settlers .",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How North Sea migration created Anglo-Saxon kingdoms and Old English culture by AD 600",
+              "kicker": "BY AD 600 • ANGLO-SAXON CULTURE",
+              "steps": [
+                {
+                  "label": "Oak Boats",
+                  "sub1": "Families cross",
+                  "sub2": "the North Sea",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "7 Kingdoms",
+                  "sub1": "Timber halls &",
+                  "sub2": "local rulers",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Old English",
+                  "sub1": "Town names &",
+                  "sub2": "weekday gods",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Pushed by flooded marshes and pulled by rich farmland, Angles, Saxons, and Jutes built timber mead-hall villages, formed seven kingdoms, and gave England its name and language.",
@@ -1745,24 +1799,50 @@ window.UNIT_DATA = {
             "heading": "Ghost Ship at Sutton Hoo",
             "date": "c. AD 625 / 1939",
             "img": "/images/upgraded/ks2-ancient/asv_l2_blk0_sutton_hoo_mounds.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "27-Metre Ship Outline & Royal Helmet in Mound 1",
             "connective": "What do Sutton Hoo and monasteries tell us about Saxon Britain?",
             "html": "In 1939, Edith Pretty and <strong>Basil Brown</strong> uncovered rusted rivets tracing a 27-metre ship inside <strong>Sutton Hoo</strong>. Dazzling <strong>grave goods</strong> held a warrior helmet, Indian garnets, and Byzantine spoons.",
             "paired_prose_hash": "514b05617b",
-            "spoken": "What do Sutton Hoo and monasteries tell us about Saxon Britain? <short pause> In 1939, Edith Pretty and Basil Brown uncovered rusted rivets tracing a 27-metre ship inside Sutton Hoo . Dazzling grave goods held a warrior helmet, Indian garnets, and Byzantine spoons."
+            "spoken": "What do Sutton Hoo and monasteries tell us about Saxon Britain? <short pause> In 1939, Edith Pretty and Basil Brown uncovered rusted rivets tracing a 27-metre ship inside Sutton Hoo . Dazzling grave goods held a warrior helmet, Indian garnets, and Byzantine spoons.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Sutton Hoo 27-metre royal ship burial discovered in 1939",
+              "percent": 88,
+              "statText": "27m",
+              "gaugeLabel": "SHIP MOUND",
+              "ringColor": "#b45309",
+              "fromTitle": "1939 MOUND 1 DIG",
+              "fromSub": "Edith Pretty & Basil Brown",
+              "toTitle": "ROYAL GRAVE GOODS",
+              "toSub": "Helmet, garnets & silver spoons"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Canterbury & Holy Island",
             "date": "AD 597–635",
             "img": "/units/ks2_anglo_saxons_vikings/assets/st_martins_church_canterbury.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Augustine in Kent & Monk Aidan on Lindisfarne",
             "connective": "Those Christian silver spoons showed a new faith spreading from two directions.",
             "html": "In AD 597, missionary <strong>Augustine</strong> founded England's first cathedral at <strong>Canterbury</strong> with King Ethelbert and Queen Bertha. In AD 635, monk <strong>Aidan</strong> sailed from Iona to build Lindisfarne monastery.",
             "paired_prose_hash": "8bc2514e80",
-            "spoken": "Those Christian silver spoons showed a new faith spreading from two directions. <short pause> In AD 597, missionary Augustine founded England's first cathedral at Canterbury with King Ethelbert and Queen Bertha. In AD 635, monk Aidan sailed from Iona to build Lindisfarne monastery."
+            "spoken": "Those Christian silver spoons showed a new faith spreading from two directions. <short pause> In AD 597, missionary Augustine founded England's first cathedral at Canterbury with King Ethelbert and Queen Bertha. In AD 635, monk Aidan sailed from Iona to build Lindisfarne monastery.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Missionary Augustine welcomed by King Ethelbert and Queen Bertha in Kent",
+              "leftTitle": "Augustine",
+              "leftRole": "Missionary (597)",
+              "leftNeed": "Brings Latin Bible",
+              "leftGive": "Founds Canterbury",
+              "rightTitle": "King Ethelbert",
+              "rightRole": "Kent & Bertha",
+              "rightNeed": "Welcomes monks",
+              "rightGive": "Protects church",
+              "centerLabel": "FAITH",
+              "bottomNote": "AD 597–635: Canterbury cathedral & Aidan on Lindisfarne"
+            }
           },
           {
             "badge": "Stage 3",
@@ -2655,24 +2735,64 @@ window.UNIT_DATA = {
             "heading": "Fast Clinker-Built Longships",
             "date": "8th–9th Century",
             "img": "/units/ks2_anglo_saxons_vikings/assets/viking_longship_anatomy_ks2.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1-Metre Shallow Draught Rows Up Inland Rivers",
             "connective": "Clever oak shipbuilding gave Norse crews unmatched speed and surprise.",
             "html": "<strong>Clinker-built longships</strong> used overlapping oak planks, square woollen sails, and long oars to cross stormy seas. A <strong>1-metre shallow draught</strong> let flat hulls beach on sand or row up <strong>inland rivers</strong>.",
             "paired_prose_hash": "55ff14f98c",
-            "spoken": "Clever oak shipbuilding gave Norse crews unmatched speed and surprise. <short pause> Clinker-built longships used overlapping oak planks, square woollen sails, and long oars to cross stormy seas. A 1-metre shallow draught let flat hulls beach on sand or row up inland rivers ."
+            "spoken": "Clever oak shipbuilding gave Norse crews unmatched speed and surprise. <short pause> Clinker-built longships used overlapping oak planks, square woollen sails, and long oars to cross stormy seas. A 1-metre shallow draught let flat hulls beach on sand or row up inland rivers .",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Clinker-built Viking longships had a shallow 1-metre draught for ocean and river travel",
+              "percent": 82,
+              "statText": "1m",
+              "gaugeLabel": "HULL DEPTH",
+              "ringColor": "#0284c7",
+              "fromTitle": "STORMY NORTH SEA",
+              "fromSub": "Overlapping oak & wool sails",
+              "toTitle": "INLAND RIVERS",
+              "toSub": "Beaches on sand, rows upstream"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "The Great Heathen Army Lands",
             "date": "AD 865–877",
             "img": "/units/ks2_anglo_saxons_vikings/assets/repton_anglo_saxon_crypt.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Jorvik, East Anglia & Mercia Seized; Wessex Left",
             "connective": "Short of farmland at home, Vikings soon came to conquer and stay.",
             "html": "In AD 865, the <strong>Great Heathen Army</strong> landed under Ivar the Boneless, Halfdan, and Guthrum, wintering at camps like Repton. Vikings conquered <strong>Jorvik</strong>, East Anglia, and Mercia, leaving only <strong>Wessex</strong> free!",
             "paired_prose_hash": "606ad7e7bd",
-            "spoken": "Short of farmland at home, Vikings soon came to conquer and stay. <short pause> In AD 865, the Great Heathen Army landed under Ivar the Boneless, Halfdan, and Guthrum, wintering at camps like Repton. Vikings conquered Jorvik , East Anglia, and Mercia, leaving only Wessex free!"
+            "spoken": "Short of farmland at home, Vikings soon came to conquer and stay. <short pause> In AD 865, the Great Heathen Army landed under Ivar the Boneless, Halfdan, and Guthrum, wintering at camps like Repton. Vikings conquered Jorvik , East Anglia, and Mercia, leaving only Wessex free!",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "The Great Heathen Army landed in AD 865 and conquered northern and eastern kingdoms leaving only Wessex",
+              "kicker": "AD 865–877 • GREAT HEATHEN ARMY",
+              "steps": [
+                {
+                  "label": "865 Landing",
+                  "sub1": "Army winters",
+                  "sub2": "at Repton camp",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "3 Kingdoms",
+                  "sub1": "Jorvik, Mercia",
+                  "sub2": "& East Anglia",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Only Wessex",
+                  "sub1": "Last Saxon",
+                  "sub2": "kingdom free",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -3645,24 +3765,66 @@ window.UNIT_DATA = {
             "heading": "Athelney Marshes to Edington",
             "date": "Jan–May AD 878",
             "img": "/images/upgraded/ks2-ancient/asv_l4_blk0_athelney_monument.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Somerset Marsh Hideout & Shield-Wall Victory",
             "connective": "How did King Alfred save Wessex from Viking conquest in AD 878?",
             "html": "Driven into the misty <strong>Athelney marshes</strong> after Guthrum's midwinter attack, <strong>King Alfred</strong> planned a bold spring fightback. Summoning loyal Wessex <strong>fyrd</strong> warriors, his shield wall crushed Guthrum at Edington!",
             "paired_prose_hash": "06b448aceb",
-            "spoken": "How did King Alfred save Wessex from Viking conquest in AD 878? <short pause> Driven into the misty Athelney marshes after Guthrum's midwinter attack, King Alfred planned a bold spring fightback. Summoning loyal Wessex fyrd warriors, his shield wall crushed Guthrum at Edington!"
+            "spoken": "How did King Alfred save Wessex from Viking conquest in AD 878? <short pause> Driven into the misty Athelney marshes after Guthrum's midwinter attack, King Alfred planned a bold spring fightback. Summoning loyal Wessex fyrd warriors, his shield wall crushed Guthrum at Edington!",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "King Alfred hid in Athelney marshes, summoned the Wessex fyrd, and won at Edington",
+              "kicker": "JAN–MAY AD 878 • ALFRED FIGHTS BACK",
+              "steps": [
+                {
+                  "label": "Athelney",
+                  "sub1": "Hides inside",
+                  "sub2": "Somerset marsh",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Wessex Fyrd",
+                  "sub1": "Summons loyal",
+                  "sub2": "Saxon farmers",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Edington Win",
+                  "sub1": "Shield wall",
+                  "sub2": "halts Guthrum",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Peace Treaty & The Danelaw",
             "date": "AD 878–886",
             "img": "/images/upgraded/ks2-ancient/asv_l4_blk1_alfred_statue_winchester.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Guthrum Baptised & Border Set on Watling Street",
             "connective": "Wise Alfred chose lasting peace and clear borders over endless bloodshed.",
             "html": "<strong>Guthrum</strong> was baptised as a Christian while Alfred recaptured walled London by AD 886. Their <strong>Treaty of Alfred and Guthrum</strong> divided Saxon Wessex from the northern and eastern <strong>Danelaw</strong>.",
             "paired_prose_hash": "5262241aac",
-            "spoken": "Wise Alfred chose lasting peace and clear borders over endless bloodshed. <short pause> Guthrum was baptised as a Christian while Alfred recaptured walled London by AD 886. Their Treaty of Alfred and Guthrum divided Saxon Wessex from the northern and eastern Danelaw ."
+            "spoken": "Wise Alfred chose lasting peace and clear borders over endless bloodshed. <short pause> Guthrum was baptised as a Christian while Alfred recaptured walled London by AD 886. Their Treaty of Alfred and Guthrum divided Saxon Wessex from the northern and eastern Danelaw .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Treaty of Alfred and Guthrum dividing Wessex from the Danelaw along Watling Street",
+              "leftTitle": "King Alfred",
+              "leftRole": "Wessex Ruler",
+              "leftNeed": "Keeps south lands",
+              "leftGive": "Recaptures London",
+              "rightTitle": "Guthrum",
+              "rightRole": "Viking Leader",
+              "rightNeed": "Baptised Christian",
+              "rightGive": "Rules the Danelaw",
+              "centerLabel": "TREATY",
+              "bottomNote": "AD 878–886: Watling Street splits Wessex & Danelaw"
+            }
           },
           {
             "badge": "Stage 3",
@@ -4651,12 +4813,24 @@ window.UNIT_DATA = {
             "heading": "40,000 Finds Under Coppergate",
             "date": "c. AD 876–950",
             "img": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_woodshop.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Wet York Peat Saves Shoes, Skates & Antler Combs",
             "connective": "Were Vikings only fierce raiders, or peaceful traders and settlers?",
             "html": "Diggers beneath <strong>Coppergate</strong> in Viking <strong>Jorvik</strong> (York) uncovered over 40,000 everyday objects preserved in wet peat. Timber workshops made leather shoes, bone skates, strategy games, and neat <strong>deer-antler combs</strong>!",
             "paired_prose_hash": "891fe45ffd",
-            "spoken": "Were Vikings only fierce raiders, or peaceful traders and settlers? <short pause> Diggers beneath Coppergate in Viking Jorvik (York) uncovered over 40,000 everyday objects preserved in wet peat. Timber workshops made leather shoes, bone skates, strategy games, and neat deer-antler combs !"
+            "spoken": "Were Vikings only fierce raiders, or peaceful traders and settlers? <short pause> Diggers beneath Coppergate in Viking Jorvik (York) uncovered over 40,000 everyday objects preserved in wet peat. Timber workshops made leather shoes, bone skates, strategy games, and neat deer-antler combs !",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 40,000 everyday Viking objects preserved under Coppergate in Jorvik",
+              "percent": 90,
+              "statText": "40k+",
+              "gaugeLabel": "YORK FINDS",
+              "ringColor": "#0f766e",
+              "fromTitle": "WET PEAT SOIL",
+              "fromSub": "Preserved under Coppergate",
+              "toTitle": "DAILY VIKING LIFE",
+              "toSub": "Shoes, skates & antler combs"
+            }
           },
           {
             "badge": "Stage 2",
@@ -4688,11 +4862,37 @@ window.UNIT_DATA = {
             "heading": "More Than Just Fierce Raiders",
             "date": "Danelaw Era",
             "img": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Craftworkers, Global Merchants & Law-Makers",
             "connective": "Archaeology proved monk chronicles told only half of the Viking story.",
             "html": "Alongside coastal raids, Vikings were skilled <strong>Jorvik craftworkers</strong>, bold ocean navigators, and Danelaw farmers. Norse settlers married Saxons and shaped <strong>British towns, laws, and speech</strong> forever.",
-            "spoken": "Archaeology proved monk chronicles told only half of the Viking story. <short pause> Alongside coastal raids, Vikings were skilled Jorvik craftworkers , bold ocean navigators, and Danelaw farmers. Norse settlers married Saxons and shaped British towns, laws, and speech forever."
+            "spoken": "Archaeology proved monk chronicles told only half of the Viking story. <short pause> Alongside coastal raids, Vikings were skilled Jorvik craftworkers , bold ocean navigators, and Danelaw farmers. Norse settlers married Saxons and shaped British towns, laws, and speech forever.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Vikings were skilled craftworkers, traders, and farmers as well as coastal raiders",
+              "leftHeader": "✓ VIKING SKILLS",
+              "rightHeader": "RAIDER IMAGE",
+              "leftItems": [
+                {
+                  "title": "Jorvik Crafts",
+                  "sub": "Shoes, combs & games"
+                },
+                {
+                  "title": "Global Traders",
+                  "sub": "Baghdad to Vinland"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Coastal Attacks",
+                  "sub": "Only part of the story"
+                },
+                {
+                  "title": "Danelaw Homes",
+                  "sub": "Farmed & wed Saxons"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Excavations under Coppergate in Jorvik reveal that Vikings were skilled craftworkers, global merchants trading Baghdad silver dirhams, and farmers who gave English words like sky and egg.",
@@ -5584,12 +5784,26 @@ window.UNIT_DATA = {
             "heading": "Aethelflaed & King Athelstan",
             "date": "AD 911–939",
             "img": "/units/ks2_anglo_saxons_vikings/assets/aethelflaed_statue_tamworth.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Derby Recaptured & First King of All England",
             "connective": "How was one England forged, and why did 1066 change everything?",
             "html": "Alfred's bold daughter <strong>Aethelflaed</strong>, Lady of the Mercians, built walled burhs and recaptured Viking Derby and Leicester. Her nephew <strong>Athelstan</strong> took York and won Brunanburh in AD 937 as <strong>First King of All England</strong>!",
             "paired_prose_hash": "fa1d4bb1e5",
-            "spoken": "How was one England forged, and why did 1066 change everything? <short pause> Alfred's bold daughter Aethelflaed , Lady of the Mercians, built walled burhs and recaptured Viking Derby and Leicester. Her nephew Athelstan took York and won Brunanburh in AD 937 as First King of All England !"
+            "spoken": "How was one England forged, and why did 1066 change everything? <short pause> Alfred's bold daughter Aethelflaed , Lady of the Mercians, built walled burhs and recaptured Viking Derby and Leicester. Her nephew Athelstan took York and won Brunanburh in AD 937 as First King of All England !",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Aethelflaed and her nephew King Athelstan worked together to unite England",
+              "leftTitle": "Aethelflaed",
+              "leftRole": "Lady of Mercia",
+              "leftNeed": "Builds walled burhs",
+              "leftGive": "Retakes Derby",
+              "rightTitle": "King Athelstan",
+              "rightRole": "First English King",
+              "rightNeed": "Takes Viking York",
+              "rightGive": "Wins Brunanburh",
+              "centerLabel": "UNITE",
+              "bottomNote": "AD 911–939: Aunt & nephew forge first Kingdom of England"
+            }
           },
           {
             "badge": "Stage 2",
@@ -5608,12 +5822,38 @@ window.UNIT_DATA = {
             "heading": "Three Rivals Clash in 1066",
             "date": "Jan–Oct 1066",
             "img": "/images/upgraded/ks2-ancient/asv_l6_blk2_stamford_bridge.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Stamford Bridge (25 Sept) & Hastings (14 Oct)",
             "connective": "When childless Edward died in January 1066, three rivals claimed one crown.",
             "html": "Newly crowned <strong>Harold Godwinson</strong> marched north to crush Viking Harald Hardrada at <strong>Stamford Bridge</strong> on 25 September. Exhausted after marching 250 miles south, Harold fell against <strong>Duke William</strong> at Hastings on 14 October!",
             "paired_prose_hash": "7fbf29958e",
-            "spoken": "When childless Edward died in January 1066, three rivals claimed one crown. <short pause> Newly crowned Harold Godwinson marched north to crush Viking Harald Hardrada at Stamford Bridge on the twenty-fifth of September. Exhausted after marching 250 miles south, Harold fell against Duke William at Hastings on the fourteenth of October!"
+            "spoken": "When childless Edward died in January 1066, three rivals claimed one crown. <short pause> Newly crowned Harold Godwinson marched north to crush Viking Harald Hardrada at Stamford Bridge on the twenty-fifth of September. Exhausted after marching 250 miles south, Harold fell against Duke William at Hastings on the fourteenth of October!",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparison of the two major battles in 1066 at Stamford Bridge and Hastings",
+              "leftHeader": "25 SEPT • NORTH",
+              "rightHeader": "14 OCT • SOUTH",
+              "leftItems": [
+                {
+                  "title": "Stamford Bridge",
+                  "sub": "Harold beats Hardrada"
+                },
+                {
+                  "title": "250-Mile March",
+                  "sub": "Saxons race back south"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Battle of Hastings",
+                  "sub": "Duke William attacks"
+                },
+                {
+                  "title": "Exhausted Army",
+                  "sub": "Harold falls in battle"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",

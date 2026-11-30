@@ -887,12 +887,26 @@ window.UNIT_DATA = {
             "heading": "King Narmer's Double Crown",
             "date": "c. 3100 BC",
             "img": "/units/ks2_ancient_egypt/assets/ancient_egypt_nile_map_ks2.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Upper & Lower Egypt Joined Into One Land",
             "connective": "Rival kings once ruled hilly southern Upper Egypt and marshy northern Lower Egypt.",
             "html": "Around 3100 BC, southern warrior <strong>King Narmer</strong> marched north to unite both Nile lands. Celebrated on the carved <strong>Narmer Palette</strong>, rulers joined white and red crowns into one <strong>Double Crown</strong>.",
             "paired_prose_hash": "6ea1f89ead",
-            "spoken": "Rival kings once ruled hilly southern Upper Egypt and marshy northern Lower Egypt. <short pause> Around 3100 BC, southern warrior King Narmer marched north to unite both Nile lands. Celebrated on the carved Narmer Palette , rulers joined white and red crowns into one Double Crown ."
+            "spoken": "Rival kings once ruled hilly southern Upper Egypt and marshy northern Lower Egypt. <short pause> Around 3100 BC, southern warrior King Narmer marched north to unite both Nile lands. Celebrated on the carved Narmer Palette , rulers joined white and red crowns into one Double Crown .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "King Narmer joins Upper and Lower Egypt under one Double Crown",
+              "leftTitle": "Upper Egypt",
+              "leftRole": "Southern Land",
+              "leftNeed": "Wore White Crown",
+              "leftGive": "Led by King Narmer",
+              "rightTitle": "Lower Egypt",
+              "rightRole": "Northern Delta",
+              "rightNeed": "Wore Red Crown",
+              "rightGive": "Joined in 3100 BC",
+              "centerLabel": "UNITE",
+              "bottomNote": "c. 3100 BC: Both crowns join into one Double Crown"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -900,11 +914,39 @@ window.UNIT_DATA = {
             "heading": "Thriving Kingdom on the Nile",
             "date": "From 3100 BC",
             "img": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "3,000 Years of Harvests, Cities & Pharaohs",
             "connective": "Rich black silt and one united river highway powered a lasting civilisation.",
             "html": "Yearly floods, <strong>shaduf irrigation</strong>, and easy boat trade fed growing cities amid dry desert sands. United under one crown, <strong>Ancient Egypt</strong> flourished beside the <strong>River Nile</strong> for three thousand years.",
-            "spoken": "Rich black silt and one united river highway powered a lasting civilisation. <short pause> Yearly floods, shaduf irrigation , and easy boat trade fed growing cities amid dry desert sands. United under one crown, Ancient Egypt flourished beside the River Nile for three thousand years."
+            "spoken": "Rich black silt and one united river highway powered a lasting civilisation. <short pause> Yearly floods, shaduf irrigation , and easy boat trade fed growing cities amid dry desert sands. United under one crown, Ancient Egypt flourished beside the River Nile for three thousand years.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Nile floods and river boats build a 3,000-year kingdom",
+              "kicker": "FROM 3100 BC • GIFT OF THE NILE",
+              "steps": [
+                {
+                  "label": "Yearly Flood",
+                  "sub1": "Rich black silt",
+                  "sub2": "& shaduf water",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Boat Highway",
+                  "sub1": "Drift north &",
+                  "sub2": "sail back south",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "3,000 Years",
+                  "sub1": "Cities & kings",
+                  "sub2": "thrive by Nile",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Yearly Nile floods left fertile black Kemet silt for wheat and papyrus, and around 3100 BC King Narmer united Upper and Lower Egypt under one Double Crown.",
@@ -1781,12 +1823,24 @@ window.UNIT_DATA = {
             "heading": "Imhotep & Khufu's Pyramid",
             "date": "c. 2670–2560 BC",
             "img": "/units/ks2_ancient_egypt/assets/step_pyramid_djoser_saqqara.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "146m Tall from 2.3 Million Limestone Blocks",
             "connective": "How and why did Egyptians build the giant Pyramids of Giza?",
             "html": "Old Kingdom Egyptians honoured each <strong>Pharaoh</strong> as a living god. After <strong>Imhotep's</strong> Step Pyramid at Saqqara, <strong>Pharaoh Khufu</strong> raised Giza's 146-metre Great Pyramid from 2.3 million limestone blocks!",
             "paired_prose_hash": "d67d56c54d",
-            "spoken": "How and why did Egyptians build the giant Pyramids of Giza? <short pause> Old Kingdom Egyptians honoured each Pharaoh as a living god. After Imhotep's Step Pyramid at Saqqara, Pharaoh Khufu raised Giza's 146-metre Great Pyramid from 2.3 million limestone blocks!"
+            "spoken": "How and why did Egyptians build the giant Pyramids of Giza? <short pause> Old Kingdom Egyptians honoured each Pharaoh as a living god. After Imhotep's Step Pyramid at Saqqara, Pharaoh Khufu raised Giza's 146-metre Great Pyramid from 2.3 million limestone blocks!",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Khufu Great Pyramid stands 146 metres tall from 2.3 million blocks",
+              "percent": 95,
+              "statText": "146m",
+              "gaugeLabel": "PYRAMID",
+              "ringColor": "#d97706",
+              "fromTitle": "IMHOTEP’S STEP PYRAMID",
+              "fromSub": "First stone pyramid at Saqqara",
+              "toTitle": "KHUFU’S GREAT PYRAMID",
+              "toSub": "2.3M blocks for a living god"
+            }
           },
           {
             "badge": "Stage 2",
@@ -1805,12 +1859,38 @@ window.UNIT_DATA = {
             "heading": "Paid Builders & Great Sphinx",
             "date": "c. 2560–2500 BC",
             "img": "/units/ks2_ancient_egypt/assets/deir_el_medina_workers_village.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Bakeries, Fish Rations & Doctor Care Found",
             "connective": "Modern archaeology also busted the old myth of whipped pyramid slaves.",
             "html": "Excavated <strong>builders' villages</strong> held giant bread bakeries, daily fish rations, and bones healed by doctors for <strong>paid Egyptian workers</strong>. Nearby, Pharaoh Khafre carved the lion-bodied <strong>Great Sphinx</strong>.",
             "paired_prose_hash": "1e0eb607a9",
-            "spoken": "Modern archaeology also busted the old myth of whipped pyramid slaves. <short pause> Excavated builders' villages held giant bread bakeries, daily fish rations, and bones healed by doctors for paid Egyptian workers . Nearby, Pharaoh Khafre carved the lion-bodied Great Sphinx ."
+            "spoken": "Modern archaeology also busted the old myth of whipped pyramid slaves. <short pause> Excavated builders' villages held giant bread bakeries, daily fish rations, and bones healed by doctors for paid Egyptian workers . Nearby, Pharaoh Khafre carved the lion-bodied Great Sphinx .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Paid pyramid workers village care and Giza monuments",
+              "leftHeader": "WORKERS’ VILLAGE",
+              "rightHeader": "GIZA MONUMENTS",
+              "leftItems": [
+                {
+                  "title": "Paid Food Rations",
+                  "sub": "Giant bakeries & fish"
+                },
+                {
+                  "title": "Doctor Care",
+                  "sub": "Healed broken bones"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Skilled Crews",
+                  "sub": "Paid Egyptian builders"
+                },
+                {
+                  "title": "The Great Sphinx",
+                  "sub": "Carved by King Khafre"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -2782,12 +2862,38 @@ window.UNIT_DATA = {
             "heading": "Egypt's Tall Social Pyramid",
             "date": "c. 2500–1200 BC",
             "img": "/units/ks2_ancient_egypt/assets/egyptian_social_pyramid_ks2.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Pharaoh & Viziers Above Millions of Farmers",
             "connective": "What was daily life like, and how were hieroglyphs cracked?",
             "html": "At the top of Egypt's <strong>social pyramid</strong> stood the Pharaoh, chief <strong>viziers</strong>, priests, and trained scribes. Below worked skilled craftworkers — makers of blue hippo William — and millions of <strong>peasant farmers</strong>.",
             "paired_prose_hash": "9395f7af8c",
-            "spoken": "What was daily life like, and how were hieroglyphs cracked? <short pause> At the top of Egypt's social pyramid stood the Pharaoh, chief viziers , priests, and trained scribes. Below worked skilled craftworkers, makers of blue hippo William, and millions of peasant farmers ."
+            "spoken": "What was daily life like, and how were hieroglyphs cracked? <short pause> At the top of Egypt's social pyramid stood the Pharaoh, chief viziers , priests, and trained scribes. Below worked skilled craftworkers, makers of blue hippo William, and millions of peasant farmers .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Top rulers and everyday workers in Egypt social pyramid",
+              "leftHeader": "TOP OF PYRAMID",
+              "rightHeader": "BASE OF PYRAMID",
+              "leftItems": [
+                {
+                  "title": "Pharaoh & Viziers",
+                  "sub": "Ruled land & laws"
+                },
+                {
+                  "title": "Priests & Scribes",
+                  "sub": "Temples & writing"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Craftworkers",
+                  "sub": "Made blue hippo art"
+                },
+                {
+                  "title": "Peasant Farmers",
+                  "sub": "Millions grew crops"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -2819,11 +2925,39 @@ window.UNIT_DATA = {
             "heading": "Egypt's Own Voices Unlocked",
             "date": "Since AD 1822",
             "img": "/units/ks2_ancient_egypt/assets/karnak_carved_hieroglyphs.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "3,000 Years of Scrolls & Temples Read Again",
             "connective": "Cracking that ancient code let Egyptians speak directly to modern historians.",
             "html": "Reading <strong>hieroglyphs</strong> unlocked royal temple walls, medical papyrus scrolls, and grain records across Egypt. Alongside mud-brick villages and <strong>Senet boards</strong>, scribes' words brought <strong>everyday Egyptian life</strong> alive.",
-            "spoken": "Cracking that ancient code let Egyptians speak directly to modern historians. <short pause> Reading hieroglyphs unlocked royal temple walls, medical papyrus scrolls, and grain records across Egypt. Alongside mud-brick villages and Senet boards , scribes' words brought everyday Egyptian life alive."
+            "spoken": "Cracking that ancient code let Egyptians speak directly to modern historians. <short pause> Reading hieroglyphs unlocked royal temple walls, medical papyrus scrolls, and grain records across Egypt. Alongside mud-brick villages and Senet boards , scribes' words brought everyday Egyptian life alive.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Cracking hieroglyphs unlocks 3,000 years of Egyptian voices",
+              "kicker": "SINCE AD 1822 • VOICES UNLOCKED",
+              "steps": [
+                {
+                  "label": "Code Cracked",
+                  "sub1": "Rosetta Stone",
+                  "sub2": "decoded in 1822",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Read Scrolls",
+                  "sub1": "Temple walls &",
+                  "sub2": "medical papyrus",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Daily Life",
+                  "sub1": "Grain lists &",
+                  "sub2": "voices unlocked",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Farmers and craftworkers lived in cool whitewashed mud-brick homes and played Senet, while Champollion used the three-script Rosetta Stone in 1822 to crack 700 hieroglyphs.",
@@ -3788,24 +3922,62 @@ window.UNIT_DATA = {
             "heading": "70 Days of Natron & Linen",
             "date": "70-Day Process",
             "img": "/units/ks2_ancient_egypt/assets/gilded_wooden_mummy_coffin.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "4 Canopic Jars, 40 Days in Natron & Shabtis",
             "connective": "Priests preserved the body carefully over seventy days while leaving the heart inside.",
             "html": "Organs went into four <strong>Canopic jars</strong> while dry <strong>natron salt</strong> soaked up moisture for forty days. Priests wrapped sweet-oiled skin in <strong>linen bandages</strong> with a heart scarab and shabti servants.",
             "paired_prose_hash": "9f5e75efe1",
-            "spoken": "Priests preserved the body carefully over seventy days while leaving the heart inside. <short pause> Organs went into four Canopic jars while dry natron salt soaked up moisture for forty days. Priests wrapped sweet-oiled skin in linen bandages with a heart scarab and shabti servants."
+            "spoken": "Priests preserved the body carefully over seventy days while leaving the heart inside. <short pause> Organs went into four Canopic jars while dry natron salt soaked up moisture for forty days. Priests wrapped sweet-oiled skin in linen bandages with a heart scarab and shabti servants.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "70-day mummification process using natron salt and linen",
+              "percent": 70,
+              "statText": "70d",
+              "gaugeLabel": "MUMMY",
+              "ringColor": "#7c3aed",
+              "fromTitle": "40 DAYS IN NATRON SALT",
+              "fromSub": "Organs placed in 4 Canopic jars",
+              "toTitle": "LINEN & LUCKY CHARMS",
+              "toSub": "Wrapped with scarab & shabtis"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Book of the Dead & Scales",
             "date": "Afterlife Trial",
             "img": "/units/ks2_ancient_egypt/assets/dendera_hathor_temple_corridor.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Heart Balanced Against Ma'at's Feather of Truth",
             "connective": "Painted Book of the Dead scrolls guided spirits to the golden scales.",
             "html": "In the Hall of Two Truths, <strong>Anubis</strong> weighed each heart against <strong>Ma'at's feather of truth</strong> while Thoth recorded the result. Heavy, unkind hearts faced fierce <strong>Ammit</strong> beside the scales!",
             "paired_prose_hash": "aacc8e1bae",
-            "spoken": "Painted Book of the Dead scrolls guided spirits to the golden scales. <short pause> In the Hall of Two Truths, Anubis weighed each heart against Ma'at's feather of truth while Thoth recorded the result. Heavy, unkind hearts faced fierce Ammit beside the scales!"
+            "spoken": "Painted Book of the Dead scrolls guided spirits to the golden scales. <short pause> In the Hall of Two Truths, Anubis weighed each heart against Ma'at's feather of truth while Thoth recorded the result. Heavy, unkind hearts faced fierce Ammit beside the scales!",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Weighing the heart against Ma’at’s feather of truth",
+              "leftHeader": "LIGHT KIND HEART",
+              "rightHeader": "HEAVY UNKIND HEART",
+              "leftItems": [
+                {
+                  "title": "Matches Feather",
+                  "sub": "Passes Ma’at’s test"
+                },
+                {
+                  "title": "Thoth Records",
+                  "sub": "Safe afterlife ahead"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Tips the Scales",
+                  "sub": "Weighed by Anubis"
+                },
+                {
+                  "title": "Faces Ammit",
+                  "sub": "Monster waits nearby"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4707,24 +4879,66 @@ window.UNIT_DATA = {
             "heading": "Nefertiti & Sun-Disc Aten",
             "date": "c. 1353–1336 BC",
             "img": "/units/ks2_ancient_egypt/assets/karnak_giant_hypostyle_columns.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "New Capital at Amarna & Thutmose's Painted Bust",
             "connective": "Over a century later, two royal reformers shocked Egypt's priests.",
             "html": "Pharaoh <strong>Akhenaten</strong> and powerful <strong>Queen Nefertiti</strong> turned from old temple gods to worship one sun-disc, <strong>Aten</strong>, at Amarna. Sculptor Thutmose carved Nefertiti's famous blue-crowned bust before priests restored Karnak.",
             "paired_prose_hash": "9bf026cc31",
-            "spoken": "Over a century later, two royal reformers shocked Egypt's priests. <short pause> Pharaoh Akhenaten and powerful Queen Nefertiti turned from old temple gods to worship one sun-disc, Aten , at Amarna. Sculptor Thutmose carved Nefertiti's famous blue-crowned bust before priests restored Karnak."
+            "spoken": "Over a century later, two royal reformers shocked Egypt's priests. <short pause> Pharaoh Akhenaten and powerful Queen Nefertiti turned from old temple gods to worship one sun-disc, Aten , at Amarna. Sculptor Thutmose carved Nefertiti's famous blue-crowned bust before priests restored Karnak.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Akhenaten and Nefertiti switch to sun-disc Aten at Amarna",
+              "kicker": "C. 1353–1336 BC • RELIGIOUS CHANGE",
+              "steps": [
+                {
+                  "label": "Old Gods",
+                  "sub1": "Many temple gods",
+                  "sub2": "at Karnak city",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "One Sun-Disc",
+                  "sub1": "Worship Aten at",
+                  "sub2": "new city Amarna",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Old Ways Back",
+                  "sub1": "Nefertiti bust &",
+                  "sub2": "Karnak restored",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Ramesses II & Kadesh Peace",
             "date": "1279–1213 BC",
             "img": "/units/ks2_ancient_egypt/assets/luxor_avenue_of_sphinxes.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "66-Year Reign & World's Oldest Written Treaty",
             "connective": "Then Ramesses II ruled for sixty-six years of chariots and giant stone temples.",
             "html": "After clashing with Hittite chariots at <strong>Kadesh</strong> in 1274 BC, <strong>Ramesses II</strong> signed the world's oldest surviving written <strong>peace treaty</strong> around 1259 BC. He also carved colossal statues at Abu Simbel.",
             "paired_prose_hash": "8a1884c744",
-            "spoken": "Then Ramesses II ruled for sixty-six years of chariots and giant stone temples. <short pause> After clashing with Hittite chariots at Kadesh in 1274 BC, Ramesses II signed the world's oldest surviving written peace treaty around 1259 BC. He also carved colossal statues at Abu Simbel."
+            "spoken": "Then Ramesses II ruled for sixty-six years of chariots and giant stone temples. <short pause> After clashing with Hittite chariots at Kadesh in 1274 BC, Ramesses II signed the world's oldest surviving written peace treaty around 1259 BC. He also carved colossal statues at Abu Simbel.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Ramesses II and the Hittites sign the world oldest peace treaty",
+              "leftTitle": "Ramesses II",
+              "leftRole": "Egyptian Pharaoh",
+              "leftNeed": "Fought at Kadesh",
+              "leftGive": "Signed 1259 BC pact",
+              "rightTitle": "Hittite Empire",
+              "rightRole": "Chariot Rivals",
+              "rightNeed": "Clashed in 1274 BC",
+              "rightGive": "Agreed lasting peace",
+              "centerLabel": "PEACE",
+              "bottomNote": "c. 1259 BC: World’s oldest surviving written peace treaty"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -5622,24 +5836,50 @@ window.UNIT_DATA = {
             "heading": "Boy-King Hidden Under Rubble",
             "date": "1332–1323 BC",
             "img": "/units/ks2_ancient_egypt/assets/valley_of_the_kings_cliffs.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "KV62 Steps Buried Safely in Valley of the Kings",
             "connective": "Why did Tutankhamun's tomb survive, and how did pharaonic Egypt end?",
             "html": "Crowned aged nine, boy-pharaoh <strong>Tutankhamun</strong> restored traditional gods before dying aged nineteen in 1323 BC. Later builders dumped limestone rubble over tomb <strong>KV62</strong> in the <strong>Valley of the Kings</strong>, hiding it from robbers!",
             "paired_prose_hash": "e985bfb624",
-            "spoken": "Why did Tutankhamun's tomb survive, and how did pharaonic Egypt end? <short pause> Crowned aged nine, boy-pharaoh Tutankhamun restored traditional gods before dying aged nineteen in 1323 BC. Later builders dumped limestone rubble over tomb KV62 in the Valley of the Kings , hiding it from robbers!"
+            "spoken": "Why did Tutankhamun's tomb survive, and how did pharaonic Egypt end? <short pause> Crowned aged nine, boy-pharaoh Tutankhamun restored traditional gods before dying aged nineteen in 1323 BC. Later builders dumped limestone rubble over tomb KV62 in the Valley of the Kings , hiding it from robbers!",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Tutankhamun crowned aged nine and hidden safely in tomb KV62",
+              "percent": 55,
+              "statText": "Age 9",
+              "gaugeLabel": "BOY-KING",
+              "ringColor": "#d97706",
+              "fromTitle": "SHORT 10-YEAR REIGN",
+              "fromSub": "Restored old gods; died aged 19",
+              "toTitle": "HIDDEN UNDER RUBBLE",
+              "toSub": "Limestone hid KV62 from robbers"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Cleopatra VII & Mighty Rome",
             "date": "332–30 BC",
             "img": "/images/upgraded/ks2-world/egypt_l6_blk3_philae_temple_of_isis.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "9 Languages Spoken Before Rome Conquers in 30 BC",
             "connective": "Centuries after Tutankhamun, Greek-speaking Ptolemaic rulers governed from coastal Alexandria.",
             "html": "After Alexander founded <strong>Alexandria</strong>, wise Ptolemaic ruler <strong>Queen Cleopatra VII</strong> spoke Egyptian alongside eight other languages. In <strong>30 BC</strong>, however, Roman armies defeated Cleopatra's fleet and ended pharaonic rule.",
             "paired_prose_hash": "f3e99a6e0d",
-            "spoken": "Centuries after Tutankhamun, Greek-speaking Ptolemaic rulers governed from coastal Alexandria. <short pause> After Alexander founded Alexandria , wise Ptolemaic ruler Queen Cleopatra VII spoke Egyptian alongside eight other languages. In 30 BC , however, Roman armies defeated Cleopatra's fleet and ended pharaonic rule."
+            "spoken": "Centuries after Tutankhamun, Greek-speaking Ptolemaic rulers governed from coastal Alexandria. <short pause> After Alexander founded Alexandria , wise Ptolemaic ruler Queen Cleopatra VII spoke Egyptian alongside eight other languages. In 30 BC , however, Roman armies defeated Cleopatra's fleet and ended pharaonic rule.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Queen Cleopatra VII faces the growing power of Rome",
+              "leftTitle": "Cleopatra VII",
+              "leftRole": "Egypt’s Last Queen",
+              "leftNeed": "Spoke 9 languages",
+              "leftGive": "Ruled Alexandria",
+              "rightTitle": "Mighty Rome",
+              "rightRole": "Growing Empire",
+              "rightNeed": "Defeated her fleet",
+              "rightGive": "Conquered in 30 BC",
+              "centerLabel": "CLASH",
+              "bottomNote": "30 BC: Rome conquers Egypt and ends pharaoh rule"
+            }
           },
           {
             "badge": "Stage 3",

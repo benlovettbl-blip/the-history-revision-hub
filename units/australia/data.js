@@ -2031,14 +2031,41 @@ export default {
             "heading": "Secret Admiralty Orders",
             "date": "1768–1769",
             "img": "/images/james_cook.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "HMS Endeavour Carried Locked Royal Orders",
             "html": "In 1768, <strong>James Cook</strong> sailed on HMS Endeavour to observe Venus. Secret <strong>Admiralty orders</strong> told him to find and claim the <strong>Great Southern Land</strong>.",
             "spoken": "Why did Britain claim eastern Australia and call it terra nullius? <short pause> In 1768, James Cook sailed on HMS Endeavour to observe Venus. Secret Admiralty orders told him to find and claim the Great Southern Land .",
             "badge": "Stage 1",
             "paired_prose_hash": "708fb3bbde",
             "connective": "Why did Britain claim eastern Australia and call it terra nullius?",
-            "prose_hash": "708fb3bbde"
+            "prose_hash": "708fb3bbde",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1768–1769 • ENDEAVOUR’S TWO GOALS",
+              "steps": [
+                {
+                  "label": "Venus Transit",
+                  "sub1": "Public science",
+                  "sub2": "voyage to Tahiti",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Locked Orders",
+                  "sub1": "Secret Admiralty",
+                  "sub2": "instructions",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Southern Land",
+                  "sub1": "Find & claim",
+                  "sub2": "great continent",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "heading": "Tupaia’s Star Navigation",
@@ -2070,39 +2097,88 @@ export default {
             "heading": "Possession Island Claim",
             "date": "August 1770",
             "img": "/images/ks3_aus/aus_l1_s3_cook_endeavour_journal_august_1770.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Claimed Without First Nations Consent",
             "html": "In August 1770, Cook raised the Union Jack on <strong>Possession Island</strong> for <strong>King George III</strong>. He broke orders saying land needed <strong>Indigenous consent</strong>.",
             "spoken": "Four months later, Cook broke his own instructions. <short pause> In August 1770, Cook raised the Union Jack on Possession Island for King George III . He broke orders saying land needed Indigenous consent .",
             "badge": "Stage 4",
             "paired_prose_hash": "5dcf5e2d28",
             "connective": "Four months later, Cook broke his own instructions.",
-            "prose_hash": "5dcf5e2d28"
+            "prose_hash": "5dcf5e2d28",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Admiralty Rule",
+              "leftRole": "Secret Orders",
+              "leftNeed": "Local consent",
+              "leftGive": "Respect peoples",
+              "rightTitle": "Captain Cook",
+              "rightRole": "Aug 1770 Claim",
+              "rightNeed": "Claim for George III",
+              "rightGive": "Broke consent rule",
+              "centerLabel": "1770",
+              "bottomNote": "August 1770: Possession Island claimed with zero consent"
+            }
           },
           {
             "heading": "The Myth of Terra Nullius",
             "date": "1770–1788",
             "img": "/images/sir_william_blackstone_1774.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Zero Treaties Signed With Clan Elders",
             "html": "Seeing no European fences or ploughs, British lawyers called Australia <strong>terra nullius</strong>—nobody’s land—signing <strong>zero treaties</strong> and stripping <strong>Indigenous land rights</strong>.",
             "spoken": "British lawyers then turned false reports into law. <short pause> Seeing no European fences or ploughs, British lawyers called Australia terra nullius, nobody’s land, signing zero treaties and stripping Indigenous land rights .",
             "badge": "Stage 5",
             "paired_prose_hash": "d0bc61b685",
             "connective": "British lawyers then turned false reports into law.",
-            "prose_hash": "d0bc61b685"
+            "prose_hash": "d0bc61b685",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TERRA NULLIUS MYTH",
+              "leftItems": [
+                {
+                  "title": "No Euro Fences",
+                  "sub": "Ignored clan land care"
+                },
+                {
+                  "title": "Nobody’s Land",
+                  "sub": "False British legal myth"
+                }
+              ],
+              "rightHeader": "FIRST NATIONS COST",
+              "rightItems": [
+                {
+                  "title": "Zero Treaties",
+                  "sub": "No clan elders consulted"
+                },
+                {
+                  "title": "Rights Stripped",
+                  "sub": "Sovereignty denied"
+                }
+              ]
+            }
           },
           {
             "heading": "Two Centuries of Dispossession",
             "date": "From 1788",
             "img": "/images/botany_bay_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Over 250 First Nations Stripped of Sovereignty",
             "html": "That false <strong>terra nullius</strong> claim let Britain send convict ships in 1788 without permission. It began two centuries of <strong>Indigenous dispossession</strong> across <strong>ancestral country</strong>.",
             "spoken": "That legal lie shaped modern Australian history. <short pause> That false terra nullius claim let Britain send convict ships in 1788 without permission. It began two centuries of Indigenous dispossession across ancestral country .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "That legal lie shaped modern Australian history."
+            "connective": "That legal lie shaped modern Australian history.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "250+",
+              "gaugeLabel": "NATIONS",
+              "ringColor": "#991b1b",
+              "fromTitle": "FALSE TERRA NULLIUS",
+              "fromSub": "No permission sought in 1788",
+              "toTitle": "200 YRS DISPOSSESSION",
+              "toSub": "250+ First Nations lost land"
+            }
           }
         ],
         "takeaway": "Guided by Tupaia, Cook claimed eastern Australia without consent in 1770, and British lawyers used the myth of terra nullius to seize First Nations land.",
@@ -3995,27 +4071,65 @@ export default {
             "heading": "Sailing the First Fleet",
             "date": "1787–1788",
             "img": "/images/first_fleet_portsmouth_1787.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "11 Ships, 750+ Convicts & 15,000 Miles",
             "html": "Governor <strong>Arthur Phillip</strong> led <strong>11 ships</strong> and over 750 convicts across 15,000 miles. Strict clean water and fresh air kept <strong>voyage deaths below fifty</strong>.",
             "spoken": "In May 1787, the First Fleet set sail. <short pause> Governor Arthur Phillip led 11 ships and over 750 convicts across 15,000 miles. Strict clean water and fresh air kept voyage deaths below fifty .",
             "badge": "Stage 2",
             "paired_prose_hash": "5d20351296",
             "connective": "In May 1787, the First Fleet set sail.",
-            "prose_hash": "5d20351296"
+            "prose_hash": "5d20351296",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 82,
+              "statText": "750+",
+              "gaugeLabel": "CONVICTS",
+              "ringColor": "#1e40af",
+              "fromTitle": "11 SHIPS • 15k MILES",
+              "fromSub": "Arthur Phillip led 1787 fleet",
+              "toTitle": "CLEAN WATER & AIR",
+              "toSub": "Kept voyage deaths below 50"
+            }
           },
           {
             "heading": "Moving to Sydney Cove",
             "date": "Jan 1788",
             "img": "/images/first_fleet_botany_bay_1788.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Flag Raised at Port Jackson on 26 Jan 1788",
             "html": "Botany Bay proved swampy, shallow, and unsafe. Phillip rowed north to <strong>Port Jackson</strong>, founding <strong>Sydney Cove</strong> beside fresh water on <strong>26 January 1788</strong>.",
             "spoken": "Yet Botany Bay was unfit for a town. <short pause> Botany Bay proved swampy, shallow, and unsafe. Phillip rowed north to Port Jackson , founding Sydney Cove beside fresh water on the twenty-sixth of January 1788 .",
             "badge": "Stage 3",
             "paired_prose_hash": "da43ded7de",
             "connective": "Yet Botany Bay was unfit for a town.",
-            "prose_hash": "da43ded7de"
+            "prose_hash": "da43ded7de",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "JAN 1788 • BOTANY BAY TO SYDNEY",
+              "steps": [
+                {
+                  "label": "Botany Bay",
+                  "sub1": "Swampy, shallow",
+                  "sub2": "& unsafe bay",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Port Jackson",
+                  "sub1": "Phillip rows",
+                  "sub2": "to deep harbour",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Sydney Cove",
+                  "sub1": "26 Jan 1788",
+                  "sub2": "by fresh stream",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "heading": "The Starvation Years",
@@ -4034,27 +4148,65 @@ export default {
             "heading": "The Lash & Land Grants",
             "date": "1788–1792",
             "img": "/images/arthur_phillip.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "30-Acre Land Grants Given to Freed Convicts",
             "html": "Guards flogged convicts with the <strong>cat-o’-nine-tails</strong>, yet Phillip gave freed <strong>emancipists</strong> 30-acre farms. Ex-convict <strong>James Ruse</strong> grew thriving wheat at Rose Hill.",
             "spoken": "Phillip combined harsh punishment with practical rewards. <short pause> Guards flogged convicts with the cat-o’-nine-tails , yet Phillip gave freed emancipists 30-acre farms. Ex-convict James Ruse grew thriving wheat at Rose Hill.",
             "badge": "Stage 5",
             "paired_prose_hash": "99238d3a09",
             "connective": "Phillip combined harsh punishment with practical rewards.",
-            "prose_hash": "99238d3a09"
+            "prose_hash": "99238d3a09",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "PENAL FLOGGINGS",
+              "leftItems": [
+                {
+                  "title": "Cat-o’-Nine-Tails",
+                  "sub": "Harsh convict discipline"
+                },
+                {
+                  "title": "Forced Labour",
+                  "sub": "Built early camp roads"
+                }
+              ],
+              "rightHeader": "EMANCIPIST FARMS",
+              "rightItems": [
+                {
+                  "title": "30-Acre Grants",
+                  "sub": "Given to freed convicts"
+                },
+                {
+                  "title": "James Ruse Wheat",
+                  "sub": "Thrived at Rose Hill"
+                }
+              ]
+            }
           },
           {
             "heading": "Open-Air Prison Becomes Colony",
             "date": "By 1792",
             "img": "/images/sydney_cove_1792.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 75%",
             "stat": "Self-Sufficient British Outpost on Eora Land",
             "html": "By 1792, convict sweat and <strong>emancipist farms</strong> saved New South Wales from collapse. Yet Britain’s growing survival pushed deeper onto <strong>Eora hunting and fishing lands</strong>.",
             "spoken": "By 1792, the struggling camp had survived. <short pause> By 1792, convict sweat and emancipist farms saved New South Wales from collapse. Yet Britain’s growing survival pushed deeper onto Eora hunting and fishing lands .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "By 1792, the struggling camp had survived."
+            "connective": "By 1792, the struggling camp had survived.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "NSW Colony",
+              "leftRole": "By 1792 Outpost",
+              "leftNeed": "Beat starvation",
+              "leftGive": "Expand grain farms",
+              "rightTitle": "Eora Country",
+              "rightRole": "Harbour Clans",
+              "rightNeed": "Hunting & fishing",
+              "rightGive": "Lands encroached",
+              "centerLabel": "1792",
+              "bottomNote": "By 1792: Convict & emancipist farms pushed onto Eora land"
+            }
           }
         ],
         "takeaway": "Sent to relieve Britain’s crowded prison hulks, First Fleet convicts survived near-starvation at Sydney Cove through harsh discipline and emancipist farms.",
@@ -5793,20 +5945,45 @@ export default {
             "heading": "65,000 Years of Custodianship",
             "date": "Pre-1788",
             "img": "/images/eora_rock_art_sydney.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Over 250 Language Nations Across Australia",
             "html": "For over <strong>65,000 years</strong>, more than 250 First Nations cared for country. Clans used <strong>fire-stick farming</strong> to renew grass and followed sacred <strong>Songlines</strong>.",
             "spoken": "How did Eora and Bidjigal clans experience and resist British colonisation? <short pause> For over 65,000 years , more than 250 First Nations cared for country. Clans used fire-stick farming to renew grass and followed sacred Songlines .",
             "badge": "Stage 1",
             "paired_prose_hash": "b746579555",
             "connective": "How did Eora and Bidjigal clans experience and resist British colonisation?",
-            "prose_hash": "b746579555"
+            "prose_hash": "b746579555",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "65,000+ YEARS CARE",
+              "leftItems": [
+                {
+                  "title": "250+ First Nations",
+                  "sub": "Distinct language lands"
+                },
+                {
+                  "title": "Fire-Stick Farming",
+                  "sub": "Renewed grass & game"
+                }
+              ],
+              "rightHeader": "SACRED CUSTODIANS",
+              "rightItems": [
+                {
+                  "title": "Sacred Songlines",
+                  "sub": "Guided country & law"
+                },
+                {
+                  "title": "Clan Elders",
+                  "sub": "Protected ancestral lore"
+                }
+              ]
+            }
           },
           {
             "heading": "The 1789 Smallpox Disaster",
             "date": "April 1789",
             "img": "/images/sydney_cove_1792.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 75%",
             "stat": "50% to 70% of Sydney’s Eora People Died",
             "html": "In April 1789, <strong>smallpox</strong> swept through Sydney Harbour clans lacking immunity. Killing <strong>50–70% of Eora people</strong>, the epidemic wiped out elders and <strong>sacred law</strong>.",
@@ -5814,7 +5991,18 @@ export default {
             "badge": "Stage 2",
             "paired_prose_hash": "a213908345",
             "connective": "One year after British arrival, disaster struck.",
-            "prose_hash": "a213908345"
+            "prose_hash": "a213908345",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 70,
+              "statText": "~70%",
+              "gaugeLabel": "EORA LOST",
+              "ringColor": "#991b1b",
+              "fromTitle": "APRIL 1789 SMALLPOX",
+              "fromSub": "Harbour clans lacked immunity",
+              "toTitle": "ELDERS & SACRED LAW",
+              "toSub": "50–70% of Sydney Eora died"
+            }
           },
           {
             "heading": "Bennelong: Caught in Between",
@@ -5846,7 +6034,7 @@ export default {
             "heading": "Hawkesbury River Frontier War",
             "date": "1795–1802",
             "img": "/images/spearing_of_arthur_phillip_1790.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 40%",
             "stat": "Pemulwuy Ambushed and Killed in 1802",
             "html": "Settler farms along the <strong>Hawkesbury River</strong> seized Dharug yam beds. Governor King issued <strong>shoot-on-sight orders</strong>, and an ambush killed <strong>Pemulwuy in 1802</strong>.",
@@ -5854,19 +6042,59 @@ export default {
             "badge": "Stage 5",
             "paired_prose_hash": "e24700119e",
             "connective": "Fighting soon spread along the fertile Hawkesbury River.",
-            "prose_hash": "e24700119e"
+            "prose_hash": "e24700119e",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1795–1802 • HAWKESBURY RIVER WAR",
+              "steps": [
+                {
+                  "label": "Yam Beds Lost",
+                  "sub1": "Farms seize",
+                  "sub2": "Dharug lands",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Shoot Orders",
+                  "sub1": "Governor King",
+                  "sub2": "escalates force",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "1802 Ambush",
+                  "sub1": "Pemulwuy killed",
+                  "sub2": "after 12-yr war",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "heading": "Invasion Met Fierce Resistance",
             "date": "By 1802",
             "img": "/images/gweagal_encounter.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "12 Years of Guerrilla Defence Around Sydney",
             "html": "Colonisation was never peaceful settlement. Despite <strong>smallpox</strong> and British muskets, <strong>Pemulwuy’s twelve-year campaign</strong> proved First Nations fiercely <strong>defended country</strong>.",
             "spoken": "Taken together, these frontier battles shattered the myth of peaceful settlement. <short pause> Colonisation was never peaceful settlement. Despite smallpox and British muskets, Pemulwuy’s twelve-year campaign proved First Nations fiercely defended country .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Taken together, these frontier battles shattered the myth of peaceful settlement."
+            "connective": "Taken together, these frontier battles shattered the myth of peaceful settlement.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "British Forces",
+              "leftRole": "Muskets & Settlers",
+              "leftNeed": "Hold Sydney farms",
+              "leftGive": "Armed river raids",
+              "rightTitle": "Pemulwuy’s War",
+              "rightRole": "Bidjigal & Clans",
+              "rightNeed": "Defend country",
+              "rightGive": "12-yr guerrilla war",
+              "centerLabel": "12 YRS",
+              "bottomNote": "By 1802: Twelve years of fierce First Nations defence"
+            }
           }
         ],
         "takeaway": "After smallpox killed over half of Sydney’s Eora people in 1789, Bennelong tried diplomacy while Pemulwuy led twelve years of fierce guerrilla resistance.",
@@ -7659,14 +7887,41 @@ export default {
             "heading": "Invading Van Diemen’s Land",
             "date": "1803–1824",
             "img": "/images/first_fleet_portsmouth_1787.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1804 Risdon Cove Cannon Fired on Palawa Hunt",
             "html": "In 1803, Britain colonised <strong>Van Diemen’s Land</strong> (Tasmania), home to 6,000 <strong>Palawa people</strong>. Soldiers fired cannon at <strong>Risdon Cove in 1804</strong>, sparking frontier war.",
             "spoken": "How did sheep farming and pastoral expansion drive violent frontier wars? <short pause> In 1803, Britain colonised Van Diemen’s Land (Tasmania), home to 6,000 Palawa people . Soldiers fired cannon at Risdon Cove in 1804 , sparking frontier war.",
             "badge": "Stage 1",
             "paired_prose_hash": "963331a626",
             "connective": "How did sheep farming and pastoral expansion drive violent frontier wars?",
-            "prose_hash": "963331a626"
+            "prose_hash": "963331a626",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1803–1824 • VAN DIEMEN’S LAND",
+              "steps": [
+                {
+                  "label": "1803 Colony",
+                  "sub1": "Britain enters",
+                  "sub2": "Palawa country",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Risdon Cove",
+                  "sub1": "1804 cannon shot",
+                  "sub2": "on Palawa hunt",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Frontier War",
+                  "sub1": "Island conflict",
+                  "sub2": "engulfs Tasmania",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "heading": "Martial Law & The Black Line",
@@ -7685,14 +7940,25 @@ export default {
             "heading": "Truganini & Wybalenna Exile",
             "date": "1830–1835",
             "img": "/images/eora_rock_art_sydney.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Over 150 of 200 Exiled Palawa Died in Camp",
             "html": "Hoping to save her people, <strong>Truganini</strong> helped persuade surviving Palawa clans to accept protection. Betrayed and exiled to damp <strong>Wybalenna camp</strong>, over <strong>150 died</strong>.",
             "spoken": "False promises achieved what British soldiers could not. <short pause> Hoping to save her people, Truganini helped persuade surviving Palawa clans to accept protection. Betrayed and exiled to damp Wybalenna camp , over 150 died .",
             "badge": "Stage 3",
             "paired_prose_hash": "c5eb8a5fbc",
             "connective": "False promises achieved what British soldiers could not.",
-            "prose_hash": "c5eb8a5fbc"
+            "prose_hash": "c5eb8a5fbc",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 75,
+              "statText": "150+",
+              "gaugeLabel": "DIED",
+              "ringColor": "#991b1b",
+              "fromTitle": "FALSE PROTECTION OFFER",
+              "fromSub": "Truganini hoped to save clans",
+              "toTitle": "DAMP WYBALENNA CAMP",
+              "toSub": "Over 150 of 200 Palawa died"
+            }
           },
           {
             "heading": "Squatters & Merino Wool Boom",
@@ -7711,26 +7977,64 @@ export default {
             "heading": "The Myall Creek Verdict",
             "date": "1838",
             "img": "/images/sir_william_blackstone_1774.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "28 Wirrayaraay Murdered • 7 Stockmen Hanged",
             "html": "In June 1838, white stockmen murdered <strong>28 unarmed Wirrayaraay people</strong> at <strong>Myall Creek</strong>. Governor Gipps prosecuted the killers, and <strong>seven white men were hanged</strong>.",
             "spoken": "In 1838, one brutal massacre reached a colonial court. <short pause> In June 1838, white stockmen murdered 28 unarmed Wirrayaraay people at Myall Creek . Governor Gipps prosecuted the killers, and seven white men were hanged .",
             "badge": "Stage 5",
             "paired_prose_hash": "11e464580c",
             "connective": "In 1838, one brutal massacre reached a colonial court.",
-            "prose_hash": "11e464580c"
+            "prose_hash": "11e464580c",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Myall Creek",
+              "leftRole": "June 1838 Massacre",
+              "leftNeed": "28 Wirrayaraay",
+              "leftGive": "Unarmed murdered",
+              "rightTitle": "Gov. Gipps",
+              "rightRole": "Crown Courts",
+              "rightNeed": "Prosecute killers",
+              "rightGive": "7 stockmen hanged",
+              "centerLabel": "1838",
+              "bottomNote": "1838 Myall Creek: 7 white killers tried and hanged"
+            }
           },
           {
             "heading": "Wool Wealth & Rural Silence",
             "date": "After 1838",
             "img": "/images/imperial_federation_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Frontier Violence Hidden Behind Settler Secrecy",
             "html": "Furious squatters vowed never to testify against white neighbours again. Massive <strong>colonial wool wealth</strong> expanded behind a grim wall of <strong>hidden frontier massacres</strong>.",
             "spoken": "Instead of stopping violence, the hangings bred secrecy. <short pause> Furious squatters vowed never to testify against white neighbours again. Massive colonial wool wealth expanded behind a grim wall of hidden frontier massacres .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Instead of stopping violence, the hangings bred secrecy."
+            "connective": "Instead of stopping violence, the hangings bred secrecy.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "COLONIAL WOOL BOOM",
+              "leftItems": [
+                {
+                  "title": "Merino Millions",
+                  "sub": "Supplied Yorkshire mills"
+                },
+                {
+                  "title": "Vast Wool Wealth",
+                  "sub": "Squatters seized plains"
+                }
+              ],
+              "rightHeader": "WALL OF SILENCE",
+              "rightItems": [
+                {
+                  "title": "Settler Secrecy",
+                  "sub": "Refused court testimony"
+                },
+                {
+                  "title": "Hidden Massacres",
+                  "sub": "Frontier killings hushed"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Martial law devastated Tasmania’s Palawa clans, while mainland Merino squatters seized Indigenous country and hid killings after the 1838 Myall Creek trials.",
@@ -9453,7 +9757,7 @@ export default {
             "heading": "Gold Fever Triples Population",
             "date": "1851–1853",
             "img": "/images/aus_gold_rush.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 60%",
             "stat": "Population Tripled to 1.2 Million in 10 Years",
             "html": "Rich 1851 gold strikes at <strong>Ballarat and Bendigo</strong> sparked mass migration, tripling Australia’s population to <strong>1.2 million</strong> and enriching grand <strong>Melbourne</strong>.",
@@ -9461,13 +9765,24 @@ export default {
             "badge": "Stage 1",
             "paired_prose_hash": "4e4e8bff1b",
             "connective": "How did the Gold Rush and Eureka Stockade reshape Australia, and who was left out?",
-            "prose_hash": "4e4e8bff1b"
+            "prose_hash": "4e4e8bff1b",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "1.2m",
+              "gaugeLabel": "PEOPLE",
+              "ringColor": "#b45309",
+              "fromTitle": "1851 GOLD RUSH STRIKES",
+              "fromSub": "Ballarat & Bendigo drew crowds",
+              "toTitle": "POPULATION TRIPLED",
+              "toSub": "1.2m people & rich Melbourne"
+            }
           },
           {
             "heading": "Hated 30-Shilling Licence Hunts",
             "date": "1853–1854",
             "img": "/images/ballarat_gold.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 65%",
             "stat": "30 Shillings Every Month — Gold or Empty Pit",
             "html": "Victoria forced every miner to pay a <strong>30-shilling monthly licence</strong> even if they found nothing. Armed police staged <strong>digger hunts</strong>, yet miners had <strong>no vote</strong>.",
@@ -9475,20 +9790,60 @@ export default {
             "badge": "Stage 2",
             "paired_prose_hash": "9cefe99c5d",
             "connective": "Angry miners soon clashed with colonial police.",
-            "prose_hash": "9cefe99c5d"
+            "prose_hash": "9cefe99c5d",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Gold Police",
+              "leftRole": "Victoria Colony",
+              "leftNeed": "30s monthly fee",
+              "leftGive": "Armed digger hunts",
+              "rightTitle": "Ballarat Miners",
+              "rightRole": "Taxed Diggers",
+              "rightNeed": "Pay on empty pits",
+              "rightGive": "Denied any vote",
+              "centerLabel": "30s",
+              "bottomNote": "1853–54: Hated 30-shilling monthly licence & zero vote"
+            }
           },
           {
             "heading": "The Eureka Stockade Rebellion",
             "date": "3 Dec 1854",
             "img": "/images/doudiet_southern_cross_eureka_1854.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "22 Diggers Killed • Secret Ballot & Votes Won",
             "html": "Ballarat miners built the <strong>Eureka Stockade</strong> under the <strong>Southern Cross flag</strong>. Redcoats crushed the camp in fifteen minutes, yet public fury won <strong>male voting rights</strong>.",
             "spoken": "At Ballarat, protest exploded into armed rebellion. <short pause> Ballarat miners built the Eureka Stockade under the Southern Cross flag . Redcoats crushed the camp in fifteen minutes, yet public fury won male voting rights .",
             "badge": "Stage 3",
             "paired_prose_hash": "e0074b6a82",
             "connective": "At Ballarat, protest exploded into armed rebellion.",
-            "prose_hash": "e0074b6a82"
+            "prose_hash": "e0074b6a82",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "3 DEC 1854 • EUREKA STOCKADE",
+              "steps": [
+                {
+                  "label": "Southern Cross",
+                  "sub1": "Miners build",
+                  "sub2": "Eureka Stockade",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "15-Min Storm",
+                  "sub1": "Redcoats kill",
+                  "sub2": "22 Ballarat men",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Votes Won",
+                  "sub1": "Public fury wins",
+                  "sub2": "male ballots",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "heading": "Chinese Miners & 1901 Ban",
@@ -9521,13 +9876,38 @@ export default {
             "heading": "Equal Votes & Native Title",
             "date": "Modern Legacy",
             "img": "/images/imperial_federation_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Over 200 Years From Terra Nullius to Mabo",
             "html": "Eureka won ballots for white men in 1854, while <strong>1901 Federation</strong> shut others out. Only Indigenous campaigning finally won <strong>citizenship</strong> and legal <strong>Native Title</strong>.",
             "spoken": "Australia’s struggle for equal rights took another century. <short pause> Eureka won ballots for white men in 1854, while 1901 Federation shut others out. Only Indigenous campaigning finally won citizenship and legal Native Title .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Australia’s struggle for equal rights took another century."
+            "connective": "Australia’s struggle for equal rights took another century.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1854–1901 LIMITS",
+              "leftItems": [
+                {
+                  "title": "White Male Votes",
+                  "sub": "Won after Eureka 1854"
+                },
+                {
+                  "title": "1901 Federation",
+                  "sub": "White Australia Policy"
+                }
+              ],
+              "rightHeader": "INDIGENOUS RIGHTS",
+              "rightItems": [
+                {
+                  "title": "Citizenship Won",
+                  "sub": "Decades of campaigning"
+                },
+                {
+                  "title": "1992 Mabo Ruling",
+                  "sub": "Recognised Native Title"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "The 1854 Eureka Stockade won votes for white men, while Chinese migrants faced the 1901 White Australia ban and First Nations fought until 1992 for Native Title.",

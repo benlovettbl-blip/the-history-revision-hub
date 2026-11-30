@@ -15095,7 +15095,7 @@ export default {
             "svgConfig": {
               "type": "pact",
               "leftIcon": "gov",
-              "leftTitle": "Rich Industrialists",
+              "leftTitle": "Big Business",
               "leftRole": "Thyssen & Krupp",
               "leftNeed": "Fear Communist KPD",
               "leftGive": "Fund Nazi campaigns",

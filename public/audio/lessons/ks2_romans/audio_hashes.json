@@ -3,10 +3,10 @@
   "voiceKey": "female_historian",
   "blocks": {
     "lesson_6_b1": {
-      "hash": "7f6555883c8c8d25",
-      "bytes": 167180,
-      "words": 78,
-      "updatedAt": "2026-11-23T20:31:43.654Z"
+      "hash": "3d26d6d084660ceb",
+      "bytes": 156140,
+      "words": 75,
+      "updatedAt": "2026-11-30T07:25:19.100Z"
     },
     "lesson_6_b2": {
       "hash": "515a564cc5cc91a8",
@@ -15,10 +15,10 @@
       "updatedAt": "2026-11-23T20:31:44.139Z"
     },
     "lesson_6_b3": {
-      "hash": "a9b7fb132aa215d0",
-      "bytes": 182828,
-      "words": 81,
-      "updatedAt": "2026-11-23T20:31:44.680Z"
+      "hash": "fd4bcbc3aae94e3e",
+      "bytes": 181868,
+      "words": 84,
+      "updatedAt": "2026-11-30T07:25:19.494Z"
     },
     "lesson_1_b1": {
       "hash": "d28881d96bcdb68d",
@@ -33,10 +33,10 @@
       "updatedAt": "2026-11-23T20:31:53.087Z"
     },
     "lesson_1_b3": {
-      "hash": "4c389740a10f6da0",
-      "bytes": 163148,
-      "words": 78,
-      "updatedAt": "2026-11-23T20:31:53.525Z"
+      "hash": "2609c3b83be7130b",
+      "bytes": 151436,
+      "words": 74,
+      "updatedAt": "2026-11-30T07:25:15.310Z"
     },
     "lesson_2_b1": {
       "hash": "02b4a53329f5a7ad",
@@ -45,16 +45,16 @@
       "updatedAt": "2026-11-23T20:31:53.968Z"
     },
     "lesson_2_b2": {
-      "hash": "aa1afc5582c0d3d5",
-      "bytes": 160268,
-      "words": 78,
-      "updatedAt": "2026-11-23T20:31:54.408Z"
+      "hash": "62c9d04a3fb60505",
+      "bytes": 154508,
+      "words": 79,
+      "updatedAt": "2026-11-30T07:25:15.672Z"
     },
     "lesson_2_b3": {
-      "hash": "5e6e1a0e608e94f9",
-      "bytes": 173132,
-      "words": 82,
-      "updatedAt": "2026-11-23T20:31:54.870Z"
+      "hash": "7fb6220c224a6410",
+      "bytes": 203756,
+      "words": 83,
+      "updatedAt": "2026-11-30T07:25:16.084Z"
     },
     "lesson_3_b1": {
       "hash": "227ee1a62afe4140",
@@ -63,10 +63,10 @@
       "updatedAt": "2026-11-23T20:31:55.351Z"
     },
     "lesson_3_b2": {
-      "hash": "9efd9037b85df54f",
-      "bytes": 173708,
-      "words": 83,
-      "updatedAt": "2026-11-23T20:31:55.795Z"
+      "hash": "c9889aaed4f3525d",
+      "bytes": 193772,
+      "words": 86,
+      "updatedAt": "2026-11-30T07:25:16.477Z"
     },
     "lesson_3_b3": {
       "hash": "88f20db164d2345b",
@@ -75,40 +75,40 @@
       "updatedAt": "2026-11-23T20:31:56.286Z"
     },
     "lesson_4_b1": {
-      "hash": "a8572b6336945685",
-      "bytes": 167180,
-      "words": 78,
-      "updatedAt": "2026-11-23T20:31:56.832Z"
+      "hash": "00d6b516b6fe9281",
+      "bytes": 164396,
+      "words": 77,
+      "updatedAt": "2026-11-30T07:25:16.841Z"
     },
     "lesson_4_b2": {
-      "hash": "25ed956088405ed1",
-      "bytes": 158732,
-      "words": 76,
-      "updatedAt": "2026-11-23T20:31:57.295Z"
+      "hash": "c759482e4ed45f3d",
+      "bytes": 146156,
+      "words": 73,
+      "updatedAt": "2026-11-30T07:25:17.195Z"
     },
     "lesson_4_b3": {
-      "hash": "17c288f86b9e569e",
-      "bytes": 173132,
-      "words": 77,
-      "updatedAt": "2026-11-23T20:31:57.779Z"
+      "hash": "5daa54e673204158",
+      "bytes": 167276,
+      "words": 79,
+      "updatedAt": "2026-11-30T07:25:17.592Z"
     },
     "lesson_5_b1": {
-      "hash": "146e19017dfbab57",
-      "bytes": 179372,
-      "words": 80,
-      "updatedAt": "2026-11-23T20:31:58.267Z"
+      "hash": "2eb101cae8617670",
+      "bytes": 175436,
+      "words": 78,
+      "updatedAt": "2026-11-30T07:25:18.009Z"
     },
     "lesson_5_b2": {
-      "hash": "05360456a1bd4b4e",
-      "bytes": 162572,
-      "words": 76,
-      "updatedAt": "2026-11-23T20:31:58.732Z"
+      "hash": "4b325b4c6ee35b0c",
+      "bytes": 165068,
+      "words": 81,
+      "updatedAt": "2026-11-30T07:25:18.399Z"
     },
     "lesson_5_b3": {
-      "hash": "947b68ff0b6190d9",
-      "bytes": 169772,
-      "words": 80,
-      "updatedAt": "2026-11-23T20:31:59.221Z"
+      "hash": "4364b929a127ccec",
+      "bytes": 156236,
+      "words": 70,
+      "updatedAt": "2026-11-30T07:25:18.758Z"
     }
   }
 }

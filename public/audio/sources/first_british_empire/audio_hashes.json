@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_sC": {
+      "hash": "5abc9a9fd2eb52db",
+      "bytes": 156812,
+      "voiceKey": "female_historian",
+      "badge": "Ghulam Husain Khan Tabatabai on…",
+      "updatedAt": "2026-11-30T07:48:04.731Z"
+    },
+    "lesson_3_sB": {
+      "hash": "70cd3e1d43b9f2ea",
+      "bytes": 131468,
+      "voiceKey": "female_historian",
+      "badge": "Mary Prince Rebukes Claims That…",
+      "updatedAt": "2026-11-30T07:48:05.152Z"
+    },
+    "lesson_4_sD": {
+      "hash": "354c36d639cee28f",
+      "bytes": 95852,
+      "voiceKey": "female_historian",
+      "badge": "Phillis Wheatley Writes to Moheg…",
+      "updatedAt": "2026-11-30T07:48:05.523Z"
+    },
+    "lesson_7_sC": {
+      "hash": "6e987bf1e30e2325",
+      "bytes": 118604,
+      "voiceKey": "female_historian",
+      "badge": "Deacon Samuel Sharpe’s Final Wor…",
+      "updatedAt": "2026-11-30T07:48:05.913Z"
+    },
+    "lesson_7_sD": {
+      "hash": "c07ee2347944e143",
+      "bytes": 185996,
+      "voiceKey": "female_historian",
+      "badge": "Eighteen-Year-Old Apprentice Jam…",
+      "updatedAt": "2026-11-30T07:48:06.428Z"
+    },
+    "lesson_1_sE": {
+      "hash": "1763c4fb17ecabca",
+      "bytes": 279308,
+      "voiceKey": "male_historian",
+      "badge": "Benjamin West’s Painting of the…",
+      "updatedAt": "2026-11-30T07:48:16.319Z"
+    },
+    "lesson_2_sC": {
+      "hash": "c7b1a135de560ba5",
+      "bytes": 146636,
+      "voiceKey": "male_historian",
+      "badge": "Olaudah Equiano Describes Below…",
+      "updatedAt": "2026-11-30T07:48:16.765Z"
+    },
+    "lesson_2_sD": {
+      "hash": "28c9e40e5f45767d",
+      "bytes": 165164,
+      "voiceKey": "male_historian",
+      "badge": "Ottobah Cugoano Condemns Chattel…",
+      "updatedAt": "2026-11-30T07:48:17.272Z"
+    },
+    "lesson_4_sB": {
+      "hash": "aaa2620f14a45645",
+      "bytes": 83564,
+      "voiceKey": "male_historian",
+      "badge": "Ojibwe Chief Minavavana Confront…",
+      "updatedAt": "2026-11-30T07:48:17.641Z"
+    },
+    "lesson_5_sE": {
+      "hash": "d6dd91e81dd01f0e",
+      "bytes": 142508,
+      "voiceKey": "male_historian",
+      "badge": "Boston King Recalls the Terror o…",
+      "updatedAt": "2026-11-30T07:48:18.092Z"
+    },
+    "lesson_6_sC": {
+      "hash": "698338553e598d55",
+      "bytes": 110540,
+      "voiceKey": "male_historian",
+      "badge": "Frontispiece of The Interesting…",
+      "updatedAt": "2026-11-30T07:48:18.524Z"
+    },
+    "lesson_6_sD": {
+      "hash": "2d95b047e867b82d",
+      "bytes": 100460,
+      "voiceKey": "male_historian",
+      "badge": "General Toussaint Louverture’s C…",
+      "updatedAt": "2026-11-30T07:48:18.866Z"
+    }
+  }
+}

@@ -1767,42 +1767,110 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "1917 Intervention & Rival Economies",
+            "heading": "1917 Clashes & Rival Economies",
             "date": "1917–1924",
             "img": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Private Free Markets vs Moscow State Planning",
             "html": "After the <strong>1917 Bolshevik Revolution</strong>, Allied troops aided White armies in 1918. Beyond old scars, US <strong>free-market capitalism</strong> clashed with Soviet <strong>state-planned socialism</strong>.",
             "spoken": "Why could Capitalism and Communism never peacefully coexist? <short pause> After the 1917 Bolshevik Revolution , Allied troops aided White armies in 1918. Beyond old scars, US free-market capitalism clashed with Soviet state-planned socialism .",
             "paired_prose_hash": "dba80ce189",
             "connective": "Why could Capitalism and Communism never peacefully coexist?",
-            "prose_hash": "dba80ce189"
+            "prose_hash": "dba80ce189",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "1917 revolution to rival economies flow",
+              "kicker": "1917–1924 • ROOTS OF MISTRUST",
+              "steps": [
+                {
+                  "label": "1917 Revolt",
+                  "sub1": "Bolsheviks",
+                  "sub2": "seize Russia",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Allied Troops",
+                  "sub1": "Aid White army",
+                  "sub2": "in 1918 war",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Rival Systems",
+                  "sub1": "Free markets vs",
+                  "sub2": "state planning",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Democracy vs One-Party Rule",
             "date": "1920s–1930s",
             "img": "/images/cold_war/vladimir_lenin_speech_1920.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Free Multi-Party Votes vs Politburo Dictatorship",
             "html": "Politics widened the gulf. Americans prized <strong>multi-party democracy</strong> and a free press, whereas the Communist Party <strong>Politburo</strong> ruled the USSR as a <strong>one-party dictatorship</strong>.",
             "spoken": "Competing political systems sharpened this economic divide. <short pause> Politics widened the gulf. Americans prized multi-party democracy and a free press, whereas the Communist Party Politburo ruled the USSR as a one-party dictatorship .",
             "paired_prose_hash": "b25dea1f6e",
-            "connective": "Competing political systems sharpened this economic divide."
+            "connective": "Competing political systems sharpened this economic divide.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "US democracy versus Soviet one-party rule",
+              "leftHeader": "US DEMOCRACY",
+              "leftItems": [
+                {
+                  "title": "Multi-Party Votes",
+                  "sub": "Voters choose leaders"
+                },
+                {
+                  "title": "Free Press",
+                  "sub": "Open public debate"
+                }
+              ],
+              "rightHeader": "SOVIET ONE-PARTY",
+              "rightItems": [
+                {
+                  "title": "Politburo Rule",
+                  "sub": "Communist dictatorship"
+                },
+                {
+                  "title": "State Censorship",
+                  "sub": "Rival parties banned"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Munich & The 1939 Nazi-Soviet Pact",
             "date": "1938–1939",
             "img": "/images/cold_war/molotov_ribbentrop_pact_1939.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Aug 1939: Nazi-Soviet Pact Divides Poland",
             "html": "Excluded from the <strong>1938 Munich Agreement</strong>, Stalin suspected Western appeasement. In August 1939 he signed the <strong>Nazi-Soviet Pact</strong> dividing <strong>Poland</strong> with Hitler.",
             "spoken": "Pre-war appeasement and betrayal poisoned trust further. <short pause> Excluded from the 1938 Munich Agreement , Stalin suspected Western appeasement. In August 1939 he signed the Nazi-Soviet Pact dividing Poland with Hitler.",
             "paired_prose_hash": "26f3b96112",
             "connective": "Decades of pre-war betrayal poisoned trust further.",
-            "prose_hash": "26f3b96112"
+            "prose_hash": "26f3b96112",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "1939 Nazi-Soviet Pact diagram",
+              "leftTitle": "Joseph Stalin",
+              "leftRole": "Soviet Leader",
+              "leftNeed": "Shut out at Munich",
+              "leftGive": "Buys time to rearm",
+              "rightTitle": "Adolf Hitler",
+              "rightRole": "Nazi Dictator",
+              "rightNeed": "Avoids two-front war",
+              "rightGive": "Splits Poland 1939",
+              "centerLabel": "PACT",
+              "bottomNote": "Aug 1939: Nazi-Soviet Pact divides Poland between rivals"
+            }
           },
           {
             "badge": "Stage 4",
@@ -1835,11 +1903,23 @@ export default {
             "heading": "Peace Impossible, War Unlikely",
             "date": "By Early 1946",
             "img": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Two Armed Superpowers Lock Europe in Deadlock",
             "html": "With Hitler gone, clashing <strong>ideologies</strong>, bitter memories, and <strong>atomic fear</strong> split Europe into rival East and West spheres—where open peace proved impossible yet <strong>total war</strong> risked ruin.",
             "spoken": "The wartime partnership froze into Cold War deadlock. <short pause> With Hitler gone, clashing ideologies , bitter memories, and atomic fear split Europe into rival East and West spheres, where open peace proved impossible yet total war risked ruin.",
-            "connective": "The wartime partnership froze into Cold War deadlock."
+            "connective": "The wartime partnership froze into Cold War deadlock.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Bipolar division of Europe by 1946",
+              "percent": 50,
+              "statText": "50/50",
+              "gaugeLabel": "SPLIT",
+              "ringColor": "#1e40af",
+              "fromTitle": "WARTIME ALLIES (1945)",
+              "fromSub": "Hitler defeated across Europe",
+              "toTitle": "BIPOLAR DEADLOCK",
+              "toSub": "East & West spheres harden"
+            }
           }
         ],
         "takeaway": "Clashing capitalist and communist systems, pre-war betrayals, and atomic fear turned wartime allies into rival superpowers across ruined Europe.",
@@ -3444,12 +3524,24 @@ export default {
             "heading": "Broken Promises Over Poland",
             "date": "Feb–Mar 1945",
             "img": "/images/cold_war/yalta_agreement_document_1945.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "27 Million Soviet Dead Drive Buffer-Zone Demand",
             "html": "After losing <strong>27 million people</strong>, Stalin wanted a friendly Polish <strong>buffer zone</strong>. Despite promising free elections, he installed the communist <strong>Lublin Government</strong> and sidelined London Poles.",
             "spoken": "Beneath polite smiles lay a bitter clash over Poland. <short pause> After losing 27 million people , Stalin wanted a friendly Polish buffer zone . Despite promising free elections, he installed the communist Lublin Government and sidelined London Poles.",
             "paired_prose_hash": "59e3e9b9c0",
-            "connective": "Beneath polite smiles lay a bitter clash over Poland."
+            "connective": "Beneath polite smiles lay a bitter clash over Poland.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "27 million Soviet dead and Polish buffer zone",
+              "percent": 85,
+              "statText": "27M",
+              "gaugeLabel": "DEAD",
+              "ringColor": "#991b1b",
+              "fromTitle": "YALTA PROMISE (FEB)",
+              "fromSub": "Free Polish elections pledged",
+              "toTitle": "BUFFER ZONE (MAR)",
+              "toSub": "Lublin Communists installed"
+            }
           },
           {
             "badge": "Stage 3",
@@ -3469,26 +3561,68 @@ export default {
             "heading": "Truman’s Atomic Leverage",
             "date": "16–24 July 1945",
             "img": "/images/ks3_cold_war/cw_l2_s2_truman_stalin_molotov_potsdam_nara_198980.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Trinity Test Sparks Atomic Diplomacy at Potsdam",
             "html": "Backed by the secret <strong>Trinity nuclear test</strong> on 16 July, <strong>Truman</strong> warned Stalin of a powerful new weapon. Briefed by spies, <strong>Stalin</strong> felt Washington was trying to bully Moscow.",
             "spoken": "A secret desert explosion hardened American diplomacy at Potsdam. <short pause> Backed by the secret Trinity nuclear test on the sixteenth of July, Truman warned Stalin of a powerful new weapon. Briefed by spies, Stalin felt Washington was trying to bully Moscow.",
             "paired_prose_hash": "7859ea2bf5",
-            "connective": "A secret desert explosion hardened American diplomacy at Potsdam."
+            "connective": "A secret desert explosion hardened American diplomacy at Potsdam.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Trinity nuclear test and Potsdam atomic diplomacy",
+              "kicker": "JULY 1945 • ATOMIC DIPLOMACY",
+              "steps": [
+                {
+                  "label": "Trinity Test",
+                  "sub1": "16 July secret",
+                  "sub2": "US atom blast",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Truman Hints",
+                  "sub1": "Warns Stalin",
+                  "sub2": "of new weapon",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Deep Suspicion",
+                  "sub1": "Spies brief",
+                  "sub2": "defiant Moscow",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Clash Over German Reparations",
             "date": "July–Aug 1945",
             "img": "/images/cold_war/berlin_ruins_brandenburg_gate_1945.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "Stalin’s $20 Billion Reparations Demand Rejected",
             "html": "Stalin demanded <strong>$20 billion</strong> in German <strong>reparations</strong> to rebuild western Russia. Truman and Attlee refused, agreeing instead that each power would take resources mainly from <strong>its own zone</strong>.",
             "spoken": "Meanwhile, fierce arguments erupted over how Germany should pay. <short pause> Stalin demanded 20 dollars billion in German reparations to rebuild western Russia. Truman and Attlee refused, agreeing instead that each power would take resources mainly from its own zone .",
             "paired_prose_hash": "65901c5830",
-            "connective": "Meanwhile, fierce arguments erupted over how Germany should pay."
+            "connective": "Meanwhile, fierce arguments erupted over how Germany should pay.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Potsdam clash over German reparations",
+              "leftTitle": "Truman & Attlee",
+              "leftRole": "Western Leaders",
+              "leftNeed": "Rebuild German trade",
+              "leftGive": "Reject $20bn claim",
+              "rightTitle": "Joseph Stalin",
+              "rightRole": "Soviet Premier",
+              "rightNeed": "$20bn war damages",
+              "rightGive": "Strips own East zone",
+              "centerLabel": "CLASH",
+              "bottomNote": "July 1945: Each power takes reparations from its own zone"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -3496,12 +3630,38 @@ export default {
             "heading": "The Grand Alliance Collapses",
             "date": "Late 1945",
             "img": "/images/ks3_cold_war/cw_l2_s4_churchill_truman_stalin_potsdam_nara_198958.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "Rival Spheres of Influence Harden Across Europe",
             "html": "Once Nazi Germany fell, disputes over <strong>Polish elections</strong>, German reparations, and <strong>atomic diplomacy</strong> killed the wartime <strong>Grand Alliance</strong> and split Europe into rival spheres.",
             "spoken": "Within six months, the wartime alliance was effectively dead. <short pause> Once Nazi Germany fell, disputes over Polish elections , German reparations, and atomic diplomacy killed the wartime Grand Alliance and split Europe into rival spheres.",
-            "connective": "Within six months, the wartime alliance was effectively dead."
+            "connective": "Within six months, the wartime alliance was effectively dead.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Yalta unity versus Potsdam rift",
+              "leftHeader": "YALTA UNITY (FEB)",
+              "leftItems": [
+                {
+                  "title": "4 Occupation Zones",
+                  "sub": "Joint plan for Germany"
+                },
+                {
+                  "title": "United Nations",
+                  "sub": "Shared war on Nazi rule"
+                }
+              ],
+              "rightHeader": "POTSDAM RIFT (JULY)",
+              "rightItems": [
+                {
+                  "title": "Poland & Reparations",
+                  "sub": "Lublin regime & $20bn"
+                },
+                {
+                  "title": "Atomic Mistrust",
+                  "sub": "Rival spheres harden"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Between February and August 1945, Nazi defeat, leadership changes, atomic secrecy, and clashes over Poland and Germany broke the Grand Alliance.",
@@ -5126,37 +5286,103 @@ export default {
             "heading": "Churchill’s Iron Curtain Speech",
             "date": "March 1946",
             "img": "/images/cold_war/iron_curtain_churchill_speech_page.png",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Salami Tactics Create Soviet Satellite States",
             "html": "Using rigged votes and <strong>“salami tactics”</strong>, Moscow built loyal satellite states across Eastern Europe. At Fulton in March 1946, <strong>Winston Churchill</strong> warned an <strong>“iron curtain”</strong> split Europe.",
             "spoken": "How did the Berlin Blockade split Europe into two armed camps? <short pause> Using rigged votes and “salami tactics” , Moscow built loyal satellite states across Eastern Europe. At Fulton in March 1946, Winston Churchill warned an “iron curtain” split Europe.",
             "paired_prose_hash": "dd735ee981",
-            "connective": "How did the Berlin Blockade split Europe into two armed camps?"
+            "connective": "How did the Berlin Blockade split Europe into two armed camps?",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Salami tactics to Iron Curtain speech",
+              "kicker": "1945–1946 • IRON CURTAIN DESCENDS",
+              "steps": [
+                {
+                  "label": "Salami Tactics",
+                  "sub1": "Rigged votes",
+                  "sub2": "crush rivals",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Satellite Bloc",
+                  "sub1": "Loyal regimes",
+                  "sub2": "obey Moscow",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Fulton Speech",
+                  "sub1": "Churchill warns",
+                  "sub2": "of Iron Curtain",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Truman Doctrine & Marshall Aid",
             "date": "Mar–June 1947",
             "img": "/images/ks3_cold_war/cw_l3_s1_truman_doctrine_page1_nara_1947.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Over $13 Billion Rebuilds Western Europe",
             "html": "To protect Greece and Turkey, the <strong>Truman Doctrine</strong> pledged US aid to contain communism. Soon after, the <strong>Marshall Plan</strong> sent <strong>over $13 billion</strong> to rebuild Western Europe.",
             "spoken": "Washington answered Soviet expansion with money and containment. <short pause> To protect Greece and Turkey, the Truman Doctrine pledged US aid to contain communism. Soon after, the Marshall Plan sent over 13 dollars billion to rebuild Western Europe.",
             "paired_prose_hash": "203a43d908",
-            "connective": "Washington answered Soviet expansion with money and containment."
+            "connective": "Washington answered Soviet expansion with money and containment.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Marshall Plan 13 billion dollar aid",
+              "percent": 82,
+              "statText": "$13B+",
+              "gaugeLabel": "US AID",
+              "ringColor": "#1d4ed8",
+              "fromTitle": "TRUMAN DOCTRINE (MAR)",
+              "fromSub": "Contains communism in Greece",
+              "toTitle": "MARSHALL PLAN (JUNE)",
+              "toSub": "Rebuilds Western Europe"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Cominform & The Prague Coup",
             "date": "1947–Feb 1948",
             "img": "/images/cold_war/marshall_plan_aid_germany_1948.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Stalin Bans Satellites From Taking Marshall Aid",
             "html": "Branding US aid <strong>“dollar imperialism”</strong>, Stalin barred eastern states from taking it and founded <strong>Cominform</strong>. In February 1948, communists seized full power in the <strong>Prague Coup</strong>.",
             "spoken": "Stalin hit back by tightening Moscow’s grip across the East. <short pause> Branding US aid “dollar imperialism” , Stalin barred eastern states from taking it and founded Cominform . In February 1948, communists seized full power in the Prague Coup .",
             "paired_prose_hash": "7999e7ddf2",
-            "connective": "Stalin hit back by tightening Moscow’s grip across the East."
+            "connective": "Stalin hit back by tightening Moscow’s grip across the East.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Western Marshall recovery versus Stalin Cominform grip",
+              "leftHeader": "WESTERN RECOVERY",
+              "leftItems": [
+                {
+                  "title": "Marshall Grants",
+                  "sub": "$13bn boosts recovery"
+                },
+                {
+                  "title": "Trizonia & Mark",
+                  "sub": "Western zones unite"
+                }
+              ],
+              "rightHeader": "STALIN TIGHTENS GRIP",
+              "rightItems": [
+                {
+                  "title": "Cominform (1947)",
+                  "sub": "Bans US 'dollar' aid"
+                },
+                {
+                  "title": "Prague Coup (1948)",
+                  "sub": "Communists seize Czech"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -5189,11 +5415,25 @@ export default {
             "heading": "Europe Locked Into Armed Blocs",
             "date": "By May 1955",
             "img": "/images/cold_war/berlin_blockade_air_corridors_map.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "FRG & GDR Cement Cold War Border Across Europe",
             "html": "Stalin lifted the blockade in May 1949 without firing a shot, yet Europe now stood split behind the <strong>Iron Curtain</strong> into two rival economies, <strong>two German states</strong>, and two military alliances.",
             "spoken": "Europe now stood divided behind heavily armed borders. <short pause> Stalin lifted the blockade in May 1949 without firing a shot, yet Europe now stood split behind the Iron Curtain into two rival economies, two German states , and two military alliances.",
-            "connective": "Europe now stood divided behind heavily armed borders."
+            "connective": "Europe now stood divided behind heavily armed borders.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Division into NATO and Warsaw Pact blocs",
+              "leftTitle": "Western Bloc",
+              "leftRole": "US & 11 Allies",
+              "leftNeed": "West Germany (FRG)",
+              "leftGive": "Forms NATO (1949)",
+              "rightTitle": "Eastern Bloc",
+              "rightRole": "USSR & Satellites",
+              "rightNeed": "East Germany (GDR)",
+              "rightGive": "Warsaw Pact (1955)",
+              "centerLabel": "BLOCS",
+              "bottomNote": "May 1949–1955: Blockade ends, yet two armed blocs face off"
+            }
           }
         ],
         "takeaway": "US containment and Stalin’s failed 1948–49 Berlin Blockade split Germany in two and locked Europe into rival NATO and Warsaw Pact blocs.",
@@ -6918,13 +7158,41 @@ export default {
             "heading": "Castro, Cuba & Bay of Pigs",
             "date": "1959–Apr 1961",
             "img": "/images/cold_war/jfk_excomm_cabinet_room_1962.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "Cuba Lies Just 90 Miles Off the Florida Coast",
             "html": "After <strong>Fidel Castro</strong> seized US businesses in Cuba, Washington cut sugar trade. When Kennedy’s CIA-backed <strong>Bay of Pigs invasion</strong> failed in April 1961, Castro sought <strong>Soviet protection</strong>.",
             "spoken": "How close did the Cuban Missile Crisis come to nuclear war? <short pause> After Fidel Castro seized US businesses in Cuba, Washington cut sugar trade. When Kennedy’s CIA-backed Bay of Pigs invasion failed in April 1961, Castro sought Soviet protection .",
             "paired_prose_hash": "442cc97a48",
-            "connective": "How close did the Cuban Missile Crisis come to nuclear war?"
+            "connective": "How close did the Cuban Missile Crisis come to nuclear war?",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Castro, Bay of Pigs and Soviet alliance",
+              "kicker": "1959–1961 • CUBA TURNS TO MOSCOW",
+              "steps": [
+                {
+                  "label": "Castro Rules",
+                  "sub1": "Seizes US firms",
+                  "sub2": "US cuts sugar",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Bay of Pigs",
+                  "sub1": "Apr 1961 CIA",
+                  "sub2": "landing fails",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Soviet Shield",
+                  "sub1": "Castro seeks",
+                  "sub2": "Moscow's arms",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -6943,38 +7211,90 @@ export default {
             "heading": "Naval Quarantine & DEFCON 2",
             "date": "22–24 Oct 1962",
             "img": "/images/cold_war/us_navy_p2_neptune_cuban_missile_1962.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "US Navy Quarantines Cuba at DEFCON 2 Alert",
             "html": "Rejecting airstrikes that might spark war over Berlin, <strong>President Kennedy</strong> consulted <strong>ExComm</strong> and ordered a <strong>naval quarantine</strong> around Cuba on 22 October while US forces hit DEFCON 2.",
             "spoken": "For thirteen tense days, the world stood on the brink. <short pause> Rejecting airstrikes that might spark war over Berlin, President Kennedy consulted ExComm and ordered a naval quarantine around Cuba on the twenty-second of October while US forces hit DEFCON 2.",
             "paired_prose_hash": "6345799943",
-            "connective": "For thirteen tense days, the world stood on the brink."
+            "connective": "For thirteen tense days, the world stood on the brink.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "ExComm airstrike option versus naval quarantine",
+              "leftHeader": "REJECTED: AIRSTRIKE",
+              "leftItems": [
+                {
+                  "title": "Bomb Missile Sites",
+                  "sub": "Hawks urge swift attack"
+                },
+                {
+                  "title": "Berlin Retaliation",
+                  "sub": "Risked immediate WW3"
+                }
+              ],
+              "rightHeader": "CHOSEN: QUARANTINE",
+              "rightItems": [
+                {
+                  "title": "US Naval Ring",
+                  "sub": "Blocks ships 22 Oct"
+                },
+                {
+                  "title": "DEFCON 2 Alert",
+                  "sub": "Gives Moscow time"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Black Saturday & Secret Deal",
             "date": "26–27 Oct 1962",
             "img": "/images/cold_war/soviet_b59_submarine_1962.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Arkhipov Stops Torpedo; Secret Turkey Swap",
             "html": "On 27 October, submarine officer <strong>Vasili Arkhipov</strong> blocked a nuclear torpedo launch. That night, <strong>Robert Kennedy</strong> and Dobrynin traded Soviet withdrawal from Cuba for US missiles in <strong>Turkey</strong>.",
             "spoken": "One calm naval officer and quiet diplomacy averted disaster. <short pause> On the twenty-seventh of October, submarine officer Vasili Arkhipov blocked a nuclear torpedo launch. That night, Robert Kennedy and Dobrynin traded Soviet withdrawal from Cuba for US missiles in Turkey .",
             "paired_prose_hash": "2cee2a45ef",
-            "connective": "One calm naval officer and quiet diplomacy averted disaster."
+            "connective": "One calm naval officer and quiet diplomacy averted disaster.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Secret Cuba-Turkey missile deal on 27 October 1962",
+              "leftTitle": "Robert Kennedy",
+              "leftRole": "US Envoy (27 Oct)",
+              "leftNeed": "Pledges no invasion",
+              "leftGive": "Removes Turkey nukes",
+              "rightTitle": "Khrushchev",
+              "rightRole": "Soviet Leader",
+              "rightNeed": "Saves Castro's Cuba",
+              "rightGive": "Removes Cuba nukes",
+              "centerLabel": "SWAP",
+              "bottomNote": "27 Oct 1962: Arkhipov stops torpedo; swap averts war"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "The Hotline & Test Ban Treaty",
             "date": "June–Aug 1963",
             "img": "/images/cold_war/jfk_letter_khrushchev_draft_1962.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1963: Direct Hotline & Partial Test Ban Signed",
             "html": "Shaken by near disaster, Washington and Moscow installed a direct <strong>“hotline” teletype link</strong> in June 1963 and signed the <strong>Partial Test Ban Treaty</strong> outlawing atmospheric <strong>nuclear tests</strong>.",
             "spoken": "Shaken by how close war came, both leaders built safeguards. <short pause> Shaken by near disaster, Washington and Moscow installed a direct “hotline” teletype link in June 1963 and signed the Partial Test Ban Treaty outlawing atmospheric nuclear tests .",
             "paired_prose_hash": "be04926d7a",
-            "connective": "Shaken by how close war came, both leaders built safeguards."
+            "connective": "Shaken by how close war came, both leaders built safeguards.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "13-day crisis leads to 1963 Hotline and Test Ban Treaty",
+              "percent": 92,
+              "statText": "13d",
+              "gaugeLabel": "CRISIS",
+              "ringColor": "#0369a1",
+              "fromTitle": "BRINKMANSHIP (1962)",
+              "fromSub": "Slow messages nearly sparked war",
+              "toTitle": "NEW SAFEGUARDS (1963)",
+              "toSub": "Direct Hotline & Test Ban Pact"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -8603,12 +8923,40 @@ export default {
             "heading": "Mao’s China, NSC-68 & Dominoes",
             "date": "1949–Apr 1950",
             "img": "/images/cold_war/nsc_68_frontpage_1950.gif",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "NSC-68 Calls for a 4x Surge in US Arms Spending",
             "html": "After the 1949 Soviet atom test and <strong>Mao Zedong’s victory</strong> in China, US directive <strong>NSC-68</strong> urged fourfold arms spending to stop Asian states falling under the <strong>Domino Theory</strong>.",
             "spoken": "Why did the superpowers fight proxy wars in Korea and Vietnam? <short pause> After the 1949 Soviet atom test and Mao Zedong’s victory in China, US directive NSC-68 urged fourfold arms spending to stop Asian states falling under the Domino Theory .",
             "paired_prose_hash": "fe518c4eba",
-            "connective": "Why did the superpowers fight proxy wars in Korea and Vietnam?"
+            "connective": "Why did the superpowers fight proxy wars in Korea and Vietnam?",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "1949 shocks, Domino Theory and NSC-68",
+              "kicker": "1949–1950 • ASIA ENTERS COLD WAR",
+              "steps": [
+                {
+                  "label": "1949 Shocks",
+                  "sub1": "Soviet A-bomb",
+                  "sub2": "& Mao wins China",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Domino Theory",
+                  "sub1": "Fear neighbours",
+                  "sub2": "fall one by one",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "NSC-68 Surge",
+                  "sub1": "4x US military",
+                  "sub2": "spending boost",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -8641,24 +8989,62 @@ export default {
             "heading": "Guerrilla Tunnels vs US Bombing",
             "date": "1965–1968",
             "img": "/images/cold_war/cu_chi_tunnel_rats_1967.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "250 km of Underground Tunnels Dug at Cu Chi",
             "html": "Southern <strong>Vietcong</strong> fighters used jungle ambushes, the Ho Chi Minh Trail, and 250 km of <strong>Cu Chi tunnels</strong>. US bombing, <strong>napalm, and Agent Orange</strong> killed civilians and fuelled protests.",
             "spoken": "In South Vietnam’s jungles, high-tech firepower met stubborn guerrilla tactics. <short pause> Southern Vietcong fighters used jungle ambushes, the Ho Chi Minh Trail, and 250 km of Cu Chi tunnels . US bombing, napalm, and Agent Orange killed civilians and fuelled protests.",
             "paired_prose_hash": "9bd7b086b5",
-            "connective": "In South Vietnam’s jungles, high-tech firepower met stubborn guerrilla tactics."
+            "connective": "In South Vietnam’s jungles, high-tech firepower met stubborn guerrilla tactics.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Vietcong guerrilla tactics versus US firepower",
+              "leftHeader": "VIETCONG GUERRILLAS",
+              "leftItems": [
+                {
+                  "title": "250km Cu Chi Tunnels",
+                  "sub": "Hidden jungle ambushes"
+                },
+                {
+                  "title": "Ho Chi Minh Trail",
+                  "sub": "Northern supply network"
+                }
+              ],
+              "rightHeader": "US FIREPOWER",
+              "rightItems": [
+                {
+                  "title": "Napalm & Defoliants",
+                  "sub": "Agent Orange burns cover"
+                },
+                {
+                  "title": "Heavy Air Bombing",
+                  "sub": "Sparks anti-war protests"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Tet Offensive & Fall of Saigon",
             "date": "1968–Apr 1975",
             "img": "/images/vietnam_war_tet_offensive_theater_map.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "April 1975: Saigon Falls as Vietnam Unites",
             "html": "The surprise 1968 <strong>Tet Offensive</strong> pushed Nixon toward <strong>Vietnamisation</strong> and the 1973 <strong>Paris Peace Accords</strong>. After US troops left, Northern tanks captured Saigon in April 1975.",
             "spoken": "A shock offensive in 1968 broke American support for the war. <short pause> The surprise 1968 Tet Offensive pushed Nixon toward Vietnamisation and the 1973 Paris Peace Accords . After US troops left, Northern tanks captured Saigon in April 1975.",
             "paired_prose_hash": "57c93daa3d",
-            "connective": "A shock offensive in 1968 broke American support for the war."
+            "connective": "A shock offensive in 1968 broke American support for the war.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "1968 Tet Offensive to 1975 Fall of Saigon",
+              "percent": 75,
+              "statText": "1975",
+              "gaugeLabel": "SAIGON",
+              "ringColor": "#991b1b",
+              "fromTitle": "TET OFFENSIVE (1968)",
+              "fromSub": "Pushes Nixon to Vietnamisation",
+              "toTitle": "PARIS & SAIGON (73–75)",
+              "toSub": "US exits; North unites Vietnam"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -8666,12 +9052,26 @@ export default {
             "heading": "Limits of Superpower Might",
             "date": "1953 & 1975",
             "img": "/images/cold_war/us_soldier_letter_vietnam_1967.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 40%",
             "stat": "Millions Killed Across Two Asian Proxy Wars",
             "html": "Fearing the <strong>Domino Theory</strong>, Washington fought two costly Asian <strong>proxy wars</strong>—containing communism at Korea’s 38th Parallel in 1953, yet failing to defeat nationalist <strong>guerrilla war</strong> in Vietnam.",
             "spoken": "Asia exposed the hard limits of superpower military strength. <short pause> Fearing the Domino Theory , Washington fought two costly Asian proxy wars, containing communism at Korea’s 38th Parallel in 1953, yet failing to defeat nationalist guerrilla war in Vietnam.",
-            "connective": "Asia exposed the hard limits of superpower military strength."
+            "connective": "Asia exposed the hard limits of superpower military strength.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Comparison of Korean and Vietnam proxy wars",
+              "leftTitle": "Korea (1950–53)",
+              "leftRole": "UN vs North & China",
+              "leftNeed": "3 million+ killed",
+              "leftGive": "Held 38th Parallel",
+              "rightTitle": "Vietnam (1955–75)",
+              "rightRole": "US vs North & VC",
+              "rightNeed": "500k+ US troops sent",
+              "rightGive": "Guerrilla war wins",
+              "centerLabel": "PROXY",
+              "bottomNote": "1950–75: Contained in Korea, yet guerrilla war won Vietnam"
+            }
           }
         ],
         "takeaway": "Driven by the Domino Theory, the USA contained communism in Korea (1950–53) but could not defeat Vietcong guerrilla warfare before Saigon fell in 1975.",
@@ -10225,25 +10625,63 @@ export default {
             "heading": "Building the Berlin Wall",
             "date": "13 Aug 1961",
             "img": "/images/ks3_cold_war/cw_l6_s1_east_berlin_border_1961_cia.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Over 2.7 Million East Germans Fled Before 1961",
             "html": "After <strong>2.7 million East Germans</strong> fled west, Khrushchev backed <strong>Walter Ulbricht</strong> in sealing the border on <strong>13 August 1961</strong> with barbed wire and the concrete Berlin Wall.",
             "spoken": "Why did the Berlin Wall fall and the Soviet Union collapse? <short pause> After 2.7 million East Germans fled west, Khrushchev backed Walter Ulbricht in sealing the border on the thirteenth of August 1961 with barbed wire and the concrete Berlin Wall.",
             "paired_prose_hash": "9b8def626d",
-            "connective": "Why did the Berlin Wall fall and the Soviet Union collapse?"
+            "connective": "Why did the Berlin Wall fall and the Soviet Union collapse?",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "2.7 million East Germans flee before 1961 Berlin Wall",
+              "percent": 78,
+              "statText": "2.7M",
+              "gaugeLabel": "FLED",
+              "ringColor": "#334155",
+              "fromTitle": "BRAIN DRAIN (1949–61)",
+              "fromSub": "Skilled East Germans flee west",
+              "toTitle": "BERLIN WALL (AUG 1961)",
+              "toSub": "Ulbricht seals border overnight"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Stagnation, Afghanistan & SDI",
             "date": "1979–1985",
             "img": "/images/cold_war/soviet_consumer_goods_shortage_shoes.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "25% of Soviet Wealth Spent on Arms + Afghan War",
             "html": "Under Brezhnev, Soviet families queued for shoes while Moscow spent 25% of wealth on arms, fought <strong>mujahideen</strong> in <strong>Afghanistan</strong> after 1979, and faced Reagan’s costly <strong>“Star Wars”</strong> shield.",
             "spoken": "By the 1980s, war and military spending bankrupted the Soviet economy. <short pause> Under Brezhnev, Soviet families queued for shoes while Moscow spent 25% of wealth on arms, fought mujahideen in Afghanistan after 1979, and faced Reagan’s costly “Star Wars” shield.",
             "paired_prose_hash": "a6a039b22f",
-            "connective": "By the 1980s, war and military spending bankrupted the Soviet economy."
+            "connective": "By the 1980s, war and military spending bankrupted the Soviet economy.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Soviet economic overstretch versus US Star Wars pressure",
+              "leftHeader": "SOVIET OVERSTRETCH",
+              "leftItems": [
+                {
+                  "title": "25% Wealth on Arms",
+                  "sub": "Families queue for shoes"
+                },
+                {
+                  "title": "Afghan War (1979+)",
+                  "sub": "Drained fighting rebels"
+                }
+              ],
+              "rightHeader": "US TECH PRESSURE",
+              "rightItems": [
+                {
+                  "title": "Reagan's 'Star Wars'",
+                  "sub": "SDI laser shield plan"
+                },
+                {
+                  "title": "Unmatched Spending",
+                  "sub": "Moscow cannot keep pace"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -10263,25 +10701,67 @@ export default {
             "heading": "9 Nov 1989: Opening the Gates",
             "date": "9 Nov 1989",
             "img": "/images/ks3_cold_war/cw_l6_s3_schabowski_note_1989.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "Crowds Breach Berlin Wall; Germany Unites 1990",
             "html": "After Poland’s <strong>Solidarity</strong> won elections and Hungary opened its border, spokesman <strong>Günter Schabowski’s</strong> live TV slip on <strong>9 November 1989</strong> sent crowds surging to tear down the Wall.",
             "spoken": "Without fear of Soviet tanks, peaceful revolutions swept Eastern Europe. <short pause> After Poland’s Solidarity won elections and Hungary opened its border, spokesman Günter Schabowski’s live TV slip on the ninth of November 1989 sent crowds surging to tear down the Wall.",
             "paired_prose_hash": "11998a3fef",
-            "connective": "Without fear of Soviet tanks, peaceful revolutions swept Eastern Europe."
+            "connective": "Without fear of Soviet tanks, peaceful revolutions swept Eastern Europe.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "9 November 1989 fall of the Berlin Wall chain",
+              "kicker": "1989 • PEACEFUL REVOLUTIONS",
+              "steps": [
+                {
+                  "label": "Borders Crack",
+                  "sub1": "Solidarity wins",
+                  "sub2": "Hungary opens",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "TV Mistake",
+                  "sub1": "Schabowski slip",
+                  "sub2": "on 9 Nov night",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Wall Breached",
+                  "sub1": "Crowds surge",
+                  "sub2": "Germany unites",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Failed Coup & Soviet Collapse",
             "date": "Aug–25 Dec 1991",
             "img": "/images/gcse_cold_war/kt3/cw_l11_b1_gorbachev_1987_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "15 Soviet Republics Break Away as USSR Dissolves",
             "html": "When communist hardliners staged an <strong>August 1991 coup</strong>, <strong>Boris Yeltsin</strong> rallied crowds atop a Moscow tank. Fifteen republics broke away, and Gorbachev resigned on <strong>25 December 1991</strong>.",
             "spoken": "Freedom in Eastern Europe soon unravelled the Soviet Union itself. <short pause> When communist hardliners staged an August 1991 coup , Boris Yeltsin rallied crowds atop a Moscow tank. Fifteen republics broke away, and Gorbachev resigned on the twenty-fifth of December 1991 .",
             "paired_prose_hash": "1c437a6bbe",
-            "connective": "Freedom in Eastern Europe soon unravelled the Soviet Union itself."
+            "connective": "Freedom in Eastern Europe soon unravelled the Soviet Union itself.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Failed August 1991 coup and dissolution of USSR",
+              "leftTitle": "Aug 1991 Coup",
+              "leftRole": "Party Hardliners",
+              "leftNeed": "Try to save USSR",
+              "leftGive": "Plot collapses fast",
+              "rightTitle": "Boris Yeltsin",
+              "rightRole": "Russian Leader",
+              "rightNeed": "Rallies tank crowds",
+              "rightGive": "15 republics leave",
+              "centerLabel": "END",
+              "bottomNote": "25 Dec 1991: Gorbachev resigns and the USSR dissolves"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -10782,7 +11262,7 @@ export default {
               "hinge_question": "If over 20 million people died in proxy wars between 1945 and 1991, why do many Western textbooks still describe the Cold War as an era of 'peace'?"
             },
             "studio_audio": "/audio/sources/cold_war/lesson_7_sE.mp3",
-            "studio_voice_label": "The Global Cold War and the Prox…"
+            "studio_voice_label": "The Global Cold War and Third Wo…"
           },
           "act_title": "Stage 5: An Era of Total War Without Direct Armageddon — Why did Mutually Assured Destruction prevent direct superpower war?",
           "date_badge": "1945–1991",
@@ -11039,7 +11519,7 @@ export default {
             "hinge_question": "If over 20 million people died in proxy wars between 1945 and 1991, why do many Western textbooks still describe the Cold War as an era of 'peace'?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_7_sE.mp3",
-          "studio_voice_label": "The Global Cold War and the Prox…"
+          "studio_voice_label": "The Global Cold War and Third Wo…"
         }
       ],
       "causal_domino_spine": {
@@ -11870,13 +12350,39 @@ export default {
             "heading": "Europe’s ‘Long Peace’ Myth",
             "date": "The Eurocentric Myth",
             "img": "/images/cold_war/cold_war_global_alliances_map_1980.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Calm European Borders vs Hot Third World Wars",
             "html": "Historians like Gaddis called 1945–91 Europe’s <strong>“Long Peace”</strong> under nuclear deterrence. Yet global historians call this <strong>Eurocentric</strong>, as <strong>Third World proxy wars</strong> raged outside Europe.",
             "spoken": "Was the Cold War ever truly cold across the globe? <short pause> Historians like Gaddis called 1945, 91 Europe’s “Long Peace” under nuclear deterrence. Yet global historians call this Eurocentric , as Third World proxy wars raged outside Europe.",
             "paired_prose_hash": "172f785816",
             "connective": "Was the Cold War ever truly cold across the globe?",
-            "theme": "The Eurocentric Myth"
+            "theme": "The Eurocentric Myth",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Eurocentric Long Peace view versus Global South reality",
+              "leftHeader": "EUROCENTRIC VIEW",
+              "leftItems": [
+                {
+                  "title": "Gaddis 'Long Peace'",
+                  "sub": "No direct US-USSR war"
+                },
+                {
+                  "title": "Frozen Borders",
+                  "sub": "NATO & Warsaw standoff"
+                }
+              ],
+              "rightHeader": "GLOBAL SOUTH REALITY",
+              "rightItems": [
+                {
+                  "title": "Third World Wars",
+                  "sub": "Fierce fighting in Asia"
+                },
+                {
+                  "title": "Superpower Arms",
+                  "sub": "Fuelled regional wars"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -11896,13 +12402,27 @@ export default {
             "heading": "CIA vs KGB: The Secret Spy War",
             "date": "Espionage & Covert Ops",
             "img": "/images/cold_war/gary_powers_moscow_trial_1960.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Covert Coups in Iran (1953) & Guatemala (1954)",
             "html": "Beneath open war raged covert <strong>espionage</strong> between the <strong>CIA and KGB</strong>. Washington backed coups in <strong>Iran (1953) and Guatemala (1954)</strong>, while East Germany’s Stasi spied on millions.",
             "spoken": "Meanwhile, an invisible war of spies and coups toppled governments. <short pause> Beneath open war raged covert espionage between the CIA and KGB . Washington backed coups in Iran (1953) and Guatemala (1954) , while East Germany’s Stasi spied on millions.",
             "paired_prose_hash": "fbca098951",
             "connective": "Meanwhile, an invisible war of spies and coups toppled governments.",
-            "theme": "Espionage & Covert Ops"
+            "theme": "Espionage & Covert Ops",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "CIA versus KGB covert spy war",
+              "leftTitle": "CIA (Washington)",
+              "leftRole": "US Covert Agency",
+              "leftNeed": "Iran coup (1953)",
+              "leftGive": "Guatemala (1954)",
+              "rightTitle": "KGB & Stasi",
+              "rightRole": "Eastern Bloc Spies",
+              "rightNeed": "Foreign subversion",
+              "rightGive": "Mass state spying",
+              "centerLabel": "SPIES",
+              "bottomNote": "1945–91: Covert coups and spy networks waged secret war"
+            }
           },
           {
             "badge": "Stage 4",
@@ -11922,14 +12442,42 @@ export default {
             "heading": "MAD Prevents Direct Armageddon",
             "date": "Nuclear Deterrence (MAD)",
             "img": "/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Nuclear Weapons Made Direct War Mutual Suicide",
             "html": "Direct US–Soviet combat was avoided only through <strong>Mutually Assured Destruction</strong>, which made nuclear war collective suicide. Even during 1970s <strong>détente</strong>, both armed <strong>Global South</strong> rivals.",
             "spoken": "Only nuclear terror stopped Washington and Moscow fighting face to face. <short pause> Direct US, Soviet combat was avoided only through Mutually Assured Destruction , which made nuclear war collective suicide. Even during 1970s détente , both armed Global South rivals.",
             "paired_prose_hash": "8e9307757c",
             "connective": "Only nuclear terror stopped Washington and Moscow fighting face to face.",
-            "theme": "Nuclear Deterrence (MAD)"
+            "theme": "Nuclear Deterrence (MAD)",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Mutually Assured Destruction deterrence chain",
+              "kicker": "NUCLEAR DETERRENCE • MAD LOGIC",
+              "steps": [
+                {
+                  "label": "Vast Arsenals",
+                  "sub1": "US & USSR build",
+                  "sub2": "H-bomb missiles",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Mutual Ruin",
+                  "sub1": "First strike",
+                  "sub2": "means suicide",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "No Direct War",
+                  "sub1": "Rivalry shifts",
+                  "sub2": "to Global South",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -11937,11 +12485,23 @@ export default {
             "heading": "Cold in Europe, Hot Worldwide",
             "date": "1945–1991",
             "img": "/images/cold_war/protect_and_survive_1980.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Frozen European Front vs Global Proxy Bloodshed",
             "html": "The Cold War stayed <strong>“cold” in Europe</strong> only because H-bombs deterred direct clash—while covert coups, spy agencies, and bloody <strong>proxy wars</strong> made it scorching hot across <strong>four continents</strong>.",
             "spoken": "In truth, the peace depended on where people lived. <short pause> The Cold War stayed “cold” in Europe only because H-bombs deterred direct clash, while covert coups, spy agencies, and bloody proxy wars made it scorching hot across four continents .",
-            "connective": "In truth, the peace depended on where people lived."
+            "connective": "In truth, the peace depended on where people lived.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 20 million killed in Global South proxy wars",
+              "percent": 85,
+              "statText": "20M+",
+              "gaugeLabel": "KILLED",
+              "ringColor": "#991b1b",
+              "fromTitle": "EUROPE (DETERRENCE)",
+              "fromSub": "H-bombs kept borders frozen",
+              "toTitle": "FOUR CONTINENTS (HOT)",
+              "toSub": "Coups, spies & proxy bloodshed"
+            }
           }
         ],
         "takeaway": "Nuclear deterrence kept Europe at peace from 1945 to 1991, yet covert coups and Global South proxy wars killed over 20 million people worldwide.",

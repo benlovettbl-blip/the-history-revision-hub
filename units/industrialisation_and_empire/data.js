@@ -1646,53 +1646,133 @@ export default {
             "heading": "James Watt’s Rotary Steam",
             "date": "1769–1781",
             "img": "/images/ks3_ind/ind_l1_s1_james_watt_breda_1792.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1769 Separate Condenser Freed Mills from Rivers",
             "html": "In <strong>1769</strong>, <strong>James Watt</strong> cut coal waste with a separate condenser. With Matthew Boulton, his <strong>rotary steam engine</strong> freed factories from rivers.",
             "spoken": "A Scottish engineer then solved Britain’s power shortage. <short pause> In 1769 , James Watt cut coal waste with a separate condenser. With Matthew Boulton, his rotary steam engine freed factories from rivers.",
             "paired_prose_hash": "fac2b31874",
             "connective": "A Scottish engineer then solved Britain’s power shortage.",
-            "prose_hash": "c2daec2ae7"
+            "prose_hash": "c2daec2ae7",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Partnership of inventor James Watt and industrialist Matthew Boulton",
+              "leftTitle": "James Watt",
+              "leftRole": "Scottish Inventor",
+              "leftNeed": "1769 condenser",
+              "leftGive": "Rotary steam drive",
+              "rightTitle": "Matthew Boulton",
+              "rightRole": "Birmingham Backer",
+              "rightNeed": "Funds workshops",
+              "rightGive": "Scales factory use",
+              "centerLabel": "STEAM",
+              "bottomNote": "Rotary steam freed British mills from fast rural rivers"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Cort’s Puddling at Funtley",
             "date": "1775–1784",
             "img": "/images/ks3_ind/ind_l1_s2_reverberatory_puddling_furnace.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Stirring Molten Iron Burned Out Carbon & Sulphur",
             "html": "At <strong>Funtley</strong> near Fareham, <strong>Henry Cort</strong> kept coal smoke away from melted metal. Stirring the molten puddle turned brittle metal into tough <strong>wrought iron</strong>.",
             "spoken": "Next, a Hampshire ironmaster tackled the brittle metal crisis. <short pause> At Funtley near Fareham, Henry Cort kept coal smoke away from melted metal. Stirring the molten puddle turned brittle metal into tough wrought iron .",
             "paired_prose_hash": "8b257a32c4",
             "connective": "Next, a Hampshire ironmaster tackled the brittle metal crisis.",
-            "prose_hash": "2516ef40ef"
+            "prose_hash": "2516ef40ef",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Henry Cort reverberatory puddling process at Funtley Ironworks",
+              "kicker": "1784 FUNTLEY: PUDDLING PROCESS",
+              "steps": [
+                {
+                  "label": "Separate Fire",
+                  "sub1": "Coal smoke kept",
+                  "sub2": "off melted iron",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Stir Puddle",
+                  "sub1": "Rods burn out",
+                  "sub2": "carbon & sulphur",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Wrought Iron",
+                  "sub1": "Brittle pig iron",
+                  "sub2": "becomes tough",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Grooved Rollers Speed Output",
             "date": "1783–1784",
             "img": "/images/henry_cort.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "15x Faster Than Traditional Forge Trip-Hammers",
             "html": "In <strong>1783</strong>, Cort replaced slow hammers with steam-powered <strong>grooved rollers</strong>. Heavy rollers squeezed out waste and shaped iron bars <strong>fifteen times faster</strong>.",
             "spoken": "Cort soon added a second breakthrough to shape hot metal. <short pause> In 1783 , Cort replaced slow hammers with steam-powered grooved rollers . Heavy rollers squeezed out waste and shaped iron bars fifteen times faster .",
             "paired_prose_hash": "94769b54bc",
             "connective": "Cort soon added a second breakthrough to shape hot metal.",
-            "prose_hash": "c2fd041628"
+            "prose_hash": "c2fd041628",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cort grooved rollers shaping iron bars 15 times faster",
+              "percent": 94,
+              "statText": "15x",
+              "gaugeLabel": "FASTER",
+              "ringColor": "#0284c7",
+              "fromTitle": "SLOW TRIP-HAMMERS",
+              "fromSub": "1 ton forged in 12 hours",
+              "toTitle": "1783 GROOVED ROLLERS",
+              "toSub": "Squeezed slag & rolled 15 tons"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Portsmouth Dockyard Trials",
             "date": "1787",
             "img": "/images/battle_of_trafalgar_turner.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "centre 55%",
             "stat": "1787 Navy Tests Proved Funtley Iron Beat Sweden",
             "html": "In <strong>1787</strong>, <strong>Portsmouth Dockyard</strong> blacksmiths hammered and twisted Cort’s Funtley bars. They forged unbreakable <strong>anchors and bolts</strong>, ending reliance on Sweden.",
             "spoken": "The Royal Navy soon tested Cort’s local Hampshire iron. <short pause> In 1787 , Portsmouth Dockyard blacksmiths hammered and twisted Cort’s Funtley bars. They forged unbreakable anchors and bolts , ending reliance on Sweden.",
             "paired_prose_hash": "53420205b3",
             "connective": "The Royal Navy soon tested Cort’s local Hampshire iron.",
-            "prose_hash": "409ca7c257"
+            "prose_hash": "409ca7c257",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Britain iron supply before and after 1787 Portsmouth Dockyard trials",
+              "leftHeader": "BEFORE CORT",
+              "leftItems": [
+                {
+                  "title": "Brittle Pig Iron",
+                  "sub": "Cracked under strain"
+                },
+                {
+                  "title": "Swedish Imports",
+                  "sub": "Costly foreign supply"
+                }
+              ],
+              "rightHeader": "1787 NAVY TRIALS",
+              "rightItems": [
+                {
+                  "title": "Funtley Bar Iron",
+                  "sub": "Twisted & hammered"
+                },
+                {
+                  "title": "Navy Anchors",
+                  "sub": "Beat Swedish quality"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -3118,13 +3198,25 @@ export default {
             "heading": "Clocks, Heat & Wage Fines",
             "date": "1800–1830",
             "img": "/images/spinning_mule.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "14-Hour Shifts in 80°F Choking Cotton Dust",
             "html": "Mill hands worked <strong>fourteen-hour shifts</strong> in stifling 80°F heat and choking <strong>cotton dust</strong>. Strict overseers docked <strong>lateness fines</strong> from tiny wages.",
             "spoken": "Inside the new mills, strict rules controlled every single minute. <short pause> Mill hands worked fourteen-hour shifts in stifling 80°F heat and choking cotton dust . Strict overseers docked lateness fines from tiny wages.",
             "paired_prose_hash": "b178f35372",
             "connective": "Inside the new mills, strict rules controlled every single minute.",
-            "prose_hash": "cd53f4cbab"
+            "prose_hash": "cd53f4cbab",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "14-hour daily factory mill shifts in 80 degree heat",
+              "percent": 88,
+              "statText": "14h",
+              "gaugeLabel": "SHIFTS",
+              "ringColor": "#dc2626",
+              "fromTitle": "80°F COTTON MILLS",
+              "fromSub": "Choking dust & roaring looms",
+              "toTitle": "STRICT CLOCK RULES",
+              "toSub": "Overseers dock lateness fines"
+            }
           },
           {
             "badge": "Stage 3",
@@ -3144,26 +3236,68 @@ export default {
             "heading": "Sadler Inquiry & Crabtree",
             "date": "1832",
             "img": "/images/capital_labour.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "16-Hour Shifts & Strap Beatings Exposed to MPs",
             "html": "In <strong>1832</strong>, former child worker <strong>Matthew Crabtree</strong> told MPs about 16-hour shifts from age eight. Exhausted children suffered <strong>strap beatings</strong> and bowed legs.",
             "spoken": "Shocking eyewitness accounts finally forced Parliament to listen. <short pause> In 1832 , former child worker Matthew Crabtree told MPs about 16-hour shifts from age eight. Exhausted children suffered strap beatings and bowed legs.",
             "paired_prose_hash": "2033aeed26",
             "connective": "Shocking eyewitness accounts finally forced Parliament to listen.",
-            "prose_hash": "5a02368426"
+            "prose_hash": "5a02368426",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "1832 Sadler Parliamentary Inquiry and Matthew Crabtree testimony",
+              "kicker": "1832: SADLER FACTORY INQUIRY",
+              "steps": [
+                {
+                  "label": "16-Hour Days",
+                  "sub1": "Crabtree worked",
+                  "sub2": "mills from age 8",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Strap & Injury",
+                  "sub1": "Beaten awake;",
+                  "sub2": "legs grew bowed",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "MPs Shocked",
+                  "sub1": "Sworn evidence",
+                  "sub2": "sparks reform",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Shaftesbury & 1833 Act",
             "date": "1833",
             "img": "/images/lord_shaftesbury.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Under-9s Banned & 4 Factory Inspectors Appointed",
             "html": "Backed by <strong>Lord Shaftesbury</strong>, the <strong>1833 Factory Act</strong> banned textile workers under nine. Four <strong>factory inspectors</strong> enforced eight-hour shifts and schooling.",
             "spoken": "Public outrage helped reformers win a landmark new law. <short pause> Backed by Lord Shaftesbury , the 1833 Factory Act banned textile workers under nine. Four factory inspectors enforced eight-hour shifts and schooling.",
             "paired_prose_hash": "2778be5761",
             "connective": "Public outrage helped reformers win a landmark new law.",
-            "prose_hash": "4d39398fc9"
+            "prose_hash": "4d39398fc9",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "1833 Factory Act rules enforced by four paid inspectors",
+              "leftTitle": "1833 Factory Act",
+              "leftRole": "Lord Shaftesbury",
+              "leftNeed": "Bans under-9s",
+              "leftGive": "Caps 9–13s at 8h",
+              "rightTitle": "4 Inspectors",
+              "rightRole": "State Enforcement",
+              "rightNeed": "Enter mill floors",
+              "rightGive": "Check age & school",
+              "centerLabel": "1833",
+              "bottomNote": "First effective law limiting private mill owners’ power"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -3171,11 +3305,37 @@ export default {
             "heading": "Booming Output, Human Cost",
             "date": "1780–1850",
             "img": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Cheap Cloth Enriched Britain at Heavy Human Cost",
             "html": "Factories made Britain rich with <strong>cheap cloth</strong>, yet early workers paid in <strong>broken health</strong>. The <strong>1833 Act</strong> began state limits on private owners.",
             "spoken": "Industrialisation therefore delivered both national wealth and terrible suffering. <short pause> Factories made Britain rich with cheap cloth , yet early workers paid in broken health . The 1833 Act began state limits on private owners.",
-            "connective": "Industrialisation therefore delivered both national wealth and terrible suffering."
+            "connective": "Industrialisation therefore delivered both national wealth and terrible suffering.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Industrial cloth output versus human cost on mill families",
+              "leftHeader": "ECONOMIC BOOM",
+              "leftItems": [
+                {
+                  "title": "Mass Cotton Cloth",
+                  "sub": "Sold across the world"
+                },
+                {
+                  "title": "Rising Profits",
+                  "sub": "Enriched mill owners"
+                }
+              ],
+              "rightHeader": "HUMAN COST",
+              "rightItems": [
+                {
+                  "title": "Broken Health",
+                  "sub": "Dust, injuries & fines"
+                },
+                {
+                  "title": "Child Exploitation",
+                  "sub": "Curbed slowly from 1833"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Steam mills boosted cloth output through harsh clocks, fines, and dangerous child labour until shocking 1832 testimony won the 1833 Factory Act.",
@@ -4586,52 +4746,132 @@ export default {
             "heading": "Overflowing Privies & Wells",
             "date": "1830–1840",
             "img": "/images/court_for_king_cholera.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Dozens of Families Shared One Outdoor Privy",
             "html": "Dozens of families shared one overflowing <strong>earth privy</strong> beside tall <strong>dunghills</strong>. Rain washed human waste straight into shallow <strong>drinking wells</strong>.",
             "spoken": "Town sanitation completely collapsed under this huge population surge. <short pause> Dozens of families shared one overflowing earth privy beside tall dunghills . Rain washed human waste straight into shallow drinking wells .",
             "paired_prose_hash": "191336ad24",
             "connective": "Town sanitation completely collapsed under this huge population surge.",
-            "prose_hash": "54d134aa44"
+            "prose_hash": "54d134aa44",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Shared slum privies and dunghills contaminating shallow drinking wells",
+              "kicker": "1830S SLUMS: POISONED WATER",
+              "steps": [
+                {
+                  "label": "Shared Privy",
+                  "sub1": "Dozens of homes",
+                  "sub2": "use 1 earth pit",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Rain Runoff",
+                  "sub1": "Dunghill waste",
+                  "sub2": "soaks into soil",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Tainted Wells",
+                  "sub1": "Shallow pumps",
+                  "sub2": "draw sewage in",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Cholera & Poisoned Pumps",
             "date": "1831–1854",
             "img": "/images/snow_cholera_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Deadly Waterborne Cholera Killed Within 12 Hours",
             "html": "From <strong>1831</strong>, deadly <strong>cholera</strong> spread through dirty water pumps, killing victims within hours. Frightened rich districts finally dropped <strong>laissez-faire</strong> neglect.",
             "spoken": "Deadly epidemic disease soon punished decades of neglect. <short pause> From 1831 , deadly cholera spread through dirty water pumps, killing victims within hours. Frightened rich districts finally dropped laissez-faire neglect.",
             "paired_prose_hash": "f62482338e",
             "connective": "Deadly epidemic disease soon punished decades of neglect.",
-            "prose_hash": "f4d0f2b488"
+            "prose_hash": "f4d0f2b488",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Laissez-faire neglect versus cholera panic across rich and poor districts",
+              "leftHeader": "LAISSEZ-FAIRE ERA",
+              "leftItems": [
+                {
+                  "title": "Hands-Off State",
+                  "sub": "Slums left to landlords"
+                },
+                {
+                  "title": "Low Town Rates",
+                  "sub": "Rich refused sewer tax"
+                }
+              ],
+              "rightHeader": "1831 CHOLERA SHOCK",
+              "rightItems": [
+                {
+                  "title": "12-Hour Deaths",
+                  "sub": "Spread by dirty pumps"
+                },
+                {
+                  "title": "No Class Border",
+                  "sub": "Scared rich districts"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Chadwick’s 1842 Report",
             "date": "1842",
             "img": "/images/chadwick.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "19 Years Average Worker Lifespan in Manchester",
             "html": "In <strong>1842</strong>, <strong>Edwin Chadwick</strong> proved Manchester workers lived just <strong>nineteen years</strong> on average, half of rural Rutland, urging clean piped water.",
             "spoken": "Hard statistical evidence soon proved that filth caused early death. <short pause> In 1842 , Edwin Chadwick proved Manchester workers lived just nineteen years on average, half of rural Rutland, urging clean piped water.",
             "paired_prose_hash": "60a3778eba",
             "connective": "Hard statistical evidence soon proved that filth caused early death.",
-            "prose_hash": "8ec0166ca4"
+            "prose_hash": "8ec0166ca4",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Edwin Chadwick 1842 report showing 19-year Manchester worker lifespan",
+              "percent": 50,
+              "statText": "19 YR",
+              "gaugeLabel": "LIFESPAN",
+              "ringColor": "#7c3aed",
+              "fromTitle": "RURAL RUTLAND (38 YRS)",
+              "fromSub": "Cleaner air & country water",
+              "toTitle": "MANCHESTER SLUMS (19)",
+              "toSub": "Chadwick urged piped sewers"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "1858 Great Stink & MPs",
             "date": "July 1858",
             "img": "/images/ks3_ind/ind_l3_s3_father_thames_punch_1858.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Boiling Sewage Stench Forced Westminster Action",
             "html": "A hot <strong>July 1858</strong> heatwave turned the sewage-choked <strong>River Thames</strong> into the <strong>“Great Stink”</strong>, forcing choking MPs in Parliament to fund new sewers.",
             "spoken": "Parliament only acted when the stench reached Westminster itself. <short pause> A hot July 1858 heatwave turned the sewage-choked River Thames into the “Great Stink” , forcing choking MPs in Parliament to fund new sewers.",
             "paired_prose_hash": "ce3b817971",
             "connective": "Parliament only acted when the stench reached Westminster itself.",
-            "prose_hash": "61c1ab8b8c"
+            "prose_hash": "61c1ab8b8c",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "July 1858 Great Stink forcing Westminster MPs to fund London sewers",
+              "leftTitle": "River Thames",
+              "leftRole": "July 1858 Heatwave",
+              "leftNeed": "Open city sewer",
+              "leftGive": "Bakes foul stench",
+              "rightTitle": "Westminster MPs",
+              "rightRole": "Riverside Commons",
+              "rightNeed": "Choked in chamber",
+              "rightGive": "Vote sewer funds",
+              "centerLabel": "1858",
+              "bottomNote": "The Great Stink forced MPs to back Bazalgette’s sewer plan"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -6126,13 +6366,27 @@ export default {
             "heading": "General Ludd’s Loom Raids",
             "date": "1811–1816",
             "img": "/images/leader_of_the_luddites.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "12,000 Troops Sent & Frame-Breaking Made Fatal",
             "html": "Steam looms slashed weavers’ pay. Under <strong>“General Ned Ludd”</strong>, workers smashed frames at night until the <strong>1812 Frame-Breaking Act</strong> made it a <strong>hanging crime</strong>.",
             "spoken": "How did ordinary working people fight for fair wages and a political voice? <short pause> Steam looms slashed weavers’ pay. Under “General Ned Ludd” , workers smashed frames at night until the 1812 Frame-Breaking Act made it a hanging crime .",
             "paired_prose_hash": "8da1984d63",
             "connective": "How did ordinary working people fight for fair wages and a political voice?",
-            "prose_hash": "835c1656ac"
+            "prose_hash": "835c1656ac",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "1811 to 1816 clash between Luddite weavers and British state repression",
+              "leftTitle": "Luddite Weavers",
+              "leftRole": "“General Ned Ludd”",
+              "leftNeed": "Pay cut by looms",
+              "leftGive": "Smash mill frames",
+              "rightTitle": "British State",
+              "rightRole": "1812 Parliament",
+              "rightNeed": "Sends 12k troops",
+              "rightGive": "Hanging law passed",
+              "centerLabel": "1812",
+              "bottomNote": "1812 Act made smashing mill frames a hanging crime"
+            }
           },
           {
             "badge": "Stage 2",
@@ -6152,13 +6406,41 @@ export default {
             "heading": "Captain Swing Harvest Riots",
             "date": "Nov 1830",
             "img": "/images/captain_swing_portrait.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Hampshire Farmhands Demanded 2 Shillings a Day",
             "html": "In <strong>November 1830</strong>, starving southern farmhands signed letters from <strong>“Captain Swing”</strong>. Across Hampshire, they burned hayricks and smashed <strong>threshing machines</strong>.",
             "spoken": "Eleven years later, hunger sparked rebellion across southern English farms. <short pause> In November 1830 , starving southern farmhands signed letters from “Captain Swing” . Across Hampshire, they burned hayricks and smashed threshing machines .",
             "paired_prose_hash": "afc65c558e",
             "connective": "Eleven years later, hunger sparked rebellion across southern English farms.",
-            "prose_hash": "8a068791df"
+            "prose_hash": "8a068791df",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "November 1830 Captain Swing rural riots across Hampshire",
+              "kicker": "NOV 1830: CAPTAIN SWING RIOTS",
+              "steps": [
+                {
+                  "label": "Winter Hunger",
+                  "sub1": "Threshers cut",
+                  "sub2": "winter farm jobs",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Swing Letters",
+                  "sub1": "Demand 2s/day",
+                  "sub2": "living farm wage",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Threshers Hit",
+                  "sub1": "Hampshire ricks",
+                  "sub2": "& machines razed",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -6178,14 +6460,26 @@ export default {
             "heading": "The Tolpuddle Martyrs",
             "date": "1834–1836",
             "img": "/images/prison_hulks.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "centre 65%",
             "stat": "6 Dorset Union Men Pardoned After Giant Protests",
             "html": "In <strong>1834</strong>, six Dorset farmhands formed a <strong>trade union</strong> against wage cuts. Exiled for <strong>seven years</strong>, they won full pardons in 1836 after 100,000 marched.",
             "spoken": "Harsh repression soon backfired when farmworkers organised a peaceful union. <short pause> In 1834 , six Dorset farmhands formed a trade union against wage cuts. Exiled for seven years , they won full pardons in 1836 after 100,000 marched.",
             "paired_prose_hash": "654f2b8266",
             "connective": "Harsh repression soon backfired when farmworkers organised a peaceful union.",
-            "prose_hash": "5097508b99"
+            "prose_hash": "5097508b99",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "100,000 protesters marching to win 1836 pardon for the 6 Tolpuddle Martyrs",
+              "percent": 100,
+              "statText": "100k",
+              "gaugeLabel": "MARCH",
+              "ringColor": "#0284c7",
+              "fromTitle": "1834 DORSET EXILE",
+              "fromSub": "6 union men get 7 years exile",
+              "toTitle": "1836 FULL PARDON",
+              "toSub": "Giant peaceful protest wins"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -6193,11 +6487,37 @@ export default {
             "heading": "From Machine Raids to Unions",
             "date": "By 1836",
             "img": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Peaceful Unions & Marches Proved Stronger",
             "html": "Soldiers and courts crushed <strong>Luddite and Swing raids</strong>. Yet the <strong>Tolpuddle pardon</strong> proved disciplined <strong>trade unions</strong> and peaceful marches could win change.",
             "spoken": "Three decades of struggle taught British workers a vital lesson. <short pause> Soldiers and courts crushed Luddite and Swing raids . Yet the Tolpuddle pardon proved disciplined trade unions and peaceful marches could win change.",
-            "connective": "Three decades of struggle taught British workers a vital lesson."
+            "connective": "Three decades of struggle taught British workers a vital lesson.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Early machine-breaking raids versus organised peaceful trade unions",
+              "leftHeader": "MACHINE RAIDS",
+              "leftItems": [
+                {
+                  "title": "Luddites & Swing",
+                  "sub": "Smashed looms & frames"
+                },
+                {
+                  "title": "Crushed by Force",
+                  "sub": "Hangings & exile ships"
+                }
+              ],
+              "rightHeader": "PEACEFUL UNIONS",
+              "rightItems": [
+                {
+                  "title": "Tolpuddle Model",
+                  "sub": "Disciplined union oaths"
+                },
+                {
+                  "title": "Mass Petitions",
+                  "sub": "100,000 marched & won"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Though troops and courts crushed Luddite raids, Peterloo protesters, and Swing rioters, the 1836 Tolpuddle pardon proved peaceful unions could win.",
@@ -7626,39 +7946,105 @@ export default {
             "heading": "Rotten Boroughs & No MPs",
             "date": "1800–1830",
             "img": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Under 5% Voted While Manchester Had Zero MPs",
             "html": "Before 1832, <strong>under five percent</strong> of adults could vote. Empty <strong>rotten boroughs</strong> like Old Sarum had two MPs, while booming <strong>Manchester</strong> had none.",
             "spoken": "How did Britain move from rotten boroughs toward modern democracy? <short pause> Before 1832, under five percent of adults could vote. Empty rotten boroughs like Old Sarum had two MPs, while booming Manchester had none.",
             "paired_prose_hash": "d2f6f0e18f",
             "connective": "How did Britain move from rotten boroughs toward modern democracy?",
-            "prose_hash": "d7580885bf"
+            "prose_hash": "d7580885bf",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Under 5 percent of adults able to vote in pre-1832 Britain",
+              "percent": 5,
+              "statText": "<5%",
+              "gaugeLabel": "VOTED",
+              "ringColor": "#dc2626",
+              "fromTitle": "EMPTY OLD SARUM",
+              "fromSub": "Tiny hill sent 2 MPs to London",
+              "toTitle": "BOOMING MANCHESTER",
+              "toSub": "Industrial city had 0 MPs"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Bristol Riots & Days of May",
             "date": "1831–1832",
             "img": "/images/school_of_reform.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1832 Gold Bank Run Forced Tory Lords to Yield",
             "html": "When Lords blocked reform, crowds burned buildings in the <strong>Bristol riots</strong>. In <strong>May 1832</strong>, a nationwide <strong>gold bank run</strong> forced the Tory Lords to give way.",
             "spoken": "Furious public protests soon pushed Britain close to revolution. <short pause> When Lords blocked reform, crowds burned buildings in the Bristol riots . In May 1832 , a nationwide gold bank run forced the Tory Lords to give way.",
             "paired_prose_hash": "9487eeef4f",
             "connective": "Furious public protests soon pushed Britain close to revolution.",
-            "prose_hash": "b967821b27"
+            "prose_hash": "b967821b27",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "1831 Bristol riots and May 1832 gold run forcing Tory Lords to pass reform",
+              "kicker": "1831–1832: FORCING REFORM THROUGH",
+              "steps": [
+                {
+                  "label": "Lords Block",
+                  "sub1": "Tory peers kill",
+                  "sub2": "Reform Bill",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Bristol Riots",
+                  "sub1": "Angry crowds &",
+                  "sub2": "May gold run",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Peers Yield",
+                  "sub1": "Tory Lords step",
+                  "sub2": "aside June 1832",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "1832 Great Reform Act",
             "date": "June 1832",
             "img": "/images/earl_grey.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "56 Rotten Boroughs Cut, £10 Rule Shut Out Poor",
             "html": "Earl Grey’s <strong>1832 Great Reform Act</strong> scrapped 56 rotten boroughs and gave MPs to <strong>industrial cities</strong>. Yet a <strong>£10 property rule</strong> still shut out workers.",
             "spoken": "Earl Grey’s Reform Act changed Parliament, yet disappointed workers. <short pause> Earl Grey’s 1832 Great Reform Act scrapped 56 rotten boroughs and gave MPs to industrial cities . Yet a 10 pounds property rule still shut out workers.",
             "paired_prose_hash": "3e539301da",
             "connective": "Earl Grey’s Reform Act changed Parliament, yet disappointed workers.",
-            "prose_hash": "7107fc7651"
+            "prose_hash": "7107fc7651",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "1832 Great Reform Act gains for cities versus exclusion of workers",
+              "leftHeader": "1832 REFORM GAINS",
+              "leftItems": [
+                {
+                  "title": "56 Rotten Cut",
+                  "sub": "Empty boroughs scrapped"
+                },
+                {
+                  "title": "New City MPs",
+                  "sub": "Manchester wins seats"
+                }
+              ],
+              "rightHeader": "WORKERS SHUT OUT",
+              "rightItems": [
+                {
+                  "title": "£10 Property Rule",
+                  "sub": "Middle-class men only"
+                },
+                {
+                  "title": "Open Hustings",
+                  "sub": "Public votes & bribery"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -7692,11 +8078,25 @@ export default {
             "heading": "Five Chartist Points Won",
             "date": "1832–1928",
             "img": "/images/suffragettes_kenney_pankhurst.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Five of Six Chartist Points Later Became Law",
             "html": "MPs rejected Chartist petitions at first, yet <strong>five of six demands</strong> later became law. Reform Acts and <strong>women’s suffrage</strong> finally built full democracy by <strong>1928</strong>.",
             "spoken": "Step by step, ordinary Britons won their democratic voice. <short pause> MPs rejected Chartist petitions at first, yet five of six demands later became law. Reform Acts and women’s suffrage finally built full democracy by 1928 .",
-            "connective": "Step by step, ordinary Britons won their democratic voice."
+            "connective": "Step by step, ordinary Britons won their democratic voice.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Chartist 1838 Peoples Charter demands winning law status up to 1928",
+              "leftTitle": "1838 Charter",
+              "leftRole": "Working-Class Push",
+              "leftNeed": "3 giant petitions",
+              "leftGive": "6 bold vote rules",
+              "rightTitle": "1867–1928 Law",
+              "rightRole": "Modern Parliament",
+              "rightNeed": "5 of 6 points won",
+              "rightGive": "Equal votes 1928",
+              "centerLabel": "5 / 6",
+              "bottomNote": "Secret ballots, paid MPs & adult suffrage all became law"
+            }
           }
         ],
         "takeaway": "The 1832 Reform Act scrapped 56 rotten boroughs for middle-class voters, sparking Chartist campaigns that later won the 1872 Secret Ballot and wider suffrage.",

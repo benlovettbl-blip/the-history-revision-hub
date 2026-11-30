@@ -1528,14 +1528,35 @@ export default {
             "heading": "Bismarck’s “Blood and Iron”",
             "date": "1862–1866",
             "img": "/images/great_war/gw1_l1_b0_krupp_steel_cannon_1870.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "39 Separate German States Before Unification",
             "html": "Central Europe was split into <strong>39 German states</strong>. Using railways and <strong>Krupp steel guns</strong>, Prussia’s <strong>Otto von Bismarck</strong> defeated Denmark and Austria through “Blood and Iron”.",
             "spoken": "How did German unification in 1871 plant the first seeds of war in Europe? <short pause> Central Europe was split into 39 German states . Using railways and Krupp steel guns , Prussia’s Otto von Bismarck defeated Denmark and Austria through “Blood and Iron”.",
             "badge": "Stage 1",
             "paired_prose_hash": "dbfef76704",
             "connective": "How did German unification in 1871 plant the first seeds of war in Europe?",
-            "prose_hash": "1dbfd8faa4"
+            "prose_hash": "1dbfd8faa4",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1862–1866 • BLOOD AND IRON",
+              "steps": [
+                {
+                  "label": "39 States",
+                  "sub1": "Divided central",
+                  "sub2": "German lands"
+                },
+                {
+                  "label": "Krupp & Rail",
+                  "sub1": "Prussian steel",
+                  "sub2": "guns & railways"
+                },
+                {
+                  "label": "Rivals Beaten",
+                  "sub1": "Denmark &",
+                  "sub2": "Austria crushed"
+                }
+              ]
+            }
           },
           {
             "heading": "Crowning Germany at Versailles",
@@ -1555,14 +1576,26 @@ export default {
             "heading": "Seizing Alsace-Lorraine",
             "date": "May 1871",
             "img": "/images/great_war/maps/gw1_map_l1_german_unification_alsace_lorraine_1871.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "5 Billion Gold Francs Fine + Iron-Rich Land",
             "html": "The 1871 <strong>Treaty of Frankfurt</strong> fined France <strong>5 billion gold francs</strong> and seized coal-and-iron rich <strong>Alsace-Lorraine</strong>, poisoning Franco-German relations for forty years.",
             "spoken": "The peace treaty humiliated defeated France even further. <short pause> The 1871 Treaty of Frankfurt fined France 5 billion gold francs and seized coal-and-iron rich Alsace-Lorraine , poisoning Franco-German relations for forty years.",
             "badge": "Stage 3",
             "paired_prose_hash": "90f0498294",
             "connective": "The peace treaty humiliated defeated France even further.",
-            "prose_hash": "683bc6d8bb"
+            "prose_hash": "683bc6d8bb",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "5bn",
+              "gaugeLabel": "FRANCS",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "FRANKFURT TREATY",
+              "fromSub": "5bn gold francs war fine",
+              "toTitle": "ALSACE-LORRAINE",
+              "toSub": "Coal & iron border seized"
+            }
           },
           {
             "heading": "French Revanche in Schools",
@@ -1582,26 +1615,64 @@ export default {
             "heading": "Bismarck’s Two-Front Dread",
             "date": "1873–1890",
             "img": "/images/german_empire_1871.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1887 Reinsurance Treaty Kept Russia Neutral",
             "html": "Haunted by fear of a <strong>two-front war</strong> against France and Russia, Bismarck kept France isolated by signing the secret <strong>1887 Reinsurance Treaty</strong> with <strong>Tsarist Russia</strong>.",
             "spoken": "Bismarck knew French anger made Russia the key to peace. <short pause> Haunted by fear of a two-front war against France and Russia, Bismarck kept France isolated by signing the secret 1887 Reinsurance Treaty with Tsarist Russia .",
             "badge": "Stage 5",
             "paired_prose_hash": "b92cc78664",
             "connective": "Bismarck knew French anger made Russia the key to peace.",
-            "prose_hash": "b7e140a227"
+            "prose_hash": "b7e140a227",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Bismarck",
+              "leftRole": "German Chancellor",
+              "leftNeed": "Dreads 2-front war",
+              "leftGive": "Isolates France",
+              "rightTitle": "Tsarist Russia",
+              "rightRole": "Eastern Empire",
+              "rightNeed": "Avoids German clash",
+              "rightGive": "Stays neutral",
+              "centerLabel": "1887",
+              "bottomNote": "Secret Reinsurance Treaty keeps France without an ally"
+            }
           },
           {
             "heading": "Europe’s New Superpower",
             "date": "By 1890",
             "img": "/images/berlin_conference_1884.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Peace Rested on Keeping France Isolated",
             "html": "Unification made <strong>Germany</strong> Europe’s strongest industrial army, yet left <strong>France</strong> desperate for allies. Only Bismarck’s <strong>careful treaties</strong> stopped a two-front clash.",
             "spoken": "By 1890, peace rested on a knife-edge. <short pause> Unification made Germany Europe’s strongest industrial army, yet left France desperate for allies. Only Bismarck’s careful treaties stopped a two-front clash.",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "By 1890, peace rested on a knife-edge."
+            "connective": "By 1890, peace rested on a knife-edge.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "GERMAN POWER",
+              "leftItems": [
+                {
+                  "title": "Strongest Army",
+                  "sub": "Industrial superpower"
+                },
+                {
+                  "title": "Careful Treaties",
+                  "sub": "Bismarck keeps peace"
+                }
+              ],
+              "rightHeader": "FRENCH ANGER",
+              "rightItems": [
+                {
+                  "title": "Bitter Revanche",
+                  "sub": "Lost Alsace-Lorraine"
+                },
+                {
+                  "title": "Seeking Allies",
+                  "sub": "Desperate for new allies"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Bismarck united Germany in 1871 by defeating France and seizing Alsace-Lorraine, sparking lasting French revenge and forcing Berlin to keep France isolated.",
@@ -3146,40 +3217,86 @@ export default {
             "heading": "Weltpolitik: “Place in the Sun”",
             "date": "1890–1897",
             "img": "/units/great_war/assets/was_greedy_boy.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Bismarck Sacked by 29-Year-Old Kaiser in 1890",
             "html": "In 1890, young <strong>Kaiser Wilhelm II</strong> sacked Bismarck and launched aggressive <strong>Weltpolitik</strong> (“World Policy”), demanding overseas colonies and <strong>“a place in the sun”</strong>.",
             "spoken": "In 1890, a reckless young ruler scrapped Bismarck’s caution. <short pause> In 1890, young Kaiser Wilhelm II sacked Bismarck and launched aggressive Weltpolitik (“World Policy”), demanding overseas colonies and “a place in the sun” .",
             "badge": "Stage 2",
             "paired_prose_hash": "bac57762d1",
             "connective": "In 1890, a reckless young ruler scrapped Bismarck’s caution.",
-            "prose_hash": "ef10a55ce8"
+            "prose_hash": "ef10a55ce8",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1890 • BISMARCK SACKED",
+              "steps": [
+                {
+                  "label": "1890 Sacking",
+                  "sub1": "Young Wilhelm II",
+                  "sub2": "fires Bismarck"
+                },
+                {
+                  "label": "Weltpolitik",
+                  "sub1": "Aggressive new",
+                  "sub2": "world policy"
+                },
+                {
+                  "label": "Colonial Push",
+                  "sub1": "Demands a place",
+                  "sub2": "in the sun"
+                }
+              ]
+            }
           },
           {
             "heading": "First Moroccan Crisis: Tangier",
             "date": "March 1905",
             "img": "/images/great_war/maps/gw1_map_l2_scramble_africa_morocco_crises_1884_1911.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Testing the 1904 Anglo-French Entente Cordiale",
             "html": "To split Britain and France’s 1904 <strong>Entente Cordiale</strong>, Wilhelm rode a white horse through <strong>Tangier in 1905</strong>, loudly backing <strong>Moroccan independence</strong> against France.",
             "spoken": "In 1905, Wilhelm tried to smash France’s new friendship with Britain. <short pause> To split Britain and France’s 1904 Entente Cordiale , Wilhelm rode a white horse through Tangier in 1905 , loudly backing Moroccan independence against France.",
             "badge": "Stage 3",
             "paired_prose_hash": "a902dfa0dd",
             "connective": "In 1905, Wilhelm tried to smash France’s new friendship with Britain.",
-            "prose_hash": "a0c8dffe0b"
+            "prose_hash": "a0c8dffe0b",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Kaiser Wilhelm",
+              "leftRole": "Tangier Visit 1905",
+              "leftNeed": "Split Anglo-French",
+              "leftGive": "Backs Moroccan rule",
+              "rightTitle": "Entente Powers",
+              "rightRole": "Britain & France",
+              "rightNeed": "Protect 1904 deal",
+              "rightGive": "Refuse to split",
+              "centerLabel": "CLASH",
+              "bottomNote": "March 1905: Tangier stunt tests the Entente Cordiale"
+            }
           },
           {
             "heading": "Outvoted 12–2 at Algeciras",
             "date": "Jan–Apr 1906",
             "img": "/units/great_war/assets/map_lesson2_b.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Only Austria-Hungary Voted With Germany",
             "html": "Wilhelm’s stunt backfired at the <strong>1906 Algeciras Conference</strong>. Outvoted <strong>twelve nations to two</strong>, Germany watched <strong>Britain and France</strong> start secret joint war talks.",
             "spoken": "That gamble backfired badly in Spain. <short pause> Wilhelm’s stunt backfired at the 1906 Algeciras Conference . Outvoted twelve nations to two , Germany watched Britain and France start secret joint war talks.",
             "badge": "Stage 4",
             "paired_prose_hash": "27c085ea2d",
             "connective": "That gamble backfired badly in Spain.",
-            "prose_hash": "58235a9844"
+            "prose_hash": "58235a9844",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 86,
+              "statText": "12–2",
+              "gaugeLabel": "OUTVOTED",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "ALGECIRAS (1906)",
+              "fromSub": "Only Austria backed Berlin",
+              "toTitle": "SECRET WAR TALKS",
+              "toSub": "Britain & France plan together"
+            }
           },
           {
             "heading": "The Panther Gunboat at Agadir",
@@ -3198,13 +3315,38 @@ export default {
             "heading": "Entente Turned Into War Plans",
             "date": "By 1912",
             "img": "/images/rhodes_colossus.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Joint Anglo-French Naval & Army Plans Sealed",
             "html": "Forced to back down twice in Morocco, Berlin felt encircled. Yet Wilhelm’s own <strong>gunboat bullying</strong> had welded <strong>Britain and France</strong> into a tight <strong>defensive partnership</strong>.",
             "spoken": "Twice in six years, Wilhelm achieved the exact opposite of his goal. <short pause> Forced to back down twice in Morocco, Berlin felt encircled. Yet Wilhelm’s own gunboat bullying had welded Britain and France into a tight defensive partnership .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Twice in six years, Wilhelm achieved the exact opposite of his goal."
+            "connective": "Twice in six years, Wilhelm achieved the exact opposite of his goal.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "BERLIN’S AIM",
+              "leftItems": [
+                {
+                  "title": "Gunboat Pressure",
+                  "sub": "Tangier & Agadir stunts"
+                },
+                {
+                  "title": "Break Entente",
+                  "sub": "Force France to yield"
+                }
+              ],
+              "rightHeader": "REAL OUTCOME",
+              "rightItems": [
+                {
+                  "title": "Berlin Isolated",
+                  "sub": "Forced to back down"
+                },
+                {
+                  "title": "Tight Alliance",
+                  "sub": "Joint naval & army plans"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "After sacking Bismarck for aggressive Weltpolitik, Kaiser Wilhelm’s two Moroccan stunts in 1905 and 1911 backfired, uniting Britain and France against Germany.",
@@ -4613,7 +4755,7 @@ export default {
             "heading": "Britain’s Two-Power Standard",
             "date": "1889–1897",
             "img": "/images/hms_warrior.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "Over 60% of British Food Arrived by Sea",
             "html": "Surrounded by sea and importing <strong>60% of its food</strong>, Britain passed the 1889 <strong>Two-Power Standard</strong>: the Royal Navy had to match the <strong>next two navies combined</strong>.",
@@ -4621,20 +4763,53 @@ export default {
             "badge": "Stage 1",
             "paired_prose_hash": "2fc6a2d7e0",
             "connective": "Why did the Anglo-German battleship race turn Britain against Germany?",
-            "prose_hash": "ab227991e2"
+            "prose_hash": "ab227991e2",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 60,
+              "statText": "60%",
+              "gaugeLabel": "SEA FOOD",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "ISLAND LIFELINE",
+              "fromSub": "60% of British food imported",
+              "toTitle": "1889 NAVAL RULE",
+              "toSub": "Match next two navies combined"
+            }
           },
           {
             "heading": "Tirpitz’s “Risk Theory” Fleet",
             "date": "1898–1900",
             "img": "/images/german_empire_1871.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1898 & 1900 Reichstag Naval Laws Passed",
             "html": "German Admiral <strong>Alfred von Tirpitz</strong> passed the <strong>1898 Naval Laws</strong> to build a North Sea battlefleet. His <strong>“Risk Theory”</strong> aimed to scare Britain into staying neutral.",
             "spoken": "In 1898, Germany directly challenged Britain’s lifeline. <short pause> German Admiral Alfred von Tirpitz passed the 1898 Naval Laws to build a North Sea battlefleet. His “Risk Theory” aimed to scare Britain into staying neutral.",
             "badge": "Stage 2",
             "paired_prose_hash": "7e182534f5",
             "connective": "In 1898, Germany directly challenged Britain’s lifeline.",
-            "prose_hash": "5a08c58f7f"
+            "prose_hash": "5a08c58f7f",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1898–1900 • TIRPITZ RISK THEORY",
+              "steps": [
+                {
+                  "label": "Naval Laws",
+                  "sub1": "1898 & 1900",
+                  "sub2": "Reichstag bills"
+                },
+                {
+                  "label": "Tirpitz Fleet",
+                  "sub1": "German warships",
+                  "sub2": "in North Sea"
+                },
+                {
+                  "label": "Risk Gamble",
+                  "sub1": "Aimed to scare",
+                  "sub2": "Britain neutral"
+                }
+              ]
+            }
           },
           {
             "heading": "HMS Dreadnought Resets the Race",
@@ -4667,7 +4842,7 @@ export default {
             "heading": "Haldane Berlin Talks Collapse",
             "date": "1912–1914",
             "img": "/images/battle_of_trafalgar_turner.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Britain Won the Race 29 Dreadnoughts to 17",
             "html": "In 1912, War Secretary <strong>Lord Haldane</strong> offered African land if Berlin slowed shipbuilding. <strong>Kaiser Wilhelm refused</strong> unless Britain promised neutrality, so <strong>talks collapsed</strong>.",
@@ -4675,19 +4850,57 @@ export default {
             "badge": "Stage 5",
             "paired_prose_hash": "2b1fe97a5c",
             "connective": "One last peace mission to Berlin failed in 1912.",
-            "prose_hash": "ca47ef4530"
+            "prose_hash": "ca47ef4530",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Lord Haldane",
+              "leftRole": "UK War Secretary",
+              "leftNeed": "Slow ship race",
+              "leftGive": "Offers African land",
+              "rightTitle": "Kaiser Wilhelm",
+              "rightRole": "Berlin 1912 Talks",
+              "rightNeed": "Demands neutrality",
+              "rightGive": "Refuses naval cap",
+              "centerLabel": "FAILS",
+              "bottomNote": "1912 Berlin mission fails • Britain wins race 29 to 17"
+            }
           },
           {
             "heading": "Royal Navy Guards North Sea",
             "date": "By 1914",
             "img": "/images/kiel_mutiny_1918.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "British Fleet Pulled Back Home to Face Germany",
             "html": "Tirpitz’s gamble failed completely. Britain stayed ahead in <strong>dreadnought numbers</strong>, pulled warships home to guard the <strong>North Sea</strong>, and moved closer to <strong>France</strong>.",
             "spoken": "Instead of scaring Britain away, Tirpitz’s fleet made Britain an enemy. <short pause> Tirpitz’s gamble failed completely. Britain stayed ahead in dreadnought numbers , pulled warships home to guard the North Sea , and moved closer to France .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Instead of scaring Britain away, Tirpitz’s fleet made Britain an enemy."
+            "connective": "Instead of scaring Britain away, Tirpitz’s fleet made Britain an enemy.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TIRPITZ GAMBLE",
+              "leftItems": [
+                {
+                  "title": "Scare Britain",
+                  "sub": "Force British neutrality"
+                },
+                {
+                  "title": "17 Dreadnoughts",
+                  "sub": "Built by 1914"
+                }
+              ],
+              "rightHeader": "BRITISH RESPONSE",
+              "rightItems": [
+                {
+                  "title": "29 Dreadnoughts",
+                  "sub": "Kept clear naval lead"
+                },
+                {
+                  "title": "North Sea Guard",
+                  "sub": "Moved closer to France"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Tirpitz’s German fleet and the 1906 launch of HMS Dreadnought sparked a fierce battleship race, scaring island Britain into guarding the North Sea alongside France.",
@@ -6211,27 +6424,61 @@ export default {
             "heading": "The Central Triple Alliance",
             "date": "1879–1882",
             "img": "/images/great_war/gw1_l1_b0_krupp_steel_cannon_1870.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Germany, Austria-Hungary & Italy Allied (1882)",
             "html": "To guard Central Europe against Russia, <strong>Germany backed Austria-Hungary</strong> in 1879. When <strong>Italy joined in 1882</strong>, the three powers formed the defensive <strong>Triple Alliance</strong>.",
             "spoken": "How did rival alliances and Balkan wars turn Europe into a powder keg? <short pause> To guard Central Europe against Russia, Germany backed Austria-Hungary in 1879. When Italy joined in 1882 , the three powers formed the defensive Triple Alliance .",
             "badge": "Stage 1",
             "paired_prose_hash": "c20a7d05af",
             "connective": "How did rival alliances and Balkan wars turn Europe into a powder keg?",
-            "prose_hash": "1163eba5ba"
+            "prose_hash": "1163eba5ba",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1879–1882 • TRIPLE ALLIANCE",
+              "steps": [
+                {
+                  "label": "1879 Dual Pact",
+                  "sub1": "Germany backs",
+                  "sub2": "Austria-Hungary"
+                },
+                {
+                  "label": "Italy Joins",
+                  "sub1": "1882: Three",
+                  "sub2": "powers unite"
+                },
+                {
+                  "label": "Central Bloc",
+                  "sub1": "Guards against",
+                  "sub2": "Tsarist Russia"
+                }
+              ]
+            }
           },
           {
             "heading": "The Rival Triple Entente",
             "date": "1894–1907",
             "img": "/images/great_war/gw1_l4_b1_triple_entente_allegory_1914.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "France, Russia & Britain Linked by 1907",
             "html": "Once Germany dropped its Russian treaty, French loans sealed the <strong>1894 Franco-Russian Alliance</strong>. By 1907, Britain joined both nations in the rival <strong>Triple Entente</strong>.",
             "spoken": "Isolated France quickly built a rival bloc around Germany’s borders. <short pause> Once Germany dropped its Russian treaty, French loans sealed the 1894 Franco-Russian Alliance . By 1907, Britain joined both nations in the rival Triple Entente .",
             "badge": "Stage 2",
             "paired_prose_hash": "a8eb3f3d3e",
             "connective": "Isolated France quickly built a rival bloc around Germany’s borders.",
-            "prose_hash": "97355f5165"
+            "prose_hash": "97355f5165",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "France & Russia",
+              "leftRole": "1894 Dual Alliance",
+              "leftNeed": "End isolation",
+              "leftGive": "French rail loans",
+              "rightTitle": "Great Britain",
+              "rightRole": "Joins by 1907",
+              "rightNeed": "Counter Berlin",
+              "rightGive": "Seals Entente",
+              "centerLabel": "1907",
+              "bottomNote": "France, Russia & Britain linked in the Triple Entente"
+            }
           },
           {
             "heading": "Europe’s “Balkan Powder Keg”",
@@ -6263,26 +6510,63 @@ export default {
             "heading": "1912–1913 Balkan Wars",
             "date": "1912–1913",
             "img": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Victorious Serbia Doubled Its Land & Army",
             "html": "Winning two <strong>Balkan Wars</strong> in 1912–1913, <strong>Serbia doubled</strong> its land and army. Terrified of Slavic rebellion, Austrian generals planned a <strong>strike to crush Serbia</strong>.",
             "spoken": "Four years later, two short Balkan Wars doubled Serbia’s size and army. <short pause> Winning two Balkan Wars in 1912, 1913, Serbia doubled its land and army. Terrified of Slavic rebellion, Austrian generals planned a strike to crush Serbia .",
             "badge": "Stage 5",
             "paired_prose_hash": "9f0583bbb1",
             "connective": "Four years later, two short Balkan Wars doubled Serbia’s size and army.",
-            "prose_hash": "78598fa131"
+            "prose_hash": "78598fa131",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "2x",
+              "gaugeLabel": "SERBIA",
+              "ringColor": "#991b1b",
+              "color": "#991b1b",
+              "fromTitle": "1912–13 BALKAN WARS",
+              "fromSub": "Serbia doubles land & army",
+              "toTitle": "AUSTRIAN ALARM",
+              "toSub": "Generals plan strike on Serbia"
+            }
           },
           {
             "heading": "One Spark Away From Total War",
             "date": "By Early 1914",
             "img": "/units/great_war/assets/july_crisis.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "6 Great Powers Locked Into Two Armed Camps",
             "html": "By 1914, Austria wanted to smash Serbia, <strong>Russia refused</strong> a second humiliation, and <strong>rival alliances</strong> meant one Balkan clash would drag in <strong>six powers</strong>.",
             "spoken": "By early 1914, every ingredient for disaster was locked in place. <short pause> By 1914, Austria wanted to smash Serbia, Russia refused a second humiliation, and rival alliances meant one Balkan clash would drag in six powers .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "By early 1914, every ingredient for disaster was locked in place."
+            "connective": "By early 1914, every ingredient for disaster was locked in place.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TRIPLE ALLIANCE",
+              "leftItems": [
+                {
+                  "title": "Austria-Hungary",
+                  "sub": "Eager to crush Serbia"
+                },
+                {
+                  "title": "Imperial Germany",
+                  "sub": "Backs Vienna’s stand"
+                }
+              ],
+              "rightHeader": "TRIPLE ENTENTE",
+              "rightItems": [
+                {
+                  "title": "Tsarist Russia",
+                  "sub": "Refuses 2nd humiliation"
+                },
+                {
+                  "title": "France & Britain",
+                  "sub": "Tied into rival bloc"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Split into the Triple Alliance and Triple Entente, Europe became a powder keg after Austria grabbed Bosnia in 1908 and victorious Serbia doubled in size by 1913.",
@@ -7683,14 +7967,27 @@ export default {
             "heading": "Germany’s “Blank Cheque”",
             "date": "5 July 1914",
             "img": "/images/great_war/gw1_l5_b3_mobilisation_trains_august_1914.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Unconditional German Military Backing Promised",
             "html": "Austria wanted to crush Serbia, yet feared Russia. On <strong>5 July 1914</strong>, Kaiser Wilhelm gave Vienna an unconditional <strong>“blank cheque”</strong> of total <strong>German military backing</strong>.",
             "spoken": "Vienna saw its chance to destroy Serbia, provided Berlin stood behind it. <short pause> Austria wanted to crush Serbia, yet feared Russia. On the fifth of July 1914 , Kaiser Wilhelm gave Vienna an unconditional “blank cheque” of total German military backing .",
             "badge": "Stage 2",
             "paired_prose_hash": "a0fce886e9",
             "connective": "Vienna saw its chance to destroy Serbia, provided Berlin stood behind it.",
-            "prose_hash": "2b497883cf"
+            "prose_hash": "2b497883cf",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Austria-Hungary",
+              "leftRole": "Vienna Leaders",
+              "leftNeed": "Wants Serbia war",
+              "leftGive": "Fears Russian army",
+              "rightTitle": "Kaiser Wilhelm",
+              "rightRole": "5 July 1914",
+              "rightNeed": "Backs Vienna ally",
+              "rightGive": "Full military aid",
+              "centerLabel": "PACT",
+              "bottomNote": "5 July 1914: Berlin’s unconditional “blank cheque”"
+            }
           },
           {
             "heading": "Ten-Point Ultimatum & Shelling",
@@ -7709,39 +8006,97 @@ export default {
             "heading": "Russian Trains & Dominoes",
             "date": "29–31 July 1914",
             "img": "/images/great_war/gw1_l4_b1_triple_entente_allegory_1914.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Millions Called Up on Rigid Railway Timetables",
             "html": "Refusing another 1908 humiliation, <strong>Tsar Nicholas II</strong> called up millions of troops. Once strict <strong>railway timetables</strong> started rolling, generals dared not stop <strong>mobilisation</strong>.",
             "spoken": "That attack triggered Europe’s alliance dominoes within hours. <short pause> Refusing another 1908 humiliation, Tsar Nicholas II called up millions of troops. Once strict railway timetables started rolling, generals dared not stop mobilisation .",
             "badge": "Stage 4",
             "paired_prose_hash": "3137bf7c4c",
             "connective": "That attack triggered Europe’s alliance dominoes within hours.",
-            "prose_hash": "a1aab488aa"
+            "prose_hash": "a1aab488aa",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "29–31 JULY 1914 • MOBILISATION",
+              "steps": [
+                {
+                  "label": "Tsar’s Order",
+                  "sub1": "Nicholas II",
+                  "sub2": "backs Serbia"
+                },
+                {
+                  "label": "Railway Plans",
+                  "sub1": "Millions called",
+                  "sub2": "to troop trains"
+                },
+                {
+                  "label": "No Stopping",
+                  "sub1": "Generals refuse",
+                  "sub2": "to halt plans"
+                }
+              ]
+            }
           },
           {
             "heading": "Belgium Invaded & Britain Enters",
             "date": "1–4 Aug 1914",
             "img": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1839 Treaty Called a “Scrap of Paper”",
             "html": "Following the <strong>Schlieffen Plan</strong> to beat France fast, Germany invaded neutral <strong>Belgium</strong>, breaking the 1839 treaty and bringing <strong>Britain into war</strong>.",
             "spoken": "Germany’s own war plan then pulled Great Britain into the conflict. <short pause> Following the Schlieffen Plan to beat France fast, Germany invaded neutral Belgium , breaking the 1839 treaty and bringing Britain into war .",
             "badge": "Stage 5",
             "paired_prose_hash": "ff8a0c93c6",
             "connective": "Germany’s own war plan then pulled Great Britain into the conflict.",
-            "prose_hash": "c6d16f075b"
+            "prose_hash": "c6d16f075b",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SCHLIEFFEN PLAN",
+              "leftItems": [
+                {
+                  "title": "Knock Out France",
+                  "sub": "Fast sweep in the West"
+                },
+                {
+                  "title": "Invade Belgium",
+                  "sub": "Neutral border crossed"
+                }
+              ],
+              "rightHeader": "BRITISH ENTRY",
+              "rightItems": [
+                {
+                  "title": "1839 Treaty",
+                  "sub": "Called a scrap of paper"
+                },
+                {
+                  "title": "4 August 1914",
+                  "sub": "Britain declares war"
+                }
+              ]
+            }
           },
           {
             "heading": "Thirty-Seven Days to Catastrophe",
             "date": "4 Aug 1914",
             "img": "/images/gw_kitchener_poster.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "5 European Great Powers Locked in World War",
             "html": "In just <strong>thirty-seven days</strong>, Princip’s pistol, Berlin’s blank cheque, and <strong>alliance timetables</strong> turned one Balkan shooting into the <strong>First World War</strong>.",
             "spoken": "In barely five weeks, Europe’s peace had vanished. <short pause> In just thirty-seven days , Princip’s pistol, Berlin’s blank cheque, and alliance timetables turned one Balkan shooting into the First World War .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "In barely five weeks, Europe’s peace had vanished."
+            "connective": "In barely five weeks, Europe’s peace had vanished.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "37",
+              "gaugeLabel": "DAYS",
+              "ringColor": "#991b1b",
+              "color": "#991b1b",
+              "fromTitle": "28 JUNE SARAJEVO",
+              "fromSub": "Two shots & blank cheque",
+              "toTitle": "4 AUGUST WORLD WAR",
+              "toSub": "Five powers locked in combat"
+            }
           }
         ],
         "takeaway": "After Princip shot Franz Ferdinand on 28 June 1914, Germany’s blank cheque, Russian mobilisation, and the Schlieffen invasion of Belgium triggered world war by 4 August.",
@@ -9312,14 +9667,26 @@ export default {
             "heading": "Three PEEL Paragraphs (30 Mins)",
             "date": "Essay Strategy",
             "img": "/units/great_war/assets/july_crisis.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "3 Developed PEEL Paragraphs • Zero Conclusion",
             "html": "To score top marks on <strong>“Why did war break out in 1914?”</strong>, write <strong>three PEEL paragraphs</strong> on distinct causes in 30 minutes—<strong>no conclusion</strong> is needed.",
             "spoken": "How do all the long-term causes and 1914 triggers fit together in your essay? <short pause> To score top marks on “Why did war break out in 1914?” , write three PEEL paragraphs on distinct causes in 30 minutes, no conclusion is needed.",
             "badge": "Stage 1",
             "paired_prose_hash": "b9f69a1bac",
             "connective": "How do all the long-term causes and 1914 triggers fit together in your essay?",
-            "prose_hash": "527ef1b535"
+            "prose_hash": "527ef1b535",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "30m",
+              "gaugeLabel": "3 PEELS",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "ESSAY STRUCTURE",
+              "fromSub": "3 distinct causal paragraphs",
+              "toTitle": "EXAM TIMING RULE",
+              "toSub": "10 mins each • zero conclusion"
+            }
           },
           {
             "heading": "Factor 1: 1871 & French Revanche",
@@ -9339,20 +9706,33 @@ export default {
             "heading": "Factor 2: Weltpolitik & Morocco",
             "date": "Imperial Crises",
             "img": "/images/great_war/maps/gw1_map_l2_scramble_africa_morocco_crises_1884_1911.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1905 Tangier & 1911 Agadir United Entente",
             "html": "During the <strong>Scramble for Africa</strong>, Kaiser Wilhelm’s aggressive <strong>Weltpolitik</strong> in <strong>Morocco (1905, 1911)</strong> backfired and drove Britain and France together.",
             "spoken": "Next, aggressive imperial rivalry turned old competitors into allies. <short pause> During the Scramble for Africa , Kaiser Wilhelm’s aggressive Weltpolitik in Morocco (1905, 1911) backfired and drove Britain and France together.",
             "badge": "Stage 3",
             "paired_prose_hash": "f04a202f02",
             "connective": "Next, aggressive imperial rivalry turned old competitors into allies.",
-            "prose_hash": "1026bdc7ce"
+            "prose_hash": "1026bdc7ce",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Weltpolitik",
+              "leftRole": "Kaiser Wilhelm II",
+              "leftNeed": "African colonies",
+              "leftGive": "1905 & 1911 crises",
+              "rightTitle": "Entente Powers",
+              "rightRole": "Britain & France",
+              "rightNeed": "Resist bullying",
+              "rightGive": "Unite war plans",
+              "centerLabel": "CLASH",
+              "bottomNote": "Tangier (1905) & Agadir (1911) welded Entente together"
+            }
           },
           {
             "heading": "Factor 3: Dreadnought Arms Race",
             "date": "Naval Arms Race",
             "img": "/images/great_war_cover.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "1906 HMS Dreadnought Restarted Battleship Race",
             "html": "Defending its <strong>Two-Power Standard</strong>, Britain launched <strong>HMS Dreadnought in 1906</strong>. <strong>Tirpitz’s North Sea fleet</strong> sparked public panic and British naval war plans.",
@@ -9360,7 +9740,32 @@ export default {
             "badge": "Stage 4",
             "paired_prose_hash": "eb0eaa9f79",
             "connective": "Meanwhile, battleship competition poisoned relations across the North Sea.",
-            "prose_hash": "87891fe27e"
+            "prose_hash": "87891fe27e",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "BRITISH NAVY",
+              "leftItems": [
+                {
+                  "title": "2-Power Standard",
+                  "sub": "Launched Dreadnought"
+                },
+                {
+                  "title": "Public Panic",
+                  "sub": "Naval war plans made"
+                }
+              ],
+              "rightHeader": "TIRPITZ FLEET",
+              "rightItems": [
+                {
+                  "title": "North Sea Build",
+                  "sub": "Threatened UK waters"
+                },
+                {
+                  "title": "Restarted Race",
+                  "sub": "1906 reset ship counts"
+                }
+              ]
+            }
           },
           {
             "heading": "Factor 4: Alliances & Sarajevo",
@@ -9380,14 +9785,35 @@ export default {
             "heading": "Linking Fuel to the 1914 Spark",
             "date": "Top-Band Skill",
             "img": "/images/menin_road_nash_opt.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Point • Evidence • Explain • Link Back to 1914",
             "html": "Strong essays show how <strong>long-term fuel</strong> (revanche, empire, dreadnoughts, alliances) met the <strong>1914 Sarajevo spark</strong> to make <strong>continental war</strong> unstoppable.",
             "spoken": "Put simply, long-term rivalries stacked the gunpowder and Sarajevo lit the match. <short pause> Strong essays show how long-term fuel (revanche, empire, dreadnoughts, alliances) met the 1914 Sarajevo spark to make continental war unstoppable.",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Put simply, long-term rivalries stacked the gunpowder and Sarajevo lit the match."
+            "connective": "Put simply, long-term rivalries stacked the gunpowder and Sarajevo lit the match.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "TOP-BAND ESSAY CAUSAL LINK",
+              "steps": [
+                {
+                  "label": "Long-Term Fuel",
+                  "sub1": "Revanche, ships,",
+                  "sub2": "empire & blocs"
+                },
+                {
+                  "label": "1914 Spark",
+                  "sub1": "Princip shoots",
+                  "sub2": "Franz Ferdinand"
+                },
+                {
+                  "label": "World War One",
+                  "sub1": "Alliances pull",
+                  "sub2": "Europe into war"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Top 12-mark essays write three PEEL paragraphs linking long-term M-A-I-N rivalries—Alsace-Lorraine, Weltpolitik, Dreadnoughts, and Alliances—to the 1914 Sarajevo trigger.",

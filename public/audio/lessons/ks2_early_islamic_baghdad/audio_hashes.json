@@ -3,10 +3,10 @@
   "voiceKey": "female_historian",
   "blocks": {
     "lesson_6_b1": {
-      "hash": "b67573b2896b3fa1",
-      "bytes": 212780,
-      "words": 91,
-      "updatedAt": "2026-11-23T20:42:18.406Z"
+      "hash": "2d7eeb3e2bcc629e",
+      "bytes": 226700,
+      "words": 93,
+      "updatedAt": "2026-11-30T07:31:09.259Z"
     },
     "lesson_6_b2": {
       "hash": "ab345033c893bc04",
@@ -27,10 +27,10 @@
       "updatedAt": "2026-11-23T20:42:28.819Z"
     },
     "lesson_1_b2": {
-      "hash": "7bdb8d9501d28ff7",
-      "bytes": 176780,
-      "words": 87,
-      "updatedAt": "2026-11-23T20:42:29.353Z"
+      "hash": "ec996340cbd0729c",
+      "bytes": 191948,
+      "words": 88,
+      "updatedAt": "2026-11-30T07:31:08.795Z"
     },
     "lesson_1_b3": {
       "hash": "05169f49a6ef4b82",

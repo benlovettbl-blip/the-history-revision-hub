@@ -952,26 +952,80 @@ window.UNIT_DATA = {
             "heading": "Cenotes & Three Sisters Crops",
             "date": "c. 1000 BC–AD 600",
             "img": "/units/ks2_maya_civilisation/assets/sacred_cenote_limestone_sinkhole.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "Sinkhole Wells, Chultuns & Maize-Bean-Squash",
             "connective": "Because rain sank through porous limestone, engineers and farmers worked cleverly.",
             "html": "Families drew water from deep <strong>cenote sinkholes</strong> and plastered underground <strong>chultun reservoirs</strong>. Farmers planted <strong>Three Sisters</strong> crops together — tall maize, climbing beans, and shady squash.",
             "paired_prose_hash": "6631e8d701",
-            "spoken": "Because rain sank through porous limestone, engineers and farmers worked cleverly. <short pause> Families drew water from deep cenote sinkholes and plastered underground chultun reservoirs . Farmers planted Three Sisters crops together, tall maize, climbing beans, and shady squash."
+            "spoken": "Because rain sank through porous limestone, engineers and farmers worked cleverly. <short pause> Families drew water from deep cenote sinkholes and plastered underground chultun reservoirs . Farmers planted Three Sisters crops together, tall maize, climbing beans, and shady squash.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How Maya farmers saved rainwater and grew Three Sisters crops in the rainforest",
+              "kicker": "FARMING THE RAINFOREST",
+              "steps": [
+                {
+                  "label": "Save Water",
+                  "sub1": "Deep cenotes &",
+                  "sub2": "rock cisterns",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Three Sisters",
+                  "sub1": "Maize, beans &",
+                  "sub2": "shady squash",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Big Harvests",
+                  "sub1": "Fed huge cities",
+                  "sub2": "without metal",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Pyramids vs Anglo-Saxon Halls",
             "date": "c. AD 600–900",
             "img": "/units/ks2_maya_civilisation/assets/uxmal_pyramid_of_the_magician.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Towering Limestone Cities vs Timber Villages",
             "connective": "Clever water storage and harvests supported gleaming stone cities.",
             "html": "At <strong>Uxmal and Tikal</strong>, masons stacked pale limestone into tall <strong>step-pyramids</strong> beside busy markets. Across the Atlantic around AD 900, <strong>Anglo-Saxon Britain</strong> still built small timber halls.",
             "paired_prose_hash": "47e7de271a",
-            "spoken": "Clever water storage and harvests supported gleaming stone cities. <short pause> At Uxmal and Tikal , masons stacked pale limestone into tall step-pyramids beside busy markets. Across the Atlantic around AD 900, Anglo-Saxon Britain still built small timber halls."
+            "spoken": "Clever water storage and harvests supported gleaming stone cities. <short pause> At Uxmal and Tikal , masons stacked pale limestone into tall step-pyramids beside busy markets. Across the Atlantic around AD 900, Anglo-Saxon Britain still built small timber halls.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing towering Maya limestone cities with Anglo-Saxon timber villages around AD 900",
+              "leftHeader": "✓ MAYA CITIES",
+              "rightHeader": "ANGLO-SAXON TOWNS",
+              "leftItems": [
+                {
+                  "title": "Stone Pyramids",
+                  "sub": "Uxmal & Tikal plazas"
+                },
+                {
+                  "title": "Busy Markets",
+                  "sub": "Tens of thousands fed"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Timber Halls",
+                  "sub": "Smaller wooden halls"
+                },
+                {
+                  "title": "Village Homes",
+                  "sub": "Mud & thatch farms"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -1866,12 +1920,24 @@ window.UNIT_DATA = {
             "heading": "40+ Rival Cities & Holy Ajaws",
             "date": "AD 250–900",
             "img": "/units/ks2_maya_civilisation/assets/calakmul_stela_and_jungle_pyramid.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "40+ Independent City-States & Step-Pyramids",
             "connective": "How did powerful kings and queens rule rival Maya city-states?",
             "html": "Over forty rival <strong>Maya city-states</strong> like Tikal, Calakmul, and Palenque competed without forming one empire. Each obeyed a sacred <strong>K'uhul Ajaw</strong> atop tall <strong>step-pyramids</strong>.",
             "paired_prose_hash": "6c033d662e",
-            "spoken": "How did powerful kings and queens rule rival Maya city-states? <short pause> Over forty rival Maya city-states like Tikal, Calakmul, and Palenque competed without forming one empire. Each obeyed a sacred K'uhul Ajaw atop tall step-pyramids ."
+            "spoken": "How did powerful kings and queens rule rival Maya city-states? <short pause> Over forty rival Maya city-states like Tikal, Calakmul, and Palenque competed without forming one empire. Each obeyed a sacred K'uhul Ajaw atop tall step-pyramids .",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over forty independent Maya city-states ruled by sacred Ajaws",
+              "percent": 85,
+              "statText": "40+",
+              "gaugeLabel": "CITIES",
+              "ringColor": "#059669",
+              "fromTitle": "NO SINGLE EMPIRE",
+              "fromSub": "Tikal & Calakmul stayed rivals",
+              "toTitle": "INDEPENDENT CITIES",
+              "toSub": "Each led by a sacred Ajaw"
+            }
           },
           {
             "badge": "Stage 2",
@@ -1904,12 +1970,26 @@ window.UNIT_DATA = {
             "heading": "Sacred Power Carved in Stone",
             "date": "Classic Maya",
             "img": "/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Pyramids, Stelae & Jade Proved Royal Rule",
             "connective": "Architecture, green jade, and carved stone monuments broadcast royal power.",
             "html": "Towering <strong>step-pyramids</strong>, carved <strong>limestone stelae</strong>, and quetzal plumes linked holy rulers with the gods. Rival kings and queens turned rainforest plazas into <strong>royal stages</strong>.",
-            "spoken": "Architecture, green jade, and carved stone monuments broadcast royal power. <short pause> Towering step-pyramids , carved limestone stelae , and quetzal plumes linked holy rulers with the gods. Rival kings and queens turned rainforest plazas into royal stages ."
+            "spoken": "Architecture, green jade, and carved stone monuments broadcast royal power. <short pause> Towering step-pyramids , carved limestone stelae , and quetzal plumes linked holy rulers with the gods. Rival kings and queens turned rainforest plazas into royal stages .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "How Maya kings, queens, and city monuments broadcast sacred royal power",
+              "leftTitle": "Kings & Queens",
+              "leftRole": "Sacred Rulers",
+              "leftNeed": "Green jade masks",
+              "leftGive": "Carved stone stelae",
+              "rightTitle": "Maya Cities",
+              "rightRole": "Palenque & Tikal",
+              "rightNeed": "Tall step-pyramids",
+              "rightGive": "Bright plaza feasts",
+              "centerLabel": "POWER",
+              "bottomNote": "Pyramids, jade & carved stelae showed royal power"
+            }
           }
         ],
         "takeaway": "Across forty rival Maya city-states, holy Ajaw kings like Pakal and queens like Lady Six Sky ruled from step-pyramids adorned with green jade and carved stelae.",
@@ -2792,12 +2872,24 @@ window.UNIT_DATA = {
             "heading": "800+ Glyphs & Fig-Bark Books",
             "date": "c. AD 300–900",
             "img": "/units/ks2_maya_civilisation/assets/copan_hieroglyphic_stairway_stela.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "2,000+ Stairway Glyphs & Accordion Codices",
             "connective": "Why were Maya writers, sky-watchers, and mathematicians so ahead of their time?",
             "html": "Maya scribes combined over <strong>800 hieroglyphs</strong> to carve stone stelae and Copán's 63-step stairway. Using turkey-quill brushes, they painted accordion-folded <strong>fig-bark codices</strong> like the <strong>Dresden Codex</strong>.",
             "paired_prose_hash": "57d798ce29",
-            "spoken": "Why were Maya writers, sky-watchers, and mathematicians so ahead of their time? <short pause> Maya scribes combined over 800 hieroglyphs to carve stone stelae and Copán's 63-step stairway. Using turkey-quill brushes, they painted accordion-folded fig-bark codices like the Dresden Codex ."
+            "spoken": "Why were Maya writers, sky-watchers, and mathematicians so ahead of their time? <short pause> Maya scribes combined over 800 hieroglyphs to carve stone stelae and Copán's 63-step stairway. Using turkey-quill brushes, they painted accordion-folded fig-bark codices like the Dresden Codex .",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Maya scribes used over 800 hieroglyphs on stone stairways and fig-bark books",
+              "percent": 92,
+              "statText": "800+",
+              "gaugeLabel": "GLYPHS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "CARVED IN STONE",
+              "fromSub": "Stelae & Copán’s 63 steps",
+              "toTitle": "FIG-BARK BOOKS",
+              "toSub": "Folded codices like Dresden"
+            }
           },
           {
             "badge": "Stage 2",
@@ -2830,12 +2922,38 @@ window.UNIT_DATA = {
             "heading": "Science Carved in Bark & Stone",
             "date": "Centuries Ahead",
             "img": "/units/ks2_maya_civilisation/assets/catherwood_copan_jungle_stela_1844.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Full Writing, Independent Zero & Exact Star Maps",
             "connective": "Writing, zero, and sky-watching made Maya cities centres of exact science.",
             "html": "Inventing <strong>800 glyphs</strong>, independent <strong>place-value zero</strong>, and exact solar calendars guided Maya harvests and temples. Modern scholars still marvel at their <strong>mathematical precision</strong>.",
-            "spoken": "Writing, zero, and sky-watching made Maya cities centres of exact science. <short pause> Inventing 800 glyphs , independent place-value zero , and exact solar calendars guided Maya harvests and temples. Modern scholars still marvel at their mathematical precision ."
+            "spoken": "Writing, zero, and sky-watching made Maya cities centres of exact science. <short pause> Inventing 800 glyphs , independent place-value zero , and exact solar calendars guided Maya harvests and temples. Modern scholars still marvel at their mathematical precision .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Maya independent zero and twin calendars compared with Roman numerals in Europe",
+              "leftHeader": "✓ MAYA SCIENCE",
+              "rightHeader": "✗ EUROPE (SAME ERA)",
+              "leftItems": [
+                {
+                  "title": "Invented Zero",
+                  "sub": "Shell = 0 in base-20"
+                },
+                {
+                  "title": "Twin Calendars",
+                  "sub": "260 & 365 days linked"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Roman Numerals",
+                  "sub": "Had no place-value zero"
+                },
+                {
+                  "title": "Harder Big Sums",
+                  "sub": "Slower to track stars"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Maya scholars created over 800 hieroglyphs, painted fig-bark codices, independently invented place-value zero, and tracked Venus to run interlocking calendars.",
@@ -3718,13 +3836,41 @@ window.UNIT_DATA = {
             "heading": "Metate Maize & Spiced Cacao",
             "date": "Every Dawn",
             "img": "/units/ks2_maya_civilisation/assets/stone_metate_maize_grinding_troughs.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "Limewater Maize Tortillas & Chilli Chocolate",
             "connective": "What did Maya families eat, trade, and play in everyday life?",
             "html": "Soaking <strong>maize</strong> in limewater unlocked vital nutrients before cooks ground soft dough on volcanic <strong>stone metates</strong>. Growers also roasted bitter <strong>cacao seeds</strong> for frothy chilli-spiced drinks.",
             "paired_prose_hash": "56054d79e7",
-            "spoken": "What did Maya families eat, trade, and play in everyday life? <short pause> Soaking maize in limewater unlocked vital nutrients before cooks ground soft dough on volcanic stone metates . Growers also roasted bitter cacao seeds for frothy chilli-spiced drinks."
+            "spoken": "What did Maya families eat, trade, and play in everyday life? <short pause> Soaking maize in limewater unlocked vital nutrients before cooks ground soft dough on volcanic stone metates . Growers also roasted bitter cacao seeds for frothy chilli-spiced drinks.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How Maya cooks prepared nutritious maize tortillas and frothy cacao every dawn",
+              "kicker": "EVERY DAWN • MAIZE & CACAO",
+              "steps": [
+                {
+                  "label": "Soak Maize",
+                  "sub1": "Limewater frees",
+                  "sub2": "key nutrients",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Grind Dough",
+                  "sub1": "Stone metates",
+                  "sub2": "make tortillas",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Spiced Cacao",
+                  "sub1": "Roast seeds for",
+                  "sub2": "frothy drinks",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -3758,12 +3904,26 @@ window.UNIT_DATA = {
             "heading": "Work, Markets & Sacred Sport",
             "date": "c. AD 600–900",
             "img": "/images/upgraded/ks2-world/maya_l4_banner_chichen_itza_ball_court.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Daily Food, Long Trade & Honouring the Gods",
             "connective": "Kitchens, bustling markets, and roaring ballcourts connected every Maya town.",
             "html": "From dawn <strong>tortillas</strong> and <strong>cacao-bean markets</strong> to fierce matches in stone ballcourts, Maya communities worked hard together. Everyday food, trade, and sport honoured <strong>sun and rain</strong>.",
-            "spoken": "Kitchens, bustling markets, and roaring ballcourts connected every Maya town. <short pause> From dawn tortillas and cacao-bean markets to fierce matches in stone ballcourts, Maya communities worked hard together. Everyday food, trade, and sport honoured sun and rain ."
+            "spoken": "Kitchens, bustling markets, and roaring ballcourts connected every Maya town. <short pause> From dawn tortillas and cacao-bean markets to fierce matches in stone ballcourts, Maya communities worked hard together. Everyday food, trade, and sport honoured sun and rain .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "How cacao markets and sacred Pok-ta-Pok ballcourts connected Maya communities",
+              "leftTitle": "Busy Markets",
+              "leftRole": "Cacao as Cash",
+              "leftNeed": "10 beans = rabbit",
+              "leftGive": "Porters carry jade",
+              "rightTitle": "Pok-ta-Pok",
+              "rightRole": "Sacred Ballgame",
+              "rightNeed": "4kg rubber ball",
+              "rightGive": "Hit with hips only",
+              "centerLabel": "TOWN",
+              "bottomNote": "Food, cacao markets & ballcourts united every town"
+            }
           }
         ],
         "takeaway": "Maya families ground limewater maize on stone metates, spent cacao beans as market cash, traded jade by porter and canoe, and played sacred Pok-ta-Pok.",
@@ -4659,13 +4819,25 @@ window.UNIT_DATA = {
             "heading": "El Castillo's 365 Stone Steps",
             "date": "c. AD 800–1100",
             "img": "/units/ks2_maya_civilisation/assets/chichen_itza_equinox_serpent_shadow.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "4 × 91 Stairs + 1 Top Platform = 365 Days",
             "connective": "At Chichén Itzá, architects turned their solar calendar into a giant pyramid.",
             "html": "Dedicated to feathered serpent god <strong>Kukulkan</strong>, four staircases of 91 steps plus the top platform equalled <strong>365 days</strong>. Priests climbed <strong>El Castillo</strong> to announce maize planting dates.",
             "paired_prose_hash": "99b0fc72ae",
-            "spoken": "At Chichén Itzá, architects turned their solar calendar into a giant pyramid. <short pause> Dedicated to feathered serpent god Kukulkan , four staircases of 91 steps plus the top platform equalled 365 days . Priests climbed El Castillo to announce maize planting dates."
+            "spoken": "At Chichén Itzá, architects turned their solar calendar into a giant pyramid. <short pause> Dedicated to feathered serpent god Kukulkan , four staircases of 91 steps plus the top platform equalled 365 days . Priests climbed El Castillo to announce maize planting dates.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "El Castillo pyramid at Chichén Itzá had 365 steps matching the solar year",
+              "percent": 100,
+              "statText": "365",
+              "gaugeLabel": "DAYS/STEPS",
+              "ringColor": "#d97706",
+              "fromTitle": "4 STAIRS × 91 STEPS",
+              "fromSub": "364 steps + 1 top platform",
+              "toTitle": "STONE CALENDAR",
+              "toSub": "Marked maize planting dates"
+            }
           },
           {
             "badge": "Stage 3",
@@ -4686,12 +4858,26 @@ window.UNIT_DATA = {
             "heading": "Earth, Sky & Faith Joined",
             "date": "c. AD 600–1200",
             "img": "/images/upgraded/ks2-world/maya_l5_banner_temple_of_warriors_columns.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "Exact Astronomy Built Into Sacred Pyramids",
             "connective": "Every staircase, carved mask, and shadow linked religion with sky science.",
             "html": "Honouring <strong>Chaac and Kukulkan</strong> inspired Maya builders to align pyramids with the <strong>sun and seasons</strong>. Temples worked as giant <strong>stone calendars</strong> guiding farming life.",
-            "spoken": "Every staircase, carved mask, and shadow linked religion with sky science. <short pause> Honouring Chaac and Kukulkan inspired Maya builders to align pyramids with the sun and seasons . Temples worked as giant stone calendars guiding farming life."
+            "spoken": "Every staircase, carved mask, and shadow linked religion with sky science. <short pause> Honouring Chaac and Kukulkan inspired Maya builders to align pyramids with the sun and seasons . Temples worked as giant stone calendars guiding farming life.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "How Maya faith and exact astronomy worked together inside stone temples",
+              "leftTitle": "Maya Faith",
+              "leftRole": "Chaac & Kukulkan",
+              "leftNeed": "Rain caves & corn",
+              "leftGive": "Popol Vuh stories",
+              "rightTitle": "Sky Science",
+              "rightRole": "Stone Temples",
+              "rightNeed": "Equinox shadows",
+              "rightGive": "Timed farm seasons",
+              "centerLabel": "JOINED",
+              "bottomNote": "Maya temples joined faith with exact sky science"
+            }
           }
         ],
         "takeaway": "Inspired by Popol Vuh creation stories, rain god Chaac, and Kukulkan, Maya builders designed Chichén Itzá's 365-step pyramid to cast an equinox serpent shadow.",
@@ -5660,13 +5846,41 @@ window.UNIT_DATA = {
             "heading": "Three Linked Causes Around 900",
             "date": "AD 800–950",
             "img": "/units/ks2_maya_civilisation/assets/tikal_north_acropolis_limestone_ruins.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Severe Drought, Deforestation & Royal Wars",
             "connective": "Why did southern Maya cities empty, and why didn't the Maya vanish?",
             "html": "Between AD 800 and 950, families gradually left southern cities like <strong>Tikal and Palenque</strong>. Snail-shell clues show a <strong>multi-causal mix</strong> of severe <strong>drought, deforestation, and warfare</strong>.",
             "paired_prose_hash": "cfa604827d",
-            "spoken": "Why did southern Maya cities empty, and why didn't the Maya vanish? <short pause> Between AD 800 and 950, families gradually left southern cities like Tikal and Palenque . Snail-shell clues show a multi-causal mix of severe drought, deforestation, and warfare ."
+            "spoken": "Why did southern Maya cities empty, and why didn't the Maya vanish? <short pause> Between AD 800 and 950, families gradually left southern cities like Tikal and Palenque . Snail-shell clues show a multi-causal mix of severe drought, deforestation, and warfare .",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Three linked causes that emptied southern Maya cities between AD 800 and 950",
+              "kicker": "AD 800–950 • THREE LINKED CAUSES",
+              "steps": [
+                {
+                  "label": "Dry Drought",
+                  "sub1": "Long dry spells",
+                  "sub2": "hit maize crops",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Lost Forests",
+                  "sub1": "Tree cutting",
+                  "sub2": "dried the soil",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Rival Wars",
+                  "sub1": "Families left",
+                  "sub2": "southern cities",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -5700,12 +5914,38 @@ window.UNIT_DATA = {
             "heading": "Cities Shifted, People Endured",
             "date": "AD 900 – Today",
             "img": "/images/upgraded/ks2-world/maya_l6_banner_lake_atitlan_maya_highlands.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "Ancient Heritage Alive Across Five Countries",
             "connective": "History's evidence shatters the old myth that the Maya mysteriously vanished.",
             "html": "Drought and war emptied <strong>southern jungle capitals</strong>, yet northern ports boomed for centuries. Today, <strong>living Maya communities</strong> proudly keep their languages, farming, and <strong>heritage alive</strong>.",
-            "spoken": "History's evidence shatters the old myth that the Maya mysteriously vanished. <short pause> Drought and war emptied southern jungle capitals , yet northern ports boomed for centuries. Today, living Maya communities proudly keep their languages, farming, and heritage alive ."
+            "spoken": "History's evidence shatters the old myth that the Maya mysteriously vanished. <short pause> Drought and war emptied southern jungle capitals , yet northern ports boomed for centuries. Today, living Maya communities proudly keep their languages, farming, and heritage alive .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Why the Maya people endured in northern ports and today despite southern cities emptying",
+              "leftHeader": "PEOPLE ENDURED",
+              "rightHeader": "✗ SOUTHERN CITIES",
+              "leftItems": [
+                {
+                  "title": "Northern Ports",
+                  "sub": "Tulum & Chichén Itzá"
+                },
+                {
+                  "title": "7 Million Today",
+                  "sub": "30+ Mayan languages"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Tikal Emptied",
+                  "sub": "Drought & rival wars"
+                },
+                {
+                  "title": "Not Vanished",
+                  "sub": "Old myth proved wrong"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Drought, deforestation, and warfare emptied southern cities around AD 900, yet northern ports like Tulum thrived and over seven million Maya live proudly today.",

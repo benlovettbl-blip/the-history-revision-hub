@@ -1216,13 +1216,34 @@ export default {
             "heading": "Outrage Over Neutral Belgium",
             "date": "Aug–Sept 1914",
             "img": "/images/gw_scrap_of_paper.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "4 Aug 1914: 1839 Treaty Dismissed as Paper",
             "html": "Germany invaded <strong>neutral Belgium</strong> and called the <strong>1839 Treaty of London</strong> a 'scrap of paper'. Reports of <strong>civilian atrocities</strong> sparked moral outrage across Britain.",
             "spoken": "German actions in Belgium quickly ignited moral anger across Britain. <short pause> Germany invaded neutral Belgium and called the 1839 Treaty of London a 'scrap of paper'. Reports of civilian atrocities sparked moral outrage across Britain.",
             "paired_prose_hash": "e935a5c47a",
             "connective": "German actions in Belgium quickly ignited moral anger across Britain.",
-            "prose_hash": "e935a5c47a"
+            "prose_hash": "e935a5c47a",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "AUG 1914 • BELGIAN OUTRAGE",
+              "steps": [
+                {
+                  "label": "Border Crossed",
+                  "sub1": "Germany invades",
+                  "sub2": "neutral Belgium"
+                },
+                {
+                  "label": "1839 Treaty",
+                  "sub1": "Dismissed as a",
+                  "sub2": "scrap of paper"
+                },
+                {
+                  "label": "Moral Outrage",
+                  "sub1": "Atrocity reports",
+                  "sub2": "spur enlistment"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -1243,26 +1264,64 @@ export default {
             "heading": "Pay, Boots & Quick Adventure",
             "date": "Autumn 1914",
             "img": "/images/gw_jessie_pope.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "King’s Shilling Offers Regular Pay & Warm Kit",
             "html": "Taking the <strong>King’s shilling</strong> gave poor workers regular pay, hot food, and <strong>sturdy boots</strong>. Poets like <strong>Jessie Pope</strong> made war sound like a quick adventure.",
             "spoken": "Harsh poverty at home also pushed working men forward. <short pause> Taking the King’s shilling gave poor workers regular pay, hot food, and sturdy boots . Poets like Jessie Pope made war sound like a quick adventure.",
             "paired_prose_hash": "70f7dc9686",
             "connective": "Harsh poverty at home also pushed working men forward.",
-            "prose_hash": "70f7dc9686"
+            "prose_hash": "70f7dc9686",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "MATERIAL PULL",
+              "leftItems": [
+                {
+                  "title": "King’s Shilling",
+                  "sub": "Regular army wages"
+                },
+                {
+                  "title": "Food & Warm Kit",
+                  "sub": "Hot meals & sturdy boots"
+                }
+              ],
+              "rightHeader": "ADVENTURE MYTH",
+              "rightItems": [
+                {
+                  "title": "Jessie Pope",
+                  "sub": "Patriotic war verses"
+                },
+                {
+                  "title": "Over by Xmas",
+                  "sub": "Framed as quick game"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Posters & White Feathers",
             "date": "Late 1914",
             "img": "/images/great_war_part2/gw2_l1_b4_women_of_britain_say_go_1915.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "White Feathers Shame Men in Civilian Clothes",
             "html": "Pointing posters demanded every man do his duty. Meanwhile, women in the <strong>White Feather Movement</strong> handed <strong>white feathers</strong> to civilians to shame them as <strong>cowards</strong>.",
             "spoken": "Those who hesitated faced fierce social pressure in public. <short pause> Pointing posters demanded every man do his duty. Meanwhile, women in the White Feather Movement handed white feathers to civilians to shame them as cowards .",
             "paired_prose_hash": "d022cb250f",
             "connective": "Those who hesitated faced fierce social pressure in public.",
-            "prose_hash": "d022cb250f"
+            "prose_hash": "d022cb250f",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "State Posters",
+              "leftRole": "Public Recruitment",
+              "leftNeed": "Fill new armies",
+              "leftGive": "Demands man’s duty",
+              "rightTitle": "White Feathers",
+              "rightRole": "Street Shaming",
+              "rightNeed": "Target civilians",
+              "rightGive": "Brands men cowards",
+              "centerLabel": "PUSH",
+              "bottomNote": "Public propaganda & street shaming pressured men to join"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -1270,11 +1329,23 @@ export default {
             "heading": "Innocence Meets Machine Guns",
             "date": "1914–1915",
             "img": "/images/gw_wilfred_owen.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Over 2.4 Million Volunteer Before 1916",
             "html": "Patriotism, <strong>Pals comradeship</strong>, poverty, and social shame drove over <strong>two million men</strong> to volunteer—marching straight into the industrial slaughter of <strong>trench warfare</strong>.",
             "spoken": "Together, patriotism, poverty, and shame built a vast volunteer army. <short pause> Patriotism, Pals comradeship , poverty, and social shame drove over two million men to volunteer, marching straight into the industrial slaughter of trench warfare .",
-            "connective": "Together, patriotism, poverty, and shame built a vast volunteer army."
+            "connective": "Together, patriotism, poverty, and shame built a vast volunteer army.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 90,
+              "statText": "2.4m",
+              "gaugeLabel": "ENLISTED",
+              "ringColor": "#334155",
+              "color": "#334155",
+              "fromTitle": "1914–15 VOLUNTEERS",
+              "fromSub": "Pals, duty, pay & pressure",
+              "toTitle": "TRENCH SLAUGHTER",
+              "toSub": "Marched into machine-gun fire"
+            }
           }
         ],
         "takeaway": "Patriotism over Belgium, Pals comradeship, guaranteed wages, and White Feather shaming drove over two million British men to volunteer for industrial war.",
@@ -2685,27 +2756,73 @@ export default {
             "heading": "400 Miles of Dug-In Deadlock",
             "date": "Autumn 1914",
             "img": "/images/great_war_part2/maps/gw2_map_l2_western_front_stalemate_somme_1914_18.svg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "400-Mile Front: North Sea to Swiss Border",
             "html": "Deadly <strong>machine guns</strong> and <strong>artillery shrapnel</strong> swept open fields after the Race to the Sea. Armies dug a <strong>400-mile trench line</strong> from Belgium to Switzerland.",
             "spoken": "Did British generals make trench warfare worse, or learn how to win under fire? <short pause> Deadly machine guns and artillery shrapnel swept open fields after the Race to the Sea. Armies dug a 400-mile trench line from Belgium to Switzerland.",
             "paired_prose_hash": "b00c5de9c7",
             "connective": "Did British generals make trench warfare worse, or learn how to win under fire?",
-            "prose_hash": "b00c5de9c7"
+            "prose_hash": "b00c5de9c7",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "AUTUMN 1914 • WESTERN STALEMATE",
+              "steps": [
+                {
+                  "label": "Open Firepower",
+                  "sub1": "Machine guns &",
+                  "sub2": "shrapnel shells"
+                },
+                {
+                  "label": "Race to Sea",
+                  "sub1": "Flanking moves",
+                  "sub2": "run out of room"
+                },
+                {
+                  "label": "400-Mile Line",
+                  "sub1": "Belgium coast to",
+                  "sub2": "Swiss border"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Zig-Zags, Wire & Deep Dugouts",
             "date": "1915",
             "img": "/images/great_war_part2/gw2_l2_s0_war_office_fire_trench_diagram_1914.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "3-Tier Trenches & 30ft Concrete Dugouts",
             "html": "Engineers built <strong>three-tier trenches</strong> in <strong>zig-zag lines</strong> to contain shell blasts. Thick <strong>barbed wire</strong> guarded the front while deep concrete dugouts sheltered defenders.",
             "spoken": "Simple ditches soon grew into deep defensive fortresses. <short pause> Engineers built three-tier trenches in zig-zag lines to contain shell blasts. Thick barbed wire guarded the front while deep concrete dugouts sheltered defenders.",
             "paired_prose_hash": "d3abbd3de2",
             "connective": "Simple ditches soon grew into deep defensive fortresses.",
-            "prose_hash": "d3abbd3de2"
+            "prose_hash": "d3abbd3de2",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TRENCH DESIGN",
+              "leftItems": [
+                {
+                  "title": "3-Tier System",
+                  "sub": "Front, support & reserve"
+                },
+                {
+                  "title": "Zig-Zag Angles",
+                  "sub": "Contained shell blasts"
+                }
+              ],
+              "rightHeader": "DEFENSIVE SHIELD",
+              "rightItems": [
+                {
+                  "title": "Barbed-Wire Belt",
+                  "sub": "Blocked infantry rushes"
+                },
+                {
+                  "title": "30ft Dugouts",
+                  "sub": "Deep concrete shelters"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -2726,27 +2843,52 @@ export default {
             "heading": "Catastrophe on the Somme",
             "date": "1 July 1916",
             "img": "/images/med_stage_somme_battle_1916.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "1 July 1916: 57,470 Casualties in One Day",
             "html": "Haig’s week-long <strong>1.5-million-shell</strong> barrage failed to cut German wire or smash deep dugouts. On <strong>1 July 1916</strong>, machine guns caused <strong>57,470 British casualties</strong>.",
             "spoken": "To break this deadlock, General Haig attacked on the Somme. <short pause> Haig’s week-long 1.5-million-shell barrage failed to cut German wire or smash deep dugouts. On the first of July 1916 , machine guns caused 57,470 British casualties .",
             "paired_prose_hash": "9562526010",
             "connective": "To break this deadlock, General Haig attacked on the Somme.",
-            "prose_hash": "9562526010"
+            "prose_hash": "9562526010",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "57.5k",
+              "gaugeLabel": "1 JULY",
+              "ringColor": "#991b1b",
+              "color": "#991b1b",
+              "fromTitle": "1.5m SHELL BARRAGE",
+              "fromSub": "Failed to cut wire or dugouts",
+              "toTitle": "57,470 CASUALTIES",
+              "toSub": "Worst single day for UK army"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Tanks, Barrages & Combined Arms",
             "date": "1916–1918",
             "img": "/images/gw_douglas_haig.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1916–1918: Tanks & Creeping Barrages Break Lines",
             "html": "Starting with <strong>Mark I tanks</strong> at Flers-Courcelette in 1916, British forces paired <strong>sound-ranging artillery</strong>, <strong>creeping barrages</strong>, and spotter aircraft to smash the <strong>Hindenburg Line</strong> in 1918.",
             "spoken": "British tactics steadily adapted after the Somme. <short pause> Starting with Mark I tanks at Flers-Courcelette in 1916, British forces paired sound-ranging artillery, creeping barrages, and spotter aircraft to smash the Hindenburg Line in 1918.",
             "paired_prose_hash": "1ee97df5e0",
             "connective": "British tactics steadily adapted after the Somme.",
-            "prose_hash": "1ee97df5e0"
+            "prose_hash": "1ee97df5e0",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Artillery & Air",
+              "leftRole": "Sound-Ranging & RAF",
+              "leftNeed": "Pin enemy guns",
+              "leftGive": "Creeping barrages",
+              "rightTitle": "Tanks & Troops",
+              "rightRole": "Mark I From 1916",
+              "rightNeed": "Cross wire & mud",
+              "rightGive": "Shield advancing men",
+              "centerLabel": "1918",
+              "bottomNote": "Combined arms smashed the German Hindenburg Line in 1918"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4111,13 +4253,25 @@ export default {
             "heading": "Britain’s Imperial Lifeline",
             "date": "1914",
             "img": "/images/gw_empire_needs_men.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Over 4 Million Colonial & Dominion Troops",
             "html": "Britain’s war effort relied on over <strong>four million</strong> colonial and dominion troops across five continents, backed by overseas ships carrying <strong>wheat, oil</strong>, and supplies.",
             "spoken": "Why were over four million Empire troops forgotten after 1918? <short pause> Britain’s war effort relied on over four million colonial and dominion troops across five continents, backed by overseas ships carrying wheat, oil , and supplies.",
             "paired_prose_hash": "debe5315e8",
             "connective": "Why were over four million Empire troops forgotten after 1918?",
-            "prose_hash": "debe5315e8"
+            "prose_hash": "debe5315e8",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 88,
+              "statText": "4m+",
+              "gaugeLabel": "TROOPS",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "FIVE CONTINENTS",
+              "fromSub": "4m+ colonial & dominion troops",
+              "toTitle": "SUPPLY LIFELINE",
+              "toSub": "Ships carried wheat & oil"
+            }
           },
           {
             "badge": "Stage 2",
@@ -4151,27 +4305,73 @@ export default {
             "heading": "140,000 Chinese Labourers",
             "date": "1916–1918",
             "img": "/images/great_war_part2/gw2_l3_s3_chinese_labour_corps_boulogne_1917_q3915.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "140,000 CLC Workers Kept Behind Segregation",
             "html": "Around <strong>140,000 workers</strong> in the <strong>Chinese Labour Corps</strong> dug trenches and unloaded shells under fire, yet British officers locked them inside <strong>segregated camps</strong>.",
             "spoken": "Behind the front lines, global workers kept Allied armies supplied. <short pause> Around 140,000 workers in the Chinese Labour Corps dug trenches and unloaded shells under fire, yet British officers locked them inside segregated camps .",
             "paired_prose_hash": "c6ba555ffb",
             "connective": "Behind the front lines, global workers kept Allied armies supplied.",
-            "prose_hash": "c6ba555ffb"
+            "prose_hash": "c6ba555ffb",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "VITAL WAR WORK",
+              "leftItems": [
+                {
+                  "title": "140,000 Workers",
+                  "sub": "Chinese Labour Corps"
+                },
+                {
+                  "title": "Under Heavy Fire",
+                  "sub": "Dug lines & moved shells"
+                }
+              ],
+              "rightHeader": "CAMP SEGREGATION",
+              "rightItems": [
+                {
+                  "title": "Locked Compounds",
+                  "sub": "Segregated by officers"
+                },
+                {
+                  "title": "Harsh Treatment",
+                  "sub": "Denied equal recognition"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Unmarked Graves & Erasure",
             "date": "Post-1918",
             "img": "/images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1919: Non-White Troops Cut From Victory March",
             "html": "Over <strong>one million African carriers</strong> died without marked headstones, and non-white troops were barred from the <strong>1919 London Victory Parade</strong> and denied <strong>equal pensions</strong>.",
             "spoken": "When peace arrived, imperial racism erased non-white sacrifice. <short pause> Over one million African carriers died without marked headstones, and non-white troops were barred from the 1919 London Victory Parade and denied equal pensions .",
             "paired_prose_hash": "e664bedf2b",
             "connective": "When peace arrived, imperial racism erased non-white sacrifice.",
-            "prose_hash": "e664bedf2b"
+            "prose_hash": "e664bedf2b",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "POST-1918 • IMPERIAL ERASURE",
+              "steps": [
+                {
+                  "label": "1m+ Carriers",
+                  "sub1": "African dead in",
+                  "sub2": "unmarked graves"
+                },
+                {
+                  "label": "Parade Ban",
+                  "sub1": "Non-white troops",
+                  "sub2": "barred in 1919"
+                },
+                {
+                  "label": "Unequal Pay",
+                  "sub1": "Denied fair war",
+                  "sub2": "pensions & rites"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4179,12 +4379,25 @@ export default {
             "heading": "Broken Promises Spark Protest",
             "date": "After 1919",
             "img": "/images/ludhiana_sikhs_marseille_1914.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "Wartime Sacrifice Fuels Anti-Colonial Pride",
             "html": "Empire troops helped save Allied Europe, yet post-war <strong>racial injustice</strong> left them erased at home and fuelled powerful <strong>independence movements</strong> across <strong>Asia and Africa</strong>.",
             "spoken": "Deliberate exclusion erased colonial troops from British memory for decades. <short pause> Empire troops helped save Allied Europe, yet post-war racial injustice left them erased at home and fuelled powerful independence movements across Asia and Africa .",
-            "connective": "Deliberate exclusion erased colonial troops from British memory for decades."
+            "connective": "Deliberate exclusion erased colonial troops from British memory for decades.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Empire Service",
+              "leftRole": "Asia, Africa & WI",
+              "leftNeed": "Equal respect",
+              "leftGive": "Saved Allied Europe",
+              "rightTitle": "Post-War Rule",
+              "rightRole": "Imperial Britain",
+              "rightNeed": "Keep colonial grip",
+              "rightGive": "Racial erasure",
+              "centerLabel": "SPARK",
+              "bottomNote": "Post-war injustice fuelled Asian & African independence"
+            }
           }
         ],
         "takeaway": "Over four million colonial and dominion troops sustained Allied victory, yet racial segregation, unmarked graves, and the 1919 parade erased their sacrifice.",
@@ -5487,40 +5700,99 @@ export default {
             "heading": "DORA Controls Everyday Life",
             "date": "Aug 1914",
             "img": "/images/great_war_part2/gw2_l4_b0_dora_zeppelin_poster_1915.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Aug 1914: Censorship, Factories & Pub Rules",
             "html": "Passed in August 1914, <strong>DORA</strong> gave the state sweeping control—seizing factories, enforcing strict <strong>censorship</strong>, shutting pubs early, and <strong>watering down beer</strong>.",
             "spoken": "How far did total war transform daily life on the British Home Front? <short pause> Passed in August 1914, DORA gave the state sweeping control, seizing factories, enforcing strict censorship , shutting pubs early, and watering down beer .",
             "paired_prose_hash": "f23f91a5df",
             "connective": "How far did total war transform daily life on the British Home Front?",
-            "prose_hash": "f23f91a5df"
+            "prose_hash": "f23f91a5df",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "WAR INDUSTRY",
+              "leftItems": [
+                {
+                  "title": "Factories Seized",
+                  "sub": "State directed output"
+                },
+                {
+                  "title": "Press Censorship",
+                  "sub": "Strict wartime news bans"
+                }
+              ],
+              "rightHeader": "DAILY CONTROLS",
+              "rightItems": [
+                {
+                  "title": "Early Pub Hours",
+                  "sub": "Curbed worker absence"
+                },
+                {
+                  "title": "Watered-Down Beer",
+                  "sub": "Kept munitions flowing"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "1915 Shell Crisis & Factories",
             "date": "May 1915",
             "img": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1915: Lloyd George Leads Munitions Ministry",
             "html": "After newspapers exposed the <strong>1915 shell famine</strong>, <strong>David Lloyd George</strong> took charge of the new <strong>Ministry of Munitions</strong> and placed weapons factories under state control.",
             "spoken": "Frontline ammunition shortages soon forced even deeper state intervention. <short pause> After newspapers exposed the 1915 shell famine , David Lloyd George took charge of the new Ministry of Munitions and placed weapons factories under state control.",
             "paired_prose_hash": "a4f5eabfc9",
             "connective": "Frontline ammunition shortages soon forced even deeper state intervention.",
-            "prose_hash": "a4f5eabfc9"
+            "prose_hash": "a4f5eabfc9",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "MAY 1915 • MUNITIONS CRISIS",
+              "steps": [
+                {
+                  "label": "Shell Famine",
+                  "sub1": "Press exposes",
+                  "sub2": "front-line lack"
+                },
+                {
+                  "label": "Lloyd George",
+                  "sub1": "Leads new 1915",
+                  "sub2": "Munitions Office"
+                },
+                {
+                  "label": "State Control",
+                  "sub1": "Weapons plants",
+                  "sub2": "run by state"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Conscription & Objectors",
             "date": "Jan 1916",
             "img": "/images/great_war_part2/gw2_l4_s4_richmond_castle_yorkshire.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "Jan 1916: Conscription • 16,000 Objectors",
             "html": "In January 1916, the <strong>Military Service Act</strong> forced men aged 18 to 41 into uniform. Around <strong>16,000 conscientious objectors</strong> refused to fight and faced <strong>harsh prison</strong>.",
             "spoken": "Meanwhile, heavy trench casualties dried up Britain’s supply of volunteers. <short pause> In January 1916, the Military Service Act forced men aged 18 to 41 into uniform. Around 16,000 conscientious objectors refused to fight and faced harsh prison .",
             "paired_prose_hash": "f2d34b5f9c",
             "connective": "Meanwhile, heavy trench casualties dried up Britain’s supply of volunteers.",
-            "prose_hash": "f2d34b5f9c"
+            "prose_hash": "f2d34b5f9c",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "1916 Service Act",
+              "leftRole": "British State",
+              "leftNeed": "Replace losses",
+              "leftGive": "Drafts men 18–41",
+              "rightTitle": "16,000 Objectors",
+              "rightRole": "Refused Combat",
+              "rightNeed": "Moral conscience",
+              "rightGive": "Faced harsh prison",
+              "centerLabel": "1916",
+              "bottomNote": "Jan 1916 conscription ended voluntary army recruitment"
+            }
           },
           {
             "badge": "Stage 4",
@@ -5555,11 +5827,23 @@ export default {
             "heading": "Stronger State & Women’s Vote",
             "date": "Feb 1918",
             "img": "/images/suffragettes_kenney_pankhurst.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1918 Act: 8.4m Women Over 30 Win the Vote",
             "html": "Total war expanded <strong>state power</strong> over industry and food while women’s vital war work helped win the <strong>1918 vote</strong> for property-owning <strong>women over thirty</strong>.",
             "spoken": "Four years of total war reshaped British government and citizenship. <short pause> Total war expanded state power over industry and food while women’s vital war work helped win the 1918 vote for property-owning women over thirty .",
-            "connective": "Four years of total war reshaped British government and citizenship."
+            "connective": "Four years of total war reshaped British government and citizenship.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 84,
+              "statText": "8.4m",
+              "gaugeLabel": "VOTERS",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "EXPANDED STATE",
+              "fromSub": "Directed factories & food",
+              "toTitle": "FEB 1918 VOTE ACT",
+              "toSub": "Property women aged 30+ vote"
+            }
           }
         ],
         "takeaway": "Total war brought DORA censorship, state-run factories, conscription, and rationing, while Canary Girls produced 80% of shells and helped win the 1918 vote.",
@@ -6854,13 +7138,34 @@ export default {
             "heading": "Mutiny & Railway Armistice",
             "date": "11 Nov 1918",
             "img": "/images/great_war_part2/gw2_l5_b0_compiegne_armistice_carriage_1918.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "11 Nov 1918: Armistice Signed at Compiègne",
             "html": "Crushed by Allied advances and blockade, <strong>Kiel sailors mutinied</strong> and the Kaiser fled. On <strong>11 November 1918</strong>, Germany signed the <strong>Compiègne railway Armistice</strong>.",
             "spoken": "Did the Treaty of Versailles solve 1914, or create the nightmares of 1939? <short pause> Crushed by Allied advances and blockade, Kiel sailors mutinied and the Kaiser fled. On the eleventh of November 1918 , Germany signed the Compiègne railway Armistice .",
             "paired_prose_hash": "0dbb82bc64",
             "connective": "Did the Treaty of Versailles solve 1914, or create the nightmares of 1939?",
-            "prose_hash": "0dbb82bc64"
+            "prose_hash": "0dbb82bc64",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "NOV 1918 • GERMAN COLLAPSE",
+              "steps": [
+                {
+                  "label": "Kiel Mutiny",
+                  "sub1": "Blockaded fleet",
+                  "sub2": "sailors revolt"
+                },
+                {
+                  "label": "Kaiser Flees",
+                  "sub1": "Royal rule ends",
+                  "sub2": "across Germany"
+                },
+                {
+                  "label": "Armistice",
+                  "sub1": "11 Nov 1918 in",
+                  "sub2": "Compiègne coach"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -6881,13 +7186,25 @@ export default {
             "heading": "War Guilt & The Hated Diktat",
             "date": "28 June 1919",
             "img": "/images/weimar_versailles_losses_1919_map_auth.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Article 231 • £6.6bn Fine • 100,000 Army Cap",
             "html": "<strong>Article 231</strong> blamed Germany, imposing <strong>£6.6 billion reparations</strong>, a 100,000-man army cap, and 13% land losses. Outraged Germans called this forced peace a <strong>Diktat</strong>.",
             "spoken": "Their compromise treaty hit Germany’s new republic with harsh penalties. <short pause> Article 231 blamed Germany, imposing 6 pounds.6 billion reparations , a 100,000-man army cap, and 13% land losses. Outraged Germans called this forced peace a Diktat .",
             "paired_prose_hash": "e1286fabd7",
             "connective": "Their compromise treaty hit Germany’s new republic with harsh penalties.",
-            "prose_hash": "e1286fabd7"
+            "prose_hash": "e1286fabd7",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 87,
+              "statText": "£6.6b",
+              "gaugeLabel": "FINE",
+              "ringColor": "#991b1b",
+              "color": "#991b1b",
+              "fromTitle": "ARTICLE 231 GUILT",
+              "fromSub": "£6.6bn fine • 100,000 army cap",
+              "toTitle": "13% LAND LOST",
+              "toSub": "Condemned in Berlin as Diktat"
+            }
           },
           {
             "badge": "Stage 4",
@@ -6907,14 +7224,27 @@ export default {
             "heading": "Berlin Fury & Allied Doubts",
             "date": "July–Nov 1919",
             "img": "/images/gw_berlin_reichstag_protest_1919.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 40%",
             "stat": "1919: Reichstag Protests & US Senate Rejection",
             "html": "Berlin crowds protested outside the <strong>Reichstag</strong> in summer 1919, <strong>Marshal Foch</strong> warned of a twenty-year armistice, and in November the <strong>US Senate rejected Versailles</strong>.",
             "spoken": "Immediate fury and Allied doubts gripped capitals throughout 1919. <short pause> Berlin crowds protested outside the Reichstag in summer 1919, Marshal Foch warned of a twenty-year armistice, and in November the US Senate rejected Versailles.",
             "paired_prose_hash": "a4594c43d2",
             "connective": "Immediate fury and Allied doubts gripped capitals throughout 1919.",
-            "prose_hash": "a4594c43d2"
+            "prose_hash": "a4594c43d2",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Berlin Crowds",
+              "leftRole": "Summer 1919",
+              "leftNeed": "Reject war guilt",
+              "leftGive": "Reichstag protests",
+              "rightTitle": "US Senate",
+              "rightRole": "Nov 1919 Vote",
+              "rightNeed": "Avoid foreign ties",
+              "rightGive": "Rejects Versailles",
+              "centerLabel": "SPLIT",
+              "bottomNote": "Marshal Foch: “Not peace—an armistice for twenty years”"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -6922,11 +7252,36 @@ export default {
             "heading": "A Divided & Fragile Peace",
             "date": "Nov 1919",
             "img": "/images/versailles_signing_1919_orpen.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Nov 1919: Foch’s Warning & US Rejection",
             "html": "Condemned in Berlin as a forced <strong>Diktat</strong> and rejected by the <strong>US Senate</strong> in November 1919, Versailles left Germany resentful and the <strong>victorious Allies divided</strong>.",
             "spoken": "In the end, Versailles satisfied neither victor nor defeated. <short pause> Condemned in Berlin as a forced Diktat and rejected by the US Senate in November 1919, Versailles left Germany resentful and the victorious Allies divided.",
-            "connective": "In the end, Versailles fell painfully between two stools."
+            "connective": "In the end, Versailles fell painfully between two stools.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "GERMAN ANGER",
+              "leftItems": [
+                {
+                  "title": "Hated Diktat",
+                  "sub": "Forced peace & war guilt"
+                },
+                {
+                  "title": "Deep Resentment",
+                  "sub": "Fuelled nationalist fury"
+                }
+              ],
+              "rightHeader": "ALLIED DIVISION",
+              "rightItems": [
+                {
+                  "title": "US Withdraws",
+                  "sub": "Senate rejects treaty"
+                },
+                {
+                  "title": "Fragile Europe",
+                  "sub": "Foch’s 20-year warning"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Divided Allied aims produced a treaty furious Germans denounced as a Diktat under Article 231, while Foch’s 1919 warning and US Senate rejection left peace fragile.",
