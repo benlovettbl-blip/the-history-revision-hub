@@ -880,21 +880,79 @@ function cloudflarePagesAssetGuardPlugin() {
     name: 'cloudflare-pages-asset-guard',
     closeBundle() {
       const distDir = path.resolve(process.cwd(), 'dist');
-      // Remove legacy 30+ MB database.json monolith from dist/ (app uses fast-boot /data/database_index.json + /data/<unit>.json)
+      const audioCdnOrigin = (process.env.VITE_AUDIO_CDN_URL || 'https://media.historyrevisionhub.co.uk')
+        .trim()
+        .replace(/\/+$/, '');
+
+      // 1. Remove legacy 30+ MB database.json monolith from dist/ (app uses fast-boot /data/database_index.json + /data/<unit>.json)
       const legacyDb = path.join(distDir, 'database.json');
       if (fs.existsSync(legacyDb)) {
         fs.unlinkSync(legacyDb);
         console.log('[cloudflare-pages-guard] Removed legacy dist/database.json monolith (Cloudflare 25 MiB asset limit).');
       }
 
-      // Enforce Cloudflare Pages 25 MiB single-file limit across all dist/ assets
+      // 2. Patch standalone visual story sheets inside dist/ so direct opens route /audio/* to Cloudflare R2 in production
+      const distUnitsDir = path.join(distDir, 'units');
+      let patchedVisualSheets = 0;
+      if (fs.existsSync(distUnitsDir)) {
+        for (const unitEntry of fs.readdirSync(distUnitsDir, { withFileTypes: true })) {
+          if (!unitEntry.isDirectory()) continue;
+          const vsDir = path.join(distUnitsDir, unitEntry.name, 'visual_sheets');
+          if (!fs.existsSync(vsDir)) continue;
+          for (const f of fs.readdirSync(vsDir)) {
+            if (!f.endsWith('.html')) continue;
+            const htmlPath = path.join(vsDir, f);
+            const html = fs.readFileSync(htmlPath, 'utf8');
+            if (html.includes('player.src = step.src;') && !html.includes(audioCdnOrigin)) {
+              const patched = html.replace(
+                'player.src = step.src;',
+                `const _isLocal = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1'); player.src = !_isLocal && String(step.src || '').startsWith('/audio/') ? '${audioCdnOrigin}' + step.src : step.src;`,
+              );
+              fs.writeFileSync(htmlPath, patched, 'utf8');
+              patchedVisualSheets++;
+            }
+          }
+        }
+      }
+      if (patchedVisualSheets > 0) {
+        console.log(
+          `[cloudflare-pages-guard] Routed ${patchedVisualSheets} standalone dist/ visual story sheet(s) to ${audioCdnOrigin}/audio/...`,
+        );
+      }
+
+      // 3. Exclude dist/audio/ from Cloudflare Pages output (served from Cloudflare R2 at media.historyrevisionhub.co.uk)
+      const distAudioDir = path.join(distDir, 'audio');
+      if (process.env.KEEP_DIST_AUDIO !== '1' && fs.existsSync(distAudioDir)) {
+        let excludedFiles = 0;
+        let excludedBytes = 0;
+        const countDir = (dir) => {
+          for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+            const full = path.join(dir, entry.name);
+            if (entry.isDirectory()) countDir(full);
+            else {
+              excludedFiles++;
+              excludedBytes += fs.statSync(full).size;
+            }
+          }
+        };
+        countDir(distAudioDir);
+        fs.rmSync(distAudioDir, { recursive: true, force: true });
+        console.log(
+          `[cloudflare-pages-guard] Excluded dist/audio/ (${excludedFiles.toLocaleString()} files, ${(excludedBytes / (1024 * 1024)).toFixed(1)} MB) — offloaded to Cloudflare R2 (${audioCdnOrigin}/audio/...).`,
+        );
+      }
+
+      // 4. Enforce Cloudflare Pages 25 MiB single-file limit AND 20,000-file deployment cap across all dist/ assets
       const LIMIT_BYTES = 25 * 1024 * 1024;
+      const MAX_FILES = 20000;
       const oversized = [];
+      let totalDistFiles = 0;
       const walk = (dir) => {
         for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
           const full = path.join(dir, entry.name);
           if (entry.isDirectory()) walk(full);
           else {
+            totalDistFiles++;
             const sz = fs.statSync(full).size;
             if (sz >= LIMIT_BYTES) {
               oversized.push({ file: path.relative(distDir, full), mb: (sz / (1024 * 1024)).toFixed(2) });
@@ -909,7 +967,14 @@ function cloudflarePagesAssetGuardPlugin() {
             oversized.map((o) => `${o.file} (${o.mb} MiB)`).join(', '),
         );
       }
-      console.log('[cloudflare-pages-guard] Verified 0 files in dist/ exceed Cloudflare Pages 25 MiB limit.');
+      if (totalDistFiles >= MAX_FILES) {
+        throw new Error(
+          `[cloudflare-pages-guard] dist/ contains ${totalDistFiles.toLocaleString()} files, exceeding Cloudflare Pages ${MAX_FILES.toLocaleString()}-file limit.`,
+        );
+      }
+      console.log(
+        `[cloudflare-pages-guard] Verified dist/ bundle: ${totalDistFiles.toLocaleString()} files (< 10,000 target / 20,000 Cloudflare Pages cap), 0 files >= 25 MiB.`,
+      );
     },
   };
 }

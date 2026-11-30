@@ -8,6 +8,7 @@
  */
 
 import staticManifest from '../public/data/infographics_manifest.json';
+import { resolveAudioUrl } from './engine/assets.js';
 
 let manifestCache = staticManifest || null;
 if (typeof window !== 'undefined' && staticManifest) {
@@ -471,7 +472,7 @@ function playMobileCarouselCurrentSlide(autoContinueAll = false) {
     }
   } catch (e) {}
 
-  audio.src = slide.audioSrc;
+  audio.src = resolveAudioUrl(slide.audioSrc);
   audio.playbackRate = preferredRate;
   if ('preservesPitch' in audio) audio.preservesPitch = true;
   audio.play().catch((err) => {

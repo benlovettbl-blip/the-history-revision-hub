@@ -6,6 +6,8 @@
  * lute oscillators, timers, or MP3 voiceovers ever bleed outside the game.
  */
 
+import { resolveAudioUrl } from '../engine/assets.js';
+
 export class ElizabethEscapeAudio {
   constructor(isAliveFn = null) {
     this.ctx = null;
@@ -111,7 +113,7 @@ export class ElizabethEscapeAudio {
     if (!clipId || !this.checkAlive()) return;
     this.lastVoiceClipId = clipId;
     if (this.muted || typeof Audio === 'undefined') return;
-    const el = new Audio(`/audio/labs/elizabeth_mary_escape/${clipId}.mp3`);
+    const el = new Audio(resolveAudioUrl(`/audio/labs/elizabeth_mary_escape/${clipId}.mp3`));
     el.preload = 'auto';
     el.volume = 0.96;
     if (typeof onEnded === 'function') {

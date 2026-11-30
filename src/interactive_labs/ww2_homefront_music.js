@@ -16,6 +16,7 @@
  */
 
 import { WW2_HOMEFRONT_VO_CLIPS } from './ww2_homefront_vo_manifest.js';
+import { resolveAudioUrl } from '../engine/assets.js';
 
 const STORAGE_MUTE_KEY = 'hh_ww2_homefront_muted_v1';
 
@@ -958,7 +959,7 @@ export class Ww2HomeFrontAudioDirector {
       const el = this.sharedVoEl;
       el.onended = null;
       el.onerror = null;
-      el.src = `/audio/labs/ww2_homefront/${clipId}.mp3`;
+      el.src = resolveAudioUrl(`/audio/labs/ww2_homefront/${clipId}.mp3`);
       el.volume = 0.96;
       this.activeVoAudio = el;
       this.isDucked = true;

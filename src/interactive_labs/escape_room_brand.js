@@ -13,6 +13,7 @@
  */
 
 import './escape_room_brand.css';
+import { resolveAudioUrl } from '../engine/assets.js';
 
 export function renderEscapeBrandBarHTML({
   eraTag = 'HISTORY ESCAPE ROOM',
@@ -404,7 +405,7 @@ export function createEscapeCinemaVoicePlayer(initialHostEl = null) {
       autoDetectedHostEl = document.querySelector('#arcade-active-stage, #hh-classroom-lab-modal');
     }
 
-    const el = new Audio(`/audio/labs/escape_cinema/${clipId}.mp3`);
+    const el = new Audio(resolveAudioUrl(`/audio/labs/escape_cinema/${clipId}.mp3`));
     el.volume = 0.96;
     el.onended = () => {
       if (activeEl === el) {

@@ -5,6 +5,8 @@
  * and SEND-friendly reading controls.
  */
 
+import { resolveAudioUrl } from './assets.js';
+
 let activeUtterance = null;
 let activeStudioAudio = null;
 let activeStudioVoiceLabel = '';
@@ -764,7 +766,10 @@ function fetchAudioTimings(category, unitId) {
   if (!category || !unitId) return Promise.resolve(null);
   const cacheKey = `${category}:${unitId}`;
   if (audioTimingsCache.has(cacheKey)) return audioTimingsCache.get(cacheKey);
-  const p = fetch(`/audio/${encodeURIComponent(category)}/${encodeURIComponent(unitId)}/timings.json`)
+  const timingsUrl = resolveAudioUrl(
+    `/audio/${encodeURIComponent(category)}/${encodeURIComponent(unitId)}/timings.json`,
+  );
+  const p = fetch(timingsUrl)
     .then((r) => (r.ok ? r.json() : null))
     .catch(() => null);
   audioTimingsCache.set(cacheKey, p);
@@ -1556,7 +1561,7 @@ function startStudioAudioWithFallback(studioSrc, spokenText, spans, voiceLabel =
     }
   }, 40);
 
-  audio.src = studioSrc;
+  audio.src = resolveAudioUrl(studioSrc);
   audio.playbackRate = currentSpeechRate;
   if ('preservesPitch' in audio) audio.preservesPitch = true;
   audio.play().catch((err) => {
