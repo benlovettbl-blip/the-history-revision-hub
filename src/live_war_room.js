@@ -45,10 +45,10 @@ export const WARROOM_SCENARIOS = {
         prompt:
           'King Edward the Confessor dies childless. Which rival seizes the immediate constitutional advantage inside England within 24 hours?',
         options: [
-          'Harald Hardrada — backed by 300 Viking longships waiting in Norway',
-          'Harold Godwinson — elected on the spot by the Anglo-Saxon Witan & crowned next day',
-          'Duke William — armed with a disputed 1051 promise across the Channel',
-          'Edgar Ætheling — teenage royal prince with zero battlefield experience',
+          'Harald Hardrada — sailing from Norway with 300 seasoned Viking longships',
+          'Harold Godwinson — chosen by the Witan and crowned the very next day',
+          'Duke William — claiming Edward’s disputed 1051 promise across the Channel',
+          'Edgar Ætheling — Edward’s teenage nephew with a direct royal blood claim',
         ],
         correctIdx: 1,
         revealHeadline: 'Harold Godwinson Crowned Within 24 Hours!',
@@ -61,10 +61,10 @@ export const WARROOM_SCENARIOS = {
         prompt:
           'After Harold guards the south coast all summer, Hardrada’s Vikings smash into Yorkshire! What bold gamble does Harold take — and what hidden price does it carry?',
         options: [
-          'Stay in Sussex and abandon northern England to Viking rule',
-          'Pay Hardrada silver Danegeld to sail peacefully back to Norway',
-          'March 185 miles north in 4 days, crush Hardrada at Stamford Bridge, then march 250 miles back south',
-          'Split his elite Housecarls evenly between York and Hastings',
+          'Hold the south coast and leave northern earls to fight Hardrada alone',
+          'Offer Hardrada silver Danegeld to withdraw his Viking fleet to Norway',
+          'Force-march north to Stamford Bridge, then rush straight back south',
+          'Divide his elite Housecarls evenly between York and the Sussex coast',
         ],
         correctIdx: 2,
         revealHeadline: 'Triumph at Stamford Bridge — Exhaustion Before Hastings!',
@@ -77,10 +77,10 @@ export const WARROOM_SCENARIOS = {
         prompt:
           'For six brutal hours, Duke William’s archers and uphill cavalry charges bounce off Harold’s army. Why is the Anglo-Saxon position on Senlac Hill so hard to break?',
         options: [
-          'Saxon crossbowmen outnumber the Norman army three to one',
-          'Overlapping wooden shields along the steep ridge blunt arrows and stall uphill horse charges',
-          'A deep stone castle moat surrounds the top of Senlac Hill',
-          'Torrential snow freezes the Norman horses in the valley',
+          'Anglo-Saxon crossbowmen outnumber William’s archers three to one on the ridge',
+          'Interlocked wooden shields on steep ground stall uphill cavalry and arrows',
+          'A wide stone ditch and timber palisade wall circle the crest of Senlac Hill',
+          'Heavy October sleet turns the lower valley into mud that traps Norman horses',
         ],
         correctIdx: 1,
         revealHeadline: 'High Ground + Locked Shield Wall Holds Firm!',
@@ -93,10 +93,10 @@ export const WARROOM_SCENARIOS = {
         prompt:
           'Rumour spreads that William is dead! After tipping back his helmet to rally his knights, what decisive tactical trick finally shatters the Anglo-Saxon Shield Wall?',
         options: [
-          'Digging a secret siege tunnel beneath Senlac ridge',
-          'Waiting until midnight to ambush the sleeping Saxon camp',
-          'The Feigned Retreat — Norman horsemen pretend to flee, luring fyrd soldiers downhill out of formation',
-          'Offering Harold half of England in a battlefield truce',
+          'Tunnelling under Senlac ridge to collapse the centre of Harold’s line',
+          'Waiting for nightfall to launch a surprise raid on the Saxon camp',
+          'Staging a Feigned Retreat to lure fyrd defenders downhill off the ridge',
+          'Offering Harold a truce dividing England into northern and southern halves',
         ],
         correctIdx: 2,
         revealHeadline: 'The Feigned Retreat Breaks the Shield Wall!',
@@ -132,10 +132,10 @@ export const WARROOM_SCENARIOS = {
         prompt:
           'Fewer than 10,000 Normans face 2 million hostile Anglo-Saxons! Stone castles take years to build. How do William’s Castellans lock down towns in under two weeks?',
         options: [
-          'Motte-and-Bailey timber castles — forcing locals to raise a steep earth mound (motte) & fenced courtyard',
-          'Stationing a single Norman soldier inside every parish church',
-          'Shipping pre-cut marble fortress walls across from Rome',
-          'Retreating behind Dover cliffs and leaving the shires alone',
+          'Building rapid timber Motte-and-Bailey forts using forced local labour',
+          'Posting armed Norman guards inside every Anglo-Saxon parish church',
+          'Importing pre-cut stone fortress blocks across the Channel from Normandy',
+          'Holding coastal forts at Dover while leaving inland shires to Saxon earls',
         ],
         correctIdx: 0,
         revealHeadline: '500+ Motte-and-Bailey Castles Spring Up Across England!',
@@ -148,10 +148,10 @@ export const WARROOM_SCENARIOS = {
         prompt:
           'Anglo-Saxon rebels backed by Danish fleets wipe out the Norman garrison at York! What ruthless campaign does William unleash so the North can never rebel again?',
         options: [
-          'Abolishing royal taxes across Yorkshire to win rebel loyalty',
-          'The Harrying of the North — burning crops, ploughs, livestock & seed grain in mid-winter',
-          'Building a timber border wall from Liverpool to Hull',
-          'Crowning Edgar Ætheling sub-king of Northumbria',
+          'Cancelling all royal taxes across Yorkshire to win back northern loyalty',
+          'The Harrying of the North — burning farms, crops, and livestock in winter',
+          'Constructing a fortified timber border wall stretching from Chester to Hull',
+          'Crowning Edgar Ætheling as a loyal Norman sub-king over Northumbria',
         ],
         correctIdx: 1,
         revealHeadline: 'Scorched-Earth Terror: The Harrying of the North!',
@@ -164,10 +164,10 @@ export const WARROOM_SCENARIOS = {
         prompt:
           'Timber forts can burn and Saxon earls can plot. How does William permanently replace the Anglo-Saxon elite while securing thousands of loyal knights without paying cash wages?',
         options: [
-          'Hiring foreign mercenaries with weekly bags of silver coin',
-          'The Feudal System & Stone Keeps — seizing 80%+ of land from Saxon thegns and leasing it to Norman barons for knight service',
-          'Holding shire elections so villages choose their own Castellan',
-          'Allowing Saxon earls to keep all their manors if they learn French',
+          'Hiring foreign mercenaries with weekly wages paid in silver coin from London',
+          'Granting seized Saxon land to Norman barons in return for knight service',
+          'Holding annual shire elections so local villages choose their own Castellan',
+          'Allowing Anglo-Saxon earls to keep their estates if they swear oaths in French',
         ],
         correctIdx: 1,
         revealHeadline: 'Over 80% of English Land Transferred Under Feudalism!',

@@ -227,51 +227,58 @@ function extractMcqPool(unitId, unitData, lessonScope = 'all') {
 
 /**
  * Collects pending Mistakes from `getWeakSpots()` + `state.mastery` Box 1
- * across the active unit and pinned units.
+ * strictly scoped to the active unit (and active lesson when a specific lesson is selected).
  */
-function collectMistakesPool(activeUnitId, activeUnitData) {
-  const pinnedSet = new Set(getPinnedUnits());
-  const allowedUnits = new Set([activeUnitId, ...pinnedSet].filter(Boolean));
+function collectMistakesPool(activeUnitId, activeUnitData, lessonScope = 'all') {
   const itemsById = new Map();
+  const lessons = Array.isArray(activeUnitData?.lessons) ? activeUnitData.lessons : [];
+  const scopedLesson =
+    typeof lessonScope === 'number' && lessons[lessonScope] ? lessons[lessonScope] : null;
+  const scopedLessonTitleLower = scopedLesson
+    ? stripPlainText(scopedLesson.title || '').toLowerCase()
+    : '';
 
-  // Build quick lookup of hydrated MCQs across active + any hydrated pinned units
+  // Build quick lookup of hydrated MCQs strictly for the active unit
   const hydratedQuestionMap = new Map();
   const distractorAnswerPool = [];
 
-  const indexUnitQuestions = (uId, uData) => {
-    if (!uId || !uData) return;
-    const mcqs = extractMcqPool(uId, uData, 'all');
+  if (activeUnitId && activeUnitData) {
+    const mcqs = extractMcqPool(activeUnitId, activeUnitData, 'all');
     mcqs.forEach((item) => {
       hydratedQuestionMap.set(item.id, item);
       if (item.a) distractorAnswerPool.push(item.a);
     });
+  }
+
+  const matchesLessonScope = (hydrated, wsSource) => {
+    if (!scopedLesson) return true;
+    if (hydrated && typeof hydrated.lessonIndex === 'number') {
+      return hydrated.lessonIndex === lessonScope;
+    }
+    if (wsSource && scopedLessonTitleLower) {
+      return stripPlainText(wsSource).toLowerCase() === scopedLessonTitleLower;
+    }
+    return false;
   };
 
-  indexUnitQuestions(activeUnitId, activeUnitData);
-  pinnedSet.forEach((pId) => {
-    if (pId !== activeUnitId) {
-      const cached = getCachedUnitDataSync(pId);
-      if (cached) indexUnitQuestions(pId, cached);
-    }
-  });
-
-  // 1. Pull from weakSpots ledger (prefer active + pinned units; include all if none pinned)
-  const allWeak = getWeakSpots(null);
+  // 1. Pull from weakSpots ledger strictly for activeUnitId (zero cross-unit spillage)
+  const allWeak = getWeakSpots(activeUnitId);
   allWeak.forEach((ws) => {
     if (!ws || !ws.id) return;
-    const wsUnit = ws.unitId || activeUnitId;
-    if (pinnedSet.size > 0 && !allowedUnits.has(wsUnit) && wsUnit !== 'general') {
-      // Still include if activeUnit has 0 and wsUnit matches nothing else? Keep scoped to active + pinned!
-      return;
-    }
+    const wsUnit = ws.unitId || '';
+    if (wsUnit !== activeUnitId) return;
+
     const hydrated = hydratedQuestionMap.get(ws.id);
+    if (!matchesLessonScope(hydrated, ws.source)) return;
+
     const qText = stripPlainText(ws.q || hydrated?.q || '');
     const aText = stripPlainText(ws.a || hydrated?.a || '');
     if (!qText || !aText) return;
 
-    let opts = Array.isArray(ws.options) && ws.options.length >= 2
-      ? ws.options.map((o) => stripPlainText(o)).filter(Boolean)
-      : hydrated?.options || [];
+    let opts =
+      Array.isArray(ws.options) && ws.options.length >= 2
+        ? ws.options.map((o) => stripPlainText(o)).filter(Boolean)
+        : hydrated?.options || [];
 
     if (opts.length < 2) {
       const decoys = shuffleWithRng(
@@ -283,7 +290,7 @@ function collectMistakesPool(activeUnitId, activeUnitData) {
 
     itemsById.set(ws.id, {
       id: ws.id,
-      unitId: wsUnit === 'general' ? activeUnitId : wsUnit,
+      unitId: activeUnitId,
       source: stripPlainText(ws.source || hydrated?.source || 'Targeted Review'),
       q: qText,
       a: aText,
@@ -293,7 +300,7 @@ function collectMistakesPool(activeUnitId, activeUnitData) {
     });
   });
 
-  // 2. Pull Box 1 items from state.mastery for hydrated units
+  // 2. Pull Box 1 items from state.mastery strictly for hydrated questions in activeUnitId
   let masteryMap = state.mastery;
   if (!masteryMap || Object.keys(masteryMap).length === 0) {
     try {
@@ -307,7 +314,7 @@ function collectMistakesPool(activeUnitId, activeUnitData) {
   Object.entries(masteryMap || {}).forEach(([qId, entry]) => {
     if (!entry || entry.leitnerBox !== 1 || itemsById.has(qId)) return;
     const hydrated = hydratedQuestionMap.get(qId);
-    if (hydrated) {
+    if (hydrated && matchesLessonScope(hydrated, hydrated.source)) {
       itemsById.set(qId, {
         ...hydrated,
         priority: 2,
@@ -316,13 +323,7 @@ function collectMistakesPool(activeUnitId, activeUnitData) {
   });
 
   const combined = [...itemsById.values()];
-  // Sort: activeUnit first, then Red tier, then Amber/Box 1
-  combined.sort((a, b) => {
-    const aActive = a.unitId === activeUnitId ? 0 : 1;
-    const bActive = b.unitId === activeUnitId ? 0 : 1;
-    if (aActive !== bActive) return aActive - bActive;
-    return (a.priority || 0) - (b.priority || 0);
-  });
+  combined.sort((a, b) => (a.priority || 0) - (b.priority || 0));
 
   return combined;
 }
@@ -678,7 +679,7 @@ function renderControlAndModeBarHTML(container) {
     return html;
   };
 
-  const mistakesPool = collectMistakesPool(activeUnitId, unitData);
+  const mistakesPool = collectMistakesPool(activeUnitId, unitData, arenaSession.lessonScope);
   const mistakesCount = mistakesPool.length;
   const mode = arenaSession.mode;
 
@@ -761,7 +762,11 @@ function updateMistakesPillLive(rootEl) {
   if (!rootEl) return;
   const bar = rootEl.querySelector('.hh-mqa-mode-bar');
   if (!bar) return;
-  const count = collectMistakesPool(arenaSession.unitId, arenaSession.unitData).length;
+  const count = collectMistakesPool(
+    arenaSession.unitId,
+    arenaSession.unitData,
+    arenaSession.lessonScope,
+  ).length;
   const existingPill = bar.querySelector('[data-mqa-mode="mistakes"]');
 
   if (count === 0) {
@@ -848,7 +853,11 @@ function renderMcqStage(rootEl) {
       });
     }
 
-    const mistakesLeft = collectMistakesPool(arenaSession.unitId, arenaSession.unitData).length;
+    const mistakesLeft = collectMistakesPool(
+      arenaSession.unitId,
+      arenaSession.unitData,
+      arenaSession.lessonScope,
+    ).length;
     const courseTitle =
       COURSE_LOOKUP.get(arenaSession.unitId)?.title ||
       stripPlainText(arenaSession.unitData?.title || 'History Recall');
@@ -1388,7 +1397,11 @@ function renderFlashcardsStage(rootEl) {
       lessonIndex: typeof arenaSession.lessonScope === 'number' ? arenaSession.lessonScope : null,
       onReplayJS: 'window.__hhMqaReplayRound && window.__hhMqaReplayRound()',
       onMistakesJS: 'window.__hhMqaGoMistakes && window.__hhMqaGoMistakes()',
-      mistakesCount: collectMistakesPool(arenaSession.unitId, arenaSession.unitData).length,
+      mistakesCount: collectMistakesPool(
+        arenaSession.unitId,
+        arenaSession.unitData,
+        arenaSession.lessonScope,
+      ).length,
     });
     return;
   }
@@ -1547,7 +1560,11 @@ function renderTermMatchStage(rootEl) {
       lessonIndex: typeof arenaSession.lessonScope === 'number' ? arenaSession.lessonScope : null,
       onReplayJS: 'window.__hhMqaReplayRound && window.__hhMqaReplayRound()',
       onMistakesJS: 'window.__hhMqaGoMistakes && window.__hhMqaGoMistakes()',
-      mistakesCount: collectMistakesPool(arenaSession.unitId, arenaSession.unitData).length,
+      mistakesCount: collectMistakesPool(
+        arenaSession.unitId,
+        arenaSession.unitData,
+        arenaSession.lessonScope,
+      ).length,
     });
     return;
   }
@@ -1681,22 +1698,7 @@ async function prepareAndRenderActiveMode(rootEl) {
   const scope = arenaSession.lessonScope;
 
   if (mode === 'blitz') {
-    const pinned = getPinnedUnits();
-    const blitzUnitIds = pinned.length > 0 ? pinned : [unitId];
-    const combinedQuestions = [];
-
-    const loadedUnits = await Promise.all(
-      blitzUnitIds.map(async (uId) => {
-        const data = await ensureUnitLoaded(uId);
-        return { uId, data };
-      }),
-    );
-
-    loadedUnits.forEach(({ uId, data }) => {
-      if (data) {
-        combinedQuestions.push(...extractMcqPool(uId, data, 'all'));
-      }
-    });
+    const combinedQuestions = unitData ? extractMcqPool(unitId, unitData, scope) : [];
 
     arenaSession.mcq = buildMcqRoundState(combinedQuestions, { isBlitz: true });
     renderMcqStage(rootEl);
@@ -1705,7 +1707,7 @@ async function prepareAndRenderActiveMode(rootEl) {
   }
 
   if (mode === 'mistakes') {
-    const mistakes = collectMistakesPool(unitId, unitData);
+    const mistakes = collectMistakesPool(unitId, unitData, scope);
     arenaSession.mcq = buildMcqRoundState(mistakes, { isMistakes: true });
     renderMcqStage(rootEl);
     return;
@@ -1768,6 +1770,7 @@ function mountArenaShell(container) {
   rootEl.querySelector('#hh-mqa-topic-select')?.addEventListener('change', (e) => {
     const val = e.target.value;
     arenaSession.lessonScope = val === 'all' ? 'all' : parseInt(val, 10);
+    updateMistakesPillLive(rootEl);
     prepareAndRenderActiveMode(rootEl);
   });
 

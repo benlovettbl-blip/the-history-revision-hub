@@ -80312,13 +80312,13 @@
               "question": "What major British policy paper, published in May 1939, strictly capped Jewish immigration at 75,000 over five years?",
               "q": "What major British policy paper, published in May 1939, strictly capped Jewish immigration at 75,000 over five years?",
               "options": [
-                "The 1939 British White Paper (MacDonald White Paper)",
+                "The MacDonald White Paper",
                 "The Balfour Declaration",
                 "The Peel Commission Report",
                 "The Churchill White Paper"
               ],
-              "answer": "The 1939 British White Paper (MacDonald White Paper)",
-              "a": "The 1939 British White Paper (MacDonald White Paper)",
+              "answer": "The MacDonald White Paper",
+              "a": "The MacDonald White Paper",
               "explanation": "Published by Colonial Secretary Malcolm MacDonald, the 1939 White Paper limited Jewish immigration to 75,000 over five years, restricted land sales, and promised independence within ten years."
             },
             {
@@ -82641,13 +82641,13 @@
               "question": "Which refugee ship carrying 4,500 Holocaust survivors was intercepted by the British Royal Navy in July 1947 and forcibly returned to displaced persons camps in Germany?",
               "q": "Which refugee ship carrying 4,500 Holocaust survivors was intercepted by the British Royal Navy in July 1947 and forcibly returned to displaced persons camps in Germany?",
               "options": [
-                "The SS Exodus 1947",
-                "The Patria",
-                "The Struma",
+                "The SS Exodus",
+                "The SS Patria",
+                "The MV Struma",
                 "The Altalena"
               ],
-              "answer": "The SS Exodus 1947",
-              "a": "The SS Exodus 1947",
+              "answer": "The SS Exodus",
+              "a": "The SS Exodus",
               "explanation": "Royal Navy destroyers rammed the SS Exodus off the coast of Palestine and forced the traumatised passengers onto prison ships back to British-occupied Germany, generating worldwide public sympathy for Zionism."
             },
             {
@@ -83679,7 +83679,7 @@
               {
                 "stage": 5,
                 "question": "Which refugee ship carrying 4,500 Holocaust survivors was intercepted by the British Royal Navy in July 1947 and forcibly returned to displaced persons camps in Germany?",
-                "answer": "The SS Exodus 1947",
+                "answer": "The SS Exodus",
                 "explanation": "Royal Navy destroyers rammed the SS Exodus off the coast of Palestine and forced the traumatised passengers onto prison ships back to British-occupied Germany, generating worldwide public sympathy for Zionism."
               },
               {
@@ -95606,13 +95606,13 @@
               "question": "Why did President Nasser launch the War of Attrition along the Suez Canal in March 1969?",
               "q": "Why did President Nasser launch the War of Attrition along the Suez Canal in March 1969?",
               "options": [
-                "To prevent the 1967 ceasefire line becoming permanent",
-                "To annex Cyprus and Crete into Egypt",
-                "To expel United Nations troops from Beirut",
-                "To capture Saudi Arabian oilfields"
+                "To stop the ceasefire line becoming permanent",
+                "To annex northern Cyprus and Crete into Egypt",
+                "To expel United Nations troops from West Beirut",
+                "To seize Saudi Arabian oilfields along the Gulf"
               ],
-              "answer": "To prevent the 1967 ceasefire line becoming permanent",
-              "a": "To prevent the 1967 ceasefire line becoming permanent",
+              "answer": "To stop the ceasefire line becoming permanent",
+              "a": "To stop the ceasefire line becoming permanent",
               "explanation": "Nasser used sustained canal artillery duels to inflict casualties and pressure superpowers to force an Israeli pullback."
             },
             {
@@ -96441,12 +96441,12 @@
               "q": "What domestic unrest in Egypt in January 1977 pressured Anwar Sadat to seek peace and economic relief?",
               "options": [
                 "A communist naval mutiny in Alexandria",
-                "Royal coups led by King Farouk",
-                "January 1977 bread riots",
+                "A royalist army coup led by King Farouk",
+                "Widespread bread riots across Cairo",
                 "Student strikes against the Aswan Dam"
               ],
-              "answer": "January 1977 bread riots",
-              "a": "January 1977 bread riots",
+              "answer": "Widespread bread riots across Cairo",
+              "a": "Widespread bread riots across Cairo",
               "explanation": "Severe economic strain and the January 1977 bread riots convinced Sadat Egypt urgently needed peace and Western aid."
             },
             {
@@ -96781,7 +96781,7 @@
               {
                 "stage": 1,
                 "question": "Why did President Nasser launch the War of Attrition along the Suez Canal in March 1969?",
-                "answer": "To prevent the 1967 ceasefire line becoming permanent",
+                "answer": "To stop the ceasefire line becoming permanent",
                 "explanation": "Nasser used sustained canal artillery duels to inflict casualties and pressure superpowers to force an Israeli pullback."
               },
               {
@@ -99027,9 +99027,9 @@
               },
               {
                 "stage": 5,
-                "question": "To which city did Arab states move the Arab League headquarters after suspending Egypt over the 1979 peace treaty?",
-                "answer": "Tunis",
-                "explanation": "Outraged that Egypt had signed a separate peace without securing a Palestinian state, Arab states suspended Egypt and moved Arab League headquarters from Cairo to Tunis."
+                "question": "What law passed by the Israeli Knesset in July 1980 inflamed international opinion by declaring Jerusalem the 'complete and united' capital of Israel?",
+                "answer": "The Jerusalem Law",
+                "explanation": "The law formalised Israel's annexation of East Jerusalem, prompting the UN Security Council to pass Resolution 478 declaring the law null and void and calling on nations to withdraw their embassies from Jerusalem."
               },
               {
                 "stage": 1,
@@ -99057,9 +99057,9 @@
               },
               {
                 "stage": 5,
-                "question": "What happened on 6 October 1981 during a military parade in Cairo?",
-                "answer": "President Anwar Sadat was assassinated by Islamist extremist soldiers",
-                "explanation": "Furious over Egypt’s peace treaty with Israel, Islamist extremists inside the army shot Sadat dead during an annual Cairo parade, though Hosni Mubarak preserved the treaty."
+                "question": "What tragic event occurred on 6 October 1981 during a military victory parade in Cairo?",
+                "answer": "Anwar Sadat was assassinated by radical Islamist soldiers belonging to Egyptian Islamic Jihad",
+                "explanation": "Led by Lieutenant Khalid Islambouli, militant soldiers broke from the parade and opened fire on the presidential stand with assault rifles and grenades, shouting 'I have killed Pharaoh!'"
               }
             ]
           },
@@ -99539,12 +99539,12 @@
               "stage": 1,
               "question": "What two symbols did Yasser Arafat say he carried in his November 1974 speech to the UN?",
               "options": [
-                "An olive branch and a freedom fighter’s gun",
-                "A key and a shield",
-                "A map and a charter",
-                "A plough and a sword"
+                "An olive branch and a gun",
+                "An iron key and a battle shield",
+                "A folded map and a peace charter",
+                "A wooden plough and a steel sword"
               ],
-              "answer": "An olive branch and a freedom fighter’s gun",
+              "answer": "An olive branch and a gun",
               "explanation": "Arafat declared that he carried both an olive branch and a freedom fighter’s gun."
             },
             {
@@ -99563,24 +99563,24 @@
               "stage": 1,
               "question": "Why did Israelis continue to distrust Arafat after his 1974 UN speech?",
               "options": [
-                "The PLO Charter continued to deny Israel’s right to exist and attacks carried on",
-                "Arafat refused to attend the UN session in New York",
-                "Egypt immediately signed a military alliance with the PLO",
-                "The UN voted to abolish Resolution 242"
+                "The PLO Charter still denied Israel’s right to exist",
+                "Arafat refused to attend the UN General Assembly session",
+                "Egypt immediately signed a new defence pact with the PLO",
+                "The Security Council voted to repeal Resolution 242"
               ],
-              "answer": "The PLO Charter continued to deny Israel’s right to exist and attacks carried on",
+              "answer": "The PLO Charter still denied Israel’s right to exist",
               "explanation": "Because the PLO Charter still denied Israel’s right to exist and cross-border guerrilla attacks carried on, Israelis refused talks."
             },
             {
               "stage": 2,
               "question": "Why did PLO leaders and fighters relocate to Lebanon by 1971?",
               "options": [
-                "Expelled from Jordan by 1971",
+                "They were expelled from Jordan",
                 "Egypt closed all refugee camps in Gaza",
                 "Syria invited the PLO to govern Damascus",
                 "The UN ordered them out of the West Bank"
               ],
-              "answer": "Expelled from Jordan by 1971",
+              "answer": "They were expelled from Jordan",
               "explanation": "Expelled from Jordan by 1971 after Black September, PLO leaders and fighters relocated to Lebanon."
             },
             {
@@ -99599,24 +99599,24 @@
               "stage": 2,
               "question": "How did PLO bases in southern Lebanon help spark the Lebanese Civil War in 1975?",
               "options": [
-                "They upset the fragile balance between Christians and Muslims",
-                "They caused Lebanon to annex northern Galilee",
+                "They upset Lebanon’s Christian–Muslim balance",
+                "They forced Lebanon to annex northern Galilee",
                 "They united all Lebanese militias against Syria",
-                "They ended foreign weapon supplies to Lebanon"
+                "They halted foreign weapon shipments to Beirut"
               ],
-              "answer": "They upset the fragile balance between Christians and Muslims",
+              "answer": "They upset Lebanon’s Christian–Muslim balance",
               "explanation": "PLO bases challenged Lebanon’s weak government and upset the fragile balance between Christians and Muslims."
             },
             {
               "stage": 2,
               "question": "What event on 11 March 1978 triggered Israel’s Operation Litani?",
               "options": [
-                "PLO militants hijacked a bus near Tel Aviv, killing 38 Israelis",
-                "The closure of the Straits of Tiran",
-                "The assassination of Anwar Sadat in Cairo",
-                "Iraq’s invasion of Kuwait"
+                "PLO militants hijacked a bus near Tel Aviv",
+                "Egypt closed the Straits of Tiran to shipping",
+                "Extremists assassinated Anwar Sadat in Cairo",
+                "Syrian armoured divisions crossed the Golan"
               ],
-              "answer": "PLO militants hijacked a bus near Tel Aviv, killing 38 Israelis",
+              "answer": "PLO militants hijacked a bus near Tel Aviv",
               "explanation": "Four days after the Coastal Road Massacre killed 38 Israelis, 26,000 Israeli troops invaded southern Lebanon."
             },
             {
@@ -99635,12 +99635,12 @@
               "stage": 3,
               "question": "What June 1982 attack gave Israel the excuse to launch Operation Peace for Galilee?",
               "options": [
-                "Palestinian extremists shot Israel’s ambassador in London",
-                "A Syrian tank offensive across the Golan Heights",
-                "The hijacking of airliners to Dawson’s Field",
-                "A naval blockade of Eilat"
+                "Gunmen shot Israel’s ambassador in London",
+                "Syrian tanks launched a raid across the Golan",
+                "Militants hijacked four jets to Dawson’s Field",
+                "Egyptian warships imposed a blockade on Eilat"
               ],
-              "answer": "Palestinian extremists shot Israel’s ambassador in London",
+              "answer": "Gunmen shot Israel’s ambassador in London",
               "explanation": "On 3 June 1982 Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London."
             },
             {
@@ -99659,24 +99659,24 @@
               "stage": 3,
               "question": "How did Israeli troops try to force the PLO out of West Beirut for two months?",
               "options": [
-                "They shelled the city and cut off food, water, and electricity",
-                "A naval landing in Tunisia",
-                "Joint air strikes with Soviet bombers",
-                "Handing East Jerusalem to Jordan"
+                "Shelled West Beirut and cut food and water",
+                "Launched an amphibious landing in Tunisia",
+                "Ordered joint air strikes with Soviet jets",
+                "Handed control of East Jerusalem to Jordan"
               ],
-              "answer": "They shelled the city and cut off food, water, and electricity",
+              "answer": "Shelled West Beirut and cut food and water",
               "explanation": "Surrounded West Beirut endured two months of shelling with food, water, and electricity cut off."
             },
             {
               "stage": 3,
               "question": "Who arranged the August 1982 international evacuation of the PLO from Beirut?",
               "options": [
-                "US envoy Philip Habib",
+                "Philip Habib",
                 "Henry Kissinger",
                 "Count Bernadotte",
                 "Lord Caradon"
               ],
-              "answer": "US envoy Philip Habib",
+              "answer": "Philip Habib",
               "explanation": "US envoy Philip Habib arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation."
             },
             {
@@ -99695,24 +99695,24 @@
               "stage": 4,
               "question": "Which militia murdered between 800 and 3,500 refugees inside Sabra and Shatila in September 1982?",
               "options": [
-                "Allied Lebanese Christian Phalange militiamen",
-                "Syrian paratroopers",
-                "UNIFIL peacekeepers",
-                "Jordan’s Arab Legion"
+                "Christian Phalange militia",
+                "Syrian airborne commandos",
+                "UNIFIL peacekeeping troops",
+                "Jordan’s regular Arab Legion"
               ],
-              "answer": "Allied Lebanese Christian Phalange militiamen",
+              "answer": "Christian Phalange militia",
               "explanation": "Israeli commanders allowed allied Lebanese Christian Phalange militiamen inside the sealed camps."
             },
             {
               "stage": 4,
               "question": "Why was Israel fiercely criticised internationally over the Sabra and Shatila killings?",
               "options": [
-                "Israeli troops sealed off the camps, allowed Christian Phalange inside, and failed to intervene",
-                "Israel refused to let the PLO leave Beirut in August 1982",
-                "Israel annexed northern Lebanon in 1982",
-                "Israel expelled US envoy Philip Habib"
+                "Israeli troops sealed the camps and failed to stop the Phalange",
+                "Israel blocked the international sea evacuation of the PLO to Tunis",
+                "Israel formally annexed northern Lebanon after the Beirut ceasefire",
+                "Israel expelled US envoy Philip Habib during the ceasefire talks"
               ],
-              "answer": "Israeli troops sealed off the camps, allowed Christian Phalange inside, and failed to intervene",
+              "answer": "Israeli troops sealed the camps and failed to stop the Phalange",
               "explanation": "Surrounding Israeli soldiers sealed off the camps and failed to intervene while Phalange militiamen killed civilians."
             },
             {
@@ -100462,19 +100462,19 @@
               {
                 "stage": 2,
                 "question": "Why did PLO leaders and fighters relocate to Lebanon by 1971?",
-                "answer": "Expelled from Jordan by 1971",
+                "answer": "They were expelled from Jordan",
                 "explanation": "Expelled from Jordan by 1971 after Black September, PLO leaders and fighters relocated to Lebanon."
               },
               {
                 "stage": 3,
                 "question": "What June 1982 attack gave Israel the excuse to launch Operation Peace for Galilee?",
-                "answer": "Palestinian extremists shot Israel’s ambassador in London",
+                "answer": "Gunmen shot Israel’s ambassador in London",
                 "explanation": "On 3 June 1982 Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London."
               },
               {
                 "stage": 4,
                 "question": "Which militia murdered between 800 and 3,500 refugees inside Sabra and Shatila in September 1982?",
-                "answer": "Allied Lebanese Christian Phalange militiamen",
+                "answer": "Christian Phalange militia",
                 "explanation": "Israeli commanders allowed allied Lebanese Christian Phalange militiamen inside the sealed camps."
               },
               {
@@ -100486,7 +100486,7 @@
               {
                 "stage": 1,
                 "question": "What two symbols did Yasser Arafat say he carried in his November 1974 speech to the UN?",
-                "answer": "An olive branch and a freedom fighter’s gun",
+                "answer": "An olive branch and a gun",
                 "explanation": "Arafat declared that he carried both an olive branch and a freedom fighter’s gun."
               },
               {
@@ -100504,7 +100504,7 @@
               {
                 "stage": 4,
                 "question": "Why was Israel fiercely criticised internationally over the Sabra and Shatila killings?",
-                "answer": "Israeli troops sealed off the camps, allowed Christian Phalange inside, and failed to intervene",
+                "answer": "Israeli troops sealed the camps and failed to stop the Phalange",
                 "explanation": "Surrounding Israeli soldiers sealed off the camps and failed to intervene while Phalange militiamen killed civilians."
               },
               {
@@ -101034,36 +101034,36 @@
               "stage": 1,
               "question": "What daily military restrictions did soldiers enforce inside the occupied territories?",
               "options": [
-                "Daily checkpoints, house searches, curfews, beatings, and arrest without trial",
-                "Closing the Suez Canal to shipping",
-                "Deploying UNIFIL peacekeepers in Jerusalem",
-                "Abolishing all identity cards"
+                "Checkpoints, curfews, house searches, and detention",
+                "Closing the Suez Canal to all commercial shipping",
+                "Deploying armed UNIFIL peacekeepers inside Jerusalem",
+                "Abolishing all Palestinian travel permits and IDs"
               ],
-              "answer": "Daily checkpoints, house searches, curfews, beatings, and arrest without trial",
+              "answer": "Checkpoints, curfews, house searches, and detention",
               "explanation": "Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and arrest without trial."
             },
             {
               "stage": 1,
               "question": "Why did expanding Jewish settlements across Gaza and the West Bank deepen Palestinian resentment?",
               "options": [
-                "Scarce Arab land and homes were confiscated while settler towns had superior housing and water",
-                "Settlers paid taxes directly to the PLO in Tunis",
-                "Settlements were built only in Sinai",
-                "The UN funded settlement subsidies"
+                "Arab land was seized for subsidised settler towns",
+                "Settlers paid local taxes directly to the PLO in Tunis",
+                "New settlements were built only across the Sinai desert",
+                "The United Nations paid direct subsidies to build them"
               ],
-              "answer": "Scarce Arab land and homes were confiscated while settler towns had superior housing and water",
+              "answer": "Arab land was seized for subsidised settler towns",
               "explanation": "Subsidised settler towns enjoyed superior housing, roads, and water supplies on confiscated Arab land."
             },
             {
               "stage": 2,
               "question": "What fatal incident in Gaza in December 1987 sparked mass funeral protests?",
               "options": [
-                "An Israeli army lorry crashed into vans carrying Palestinian workers, killing four men",
-                "Egypt closed the Suez Canal to shipping",
-                "Syrian tanks crossed the Golan Heights",
-                "Jordan annexed East Jerusalem"
+                "An army lorry hit Palestinian vans, killing four",
+                "Egypt closed the Suez Canal to Israeli merchant ships",
+                "Syrian armoured units crossed the Golan ceasefire line",
+                "Jordanian troops formally annexed East Jerusalem"
               ],
-              "answer": "An Israeli army lorry crashed into vans carrying Palestinian workers, killing four men",
+              "answer": "An army lorry hit Palestinian vans, killing four",
               "explanation": "Rumours swept the camps that the fatal Israeli army lorry crash was deliberate revenge."
             },
             {
@@ -101082,48 +101082,48 @@
               "stage": 2,
               "question": "Why did the outbreak of street rioting in December 1987 catch the PLO by surprise?",
               "options": [
-                "Spontaneous street rioting took the exiled PLO in Tunis completely by surprise",
-                "Arafat was serving in the Jordanian cabinet",
-                "The PLO had disbanded in 1982",
-                "The uprising happened in southern Lebanon"
+                "PLO leaders were exiled far away in Tunis",
+                "Yasser Arafat was serving in Jordan’s cabinet",
+                "The PLO had formally disbanded after Beirut",
+                "The uprising broke out in southern Lebanon"
               ],
-              "answer": "Spontaneous street rioting took the exiled PLO in Tunis completely by surprise",
+              "answer": "PLO leaders were exiled far away in Tunis",
               "explanation": "Because PLO leaders were exiled in Tunis, local spontaneous street rioting caught them by surprise."
             },
             {
               "stage": 2,
               "question": "Which underground local leadership coordinated leaflets during the First Intifada?",
               "options": [
-                "UNLU (Unified National Leadership of the Uprising)",
+                "UNLU",
                 "UNIFIL",
                 "UNSCOP",
-                "The Arab Legion"
+                "UNRWA"
               ],
-              "answer": "UNLU (Unified National Leadership of the Uprising)",
-              "explanation": "Local community leaders formed the underground UNLU to organise civil resistance."
+              "answer": "UNLU",
+              "explanation": "Local community leaders formed the underground UNLU (Unified National Leadership of the Uprising) to organise civil resistance."
             },
             {
               "stage": 2,
               "question": "What non-violent methods did printed UNLU leaflets organise across the territories?",
               "options": [
-                "Boycotts of Israeli goods, shop strikes, and refusals to pay Israeli taxes",
+                "Boycotts of Israeli goods, strikes, and tax refusals",
                 "Closing the Straits of Tiran and imposing an oil embargo",
-                "Deploying SAM missiles and tanks",
-                "Moving the Arab League to Cairo"
+                "Deploying surface-to-air missiles along the Jordan River",
+                "Moving the Arab League headquarters back to Cairo"
               ],
-              "answer": "Boycotts of Israeli goods, shop strikes, and refusals to pay Israeli taxes",
+              "answer": "Boycotts of Israeli goods, strikes, and tax refusals",
               "explanation": "Printed leaflets organised disciplined boycotts of Israeli goods, shop strikes, and refusals to pay Israeli taxes or carry identity cards."
             },
             {
               "stage": 3,
               "question": "How did Israeli Defence Minister Yitzhak Rabin answer the Intifada?",
               "options": [
-                "A harsh \"Iron Fist\" crackdown with curfews, closed schools, demolished homes, and mass detention",
+                "An \"Iron Fist\" crackdown of curfews and detentions",
                 "Immediately withdrawing all troops from Gaza and the West Bank",
-                "Inviting UNIFIL peacekeepers into Gaza",
-                "Handing Gaza back to Egypt"
+                "Inviting UNIFIL peacekeepers to police Gaza refugee camps",
+                "Handing administrative control of Gaza back to Egypt"
               ],
-              "answer": "A harsh \"Iron Fist\" crackdown with curfews, closed schools, demolished homes, and mass detention",
+              "answer": "An \"Iron Fist\" crackdown of curfews and detentions",
               "explanation": "Rabin deployed thousands of extra troops enforcing curfews, school closures, home demolitions, and detention without trial."
             },
             {
@@ -101142,24 +101142,24 @@
               "stage": 3,
               "question": "How did television broadcasts of the Intifada affect viewers in Europe and the USA?",
               "options": [
-                "Unarmed children throwing stones at tanks shocked viewers and shifted global sympathy toward Palestinians",
-                "Television networks refused to broadcast news from Gaza",
-                "Broadcasts ended all US diplomacy in the Middle East",
-                "Viewers demanded Israel annex Jordan"
+                "Children throwing stones at tanks shifted global sympathy",
+                "Major television networks refused to air footage from Gaza",
+                "Broadcasts ended all US diplomatic involvement in the region",
+                "Western viewers demanded that Israel immediately annex Jordan"
               ],
-              "answer": "Unarmed children throwing stones at tanks shocked viewers and shifted global sympathy toward Palestinians",
+              "answer": "Children throwing stones at tanks shifted global sympathy",
               "explanation": "Television broadcasts showing unarmed children throwing stones at tanks shocked viewers in Europe and the USA and divided Israelis."
             },
             {
               "stage": 3,
               "question": "How did boycotts and Rabin’s crackdown affect the Palestinian and Israeli economies?",
               "options": [
-                "Hurt both economies through boycotts and soaring security costs",
-                "Military spending fell sharply across Israel",
-                "Tourism boomed in Gaza and the West Bank",
-                "OPEC quadrupled oil prices in 1988"
+                "Both economies suffered from boycotts and costs",
+                "Israeli defence spending fell sharply across the territories",
+                "Tourism and construction boomed in Gaza and the West Bank",
+                "OPEC states quadrupled global oil prices in retaliation"
               ],
-              "answer": "Hurt both economies through boycotts and soaring security costs",
+              "answer": "Both economies suffered from boycotts and costs",
               "explanation": "Harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs."
             },
             {
@@ -101167,9 +101167,9 @@
               "question": "What announcement did Jordan’s King Hussein make in July 1988?",
               "options": [
                 "Gave up Jordan’s claim to the West Bank",
-                "Declared war on Syria",
-                "Withdrew from the 1994 peace treaty",
-                "Invited the PLO back to Amman"
+                "Declared war on Syria over the Golan Heights",
+                "Withdrew Jordan from its peace treaty with Israel",
+                "Invited PLO leaders to move their base to Amman"
               ],
               "answer": "Gave up Jordan’s claim to the West Bank",
               "explanation": "In July 1988 Jordan’s King Hussein gave up Jordan’s claim to the West Bank, clearing the path for a Palestinian state there."
@@ -101180,8 +101180,8 @@
               "options": [
                 "A two-state solution alongside Israel",
                 "Moving PLO headquarters back to Beirut",
-                "Joining the Baghdad Pact",
-                "Rejecting UN observer status"
+                "Joining the pro-Western Baghdad Pact",
+                "Rejecting UN observer status in New York"
               ],
               "answer": "A two-state solution alongside Israel",
               "explanation": "In November 1988 Arafat announced that the PLO backed a two-state solution alongside Israel."
@@ -101202,25 +101202,25 @@
               "stage": 4,
               "question": "What did Arafat deliver and accept at the United Nations in December 1988?",
               "options": [
-                "Renunciation of terrorism and accepted UN Resolution 242",
-                "Dissolved the PLO and ceded East Jerusalem",
-                "Ended Intifada boycotts and joined the Gulf War",
-                "Handed Gaza to Egyptian control"
+                "Renounced terrorism and accepted Resolution 242",
+                "Dissolved the PLO and ceded East Jerusalem to Israel",
+                "Ended Intifada boycotts and backed the US Gulf coalition",
+                "Handed Gaza back to Egyptian military administration"
               ],
-              "answer": "Renunciation of terrorism and accepted UN Resolution 242",
+              "answer": "Renounced terrorism and accepted Resolution 242",
               "explanation": "In Geneva in December 1988, Arafat delivered his renunciation of terrorism in a speech at the UN and accepted UN Resolution 242."
             },
             {
               "stage": 5,
               "question": "What immediate step did the USA take after Arafat met Washington’s conditions in 1988?",
               "options": [
-                "Opened official talks with the PLO and pressed Israel to negotiate",
-                "Moved its embassy to Gaza",
-                "Signed the Oslo II Accord",
-                "Imposed sanctions on Egypt"
+                "Opened official talks with the PLO",
+                "Moved the US embassy to Gaza City",
+                "Signed the Oslo II interim accord",
+                "Imposed trade sanctions on Egypt"
               ],
-              "answer": "Opened official talks with the PLO and pressed Israel to negotiate",
-              "explanation": "Having met Washington’s strict conditions, the USA immediately opened official talks with the PLO."
+              "answer": "Opened official talks with the PLO",
+              "explanation": "Having met Washington’s strict conditions, the USA immediately opened official talks with the PLO and pressed Israel to negotiate."
             },
             {
               "stage": 5,
@@ -101238,24 +101238,24 @@
               "stage": 5,
               "question": "How did extremists inside Hamas and Islamic Jihad react to Arafat’s 1988 compromise?",
               "options": [
-                "Rejected Arafat’s compromise, vowing to destroy Israel",
-                "Merged peacefully into the Israeli Knesset",
-                "Accepted UN Resolution 242 alongside Arafat",
-                "Relocated to Tunisia"
+                "Rejected the deal and vowed to destroy Israel",
+                "Merged peacefully into the Israeli Knesset parties",
+                "Accepted UN Resolution 242 alongside Yasser Arafat",
+                "Relocated their leadership to exiled bases in Tunis"
               ],
-              "answer": "Rejected Arafat’s compromise, vowing to destroy Israel",
+              "answer": "Rejected the deal and vowed to destroy Israel",
               "explanation": "Extremists inside Hamas and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel."
             },
             {
               "stage": 5,
               "question": "Why did Israel’s government still reject talks with the PLO immediately after December 1988?",
               "options": [
-                "Continuing militant attacks made Israel’s government distrust PLO promises",
-                "Israel immediately signed Oslo I in 1988",
+                "Continuing attacks made Israel distrust PLO promises",
+                "Israel had already signed the Oslo I Accord that autumn",
                 "Israel withdrew from all West Bank settlements in 1989",
-                "Israel invited Arafat to the Knesset"
+                "Israel invited Arafat directly into the Knesset instead"
               ],
-              "answer": "Continuing militant attacks made Israel’s government distrust PLO promises",
+              "answer": "Continuing attacks made Israel distrust PLO promises",
               "explanation": "Continuing militant attacks made Israel’s government distrust PLO promises and reject talks until the peace talks of 1991–93."
             }
           ]
@@ -101425,13 +101425,13 @@
               {
                 "stage": 2,
                 "question": "What fatal incident in Gaza in December 1987 sparked mass funeral protests?",
-                "answer": "An Israeli army lorry crashed into vans carrying Palestinian workers, killing four men",
+                "answer": "An army lorry hit Palestinian vans, killing four",
                 "explanation": "Rumours swept the camps that the fatal Israeli army lorry crash was deliberate revenge."
               },
               {
                 "stage": 3,
                 "question": "How did Israeli Defence Minister Yitzhak Rabin answer the Intifada?",
-                "answer": "A harsh \"Iron Fist\" crackdown with curfews, closed schools, demolished homes, and mass detention",
+                "answer": "An \"Iron Fist\" crackdown of curfews and detentions",
                 "explanation": "Rabin deployed thousands of extra troops enforcing curfews, school closures, home demolitions, and detention without trial."
               },
               {
@@ -101443,13 +101443,13 @@
               {
                 "stage": 5,
                 "question": "What immediate step did the USA take after Arafat met Washington’s conditions in 1988?",
-                "answer": "Opened official talks with the PLO and pressed Israel to negotiate",
-                "explanation": "Having met Washington’s strict conditions, the USA immediately opened official talks with the PLO."
+                "answer": "Opened official talks with the PLO",
+                "explanation": "Having met Washington’s strict conditions, the USA immediately opened official talks with the PLO and pressed Israel to negotiate."
               },
               {
                 "stage": 1,
                 "question": "What daily military restrictions did soldiers enforce inside the occupied territories?",
-                "answer": "Daily checkpoints, house searches, curfews, beatings, and arrest without trial",
+                "answer": "Checkpoints, curfews, house searches, and detention",
                 "explanation": "Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and arrest without trial."
               },
               {
