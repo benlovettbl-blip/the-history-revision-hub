@@ -927,8 +927,42 @@ export async function renderArcadeView(options = {}) {
     bindArcadeDisconnectGuards(container, shellEl, mountedStageEl);
   }
 
+  let currentLobbyTab = 'action'; // 'action' | 'classic'
+
   function renderLobbyGrid(viewport, pools, featuredShowcase) {
     if (!viewport) return;
+
+    const actionGames = ARCADE_GAMES_CATALOG.filter((g) => g.id === 'siege');
+    const classicGames = ARCADE_GAMES_CATALOG.filter((g) => g.id !== 'siege');
+
+    const renderCatalogCards = (list) =>
+      list
+        .map((rawG) => {
+          const g = getArcadeGameMeta(rawG, isKs2Context);
+          const best = getArcadePersonalBest(unitId, g.id, currentScope);
+          return `
+            <div class="arcade-game-card" data-launch="${g.id}" style="--card-accent: ${g.accent};">
+              <div>
+                <div class="arcade-card-head">
+                  <div class="arcade-card-emoji">${g.emoji}</div>
+                  <span class="arcade-card-pb ${best > 0 ? 'has-score' : ''}">
+                    ${best > 0 ? `🏆 Best: ${best}` : 'Unplayed'}
+                  </span>
+                </div>
+                <h3>${g.title}</h3>
+                <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; color:${g.accent}; letter-spacing:0.04em; margin-bottom:6px;">
+                  ${g.subtitle}
+                </div>
+                <p>${g.desc}</p>
+              </div>
+              <div class="arcade-card-foot">
+                <span><i class="fa-solid fa-database"></i> ${g.countFn(pools)}</span>
+                <span class="arcade-play-cta">Play Now <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
 
     const featuredHeroHtml = featuredShowcase
       ? `
@@ -963,7 +997,7 @@ export async function renderArcadeView(options = {}) {
         ? `
         <div style="margin-top:24px;">
           <div style="font-size:0.78rem;font-weight:900;text-transform:uppercase;letter-spacing:0.06em;color:#fde047;margin-bottom:10px;">
-            🏛️ Archival Fieldwork &amp; Roleplay Simulations
+            🏛️ Escape Rooms &amp; Interactive Simulations
           </div>
           <div class="arcade-lobby-grid">
             ${otherShowcases
@@ -993,37 +1027,64 @@ export async function renderArcadeView(options = {}) {
       `
         : '';
 
-    viewport.innerHTML = `
-      ${featuredHeroHtml}
-      <div class="arcade-lobby-grid">
-        ${ARCADE_GAMES_CATALOG.map((rawG) => {
-          const g = getArcadeGameMeta(rawG, isKs2Context);
-          const best = getArcadePersonalBest(unitId, g.id, currentScope);
-          return `
-            <div class="arcade-game-card" data-launch="${g.id}" style="--card-accent: ${g.accent};">
-              <div>
-                <div class="arcade-card-head">
-                  <div class="arcade-card-emoji">${g.emoji}</div>
-                  <span class="arcade-card-pb ${best > 0 ? 'has-score' : ''}">
-                    ${best > 0 ? `🏆 Best: ${best}` : 'Unplayed'}
-                  </span>
-                </div>
-                <h3>${g.title}</h3>
-                <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; color:${g.accent}; letter-spacing:0.04em; margin-bottom:6px;">
-                  ${g.subtitle}
-                </div>
-                <p>${g.desc}</p>
-              </div>
-              <div class="arcade-card-foot">
-                <span><i class="fa-solid fa-database"></i> ${g.countFn(pools)}</span>
-                <span class="arcade-play-cta">Play Now <i class="fa-solid fa-arrow-right"></i></span>
-              </div>
-            </div>
-          `;
-        }).join('')}
+    const classicTabLabel = isKs2Context
+      ? `🧩 Classic Puzzles (${classicGames.length})`
+      : `👴 "Old Man Games" — Classic Puzzles (${classicGames.length})`;
+
+    const lobbyTabsHtml = `
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid rgba(148,163,184,0.18);">
+        <button type="button" class="arcade-lobby-tab-btn" data-lobby-tab="action" style="appearance:none;cursor:pointer;padding:8px 16px;border-radius:10px;font-size:0.84rem;font-weight:800;transition:all 0.15s ease;${
+          currentLobbyTab === 'action'
+            ? 'background:linear-gradient(135deg,#10b981 0%,#059669 100%);color:#022c22;border:1.5px solid #34d399;box-shadow:0 4px 14px rgba(16,185,129,0.3);'
+            : 'background:#131f38;color:#cbd5e1;border:1.5px solid rgba(148,163,184,0.28);'
+        }">
+          ⚔️ Action Arcade &amp; Escape Rooms
+        </button>
+        <button type="button" class="arcade-lobby-tab-btn" data-lobby-tab="classic" style="appearance:none;cursor:pointer;padding:8px 16px;border-radius:10px;font-size:0.84rem;font-weight:800;transition:all 0.15s ease;${
+          currentLobbyTab === 'classic'
+            ? 'background:linear-gradient(135deg,#f59e0b 0%,#d97706 100%);color:#1c1917;border:1.5px solid #fde047;box-shadow:0 4px 14px rgba(245,158,11,0.3);'
+            : 'background:#131f38;color:#cbd5e1;border:1.5px solid rgba(148,163,184,0.28);'
+        }">
+          ${classicTabLabel}
+        </button>
       </div>
-      ${bonusShowcasesShelf}
     `;
+
+    const tabContentHtml =
+      currentLobbyTab === 'action'
+        ? `
+          ${featuredHeroHtml}
+          <div class="arcade-lobby-grid">
+            ${renderCatalogCards(actionGames)}
+          </div>
+          ${bonusShowcasesShelf}
+        `
+        : `
+          ${
+            !isKs2Context
+              ? `<p style="margin:0 0 14px 0;font-size:0.82rem;color:#94a3b8;font-style:italic;">☕ Sunday-newspaper puzzles, word-crackers &amp; rapid-fire revision drills — officially renamed by pupil feedback (still undefeated for exam recall!).</p>`
+              : ''
+          }
+          <div class="arcade-lobby-grid">
+            ${renderCatalogCards(classicGames)}
+          </div>
+        `;
+
+    viewport.innerHTML = `
+      ${lobbyTabsHtml}
+      ${tabContentHtml}
+    `;
+
+    viewport.querySelectorAll('.arcade-lobby-tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextTab = btn.dataset.lobbyTab;
+        if (nextTab && nextTab !== currentLobbyTab) {
+          currentLobbyTab = nextTab;
+          arcadeAudio.move();
+          renderLobbyGrid(viewport, pools, featuredShowcase);
+        }
+      });
+    });
 
     viewport.querySelectorAll('.arcade-game-card').forEach((card) => {
       card.addEventListener('click', () => {
