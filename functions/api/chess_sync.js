@@ -378,6 +378,58 @@ export async function handleChessSyncRequest(request, env) {
     return [...pupilMap.values()].sort((a, b) => (a.joinedAt || 0) - (b.joinedAt || 0));
   }
 
+  async function collectWarRoomPupils(wrCode, kickedIds = []) {
+    const pPrefix = scopedKey(`warroom_p_${wrCode}_`, roomParam);
+    const rosterKey = scopedKey(`warroom_roster_${wrCode}`, roomParam);
+    const kickedSet = new Set(Array.isArray(kickedIds) ? kickedIds : []);
+    const pupilMap = new Map();
+
+    for (const [mKey, mVal] of memoryFallbackMap.entries()) {
+      if (mKey.startsWith(pPrefix) && mVal && mVal.id && !kickedSet.has(mVal.id)) {
+        pupilMap.set(mVal.id, mVal);
+      }
+    }
+
+    const [listed, rosterObj] = await Promise.all([
+      kv && typeof kv.list === 'function'
+        ? kv.list({ prefix: pPrefix, limit: 65 }).catch(() => ({ keys: [] }))
+        : Promise.resolve({ keys: [] }),
+      readStoreOrMemory(kv, rosterKey, { ids: [] }),
+    ]);
+
+    for (const entry of listed?.keys || []) {
+      const meta = entry.metadata;
+      if (meta && meta.id && !kickedSet.has(meta.id)) {
+        const prev = pupilMap.get(meta.id);
+        if (!prev || (meta.ts || 0) >= (prev.ts || 0)) {
+          pupilMap.set(meta.id, meta);
+        }
+      }
+    }
+
+    // Direct kv.get() reads by roster ID bypass kv.list() metadata staleness (30-60s lag)
+    const rosterIds = Array.isArray(rosterObj?.ids)
+      ? rosterObj.ids.filter((pid) => pid && !kickedSet.has(pid)).slice(0, 50)
+      : [];
+    if (kv && rosterIds.length > 0) {
+      const directReads = await Promise.all(
+        rosterIds.map((pid) =>
+          readStoreOrMemory(kv, scopedKey(`warroom_p_${wrCode}_${pid}`, roomParam), null),
+        ),
+      );
+      for (const pObj of directReads) {
+        if (pObj && pObj.id && !kickedSet.has(pObj.id)) {
+          const prev = pupilMap.get(pObj.id);
+          if (!prev || (pObj.ts || 0) >= (prev.ts || 0)) {
+            pupilMap.set(pObj.id, pObj);
+          }
+        }
+      }
+    }
+
+    return [...pupilMap.values()].sort((a, b) => (a.joinedAt || 0) - (b.joinedAt || 0));
+  }
+
   if (request.method === 'GET') {
     // Fast-path polling for a Live 2-Device Online Duel Room
     if (actionParam === 'duel_poll') {
@@ -423,33 +475,8 @@ export async function handleChessSyncRequest(request, env) {
           headers: secHeaders,
         });
       }
-      const pPrefix = scopedKey(`warroom_p_${wrCode}_`, roomParam);
-      const pupilMap = new Map();
-
-      for (const [mKey, mVal] of memoryFallbackMap.entries()) {
-        if (mKey.startsWith(pPrefix) && mVal && mVal.id) {
-          pupilMap.set(mVal.id, mVal);
-        }
-      }
-      if (kv && typeof kv.list === 'function') {
-        try {
-          const listed = await kv.list({ prefix: pPrefix, limit: 65 });
-          for (const entry of listed.keys || []) {
-            const meta = entry.metadata;
-            if (meta && meta.id) {
-              const prev = pupilMap.get(meta.id);
-              if (!prev || (meta.ts || 0) >= (prev.ts || 0)) {
-                pupilMap.set(meta.id, meta);
-              }
-            }
-          }
-        } catch {
-          // Fallback to memory entries
-        }
-      }
-
       const { hostToken: _secret, ...publicCtrl } = ctrl;
-      const pupils = [...pupilMap.values()].sort((a, b) => (a.joinedAt || 0) - (b.joinedAt || 0));
+      const pupils = await collectWarRoomPupils(wrCode, ctrl.kickedIds);
       return new Response(JSON.stringify({ ok: true, ctrl: publicCtrl, pupils }), {
         status: 200,
         headers: secHeaders,
@@ -778,8 +805,9 @@ export async function handleChessSyncRequest(request, env) {
         teamMode,
         phase: 'lobby',
         roundIdx: 0,
-        timerSecs: 45,
+        timerSecs: 30,
         roundStartedAt: 0,
+        kickedIds: [],
         createdAt: now,
         updatedAt: now,
       };
@@ -826,10 +854,35 @@ export async function handleChessSyncRequest(request, env) {
       if (typeof parsedPayload.timerSecs === 'number') {
         ctrl.timerSecs = Math.max(15, Math.min(120, Math.floor(parsedPayload.timerSecs)));
       }
+      if (parsedPayload.kickPupilId) {
+        const kickId = String(parsedPayload.kickPupilId)
+          .replace(/[^a-zA-Z0-9_-]/g, '')
+          .slice(0, 28);
+        if (kickId) {
+          const prevKicked = Array.isArray(ctrl.kickedIds) ? ctrl.kickedIds : [];
+          if (!prevKicked.includes(kickId)) {
+            ctrl.kickedIds = [...prevKicked, kickId].slice(-60);
+          }
+          const pKey = scopedKey(`warroom_p_${wrCode}_${kickId}`, roomParam);
+          memoryFallbackMap.delete(pKey);
+          if (kv && typeof kv.delete === 'function') {
+            try {
+              await kv.delete(pKey);
+            } catch {}
+          }
+          const rosterKey = scopedKey(`warroom_roster_${wrCode}`, roomParam);
+          const curRoster = await readStoreOrMemory(kv, rosterKey, { ids: [] });
+          const nextIds = (Array.isArray(curRoster?.ids) ? curRoster.ids : []).filter(
+            (id) => id !== kickId,
+          );
+          await writeStoreAndMemory(kv, rosterKey, { ids: nextIds }, 21600);
+        }
+      }
       ctrl.updatedAt = Date.now();
       await writeStoreAndMemory(kv, ctrlKey, ctrl, 21600);
+      const pupils = await collectWarRoomPupils(wrCode, ctrl.kickedIds);
       const { hostToken: _secret, ...publicCtrl } = ctrl;
-      return new Response(JSON.stringify({ ok: true, ctrl: publicCtrl }), {
+      return new Response(JSON.stringify({ ok: true, ctrl: publicCtrl, pupils }), {
         status: 200,
         headers: secHeaders,
       });
@@ -856,6 +909,16 @@ export async function handleChessSyncRequest(request, env) {
         return new Response(
           JSON.stringify({ ok: false, error: `Room ${wrCode} not found — check the whiteboard code!` }),
           { status: 404, headers: secHeaders },
+        );
+      }
+      if (Array.isArray(ctrl.kickedIds) && ctrl.kickedIds.includes(rawId)) {
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            kicked: true,
+            error: 'You were removed from this room by your teacher.',
+          }),
+          { status: 403, headers: secHeaders },
         );
       }
 
@@ -945,6 +1008,12 @@ export async function handleChessSyncRequest(request, env) {
         } catch {
           // Preserved in memory
         }
+      }
+      const rosterKey = scopedKey(`warroom_roster_${wrCode}`, roomParam);
+      const curRoster = await readStoreOrMemory(kv, rosterKey, { ids: [] });
+      const prevIds = Array.isArray(curRoster?.ids) ? curRoster.ids : [];
+      if (!prevIds.includes(rawId)) {
+        await writeStoreAndMemory(kv, rosterKey, { ids: [...prevIds, rawId].slice(-60) }, 21600);
       }
 
       const { hostToken: _s, ...publicCtrl } = ctrl;

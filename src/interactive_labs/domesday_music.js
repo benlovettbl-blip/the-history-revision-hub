@@ -24,6 +24,7 @@
 import { DOMESDAY_VO_CLIPS } from './domesday_vo_manifest.js';
 
 const STORAGE_MUTE_KEY = 'hh_domesday_audio_muted_v1';
+const STORAGE_MUSIC_ENABLED_KEY = 'hh_domesday_music_enabled_v1';
 const STORAGE_VOICE_PACK_KEY = 'hh_domesday_voice_pack_v1';
 const IDB_NAME = 'hh_domesday_class_voices_db_v1';
 const IDB_STORE = 'recordings';
@@ -268,91 +269,84 @@ const JIG_RECORDER = [
   0,
 ];
 
-// 4. STAGE 2B: SOLEMN HARP (Gyrth's Dawn Plough)
+// 4. STAGE 2B: SOLEMN HARP (Gyrth's Dawn Plough — 4-phrase evolving D-Dorian elegy)
 const SOLEMN_HARP = [
-  N.D3,
-  N.A3,
-  N.F4,
-  N.E4,
-  N.D4,
-  N.A3,
-  N.G3,
-  N.A3,
-  N.C4,
-  N.G3,
-  N.E4,
-  N.D4,
-  N.A3,
-  N.F3,
-  N.D3,
-  0,
+  // Phrase A (D minor / Dorian)
+  N.D3, N.A3, N.F4, N.E4, N.D4, 0, N.A3, 0,
+  N.C4, N.G3, N.E4, N.D4, N.C4, 0, 0, 0,
+  // Phrase B (Bb -> C -> D lift)
+  N.Bb2, N.F3, N.D4, N.C4, N.A3, 0, N.F3, 0,
+  N.G3, N.D4, N.F4, N.E4, N.D4, 0, 0, 0,
+  // Phrase C (Quiet high reflection)
+  N.F3, N.C4, N.A4, N.G4, N.F4, N.E4, N.D4, 0,
+  N.E3, N.B3, N.G4, N.F4, N.E4, 0, 0, 0,
+  // Phrase D (Cadence home with breathing space)
+  N.G3, N.D4, N.F4, N.E4, N.C4, N.A3, N.G3, 0,
+  N.D3, N.A3, N.D4, 0, 0, 0, 0, 0,
 ];
 
-// 5. STAGE 3: NORMAN CONQUEST MARCH (Driving war-drums & brass horn fifths)
-const MARCH_BASS = [N.D2, 0, N.D2, N.A2, N.C2, 0, N.C2, N.G2, N.Bb2, 0, N.F2, 0, N.A2, 0, N.A2, 0];
-const MARCH_HORN = [N.D3, 0, N.A3, N.D4, N.C4, 0, N.G3, 0, N.Bb3, 0, N.A3, N.G3, N.A3, 0, 0, 0];
+// 5. STAGE 3: NORMAN CONQUEST MARCH (64-step 4-phrase driving campaign score)
+const MARCH_BASS = [
+  N.D2, 0, N.D2, N.A2, N.C2, 0, N.C2, N.G2, N.Bb2, 0, N.F2, 0, N.A2, 0, N.A2, 0,
+  N.D2, 0, N.A2, N.D3, N.G2, 0, N.D2, 0, N.C2, 0, N.G2, N.C3, N.A2, 0, 0, 0,
+  N.F2, 0, N.C3, N.F2, N.G2, 0, N.D3, N.G2, N.Bb2, 0, N.A2, N.G2, N.A2, 0, N.E2, 0,
+  N.D2, 0, N.F2, N.A2, N.G2, 0, N.C2, 0, N.D2, 0, N.A2, 0, N.D2, 0, 0, 0,
+];
+const MARCH_HORN = [
+  N.D3, 0, N.A3, N.D4, N.C4, 0, N.G3, 0, N.Bb3, 0, N.A3, N.G3, N.A3, 0, 0, 0,
+  N.F4, 0, N.E4, N.D4, N.G4, 0, N.F4, N.E4, N.E4, 0, N.D4, N.C4, N.A3, 0, 0, 0,
+  N.A4, 0, N.G4, N.F4, N.G4, 0, N.D4, 0, N.F4, 0, N.E4, N.D4, N.E4, 0, 0, 0,
+  N.D4, 0, N.F4, N.A4, N.G4, 0, N.E4, N.C4, N.D4, 0, 0, 0, 0, 0, 0, 0,
+];
 
-// 6. STAGE 5: EDITH'S HEARTH PASTORAL (Warm F-Major cottage lute & flute)
+// 5B. STAGE 4: WINCHESTER ROYAL ASSIZE (64-step stately court motif — zero 5-note loop!)
+const ASSIZE_LUTE = [
+  N.D3, 0, N.A3, N.F3, N.G3, 0, N.A3, 0, N.C4, 0, N.A3, N.G3, N.F3, 0, N.E3, 0,
+  N.D3, 0, N.F3, N.A3, N.Bb3, 0, N.A3, N.G3, N.A3, 0, N.E3, 0, N.A3, 0, 0, 0,
+  N.G3, 0, N.D4, N.C4, N.Bb3, 0, N.A3, 0, N.F3, 0, N.C4, N.Bb3, N.A3, 0, N.G3, 0,
+  N.E3, 0, N.G3, N.A3, N.F3, 0, N.E3, N.C3, N.D3, 0, N.A3, 0, N.D3, 0, 0, 0,
+];
+const ASSIZE_RECORDER = [
+  0, 0, 0, 0, N.A4, 0, N.G4, N.F4, N.E4, 0, N.F4, N.G4, N.A4, 0, 0, 0,
+  0, 0, N.D4, 0, N.F4, 0, N.E4, N.D4, N.C4, 0, N.D4, N.E4, N.A3, 0, 0, 0,
+  N.Bb4, 0, N.A4, N.G4, N.F4, 0, N.D4, 0, N.A4, 0, N.G4, N.F4, N.E4, 0, 0, 0,
+  N.G4, 0, N.F4, N.E4, N.D4, 0, N.C4, 0, N.D4, 0, 0, 0, 0, 0, 0, 0,
+];
+
+// 6. STAGE 5: EDITH'S HEARTH PASTORAL (48-step warm F-Major folk melody)
 const HEARTH_LUTE = [
-  N.F3,
-  N.C4,
-  N.A4,
-  N.C4,
-  N.Bb2,
-  N.F3,
-  N.D4,
-  N.F3,
-  N.D3,
-  N.A3,
-  N.F4,
-  N.A3,
-  N.C3,
-  N.G3,
-  N.E4,
-  N.C4,
+  N.F3, N.C4, N.A4, N.C4, N.Bb2, N.F3, N.D4, N.F3, N.D3, N.A3, N.F4, N.A3, N.C3, N.G3, N.E4, N.C4,
+  N.F3, N.C4, N.F4, N.A4, N.G3, N.D4, N.Bb4, N.D4, N.C3, N.G3, N.C4, N.E4, N.F3, N.C4, N.A4, 0,
+  N.D3, N.A3, N.F4, N.D4, N.Bb2, N.F3, N.D4, N.Bb3, N.C3, N.G3, N.E4, N.C4, N.F3, N.C4, N.F3, 0,
 ];
-const HEARTH_FLUTE = [N.A4, 0, N.C5, N.A4, N.Bb4, 0, N.F4, 0, N.A4, 0, N.G4, N.F4, N.G4, 0, 0, 0];
+const HEARTH_FLUTE = [
+  N.A4, 0, N.C5, N.A4, N.Bb4, 0, N.F4, 0, N.A4, 0, N.G4, N.F4, N.G4, 0, 0, 0,
+  N.C5, 0, N.D5, N.C5, N.Bb4, 0, N.A4, N.G4, N.A4, 0, N.G4, N.E4, N.F4, 0, 0, 0,
+  N.F4, 0, N.A4, N.G4, N.F4, 0, N.D4, 0, N.E4, 0, N.G4, N.A4, N.F4, 0, 0, 0,
+];
 
-// 7. STAGE 6: SCRIPTORIUM CHIMES (Quiet monastery harp & high bell harmonics)
+// 7. STAGE 6: SCRIPTORIUM CHIMES (48-step contemplative abbey harp & bells)
 const SCRIPT_HARP = [
-  N.A3,
-  N.E4,
-  N.A4,
-  0,
-  N.G3,
-  N.D4,
-  N.G4,
-  0,
-  N.F3,
-  N.C4,
-  N.F4,
-  0,
-  N.E3,
-  N.B3,
-  N.E4,
-  0,
+  N.A3, N.E4, N.A4, 0, N.G3, N.D4, N.G4, 0, N.F3, N.C4, N.F4, 0, N.E3, N.B3, N.E4, 0,
+  N.D3, N.A3, N.F4, 0, N.C3, N.G3, N.E4, 0, N.D3, N.A3, N.D4, 0, N.E3, N.B3, N.E4, 0,
+  N.F3, N.C4, N.A4, 0, N.G3, N.D4, N.B4, 0, N.A3, N.E4, N.C5, 0, N.A3, N.E4, 0, 0,
 ];
-const SCRIPT_BELLS = [N.E5, 0, 0, 0, N.D5, 0, 0, 0, N.C5, 0, 0, 0, N.B4, 0, 0, 0];
+const SCRIPT_BELLS = [
+  N.E5, 0, 0, 0, N.D5, 0, 0, 0, N.C5, 0, 0, 0, N.B4, 0, 0, 0,
+  N.A4, 0, 0, 0, N.G4, 0, 0, 0, N.F4, 0, 0, 0, N.E4, 0, 0, 0,
+  0, 0, N.A4, 0, 0, 0, N.B4, 0, N.C5, 0, 0, 0, N.E5, 0, 0, 0,
+];
 
-// 8. STAGE 7: VICTORY JUBILEE (Bright D-Major Royal Fanfare!)
-const VICTORY_BASS = [N.D3, 0, N.A2, 0, N.G2, 0, N.A2, 0, N.B2, 0, N.Fs3, 0, N.G2, 0, N.A2, 0];
+// 8. STAGE 7: VICTORY JUBILEE (48-step D-Major Royal Fanfare with B-section!)
+const VICTORY_BASS = [
+  N.D3, 0, N.A2, 0, N.G2, 0, N.A2, 0, N.B2, 0, N.Fs3, 0, N.G2, 0, N.A2, 0,
+  N.G2, 0, N.D3, 0, N.A2, 0, N.E3, 0, N.B2, 0, N.G2, 0, N.A2, 0, N.A2, 0,
+  N.D3, 0, N.Fs3, 0, N.G2, 0, N.B2, 0, N.A2, 0, N.A2, 0, N.D3, 0, 0, 0,
+];
 const VICTORY_TRUMPET = [
-  N.D4,
-  N.Fs4,
-  N.A4,
-  N.D5,
-  N.B4,
-  N.G4,
-  N.A4,
-  0,
-  N.D5,
-  N.Cs5,
-  N.B4,
-  N.A4,
-  N.B4,
-  N.Cs5,
-  N.D5,
-  0,
+  N.D4, N.Fs4, N.A4, N.D5, N.B4, N.G4, N.A4, 0, N.D5, N.Cs5, N.B4, N.A4, N.B4, N.Cs5, N.D5, 0,
+  N.B4, N.G4, N.D5, N.B4, N.Cs5, N.A4, N.E5, 0, N.D5, N.B4, N.A4, N.G4, N.A4, 0, 0, 0,
+  N.Fs4, N.A4, N.D5, N.Fs5, N.E5, N.D5, N.B4, 0, N.A4, N.B4, N.Cs5, N.E5, N.D5, 0, 0, 0,
 ];
 
 // ============================================================================
@@ -483,6 +477,8 @@ export class DomesdayAudioDirector {
 
     try {
       this.muted = localStorage.getItem(STORAGE_MUTE_KEY) === 'true';
+      const savedMusic = localStorage.getItem(STORAGE_MUSIC_ENABLED_KEY);
+      if (savedMusic === 'false') this.musicEnabled = false;
       const savedPack = localStorage.getItem(STORAGE_VOICE_PACK_KEY);
       if (savedPack === 'class_cast' || savedPack === 'studio') {
         this.voicePack = savedPack;
@@ -642,6 +638,20 @@ export class DomesdayAudioDirector {
     return this.muted;
   }
 
+  toggleMusicOnly() {
+    this.musicEnabled = !this.musicEnabled;
+    try {
+      localStorage.setItem(STORAGE_MUSIC_ENABLED_KEY, String(this.musicEnabled));
+    } catch (_) {}
+    if (this.musicEnabled && !this.muted && !this.isPlaying) {
+      this.startMusic(this.mode);
+    } else {
+      this.ensureContext();
+      this.syncGains();
+    }
+    return this.musicEnabled;
+  }
+
   setMode(newMode) {
     if (this.mode === newMode && this.isPlaying) return;
     this.mode = newMode;
@@ -705,13 +715,18 @@ export class DomesdayAudioDirector {
       if (horn) this.blowBrass(horn, now, 0.38, 0.16);
       if (idx % 2 === 0) this.hitTabor(now, idx % 4 === 0 ? 0.22 : 0.11, idx % 4 === 0 ? 86 : 148);
     } else if (this.mode === 'assize') {
-      if (idx % 8 === 0) {
-        this.bowDrone(N.D2, now, 1.8, 0.2);
-        this.bowDrone(N.A2, now, 1.8, 0.13);
+      const barPhase = Math.floor((idx % 64) / 16);
+      if (idx % 16 === 0) {
+        const droneRoot = barPhase === 2 ? N.G2 : N.D2;
+        const droneFifth = barPhase === 2 ? N.D3 : N.A2;
+        this.bowDrone(droneRoot, now, 3.2, 0.16);
+        this.bowDrone(droneFifth, now, 3.2, 0.1);
       }
-      if (idx % 4 === 0) this.hitTabor(now, 0.2, 82);
-      const motif = [N.D3, 0, N.F3, 0, N.A3, 0, N.G3, N.F3][idx % 8];
-      if (motif) this.pluckLute(motif, now, 0.3, 0.17);
+      if (idx % 8 === 0) this.hitTabor(now, 0.16, 84);
+      const motif = ASSIZE_LUTE[idx % ASSIZE_LUTE.length];
+      if (motif) this.pluckLute(motif, now, 0.34, 0.17);
+      const rec = ASSIZE_RECORDER[idx % ASSIZE_RECORDER.length];
+      if (rec) this.blowRecorder(rec, now, 0.32, 0.1);
     } else if (this.mode === 'hearth_pastoral') {
       const lute = HEARTH_LUTE[idx % HEARTH_LUTE.length];
       if (lute) this.pluckLute(lute, now, 0.42, 0.21);
