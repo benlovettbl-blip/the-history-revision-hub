@@ -28,8 +28,8 @@ export function isKs2PortalSession() {
 }
 
 export function hasOnlyKs2PinnedUnits() {
-  if (typeof localStorage === 'undefined') return false;
   try {
+    if (typeof localStorage === 'undefined') return false;
     const raw = localStorage.getItem('hh_pinned_units');
     if (!raw) return false;
     const arr = JSON.parse(raw);

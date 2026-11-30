@@ -1154,7 +1154,9 @@ function splitSentencesSafe(text) {
     .replace(/\b(c|ca|vs|v|Dr|Mr|Mrs|St|No|Fig|Gen|Pres|Gov|Lt|Col|Sgt|approx|e\.g|i\.e)\./gi, '$1__DOT__')
     .replace(/(\d)\.(\d)/g, '$1__DOT__$2');
 
-  const rawParts = protectedStr.split(/(?<=[.!?])\s+(?=[A-Z0-9"“‘'(])/);
+  const rawParts = protectedStr
+    .replace(/([.!?])\s+(?=[A-Z0-9"“‘'(])/g, '$1\u0000')
+    .split('\u0000');
   return rawParts
     .map((p) => p.replace(/__DOT__/g, '.').trim())
     .filter((p) => p.length > 0);

@@ -15,7 +15,6 @@ import { state } from './state.js';
 import { initEventDelegation } from './engine/events.js';
 import { initSpeech, cancelSpeech } from './engine/speech.js';
 import { initGlossaryPopover } from './engine/modals.js';
-import { initDossierPopover } from './engine/narrative_annotator.js';
 import * as staffAuthModule from './engine/staff_auth.js';
 if (typeof window !== 'undefined') window.__staffAuthModule = staffAuthModule;
 import {
@@ -23,10 +22,6 @@ import {
   openKeywordSearch,
   highlightTargetKeywordInLesson,
 } from './keyword_search.js';
-import { initCmeMapHotkeys, renderFloatingCmeMapButton } from './cme_theater_map.js';
-import { initFbeEmpireAtlasHotkeys } from './fbe_empire_atlas.js';
-import { initAwFrontierAtlasHotkeys } from './aw_frontier_atlas.js';
-import { initCpBritainAtlasHotkeys } from './cp_britain_whitechapel_atlas.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import {
   resolveUnitIdFromPathname,
@@ -37,20 +32,38 @@ import {
   getLessonSeoSlugList,
 } from './data/seo_routes.js';
 import { initShareUtilsGlobals } from './engine/share_utils.js';
-import { openUnifiedTeacherGuidance } from './engine/teacher_guidance_modal.js';
-import { registerLiveWarRoomGlobals } from './live_war_room.js';
-import { registerLiveThinkingLabGlobals } from './live_thinking_lab.js';
-import './ocr_prescribed_sources_vault.js';
 import { initIosAudioUnlock } from './engine/ios_audio_unlock.js';
 import { initMobileAppShell } from './mobile_app_shell.js';
 import './mobile_app_shell.css';
 import './mobile_revision_tools.css';
 import './mobile_media_touch.css';
 initShareUtilsGlobals();
-registerLiveWarRoomGlobals();
-registerLiveThinkingLabGlobals();
 if (typeof window !== 'undefined') {
-  window.openUnifiedTeacherGuidance = openUnifiedTeacherGuidance;
+  window.openUnifiedTeacherGuidance = async (...args) => {
+    const mod = await import('./engine/teacher_guidance_modal.js');
+    window.openUnifiedTeacherGuidance = mod.openUnifiedTeacherGuidance;
+    return mod.openUnifiedTeacherGuidance(...args);
+  };
+  window.openLiveWarRoomJoin = async (...args) => {
+    const mod = await import('./live_war_room.js');
+    mod.registerLiveWarRoomGlobals();
+    return window.openLiveWarRoomJoin(...args);
+  };
+  window.openLiveWarRoomHost = async (...args) => {
+    const mod = await import('./live_war_room.js');
+    mod.registerLiveWarRoomGlobals();
+    return window.openLiveWarRoomHost(...args);
+  };
+  window.openLiveThinkingLabPupil = async (...args) => {
+    const mod = await import('./live_thinking_lab.js');
+    mod.registerLiveThinkingLabGlobals();
+    return window.openLiveThinkingLabPupil(...args);
+  };
+  window.openLiveThinkingLabHost = async (...args) => {
+    const mod = await import('./live_thinking_lab.js');
+    mod.registerLiveThinkingLabGlobals();
+    return window.openLiveThinkingLabHost(...args);
+  };
   window.mountAqaHistoricEnvironment = async (container, config) => {
     const mod = await import('./aqa_historic_environment.js');
     return mod.renderAqaHistoricEnvironmentStudio(container, config);
@@ -133,9 +146,12 @@ function purgeGDPRHistoricalCache() {
 
 export function syncStaffUiState() {
   const active = isStaffModeActive();
-  const isPreviewPupil =
-    typeof sessionStorage !== 'undefined' &&
-    sessionStorage.getItem('hh_preview_as_pupil') === 'true';
+  let isPreviewPupil = false;
+  try {
+    isPreviewPupil =
+      typeof sessionStorage !== 'undefined' &&
+      sessionStorage.getItem('hh_preview_as_pupil') === 'true';
+  } catch (e) {}
 
   if (typeof document !== 'undefined' && document.body) {
     document.body.classList.remove('teacher-mode-active');
@@ -465,13 +481,12 @@ const bootHistoryHubApp = async () => {
   initEventDelegation();
   initSpeech();
   initGlossaryPopover();
-  initDossierPopover();
   initTeacherMode();
   initSilentPupilPassPreseed();
 
   initData();
 
-  // Load ~5 KB course index immediately (plus target unit JSON in parallel on direct unit/reading URLs)
+  // Load ~5 KB course index immediately (plus target unit JSON & lesson renderer in parallel on direct unit/reading URLs)
   const bootUrlParams = new URLSearchParams(window.location.search);
   const preseededReadingRoute =
     typeof window !== 'undefined' && window.__initialReadingRoute
@@ -486,8 +501,12 @@ const bootHistoryHubApp = async () => {
   await Promise.all([
     loadDatabaseIndex(),
     bootTargetUnit ? ensureUnitLoaded(bootTargetUnit) : Promise.resolve(),
+    bootTargetUnit ? import('./engine/lesson_renderer.js') : Promise.resolve(),
     String(bootTargetUnit || '').startsWith('ks2_')
       ? import('./engine/ks2_guidance.js')
+      : Promise.resolve(),
+    String(bootTargetUnit || '').startsWith('ocr_')
+      ? import('./ocr_prescribed_sources_vault.js')
       : Promise.resolve(),
   ]);
 
@@ -495,13 +514,6 @@ const bootHistoryHubApp = async () => {
   initKeywordSearch(state.db, { deferIndex: true });
   window.openKeywordSearch = openKeywordSearch;
   window.highlightTargetKeywordInLesson = highlightTargetKeywordInLesson;
-
-  // Initialize Middle East Strategic Theater Map & First British Empire Atlas shortcuts
-  initCmeMapHotkeys();
-  initFbeEmpireAtlasHotkeys();
-  initAwFrontierAtlasHotkeys();
-  initCpBritainAtlasHotkeys();
-  renderFloatingCmeMapButton();
 
   bindEvents();
 
@@ -835,9 +847,9 @@ const bootHistoryHubApp = async () => {
     if (resolved.index !== -1) {
       if (window.currentLessonIndex !== resolved.index) {
         if (typeof window.viewLessonDetail === 'function') {
-          window.viewLessonDetail(resolved.index, null, true);
+          await window.viewLessonDetail(resolved.index, null, true);
         } else if (typeof window.renderLessonByIndex === 'function') {
-          window.renderLessonByIndex(resolved.index, true);
+          await window.renderLessonByIndex(resolved.index, true);
         }
       }
       try {
@@ -994,7 +1006,7 @@ const bootHistoryHubApp = async () => {
       window._suppressLessonAutoScrollTop = true;
     }
 
-    switchView(targetView, targetUnit, true, { skipScrollToTop: true }).then(() => {
+    switchView(targetView, targetUnit, true, { skipScrollToTop: true }).then(async () => {
       const unitDataObj =
         window.currentUnitData ||
         (window.appStore && window.appStore.state && window.appStore.state.activeUnitData) ||
@@ -1014,9 +1026,9 @@ const bootHistoryHubApp = async () => {
         if (lessonIdx !== null && lessonIdx >= 0) {
           if (window.currentLessonIndex !== lessonIdx) {
             if (typeof window.renderLessonByIndex === 'function') {
-              window.renderLessonByIndex(lessonIdx, true);
+              await window.renderLessonByIndex(lessonIdx, true);
             } else if (typeof window.viewLessonDetail === 'function') {
-              window.viewLessonDetail(lessonIdx, null, true);
+              await window.viewLessonDetail(lessonIdx, null, true);
             }
           }
           window.currentLessonIndex = lessonIdx;
@@ -1129,8 +1141,24 @@ const bootHistoryHubApp = async () => {
       headerSearchEl.addEventListener('focus', warmSearchOnce, { passive: true });
     }
 
+    // Hydrate secondary popovers & atlas hotkeys right after first paint (keeps cold-boot bundle tiny on iPhones)
+    setTimeout(() => {
+      import('./engine/narrative_annotator.js').then((m) => m.initDossierPopover?.());
+      import('./cme_theater_map.js').then((m) => {
+        m.initCmeMapHotkeys?.();
+        m.renderFloatingCmeMapButton?.();
+      });
+      import('./fbe_empire_atlas.js').then((m) => m.initFbeEmpireAtlasHotkeys?.());
+      import('./aw_frontier_atlas.js').then((m) => m.initAwFrontierAtlasHotkeys?.());
+      import('./cp_britain_whitechapel_atlas.js').then((m) => m.initCpBritainAtlasHotkeys?.());
+      import('./live_war_room.js').then((m) => m.registerLiveWarRoomGlobals?.());
+      import('./live_thinking_lab.js').then((m) => m.registerLiveThinkingLabGlobals?.());
+      import('./ocr_prescribed_sources_vault.js');
+    }, 150);
+
     // Schedule lightweight UI tool chunks after page settles (never auto-downloads 20.7 MB database.json)
     const runIdleWarmup = () => {
+      import('./engine/lesson_renderer.js');
       import('./infographic_viewer.js');
       import('./digital_textbook_reader.js');
       import('./engine/ks2_guidance.js');

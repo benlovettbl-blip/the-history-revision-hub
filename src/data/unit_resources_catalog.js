@@ -16,7 +16,13 @@ const PRINT_SPEC_A4 = 'Print Room: A4 Portrait • Double-Sided (Flip Long Edge)
 export function isStaffModeActive() {
   if (typeof window === 'undefined') return false;
   try {
-    if (sessionStorage.getItem('hh_preview_as_pupil') === 'true') return false;
+    // Keep < 933px mobile phones completely clean for independent pupil revision (checked BEFORE storage in case Safari blocks cookies)
+    if (window.innerWidth < 933) {
+      return false;
+    }
+    try {
+      if (sessionStorage.getItem('hh_preview_as_pupil') === 'true') return false;
+    } catch (e) {}
     const params = new URLSearchParams(window.location.search);
     if (
       params.get('locked') === 'true' ||
@@ -25,14 +31,10 @@ export function isStaffModeActive() {
     ) {
       return false;
     }
-    // Keep < 933px mobile phones completely clean for independent pupil revision
-    if (window.innerWidth < 933) {
-      return false;
-    }
     // Open by default on all desktop, laptop & classroom smartboard screens (>= 933px) — zero PIN friction!
     return true;
   } catch (e) {
-    return true;
+    return typeof window !== 'undefined' && window.innerWidth >= 933;
   }
 }
 
@@ -1340,8 +1342,8 @@ export const UNIT_RESOURCES_CATALOG = {
     workbook: {
       title: 'The First British Empire Pupil Workbook',
       label: 'Pupil Workbook',
-      pages: '20 Pages',
-      desc: 'Cornell note-taking canvases on every left page paired with 7 self-contained Thinking Labs, 1600–1838 centrefold mind-map, and lined exercise pages.',
+      pages: '32 Pages',
+      desc: '4-page-per-enquiry master workbook: 2-page open Cornell note spreads (53 lines/enquiry), 7 facing Thinking Labs & Extended Judgement pages, and 1600–1838 mind-map spine.',
       htmlUrl: '/units/first_british_empire/pupil_workbook.html',
       pdfUrl: '/pdfs/first_british_empire_pupil_workbook.pdf',
       downloadName: 'KS3_First_British_Empire_Pupil_Workbook.pdf',
@@ -3299,7 +3301,7 @@ export const UNIT_RESOURCES_CATALOG = {
       editions: [
         { id: 'KT1', label: 'KT1: Birth of Israel (12p)', pages: '12 Pages', htmlUrl: '/units/cme_new/pupil_workbook_KT1.html', pdfUrl: '/pdfs/cme_new_pupil_workbook_KT1.pdf', downloadName: 'GCSE_Middle_East_KT1_Pupil_Workbook.pdf', msHtmlUrl: '/units/cme_new/pupil_workbook_KT1_markscheme.html', msPdfUrl: '/pdfs/cme_new_pupil_workbook_KT1_markscheme.pdf', msDownloadName: 'GCSE_Middle_East_KT1_Workbook_Mark_Scheme.pdf' },
         { id: 'KT2', label: 'KT2: Escalating Conflict (16p)', pages: '16 Pages', htmlUrl: '/units/cme_new/pupil_workbook_KT2.html', pdfUrl: '/pdfs/cme_new_pupil_workbook_KT2.pdf', downloadName: 'GCSE_Middle_East_KT2_Pupil_Workbook.pdf', msHtmlUrl: '/units/cme_new/pupil_workbook_KT2_markscheme.html', msPdfUrl: '/pdfs/cme_new_pupil_workbook_KT2_markscheme.pdf', msDownloadName: 'GCSE_Middle_East_KT2_Workbook_Mark_Scheme.pdf' },
-        { id: 'KT3', label: 'KT3: Attempts at Peace (12p)', pages: '12 Pages', htmlUrl: '/units/cme_new/pupil_workbook_KT3.html', pdfUrl: '/pdfs/cme_new_pupil_workbook_KT3.pdf', downloadName: 'GCSE_Middle_East_KT3_Pupil_Workbook.pdf', msHtmlUrl: '/units/cme_new/pupil_workbook_KT3_markscheme.html', msPdfUrl: '/pdfs/cme_new_pupil_workbook_KT3_markscheme.pdf', msDownloadName: 'GCSE_Middle_East_KT3_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT3', label: 'KT3: Attempts at Peace (16p)', pages: '16 Pages', htmlUrl: '/units/cme_new/pupil_workbook_KT3.html', pdfUrl: '/pdfs/cme_new_pupil_workbook_KT3.pdf', downloadName: 'GCSE_Middle_East_KT3_Pupil_Workbook.pdf', msHtmlUrl: '/units/cme_new/pupil_workbook_KT3_markscheme.html', msPdfUrl: '/pdfs/cme_new_pupil_workbook_KT3_markscheme.pdf', msDownloadName: 'GCSE_Middle_East_KT3_Workbook_Mark_Scheme.pdf' },
       ],
     },
     retrieval: {

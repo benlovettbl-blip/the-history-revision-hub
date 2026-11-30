@@ -1,10 +1,5 @@
 import { appStore } from './store.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
-import {
-  renderLesson,
-  assignQuestionNumbers,
-  getGoldenSentenceExemplar,
-} from './lesson_renderer.js';
 import { getAssetUrl } from './assets.js';
 import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor } from './workbook_page_map.js';
 import { verifyStaffPasskeySync } from './staff_auth.js';
@@ -81,7 +76,10 @@ export function openCurriculumModal() {
   }
 }
 
-export function openTaskWhiteboard() {
+export async function openTaskWhiteboard() {
+  if (typeof window.assignQuestionNumbers !== 'function') {
+    await import('./lesson_renderer_helpers.js');
+  }
   let modal = document.getElementById('task-whiteboard-modal');
   if (!modal) {
     modal = document.createElement('div');
@@ -126,7 +124,9 @@ export function openTaskWhiteboard() {
       appStore.state.activeUnitData &&
       appStore.state.activeUnitData.id);
 
-  assignQuestionNumbers(activeLesson, unitId);
+  if (typeof window.assignQuestionNumbers === 'function') {
+    window.assignQuestionNumbers(activeLesson, unitId);
+  }
 
   let html = '';
   const cards = [];
@@ -389,7 +389,10 @@ let _mwbTimerInterval = null;
 let _mwbTimerSeconds = 120;
 let _mwbTimerRunning = false;
 
-export function openVocabWhiteboardModal(customLesson) {
+export async function openVocabWhiteboardModal(customLesson) {
+  if (typeof window.getGoldenSentenceExemplar !== 'function') {
+    await import('./lesson_renderer_helpers.js');
+  }
   let modal = document.getElementById('vocab-whiteboard-modal');
   if (!modal) {
     modal = document.createElement('div');
@@ -484,7 +487,10 @@ export function openVocabWhiteboardModal(customLesson) {
         <span style="background: rgba(245, 158, 11, 0.25); border: 2px solid #f59e0b; color: #fef08a; padding: 6px 18px; border-radius: 8px; font-weight: 800; font-size: 1.25rem; letter-spacing: 1px;">CONSEQUENTLY</span>
       </div>
     `;
-    const goldenExemplar = getGoldenSentenceExemplar(activeLesson, termsList);
+    const goldenExemplar =
+      typeof window.getGoldenSentenceExemplar === 'function'
+        ? window.getGoldenSentenceExemplar(activeLesson, termsList)
+        : '';
     modelAnswerHtml = `
       <div style="font-size: 1.35rem; font-weight: 700; color: #ca8a04; margin-bottom: 8px;">
         <i class="fa-solid fa-star" style="color: #eab308;"></i> Model Golden Sentence

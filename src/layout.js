@@ -94,13 +94,26 @@ export function bindEvents() {
     });
   }
 
+  const safeGetStorage = (key, fallback = '') => {
+    try {
+      return localStorage.getItem(key) ?? fallback;
+    } catch (e) {
+      return fallback;
+    }
+  };
+  const safeSetStorage = (key, val) => {
+    try {
+      localStorage.setItem(key, val);
+    } catch (e) {}
+  };
+
   // Bind theme selector clicks (both sidebar dots and header popover)
   document.querySelectorAll('.theme-btn').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       const themeName = e.currentTarget.getAttribute('data-theme');
       state.theme = themeName;
       document.documentElement.setAttribute('data-theme', themeName);
-      localStorage.setItem('history_theme', themeName);
+      safeSetStorage('history_theme', themeName);
 
       // Update active class
       document.querySelectorAll('.theme-btn').forEach((b) => b.classList.remove('active'));
@@ -132,7 +145,7 @@ export function bindEvents() {
       }
     });
     // Set initial label based on saved theme
-    const savedTheme = localStorage.getItem('history_theme') || 'primary';
+    const savedTheme = safeGetStorage('history_theme', 'primary') || 'primary';
     const names = { primary: 'Theme', desert: 'Sand', space: 'Space', coral: 'Coral' };
     const label = document.getElementById('theme-toggle-label');
     if (label) label.textContent = names[savedTheme] || 'Theme';
@@ -142,7 +155,7 @@ export function bindEvents() {
   const btnDyslexia = document.getElementById('btn-dyslexia');
   if (btnDyslexia) {
     // Restore initial state from localStorage
-    const savedSen = localStorage.getItem('sen_mode') === 'true';
+    const savedSen = safeGetStorage('sen_mode', '') === 'true';
     if (savedSen) {
       document.body.classList.add('sen-mode');
       btnDyslexia.classList.add('active');
@@ -152,7 +165,7 @@ export function bindEvents() {
     btnDyslexia.addEventListener('click', () => {
       document.body.classList.toggle('sen-mode');
       const isSen = document.body.classList.contains('sen-mode');
-      localStorage.setItem('sen_mode', isSen ? 'true' : 'false');
+      safeSetStorage('sen_mode', isSen ? 'true' : 'false');
       btnDyslexia.classList.toggle('active', isSen);
       btnDyslexia.title = isSen
         ? 'Easy Read Mode: ON (Click to return to Standard Font)'
@@ -225,14 +238,14 @@ export function bindEvents() {
     });
 
     if (persist) {
-      localStorage.setItem('reading_overlay', overlayId);
+      safeSetStorage('reading_overlay', overlayId);
     }
   }
 
   window.setReadingOverlay = applyReadingOverlay;
 
   // Restore saved overlay on boot
-  const savedOverlay = localStorage.getItem('reading_overlay') || 'none';
+  const savedOverlay = safeGetStorage('reading_overlay', 'none') || 'none';
   applyReadingOverlay(savedOverlay, false);
 
   if (overlayBtn && overlayPopover) {

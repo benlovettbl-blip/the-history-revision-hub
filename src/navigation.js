@@ -19,7 +19,6 @@ import {
   renderReadingView,
   renderMarkingView,
 } from './views.js'; // Trigger HMR
-import { jumpToKeyIndividual } from './key_individuals.js';
 import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
 import {
   getCleanPathForUnit,
@@ -41,7 +40,10 @@ import {
   closeAnyOpenMobileModalOrDrawer,
 } from './mobile_app_shell.js';
 
-export { jumpToKeyIndividual };
+export async function jumpToKeyIndividual(...args) {
+  const mod = await import('./key_individuals.js');
+  return mod.jumpToKeyIndividual(...args);
+}
 
 const DEFAULT_DOCUMENT_TITLE =
   'The History Revision Hub | UK KS2, KS3 & GCSE History Revision';
@@ -774,7 +776,7 @@ export function initNavigationUI() {
         window._suppressLessonAutoScrollTop = true;
       }
 
-      switchView(targetView, targetUnit, true, { ...targetOpts, skipScrollToTop: true }).then(() => {
+      switchView(targetView, targetUnit, true, { ...targetOpts, skipScrollToTop: true }).then(async () => {
         const unitDataObj = getUnitData(targetUnit);
         let lessonIdx = null;
         if (typeof poppedState.lessonIndex === 'number' && poppedState.lessonIndex >= 0) {
@@ -805,9 +807,9 @@ export function initNavigationUI() {
           if (lessonIdx !== null && lessonIdx >= 0) {
             if (window.currentLessonIndex !== lessonIdx) {
               if (typeof window.renderLessonByIndex === 'function') {
-                window.renderLessonByIndex(lessonIdx, true);
+                await window.renderLessonByIndex(lessonIdx, true);
               } else if (typeof window.viewLessonDetail === 'function') {
-                window.viewLessonDetail(lessonIdx, null, true);
+                await window.viewLessonDetail(lessonIdx, null, true);
               }
             }
             window.currentLessonIndex = lessonIdx;
@@ -1851,9 +1853,9 @@ export async function switchView(viewName, param = null, skipHistory = false, op
     await renderLessonsView();
     if (options && typeof options.lessonIndex === 'number') {
       if (typeof window.viewLessonDetail === 'function') {
-        window.viewLessonDetail(options.lessonIndex, null, true);
+        await window.viewLessonDetail(options.lessonIndex, null, true);
       } else if (typeof window.renderLessonByIndex === 'function') {
-        window.renderLessonByIndex(options.lessonIndex, true);
+        await window.renderLessonByIndex(options.lessonIndex, true);
       }
       window.hhRecordLastLesson?.({
         unitId: targetUnit,
@@ -2141,8 +2143,13 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     urlParams.get('locked') === 'true' ||
     urlParams.get('mode') === 'pupil' ||
     urlParams.get('safeguard') === 'true';
+  let isPortalKs2Stored = false;
+  try {
+    isPortalKs2Stored =
+      typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks2';
+  } catch (_) {}
   const isKs2Active =
-    (typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks2') ||
+    isPortalKs2Stored ||
     urlParams.get('portal') === 'ks2' ||
     isKs2UnitIdentifier(unitId, unitData);
 
