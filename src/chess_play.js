@@ -26,6 +26,7 @@ import {
   createOnlineDuelRoom,
   joinOnlineDuelRoom,
   pollOnlineDuelRoom,
+  leaveOnlineDuelRoom,
   pushOnlineDuelMove,
   sendOnlineDuelReaction,
   postClubHighlightToCloud,
@@ -262,9 +263,13 @@ export function createDefaultVirtualChessState() {
     positionCounts: {},
     selected: null, // [r, c]
     lastMove: null, // { from: [r, c], to: [r, c] }
+    premove: null, // { fromR, fromC, toR, toC, promotion: 'q'|'r'|'b'|'n'|null }
     hintMove: null, // { fromR, fromC, toR, toC, san, reason }
     pendingPromotion: null, // { fromR, fromC, toR, toC }
     confirmAction: null, // 'resign' | 'draw' | null
+    hideEndOverlay: false,
+    checkAlertAt: 0,
+    illegalCheckToastAt: 0,
     history: [], // undo snapshots
     moveLog: [], // [{ san, side }]
     capturedByWhite: [], // lowercase chars captured by White
@@ -595,6 +600,173 @@ export function getAllLegalMovesForState(game) {
   return moves;
 }
 
+export function findCheckingSquares(board, kingSide) {
+  const kp = findKingSquare(board, kingSide);
+  if (!kp) return [];
+  const [kr, kc] = kp;
+  const attackerSide = kingSide === 'w' ? 'b' : 'w';
+  const attackers = [];
+
+  const pawnRow = attackerSide === 'w' ? kr + 1 : kr - 1;
+  const pawnCh = attackerSide === 'w' ? 'P' : 'p';
+  if (inBounds(pawnRow, kc - 1) && board[pawnRow][kc - 1] === pawnCh) attackers.push([pawnRow, kc - 1]);
+  if (inBounds(pawnRow, kc + 1) && board[pawnRow][kc + 1] === pawnCh) attackers.push([pawnRow, kc + 1]);
+
+  const knightCh = attackerSide === 'w' ? 'N' : 'n';
+  for (const [dr, dc] of [
+    [-2, -1], [-2, 1], [-1, -2], [-1, 2],
+    [1, -2], [1, 2], [2, -1], [2, 1],
+  ]) {
+    const nr = kr + dr;
+    const nc = kc + dc;
+    if (inBounds(nr, nc) && board[nr][nc] === knightCh) attackers.push([nr, nc]);
+  }
+
+  const rookCh = attackerSide === 'w' ? 'R' : 'r';
+  const queenCh = attackerSide === 'w' ? 'Q' : 'q';
+  for (const [dr, dc] of [[-1, 0], [1, 0], [0, -1], [0, 1]]) {
+    let nr = kr + dr;
+    let nc = kc + dc;
+    while (inBounds(nr, nc)) {
+      const p = board[nr][nc];
+      if (p !== '.') {
+        if (p === rookCh || p === queenCh) attackers.push([nr, nc]);
+        break;
+      }
+      nr += dr;
+      nc += dc;
+    }
+  }
+
+  const bishopCh = attackerSide === 'w' ? 'B' : 'b';
+  for (const [dr, dc] of [[-1, -1], [-1, 1], [1, -1], [1, 1]]) {
+    let nr = kr + dr;
+    let nc = kc + dc;
+    while (inBounds(nr, nc)) {
+      const p = board[nr][nc];
+      if (p !== '.') {
+        if (p === bishopCh || p === queenCh) attackers.push([nr, nc]);
+        break;
+      }
+      nr += dr;
+      nc += dc;
+    }
+  }
+
+  return attackers;
+}
+
+export function getMyPremoveSide(vc) {
+  if (!vc || vc.status !== 'playing' || vc.replayPlyIndex !== null || vc.pendingPromotion) {
+    return null;
+  }
+  if (vc.mode === 'online' && vc.onlineRoomCode) {
+    if (vc.onlineRoomData?.status === 'waiting') return vc.onlineSide;
+    if (vc.onlineRoomData?.status === 'playing' && vc.turn !== vc.onlineSide) return vc.onlineSide;
+  }
+  if (vc.mode === 'ai' && vc.turn !== vc.humanSide) {
+    return vc.humanSide;
+  }
+  return null;
+}
+
+export function getPremoveTargetsFrom(board, r, c, side, castling) {
+  const piece = board[r]?.[c];
+  if (!piece || piece === '.' || sideOf(piece) !== side) return [];
+  const lower = piece.toLowerCase();
+  const targets = [];
+
+  if (lower === 'p') {
+    const dir = side === 'w' ? -1 : 1;
+    const startRank = side === 'w' ? 6 : 1;
+    const oneR = r + dir;
+    if (inBounds(oneR, c)) {
+      targets.push({ fromR: r, fromC: c, toR: oneR, toC: c });
+      const twoR = r + dir * 2;
+      if (r === startRank && inBounds(twoR, c)) {
+        targets.push({ fromR: r, fromC: c, toR: twoR, toC: c });
+      }
+    }
+    for (const dc of [-1, 1]) {
+      const nc = c + dc;
+      if (inBounds(oneR, nc)) {
+        targets.push({ fromR: r, fromC: c, toR: oneR, toC: nc });
+      }
+    }
+  } else if (lower === 'n') {
+    for (const [dr, dc] of [
+      [-2, -1], [-2, 1], [-1, -2], [-1, 2],
+      [1, -2], [1, 2], [2, -1], [2, 1],
+    ]) {
+      const nr = r + dr;
+      const nc = c + dc;
+      if (inBounds(nr, nc)) targets.push({ fromR: r, fromC: c, toR: nr, toC: nc });
+    }
+  } else if (lower === 'b' || lower === 'r' || lower === 'q') {
+    const dirs = [];
+    if (lower === 'b' || lower === 'q') dirs.push([-1, -1], [-1, 1], [1, -1], [1, 1]);
+    if (lower === 'r' || lower === 'q') dirs.push([-1, 0], [1, 0], [0, -1], [0, 1]);
+    for (const [dr, dc] of dirs) {
+      let nr = r + dr;
+      let nc = c + dc;
+      while (inBounds(nr, nc)) {
+        targets.push({ fromR: r, fromC: c, toR: nr, toC: nc });
+        nr += dr;
+        nc += dc;
+      }
+    }
+  } else if (lower === 'k') {
+    for (let dr = -1; dr <= 1; dr++) {
+      for (let dc = -1; dc <= 1; dc++) {
+        if (dr === 0 && dc === 0) continue;
+        const nr = r + dr;
+        const nc = c + dc;
+        if (inBounds(nr, nc)) targets.push({ fromR: r, fromC: c, toR: nr, toC: nc });
+      }
+    }
+    const homeR = side === 'w' ? 7 : 0;
+    if (r === homeR && c === 4) {
+      const canKS = side === 'w' ? castling?.K : castling?.k;
+      const canQS = side === 'w' ? castling?.Q : castling?.q;
+      if (canKS) targets.push({ fromR: homeR, fromC: 4, toR: homeR, toC: 6 });
+      if (canQS) targets.push({ fromR: homeR, fromC: 4, toR: homeR, toC: 2 });
+    }
+  }
+  return targets;
+}
+
+function tryExecuteQueuedPremove(vc) {
+  if (!vc || !vc.premove) return { executed: false, cancelledIllegal: false };
+  const pm = vc.premove;
+  vc.premove = null;
+  vc.selected = null;
+
+  if (vc.status !== 'playing') {
+    return { executed: false, cancelledIllegal: false };
+  }
+
+  const piece = vc.board[pm.fromR]?.[pm.fromC];
+  if (!piece || piece === '.' || sideOf(piece) !== vc.turn) {
+    return { executed: false, cancelledIllegal: true };
+  }
+
+  const legal = getLegalMovesFrom(vc, pm.fromR, pm.fromC);
+  const promoPref = pm.promotion || 'q';
+  const matched =
+    legal.find(
+      (m) => m.toR === pm.toR && m.toC === pm.toC && (!m.promotion || m.promotion === promoPref),
+    ) || legal.find((m) => m.toR === pm.toR && m.toC === pm.toC);
+
+  if (!matched) {
+    return { executed: false, cancelledIllegal: true };
+  }
+
+  applyVirtualChessMove(vc, matched, false);
+  vc.drawnArrows = [];
+  vc.highlightedSquares = [];
+  return { executed: true, cancelledIllegal: false };
+}
+
 function isInsufficientMaterial(board) {
   const pieces = [];
   for (let r = 0; r < 8; r++) {
@@ -765,9 +937,12 @@ export function applyVirtualChessMove(game, mv, silent = false) {
 
   const posKey = computePositionKey(game);
   game.positionCounts[posKey] = (game.positionCounts[posKey] || 0) + 1;
+  game.hideEndOverlay = false;
+  game.illegalCheckToastAt = 0;
 
   if (nextLegal.length === 0) {
     game.clockActive = false;
+    game.premove = null;
     if (nextInCheck) {
       game.status = 'checkmate';
       game.winner = moverSide;
@@ -775,23 +950,33 @@ export function applyVirtualChessMove(game, mv, silent = false) {
     } else {
       game.status = 'stalemate';
       game.winner = 'draw';
-      if (!silent) playClubSound('bounty');
+      if (!silent) playClubSound('draw');
     }
   } else if (game.positionCounts[posKey] >= 3) {
     game.status = 'draw_repetition';
     game.winner = 'draw';
     game.clockActive = false;
+    game.premove = null;
+    if (!silent) playClubSound('draw');
   } else if (game.halfMoveClock >= 100) {
     game.status = 'draw_50';
     game.winner = 'draw';
     game.clockActive = false;
+    game.premove = null;
+    if (!silent) playClubSound('draw');
   } else if (isInsufficientMaterial(game.board)) {
     game.status = 'draw_material';
     game.winner = 'draw';
     game.clockActive = false;
+    game.premove = null;
+    if (!silent) playClubSound('draw');
   } else {
+    if (nextInCheck && !silent) {
+      game.checkAlertAt = Date.now();
+    }
     if (!silent) {
-      if (nextInCheck) playClubSound('bounty');
+      if (nextInCheck) playClubSound('check');
+      else if (capturedPiece && capturedPiece !== '.') playClubSound('capture');
       else playClubSound('move');
     }
   }
@@ -1339,12 +1524,23 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
   }
 
   if (vc.mode === 'online' && (!vc.onlineRoomCode || vc.onlineRoomData?.status === 'waiting')) {
+    if (vc.onlineRoomCode && vc.premove) {
+      const pmFrom = sqName(vc.premove.fromR, vc.premove.fromC);
+      const pmTo = sqName(vc.premove.toR, vc.premove.toC);
+      return {
+        bg: '#fff1f2',
+        border: '#fb7185',
+        color: '#9f1239',
+        text: `⚡ Pre-Move Ready (${pmFrom}→${pmTo}) · Waiting for opponent to join`,
+        showCancelPremove: true,
+      };
+    }
     return {
       bg: '#f0f9ff',
       border: '#7dd3fc',
       color: '#0369a1',
       text: vc.onlineRoomCode
-        ? `📡 Room ${vc.onlineRoomCode} · Waiting for opponent`
+        ? `📡 Room ${vc.onlineRoomCode} · Waiting for opponent (auto-closes if left idle)`
         : '🌐 Live Duel · Create or enter a Room Code',
     };
   }
@@ -1361,36 +1557,43 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
   if (vc.status === 'checkmate') {
     const winName = vc.winner === 'w' ? whiteLabel : blackLabel;
     return {
-      bg: '#ecfdf5',
-      border: '#6ee7b7',
-      color: '#065f46',
-      text: `🏆 Checkmate! ${winName} wins the game!`,
+      bg: '#065f46',
+      border: '#10b981',
+      color: '#ffffff',
+      text: `👑 CHECKMATE! ${winName} wins the game!`,
+      showReopenResult: Boolean(vc.hideEndOverlay),
     };
   }
   if (vc.status === 'timeout') {
     const winName = vc.winner === 'w' ? whiteLabel : blackLabel;
     return {
-      bg: '#ecfdf5',
-      border: '#6ee7b7',
-      color: '#065f46',
-      text: `⏰ Time Up! ${winName} wins on time!`,
+      bg: '#065f46',
+      border: '#10b981',
+      color: '#ffffff',
+      text: `⏰ TIME UP! ${winName} wins on time!`,
+      showReopenResult: Boolean(vc.hideEndOverlay),
     };
   }
   if (vc.status === 'resigned') {
     const winName = vc.winner === 'w' ? whiteLabel : blackLabel;
+    const abandoned = Boolean(vc.onlineRoomData?.abandonedBy);
     return {
-      bg: '#ecfdf5',
-      border: '#6ee7b7',
-      color: '#065f46',
-      text: `🏳️ Resignation — ${winName} wins!`,
+      bg: '#065f46',
+      border: '#10b981',
+      color: '#ffffff',
+      text: abandoned
+        ? `🚪 Opponent left room — ${winName} wins!`
+        : `🏳️ Resignation — ${winName} wins!`,
+      showReopenResult: Boolean(vc.hideEndOverlay),
     };
   }
   if (vc.status === 'stalemate') {
     return {
-      bg: '#fefce8',
-      border: '#fde047',
-      color: '#854d0e',
-      text: '🤝 Stalemate! No legal moves & not in check — Draw!',
+      bg: '#78350f',
+      border: '#f59e0b',
+      color: '#fef3c7',
+      text: '⚖️ STALEMATE — DRAW! (Not in check, zero legal moves)',
+      showReopenResult: Boolean(vc.hideEndOverlay),
     };
   }
   if (
@@ -1408,10 +1611,24 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
             ? 'Insufficient Material'
             : 'Mutual Agreement';
     return {
-      bg: '#f8fafc',
-      border: '#cbd5e1',
-      color: '#334155',
-      text: `🤝 Game Drawn (${why}).`,
+      bg: '#334155',
+      border: '#94a3b8',
+      color: '#f8fafc',
+      text: `🤝 DRAW — ${why}!`,
+      showReopenResult: Boolean(vc.hideEndOverlay),
+    };
+  }
+
+  if (vc.premove) {
+    const pmFrom = sqName(vc.premove.fromR, vc.premove.fromC);
+    const pmTo = sqName(vc.premove.toR, vc.premove.toC);
+    const promoSuffix = vc.premove.promotion ? `=${vc.premove.promotion.toUpperCase()}` : '';
+    return {
+      bg: '#fff1f2',
+      border: '#fb7185',
+      color: '#9f1239',
+      text: `⚡ PRE-MOVE QUEUED: ${pmFrom}→${pmTo}${promoSuffix} · Plays automatically on your turn`,
+      showCancelPremove: true,
     };
   }
 
@@ -1420,18 +1637,25 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
       bg: '#eff6ff',
       border: '#93c5fd',
       color: '#1e40af',
-      text: `${botProfile ? botProfile.icon : '🤖'} ${botProfile ? botProfile.shortName : 'Computer'} (${botProfile ? botProfile.elo : ''} ELO) is thinking...`,
+      text: `${botProfile ? botProfile.icon : '🤖'} ${botProfile ? botProfile.shortName : 'Computer'} (${botProfile ? botProfile.elo : ''} ELO) thinking · Drag/tap to pre-move!`,
     };
   }
 
   const inCheck = isSideInCheck(vc.board, vc.turn);
   const turnLabel = vc.turn === 'w' ? `♔ ${whiteLabel} to move` : `♚ ${blackLabel} to move`;
+  const isMyKingChecked =
+    inCheck &&
+    ((vc.mode === 'online' && vc.turn === vc.onlineSide) ||
+      (vc.mode === 'ai' && vc.turn === vc.humanSide) ||
+      vc.mode === 'pass');
   if (inCheck) {
     return {
-      bg: '#fef2f2',
-      border: '#fca5a5',
-      color: '#991b1b',
-      text: `🚨 CHECK! ${turnLabel}`,
+      bg: '#dc2626',
+      border: '#991b1b',
+      color: '#ffffff',
+      text: isMyKingChecked
+        ? `🚨 CHECK! Protect your King — move King, block, or capture attacker!`
+        : `🚨 CHECK! ${turnLabel}`,
     };
   }
   if (vc.mode === 'online' && vc.turn !== vc.onlineSide) {
@@ -1439,7 +1663,7 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
       bg: '#f8fafc',
       border: '#cbd5e1',
       color: '#475569',
-      text: `⏳ ${turnLabel} · Waiting...`,
+      text: `⏳ ${turnLabel} · Drag or tap your piece to Pre-Move!`,
     };
   }
   return {
@@ -1528,6 +1752,7 @@ function renderVirtualChessInner(chessState) {
 
   const matDiff = computeMaterialDiff(displayBoard);
   const legalTargets = new Map();
+  const premoveTargets = new Map();
   const isMyInteractiveTurn =
     !isReplaying &&
     vc.status === 'playing' &&
@@ -1539,12 +1764,25 @@ function renderVirtualChessInner(chessState) {
       (vc.mode === 'online' &&
         vc.onlineRoomData?.status === 'playing' &&
         vc.turn === vc.onlineSide));
+  const premoveSide = !isReplaying ? getMyPremoveSide(vc) : null;
 
   if (vc.selected && isMyInteractiveTurn) {
     const moves = getLegalMovesFrom(vc, vc.selected[0], vc.selected[1]);
     moves.forEach((m) => {
       const key = `${m.toR},${m.toC}`;
       if (!legalTargets.has(key)) legalTargets.set(key, m);
+    });
+  } else if (vc.selected && premoveSide) {
+    const pMoves = getPremoveTargetsFrom(
+      vc.board,
+      vc.selected[0],
+      vc.selected[1],
+      premoveSide,
+      vc.castling,
+    );
+    pMoves.forEach((m) => {
+      const key = `${m.toR},${m.toC}`;
+      if (!premoveTargets.has(key)) premoveTargets.set(key, m);
     });
   }
 
@@ -1556,6 +1794,9 @@ function renderVirtualChessInner(chessState) {
         : null
       : null;
   const checkKingSq = checkSide ? findKingSquare(displayBoard, checkSide) : null;
+  const checkingAttackerSet = new Set(
+    checkSide ? findCheckingSquares(displayBoard, checkSide).map(([ar, ac]) => `${ar},${ac}`) : [],
+  );
 
   const BOARD_PALETTES = {
     green: { light: '#ebecd0', dark: '#739552', lastLight: '#f5f682', lastDark: '#b9ca43', label: 'Green' },
@@ -1590,18 +1831,26 @@ function renderVirtualChessInner(chessState) {
           (displayLastMove.to[0] === r && displayLastMove.to[1] === c));
       const isHintFrom = !isReplaying && vc.hintMove && vc.hintMove.fromR === r && vc.hintMove.fromC === c;
       const isHintTo = !isReplaying && vc.hintMove && vc.hintMove.toR === r && vc.hintMove.toC === c;
+      const isPremoveFrom = !isReplaying && vc.premove && vc.premove.fromR === r && vc.premove.fromC === c;
+      const isPremoveTo = !isReplaying && vc.premove && vc.premove.toR === r && vc.premove.toC === c;
       const isCheckSq = checkKingSq && checkKingSq[0] === r && checkKingSq[1] === c;
+      const isCheckingAttacker = checkingAttackerSet.has(`${r},${c}`);
       const isTarget = legalTargets.has(`${r},${c}`);
+      const isPremoveTarget = premoveTargets.has(`${r},${c}`);
       const isRightHi = hiSet.has(sqStr);
 
       let bg = isLight ? lightSq : darkSq;
       if (isLast) bg = isLight ? lastLight : lastDark;
       if (isHintFrom || isHintTo) bg = '#fde047';
-      if (isSelected) bg = '#7dd3fc';
+      if (isSelected) bg = premoveSide ? '#fda4af' : '#7dd3fc';
+      if (isPremoveFrom || isPremoveTo) bg = isLight ? '#fecdd3' : '#fb7185';
       if (isRightHi) bg = isLight ? '#86efac' : '#22c55e';
       if (isCheckSq) bg = 'radial-gradient(circle, #ef4444 18%, #dc2626 68%, #991b1b 100%)';
 
-      const canDrag = isMyInteractiveTurn && piece !== '.' && sideOf(piece) === vc.turn;
+      const canDrag =
+        piece !== '.' &&
+        ((isMyInteractiveTurn && sideOf(piece) === vc.turn) ||
+          (Boolean(premoveSide) && sideOf(piece) === premoveSide));
 
       let slideStyle = '';
       if (
@@ -1619,18 +1868,34 @@ function renderVirtualChessInner(chessState) {
 
       const rankLabel =
         viewC === 0
-          ? `<span style="position: absolute; top: 2px; left: 3px; font-size: 0.64rem; font-weight: 800; font-family: monospace; color: ${isLight ? darkSq : lightSq}; pointer-events: none; line-height: 1;">${8 - r}</span>`
+          ? `<span style="position: absolute; top: 2px; left: 3px; font-size: 0.64rem; font-weight: 800; font-family: monospace; color: ${isCheckSq ? '#ffffff' : isLight ? darkSq : lightSq}; pointer-events: none; line-height: 1;">${8 - r}</span>`
           : '';
       const fileLabel =
         viewR === 7
-          ? `<span style="position: absolute; bottom: 1px; right: 3px; font-size: 0.64rem; font-weight: 800; font-family: monospace; color: ${isLight ? darkSq : lightSq}; pointer-events: none; line-height: 1;">${String.fromCharCode(97 + c)}</span>`
+          ? `<span style="position: absolute; bottom: 1px; right: 3px; font-size: 0.64rem; font-weight: 800; font-family: monospace; color: ${isCheckSq ? '#ffffff' : isLight ? darkSq : lightSq}; pointer-events: none; line-height: 1;">${String.fromCharCode(97 + c)}</span>`
           : '';
 
       const targetOverlay = isTarget
         ? piece === '.'
           ? `<span style="position: absolute; width: 28%; height: 28%; border-radius: 50%; background: rgba(22, 163, 74, 0.55); pointer-events: none;"></span>`
           : `<span style="position: absolute; inset: 3px; border: 3.5px solid rgba(22, 163, 74, 0.78); border-radius: 50%; pointer-events: none;"></span>`
+        : isPremoveTarget
+          ? piece === '.'
+            ? `<span style="position: absolute; width: 26%; height: 26%; border-radius: 50%; background: rgba(225, 29, 72, 0.55); pointer-events: none;"></span>`
+            : `<span style="position: absolute; inset: 3px; border: 3.5px solid rgba(225, 29, 72, 0.78); border-radius: 50%; pointer-events: none;"></span>`
+          : '';
+
+      const checkBadgeOverlay = isCheckSq
+        ? `<span style="position: absolute; top: 1px; right: 2px; background: ${vc.status === 'checkmate' && !isReplaying ? '#0f172a' : '#fef08a'}; color: ${vc.status === 'checkmate' && !isReplaying ? '#fbbf24' : '#991b1b'}; font-size: 0.52rem; font-weight: 900; padding: 1px 4px; border-radius: 4px; line-height: 1.1; pointer-events: none; z-index: 9; box-shadow: 0 1px 3px rgba(0,0,0,0.35); letter-spacing: 0.02em;">${vc.status === 'checkmate' && !isReplaying ? 'MATE' : 'CHECK!'}</span>`
         : '';
+
+      const sqInsetShadow = isHintTo
+        ? 'box-shadow: inset 0 0 0 3px #d97706;'
+        : isPremoveFrom || isPremoveTo
+          ? 'box-shadow: inset 0 0 0 3px rgba(225, 29, 72, 0.85);'
+          : isCheckingAttacker
+            ? 'box-shadow: inset 0 0 0 3.5px #ef4444;'
+            : '';
 
       const pieceInner =
         piece !== '.'
@@ -1647,20 +1912,24 @@ function renderVirtualChessInner(chessState) {
              ondrop="window.handleVirtualDrop(event, ${r}, ${c})"
              draggable="${canDrag ? 'true' : 'false'}"
              data-sq="${sqStr}"
-             style="background: ${bg}; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; position: relative; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; cursor: ${canDrag || isTarget ? 'pointer' : 'default'}; touch-action: manipulation; ${isHintTo ? 'box-shadow: inset 0 0 0 3px #d97706;' : ''}">
+             class="${isCheckSq && vc.status === 'playing' && !isReplaying ? 'vc-king-in-check-sq' : ''}"
+             style="background: ${bg}; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; position: relative; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; cursor: ${canDrag || isTarget || isPremoveTarget ? 'pointer' : 'default'}; touch-action: manipulation; ${sqInsetShadow}">
           ${rankLabel}
           ${fileLabel}
           ${pieceInner}
           ${targetOverlay}
+          ${checkBadgeOverlay}
         </div>
       `;
     }
   }
 
-  // Right-click tactical SVG arrows overlay (Chess.com style for Windows mice/trackpads)
+  // Right-click tactical SVG arrows + Pre-Move Rose-Coral arrow overlay
   let arrowsSvgHtml = '';
-  if (Array.isArray(vc.drawnArrows) && vc.drawnArrows.length > 0) {
-    const lines = vc.drawnArrows
+  const hasUserArrows = Array.isArray(vc.drawnArrows) && vc.drawnArrows.length > 0;
+  const hasPremoveArrow = !isReplaying && Boolean(vc.premove);
+  if (hasUserArrows || hasPremoveArrow) {
+    const lines = (vc.drawnArrows || [])
       .map((ar) => {
         const vr1 = vc.flipped ? 7 - ar.from[0] : ar.from[0];
         const vc1 = vc.flipped ? 7 - ar.from[1] : ar.from[1];
@@ -1673,14 +1942,30 @@ function renderVirtualChessInner(chessState) {
         return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="rgba(245, 158, 11, 0.85)" stroke-width="18" stroke-linecap="round" marker-end="url(#vc-arrow-head)" />`;
       })
       .join('');
+    let pmLine = '';
+    if (hasPremoveArrow) {
+      const vr1 = vc.flipped ? 7 - vc.premove.fromR : vc.premove.fromR;
+      const vc1 = vc.flipped ? 7 - vc.premove.fromC : vc.premove.fromC;
+      const vr2 = vc.flipped ? 7 - vc.premove.toR : vc.premove.toR;
+      const vc2 = vc.flipped ? 7 - vc.premove.toC : vc.premove.toC;
+      const x1 = vc1 * 100 + 50;
+      const y1 = vr1 * 100 + 50;
+      const x2 = vc2 * 100 + 50;
+      const y2 = vr2 * 100 + 50;
+      pmLine = `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="rgba(225, 29, 72, 0.82)" stroke-width="18" stroke-dasharray="26 16" stroke-linecap="round" marker-end="url(#vc-premove-arrow-head)" />`;
+    }
     arrowsSvgHtml = `
       <svg viewBox="0 0 800 800" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 12;">
         <defs>
           <marker id="vc-arrow-head" markerWidth="4" markerHeight="4" refX="2.4" refY="2" orient="auto">
             <polygon points="0 0, 4 2, 0 4" fill="rgba(245, 158, 11, 0.92)" />
           </marker>
+          <marker id="vc-premove-arrow-head" markerWidth="4" markerHeight="4" refX="2.4" refY="2" orient="auto">
+            <polygon points="0 0, 4 2, 0 4" fill="rgba(225, 29, 72, 0.94)" />
+          </marker>
         </defs>
         ${lines}
+        ${pmLine}
       </svg>
     `;
   }
@@ -1835,6 +2120,130 @@ function renderVirtualChessInner(chessState) {
   const liveActiveDuels = (chessState.activeDuels || []).filter(
     (d) => d && (d.status === 'playing' || d.status === 'waiting') && d.roomCode !== vc.onlineRoomCode,
   );
+  const isClubFs = Boolean(chessState.chessFullscreen);
+
+  // Floating non-blocking Check / Illegal-in-Check toast on the board (auto-fades so squares stay 100% clickable!)
+  const nowTs = Date.now();
+  const recentIllegalCheck =
+    !isReplaying && vc.status === 'playing' && nowTs - Number(vc.illegalCheckToastAt || 0) < 3200;
+  const recentCheckAlert =
+    !isReplaying &&
+    vc.status === 'playing' &&
+    checkSide &&
+    nowTs - Number(vc.checkAlertAt || 0) < 2800;
+
+  let checkFloatingToastHtml = '';
+  if (recentIllegalCheck) {
+    checkFloatingToastHtml = `
+      <div style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: rgba(153, 27, 27, 0.96); color: #ffffff; border: 2px solid #fde047; border-radius: 10px; padding: 7px 14px; font-size: 0.78rem; font-weight: 900; z-index: 17; pointer-events: none; box-shadow: 0 8px 20px rgba(0,0,0,0.4); white-space: nowrap; max-width: 92%; overflow: hidden; text-overflow: ellipsis; animation: vcCheckPop 0.22s ease-out;">
+        🚨 Illegal move — your King is in CHECK! Block, capture, or move King
+      </div>
+    `;
+  } else if (recentCheckAlert) {
+    const checkedName = checkSide === 'w' ? whiteLabel : blackLabel;
+    checkFloatingToastHtml = `
+      <div style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%); color: #ffffff; border: 2px solid #fef08a; border-radius: 999px; padding: 6px 16px; font-size: 0.82rem; font-weight: 900; z-index: 17; pointer-events: none; box-shadow: 0 8px 22px rgba(153,27,27,0.48); white-space: nowrap; max-width: 92%; overflow: hidden; text-overflow: ellipsis; animation: vcCheckBannerLife 2.75s ease forwards;">
+        🚨 CHECK! ${checkedName} is under attack!
+      </div>
+    `;
+  }
+
+  // Clear Championship Game-Over Overlay Card (Checkmate, Stalemate, Draws, Time Up, Resignation)
+  let gameOverOverlayHtml = '';
+  if (isFinished && !isReplaying && !vc.hideEndOverlay && vc.mode !== 'daily' && !vc.pendingPromotion) {
+    const winSideName = vc.winner === 'w' ? whiteLabel : vc.winner === 'b' ? blackLabel : '';
+    const loseSideName = vc.winner === 'w' ? blackLabel : vc.winner === 'b' ? whiteLabel : '';
+    const isDrawResult = vc.winner === 'draw';
+    const mySideInGame =
+      vc.mode === 'online' ? vc.onlineSide : vc.mode === 'ai' ? vc.humanSide : null;
+    const didPlayerWin = mySideInGame ? vc.winner === mySideInGame : Boolean(vc.winner && !isDrawResult);
+
+    let badgeTitle = '🏆 GAME OVER';
+    let headline = `${winSideName} Wins!`;
+    let subtitle = '';
+    let accentBorder = didPlayerWin ? '#10b981' : isDrawResult ? '#f59e0b' : '#f87171';
+    let headerBg = didPlayerWin
+      ? 'linear-gradient(135deg, #065f46 0%, #047857 100%)'
+      : isDrawResult
+        ? 'linear-gradient(135deg, #78350f 0%, #b45309 100%)'
+        : 'linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%)';
+
+    if (vc.status === 'checkmate') {
+      badgeTitle = '👑 CHECKMATE!';
+      headline = `${winSideName} Wins!`;
+      subtitle = `${loseSideName}’s King is in check and has no legal escape moves.`;
+    } else if (vc.status === 'stalemate') {
+      badgeTitle = '⚖️ STALEMATE — DRAW!';
+      headline = '½ – ½ Game Drawn';
+      const stalematedName = vc.turn === 'w' ? whiteLabel : blackLabel;
+      subtitle = `${stalematedName} is NOT in check, but has zero legal moves left.`;
+    } else if (vc.status === 'draw_repetition') {
+      badgeTitle = '🤝 THREEFOLD REPETITION';
+      headline = '½ – ½ Game Drawn';
+      subtitle = 'The exact same board position occurred 3 times.';
+    } else if (vc.status === 'draw_50') {
+      badgeTitle = '🤝 50-MOVE RULE';
+      headline = '½ – ½ Game Drawn';
+      subtitle = '50 consecutive moves were played with no pawn push or capture.';
+    } else if (vc.status === 'draw_material') {
+      badgeTitle = '🤝 INSUFFICIENT MATERIAL';
+      headline = '½ – ½ Game Drawn';
+      subtitle = 'Neither side has enough pieces left on the board to force checkmate.';
+    } else if (vc.status === 'draw_agreed') {
+      badgeTitle = '🤝 MUTUAL DRAW';
+      headline = '½ – ½ Draw Agreed';
+      subtitle = 'Both players agreed to share the point.';
+    } else if (vc.status === 'timeout') {
+      badgeTitle = '⏰ TIME UP!';
+      headline = `${winSideName} Wins on Time!`;
+      subtitle = `${loseSideName}’s chess clock reached 0:00.`;
+    } else if (vc.status === 'resigned') {
+      const abandoned = Boolean(vc.onlineRoomData?.abandonedBy);
+      badgeTitle = abandoned ? '🚪 OPPONENT LEFT ROOM' : '🏳️ RESIGNATION';
+      headline = `${winSideName} Wins!`;
+      subtitle = abandoned
+        ? 'Your opponent left the duel room.'
+        : `${loseSideName} resigned the game.`;
+    }
+
+    const primaryPlayAgainBtn =
+      vc.mode === 'online'
+        ? `<button type="button" onclick="window.leaveLiveOnlineDuel()" style="flex: 1; background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #ffffff; border: none; border-radius: 8px; padding: 9px 12px; font-size: 0.8rem; font-weight: 900; cursor: pointer;">⚡ New Duel Room</button>`
+        : vc.mode === 'spectate'
+          ? `<button type="button" onclick="window.setVirtualChessMode('ai')" style="flex: 1; background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #ffffff; border: none; border-radius: 8px; padding: 9px 12px; font-size: 0.8rem; font-weight: 900; cursor: pointer;">♟️ Play a Game</button>`
+          : `<button type="button" onclick="window.startNewVirtualGame()" style="flex: 1; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: none; border-radius: 8px; padding: 9px 12px; font-size: 0.8rem; font-weight: 900; cursor: pointer;">🔄 Play Again</button>`;
+
+    gameOverOverlayHtml = `
+      <div style="position: absolute; inset: 0; background: rgba(15, 23, 42, 0.56); backdrop-filter: blur(2px); display: flex; align-items: center; justify-content: center; z-index: 19; padding: 14px; animation: vcCheckPop 0.2s ease-out;">
+        <div style="background: #ffffff; border: 2.5px solid ${accentBorder}; border-radius: 14px; max-width: 320px; width: 100%; overflow: hidden; box-shadow: 0 20px 42px rgba(15, 23, 42, 0.48); text-align: center;">
+          <div style="background: ${headerBg}; color: #ffffff; padding: 10px 14px;">
+            <div style="font-size: 0.78rem; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; color: #fef08a;">
+              ${badgeTitle}
+            </div>
+            <div style="font-size: 1.12rem; font-weight: 900; margin-top: 2px; line-height: 1.2;">
+              ${headline}
+            </div>
+          </div>
+          <div style="padding: 12px 14px 14px 14px;">
+            <div style="font-size: 0.8rem; color: #334155; font-weight: 700; line-height: 1.4; margin-bottom: 12px;">
+              ${subtitle}
+            </div>
+            <div style="display: flex; gap: 7px;">
+              ${primaryPlayAgainBtn}
+              <button type="button" onclick="window.toggleVirtualEndOverlay(true)" style="background: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1; border-radius: 8px; padding: 9px 11px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
+                🔍 View Board
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  const premoveIsPawnPromo =
+    vc.premove &&
+    vc.board[vc.premove.fromR]?.[vc.premove.fromC]?.toLowerCase() === 'p' &&
+    (vc.premove.toR === 0 || vc.premove.toR === 7);
 
   const innerHtml = `
     <style>
@@ -1842,9 +2251,27 @@ function renderVirtualChessInner(chessState) {
         from { transform: translate(var(--vc-dx, 0%), var(--vc-dy, 0%)); }
         to { transform: translate(0%, 0%); }
       }
+      @keyframes vcKingCheckPulse {
+        0%, 100% { box-shadow: inset 0 0 0 3px #fef08a, 0 0 12px rgba(239, 68, 68, 0.85); }
+        50% { box-shadow: inset 0 0 0 5px #ffffff, 0 0 22px rgba(220, 38, 38, 1); }
+      }
+      @keyframes vcCheckPop {
+        from { opacity: 0; transform: scale(0.92); }
+        to { opacity: 1; transform: scale(1); }
+      }
+      @keyframes vcCheckBannerLife {
+        0% { opacity: 0; transform: translate(-50%, -6px) scale(0.94); }
+        12% { opacity: 1; transform: translate(-50%, 0) scale(1); }
+        82% { opacity: 1; transform: translate(-50%, 0) scale(1); }
+        100% { opacity: 0; transform: translate(-50%, -4px) scale(0.97); }
+      }
+      .vc-king-in-check-sq {
+        animation: vcKingCheckPulse 1.1s infinite ease-in-out;
+        z-index: 6;
+      }
       .vc-layout-grid {
         display: grid;
-        grid-template-columns: clamp(300px, calc(100vh - 450px), 440px) minmax(285px, 385px);
+        grid-template-columns: ${isClubFs ? 'clamp(320px, calc(100vh - 225px), 640px) minmax(295px, 395px)' : 'clamp(300px, calc(100vh - 450px), 440px) minmax(285px, 385px)'};
         gap: 18px;
         justify-content: center;
         align-items: start;
@@ -1852,7 +2279,7 @@ function renderVirtualChessInner(chessState) {
       @media (max-width: 820px) {
         .vc-layout-grid {
           grid-template-columns: 1fr;
-          max-width: 460px;
+          max-width: ${isClubFs ? '540px' : '460px'};
           margin: 0 auto;
         }
         .vc-select-input {
@@ -1926,8 +2353,29 @@ function renderVirtualChessInner(chessState) {
         <div style="display: flex; flex-direction: column; gap: 6px; width: 100%;">
           
           <!-- Fixed-Height Status Banner (Strict 0px Vertical Shift) -->
-          <div style="background: ${banner.bg}; border: 1.5px solid ${banner.border}; color: ${banner.color}; border-radius: 8px; padding: 0 8px; height: 36px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 800; text-align: center; overflow: hidden;">
-            <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">${banner.text}</span>
+          <div style="background: ${banner.bg}; border: 1.5px solid ${banner.border}; color: ${banner.color}; border-radius: 8px; padding: 0 8px; height: 36px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 0.78rem; font-weight: 800; text-align: center; overflow: hidden;">
+            <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1;">${banner.text}</span>
+            ${
+              banner.showCancelPremove
+                ? `
+              <span style="display: inline-flex; align-items: center; gap: 3px; flex-shrink: 0;">
+                ${
+                  premoveIsPawnPromo
+                    ? ['q', 'n', 'r', 'b']
+                        .map(
+                          (pc) =>
+                            `<button type="button" onclick="window.setPremovePromotion('${pc}')" title="Pre-move promote to ${pc.toUpperCase()}" style="background: ${(vc.premove?.promotion || 'q') === pc ? '#be123c' : '#ffffff'}; color: ${(vc.premove?.promotion || 'q') === pc ? '#ffffff' : '#9f1239'}; border: 1px solid #fb7185; border-radius: 4px; padding: 1px 5px; font-size: 0.65rem; font-weight: 900; cursor: pointer;">${pc.toUpperCase()}</button>`,
+                        )
+                        .join('')
+                    : ''
+                }
+                <button type="button" onclick="window.cancelVirtualPremove()" style="background: #be123c; color: #ffffff; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.68rem; font-weight: 900; cursor: pointer; flex-shrink: 0;">✕ Cancel</button>
+              </span>
+            `
+                : banner.showReopenResult
+                  ? `<button type="button" onclick="window.toggleVirtualEndOverlay(false)" style="background: rgba(255,255,255,0.2); color: inherit; border: 1px solid currentColor; border-radius: 5px; padding: 2px 7px; font-size: 0.68rem; font-weight: 900; cursor: pointer; flex-shrink: 0;">🏆 Result</button>`
+                  : ''
+            }
           </div>
 
           ${renderPlayerStrip(topSide)}
@@ -1944,9 +2392,11 @@ function renderVirtualChessInner(chessState) {
             `
                 : ''
             }
-            <div oncontextmenu="event.preventDefault()" style="position: relative; flex: 1; aspect-ratio: 1 / 1; border: 4px solid #1e293b; border-radius: 10px; overflow: hidden; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18); display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr);">
+            <div oncontextmenu="event.preventDefault()" style="position: relative; flex: 1; aspect-ratio: 1 / 1; border: 4px solid ${checkSide && vc.status === 'playing' && !isReplaying ? '#dc2626' : '#1e293b'}; border-radius: 10px; overflow: hidden; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18); display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr);">
             ${squaresHtml}
             ${arrowsSvgHtml}
+            ${checkFloatingToastHtml}
+            ${gameOverOverlayHtml}
 
             ${
               vc.onlineReactionToast && Date.now() - vc.onlineReactionToast.at < 8000
@@ -2320,16 +2770,18 @@ function renderVirtualChessInner(chessState) {
                   ? `<button type="button" onclick="window.requestVirtualHint()" ${isFinished || vc.aiThinking ? 'disabled' : ''} style="background: #fffbeb; color: ${isFinished ? '#94a3b8' : '#b45309'}; border: 1px solid #fde68a; border-radius: 8px; padding: 7px 10px; font-size: 0.78rem; font-weight: 800; cursor: ${isFinished ? 'not-allowed' : 'pointer'};">
                       💡 Coach Hint
                     </button>`
-                  : ''
+                  : `<button type="button" onclick="window.toggleChessClubFullscreen && window.toggleChessClubFullscreen()" style="background: ${isClubFs ? '#dc2626' : '#0f172a'}; color: #ffffff; border: 1px solid ${isClubFs ? '#ef4444' : '#0f172a'}; border-radius: 8px; padding: 7px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
+                      ${isClubFs ? '✕ Exit Full Screen' : '⛶ Full Screen'}
+                    </button>`
               }
-              <button type="button" onclick="window.flipVirtualBoard()" style="${vc.mode === 'online' ? 'grid-column: span 2;' : ''} background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
+              <button type="button" onclick="window.flipVirtualBoard()" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
                 🔃 Flip Board
               </button>
             `
             }
           </div>
 
-          <!-- Resign / Draw / 4 Tactile Board Theme Swatches Row -->
+          <!-- Resign / Draw / Full Screen / 4 Tactile Board Theme Swatches Row -->
           <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap;">
             <div style="display: inline-flex; align-items: center; gap: 5px;">
               <span style="font-size: 0.68rem; font-weight: 800; color: #64748b;">Board:</span>
@@ -2345,6 +2797,13 @@ function renderVirtualChessInner(chessState) {
               `,
                 )
                 .join('')}
+              ${
+                vc.mode !== 'online'
+                  ? `<button type="button" onclick="window.toggleChessClubFullscreen && window.toggleChessClubFullscreen()" title="Toggle Full Screen (F)" style="margin-left: 3px; background: ${isClubFs ? '#fef2f2' : '#f1f5f9'}; color: ${isClubFs ? '#dc2626' : '#334155'}; border: 1px solid ${isClubFs ? '#fecaca' : '#cbd5e1'}; border-radius: 6px; padding: 2px 7px; font-size: 0.69rem; font-weight: 800; cursor: pointer;">
+                      ${isClubFs ? '✕ Exit FS' : '⛶ Full Screen'}
+                    </button>`
+                  : ''
+              }
             </div>
 
             ${
@@ -2710,8 +3169,10 @@ export function registerVirtualChessHandlers(ctx) {
   };
 
   // =========================================================================
-  // LIVE 2-LAPTOP ONLINE DUEL POLLING ENGINE (1.1s Low-Latency Sync)
+  // LIVE 2-LAPTOP ONLINE DUEL POLLING ENGINE (1.1s Sync + 0ms Pre-Moves + Auto-Shutdown)
   // =========================================================================
+  let isBroadcastingOnlineMove = false;
+
   const stopOnlinePolling = () => {
     if (onlinePollTimer) {
       clearInterval(onlinePollTimer);
@@ -2724,7 +3185,20 @@ export function registerVirtualChessHandlers(ctx) {
     const vc = getVc();
     const prevStatus = vc.onlineRoomData?.status;
     const prevMoveCount = vc.moveLog.length;
+    const prevCapCount = (vc.capturedByWhite?.length || 0) + (vc.capturedByBlack?.length || 0);
     const prevReactionAt = vc.onlineReactionToast?.at || 0;
+
+    if (room.status === 'abandoned' || room.status === 'closed') {
+      stopOnlinePolling();
+      writeSavedOnlineDuelCode('');
+      vc.onlineRoomCode = '';
+      vc.onlineRoomData = null;
+      vc.premove = null;
+      vc.selected = null;
+      rerenderBoardOnly();
+      ctx.showChessToast('🚪 Room closed — your opponent left before the match began.', 'info');
+      return;
+    }
 
     vc.onlineRoomData = room;
     vc.onlineSeq = room.seq || 1;
@@ -2784,6 +3258,8 @@ export function registerVirtualChessHandlers(ctx) {
       vc.whiteTimeSecs = room.whiteTimeSecs ?? vc.whiteTimeSecs;
       vc.blackTimeSecs = room.blackTimeSecs ?? vc.blackTimeSecs;
       vc.clockActive = room.timeControlMins > 0 && room.status === 'playing' && vc.moveLog.length > 0;
+      vc.hideEndOverlay = false;
+      vc.illegalCheckToastAt = 0;
 
       if (room.status !== 'waiting') {
         vc.status = room.status;
@@ -2794,12 +3270,25 @@ export function registerVirtualChessHandlers(ctx) {
 
       if (room.moveLog.length > prevMoveCount) {
         vc.slideAnimAt = Date.now();
+        const nextCapCount = vc.capturedByWhite.length + vc.capturedByBlack.length;
+        const nowInCheck = vc.status === 'playing' && isSideInCheck(vc.board, vc.turn);
+        if (nowInCheck) {
+          vc.checkAlertAt = Date.now();
+        }
         if (vc.status === 'checkmate') playClubSound('win');
+        else if (vc.status !== 'playing') playClubSound('draw');
+        else if (nowInCheck) playClubSound('check');
+        else if (nextCapCount > prevCapCount) playClubSound('capture');
         else playClubSound('move');
+      } else if (vc.status === 'resigned') {
+        playClubSound('win');
+      } else if (vc.status !== 'playing') {
+        playClubSound('draw');
       }
 
       if (vc.status !== 'playing') {
         vc.clockActive = false;
+        vc.premove = null;
         if (vc.mode !== 'spectate') {
           evaluateGameEndPracticeXp();
         } else if (!vc.gameReview && vc.moveLog.length >= 4 && vc.history.length >= 2) {
@@ -2811,6 +3300,25 @@ export function registerVirtualChessHandlers(ctx) {
       forceRender = true;
     }
 
+    // Instant Pre-Move Execution if it is now our turn in a live online duel!
+    if (
+      vc.mode === 'online' &&
+      vc.status === 'playing' &&
+      room.status === 'playing' &&
+      vc.turn === vc.onlineSide &&
+      vc.premove
+    ) {
+      const pmRes = tryExecuteQueuedPremove(vc);
+      if (pmRes.executed) {
+        broadcastLocalMoveToOnlineRoom();
+        evaluateGameEndPracticeXp();
+        forceRender = true;
+      } else if (pmRes.cancelledIllegal) {
+        ctx.showChessToast('⚠️ Pre-move cancelled — no longer legal after opponent’s move.', 'info');
+        forceRender = true;
+      }
+    }
+
     if (forceRender) {
       rerenderBoardOnly(true);
     }
@@ -2819,46 +3327,67 @@ export function registerVirtualChessHandlers(ctx) {
   const startOnlinePolling = () => {
     stopOnlinePolling();
     onlinePollTimer = setInterval(async () => {
-      if (!ctx.isChessViewActive()) return;
+      if (!ctx.isChessViewActive() || isBroadcastingOnlineMove) return;
       const vc = getVc();
       if ((vc.mode !== 'online' && vc.mode !== 'spectate') || !vc.onlineRoomCode) {
         stopOnlinePolling();
         return;
       }
-      const res = await pollOnlineDuelRoom(vc.onlineRoomCode);
-      if (res.ok && res.room && res.room.seq !== vc.onlineSeq) {
+      const pollSide = vc.mode === 'online' ? vc.onlineSide : '';
+      const res = await pollOnlineDuelRoom(vc.onlineRoomCode, pollSide);
+      if (isBroadcastingOnlineMove) return;
+      if (res.expired && vc.onlineRoomCode) {
+        const expiredCode = vc.onlineRoomCode;
+        stopOnlinePolling();
+        writeSavedOnlineDuelCode('');
+        vc.onlineRoomCode = '';
+        vc.onlineRoomData = null;
+        vc.premove = null;
+        rerenderBoardOnly();
+        ctx.showChessToast(
+          `⏰ Room ${expiredCode} closed automatically due to inactivity.`,
+          'info',
+        );
+        return;
+      }
+      if (res.ok && res.room && res.room.seq > vc.onlineSeq) {
         syncLocalStateFromRoom(res.room, true);
       }
-    }, 1100);
+    }, 1050);
   };
 
   const broadcastLocalMoveToOnlineRoom = async () => {
     const vc = getVc();
     if (vc.mode !== 'online' || !vc.onlineRoomCode) return;
-    const res = await pushOnlineDuelMove({
-      roomCode: vc.onlineRoomCode,
-      expectedSeq: vc.onlineSeq,
-      board: vc.board,
-      turn: vc.turn,
-      castling: vc.castling,
-      enPassant: vc.enPassant,
-      halfMoveClock: vc.halfMoveClock,
-      fullMoveNumber: vc.fullMoveNumber,
-      lastMove: vc.lastMove,
-      moveLog: vc.moveLog,
-      capturedByWhite: vc.capturedByWhite,
-      capturedByBlack: vc.capturedByBlack,
-      whiteTimeSecs: vc.whiteTimeSecs,
-      blackTimeSecs: vc.blackTimeSecs,
-      status: vc.status,
-      winner: vc.winner,
-      drawOfferBy: null,
-    });
-    if (res.ok && res.room) {
-      vc.onlineSeq = res.room.seq;
-      vc.onlineRoomData = res.room;
-    } else if (res.conflict && res.room) {
-      syncLocalStateFromRoom(res.room, true);
+    isBroadcastingOnlineMove = true;
+    try {
+      const res = await pushOnlineDuelMove({
+        roomCode: vc.onlineRoomCode,
+        expectedSeq: vc.onlineSeq,
+        board: vc.board,
+        turn: vc.turn,
+        castling: vc.castling,
+        enPassant: vc.enPassant,
+        halfMoveClock: vc.halfMoveClock,
+        fullMoveNumber: vc.fullMoveNumber,
+        lastMove: vc.lastMove,
+        moveLog: vc.moveLog,
+        capturedByWhite: vc.capturedByWhite,
+        capturedByBlack: vc.capturedByBlack,
+        whiteTimeSecs: vc.whiteTimeSecs,
+        blackTimeSecs: vc.blackTimeSecs,
+        status: vc.status,
+        winner: vc.winner,
+        drawOfferBy: null,
+      });
+      if (res.ok && res.room) {
+        vc.onlineSeq = res.room.seq;
+        vc.onlineRoomData = res.room;
+      } else if (res.conflict && res.room) {
+        syncLocalStateFromRoom(res.room, true);
+      }
+    } finally {
+      isBroadcastingOnlineMove = false;
     }
   };
 
@@ -2893,10 +3422,33 @@ export function registerVirtualChessHandlers(ctx) {
         }
         unlockedHousePt = evaluateGameEndPracticeXp();
       }
+
+      // If pupil queued a Pre-Move while the Bot was thinking, execute it right away!
+      let needNextAiReply = false;
+      if (
+        currentVc.status === 'playing' &&
+        currentVc.turn === currentVc.humanSide &&
+        currentVc.premove
+      ) {
+        const pmRes = tryExecuteQueuedPremove(currentVc);
+        if (pmRes.executed) {
+          unlockedHousePt = evaluateGameEndPracticeXp() || unlockedHousePt;
+          if (currentVc.status === 'playing' && currentVc.turn !== currentVc.humanSide) {
+            currentVc.aiThinking = true;
+            needNextAiReply = true;
+          }
+        } else if (pmRes.cancelledIllegal) {
+          ctx.showChessToast('⚠️ Pre-move cancelled — no longer legal.', 'info');
+        }
+      }
+
       if (unlockedHousePt) {
         ctx.renderChessHubView();
       } else {
         rerenderBoardOnly(true);
+      }
+      if (needNextAiReply) {
+        maybeScheduleAiReply(true);
       }
     }, 240);
   };
@@ -2999,7 +3551,17 @@ export function registerVirtualChessHandlers(ctx) {
     const legal = getLegalMovesFrom(vc, fromR, fromC).filter(
       (m) => m.toR === toR && m.toC === toC,
     );
-    if (legal.length === 0) return false;
+    if (legal.length === 0) {
+      // Explain clearly when an attempted move is illegal because the King is in Check (or pinned)!
+      const movingPiece = vc.board[fromR]?.[fromC];
+      if (movingPiece && movingPiece !== '.' && sideOf(movingPiece) === vc.turn) {
+        if (isSideInCheck(vc.board, vc.turn)) {
+          vc.illegalCheckToastAt = Date.now();
+          playClubSound('wrong');
+        }
+      }
+      return false;
+    }
 
     // Daily Tactical Puzzle check!
     if (vc.mode === 'daily') {
@@ -3086,7 +3648,47 @@ export function registerVirtualChessHandlers(ctx) {
     return true;
   };
 
-  // Right-click arrow & square highlight handlers (Windows mouse/trackpad)
+  const queuePremoveIfValid = (vc, premoveSide, fromR, fromC, toR, toC) => {
+    const validTargets = getPremoveTargetsFrom(vc.board, fromR, fromC, premoveSide, vc.castling);
+    const hit = validTargets.find((m) => m.toR === toR && m.toC === toC);
+    if (!hit) return false;
+    const movingPiece = vc.board[fromR]?.[fromC];
+    const promoRank = premoveSide === 'w' ? 0 : 7;
+    const isPromo = movingPiece && movingPiece.toLowerCase() === 'p' && toR === promoRank;
+    vc.premove = {
+      fromR,
+      fromC,
+      toR,
+      toC,
+      promotion: isPromo ? 'q' : null,
+    };
+    vc.selected = null;
+    playClubSound('premove');
+    return true;
+  };
+
+  window.cancelVirtualPremove = function () {
+    const vc = getVc();
+    vc.premove = null;
+    vc.selected = null;
+    rerenderBoardOnly();
+  };
+
+  window.setPremovePromotion = function (promoChar) {
+    const vc = getVc();
+    if (vc.premove && ['q', 'r', 'b', 'n'].includes(promoChar)) {
+      vc.premove.promotion = promoChar;
+      rerenderBoardOnly();
+    }
+  };
+
+  window.toggleVirtualEndOverlay = function (hide) {
+    const vc = getVc();
+    vc.hideEndOverlay = typeof hide === 'boolean' ? hide : !vc.hideEndOverlay;
+    rerenderBoardOnly();
+  };
+
+  // Right-click arrow, square highlight & Pre-Move cancel handlers (Windows mouse/trackpad)
   window.handleVirtualRightDown = function (e, r, c) {
     if (e && e.button === 2) {
       e.preventDefault();
@@ -3101,6 +3703,12 @@ export function registerVirtualChessHandlers(ctx) {
     const [sr, sc] = rightMouseDragStart;
     rightMouseDragStart = null;
     if (sr === r && sc === c) {
+      if (vc.premove) {
+        vc.premove = null;
+        vc.selected = null;
+        rerenderBoardOnly();
+        return;
+      }
       const sq = sqName(r, c);
       const list = vc.highlightedSquares || [];
       vc.highlightedSquares = list.includes(sq)
@@ -3133,16 +3741,62 @@ export function registerVirtualChessHandlers(ctx) {
       rerenderBoardOnly();
       return;
     }
-    if (vc.status !== 'playing' || vc.aiThinking || vc.pendingPromotion) return;
+    if (vc.status !== 'playing' || vc.pendingPromotion) return;
+
+    const tappedPiece = vc.board[r][c];
+    const tappedSide = sideOf(tappedPiece);
+    const premoveSide = getMyPremoveSide(vc);
+
+    // PRE-MOVE INTERACTION WINDOW (Opponent's Turn in Live Duel or Bot Thinking)
+    if (premoveSide) {
+      if (!vc.selected) {
+        if (vc.premove) {
+          const isClickedPremoveSq =
+            (vc.premove.fromR === r && vc.premove.fromC === c) ||
+            (vc.premove.toR === r && vc.premove.toC === c);
+          vc.premove = null;
+          if (!isClickedPremoveSq && tappedSide === premoveSide) {
+            vc.selected = [r, c];
+          }
+          rerenderBoardOnly();
+          return;
+        }
+        if (tappedSide === premoveSide) {
+          vc.selected = [r, c];
+          rerenderBoardOnly();
+        }
+        return;
+      }
+
+      const [selR, selC] = vc.selected;
+      if (selR === r && selC === c) {
+        vc.selected = null;
+        rerenderBoardOnly();
+        return;
+      }
+
+      if (queuePremoveIfValid(vc, premoveSide, selR, selC, r, c)) {
+        rerenderBoardOnly();
+        return;
+      }
+
+      if (tappedSide === premoveSide) {
+        vc.selected = [r, c];
+      } else {
+        vc.selected = null;
+        vc.premove = null;
+      }
+      rerenderBoardOnly();
+      return;
+    }
+
+    if (vc.aiThinking) return;
     if (vc.mode === 'ai' && vc.turn !== vc.humanSide) return;
     if (
       vc.mode === 'online' &&
       (vc.onlineRoomData?.status !== 'playing' || vc.turn !== vc.onlineSide)
     )
       return;
-
-    const tappedPiece = vc.board[r][c];
-    const tappedSide = sideOf(tappedPiece);
 
     if (!vc.selected) {
       if (tappedSide === vc.turn) {
@@ -3173,9 +3827,16 @@ export function registerVirtualChessHandlers(ctx) {
 
   window.handleVirtualDragStart = function (e, r, c) {
     const vc = getVc();
-    if (vc.mode === 'spectate' || vc.status !== 'playing' || vc.aiThinking || vc.replayPlyIndex !== null) return;
-    if (sideOf(vc.board[r][c]) !== vc.turn) return;
-    if (vc.mode === 'online' && vc.turn !== vc.onlineSide) return;
+    if (vc.mode === 'spectate' || vc.status !== 'playing' || vc.replayPlyIndex !== null || vc.pendingPromotion) return;
+    const premoveSide = getMyPremoveSide(vc);
+    const pieceSide = sideOf(vc.board[r][c]);
+    if (premoveSide) {
+      if (pieceSide !== premoveSide) return;
+    } else {
+      if (vc.aiThinking || pieceSide !== vc.turn) return;
+      if (vc.mode === 'online' && vc.turn !== vc.onlineSide) return;
+      if (vc.mode === 'ai' && vc.turn !== vc.humanSide) return;
+    }
     if (e && e.dataTransfer) {
       e.dataTransfer.setData('text/plain', JSON.stringify({ r, c }));
     }
@@ -3199,6 +3860,14 @@ export function registerVirtualChessHandlers(ctx) {
       if (!raw) return;
       const { r: fromR, c: fromC } = JSON.parse(raw);
       if (fromR === toR && fromC === toC) return;
+      const premoveSide = getMyPremoveSide(vc);
+      if (premoveSide) {
+        if (!queuePremoveIfValid(vc, premoveSide, fromR, fromC, toR, toC)) {
+          vc.selected = null;
+        }
+        rerenderBoardOnly();
+        return;
+      }
       if (!attemptHumanMove(fromR, fromC, toR, toC)) {
         vc.selected = null;
         rerenderBoardOnly();
@@ -3433,12 +4102,22 @@ export function registerVirtualChessHandlers(ctx) {
   };
 
   window.leaveLiveOnlineDuel = function () {
+    const vc = getVc();
+    const prevCode = vc.onlineRoomCode;
+    const prevSide = vc.onlineSide || 'w';
+    const wasActiveOrWaiting =
+      prevCode &&
+      (vc.onlineRoomData?.status === 'waiting' ||
+        (vc.onlineRoomData?.status === 'playing' && vc.status === 'playing'));
     stopOnlinePolling();
     writeSavedOnlineDuelCode('');
-    const vc = getVc();
+    if (wasActiveOrWaiting) {
+      leaveOnlineDuelRoom({ roomCode: prevCode, side: prevSide });
+    }
     vc.onlineRoomCode = '';
     vc.onlineRoomData = null;
     vc.onlineError = '';
+    vc.premove = null;
     window.startNewVirtualGame();
   };
 
@@ -3551,11 +4230,21 @@ export function registerVirtualChessHandlers(ctx) {
   window.setVirtualChessMode = function (mode) {
     const vc = getVc();
     if (vc.mode === mode) return;
+    if (
+      vc.mode === 'online' &&
+      vc.onlineRoomCode &&
+      (vc.onlineRoomData?.status === 'waiting' ||
+        (vc.onlineRoomData?.status === 'playing' && vc.status === 'playing'))
+    ) {
+      leaveOnlineDuelRoom({ roomCode: vc.onlineRoomCode, side: vc.onlineSide || 'w' });
+      writeSavedOnlineDuelCode('');
+    }
     stopOnlinePolling();
     vc.mode = mode;
     vc.onlineRoomCode = '';
     vc.onlineRoomData = null;
     vc.onlineError = '';
+    vc.premove = null;
     if (mode === 'daily') {
       const todayObj = getTodayDailyPuzzle();
       loadDailyPuzzleIntoBoard(todayObj.index);
@@ -3706,9 +4395,11 @@ export function registerVirtualChessHandlers(ctx) {
     }
     restoreSnap(snap);
     vc.selected = null;
+    vc.premove = null;
     vc.hintMove = null;
     vc.pendingPromotion = null;
     vc.confirmAction = null;
+    vc.hideEndOverlay = false;
     vc.aiThinking = false;
     vc.gameReview = null;
     vc.replayPlyIndex = null;
@@ -3794,12 +4485,16 @@ export function registerVirtualChessHandlers(ctx) {
       vc.status = 'resigned';
       vc.winner = vc.turn === 'w' ? 'b' : 'w';
       vc.clockActive = false;
+      vc.premove = null;
+      vc.hideEndOverlay = false;
       playClubSound('win');
     } else if (act === 'draw') {
       vc.status = 'draw_agreed';
       vc.winner = 'draw';
       vc.clockActive = false;
-      playClubSound('bounty');
+      vc.premove = null;
+      vc.hideEndOverlay = false;
+      playClubSound('draw');
     }
     const unlocked = evaluateGameEndPracticeXp();
     if (unlocked) ctx.renderChessHubView();
