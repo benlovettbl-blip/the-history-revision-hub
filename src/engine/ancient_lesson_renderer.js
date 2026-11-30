@@ -87,16 +87,16 @@ function formatNarrativeProseHtml(rawText, vocabList = []) {
           const term = String(v?.term || '').trim();
           if (term.length < 4) continue;
           const escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-          const rx = new RegExp(`(?<!<[^>]*?)\\b(${escapedTerm})\\b(?![^<]*?>)`, 'i');
-          if (rx.test(html)) {
+          const rx = new RegExp(`(<[^>]+>)|\\b(${escapedTerm})\\b`, 'gi');
+          let replacedOnce = false;
+          html = html.replace(rx, (full, tagMatch, wordMatch) => {
+            if (tagMatch || replacedOnce || !wordMatch) return full;
+            replacedOnce = true;
             const safeSpeak = term.replace(/'/g, "\\'");
             const pron = v.pronunciation || v.phonetic || '';
             const tip = esc(`${pron ? `[${pron}] ` : ''}${v.definition || ''}`);
-            html = html.replace(
-              rx,
-              `<span class="ocr-inline-term" tabindex="0" title="${tip}" onclick="window.ocrSpeakTerm && window.ocrSpeakTerm('${safeSpeak}')">$1<i class="fa-solid fa-volume-high ocr-term-audio-ico"></i></span>`,
-            );
-          }
+            return `<span class="ocr-inline-term" tabindex="0" title="${tip}" onclick="window.ocrSpeakTerm && window.ocrSpeakTerm('${safeSpeak}')">${wordMatch}<i class="fa-solid fa-volume-high ocr-term-audio-ico"></i></span>`;
+          });
         }
       }
       return `<p class="ocr-beat-para" data-para-idx="${idx}">${html}</p>`;

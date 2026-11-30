@@ -687,7 +687,7 @@ export function renderMobileHomeHeroHTML(units = []) {
           <span>${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : '30 Courses'} &middot; KS2&ndash;GCSE</span>
         </span>
       </div>
-      <button type="button" class="hh-gami-backup-btn" onclick="if(window.hhOpenProgressBackupModal){window.hhOpenProgressBackupModal();}else{import('/src/mobile_gamification.js').then(m=>m.openProgressBackupModal&&m.openProgressBackupModal());}" title="Copy or restore your progress backup code">
+      <button type="button" class="hh-gami-backup-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
         <i class="fa-solid fa-cloud-arrow-up"></i>
         <span>Backup</span>
       </button>
@@ -1332,19 +1332,22 @@ export function resumeLastVisitedLesson() {
         10,
       );
     } catch (e) {}
-    window.switchView('lessons', last.unitId, false, {
-      lessonIndex: last.lessonIndex,
-      skipScrollToTop: savedScroll > 60,
+    Promise.resolve(
+      window.switchView('lessons', last.unitId, false, {
+        lessonIndex: last.lessonIndex,
+        skipScrollToTop: savedScroll > 60,
+      }),
+    ).then(() => {
+      if (savedScroll > 60) {
+        setTimeout(() => {
+          try {
+            window.scrollTo({ top: savedScroll, left: 0, behavior: 'instant' });
+          } catch (e) {
+            window.scrollTo(0, savedScroll);
+          }
+        }, 80);
+      }
     });
-    if (savedScroll > 60) {
-      setTimeout(() => {
-        try {
-          window.scrollTo({ top: savedScroll, left: 0, behavior: 'instant' });
-        } catch (e) {
-          window.scrollTo(0, savedScroll);
-        }
-      }, 180);
-    }
     return;
   }
 
@@ -1699,4 +1702,10 @@ if (typeof window !== 'undefined') {
   window.hhDismissInstallBanner = dismissInstallBanner;
   window.hhTriggerAppInstall = triggerAppInstall;
   window.hhToggleMobileDarkMode = toggleMobileDarkMode;
+  window.hhOpenProgressBackupModal = async () => {
+    const mod = await import('./mobile_gamification.js');
+    if (typeof mod.openProgressBackupModal === 'function') {
+      return mod.openProgressBackupModal();
+    }
+  };
 }

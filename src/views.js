@@ -23,7 +23,6 @@ import { renderCoverSourcesHTML } from './cover_sources.js';
 import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
 import { renderUnitSynopsis } from './unit_synopses.js';
 import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
-import { renderLesson } from './engine/lesson_renderer.js'; // force-refresh
 import { getAssetUrl } from './engine/assets.js';
 import {
   renderHeroCurricularLaunchpad,
@@ -1906,7 +1905,7 @@ export async function renderLessonsView() {
     return;
   }
 
-  window.viewLessonDetail = function (index, targetStopId = null, skipPush = false) {
+  window.viewLessonDetail = async function (index, targetStopId = null, skipPush = false) {
     const lessonsList = data.lessons || data.subtopics;
     const sub = lessonsList[index];
     if (!sub) return;
@@ -2080,7 +2079,8 @@ export async function renderLessonsView() {
       </div>
     `;
 
-    // Call the legacy Netlify app's beautifully formatted lesson renderer!
+    // Call the lesson renderer on demand (pre-warmed after boot for instant tap response)
+    const { renderLesson } = await import('./engine/lesson_renderer.js');
     renderLesson(sub);
 
     // Attach draft preservation to student response boxes in this lesson
@@ -2193,7 +2193,7 @@ export async function renderLessonsView() {
       targetIndex = lessonsList.length - 1; // Seamlessly routes to Summative Assessment Masterclass (Lesson 6)
     }
     if (targetIndex >= 0 && targetIndex < lessonsList.length) {
-      window.viewLessonDetail(targetIndex, null, true);
+      await window.viewLessonDetail(targetIndex, null, true);
       return;
     }
   }

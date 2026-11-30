@@ -1,18 +1,8 @@
 import { appStore } from './store.js';
-import { renderLesson } from './lesson_renderer.js';
 import { renderKeyTopicLessonsHTML } from '../lesson_cards.js';
 import { renderCoverSourcesHTML } from '../cover_sources.js';
 import { renderUnitSynopsis } from '../unit_synopses.js';
 import { getAssetUrl } from './assets.js';
-import { renderExamPracticeZone } from '../exam_practice_zone.js';
-import { renderQuizZone } from '../quiz_zone.js';
-import {
-  sectionAGuide,
-  sectionBGuide,
-  middleEastGuide,
-  weimarGuide,
-  elizabethGuide,
-} from '../exam_guide_content.js';
 import { renderHeroCurricularLaunchpad } from './hero_launchpad.js';
 
 export function renderHomepage() {
@@ -284,10 +274,11 @@ export function renderHomepage() {
       const img = card.querySelector('.lesson-card-banner-img');
       if (img) img.style.transform = 'scale(1)';
     });
-    card.addEventListener('click', () => {
+    card.addEventListener('click', async () => {
       if (!card.hasAttribute('data-index')) return;
       const idx = parseInt(card.dataset.index);
       document.querySelectorAll('.lesson-link').forEach((l) => l.classList.remove('active'));
+      const { renderLesson } = await import('./lesson_renderer.js');
       renderLesson(appStore.state.activeUnitData.lessons[idx]);
       (document.getElementById('content-area') || window).scrollTo({ top: 0, behavior: 'smooth' });
     });
@@ -393,7 +384,7 @@ export function renderSidebar() {
       specLink.classList.add('active');
       const contentArea = document.getElementById('content-area');
       contentArea.innerHTML = '';
-      import('/src/spec_viewer.js').then((module) => {
+      import('../spec_viewer.js').then((module) => {
         module.initSpecViewer(contentArea, appStore.state.activeUnitData.specification_file);
       });
     };
@@ -456,12 +447,13 @@ export function renderSidebar() {
         : '✍️ Assessments & Exam Practice';
     examPracticeLink.style.marginTop = '15px';
     examPracticeLink.style.color = '#60a5fa'; // Blue-400
-    examPracticeLink.addEventListener('click', (e) => {
+    examPracticeLink.addEventListener('click', async (e) => {
       e.preventDefault();
       document.querySelectorAll('.lesson-link').forEach((l) => l.classList.remove('active'));
       examPracticeLink.classList.add('active');
       const contentArea = document.getElementById('content-area');
       contentArea.innerHTML = ''; // clear
+      const { renderExamPracticeZone } = await import('../exam_practice_zone.js');
       renderExamPracticeZone(contentArea, unitData);
       (document.getElementById('content-area') || window).scrollTo({ top: 0, behavior: 'smooth' });
     });
@@ -503,12 +495,13 @@ export function renderSidebar() {
     quizPackLink.style.marginTop = '15px';
     quizPackLink.style.color = '#34d399'; // Emerald-400
     quizPackLink.style.cursor = 'pointer';
-    quizPackLink.addEventListener('click', (e) => {
+    quizPackLink.addEventListener('click', async (e) => {
       e.preventDefault();
       document.querySelectorAll('.lesson-link').forEach((l) => l.classList.remove('active'));
       quizPackLink.classList.add('active');
       const contentArea = document.getElementById('content-area');
       contentArea.innerHTML = '';
+      const { renderQuizZone } = await import('../quiz_zone.js');
       renderQuizZone(contentArea, unitData);
       (document.getElementById('content-area') || window).scrollTo({ top: 0, behavior: 'smooth' });
     });
@@ -621,7 +614,14 @@ export function renderSidebar() {
   }
 }
 
-export function renderExamGuide() {
+export async function renderExamGuide() {
+  const {
+    sectionAGuide,
+    sectionBGuide,
+    middleEastGuide,
+    weimarGuide,
+    elizabethGuide,
+  } = await import('../exam_guide_content.js');
   const contentArea = document.getElementById('content-area');
   contentArea.innerHTML = '';
   const container = document.createElement('div');

@@ -813,11 +813,13 @@ export function parseMockSourceExtractToStimuli(rawExtract) {
     .replace(/https?:\/\/localhost:\d+\/images\//gi, '/images/')
     .trim();
 
-  // Split multi-item extracts across <hr>, dashed-border dividers, or sibling Source/Interpretation divs
+  // Split multi-item extracts across <hr>, dashed-border dividers, or sibling Source/Interpretation divs (Safari 14+ safe: no regex lookbehind)
   const rawSegments = cleaned
-    .split(
-      /<hr\b[^>]*>|(?=<div[^>]*border-top:\s*1px\s+dashed[^>]*>)|(?<=<\/div>)\s*(?=<div[^>]*>\s*<div[^>]*>\s*(?:<strong>)?\s*(?:Source\s+[A-E]|Interpretation\s+[12])\b)/i,
+    .replace(
+      /<\/div>\s*(?=<div[^>]*>\s*<div[^>]*>\s*(?:<strong>)?\s*(?:Source\s+[A-E]|Interpretation\s+[12])\b)/gi,
+      '</div><!--HH_SEG_SPLIT-->',
     )
+    .split(/<hr\b[^>]*>|<!--HH_SEG_SPLIT-->|(?=<div[^>]*border-top:\s*1px\s+dashed[^>]*>)/i)
     .map((seg) => seg.trim())
     .filter(Boolean);
 

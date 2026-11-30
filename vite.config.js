@@ -924,6 +924,8 @@ export default defineConfig({
     directPdfServePlugin(),
   ],
   build: {
+    target: ['es2020', 'safari14'],
+    cssTarget: 'safari14',
     outDir: 'dist',
     emptyOutDir: true,
     chunkSizeWarningLimit: 500,
@@ -940,8 +942,18 @@ export default defineConfig({
               priority: 100,
             },
             {
+              name: 'core-boot-utils',
+              test: /(?:src[\\/](?:state|storage)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:staff_auth|ios_audio_unlock|source_tour_engine|events))\.js/,
+              priority: 98,
+            },
+            {
+              name: 'unit-home-cards',
+              test: /src[\\/](?:cover_sources|lesson_cards|unit_synopses)\.js/,
+              priority: 97,
+            },
+            {
               name: 'shared-runtime',
-              test: /(?:src[\\/]data[\\/](?:unit_resources_catalog|seo_routes|iconic_lesson_visuals)|src[\\/]engine[\\/](?:workbook_page_map|speech|video_utils|store|assets|share_utils)|src[\\/]data_parser)\.js/,
+              test: /(?:src[\\/]data[\\/](?:unit_resources_catalog|seo_routes|iconic_lesson_visuals)|src[\\/]engine[\\/](?:workbook_page_map|speech|video_utils|store|assets|share_utils|hero_launchpad)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
               priority: 95,
             },
             {
@@ -1041,7 +1053,7 @@ export default defineConfig({
             },
             {
               name: 'lesson-modes',
-              test: /src[\\/]engine[\\/](ancient_lesson_renderer|laptop_mode|hero_launchpad)\.js/,
+              test: /src[\\/]engine[\\/](ancient_lesson_renderer|laptop_mode)\.js/,
               priority: 42,
             },
             {
@@ -1056,7 +1068,7 @@ export default defineConfig({
             },
             {
               name: 'ui-modals-tools',
-              test: /src[\\/](engine[\\/](modals|share_utils)|keyword_search|diagnostic_benchmark|cme_theater_map)\.js/,
+              test: /src[\\/](engine[\\/](modals|share_utils)|keyword_search|diagnostic_benchmark)\.js/,
               priority: 20,
             },
           ],

@@ -111,7 +111,8 @@ export async function tlabPoll(roomCode) {
 function splitIntoClauses(extractText) {
   const clean = String(extractText || '').replace(/\s+/g, ' ').trim();
   const rawParts = clean
-    .split(/(?<=[.?!;…])\s+/)
+    .replace(/([.?!;…])\s+/g, '$1\u0000')
+    .split('\u0000')
     .map((s) => s.trim())
     .filter(Boolean);
   return rawParts.length >= 2 ? rawParts.slice(0, 5) : [clean];

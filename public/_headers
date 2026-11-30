@@ -39,6 +39,21 @@
 /gcse-american-west-1835-1895*
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 
+/gcse-migrants-in-britain-notting-hill*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/gcse-henry-viii-and-his-ministers-1509-1540*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/aqa-gcse-germany-1890-1945*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/aqa-gcse-conflict-interwar-1918-1939*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
+/reading/*
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+
 /ocr-persian-empire*
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 

@@ -839,10 +839,14 @@ export function searchCurriculum(
       (urlParams.get('locked') === 'true' ||
         urlParams.get('mode') === 'pupil' ||
         urlParams.get('safeguard') === 'true');
+    let hasKs2SessionPortal = false;
+    try {
+      hasKs2SessionPortal =
+        typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks2';
+    } catch (_) {}
     const isKs2PortalActive =
       isLocked &&
-      ((typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks2') ||
-        (urlParams && urlParams.get('portal') === 'ks2'));
+      (hasKs2SessionPortal || (urlParams && urlParams.get('portal') === 'ks2'));
     if (isKs2PortalActive && item.stageBadge !== 'Key Stage 2') {
       continue;
     }

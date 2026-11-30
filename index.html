@@ -25,6 +25,51 @@
     <script>
       // Prevent flash of prerendered SEO course word-list & unstyled curtain before style.css loads
       document.documentElement.classList.add('hh-js-boot');
+
+      // Safari "Block All Cookies" / Quota-Restricted iOS WebView Fallback:
+      // Installs a clean in-memory Storage shim ONLY if native localStorage/sessionStorage throws SecurityError or QuotaExceededError.
+      (function () {
+        function createMemoryStorage() {
+          var store = Object.create(null);
+          return {
+            get length() {
+              return Object.keys(store).length;
+            },
+            key: function (i) {
+              return Object.keys(store)[i] || null;
+            },
+            getItem: function (k) {
+              return Object.prototype.hasOwnProperty.call(store, k) ? store[k] : null;
+            },
+            setItem: function (k, v) {
+              store[String(k)] = String(v);
+            },
+            removeItem: function (k) {
+              delete store[k];
+            },
+            clear: function () {
+              store = Object.create(null);
+            },
+          };
+        }
+        ['localStorage', 'sessionStorage'].forEach(function (prop) {
+          try {
+            var s = window[prop];
+            if (!s) throw new Error('unavailable');
+            var probe = '__hh_ios_probe__';
+            s.setItem(probe, '1');
+            s.removeItem(probe);
+          } catch (e) {
+            try {
+              Object.defineProperty(window, prop, {
+                value: createMemoryStorage(),
+                configurable: true,
+                writable: true,
+              });
+            } catch (_) {}
+          }
+        });
+      })();
     </script>
     <style>
       .hh-js-boot .seo-prerender-directory,
@@ -56,9 +101,9 @@
     <script>
       // Immediate One-Time GDPR Cache, Storage, and Service Worker Purge
       (function () {
-        var PURGE_KEY = 'history_hub_gdpr_cache_purged_v2';
-        if (!localStorage.getItem(PURGE_KEY)) {
-          try {
+        try {
+          var PURGE_KEY = 'history_hub_gdpr_cache_purged_v2';
+          if (!localStorage.getItem(PURGE_KEY)) {
             // a) Clear all Service Worker Cache Storage
             if (typeof caches !== 'undefined' && caches.keys) {
               caches.keys().then(function (keys) {
@@ -117,9 +162,9 @@
             console.log(
               '🔒 [GDPR Compliance] Complete client cache and historical leaderboard scrub executed.',
             );
-          } catch (err) {
-            console.warn('[GDPR Compliance] Cache purge error:', err);
           }
+        } catch (err) {
+          console.warn('[GDPR Compliance] Cache purge error:', err);
         }
       })();
 

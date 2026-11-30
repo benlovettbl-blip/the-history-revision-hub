@@ -317,7 +317,10 @@ export function getFactSplit(q) {
 
   // Fallback heuristic: Split by first sentence or major clause
   const exp = q.explanation || "";
-  let sentences = exp.split(/(?<=[.!?]['"]?)\s+/).filter(Boolean);
+  let sentences = exp
+    .replace(/([.!?]['"]?)\s+/g, '$1\u0000')
+    .split('\u0000')
+    .filter(Boolean);
   let context = "";
   let significance = "";
 

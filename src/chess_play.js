@@ -2284,6 +2284,8 @@ function renderVirtualChessInner(chessState) {
         }
         .vc-select-input {
           font-size: 16px !important;
+          max-width: 100% !important;
+          box-sizing: border-box !important;
         }
       }
     </style>
@@ -2292,9 +2294,9 @@ function renderVirtualChessInner(chessState) {
       
       <!-- Club Member Nickname Tap-In & Practice XP Bar -->
       <div style="background: ${tappedPupil ? 'linear-gradient(135deg, #f8fafc 0%, #f0f9ff 100%)' : '#f8fafc'}; border: 1.5px solid ${tappedHouse ? tappedHouse.borderColor : '#e2e8f0'}; border-radius: 10px; padding: 7px 12px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; max-width: 100%;">
           <span style="font-size: 0.76rem; font-weight: 800; color: #334155;">👤 Club Member Tap-In:</span>
-          <select class="vc-select-input" onchange="window.setTappedInPupil(this.value)" style="padding: 5px 10px; border-radius: 8px; border: 1.5px solid ${tappedPupil ? '#0284c7' : '#cbd5e1'}; background: #ffffff; font-size: 0.82rem; font-weight: 800; color: #0f172a; cursor: pointer;">
+          <select class="vc-select-input" onchange="window.setTappedInPupil(this.value)" style="padding: 5px 10px; border-radius: 8px; border: 1.5px solid ${tappedPupil ? '#0284c7' : '#cbd5e1'}; background: #ffffff; font-size: 0.82rem; font-weight: 800; color: #0f172a; cursor: pointer; max-width: 100%; min-width: 0; text-overflow: ellipsis;">
             <option value="">-- Play as Guest (Tap In to Earn XP!) --</option>
             ${players
               .map((p) => {
