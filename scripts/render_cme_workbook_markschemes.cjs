@@ -142,17 +142,18 @@ function renderColdMiniMockKeySection(booklet) {
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Page ${mmLeft} &bull; Question 1: Explain Two Consequences [8 Marks — 2 &times; 4m]</span>
-          <span class="tariff-chip">Mark Each Consequence Independently out of 4</span>
+          <span>Page ${mmLeft} &bull; Question 1(a) &amp; 1(b): Explain One Consequence Each [8 Marks — 2 &times; 4m]</span>
+          <span class="tariff-chip">Mark 1(a) &amp; 1(b) Independently out of 4</span>
         </div>
-        <div class="stem-line">${mm.q1.stem}</div>
+        <div class="stem-line"><strong>1(a)</strong> ${mm.q1.stemA || mm.q1.stem}</div>
+        <div class="stem-line" style="margin-top: 4px;"><strong>1(b)</strong> ${mm.q1.stemB || mm.q1.stem}</div>
         <div class="clue-box">
-          <strong>Pearson Edexcel Paper 2 Q1 Marking Rule:</strong> Mark <em>Consequence 1</em> (0–4 marks) and <em>Consequence 2</em> (0–4 marks) separately. Level 1 (1–2m): Simple/general statement • Level 2 (3–4m): Specific factual detail + explained causal outcome.
+          <strong>Pearson Edexcel 2025+ Paper 2 Q1 Marking Rule:</strong> Mark <em>1(a)</em> (0–4 marks) and <em>1(b)</em> (0–4 marks) separately. Level 1 (1–2m): Simple/general statement • Level 2 (3–4m): Specific factual detail + explained causal outcome.
         </div>
         <div class="model-box">
-          <div class="wagoll-label">Consequence 1 — Grade 9 Model Answer (4 / 4 Marks):</div>
+          <div class="wagoll-label">Question 1(a) — Grade 9 Model Answer (4 / 4 Marks):</div>
           ${formatProseHtml(mm.q1.wagoll1)}
-          <div class="wagoll-label" style="margin-top: 10px;">Consequence 2 — Grade 9 Model Answer (4 / 4 Marks):</div>
+          <div class="wagoll-label" style="margin-top: 10px;">Question 1(b) — Grade 9 Model Answer (4 / 4 Marks):</div>
           ${formatProseHtml(mm.q1.wagoll2)}
         </div>
       </div>
@@ -349,22 +350,19 @@ function buildStandaloneMiniMockQpHtml(booklet) {
       <span style="font-size: 0.85rem; font-weight: 900;">25 Minutes &bull; Total Score: _____ / 16</span>
     </div>
     <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.35rem; margin: 0 0 14px 0;">${mm.title}</h1>
-    <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.08rem; font-weight: 800; margin-bottom: 14px;">
-      1 &nbsp;${mm.q1.stem}
-    </div>
 
     <div style="border: 1.5px solid #000000; border-radius: 4px; padding: 12px 16px; margin-bottom: 16px;">
-      <div style="display: flex; justify-content: space-between; font-weight: 900; font-size: 0.88rem; margin-bottom: 6px;">
-        <span>CONSEQUENCE 1:</span>
-        <span>Mark: _____ / 4</span>
+      <div style="display: flex; justify-content: space-between; font-weight: 900; font-size: 0.92rem; margin-bottom: 6px; gap: 10px;">
+        <span>1 (a) &nbsp;${mm.q1.stemA || mm.q1.stem}</span>
+        <span style="white-space: nowrap;">Mark: _____ / 4</span>
       </div>
       ${'<div class="line"></div>'.repeat(8)}
     </div>
 
     <div style="border: 1.5px solid #000000; border-radius: 4px; padding: 12px 16px;">
-      <div style="display: flex; justify-content: space-between; font-weight: 900; font-size: 0.88rem; margin-bottom: 6px;">
-        <span>CONSEQUENCE 2:</span>
-        <span>Mark: _____ / 4</span>
+      <div style="display: flex; justify-content: space-between; font-weight: 900; font-size: 0.92rem; margin-bottom: 6px; gap: 10px;">
+        <span>1 (b) &nbsp;${mm.q1.stemB || mm.q1.stem}</span>
+        <span style="white-space: nowrap;">Mark: _____ / 4</span>
       </div>
       ${'<div class="line"></div>'.repeat(8)}
     </div>

@@ -407,15 +407,16 @@ const CME_BOOKLETS = {
       totalMarks: 16,
       timeMinutes: 25,
       q1: {
-        stem: 'Explain two consequences of Israel passing the Law of Return (1950). [8 marks]',
+        stemA: 'Explain one consequence of Israel passing the Law of Return (1950). [4 marks]',
+        stemB: 'Explain one consequence of Britain’s decision to hand Palestine over to the United Nations (1947). [4 marks]',
         consequence1Model:
           'One consequence of the Law of Return (July 1950) was a rapid demographic surge that more than doubled Israel’s Jewish population within four years. By granting every Jewish person worldwide the legal right to settle in Israel with immediate citizenship and organising airlifts such as Operation Magic Carpet from Yemen and Iraq, Israel’s population grew from 650,000 to over 1.4 million by 1952. This secured Israel’s Jewish majority and expanded manpower for frontier settlements and the reserve IDF.',
         consequence2Model:
-          'A second consequence was severe economic strain and housing shortages that made Israel heavily reliant on American financial aid. Absorbing hundreds of thousands of penniless Holocaust survivors and diaspora refugees forced the Israeli government to impose food rationing and house newcomers in crowded tented transit camps (ma’abarot). To prevent economic collapse while defending hostile borders, Israel depended on a $100 million US Export-Import Bank loan and private fundraising from American Jewish communities.',
+          'One consequence of Britain handing Palestine to the UN in February 1947 was the UN Partition Plan (Resolution 181, November 1947), which proposed dividing the land into separate Jewish and Arab states. While Zionist leaders accepted the plan as international recognition of statehood, Palestinian Arabs and neighbouring Arab states rejected partition as unfair, sparking fierce communal fighting and the 1948–49 Arab–Israeli War as soon as Britain withdrew.',
         wagoll1:
           'One consequence of the Law of Return (July 1950) was a rapid demographic surge that more than doubled Israel’s Jewish population within four years. By granting every Jewish person worldwide the legal right to settle in Israel with immediate citizenship and organising airlifts such as Operation Magic Carpet from Yemen and Iraq, Israel’s population grew from 650,000 to over 1.4 million by 1952. This secured Israel’s Jewish majority and expanded manpower for frontier settlements and the reserve IDF.',
         wagoll2:
-          'A second consequence was severe economic strain and housing shortages that made Israel heavily reliant on American financial aid. Absorbing hundreds of thousands of penniless Holocaust survivors and diaspora refugees forced the Israeli government to impose food rationing and house newcomers in crowded tented transit camps (ma’abarot). To prevent economic collapse while defending hostile borders, Israel depended on a $100 million US Export-Import Bank loan and private fundraising from American Jewish communities.',
+          'One consequence of Britain handing Palestine to the UN in February 1947 was the UN Partition Plan (Resolution 181, November 1947), which proposed dividing the land into separate Jewish and Arab states. While Zionist leaders accepted the plan as international recognition of statehood, Palestinian Arabs and neighbouring Arab states rejected partition as unfair, sparking fierce communal fighting and the 1948–49 Arab–Israeli War as soon as Britain withdrew.',
       },
       extended: {
         type: 'importance_8',
@@ -990,15 +991,16 @@ const CME_BOOKLETS = {
       totalMarks: 16,
       timeMinutes: 25,
       q1: {
-        stem: 'Explain two consequences of the PFLP airplane hijacks of 1970. [8 marks]',
+        stemA: 'Explain one consequence of the PFLP airplane hijacks of 1970. [4 marks]',
+        stemB: 'Explain one consequence of the OPEC oil embargo during the Yom Kippur War (1973). [4 marks]',
         consequence1Model:
           'One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.',
         consequence2Model:
-          'A second consequence was worldwide television publicity for the Palestinian cause combined with tougher international counter-terrorism security. Holding over 300 civilian hostages forced Western governments to negotiate prisoner releases and thrust Palestinian grievances onto global news broadcasts. At the same time, hijacking civilian airliners alienated Western governments and reinforced American backing for King Hussein and Israel against militant Palestinian factions.',
+          'One consequence of the October 1973 OPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
         wagoll1:
           'One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.',
         wagoll2:
-          'A second consequence was worldwide television publicity for the Palestinian cause combined with tougher international counter-terrorism security. Holding over 300 civilian hostages forced Western governments to negotiate prisoner releases and thrust Palestinian grievances onto global news broadcasts. At the same time, hijacking civilian airliners alienated Western governments and reinforced American backing for King Hussein and Israel against militant Palestinian factions.',
+          'One consequence of the October 1973 OPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
       },
       extended: {
         type: 'importance_8',
@@ -1582,9 +1584,10 @@ const CME_BOOKLETS = {
     "miniMock": {
       "title": "Key Topic 3 Assessment: Attempts at a Solution, 1974–95",
       "q1": {
-        "stem": "Explain two consequences of US involvement in the Gulf War (1991). [8 marks]",
-        "wagoll1": "One major consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states such as Saudi Arabia and Kuwait cut off millions of dollars in funding to the PLO, leaving a bankrupt Arafat needing a diplomatic breakthrough at Madrid and Oslo.",
-        "wagoll2": "A second consequence was unmatched American authority across the Middle East that enabled Washington to convene the October 1991 Madrid Peace Conference. Having led a victorious international coalition as the Cold War ended, President George H. W. Bush and Secretary of State James Baker brought Israeli, Syrian, Lebanese, and Jordanian-Palestinian delegations into direct face-to-face peace talks for the first time."
+        "stemA": "Explain one consequence of US involvement in the Gulf War (1991). [4 marks]",
+        "stemB": "Explain one consequence of Israel’s invasion of Lebanon (1982). [4 marks]",
+        "wagoll1": "One consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states cut off millions of dollars in funding to the PLO, leaving a weakened Arafat needing a diplomatic breakthrough at Madrid and Oslo.",
+        "wagoll2": "One consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the evacuation of Yasser Arafat and 14,000 PLO fighters from West Beirut across the Mediterranean to distant Tunis. Although this ended PLO rocket raids from southern Lebanon, fierce global outrage over the Sabra and Shatila massacres forced Ariel Sharon to resign and saw Hezbollah emerge against Israel’s southern buffer zone."
       },
       "extended": {
         "type": "importance_8",

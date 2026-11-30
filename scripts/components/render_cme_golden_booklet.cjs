@@ -626,22 +626,14 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
         </div>
       </div>
 
-      <!-- Real-Exam Question 1: Explain TWO consequences [8 marks] -->
-      <div style="margin-bottom: 4px; flex-shrink: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.6pt; font-weight: 900; color: ${isKt3Colour ? '#0f284e' : '#000000'}; line-height: 1.2;">
-            <strong>1</strong> &nbsp;${mm.q1.stem}
-          </div>
-        </div>
-      </div>
-
+      <!-- Real-Exam Question 1(a) & 1(b): Explain ONE consequence each [2 x 4 = 8 marks] -->
       <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 6px; margin-bottom: 3px;">
         <div style="flex: 1; min-height: 0; border: 1.3px solid ${isKt3Colour ? '#1e3a8a' : '#000000'}; ${isKt3Colour ? 'border-left: 3.5px solid #1e3a8a;' : ''} border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; flex-shrink: 0;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; color: ${isKt3Colour ? '#1e3a8a' : '#000000'};">
-              Consequence 1:
-            </strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid ${isKt3Colour ? '#1e3a8a' : '#000000'}; padding: 1px 6px; border-radius: 2px; background: ${isKt3Colour ? '#eff6ff' : '#f4f4f5'}; color: ${isKt3Colour ? '#0f284e' : '#000000'};">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 3px; flex-shrink: 0;">
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: ${isKt3Colour ? '#0f284e' : '#000000'}; line-height: 1.2;">
+              <strong>1 (a)</strong> &nbsp;${mm.q1.stemA || mm.q1.stem}
+            </div>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid ${isKt3Colour ? '#1e3a8a' : '#000000'}; padding: 1px 6px; border-radius: 2px; background: ${isKt3Colour ? '#eff6ff' : '#f4f4f5'}; color: ${isKt3Colour ? '#0f284e' : '#000000'}; white-space: nowrap; flex-shrink: 0;">
               Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4
             </span>
           </div>
@@ -649,11 +641,11 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
         </div>
 
         <div style="flex: 1; min-height: 0; border: 1.3px solid ${isKt3Colour ? '#1e3a8a' : '#000000'}; ${isKt3Colour ? 'border-left: 3.5px solid #1e3a8a;' : ''} border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; flex-shrink: 0;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; color: ${isKt3Colour ? '#1e3a8a' : '#000000'};">
-              Consequence 2:
-            </strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid ${isKt3Colour ? '#1e3a8a' : '#000000'}; padding: 1px 6px; border-radius: 2px; background: ${isKt3Colour ? '#eff6ff' : '#f4f4f5'}; color: ${isKt3Colour ? '#0f284e' : '#000000'};">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 3px; flex-shrink: 0;">
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: ${isKt3Colour ? '#0f284e' : '#000000'}; line-height: 1.2;">
+              <strong>1 (b)</strong> &nbsp;${mm.q1.stemB || mm.q1.stem}
+            </div>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid ${isKt3Colour ? '#1e3a8a' : '#000000'}; padding: 1px 6px; border-radius: 2px; background: ${isKt3Colour ? '#eff6ff' : '#f4f4f5'}; color: ${isKt3Colour ? '#0f284e' : '#000000'}; white-space: nowrap; flex-shrink: 0;">
               Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4
             </span>
           </div>

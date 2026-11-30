@@ -246,11 +246,11 @@ function renderStandardFrontCover({
       <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; flex-shrink: 0;">
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0284c7; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.6pt; color: #0f172a; text-transform: uppercase;">Q1 &bull; Two Consequences</strong>
+            <strong style="font-size: 6.6pt; color: #0f172a; text-transform: uppercase;">Q1(a) &amp; 1(b) &bull; Consequences</strong>
             <span style="font-size: 6.0pt; font-weight: 900; background: #e0f2fe; color: #0369a1; padding: 0.5px 4px; border-radius: 2px;">8m (2&times;4m)</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; color: #334155; line-height: 1.18;">
-            Two separate 4-mark consequences. State each consequence, give a specific date/fact, and explain what it led to (10 mins).
+            Two separate 4-mark questions on two different events. Explain one consequence for each using a date/fact and causal outcome (10 mins).
           </div>
         </div>
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0f766e; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
