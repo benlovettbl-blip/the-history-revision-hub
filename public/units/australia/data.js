@@ -1670,10 +1670,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One important reason why this happened was...",
-              "For example, specific evidence from the lesson shows...",
-              "This led to the outcome because...",
-              "A second key reason was..."
+              "One important reason was...",
+              "For example, ...",
+              "This mattered because...",
+              "Another key reason was..."
             ],
             "connective_bank": [
               "One key reason...",
@@ -3708,10 +3708,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "Source A is useful for this enquiry because it shows...",
-              "From my own knowledge, this is supported by...",
-              "Source B is also useful because its content and origin reveal...",
-              "Taken together, both sources help a historian understand..."
+              "Source A is useful because it shows...",
+              "This matches what we know about the time, when...",
+              "Source B is also useful because...",
+              "Taken together, both sources show..."
             ],
             "connective_bank": [
               "Source A shows...",
@@ -5559,9 +5559,9 @@ export default {
               }
             ],
             "sentence_starters": [
-              "First, the sequence of events began when...",
-              "This led directly to a key turning point when...",
-              "As a result, the final outcome was..."
+              "First, ...",
+              "This led to...",
+              "As a result, ..."
             ],
             "connective_bank": [
               "First, ...",
@@ -5637,10 +5637,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One reason this was important was that it...",
-              "For example, specific evidence from the lesson shows...",
-              "This mattered because it led to...",
-              "A second important impact was..."
+              "One reason this was important was...",
+              "For example, ...",
+              "As a result, ...",
+              "Another reason it mattered was..."
             ],
             "word_bank": [
               "Pemulwuy",
@@ -7541,10 +7541,9 @@ export default {
               }
             ],
             "sentence_starters": [
-              "Interpretations 1 and 2 differ because Interpretation 1 argues that...",
-              "For example, Interpretation 1 highlights...",
+              "Interpretation 1 argues that...",
               "In contrast, Interpretation 2 suggests that...",
-              "This is a clear difference because..."
+              "They disagree mainly over..."
             ],
             "word_bank": [
               "Henry Reynolds (1981)",
@@ -7599,10 +7598,9 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One key reason Interpretations 1 and 2 differ is their different focus or use of evidence...",
-              "Specifically, Interpretation 1 focuses on...",
-              "In contrast, Interpretation 2 emphasises...",
-              "As a result, the two historians reach different views because..."
+              "One reason the interpretations differ is...",
+              "Interpretation 1 focuses on...",
+              "In contrast, Interpretation 2 focuses on..."
             ],
             "word_bank": [
               "History Wars",
@@ -9437,10 +9435,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "On the one hand, I partly agree with the statement because...",
-              "For example, specific evidence from the lesson shows...",
-              "On the other hand, I disagree because an alternative factor was...",
-              "Overall, I mostly [agree / disagree] because the stronger side is..."
+              "On the one hand, I partly agree because...",
+              "For example, ...",
+              "On the other hand, I disagree because...",
+              "Overall, I mostly [agree / disagree] because..."
             ],
             "connective_bank": [
               "On the one hand...",

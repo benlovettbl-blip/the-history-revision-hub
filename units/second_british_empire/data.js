@@ -1144,10 +1144,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One important reason why this happened was...",
-              "For example, specific evidence from the lesson shows...",
-              "This led to the outcome because...",
-              "A second key reason was..."
+              "One important reason was...",
+              "For example, ...",
+              "This mattered because...",
+              "Another key reason was..."
             ],
             "connective_bank": [
               "One key reason...",
@@ -2496,10 +2496,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One important reason why this happened was...",
-              "For example, specific evidence from the lesson shows...",
-              "This led to the outcome because...",
-              "A second key reason was..."
+              "One important reason was...",
+              "For example, ...",
+              "This mattered because...",
+              "Another key reason was..."
             ],
             "connective_bank": [
               "One key reason...",
@@ -3988,10 +3988,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One important reason why this happened was...",
-              "For example, specific evidence from the lesson shows...",
-              "This led to the outcome because...",
-              "A second key reason was..."
+              "One important reason was...",
+              "For example, ...",
+              "This mattered because...",
+              "Another key reason was..."
             ],
             "connective_bank": [
               "One key reason...",
@@ -5372,10 +5372,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One important reason why this happened was...",
-              "For example, specific evidence from the lesson shows...",
-              "This led to the outcome because...",
-              "A second key reason was..."
+              "One important reason was...",
+              "For example, ...",
+              "This mattered because...",
+              "Another key reason was..."
             ],
             "connective_bank": [
               "One key reason...",
@@ -6662,10 +6662,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One important reason why this happened was...",
-              "For example, specific evidence from the lesson shows...",
-              "This led to the outcome because...",
-              "A second key reason was..."
+              "One important reason was...",
+              "For example, ...",
+              "This mattered because...",
+              "Another key reason was..."
             ],
             "connective_bank": [
               "One key reason...",

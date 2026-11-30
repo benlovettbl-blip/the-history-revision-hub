@@ -9447,10 +9447,10 @@ export default {
               "**Wider Imperial Strain:** Mention how French entry forced Britain to defend sugar islands in the Caribbean and forts in India simultaneously."
             ],
             "sentence_starters": [
-              "On the one hand, I partly agree with the statement because...",
-              "For example, specific evidence from the lesson shows...",
-              "On the other hand, I disagree because an alternative factor was...",
-              "Overall, I mostly [agree / disagree] because the stronger side is..."
+              "On the one hand, I partly agree because...",
+              "For example, ...",
+              "On the other hand, I disagree because...",
+              "Overall, I mostly [agree / disagree] because..."
             ],
             "word_bank": [
               "Lexington (1775)",

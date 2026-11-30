@@ -1476,10 +1476,10 @@
               }
             ],
             "sentence_starters": [
-              "One important reason why this happened was...",
-              "For example, specific evidence from the lesson shows...",
-              "This led to the outcome because...",
-              "A second key reason was..."
+              "One important reason was...",
+              "For example, ...",
+              "This mattered because...",
+              "Another key reason was..."
             ],
             "connective_bank": [
               "One key reason...",
@@ -2989,9 +2989,9 @@
               }
             ],
             "sentence_starters": [
-              "One important consequence was that...",
-              "For example, specific evidence from the lesson shows...",
-              "As a result, this mattered because..."
+              "One consequence of this was...",
+              "For example, ...",
+              "As a result, ..."
             ],
             "connective_bank": [
               "One key reason...",
@@ -4536,9 +4536,9 @@
               }
             ],
             "sentence_starters": [
-              "One important consequence was that...",
-              "For example, specific evidence from the lesson shows...",
-              "As a result, this mattered because..."
+              "One consequence of this was...",
+              "For example, ...",
+              "As a result, ..."
             ],
             "connective_bank": [
               "One key reason...",
@@ -6182,9 +6182,9 @@
               }
             ],
             "sentence_starters": [
-              "First, the sequence of events began when...",
-              "This led directly to a key turning point when...",
-              "As a result, the final outcome was..."
+              "First, ...",
+              "This led to...",
+              "As a result, ..."
             ],
             "connective_bank": [
               "First, ...",
@@ -7765,10 +7765,10 @@
               }
             ],
             "sentence_starters": [
-              "On the one hand, I partly agree with the statement because...",
-              "For example, specific evidence from the lesson shows...",
-              "On the other hand, I disagree because an alternative factor was...",
-              "Overall, I mostly [agree / disagree] because the stronger side is..."
+              "On the one hand, I partly agree because...",
+              "For example, ...",
+              "On the other hand, I disagree because...",
+              "Overall, I mostly [agree / disagree] because..."
             ],
             "connective_bank": [
               "On the one hand...",

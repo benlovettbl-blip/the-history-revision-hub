@@ -1138,10 +1138,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One important reason why this happened was...",
-              "For example, specific evidence from the lesson shows...",
-              "This led to the outcome because...",
-              "A second key reason was..."
+              "One important reason was...",
+              "For example, ...",
+              "This mattered because...",
+              "Another key reason was..."
             ],
             "word_bank": [
               "Royal Supremacy",
@@ -2954,10 +2954,9 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One key difference was that...",
+              "One key difference was...",
               "In the earlier period, ...",
-              "In contrast, in the later period, ...",
-              "This was a significant change because..."
+              "In contrast, ..."
             ],
             "word_bank": [
               "Mary I",
@@ -3005,10 +3004,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One reason this was important was that it...",
-              "For example, specific evidence from the lesson shows...",
-              "This mattered because it led to...",
-              "A second important impact was..."
+              "One reason this was important was...",
+              "For example, ...",
+              "As a result, ...",
+              "Another reason it mattered was..."
             ],
             "word_bank": [
               "Via Media",
@@ -4842,7 +4841,7 @@ export default {
             ],
             "sentence_starters": [
               "One key feature was...",
-              "Specifically, this involved...",
+              "For example, ...",
               "This meant that..."
             ],
             "word_bank": [
@@ -4897,9 +4896,9 @@ export default {
               }
             ],
             "sentence_starters": [
-              "First, the sequence of events began when...",
-              "This led directly to a key turning point when...",
-              "As a result, the final outcome was..."
+              "First, ...",
+              "This led to...",
+              "As a result, ..."
             ],
             "word_bank": [
               "Spanish Armada",
@@ -6596,10 +6595,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "One important reason why this happened was...",
-              "For example, specific evidence from the lesson shows...",
-              "This led to the outcome because...",
-              "A second key reason was..."
+              "One important reason was...",
+              "For example, ...",
+              "This mattered because...",
+              "Another key reason was..."
             ],
             "word_bank": [
               "Divine Right of Kings",
@@ -8444,9 +8443,9 @@ export default {
           ],
           "scaffolding": {
             "sentence_starters": [
-              "One important consequence was that...",
-              "For example, specific evidence from the lesson shows...",
-              "As a result, this mattered because..."
+              "One consequence of this was...",
+              "For example, ...",
+              "As a result, ..."
             ],
             "word_bank": [
               "Bill of Rights (1689)",
@@ -8503,10 +8502,10 @@ export default {
               }
             ],
             "sentence_starters": [
-              "On the one hand, I partly agree with the statement because...",
-              "For example, specific evidence from the lesson shows...",
-              "On the other hand, I disagree because an alternative factor was...",
-              "Overall, I mostly [agree / disagree] because the stronger side is..."
+              "On the one hand, I partly agree because...",
+              "For example, ...",
+              "On the other hand, I disagree because...",
+              "Overall, I mostly [agree / disagree] because..."
             ],
             "word_bank": [
               "Regicide (1649)",
