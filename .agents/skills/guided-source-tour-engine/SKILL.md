@@ -1,6 +1,6 @@
 ---
 name: Guided Source Tour Engine
-description: Official publishing, selection, Eyes-First visual verification, 50/50 British Male/Female Studio Historian narration, and Evergreen Audio standard for rolling out Guided Documentary Audio Tours across Lesson Banners, Cameo Portraits, and Flagship In-Lesson Visual Sources on The History Revision Hub.
+description: Official publishing, selection, Eyes-First visual verification, 50/50 British Male/Female Studio Historian narration, and Evergreen Audio standard for rolling out Guided Documentary Audio Tours across Lesson Banners, Cameos, Layer 2 Visual Plates, and In-Lesson Sources on The History Revision Hub.
 ---
 
 # Guided Source Tour Engine (`SKILL.md`)
@@ -9,53 +9,65 @@ Use this skill whenever authoring, updating, or rolling out **Guided Documentary
 
 ---
 
-## 1. The 3-Slot Architecture Per Lesson
+## 1. Core Creative Principles (Template-Free — Object & Enquiry Lead)
 
-Every standard lesson supports **3 Guided Audio Tour slots** stored in a lazy-loaded per-unit JSON sidecar (`public/data/source_tours/<unit_id>.json`) and registered in `UNITS_WITH_SOURCE_TOURS` inside `src/engine/source_tour_engine.js`:
+Never force scripts into a rigid formula or fixed lens checklist. Let the literal image and today's enquiry question dictate the angle, governed by **two distinct pedagogical jobs**:
 
-1. **Main Hero Banner (`mode: "banner_intro"`, Pill: `Enter the Scene` or `Archival Context`):**
-   - **Role:** Spoiler-free cold open *before* reading — pulls the class into the physical setting, atmosphere, and driving enquiry tension.
-2. **Top-Right Cameo Portrait (`mode: "cameo_intro"`, Pill: `Audio Tour` on desktop cameo + `Portrait Clue` pill on mobile `< 768px`):**
-   - **Role:** Portrait detective clue *before* reading — zooms into symbols of power, medium/craft, or a surprising biographical twist.
-3. **One Flagship In-Lesson Visual Source (`mode: "source_tour"`, Pill: `Audio Tour` on drawer summary + image):**
-   - **Role:** Forensic material-culture deep dive *during* reading — scaffolds visual primary evidence for pupils and non-specialist teachers.
-   - *(Note: OCR Ancient History `J198` lessons have no photo banner/cameo, so each OCR lesson receives 1 Flagship Prescribed Archaeological/Visual Source Tour surfaced both in the Classical Hero Header and inline inside the source station.)*
+1. **Opening Visual Clues (`Banner` & `Cameo` — *Before* Reading) → *Open a Door, Never Close It***
+   - **Job:** Spark curiosity, fire the imagination, and leave an itch in the pupil's mind that **only reading the lesson can scratch**.
+   - **Rule:** Never summarize the lesson, never give away the ending, and never waste beats on decorative fluff (*gold frames, coat lapels, dark backgrounds*). Drop pupils straight into a puzzle, human contradiction, personal stake, or physical mystery — and stop right at the tension.
+   - **Anchor in the Image & Salvage First:** Always keep concrete visual and provenance clues pupils can literally spot as the camera zooms in (*readable ink inscriptions, objects held in a hand, telling dates, or when/why the work was created*). Whenever rewriting an existing tour, read the original script first and **salvage every genuine visual or provenance nugget** before cutting filler and sharpening the open hook.
+   - **Cameo Balance (People + Physical Objects):** Aim for a natural mix of **individuals** (where the enquiry hinges on a person's gamble or agency) and **evocative physical objects / History from Below voices** (where an artefact or ordinary person hooks the room far harder than another elite portrait). Never rob Layer 2 or Layer 3 to fill a cameo — every cameo must be a distinct, commercially cleared asset.
+2. **In-Lesson Sources (`Sources A–E` & Standout Layer 2 Plates — *During* Reading) → *Deepen the Thinking***
+   - **Job:** Reveal one extra layer hidden in *that* specific source that sharpens today's enquiry question and rescues busy or non-specialist teachers.
+   - **Earn Your 30 Seconds:** Never read the printed caption aloud or repeat the narrative paragraph.
+   - **Zero-Repeat Rule Within a Lesson:** If a lesson has multiple toured visuals, no two tours in the same lesson may share the same opening move, rhythm, or analytical angle.
+   - **Two-Track Media Rule (Visual, Maps & Written):**
+     - **Rich Visual Sources & Standout Layer 2 Plates:** Use pan-and-zoom `Audio Tour` (skip plain headshots, modern diagrams, or generic landscapes where panning adds nothing; keep Layer 2 triggers sleek and subtle so reading stays calm and SEND-friendly).
+     - **Strategic Historical Maps & `d3-geo` Era Atlases:** Treat maps where **geography IS the historical explanation** (borders, chokepoints, migration routes, street-level crime/ambushes, siege lines) as first-class candidates for 25–35s BBC-style **Guided Map Briefings** panning cleanly from Point A → Point B → Point C (skip basic locator maps).
+     - **Written Letters, Diaries & Speeches:** Do **not** force pan-and-zoom onto plain text. Pair with **Living Voice (`studio_audio`)** reading aloud + an optional **15–20s Historian's Margin Note** explaining provenance, motive, and which single line unlocks the enquiry.
+3. **Teacher as Conductor (Strict Click-on-Demand & "Pause & Predict"):**
+   - Guided Audio Tours MUST remain strictly **click-to-open** — never auto-chained into the top-right lesson narrative reader. Our Global Audio Collision Guard automatically pauses any other page audio whenever a tour plays.
+   - **Planned Engine Enhancement (`Pause & Predict` Toggle):** Include a lightweight `Pause between beats` toggle in the tour modal so teachers projecting on a whiteboard can auto-pause after Beat 1 and Beat 2 for 20-second class questioning before tapping `Space` for the next zoom reveal.
+   - **Planned Two-Voice Contrast (`perspective_pair` Sources):** On paired competing-perspective sources (e.g. `cme_new`), support a single two-voice tour where the British Male Historian unpacks Perspective A and the British Female Historian seamlessly glides across to Perspective B.
 
 ---
 
-## 2. Mandatory 4-Rule Selection Criteria for the In-Lesson Source
+## 2. Architecture & Slot Matching
 
-Scan each lesson's `Sources A–E` (falling back to a Layer 2 visual plate only if all 5 Layer 3 sources are written text extracts) in this strict priority order:
+Every unit stores its tour metadata in a lazy-loaded JSON sidecar (`public/data/source_tours/<unit_id>.json`), registered in `UNITS_WITH_SOURCE_TOURS` inside `src/engine/source_tour_engine.js` (keeping audio routed via `getAssetUrl()` for seamless Cloudflare R2 hosting):
 
-1. **Visual Material Culture Only:** Skip text-only written extracts and plain single-headshot portraits where panning adds nothing.
-2. **Zero Overlap with Banner / Cameo:** Never pick an in-lesson source whose core twist or subject was already covered in that lesson's Banner or Cameo tour.
-3. **3+ Zoomable Details ("Non-Specialist Teacher Rescue"):** Choose the visual source where a busy or non-specialist teacher would otherwise miss hidden inscriptions, allegorical symbols, physical craft, or background clues.
-4. **Curriculum Turning-Point / Exam Weight:** Between two strong visuals, pick the most iconic historical object or prescribed exam source in that enquiry.
+- **Main Hero Banner (`mode: "banner_intro"`):** Pill `Enter the Scene` (or `Archival Context` on solemn tours), matched via `matchSourceIds: ["<unitId>_<lessonId>_banner"]`.
+- **Top-Right Cameo (`mode: "cameo_intro"`):** Desktop `Audio Tour` badge + mobile `< 768px` `Portrait Clue` pill, matched via `matchSourceIds: ["<unitId>_<lessonId>_cameo"]`.
+- **In-Lesson Visual Sources & Layer 2 Plates (`mode: "source_tour"`):** Matched via exact `matchSourceIds` (Layer 3 `source.id`, or `<unitId>_<lessonId>_plate_<stage>` for Layer 2 plates) + unique `matchImageSubstrings`.
+- **OCR Ancient History (`J198`):** Flagship archaeological/visual tours surface both in `.ocr-hero-card` and inline on the Witness Station / Context Image (upgrading `.ocr-hero-card` to photographic banners + cameos in Queue `#09`).
 
 ---
 
-## 3. Mandatory Authoring & Audio Quality Rules
+## 3. Mandatory Quality, Safeguarding & Technical Guardrails
 
 1. **Step 0 Eyes-First Pre-Flight (`read_file`):**
-   - You **MUST** visually inspect EVERY target banner, cameo, and source image with `read_file` *before* writing scripts or `[originX, originY, scale]` coordinates.
-   - Verify literal depicted details (e.g. printed facsimile vs painted manuscript, exact Latin inscriptions, left/centre/right positions) so every camera glide lands dead-on the visual feature described.
-2. **Hard Duration Ceiling (`20–38 seconds`, ~55–90 words, 3–4 beats):**
-   - Follow **Look (Beat 1) → Material-Culture Curator's Surprise (Beat 2) → Open Hook / Takeaway (Beat 3)**.
-   - Rotate material-culture lenses naturally across lessons: *Craft & Scale* (how it was made), *Survival Story* (how it survived), *Hidden Framing/Propaganda* (who paid for it and why), and *Physical Traces of Use*.
-   - Age-calibrate strictly: **KS2** (`15–25s`, `<= 22w` sentences, warm Detective tone), **KS3** (`25–38s`, `<= 25w` sentences), **GCSE** (`25–40s`, `<= 30w` sentences, exam-sharp).
+   - Visually inspect **EVERY** target image with `read_file` *before* writing scripts or `[originX, originY, scale]` coordinates so the edge-clamped GPU `translate3d` camera lands dead-on literal visual features and catches filename/caption discrepancies.
+2. **Pacing & Age-Calibrated Readability (`20–38 seconds`, 3–4 beats):**
+   - **KS2 (Ages 7–11):** `15–25s` (`45–60w`), every sentence strictly `<= 22w`, warm History Detective voice, concrete everyday words.
+   - **KS3 (Ages 11–14):** `25–38s` (`62–80w`), every sentence strictly `<= 25w`.
+   - **GCSE (Ages 14–16):** `25–40s` (`62–82w`), every sentence strictly `<= 30w`, British `-ise` spelling, zero banned Tier-2 bloat.
 3. **100% Evergreen Audio Law:**
-   - **NEVER** speak current museum locations or temporary loans (*"hanging today in Bayeux"*, *"currently in the British Museum"*) in MP3 scripts. Speak only permanent historical facts (where made, discovered, or originally kept). Put holding museums/archives in the editable JSON `credit` string only.
+   - **NEVER** speak current museum/gallery/loan locations (*"hanging today in"*, *"currently in the British Museum"*) in MP3 scripts. Speak only permanent historical facts; put holding repositories in the editable JSON `credit` field only.
 4. **50/50 British Male & Female Historian Rotation (`en-GB`):**
-   - Alternate `male_historian` (*HRH British Male Historian*) and `female_historian` (*HRH British Female Historian*) from `scripts/studio_voice_registry.mjs` in a checkerboard pattern so every lesson features both male and female classic British broadcast voices.
+   - Checkerboard `male_historian` and `female_historian` (`scripts/studio_voice_registry.mjs`) across every unit so every lesson features both voices.
 5. **Solemn Atrocity & Safeguarding Rule:**
-   - On `the_shoah` and atrocity/slavery sources, set `"tone": "solemn"` and `"ctaLabel": "Archival Context"` — never use `"Enter the Scene"` or upbeat *"surprise!"* voice prompts; instruct TTS to use quiet, dignified memorial pacing.
+   - On `the_shoah` and atrocity/persecution/massacre/slavery visuals, set `"tone": "solemn"` and `"ctaLabel": "Archival Context"` with quiet, dignified memorial pacing (never `"Enter the Scene"` or upbeat hooks).
+6. **Contested Modern Conflicts Impartiality Rule (`cme_new` & UK DfE Political Impartiality):**
+   - On live contested conflicts like *Conflict in the Middle East (1945–95)*, maintain **strict unit-wide symmetry**: give equal dignity, human specificity, and voice to both Israeli/Jewish and Palestinian/Arab historical experiences. Frame Banner/Cameo hooks around competing hopes, fears, or great-power exclusions rather than partisan blame; apply `"tone": "solemn"` symmetrically to civilian suffering on either side; and stay strictly inside the exam period (`1945–1995`).
+7. **Zero Commercial / Sanitization Violations:**
+   - 100% commercially cleared imagery (`Public Domain`, `CC0`, `CC BY`, `CC BY-SA`, `OGL v3.0`), registered in `scripts/master_rights_database.json` + recompiled via `node scripts/generate_rights_register_pdf.cjs`. Zero school identifiers.
 
 ---
 
-## 4. Verification Checklist Per Batch (Recommended: 2 Units per Batch on `Gemini 4 Carbon (Medium)`)
+## 4. Verification Checklist Per Batch
 
-1. Inspect all target images via `read_file`.
-2. Synthesize MP3s (`128k` mono via `gemini-3.8-flash-tts`) to `public/audio/source_tours/` and write `public/data/source_tours/<unit_id>.json`.
-3. Add `<unit_id>` to `UNITS_WITH_SOURCE_TOURS` in `src/engine/source_tour_engine.js`.
-4. If any new visual asset was added, register it in `scripts/master_rights_database.json` and run `node scripts/generate_rights_register_pdf.cjs`.
-5. Run `npm run build` + `node scripts/verify_sanitization.cjs` and verify 0 console errors.
+1. Run `node scripts/inspect_unit_tour_candidates.mjs <unit_id>` and Eyes-First inspect every target image with `read_file`.
+2. Compile MP3s via `node scripts/compile_unit_source_tours.mjs <unit_id>` (SHA-256 hash cache skips unchanged clips at `$0.00`; 50%-off Gemini Batch API fallback).
+3. Ensure `<unit_id>` is in `UNITS_WITH_SOURCE_TOURS` in `src/engine/source_tour_engine.js`.
+4. Run `node scripts/audit_all_source_tours.mjs` (`0` errors), `node scripts/verify_sanitization.cjs` (`0` issues), and `npm run build` (`< 20,000` files in `dist/` until R2 migration, `0` files `> 25 MiB`, `0` chunks `> 500 kB`).

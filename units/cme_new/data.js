@@ -18280,13 +18280,13 @@ export default {
         ]
       },
       "banner": {
-        "image": "/images/cme_new/kt3/cme_l9_banner_white_house_south_lawn.jpg",
+        "image": "/images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg",
         "alt": "Wide panoramic view of the White House South Portico, fountain, and manicured South Lawn in Washington, D.C.",
         "caption": "The South Portico and South Lawn of the White House in Washington, D.C., where Anwar Sadat and Menachem Begin signed the historic Egypt–Israel Peace Treaty on 26 March 1979.",
         "position": "centre 56%"
       },
-      "banner_image": "/images/cme_new/kt3/cme_l9_banner_white_house_south_lawn.jpg",
-      "hero_image": "/images/cme_new/kt3/cme_l9_banner_white_house_south_lawn.jpg",
+      "banner_image": "/images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg",
+      "hero_image": "/images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg",
       "banner_caption": "The South Portico and South Lawn of the White House in Washington, D.C., where Anwar Sadat and Menachem Begin signed the historic Egypt–Israel Peace Treaty on 26 March 1979.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_9_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
@@ -20473,13 +20473,13 @@ export default {
         ]
       },
       "banner": {
-        "image": "/images/cme_new/kt3/cme_l10_banner_beirut_raouche_coast.jpg",
+        "image": "/images/cme_new/kt3/cme_l10_banner_beirut_bunker_lookout_1982.jpg",
         "alt": "Wide Mediterranean coastal panorama of the limestone cliffs at Raouche on the shoreline of West Beirut, Lebanon",
         "caption": "Mediterranean limestone cliffs along the Raouche coastline of West Beirut, Lebanon, the coastal capital besieged by Israeli forces to expel the PLO headquarters during the summer of 1982.",
         "position": "centre 55%"
       },
-      "banner_image": "/images/cme_new/kt3/cme_l10_banner_beirut_raouche_coast.jpg",
-      "hero_image": "/images/cme_new/kt3/cme_l10_banner_beirut_raouche_coast.jpg",
+      "banner_image": "/images/cme_new/kt3/cme_l10_banner_beirut_bunker_lookout_1982.jpg",
+      "hero_image": "/images/cme_new/kt3/cme_l10_banner_beirut_bunker_lookout_1982.jpg",
       "banner_caption": "Mediterranean limestone cliffs along the Raouche coastline of West Beirut, Lebanon, the coastal capital besieged by Israeli forces to expel the PLO headquarters during the summer of 1982.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_10_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
@@ -22542,13 +22542,13 @@ export default {
         ]
       },
       "banner": {
-        "image": "/images/cme_new/kt3/cme_l11_banner_oslo_city_hall.jpg",
+        "image": "/images/cme_new/kt3/cme_l11_banner_oslo_white_house_1993.jpg",
         "alt": "Wide architectural view of the twin red-brick towers and waterfront plaza of Oslo City Hall (Oslo Rådhus) in Oslo, Norway",
         "caption": "Twin red-brick towers of Oslo City Hall in Norway, host city of the secret 1993 Oslo diplomatic channel and venue of the 1994 Nobel Peace Prize ceremony.",
         "position": "centre 48%"
       },
-      "banner_image": "/images/cme_new/kt3/cme_l11_banner_oslo_city_hall.jpg",
-      "hero_image": "/images/cme_new/kt3/cme_l11_banner_oslo_city_hall.jpg",
+      "banner_image": "/images/cme_new/kt3/cme_l11_banner_oslo_white_house_1993.jpg",
+      "hero_image": "/images/cme_new/kt3/cme_l11_banner_oslo_white_house_1993.jpg",
       "banner_caption": "Twin red-brick towers of Oslo City Hall in Norway, host city of the secret 1993 Oslo diplomatic channel and venue of the 1994 Nobel Peace Prize ceremony.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_11_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"

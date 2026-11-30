@@ -561,17 +561,50 @@ export function openSourceTour(tourId) {
     return `translate3d(${clampedDx.toFixed(1)}px, ${clampedDy.toFixed(1)}px, 0) scale(${scale})`;
   };
 
+  let introHoldTimer = null;
+  let introHoldActive = false;
+
+  const cancelIntroHold = () => {
+    if (introHoldTimer) {
+      clearTimeout(introHoldTimer);
+      introHoldTimer = null;
+    }
+    introHoldActive = false;
+  };
+
   const applyBeat = (idx) => {
     const beat = tour.beats[idx] || tour.beats[0];
     if (!beat) return;
+    cancelIntroHold();
     currentBeatIdx = idx;
     imgEl.style.transform = computeCameraTransform(beat);
     subtitleEl.textContent = beat.subtitle;
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === idx));
   };
 
+  const startWithEstablishingShot = () => {
+    const beat0 = tour.beats[0];
+    if (!beat0) return;
+    cancelIntroHold();
+    currentBeatIdx = 0;
+    subtitleEl.textContent = beat0.subtitle;
+    chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === 0));
+    imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+    const b0Scale = Number(beat0.scale) || 1;
+    if (b0Scale > 1.08) {
+      introHoldActive = true;
+      introHoldTimer = setTimeout(() => {
+        introHoldTimer = null;
+        introHoldActive = false;
+        if (currentBeatIdx === 0) {
+          imgEl.style.transform = computeCameraTransform(beat0);
+        }
+      }, 2200);
+    }
+  };
+
   imgEl.addEventListener('load', () => {
-    if (currentBeatIdx >= 0) applyBeat(currentBeatIdx);
+    if (currentBeatIdx >= 0 && !introHoldActive) applyBeat(currentBeatIdx);
   });
 
   const syncBeatToTime = (t) => {
@@ -644,7 +677,7 @@ export function openSourceTour(tourId) {
   replayBtn.addEventListener('click', () => {
     pauseAllOtherPageAudio(audio);
     audio.currentTime = 0;
-    applyBeat(0);
+    startWithEstablishingShot();
     audio.play().catch(() => {});
   });
 
@@ -687,6 +720,7 @@ export function openSourceTour(tourId) {
   });
 
   activeTourCleanup = () => {
+    cancelIntroHold();
     try {
       audio.pause();
       audio.src = '';
@@ -697,7 +731,7 @@ export function openSourceTour(tourId) {
     backdrop.remove();
   };
 
-  applyBeat(0);
+  startWithEstablishingShot();
   audio.play().catch(() => {
     updatePlayButton();
   });

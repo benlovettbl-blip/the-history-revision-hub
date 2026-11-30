@@ -443,7 +443,7 @@
     "cme_l3_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Nasser’s Clue (0:34)",
+      "ctaLabel": "Nasser’s Clue (0:37)",
       "matchSourceIds": [
         "cme_new_lesson_3_cameo"
       ],
@@ -452,7 +452,7 @@
       "image": "/images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg",
       "audio": "/audio/source_tours/cme_l3_cameo.mp3",
       "credit": "Egyptian Press Archive, President Gamal Abdel Nasser Cheered by Supporters in Cairo (1 August 1956) • Wikimedia Commons (Public Domain)",
-      "durationSec": 34.1,
+      "durationSec": 36.6,
       "beats": [
         {
           "id": "b1",
@@ -466,7 +466,7 @@
         {
           "id": "b2",
           "label": "2. Workers’ Banner and Troops",
-          "startSec": 11.3,
+          "startSec": 12.1,
           "scale": 2.1,
           "originX": 40,
           "originY": 52,
@@ -475,7 +475,7 @@
         {
           "id": "b3",
           "label": "3. Packed Cairo Balconies",
-          "startSec": 21.2,
+          "startSec": 22.8,
           "scale": 2.1,
           "originX": 50,
           "originY": 10,
@@ -628,7 +628,7 @@
       "image": "/images/cme_samu_raid_halftracks_1966.jpg",
       "audio": "/audio/source_tours/cme_l4_src.mp3",
       "credit": "Mickey Astel, Bamahane (IDF Magazine), Israeli Half-Tracks Entering Samu (13 November 1966) • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 42.1,
+      "durationSec": 40.7,
       "beats": [
         {
           "id": "b1",
@@ -642,7 +642,7 @@
         {
           "id": "b2",
           "label": "2. Stone Village Houses",
-          "startSec": 14.2,
+          "startSec": 13.7,
           "scale": 2.05,
           "originX": 24,
           "originY": 61,
@@ -651,7 +651,7 @@
         {
           "id": "b3",
           "label": "3. Smoke and Diplomatic Fallout",
-          "startSec": 27.3,
+          "startSec": 26.3,
           "scale": 1.9,
           "originX": 52,
           "originY": 36,
@@ -705,7 +705,7 @@
     "cme_l5_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Dayan’s Clue (0:34)",
+      "ctaLabel": "Dayan’s Clue (0:37)",
       "matchSourceIds": [
         "cme_new_lesson_5_cameo"
       ],
@@ -714,7 +714,7 @@
       "image": "/images/cme_new/kt2/cme_l5_cameo_moshe_dayan_june_1967.jpg",
       "audio": "/audio/source_tours/cme_l5_cameo.mp3",
       "credit": "Moshe Milner, Defence Minister Moshe Dayan and Major General Uzi Narkis at the Entrance to Bethlehem (8 June 1967) • Israel Government Press Office, D327-074 (CC BY-SA 4.0 / PD-Israel)",
-      "durationSec": 34.5,
+      "durationSec": 37,
       "beats": [
         {
           "id": "b1",
@@ -728,7 +728,7 @@
         {
           "id": "b2",
           "label": "2. ‘Welcome to Bethlehem’",
-          "startSec": 10.8,
+          "startSec": 11.6,
           "scale": 2.1,
           "originX": 45,
           "originY": 22,
@@ -737,7 +737,7 @@
         {
           "id": "b3",
           "label": "3. Field Radio and Commanders",
-          "startSec": 22,
+          "startSec": 23.7,
           "scale": 2,
           "originX": 32,
           "originY": 68,
@@ -759,7 +759,7 @@
       "image": "/images/cme_nasser_hussein_defence_pact_1967.jpg",
       "audio": "/audio/source_tours/cme_l5_src.mp3",
       "credit": "Official Cairo Press Photograph, King Hussein, President Nasser, and Field Marshal Abdel Hakim Amer Before Signing the Defence Pact (30 May 1967) • Wikimedia Commons (Public Domain)",
-      "durationSec": 43,
+      "durationSec": 44,
       "beats": [
         {
           "id": "b1",
@@ -773,7 +773,7 @@
         {
           "id": "b2",
           "label": "2. Nasser at the Centre",
-          "startSec": 13.7,
+          "startSec": 14.1,
           "scale": 1.95,
           "originX": 53,
           "originY": 44,
@@ -782,7 +782,7 @@
         {
           "id": "b3",
           "label": "3. Fear of Encirclement",
-          "startSec": 28,
+          "startSec": 28.7,
           "scale": 2.05,
           "originX": 84,
           "originY": 38,
@@ -845,7 +845,7 @@
       "image": "/images/upgraded/gcse-cw-cme/cme_l6_rabin_mount_scopus_june_1967.jpg",
       "audio": "/audio/source_tours/cme_l6_cameo.mp3",
       "credit": "Israel Government Press Office, Chief of Staff Yitzhak Rabin Speaking at Mount Scopus Amphitheatre (28 June 1967) • GPO National Photo Collection, D91-126 (CC BY-SA 4.0 / PD-Israel)",
-      "durationSec": 42.5,
+      "durationSec": 41.9,
       "beats": [
         {
           "id": "b1",
@@ -859,7 +859,7 @@
         {
           "id": "b2",
           "label": "2. Sober Typed Pages",
-          "startSec": 12.5,
+          "startSec": 12.4,
           "scale": 2.1,
           "originX": 46,
           "originY": 56,
@@ -868,7 +868,7 @@
         {
           "id": "b3",
           "label": "3. Overlooking the New Frontier",
-          "startSec": 27.4,
+          "startSec": 27.1,
           "scale": 1.95,
           "originX": 82,
           "originY": 42,
@@ -924,7 +924,7 @@
     "cme_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:39)",
+      "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "cme_new_lesson_7_banner"
       ],
@@ -933,7 +933,7 @@
       "image": "/images/cme_new/kt2/cme_l7_banner_munich_olympiapark_canopy.jpg",
       "audio": "/audio/source_tours/cme_l7_banner.mp3",
       "credit": "Lukáš Hron, Architectural Panorama of the 1972 Munich Olympiapark and Tensile Roof Canopy • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 39.2,
+      "durationSec": 41,
       "beats": [
         {
           "id": "b1",
@@ -947,7 +947,7 @@
         {
           "id": "b2",
           "label": "2. Stadium and Athletes’ Village",
-          "startSec": 13.2,
+          "startSec": 13.8,
           "scale": 2.05,
           "originX": 22,
           "originY": 22,
@@ -956,7 +956,7 @@
         {
           "id": "b3",
           "label": "3. Live Before Nine Hundred Million",
-          "startSec": 25.3,
+          "startSec": 26.5,
           "scale": 1.95,
           "originX": 78,
           "originY": 16,
@@ -1021,7 +1021,7 @@
       "image": "/images/cme_dawsons_field_1970.jpg",
       "audio": "/audio/source_tours/cme_l7_src.mp3",
       "credit": "Associated Press Photographer, PFLP Guerrillas Detonating Hijacked Airliners at Dawson’s Field, Jordan (12 September 1970) • AP Photo Archive, 700912089 (CDPA s.30(1ZA) / Archive Record)",
-      "durationSec": 39.4,
+      "durationSec": 43.4,
       "beats": [
         {
           "id": "b1",
@@ -1035,7 +1035,7 @@
         {
           "id": "b2",
           "label": "2. Three Western Jets Lined Up",
-          "startSec": 12.4,
+          "startSec": 13.7,
           "scale": 2.15,
           "originX": 86,
           "originY": 61,
@@ -1044,7 +1044,7 @@
         {
           "id": "b3",
           "label": "3. Trigger for Black September",
-          "startSec": 25.8,
+          "startSec": 28.5,
           "scale": 2.05,
           "originX": 16,
           "originY": 62,
@@ -1152,7 +1152,7 @@
       "image": "/units/cme_new/assets/kissinger_golda_meir_1973.jpg",
       "audio": "/audio/source_tours/cme_l8_src.mp3",
       "credit": "Oliver F. Atkins, White House Photographic Office, Prime Minister Golda Meir with President Richard Nixon and Henry Kissinger (1 November 1973) • Nixon Presidential Library, WHPO-MP-E1748 (Public Domain)",
-      "durationSec": 41.1,
+      "durationSec": 39.2,
       "beats": [
         {
           "id": "b1",
@@ -1166,7 +1166,7 @@
         {
           "id": "b2",
           "label": "2. Airlift and Oil Shock",
-          "startSec": 13.8,
+          "startSec": 13.2,
           "scale": 1.95,
           "originX": 63,
           "originY": 50,
@@ -1175,7 +1175,7 @@
         {
           "id": "b3",
           "label": "3. Kissinger’s Leverage",
-          "startSec": 26.6,
+          "startSec": 25.4,
           "scale": 2.05,
           "originX": 85,
           "originY": 76,
@@ -1186,50 +1186,50 @@
     "cme_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:36)",
+      "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "cme_new_lesson_9_banner"
       ],
-      "title": "The South Portico and South Lawn of the White House, Washington, D.C.",
-      "eyebrow": "LESSON SCENE SETTER • THE WHITE HOUSE, WASHINGTON, D.C.",
-      "image": "/images/cme_new/kt3/cme_l9_banner_white_house_south_lawn.jpg",
+      "title": "Anwar Sadat, Jimmy Carter & Menachem Begin Signing the Camp David Accords (17 September 1978)",
+      "eyebrow": "LESSON SCENE SETTER • WHITE HOUSE EAST ROOM, 1978",
+      "image": "/images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg",
       "audio": "/audio/source_tours/cme_l9_banner.mp3",
-      "credit": "Daniel Schwen, Panoramic View of the White House South Portico and South Lawn, Washington, D.C. • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 35.9,
+      "credit": "White House Staff Photographer, Signing of the Camp David Accords, 17 September 1978 • Jimmy Carter Presidential Library / NARA (Public Domain)",
+      "durationSec": 44.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. The Presidential Stage",
+          "label": "1. Three Locked Hands",
           "startSec": 0,
-          "scale": 2.1,
+          "scale": 2.05,
           "originX": 50,
-          "originY": 56,
-          "subtitle": "Across the striped green sweep of the White House lawn rises the curved white South Portico beneath the American flag in Washington, D.C."
+          "originY": 76,
+          "subtitle": "17 September 1978, inside the White House East Room. Look down at three hands locked tightly together: Egypt’s Anwar Sadat, America’s Jimmy Carter, and Israel’s Menachem Begin."
         },
         {
           "id": "b2",
-          "label": "2. Fountain and Ceremonial Lawn",
-          "startSec": 10.8,
-          "scale": 2.15,
-          "originX": 54,
-          "originY": 68,
-          "subtitle": "Below those columns arcs a white fountain jet beside clipped hedges, the outdoor setting chosen in March 1979 for Israel’s first peace treaty with an Arab state."
+          "label": "2. Five Years After War",
+          "startSec": 14,
+          "scale": 2.1,
+          "originX": 26,
+          "originY": 36,
+          "subtitle": "Sadat is beaming beside a golden eagle wall sconce — astonishing, because just five years earlier Egyptian and Israeli armies had fought a brutal war across the Suez Canal."
         },
         {
           "id": "b3",
-          "label": "3. Peace at a Deadly Price",
-          "startSec": 23.5,
-          "scale": 1.85,
-          "originX": 24,
-          "originY": 54,
-          "subtitle": "Yet how did sworn battlefield enemies reach this lawn after four wars, and why would signing peace here leave Egypt isolated across the Arab world?"
+          "label": "3. The Price of Peace",
+          "startSec": 29,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 42,
+          "subtitle": "Yet look at Begin turned halfway from the cameras. Before we read on, ask yourself: what broke the deadlock between sworn enemies — and what price would peace demand?"
         }
       ]
     },
     "cme_l9_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Camp David Clue (0:40)",
+      "ctaLabel": "Camp David Clue (0:35)",
       "matchSourceIds": [
         "cme_new_lesson_9_cameo"
       ],
@@ -1238,34 +1238,34 @@
       "image": "/images/cme_new/kt3/cme_l9_cameo_carter_sadat_begin_camp_david_1978.jpg",
       "audio": "/audio/source_tours/cme_l9_cameo.mp3",
       "credit": "White House Photographic Office, Menachem Begin, Jimmy Carter, and Anwar Sadat Outside Aspen Lodge, Camp David (7 September 1978) • Jimmy Carter Presidential Library, 10729701903 (Public Domain)",
-      "durationSec": 39.5,
+      "durationSec": 34.6,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Open Collar in the Woods",
+          "label": "1. Secluded Aspen Lodge",
           "startSec": 0,
-          "scale": 2,
-          "originX": 45,
-          "originY": 40,
-          "subtitle": "7 September 1978, outside wooded Aspen Lodge at Camp David. President Jimmy Carter wears casual short sleeves, hoping secluded cabin talks will melt decades of distrust."
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 38,
+          "subtitle": "Ten days before that East Room handshake, Jimmy Carter welcomed both rivals to secluded Aspen Lodge in Maryland, wearing casual short sleeves to break the ice."
         },
         {
           "id": "b2",
-          "label": "2. Begin’s Formal Suit",
-          "startSec": 12.9,
-          "scale": 2.05,
-          "originX": 34,
-          "originY": 48,
-          "subtitle": "On the left, former Irgun commander and Israeli Prime Minister Menachem Begin stays buttoned in a dark business suit, gripping white negotiating papers tightly."
+          "label": "2. Suit & Negotiating Papers",
+          "startSec": 11.2,
+          "scale": 2.1,
+          "originX": 35,
+          "originY": 58,
+          "subtitle": "Look at Menachem Begin on the left: still buttoned tight in a dark business suit, gripping a stack of white negotiating papers against his chest."
         },
         {
           "id": "b3",
-          "label": "3. Sadat’s Folder and Glasses",
-          "startSec": 24.9,
-          "scale": 2,
-          "originX": 62,
-          "originY": 44,
-          "subtitle": "Beside them in a pale safari suit stands Anwar Sadat holding his spectacle case. Within days the two rivals stopped speaking face-to-face, leaving Carter carrying drafts between cabins."
+          "label": "3. Thirteen Tense Days",
+          "startSec": 21.9,
+          "scale": 2.05,
+          "originX": 63,
+          "originY": 46,
+          "subtitle": "Beside him, Anwar Sadat clutches his pipe and spectacle case with a guarded smile. Locked away in the woods for thirteen days, could Carter even keep them talking?"
         }
       ]
     },
@@ -1317,50 +1317,52 @@
     "cme_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:37)",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:41)",
       "matchSourceIds": [
         "cme_new_lesson_10_banner"
       ],
-      "title": "Mediterranean Limestone Cliffs Along the Raouche Coastline, West Beirut",
-      "eyebrow": "LESSON SCENE SETTER • WEST BEIRUT, LEBANON",
-      "image": "/images/cme_new/kt3/cme_l10_banner_beirut_raouche_coast.jpg",
+      "title": "Multinational Force Lookout Bunker in Divided Beirut (1982–1983)",
+      "eyebrow": "ARCHIVAL CONTEXT • BEIRUT, LEBANON, 1982",
+      "image": "/images/cme_new/kt3/cme_l10_banner_beirut_bunker_lookout_1982.jpg",
       "audio": "/audio/source_tours/cme_l10_banner.mp3",
-      "credit": "Oussama Tahmaz, Mediterranean Limestone Cliffs and Headland at Raouche, West Beirut • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 36.5,
+      "credit": "U.S. Department of Defense Official Photographer, 24th Marine Amphibious Unit Bunker Lookout in Beirut, 1982–1983 • U.S. National Archives / DPLA (Public Domain)",
+      "durationSec": 40.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Cliffs of West Beirut",
+          "label": "1. Through the Bunker Slit",
           "startSec": 0,
-          "scale": 2,
-          "originX": 55,
-          "originY": 48,
-          "subtitle": "Pale layered limestone cliffs drop steeply into the Mediterranean along the Raouche headland on the western edge of Beirut, Lebanon’s coastal capital."
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Lebanon, 1982. Peer over this American Marine’s shoulder through a narrow slit in a sandbagged Beirut bunker, watching a divided city braced for another round of shelling."
         },
         {
           "id": "b2",
-          "label": "2. Seafront Headland",
-          "startSec": 10.6,
+          "label": "2. Binoculars & Range Card",
+          "startSec": 13.2,
           "scale": 2.15,
-          "originX": 32,
-          "originY": 35,
-          "subtitle": "After Jordan expelled the PLO in 1970, Yasser Arafat rebuilt his headquarters and guerrilla bases inside civil-war-torn Lebanon along this coast and the southern border."
+          "originX": 70,
+          "originY": 52,
+          "subtitle": "Beside his black binoculars rests a mounted machine gun and a hand-drawn range card pinned onto the sandbag, marking streets where rival militias and armies clashed."
         },
         {
           "id": "b3",
-          "label": "3. Besieged From Land and Sea",
-          "startSec": 22.7,
-          "scale": 1.95,
-          "originX": 88,
-          "originY": 52,
-          "subtitle": "When Israeli forces invaded up to Beirut in June 1982 to crush the PLO for good, nobody foresaw how exile abroad would spark an uprising back home."
+          "label": "3. War’s Ripple Effect",
+          "startSec": 25.8,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 34,
+          "subtitle": "Israel invaded Lebanon hoping to end PLO attacks from the north, while Palestinian refugees faced siege and displacement. Before we read on, how did this war reshape the struggle?"
         }
       ]
     },
     "cme_l10_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Harbour Clue (0:37)",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:43)",
       "matchSourceIds": [
         "cme_new_lesson_10_cameo"
       ],
@@ -1369,34 +1371,34 @@
       "image": "/images/cme_new/kt3/cme_l10_iconic_lebanon_sea_evacuation_1982.jpg",
       "audio": "/audio/source_tours/cme_l10_cameo.mp3",
       "credit": "United States Navy Photographer, Utility Landing Craft Evacuating Civilians from a Lebanese Harbour (24 June 1982) • U.S. National Archives, DPLA 3172360530e772ce9695359d28e94d97 (Public Domain)",
-      "durationSec": 37.3,
+      "durationSec": 42.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Stars and Stripes Ashore",
+          "label": "1. Suitcases on Steel Deck",
           "startSec": 0,
-          "scale": 2.1,
-          "originX": 29,
-          "originY": 14,
-          "subtitle": "24 June 1982, off war-torn Lebanon. High above the grey steel wheelhouse of an American landing craft flies the Stars and Stripes below Mount Lebanon."
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 66,
+          "subtitle": "24 June 1982, off the Lebanese coast. Anxious families crowd the grey steel deck of an American landing craft beside leather suitcases and green canvas kitbags."
         },
         {
           "id": "b2",
-          "label": "2. Suitcases on the Deck",
-          "startSec": 12,
-          "scale": 2,
-          "originX": 46,
-          "originY": 68,
-          "subtitle": "White-capped sailors check passenger lists with a clipboard while anxious families crowd the open deck beside leather suitcases and piles of green canvas kitbags."
+          "label": "2. Roll Call & Cameras",
+          "startSec": 12.7,
+          "scale": 2.15,
+          "originX": 80,
+          "originY": 88,
+          "subtitle": "At the bottom corner, a white-capped sailor ticks names off a clipboard while a press photographer perches on the steel rail above, filming people fleeing the fighting."
         },
         {
           "id": "b3",
-          "label": "3. Cameras Watching the Siege",
-          "startSec": 23.6,
-          "scale": 2.05,
-          "originX": 86,
-          "originY": 58,
-          "subtitle": "Spot the press photographer perched on the right gunwale. Within two months, American envoy Philip Habib brokered a sea evacuation sending PLO fighters out to distant Tunis."
+          "label": "3. From Beirut to Gaza",
+          "startSec": 26,
+          "scale": 1.9,
+          "originX": 42,
+          "originY": 26,
+          "subtitle": "Behind them rise the sunlit hills of Beirut, caught in a widening regional war. As fighters and civilians left by sea, what would happen to Palestinians still inside Gaza and the West Bank?"
         }
       ]
     },
@@ -1448,50 +1450,50 @@
     "cme_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:39)",
+      "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "cme_new_lesson_11_banner"
       ],
-      "title": "Twin Red-Brick Towers of Oslo City Hall, Norway",
-      "eyebrow": "LESSON SCENE SETTER • OSLO, NORWAY",
-      "image": "/images/cme_new/kt3/cme_l11_banner_oslo_city_hall.jpg",
+      "title": "Behind the Oslo I Signing Table — Facing 3,000 Guests & World Cameras (13 September 1993)",
+      "eyebrow": "LESSON SCENE SETTER • WHITE HOUSE SOUTH LAWN, 1993",
+      "image": "/images/cme_new/kt3/cme_l11_banner_oslo_white_house_1993.jpg",
       "audio": "/audio/source_tours/cme_l11_banner.mp3",
-      "credit": "Ryan Hodnett, Twin Red-Brick Towers and Waterfront Plaza of Oslo City Hall (Oslo Rådhus), Norway • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 39.2,
+      "credit": "White House Photographic Office, Oslo I Declaration of Principles Ceremony on the South Lawn, 13 September 1993 • Clinton Presidential Library / NARA WHPO-P07286 (Public Domain)",
+      "durationSec": 39.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Far From the Checkpoints",
+          "label": "1. Over Their Shoulders",
           "startSec": 0,
-          "scale": 1.95,
-          "originX": 48,
-          "originY": 26,
-          "subtitle": "Twin red-brick towers rise into crisp northern air above Oslo City Hall in Norway, three thousand miles away from Jerusalem, Gaza, and Washington."
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 86,
+          "subtitle": "13 September 1993, from behind the White House podium. You are looking over the shoulders of Yasser Arafat, Bill Clinton, and Yitzhak Rabin at the Oslo signing."
         },
         {
           "id": "b2",
-          "label": "2. The Tower Clock",
-          "startSec": 11.8,
-          "scale": 2.15,
-          "originX": 61,
-          "originY": 24,
-          "subtitle": "High on the eastern tower glints a gilded clock face above bronze sculptures, inside the hall where Nobel Peace Prizes are presented before the world."
+          "label": "2. Three Thousand Witnesses",
+          "startSec": 12.7,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Spread across the South Lawn sit three thousand diplomats, former presidents, and guests, watching Israeli and Palestinian leaders share a stage for the very first time."
         },
         {
           "id": "b3",
-          "label": "3. Norway’s Secret Back-Channel",
-          "startSec": 24.6,
-          "scale": 2,
-          "originX": 50,
-          "originY": 64,
-          "subtitle": "While public peace talks stalled after the Cold War ended, Norwegian diplomats quietly hosted secret Israeli-PLO meetings nearby in 1993. Could an interim deal bring lasting peace?"
+          "label": "3. Hope & Deep Fear",
+          "startSec": 24.9,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 16,
+          "subtitle": "High at the back rises a towering wall of television cameras broadcasting to millions. Yet behind the applause, why did both hopes and deep fears collide over what came next?"
         }
       ]
     },
     "cme_l11_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Oslo II Clue (0:39)",
+      "ctaLabel": "Oslo II Clue (0:40)",
       "matchSourceIds": [
         "cme_new_lesson_11_cameo"
       ],
@@ -1500,34 +1502,34 @@
       "image": "/images/cme_new/kt3/cme_l11_cameo_oslo_ii_leaders_white_house_1995.jpg",
       "audio": "/audio/source_tours/cme_l11_cameo.mp3",
       "credit": "White House Photograph Office, Principal Leaders Straightening Ties Before Signing the Israeli-Palestinian Interim Agreement (28 September 1995) • Clinton Presidential Library / NARA (Public Domain)",
-      "durationSec": 39.5,
+      "durationSec": 40,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Five Ties Adjusted at Once",
+          "label": "1. Four Neckties Backstage",
           "startSec": 0,
-          "scale": 1.95,
-          "originX": 48,
-          "originY": 40,
-          "subtitle": "28 September 1995, backstage at the White House. Caught in an unscripted moment, four heads of state adjust their neckties simultaneously before signing Oslo II."
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "28 September 1995, moments before stepping out to sign Oslo II. Caught backstage in an unscripted instant, four world leaders reach up to straighten their neckties together."
         },
         {
           "id": "b2",
-          "label": "2. Former Enemies Side by Side",
-          "startSec": 12.6,
-          "scale": 2,
-          "originX": 28,
-          "originY": 42,
-          "subtitle": "On the left stand Israel’s Yitzhak Rabin, Egypt’s Hosni Mubarak, and Jordan’s King Hussein, who had signed his own peace treaty with Israel in 1994."
+          "label": "2. Regional Leaders Waiting",
+          "startSec": 13.9,
+          "scale": 2.05,
+          "originX": 24,
+          "originY": 38,
+          "subtitle": "On the left stand Israel’s Yitzhak Rabin, Egypt’s Hosni Mubarak, and Jordan’s King Hussein, pausing quietly before facing the world’s cameras."
         },
         {
           "id": "b3",
-          "label": "3. Five Weeks Before Tragedy",
-          "startSec": 25.2,
-          "scale": 2,
-          "originX": 82,
-          "originY": 34,
-          "subtitle": "President Bill Clinton faces PLO Chairman Yasser Arafat in his chequered keffiyeh. Amid Hamas bus bombings and settler anger, an Israeli extremist assassinated Rabin thirty-seven days later."
+          "label": "3. Could Oslo II Hold?",
+          "startSec": 24.8,
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 42,
+          "subtitle": "Across from President Clinton stands PLO Chairman Yasser Arafat in his chequered keffiyeh. With hardliners on both sides furious at every compromise, could this fragile deal possibly hold?"
         }
       ]
     },
