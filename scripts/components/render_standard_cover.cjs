@@ -1210,6 +1210,13 @@ function renderStandardBackCover({
   const isColdWar = unitId === 'cold_war';
 
   if (isCME || isEEE || isGcseColdWar || isAmericanWest) {
+    const parentQuizCount = isCME ? 10 : 20;
+    const parentQuizHeaderTitle = isCME
+      ? 'Lesson Focus, Parent 10-Question Quiz &amp; Teacher Comments'
+      : 'Lesson Focus, Parent 20-Question Quiz &amp; Teacher Comments';
+    const parentQuizHeaderSub = isCME
+      ? 'Parents / Carers: Point your phone camera at the QR code for a 10-question quiz, gap fill &amp; flashcards on this lesson, record their score &amp; sign.'
+      : 'Parents / Carers: Point your phone camera at the QR code to quiz your child (20 questions: this lesson + prior topics), record their score &amp; sign.';
     const commentLineHeightMm = enquiries.length <= 3 ? '7.4' : '6.3';
     const q1ColHeader = isEEE
       ? `Q1<span style="font-size: 5.9pt; color: #fde68a;">(/2)</span>`
@@ -1292,7 +1299,7 @@ function renderStandardBackCover({
                   <div style="width: 12.5mm; height: 12.5mm; display: flex; align-items: center; justify-content: center;">
                     ${qrSvg}
                   </div>
-                  <span style="font-family: 'Inter', sans-serif; font-size: 5.2pt; font-weight: 900; color: #000000; text-transform: uppercase; letter-spacing: 0.2px; margin-top: 1.5px;">20-Q Quiz</span>
+                  <span style="font-family: 'Inter', sans-serif; font-size: 5.2pt; font-weight: 900; color: #000000; text-transform: uppercase; letter-spacing: 0.2px; margin-top: 1.5px;">${parentQuizCount}-Q Quiz</span>
                 </div>
                 <div style="width: 100%; font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; color: #000000; display: flex; align-items: baseline; gap: 2px;">
                   <span>DUE:</span>
@@ -1313,7 +1320,7 @@ function renderStandardBackCover({
                 </div>
 
                 <div style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; padding: 3px 0; margin-top: 2.5px; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-shrink: 0; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; color: #000000;">
-                  <span style="white-space: nowrap;">Parent Quiz Score: <span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 9mm; margin: 0 2px;">&nbsp;</span><strong>/ 20</strong></span>
+                  <span style="white-space: nowrap;">Parent Quiz Score: <span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 9mm; margin: 0 2px;">&nbsp;</span><strong>/ ${parentQuizCount}</strong></span>
                   <div style="flex: 1; display: flex; align-items: baseline; gap: 4px; min-width: 0;">
                     <span style="white-space: nowrap;">Parent / Carer Sign:</span>
                     <div style="flex: 1; border-bottom: 1.3px solid #000000; height: 11px;"></div>
@@ -1403,8 +1410,8 @@ function renderStandardBackCover({
         <div style="display: grid; grid-template-columns: 26mm 1fr 18mm 17mm 21mm; border-bottom: 1.5px solid #0f284e; background: #0f284e; color: #ffffff; flex-shrink: 0;">
           <div style="padding: 4px 2px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">HW &amp; Quiz QR</div>
           <div style="padding: 4px 7px; border-right: 1px solid rgba(255,255,255,0.25);">
-            <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; line-height: 1.14;">Lesson Focus, Parent 20-Question Quiz &amp; Teacher Comments</div>
-            <div style="font-size: 6.0pt; font-weight: 700; color: #fde68a; line-height: 1.15; margin-top: 1px;">Parents / Carers: Point your phone camera at the QR code to quiz your child (20 questions: this lesson + prior topics), record their score &amp; sign.</div>
+            <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; line-height: 1.14;">${parentQuizHeaderTitle}</div>
+            <div style="font-size: 6.0pt; font-weight: 700; color: #fde68a; line-height: 1.15; margin-top: 1px;">${parentQuizHeaderSub}</div>
           </div>
           <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Do Now<span style="font-size: 5.9pt; color: #fde68a;">(/10)</span></div>
           <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">${q1ColHeader}</div>

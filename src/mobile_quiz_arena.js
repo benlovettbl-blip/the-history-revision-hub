@@ -1753,7 +1753,7 @@ function mountArenaShell(container) {
     const newUnitId = e.target.value;
     if (newUnitId && newUnitId !== arenaSession.unitId) {
       const nextMode = arenaSession.mode === 'blitz' ? 'mcq' : arenaSession.mode;
-      renderMobileQuizArena(newUnitId, { mode: nextMode });
+      renderMobileQuizArena(newUnitId, { mode: nextMode, ignoreUrlLesson: true });
     }
   });
 
@@ -1858,12 +1858,45 @@ export async function renderMobileQuizArena(unitId, options = {}) {
   const initialMode = validModes.has(requestedMode) ? requestedMode : 'mcq';
 
   const lessons = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
-  const initialScope =
+  let initialScope = 'all';
+  if (
     typeof options.lessonIndex === 'number' &&
     options.lessonIndex >= 0 &&
     options.lessonIndex < lessons.length
-      ? options.lessonIndex
-      : 'all';
+  ) {
+    initialScope = options.lessonIndex;
+  } else {
+    let requestedLesson = options.lesson || null;
+    if (!requestedLesson && !options.ignoreUrlLesson && typeof window !== 'undefined') {
+      try {
+        const urlParams = new URLSearchParams(window.location.search);
+        const urlUnit = urlParams.get('unit');
+        const urlLesson = urlParams.get('lesson');
+        if (urlLesson && (!urlUnit || urlUnit.trim().toLowerCase() === resolvedUnitId.toLowerCase())) {
+          requestedLesson = urlLesson;
+        }
+      } catch (e) {}
+    }
+    if (requestedLesson && lessons.length > 0) {
+      const reqLower = String(requestedLesson).trim().toLowerCase();
+      const matchedIdx = lessons.findIndex((l) => {
+        const lId = String(l?.id || '').toLowerCase();
+        const lSlug = String(l?.slug || '').toLowerCase();
+        const aliases = Array.isArray(l?.alias_ids)
+          ? l.alias_ids.map((a) => String(a || '').toLowerCase())
+          : [];
+        return lId === reqLower || lSlug === reqLower || aliases.includes(reqLower);
+      });
+      if (matchedIdx >= 0) {
+        initialScope = matchedIdx;
+      } else if (/^\d+$/.test(reqLower)) {
+        const numIdx = parseInt(reqLower, 10);
+        if (numIdx >= 0 && numIdx < lessons.length) {
+          initialScope = numIdx;
+        }
+      }
+    }
+  }
 
   arenaSession.unitId = resolvedUnitId;
   arenaSession.unitData = unitData || { lessons: [] };
