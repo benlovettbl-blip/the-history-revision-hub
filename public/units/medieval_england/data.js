@@ -1191,29 +1191,53 @@ export default {
         {
           "id": "me_l1_q2_explain_why",
           "type": "extended_writing",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "question": "Explain why William of Normandy achieved victory at the Battle of Hastings in 1066. [12 marks]",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why William of Normandy achieved victory at the Battle of Hastings in 1066.",
           "stimulus": [
             "Norman military tactics, heavy cavalry, and the feigned retreat",
             "Anglo-Saxon exhaustion and loss of shield-wall discipline"
           ],
           "hints": [
-            "Point: State your central thesis: weigh whether Norman combined-arms tactics or Anglo-Saxon exhaustion proved decisive on Senlac Hill [1.4, 1.5].",
-            "Evidence: Deploy specific factual evidence: the 200-mile forced march, the shield wall on Senlac Hill, cavalry charges, feigned retreats, and Harold's death [1.3–1.5].",
-            "Explanation: Explain the causal connection: show how the feigned retreat lured Saxon fyrd militia off the ridge, opening fatal gaps.",
-            "Link: Conclude with a sustained comparative judgment: evaluate whether tactical flexibility or Saxon fatigue was the ultimate reason [1.1–1.5]."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "starter": "A decisive factor explaining why William of Normandy achieved victory at the Battle of Hastings in 1066 was...",
           "key_terms": [
             "Norman Tactics",
             "Anglo-Saxon Exhaustion",
-            "Feigned Retreat",
-            "Own Knowledge"
+            "Feigned Retreat"
           ],
           "gold_challenge": "Historian Challenge: Compare the relative weight of Norman tactical skill (cavalry and feigned retreat) against Anglo-Saxon exhaustion to explain which was the ultimate turning point.",
-          "model_answer": "One decisive reason why William of Normandy won the Battle of Hastings was Anglo-Saxon exhaustion caused by fighting a war on two fronts [1.2, 1.3]. In September 1066, King Harold marched his army 190 miles north in just four days to defeat Viking king Harald Hardrada at Stamford Bridge, suffering heavy losses among his elite housecarls before force-marching 250 miles back south [1.3, 1.4]. Although Harold’s shield wall held firm atop Senlac Hill for five gruelling hours, his tired army contained many part-time fyrd militia whose discipline weakened by late afternoon [1.4, 1.5].<br><br>Furthermore, Duke William’s tactical skill and combined-arms army turned this stalemate into victory [1.4, 1.5]. Seeing Breton troops panic on his left flank, William ordered his heavy cavalry to stage repeated feigned retreats, charging up Senlac Hill before pretending to flee in terror. Tempted by the sight of retreating horsemen, undisciplined Saxon fyrdmen broke rank and chased downhill onto open ground, where Norman knights wheeled round and cut them to pieces.<br><br>Ultimately, both factors worked together, though William’s tactical leadership proved the final turning point. Once the feigned retreats opened fatal gaps in the Saxon shield wall, William ordered his archers to shoot high into the air, mortally wounding King Harold and shattering the remaining Anglo-Saxon army. Saxon fatigue made Harold’s men vulnerable to mistakes, but it was William’s clever feigned retreat that actually broke the shield wall.",
-          "tariff": "Question 2: Explain Why [12 marks • 15 mins]"
+          "model_answer": "One decisive reason why William of Normandy won the Battle of Hastings was Anglo-Saxon exhaustion from fighting two invasions in three weeks. In September 1066, King Harold marched 190 miles north in four days to defeat Viking king Harald Hardrada at Stamford Bridge, losing experienced housecarls before marching 250 miles south to Senlac Hill. Although Harold’s shield wall held firm for hours, fatigue made his part-time fyrd militia vulnerable to costly mistakes by late afternoon.<br><br>Furthermore, Duke William’s tactical skill and combined-arms army broke the Saxon defence. Combining archers, foot soldiers, and heavy cavalry, William ordered repeated feigned retreats—pretending to flee down Senlac Hill so undisciplined Saxon troops chased after them onto open ground, where Norman knights turned and cut them down. Once fatal gaps opened in the depleted shield wall, Norman arrows and cavalry charges killed King Harold and sealed William’s victory.",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "scaffolding": {
+            "structure_strip": [
+              {
+                "col": "PEEL Paragraph 1: Anglo-Saxon Exhaustion & Two-Front War",
+                "prompt": "Explain how King Harold’s rapid marches north to fight at Stamford Bridge and 250 miles back south left his army depleted and tired on Senlac Hill [1.2, 1.3]."
+              },
+              {
+                "col": "PEEL Paragraph 2: William’s Feigned Retreats & Combined Arms",
+                "prompt": "Explain how Duke William used archers, infantry, and cavalry feigned retreats to lure Saxon fyrdmen off Senlac Hill, breaking the shield wall [1.4, 1.5]."
+              }
+            ],
+            "sentence_starters": [
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
+            ],
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -2255,12 +2279,40 @@ export default {
             "heading": "A King Dies Without an Heir",
             "date": "Jan 1066",
             "img": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "5 Jan 1066: Witan Elects Harold Godwinson",
             "html": "When <strong>Edward the Confessor</strong> died childless in January 1066, England’s noble council, <strong>the Witan</strong>, quickly crowned powerful <strong>Harold Godwinson</strong> as king.",
             "spoken": "Why did William of Normandy win the Battle of Hastings in 1066? <short pause> When Edward the Confessor died childless in January 1066, England’s noble council, the Witan , quickly crowned powerful Harold Godwinson as king.",
             "paired_prose_hash": "6b927e1a41",
-            "connective": "Why did William of Normandy win the Battle of Hastings in 1066?"
+            "connective": "Why did William of Normandy win the Battle of Hastings in 1066?",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "5 January 1066 succession from Edward the Confessor to Harold Godwinson",
+              "kicker": "5 JAN 1066: SUCCESSION CRISIS",
+              "steps": [
+                {
+                  "label": "Edward Dies",
+                  "sub1": "5 Jan 1066:",
+                  "sub2": "leaves no child",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Witan Meets",
+                  "sub1": "Noble council",
+                  "sub2": "votes swiftly",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Harold Crowned",
+                  "sub1": "Earl Godwinson",
+                  "sub2": "made new King",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -2279,36 +2331,88 @@ export default {
             "heading": "Victory North Drains the Army",
             "date": "25 Sept 1066",
             "img": "/images/medieval_trading_cog_ship.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "190-Mile Dash Crushes Vikings at Stamford Bridge",
             "html": "Harold marched <strong>190 miles north</strong> in four days and crushed Hardrada’s Vikings at <strong>Stamford Bridge</strong>, but two days later <strong>William landed</strong> on the south coast.",
             "spoken": "The first invasion struck suddenly in northern England. <short pause> Harold marched 190 miles north in four days and crushed Hardrada’s Vikings at Stamford Bridge , but two days later William landed on the south coast.",
             "paired_prose_hash": "9ea1b54268",
-            "connective": "The first invasion struck suddenly in northern England."
+            "connective": "The first invasion struck suddenly in northern England.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "190-mile northern march to Stamford Bridge before William lands south",
+              "percent": 95,
+              "statText": "190mi",
+              "gaugeLabel": "MARCH",
+              "ringColor": "#d97706",
+              "fromTitle": "STAMFORD BRIDGE",
+              "fromSub": "Crushes Hardrada in Yorkshire",
+              "toTitle": "SOUTH COAST LANDING",
+              "toSub": "William lands 2 days later"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "The Shield Wall Holds Firm",
             "date": "14 Oct 1066",
             "img": "/images/medieval_england/plate_1_2_bayeux_norman_cavalry.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Five Hours: Saxon Axes Repel Norman Charges",
             "html": "Marching 250 miles south, Harold locked a tight <strong>shield wall</strong> atop <strong>Senlac Hill</strong>. For five fierce hours, Saxon battleaxes threw back <strong>Norman cavalry</strong> charges.",
             "spoken": "Harold’s tired troops raced south without resting. <short pause> Marching 250 miles south, Harold locked a tight shield wall atop Senlac Hill . For five fierce hours, Saxon battleaxes threw back Norman cavalry charges.",
             "paired_prose_hash": "4702866d39",
-            "connective": "Harold’s tired troops raced south without resting."
+            "connective": "Harold’s tired troops raced south without resting.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Anglo-Saxon shield wall on Senlac Hill versus Norman cavalry charges",
+              "leftHeader": "SAXON SHIELD WALL",
+              "leftItems": [
+                {
+                  "title": "Senlac Hilltop",
+                  "sub": "High ground advantage"
+                },
+                {
+                  "title": "Two-Handed Axes",
+                  "sub": "Hold firm for 5 hours"
+                }
+              ],
+              "rightHeader": "NORMAN ATTACKS",
+              "rightItems": [
+                {
+                  "title": "Uphill Charges",
+                  "sub": "Horses slowed on slope"
+                },
+                {
+                  "title": "Thrown Back",
+                  "sub": "Line stays unbroken"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Fake Retreats Break the Line",
             "date": "Late 14 Oct 1066",
             "img": "/images/medieval_england/source_d_bayeux_william_unmasks.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Lured Saxons Surrounded; King Harold Killed",
             "html": "William ordered clever <strong>feigned retreats</strong>, tricking Saxon fighters into chasing downhill. Once the <strong>shield wall</strong> broke apart, Norman archers struck and <strong>Harold was killed</strong>.",
             "spoken": "Late that afternoon, William turned panic into a trap. <short pause> William ordered clever feigned retreats , tricking Saxon fighters into chasing downhill. Once the shield wall broke apart, Norman archers struck and Harold was killed .",
             "paired_prose_hash": "17cf7aacc8",
-            "connective": "Late that afternoon, William turned panic into a trap."
+            "connective": "Late that afternoon, William turned panic into a trap.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Norman feigned retreat tactic luring Saxon fighters downhill at Hastings",
+              "leftTitle": "Norman Trick",
+              "leftRole": "Duke William’s Plan",
+              "leftNeed": "Fakes panic flight",
+              "leftGive": "Turns & surrounds",
+              "rightTitle": "Saxon Mistake",
+              "rightRole": "Hilltop Defenders",
+              "rightNeed": "Chase down slope",
+              "rightGive": "Shield wall splits",
+              "centerLabel": "TRAP",
+              "bottomNote": "14 Oct 1066: Broken shield wall leads to Harold’s death"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -2973,10 +3077,10 @@ export default {
         {
           "id": "me_l2_q1_features",
           "type": "two_features",
-          "tariff": "Question 1: Describe Two Features [4 marks • 5 mins]",
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "question": "Describe two features of Norman motte-and-bailey castles. [4 marks]",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "question": "Describe two features of Norman motte-and-bailey castles.",
           "hints": [
             "Feature 1: Identify the raised earth mound (motte) topped by a wooden keep tower for observation and last defence.",
             "Detail 1: Support with specific facts: over 500 castles built rapidly using local forced Saxon labour and timber palisades.",
@@ -2997,13 +3101,13 @@ export default {
         {
           "id": "me_l2_q2_consequence",
           "type": "extended_writing",
-          "tariff": "Question 2: Explain One Consequence [4 marks • 5 mins]",
-          "topic": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
-          "title": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
-          "question": "Explain one consequence of the motte-and-bailey blitz for Anglo-Saxon resistance against Norman rule. [4 marks]",
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "question": "Explain one consequence of the motte-and-bailey blitz for Anglo-Saxon resistance against Norman rule.",
           "hints": [
-            "Consequence: State how the network of 500+ castles crippled Anglo-Saxon ability to launch organised rebellions [2.1, 2.2].",
-            "Evidence & Impact: Explain how cavalry garrisons could ride out within hours to suppress uprisings, turning military conquest into permanent feudal occupation [2.1–2.5]."
+            "Consequence: State how the network of 500+ castles crippled Anglo-Saxon ability to launch organised rebellions.",
+            "Evidence & Impact: Explain how cavalry garrisons could ride out within hours to suppress uprisings, turning military conquest into permanent feudal occupation."
           ],
           "starter": "One consequence of the motte-and-bailey blitz for Anglo-Saxon resistance was that it permanently shattered rebel coordination because...",
           "key_terms": [
@@ -3012,7 +3116,31 @@ export default {
             "Feudal Domination"
           ],
           "gold_challenge": "Historian Challenge: Explain how the castle blitz shifted Norman control from emergency battlefield defence to permanent institutional conquest.",
-          "model_answer": "One consequence of the motte-and-bailey blitz for Anglo-Saxon resistance was that it shattered rebel coordination and locked England under rapid military occupation. By forcing Saxon labourers to throw up over 500 timber castles across England in just eight to fourteen days, a tiny invading elite of ten thousand Normans gained fortified strongholds watching over key towns, roads, and shires. Protected by deep ditches, palisaded baileys, and wooden watchtowers atop ten-metre earthen mottes, Norman cavalry garrisons could ride out within hours to crush local uprisings before rebels could unite, turning victory at Hastings into permanent feudal control over two million Anglo-Saxons [2.1, 2.5]."
+          "model_answer": "One consequence of the motte-and-bailey blitz for Anglo-Saxon resistance was that it shattered rebel coordination and locked England under rapid military occupation. By forcing Saxon labourers to throw up over 500 timber castles across England in just eight to fourteen days, a tiny invading elite of ten thousand Normans gained fortified strongholds watching over key towns, roads, and shires. Protected by deep ditches, palisaded baileys, and wooden watchtowers atop ten-metre earthen mottes, Norman cavalry garrisons could ride out within hours to crush local uprisings before rebels could unite, turning victory at Hastings into permanent feudal control over two million Anglo-Saxons.",
+          "scaffolding": {
+            "structure_strip": [
+              {
+                "col": "Step 1: Point & Evidence",
+                "prompt": "State one clear consequence: building over 500 motte-and-bailey castles across key towns and roads in just two weeks each."
+              },
+              {
+                "col": "Step 2: Explain & Link",
+                "prompt": "Explain how mounted Norman knights could ride out rapidly from protected baileys to crush local Saxon uprisings before rebels could unite."
+              }
+            ],
+            "sentence_starters": [
+              "One important consequence was that...",
+              "For example, specific evidence from the lesson shows...",
+              "As a result, this mattered because..."
+            ],
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -4042,24 +4170,64 @@ export default {
             "heading": "Five Hundred Quick Earth Forts",
             "date": "1066–1068",
             "img": "/images/medieval_england/plate_2_1_bayeux_castle_building.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "8–14 Days to Dig Each Motte-and-Bailey Fort",
             "html": "Outnumbered two hundred to one, <strong>10,000 Normans</strong> forced locals to dig over <strong>500 Motte-and-Bailey castles</strong>—steep earth mounds topped with <strong>wooden watchtowers</strong>.",
             "spoken": "How did ten thousand Normans control two million hostile Anglo-Saxons? <short pause> Outnumbered two hundred to one, 10,000 Normans forced locals to dig over 500 Motte-and-Bailey castles, steep earth mounds topped with wooden watchtowers .",
             "paired_prose_hash": "8dd82c1e61",
-            "connective": "How did ten thousand Normans control two million hostile Anglo-Saxons?"
+            "connective": "How did ten thousand Normans control two million hostile Anglo-Saxons?",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 500 Motte-and-Bailey earth forts built across England",
+              "percent": 90,
+              "statText": "500+",
+              "gaugeLabel": "FORTS",
+              "ringColor": "#d97706",
+              "fromTitle": "TINY NORMAN ELITE",
+              "fromSub": "10,000 Normans vs 2m English",
+              "toTitle": "MOTTE-AND-BAILEY NET",
+              "toSub": "Earth mounds built in 8–14 days"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Scorched-Earth Terror North",
             "date": "1069–1070",
             "img": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "100,000 Starve in the Harrying of the North",
             "html": "When northern rebels killed York’s garrison, William ordered the <strong>Harrying of the North</strong>—burning crops and farm animals until <strong>100,000 people</strong> died of <strong>winter famine</strong>.",
             "spoken": "Where wooden forts failed, William used ruthless terror. <short pause> When northern rebels killed York’s garrison, William ordered the Harrying of the North, burning crops and farm animals until 100,000 people died of winter famine .",
             "paired_prose_hash": "0fb967df92",
-            "connective": "Where wooden forts failed, William used ruthless terror."
+            "connective": "Where wooden forts failed, William used ruthless terror.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "1069 to 1070 Harrying of the North sequence",
+              "kicker": "1069–1070: HARRYING OF THE NORTH",
+              "steps": [
+                {
+                  "label": "York Revolt",
+                  "sub1": "Northern rebels",
+                  "sub2": "kill garrison",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Crops Burned",
+                  "sub1": "Farms, tools &",
+                  "sub2": "livestock razed",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Winter Famine",
+                  "sub1": "100,000 starve",
+                  "sub2": "across the North",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -4090,12 +4258,26 @@ export default {
             "heading": "Norman Barons Take the Land",
             "date": "1086",
             "img": "/images/ks3_med7/med7_l2_s4_portchester_st_marys_norman_church.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "200 Norman Barons Replace English Landowners",
             "html": "Domesday proved <strong>Anglo-Saxon lords</strong> had been wiped out: roughly <strong>200 Norman barons</strong> now held England’s manors in exchange for supplying <strong>armoured knights</strong>.",
             "spoken": "The Domesday survey revealed a total handover of wealth. <short pause> Domesday proved Anglo-Saxon lords had been wiped out: roughly 200 Norman barons now held England’s manors in exchange for supplying armoured knights .",
             "paired_prose_hash": "8a3a4ad42e",
-            "connective": "The Domesday survey revealed a total handover of wealth."
+            "connective": "The Domesday survey revealed a total handover of wealth.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Feudal land-for-knights bargain between King William and 200 Norman barons",
+              "leftTitle": "King William",
+              "leftRole": "Crown Overlord",
+              "leftNeed": "Grants vast manors",
+              "leftGive": "Removes Saxon lords",
+              "rightTitle": "200 Barons",
+              "rightRole": "Norman Tenants",
+              "rightNeed": "Hold English estates",
+              "rightGive": "Supply armed knights",
+              "centerLabel": "FEUDAL",
+              "bottomNote": "1086: 200 Norman barons replace Anglo-Saxon landowners"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4103,11 +4285,37 @@ export default {
             "heading": "England Locked in Feudal Rule",
             "date": "By 1087",
             "img": "/images/medieval_england/source_e_william_conqueror_seal.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Castles, Terror & Law Bind a Conquered Realm",
             "html": "Combining <strong>stone castles</strong>, <strong>famine terror</strong>, and the <strong>Domesday feudal system</strong>, William’s tiny Norman elite reshaped England’s rulers, laws, and language.",
             "spoken": "Within twenty years, Norman control stood unshakeable. <short pause> Combining stone castles , famine terror , and the Domesday feudal system , William’s tiny Norman elite reshaped England’s rulers, laws, and language.",
-            "connective": "Within twenty years, Norman control stood unshakeable."
+            "connective": "Within twenty years, Norman control stood unshakeable.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Military force versus feudal legal and tax control under Norman rule",
+              "leftHeader": "MILITARY FORCE",
+              "leftItems": [
+                {
+                  "title": "Stone Castle Keeps",
+                  "sub": "Guard towns & harbours"
+                },
+                {
+                  "title": "Scorched-Earth War",
+                  "sub": "Crushes northern revolt"
+                }
+              ],
+              "rightHeader": "FEUDAL CONTROL",
+              "rightItems": [
+                {
+                  "title": "Domesday Tax Book",
+                  "sub": "Counts every farm & pig"
+                },
+                {
+                  "title": "Norman Elite Rule",
+                  "sub": "New lords, laws & French"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "William’s outnumbered Normans secured England through rapid castles, brutal northern terror, the Domesday tax survey, and handing English land to feudal barons.",
@@ -4617,11 +4825,11 @@ export default {
         {
           "id": "med_l3_q1_interp_diff",
           "type": "extended_writing",
-          "badge": "INTERPRETATION ANALYSIS • PART B",
-          "tariff": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
-          "title": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
-          "topic": "Comparing Historical Interpretations • Difference in Views (1 Paragraph • 5 mins)",
-          "question": "Explain how Interpretations 1 and 2 differ on Thomas Becket’s motives and character. [4 marks]",
+          "badge": "INTERPRETATION ANALYSIS",
+          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "title": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "topic": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "question": "Explain how Interpretations 1 and 2 differ on Thomas Becket’s motives and character.",
           "stimulus": [
             "Interpretation 1 • Edward Grim, Eyewitness Monk & Chronicler, Life of St Thomas (c. 1175): “The glorious martyr Thomas stood like a rock before the altar, refusing to yield the sacred liberties of Christ’s holy Church to earthly tyrants. He offered his neck to the wicked swords of the four knights, dying willingly so that God’s law might triumph over royal pride.”",
             "Interpretation 2 • Historian Frank Barlow, Thomas Becket (1986): “Becket was vain, stubborn, and obsessively confrontational. Having served Henry faithfully as chancellor, his dramatic conversion into an unbending champion of clerical privilege was theatrical extremism. By shielding rapists and murderers in holy orders from secular law, Becket provoked a needless crisis.”"
@@ -4633,14 +4841,23 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Overall Difference): State how Interpretations 1 and 2 disagree on Becket’s character and motives.",
-              "Sentence 2 (Interpretation 1): Support with detail or wording from monk Edward Grim (c. 1175).",
-              "Sentences 3–4 (Interpretation 2): Contrast directly with historian Frank Barlow (1986)."
+              {
+                "col": "Sentence 1 (Overall Difference)",
+                "prompt": "State how Interpretations 1 and 2 disagree on Becket’s character and motives."
+              },
+              {
+                "col": "Sentence 2 (Interpretation 1)",
+                "prompt": "Support with detail or wording from monk Edward Grim (c. 1175)."
+              },
+              {
+                "col": "Sentences 3–4 (Interpretation 2)",
+                "prompt": "Contrast directly with historian Frank Barlow (1986)."
+              }
             ],
             "sentence_starters": [
-              "Interpretations 1 and 2 differ sharply on Thomas Becket’s motives and character...",
-              "Interpretation 1 argues that Becket was...",
-              "In contrast, Interpretation 2 suggests that Becket was...",
+              "Interpretations 1 and 2 differ because Interpretation 1 argues that...",
+              "For example, Interpretation 1 highlights...",
+              "In contrast, Interpretation 2 suggests that...",
               "This is a clear difference because..."
             ],
             "word_bank": [
@@ -4653,10 +4870,11 @@ export default {
               "Canterbury Cathedral (1170)"
             ],
             "connective_bank": [
-              "Interpretations 1 and 2 differ on...",
-              "Interpretation 1 argues that...",
-              "In contrast, Interpretation 2 suggests that...",
-              "This is a difference because..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "Interpretations 1 and 2 differ sharply on Thomas Becket’s character and motives. Interpretation 1 (Edward Grim) portrays Becket as a noble, selfless “glorious martyr” who bravely defended the sacred liberties of the Church against earthly tyranny at the cost of his life. In contrast, Interpretation 2 (Frank Barlow) depicts Becket as “vain, stubborn, and obsessively confrontational”, arguing that his theatrical extremism in shielding criminal clergymen from royal courts provoked an unnecessary political crisis.",
@@ -4665,31 +4883,40 @@ export default {
         {
           "id": "med_l3_q2_interp_why",
           "type": "extended_writing",
-          "badge": "INTERPRETATION ANALYSIS • PART C",
-          "tariff": "Question 3(c): Why Interpretations Differ [4 marks • 5 mins]",
-          "title": "Question 3(c): Why Interpretations Differ [4 marks • 5 mins]",
-          "topic": "Comparing Historical Interpretations • Explaining Why Views Differ (1 Paragraph • 5 mins)",
-          "question": "Suggest one reason why Interpretations 1 and 2 differ on Becket’s clash with King Henry II. [4 marks]",
+          "badge": "INTERPRETATION ANALYSIS",
+          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "title": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "topic": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "question": "Suggest one reason why Interpretations 1 and 2 differ on Becket’s clash with King Henry II.",
           "stimulus": [
             "Interpretation 1 • Edward Grim, Eyewitness Monk & Chronicler, Life of St Thomas (c. 1175): “The glorious martyr Thomas stood like a rock before the altar, refusing to yield the sacred liberties of Christ’s holy Church to earthly tyrants. He offered his neck to the wicked swords of the four knights, dying willingly so that God’s law might triumph over royal pride.”",
             "Interpretation 2 • Historian Frank Barlow, Thomas Becket (1986): “Becket was vain, stubborn, and obsessively confrontational. Having served Henry faithfully as chancellor, his dramatic conversion into an unbending champion of clerical privilege was theatrical extremism. By shielding rapists and murderers in holy orders from secular law, Becket provoked a needless crisis.”"
           ],
           "hints": [
             "Reason: Identify that the authors have completely different historical contexts, purposes, and points of focus.",
-            "Edward Grim (c. 1175): Explain that Grim was a medieval monk who personally witnessed the 1170 Canterbury murder and wrote hagiography to celebrate St Thomas’s canonisation and inspire Christian pilgrims [3.4, 3.5].",
+            "Edward Grim (c. 1175): Explain that Grim was a medieval monk who personally witnessed the 1170 Canterbury murder and wrote hagiography to celebrate St Thomas’s canonisation and inspire Christian pilgrims.",
             "Frank Barlow (1986): Explain that Barlow is a modern secular historian focusing on royal law-making and Henry II’s effort to try “criminous clerks” in royal courts under the Constitutions of Clarendon."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Identify Reason): State that the authors write with contrasting purposes and points of focus.",
-              "Sentence 2 (Grim’s Focus): Explain Grim’s role as an eyewitness medieval monk writing saintly biography (hagiography) in c. 1175.",
-              "Sentences 3–4 (Barlow’s Focus): Contrast with Frank Barlow writing in 1986 to evaluate secular law, royal justice, and criminous clerks."
+              {
+                "col": "Sentence 1 (Identify Reason)",
+                "prompt": "State that the authors write with contrasting purposes and points of focus."
+              },
+              {
+                "col": "Sentence 2 (Grim’s Focus)",
+                "prompt": "Explain Grim’s role as an eyewitness medieval monk writing saintly biography (hagiography) in c. 1175."
+              },
+              {
+                "col": "Sentences 3–4 (Barlow’s Focus)",
+                "prompt": "Contrast with Frank Barlow writing in 1986 to evaluate secular law, royal justice, and criminous clerks."
+              }
             ],
             "sentence_starters": [
-              "One reason why Interpretations 1 and 2 differ is because they have a different focus and purpose...",
-              "Specifically, Interpretation 1 focuses primarily on celebrating...",
-              "In contrast, Interpretation 2 focuses more on secular law and...",
-              "As a result, the authors reach different conclusions because..."
+              "One key reason Interpretations 1 and 2 differ is their different focus or use of evidence...",
+              "Specifically, Interpretation 1 focuses on...",
+              "In contrast, Interpretation 2 emphasises...",
+              "As a result, the two historians reach different views because..."
             ],
             "word_bank": [
               "eyewitness monk",
@@ -4701,10 +4928,11 @@ export default {
               "royal justice"
             ],
             "connective_bank": [
-              "One reason why Interpretations 1 and 2 differ is because they have a different focus...",
-              "Specifically, Interpretation 1 focuses primarily on...",
-              "In contrast, Interpretation 2 focuses more on...",
-              "As a result, the authors reach different conclusions because..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "One primary reason why Interpretations 1 and 2 differ is that the authors write from contrasting eras with very different purposes and points of focus. Edward Grim was a medieval Catholic monk who stood beside Becket during his murder in Canterbury Cathedral in 1170; writing around 1175 after Becket’s canonisation, Grim focused on spiritual martyrdom to honour St Thomas and inspire pilgrims. In contrast, Frank Barlow is a modern secular historian writing in 1986 who focuses on practical royal governance and law—specifically how Becket’s defence of “criminous clerks” blocked Henry II’s legal reforms under the Constitutions of Clarendon.",
@@ -5717,36 +5945,104 @@ export default {
             "heading": "Hoping for an Obedient Friend",
             "date": "1154–1162",
             "img": "/images/medieval_church_interior.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1162: Henry Names Chancellor Becket Archbishop",
             "html": "<strong>King Henry II</strong> appointed his rich hunting friend <strong>Thomas Becket</strong> as Archbishop of Canterbury in 1162, expecting a loyal helper to control the <strong>English Church</strong>.",
             "spoken": "Why did King Henry the Second’s feud with Becket end in cathedral murder? <short pause> King Henry II appointed his rich hunting friend Thomas Becket as Archbishop of Canterbury in 1162, expecting a loyal helper to control the English Church .",
             "paired_prose_hash": "91046bdb19",
-            "connective": "Why did King Henry the Second’s feud with Becket end in cathedral murder?"
+            "connective": "Why did King Henry the Second’s feud with Becket end in cathedral murder?",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "1162 appointment of Chancellor Thomas Becket by King Henry II",
+              "leftTitle": "King Henry II",
+              "leftRole": "English Monarch",
+              "leftNeed": "Wants loyal ally",
+              "leftGive": "Curbs Church courts",
+              "rightTitle": "Thomas Becket",
+              "rightRole": "New Archbishop",
+              "rightNeed": "Named to Canterbury",
+              "rightGive": "Expected to obey",
+              "centerLabel": "1162",
+              "bottomNote": "1162: Henry names Chancellor Becket to lead the Church"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Silk Robes Swapped for Hairshirt",
             "date": "June 1162",
             "img": "/images/medieval_england/plate_3_1_henry_becket_dispute.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Becket Puts the Pope Above the English King",
             "html": "Instead, Becket quit as Chancellor, swapped silk robes for an <strong>itchy goat hairshirt</strong>, and declared himself loyal only to <strong>the Pope</strong> and <strong>God’s Church</strong>.",
             "spoken": "To Henry’s shock, becoming Archbishop changed Becket overnight. <short pause> Instead, Becket quit as Chancellor, swapped silk robes for an itchy goat hairshirt , and declared himself loyal only to the Pope and God’s Church .",
             "paired_prose_hash": "71ad64c9f1",
-            "connective": "To Henry’s shock, becoming Archbishop changed Becket overnight."
+            "connective": "To Henry’s shock, becoming Archbishop changed Becket overnight.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Becket as wealthy royal Chancellor versus strict Archbishop of Canterbury",
+              "leftHeader": "ROYAL CHANCELLOR",
+              "leftItems": [
+                {
+                  "title": "Fine Silk Robes",
+                  "sub": "Rich royal court life"
+                },
+                {
+                  "title": "King’s Close Ally",
+                  "sub": "Hunts beside Henry II"
+                }
+              ],
+              "rightHeader": "GOD’S ARCHBISHOP",
+              "rightItems": [
+                {
+                  "title": "Goat Hairshirt",
+                  "sub": "Strict monk-like life"
+                },
+                {
+                  "title": "Pope First",
+                  "sub": "Defends Church freedom"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Clash Over Criminal Priests",
             "date": "Jan 1164",
             "img": "/images/medieval_england/source_a_henry_exiles_becket_kin.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Clarendon 1164: Who Punishes Guilty Clergy?",
             "html": "At <strong>Clarendon</strong> in 1164, Henry demanded harsh royal trials for <strong>criminal priests</strong>, but Becket refused to let royal judges punish <strong>Church clergy</strong> and fled to France.",
             "spoken": "Their quarrel exploded over priests who committed violent crimes. <short pause> At Clarendon in 1164, Henry demanded harsh royal trials for criminal priests , but Becket refused to let royal judges punish Church clergy and fled to France.",
             "paired_prose_hash": "8fc11d4e8f",
-            "connective": "Their quarrel exploded over priests who committed violent crimes."
+            "connective": "Their quarrel exploded over priests who committed violent crimes.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "January 1164 Constitutions of Clarendon dispute and Becket exile",
+              "kicker": "JAN 1164: CLARENDON COURT CLASH",
+              "steps": [
+                {
+                  "label": "Henry’s Law",
+                  "sub1": "Royal courts try",
+                  "sub2": "criminal priests",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Becket Refuses",
+                  "sub1": "Only Church can",
+                  "sub2": "judge its clergy",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "French Exile",
+                  "sub1": "Becket flees",
+                  "sub2": "across Channel",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -5765,12 +6061,24 @@ export default {
             "heading": "Barefoot King Whipped by Monks",
             "date": "July 1174",
             "img": "/images/medieval_england/plate_3_2_henry_ii_penance_becket.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "80 Monks Whip Barefoot Henry at Becket’s Shrine",
             "html": "Shocked Europe hailed Becket as a <strong>saint and martyr</strong>. In 1174, barefoot <strong>Henry II</strong> walked through Canterbury so monks could <strong>whip his back</strong>.",
             "spoken": "Outrage across Christian Europe forced the mighty king to kneel. <short pause> Shocked Europe hailed Becket as a saint and martyr . In 1174, barefoot Henry II walked through Canterbury so monks could whip his back .",
             "paired_prose_hash": "602137fc1b",
-            "connective": "Outrage across Christian Europe forced the mighty king to kneel."
+            "connective": "Outrage across Christian Europe forced the mighty king to kneel.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "July 1174 public penance of barefoot Henry II whipped by 80 monks",
+              "percent": 80,
+              "statText": "80",
+              "gaugeLabel": "MONKS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "EUROPE OUTRAGED",
+              "fromSub": "Becket hailed as holy martyr",
+              "toTitle": "JULY 1174 PENANCE",
+              "toSub": "Barefoot Henry whipped at tomb"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -6290,18 +6598,18 @@ export default {
         {
           "id": "me_l4_q2_narrative_account",
           "type": "narrative_account",
-          "tariff": "Question 2: Narrative Account [8 marks • 12 mins]",
-          "topic": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 12 mins)",
-          "title": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 12 mins)",
-          "question": "Write a narrative account analysing the key events leading from the loss of Normandy (1204) to the sealing of Magna Carta (1215). [8 marks]",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "question": "Write a narrative account analysing the key events leading from the loss of Normandy (1204) to the sealing of Magna Carta (1215).",
           "stimulus": [
             "The loss of Normandy (1204) and heavy scutage taxation",
             "The defeat at the Battle of Bouvines (1214)"
           ],
           "hints": [
-            "Beginning / Catalyst: Explain how King John’s loss of ancestral lands in Normandy forced him to levy ruinous scutage taxes on English barons [4.1, 4.2].",
-            "Development / Turning Point: Show how John’s defeat at the Battle of Bouvines in 1214 emptied his treasury and shattered his military credibility.",
-            "Outcome / Culmination: Explain how rebel barons captured London, forcing John to accept limits on royal power by sealing Magna Carta at Runnymede."
+            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
+            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
+            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
           ],
           "starter": "The chain of events leading to Magna Carta began with King John’s loss of Normandy in 1204, which...",
           "key_terms": [
@@ -6311,7 +6619,35 @@ export default {
             "Runnymede 1215"
           ],
           "gold_challenge": "Historian Challenge: Demonstrate causal linkages showing how John’s financial desperation directly prompted baronial rebellion and the rule of law.",
-          "model_answer": "The crisis leading to Magna Carta began between 1199 and 1204, when King Philip II of France outmanoeuvred King John and captured the ancestral duchy of Normandy. Mocked as ‘John Softsword’, John spent the next decade squeezing English barons through ruthless feudal taxes and repeated scutage demands to fund an army to win Normandy back. His desperation deepened during a bitter feud with Pope Innocent III that placed England under a five-year Papal Interdict in 1208; although John seized over £100,000 of Church revenues, excommunication and the threat of French invasion forced him to surrender England as a papal fiefdom in 1213.<br><br>This long build-up of resentment reached a decisive turning point in July 1214 at the Battle of Bouvines in Flanders. The French king smashed John’s expensive coalition of foreign mercenaries, permanently ending any hope of reconquering Normandy and leaving the royal treasury empty. Despite this humiliating military failure, John returned to England demanding yet another heavy scutage tax from barons who had refused to serve overseas, snapping their remaining loyalty.<br><br>As a direct result, northern and eastern barons led by Robert Fitzwalter renounced their feudal homage, formed the ‘Army of God’, and captured London in May 1215. Bankrupt and deserted, John was forced to meet the armed rebels at Runnymede beside the River Thames on 15 June 1215 and seal Magna Carta. Its 63 clauses—most famously Clause 39—banned arbitrary taxation without baronial consent, protected free men from unlawful imprisonment, and established that even the King stood beneath the law of the land."
+          "model_answer": "The crisis leading to Magna Carta began between 1199 and 1204, when King Philip II of France outmanoeuvred King John and captured the ancestral duchy of Normandy. Mocked as ‘John Softsword’, John spent the next decade squeezing English barons through ruthless feudal taxes and repeated scutage demands to fund an army to win Normandy back. His desperation deepened during a bitter feud with Pope Innocent III that placed England under a five-year Papal Interdict in 1208; although John seized over £100,000 of Church revenues, excommunication and the threat of French invasion forced him to surrender England as a papal fiefdom in 1213.<br><br>This long build-up of resentment reached a decisive turning point in July 1214 at the Battle of Bouvines in Flanders. The French king smashed John’s expensive coalition of foreign mercenaries, permanently ending any hope of reconquering Normandy and leaving the royal treasury empty. Despite this humiliating military failure, John returned to England demanding yet another heavy scutage tax from barons who had refused to serve overseas, snapping their remaining loyalty.<br><br>As a direct result, northern and eastern barons led by Robert Fitzwalter renounced their feudal homage, formed the ‘Army of God’, and captured London in May 1215. Bankrupt and deserted, John was forced to meet the armed rebels at Runnymede beside the River Thames on 15 June 1215 and seal Magna Carta. Its 63 clauses—most famously Clause 39—banned arbitrary taxation without baronial consent, protected free men from unlawful imprisonment, and established that even the King stood beneath the law of the land.",
+          "scaffolding": {
+            "structure_strip": [
+              {
+                "col": "Step 1 (Beginning — 1204–1213): Loss of Normandy & Heavy Taxes",
+                "prompt": "Describe how losing Normandy to France in 1204 led King John to squeeze English barons with repeated scutage taxes and clash with Pope Innocent III [4.1, 4.2]."
+              },
+              {
+                "col": "Step 2 (Turning Point — 1214): Defeat at Bouvines",
+                "prompt": "Explain how John’s crushing military defeat at the Battle of Bouvines emptied his treasury and destroyed hopes of winning Normandy back [4.3]."
+              },
+              {
+                "col": "Step 3 (Outcome — May–June 1215): Rebel Capture of London & Runnymede",
+                "prompt": "Show how rebel barons seized London, forcing a bankrupt King John to seal Magna Carta at Runnymede on 15 June 1215 [4.4, 4.5]."
+              }
+            ],
+            "sentence_starters": [
+              "First, the sequence of events began when...",
+              "This led directly to a key turning point when...",
+              "As a result, the final outcome was..."
+            ],
+            "connective_bank": [
+              "First, ...",
+              "Following this...",
+              "This led directly to...",
+              "As a result...",
+              "Finally..."
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -7339,24 +7675,64 @@ export default {
             "heading": "Five Years of Silent Churches",
             "date": "1208–1213",
             "img": "/images/ks3_med7/med7_l4_s1_pope_innocent_iii_subiaco_fresco.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1208 Interdict Locks Every English Parish Church",
             "html": "Quarrelling with <strong>Pope Innocent III</strong>, John brought a five-year <strong>Interdict</strong> on England: church doors stayed locked and bells fell silent until <strong>John backed down</strong>.",
             "spoken": "Next, John picked a disastrous fight with the Pope. <short pause> Quarrelling with Pope Innocent III , John brought a five-year Interdict on England: church doors stayed locked and bells fell silent until John backed down .",
             "paired_prose_hash": "f656be64e0",
-            "connective": "Next, John picked a disastrous fight with the Pope."
+            "connective": "Next, John picked a disastrous fight with the Pope.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Five-year Papal Interdict locking English churches from 1208 to 1213",
+              "percent": 100,
+              "statText": "5 YRS",
+              "gaugeLabel": "LOCKED",
+              "ringColor": "#dc2626",
+              "fromTitle": "1208 PAPAL INTERDICT",
+              "fromSub": "Innocent III shuts churches",
+              "toTitle": "1213 JOHN YIELDS",
+              "toSub": "Backs down to regain Pope’s aid"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Defeat Sparks Baronial Revolt",
             "date": "1214–May 1215",
             "img": "/images/medieval_england/plate_4_2_king_john_runnymede.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "May 1215: Rebel Barons Capture London",
             "html": "When France smashed John’s army at <strong>Bouvines</strong> in 1214, John still demanded <strong>scutage war tax</strong>—driving angry <strong>rebel barons</strong> to march south and seize London.",
             "spoken": "Defeat in France finally pushed England’s barons into open revolt. <short pause> When France smashed John’s army at Bouvines in 1214, John still demanded scutage war tax, driving angry rebel barons to march south and seize London.",
             "paired_prose_hash": "783207c9c0",
-            "connective": "Defeat in France finally pushed England’s barons into open revolt."
+            "connective": "Defeat in France finally pushed England’s barons into open revolt.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "1214 Battle of Bouvines defeat to May 1215 baronial capture of London",
+              "kicker": "1214–1215: ROAD TO RUNNYMEDE",
+              "steps": [
+                {
+                  "label": "Bouvines Loss",
+                  "sub1": "France crushes",
+                  "sub2": "John’s 1214 army",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Scutage Tax",
+                  "sub1": "John demands",
+                  "sub2": "heavy war silver",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "London Seized",
+                  "sub1": "Rebel barons",
+                  "sub2": "march May 1215",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -7375,12 +7751,26 @@ export default {
             "heading": "Broken Charter and Civil War",
             "date": "1215–Oct 1216",
             "img": "/images/ks3_med7/med7_l4_s4_rochester_castle_keep_ruins.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Pope Voids Charter; Rebels Invite French Prince",
             "html": "Peace lasted weeks: John persuaded the Pope to tear up the charter, sparking <strong>baronial civil war</strong> and a French invasion until <strong>John died</strong> in October 1216.",
             "spoken": "Instead of bringing peace, the Great Charter triggered immediate war. <short pause> Peace lasted weeks: John persuaded the Pope to tear up the charter, sparking baronial civil war and a French invasion until John died in October 1216.",
             "paired_prose_hash": "0c99a35f12",
-            "connective": "Instead of bringing peace, the Great Charter triggered immediate war."
+            "connective": "Instead of bringing peace, the Great Charter triggered immediate war.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "1215 to 1216 civil war between King John and rebel barons",
+              "leftTitle": "King John",
+              "leftRole": "Backed by the Pope",
+              "leftNeed": "Voids Magna Carta",
+              "leftGive": "Fights to hold rule",
+              "rightTitle": "Rebel Barons",
+              "rightRole": "English Nobles",
+              "rightNeed": "Reject broken word",
+              "rightGive": "Invite French prince",
+              "centerLabel": "WAR",
+              "bottomNote": "Oct 1216: King John dies mid-war, opening path for peace"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -7388,11 +7778,37 @@ export default {
             "heading": "Even Kings Must Obey the Law",
             "date": "1216–1225",
             "img": "/images/medieval_england/source_a_king_john_effigy_worcester.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Reissued for Henry III as Bedrock of English Law",
             "html": "After John’s death, regent William Marshal reissued <strong>Magna Carta</strong> for young <strong>Henry III</strong>, cementing a lasting rule: <strong>royal power sits below the law</strong>.",
             "spoken": "John’s sudden death saved the charter he hated. <short pause> After John’s death, regent William Marshal reissued Magna Carta for young Henry III , cementing a lasting rule: royal power sits below the law .",
-            "connective": "John’s sudden death saved the charter he hated."
+            "connective": "John’s sudden death saved the charter he hated.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Arbitrary royal rule before 1215 versus lawful rule under Magna Carta",
+              "leftHeader": "BEFORE 1215",
+              "leftItems": [
+                {
+                  "title": "Unchecked Scutage",
+                  "sub": "Sudden heavy war taxes"
+                },
+                {
+                  "title": "Arbitrary Arrest",
+                  "sub": "Jailed at royal whim"
+                }
+              ],
+              "rightHeader": "MAGNA CARTA LAW",
+              "rightItems": [
+                {
+                  "title": "Clause 39 Trial",
+                  "sub": "Fair trial by peers"
+                },
+                {
+                  "title": "King Under Law",
+                  "sub": "Reissued for Henry III"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Heavy war taxes, defeat in France, and church conflict drove rebel barons to force King John into sealing Magna Carta—placing English kings under the rule of law.",
@@ -8049,29 +8465,56 @@ export default {
         {
           "id": "me_l5_q5_evaluative_essay",
           "type": "extended_writing",
-          "tariff": "Question 5: Evaluative Statement Essay [12 marks • 15 mins]",
-          "topic": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
-          "title": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
-          "question": "‘The Black Death of 1348 was the main cause of the breakdown of the feudal system in medieval England.’ How far do you agree? [12 marks]",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "question": "‘The Black Death of 1348 was the main cause of the breakdown of the feudal system in medieval England.’ How far do you agree?",
           "stimulus": [
             "The demographic collapse and labour shortage caused by the Black Death (1348–1350)",
             "The 1351 Statute of Labourers and the Peasants’ Revolt of 1381"
           ],
           "hints": [
-            "Thesis / Introduction: State your criteria-led judgment on whether biological demographic shock (Black Death) or political resistance (1381 Peasants' Revolt) was more decisive [5.1, 5.5].",
-            "Arguments for Statement (Plague Impact): Explain how losing 40–50% of the population created an acute labour shortage, giving surviving serfs leverage for cash wages [5.1, 5.2].",
-            "Counter-Arguments (Rebellion & Legislation): Explain how Parliament attempted to freeze wages via the 1351 Statute of Labourers, and how the 1381 revolt against poll taxes broke landlord resolve [5.3–5.5].",
-            "Sustained Judgement: Conclude whether the plague created the irreversible economic conditions while the 1381 rebellion dealt the political death blow to serfdom [5.1–5.5]."
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "starter": "It can be argued that the Black Death was the main cause of the breakdown of the feudal system because... However, an alternative view is that...",
           "key_terms": [
             "Demographic Collapse",
             "Statute of Labourers",
-            "1381 Peasants Revolt",
-            "Own Knowledge"
+            "1381 Peasants Revolt"
           ],
           "gold_challenge": "Historian Challenge: Weigh the long-term demographic and economic impact of the Black Death against the immediate political impact of the 1381 Peasants’ Revolt in destroying serfdom.",
-          "model_answer": "On the one hand, the Black Death of 1348–1350 was the fundamental economic shock that undermined the feudal system in medieval England [5.1, 5.2]. After arriving by ship at Melcombe Regis in June 1348, the plague killed nearly half the country’s population within two years, leaving whole villages deserted and wheat rotting unharvested in overgrown fields [5.1, 5.2]. This massive shortage of workers gave surviving peasants real bargaining power for the first time: desperate lords competed for reapers, allowing labourers to demand double cash wages and walk away from unpaid manorial serfdom.<br><br>On the other hand, plague alone did not immediately destroy feudalism because lords used Parliament and harsh laws to force peasants back into submission. Through the 1351 Statute of Labourers, landowners froze wages at pre-plague rates, branded runaway serfs on the forehead with a hot iron ‘F’, and passed 1363 Sumptuary Laws to keep commoners in their place. Thirty years of anger over these laws, ignited by three flat-rate Poll Taxes to pay French war debts, sparked the June 1381 Peasants’ Revolt, when 30,000 rebels under Wat Tyler and John Ball stormed London and forced fourteen-year-old King Richard II at Smithfield to promise the abolition of serfdom [5.4, 5.5].<br><br>Overall, I largely agree that the Black Death was the main cause of feudalism’s breakdown [5.2, 5.5]. Although Richard II broke his promises and executed rebel leaders after Smithfield, lords steadily abandoned serfdom over the following century because they could not undo the permanent labour shortage created in 1348 [5.2, 5.5]. The Black Death made feudal bondage economically impossible to sustain, while the 1381 Peasants’ Revolt proved to landowners that enforcing serfdom and poll taxes by force risked catastrophic rebellion."
+          "model_answer": "On the one hand, the Black Death of 1348–1350 was the fundamental economic shock that undermined the feudal system in medieval England. After arriving by ship at Melcombe Regis in June 1348, the plague killed nearly half the country’s population within two years, leaving whole villages deserted and wheat rotting unharvested in overgrown fields. This massive shortage of workers gave surviving peasants real bargaining power for the first time: desperate lords competed for reapers, allowing labourers to demand double cash wages and walk away from unpaid manorial serfdom.<br><br>On the other hand, plague alone did not immediately destroy feudalism because lords used Parliament and harsh laws to force peasants back into submission. Through the 1351 Statute of Labourers, landowners froze wages at pre-plague rates, branded runaway serfs on the forehead with a hot iron ‘F’, and passed 1363 Sumptuary Laws to keep commoners in their place. Thirty years of anger over these laws, ignited by three flat-rate Poll Taxes to pay French war debts, sparked the June 1381 Peasants’ Revolt, when 30,000 rebels under Wat Tyler and John Ball stormed London and forced fourteen-year-old King Richard II at Smithfield to promise the abolition of serfdom.<br><br>Overall, I largely agree that the Black Death was the main cause of feudalism’s breakdown. Although Richard II broke his promises and executed rebel leaders after Smithfield, lords steadily abandoned serfdom over the following century because they could not undo the permanent labour shortage created in 1348. The Black Death made feudal bondage economically impossible to sustain, while the 1381 Peasants’ Revolt proved to landowners that enforcing serfdom and poll taxes by force risked catastrophic rebellion.",
+          "scaffolding": {
+            "structure_strip": [
+              {
+                "col": "PEEL Paragraph 1 (Agree): Black Death Labour Shortage (1348–1350)",
+                "prompt": "Explain how losing nearly half the population left crops unharvested, giving surviving peasants bargaining power to demand cash wages and leave manors [5.1, 5.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2 (Disagree): Laws & the 1381 Peasants’ Revolt",
+                "prompt": "Challenge the statement: lords fought back with the 1351 Statute of Labourers, and it took Wat Tyler’s 1381 Peasants’ Revolt against Poll Taxes to scare lords off serfdom [5.3–5.5]."
+              },
+              {
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain how the 1348 plague created the economic shortage while 1381 proved serfdom was too dangerous to enforce."
+              }
+            ],
+            "sentence_starters": [
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
+            ],
+            "connective_bank": [
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -9093,12 +9536,24 @@ export default {
             "heading": "Plague Kills Nearly Half England",
             "date": "1348–1350",
             "img": "/images/medieval_england/plate_5_1_black_death_burial.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "June 1348: Plague Ships Reach Dorset Coast",
             "html": "Arriving by ship in Dorset in 1348, the <strong>Black Death</strong> gave victims painful <strong>black buboes</strong> and high fever—killing <strong>nearly half</strong> of England’s population.",
             "spoken": "How did the Black Death spark the 1381 Peasants’ Revolt? <short pause> Arriving by ship in Dorset in 1348, the Black Death gave victims painful black buboes and high fever, killing nearly half of England’s population.",
             "paired_prose_hash": "4879c14d9f",
-            "connective": "How did the Black Death spark the 1381 Peasants’ Revolt?"
+            "connective": "How did the Black Death spark the 1381 Peasants’ Revolt?",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "1348 to 1350 Black Death mortality killing nearly half of England",
+              "percent": 48,
+              "statText": "~50%",
+              "gaugeLabel": "KILLED",
+              "ringColor": "#dc2626",
+              "fromTitle": "JUNE 1348 DORSET",
+              "fromSub": "Plague ships reach south coast",
+              "toTitle": "BUBOES & FEVER",
+              "toSub": "Nearly half of England dies"
+            }
           },
           {
             "badge": "Stage 2",
@@ -9117,24 +9572,66 @@ export default {
             "heading": "Lords Freeze Peasant Wages",
             "date": "1351–1363",
             "img": "/images/medieval_england/source_a_henry_knighton_chronicle.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1351 Statute of Labourers Caps Pay at 1346 Rates",
             "html": "Outraged landowners passed the 1351 <strong>Statute of Labourers</strong>, freezing pay at <strong>pre-plague wages</strong>, jailing runaway serfs, and banning poor folk from <strong>fine clothes</strong>.",
             "spoken": "Furious landowners used Parliament to push peasants back down. <short pause> Outraged landowners passed the 1351 Statute of Labourers , freezing pay at pre-plague wages , jailing runaway serfs, and banning poor folk from fine clothes .",
             "paired_prose_hash": "a94b6262a2",
-            "connective": "Furious landowners used Parliament to push peasants back down."
+            "connective": "Furious landowners used Parliament to push peasants back down.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "1351 Statute of Labourers clash between landowners and scarce workers",
+              "leftTitle": "Landowners",
+              "leftRole": "1351 Parliament",
+              "leftNeed": "Cap pay at 1346",
+              "leftGive": "Jail runaway serfs",
+              "rightTitle": "Peasant Serfs",
+              "rightRole": "Scarce Farmhands",
+              "rightNeed": "Seek double wages",
+              "rightGive": "Resent wage freeze",
+              "centerLabel": "1351",
+              "bottomNote": "1351 Statute of Labourers freezes wages & jails runaways"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Flat Poll Tax Ignites Revolt",
             "date": "May 1381",
             "img": "/images/medieval_england/source_c_john_ball_preaching.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "1381 Poll Tax: 12 Pence From Rich & Poor Alike",
             "html": "To fund war with France, the <strong>1381 Poll Tax</strong> charged every adult <strong>twelve pence</strong>. Furious <strong>Essex villagers</strong> chased out collectors as John Ball preached equality.",
             "spoken": "Unfair war taxes finally made peasant anger boil over. <short pause> To fund war with France, the 1381 Poll Tax charged every adult twelve pence . Furious Essex villagers chased out collectors as John Ball preached equality.",
             "paired_prose_hash": "0419ba2290",
-            "connective": "Unfair war taxes finally made peasant anger boil over."
+            "connective": "Unfair war taxes finally made peasant anger boil over.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "May 1381 Poll Tax sparking the Essex uprising and John Ball sermons",
+              "kicker": "MAY 1381: SPARK OF THE REVOLT",
+              "steps": [
+                {
+                  "label": "12d Poll Tax",
+                  "sub1": "Flat tax hits",
+                  "sub2": "rich & poor same",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Essex Rebels",
+                  "sub1": "Villagers drive",
+                  "sub2": "taxmen away",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Ball Preaches",
+                  "sub1": "Demands equal",
+                  "sub2": "rights for all",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
@@ -9154,11 +9651,37 @@ export default {
             "heading": "Feudal Serfdom Slowly Dies Out",
             "date": "1381–1450",
             "img": "/images/medieval_court_roll_manuscript.png",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "stat": "Poll Tax Dropped; Serfdom Fades Across England",
             "html": "Richard soon broke his word and <strong>hanged rebel leaders</strong>, yet Parliament scrapped the <strong>Poll Tax</strong> and unpaid <strong>feudal serfdom</strong> withered away for cash wages.",
             "spoken": "Although the uprising was crushed, feudalism never fully recovered. <short pause> Richard soon broke his word and hanged rebel leaders , yet Parliament scrapped the Poll Tax and unpaid feudal serfdom withered away for cash wages.",
-            "connective": "Although the uprising was crushed, feudalism never fully recovered."
+            "connective": "Although the uprising was crushed, feudalism never fully recovered.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Short-term royal crackdown versus long-term end of feudal serfdom",
+              "leftHeader": "1381 CRACKDOWN",
+              "leftItems": [
+                {
+                  "title": "Promises Broken",
+                  "sub": "Richard tears charters"
+                },
+                {
+                  "title": "Leaders Hanged",
+                  "sub": "Royal courts punish"
+                }
+              ],
+              "rightHeader": "LONG-TERM SHIFT",
+              "rightItems": [
+                {
+                  "title": "Poll Tax Dropped",
+                  "sub": "Never collected again"
+                },
+                {
+                  "title": "Serfdom Fades",
+                  "sub": "Free cash wages win"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Plague labour shortages gave surviving workers new power; when lords froze wages and charged unfair Poll Taxes, the 1381 revolt hastened the end of serfdom.",

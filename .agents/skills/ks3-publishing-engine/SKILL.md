@@ -40,9 +40,14 @@ To guarantee teachers and pupils can immediately match the 5 workbook enquiry st
    - *Resistance, Agency & Rights*
 2. **Rotating Historical Skills:**
    Enquiries across each unit systematically rotate second-order concepts (*Change & Continuity*, *Source Utility*, *Causation & Consequence*, *Historical Significance*, *Historiographical Interpretations*, *Turning Point Analysis*) so pupils build balanced disciplinary fluency without repetitive task fatigue.
-3. **KS3 Age-Appropriate Disciplinary Phrasing (11–14 Friendly):**
-   - Avoid intimidating post-16 academic labels like *"orthodox critique"* or *"revisionist defense"* in pupil-facing prompts.
-   - Use clear, rigorous classroom phrasing such as *"The Traditional View"* vs *"The Modern View"*, keeping high-level historical evidence intact.
+3. **KS3 Age-Appropriate Disciplinary Phrasing & Unified Writing Ladder (`scripts/audit_ks3_writing_engine.cjs`):**
+   - Avoid intimidating post-16 academic labels like *"orthodox critique"*, *"revisionist defense"*, or *"Carthaginian Peace"* in pupil-facing prompts; use clear classroom phrasing such as *"The Traditional View"* vs *"The Modern View"*.
+   - **Zero GCSE Exam Codes on KS3 Tasks:** Never include `[4 marks]`, `[8 marks]`, `[12 marks]`, or `Question 2:` / `Question 3(b):` prefixes on KS3 `lesson.tasks`.
+   - **Uniform KS3 Paragraph Progression (`{ col, prompt }` objects, `1–4` short sentence starters max, zero `Introduction` boxes, `PEEL` not `PEE`):**
+     - **Causal / Importance (`Explain why...` / `Explain the importance...`):** Strictly **2 PEEL Paragraphs** (`0` intro, `0` conclusion; 2-paragraph `model_answer`) — stepping up cleanly to **3 PEEL Paragraphs** at GCSE (`12m`).
+     - **Judgement Essay (`"...How far do you agree?"`):** Strictly **3 Boxes** — `PEEL Paragraph 1 (Agree)` + `PEEL Paragraph 2 (Disagree)` + `Final Verdict (2–3 Sentences)` getting pupils off the 50/50 fence (`0` intro; 3-part `model_answer`).
+     - **Chronological Narrative (`Write a narrative account...`):** Strictly **3 Steps** (`Beginning`, `Turning Point`, `Outcome`; 3-paragraph `model_answer`).
+     - **Short 1-Paragraph (`Explain one consequence/difference/feature`):** **2 PEEL Steps** (`Point & Evidence`, `Explain & Link`; 1-paragraph `model_answer`).
 
 ---
 

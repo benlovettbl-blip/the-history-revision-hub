@@ -899,61 +899,41 @@ export default {
       "tasks": [
         {
           "type": "extended_writing",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "question": "Explain why the creation of the German Empire in 1871 created long-term instability in Europe. [12 marks]",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why the creation of the German Empire in 1871 created long-term instability in Europe.",
           "stimulus": [
             "The annexation of Alsace-Lorraine",
             "Bismarck’s dread of a two-front war"
           ],
           "hints": [
-            {
-              "label": "Point",
-              "prompt": "State a clear causal factor (e.g. the annexation of Alsace-Lorraine or Bismarck’s dread of a two-front war) that destabilised the European balance of power."
-            },
-            {
-              "label": "Evidence",
-              "prompt": "Deploy precise factual evidence: the 1871 Treaty of Frankfurt, the 5 billion franc indemnity, French revanchism, or the 1887 Reinsurance Treaty."
-            },
-            {
-              "label": "Explanation",
-              "prompt": "Analyse HOW this factor generated permanent diplomatic paranoia, forced military alliances, or shattered the 1815 Congress of Vienna balance of power."
-            },
-            {
-              "label": "Link",
-              "prompt": "Connect directly back to the question stem, demonstrating why this long-term instability set Europe on an inevitable path toward military conflict."
-            }
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1: Alsace-Lorraine & Revanche",
-                "prompt": "Explain how the annexation of Alsace-Lorraine under the Treaty of Frankfurt permanently poisoned Franco-German relations.",
-                "starter": "A decisive factor creating long-term European instability was the annexation of Alsace-Lorraine in 1871..."
+                "col": "PEEL Paragraph 1: Annexation of Alsace-Lorraine",
+                "prompt": "Explain how taking Alsace-Lorraine and 5 billion francs under the 1871 Treaty of Frankfurt fuelled bitter French desire for revenge (\"Revanche\") [1.2, 1.3]."
               },
               {
-                "col": "Paragraph 2: Two-Front War & Alliances",
-                "prompt": "Explain how Bismarck’s dread of a two-front war led to a complex web of secret defensive alliances that divided Europe.",
-                "starter": "Furthermore, German foreign policy was dominated by Bismarck’s existential dread of a two-front war..."
-              },
-              {
-                "col": "Paragraph 3: European Balance of Power",
-                "prompt": "Explain how the sudden rise of a massive, industrialised German Empire overturned the 1815 Congress of Vienna balance of power.",
-                "starter": "Ultimately, the fundamental cause of instability was the rupture of the traditional European balance of power..."
+                "col": "PEEL Paragraph 2: Upsetting the Balance of Power & Alliances",
+                "prompt": "Explain how a powerful new German Empire frightened neighbours and led Bismarck—fearing a two-front war—to build rival European alliances [1.4, 1.5]."
               }
             ],
             "sentence_starters": [
-              "A decisive factor creating long-term instability was...",
-              "This rupture was intensified by the Treaty of Frankfurt because...",
-              "In France, this triggered the cult of \"Revanche\", meaning that...",
-              "To prevent encirclement, Bismarck attempted to isolate France through...",
-              "Consequently, the creation of the German Empire divided Europe into..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A decisive factor was...",
-              "This led directly to...",
+              "One key reason...",
+              "For example...",
+              "This meant that...",
               "Furthermore...",
-              "In consequence of this...",
-              "Ultimately, this meant that..."
+              "Therefore..."
             ],
             "word_bank": [
               "Otto von Bismarck",
@@ -968,7 +948,8 @@ export default {
             ]
           },
           "model_answer": "A primary reason the creation of the German Empire in 1871 created long-term instability was that it radically altered the European balance of power. After defeating France, unified Germany became the dominant military and industrial superpower in central Europe. To prevent French revenge for the loss of Alsace-Lorraine, Chancellor Otto von Bismarck created complex alliances that divided Europe into competing camps.<br><br>Furthermore, Kaiser Wilhelm II’s aggressive foreign policy ('Weltpolitik') after 1890 increased friction. Demanding Germany's 'place in the sun', the Kaiser challenged British naval supremacy and meddled in colonial disputes, triggering a dangerous atmosphere of suspicion.",
-          "tariff": "Question 2: Explain Why [12 marks • 15 mins]"
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "quiz": [
@@ -1528,14 +1509,35 @@ export default {
             "heading": "Bismarck’s “Blood and Iron”",
             "date": "1862–1866",
             "img": "/images/great_war/gw1_l1_b0_krupp_steel_cannon_1870.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "39 Separate German States Before Unification",
             "html": "Central Europe was split into <strong>39 German states</strong>. Using railways and <strong>Krupp steel guns</strong>, Prussia’s <strong>Otto von Bismarck</strong> defeated Denmark and Austria through “Blood and Iron”.",
             "spoken": "How did German unification in 1871 plant the first seeds of war in Europe? <short pause> Central Europe was split into 39 German states . Using railways and Krupp steel guns , Prussia’s Otto von Bismarck defeated Denmark and Austria through “Blood and Iron”.",
             "badge": "Stage 1",
             "paired_prose_hash": "dbfef76704",
             "connective": "How did German unification in 1871 plant the first seeds of war in Europe?",
-            "prose_hash": "1dbfd8faa4"
+            "prose_hash": "1dbfd8faa4",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1862–1866 • BLOOD AND IRON",
+              "steps": [
+                {
+                  "label": "39 States",
+                  "sub1": "Divided central",
+                  "sub2": "German lands"
+                },
+                {
+                  "label": "Krupp & Rail",
+                  "sub1": "Prussian steel",
+                  "sub2": "guns & railways"
+                },
+                {
+                  "label": "Rivals Beaten",
+                  "sub1": "Denmark &",
+                  "sub2": "Austria crushed"
+                }
+              ]
+            }
           },
           {
             "heading": "Crowning Germany at Versailles",
@@ -1555,14 +1557,26 @@ export default {
             "heading": "Seizing Alsace-Lorraine",
             "date": "May 1871",
             "img": "/images/great_war/maps/gw1_map_l1_german_unification_alsace_lorraine_1871.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "5 Billion Gold Francs Fine + Iron-Rich Land",
             "html": "The 1871 <strong>Treaty of Frankfurt</strong> fined France <strong>5 billion gold francs</strong> and seized coal-and-iron rich <strong>Alsace-Lorraine</strong>, poisoning Franco-German relations for forty years.",
             "spoken": "The peace treaty humiliated defeated France even further. <short pause> The 1871 Treaty of Frankfurt fined France 5 billion gold francs and seized coal-and-iron rich Alsace-Lorraine , poisoning Franco-German relations for forty years.",
             "badge": "Stage 3",
             "paired_prose_hash": "90f0498294",
             "connective": "The peace treaty humiliated defeated France even further.",
-            "prose_hash": "683bc6d8bb"
+            "prose_hash": "683bc6d8bb",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "5bn",
+              "gaugeLabel": "FRANCS",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "FRANKFURT TREATY",
+              "fromSub": "5bn gold francs war fine",
+              "toTitle": "ALSACE-LORRAINE",
+              "toSub": "Coal & iron border seized"
+            }
           },
           {
             "heading": "French Revanche in Schools",
@@ -1582,26 +1596,64 @@ export default {
             "heading": "Bismarck’s Two-Front Dread",
             "date": "1873–1890",
             "img": "/images/german_empire_1871.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1887 Reinsurance Treaty Kept Russia Neutral",
             "html": "Haunted by fear of a <strong>two-front war</strong> against France and Russia, Bismarck kept France isolated by signing the secret <strong>1887 Reinsurance Treaty</strong> with <strong>Tsarist Russia</strong>.",
             "spoken": "Bismarck knew French anger made Russia the key to peace. <short pause> Haunted by fear of a two-front war against France and Russia, Bismarck kept France isolated by signing the secret 1887 Reinsurance Treaty with Tsarist Russia .",
             "badge": "Stage 5",
             "paired_prose_hash": "b92cc78664",
             "connective": "Bismarck knew French anger made Russia the key to peace.",
-            "prose_hash": "b7e140a227"
+            "prose_hash": "b7e140a227",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Bismarck",
+              "leftRole": "German Chancellor",
+              "leftNeed": "Dreads 2-front war",
+              "leftGive": "Isolates France",
+              "rightTitle": "Tsarist Russia",
+              "rightRole": "Eastern Empire",
+              "rightNeed": "Avoids German clash",
+              "rightGive": "Stays neutral",
+              "centerLabel": "1887",
+              "bottomNote": "Secret Reinsurance Treaty keeps France without an ally"
+            }
           },
           {
             "heading": "Europe’s New Superpower",
             "date": "By 1890",
             "img": "/images/berlin_conference_1884.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Peace Rested on Keeping France Isolated",
             "html": "Unification made <strong>Germany</strong> Europe’s strongest industrial army, yet left <strong>France</strong> desperate for allies. Only Bismarck’s <strong>careful treaties</strong> stopped a two-front clash.",
             "spoken": "By 1890, peace rested on a knife-edge. <short pause> Unification made Germany Europe’s strongest industrial army, yet left France desperate for allies. Only Bismarck’s careful treaties stopped a two-front clash.",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "By 1890, peace rested on a knife-edge."
+            "connective": "By 1890, peace rested on a knife-edge.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "GERMAN POWER",
+              "leftItems": [
+                {
+                  "title": "Strongest Army",
+                  "sub": "Industrial superpower"
+                },
+                {
+                  "title": "Careful Treaties",
+                  "sub": "Bismarck keeps peace"
+                }
+              ],
+              "rightHeader": "FRENCH ANGER",
+              "rightItems": [
+                {
+                  "title": "Bitter Revanche",
+                  "sub": "Lost Alsace-Lorraine"
+                },
+                {
+                  "title": "Seeking Allies",
+                  "sub": "Desperate for new allies"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Bismarck united Germany in 1871 by defeating France and seizing Alsace-Lorraine, sparking lasting French revenge and forcing Berlin to keep France isolated.",
@@ -2499,17 +2551,18 @@ export default {
       "tasks": [
         {
           "type": "short_answer",
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "qNum": 1,
-          "question": "Describe two features of the 1911 Agadir Crisis (Second Moroccan Crisis). [4 marks]",
+          "question": "Describe two features of the 1911 Agadir Crisis (Second Moroccan Crisis).",
           "starter": "One feature of the 1911 Agadir Crisis was... A second feature was...",
           "model_answer": "One feature of the 1911 Agadir Crisis was the dispatch of the German gunboat SMS Panther to the Moroccan port of Agadir to challenge French influence. Another feature was British diplomatic intervention through Lloyd George’s Mansion House speech, warning Germany that Britain would fight alongside France.",
-          "tariff": "Question 1: Describe Two Features [4 marks • 5 mins]"
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)"
         },
         {
           "type": "extended_writing",
-          "topic": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
-          "question": "Explain one consequence of the Moroccan Crises for relations between Great Britain and France. [4 marks]",
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "question": "Explain one consequence of the Moroccan Crises for relations between Great Britain and France.",
           "stimulus": [
             "The 1906 Algeciras Conference",
             "The 1911 Mansion House Speech"
@@ -2535,29 +2588,25 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Consequence & Evidence",
-                "prompt": "Identify how German aggression at Tangier and Agadir drove Britain and France together.",
-                "starter": "A decisive consequence of the Moroccan Crises was the dramatic strengthening of diplomatic and military ties between Great Britain and France..."
+                "col": "Step 1: Point & Evidence",
+                "prompt": "State one clear consequence for Britain and France, citing backing at Algeciras (1906) or the Panther gunboat at Agadir and Lloyd George’s Mansion House speech (1911)."
               },
               {
-                "col": "Causal Explanation & Impact",
-                "prompt": "Explain how the 1906 Algeciras Conference and the 1911 Mansion House speech established joint military planning.",
-                "starter": "This occurred because Kaiser Wilhelm II’s attempts to test the Entente Cordiale completely backfired..."
+                "col": "Step 2: Explain & Link",
+                "prompt": "Explain how Kaiser Wilhelm II’s bullying backfired, turning the loose 1904 Entente Cordiale into secret joint Anglo-French naval and military plans."
               }
             ],
             "sentence_starters": [
-              "A decisive consequence of the Moroccan Crises was...",
-              "This happened because Kaiser Wilhelm II attempted to...",
-              "At the 1906 Algeciras Conference, Britain firmly supported France by...",
-              "Following the dispatch of the Panther in 1911, David Lloyd George warned that...",
-              "Consequently, the crises transformed a colonial agreement into..."
+              "One important consequence was that...",
+              "For example, specific evidence from the lesson shows...",
+              "As a result, this mattered because..."
             ],
             "connective_bank": [
-              "A decisive consequence was...",
-              "This happened because...",
-              "As a direct result...",
-              "Consequently, this led to...",
-              "Ultimately, this meant that..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Kaiser Wilhelm II",
@@ -2571,7 +2620,8 @@ export default {
             ]
           },
           "model_answer": "One consequence of the Moroccan Crises was the strengthening of the Anglo-French Entente Cordiale. Specifically, British and French leaders grew deeply suspicious of German aggression, leading to secret military naval talks where Britain agreed to guard the North Sea while the French navy protected the Mediterranean.",
-          "tariff": "Question 2: Explain One Consequence [4 marks • 5 mins]"
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)"
         }
       ],
       "quiz": [
@@ -3146,40 +3196,86 @@ export default {
             "heading": "Weltpolitik: “Place in the Sun”",
             "date": "1890–1897",
             "img": "/units/great_war/assets/was_greedy_boy.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Bismarck Sacked by 29-Year-Old Kaiser in 1890",
             "html": "In 1890, young <strong>Kaiser Wilhelm II</strong> sacked Bismarck and launched aggressive <strong>Weltpolitik</strong> (“World Policy”), demanding overseas colonies and <strong>“a place in the sun”</strong>.",
             "spoken": "In 1890, a reckless young ruler scrapped Bismarck’s caution. <short pause> In 1890, young Kaiser Wilhelm II sacked Bismarck and launched aggressive Weltpolitik (“World Policy”), demanding overseas colonies and “a place in the sun” .",
             "badge": "Stage 2",
             "paired_prose_hash": "bac57762d1",
             "connective": "In 1890, a reckless young ruler scrapped Bismarck’s caution.",
-            "prose_hash": "ef10a55ce8"
+            "prose_hash": "ef10a55ce8",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1890 • BISMARCK SACKED",
+              "steps": [
+                {
+                  "label": "1890 Sacking",
+                  "sub1": "Young Wilhelm II",
+                  "sub2": "fires Bismarck"
+                },
+                {
+                  "label": "Weltpolitik",
+                  "sub1": "Aggressive new",
+                  "sub2": "world policy"
+                },
+                {
+                  "label": "Colonial Push",
+                  "sub1": "Demands a place",
+                  "sub2": "in the sun"
+                }
+              ]
+            }
           },
           {
             "heading": "First Moroccan Crisis: Tangier",
             "date": "March 1905",
             "img": "/images/great_war/maps/gw1_map_l2_scramble_africa_morocco_crises_1884_1911.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Testing the 1904 Anglo-French Entente Cordiale",
             "html": "To split Britain and France’s 1904 <strong>Entente Cordiale</strong>, Wilhelm rode a white horse through <strong>Tangier in 1905</strong>, loudly backing <strong>Moroccan independence</strong> against France.",
             "spoken": "In 1905, Wilhelm tried to smash France’s new friendship with Britain. <short pause> To split Britain and France’s 1904 Entente Cordiale , Wilhelm rode a white horse through Tangier in 1905 , loudly backing Moroccan independence against France.",
             "badge": "Stage 3",
             "paired_prose_hash": "a902dfa0dd",
             "connective": "In 1905, Wilhelm tried to smash France’s new friendship with Britain.",
-            "prose_hash": "a0c8dffe0b"
+            "prose_hash": "a0c8dffe0b",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Kaiser Wilhelm",
+              "leftRole": "Tangier Visit 1905",
+              "leftNeed": "Split Anglo-French",
+              "leftGive": "Backs Moroccan rule",
+              "rightTitle": "Entente Powers",
+              "rightRole": "Britain & France",
+              "rightNeed": "Protect 1904 deal",
+              "rightGive": "Refuse to split",
+              "centerLabel": "CLASH",
+              "bottomNote": "March 1905: Tangier stunt tests the Entente Cordiale"
+            }
           },
           {
             "heading": "Outvoted 12–2 at Algeciras",
             "date": "Jan–Apr 1906",
             "img": "/units/great_war/assets/map_lesson2_b.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Only Austria-Hungary Voted With Germany",
             "html": "Wilhelm’s stunt backfired at the <strong>1906 Algeciras Conference</strong>. Outvoted <strong>twelve nations to two</strong>, Germany watched <strong>Britain and France</strong> start secret joint war talks.",
             "spoken": "That gamble backfired badly in Spain. <short pause> Wilhelm’s stunt backfired at the 1906 Algeciras Conference . Outvoted twelve nations to two , Germany watched Britain and France start secret joint war talks.",
             "badge": "Stage 4",
             "paired_prose_hash": "27c085ea2d",
             "connective": "That gamble backfired badly in Spain.",
-            "prose_hash": "58235a9844"
+            "prose_hash": "58235a9844",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 86,
+              "statText": "12–2",
+              "gaugeLabel": "OUTVOTED",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "ALGECIRAS (1906)",
+              "fromSub": "Only Austria backed Berlin",
+              "toTitle": "SECRET WAR TALKS",
+              "toSub": "Britain & France plan together"
+            }
           },
           {
             "heading": "The Panther Gunboat at Agadir",
@@ -3198,13 +3294,38 @@ export default {
             "heading": "Entente Turned Into War Plans",
             "date": "By 1912",
             "img": "/images/rhodes_colossus.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Joint Anglo-French Naval & Army Plans Sealed",
             "html": "Forced to back down twice in Morocco, Berlin felt encircled. Yet Wilhelm’s own <strong>gunboat bullying</strong> had welded <strong>Britain and France</strong> into a tight <strong>defensive partnership</strong>.",
             "spoken": "Twice in six years, Wilhelm achieved the exact opposite of his goal. <short pause> Forced to back down twice in Morocco, Berlin felt encircled. Yet Wilhelm’s own gunboat bullying had welded Britain and France into a tight defensive partnership .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Twice in six years, Wilhelm achieved the exact opposite of his goal."
+            "connective": "Twice in six years, Wilhelm achieved the exact opposite of his goal.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "BERLIN’S AIM",
+              "leftItems": [
+                {
+                  "title": "Gunboat Pressure",
+                  "sub": "Tangier & Agadir stunts"
+                },
+                {
+                  "title": "Break Entente",
+                  "sub": "Force France to yield"
+                }
+              ],
+              "rightHeader": "REAL OUTCOME",
+              "rightItems": [
+                {
+                  "title": "Berlin Isolated",
+                  "sub": "Forced to back down"
+                },
+                {
+                  "title": "Tight Alliance",
+                  "sub": "Joint naval & army plans"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "After sacking Bismarck for aggressive Weltpolitik, Kaiser Wilhelm’s two Moroccan stunts in 1905 and 1911 backfired, uniting Britain and France against Germany.",
@@ -3958,11 +4079,11 @@ export default {
         {
           "id": "gw1_l3_q1_interp_diff",
           "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS • PART B",
-          "tariff": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
-          "title": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
-          "topic": "Comparing Historical Interpretations • Difference in Views (1 Paragraph • 5 mins)",
-          "question": "Study Interpretations 1 and 2. How do they differ about the causes of the Anglo-German naval arms race? [4 marks]",
+          "badge": "HISTORICAL INTERPRETATIONS",
+          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "title": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "topic": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "question": "Study Interpretations 1 and 2. How do they differ about the causes of the Anglo-German naval arms race?",
           "stimulus": [
             "Interpretation 1 • Professor Paul Kennedy, The Rise of Anglo-German Antagonism: “The naval race was the single most dangerous element in pre-1914 European diplomacy. For Britain, naval supremacy was not a luxury; it was the foundation of national survival and empire. When Germany began massing battleships directly across the North Sea, it transformed what had been friendly commercial relations into bitter existential suspicion. British leaders concluded that a German battlefleet could only be designed for one purpose: to destroy British naval power and dominate Europe.”",
             "Interpretation 2 • Professor Christopher Clark, The Sleepwalkers: “Historians have greatly exaggerated the fatal impact of the naval race. By 1912, the battleship race was effectively over: Germany had abandoned the contest to concentrate resources on its land army, while Britain retained an insurmountable dreadnought lead. What ultimately triggered the catastrophe was not steel battleships in the North Sea, but unstable ethnic nationalism, crumbling imperial frontiers, and fatal alliance commitments in the volatile Balkan peninsula.”"
@@ -3974,14 +4095,23 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Core Difference): State how Interpretations 1 and 2 disagree about the threat and impact of the naval race.",
-              "Sentence 2 (Interpretation 1): Quote or summarise Paul Kennedy on German North Sea battleships creating existential Anglo-German suspicion.",
-              "Sentences 3–4 (Interpretation 2): Contrast with Christopher Clark arguing the race was effectively over by 1912 and Balkan crises caused war."
+              {
+                "col": "Sentence 1 (Core Difference)",
+                "prompt": "State how Interpretations 1 and 2 disagree about the threat and impact of the naval race."
+              },
+              {
+                "col": "Sentence 2 (Interpretation 1)",
+                "prompt": "Quote or summarise Paul Kennedy on German North Sea battleships creating existential Anglo-German suspicion."
+              },
+              {
+                "col": "Sentences 3–4 (Interpretation 2)",
+                "prompt": "Contrast with Christopher Clark arguing the race was effectively over by 1912 and Balkan crises caused war."
+              }
             ],
             "sentence_starters": [
-              "Interpretations 1 and 2 differ sharply about the impact and danger of the naval arms race...",
-              "Interpretation 1 argues that the naval race was...",
-              "In contrast, Interpretation 2 contends that historians have exaggerated the naval race because...",
+              "Interpretations 1 and 2 differ because Interpretation 1 argues that...",
+              "For example, Interpretation 1 highlights...",
+              "In contrast, Interpretation 2 suggests that...",
               "This is a clear difference because..."
             ],
             "word_bank": [
@@ -3994,10 +4124,11 @@ export default {
               "Balkan peninsula"
             ],
             "connective_bank": [
-              "Interpretations 1 and 2 differ on...",
-              "Interpretation 1 argues that...",
-              "In contrast, Interpretation 2 suggests that...",
-              "This is a difference because..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "Interpretations 1 and 2 differ sharply over how dangerous and decisive the Anglo-German naval arms race was before 1914. Interpretation 1 (Paul Kennedy) argues it was “the single most dangerous element” in European diplomacy because massing German battleships across the North Sea convinced British leaders that Germany sought to destroy Britain’s naval survival. In contrast, Interpretation 2 (Christopher Clark) argues the naval race has been “greatly exaggerated”, pointing out that Britain held an unassailable dreadnought lead by 1912 and that Balkan nationalism and alliance commitments—not North Sea battleships—triggered war.",
@@ -4006,31 +4137,40 @@ export default {
         {
           "id": "gw1_l3_q2_interp_why",
           "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS • PART C",
-          "tariff": "Question 3(c): Why Interpretations Differ [4 marks • 5 mins]",
-          "title": "Question 3(c): Why Interpretations Differ [4 marks • 5 mins]",
-          "topic": "Comparing Historical Interpretations • Explaining Why Views Differ (1 Paragraph • 5 mins)",
-          "question": "Suggest one reason why Interpretations 1 and 2 differ about the causes of the naval arms race. [4 marks]",
+          "badge": "HISTORICAL INTERPRETATIONS",
+          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "title": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "topic": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
+          "question": "Suggest one reason why Interpretations 1 and 2 differ about the causes of the naval arms race.",
           "stimulus": [
             "Interpretation 1 • Professor Paul Kennedy, The Rise of Anglo-German Antagonism: “The naval race was the single most dangerous element in pre-1914 European diplomacy. For Britain, naval supremacy was not a luxury; it was the foundation of national survival and empire. When Germany began massing battleships directly across the North Sea, it transformed what had been friendly commercial relations into bitter existential suspicion. British leaders concluded that a German battlefleet could only be designed for one purpose: to destroy British naval power and dominate Europe.”",
             "Interpretation 2 • Professor Christopher Clark, The Sleepwalkers: “Historians have greatly exaggerated the fatal impact of the naval race. By 1912, the battleship race was effectively over: Germany had abandoned the contest to concentrate resources on its land army, while Britain retained an insurmountable dreadnought lead. What ultimately triggered the catastrophe was not steel battleships in the North Sea, but unstable ethnic nationalism, crumbling imperial frontiers, and fatal alliance commitments in the volatile Balkan peninsula.”"
           ],
           "hints": [
             "Reason: Identify that the two historians examine different geographical arenas, time horizons, and archival sources.",
-            "Paul Kennedy: Explain that Kennedy focuses specifically on long-term Anglo-German bilateral antagonism, British Admiralty records, and Tirpitz’s 1898–1909 Naval Laws explaining why Britain aligned against Germany [3.2–3.4].",
+            "Paul Kennedy: Explain that Kennedy focuses specifically on long-term Anglo-German bilateral antagonism, British Admiralty records, and Tirpitz’s 1898–1909 Naval Laws explaining why Britain aligned against Germany.",
             "Christopher Clark: Explain that Clark focuses on the multi-polar continental crisis of 1912–1914 across Vienna, Belgrade, and St Petersburg, showing how land armies and Balkan flashpoints actually sparked war in July 1914."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Identify Reason): State that the historians focus on different geographical theatres and evidence bases.",
-              "Sentence 2 (Kennedy’s Focus): Explain Kennedy’s focus on British and German Admiralty planning and why Britain feared North Sea encirclement.",
-              "Sentences 3–4 (Clark’s Focus): Contrast with Clark’s multi-polar focus on Eastern European diplomacy, land armies, and the 1912–1914 Balkan crises."
+              {
+                "col": "Sentence 1 (Identify Reason)",
+                "prompt": "State that the historians focus on different geographical theatres and evidence bases."
+              },
+              {
+                "col": "Sentence 2 (Kennedy’s Focus)",
+                "prompt": "Explain Kennedy’s focus on British and German Admiralty planning and why Britain feared North Sea encirclement."
+              },
+              {
+                "col": "Sentences 3–4 (Clark’s Focus)",
+                "prompt": "Contrast with Clark’s multi-polar focus on Eastern European diplomacy, land armies, and the 1912–1914 Balkan crises."
+              }
             ],
             "sentence_starters": [
-              "One reason why Interpretations 1 and 2 differ is because the historians focus on different theatres and evidence...",
-              "Specifically, Paul Kennedy focuses primarily on Anglo-German naval archives and...",
-              "In contrast, Christopher Clark examines multi-power continental diplomacy in the Balkans between 1912 and 1914...",
-              "As a result, the authors reach different conclusions because..."
+              "One key reason Interpretations 1 and 2 differ is their different focus or use of evidence...",
+              "Specifically, Interpretation 1 focuses on...",
+              "In contrast, Interpretation 2 emphasises...",
+              "As a result, the two historians reach different views because..."
             ],
             "word_bank": [
               "Admiralty archives",
@@ -4042,10 +4182,11 @@ export default {
               "July Crisis (1914)"
             ],
             "connective_bank": [
-              "One reason why Interpretations 1 and 2 differ is because...",
-              "Specifically, Interpretation 1 focuses primarily on...",
-              "In contrast, Interpretation 2 examines...",
-              "As a result, the authors reach different conclusions because..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "One primary reason why Interpretations 1 and 2 differ is that the two historians focus on different geographical arenas and questions. Paul Kennedy specifically investigates long-term Anglo-German bilateral relations using British Cabinet and German Admiralty records (such as Tirpitz’s Naval Laws), which highlight why North Sea dreadnoughts drove Britain toward the Triple Entente. In contrast, Christopher Clark examines all European capitals in the final years 1912–1914—focusing on Serbian nationalism, Austro-Russian rivalry, and continental army budgets—which leads him to conclude that Balkan flashpoints, rather than battleships, triggered the 1914 war.",
@@ -4613,7 +4754,7 @@ export default {
             "heading": "Britain’s Two-Power Standard",
             "date": "1889–1897",
             "img": "/images/hms_warrior.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "Over 60% of British Food Arrived by Sea",
             "html": "Surrounded by sea and importing <strong>60% of its food</strong>, Britain passed the 1889 <strong>Two-Power Standard</strong>: the Royal Navy had to match the <strong>next two navies combined</strong>.",
@@ -4621,20 +4762,53 @@ export default {
             "badge": "Stage 1",
             "paired_prose_hash": "2fc6a2d7e0",
             "connective": "Why did the Anglo-German battleship race turn Britain against Germany?",
-            "prose_hash": "ab227991e2"
+            "prose_hash": "ab227991e2",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 60,
+              "statText": "60%",
+              "gaugeLabel": "SEA FOOD",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "ISLAND LIFELINE",
+              "fromSub": "60% of British food imported",
+              "toTitle": "1889 NAVAL RULE",
+              "toSub": "Match next two navies combined"
+            }
           },
           {
             "heading": "Tirpitz’s “Risk Theory” Fleet",
             "date": "1898–1900",
             "img": "/images/german_empire_1871.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1898 & 1900 Reichstag Naval Laws Passed",
             "html": "German Admiral <strong>Alfred von Tirpitz</strong> passed the <strong>1898 Naval Laws</strong> to build a North Sea battlefleet. His <strong>“Risk Theory”</strong> aimed to scare Britain into staying neutral.",
             "spoken": "In 1898, Germany directly challenged Britain’s lifeline. <short pause> German Admiral Alfred von Tirpitz passed the 1898 Naval Laws to build a North Sea battlefleet. His “Risk Theory” aimed to scare Britain into staying neutral.",
             "badge": "Stage 2",
             "paired_prose_hash": "7e182534f5",
             "connective": "In 1898, Germany directly challenged Britain’s lifeline.",
-            "prose_hash": "5a08c58f7f"
+            "prose_hash": "5a08c58f7f",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1898–1900 • TIRPITZ RISK THEORY",
+              "steps": [
+                {
+                  "label": "Naval Laws",
+                  "sub1": "1898 & 1900",
+                  "sub2": "Reichstag bills"
+                },
+                {
+                  "label": "Tirpitz Fleet",
+                  "sub1": "German warships",
+                  "sub2": "in North Sea"
+                },
+                {
+                  "label": "Risk Gamble",
+                  "sub1": "Aimed to scare",
+                  "sub2": "Britain neutral"
+                }
+              ]
+            }
           },
           {
             "heading": "HMS Dreadnought Resets the Race",
@@ -4667,7 +4841,7 @@ export default {
             "heading": "Haldane Berlin Talks Collapse",
             "date": "1912–1914",
             "img": "/images/battle_of_trafalgar_turner.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Britain Won the Race 29 Dreadnoughts to 17",
             "html": "In 1912, War Secretary <strong>Lord Haldane</strong> offered African land if Berlin slowed shipbuilding. <strong>Kaiser Wilhelm refused</strong> unless Britain promised neutrality, so <strong>talks collapsed</strong>.",
@@ -4675,19 +4849,57 @@ export default {
             "badge": "Stage 5",
             "paired_prose_hash": "2b1fe97a5c",
             "connective": "One last peace mission to Berlin failed in 1912.",
-            "prose_hash": "ca47ef4530"
+            "prose_hash": "ca47ef4530",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Lord Haldane",
+              "leftRole": "UK War Secretary",
+              "leftNeed": "Slow ship race",
+              "leftGive": "Offers African land",
+              "rightTitle": "Kaiser Wilhelm",
+              "rightRole": "Berlin 1912 Talks",
+              "rightNeed": "Demands neutrality",
+              "rightGive": "Refuses naval cap",
+              "centerLabel": "FAILS",
+              "bottomNote": "1912 Berlin mission fails • Britain wins race 29 to 17"
+            }
           },
           {
             "heading": "Royal Navy Guards North Sea",
             "date": "By 1914",
             "img": "/images/kiel_mutiny_1918.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "British Fleet Pulled Back Home to Face Germany",
             "html": "Tirpitz’s gamble failed completely. Britain stayed ahead in <strong>dreadnought numbers</strong>, pulled warships home to guard the <strong>North Sea</strong>, and moved closer to <strong>France</strong>.",
             "spoken": "Instead of scaring Britain away, Tirpitz’s fleet made Britain an enemy. <short pause> Tirpitz’s gamble failed completely. Britain stayed ahead in dreadnought numbers , pulled warships home to guard the North Sea , and moved closer to France .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Instead of scaring Britain away, Tirpitz’s fleet made Britain an enemy."
+            "connective": "Instead of scaring Britain away, Tirpitz’s fleet made Britain an enemy.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TIRPITZ GAMBLE",
+              "leftItems": [
+                {
+                  "title": "Scare Britain",
+                  "sub": "Force British neutrality"
+                },
+                {
+                  "title": "17 Dreadnoughts",
+                  "sub": "Built by 1914"
+                }
+              ],
+              "rightHeader": "BRITISH RESPONSE",
+              "rightItems": [
+                {
+                  "title": "29 Dreadnoughts",
+                  "sub": "Kept clear naval lead"
+                },
+                {
+                  "title": "North Sea Guard",
+                  "sub": "Moved closer to France"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Tirpitz’s German fleet and the 1906 launch of HMS Dreadnought sparked a fierce battleship race, scaring island Britain into guarding the North Sea alongside France.",
@@ -5510,63 +5722,43 @@ export default {
       "tasks": [
         {
           "type": "extended_writing",
-          "topic": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing how crises in the Balkans between 1908 and 1913 increased European tension. [8 marks]",
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "question": "Write a narrative account analysing how crises in the Balkans between 1908 and 1913 increased European tension.",
           "stimulus": [
             "The Bosnian Annexation Crisis (1908)",
             "The Balkan Wars (1912–1913)"
           ],
           "hints": [
-            {
-              "label": "Point",
-              "prompt": "Begin with the initial catalyst: Austria-Hungary’s 1908 annexation of Bosnia-Herzegovina and Russian humiliation."
-            },
-            {
-              "label": "Evidence",
-              "prompt": "Deploy chronological evidence: Serbian fury, German ultimatums backing Vienna, and the 1912–1913 Balkan Wars."
-            },
-            {
-              "label": "Explanation",
-              "prompt": "Trace how each event directly caused the next: Serbian territory doubling, Austro-Hungarian fear of Pan-Slavism, and Russian resolve never to retreat again."
-            },
-            {
-              "label": "Link",
-              "prompt": "Conclude with the outcome: the Balkans became a primed powder keg where any spark would trigger a general European war."
-            }
+            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
+            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
+            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Phase 1: Bosnian Crisis (1908)",
-                "prompt": "Describe the Austrian annexation of Bosnia and Germany’s military ultimatum to Russia.",
-                "starter": "Initially, Balkan tensions escalated sharply in October 1908 when Austria-Hungary formally annexed Bosnia-Herzegovina..."
+                "col": "Step 1 (Beginning — 1908): Bosnian Crisis",
+                "prompt": "Describe Austria-Hungary’s annexation of Bosnia in 1908 and how Germany’s threat forced Russia and Serbia to back down in humiliation."
               },
               {
-                "col": "Phase 2: Balkan Wars (1912–1913)",
-                "prompt": "Explain how the defeat of the Ottoman Empire doubled Serbian territory and alarmed Vienna.",
-                "starter": "Following this, the regional instability deepened during the Balkan Wars of 1912–1913..."
+                "col": "Step 2 (Turning Point — 1912–1913): The Balkan Wars",
+                "prompt": "Explain how the Balkan League drove back the Ottoman Empire, doubling Serbia’s size and alarming Austria-Hungary."
               },
               {
-                "col": "Phase 3: The Primed Powder Keg",
-                "prompt": "Analyse how these crises convinced Austria to seek pre-emptive war and Russia to mobilise next time.",
-                "starter": "Consequently, the cumulative effect of these crises was to make south-eastern Europe the \"powder keg of Europe\"..."
+                "col": "Step 3 (Outcome — By 1913): The Primed Powder Keg",
+                "prompt": "Show why Vienna grew determined to crush Serbia while Tsar Nicholas II vowed Russia would never back down again."
               }
             ],
             "sentence_starters": [
-              "Initially, European tensions escalated in 1908 when...",
-              "This provoked intense outrage in Serbia because...",
-              "Russia was forced to back down when Germany issued an ultimatum stating that...",
-              "Following this, the Balkan Wars of 1912–1913 dramatically altered the balance of power because...",
-              "As an outcome of this, Austrian military leaders concluded that...",
-              "Ultimately, Russia resolved that in any future Balkan confrontation it would..."
+              "First, the sequence of events began when...",
+              "This led directly to a key turning point when...",
+              "As a result, the final outcome was..."
             ],
             "connective_bank": [
-              "Initially...",
-              "This led directly to...",
+              "First, ...",
               "Following this...",
-              "Consequently...",
-              "As an outcome of this...",
-              "Ultimately..."
+              "This led directly to...",
+              "As a result...",
+              "Finally..."
             ],
             "word_bank": [
               "Balkan Powder Keg",
@@ -5579,62 +5771,47 @@ export default {
               "pre-emptive war"
             ]
           },
-          "model_answer": "Initially, tension in the Balkans erupted in 1908 when Austria-Hungary annexed Bosnia, outraging Serbia and Russia. Germany forced Russia to back down by threatening military support for Austria.<br><br>Following this, the Balkan Wars of 1912–1913 expelled the Ottoman Empire and doubled the size of Serbia. Serbia emerged as an aggressive Slavic power determined to liberate Serbs living under Austro-Hungarian rule.<br><br>Finally, the crisis peaked on 28 June 1914 when Bosnian Serb nationalist Gavrilo Princip assassinated Archduke Franz Ferdinand in Sarajevo. Austria-Hungary issued an ultimatum to crush Serbia, triggering the alliance system and dragging all European great powers into war.",
-          "tariff": "Question 1: Narrative Account [8 marks • 10 mins]"
+          "model_answer": "First, tension in the Balkans surged in October 1908 when Austria-Hungary annexed Bosnia-Herzegovina, infuriating neighbouring Serbia, which hoped to unite Slavic peoples. Russia backed Serbia, but when Germany promised military support to Vienna, Tsar Nicholas II was forced into a humiliating retreat and vowed never to back down again.<br><br>Following this, the Balkan Wars of 1912–1913 deepened the crisis by driving Ottoman forces out of almost all of south-eastern Europe. Victorious Serbia nearly doubled in territory and population, emerging with a battle-hardened army and growing nationalist groups keen to inspire Serbs living inside Austria-Hungary.<br><br>As a result, by late 1913 the Balkans had become Europe’s \"powder keg\". Austrian generals became convinced they needed a pre-emptive war to crush Serbia before it grew any stronger, while Russian determination to defend Serbia meant the next Balkan spark would drag the great powers into war.",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)"
         },
         {
           "type": "extended_writing",
-          "topic": "Extended Historical Explanation • Historical Importance (2 Paragraphs • 10 mins)",
-          "question": "Explain the importance of the alliance systems for relations between European great powers before 1914. [8 marks]",
+          "topic": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "question": "Explain the importance of the alliance systems for relations between European great powers before 1914.",
           "stimulus": [
             "The Triple Alliance (1882)",
             "The Triple Entente (1907)"
           ],
           "hints": [
-            {
-              "label": "Point",
-              "prompt": "State why the alliance systems were critically important (e.g. dividing Europe into two armed camps that transformed local crises into continental tripwires)."
-            },
-            {
-              "label": "Evidence",
-              "prompt": "Deploy precise evidence: Dual Alliance (1879), Triple Alliance (1882), Franco-Russian Alliance (1894), Entente Cordiale (1904), and Triple Entente (1907)."
-            },
-            {
-              "label": "Explanation",
-              "prompt": "Explain HOW mutual defence commitments eliminated diplomatic flexibility, heightened fears of encirclement, and created an automatic domino effect."
-            },
-            {
-              "label": "Link",
-              "prompt": "Link back to the question stem, showing how alliances locked great powers into supporting their allies regardless of the specific dispute."
-            }
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Importance 1: Division into Two Armed Camps",
-                "prompt": "Explain how the Triple Alliance and Triple Entente created mutual fear of encirclement and an arms race.",
-                "starter": "The alliance systems were critically important because they divided Europe into two rigid, antagonistic coalitions..."
+                "col": "PEEL Paragraph 1: Dividing Europe into Two Armed Camps",
+                "prompt": "Explain how the Triple Alliance (1882) and Triple Entente (1907) fuelled German fears of encirclement and drove rival arms spending."
               },
               {
-                "col": "Importance 2: The Domino Effect Tripwire",
-                "prompt": "Explain how mutual military defence pledges converted localised disputes into general continental wars.",
-                "starter": "Furthermore, the alliances were decisive because they operated as an automatic tripwire mechanism..."
+                "col": "PEEL Paragraph 2: Chain-Reaction Tripwire",
+                "prompt": "Explain how mutual defence promises meant a local Balkan quarrel between Austria-Hungary and Serbia could pull Russia, Germany, France, and Britain into war."
               }
             ],
             "sentence_starters": [
-              "A decisive factor was...",
-              "This was important because the formation of the Triple Alliance in 1882...",
-              "In response, France and Russia formed a counter-bloc in 1894 which...",
-              "By 1907, the Triple Entente completed the encirclement of Germany, leading to...",
-              "As a direct result, any crisis involving one power automatically dragged in...",
-              "Ultimately, this meant that the alliance system destroyed diplomatic compromise..."
+              "One reason this was important was that it...",
+              "For example, specific evidence from the lesson shows...",
+              "This mattered because it led to...",
+              "A second important impact was..."
             ],
             "connective_bank": [
-              "A decisive factor was...",
-              "This was important because...",
+              "One key reason...",
+              "For example...",
+              "This meant that...",
               "Furthermore...",
-              "As a direct result...",
-              "Ultimately, this meant that..."
+              "Therefore..."
             ],
             "word_bank": [
               "Dual Alliance",
@@ -5647,8 +5824,9 @@ export default {
               "Domino Effect"
             ]
           },
-          "model_answer": "The alliance systems were of crucial importance because they transformed a localised Balkan quarrel into a continent-wide conflict. By 1914, Europe was divided into two armed camps: the Triple Alliance (Germany, Austria-Hungary, Italy) and the Triple Entente (Britain, France, Russia). When Germany gave Austria a 'blank cheque' to attack Serbia, Russia mobilised to protect its Slavic ally, which automatically triggered the German Schlieffen Plan against France, drawing Britain into war to defend Belgian neutrality.",
-          "tariff": "Question 2: Explain Importance [8 marks • 10 mins]"
+          "model_answer": "One reason the alliance systems were vitally important was that they divided Europe’s great powers into two suspicious armed camps. After Germany, Austria-Hungary, and Italy formed the Triple Alliance in 1882, France, Russia, and Britain gradually aligned in the Triple Entente by 1907. Rather than making leaders feel safe, these rival blocs fuelled German fears of \"encirclement\" on two fronts and encouraged every power to expand its armies and fleets.<br><br>Furthermore, the alliances mattered because they acted as a chain-reaction tripwire during diplomatic crises. Because great powers relied on their partners for survival, neither side dared let an ally be crushed. Consequently, when Austria-Hungary clashed with Serbia in 1914, German backing (\"the blank cheque\") and Russian mobilisation pulled France and Britain into a continent-wide war.",
+          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "title": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)"
         }
       ],
       "quiz": [
@@ -6211,27 +6389,61 @@ export default {
             "heading": "The Central Triple Alliance",
             "date": "1879–1882",
             "img": "/images/great_war/gw1_l1_b0_krupp_steel_cannon_1870.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Germany, Austria-Hungary & Italy Allied (1882)",
             "html": "To guard Central Europe against Russia, <strong>Germany backed Austria-Hungary</strong> in 1879. When <strong>Italy joined in 1882</strong>, the three powers formed the defensive <strong>Triple Alliance</strong>.",
             "spoken": "How did rival alliances and Balkan wars turn Europe into a powder keg? <short pause> To guard Central Europe against Russia, Germany backed Austria-Hungary in 1879. When Italy joined in 1882 , the three powers formed the defensive Triple Alliance .",
             "badge": "Stage 1",
             "paired_prose_hash": "c20a7d05af",
             "connective": "How did rival alliances and Balkan wars turn Europe into a powder keg?",
-            "prose_hash": "1163eba5ba"
+            "prose_hash": "1163eba5ba",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1879–1882 • TRIPLE ALLIANCE",
+              "steps": [
+                {
+                  "label": "1879 Dual Pact",
+                  "sub1": "Germany backs",
+                  "sub2": "Austria-Hungary"
+                },
+                {
+                  "label": "Italy Joins",
+                  "sub1": "1882: Three",
+                  "sub2": "powers unite"
+                },
+                {
+                  "label": "Central Bloc",
+                  "sub1": "Guards against",
+                  "sub2": "Tsarist Russia"
+                }
+              ]
+            }
           },
           {
             "heading": "The Rival Triple Entente",
             "date": "1894–1907",
             "img": "/images/great_war/gw1_l4_b1_triple_entente_allegory_1914.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "France, Russia & Britain Linked by 1907",
             "html": "Once Germany dropped its Russian treaty, French loans sealed the <strong>1894 Franco-Russian Alliance</strong>. By 1907, Britain joined both nations in the rival <strong>Triple Entente</strong>.",
             "spoken": "Isolated France quickly built a rival bloc around Germany’s borders. <short pause> Once Germany dropped its Russian treaty, French loans sealed the 1894 Franco-Russian Alliance . By 1907, Britain joined both nations in the rival Triple Entente .",
             "badge": "Stage 2",
             "paired_prose_hash": "a8eb3f3d3e",
             "connective": "Isolated France quickly built a rival bloc around Germany’s borders.",
-            "prose_hash": "97355f5165"
+            "prose_hash": "97355f5165",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "France & Russia",
+              "leftRole": "1894 Dual Alliance",
+              "leftNeed": "End isolation",
+              "leftGive": "French rail loans",
+              "rightTitle": "Great Britain",
+              "rightRole": "Joins by 1907",
+              "rightNeed": "Counter Berlin",
+              "rightGive": "Seals Entente",
+              "centerLabel": "1907",
+              "bottomNote": "France, Russia & Britain linked in the Triple Entente"
+            }
           },
           {
             "heading": "Europe’s “Balkan Powder Keg”",
@@ -6263,26 +6475,63 @@ export default {
             "heading": "1912–1913 Balkan Wars",
             "date": "1912–1913",
             "img": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Victorious Serbia Doubled Its Land & Army",
             "html": "Winning two <strong>Balkan Wars</strong> in 1912–1913, <strong>Serbia doubled</strong> its land and army. Terrified of Slavic rebellion, Austrian generals planned a <strong>strike to crush Serbia</strong>.",
             "spoken": "Four years later, two short Balkan Wars doubled Serbia’s size and army. <short pause> Winning two Balkan Wars in 1912, 1913, Serbia doubled its land and army. Terrified of Slavic rebellion, Austrian generals planned a strike to crush Serbia .",
             "badge": "Stage 5",
             "paired_prose_hash": "9f0583bbb1",
             "connective": "Four years later, two short Balkan Wars doubled Serbia’s size and army.",
-            "prose_hash": "78598fa131"
+            "prose_hash": "78598fa131",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "2x",
+              "gaugeLabel": "SERBIA",
+              "ringColor": "#991b1b",
+              "color": "#991b1b",
+              "fromTitle": "1912–13 BALKAN WARS",
+              "fromSub": "Serbia doubles land & army",
+              "toTitle": "AUSTRIAN ALARM",
+              "toSub": "Generals plan strike on Serbia"
+            }
           },
           {
             "heading": "One Spark Away From Total War",
             "date": "By Early 1914",
             "img": "/units/great_war/assets/july_crisis.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "6 Great Powers Locked Into Two Armed Camps",
             "html": "By 1914, Austria wanted to smash Serbia, <strong>Russia refused</strong> a second humiliation, and <strong>rival alliances</strong> meant one Balkan clash would drag in <strong>six powers</strong>.",
             "spoken": "By early 1914, every ingredient for disaster was locked in place. <short pause> By 1914, Austria wanted to smash Serbia, Russia refused a second humiliation, and rival alliances meant one Balkan clash would drag in six powers .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "By early 1914, every ingredient for disaster was locked in place."
+            "connective": "By early 1914, every ingredient for disaster was locked in place.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "TRIPLE ALLIANCE",
+              "leftItems": [
+                {
+                  "title": "Austria-Hungary",
+                  "sub": "Eager to crush Serbia"
+                },
+                {
+                  "title": "Imperial Germany",
+                  "sub": "Backs Vienna’s stand"
+                }
+              ],
+              "rightHeader": "TRIPLE ENTENTE",
+              "rightItems": [
+                {
+                  "title": "Tsarist Russia",
+                  "sub": "Refuses 2nd humiliation"
+                },
+                {
+                  "title": "France & Britain",
+                  "sub": "Tied into rival bloc"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Split into the Triple Alliance and Triple Entente, Europe became a powder keg after Austria grabbed Bosnia in 1908 and victorious Serbia doubled in size by 1913.",
@@ -7031,69 +7280,44 @@ export default {
       "tasks": [
         {
           "type": "extended_writing",
-          "topic": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
-          "question": "“The main cause of the First World War was alliance rivalries.” How far do you agree? Explain your answer. [12 marks]",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "question": "“The main cause of the First World War was alliance rivalries.” How far do you agree? Explain your answer.",
           "stimulus": [
             "The Triple Alliance and Triple Entente rivalries",
             "The assassination of Archduke Franz Ferdinand"
           ],
           "hints": [
-            {
-              "label": "Point",
-              "prompt": "State your thesis: evaluate whether alliance commitments or other factors (the July Crisis, militarism, rigid mobilisation timetables) were decisive."
-            },
-            {
-              "label": "Evidence",
-              "prompt": "Deploy balanced historical evidence: Triple Alliance vs Triple Entente, the \"Blank Cheque\", Gavrilo Princip at Sarajevo, the Schlieffen Plan, and Belgian neutrality."
-            },
-            {
-              "label": "Explanation",
-              "prompt": "Weigh how alliances created the fatal structural mechanism, while militarism and imperial brinkmanship provided the immediate catalyst that unleashed it."
-            },
-            {
-              "label": "Link",
-              "prompt": "Provide a sustained historical judgment weighing short-term triggers against long-term structural pressures to reach a clear verdict."
-            }
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1: Alliance Rivalries (Agree)",
-                "prompt": "Explain how the Triple Alliance and Triple Entente locked nations into automated escalation.",
-                "starter": "On the one hand, it can be strongly argued that alliance rivalries were the decisive cause of the war because..."
+                "col": "PEEL Paragraph 1 (Agree): Rival Alliances & Chain Reaction",
+                "prompt": "Explain how the Triple Alliance and Triple Entente—plus Germany’s \"blank cheque\" to Austria—turned a Balkan dispute into a European war."
               },
               {
-                "col": "Paragraph 2: The July Crisis & Sarajevo (Counter-Argument)",
-                "prompt": "Explain how the assassination of Franz Ferdinand and Austrian aggression sparked the conflict.",
-                "starter": "On the other hand, the immediate trigger that ignited the conflict was the assassination of Archduke Franz Ferdinand at Sarajevo..."
+                "col": "PEEL Paragraph 2 (Disagree): Sarajevo Trigger & Rigid War Plans",
+                "prompt": "Challenge the statement using Gavrilo Princip’s assassination at Sarajevo (28 June 1914) and militarism such as Germany’s Schlieffen Plan invading neutral Belgium."
               },
               {
-                "col": "Paragraph 3: Militarism & Inflexible War Plans (Alternative Factor)",
-                "prompt": "Explain how rigid railway timetables and the German Schlieffen Plan made peaceful compromise impossible.",
-                "starter": "Furthermore, a crucial alternative factor was the role of militarism and inflexible mobilisation timetables..."
-              },
-              {
-                "col": "Overall Judgement (Conclusion)",
-                "prompt": "Reach a sustained evaluative conclusion weighing the hierarchy of causes.",
-                "starter": "In the final analysis, while the assassination in Sarajevo was the spark and the Schlieffen Plan determined the military timeline, the alliance system was the indispensable structural cause..."
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain how long-term alliances and short-term July 1914 decisions worked together."
               }
             ],
             "sentence_starters": [
-              "On one hand, it can be argued that alliance rivalries were the main cause because...",
-              "A decisive factor supporting this argument was Germany’s \"Blank Cheque\" to Austria, which...",
-              "On the other hand, an alternative argument is that the immediate trigger of Sarajevo was crucial because...",
-              "Furthermore, militarism and the German Schlieffen Plan escalated the crisis because...",
-              "The invasion of neutral Belgium was decisive because it brought Great Britain into the war...",
-              "In the final analysis, I agree / disagree that alliances were the primary cause, because..."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "connective_bank": [
-              "On one hand, it can be argued that...",
-              "A decisive factor supporting this is...",
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
               "On the other hand...",
-              "An alternative argument is that...",
-              "Furthermore, it must be recognised that...",
-              "Consequently...",
-              "In the final analysis..."
+              "Overall, I mostly..."
             ],
             "word_bank": [
               "Alliance Rivalries",
@@ -7107,8 +7331,9 @@ export default {
               "Neutrality of Belgium"
             ]
           },
-          "model_answer": "On the one hand, alliance rivalries were a vital cause of the war because they bound great powers together through mutual defence treaties. Germany’s unconditional 'blank cheque' encouraged Austria-Hungary to declare war on Serbia. Because Russia mobilised to defend Serbia, Germany invaded France via Belgium, forcing Britain into the conflict.<br><br>On the other hand, militarism and imperial rivalries were equally decisive in causing war. The Anglo-German naval arms race created intense paranoia, while rigid military timetables like Germany's Schlieffen Plan left no room for diplomatic compromise once mobilisation began. Therefore, while alliances created the chain reaction, aggressive militarism ensured that European leaders were willing to gamble on war in July 1914.",
-          "tariff": "Question 5: Evaluative Statement Essay [12 marks • 15 mins]"
+          "model_answer": "On the one hand, alliance rivalries were a major cause of the First World War because they bound Europe’s great powers into rival blocs—the Triple Alliance and Triple Entente. Germany’s unconditional \"blank cheque\" emboldened Austria-Hungary to attack Serbia, and once Russia mobilised to protect Serbia, alliance promises pulled France into the crisis as well.<br><br>On the other hand, alliances had existed for years without causing world war until Balkan nationalism and aggressive military plans lit the fuse in July 1914. Gavrilo Princip’s assassination of Archduke Franz Ferdinand in Sarajevo triggered Vienna’s harsh ultimatum, while Germany’s rigid Schlieffen Plan forced German armies to invade neutral Belgium to beat Russia and France quickly—bringing Britain into the war.<br><br>Overall, I mostly disagree that alliances alone were the main cause. While alliances created the dangerous chain reaction across Europe, it was reckless brinkmanship after Sarajevo and rigid military war plans like the Schlieffen Plan that actually turned a diplomatic crisis into world war.",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)"
         }
       ],
       "quiz": [
@@ -7683,14 +7908,27 @@ export default {
             "heading": "Germany’s “Blank Cheque”",
             "date": "5 July 1914",
             "img": "/images/great_war/gw1_l5_b3_mobilisation_trains_august_1914.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Unconditional German Military Backing Promised",
             "html": "Austria wanted to crush Serbia, yet feared Russia. On <strong>5 July 1914</strong>, Kaiser Wilhelm gave Vienna an unconditional <strong>“blank cheque”</strong> of total <strong>German military backing</strong>.",
             "spoken": "Vienna saw its chance to destroy Serbia, provided Berlin stood behind it. <short pause> Austria wanted to crush Serbia, yet feared Russia. On the fifth of July 1914 , Kaiser Wilhelm gave Vienna an unconditional “blank cheque” of total German military backing .",
             "badge": "Stage 2",
             "paired_prose_hash": "a0fce886e9",
             "connective": "Vienna saw its chance to destroy Serbia, provided Berlin stood behind it.",
-            "prose_hash": "2b497883cf"
+            "prose_hash": "2b497883cf",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Austria-Hungary",
+              "leftRole": "Vienna Leaders",
+              "leftNeed": "Wants Serbia war",
+              "leftGive": "Fears Russian army",
+              "rightTitle": "Kaiser Wilhelm",
+              "rightRole": "5 July 1914",
+              "rightNeed": "Backs Vienna ally",
+              "rightGive": "Full military aid",
+              "centerLabel": "PACT",
+              "bottomNote": "5 July 1914: Berlin’s unconditional “blank cheque”"
+            }
           },
           {
             "heading": "Ten-Point Ultimatum & Shelling",
@@ -7709,39 +7947,97 @@ export default {
             "heading": "Russian Trains & Dominoes",
             "date": "29–31 July 1914",
             "img": "/images/great_war/gw1_l4_b1_triple_entente_allegory_1914.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Millions Called Up on Rigid Railway Timetables",
             "html": "Refusing another 1908 humiliation, <strong>Tsar Nicholas II</strong> called up millions of troops. Once strict <strong>railway timetables</strong> started rolling, generals dared not stop <strong>mobilisation</strong>.",
             "spoken": "That attack triggered Europe’s alliance dominoes within hours. <short pause> Refusing another 1908 humiliation, Tsar Nicholas II called up millions of troops. Once strict railway timetables started rolling, generals dared not stop mobilisation .",
             "badge": "Stage 4",
             "paired_prose_hash": "3137bf7c4c",
             "connective": "That attack triggered Europe’s alliance dominoes within hours.",
-            "prose_hash": "a1aab488aa"
+            "prose_hash": "a1aab488aa",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "29–31 JULY 1914 • MOBILISATION",
+              "steps": [
+                {
+                  "label": "Tsar’s Order",
+                  "sub1": "Nicholas II",
+                  "sub2": "backs Serbia"
+                },
+                {
+                  "label": "Railway Plans",
+                  "sub1": "Millions called",
+                  "sub2": "to troop trains"
+                },
+                {
+                  "label": "No Stopping",
+                  "sub1": "Generals refuse",
+                  "sub2": "to halt plans"
+                }
+              ]
+            }
           },
           {
             "heading": "Belgium Invaded & Britain Enters",
             "date": "1–4 Aug 1914",
             "img": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1839 Treaty Called a “Scrap of Paper”",
             "html": "Following the <strong>Schlieffen Plan</strong> to beat France fast, Germany invaded neutral <strong>Belgium</strong>, breaking the 1839 treaty and bringing <strong>Britain into war</strong>.",
             "spoken": "Germany’s own war plan then pulled Great Britain into the conflict. <short pause> Following the Schlieffen Plan to beat France fast, Germany invaded neutral Belgium , breaking the 1839 treaty and bringing Britain into war .",
             "badge": "Stage 5",
             "paired_prose_hash": "ff8a0c93c6",
             "connective": "Germany’s own war plan then pulled Great Britain into the conflict.",
-            "prose_hash": "c6d16f075b"
+            "prose_hash": "c6d16f075b",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SCHLIEFFEN PLAN",
+              "leftItems": [
+                {
+                  "title": "Knock Out France",
+                  "sub": "Fast sweep in the West"
+                },
+                {
+                  "title": "Invade Belgium",
+                  "sub": "Neutral border crossed"
+                }
+              ],
+              "rightHeader": "BRITISH ENTRY",
+              "rightItems": [
+                {
+                  "title": "1839 Treaty",
+                  "sub": "Called a scrap of paper"
+                },
+                {
+                  "title": "4 August 1914",
+                  "sub": "Britain declares war"
+                }
+              ]
+            }
           },
           {
             "heading": "Thirty-Seven Days to Catastrophe",
             "date": "4 Aug 1914",
             "img": "/images/gw_kitchener_poster.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "5 European Great Powers Locked in World War",
             "html": "In just <strong>thirty-seven days</strong>, Princip’s pistol, Berlin’s blank cheque, and <strong>alliance timetables</strong> turned one Balkan shooting into the <strong>First World War</strong>.",
             "spoken": "In barely five weeks, Europe’s peace had vanished. <short pause> In just thirty-seven days , Princip’s pistol, Berlin’s blank cheque, and alliance timetables turned one Balkan shooting into the First World War .",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "In barely five weeks, Europe’s peace had vanished."
+            "connective": "In barely five weeks, Europe’s peace had vanished.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "37",
+              "gaugeLabel": "DAYS",
+              "ringColor": "#991b1b",
+              "color": "#991b1b",
+              "fromTitle": "28 JUNE SARAJEVO",
+              "fromSub": "Two shots & blank cheque",
+              "toTitle": "4 AUGUST WORLD WAR",
+              "toSub": "Five powers locked in combat"
+            }
           }
         ],
         "takeaway": "After Princip shot Franz Ferdinand on 28 June 1914, Germany’s blank cheque, Russian mobilisation, and the Schlieffen invasion of Belgium triggered world war by 4 August.",
@@ -8518,9 +8814,9 @@ export default {
         {
           "id": "gw_l6_assessment_masterclass",
           "type": "extended_writing",
-          "topic": "Extended Enquiry Essay • Causal Explanation (3 Paragraphs • 30 mins)",
-          "title": "Extended Enquiry Essay • Causal Explanation (3 Paragraphs • 30 mins)",
-          "question": "Why did war break out in 1914? Explain three reasons using the PEEL technique. [12 marks • 30 mins]",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 15 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 15 mins)",
+          "question": "Why did war break out in 1914? Explain two key reasons using PEEL.",
           "stimulus": [
             "1. German unification and Bismarck (1871)",
             "2. Imperial rivalry and the Scramble for Africa (1884–1911)",
@@ -8528,33 +8824,38 @@ export default {
             "4. Alliances and the Sarajevo assassination (1879–1914)"
           ],
           "scaffolding": {
-            "guidance": "Choose THREE of the four reasons above. Write strictly three developed PEEL paragraphs (Point, Evidence, Explain, Link). NO conclusion is required for this \"Why\" question! You are allowed to use your ONE sheet of A4 revision notes (bullet points, mind maps, statistics, and dates only). Aim for approximately 9 minutes per paragraph.",
+            "guidance": "Choose TWO of the four reasons above and write two clear PEEL paragraphs (Point, Evidence, Explain, Link). No introduction or conclusion is needed.",
             "structure_strip": [
               {
-                "col": "1. PARAGRAPH 1 (FIRST FACTOR)",
-                "prompt": "State your first factor clearly. Deploy 2–3 precise facts from your notes (e.g. 1871 Unification, Alsace-Lorraine, 5 billion francs). Explain HOW it created tension/fear. Link directly back to 1914.",
-                "starter": "A primary reason explaining why war broke out in 1914 was [Factor 1]..."
+                "col": "PEEL Paragraph 1: First Chosen Cause (Long-Term Tension)",
+                "prompt": "Pick one long-term factor (e.g. 1871 German unification & Alsace-Lorraine, imperial clashes in Morocco, or the HMS Dreadnought naval race) and explain how it poisoned relations."
               },
               {
-                "col": "2. PARAGRAPH 2 (SECOND FACTOR)",
-                "prompt": "State your second factor clearly. Deploy precise factual evidence (e.g. Two-Power Standard, 1898 Naval Laws, HMS Dreadnought 1906). Explain the causal mechanism. Link back to 1914.",
-                "starter": "Furthermore, a second decisive factor that caused the war was [Factor 2]..."
-              },
-              {
-                "col": "3. PARAGRAPH 3 (THIRD FACTOR)",
-                "prompt": "State your third factor clearly. Detail factual evidence (e.g. Triple Alliance vs Triple Entente, Gavrilo Princip 28 June 1914, Blank Cheque). Explain the domino chain reaction. Link back to 1914.",
-                "starter": "Additionally, an essential reason explaining why war erupted was [Factor 3]..."
+                "col": "PEEL Paragraph 2: Second Chosen Cause (Alliances & July 1914)",
+                "prompt": "Pick a second factor (e.g. rival alliances, the Sarajevo assassination on 28 June 1914, or the Schlieffen Plan) and explain how it triggered war in August 1914."
               }
+            ],
+            "sentence_starters": [
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
+            ],
+            "connective_bank": [
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ]
           },
           "hints": [
-            "Point (P): Start each paragraph by stating your factor clearly: \"A primary reason explaining why war broke out in 1914 was...\"",
-            "Evidence (E): Include specific facts, dates, and names from your 1 sheet of A4 notes: 1871, Alsace-Lorraine, 1884 Berlin Conference, Weltpolitik, HMS Dreadnought 1906, 28 June 1914, Gavrilo Princip, Blank Cheque.",
-            "Explain (E): Use \"Because / Therefore\" to explain the mechanism: explain WHY this factor made a country feel threatened or compelled to mobilise.",
-            "Link (L): Always end the paragraph by tying directly back to 1914: \"Therefore, this contributed directly to war in 1914 because...\"",
-            "No Conclusion Needed: This is an explanation question. Full marks are awarded for 3 developed PEEL paragraphs. Do not waste time writing a conclusion!"
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
-          "model_answer": "Point 1 (Militarism & Arms Race): A decisive reason for the outbreak of war was militarism and the Anglo-German naval arms race. Following Britain's launch of HMS Dreadnought in 1906, Admiral Tirpitz's expansion of the German High Seas Fleet directly threatened Britain's maritime survival, convincing British statesmen that Germany sought European dominance. Furthermore, military mobilisation timetables, such as Germany's Schlieffen Plan, dictated that once Russia mobilised in July 1914, German generals felt compelled to strike rapidly through neutral Belgium, making a diplomatic solution impossible.<br><br>Point 2 (Alliance System): A second major cause was the rigid alliance system dividing Europe into two armed camps: the Triple Entente (Britain, France, Russia) and the Triple Alliance (Germany, Austria-Hungary, Italy). Rather than maintaining peace through deterrence, these treaties acted as a tripwire. When Germany gave Austria-Hungary the unconditional 'blank cheque' to attack Serbia in July 1914, it ensured that a localised conflict would inevitably drag all major powers into total war.<br><br>Point 3 (Balkan Nationalism & the July Crisis): Finally, the immediate trigger was explosive Slavic nationalism in the Balkans. The assassination of Archduke Franz Ferdinand by Gavrilo Princip in Sarajevo on 28 June 1914 ignited longstanding Austro-Serbian hatred. Austria-Hungary sought to destroy Serbia as a sovereign threat, triggering Russia's mobilisation to protect its fellow Slavic state.<br><br>Conclusion: Overall, while the Balkan crisis lit the spark, it was the rigid alliance obligations and irreversible military timetables that converted a localised assassination into a world war."
+          "model_answer": "One key reason why war broke out in 1914 was militarism and the Anglo-German arms buildup. After Britain launched HMS Dreadnought in 1906, Admiral Tirpitz expanded the German High Seas Fleet across the North Sea, convincing British leaders that Germany threatened Britain’s survival. At the same time, rigid army timetables like Germany’s Schlieffen Plan meant that once Russia mobilised in July 1914, German generals felt forced to march rapidly through neutral Belgium rather than negotiate.<br><br>A second decisive reason was the interaction between Balkan nationalism and Europe’s rival alliance blocs. When Bosnian Serb nationalist Gavrilo Princip assassinated Archduke Franz Ferdinand in Sarajevo on 28 June 1914, Germany gave Austria-Hungary a \"blank cheque\" to crush Serbia. Because Europe was split between the Triple Alliance and Triple Entente, Russian mobilisation to defend Serbia triggered a chain reaction that pulled Germany, France, and Britain into war."
         }
       ],
       "quick_quiz": [
@@ -9312,14 +9613,26 @@ export default {
             "heading": "Three PEEL Paragraphs (30 Mins)",
             "date": "Essay Strategy",
             "img": "/units/great_war/assets/july_crisis.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "3 Developed PEEL Paragraphs • Zero Conclusion",
             "html": "To score top marks on <strong>“Why did war break out in 1914?”</strong>, write <strong>three PEEL paragraphs</strong> on distinct causes in 30 minutes—<strong>no conclusion</strong> is needed.",
             "spoken": "How do all the long-term causes and 1914 triggers fit together in your essay? <short pause> To score top marks on “Why did war break out in 1914?” , write three PEEL paragraphs on distinct causes in 30 minutes, no conclusion is needed.",
             "badge": "Stage 1",
             "paired_prose_hash": "b9f69a1bac",
             "connective": "How do all the long-term causes and 1914 triggers fit together in your essay?",
-            "prose_hash": "527ef1b535"
+            "prose_hash": "527ef1b535",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "30m",
+              "gaugeLabel": "3 PEELS",
+              "ringColor": "#1e40af",
+              "color": "#1e40af",
+              "fromTitle": "ESSAY STRUCTURE",
+              "fromSub": "3 distinct causal paragraphs",
+              "toTitle": "EXAM TIMING RULE",
+              "toSub": "10 mins each • zero conclusion"
+            }
           },
           {
             "heading": "Factor 1: 1871 & French Revanche",
@@ -9339,20 +9652,33 @@ export default {
             "heading": "Factor 2: Weltpolitik & Morocco",
             "date": "Imperial Crises",
             "img": "/images/great_war/maps/gw1_map_l2_scramble_africa_morocco_crises_1884_1911.svg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1905 Tangier & 1911 Agadir United Entente",
             "html": "During the <strong>Scramble for Africa</strong>, Kaiser Wilhelm’s aggressive <strong>Weltpolitik</strong> in <strong>Morocco (1905, 1911)</strong> backfired and drove Britain and France together.",
             "spoken": "Next, aggressive imperial rivalry turned old competitors into allies. <short pause> During the Scramble for Africa , Kaiser Wilhelm’s aggressive Weltpolitik in Morocco (1905, 1911) backfired and drove Britain and France together.",
             "badge": "Stage 3",
             "paired_prose_hash": "f04a202f02",
             "connective": "Next, aggressive imperial rivalry turned old competitors into allies.",
-            "prose_hash": "1026bdc7ce"
+            "prose_hash": "1026bdc7ce",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Weltpolitik",
+              "leftRole": "Kaiser Wilhelm II",
+              "leftNeed": "African colonies",
+              "leftGive": "1905 & 1911 crises",
+              "rightTitle": "Entente Powers",
+              "rightRole": "Britain & France",
+              "rightNeed": "Resist bullying",
+              "rightGive": "Unite war plans",
+              "centerLabel": "CLASH",
+              "bottomNote": "Tangier (1905) & Agadir (1911) welded Entente together"
+            }
           },
           {
             "heading": "Factor 3: Dreadnought Arms Race",
             "date": "Naval Arms Race",
             "img": "/images/great_war_cover.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "1906 HMS Dreadnought Restarted Battleship Race",
             "html": "Defending its <strong>Two-Power Standard</strong>, Britain launched <strong>HMS Dreadnought in 1906</strong>. <strong>Tirpitz’s North Sea fleet</strong> sparked public panic and British naval war plans.",
@@ -9360,7 +9686,32 @@ export default {
             "badge": "Stage 4",
             "paired_prose_hash": "eb0eaa9f79",
             "connective": "Meanwhile, battleship competition poisoned relations across the North Sea.",
-            "prose_hash": "87891fe27e"
+            "prose_hash": "87891fe27e",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "BRITISH NAVY",
+              "leftItems": [
+                {
+                  "title": "2-Power Standard",
+                  "sub": "Launched Dreadnought"
+                },
+                {
+                  "title": "Public Panic",
+                  "sub": "Naval war plans made"
+                }
+              ],
+              "rightHeader": "TIRPITZ FLEET",
+              "rightItems": [
+                {
+                  "title": "North Sea Build",
+                  "sub": "Threatened UK waters"
+                },
+                {
+                  "title": "Restarted Race",
+                  "sub": "1906 reset ship counts"
+                }
+              ]
+            }
           },
           {
             "heading": "Factor 4: Alliances & Sarajevo",
@@ -9380,14 +9731,35 @@ export default {
             "heading": "Linking Fuel to the 1914 Spark",
             "date": "Top-Band Skill",
             "img": "/images/menin_road_nash_opt.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Point • Evidence • Explain • Link Back to 1914",
             "html": "Strong essays show how <strong>long-term fuel</strong> (revanche, empire, dreadnoughts, alliances) met the <strong>1914 Sarajevo spark</strong> to make <strong>continental war</strong> unstoppable.",
             "spoken": "Put simply, long-term rivalries stacked the gunpowder and Sarajevo lit the match. <short pause> Strong essays show how long-term fuel (revanche, empire, dreadnoughts, alliances) met the 1914 Sarajevo spark to make continental war unstoppable.",
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "connective": "Put simply, long-term rivalries stacked the gunpowder and Sarajevo lit the match."
+            "connective": "Put simply, long-term rivalries stacked the gunpowder and Sarajevo lit the match.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "TOP-BAND ESSAY CAUSAL LINK",
+              "steps": [
+                {
+                  "label": "Long-Term Fuel",
+                  "sub1": "Revanche, ships,",
+                  "sub2": "empire & blocs"
+                },
+                {
+                  "label": "1914 Spark",
+                  "sub1": "Princip shoots",
+                  "sub2": "Franz Ferdinand"
+                },
+                {
+                  "label": "World War One",
+                  "sub1": "Alliances pull",
+                  "sub2": "Europe into war"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Top 12-mark essays write three PEEL paragraphs linking long-term M-A-I-N rivalries—Alsace-Lorraine, Weltpolitik, Dreadnoughts, and Alliances—to the 1914 Sarajevo trigger.",

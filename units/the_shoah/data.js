@@ -1081,8 +1081,8 @@ export default {
         {
           "id": "shoah_l1_two_features_shtetl",
           "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "question": "Describe two features of pre-war Jewish life in Eastern Europe.",
           "feature_1": {
             "prompt": "Feature 1: Identify one cultural, linguistic, or communal aspect of Eastern European Jewish life.",
@@ -1092,17 +1092,17 @@ export default {
           "feature_2": {
             "prompt": "Feature 2: Identify a second feature regarding religious tradition or the shtetl small-town environment.",
             "starter": "A second key feature was... Specifically, life revolved around...",
-            "model": "A second key feature was strong religious tradition centred in small market towns known as shtetls [1.1, 1.3]. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
+            "model": "A second key feature was strong religious tradition centred in small market towns known as shtetls. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
           },
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "model_answer": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theatre, and education. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centred in small market towns known as shtetls [1.1, 1.3]. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship.",
-          "model": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theatre, and education. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centred in small market towns known as shtetls [1.1, 1.3]. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "model_answer": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theatre, and education. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centred in small market towns known as shtetls. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship.",
+          "model": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theatre, and education. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centred in small market towns known as shtetls. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
         },
         {
           "id": "shoah_l1_consequence_racial_antisemitism",
           "type": "extended_writing",
-          "tariff": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
-          "title": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
           "question": "Explain one consequence of the development of 19th-century racial antisemitism for European Jews.",
           "hints": [
             "Point: Explain how pseudo-scientific racial antisemitism shifted hatred from religious belief to unchangeable biological \"race\".",
@@ -1111,22 +1111,26 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Point: State the consequence—the transformation of anti-Jewish hatred from religious hostility into an unchangeable biological doctrine.",
-              "Evidence: Reference Wilhelm Marr, Houston Stewart Chamberlain, and Social Darwinist theories of \"racial purity\".",
-              "Explanation: Explain how this eliminated baptism or assimilation as avenues of safety, laying the intellectual framework for Nazi extermination."
+              {
+                "col": "Step 1: Point & Evidence",
+                "prompt": "State one major consequence: 19th-century writers like Wilhelm Marr (1879) falsely redefined Jewish people as a biological \"race\" rather than a religious community."
+              },
+              {
+                "col": "Step 2: Explain & Link",
+                "prompt": "Explain why this made hatred inescapable—meaning conversion or assimilation offered no safety and fuelling political antisemitism and pogroms."
+              }
             ],
             "sentence_starters": [
-              "One major consequence of the development of 19th-century racial antisemitism was...",
-              "Previously, traditional Christian anti-Judaism had focused on religion, meaning that...",
-              "However, pseudo-scientific racial theorists like Wilhelm Marr redefined Jewish identity as...",
-              "This meant that conversion, baptism, or cultural assimilation could no longer...",
-              "Consequently, this created the dangerous ideological foundation that later enabled..."
+              "One important consequence was that...",
+              "For example, specific evidence from the lesson shows...",
+              "As a result, this mattered because..."
             ],
             "connective_bank": [
-              "One major consequence was that...",
-              "In particular, this transformed...",
-              "Furthermore, this meant that...",
-              "Consequently, it laid the groundwork for..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "racial antisemitism",
@@ -1140,7 +1144,7 @@ export default {
             ]
           },
           "model_answer": "One decisive consequence of the rise of 19th-century racial antisemitism was that anti-Jewish hostility became biological and inescapable rather than religious. Under pseudo-scientific theories pioneered by figures like Wilhelm Marr and Houston Stewart Chamberlain, Jews were classified as a distinct, unchangeable biological \"race\" rather than a religious group, meaning religious conversion or cultural assimilation could no longer offer protection. Specifically, this new racial ideology fuelled political antisemitic parties across Germany and Austria and legitimised violent, state-tolerated pogroms in the Russian Empire (such as the 1881–1884 pogrom waves), driving over two million traumatised Jews to flee Eastern Europe.",
-          "topic": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)"
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)"
         }
       ],
       "quiz": [
@@ -2713,33 +2717,40 @@ export default {
         {
           "id": "shoah_l2_narrative_account_1933_1939",
           "type": "narrative_account",
-          "tariff": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 12 mins)",
-          "title": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 12 mins)",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
           "question": "Write a narrative account analysing the key stages in the persecution of German Jews between 1933 and 1939.",
           "hints": [
-            "Beginning (1933): State-sponsored boycotts of Jewish businesses and expulsion from civil service and professions [2.1, 2.2].",
-            "Middle (1935): The Nuremberg Laws stripping German Jews of citizenship and outlawing marriage with non-Jews.",
-            "End (1938–1939): The Kristallnacht pogrom, forced Aryanisation of property, mass arrests, and desperation to emigrate [2.4, 2.5]."
+            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
+            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
+            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Stage 1 (1933 Economic Boycott & Civil Service Ban): The April 1 boycott and the Law for the Restoration of the Professional Civil Service [2.1, 2.2].",
-              "Stage 2 (1935 Legal Segregation & Nuremberg Laws): Reich Citizenship Law and Law for the Protection of German Blood and Honour.",
-              "Stage 3 (1938 Violent Terror & Kristallnacht): State-directed pogrom of 9–10 November, burning of synagogues, and deportation to Dachau [2.4, 2.5]."
+              {
+                "col": "Stage 1 (1933 Economic Boycott & Civil Service Ban)",
+                "prompt": "The April 1 boycott and the Law for the Restoration of the Professional Civil Service [2.1, 2.2]."
+              },
+              {
+                "col": "Stage 2 (1935 Legal Segregation & Nuremberg Laws)",
+                "prompt": "Reich Citizenship Law and Law for the Protection of German Blood and Honour."
+              },
+              {
+                "col": "Stage 3 (1938 Violent Terror & Kristallnacht)",
+                "prompt": "State-directed pogrom of 9–10 November, burning of synagogues, and deportation to Dachau [2.4, 2.5]."
+              }
             ],
             "sentence_starters": [
-              "Persecution began in April 1933 when the newly appointed Nazi regime launched...",
-              "This was quickly followed by legislation that expelled Jewish Germans from...",
-              "The second major turning point occurred in September 1935 with the passage of the Nuremberg Laws, which...",
-              "Finally, persecution shifted from legal segregation to open state violence in November 1938 with Kristallnacht, where...",
-              "As an outcome of this terror, over 30,000 Jewish men were deported to concentration camps and..."
+              "First, the sequence of events began when...",
+              "This led directly to a key turning point when...",
+              "As a result, the final outcome was..."
             ],
             "connective_bank": [
-              "Initially, persecution focused on...",
-              "This escalated significantly when...",
-              "Following this legal disenfranchisement...",
-              "Ultimately, persecution turned into violent terror during...",
-              "Consequently, this forced thousands to..."
+              "First, ...",
+              "Following this...",
+              "This led directly to...",
+              "As a result...",
+              "Finally..."
             ],
             "word_bank": [
               "April 1933 Boycott",
@@ -2754,7 +2765,7 @@ export default {
             ]
           },
           "model_answer": "Initially, following the assassination of German diplomat Ernst vom Rath in Paris, Joseph Goebbels delivered an inflammatory speech on 9 November 1938 inciting antisemitic violence across Germany.<br><br>During the night, SA stormtroopers and SS men unleashed the 'Night of Broken Glass' (Kristallnacht). Over 1,000 synagogues were torched, thousands of Jewish businesses destroyed, and 91 Jews murdered, while police and fire brigades were ordered not to intervene.<br><br>Finally, the Nazi regime blamed Jews for the destruction, imposing a 1 billion Reichsmark collective fine on the Jewish community and sending 30,000 Jewish men to concentration camps like Dachau.",
-          "topic": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 12 mins)"
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)"
         }
       ],
       "quiz": [
@@ -4322,34 +4333,38 @@ export default {
         {
           "id": "shoah_l3_source_utility_warsaw_ghetto",
           "type": "extended_writing",
-          "tariff": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins)",
-          "title": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins)",
+          "tariff": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
+          "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "badge": "FORENSIC SOURCE EVALUATION",
           "question": "Study Sources A and B on the digital portal. How useful are Sources A and B for an enquiry into living conditions and physical confinement in the Warsaw Ghetto? Explain your answer using Sources A and B and your knowledge of the historical context.",
           "hints": [
-            "Source A (Mary Berg Diary): Analyse evidence of starvation rations (180 calories/day), claustrophobic brick boundary walls, and secret underground classes [3.1, 3.2].",
-            "Source B (Emanuel Ringelblum Oneg Shabbat Archive): Examine the underground reports buried in aluminium milk cans documenting typhus mortality and child food smugglers [3.4, 3.5].",
+            "Source A (Mary Berg Diary): Analyse evidence of starvation rations (180 calories/day), claustrophobic brick boundary walls, and secret underground classes.",
+            "Source B (Emanuel Ringelblum Oneg Shabbat Archive): Examine the underground reports buried in aluminium milk cans documenting typhus mortality and child food smugglers.",
             "Synthesis: Explain how together they provide both visceral personal experience and systematic secret historical evidence free from Nazi censorship."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Source A Content & Provenance: Analyse what Mary Berg's secret diary reveals about starvation, walls, and spiritual resistance [3.1, 3.2].",
-              "Source B Content & Provenance: Evaluate Emanuel Ringelblum's Oneg Shabbat archive and its exceptional historical reliability.",
-              "Judgment: Synthesise the sources' value for understanding both the physical attrition and the spiritual resilience inside the ghetto."
+              {
+                "col": "Paragraph 1: Source A (Mary Berg’s Secret Diary)",
+                "prompt": "Explain what sixteen-year-old Mary Berg’s diary reveals about brick walls, 180-calorie starvation rations, and secret cellar classes inside the Warsaw Ghetto [3.1, 3.2]."
+              },
+              {
+                "col": "Paragraph 2: Source B (Oneg Shabbat Archive) & Combined Value",
+                "prompt": "Explain why Emanuel Ringelblum’s secret Oneg Shabbat archive buried in milk cans is so reliable on typhus and smuggling, and sum up both sources’ value [3.4, 3.5]."
+              }
             ],
             "sentence_starters": [
-              "Source A is immensely valuable for investigating living conditions in the Warsaw Ghetto because it provides eyewitness evidence of...",
-              "From Mary Berg's diary, it can be inferred that the Nazi authorities deliberately engineered conditions of...",
-              "The utility of Source B is exceptionally high due to its secret provenance, as it was compiled by...",
-              "Ringelblum’s Oneg Shabbat archive was buried in aluminium milk cans specifically to...",
-              "Together, Sources A and B are indispensable for historians because they document..."
+              "Source A is useful for this enquiry because it shows...",
+              "From my own knowledge, this is supported by...",
+              "Source B is also useful because its content and origin reveal...",
+              "Taken together, both sources help a historian understand..."
             ],
             "connective_bank": [
-              "Source A is valuable for investigating... because...",
-              "For example, the extract describes...",
-              "This demonstrates that living conditions were...",
-              "The reliability of Source B is reinforced by its provenance as...",
-              "Taken as a whole, both sources provide..."
+              "Source A shows...",
+              "From my knowledge...",
+              "In contrast...",
+              "Because of its origin...",
+              "Taken together..."
             ],
             "word_bank": [
               "Warsaw Ghetto",
@@ -4365,7 +4380,7 @@ export default {
             ]
           },
           "model_answer": "Sources A and B are both exceptionally useful for investigating living conditions and physical confinement in the Warsaw Ghetto.<br><br>Source A (Mary Berg’s secret diary) is highly useful for revealing the claustrophobic physical confinement and psychological defiance inside the Warsaw Ghetto from the intimate, contemporaneous perspective of a 16-year-old resident. Her firsthand record of towering brick walls, freezing children, and the 180-calorie daily starvation regime confirms the severe deprivation engineered by Nazi authorities, while her account of secret underground classes in cellars proves the persistence of spiritual resistance. As a personal diary written under mortal terror, its utility lies in its authentic reflection of daily trauma, though its scope is limited to her immediate observations.<br><br>Source B (the Oneg Shabbat archival records) is exceptionally useful as an underground, systematic documentary testament compiled by Emanuel Ringelblum's secret team. Buried in sealed aluminium milk cans beneath the ghetto rubble, it provides corroborated factual data on typhus epidemics, child food smuggling, and escalating mortality, completely free from Nazi censorship. Its provenance gives it supreme historical reliability.<br><br>Together, Sources A and B are profoundly useful: Source A captures the visceral, emotional reality of youth trapped behind walls, while Source B provides forensic historical evidence of collective resilience and documentation under mortal danger.",
-          "topic": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins)"
+          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)"
         }
       ],
       "quiz": [
@@ -5982,8 +5997,8 @@ export default {
         {
           "id": "shoah_l4_interpretations_perpetrator_motivation",
           "type": "extended_writing",
-          "tariff": "Comparing Historical Interpretations • Contrasting Views (2 Paragraphs • 12 mins)",
-          "title": "Comparing Historical Interpretations • Contrasting Views (2 Paragraphs • 12 mins)",
+          "tariff": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 12 mins)",
+          "title": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 12 mins)",
           "badge": "HISTORIANS' DEBATE",
           "question": "Study Interpretations 1 and 2 on the digital portal. How do Interpretations 1 and 2 differ about why ordinary German policemen participated in mass shootings during the Holocaust? Explain your answer using both interpretations and your own knowledge.",
           "hints": [
@@ -5993,25 +6008,27 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Interpretation 1 Argument: Explain Browning's view that conformity, peer pressure, and fear of seeming cowardly drove ordinary reservists to shoot.",
-              "Interpretation 2 Argument: Contrast with Goldhagen's view that deeply rooted eliminationist antisemitism caused them to kill willingly.",
-              "Comparing Historians: Synthesise how the two historians disagree on whether perpetrators were ordinary men in extraordinary circumstances or willing ideologues."
+              {
+                "col": "Paragraph 1: Interpretation 1 (Christopher Browning — Peer Pressure)",
+                "prompt": "Explain Browning’s view that Reserve Police Battalion 101 shot civilians at Józefów mainly out of group conformity and fear of looking weak before comrades, even when Major Trapp let men step out."
+              },
+              {
+                "col": "Paragraph 2: Interpretation 2 (Daniel Goldhagen — Antisemitic Hatred)",
+                "prompt": "Contrast directly with Goldhagen’s view that the policemen killed willingly because deep-seated antisemitic hatred convinced them murder was justified."
+              }
             ],
             "sentence_starters": [
-              "Interpretations 1 and 2 offer contrasting explanations for why ordinary German policemen took part in...",
-              "Interpretation 1, written by historian Christopher Browning, argues that the primary motivation was...",
-              "Browning emphasises that Commander Trapp gave the men an explicit choice to step out, yet...",
-              "In sharp contrast, Interpretation 2 by Daniel Goldhagen argues that the killers were driven by...",
-              "Goldhagen rejects the idea of peer pressure, asserting instead that deeply ingrained...",
-              "In conclusion, the fundamental difference between the two interpretations is that Browning sees..."
+              "One key reason Interpretations 1 and 2 differ is their different focus or use of evidence...",
+              "Specifically, Interpretation 1 focuses on...",
+              "In contrast, Interpretation 2 emphasises...",
+              "As a result, the two historians reach different views because..."
             ],
             "connective_bank": [
-              "Interpretations 1 and 2 differ significantly regarding...",
-              "According to Interpretation 1, the decisive factor was...",
-              "For example, Browning points out that...",
-              "In direct contrast, Interpretation 2 contends that...",
-              "Goldhagen argues that perpetrators killed because...",
-              "Consequently, while Interpretation 1 focuses on situational psychology, Interpretation 2 emphasises..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ],
             "word_bank": [
               "Reserve Police Battalion 101",
@@ -6027,7 +6044,7 @@ export default {
             ]
           },
           "model_answer": "Interpretations 1 and 2 offer sharply contrasting historical explanations for the motivations of ordinary German perpetrators during the Holocaust by bullets.<br><br>Interpretation 1, by historian Christopher Browning, argues that situational peer pressure, group conformity, and institutional obedience drove the men of Reserve Police Battalion 101 to commit mass murder. Browning highlights that Commander Major Trapp explicitly gave his men the option to step aside without punishment at Józefów, yet eighty percent chose to shoot because they feared seeming cowardly and did not want to leave the gruesome work to their comrades. Browning therefore portrays them as 'ordinary men' whose moral compass was broken by war and peer solidarity.<br><br>In direct contrast, Interpretation 2, by Daniel Goldhagen, argues that ordinary Germans killed willingly and enthusiastically because they were motivated by a deeply rooted, culturally ingrained 'eliminationist antisemitism.' Goldhagen rejects peer pressure as an excuse, contending that generations of antisemitic education had convinced ordinary Germans that Jewish people were mortal enemies who had to be exterminated.<br><br>Therefore, the fundamental difference is that Browning attributes perpetration to situational psychology and peer conformity, whereas Goldhagen attributes it to active ideological hatred and willing belief.",
-          "topic": "Comparing Historical Interpretations • Contrasting Views (2 Paragraphs • 12 mins)"
+          "topic": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 12 mins)"
         }
       ],
       "quiz": [
@@ -7694,8 +7711,8 @@ export default {
         {
           "id": "shoah_l5_two_features_reinhard",
           "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "question": "Describe two features of the Operation Reinhard extermination camps.",
           "feature_1": {
             "prompt": "Feature 1: Describe the physical layout or deception tactics used upon arrival.",
@@ -7707,40 +7724,45 @@ export default {
             "starter": "A second key feature was... Specifically, arrival to murder took...",
             "model": "A second key feature was the rapid, industrial speed of mass murder. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits."
           },
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "model_answer": "One key feature was elaborate deception designed to prevent panic and revolt. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers. A second key feature was the rapid, industrial speed of mass murder. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits.",
           "model": "One key feature was elaborate deception designed to prevent panic and revolt. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers. A second key feature was the rapid, industrial speed of mass murder. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits."
         },
         {
           "id": "shoah_l5_explain_why_warsaw_uprising",
           "type": "extended_writing",
-          "tariff": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 12 mins)",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 12 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "question": "Explain why Jewish fighters in the Warsaw Ghetto chose to launch an armed uprising in April 1943.",
           "hints": [
-            "Point: Explain how discovery of Treblinka’s extermination purpose convinced ghetto youths that death was certain.",
-            "Evidence: Cite Mordechai Anielewicz leading the Jewish Combat Organisation (ŻOB) with small arms and Molotov cocktails.",
-            "Explanation: Explain that the fighters fought not for military victory, but to choose their own manner of death and defend human dignity."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (Knowledge of Treblinka Extermination): Realisation that \"resettlement in the East\" was mass murder in gas chambers.",
-              "PEEL 2 (Moral Resistance & Choosing the Manner of Death): Mordechai Anielewicz and the ŻOB fighting for honour and human dignity.",
-              "Conclusion: Explain how holding off the SS for four weeks shattered myths of passive Jewish victimhood."
+              {
+                "col": "PEEL Paragraph 1: Certainty That Deportation Meant Death at Treblinka",
+                "prompt": "Explain how underground courier reports proved that \"resettlement\" trains from Warsaw led directly to murder in Treblinka’s gas chambers, leaving the last 50,000 residents no illusion of survival."
+              },
+              {
+                "col": "PEEL Paragraph 2: Defending Human Dignity & Choosing How to Resist",
+                "prompt": "Explain why Mordechai Anielewicz and the Jewish Combat Organisation (ŻOB) fought from cellar bunkers with smuggled pistols—not expecting military rescue, but choosing to resist with honour."
+              }
             ],
             "sentence_starters": [
-              "A primary reason why the Warsaw Ghetto fighters launched an armed uprising was...",
-              "During the mass deportations of summer 1942, underground scouts discovered that...",
-              "Consequently, young Jews realised that passive compliance led only to...",
-              "Under the leadership of Mordechai Anielewicz, the Jewish Combat Organisation (ŻOB) decided to...",
-              "In conclusion, they fought not with the hope of military victory, but because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A decisive reason for the uprising was that...",
-              "Specifically, underground intelligence revealed...",
-              "Consequently, the remaining youth determined that...",
-              "Furthermore, their primary goal was to...",
-              "In the final analysis, they chose to..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Warsaw Ghetto Uprising (1943)",
@@ -7754,7 +7776,7 @@ export default {
             ]
           },
           "model_answer": "A primary reason Jewish fighters launched the Warsaw Ghetto Uprising in April 1943 was the definitive knowledge that mass deportation meant industrial slaughter. By early 1943, underground courier reports confirmed that over 265,000 Warsaw Jews deported during the Great Action of summer 1942 had been murdered in Treblinka's gas chambers. Underground resistance organisations, notably the Jewish Combat Organisation (ŻOB) led by 23-year-old Mordecai Anielewicz and the Jewish Military Union (ŻZW), recognised that the remaining 50,000 starving inhabitants were slated for complete liquidation.<br><br>Furthermore, the fighters were motivated by a desperate determination to die with honour and resist on their own terms. Armed with only smuggled pistols, homemade Molotov cocktails, and captured weapons, young fighters fought from interconnected cellars and sewer bunkers for nearly a month against heavily armed SS troops equipped with flame-throwers and artillery. As Anielewicz wrote, their armed resistance was not about military survival, but an uncompromising moral assertion of Jewish dignity and defiance against Nazi extermination.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 12 mins)"
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "quiz": [
@@ -9319,8 +9341,8 @@ export default {
         {
           "id": "shoah_l6_source_utility_collaboration_and_rescue",
           "type": "extended_writing",
-          "tariff": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins)",
-          "title": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins)",
+          "tariff": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
+          "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "badge": "FORENSIC SOURCE EVALUATION",
           "question": "Study Sources C and D on the digital portal. How useful are Sources C and D for an enquiry into the responses of ordinary people and authorities to Nazi persecution and deportations? Explain your answer using Sources C and D and your knowledge of the historical context.",
           "hints": [
@@ -9330,24 +9352,27 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Source C Content & Provenance: Evaluate the eyewitness testimony of Danish fishermen rescuing Jewish neighbours to Sweden.",
-              "Source D Content & Provenance: Evaluate the official Paris police circular ordering the arrest and internment of 13,000 Jews at the Vélodrome d'Hiver.",
-              "Judgment on Utility: Synthesise how together they illustrate the full moral spectrum between active rescue and foreign state complicity."
+              {
+                "col": "Paragraph 1: Source C (Danish Rescue Boatlift, Oct 1943)",
+                "prompt": "Explain what the Danish fisherman’s eyewitness testimony reveals about citizens ferrying 7,200 Jewish neighbours across the Øresund to neutral Sweden."
+              },
+              {
+                "col": "Paragraph 2: Source D (Paris Police Circular, July 1942) & Contrast",
+                "prompt": "Explain what the official French police order proves about 4,500 French officers rounding up 13,152 Jews at Vél’ d’Hiv without SS troops, showing the stark contrast between rescue and collaboration."
+              }
             ],
             "sentence_starters": [
-              "Source C is exceptionally useful for an enquiry into rescue efforts because it provides eyewitness evidence of...",
-              "The utility of Source C is reinforced by its provenance as a contemporaneous account from...",
-              "In contrast, Source D is highly valuable for investigating European collaboration because it shows that...",
-              "As an official administrative directive from the Paris Prefecture of Police, Source D reveals...",
-              "Together, Sources C and D provide a profoundly useful contrast because while Source C proves that...",
-              "Source D demonstrates that Nazi extermination policies depended fundamentally upon..."
+              "Source A is useful for this enquiry because it shows...",
+              "From my own knowledge, this is supported by...",
+              "Source B is also useful because its content and origin reveal...",
+              "Taken together, both sources help a historian understand..."
             ],
             "connective_bank": [
-              "Source C is valuable for investigating... because...",
-              "In particular, it provides evidence that ordinary citizens...",
-              "On the other hand, Source D is useful because it documents...",
-              "Its provenance as an official police document makes it...",
-              "Taken together, both sources are indispensable for historians because..."
+              "Source A shows...",
+              "From my knowledge...",
+              "In contrast...",
+              "Because of its origin...",
+              "Taken together..."
             ],
             "word_bank": [
               "Danish boatlift (Oct 1943)",
@@ -9363,7 +9388,7 @@ export default {
             ]
           },
           "model_answer": "Source C and Source D are both highly useful for investigating the contrasting responses of ordinary people and authorities to Nazi persecution and deportations across occupied Europe.<br><br>Source C (eyewitness testimony of a Danish fisherman) is extraordinarily useful for showing how civilian solidarity could frustrate Nazi extermination orders. Its content describes the secret October 1943 boatlift across the Øresund, which ferried over 7,200 Danish Jews (99% of the community) to safety in neutral Sweden. Its provenance as a firsthand account gives it high reliability for understanding the logistics, courage, and collective motivation of ordinary citizens who risked their lives without financial gain. However, as an individual perspective, it focuses on the success of the crossing rather than the high-level diplomatic leak that alerted Danish leaders.<br><br>In contrast, Source D (the Paris Prefecture of Police secret circular) is exceptionally useful as an official administrative document proving the active complicity of European collaborators. Issued in July 1942, it proves that over 4,500 French police officers enthusiastically executed Opération Vent Printanier, rounding up 13,152 Jewish people—including 4,115 children—at the Vélodrome d'Hiver with zero German SS involvement. The provenance provides unvarnished, official evidence of how foreign bureaucracies enabled the Holocaust.<br><br>Together, both sources are profoundly useful: Source C proves that rescue was possible when communities took collective moral action, while Source D proves that Nazi genocide was continent-wide and depended upon foreign collaboration.",
-          "topic": "Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins)"
+          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)"
         }
       ],
       "quiz": [
@@ -10924,42 +10949,45 @@ export default {
         {
           "id": "shoah_l7_evaluative_essay_liberation",
           "type": "extended_writing",
-          "tariff": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
-          "title": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
           "question": "‘The liberation of the concentration camps in 1945 marked the end of the suffering of Holocaust survivors.’ How far do you agree?",
           "stimulus": [
             "Allied soldiers liberating Bergen-Belsen, Dachau, and Auschwitz",
             "Post-war Displaced Persons (DP) camps, the Kielce Pogrom (1946), and the struggle to reach Palestine"
           ],
           "hints": [
-            "Point: Explain how liberation brought immediate delivery from starvation and the gas chambers [7.1, 7.2].",
-            "Evidence: Cite British forces entering Bergen-Belsen in April 1945, providing medical care and ending SS terror.",
-            "Explanation: Contrast this with the enduring trauma of total familial loss, post-war antisemitic pogroms in Poland, and confinement in DP camps [7.3, 7.4].",
-            "Link: Evaluate whether liberation was the end of agony or the start of a prolonged struggle for rehabilitation and a new home."
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (The Relief of Physical Liberation): Immediate rescue from starvation, typhoid, and SS execution at Belsen and Dachau [7.1, 7.2].",
-              "PEEL 2 (Enduring Medical Tragedy & Grief): Thousands dying post-liberation, discovery of total family murder, and physical devastation [7.2, 7.3].",
-              "PEEL 3 (Homelessness, DP Camps & the Kielce Pogrom): Displaced Persons camps, Polish pogroms, and the SS Exodus 1947 [7.4, 7.5].",
-              "Conclusion: Conclude that liberation brought survival, but marked the beginning of decades of psychological and political struggle."
+              {
+                "col": "PEEL Paragraph 1 (Agree): Ending Nazi Murder & Emergency Rescue",
+                "prompt": "Explain how Allied troops liberating camps like Auschwitz, Dachau, and Bergen-Belsen in 1945 halted SS terror, gas chambers, and death marches, bringing urgent medical aid [7.1, 7.2]."
+              },
+              {
+                "col": "PEEL Paragraph 2 (Disagree): Bereavement, DP Camps & Post-War Violence",
+                "prompt": "Challenge the statement: thousands died of typhus after liberation, whole families and communities had been murdered, 250,000 survivors waited in DP camps, and survivors returning to Poland faced violence like the 1946 Kielce pogrom [7.2–7.5]."
+              },
+              {
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain solemnly why 1945 ended Nazi genocide yet began a long, painful struggle to rebuild lives."
+              }
             ],
             "sentence_starters": [
-              "On the one hand, it can be argued that liberation marked a decisive end to suffering because...",
-              "When British troops entered Bergen-Belsen on 15 April 1945, they brought an immediate halt to...",
-              "However, it is deeply inaccurate to suggest that suffering ended in 1945 because...",
-              "Medically, thousands of emaciated survivors died in the weeks following liberation from...",
-              "Psychologically and socially, survivors returned to their hometowns only to discover that...",
-              "Furthermore, anti-Jewish violence persisted in Eastern Europe, exemplified by the 1946 Kielce Pogrom, where...",
-              "In conclusion, liberation secured biological survival, but true suffering endured for decades because..."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "connective_bank": [
-              "One decisive reason was that...",
-              "On the one hand, Allied liberation brought immediate deliverance from...",
-              "However, intense suffering endured because...",
-              "In particular, the geopolitical struggle over British Mandate Palestine meant that...",
-              "Consequently, for tens of thousands of survivors on ships like the SS Exodus 1947...",
-              "In conclusion, liberation was not the end of suffering but rather... because..."
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
+              "On the other hand...",
+              "Overall, I mostly..."
             ],
             "word_bank": [
               "Bergen-Belsen",
@@ -10974,8 +11002,8 @@ export default {
               "State of Israel (1948)"
             ]
           },
-          "model_answer": "On the one hand, military liberation by Allied forces in spring 1945 unquestionably marked the end of systematic Nazi mass murder and daily terror. British, American, and Soviet soldiers ended the horrors of gas chambers, slave labour marches, and deliberate starvation, providing immediate emergency medical triage, clean water, and food supplies to tens of thousands of emaciated prisoners who were days away from death.<br><br>On the other hand, the agony of survivors persisted for years after 1945. Most liberated survivors had lost their entire extended families, homes, and communities, leaving them completely destitute with nowhere to go. Over 250,000 Jewish survivors languished for years in allied Displaced Persons (DP) camps behind barbed wire in Germany and Austria because international borders remained closed. Furthermore, survivors who attempted to return to their hometowns in Eastern Europe faced continuing violent antisemitism, such as the July 1946 Kielce pogrom in Poland where 42 Jewish survivors were murdered by local mobs. Coupled with profound, lifelong psychological trauma and survivor guilt, liberation was the beginning of an agonising process of rebuilding shattered lives. Therefore, while liberation ended direct Nazi murder, intense physical, social, and emotional suffering continued for decades.",
-          "topic": "Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins)"
+          "model_answer": "On the one hand, Allied liberation in early 1945 ended systematic Nazi murder and daily camp terror. Soviet, British, and American soldiers halted the gas chambers and death marches and brought emergency water, food, and medical care to emaciated prisoners at camps such as Auschwitz and Bergen-Belsen.<br><br>On the other hand, deep physical and emotional suffering continued long after 1945. Thousands of weakened survivors died from typhus and malnutrition in the weeks after liberation, and most discovered that their entire families and pre-war communities had been murdered. Over 250,000 survivors remained in Displaced Persons camps across Germany and Austria while borders stayed shut—such as British barriers against ships like the SS Exodus in 1947—and those returning to Poland faced deadly hostility, including the July 1946 Kielce pogrom where 42 Jewish survivors were murdered.<br><br>Overall, I strongly disagree with the statement. Liberation in 1945 rescued survivors from Nazi annihilation, but bereavement, homelessness, and lifelong trauma meant their struggle to rebuild shattered lives lasted for decades.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)"
         }
       ],
       "quiz": [

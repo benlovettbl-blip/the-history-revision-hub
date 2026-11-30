@@ -981,40 +981,42 @@ export default {
         {
           "id": "pwb_l1_explain_why_suffrage_1918",
           "type": "extended_writing",
-          "tariff": "Question 2: Explain Why [12 marks • 15 mins]",
-          "title": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)",
-          "question": "Explain why British women over the age of thirty were granted the parliamentary vote in 1918. [12 marks]",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why British women over the age of thirty were granted the parliamentary vote in 1918.",
           "stimulus": [
             "The pre-war campaigning of the Suffragists (NUWSS) and Suffragettes (WSPU)",
             "Women’s industrial, agricultural, and munitions work during the First World War"
           ],
           "hints": [
-            "Point: Explain how women’s vital wartime labour in munitions factories and agriculture shattered arguments that women were unfit for citizenship [1.3, 1.4].",
-            "Evidence: Cite over 700,000 \"Canary Girls\" handling toxic TNT, the Women’s Land Army, and Prime Minister Asquith reversing his opposition to suffrage.",
-            "Explanation: Contrast this with the sustained constitutional lobbying of Millicent Fawcett’s NUWSS and the publicity of Emmeline Pankhurst’s WSPU [1.1, 1.2].",
-            "Link: Show how the Representation of the People Act 1918 rewarded war service while avoiding granting votes to younger working-class women."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "PEEL 1 (First World War Labour & National Service): 1.5 million women entering industry, munitions \"Canary Girls\", and voluntary war work [1.3, 1.4].",
-              "PEEL 2 (Pre-War Constitutional & Militant Campaigning): Millicent Fawcett’s NUWSS non-violent persuasion vs Emmeline Pankhurst’s WSPU \"deeds not words\" [1.1, 1.2].",
-              "PEEL 3 (Electoral Reform & Political Pragmatism): The urgent need to reform the franchise for returning soldiers, allowing women over 30 with property to be enfranchised.",
-              "Conclusion: Weigh whether wartime patriotism or pre-war campaigning was the decisive catalyst."
+              {
+                "col": "PEEL Paragraph 1: Vital First World War Work (1914–1918)",
+                "prompt": "Explain how 1.5 million women working as munitions \"Canary Girls\", land workers, and nurses disproved anti-suffrage claims and changed Prime Minister Asquith’s mind [1.3, 1.4]."
+              },
+              {
+                "col": "PEEL Paragraph 2: Pre-War Suffragist & Suffragette Campaigns",
+                "prompt": "Explain how Millicent Fawcett’s peaceful NUWSS lobbying and Emmeline Pankhurst’s WSPU publicity had already won MPs over—so reforming soldiers’ votes in 1918 had to include women over 30 [1.1, 1.2, 1.5]."
+              }
             ],
             "sentence_starters": [
-              "A primary reason why women over thirty gained the vote in 1918 was their indispensable contribution to the First World War, which...",
-              "Over 1.5 million women entered the British workforce, with over 700,000 working as \"Canary Girls\" in...",
-              "This heroic service shattered pre-war Victorian prejudices, leading politicians like Herbert Asquith to...",
-              "However, wartime service was only effective because pre-war campaigners had already established the argument, notably...",
-              "Furthermore, Parliament was forced to pass the 1918 Representation of the People Act to enfranchise returning soldiers, creating...",
-              "In conclusion, while pre-war campaigning placed suffrage on the political agenda, wartime labour was the decisive catalyst because..."
+              "One important reason why this happened was...",
+              "For example, specific evidence from the lesson shows...",
+              "This led to the outcome because...",
+              "A second key reason was..."
             ],
             "connective_bank": [
-              "A decisive factor was...",
-              "This led directly to...",
-              "Furthermore, pre-war campaigning demonstrated that...",
-              "In consequence of this wartime sacrifice...",
-              "Ultimately, this meant that..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ],
             "word_bank": [
               "Millicent Fawcett",
@@ -1029,8 +1031,8 @@ export default {
               "enfranchisement"
             ]
           },
-          "model_answer": "A primary reason British women over thirty were granted the vote in 1918 was their indispensable contribution to the war effort during the First World War. Between 1914 and 1918, over one million women entered the workforce, taking on vital roles in munitions factories, public transport, agriculture (Women's Land Army), and frontline nursing. By keeping the wartime economy alive and manufacturing the artillery shells that sustained the Western Front, women definitively dismantled the anti-suffrage argument that they lacked the physical and civic capability for parliamentary responsibility.<br><br>Furthermore, the government feared a resurgence of pre-war Suffragette militancy if electoral reform excluded women. Before 1914, Emmeline Pankhurst’s WSPU had waged an escalating campaign of arson, window-smashing, and hunger strikes. When Parliament was forced to pass the 1918 Representation of the People Act to enfranchise working-class soldiers who had lost their voting qualifications through overseas military service, politicians recognised that failing to include women would provoke immediate, violent unrest.<br><br>Finally, decades of disciplined, constitutional lobbying by Millicent Fawcett’s NUWSS (Suffragists) had already established strong cross-party parliamentary alliances. The war allowed politicians who had previously opposed women's suffrage to reverse their stance without appearing to surrender to militant violence.",
-          "topic": "Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins)"
+          "model_answer": "One primary reason British women over thirty were granted the vote in 1918 was their vital contribution on the Home Front during the First World War. Between 1914 and 1918, over 1.5 million women entered the workforce—including 700,000 munitions workers (\"Canary Girls\"), the Women’s Land Army, transport staff, and frontline nurses. Keeping Britain’s war effort running shattered the old argument that women lacked the capability for citizenship, allowing former opponents like Herbert Asquith to support reform.<br><br>Furthermore, wartime work only succeeded because decades of pre-war campaigning had already put female suffrage at the centre of British politics. Millicent Fawcett’s peaceful Suffragists (NUWSS) had patiently won cross-party support among MPs, while Emmeline Pankhurst’s militant Suffragettes (WSPU) ensured politicians feared renewed unrest if women were ignored again when the 1918 Representation of the People Act updated voting rules for returning soldiers.",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
         }
       ],
       "quiz": [
@@ -2905,9 +2907,9 @@ export default {
         {
           "id": "pwb_l2_two_features_beveridge",
           "type": "two_features",
-          "tariff": "Question 1: Describe Two Features [4 marks • 5 mins]",
-          "title": "Question 1: Describe Two Features [4 marks • 5 mins]",
-          "question": "Describe two features of the 1942 Beveridge Report. [4 marks]",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
+          "question": "Describe two features of the 1942 Beveridge Report.",
           "feature_1": {
             "prompt": "Feature 1: Identify the \"Five Giants\" or the principle of comprehensive universal protection.",
             "starter": "One key feature was... For instance, the report aimed to slay...",
@@ -2918,35 +2920,41 @@ export default {
             "starter": "A second key feature was... Specifically, all workers paid...",
             "model": "A second key feature was universal flat-rate national insurance. Specifically, every employed worker and employer paid a weekly stamp contribution, entitling all citizens equally to unemployment benefits, pensions, and healthcare without a humiliating means test."
           },
-          "topic": "Short Historical Focus • Two Key Features (2 Sentences • 5 mins)",
+          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
           "model_answer": "One key feature was the ambition to slay the \"Five Giants\" of Want, Disease, Ignorance, Squalor, and Idleness. For instance, Sir William Beveridge proposed a comprehensive welfare safety net protecting all citizens \"from the cradle to the grave\". A second key feature was universal flat-rate national insurance. Specifically, every employed worker and employer paid a weekly stamp contribution, entitling all citizens equally to unemployment benefits, pensions, and healthcare without a humiliating means test.",
           "model": "One key feature was the ambition to slay the \"Five Giants\" of Want, Disease, Ignorance, Squalor, and Idleness. For instance, Sir William Beveridge proposed a comprehensive welfare safety net protecting all citizens \"from the cradle to the grave\". A second key feature was universal flat-rate national insurance. Specifically, every employed worker and employer paid a weekly stamp contribution, entitling all citizens equally to unemployment benefits, pensions, and healthcare without a humiliating means test."
         },
         {
           "id": "pwb_l2_q2_consequence_ww2_nhs",
           "type": "extended_writing",
-          "tariff": "Question 2: Explain One Consequence [4 marks • 5 mins]",
-          "title": "Question 2: Explain One Consequence [4 marks • 5 mins]",
-          "topic": "Short Historical Explanation • Consequence (1 Paragraph • 5 mins)",
-          "question": "Explain one consequence of the Second World War for the creation of the National Health Service in 1948. [4 marks]",
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "question": "Explain one consequence of the Second World War for the creation of the National Health Service in 1948.",
           "stimulus": [
             "The experience of evacuation and rationing",
             "The July 1945 general election landslide"
           ],
           "hints": [
-            "Point: State how shared wartime sacrifices (evacuation, Blitz, Emergency Medical Service) created overwhelming public demand for universal healthcare [2.1, 2.2].",
-            "Evidence: Cite the 600,000 copies sold of the 1942 Beveridge Report, Clement Attlee’s July 1945 Labour landslide, and Aneurin Bevan’s 1946 NHS Act [2.2–2.4].",
-            "Explanation: Show how wartime state planning proved government could organise fair shares for all, leading directly to free healthcare at the point of need on 5 July 1948 [2.4, 2.5]."
+            "Point: State how shared wartime sacrifices (evacuation, Blitz, Emergency Medical Service) created overwhelming public demand for universal healthcare.",
+            "Evidence: Cite the 600,000 copies sold of the 1942 Beveridge Report, Clement Attlee’s July 1945 Labour landslide, and Aneurin Bevan’s 1946 NHS Act.",
+            "Explanation: Show how wartime state planning proved government could organise fair shares for all, leading directly to free healthcare at the point of need on 5 July 1948."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Consequence): Identify how WWII shifted public attitudes and politics toward state-funded universal healthcare [2.1, 2.3].",
-              "Sentences 2–3 (Supporting Detail & Link): Cite evacuation exposing urban poverty, the July 1945 Labour landslide, and Aneurin Bevan launching the NHS on 5 July 1948 [2.3, 2.4]."
+              {
+                "col": "Sentence 1 (Consequence)",
+                "prompt": "Identify how WWII shifted public attitudes and politics toward state-funded universal healthcare [2.1, 2.3]."
+              },
+              {
+                "col": "Sentences 2–3 (Supporting Detail & Link)",
+                "prompt": "Cite evacuation exposing urban poverty, the July 1945 Labour landslide, and Aneurin Bevan launching the NHS on 5 July 1948 [2.3, 2.4]."
+              }
             ],
             "sentence_starters": [
-              "A decisive consequence of the Second World War was that shared wartime solidarity...",
-              "This happened because evacuation and the Emergency Medical Service exposed...",
-              "As a direct result, voters elected Clement Attlee’s Labour government in July 1945, leading to..."
+              "One important consequence was that...",
+              "For example, specific evidence from the lesson shows...",
+              "As a result, this mattered because..."
             ],
             "word_bank": [
               "William Beveridge",
@@ -2959,11 +2967,11 @@ export default {
               "5 July 1948"
             ],
             "connective_bank": [
-              "A decisive consequence was...",
-              "This happened because...",
-              "As a direct result...",
-              "Consequently, this led to...",
-              "Ultimately, this meant that..."
+              "One key reason...",
+              "For example...",
+              "This meant that...",
+              "Furthermore...",
+              "Therefore..."
             ]
           },
           "model_answer": "One decisive consequence of the Second World War was that shared Home Front experiences generated overwhelming public and political support for universal state healthcare, leading directly to the creation of the NHS on 5 July 1948. Wartime evacuation exposed shocking untreated illness among poor city children to wealthier countryside hosts, while rationing and the Emergency Medical Service proved that central government planning could deliver fair shares for all. Consequently, voters delivered a landslide victory to Clement Attlee’s Labour Party in July 1945, empowering Health Minister Aneurin Bevan to establish healthcare free at the point of use.",
@@ -4968,11 +4976,11 @@ export default {
         {
           "id": "pwb_l3_q1_interp_diff",
           "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS • PART B",
-          "tariff": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
-          "title": "Question 3(b): Contrasting Interpretations [4 marks • 5 mins]",
-          "topic": "Comparing Historical Interpretations • Difference in Views (1 Paragraph • 5 mins)",
-          "question": "Question 3(b): Study Interpretations 1 and 2. How do they differ about the reception faced by the Windrush Generation in post-war Britain? [4 marks]",
+          "badge": "HISTORICAL INTERPRETATIONS",
+          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "title": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "topic": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
+          "question": "Study Interpretations 1 and 2. How do they differ about the reception faced by the Windrush Generation in post-war Britain?",
           "stimulus": [
             "Interpretation 1 • Historian Peter Fryer, Staying Power: The History of Black People in Britain (1984): “The Windrush pioneers arrived with high hopes, believing they were returning to their ancestral Mother Country as proud British subjects. Instead, they were met with cold weather, squalid housing, and an open colour bar. Landlords slammed doors in their faces, and employers relegated skilled tradesmen to the most menial jobs. Yet through mutual-aid ‘Pardner’ schemes, church fellowships, and sheer resilience, they built vibrant communities that enriched the cultural life of the nation.”",
             "Interpretation 2 • Sociologist Sheila Patterson, Dark Strangers: A Study of West Indians in London (1963): “Post-war British society was not intentionally hostile, but rather deeply insular and bewildered by sudden cultural diversity. The initial friction in housing and employment was primarily a clash of customs, dialects, and social expectations rather than systemic racial prejudice. Given time, full employment, and gradual assimilation into British working-class neighbourhoods, Commonwealth migrants would be absorbed harmoniously into the fabric of British life.”"
@@ -4984,14 +4992,23 @@ export default {
           ],
           "scaffolding": {
             "structure_strip": [
-              "Sentence 1 (Core Difference): State how Interpretations 1 and 2 disagree about the British reception of Windrush migrants.",
-              "Sentence 2 (Interpretation 1): Quote or summarise Peter Fryer (1984) on the open colour bar in housing and jobs.",
-              "Sentences 3–4 (Interpretation 2): Contrast with Sheila Patterson (1963) arguing Britain was merely insular rather than racially hostile."
+              {
+                "col": "Sentence 1 (Core Difference)",
+                "prompt": "State how Interpretations 1 and 2 disagree about the British reception of Windrush migrants."
+              },
+              {
+                "col": "Sentence 2 (Interpretation 1)",
+                "prompt": "Quote or summarise Peter Fryer (1984) on the open colour bar in housing and jobs."
+              },
+              {
+                "col": "Sentences 3–4 (Interpretation 2)",
+                "prompt": "Contrast with Sheila Patterson (1963) arguing Britain was merely insular rather than racially hostile."
+              }
             ],
             "sentence_starters": [
-              "Interpretations 1 and 2 differ fundamentally about the reception faced by the Windrush Generation...",
-              "Interpretation 1 argues that Caribbean pioneers confronted...",
-              "In contrast, Interpretation 2 claims that post-war British society was...",
+              "Interpretations 1 and 2 differ because Interpretation 1 argues that...",
+              "For example, Interpretation 1 highlights...",
+              "In contrast, Interpretation 2 suggests that...",
               "This is a clear difference because..."
             ],
             "word_bank": [
@@ -5003,10 +5020,11 @@ export default {
               "cultural assimilation"
             ],
             "connective_bank": [
-              "Interpretations 1 and 2 differ on...",
-              "Interpretation 1 argues that...",
-              "In contrast, Interpretation 2 suggests that...",
-              "This is a difference because..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "Interpretations 1 and 2 differ fundamentally on whether Caribbean migrants faced systemic racism or temporary cultural misunderstanding. Interpretation 1 (Peter Fryer) argues that the Windrush Generation met an “open colour bar”, with landlords slamming doors in their faces and employers downgrading skilled workers to menial labour, forcing migrants to rely on “Pardner” savings clubs. In contrast, Interpretation 2 (Sheila Patterson) claims British society was “not intentionally hostile”, attributing housing and job friction to a temporary clash of customs and dialects that would fade through gradual assimilation.",
@@ -5015,29 +5033,35 @@ export default {
         {
           "id": "pwb_l3_q2_interp_why",
           "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS • PART C",
-          "tariff": "Question 3(c): Why Interpretations Differ [8 marks • 10 mins]",
-          "title": "Question 3(c): Why Interpretations Differ [8 marks • 10 mins]",
-          "topic": "Comparing Historical Interpretations • Explaining Why Views Differ (2 Paragraphs • 10 mins)",
-          "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the experiences of Caribbean migrants. [8 marks]",
+          "badge": "HISTORICAL INTERPRETATIONS",
+          "tariff": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 10 mins)",
+          "title": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 10 mins)",
+          "topic": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 10 mins)",
+          "question": "Suggest one reason why Interpretations 1 and 2 give different views about the experiences of Caribbean migrants.",
           "stimulus": [
             "Interpretation 1 • Historian Peter Fryer, Staying Power: The History of Black People in Britain (1984): “The Windrush pioneers arrived with high hopes, believing they were returning to their ancestral Mother Country as proud British subjects. Instead, they were met with cold weather, squalid housing, and an open colour bar. Landlords slammed doors in their faces, and employers relegated skilled tradesmen to the most menial jobs. Yet through mutual-aid ‘Pardner’ schemes, church fellowships, and sheer resilience, they built vibrant communities that enriched the cultural life of the nation.”",
             "Interpretation 2 • Sociologist Sheila Patterson, Dark Strangers: A Study of West Indians in London (1963): “Post-war British society was not intentionally hostile, but rather deeply insular and bewildered by sudden cultural diversity. The initial friction in housing and employment was primarily a clash of customs, dialects, and social expectations rather than systemic racial prejudice. Given time, full employment, and gradual assimilation into British working-class neighbourhoods, Commonwealth migrants would be absorbed harmoniously into the fabric of British life.”"
           ],
           "hints": [
-            "Paragraph 1 (Historical Hindsight & Context — 1963 vs 1984): Explain that Sheila Patterson wrote in 1963 from a white liberal sociological “stranger-assimilation” model before later riots and legislation, whereas Peter Fryer wrote in 1984 with hindsight of the 1958 Notting Hill riots, 1962/1968 Immigration Acts, and structural anti-racist struggles [3.3–3.5].",
+            "Paragraph 1 (Historical Hindsight & Context — 1963 vs 1984): Explain that Sheila Patterson wrote in 1963 from a white liberal sociological “stranger-assimilation” model before later riots and legislation, whereas Peter Fryer wrote in 1984 with hindsight of the 1958 Notting Hill riots, 1962/1968 Immigration Acts, and structural anti-racist struggles.",
             "Paragraph 2 (Source Selection & Perspective): Explain that Fryer centred Black British voices, Caribbean newspapers (West Indian Gazette), and grassroots community testimony (“Pardner” networks), whereas Patterson observed migrants externally as “Dark Strangers” adapting to British norms."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Paragraph 1 (Different Historical Contexts — 1963 vs 1984): Contrast Patterson’s optimistic early-1960s assimilation theory with Fryer’s 1984 hindsight of sustained institutional racism.",
-              "Paragraph 2 (Different Sources & Perspectives): Contrast Patterson’s external sociological observation of “strangers” with Fryer’s use of Black community testimony, Claudia Jones’s activism, and Pardner records."
+              {
+                "col": "Paragraph 1 (Different Historical Contexts — 1963 vs 1984)",
+                "prompt": "Contrast Patterson’s optimistic early-1960s assimilation theory with Fryer’s 1984 hindsight of sustained institutional racism."
+              },
+              {
+                "col": "Paragraph 2 (Different Sources & Perspectives)",
+                "prompt": "Contrast Patterson’s external sociological observation of “strangers” with Fryer’s use of Black community testimony, Claudia Jones’s activism, and Pardner records."
+              }
             ],
             "sentence_starters": [
-              "One key reason why Interpretations 1 and 2 give different views is that the authors wrote in very different historical periods...",
-              "Writing in 1963, sociologist Sheila Patterson assumed that...",
-              "In contrast, writing in 1984, historian Peter Fryer had hindsight of...",
-              "Furthermore, they relied on different perspectives and sources because Fryer centred..."
+              "One key reason Interpretations 1 and 2 differ is their different focus or use of evidence...",
+              "Specifically, Interpretation 1 focuses on...",
+              "In contrast, Interpretation 2 emphasises...",
+              "As a result, the two historians reach different views because..."
             ],
             "word_bank": [
               "Peter Fryer (1984)",
@@ -5049,10 +5073,11 @@ export default {
               "assimilation model"
             ],
             "connective_bank": [
-              "One reason why Interpretations 1 and 2 differ is...",
-              "Specifically, writing in 1963...",
-              "In contrast, by 1984...",
-              "Furthermore, their source focus differed because..."
+              "Interpretation 1 argues...",
+              "For example...",
+              "In contrast...",
+              "Whereas...",
+              "Therefore..."
             ]
           },
           "model_answer": "One major reason why Interpretations 1 and 2 give different views is that the authors wrote in different historical decades with contrasting analytical frameworks. Sociologist Sheila Patterson published Dark Strangers in 1963 using an optimistic “host-stranger” assimilation model, assuming that friction in London neighbourhoods was merely temporary unfamiliarity that full employment would soon smooth away. By contrast, historian Peter Fryer wrote Staying Power in 1984 after decades of persistent housing discrimination, the 1958 Notting Hill violence, and restrictive immigration laws had proved that the colour bar did not simply vanish with time.<br><br>Furthermore, the authors prioritised different voices and sources. Patterson observed West Indian arrivals from an external British sociological viewpoint focused on how newcomers adapted to majority customs. Conversely, Fryer centred Black British oral testimony, community organisations like Claudia Jones’s West Indian Gazette, and cooperative “Pardner” networks, highlighting both the reality of institutional racism and Black community resilience.",
@@ -6891,33 +6916,40 @@ export default {
         {
           "id": "pwb_l4_narrative_account_bus_boycott",
           "type": "narrative_account",
-          "tariff": "Question 1: Narrative Account [8 marks • 10 mins]",
-          "title": "Question 1: Narrative Account [8 marks • 10 mins]",
-          "question": "Write a narrative account analysing how the 1963 Bristol Bus Boycott led to the defeat of the company's colour bar. [8 marks]",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "question": "Write a narrative account analysing how the 1963 Bristol Bus Boycott led to the defeat of the company's colour bar.",
           "hints": [
-            "Beginning (April 1963): Bristol Omnibus Company enforcing an open colour bar refusing to employ Black and Asian bus drivers and conductors [4.1, 4.2].",
-            "Middle (May–July 1963): Paul Stephenson, Roy Hackett, and the West Indian Development Council launching a 60-day boycott inspired by Rosa Parks.",
-            "End (August 1963): Bristol bus workers voting to end the colour bar on 28 August 1963, directly inspiring the 1965 Race Relations Act [4.4, 4.5]."
+            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
+            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
+            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Stage 1 (The Colour Bar & The Test Case - April 1963): Guy Bailey rejected for job; Paul Stephenson exposing racial exclusion [4.1, 4.2].",
-              "Stage 2 (The Mass Boycott - May–July 1963): Bristol students, church leaders, and Caribbean community boycotting buses.",
-              "Stage 3 (Victory & National Legacy - August 1963): Company capitulation on same day as MLK's \"I Have a Dream\" speech; 1965 Race Relations Act [4.4, 4.5]."
+              {
+                "col": "Stage 1 (The Colour Bar & The Test Case - April 1963)",
+                "prompt": "Guy Bailey rejected for job; Paul Stephenson exposing racial exclusion [4.1, 4.2]."
+              },
+              {
+                "col": "Stage 2 (The Mass Boycott - May–July 1963)",
+                "prompt": "Bristol students, church leaders, and Caribbean community boycotting buses."
+              },
+              {
+                "col": "Stage 3 (Victory & National Legacy - August 1963)",
+                "prompt": "Company capitulation on same day as MLK's \"I Have a Dream\" speech; 1965 Race Relations Act [4.4, 4.5]."
+              }
             ],
             "sentence_starters": [
-              "The conflict began in April 1963 when the Bristol Omnibus Company refused to employ Black or Asian staff due to an explicit...",
-              "When youth officer Paul Stephenson sent qualified warehouseman Guy Bailey for an interview, the company abruptly cancelled it when...",
-              "In response, activist Roy Hackett and the West Indian Development Council launched a city-wide bus boycott, drawing inspiration from...",
-              "The campaign gained national attention when Bristol University students and Labour politician Tony Benn joined...",
-              "Consequently, on 28 August 1963, the company capitulated and ended the colour bar, which directly inspired Parliament to pass..."
+              "First, the sequence of events began when...",
+              "This led directly to a key turning point when...",
+              "As a result, the final outcome was..."
             ],
             "connective_bank": [
-              "Initially, the crisis began when...",
-              "This prompted community leaders to...",
-              "Following months of mass public pressure...",
-              "Consequently, on 28 August 1963...",
-              "As a direct outcome, this led Parliament to..."
+              "First, ...",
+              "Following this...",
+              "This led directly to...",
+              "As a result...",
+              "Finally..."
             ],
             "word_bank": [
               "Bristol Bus Boycott (1963)",
@@ -6932,7 +6964,7 @@ export default {
             ]
           },
           "model_answer": "Initially, in April 1963, 18-year-old student Guy Bailey was refused a job interview by the Bristol Omnibus Company because of their strict \"colour bar\" ban on employing Black and Asian crews. Outraged by this blatant racial discrimination, civil rights leaders Paul Stephenson, Roy Hackett, and the West Indian Development Council launched a total boycott of the city's bus network.<br><br>As a result, the boycott gained massive public momentum, attracting national media coverage and active solidarity from Bristol University students, local churches, and prominent politicians including Bristol South MP Tony Benn and Labour leader Harold Wilson. For four months, thousands of West Indian and white supporters refused to use municipal transport, causing significant revenue loss and severe moral embarrassment to the transport company.<br><br>Finally, on 28 August 1963—the same day Martin Luther King delivered his \"I Have a Dream\" speech in Washington—the Transport and General Workers' Union voted to abolish the colour bar, with the company hiring its first non-white conductor, Raghbir Singh, in September. This landmark victory demonstrated the power of peaceful direct action and directly pressured Harold Wilson's government into enacting Britain's first anti-discrimination law, the Race Relations Act of 1965.",
-          "topic": "Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins)",
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
           "stimulus": [
             "Guy Bailey’s cancelled job interview (March 1963)",
             "The student protest marches and pickets (May 1963)"
@@ -6941,28 +6973,36 @@ export default {
         {
           "id": "pwb_l4_q2_importance",
           "type": "extended_writing",
-          "tariff": "Question 2: Explain Importance [8 marks • 10 mins]",
-          "title": "Question 2: Explain Importance [8 marks • 10 mins]",
-          "topic": "Extended Historical Explanation • Historical Importance (2 Paragraphs • 10 mins)",
-          "question": "Explain the importance of the 1963 Bristol Bus Boycott for the development of civil rights legislation in post-war Britain. [8 marks]",
+          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "title": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "topic": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "question": "Explain the importance of the 1963 Bristol Bus Boycott for the development of civil rights legislation in post-war Britain.",
           "stimulus": [
             "The capitulation on 28 August 1963",
             "Harold Wilson’s 1965 and 1968 Race Relations Acts"
           ],
           "hints": [
-            "Impact 1 (Breaking Employment Segregation & National Visibility): Explain how the 28 August 1963 victory—followed by Raghbir Singh becoming Bristol’s first non-white bus conductor—proved peaceful direct action could defeat workplace colour bars and drew national political backing from Tony Benn and Harold Wilson.",
-            "Impact 2 (Catalyst for Statutory Civil Rights Laws): Explain how exposing the fact that racial discrimination was completely legal in 1963 directly spurred Harold Wilson’s Labour government to pass the landmark 1965 and 1968 Race Relations Acts outlawing discrimination in public places, housing, and employment."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Paragraph 1 (National Turning Point & Victory of 28 August 1963): Explain how Stephenson, Hackett, and Bailey forced the bus company to end its colour bar and won support from Tony Benn and Labour leader Harold Wilson [4.3, 4.4].",
-              "Paragraph 2 (Statutory Reform — 1965 & 1968 Race Relations Acts): Evaluate how the boycott exposed the lack of legal protection and directly inspired Parliament’s first anti-discrimination laws."
+              {
+                "col": "Paragraph 1 (National Turning Point & Victory of 28 August 1963)",
+                "prompt": "Explain how Stephenson, Hackett, and Bailey forced the bus company to end its colour bar and won support from Tony Benn and Labour leader Harold Wilson [4.3, 4.4]."
+              },
+              {
+                "col": "Paragraph 2 (Statutory Reform — 1965 & 1968 Race Relations Acts)",
+                "prompt": "Evaluate how the boycott exposed the lack of legal protection and directly inspired Parliament’s first anti-discrimination laws."
+              }
             ],
             "sentence_starters": [
-              "A decisive reason why the 1963 Bristol Bus Boycott was important was that its victory on 28 August 1963...",
-              "This was important because support from figures such as Tony Benn and Harold Wilson pushed racial discrimination onto...",
-              "Furthermore, the boycott directly influenced parliamentary law-making when...",
-              "Ultimately, this meant that the 1965 and 1968 Race Relations Acts..."
+              "One reason this was important was that it...",
+              "For example, specific evidence from the lesson shows...",
+              "This mattered because it led to...",
+              "A second important impact was..."
             ],
             "word_bank": [
               "Paul Stephenson",
@@ -6976,11 +7016,11 @@ export default {
               "Race Relations Act 1968"
             ],
             "connective_bank": [
-              "A decisive factor was...",
-              "This was important because...",
+              "One key reason...",
+              "For example...",
+              "This meant that...",
               "Furthermore...",
-              "As a direct result...",
-              "Ultimately, this meant that..."
+              "Therefore..."
             ]
           },
           "model_answer": "One reason the 1963 Bristol Bus Boycott was vitally important was that its victory on 28 August 1963 shattered open workplace segregation and made racial justice a front-page national political issue. Organised by Paul Stephenson, Roy Hackett, Owen Henry, and Guy Bailey, the four-month boycott won vocal support from Bristol MP Tony Benn and Labour leader Harold Wilson, culminating in Raghbir Singh becoming Bristol’s first non-white bus conductor and proving organised Black British activism could defeat entrenched colour bars.<br><br>Furthermore, the boycott was a direct catalyst for Britain’s first statutory civil rights laws. In 1963, the Bristol Omnibus Company had broken no law because racial discrimination was entirely legal in Britain. After winning the 1964 election, Harold Wilson’s government passed the Race Relations Act 1965—banning discrimination in public places—followed by the Race Relations Act 1968 extending legal protection to employment and housing.",
@@ -8963,31 +9003,39 @@ export default {
         {
           "id": "pwb_l5_q1_nuclear_culture_essay",
           "type": "extended_writing",
-          "tariff": "Question 5: Evaluative Statement Essay [12 marks • 15 mins]",
-          "title": "Question 5: Evaluative Statement Essay [12 marks • 15 mins]",
-          "topic": "Synoptic Historical Verdict • Evaluative Essay (3 Paragraphs • 15 mins)",
-          "question": "“The fear of nuclear war completely transformed British domestic life and popular culture during the Cold War.” How far do you agree? Explain your answer. [12 marks]",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "question": "“The fear of nuclear war completely transformed British domestic life and popular culture during the Cold War.” How far do you agree? Explain your answer.",
           "stimulus": [
             "The Campaign for Nuclear Disarmament (CND) and Aldermaston Marches",
             "The York Cold War Bunker and \"Protect and Survive\""
           ],
           "hints": [
-            "Agree (Mass Protest & Popular Culture): Explain how H-bomb anxiety sparked CND (1958), Gerald Holtom’s peace symbol, the Aldermaston Marches, the 30,000-strong Greenham Common women’s camp (1982), and bleak nuclear films/pop music like The War Game and Threads [5.2, 5.4, 5.5].",
-            "Agree (State Civil Defence Intrusion): Cite the Four-Minute Warning network, Royal Observer Corps bunkers (like the York Cold War Bunker), and the 1980 Protect and Survive household pamphlet bringing nuclear terror into family living rooms [5.3, 5.4].",
-            "Counter-Argument / Nuance: Weigh how for many ordinary families during calmer Détente years, prosperity, consumerism, and scepticism toward makeshift shelters meant daily routines continued largely unchanged outside peak crisis moments like Cuba (1962) and the early 1980s."
+            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
-              "Paragraph 1 (Anti-Nuclear Protest & Cultural Impact): Analyse how CND, Aldermaston Marches, Greenham Common, and media like The War Game reshaped youth protest and popular culture [5.2, 5.5].",
-              "Paragraph 2 (Domestic Civil Defence & State Planning): Examine the Four-Minute Warning, subterranean bunkers (York Bunker), and Protect and Survive entering British homes [5.3, 5.4].",
-              "Paragraph 3 (Balanced Verdict): Weigh why nuclear dread transformed political protest and 1980s culture deeply, even though everyday domestic routines often persisted calmly between crises."
+              {
+                "col": "PEEL Paragraph 1 (Agree): Mass Peace Protests & Nuclear Media",
+                "prompt": "Explain how H-bomb dread sparked CND (1958), Aldermaston marches, 30,000 women at Greenham Common, Protect and Survive leaflets, and stark TV dramas [5.2–5.5]."
+              },
+              {
+                "col": "PEEL Paragraph 2 (Disagree): Everyday Life Carried On Between Crises",
+                "prompt": "Challenge \"completely transformed\": outside peak flashpoints like Cuba (1962) and the early 1980s, most families mocked makeshift door-shelters and focused on jobs, wages, and new TV culture."
+              },
+              {
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and distinguish deep impact on youth protest/culture from resilient everyday family routines."
+              }
             ],
             "sentence_starters": [
-              "On one hand, it can be argued that nuclear fear profoundly reshaped British culture and protest because...",
-              "A decisive factor supporting this is the rise of CND, the Aldermaston Marches, and...",
-              "Furthermore, state civil defence entered ordinary homes through Protect and Survive and...",
-              "On the other hand, an alternative argument is that for much of the public, daily domestic life...",
-              "In the final analysis, fear of nuclear war transformed popular culture and protest deeply, although..."
+              "On the one hand, I partly agree with the statement because...",
+              "For example, specific evidence from the lesson shows...",
+              "On the other hand, I disagree because an alternative factor was...",
+              "Overall, I mostly [agree / disagree] because the stronger side is..."
             ],
             "word_bank": [
               "Independent Deterrent",
@@ -9002,11 +9050,11 @@ export default {
               "Greenham Common"
             ],
             "connective_bank": [
-              "On one hand, it can be argued that...",
-              "A decisive factor supporting this is...",
+              "On the one hand...",
+              "For example...",
+              "This meant that...",
               "On the other hand...",
-              "An alternative argument is that...",
-              "In the final analysis..."
+              "Overall, I mostly..."
             ]
           },
           "model_answer": "On the one hand, fear of nuclear annihilation profoundly transformed British protest movements, civil defence, and popular culture. After Britain tested its hydrogen bomb, Bertrand Russell and canon activists founded the Campaign for Nuclear Disarmament (CND) in 1958, marching 52 miles to Aldermaston beneath Gerald Holtom’s peace symbol. In the 1980s, over 30,000 women joined hands around RAF Greenham Common against US cruise missiles, while the government’s Protect and Survive booklet—advising families to whitewash windows and shelter under doors during a Four-Minute Warning—and stark dramas like The War Game brought atomic dread directly into British living rooms.<br><br>On the other hand, saying nuclear fear “completely transformed” all domestic life overstates its daily grip across four decades. While secret sites like the York Cold War Bunker and Royal Observer Corps posts operated continuously underground, most British households did not build garden fallout shelters, and during calmer decades of rising wages, television, and consumerism, nuclear anxiety receded behind everyday work and family concerns.<br><br>In the final analysis, nuclear fear decisively transformed British youth activism, peace protest, and Cold War popular culture—especially around 1958–1962 and the early 1980s—even if everyday domestic routines remained resilient rather than paralysed.",
