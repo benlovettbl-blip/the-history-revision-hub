@@ -552,10 +552,12 @@ async function runSync(preferDataJs = false) {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });
-        execSync(`node scripts/merge_cme_master_workbook.cjs`, {
-          stdio: 'inherit',
-          cwd: ROOT_DIR,
-        });
+        if (fs.existsSync(path.join(ROOT_DIR, 'scripts', 'merge_cme_master_workbook.cjs'))) {
+          execSync(`node scripts/merge_cme_master_workbook.cjs`, {
+            stdio: 'inherit',
+            cwd: ROOT_DIR,
+          });
+        }
         execSync(`node scripts/render_cme_workbook_markschemes.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,

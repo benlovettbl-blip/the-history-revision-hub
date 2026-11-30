@@ -23,6 +23,7 @@ import { renderCoverSourcesHTML } from './cover_sources.js';
 import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
 import { renderUnitSynopsis } from './unit_synopses.js';
 import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
+import { renderUnitHomeTabHTML } from './engine/home_renderer.js';
 import { getAssetUrl } from './engine/assets.js';
 import {
   renderHeroCurricularLaunchpad,
@@ -1533,13 +1534,39 @@ export function renderInteractiveQuiz() {
 
   // Auto-launch Diagnostic Benchmark if requested via URL param (e.g. from targeted QR code)
   const urlParams = new URLSearchParams(window.location.search);
+  const requestedLessonParam = urlParams.get('lesson');
+  const isCumulativeParam = urlParams.get('cumulative') === '1' || urlParams.get('spaced') === '1';
+  let resolvedLessonId = null;
+  if (requestedLessonParam) {
+    const reqLower = requestedLessonParam.trim().toLowerCase();
+    const matched = lessons.find(
+      (l) =>
+        (l.id && l.id.toLowerCase() === reqLower) ||
+        (l.slug && l.slug.toLowerCase() === reqLower) ||
+        (Array.isArray(l.alias_ids) && l.alias_ids.some((a) => String(a).toLowerCase() === reqLower)),
+    );
+    if (matched) {
+      resolvedLessonId = matched.id;
+      const dSel = document.getElementById('select-recall-deck');
+      const mSel = document.getElementById('select-recall-deck-mobile');
+      if (dSel) dSel.value = matched.id;
+      if (mSel) mSel.value = matched.id;
+      if (typeof window.selfQuizSetTopic === 'function') {
+        window.selfQuizSetTopic(matched.id);
+      }
+    }
+  }
   if (
     urlParams.get('start') === 'quiz' ||
     urlParams.get('autostart') === 'quiz' ||
     urlParams.get('quiz') === '1'
   ) {
     setTimeout(() => {
-      if (typeof window.launchUnitBenchmark === 'function') {
+      if (resolvedLessonId && typeof window.startDiagnosticBenchmark === 'function') {
+        window.startDiagnosticBenchmark(unitId, resolvedLessonId, {
+          cumulative: isCumulativeParam,
+        });
+      } else if (typeof window.launchUnitBenchmark === 'function') {
         window.launchUnitBenchmark(unitId);
       } else if (typeof window.startDiagnosticBenchmark === 'function') {
         window.startDiagnosticBenchmark(unitId);
@@ -2217,91 +2244,9 @@ export async function renderLessonsView() {
     window.updateHeaderBackBtn('lessons');
   }
 
-  let heroImageUrl = '';
-  if (
-    data.cover_image &&
-    typeof data.cover_image === 'string' &&
-    !data.cover_image.includes('placeholder_cover')
-  ) {
-    heroImageUrl = getAssetUrl(data.cover_image);
-  } else if (
-    Array.isArray(data.cover_image) &&
-    data.cover_image.length > 0 &&
-    !data.cover_image[0].includes('placeholder_cover')
-  ) {
-    heroImageUrl = getAssetUrl(data.cover_image[0]);
-  } else if (data.homepage_background) {
-    heroImageUrl = getAssetUrl(data.homepage_background);
-  } else if (data.cover_sources && data.cover_sources.length > 0) {
-    heroImageUrl = getAssetUrl(data.cover_sources[0].image);
-  }
-
-  const launchpadHTML = renderHeroCurricularLaunchpad(unitId, data);
-  let headerHtml = '';
-  if (heroImageUrl) {
-    const positionFallbacks = {
-      ks2_ww2: 'center center',
-      monarchy_religion_power: 'center 12%',
-      first_british_empire: 'center 35%',
-      eee: 'center 10%',
-      crime_punishment: 'center 25%',
-      edexcel_medicine: 'center 32%',
-      cme_new: 'center 20%',
-      great_war_part2: 'center 18%',
-      australia: 'center 70%',
-      weimar_nazi_germany: 'center 20%',
-      usa: 'center 25%',
-    };
-    const heroBgPos =
-      data.cover_image_position ||
-      positionFallbacks[unitId] ||
-      positionFallbacks[data.id] ||
-      'center';
-    const heroOverlayGradient =
-      unitId === 'ks2_ww2'
-        ? 'linear-gradient(rgba(15, 23, 42, 0.42), rgba(15, 23, 42, 0.74))'
-        : 'linear-gradient(rgba(15, 23, 42, 0.62), rgba(15, 23, 42, 0.84))';
-    headerHtml = `
-      <div style="position: relative; text-align: center; padding: 30px 24px 24px 24px; background-image: url('${heroImageUrl}'); background-size: cover; background-position: ${heroBgPos}; border-radius: 0;">
-        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: ${heroOverlayGradient};"></div>
-        <div style="position: relative; z-index: 1; max-width: 1120px; margin: 0 auto;">
-          <h1 class="enquiry-title" style="font-family: 'Playfair Display', serif; font-size: clamp(1.45rem, 4vw, 2.25rem); line-height: 1.22; color: white; margin-bottom: 8px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); hyphens: none; -webkit-hyphens: none; word-break: normal; overflow-wrap: normal; text-wrap: balance;">${data.enquiry_question || data.enquiry || 'Unit Enquiry'}</h1>
-          <h2 style="font-size: clamp(0.96rem, 2.5vw, 1.15rem); color: #cbd5e1; font-weight: 500; margin-top: 0; margin-bottom: 0; text-shadow: 0 1px 2px rgba(0,0,0,0.5);">
-            ${data.title}
-          </h2>
-          ${launchpadHTML}
-          ${data.cover_caption ? `<p style="margin-top: 10px; margin-bottom: 0; font-style: italic; color: #94a3b8; font-size: 0.84rem; text-align: center; max-width: 800px; margin-left: auto; margin-right: auto;">${data.cover_caption}</p>` : ''}
-        </div>
-      </div>
-      ${renderCoverSourcesHTML(data, true) ? `<div style="padding: 16px 26px 0 26px; background: white;">${renderCoverSourcesHTML(data, true)}</div>` : ''}
-    `;
-  } else {
-    headerHtml = `
-      <div style="text-align: center; padding: 26px 24px 16px 24px; background: white; max-width: 900px; margin: 0 auto;">
-        <h1 class="enquiry-title" style="font-family: 'Playfair Display', serif; font-size: clamp(1.45rem, 4vw, 2.25rem); line-height: 1.22; color: #1a237e; margin-bottom: 8px; hyphens: none; -webkit-hyphens: none; word-break: normal; overflow-wrap: normal; text-wrap: balance;">${data.enquiry_question || data.enquiry || 'Unit Enquiry'}</h1>
-        <h2 style="font-size: clamp(0.96rem, 2.5vw, 1.15rem); color: #475569; font-weight: 500; margin-top: 0; margin-bottom: 12px;">
-          ${data.title}
-        </h2>
-        ${launchpadHTML}
-        ${renderCoverSourcesHTML(data)}
-        ${data.cover_caption ? `<p style="margin-top: 5px; margin-bottom: 0; font-style: italic; color: #64748b; font-size: 0.84rem; text-align: center; max-width: 800px; margin-left: auto; margin-right: auto;">${data.cover_caption}</p>` : ''}
-      </div>
-    `;
-  }
-
-  const stickyResourceBarHTML = renderStickyUnitResourceBar(unitId, data);
-
-  container.innerHTML = `
-    <div class="card" style="animation: fadeInUp 0.3s ease-out; padding: 0; overflow: visible; background: white;">
-      ${headerHtml}
-      ${stickyResourceBarHTML}
-      <div class="lessons-view-body" style="padding: 24px 28px 34px 28px; border-top: 1px solid #e2e8f0; max-width: 100%; box-sizing: border-box;">
-        ${renderUnitSynopsis(data, unitId)}
-        ${renderUnitVideoLibraryHTML(data, unitId)}
-        ${renderKeyTopicLessonsHTML(data, unitId, data)}
-      </div>
-    </div>
-  `;
+  container.innerHTML = renderUnitHomeTabHTML(data, unitId, {
+    videoLibraryHTML: renderUnitVideoLibraryHTML(data, unitId),
+  });
 }
 
 export async function renderBookletView() {

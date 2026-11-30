@@ -203,26 +203,46 @@
     {
       "unit": "cme_new",
       "lessonId": "lesson_10",
-      "slug": "cme_kt3_2_visual_story_sheet",
-      "title": "How Did Lebanon and the First Intifada Reshape the Conflict? (1974 – Dec 1988)",
-      "topic": "Key Topic 3.2: Lebanon, Sabra & Shatila, and the First Intifada",
+      "slug": "cme_kt3_2_lebanon_visual_story_sheet",
+      "title": "Did Invading Lebanon Solve Israel’s Northern Problem? (1974 – 1985)",
+      "topic": "Key Topic 3.2: The PLO in Lebanon & The 1982 Invasion",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/cme_plate_jabalia_intifada_roadblock_1988.jpg",
+      "thumbUrl": "/units/cme_new/assets/sharon_beirut_1982.jpg",
       "interactiveUrl": "/units/cme_new/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1974–Aug 1982): Israeli Reprisals & 1982 Invasion — 14,000 PLO Fighters Evacuated From Beirut to Tunis",
-        "Stage 2 (Sept 1982–1985): Sabra & Shatila Massacres — 800–2,000 Refugees Killed • 400,000 Israelis Protest",
-        "Stage 3 (Dec 1987): First Intifada Breaks Out — Strikes, Boycotts & Youths With Stones vs Tanks",
-        "Stage 4 (1987–1988): “Iron Fist” & Rise of Hamas — TV Hurt Israel’s Image • Dec 1987: Hamas Founded",
-        "Stage 5 (Nov–Dec 1988): Arafat Renounces Terrorism — PLO Accepts UN Resolution 242 & Two-State Solution",
-        "⚡ Outcome (Dec 1988–1989): USA Opens Talks With the PLO — 13-Year US Ban Ended • Path Toward Peace Talks"
+        "Stage 1 (Oct–Nov 1974): Arafat’s 1974 UN Speech — Nov 1974: PLO Wins Official UN Observer Status",
+        "Stage 2 (1971–Mar 1978): “Fatahland” & Operation Litani — March 1978: 26,000 IDF Troops Advance to Litani River",
+        "Stage 3 (June–Sept 1982): 1982 Invasion & Beirut Siege — 14,000 PLO Fighters Evacuated by Sea to Tunis",
+        "Stage 4 (Sept 1982–Feb 1983): Sabra and Shatila Massacres — 800–3,500 Civilians Killed; Kahan Inquiry Ousts Sharon",
+        "Stage 5 (1983–1985): Results: Buffer Zone & Hezbollah — Jan 1985: IDF Keeps Southern Strip; Hezbollah Emerges",
+        "⚡ Outcome (After 1985): Focus Shifts to Occupied Land — PLO Stranded 1,400 Miles Away in Tunis"
       ]
     },
     {
       "unit": "cme_new",
       "lessonId": "lesson_11",
+      "slug": "cme_kt3_3_intifada_visual_story_sheet",
+      "title": "How Did the First Intifada Open the Door to Peace Talks? (1987 – 1993)",
+      "topic": "Key Topic 3.3: Occupied Territories, First Intifada & 1988 UN Speech",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/cme_plate_jabalia_intifada_roadblock_1988.jpg",
+      "interactiveUrl": "/units/cme_new/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1967–1987): Tension in Occupied Land — 20 Years of Military Checkpoints & Expanding Settlements",
+        "Stage 2 (Dec 1987–1988): Outbreak & UNLU Boycotts — Dec 1987: Gaza IDF Lorry Crash Ignites 5-Year Uprising",
+        "Stage 3 (1987–1993): Crackdown, Media & Hamas — TV Footage Shifts US Sympathy; Hamas Founded in Gaza",
+        "Stage 4 (July–Dec 1988): Arafat’s 1988 UN Speech — Dec 1988: Arafat Accepts Res 242 & Renounces Terrorism",
+        "Stage 5 (Dec 1988–1993): Significance of 1988 Speech — USA Opens Official PLO Talks; 80+ States Back Palestine",
+        "⚡ Outcome (By 1991–1993): Groundwork Laid for Oslo — Intifada + 1988 UN Shift Make 1990s Talks Possible"
+      ]
+    },
+    {
+      "unit": "cme_new",
+      "lessonId": "lesson_12",
       "slug": "cme_kt3_3_visual_story_sheet",
       "title": "Why Did the Oslo Peace Breakthrough Collapse Into Violence by 1995? (1991 – Nov 1995)",
       "topic": "Key Topic 3.3: Madrid, The Oslo Accords & Rabin’s Murder (1991–1995)",
@@ -230,7 +250,7 @@
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/cme_oslo_handshake_1993.jpg",
-      "interactiveUrl": "/units/cme_new/visual_sheets/lesson_11_visual_story.html",
+      "interactiveUrl": "/units/cme_new/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
         "Stage 1 (Oct 1991): Madrid Peace Conference — USSR Collapses + Arafat Bankrupted Backing Iraq",
         "Stage 2 (1992–Aug 1993): Secret Backchannel in Oslo — Labour PM Yitzhak Rabin Backs Land-for-Peace Talks",

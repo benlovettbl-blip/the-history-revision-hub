@@ -29,10 +29,16 @@
   "cme_l9_banner": "644784589deb08a0",
   "cme_l9_cameo": "d207328b8a882373",
   "cme_l9_src": "b563c6a5a6ead1f6",
-  "cme_l10_banner": "a48181377fd1e8c2",
-  "cme_l10_cameo": "91acdcea26da484f",
-  "cme_l10_src": "81ee28bdc8e8e406",
-  "cme_l11_banner": "c6354e26e93df469",
-  "cme_l11_cameo": "3b7b5a5e01dc287a",
-  "cme_l11_src": "6f8fe9b5b42fdf9d"
+  "cme_l12_banner": "c6354e26e93df469",
+  "cme_l12_cameo": "3b7b5a5e01dc287a",
+  "cme_l12_src": "6f8fe9b5b42fdf9d",
+  "cme_l11_src_c": "81ee28bdc8e8e406",
+  "cme_l10_banner": "649a791547900679",
+  "cme_l10_cameo": "8257153c6446b8b8",
+  "cme_l10_src_b": "2be620bc1df783d8",
+  "cme_l10_src_c": "e8c32815a0d0c3b6",
+  "cme_l10_src_e": "914364c9a74e6098",
+  "cme_l11_banner": "2ab11e5be425e981",
+  "cme_l11_cameo": "56b2be01d22bf7fd",
+  "cme_l11_src_a": "04c5c034ae4e1ac5"
 }

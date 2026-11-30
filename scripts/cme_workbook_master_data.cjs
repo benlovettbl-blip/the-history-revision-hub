@@ -435,7 +435,7 @@ const CME_BOOKLETS = {
         pages: 'pp. 2–3',
         title: 'End of the British Mandate & Partition',
         enquiryQuestion: 'Why did Britain hand Palestine back to the UN in 1947?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt1.1-end-of-mandate`,
+        qrUrl: `${HUB_BASE}/?view=quiz&unit=cme_new&lesson=kt1.1-end-of-mandate&start=quiz&cumulative=1`,
         doNowMarks: 10,
         q1aMarks: 4,
         extType: 'Q3',
@@ -448,7 +448,7 @@ const CME_BOOKLETS = {
         pages: 'pp. 4–5',
         title: '1948–49 War, Refugees & New Israeli State',
         enquiryQuestion: 'How did Israel survive the 1948–49 War, and at what human cost?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt1.2-1948-war-aftermath`,
+        qrUrl: `${HUB_BASE}/?view=quiz&unit=cme_new&lesson=kt1.2-1948-war-aftermath&start=quiz&cumulative=1`,
         doNowMarks: 10,
         q1aMarks: 4,
         extType: 'Q2',
@@ -461,7 +461,7 @@ const CME_BOOKLETS = {
         pages: 'pp. 8–9',
         title: 'Nasser, Gaza Raid & The Suez Crisis',
         enquiryQuestion: 'Why did the Suez Crisis happen, and who really won?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt1.3-suez-crisis`,
+        qrUrl: `${HUB_BASE}/?view=quiz&unit=cme_new&lesson=kt1.3-suez-crisis&start=quiz&cumulative=1`,
         doNowMarks: 10,
         q1aMarks: 4,
         extType: 'Q2',
@@ -1018,7 +1018,7 @@ const CME_BOOKLETS = {
         pages: 'pp. 2–3',
         title: 'Cairo Conference, Fatah & Border Escalation',
         enquiryQuestion: 'Why did border tensions spiral towards another war by 1967?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt2.1-water-wars`,
+        qrUrl: `${HUB_BASE}/?view=quiz&unit=cme_new&lesson=kt2.1-water-wars&start=quiz&cumulative=1`,
         doNowMarks: 10,
         q1aMarks: 4,
         extType: 'Q3',
@@ -1031,7 +1031,7 @@ const CME_BOOKLETS = {
         pages: 'pp. 4–5',
         title: 'Outbreak & Victory in the Six Day War',
         enquiryQuestion: 'How did the May 1967 crisis end in a six-day Israeli victory?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt2.2-six-day-war`,
+        qrUrl: `${HUB_BASE}/?view=quiz&unit=cme_new&lesson=kt2.2-six-day-war&start=quiz&cumulative=1`,
         doNowMarks: 10,
         q1aMarks: 4,
         extType: 'Q2',
@@ -1044,7 +1044,7 @@ const CME_BOOKLETS = {
         pages: 'pp. 6–7',
         title: 'Occupied Territories & UN Resolution 242',
         enquiryQuestion: 'Why did Israel’s 1967 victory make lasting peace even harder?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt2.3-resolution-242`,
+        qrUrl: `${HUB_BASE}/?view=quiz&unit=cme_new&lesson=kt2.3-resolution-242&start=quiz&cumulative=1`,
         doNowMarks: 10,
         q1aMarks: 4,
         extType: 'Q3',
@@ -1057,7 +1057,7 @@ const CME_BOOKLETS = {
         pages: 'pp. 10–11',
         title: 'PLO, Hijackings, Jordan & Munich',
         enquiryQuestion: 'Why did Palestinian groups turn to international violence, and did it work?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt2.4-plo-munich`,
+        qrUrl: `${HUB_BASE}/?view=quiz&unit=cme_new&lesson=kt2.4-plo-munich&start=quiz&cumulative=1`,
         doNowMarks: 10,
         q1aMarks: 4,
         extType: 'Q3',
@@ -1070,7 +1070,7 @@ const CME_BOOKLETS = {
         pages: 'pp. 12–13',
         title: 'Egypt, Occupied Control & Yom Kippur War',
         enquiryQuestion: 'How did war and oil in 1973 finally break the diplomatic deadlock?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt2.5-yom-kippur-war`,
+        qrUrl: `${HUB_BASE}/?view=quiz&unit=cme_new&lesson=kt2.5-yom-kippur-war&start=quiz&cumulative=1`,
         doNowMarks: 10,
         q1aMarks: 4,
         extType: 'Q2',
@@ -1081,451 +1081,574 @@ const CME_BOOKLETS = {
   },
 
   KT3: {
-    id: 'KT3',
-    keyTopicNum: 3,
-    totalPages: 12,
-    dateRange: '1974–1995',
-    title: 'Attempts at a Solution, 1974–95',
-    subtitle: 'Shuttle Diplomacy, Camp David, Lebanon, the First Intifada & the Oslo Accords',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/P5) • Conflict in the Middle East, 1945–95',
-    runningFooterRight: 'Key Topic 3: Attempts at a Solution, 1974–95',
-    cover: {
-      assetFile: 'kt3_cover.png',
-      mime: 'image/png',
-      alt: 'Israeli Prime Minister Yitzhak Rabin and PLO Chairman Yasser Arafat shaking hands on the White House South Lawn alongside US President Bill Clinton, 13 September 1993',
-      photographer: 'White House Photographic Office',
-      date: '13 September 1993',
-      repository: 'NARA / WHPO-C5679-14A',
-      title: 'Signing of the Oslo I Accord, White House South Lawn',
-      caption:
-        'Watched by 3,000 guests in Washington D.C. on 13 September 1993, US President Bill Clinton gently ushered reluctant wartime adversaries Yitzhak Rabin and Yasser Arafat together for a historic handshake after signing the Declaration of Principles (Oslo I).',
-      clues: [
-        'Full colour White House ceremony showcasing post-Cold War American global leadership after the 1991 Gulf War.',
-        'Rabin’s hesitant body language beside Arafat in his signature keffiyeh — reflecting fierce opposition back home.',
-        'Wooden signing desk where Israel and the PLO sealed mutual recognition without resolving Jerusalem, refugees, or borders.',
+    "id": "KT3",
+    "keyTopicNum": 3,
+    "totalPages": 16,
+    "dateRange": "1974–1995",
+    "title": "Attempts at a Solution, 1974–95",
+    "subtitle": "Shuttle Diplomacy, Camp David, Lebanon, the First Intifada & the Oslo Accords",
+    "runningFooterLeft": "The History Revision Hub • GCSE Paper 2: Conflict in the Middle East, 1945–95",
+    "runningFooterRight": "Key Topic 3: Attempts at a Solution, 1974–95",
+    "cover": {
+      "assetFile": "kt3_cover.png",
+      "mime": "image/png",
+      "alt": "Israeli Prime Minister Yitzhak Rabin and PLO Chairman Yasser Arafat shaking hands on the White House South Lawn alongside US President Bill Clinton, 13 September 1993",
+      "photographer": "White House Photographic Office",
+      "date": "13 September 1993",
+      "repository": "NARA / WHPO-C5679-14A",
+      "title": "Signing of the Oslo I Accord, White House South Lawn",
+      "caption": "Watched by 3,000 guests in Washington D.C. on 13 September 1993, US President Bill Clinton brought wartime adversaries Yitzhak Rabin and Yasser Arafat together for a historic handshake after signing the Declaration of Principles (Oslo I).",
+      "clues": [
+        "Full colour White House ceremony showcasing post-Cold War American global leadership after the 1991 Gulf War.",
+        "Rabin’s hesitant body language beside Arafat in his signature keffiyeh — reflecting fierce opposition back home.",
+        "Wooden signing desk where Israel and the PLO sealed mutual recognition without resolving Jerusalem, refugees, or borders."
       ],
-      hingeQuestion:
-        'Why did the 1993 Oslo Accords achieve historic mutual recognition yet still leave the hardest issues unresolved by 1995?',
-      hubUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt3.1-shuttle-camp-david`,
+      "hingeQuestion": "Why did the 1993 Oslo Accords achieve historic mutual recognition yet still leave the hardest issues unresolved by 1995?",
+      "hubUrl": "https://historyrevisionhub.co.uk/?view=lessons&unit=cme_new&lesson=kt3.1-shuttle-camp-david"
     },
-    centrefold: {
-      titleLeft: 'Egypt-Israel Peace & War in Lebanon (1974–85)',
-      titleRight: 'First Intifada, End of Cold War & Oslo (1987–95)',
-      subtitle: 'KEY TOPIC 3 MASTER TIMELINE (1974–1995)',
-      qrUrl: `${HUB_BASE}/?view=timeline&unit=cme_new&kt=3`,
-      instructions:
-        'REVISION MIND-MAP CANVAS: At the end of each lesson, use the app’s Consolidate Station to retrieve your keywords and branch out your mind-map across the open page.',
-      leftBoxes: [
+    "centrefold": {
+      "titleLeft": "Egypt–Israel Peace & War in Lebanon (1974–85)",
+      "titleRight": "First Intifada, 1988 UN Speech & Oslo (1987–95)",
+      "subtitle": "KEY TOPIC 3 MASTER TIMELINE (1974–1995)",
+      "qrUrl": "https://historyrevisionhub.co.uk/?view=timeline&unit=cme_new&kt=3",
+      "instructions": "REVISION MIND-MAP CANVAS: At the end of each lesson, use the Consolidate Station to retrieve your keywords and branch out your mind-map across the open page.",
+      "leftBoxes": [
         {
-          boxNum: 1,
-          date: '1973–1975',
-          title: 'Oil Crisis, Kissinger & Suez Reopened',
-          kt: 'KT 3.1',
-          leftCue: '1973–74 Oil Crisis & Kissinger',
-          rightCue: 'Sinai I/II & Suez Opens (1975)',
-          teacherLeft:
-            'The 1973–74 oil crisis pushed US Secretary of State Henry Kissinger to sideline the USSR and launch step-by-step "Shuttle Diplomacy" between Jerusalem, Cairo, and Damascus.',
-          teacherRight:
-            'Kissinger brokered Sinai I (1974), Golan disengagement, and Sinai II (1975); Israel pulled back from the Suez Canal, allowing Egypt to reopen the waterway in June 1975 and pivot into the US camp.',
-          teacherKey: [
-            '1973–74 oil crisis pushed Henry Kissinger to sideline Moscow through step-by-step Shuttle Diplomacy.',
-            'Sinai I (1974), Golan disengagement, and Sinai II (1975) separated Israeli and Arab forces.',
-            'Egypt reopened the Suez Canal in June 1975 and aligned strategically with Washington.',
-          ],
+          "boxNum": 1,
+          "date": "1973–1975",
+          "title": "Oil Crisis, Kissinger & Suez Reopened",
+          "kt": "KT 3.1",
+          "leftCue": "1973–74 Oil Crisis & Kissinger",
+          "rightCue": "Sinai I/II & Suez Opens (1975)",
+          "teacherLeft": "The 1973–74 oil crisis pushed US Secretary of State Henry Kissinger to sideline the USSR and launch step-by-step Shuttle Diplomacy between Jerusalem, Cairo, and Damascus.",
+          "teacherRight": "Kissinger brokered Sinai I (1974), Golan disengagement, and Sinai II (1975); Israel pulled back from the Suez Canal, allowing Egypt to reopen the waterway in June 1975.",
+          "teacherKey": [
+            "1973–74 oil crisis pushed Henry Kissinger to sideline Moscow through step-by-step Shuttle Diplomacy.",
+            "Sinai I (1974), Golan disengagement, and Sinai II (1975) separated Israeli and Arab forces.",
+            "Egypt reopened the Suez Canal in June 1975 and aligned strategically with Washington."
+          ]
         },
         {
-          boxNum: 2,
-          date: 'MAY–DEC 1977',
-          title: 'Sadat Visits Israel & Begin at Ismailia',
-          kt: 'KT 3.1',
-          leftCue: 'Sadat in Jerusalem (Nov 1977)',
-          rightCue: 'Begin at Ismailia (Dec 1977)',
-          teacherLeft:
-            'After right-wing Likud leader Menachem Begin won Israel’s May 1977 election and economic riots hit Egypt, Sadat flew to Jerusalem in Nov 1977 and addressed the Knesset offering recognition for occupied land.',
-          teacherRight:
-            'Begin reciprocated by visiting Sadat at Ismailia in Egypt in Dec 1977, breaking 30 years of taboo, though talks soon deadlocked over Sinai settlements and Palestinian autonomy.',
-          teacherKey: [
-            'May 1977: Likud leader Menachem Begin elected Israeli PM; Egypt faced severe economic pressure.',
-            'Nov 1977: Sadat flew to Jerusalem and addressed the Knesset offering peace for full Israeli withdrawal.',
-            'Dec 1977: Begin visited Sadat at Ismailia in Egypt, though direct talks stalled over Palestinian rights.',
-          ],
+          "boxNum": 2,
+          "date": "1977–1981",
+          "title": "Jerusalem Visit, Camp David & 1979 Treaty",
+          "kt": "KT 3.1",
+          "leftCue": "Sadat & Carter at Camp David",
+          "rightCue": "1979 Treaty & Sadat Slain",
+          "teacherLeft": "After Sadat’s Nov 1977 Jerusalem speech and Begin’s Dec 1977 Ismailia visit stalled, President Carter mediated for 13 days at Camp David (Sept 1978).",
+          "teacherRight": "March 1979 Treaty of Washington returned Sinai to Egypt for peace and US aid; the Arab League suspended Egypt, and extremists assassinated Sadat in Oct 1981.",
+          "teacherKey": [
+            "Nov–Dec 1977: Sadat visited Jerusalem and Begin visited Ismailia; Sept 1978 Camp David Accords signed.",
+            "March 1979 Treaty of Washington returned Sinai to Egypt for recognition and US aid.",
+            "Arab League suspended Egypt and moved HQ to Tunis; Islamist soldiers assassinated Sadat in Oct 1981."
+          ]
         },
         {
-          boxNum: 3,
-          date: '1978–1981',
-          title: 'Camp David & Treaty of Washington',
-          kt: 'KT 3.1',
-          leftCue: 'Carter’s Summit (Sept 1978)',
-          rightCue: '1979 Treaty & Sadat Slain',
-          teacherLeft:
-            'Sept 1978: US President Jimmy Carter mediated for 13 days at Camp David, securing two frameworks — bilateral Egypt-Israel peace and vague five-year Palestinian autonomy.',
-          teacherRight:
-            '26 March 1979 Treaty of Washington returned Sinai for full peace and US aid; the Arab League suspended Egypt and moved HQ to Tunis, and Islamist soldiers assassinated Sadat on 6 Oct 1981.',
-          teacherKey: [
-            'Sept 1978 Camp David Accords: Carter mediated Egypt-Israel peace framework and vague Palestinian autonomy.',
-            '26 March 1979 Treaty of Washington: Israel returned Sinai for Egyptian peace, canal rights, and US aid.',
-            'Arab League boycotted Egypt (HQ moved to Tunis); Egyptian Islamic Jihad assassinated Sadat (6 Oct 1981).',
-          ],
+          "boxNum": 3,
+          "date": "1974–MAR 1978",
+          "title": "1974 UN Speech & Operation Litani",
+          "kt": "KT 3.2",
+          "leftCue": "1974 UN Speech & Fatahland",
+          "rightCue": "Coastal Road & Op. Litani",
+          "teacherLeft": "Arafat’s Nov 1974 \"olive branch and gun\" UN speech won PLO observer status; meanwhile PLO bases in southern Lebanon (\"Fatahland\") helped fuel the 1975 Lebanese Civil War.",
+          "teacherRight": "After PLO militants killed 38 Israelis in the March 1978 Coastal Road bus attack, 26,000 Israeli troops invaded up to the Litani River in Operation Litani before UNIFIL deployed.",
+          "teacherKey": [
+            "Nov 1974: Arafat’s UN speech won official UN observer status for the PLO, though Israel still distrusted him.",
+            "PLO bases among 300,000 refugees in southern Lebanon (\"Fatahland\") helped spark the 1975 civil war.",
+            "March 1978 Coastal Road attack (38 killed) triggered Operation Litani and UNIFIL peacekeepers."
+          ]
         },
         {
-          boxNum: 4,
-          date: '1974–1985',
-          title: '1974 UN Speech & Lebanon Invasion',
-          kt: 'KT 3.2',
-          leftCue: '1974 UN Speech & Border Raids',
-          rightCue: 'Beirut Siege & Sabra-Shatila',
-          teacherLeft:
-            'Nov 1974: Arafat’s "olive branch and freedom fighter’s gun" UN speech won PLO observer status, while PLO raids from southern Lebanon ("Fatahland") provoked Israel’s 1978 Litani raid and June 1982 invasion.',
-          teacherRight:
-            'Sharon besieged Beirut and forced 14,000 PLO fighters out to Tunis (Aug 1982), but Phalangist massacres at Sabra & Shatila (800–2,000 killed) forced Sharon’s resignation and left Hezbollah fighting Israel in the south.',
-          teacherKey: [
-            'Nov 1974: Arafat addressed the UN General Assembly and won official UN observer status for the PLO.',
-            'June–Aug 1982: Operation Peace for Galilee besieged Beirut and evacuated Arafat’s PLO to Tunis.',
-            'Sept 1982 Sabra & Shatila massacre (800–2,000 killed) sparked Kahan inquiry, Sharon’s resignation, and rise of Hezbollah.',
-          ],
-        },
+          "boxNum": 4,
+          "date": "1982–1985",
+          "title": "1982 Lebanon Invasion & Sabra/Shatila",
+          "kt": "KT 3.2",
+          "leftCue": "Beirut Siege & Tunis Exile",
+          "rightCue": "Sabra/Shatila & Hezbollah",
+          "teacherLeft": "June 1982: Ariel Sharon launched Operation Peace for Galilee and besieged West Beirut for two months until US envoy Philip Habib oversaw the PLO’s sea removal to Tunis.",
+          "teacherRight": "Sept 1982: Christian Phalange militiamen massacred civilians inside IDF-ringed Sabra and Shatila (Kahan Inquiry forced Sharon out); IDF kept a 1985 buffer zone facing Hezbollah.",
+          "teacherKey": [
+            "June–Sept 1982: Sharon besieged West Beirut until Arafat and 14,000 PLO fighters evacuated by sea to Tunis.",
+            "Sept 1982: Phalangists killed 800–3,500 refugees in Sabra and Shatila; 1983 Kahan Commission forced Sharon to resign.",
+            "Jan 1985: Israel kept a southern security buffer zone where Iranian-backed Hezbollah emerged."
+          ]
+        }
       ],
-      rightBoxes: [
+      "rightBoxes": [
         {
-          boxNum: 5,
-          date: '1987–1993',
-          title: 'First Intifada & Rise of Hamas',
-          kt: 'KT 3.2',
-          leftCue: 'Gaza Crash & Popular Revolt',
-          rightCue: 'Iron Fist & Hamas Founded',
-          teacherLeft:
-            'Dec 1987: After 20 years of occupation, Gaza lorry collision sparked the grassroots First Intifada directed by the UNLU using strikes, boycotts, tax refusal, and stone-throwing youths.',
-          teacherRight:
-            'Defence Minister Yitzhak Rabin’s harsh "Iron Fist" beatings damaged Israel’s image on world TV, while Sheikh Ahmed Yassin founded Islamist rival Hamas in Gaza (Dec 1987) rejecting all compromise.',
-          teacherKey: [
-            'Dec 1987: Grassroots First Intifada erupted across Gaza and the West Bank using strikes, boycotts, and stones.',
-            'Rabin’s "Iron Fist" repression drew worldwide TV condemnation and convinced Israelis status quo was unsustainable.',
-            'Dec 1987: Sheikh Ahmed Yassin founded Hamas in Gaza, challenging the secular PLO with armed jihad.',
-          ],
+          "boxNum": 5,
+          "date": "DEC 1987–1993",
+          "title": "First Palestinian Intifada & Hamas",
+          "kt": "KT 3.3",
+          "leftCue": "Settlements & Gaza Spark",
+          "rightCue": "UNLU Boycotts, TV & Hamas",
+          "teacherLeft": "Twenty years of checkpoints and subsidised Jewish settlements boiled over in Dec 1987 after a Gaza IDF lorry crash killed four Palestinians, sparking the First Intifada.",
+          "teacherRight": "Local UNLU leaflets coordinated strikes and boycotts; Rabin’s harsh crackdown backfired on US television screens while militant Hamas formed in Gaza.",
+          "teacherKey": [
+            "Dec 1987: Gaza IDF lorry crash sparked the grassroots First Intifada across Gaza and the West Bank.",
+            "Local UNLU leaflets organised strikes, boycotts of Israeli goods, and tax refusals.",
+            "TV coverage of youths throwing stones at tanks shifted US opinion, while Islamist Hamas formed in Gaza."
+          ]
         },
         {
-          boxNum: 6,
-          date: 'JULY–DEC 1988',
-          title: 'Arafat Renounces Terrorism (1988)',
-          kt: 'KT 3.2',
-          leftCue: 'Jordan Pullout & Algiers Vote',
-          rightCue: 'Geneva Speech & US Dialogue',
-          teacherLeft:
-            'Pressured by the Intifada and Jordan dropping its West Bank claim (July 1988), the Palestinian National Council in Algiers (Nov 1988) proclaimed Palestine alongside Israel in a two-state framework.',
-          teacherRight:
-            'Dec 1988 UN Speech in Geneva: Arafat explicitly renounced terrorism and accepted UN Resolutions 242 and 338, prompting President Reagan’s administration to open official US-PLO dialogue.',
-          teacherKey: [
-            'July–Nov 1988: Jordan dropped its West Bank claim; PNC in Algiers endorsed a two-state solution.',
-            'Dec 1988 Geneva UN speech: Arafat renounced all terrorism and accepted UN Resolutions 242 and 338.',
-            'Meeting strict US conditions ended the American diplomatic ban and opened official US-PLO talks.',
-          ],
+          "boxNum": 6,
+          "date": "JULY–DEC 1988",
+          "title": "Arafat Renounces Terrorism at UN",
+          "kt": "KT 3.3",
+          "leftCue": "Jordan Drops Claim & Two States",
+          "rightCue": "US Opens Official PLO Talks",
+          "teacherLeft": "After King Hussein gave up Jordan’s West Bank claim (July 1988) and local groups challenged Tunis, Arafat backed a two-state solution and addressed the UN in Geneva (Dec 1988).",
+          "teacherRight": "Accepting UN Resolution 242 and explicitly renouncing terrorism satisfied US conditions: Washington immediately opened official talks with the PLO as 80+ countries backed Palestine.",
+          "teacherKey": [
+            "July 1988: King Hussein dropped Jordan’s claim to the West Bank.",
+            "Dec 1988: At the UN in Geneva, Arafat accepted Resolution 242 and renounced all forms of terrorism.",
+            "The USA immediately opened official talks with the PLO, though Hamas violence kept Israel distrustful."
+          ]
         },
         {
-          boxNum: 7,
-          date: '1989–1992',
-          title: 'Cold War Ends, Gulf War & Madrid',
-          kt: 'KT 3.3',
-          leftCue: 'USSR Collapse & PLO Crisis',
-          rightCue: 'Madrid (1991) & Rabin Elected',
-          teacherLeft:
-            'The 1991 collapse of the Soviet Union ended Moscow’s patronage for Arab states and the PLO, while Arafat’s backing of Saddam Hussein in the 1990–91 Gulf War cost the PLO vital Gulf Arab funding.',
-          teacherRight:
-            'As sole superpower, the USA co-sponsored the Oct 1991 Madrid Peace Conference bringing delegations face to face; Labour’s Yitzhak Rabin won Israel’s June 1992 election backing land compromise.',
-          teacherKey: [
-            '1991 Soviet collapse deprived Syria and the PLO of superpower arms and diplomatic backing.',
-            '1990–91 Gulf War: US victory boosted Washington’s leverage while Arafat’s support for Saddam bankrupted the PLO.',
-            'Oct 1991 Madrid Conference broke face-to-face taboos; June 1992 election made Yitzhak Rabin Israeli PM.',
-          ],
+          "boxNum": 7,
+          "date": "1989–SEPT 1993",
+          "title": "End of Cold War, Madrid & Oslo I",
+          "kt": "KT 3.4",
+          "leftCue": "Gulf War (1991) & Rabin (1992)",
+          "rightCue": "Oslo I Handshake & PNA",
+          "teacherLeft": "Soviet collapse and Arafat’s costly backing for Iraq in the 1991 Gulf War weakened the PLO; after Madrid (Oct 1991) and Rabin’s 1992 election, secret talks opened in Oslo.",
+          "teacherRight": "13 Sept 1993: Rabin and Arafat signed Oslo I on the White House lawn — mutual Israel–PLO recognition and a Palestinian National Authority (PNA) starting in Gaza and Jericho.",
+          "teacherKey": [
+            "End of Cold War and 1991 Gulf War weakened the PLO and left the USA as sole superpower sponsor at Madrid.",
+            "Secret 1993 talks in Norway produced mutual recognition under Prime Minister Yitzhak Rabin.",
+            "13 Sept 1993 Oslo I Accord created the Palestinian National Authority (PNA) in Gaza and Jericho (1994)."
+          ]
         },
         {
-          boxNum: 8,
-          date: '1993–1995',
-          title: 'Oslo I, PNA, Jordan Peace & Oslo II',
-          kt: 'KT 3.3',
-          leftCue: 'Oslo I (1993) & PNA Set Up',
-          rightCue: 'Jordan Peace, Oslo II & Rabin',
-          teacherLeft:
-            'Secret Norway talks produced Oslo I on the White House lawn (13 Sept 1993, hosted by Bill Clinton): mutual Israel-PLO recognition and setting up the Palestinian National Authority (PNA) in Gaza and Jericho in 1994.',
-          teacherRight:
-            'Oct 1994 Israel-Jordan Peace Treaty normalised borders and water; Sept 1995 Oslo II divided the West Bank into Areas A, B, and C, before Hamas bus bombings and Yigal Amir’s assassination of Rabin (4 Nov 1995).',
-          teacherKey: [
-            '13 Sept 1993 Oslo I Accord: Mutual recognition and creation of the Palestinian National Authority (PNA) in Gaza & Jericho (1994).',
-            'Oct 1994 Israel-Jordan Peace Treaty; Sept 1995 Oslo II divided the West Bank into Areas A, B, and C.',
-            'Hebron massacre, Hamas suicide bus bombings, and Yigal Amir’s murder of Rabin (4 Nov 1995) derailed momentum.',
-          ],
-        },
-      ],
+          "boxNum": 8,
+          "date": "1994–NOV 1995",
+          "title": "Jordan Treaty, Oslo II & Rabin Slain",
+          "kt": "KT 3.4",
+          "leftCue": "Jordan Peace & Zones A, B, C",
+          "rightCue": "Bus Bombs & Rabin Murdered",
+          "teacherLeft": "Oct 1994: Israel and Jordan signed a full peace treaty. Sept 1995: Oslo II divided the West Bank into Area A (PNA), Area B (joint), and Area C (full Israeli control).",
+          "teacherRight": "Extremists attacked peace from both sides: the 1994 Hebron massacre, Hamas suicide bus bombings, and Yigal Amir’s assassination of Rabin on 4 Nov 1995.",
+          "teacherKey": [
+            "Oct 1994: King Hussein and Rabin signed the Israel–Jordan Peace Treaty.",
+            "Sept 1995: Oslo II divided the West Bank into Areas A, B, and C while deferring Jerusalem and refugees.",
+            "4 Nov 1995: Jewish extremist Yigal Amir assassinated Rabin in Tel Aviv amid Hamas bus bombings."
+          ]
+        }
+      ]
     },
-    lessons: [
+    "lessons": [
       {
-        code: 'KT3.1',
-        lessonNum: 1,
-        pages: 'pp. 2–3',
-        textbookPages: 'pp. 4–5',
-        appLessonId: 'lesson_9',
-        lessonSlug: 'kt3.1-shuttle-camp-david',
-        shortTitle: 'Shuttle Diplomacy, Camp David & 1979 Treaty',
-        subTitle: 'Key Topic 3.1: Shuttle Diplomacy, 1977 Visits, Camp David (1978) & Treaty of Washington (1979)',
-        inquiryQuestion: 'How did US diplomacy, Sadat’s 1977 visit, and Camp David achieve peace with Egypt?',
-        stages: [
+        "code": "KT3.1",
+        "lessonNum": 1,
+        "pages": "pp. 2–3",
+        "textbookPages": "pp. 4–5",
+        "appLessonId": "lesson_9",
+        "lessonSlug": "kt3.1-shuttle-camp-david",
+        "shortTitle": "Shuttle Diplomacy, Camp David & 1979 Treaty",
+        "subTitle": "Key Topic 3.1: Shuttle Diplomacy, 1977 Visits, Camp David (1978) & Treaty of Washington (1979)",
+        "inquiryQuestion": "How did US diplomacy, Sadat’s 1977 visit, and Camp David achieve peace with Egypt?",
+        "stages": [
           {
-            step: 1,
-            date: '1973–1975',
-            questionHeading: 'How did Kissinger’s shuttle diplomacy achieve pullbacks and reopen Suez?',
+            "step": 1,
+            "date": "1973–1975",
+            "questionHeading": "How did Kissinger’s shuttle diplomacy achieve pullbacks and reopen Suez?"
           },
           {
-            step: 2,
-            date: 'May–Dec 1977',
-            questionHeading: 'Why did Sadat visit Jerusalem in 1977, and how did Begin respond in Egypt?',
+            "step": 2,
+            "date": "May–Dec 1977",
+            "questionHeading": "Why did Sadat visit Jerusalem in 1977, and how did Begin respond in Egypt?"
           },
           {
-            step: 3,
-            date: 'Sept 1978',
-            questionHeading: 'How did Jimmy Carter broker the two frameworks of the Camp David Accords?',
+            "step": 3,
+            "date": "Sept 1978",
+            "questionHeading": "How did Jimmy Carter broker the two frameworks of the Camp David Accords?"
           },
           {
-            step: 4,
-            date: '26 March 1979',
-            questionHeading: 'What territorial and aid terms were agreed in the 1979 Treaty of Washington?',
+            "step": 4,
+            "date": "26 March 1979",
+            "questionHeading": "What territorial and aid terms were agreed in the 1979 Treaty of Washington?"
           },
           {
-            step: 5,
-            date: '1979–Oct 1981',
-            questionHeading: 'How did Arab states boycott Egypt, and why was Sadat assassinated in 1981?',
-          },
+            "step": 5,
+            "date": "1979–Oct 1981",
+            "questionHeading": "How did Arab states boycott Egypt, and why was Sadat assassinated in 1981?"
+          }
         ],
-        vocabBank: [
-          'Henry Kissinger',
-          'Shuttle Diplomacy',
-          'Sinai II',
-          'Menachem Begin',
-          'Ismailia',
-          'Jimmy Carter',
-          'Camp David Accords',
-          'Treaty of Washington',
-          'Sinai Peninsula',
-          'Arab League',
+        "vocabBank": [
+          "Henry Kissinger",
+          "Shuttle Diplomacy",
+          "Sinai II",
+          "Menachem Begin",
+          "Ismailia",
+          "Jimmy Carter",
+          "Camp David Accords",
+          "Treaty of Washington",
+          "Sinai Peninsula",
+          "Arab League"
         ],
-        q1: {
-          question: 'Explain one consequence of the Treaty of Washington (1979). [4 marks]',
-          modelAnswer:
-            'One consequence of the Treaty of Washington (signed on 26 March 1979 as the formal Egypt-Israel Peace Treaty) was Egypt’s immediate diplomatic suspension and boycott by the Arab world alongside lasting peace on Israel’s southern border. While Israel withdrew from the entire Sinai Peninsula in return for diplomatic recognition and US aid, Arab states accused Anwar Sadat of betraying Palestinian rights, suspended Egypt from the Arab League, and moved League headquarters from Cairo to Tunis. Domestic Islamist anger at the separate peace also led to Sadat’s assassination in Cairo on 6 October 1981.',
-          wagoll:
-            'One consequence of the Treaty of Washington (signed on 26 March 1979 as the formal Egypt-Israel Peace Treaty) was Egypt’s immediate diplomatic suspension and boycott by the Arab world alongside lasting peace on Israel’s southern border. While Israel withdrew from the entire Sinai Peninsula in return for diplomatic recognition and US aid, Arab states accused Anwar Sadat of betraying Palestinian rights, suspended Egypt from the Arab League, and moved League headquarters from Cairo to Tunis. Domestic Islamist anger at the separate peace also led to Sadat’s assassination in Cairo on 6 October 1981.',
+        "q1": {
+          "question": "Explain one consequence of the Treaty of Washington (1979). [4 marks]",
+          "modelAnswer": "One consequence of the Treaty of Washington (signed in March 1979 as the formal Egypt–Israel Peace Treaty) was Egypt’s diplomatic suspension by the Arab world alongside peace on Israel’s southern border. While Israel returned the Sinai Peninsula in exchange for recognition and US aid, Arab states suspended Egypt from the Arab League and moved League headquarters to Tunis, and Islamist anger led to Anwar Sadat’s assassination in October 1981.",
+          "wagoll": "One consequence of the Treaty of Washington (signed in March 1979 as the formal Egypt–Israel Peace Treaty) was Egypt’s diplomatic suspension by the Arab world alongside peace on Israel’s southern border. While Israel returned the Sinai Peninsula in exchange for recognition and US aid, Arab states suspended Egypt from the Arab League and moved League headquarters to Tunis, and Islamist anger led to Anwar Sadat’s assassination in October 1981."
         },
-        extended: {
-          type: 'importance_8',
-          tariff: 'Question 3: Explain the Importance [8 marks • 12 mins]',
-          stem: 'Explain the importance of US President Carter and Camp David (1978) for peace between Israel and Egypt. [8 marks]',
-          modelAnswer:
-            'First, President Jimmy Carter’s personal mediation at Camp David in September 1978 rescued Egyptian-Israeli diplomacy when direct talks between Anwar Sadat and Menachem Begin had deadlocked after their 1977 Jerusalem and Ismailia visits. Sequestering both delegations for thirteen days at Camp David in Maryland, Carter shuttled tirelessly between their cabins to draft compromise wording when Begin and Sadat refused to speak face to face, backing his diplomacy with generous promises of annual US economic and military aid.\n\nSecond, the Camp David Accords signed on 17 September 1978 created the direct "Land for Peace" blueprint for the March 1979 Treaty of Washington — the first peace treaty between Israel and an Arab nation. By separating a concrete bilateral framework for complete Israeli withdrawal from the Sinai Peninsula and free navigation through Suez and Tiran from a vaguer five-year Palestinian autonomy plan, Camp David ended thirty years of war with Egypt and permanently removed the Arab world’s strongest military power from the coalition against Israel.',
-          wagoll:
-            'First, President Jimmy Carter’s personal mediation at Camp David in September 1978 rescued Egyptian-Israeli diplomacy when direct talks between Anwar Sadat and Menachem Begin had deadlocked after their 1977 Jerusalem and Ismailia visits. Sequestering both delegations for thirteen days at Camp David in Maryland, Carter shuttled tirelessly between their cabins to draft compromise wording when Begin and Sadat refused to speak face to face, backing his diplomacy with generous promises of annual US economic and military aid.\n\nSecond, the Camp David Accords signed on 17 September 1978 created the direct "Land for Peace" blueprint for the March 1979 Treaty of Washington — the first peace treaty between Israel and an Arab nation. By separating a concrete bilateral framework for complete Israeli withdrawal from the Sinai Peninsula and free navigation through Suez and Tiran from a vaguer five-year Palestinian autonomy plan, Camp David ended thirty years of war with Egypt and permanently removed the Arab world’s strongest military power from the coalition against Israel.',
+        "extended": {
+          "type": "importance_8",
+          "tariff": "Question 3: Explain the Importance [8 marks • 12 mins]",
+          "stem": "Explain the importance of US President Carter and Camp David (1978) for peace between Israel and Egypt. [8 marks]",
+          "modelAnswer": "First, President Jimmy Carter’s personal mediation at Camp David in September 1978 rescued diplomacy when direct talks between Anwar Sadat and Menachem Begin had deadlocked after their 1977 visits. Hosting both leaders for thirteen days in Maryland, Carter shuttled between their cabins to draft compromise wording and backed the deal with generous promises of annual US aid.\n\nSecond, the Camp David Accords created the direct \"Land for Peace\" blueprint for the March 1979 Treaty of Washington — the first peace treaty between Israel and an Arab state. Agreeing complete Israeli withdrawal from the Sinai Peninsula in exchange for diplomatic recognition and free shipping ended thirty years of war with Egypt and removed the strongest Arab army from future coalitions.",
+          "wagoll": "First, President Jimmy Carter’s personal mediation at Camp David in September 1978 rescued diplomacy when direct talks between Anwar Sadat and Menachem Begin had deadlocked after their 1977 visits. Hosting both leaders for thirteen days in Maryland, Carter shuttled between their cabins to draft compromise wording and backed the deal with generous promises of annual US aid.\n\nSecond, the Camp David Accords created the direct \"Land for Peace\" blueprint for the March 1979 Treaty of Washington — the first peace treaty between Israel and an Arab state. Agreeing complete Israeli withdrawal from the Sinai Peninsula in exchange for diplomatic recognition and free shipping ended thirty years of war with Egypt and removed the strongest Arab army from future coalitions."
         },
+        "spineMode": "chronological"
       },
       {
-        code: 'KT3.2',
-        lessonNum: 2,
-        pages: 'pp. 4–5',
-        textbookPages: 'pp. 6–7',
-        appLessonId: 'lesson_10',
-        lessonSlug: 'kt3.2-lebanon-intifada',
-        shortTitle: 'PLO at the UN, Lebanon & First Intifada',
-        subTitle: 'Key Topic 3.2: 1974 UN Speech, 1982 Lebanon Invasion, First Intifada & 1988 UN Speech',
-        inquiryQuestion: 'How did Lebanon, the First Intifada, and Arafat’s 1988 UN speech break deadlock?',
-        stages: [
+        "code": "KT3.2",
+        "lessonNum": 2,
+        "pages": "pp. 4–5",
+        "textbookPages": "pp. 6–7",
+        "appLessonId": "lesson_10",
+        "lessonSlug": "kt3.2-plo-in-lebanon-1982-invasion",
+        "shortTitle": "PLO in Lebanon & The 1982 Invasion",
+        "subTitle": "Key Topic 3.2: Arafat’s 1974 UN Speech, PLO in Lebanon, Operation Litani & 1982 Invasion",
+        "inquiryQuestion": "Did Israel’s 1982 invasion of Lebanon solve its northern security problem or create a deeper crisis?",
+        "stages": [
           {
-            step: 1,
-            date: '1974–Aug 1982',
-            questionHeading: 'How did Arafat’s 1974 UN speech, PLO raids, and 1982 invasion expel the PLO?',
+            "step": 1,
+            "date": "Oct–Nov 1974",
+            "questionHeading": "Why was Arafat’s 1974 UN speech significant, yet distrusted by Israel?"
           },
           {
-            step: 2,
-            date: 'Sept 1982–1985',
-            questionHeading: 'How did Sabra and Shatila and Hezbollah damage Israel’s campaign in Lebanon?',
+            "step": 2,
+            "date": "1971–Mar 1978",
+            "questionHeading": "How did PLO activities in Lebanon spark civil war and Operation Litani?"
           },
           {
-            step: 3,
-            date: 'Dec 1987',
-            questionHeading: 'Why did occupation in Gaza and the West Bank spark the First Intifada?',
+            "step": 3,
+            "date": "June–Sept 1982",
+            "questionHeading": "How did Operation Peace for Galilee force the PLO out of Beirut in 1982?"
           },
           {
-            step: 4,
-            date: '1987–1988',
-            questionHeading: 'How did Israel’s "Iron Fist" affect world opinion, and why did Hamas emerge?',
+            "step": 4,
+            "date": "Sept 1982–1983",
+            "questionHeading": "Why did the Sabra and Shatila massacres provoke outrage around the world?"
           },
           {
-            step: 5,
-            date: 'Nov–Dec 1988',
-            questionHeading: 'How did Arafat’s 1988 UN speech renouncing terrorism open US-PLO dialogue?',
-          },
+            "step": 5,
+            "date": "1983–1985",
+            "questionHeading": "What were the main results of the 1982 Lebanon invasion by 1985?"
+          }
         ],
-        vocabBank: [
-          'observer status',
-          'Fatahland',
-          'Operation Peace for Galilee',
-          'Sabra and Shatila',
-          'Kahan Commission',
-          'Hezbollah',
-          'First Intifada',
-          'Yitzhak Rabin',
-          'Hamas',
-          'UN Resolution 242',
+        "vocabBank": [
+          "UN Observer Status",
+          "Olive Branch & Gun",
+          "Fatahland",
+          "Coastal Road Attack",
+          "Operation Litani",
+          "UNIFIL",
+          "Ariel Sharon",
+          "Peace for Galilee",
+          "Sabra & Shatila",
+          "Hezbollah"
         ],
-        q1: {
-          question:
-            'Explain one consequence of Arafat’s renunciation of terrorism in a speech at the UN (1988). [4 marks]',
-          modelAnswer:
-            'One consequence of Yasser Arafat’s December 1988 UN speech in Geneva renouncing terrorism was the immediate opening of official diplomatic dialogue between the United States and the PLO. By explicitly rejecting terrorism in all forms, accepting UN Resolutions 242 and 338, and confirming Israel’s right to exist in peace and security, Arafat satisfied Washington’s strict diplomatic conditions. President Reagan’s administration lifted its 13-year ban on official contact with the PLO, paving the way toward Palestinian participation at Madrid (1991) and the 1993 Oslo Accords.',
-          wagoll:
-            'One consequence of Yasser Arafat’s December 1988 UN speech in Geneva renouncing terrorism was the immediate opening of official diplomatic dialogue between the United States and the PLO. By explicitly rejecting terrorism in all forms, accepting UN Resolutions 242 and 338, and confirming Israel’s right to exist in peace and security, Arafat satisfied Washington’s strict diplomatic conditions. President Reagan’s administration lifted its ban on official contact with the PLO, paving the way for Palestinian involvement in the 1990s peace process.',
+        "q1": {
+          "question": "Explain one consequence of Arafat’s speech to the UN (1974). [4 marks]",
+          "modelAnswer": "One major consequence of Yasser Arafat’s November 1974 \"olive branch and gun\" speech to the UN General Assembly was that the PLO won official UN observer status. Building on Arab League recognition of the PLO as sole representative of Palestinians, this gave Palestinians a permanent voice in world diplomacy and a single recognised leader at the UN, even though Israel still refused talks.",
+          "wagoll": "One major consequence of Yasser Arafat’s November 1974 \"olive branch and gun\" speech to the UN General Assembly was that the PLO won official UN observer status. Building on Arab League recognition of the PLO as sole representative of Palestinians, this gave Palestinians a permanent voice in world diplomacy and a single recognised leader at the UN, even though Israel still refused talks."
         },
-        extended: {
-          type: 'importance_8',
-          tariff: 'Question 3: Explain the Importance [8 marks • 12 mins]',
-          stem: 'Explain the importance of the First Palestinian Intifada (1987–93) for attempts to find a solution in the Middle East. [8 marks]',
-          modelAnswer:
-            'First, the First Intifada shattered Israeli confidence that military occupation of Gaza and the West Bank could be maintained indefinitely without political compromise. Sparked in December 1987 after twenty years of military rule and coordinated by the underground UNLU through strikes, tax boycotts, and stone-throwing youths, the grassroots uprising exposed the limits of Defence Minister Yitzhak Rabin’s "Iron Fist" beatings and curfews. Global television images of heavily armed soldiers confronting unarmed teenagers damaged Israel’s international standing and convinced leaders like Rabin that a political settlement was necessary.\n\nSecond, the Intifada transformed Palestinian and regional diplomacy so two-state negotiations could begin. Pressured by local uprising leaders inside the occupied territories, the rise of rival Islamist group Hamas in Gaza, and Jordan dropping its claim to the West Bank in July 1988, Tunis-based Yasser Arafat proclaimed Palestinian independence alongside Israel in November 1988 and addressed the UN in Geneva in December 1988 to renounce terrorism and accept Resolution 242. This unlocked official US-PLO dialogue and laid the foundation for the Oslo Accords.',
-          wagoll:
-            'First, the First Intifada shattered Israeli confidence that military occupation of Gaza and the West Bank could be maintained indefinitely without political compromise. Sparked in December 1987 after twenty years of military rule and coordinated by the underground UNLU through strikes, tax boycotts, and stone-throwing youths, the grassroots uprising exposed the limits of Defence Minister Yitzhak Rabin’s "Iron Fist" beatings and curfews. Global television images of heavily armed soldiers confronting unarmed teenagers damaged Israel’s international standing and convinced leaders like Rabin that a political settlement was necessary.\n\nSecond, the Intifada transformed Palestinian and regional diplomacy so two-state negotiations could begin. Pressured by local uprising leaders inside the occupied territories, the rise of rival Islamist group Hamas in Gaza, and Jordan dropping its claim to the West Bank in July 1988, Tunis-based Yasser Arafat proclaimed Palestinian independence alongside Israel in November 1988 and addressed the UN in Geneva in December 1988 to renounce terrorism and accept Resolution 242. This unlocked official US-PLO dialogue and laid the foundation for the Oslo Accords.',
+        "extended": {
+          "type": "importance_8",
+          "tariff": "Question 3: Explain the Importance [8 marks • 12 mins]",
+          "stem": "Explain the importance of Israel’s invasion of Lebanon (1982) for international attitudes towards the Palestinian issue. [8 marks]",
+          "modelAnswer": "First, the scale of Operation Peace for Galilee in June 1982 and the two-month siege of West Beirut eroded international support for Israel. Cutting off food, water, and electricity while heavily bombing a crowded capital to force the PLO out to Tunis killed thousands of civilians, prompting sharp criticism from Western governments and forcing US envoy Philip Habib to mediate.\n\nSecond, the September 1982 Sabra and Shatila massacres shocked world opinion after Israeli troops sealed off the camps and allowed allied Christian Phalange militiamen inside, where between 800 and 3,500 unarmed Palestinians were killed. Global television broadcasts horrified viewers who had previously backed Israel, deepening international sympathy for stateless Palestinians and increasing pressure for a political solution.",
+          "wagoll": "First, the scale of Operation Peace for Galilee in June 1982 and the two-month siege of West Beirut eroded international support for Israel. Cutting off food, water, and electricity while heavily bombing a crowded capital to force the PLO out to Tunis killed thousands of civilians, prompting sharp criticism from Western governments and forcing US envoy Philip Habib to mediate.\n\nSecond, the September 1982 Sabra and Shatila massacres shocked world opinion after Israeli troops sealed off the camps and allowed allied Christian Phalange militiamen inside, where between 800 and 3,500 unarmed Palestinians were killed. Global television broadcasts horrified viewers who had previously backed Israel, deepening international sympathy for stateless Palestinians and increasing pressure for a political solution."
         },
+        "spineMode": "chronological"
       },
       {
-        code: 'KT3.3',
-        lessonNum: 3,
-        pages: 'pp. 8–9',
-        textbookPages: 'pp. 8–9',
-        appLessonId: 'lesson_11',
-        lessonSlug: 'kt3.3-oslo-accords',
-        shortTitle: 'Madrid, Oslo Accords, Jordan & Oslo II',
-        subTitle: 'Key Topic 3.3: Madrid (1991), Oslo I (1993), PNA, Jordan Peace (1994) & Oslo II (1995)',
-        inquiryQuestion: 'How far did the Oslo Accords (1993–95) and Jordan Peace Treaty achieve a solution?',
-        stages: [
+        "code": "KT3.3",
+        "lessonNum": 3,
+        "pages": "pp. 6–7",
+        "textbookPages": "pp. 8–9",
+        "appLessonId": "lesson_11",
+        "lessonSlug": "kt3.3-first-intifada-arafat-1988",
+        "shortTitle": "Occupied Territories, First Intifada & 1988 Speech",
+        "subTitle": "Key Topic 3.2 & 3.3: Occupied Territories, First Intifada (1987–93) & Arafat’s 1988 UN Speech",
+        "inquiryQuestion": "How did a stone-throwing uprising in Gaza and Arafat’s 1988 UN speech transform the search for peace?",
+        "stages": [
           {
-            step: 1,
-            date: '1989–Oct 1991',
-            questionHeading: 'How did the end of the Cold War and 1991 Gulf War lead to Madrid talks?',
+            "step": 1,
+            "date": "1967–1987",
+            "questionHeading": "Why had Palestinian anger boiled over in the occupied territories by 1987?"
           },
           {
-            step: 2,
-            date: '1992–Aug 1993',
-            questionHeading: 'Why did Rabin and the PLO open secret talks in Oslo, and what was agreed?',
+            "step": 2,
+            "date": "Dec 1987–1988",
+            "questionHeading": "How did the First Intifada break out and spread across Gaza and the West Bank?"
           },
           {
-            step: 3,
-            date: '1993–1994',
-            questionHeading: 'What did Oslo I and setting up the PNA in 1994 change — and leave unsolved?',
+            "step": 3,
+            "date": "1987–1993",
+            "questionHeading": "How did Israel respond to the Intifada, and what were its main consequences?"
           },
           {
-            step: 4,
-            date: '1994–Sept 1995',
-            questionHeading: 'What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?',
+            "step": 4,
+            "date": "July–Dec 1988",
+            "questionHeading": "Why did Yasser Arafat renounce terrorism at the United Nations in December 1988?"
           },
           {
-            step: 5,
-            date: '1994–Nov 1995',
-            questionHeading: 'How did Hamas bombings, settler violence, and Rabin’s murder threaten Oslo?',
-          },
+            "step": 5,
+            "date": "Dec 1988–1993",
+            "questionHeading": "Why was Arafat’s 1988 UN speech so significant for attempts at peace?"
+          }
         ],
-        vocabBank: [
-          'Madrid Peace Conference',
-          'Saddam Hussein',
-          'Yitzhak Rabin',
-          'Oslo',
-          'Oslo I Accord',
-          'Bill Clinton',
-          'Palestinian National Authority',
-          'King Hussein',
-          'Oslo II',
-          'Yigal Amir',
+        "vocabBank": [
+          "Occupied Territories",
+          "Jewish Settlements",
+          "First Intifada",
+          "UNLU",
+          "Boycotts & Strikes",
+          "Yitzhak Rabin",
+          "Hamas",
+          "King Hussein",
+          "Two-State Solution",
+          "UN Resolution 242"
         ],
-        q1: {
-          question:
-            'Explain one consequence of the setting up of the Palestinian National Authority in 1994. [4 marks]',
-          modelAnswer:
-            'One consequence of setting up the Palestinian National Authority (PNA) in 1994 under the Oslo I framework was the first Palestinian self-government over civil affairs and internal policing in the Gaza Strip and Jericho. Yasser Arafat returned from exile in Tunis to lead the PNA administration over schools, health, and local security as Israeli troops withdrew from those enclaves. However, core final-status issues — Jerusalem, permanent borders, refugees, and Israeli settlements — remained unresolved.',
-          wagoll:
-            'One consequence of setting up the Palestinian National Authority (PNA) in 1994 under the Oslo I framework was the first Palestinian self-government over civil affairs and internal policing in the Gaza Strip and Jericho. Yasser Arafat returned from exile in Tunis to lead the PNA administration over schools, health, and local security as Israeli troops withdrew from those enclaves. However, core final-status issues — Jerusalem, permanent borders, refugees, and Israeli settlements — remained unresolved.',
+        "q1": {
+          "question": "Explain one consequence of Arafat’s renunciation of terrorism in a speech at the UN (1988). [4 marks]",
+          "modelAnswer": "One major consequence of Yasser Arafat’s December 1988 UN speech in Geneva — in which he explicitly renounced all forms of terrorism and accepted UN Resolution 242 alongside a two-state solution — was that the USA immediately ended its diplomatic boycott and opened official talks with the PLO. Meeting Washington’s strict conditions boosted Arafat’s global legitimacy, with over 80 countries promising recognition by 1989.",
+          "wagoll": "One major consequence of Yasser Arafat’s December 1988 UN speech in Geneva — in which he explicitly renounced all forms of terrorism and accepted UN Resolution 242 alongside a two-state solution — was that the USA immediately ended its diplomatic boycott and opened official talks with the PLO. Meeting Washington’s strict conditions boosted Arafat’s global legitimacy, with over 80 countries promising recognition by 1989."
         },
-        extended: {
-          type: 'narrative_8',
-          tariff: 'Question 2: Narrative Account [8 marks • 12 mins]',
-          stem: 'Write a narrative account analysing attempts at a solution between Israel and the Palestinians in the years 1993–95. [8 marks]',
-          stimulus: ['The Oslo Accords (1993)', 'Oslo II (1995)'],
-          modelAnswer:
-            'With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.\n\nImplementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel-Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (60% under full Israeli control, including settlements and roads).\n\nHowever, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical Jewish settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Tel Aviv and Jerusalem, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, dealing a severe blow to the peace process.',
-          wagoll:
-            'With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.\n\nImplementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel-Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (60% under full Israeli control, including settlements and roads).\n\nHowever, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical Jewish settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Tel Aviv and Jerusalem, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, dealing a severe blow to the peace process.',
+        "extended": {
+          "type": "importance_8",
+          "tariff": "Question 3: Explain the Importance [8 marks • 12 mins]",
+          "stem": "Explain the importance of the First Palestinian Intifada (1987–93) for attempts to find a solution to the conflict. [8 marks]",
+          "modelAnswer": "First, five years of sustained UNLU strikes, boycotts of Israeli goods, tax refusals, and street protests inside Gaza and the West Bank proved to moderate Israelis and foreign leaders that military occupation could not be maintained cheaply by force. Nightly television footage of stone-throwing youths confronting heavily armed tanks shocked viewers in the USA, divided Israeli voters, and helped bring Labour leader Yitzhak Rabin to power in 1992 seeking a political compromise.\n\nSecond, the grassroots uprising — alongside Jordan dropping its West Bank claim in July 1988 and the rise of rival Hamas in Gaza — pushed Yasser Arafat in Tunis to make a decisive diplomatic shift before losing authority. At the UN in Geneva in December 1988, Arafat accepted a two-state solution, endorsed UN Resolution 242, and renounced terrorism, unlocking official US–PLO dialogue and laying the foundation for the 1993 Oslo Accords.",
+          "wagoll": "First, five years of sustained UNLU strikes, boycotts of Israeli goods, tax refusals, and street protests inside Gaza and the West Bank proved to moderate Israelis and foreign leaders that military occupation could not be maintained cheaply by force. Nightly television footage of stone-throwing youths confronting heavily armed tanks shocked viewers in the USA, divided Israeli voters, and helped bring Labour leader Yitzhak Rabin to power in 1992 seeking a political compromise.\n\nSecond, the grassroots uprising — alongside Jordan dropping its West Bank claim in July 1988 and the rise of rival Hamas in Gaza — pushed Yasser Arafat in Tunis to make a decisive diplomatic shift before losing authority. At the UN in Geneva in December 1988, Arafat accepted a two-state solution, endorsed UN Resolution 242, and renounced terrorism, unlocking official US–PLO dialogue and laying the foundation for the 1993 Oslo Accords."
         },
+        "spineMode": "chronological"
       },
+      {
+        "code": "KT3.4",
+        "lessonNum": 4,
+        "pages": "pp. 10–11",
+        "textbookPages": "pp. 10–11",
+        "appLessonId": "lesson_12",
+        "lessonSlug": "kt3.4-oslo",
+        "shortTitle": "Madrid, Oslo Accords, Jordan & Oslo II",
+        "subTitle": "Key Topic 3.3: End of Cold War, Gulf War (1991), Oslo I (1993), Jordan Treaty (1994) & Oslo II (1995)",
+        "inquiryQuestion": "Why did the Oslo Accords achieve a historic breakthrough in 1993, yet stall by November 1995?",
+        "stages": [
+          {
+            "step": 1,
+            "date": "1989–Oct 1991",
+            "questionHeading": "How did the Cold War’s end and 1991 Gulf War reshape peace talks at Madrid?"
+          },
+          {
+            "step": 2,
+            "date": "1992–Sept 1993",
+            "questionHeading": "Why did Rabin and Arafat turn to secret talks, and what did Oslo I agree?"
+          },
+          {
+            "step": 3,
+            "date": "1994",
+            "questionHeading": "How did the Palestinian Authority and 1994 Israel–Jordan Peace Treaty work?"
+          },
+          {
+            "step": 4,
+            "date": "Sept 1995",
+            "questionHeading": "How did Oslo II divide the West Bank into Areas A, B, and C in 1995?"
+          },
+          {
+            "step": 5,
+            "date": "1994–4 Nov 1995",
+            "questionHeading": "Why had extremist opposition and Rabin’s murder stalled Oslo by late 1995?"
+          }
+        ],
+        "vocabBank": [
+          "Gulf War (1991)",
+          "Madrid Conference",
+          "Yitzhak Rabin",
+          "Oslo I Accord",
+          "Mutual Recognition",
+          "Palestinian Authority",
+          "Jordan Peace Treaty",
+          "Oslo II (1995)",
+          "Areas A, B & C",
+          "Yigal Amir"
+        ],
+        "q1": {
+          "question": "Explain one consequence of the setting up of the Palestinian National Authority in 1994. [4 marks]",
+          "modelAnswer": "One consequence of setting up the Palestinian National Authority (PNA) in 1994 under the Oslo I framework was the first Palestinian self-government over civil affairs and local policing in the Gaza Strip and Jericho. Yasser Arafat returned from exile in Tunis to lead the PNA administration over schools, health, and internal security, though Jerusalem, borders, refugees, and Israeli settlements remained unresolved.",
+          "wagoll": "One consequence of setting up the Palestinian National Authority (PNA) in 1994 under the Oslo I framework was the first Palestinian self-government over civil affairs and local policing in the Gaza Strip and Jericho. Yasser Arafat returned from exile in Tunis to lead the PNA administration over schools, health, and internal security, though Jerusalem, borders, refugees, and Israeli settlements remained unresolved."
+        },
+        "extended": {
+          "type": "narrative_8",
+          "tariff": "Question 2: Narrative Account [8 marks • 12 mins]",
+          "stem": "Write a narrative account analysing attempts at a solution between Israel and the Palestinians in the years 1993–95. [8 marks]",
+          "stimulus": [
+            "The Oslo Accords (1993)",
+            "Oslo II (1995)"
+          ],
+          "modelAnswer": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.\n\nImplementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel–Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (full Israeli control over settlements and roads).\n\nHowever, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Israeli cities, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, stalling the peace process.",
+          "wagoll": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.\n\nImplementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel–Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (full Israeli control over settlements and roads).\n\nHowever, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Israeli cities, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, stalling the peace process."
+        },
+        "spineMode": "chronological"
+      }
     ],
-    miniMock: {
-      title: 'Key Topic 3 Cold Mini-Mock (1974–95)',
-      totalMarks: 16,
-      timeMinutes: 25,
-      q1: {
-        stem: 'Explain two consequences of US involvement in the Gulf War (1991) for the Middle East peace process. [8 marks]',
-        consequence1Model:
-          'One consequence of US involvement in the 1990–91 Gulf War was the financial and diplomatic isolation of Yasser Arafat and the PLO, pushing them to compromise in peace talks. Because Arafat backed Iraqi leader Saddam Hussein against the US-led coalition, wealthy Gulf Arab states cut off financial subsidies to the PLO and expelled Palestinian workers. Bankrupt and weakened after also losing Soviet patronage, Arafat needed diplomatic breakthroughs at Madrid (1991) and Oslo (1993).',
-        consequence2Model:
-          'A second consequence was unmatched American diplomatic authority across the Middle East that enabled Washington to convene the October 1991 Madrid Peace Conference. Having led a victorious international coalition and emerged from the Cold War as the sole superpower, President George H. W. Bush and Secretary of State James Baker brought Israeli, Syrian, Lebanese, and Jordanian-Palestinian delegations into direct face-to-face bilateral negotiations for the first time.',
-        wagoll1:
-          'One consequence of US involvement in the 1990–91 Gulf War was the financial and diplomatic isolation of Yasser Arafat and the PLO, pushing them to compromise in peace talks. Because Arafat backed Iraqi leader Saddam Hussein against the US-led coalition, wealthy Gulf Arab states cut off financial subsidies to the PLO and expelled Palestinian workers. Bankrupt and weakened after also losing Soviet patronage, Arafat needed diplomatic breakthroughs at Madrid (1991) and Oslo (1993).',
-        wagoll2:
-          'A second consequence was unmatched American diplomatic authority across the Middle East that enabled Washington to convene the October 1991 Madrid Peace Conference. Having led a victorious international coalition and emerged from the Cold War as the sole superpower, President George H. W. Bush and Secretary of State James Baker brought Israeli, Syrian, Lebanese, and Jordanian-Palestinian delegations into direct face-to-face bilateral negotiations for the first time.',
+    "kt1Workout": {
+      "titleLeft": "Key Topic 3 Chronology & Cause-Consequence Consolidation (1974–95)",
+      "titleRight": "High-Yield Consequence Drills: Oil Crisis (1973–74) & Jordan Treaty (1994)",
+      "chronologyItems": [
+        {
+          "letter": "A",
+          "event": "Rabin and Arafat sign the Oslo I Accord (Declaration of Principles) on the White House lawn",
+          "answerOrder": 7,
+          "answerDate": "Sept 1993"
+        },
+        {
+          "letter": "B",
+          "event": "Yasser Arafat delivers his \"olive branch and gun\" speech to the UN, winning observer status",
+          "answerOrder": 1,
+          "answerDate": "Nov 1974"
+        },
+        {
+          "letter": "C",
+          "event": "A Gaza IDF lorry crash sparks the grassroots First Palestinian Intifada across occupied land",
+          "answerOrder": 5,
+          "answerDate": "Dec 1987"
+        },
+        {
+          "letter": "D",
+          "event": "Jimmy Carter mediates the Camp David Accords between Anwar Sadat and Menachem Begin",
+          "answerOrder": 2,
+          "answerDate": "Sept 1978"
+        },
+        {
+          "letter": "E",
+          "event": "Jewish extremist Yigal Amir assassinates Prime Minister Yitzhak Rabin after a Tel Aviv rally",
+          "answerOrder": 8,
+          "answerDate": "Nov 1995"
+        },
+        {
+          "letter": "F",
+          "event": "Ariel Sharon launches Operation Peace for Galilee, besieging Beirut and exiling the PLO to Tunis",
+          "answerOrder": 3,
+          "answerDate": "June–Sept 1982"
+        },
+        {
+          "letter": "G",
+          "event": "Speaking to the UN in Geneva, Arafat explicitly renounces terrorism and accepts Resolution 242",
+          "answerOrder": 6,
+          "answerDate": "Dec 1988"
+        },
+        {
+          "letter": "H",
+          "event": "Phalange militiamen kill civilians inside IDF-ringed Sabra and Shatila refugee camps in Beirut",
+          "answerOrder": 4,
+          "answerDate": "Sept 1982"
+        }
+      ],
+      "causeConsequenceRows": [
+        {
+          "cause": "1. March 1978: PLO militants hijack a bus on Israel’s Coastal Road, killing 38 civilians.",
+          "prompt": "Direct Israeli military response & UN border buffer deployed:",
+          "answer": "26,000 Israeli troops invaded southern Lebanon up to the Litani River in Operation Litani before UNIFIL peacekeepers deployed."
+        },
+        {
+          "cause": "2. Sept 1982–1985: Sabra and Shatila camp killings & Israeli buffer zone in southern Lebanon.",
+          "prompt": "Direct political cost for Sharon & new guerrilla enemy formed:",
+          "answer": "Global outrage and the Kahan Commission forced Ariel Sharon to resign, while Iranian-backed Hezbollah emerged in southern Lebanon."
+        },
+        {
+          "cause": "3. Dec 1988: Arafat accepts UN Resolution 242 and renounces terrorism at the UN in Geneva.",
+          "prompt": "Immediate diplomatic breakthrough with the United States:",
+          "answer": "The USA immediately lifted its 13-year diplomatic boycott and opened official talks with the PLO."
+        },
+        {
+          "cause": "4. 1990–91: Collapse of the USSR & Arafat’s backing for Iraq in the 1991 Gulf War.",
+          "prompt": "Impact on PLO finances & readiness to compromise at Oslo:",
+          "answer": "Gulf Arab states cut off funding, leaving a bankrupt, isolated PLO needing a diplomatic breakthrough in secret Oslo talks."
+        }
+      ],
+      "drill1": {
+        "question": "Explain one consequence of the 1973–74 oil crisis for superpower involvement in the Middle East. [4 marks]",
+        "wagoll": "One major consequence of the 1973–74 OPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975."
       },
-      extended: {
-        type: 'importance_8',
-        questionNum: 3,
-        tariff: 'Question 3: Explain the Importance [8 marks]',
-        stem: 'Explain the importance of changing superpower policies and the end of the Cold War for attempts to find a solution in the Middle East. [8 marks]',
-        modelAnswer:
-          'First, the collapse of the Soviet Union in 1991 ended decades of Cold War superpower rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of their superpower arms patron and Soviet diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Saddam Hussein in the 1990–91 Gulf War — Syria and the PLO could no longer pursue a military option against Israel and had to enter American-led peace negotiations.\n\nSecond, the end of the Cold War left the United States as the sole global superpower able to sponsor face-to-face regional diplomacy without Soviet obstruction. Working alongside Moscow after the 1991 Gulf War victory, President George H. W. Bush and James Baker convened the October 1991 Madrid Peace Conference breaking historic taboos against direct talks, while President Bill Clinton’s administration later hosted and underwrote the September 1993 Oslo I Accord handshake and the October 1994 Israel-Jordan Peace Treaty.',
-        wagoll:
-          'First, the collapse of the Soviet Union in 1991 ended decades of Cold War superpower rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of their superpower arms patron and Soviet diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Saddam Hussein in the 1990–91 Gulf War — Syria and the PLO could no longer pursue a military option against Israel and had to enter American-led peace negotiations.\n\nSecond, the end of the Cold War left the United States as the sole global superpower able to sponsor face-to-face regional diplomacy without Soviet obstruction. Working alongside Moscow after the 1991 Gulf War victory, President George H. W. Bush and James Baker convened the October 1991 Madrid Peace Conference breaking historic taboos against direct talks, while President Bill Clinton’s administration later hosted and underwrote the September 1993 Oslo I Accord handshake and the October 1994 Israel-Jordan Peace Treaty.',
-      },
+      "drill2": {
+        "question": "Explain one consequence of the Israel–Jordan peace treaty (1994). [4 marks]",
+        "wagoll": "One consequence of the October 1994 Israel–Jordan peace treaty signed by Prime Minister Yitzhak Rabin and King Hussein was full diplomatic normalisation and secure Eastern borders between the two neighbours. Unlocked by the 1993 Oslo I breakthrough with the PLO, the treaty ended forty-six years of formal war, settled border and Jordan River water-sharing disputes, and opened tourism, trade, and US debt relief for Jordan."
+      }
     },
-    backCoverRows: [
+    "miniMock": {
+      "title": "Key Topic 3 Assessment: Attempts at a Solution, 1974–95",
+      "q1": {
+        "stem": "Explain two consequences of US involvement in the Gulf War (1991). [8 marks]",
+        "wagoll1": "One major consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states such as Saudi Arabia and Kuwait cut off millions of dollars in funding to the PLO, leaving a bankrupt Arafat needing a diplomatic breakthrough at Madrid and Oslo.",
+        "wagoll2": "A second consequence was unmatched American authority across the Middle East that enabled Washington to convene the October 1991 Madrid Peace Conference. Having led a victorious international coalition as the Cold War ended, President George H. W. Bush and Secretary of State James Baker brought Israeli, Syrian, Lebanese, and Jordanian-Palestinian delegations into direct face-to-face peace talks for the first time."
+      },
+      "extended": {
+        "type": "importance_8",
+        "questionNum": 3,
+        "tariff": "Question 3: Explain the Importance [8 marks]",
+        "stem": "Explain the importance of changing superpower policies and the end of the Cold War for attempts to find a solution in the Middle East. [8 marks]",
+        "modelAnswer": "First, the collapse of the Soviet Union by 1991 ended decades of Cold War rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of Soviet weapons and diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Iraq in the 1991 Gulf War — Arab leaders and the PLO could no longer rely on a military option and entered US-sponsored peace talks.\n\nSecond, the end of the Cold War left the United States as the sole global superpower able to broker regional peace without rival obstruction, while a surge of Soviet Jewish immigration to Israel gave Washington financial leverage over loan guarantees. Together with the 1991 Gulf War victory, this enabled the USA to co-host the 1991 Madrid Conference and underwrite the 1993 Oslo I Accord and 1994 Israel–Jordan Peace Treaty.",
+        "wagoll": "First, the collapse of the Soviet Union by 1991 ended decades of Cold War rivalry in which Moscow had armed and shielded Arab confrontation states and the PLO against compromise. Deprived of Soviet weapons and diplomatic backing — while Arafat also lost Gulf Arab funding after supporting Iraq in the 1991 Gulf War — Arab leaders and the PLO could no longer rely on a military option and entered US-sponsored peace talks.\n\nSecond, the end of the Cold War left the United States as the sole global superpower able to broker regional peace without rival obstruction, while a surge of Soviet Jewish immigration to Israel gave Washington financial leverage over loan guarantees. Together with the 1991 Gulf War victory, this enabled the USA to co-host the 1991 Madrid Conference and underwrite the 1993 Oslo I Accord and 1994 Israel–Jordan Peace Treaty."
+      }
+    },
+    "backCoverRows": [
       {
-        num: 1,
-        code: 'KT3.1',
-        pages: 'pp. 2–3',
-        title: 'Shuttle Diplomacy, Camp David & 1979 Treaty',
-        enquiryQuestion: 'How did Egypt and Israel make peace—and why did it cost Sadat his life?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt3.1-shuttle-camp-david`,
-        doNowMarks: 10,
-        q1aMarks: 4,
-        extType: 'Q3',
-        extLabel: 'Q3 Imp',
-        extMarks: 8,
+        "num": 1,
+        "code": "KT3.1",
+        "pages": "pp. 2–3",
+        "title": "Shuttle Diplomacy, Camp David & 1979 Treaty",
+        "enquiryQuestion": "How did US diplomacy, Sadat’s 1977 visit, and Camp David achieve peace with Egypt?",
+        "qrUrl": "https://historyrevisionhub.co.uk/?view=quiz&unit=cme_new&lesson=kt3.1-shuttle-camp-david&start=quiz&cumulative=1",
+        "doNowMarks": 10,
+        "q1aMarks": 4,
+        "extType": "Q3",
+        "extLabel": "Q3 Imp",
+        "extMarks": 8
       },
       {
-        num: 2,
-        code: 'KT3.2',
-        pages: 'pp. 4–5',
-        title: 'PLO at the UN, Lebanon & First Intifada',
-        enquiryQuestion: 'How did the Palestinian struggle shift from war in Lebanon to uprising at home?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt3.2-lebanon-intifada`,
-        doNowMarks: 10,
-        q1aMarks: 4,
-        extType: 'Q3',
-        extLabel: 'Q3 Imp',
-        extMarks: 8,
+        "num": 2,
+        "code": "KT3.2",
+        "pages": "pp. 4–5",
+        "title": "PLO in Lebanon & The 1982 Invasion",
+        "enquiryQuestion": "Did Israel’s 1982 invasion of Lebanon solve its northern security problem or create a deeper crisis?",
+        "qrUrl": "https://historyrevisionhub.co.uk/?view=quiz&unit=cme_new&lesson=kt3.2-plo-in-lebanon-1982-invasion&start=quiz&cumulative=1",
+        "doNowMarks": 10,
+        "q1aMarks": 4,
+        "extType": "Q3",
+        "extLabel": "Q3 Imp",
+        "extMarks": 8
       },
       {
-        num: 3,
-        code: 'KT3.3',
-        pages: 'pp. 8–9',
-        title: 'Madrid, Oslo Accords, Jordan & Oslo II',
-        enquiryQuestion: 'Why did the Oslo Accords bring hope for peace, yet fail to end the conflict?',
-        qrUrl: `${HUB_BASE}/?view=lessons&unit=cme_new&lesson=kt3.3-oslo-accords`,
-        doNowMarks: 10,
-        q1aMarks: 4,
-        extType: 'Q2',
-        extLabel: 'Q2 Narr',
-        extMarks: 8,
+        "num": 3,
+        "code": "KT3.3",
+        "pages": "pp. 6–7",
+        "title": "Occupied Territories, First Intifada & 1988 Speech",
+        "enquiryQuestion": "How did a stone-throwing uprising in Gaza and Arafat’s 1988 UN speech transform the search for peace?",
+        "qrUrl": "https://historyrevisionhub.co.uk/?view=quiz&unit=cme_new&lesson=kt3.3-first-intifada-arafat-1988&start=quiz&cumulative=1",
+        "doNowMarks": 10,
+        "q1aMarks": 4,
+        "extType": "Q3",
+        "extLabel": "Q3 Imp",
+        "extMarks": 8
       },
-    ],
+      {
+        "num": 4,
+        "code": "KT3.4",
+        "pages": "pp. 10–11",
+        "title": "Madrid, Oslo Accords, Jordan & Oslo II",
+        "enquiryQuestion": "Why did the Oslo Accords achieve a historic breakthrough in 1993, yet stall by November 1995?",
+        "qrUrl": "https://historyrevisionhub.co.uk/?view=quiz&unit=cme_new&lesson=kt3.4-oslo&start=quiz&cumulative=1",
+        "doNowMarks": 10,
+        "q1aMarks": 4,
+        "extType": "Q2",
+        "extLabel": "Q2 Narr",
+        "extMarks": 8
+      }
+    ]
   },
 };
 

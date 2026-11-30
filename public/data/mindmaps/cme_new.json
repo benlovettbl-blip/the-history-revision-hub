@@ -3899,7 +3899,7 @@
                 "label": "Israeli Reprisals (1978 Litani)",
                 "dateChip": "Mar 1978",
                 "lessonIndex": 10,
-                "stageIndex": 0,
+                "stageIndex": 1,
                 "searchTerm": "Operation Litani",
                 "gloss": "Ongoing PLO attacks from southern Lebanon provoked major Israeli reprisals, culminating in March 1978 Operation Litani and UNIFIL deployment.",
                 "children": [
@@ -3909,7 +3909,7 @@
                     "tag": "Cause",
                     "label": "Coastal Road Bus Attack (Mar 1978)",
                     "lessonIndex": 10,
-                    "stageIndex": 0,
+                    "stageIndex": 1,
                     "searchTerm": "Coastal Road Massacre",
                     "gloss": "Fatah sea squad hijacked Tel Aviv bus; 38 Israeli civilians killed on highway.",
                     "children": [
@@ -3918,7 +3918,7 @@
                         "tier": 5,
                         "label": "Fatah sea squad hijacked Tel Aviv bus",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 1,
                         "searchTerm": "Coastal Road Massacre",
                         "gloss": "Fatah sea squad hijacked Tel Aviv bus"
                       },
@@ -3927,7 +3927,7 @@
                         "tier": 5,
                         "label": "38 Israeli civilians killed on highway",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 1,
                         "searchTerm": "Coastal Road Massacre",
                         "gloss": "38 Israeli civilians killed on highway"
                       }
@@ -3939,7 +3939,7 @@
                     "tag": "Event",
                     "label": "Operation Litani & UNIFIL Buffer",
                     "lessonIndex": 10,
-                    "stageIndex": 0,
+                    "stageIndex": 1,
                     "searchTerm": "Operation Litani",
                     "gloss": "25,000 IDF troops swept to Litani River; Carter pressure brought UN peacekeepers.",
                     "children": [
@@ -3948,7 +3948,7 @@
                         "tier": 5,
                         "label": "25,000 IDF troops swept to Litani River",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 1,
                         "searchTerm": "Operation Litani",
                         "gloss": "25,000 IDF troops swept to Litani River"
                       },
@@ -3957,7 +3957,7 @@
                         "tier": 5,
                         "label": "Carter pressure brought UN peacekeepers",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 1,
                         "searchTerm": "Operation Litani",
                         "gloss": "Carter pressure brought UN peacekeepers"
                       }
@@ -3969,7 +3969,7 @@
                     "tag": "Conseq",
                     "label": "Continued Rockets → 1982 Lebanon War",
                     "lessonIndex": 10,
-                    "stageIndex": 0,
+                    "stageIndex": 1,
                     "searchTerm": "Operation Litani",
                     "gloss": "Guerrillas retreated north largely intact; Resumed shelling Galilee towns by 1981.",
                     "children": [
@@ -3978,7 +3978,7 @@
                         "tier": 5,
                         "label": "Guerrillas retreated north largely intact",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 1,
                         "searchTerm": "Operation Litani",
                         "gloss": "Guerrillas retreated north largely intact"
                       },
@@ -3987,7 +3987,7 @@
                         "tier": 5,
                         "label": "Resumed shelling Galilee towns by 1981",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 1,
                         "searchTerm": "Operation Litani",
                         "gloss": "Resumed shelling Galilee towns by 1981"
                       }
@@ -3999,7 +3999,7 @@
                     "tag": "Importance",
                     "label": "Proved Limited Reprisals Had Failed",
                     "lessonIndex": 10,
-                    "stageIndex": 0,
+                    "stageIndex": 1,
                     "searchTerm": "Israeli reprisals",
                     "gloss": "Border buffer failed to uproot PLO HQ; Convinced Begin & Sharon to hit Beirut.",
                     "forTheme": "Lebanon War",
@@ -4009,7 +4009,7 @@
                         "tier": 5,
                         "label": "Border buffer failed to uproot PLO HQ",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 1,
                         "searchTerm": "Israeli reprisals",
                         "gloss": "Border buffer failed to uproot PLO HQ"
                       },
@@ -4018,7 +4018,7 @@
                         "tier": 5,
                         "label": "Convinced Begin & Sharon to hit Beirut",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 1,
                         "searchTerm": "Israeli reprisals",
                         "gloss": "Convinced Begin & Sharon to hit Beirut"
                       }
@@ -4032,7 +4032,7 @@
                 "label": "1982 Lebanon Invasion & Results",
                 "dateChip": "1982–85",
                 "lessonIndex": 10,
-                "stageIndex": 1,
+                "stageIndex": 2,
                 "searchTerm": "Sabra and Shatila",
                 "gloss": "The invasion of Lebanon (1982) and its results expelled the PLO to Tunis, led to the Sabra and Shatila massacres, and spawned Hezbollah.",
                 "children": [
@@ -4042,25 +4042,25 @@
                     "tag": "Cause",
                     "label": "Argov Shooting → 1982 Beirut Siege",
                     "lessonIndex": 10,
-                    "stageIndex": 0,
+                    "stageIndex": 2,
                     "searchTerm": "Operation Peace for Galilee",
-                    "gloss": "London envoy shot by rival Abu Nidal; Sharon pushed past 40km to West Beirut.",
+                    "gloss": "London envoy shot by rival rival extremists; Sharon pushed past 40km to West Beirut.",
                     "children": [
                       {
                         "id": "kt3_2_s3_c1_t1",
                         "tier": 5,
-                        "label": "London envoy shot by rival Abu Nidal",
+                        "label": "London envoy shot by rival rival extremists",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 2,
                         "searchTerm": "Operation Peace for Galilee",
-                        "gloss": "London envoy shot by rival Abu Nidal"
+                        "gloss": "London envoy shot by rival rival extremists"
                       },
                       {
                         "id": "kt3_2_s3_c1_t2",
                         "tier": 5,
                         "label": "Sharon pushed past 40km to West Beirut",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 2,
                         "searchTerm": "Operation Peace for Galilee",
                         "gloss": "Sharon pushed past 40km to West Beirut"
                       }
@@ -4072,7 +4072,7 @@
                     "tag": "Conseq",
                     "label": "PLO Exiled to Tunis → Diplomatic Pivot",
                     "lessonIndex": 10,
-                    "stageIndex": 0,
+                    "stageIndex": 2,
                     "searchTerm": "Tunis",
                     "gloss": "14,000 fighters evacuated under US escort; Arafat lost last frontline border base.",
                     "children": [
@@ -4081,7 +4081,7 @@
                         "tier": 5,
                         "label": "14,000 fighters evacuated under US escort",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 2,
                         "searchTerm": "Tunis",
                         "gloss": "14,000 fighters evacuated under US escort"
                       },
@@ -4090,7 +4090,7 @@
                         "tier": 5,
                         "label": "Arafat lost last frontline border base",
                         "lessonIndex": 10,
-                        "stageIndex": 0,
+                        "stageIndex": 2,
                         "searchTerm": "Tunis",
                         "gloss": "Arafat lost last frontline border base"
                       }
@@ -4102,7 +4102,7 @@
                     "tag": "Conseq",
                     "label": "Sabra & Shatila → Sharon Removed",
                     "lessonIndex": 10,
-                    "stageIndex": 1,
+                    "stageIndex": 3,
                     "searchTerm": "Sabra and Shatila",
                     "gloss": "Phalangist militia killed camp civilians; 400,000 protested; Kahan sacked Sharon.",
                     "children": [
@@ -4111,7 +4111,7 @@
                         "tier": 5,
                         "label": "Phalangist militia killed camp civilians",
                         "lessonIndex": 10,
-                        "stageIndex": 1,
+                        "stageIndex": 3,
                         "searchTerm": "Sabra and Shatila",
                         "gloss": "Phalangist militia killed camp civilians"
                       },
@@ -4120,7 +4120,7 @@
                         "tier": 5,
                         "label": "400,000 protested; Kahan sacked Sharon",
                         "lessonIndex": 10,
-                        "stageIndex": 1,
+                        "stageIndex": 3,
                         "searchTerm": "Sabra and Shatila",
                         "gloss": "400,000 protested; Kahan sacked Sharon"
                       }
@@ -4132,7 +4132,7 @@
                     "tag": "Importance",
                     "label": "Bred Hezbollah, Strained US & Nudged PLO",
                     "lessonIndex": 10,
-                    "stageIndex": 1,
+                    "stageIndex": 4,
                     "searchTerm": "Kahan Commission",
                     "gloss": "Iran-backed Hezbollah fought south zone; Tunis exile pushed Arafat toward talks.",
                     "forTheme": "US & PLO",
@@ -4142,7 +4142,7 @@
                         "tier": 5,
                         "label": "Iran-backed Hezbollah fought south zone",
                         "lessonIndex": 10,
-                        "stageIndex": 1,
+                        "stageIndex": 4,
                         "searchTerm": "Kahan Commission",
                         "gloss": "Iran-backed Hezbollah fought south zone"
                       },
@@ -4151,7 +4151,7 @@
                         "tier": 5,
                         "label": "Tunis exile pushed Arafat toward talks",
                         "lessonIndex": 10,
-                        "stageIndex": 1,
+                        "stageIndex": 4,
                         "searchTerm": "Kahan Commission",
                         "gloss": "Tunis exile pushed Arafat toward talks"
                       }
@@ -4164,8 +4164,8 @@
                 "tier": 3,
                 "label": "Occupied Lands & First Intifada",
                 "dateChip": "1987–93",
-                "lessonIndex": 10,
-                "stageIndex": 2,
+                "lessonIndex": 11,
+                "stageIndex": 1,
                 "searchTerm": "First Intifada",
                 "gloss": "Twenty years of rule in the Israeli occupied territories ignited the grassroots First Palestinian Intifada (1987–93), damaging Israel’s image and spawning Hamas.",
                 "children": [
@@ -4174,8 +4174,8 @@
                     "tier": 4,
                     "tag": "Cause",
                     "label": "20-Year Occupation Sparked Intifada",
-                    "lessonIndex": 10,
-                    "stageIndex": 2,
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
                     "searchTerm": "First Intifada",
                     "gloss": "Dec 1987 Gaza IDF lorry crash catalyst; Strikes, tax boycotts & stone-throwing.",
                     "children": [
@@ -4183,8 +4183,8 @@
                         "id": "kt3_2_s4_c1_t1",
                         "tier": 5,
                         "label": "Dec 1987 Gaza IDF lorry crash catalyst",
-                        "lessonIndex": 10,
-                        "stageIndex": 2,
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
                         "searchTerm": "First Intifada",
                         "gloss": "Dec 1987 Gaza IDF lorry crash catalyst"
                       },
@@ -4192,8 +4192,8 @@
                         "id": "kt3_2_s4_c1_t2",
                         "tier": 5,
                         "label": "Strikes, tax boycotts & stone-throwing",
-                        "lessonIndex": 10,
-                        "stageIndex": 2,
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
                         "searchTerm": "First Intifada",
                         "gloss": "Strikes, tax boycotts & stone-throwing"
                       }
@@ -4204,8 +4204,8 @@
                     "tier": 4,
                     "tag": "Conseq",
                     "label": "Rabin’s \"Iron Fist\" Damaged Image",
-                    "lessonIndex": 10,
-                    "stageIndex": 3,
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
                     "searchTerm": "Iron Fist",
                     "gloss": "Televised beatings & curfews shocked West; Deepened domestic political split in Israel.",
                     "children": [
@@ -4213,8 +4213,8 @@
                         "id": "kt3_2_s4_q1_t1",
                         "tier": 5,
                         "label": "Televised beatings & curfews shocked West",
-                        "lessonIndex": 10,
-                        "stageIndex": 3,
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
                         "searchTerm": "Iron Fist",
                         "gloss": "Televised beatings & curfews shocked West"
                       },
@@ -4222,8 +4222,8 @@
                         "id": "kt3_2_s4_q1_t2",
                         "tier": 5,
                         "label": "Deepened domestic political split in Israel",
-                        "lessonIndex": 10,
-                        "stageIndex": 3,
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
                         "searchTerm": "Iron Fist",
                         "gloss": "Deepened domestic political split in Israel"
                       }
@@ -4234,8 +4234,8 @@
                     "tier": 4,
                     "tag": "Conseq",
                     "label": "Hamas & Jordan Exit → 1988 UN Speech",
-                    "lessonIndex": 10,
-                    "stageIndex": 3,
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
                     "searchTerm": "Hamas",
                     "gloss": "Sheikh Yassin’s armed Islamist rival; 1988 Charter rejected any land compromise.",
                     "children": [
@@ -4243,8 +4243,8 @@
                         "id": "kt3_2_s4_q2_t1",
                         "tier": 5,
                         "label": "Sheikh Yassin’s armed Islamist rival",
-                        "lessonIndex": 10,
-                        "stageIndex": 3,
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
                         "searchTerm": "Hamas",
                         "gloss": "Sheikh Yassin’s armed Islamist rival"
                       },
@@ -4252,8 +4252,8 @@
                         "id": "kt3_2_s4_q2_t2",
                         "tier": 5,
                         "label": "1988 Charter rejected any land compromise",
-                        "lessonIndex": 10,
-                        "stageIndex": 3,
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
                         "searchTerm": "Hamas",
                         "gloss": "1988 Charter rejected any land compromise"
                       }
@@ -4264,8 +4264,8 @@
                     "tier": 4,
                     "tag": "Importance",
                     "label": "Proved Force Alone Could Not Rule",
-                    "lessonIndex": 10,
-                    "stageIndex": 4,
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
                     "searchTerm": "King Hussein",
                     "gloss": "Jordan dropped West Bank claim (1988); Convinced Rabin only talks brought security.",
                     "forTheme": "Peace Process",
@@ -4274,8 +4274,8 @@
                         "id": "kt3_2_s4_i1_t1",
                         "tier": 5,
                         "label": "Jordan dropped West Bank claim (1988)",
-                        "lessonIndex": 10,
-                        "stageIndex": 4,
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
                         "searchTerm": "King Hussein",
                         "gloss": "Jordan dropped West Bank claim (1988)"
                       },
@@ -4283,8 +4283,8 @@
                         "id": "kt3_2_s4_i1_t2",
                         "tier": 5,
                         "label": "Convinced Rabin only talks brought security",
-                        "lessonIndex": 10,
-                        "stageIndex": 4,
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
                         "searchTerm": "King Hussein",
                         "gloss": "Convinced Rabin only talks brought security"
                       }
@@ -4300,7 +4300,7 @@
             "tier": 2,
             "label": "3.3 Attempts at a Solution",
             "dateChip": "1988–95",
-            "lessonIndex": 11,
+            "lessonIndex": 12,
             "stageIndex": 0,
             "searchTerm": "Oslo Accords",
             "q2Chain": "Arafat's 1988 UN renunciation of terrorism, Cold War end & 1991 Gulf War / Madrid → Secret Norway talks, 1993 Oslo I Accord & 1994 PNA → 1994 Jordan treaty, 1995 Oslo II & Rabin's assassination",
@@ -4311,8 +4311,8 @@
                 "tier": 3,
                 "label": "Arafat Renounces Terror at UN",
                 "dateChip": "Nov–Dec 1988",
-                "lessonIndex": 10,
-                "stageIndex": 4,
+                "lessonIndex": 11,
+                "stageIndex": 3,
                 "searchTerm": "renunciation of terrorism",
                 "gloss": "Arafat's renunciation of terrorism in a speech at the UN in December 1988 and acceptance of Resolution 242 ended the 13-year US diplomatic boycott.",
                 "children": [
@@ -4321,7 +4321,7 @@
                     "tier": 4,
                     "tag": "Cause",
                     "label": "Intifada, Jordan Exit & Hamas Pressure",
-                    "lessonIndex": 10,
+                    "lessonIndex": 11,
                     "stageIndex": 4,
                     "searchTerm": "Algiers",
                     "gloss": "Local UNLU leaders eclipsed Tunis PLO; Arafat needed diplomatic breakthrough.",
@@ -4330,7 +4330,7 @@
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
                         "label": "Local UNLU leaders eclipsed Tunis PLO",
-                        "lessonIndex": 10,
+                        "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Algiers",
                         "gloss": "Local UNLU leaders eclipsed Tunis PLO"
@@ -4339,7 +4339,7 @@
                         "id": "kt3_3_s1_c1_t2",
                         "tier": 5,
                         "label": "Arafat needed diplomatic breakthrough",
-                        "lessonIndex": 10,
+                        "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Algiers",
                         "gloss": "Arafat needed diplomatic breakthrough"
@@ -4351,8 +4351,8 @@
                     "tier": 4,
                     "tag": "Event",
                     "label": "Dec 1988 UN Speech in Geneva",
-                    "lessonIndex": 10,
-                    "stageIndex": 4,
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
                     "searchTerm": "Geneva",
                     "gloss": "Explicitly renounced terrorism in all forms; Accepted Israel’s right to exist (242/338).",
                     "children": [
@@ -4360,8 +4360,8 @@
                         "id": "kt3_3_s1_e1_t1",
                         "tier": 5,
                         "label": "Explicitly renounced terrorism in all forms",
-                        "lessonIndex": 10,
-                        "stageIndex": 4,
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
                         "searchTerm": "Geneva",
                         "gloss": "Explicitly renounced terrorism in all forms"
                       },
@@ -4369,8 +4369,8 @@
                         "id": "kt3_3_s1_e1_t2",
                         "tier": 5,
                         "label": "Accepted Israel’s right to exist (242/338)",
-                        "lessonIndex": 10,
-                        "stageIndex": 4,
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
                         "searchTerm": "Geneva",
                         "gloss": "Accepted Israel’s right to exist (242/338)"
                       }
@@ -4381,7 +4381,7 @@
                     "tier": 4,
                     "tag": "Conseq",
                     "label": "US Ended Boycott → Path to Peace Talks",
-                    "lessonIndex": 10,
+                    "lessonIndex": 11,
                     "stageIndex": 4,
                     "searchTerm": "Reagan",
                     "gloss": "Met Kissinger’s 1975 diplomatic conditions; Reagan opened official US–PLO dialogue.",
@@ -4390,7 +4390,7 @@
                         "id": "kt3_3_s1_q1_t1",
                         "tier": 5,
                         "label": "Met Kissinger’s 1975 diplomatic conditions",
-                        "lessonIndex": 10,
+                        "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Reagan",
                         "gloss": "Met Kissinger’s 1975 diplomatic conditions"
@@ -4399,7 +4399,7 @@
                         "id": "kt3_3_s1_q1_t2",
                         "tier": 5,
                         "label": "Reagan opened official US–PLO dialogue",
-                        "lessonIndex": 10,
+                        "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Reagan",
                         "gloss": "Reagan opened official US–PLO dialogue"
@@ -4411,8 +4411,8 @@
                     "tier": 4,
                     "tag": "Importance",
                     "label": "Unlocked Path to Oslo Despite Critics",
-                    "lessonIndex": 10,
-                    "stageIndex": 4,
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
                     "searchTerm": "renunciation of terrorism",
                     "gloss": "Shamir & Hamas both rejected shift; Cleared barrier for 1992 Labour talks.",
                     "forTheme": "US-PLO Talks",
@@ -4421,8 +4421,8 @@
                         "id": "kt3_3_s1_i1_t1",
                         "tier": 5,
                         "label": "Shamir & Hamas both rejected shift",
-                        "lessonIndex": 10,
-                        "stageIndex": 4,
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
                         "searchTerm": "renunciation of terrorism",
                         "gloss": "Shamir & Hamas both rejected shift"
                       },
@@ -4430,8 +4430,8 @@
                         "id": "kt3_3_s1_i1_t2",
                         "tier": 5,
                         "label": "Cleared barrier for 1992 Labour talks",
-                        "lessonIndex": 10,
-                        "stageIndex": 4,
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
                         "searchTerm": "renunciation of terrorism",
                         "gloss": "Cleared barrier for 1992 Labour talks"
                       }
@@ -4444,7 +4444,7 @@
                 "tier": 3,
                 "label": "Gulf War (1991) & Cold War End",
                 "dateChip": "1989–91",
-                "lessonIndex": 11,
+                "lessonIndex": 12,
                 "stageIndex": 0,
                 "searchTerm": "Madrid Peace Conference",
                 "gloss": "Changing superpower policies in the Middle East through US involvement in the Gulf War (1991) and the end of the Cold War enabled the 1991 Madrid Conference.",
@@ -4454,7 +4454,7 @@
                     "tier": 4,
                     "tag": "Cause",
                     "label": "Soviet Collapse Ended Arab Patronage",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 0,
                     "searchTerm": "end of the Cold War",
                     "gloss": "Lost cheap Moscow weapons & UN vetoes; Left USA sole superpower peace broker.",
@@ -4463,7 +4463,7 @@
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
                         "label": "Lost cheap Moscow weapons & UN vetoes",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "end of the Cold War",
                         "gloss": "Lost cheap Moscow weapons & UN vetoes"
@@ -4472,7 +4472,7 @@
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
                         "label": "Left USA sole superpower peace broker",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "end of the Cold War",
                         "gloss": "Left USA sole superpower peace broker"
@@ -4484,7 +4484,7 @@
                     "tier": 4,
                     "tag": "Event",
                     "label": "Arafat Backed Saddam in 1991 Gulf War",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 0,
                     "searchTerm": "Gulf War",
                     "gloss": "US–Arab coalition liberated Kuwait; PLO stance outraged wealthy Gulf patrons.",
@@ -4493,7 +4493,7 @@
                         "id": "kt3_3_s2_e1_t1",
                         "tier": 5,
                         "label": "US–Arab coalition liberated Kuwait",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "Gulf War",
                         "gloss": "US–Arab coalition liberated Kuwait"
@@ -4502,7 +4502,7 @@
                         "id": "kt3_3_s2_e1_t2",
                         "tier": 5,
                         "label": "PLO stance outraged wealthy Gulf patrons",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "Gulf War",
                         "gloss": "PLO stance outraged wealthy Gulf patrons"
@@ -4514,7 +4514,7 @@
                     "tier": 4,
                     "tag": "Conseq",
                     "label": "PLO Cut Off & Broke → 1993 Oslo Talks",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 0,
                     "searchTerm": "Saudi Arabia",
                     "gloss": "Saudi & Kuwait froze vital subsidies; 300,000 Palestinians expelled; PLO broke.",
@@ -4523,7 +4523,7 @@
                         "id": "kt3_3_s2_q1_t1",
                         "tier": 5,
                         "label": "Saudi & Kuwait froze vital subsidies",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "Saudi Arabia",
                         "gloss": "Saudi & Kuwait froze vital subsidies"
@@ -4532,7 +4532,7 @@
                         "id": "kt3_3_s2_q1_t2",
                         "tier": 5,
                         "label": "300,000 Palestinians expelled; PLO broke",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "Saudi Arabia",
                         "gloss": "300,000 Palestinians expelled; PLO broke"
@@ -4544,7 +4544,7 @@
                     "tier": 4,
                     "tag": "Importance",
                     "label": "Madrid (1991) & Weak PLO Aided Deals",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 0,
                     "searchTerm": "superpower policies",
                     "gloss": "US loan leverage convened Madrid talks; Bankruptcy pushed Arafat toward Oslo.",
@@ -4554,7 +4554,7 @@
                         "id": "kt3_3_s2_i1_t1",
                         "tier": 5,
                         "label": "US loan leverage convened Madrid talks",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "superpower policies",
                         "gloss": "US loan leverage convened Madrid talks"
@@ -4563,7 +4563,7 @@
                         "id": "kt3_3_s2_i1_t2",
                         "tier": 5,
                         "label": "Bankruptcy pushed Arafat toward Oslo",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "superpower policies",
                         "gloss": "Bankruptcy pushed Arafat toward Oslo"
@@ -4577,7 +4577,7 @@
                 "tier": 3,
                 "label": "Oslo Accords (1993) & PNA",
                 "dateChip": "1993–94",
-                "lessonIndex": 11,
+                "lessonIndex": 12,
                 "stageIndex": 2,
                 "searchTerm": "Oslo I Accord",
                 "gloss": "Yitzhak Rabin and Yasser Arafat signed the Oslo Accords (1993) after secret Norway talks, achieving mutual recognition and founding the Palestinian National Authority.",
@@ -4587,8 +4587,8 @@
                     "tier": 4,
                     "tag": "Cause",
                     "label": "1992 Labour Win & Secret Oslo Channel",
-                    "lessonIndex": 11,
-                    "stageIndex": 1,
+                    "lessonIndex": 12,
+                    "stageIndex": 2,
                     "searchTerm": "Shimon Peres",
                     "gloss": "Rabin elected pledging peace deal; Peres & Terje Rød-Larsen led Norway talks.",
                     "children": [
@@ -4596,8 +4596,8 @@
                         "id": "kt3_3_s3_c1_t1",
                         "tier": 5,
                         "label": "Rabin elected pledging peace deal",
-                        "lessonIndex": 11,
-                        "stageIndex": 1,
+                        "lessonIndex": 12,
+                        "stageIndex": 2,
                         "searchTerm": "Shimon Peres",
                         "gloss": "Rabin elected pledging peace deal"
                       },
@@ -4605,8 +4605,8 @@
                         "id": "kt3_3_s3_c1_t2",
                         "tier": 5,
                         "label": "Peres & Terje Rød-Larsen led Norway talks",
-                        "lessonIndex": 11,
-                        "stageIndex": 1,
+                        "lessonIndex": 12,
+                        "stageIndex": 2,
                         "searchTerm": "Shimon Peres",
                         "gloss": "Peres & Terje Rød-Larsen led Norway talks"
                       }
@@ -4617,7 +4617,7 @@
                     "tier": 4,
                     "tag": "Event",
                     "label": "Sept 1993 White House Lawn Handshake",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 2,
                     "searchTerm": "Bill Clinton",
                     "gloss": "Mutual Israel–PLO recognition letters; Signed Declaration of Principles (Oslo I).",
@@ -4626,7 +4626,7 @@
                         "id": "kt3_3_s3_e1_t1",
                         "tier": 5,
                         "label": "Mutual Israel–PLO recognition letters",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "Bill Clinton",
                         "gloss": "Mutual Israel–PLO recognition letters"
@@ -4635,7 +4635,7 @@
                         "id": "kt3_3_s3_e1_t2",
                         "tier": 5,
                         "label": "Signed Declaration of Principles (Oslo I)",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "Bill Clinton",
                         "gloss": "Signed Declaration of Principles (Oslo I)"
@@ -4647,7 +4647,7 @@
                     "tier": 4,
                     "tag": "Conseq",
                     "label": "PNA Self-Rule → Freed 1994 Jordan Deal",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 2,
                     "searchTerm": "Palestinian National Authority",
                     "gloss": "IDF withdrew from Gaza & Jericho; Arafat returned after 27-year exile.",
@@ -4656,7 +4656,7 @@
                         "id": "kt3_3_s3_q1_t1",
                         "tier": 5,
                         "label": "IDF withdrew from Gaza & Jericho",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "Palestinian National Authority",
                         "gloss": "IDF withdrew from Gaza & Jericho"
@@ -4665,7 +4665,7 @@
                         "id": "kt3_3_s3_q1_t2",
                         "tier": 5,
                         "label": "Arafat returned after 27-year exile",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "Palestinian National Authority",
                         "gloss": "Arafat returned after 27-year exile"
@@ -4677,7 +4677,7 @@
                     "tier": 4,
                     "tag": "Importance",
                     "label": "Historic Breakthrough With Delayed Traps",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 2,
                     "searchTerm": "Oslo I Accord",
                     "gloss": "Ended mutual denial & freed Jordan talks; Postponed Jerusalem, refugees & borders.",
@@ -4687,7 +4687,7 @@
                         "id": "kt3_3_s3_i1_t1",
                         "tier": 5,
                         "label": "Ended mutual denial & freed Jordan talks",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "Oslo I Accord",
                         "gloss": "Ended mutual denial & freed Jordan talks"
@@ -4696,7 +4696,7 @@
                         "id": "kt3_3_s3_i1_t2",
                         "tier": 5,
                         "label": "Postponed Jerusalem, refugees & borders",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "Oslo I Accord",
                         "gloss": "Postponed Jerusalem, refugees & borders"
@@ -4710,7 +4710,7 @@
                 "tier": 3,
                 "label": "Jordan Treaty (1994) & Oslo II",
                 "dateChip": "1994–95",
-                "lessonIndex": 11,
+                "lessonIndex": 12,
                 "stageIndex": 3,
                 "searchTerm": "Oslo II",
                 "gloss": "Oslo unlocked the Israel-Jordan peace treaty (1994) and Oslo II (1995), before extremist violence and Rabin’s assassination stalled peace.",
@@ -4720,8 +4720,8 @@
                     "tier": 4,
                     "tag": "Event",
                     "label": "Oct 1994 Israel–Jordan Peace Treaty",
-                    "lessonIndex": 11,
-                    "stageIndex": 3,
+                    "lessonIndex": 12,
+                    "stageIndex": 4,
                     "searchTerm": "Israel-Jordan Peace Treaty",
                     "gloss": "Hussein & Rabin normalised full ties; Shared Jordan water & opened borders.",
                     "children": [
@@ -4729,8 +4729,8 @@
                         "id": "kt3_3_s4_e1_t1",
                         "tier": 5,
                         "label": "Hussein & Rabin normalised full ties",
-                        "lessonIndex": 11,
-                        "stageIndex": 3,
+                        "lessonIndex": 12,
+                        "stageIndex": 4,
                         "searchTerm": "Israel-Jordan Peace Treaty",
                         "gloss": "Hussein & Rabin normalised full ties"
                       },
@@ -4738,8 +4738,8 @@
                         "id": "kt3_3_s4_e1_t2",
                         "tier": 5,
                         "label": "Shared Jordan water & opened borders",
-                        "lessonIndex": 11,
-                        "stageIndex": 3,
+                        "lessonIndex": 12,
+                        "stageIndex": 4,
                         "searchTerm": "Israel-Jordan Peace Treaty",
                         "gloss": "Shared Jordan water & opened borders"
                       }
@@ -4750,7 +4750,7 @@
                     "tier": 4,
                     "tag": "Event",
                     "label": "Sept 1995 Oslo II: Areas A, B & C",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 3,
                     "searchTerm": "Oslo II",
                     "gloss": "PNA governed West Bank cities (Area A); Israel kept 60% of land & settlements (C).",
@@ -4759,7 +4759,7 @@
                         "id": "kt3_3_s4_e2_t1",
                         "tier": 5,
                         "label": "PNA governed West Bank cities (Area A)",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "Oslo II",
                         "gloss": "PNA governed West Bank cities (Area A)"
@@ -4768,7 +4768,7 @@
                         "id": "kt3_3_s4_e2_t2",
                         "tier": 5,
                         "label": "Israel kept 60% of land & settlements (C)",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "Oslo II",
                         "gloss": "Israel kept 60% of land & settlements (C)"
@@ -4780,7 +4780,7 @@
                     "tier": 4,
                     "tag": "Conseq",
                     "label": "Extremist Terror & Rabin Assassinated",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 4,
                     "searchTerm": "Yigal Amir",
                     "gloss": "Hebron shooting & Hamas bus bombings; Yigal Amir shot Rabin dead (Nov 1995).",
@@ -4789,7 +4789,7 @@
                         "id": "kt3_3_s4_q2_t1",
                         "tier": 5,
                         "label": "Hebron shooting & Hamas bus bombings",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "Yigal Amir",
                         "gloss": "Hebron shooting & Hamas bus bombings"
@@ -4798,7 +4798,7 @@
                         "id": "kt3_3_s4_q2_t2",
                         "tier": 5,
                         "label": "Yigal Amir shot Rabin dead (Nov 1995)",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "Yigal Amir",
                         "gloss": "Yigal Amir shot Rabin dead (Nov 1995)"
@@ -4810,7 +4810,7 @@
                     "tier": 4,
                     "tag": "Importance",
                     "label": "Secured Jordan Yet Left Oslo Fragile",
-                    "lessonIndex": 11,
+                    "lessonIndex": 12,
                     "stageIndex": 4,
                     "searchTerm": "Yitzhak Rabin",
                     "gloss": "Two Arab neighbours now at formal peace; Violence & Rabin’s death stalled final deal.",
@@ -4820,7 +4820,7 @@
                         "id": "kt3_3_s4_i1_t1",
                         "tier": 5,
                         "label": "Two Arab neighbours now at formal peace",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "Yitzhak Rabin",
                         "gloss": "Two Arab neighbours now at formal peace"
@@ -4829,7 +4829,7 @@
                         "id": "kt3_3_s4_i1_t2",
                         "tier": 5,
                         "label": "Violence & Rabin’s death stalled final deal",
-                        "lessonIndex": 11,
+                        "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "Yitzhak Rabin",
                         "gloss": "Violence & Rabin’s death stalled final deal"

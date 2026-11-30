@@ -2300,233 +2300,456 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Olive branch UN speech",
-            "bullet": "Arafat’s November 1974 UN address paired diplomacy with armed struggle → won the PLO official observer status"
+            "hint": "Arab League backing",
+            "bullet": "In October 1974 Arab League leaders named the PLO sole representative of Palestinians → paved the way for Arafat’s UN invitation"
           },
           {
-            "hint": "Coastal raids and reprisals",
-            "bullet": "Fatah raids from Fatahland and the 1978 Coastal Road Massacre → provoked Israel’s Operation Litani and UNIFIL deployment"
+            "hint": "Olive branch and gun",
+            "bullet": "Addressing the UN in November 1974, Arafat held up peace alongside armed struggle → appealed for Palestinian rights"
           },
           {
-            "hint": "London assassination attempt",
-            "bullet": "Abu Nidal gunmen shot Ambassador Shlomo Argov in June 1982 → Ariel Sharon launched Operation Peace for Galilee"
+            "hint": "UN observer status",
+            "bullet": "Winning official UN observer status gave the PLO a permanent global voice → gave diplomats one recognised Palestinian leader"
           },
           {
-            "hint": "Beirut siege and evacuation",
-            "bullet": "Advancing past cabinet limits to besiege Beirut for ten weeks → forced Arafat and 14,000 fighters out to Tunis"
+            "hint": "Continuing Israeli distrust",
+            "bullet": "The PLO Charter still denied Israel’s right to exist while guerrilla attacks continued → Israel refused any talks with Arafat"
           }
         ],
         "context": [
           {
-            "hint": "Relocation after Black September",
-            "bullet": "Expelled from Jordan in 1970–71 → PLO guerrillas built autonomous bases across southern Lebanon’s borderlands"
+            "hint": "Contrast with 1967 Resolution 242",
+            "bullet": "In 1967 Resolution 242 mentioned only nameless refugees → by 1974 the UN recognised Palestinians as a distinct political nation"
           },
           {
-            "hint": "Neutralised Egyptian border",
-            "bullet": "The 1979 peace treaty neutralised Egypt in the south → gave Begin and Sharon freedom to invade Lebanon"
+            "hint": "Shuttle diplomacy exclusion",
+            "bullet": "Excluded from Kissinger’s Sinai disengagement talks → Arafat used the UN General Assembly to keep Palestine on the world agenda"
           }
         ],
         "stems": [
           {
-            "badge": "UN STATUS AND RAIDS",
-            "stem": "Even after winning UN ____________ in November 1974, PLO attacks from southern Lebanon such as ____________ triggered Israeli reprisals."
+            "badge": "DIPLOMATIC GAIN",
+            "stem": "Arafat’s November 1974 speech to the UN was significant because winning ____________ gave Palestinians a permanent voice in world diplomacy."
           },
           {
-            "badge": "JUNE 1982 INVASION",
-            "stem": "Seizing on the London shooting of ____________ by Abu Nidal’s group, Defence Minister ____________ drove north to besiege Beirut."
-          },
-          {
-            "badge": "MEDITERRANEAN EXILE",
-            "stem": "After ten weeks under bombardment, US mediation evacuated Arafat and 14,000 guerrillas by sea to distant ____________."
+            "badge": "ISRAELI MISTRUST",
+            "stem": "Even so, Israelis refused to trust Arafat because the ____________ still denied Israel’s right to exist and cross-border raids carried on."
           }
         ],
-        "watch_out": "Arafat’s PLO did not shoot Ambassador Shlomo Argov in London—the gunmen belonged to Abu Nidal’s rival breakaway group, which hoped to provoke an Israeli invasion against the PLO.",
-        "prose_hash": "f23be2fc08",
-        "prose_fp": "ee9fbafd",
-        "question_hash": "0c5b427e07"
+        "watch_out": "UN observer status let the PLO speak in General Assembly debates. However, it did not make Palestine a full UN state or persuade Israel to negotiate.",
+        "prose_hash": "aadd62cda7",
+        "prose_fp": "fd099e40",
+        "question_hash": "de024d2e7f"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Sabra and Shatila massacre",
-            "bullet": "After Christian leader Bachir Gemayel was murdered in September 1982, Israeli troops let Phalangist militias into Sabra and Shatila camps"
+            "hint": "Relocation to Lebanon",
+            "bullet": "Expelled from Jordan by 1971, PLO fighters moved into Lebanon → ran schools, clinics, and water services for 300,000 refugees"
           },
           {
-            "hint": "Israeli protest & inquiry",
-            "bullet": "Phalangists murdered 800 to 2,000 unarmed Palestinians → 400,000 Israelis protested and the Kahan Commission forced Sharon to resign"
+            "hint": "Fatahland and civil war",
+            "bullet": "PLO training bases in southern Lebanon, nicknamed Fatahland, upset the Christian–Muslim balance → helped spark the 1975 Lebanese Civil War"
           },
           {
-            "hint": "Rise of Hezbollah",
-            "bullet": "Israeli troops staying in southern Lebanon faced relentless guerrilla attacks from Iranian-backed Shia militia Hezbollah"
+            "hint": "Coastal Road bus attack",
+            "bullet": "Cross-border rocket attacks culminated on 11 March 1978 when PLO militants hijacked a bus near Tel Aviv → killed 38 Israelis"
+          },
+          {
+            "hint": "Operation Litani and UNIFIL",
+            "bullet": "Four days later 26,000 Israeli troops invaded southern Lebanon in Operation Litani → pulled back once UNIFIL peacekeepers deployed"
           }
         ],
         "context": [
           {
-            "hint": "Lebanese Civil War",
-            "bullet": "Bitter sectarian warfare since 1975 made sending vengeful Phalangist fighters into Palestinian camps disastrously reckless"
+            "hint": "Aftermath of Black September",
+            "bullet": "Crushed by King Hussein’s Jordanian army in 1970–71 → the PLO shifted its guerrilla bases to Lebanon’s weaker southern frontier"
           },
           {
-            "hint": "Broken Israeli unity",
-            "bullet": "Seen inside Israel as a war of choice rather than survival, Lebanon sparked mass domestic anti-war protest"
+            "hint": "Foreign intervention",
+            "bullet": "Syria and Israel both backed rival militias inside Lebanon → turned Lebanon’s sectarian civil war into a wider regional battleground"
           }
         ],
         "stems": [
           {
-            "badge": "CAMP MASSACRE",
-            "stem": "After President-elect ____________ was assassinated, IDF troops ringed ____________ and allowed Phalangist militias inside."
+            "badge": "SECTARIAN DESTABILISATION",
+            "stem": "Setting up armed bases in ____________ challenged Lebanon’s weak government and helped trigger the ____________ in 1975."
           },
           {
-            "badge": "KAHAN COMMISSION",
-            "stem": "Shocked by the slaughter of up to 2,000 civilians, ____________ Israelis protested and the ____________ forced Sharon to resign."
-          },
-          {
-            "badge": "NEW GUERRILLA FOE",
-            "stem": "Even after expelling the PLO, Israeli forces remaining in southern Lebanon faced attacks from Iranian-backed ____________."
+            "badge": "MARCH 1978 REPRISAL",
+            "stem": "Following the ____________ bus attack that killed 38 Israelis, 26,000 Israeli soldiers launched ____________ up to the Litani River."
           }
         ],
-        "watch_out": "Israeli soldiers did not directly shoot civilians inside Sabra and Shatila—allied Lebanese Phalangists carried out the killings, while the Kahan Commission held Sharon responsible for letting them in.",
-        "prose_hash": "a50c986942",
-        "prose_fp": "8a698ff9",
-        "question_hash": "9e05eef5f3"
+        "watch_out": "Operation Litani in March 1978 stopped at the Litani River in southern Lebanon—do not confuse it with the much larger June 1982 invasion that reached Beirut.",
+        "prose_hash": "a91f3cf8f8",
+        "prose_fp": "70a1d056",
+        "question_hash": "315b749f79"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Two decades under rule",
-            "bullet": "Twenty years of military occupation, economic stagnation, and denied civil rights → fuelled deep Palestinian frustration"
+            "hint": "June 1982 trigger",
+            "bullet": "On 3 June 1982 Palestinian extremists opposed to the PLO shot Israel’s ambassador in London → gave Israel an excuse to invade"
           },
           {
-            "hint": "Gaza road collision spark",
-            "bullet": "December 1987 IDF transport crash killed four Gaza workers → funeral marches rapidly ignited mass uprising"
+            "hint": "Operation Peace for Galilee",
+            "bullet": "Defence Minister Ariel Sharon launched Operation Peace for Galilee on 6 June 1982 → sent tanks and jets deep into Lebanon"
           },
           {
-            "hint": "Grassroots civil resistance",
-            "bullet": "Underground UNLU coordinated strikes, tax boycotts, and stone-throwing youths → transformed global media sympathy toward Palestinians"
+            "hint": "Two-month siege of Beirut",
+            "bullet": "Israeli troops surrounded PLO headquarters in West Beirut → bombed the city for two months while cutting food, water, and power"
+          },
+          {
+            "hint": "Evacuation to Tunis",
+            "bullet": "US envoy Philip Habib brokered a multinational withdrawal → Arafat and 14,000 PLO fighters evacuated by sea to distant Tunis"
           }
         ],
         "context": [
           {
-            "hint": "Exiled Tunis leadership",
-            "bullet": "With Arafat isolated in Tunis after 1982 and Arab summits side-lining Palestine → local residents led resistance themselves"
+            "hint": "Quiet southern border",
+            "bullet": "Egypt’s 1979 peace treaty kept Israel’s southern Sinai border peaceful → left Israeli forces free to mount a major offensive in the north"
           },
           {
-            "hint": "Expanding settler footprint",
-            "bullet": "Surging West Bank and Gaza settlement construction since 1977 → intensified daily land seizures, checkpoints, and anger"
+            "hint": "Heavy civilian toll",
+            "bullet": "Bombing crowded Lebanese towns and West Beirut killed thousands of civilians → drew sharp criticism from foreign governments"
           }
         ],
         "stems": [
           {
-            "badge": "ACCUMULATED GRIEVANCES",
-            "stem": "Two decades of ____________, economic hardship, and denied rights meant a December 1987 Gaza ____________ sparked territory-wide revolt."
+            "badge": "WIDER OFFENSIVE",
+            "stem": "Using the London shooting as a trigger, Defence Minister ____________ pushed far beyond southern Lebanon to besiege ____________."
           },
           {
-            "badge": "POPULAR RESISTANCE",
-            "stem": "Directed locally by the underground ____________, communities combined stone-throwing demonstrations with ____________ and tax boycotts."
-          },
-          {
-            "badge": "SHIFTING WORLD IMAGE",
-            "stem": "Global broadcasts of teenagers confronting heavy armour recast the conflict and discredited the permanent ____________."
+            "badge": "SEA WITHDRAWAL",
+            "stem": "After a two-month bombardment, US mediator ____________ arranged for international troops to oversee the PLO’s move to ____________."
           }
         ],
-        "watch_out": "Do not write that Arafat started the First Intifada from Tunis. Local Palestinians in Gaza and the West Bank launched it spontaneously before the PLO stepped in.",
-        "prose_hash": "d344abd0a2",
-        "prose_fp": "0a81ff8a",
-        "question_hash": "335da64688"
+        "watch_out": "Arafat’s PLO did not shoot Israel’s ambassador in London—rival extremists opposed to Arafat carried out the shooting, yet Sharon used it to target the PLO in Lebanon.",
+        "prose_hash": "348cfeafbd",
+        "prose_fp": "92021d97",
+        "question_hash": "1d9f7717f1"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Iron Fist crackdown",
-            "bullet": "Defence Minister Yitzhak Rabin used live fire, curfews, mass arrests, and home demolitions → failed to extinguish protests"
+            "hint": "Broken safety guarantees",
+            "bullet": "Under Habib’s withdrawal deal, Western envoys promised unarmed Palestinian families in Beirut’s camps would be protected"
           },
           {
-            "hint": "Damaged global standing",
-            "bullet": "Televised beatings of unarmed youths triggered moral soul-searching inside Israel → eroded diplomatic support across Western capitals"
+            "hint": "Camps sealed off",
+            "bullet": "In mid-September 1982, after Lebanon’s Christian president was assassinated, Israeli troops sealed off Sabra and Shatila camps"
           },
           {
-            "hint": "Islamist rival founded",
-            "bullet": "Sheikh Ahmed Yassin founded Hamas in Gaza in December 1987 → rejected compromise, demanding armed jihad across Palestine"
+            "hint": "Phalange camp killings",
+            "bullet": "Allied Lebanese Christian Phalange militiamen entered the surrounded camps → murdered between 800 and 3,500 Palestinian refugees"
+          },
+          {
+            "hint": "Outrage and Kahan Inquiry",
+            "bullet": "Global condemnation and huge Tel Aviv protests followed → Israel’s 1983 Kahan Commission held Sharon indirectly responsible and forced him out"
           }
         ],
         "context": [
           {
-            "hint": "Limits of military force",
-            "bullet": "Conscripts trained to fight Arab tank armies struggled to police civilian streets → convinced Rabin occupation needed political solutions"
+            "hint": "Television shockwaves",
+            "bullet": "International television broadcasts from Beirut shocked Western viewers → deepened sympathy for stateless Palestinian civilians"
           },
           {
-            "hint": "Grassroots welfare network",
-            "bullet": "Mosques, clinics, and charities across impoverished Gaza → helped Hamas challenge the secular nationalist PLO"
+            "hint": "Domestic Israeli protest",
+            "bullet": "Hundreds of thousands of Israelis marched in Tel Aviv demanding accountability → exposed deep divisions inside Israel over the war"
           }
         ],
         "stems": [
           {
-            "badge": "REPRESSION AND REPUTATION",
-            "stem": "Authorised by Defence Minister ____________, curfews, demolitions, and filmed beatings severely damaged ____________ among Western allies."
+            "badge": "CAMP TRAGEDY",
+            "stem": "While Israeli soldiers sealed the perimeter of ____________, allied ____________ militiamen murdered hundreds of unarmed refugees inside."
           },
           {
-            "badge": "EMERGENCE OF HAMAS",
-            "stem": "Founded in Gaza in December 1987 by ____________, Hamas rivalled the secular PLO by declaring historic Palestine an ____________."
-          },
-          {
-            "badge": "REJECTIONIST CHARTER",
-            "stem": "Refusing all territorial partition or peace talks, Hamas pledged to eliminate Israel through ____________."
+            "badge": "OFFICIAL INQUIRY",
+            "stem": "Following worldwide outrage and Tel Aviv protests, the ____________ found Ariel Sharon indirectly responsible and forced his resignation."
           }
         ],
-        "watch_out": "Distinguish Hamas clearly from the PLO—the PLO was a secular nationalist umbrella that moved toward two-state talks, whereas Hamas was an Islamist movement rejecting Israel’s existence.",
-        "prose_hash": "14ca673148",
-        "prose_fp": "17032c55",
-        "question_hash": "1604e5791d"
+        "watch_out": "Be precise in exam answers: Lebanese Christian Phalange militiamen carried out the Sabra and Shatila killings. Surrounding IDF troops sealed the camps and failed to intervene.",
+        "prose_hash": "f8eaf928da",
+        "prose_fp": "8432e92b",
+        "question_hash": "39f28f1118"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Jordanian withdrawal and rivals",
-            "bullet": "King Hussein’s July 1988 West Bank disengagement and Hamas rivalry → spurred Arafat to seize diplomatic leadership"
+            "hint": "PLO raids stopped",
+            "bullet": "In the short term PLO rocket raids from Lebanon ended → Arafat’s headquarters sat stranded over a thousand miles away in Tunis"
           },
           {
-            "hint": "November council proclamation",
-            "bullet": "November 1988 Algiers PNC proclaimed the State of Palestine → implicitly endorsed a two-state partition alongside Israel"
+            "hint": "1985 southern buffer zone",
+            "bullet": "Israel’s peace deal with Lebanon collapsed in 1984 → troops pulled back in January 1985 while keeping a narrow southern buffer zone"
           },
           {
-            "hint": "December UN declaration",
-            "bullet": "Arafat’s 13 December 1988 Geneva speech renounced terrorism and accepted Resolution 242 → opened official US-PLO dialogue"
+            "hint": "Damaged global standing",
+            "bullet": "Heavy civilian suffering in Beirut and Sabra and Shatila eroded support among Western allies → divided Israeli voters at home"
+          },
+          {
+            "hint": "Rise of Hezbollah",
+            "bullet": "Occupying southern Lebanon fuelled local Shia resistance → gave rise to a dangerous new Iranian-backed guerrilla enemy, Hezbollah"
           }
         ],
         "context": [
           {
-            "hint": "Strict 1975 US conditions",
-            "bullet": "Since 1975 Washington had banned PLO talks → required explicit acceptance of Resolution 242 and Israel’s right to exist"
+            "hint": "Unfinished Lebanese war",
+            "bullet": "Lebanon’s civil war dragged on until 1990 while Israeli soldiers stayed in the southern security strip until 2000"
           },
           {
-            "hint": "Evolution since 1974",
-            "bullet": "Moving beyond his 1974 gun-and-olive-branch speech → Arafat traded maximalist armed liberation for negotiated statehood"
+            "hint": "Shift to occupied territories",
+            "bullet": "With Tunis exiles cut off from Israel’s borders → the next major Palestinian challenge erupted inside Gaza and the West Bank in 1987"
           }
         ],
         "stems": [
           {
-            "badge": "ALGIERS PROCLAMATION",
-            "stem": "After Jordan dropped its territorial claim to ____________ in July 1988, the PNC met in Algiers to proclaim ____________."
+            "badge": "SHORT-TERM GAIN",
+            "stem": "Expelling the PLO to ____________ ended PLO rocket attacks across Israel’s northern border, yet troops kept a ____________ from 1985."
           },
           {
-            "badge": "GENEVA COMMITMENTS",
-            "stem": "Speaking before the UN in Geneva in December 1988, Arafat explicitly renounced ____________ and accepted ____________ and 338."
-          },
-          {
-            "badge": "WASHINGTON DIALOGUE",
-            "stem": "Satisfying long-standing American preconditions led President ____________’s administration to authorise official talks with ____________."
+            "badge": "LONG-TERM COST",
+            "stem": "The 1982 invasion damaged Israel’s international reputation and sparked guerrilla conflict with a new Islamist enemy: ____________."
           }
         ],
-        "watch_out": "Do not confuse Arafat’s 1974 and 1988 UN speeches. In 1974 he backed armed struggle, whereas in 1988 he renounced terrorism and accepted Resolution 242.",
-        "prose_hash": "072ac5a218",
-        "prose_fp": "fc0a25e3",
-        "question_hash": "409c99e7c3"
+        "watch_out": "Always weigh short-term military gains against long-term political costs: removing the PLO from Lebanon solved one border problem but created Hezbollah and global backlash.",
+        "prose_hash": "04d3f5237b",
+        "prose_fp": "cf53e03f",
+        "question_hash": "44c3724bd6"
       }
     ],
     "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Twenty years of military rule",
+            "bullet": "By 1987 Palestinians in Gaza and the West Bank had lived twenty years under Israeli military rule → faced daily checkpoints and curfews"
+          },
+          {
+            "hint": "Harsh security controls",
+            "bullet": "Israeli troops carried out frequent house searches, beatings, and arrest without trial → families endured crowded camps and economic limits"
+          },
+          {
+            "hint": "Subsidised Jewish settlements",
+            "bullet": "Backed by government subsidies, tax breaks, and Promised Land beliefs → Jewish settlements expanded steadily across occupied land"
+          },
+          {
+            "hint": "Land loss and hopelessness",
+            "bullet": "Confiscated Arab land and superior settler roads and water supplies → convinced young Palestinians occupation would never end peacefully"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Legacy of June 1967",
+            "bullet": "Captured during the June 1967 Six-Day War → the West Bank and Gaza placed over a million Palestinians under military administration"
+          },
+          {
+            "hint": "Distant PLO leadership",
+            "bullet": "With Arafat exiled far away in Tunis since 1982 → local residents felt abandoned to confront daily occupation on their own"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MILITARY RESTRICTIONS",
+            "stem": "Twenty years of checkpoints, house searches, and ____________ inside the occupied territories built deep resentment by 1987."
+          },
+          {
+            "badge": "SETTLEMENT EXPANSION",
+            "stem": "Government subsidies and Promised Land claims expanded ____________ on confiscated Arab land, making statehood seem impossible."
+          }
+        ],
+        "watch_out": "Explain both sides of settlement growth. Israeli governments backed settlements for security and religious claims, whereas Palestinians saw confiscation of future state land.",
+        "prose_hash": "a9215f21b6",
+        "prose_fp": "2693882b",
+        "question_hash": "190dad4ceb"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "December 1987 Gaza spark",
+            "bullet": "After a stabbing in Gaza, an Israeli army lorry crashed into Palestinian workers’ vans in December 1987 → killed four men"
+          },
+          {
+            "hint": "Shaking off control",
+            "bullet": "Rumours of deliberate revenge ignited mass funeral protests across Gaza and the West Bank → began the First Palestinian Intifada"
+          },
+          {
+            "hint": "Surprise in Tunis",
+            "bullet": "Spontaneous street riots with burning barricades, stones, and petrol bombs → caught Arafat’s exiled PLO in Tunis by surprise"
+          },
+          {
+            "hint": "UNLU civil disobedience",
+            "bullet": "Local leaders formed the underground UNLU → printed leaflets organising boycotts of Israeli goods, strikes, and tax refusals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Grassroots leadership",
+            "bullet": "Unlike earlier cross-border raids from Jordan or Lebanon → the Intifada was led by ordinary civilians living inside the territories"
+          },
+          {
+            "hint": "Economic pressure",
+            "bullet": "Refusing to buy Israeli products, work on Israeli sites, or pay military taxes → hit Israel’s economy directly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DECEMBER 1987 SPARK",
+            "stem": "Rumours that a fatal ____________ in Gaza was deliberate revenge triggered mass protests that spread into the ____________."
+          },
+          {
+            "badge": "ORGANISED RESISTANCE",
+            "stem": "Alongside youth stone-throwing, underground ____________ leaflets coordinated shop strikes, tax refusals, and ____________."
+          }
+        ],
+        "watch_out": "Do not write that the Intifada was only stone-throwing: disciplined UNLU strikes, boycotts of Israeli goods, and tax refusals were central to sustaining it for five years.",
+        "prose_hash": "4842594f05",
+        "prose_fp": "ebae166b",
+        "question_hash": "866bb81a35"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Iron Fist crackdown",
+            "bullet": "Defence Minister Yitzhak Rabin deployed thousands of extra troops → imposed curfews, school closures, home demolitions, and mass arrests"
+          },
+          {
+            "hint": "Five-year human toll",
+            "bullet": "Soldiers fired tear gas, rubber bullets, and live rounds up to 1993 → around 1,200 Palestinians and 160 Israelis died"
+          },
+          {
+            "hint": "Economic strain and Hamas",
+            "bullet": "Boycotts and security costs hurt both economies while Gaza Islamists founded Hamas in late 1987 → rejected any peace deal"
+          },
+          {
+            "hint": "Television shifts sympathy",
+            "bullet": "Nightly TV broadcasts of children throwing stones at armed tanks shocked Europe and the USA → divided Israelis and shifted global opinion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conventional army dilemma",
+            "bullet": "Trained to defeat Arab tank armies in 1967 and 1973 → the IDF struggled to police mass civilian protests without global condemnation"
+          },
+          {
+            "hint": "Political rethink in Israel",
+            "bullet": "Five years of unrest convinced moderate Israelis, eventually including Rabin by 1992 → military force alone could not end the conflict"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRACKDOWN BACKFIRES",
+            "stem": "Rabin’s tough ____________ crackdown failed to end protests, hurt both economies, and saw Islamist ____________ emerge in Gaza."
+          },
+          {
+            "badge": "GLOBAL MEDIA SHIFT",
+            "stem": "Television footage of stone-throwing youths facing tanks shocked viewers in the ____________ and divided Israeli public opinion."
+          }
+        ],
+        "watch_out": "Link media coverage directly to diplomacy: changing television sympathy in the United States weakened uncritical backing for Israeli policy and encouraged Washington to push for talks.",
+        "prose_hash": "ec6595180f",
+        "prose_fp": "ffd3955b",
+        "question_hash": "3b0bab19e3"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Pressure on Tunis leadership",
+            "bullet": "Watching from Tunis, Arafat acted to harness media sympathy → feared local UNLU leaders and rival Hamas would eclipse the PLO"
+          },
+          {
+            "hint": "Jordan drops West Bank claim",
+            "bullet": "In July 1988 King Hussein gave up Jordan’s claim to the West Bank → cleared the way for an independent Palestinian state there"
+          },
+          {
+            "hint": "Two-state acceptance",
+            "bullet": "Pressed by Egypt and the USA, Arafat announced in November 1988 that the PLO backed a two-state solution alongside Israel"
+          },
+          {
+            "hint": "December 1988 UN speech",
+            "bullet": "Addressing a special United Nations session in Geneva in December 1988 → Arafat renounced terrorism and accepted UN Resolution 242"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Strict US preconditions",
+            "bullet": "Since 1975 Washington had refused official contact with the PLO → demanded recognition of Israel, Resolution 242, and renouncing terror"
+          },
+          {
+            "hint": "Contrast with 1974 speech",
+            "bullet": "Whereas Arafat held up a gun beside an olive branch in 1974 → in December 1988 he explicitly abandoned terrorism for two-state diplomacy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "JORDANIAN CATALYST",
+            "stem": "Once ____________ dropped Jordan’s claim to the West Bank in July 1988, Arafat moved to endorse a ____________ alongside Israel."
+          },
+          {
+            "badge": "GENEVA COMMITMENT",
+            "stem": "Speaking to the United Nations in December 1988, Arafat explicitly ____________ and accepted ____________."
+          }
+        ],
+        "watch_out": "Remember why the UN met in Geneva in December 1988: Washington denied Arafat a New York visa, so the General Assembly moved to Switzerland to hear him.",
+        "prose_hash": "5d3b107de6",
+        "prose_fp": "fe0b347e",
+        "question_hash": "fa4bad7fa4"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "US opens PLO talks",
+            "bullet": "Meeting Washington’s strict conditions ended America’s boycott → the USA immediately opened official talks with the PLO"
+          },
+          {
+            "hint": "Rising global recognition",
+            "bullet": "Arafat’s international standing rose sharply → by 1989 over 80 countries promised to recognise the proclaimed State of Palestine"
+          },
+          {
+            "hint": "Hamas and Israeli distrust",
+            "bullet": "Hamas and Islamic Jihad rejected compromise and continued attacks → Israel’s government still distrusted Arafat and refused talks"
+          },
+          {
+            "hint": "Foundation for 1991–93",
+            "bullet": "Combined with Intifada pressure, Arafat’s 1988 shift made the PLO an accepted partner → made the 1991–93 peace talks possible"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next geopolitical catalyst",
+            "bullet": "Although Shamir’s cabinet still refused talks in 1989 → the end of the Cold War and 1991 Gulf War soon pushed all sides to Madrid and Oslo"
+          },
+          {
+            "hint": "Permanent two-state frame",
+            "bullet": "Accepting Resolution 242 replaced the PLO’s old one-state charter goal → set the two-state framework used at Oslo in 1993"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUPERPOWER BREAKTHROUGH",
+            "stem": "Arafat’s December 1988 UN speech was significant because the ____________ immediately opened official talks with the ____________."
+          },
+          {
+            "badge": "CONTINUING OBSTACLES",
+            "stem": "Immediate peace still stalled because ____________ rejected compromise and continuing attacks kept Israel’s government distrustful."
+          }
+        ],
+        "watch_out": "Distinguish the USA from Israel in December 1988: the USA opened official talks with the PLO straight away, whereas Israel did not negotiate with the PLO until 1993.",
+        "prose_hash": "208da943d8",
+        "prose_fp": "e32ca483",
+        "question_hash": "88aa0be658"
+      }
+    ],
+    "lesson_12": [
       {
         "stage": 1,
         "passage": [
@@ -2617,8 +2840,8 @@
           }
         ],
         "watch_out": "The Oslo breakthrough did not happen at the public Madrid or Washington conferences—it was negotiated secretly in Norway away from reporters.",
-        "prose_hash": "44f1b0064c",
-        "prose_fp": "2237d4e6",
+        "prose_hash": "0e26c6f1ec",
+        "prose_fp": "f2933640",
         "question_hash": "9abd02a3d6"
       },
       {

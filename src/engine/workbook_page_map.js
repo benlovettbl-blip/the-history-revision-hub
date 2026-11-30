@@ -567,7 +567,7 @@ export const WORKBOOK_PAGE_MAP = {
       "page": 2,
       "endPage": 3,
       "spread": "pp. 2–3",
-      "booklet": "Key Topic 3 Booklet (12p)",
+      "booklet": "Key Topic 3 Booklet (16p)",
       "unitId": "cme_new",
       "lessonIndex": 9
     },
@@ -575,17 +575,25 @@ export const WORKBOOK_PAGE_MAP = {
       "page": 4,
       "endPage": 5,
       "spread": "pp. 4–5",
-      "booklet": "Key Topic 3 Booklet (12p)",
+      "booklet": "Key Topic 3 Booklet (16p)",
       "unitId": "cme_new",
       "lessonIndex": 10
     },
     "lesson_11": {
-      "page": 8,
-      "endPage": 9,
-      "spread": "pp. 8–9",
-      "booklet": "Key Topic 3 Booklet (12p)",
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 3 Booklet (16p)",
       "unitId": "cme_new",
       "lessonIndex": 11
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "cme_new",
+      "lessonIndex": 12
     }
   },
   "cold_war": {

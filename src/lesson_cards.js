@@ -67,20 +67,18 @@ export function resolveLessonCardImage(lesson, unitIdOverride = '') {
 
   // 0. Curated Iconic Visual Registry (prioritises high-recognition portraits/artefacts over generic skylines)
   const activeUnitId =
-    unitIdOverride || (typeof window !== 'undefined' && window.currentUnitId) || '';
+    unitIdOverride ||
+    lesson.unitId ||
+    lesson.unit_id ||
+    (typeof window !== 'undefined' && window.currentUnitId) ||
+    '';
   const iconic = getIconicLessonVisuals(activeUnitId, lesson);
   if (iconic && iconic.cardImage && isValidCardPhoto(iconic.cardImage)) {
     return iconic.cardImage;
   }
 
-  // 1. Mandatory hardcoded historical protections for high-stakes GCSE turning points
-  const isCME =
-    activeUnitId.startsWith('cme') ||
-    (lesson.title &&
-      (lesson.title.includes('Oslo') ||
-        lesson.title.includes('Munich') ||
-        lesson.title.includes('British Mandate') ||
-        lesson.title.includes('Arab-Israeli')));
+  // 1. Mandatory hardcoded historical protections for Conflict in the Middle East (strictly unit-scoped)
+  const isCME = activeUnitId === 'cme_new' || activeUnitId === 'cme' || activeUnitId.startsWith('cme_');
 
   if (
     isCME &&
@@ -172,6 +170,9 @@ export function resolveLessonCardImage(lesson, unitIdOverride = '') {
 }
 
 export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitData) {
+  if (!currentUnitId && unitData?.id) {
+    currentUnitId = unitData.id;
+  }
   let lessonsHTML = `
       <style>
         .premium-banner {
@@ -235,7 +236,13 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'american_west' ||
     currentUnitId === 'anglo_saxon_norman' ||
     currentUnitId === 'henry_viii_ministers' ||
-    currentUnitId === 'gcse_cold_war'
+    currentUnitId === 'gcse_cold_war' ||
+    currentUnitId === 'aqa_germany' ||
+    currentUnitId === 'aqa_conflict_interwar' ||
+    currentUnitId === 'ocr_persian_empire' ||
+    currentUnitId === 'ocr_alexander' ||
+    currentUnitId === 'ocr_foundations_of_rome' ||
+    currentUnitId === 'ocr_cleopatra'
   ) {
     let periods = [];
     if (currentUnitId === 'migrants_britain') {
@@ -877,6 +884,72 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           enquiry: 'Why did Agrippa and Octavian triumph at Actium, and how do Roman poets and historians frame the suicides in Alexandria?',
         },
       ];
+    } else if (currentUnitId === 'aqa_germany') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: Germany and the Growth of Democracy, 1890–1929',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#3b82f6',
+          image: '/images/aqa_germany/l01_banner_imperial_reichstag_1900.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Kaiser Wilhelm II’s empire, World War One, and the Weimar Republic reshape German democracy?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: Germany and the Depression, 1929–1934',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+          border: '#ef4444',
+          image: '/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg',
+          bgPos: 'center 40%',
+          enquiry: 'How did economic collapse and political intrigue carry Hitler from Chancellor to absolute dictator?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: The Experiences of Germans under the Nazis, 1933–1945',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #0f172a, #475569)',
+          border: '#64748b',
+          image: '/images/aqa_germany/l12_banner_august_landmesser_1936.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did economic control, social policy, racial persecution, war, and resistance reshape daily life under Nazi rule?',
+        },
+      ];
+    } else if (currentUnitId === 'aqa_conflict_interwar') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: Peacemaking, 1918–1919',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#3b82f6',
+          image: '/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'Why did the Big Three clash at Paris, and how far did the Treaty of Versailles satisfy anyone?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: The League of Nations and International Peace, 1920–1936',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #065f46, #0d9488)',
+          border: '#14b8a6',
+          image: '/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Why did collective security survive the 1920s yet collapse in Manchuria and Abyssinia?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: The Origins and Outbreak of the Second World War, 1933–1939',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+          border: '#ef4444',
+          image: '/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did Hitler’s foreign policy, appeasement at Munich, and the Nazi-Soviet Pact lead Europe to war?',
+        },
+      ];
     }
 
     periods.forEach((p) => {
@@ -900,7 +973,9 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         let isMatch =
           (lesson.id && lesson.id.startsWith(p.prefix)) ||
           (lesson.title && lesson.title.startsWith(p.prefix)) ||
-          (lesson.key_topic && String(lesson.key_topic).toUpperCase().startsWith(p.id)) ||
+          (lesson.key_topic &&
+            (String(lesson.key_topic).toUpperCase().startsWith(p.id) ||
+              String(lesson.key_topic).toUpperCase().includes(`(${p.id})`))) ||
           (lesson.id && p.id && lesson.id.startsWith(`lesson_${p.id.replace('KT', '')}_`));
 
         if (!isMatch && currentUnitId === 'cme_new') {
@@ -978,7 +1053,10 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
 
             if (imgUrl.includes('edward_jenner')) {
               cardPos = 'center 15%';
-            } else if (imgUrl.includes('oslo_handshake') || lesson.id === 'lesson_11' || lesson.id === 'lesson_13') {
+            } else if (
+              imgUrl.includes('oslo_handshake') ||
+              (currentUnitId === 'cme_new' && (lesson.id === 'lesson_11' || lesson.id === 'lesson_13'))
+            ) {
               cardPos = 'center 20%';
             }
             cardPos = String(cardPos || 'center 22%').replace(/\bcentre\b/gi, 'center');
@@ -1087,7 +1165,10 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
 
           if (imgUrl.includes('edward_jenner')) {
             cardPos = 'center 15%';
-          } else if (imgUrl.includes('oslo_handshake') || lesson.id === 'lesson_13') {
+          } else if (
+            imgUrl.includes('oslo_handshake') ||
+            (currentUnitId === 'cme_new' && (lesson.id === 'lesson_11' || lesson.id === 'lesson_13'))
+          ) {
             cardPos = 'center 20%';
           }
 

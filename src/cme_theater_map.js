@@ -10,9 +10,9 @@
 import { getAssetUrl } from './engine/assets.js';
 
 // Ordered era keys for the Historical Atlas pill bar
-export const CME_ERA_ORDER = ['1922', '1947', '1949', '1956', '1967', '1973', '1982', '1995'];
+export const CME_ERA_ORDER = ['1922', '1947', '1949', '1956', '1967', '1973', '1978', '1982', '1995'];
 
-// Auto-selection mapping from Lesson Index (L0..L11) -> Historical Atlas Era
+// Auto-selection mapping from Lesson Index (L0..L12) -> Historical Atlas Era
 export const CME_LESSON_ERA_MAP = {
   0: '1922',
   1: '1947',
@@ -25,7 +25,8 @@ export const CME_LESSON_ERA_MAP = {
   8: '1973',
   9: '1973',
   10: '1982',
-  11: '1995',
+  11: '1967',
+  12: '1995',
 };
 
 // Available GCSE Historical Era SVGs & Live Satellite Tab
@@ -84,13 +85,22 @@ export const CME_REGIONAL_MAPS = {
       'Two-front Egyptian & Syrian offensive across the Suez Canal and Golan Heights, counter-crossings & UN ceasefire lines',
     image: '/images/cme_gcse_map_1973_yom_kippur_war.svg',
   },
+  '1978': {
+    id: '1978',
+    pillLabel: '1978',
+    shortTag: 'Litani',
+    title: 'PLO Raids & Israel’s Operation Litani (March 1978)',
+    subtitle:
+      'PLO bases in Southern Lebanon (“Fatahland”), 11 March Coastal Road raid, IDF advance to the Litani River & UNIFIL buffer',
+    image: '/images/cme_gcse_map_1978_operation_litani.svg',
+  },
   '1982': {
     id: '1982',
     pillLabel: '1982',
     shortTag: 'Lebanon',
-    title: 'Israeli Invasions of Lebanon (1978 & 1982)',
+    title: 'Israel’s Invasion of Lebanon — Operation Peace for Galilee (1982)',
     subtitle:
-      'Litani buffer zone, 1982 advance to Beirut, siege & PLO sea evacuation to Tunis, and southern Lebanon security zone',
+      'Sharon’s stated 40 km limit, June 1982 advance to West Beirut, two-month siege, PLO sea evacuation to Tunis & Sabra and Shatila',
     image: '/images/cme_gcse_map_1982_lebanon_invasion.svg',
   },
   '1995': {
@@ -819,6 +829,7 @@ export function launchCmeCourtyardFromAtlas() {
     '1956': 3,
     '1967': 6,
     '1973': 8,
+    '1978': 10,
     '1982': 10,
     '1995': 11,
     live: 11,

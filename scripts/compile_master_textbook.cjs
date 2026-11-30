@@ -644,7 +644,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
   const rectoDate = deriveLessonPeriod('', wbStages.slice(2), lessonDate || cfg.period);
 
   return `
-  <section class="page textbook-page page-lesson page-spread" id="page-${versoPageNum}" data-page="${versoPageNum}">
+  <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-${versoPageNum}" data-page="${versoPageNum}">
     <div class="lesson-top">
       <div class="hdr">
         <div class="hdr-num">
@@ -1477,21 +1477,22 @@ async function buildUnitHtml(cfg) {
       white-space: nowrap;
     }
     .dir-title {
-      font-size: 9.5pt;
+      font-size: 11.2pt;
       font-weight: 800;
       color: var(--navy);
-      line-height: 1.24;
+      line-height: 1.22;
     }
-    .dir-table-dense .dir-title { font-size: 8.9pt; }
+    .dir-table-dense .dir-title { font-size: 9.8pt; }
     .dir-eq {
       font-family: 'Lora', Georgia, serif;
       font-style: italic;
-      font-size: 8.5pt;
-      color: #475569;
-      margin-top: 2px;
+      font-weight: 500;
+      font-size: 10.0pt;
+      color: var(--navy);
+      margin-top: 2.5px;
       line-height: 1.28;
     }
-    .dir-table-dense .dir-eq { font-size: 8.0pt; }
+    .dir-table-dense .dir-eq { font-size: 8.8pt; }
     .dir-date {
       font-size: 7.8pt;
       font-weight: 800;
@@ -1821,6 +1822,10 @@ async function buildUnitHtml(cfg) {
       break-inside: auto;
       margin-bottom: 8px;
     }
+    .page-spread-verso .block-section:nth-child(2) {
+      break-before: column;
+      -webkit-column-break-before: always;
+    }
     .block-hdr {
       break-after: avoid;
       break-inside: avoid;
@@ -2111,15 +2116,29 @@ async function calibrateAndAuditInBrowser(page) {
       const syn = coverPg.querySelector('.syn-body');
       const heroGrid = coverPg.querySelector('.cover-hero-grid');
       if (tds.length && wrap && ftr) {
+        const dirTitles = Array.from(coverPg.querySelectorAll('.dir-title'));
+        const dirEqs = Array.from(coverPg.querySelectorAll('.dir-eq'));
+        const dirDates = Array.from(coverPg.querySelectorAll('.dir-date'));
+        const dirPgs = Array.from(coverPg.querySelectorAll('.dir-pg'));
         wrap.style.flex = '0 0 auto';
         wrap.style.paddingBottom = '0px';
         let bestCover = null;
-        for (let pad = 2.0; pad <= 25.0; pad += 0.2) {
-          const synPt = Math.min(11.6, 9.0 + (pad - 2.0) * 0.14);
-          const hMm = Math.round(64 + (pad - 2.0) * 2.1);
-          const wideMm = Math.round(44 + (pad - 2.0) * 2.2);
+        for (let step = 0; step <= 60; step++) {
+          const t = step / 60;
+          const pad = 3.0 + t * 8.5;
+          const titlePt = 9.0 + t * 3.5; // up to 12.5pt
+          const eqPt = 8.2 + t * 2.7; // up to 10.9pt
+          const datePt = 7.6 + t * 1.4; // up to 9.0pt
+          const pgPt = 8.4 + t * 1.4; // up to 9.8pt
+          const synPt = 9.2 + t * 2.2; // up to 11.4pt
+          const hMm = Math.round(64 + t * 26);
+          const wideMm = Math.round(46 + t * 26);
           tds.forEach((td) => { td.style.padding = `${pad.toFixed(1)}px 10px`; });
-          if (syn) syn.style.fontSize = synPt.toFixed(2) + 'pt';
+          dirTitles.forEach((el) => { el.style.fontSize = `${titlePt.toFixed(2)}pt`; });
+          dirEqs.forEach((el) => { el.style.fontSize = `${eqPt.toFixed(2)}pt`; });
+          dirDates.forEach((el) => { el.style.fontSize = `${datePt.toFixed(2)}pt`; });
+          dirPgs.forEach((el) => { el.style.fontSize = `${pgPt.toFixed(2)}pt`; });
+          if (syn) syn.style.fontSize = `${synPt.toFixed(2)}pt`;
           if (heroGrid && tds.length <= 24) {
             heroGrid.style.height = hMm + 'mm';
           }
@@ -2127,13 +2146,17 @@ async function calibrateAndAuditInBrowser(page) {
             wideImgWrap.style.height = wideMm + 'mm';
           }
           const clr = ftr.getBoundingClientRect().top - wrap.getBoundingClientRect().bottom;
-          if (coverPg.scrollHeight <= coverPg.clientHeight + 1 && clr >= 40) {
-            bestCover = { pad, synPt, hMm, wideMm };
+          if (coverPg.scrollHeight <= coverPg.clientHeight + 1 && clr >= 24) {
+            bestCover = { pad, titlePt, eqPt, datePt, pgPt, synPt, hMm, wideMm };
           }
         }
-        const applyCover = bestCover || { pad: 2.0, synPt: 9.0, hMm: 64, wideMm: 44 };
+        const applyCover = bestCover || { pad: 3.0, titlePt: 9.0, eqPt: 8.2, datePt: 7.6, pgPt: 8.4, synPt: 9.2, hMm: 64, wideMm: 46 };
         tds.forEach((td) => { td.style.padding = `${applyCover.pad.toFixed(1)}px 10px`; });
-        if (syn) syn.style.fontSize = applyCover.synPt.toFixed(2) + 'pt';
+        dirTitles.forEach((el) => { el.style.fontSize = `${applyCover.titlePt.toFixed(2)}pt`; });
+        dirEqs.forEach((el) => { el.style.fontSize = `${applyCover.eqPt.toFixed(2)}pt`; });
+        dirDates.forEach((el) => { el.style.fontSize = `${applyCover.datePt.toFixed(2)}pt`; });
+        dirPgs.forEach((el) => { el.style.fontSize = `${applyCover.pgPt.toFixed(2)}pt`; });
+        if (syn) syn.style.fontSize = `${applyCover.synPt.toFixed(2)}pt`;
         if (heroGrid && tds.length <= 24) heroGrid.style.height = applyCover.hMm + 'mm';
         if (wideImgWrap) wideImgWrap.style.height = applyCover.wideMm + 'mm';
         wrap.style.flex = '1';

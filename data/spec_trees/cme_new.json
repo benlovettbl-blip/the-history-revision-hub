@@ -1024,7 +1024,8 @@
           "dateFence": "1974–1993",
           "outsideFenceTrap": "Outside 1974–93: 1970 Black September in Jordan and 1995 Oslo II Agreement",
           "linkedLessonIndices": [
-            10
+            10,
+            11
           ],
           "anchors": [
             {
@@ -1065,7 +1066,7 @@
               "recallPrompt": "What were the military and political results of Israel's 1982 invasion of Lebanon?",
               "facts": [
                 "In June 1982, Defence Minister Ariel Sharon launched Operation Peace for Galilee, pushing beyond a 40-kilometre buffer to besiege West Beirut and force Arafat and 14,000 PLO fighters to evacuate to Tunis.",
-                "Following Bachir Gemayel's September 1982 assassination, IDF troops surrounded Beirut's Sabra and Shatila camps while allied Christian Phalangist militiamen slaughtered 800 to 2,000 Palestinian civilians.",
+                "Following Lebanon’s Christian president-elect's September 1982 assassination, IDF troops surrounded Beirut's Sabra and Shatila camps while allied Christian Phalangist militiamen slaughtered 800 to 2,000 Palestinian civilians.",
                 "Mass protests by 400,000 Israelis in Tel Aviv and the independent Kahan Commission forced Sharon's resignation in 1983, while Israel pulled back by 1985 to a southern security zone facing Hezbollah."
               ],
               "examLens": {
@@ -1091,7 +1092,7 @@
               "id": "kt3_2_a3",
               "title": "Occupied Territories and Outbreak of the First Intifada (1987–93)",
               "dateTag": "1987–93",
-              "lessonIndex": 10,
+              "lessonIndex": 11,
               "recallPrompt": "Why did the First Palestinian Intifada break out in December 1987, and what tactics did protesters use?",
               "facts": [
                 "Twenty years of Israeli military occupation, expanding West Bank settlements under Likud, economic stagnation, and lack of civil rights fuelled deep anger in Gaza and the West Bank.",
@@ -1121,7 +1122,7 @@
               "id": "kt3_2_a4",
               "title": "Israel's Iron Fist Response and the Rise of Hamas (1987–93)",
               "dateTag": "1987–93",
-              "lessonIndex": 10,
+              "lessonIndex": 11,
               "recallPrompt": "How did the First Intifada reshape both Israeli military thinking and Palestinian politics between 1987 and 1993?",
               "facts": [
                 "Defence Minister Yitzhak Rabin enforced an \"Iron Fist\" crackdown using live ammunition, tear gas, curfews, mass detentions, and home demolitions, causing moral soul-searching inside Israel.",
@@ -1156,15 +1157,15 @@
           "dateFence": "1988–1995",
           "outsideFenceTrap": "Outside 1988–95: 1978 Camp David Accords and post-1995 Second Intifada",
           "linkedLessonIndices": [
-            10,
-            11
+            11,
+            12
           ],
           "anchors": [
             {
               "id": "kt3_3_a1",
               "title": "Arafat's Renunciation of Terrorism at the UN (December 1988)",
               "dateTag": "Nov–Dec 1988",
-              "lessonIndex": 10,
+              "lessonIndex": 11,
               "recallPrompt": "Why was Yasser Arafat's December 1988 UN speech in Geneva a diplomatic turning point?",
               "facts": [
                 "Meeting in Algiers in November 1988, the Palestinian National Council proclaimed an independent State of Palestine while implicitly accepting a two-state settlement alongside Israel.",
@@ -1194,7 +1195,7 @@
               "id": "kt3_3_a2",
               "title": "End of the Cold War, the 1991 Gulf War and Madrid Conference",
               "dateTag": "1990–91",
-              "lessonIndex": 11,
+              "lessonIndex": 12,
               "recallPrompt": "How did the end of the Cold War and the 1991 Gulf War push Middle Eastern rivals to the negotiating table?",
               "facts": [
                 "The 1991 collapse of the Soviet Union deprived hardline Arab states and the PLO of superpower arms, funding, and UN vetoes, leaving the USA as sole regional arbiter.",
@@ -1224,7 +1225,7 @@
               "id": "kt3_3_a3",
               "title": "Arafat, Rabin, the Oslo Accords (1993) and Palestinian National Authority",
               "dateTag": "1992–94",
-              "lessonIndex": 11,
+              "lessonIndex": 12,
               "recallPrompt": "What did Israel and the PLO agree in the September 1993 Oslo I Accord, and what remained unresolved?",
               "facts": [
                 "Following Labour's June 1992 election victory under Yitzhak Rabin and Shimon Peres, secret back-channel talks hosted by Norwegian diplomats near Oslo drafted the Declaration of Principles.",
@@ -1254,7 +1255,7 @@
               "id": "kt3_3_a4",
               "title": "Israel–Jordan Peace Treaty (1994), Oslo II and Rabin's Assassination (1995)",
               "dateTag": "1994–95",
-              "lessonIndex": 11,
+              "lessonIndex": 12,
               "recallPrompt": "How did diplomacy expand in 1994–95 through Jordan and Oslo II, and why did momentum falter by November 1995?",
               "facts": [
                 "In October 1994, King Hussein and Rabin signed the Israel–Jordan Peace Treaty, settling border and River Jordan water disputes to make Jordan the second Arab nation at peace with Israel.",

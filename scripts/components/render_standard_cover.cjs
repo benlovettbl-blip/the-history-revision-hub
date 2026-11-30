@@ -153,10 +153,13 @@ function renderStandardFrontCover({
     );
     const totalTableRows = allSubtopics.length + totalSpecRows;
     const isVeryDensePlc = (isGcseColdWar || isAmericanWest) && totalSpecChars >= 800;
-    const isDensePlc = totalSpecRows >= 10 || totalTableRows >= 12;
-    const plcRowPad = isVeryDensePlc ? '1.5px 6px' : isDensePlc ? '1.8px 6px' : '2.8px 7px';
-    const plcFont = isVeryDensePlc ? '6.55pt' : isDensePlc ? '6.75pt' : '7.1pt';
-    const plcLh = isVeryDensePlc ? '1.12' : isDensePlc ? '1.14' : '1.20';
+    const isDensePlc = totalSpecRows >= 10 || totalTableRows >= 14;
+    const plcRowPad = isVeryDensePlc ? '1.5px 6px' : isDensePlc ? '2.2px 7px' : '3.5px 9px';
+    const plcFont = isVeryDensePlc ? '6.6pt' : isDensePlc ? '7.8pt' : '9.1pt';
+    const plcLh = isVeryDensePlc ? '1.12' : isDensePlc ? '1.18' : '1.26';
+    const plcSubHeaderFont = isVeryDensePlc ? '6.8pt' : isDensePlc ? '7.5pt' : '8.3pt';
+    const plcHeaderFont = isVeryDensePlc ? '7.1pt' : isDensePlc ? '7.8pt' : '8.5pt';
+    const plcCheckSize = isVeryDensePlc ? '10px' : isDensePlc ? '12px' : '14px';
     const heroHeightMm = heroImage.cmeHeroHeightMm || (isVeryDensePlc ? 60 : isDensePlc ? 64 : 70);
 
     const plcRowsHtml = allSubtopics
@@ -164,7 +167,7 @@ function renderStandardFrontCover({
         const cleanSubTitle = (sub.title || '').replace(/^\d+[\.\s]+/, '').trim();
         const headerRow = `
           <tr style="background: #f1f5f9; border-bottom: 1px solid #cbd5e1; border-top: ${sIdx > 0 ? '1.2px solid #0f172a' : 'none'};">
-            <td colspan="3" style="padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; color: #0f172a;">
+            <td colspan="3" style="padding: 3px 9px; font-family: 'Inter', sans-serif; font-size: ${plcSubHeaderFont}; font-weight: 900; text-transform: uppercase; letter-spacing: 0.45px; color: #0f284e;">
               ${keyTopicNum}.${sIdx + 1} &bull; ${cleanSubTitle}
             </td>
           </tr>`;
@@ -175,11 +178,11 @@ function renderStandardFrontCover({
             <td style="padding: ${plcRowPad}; font-family: 'Inter', sans-serif; font-size: ${plcFont}; line-height: ${plcLh}; color: #0f172a; border-right: 1px solid #cbd5e1;">
               ${item}
             </td>
-            <td style="width: 14mm; text-align: center; vertical-align: middle; border-right: 1px solid #cbd5e1; padding: 1px;">
-              <span style="display: inline-block; width: 10px; height: 10px; border: 1.3px solid #0f172a; border-radius: 1.5px; background: #ffffff;"></span>
+            <td style="width: 15mm; text-align: center; vertical-align: middle; border-right: 1px solid #cbd5e1; padding: 1px;">
+              <span style="display: inline-block; width: ${plcCheckSize}; height: ${plcCheckSize}; border: 1.4px solid #0f284e; border-radius: 2px; background: #ffffff;"></span>
             </td>
-            <td style="width: 14mm; text-align: center; vertical-align: middle; padding: 1px;">
-              <span style="display: inline-block; width: 10px; height: 10px; border: 1.3px solid #0f172a; border-radius: 1.5px; background: #ffffff;"></span>
+            <td style="width: 15mm; text-align: center; vertical-align: middle; padding: 1px;">
+              <span style="display: inline-block; width: ${plcCheckSize}; height: ${plcCheckSize}; border: 1.4px solid #0f284e; border-radius: 2px; background: #ffffff;"></span>
             </td>
           </tr>`,
           )
@@ -399,14 +402,14 @@ function renderStandardFrontCover({
       <div style="border: 1.5px solid #0f172a; border-radius: 4px; overflow: hidden; background: #ffffff; flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <table style="width: 100%; height: 100%; border-collapse: collapse;">
           <thead>
-            <tr style="background: #0f172a; color: #ffffff; border-bottom: 1.5px solid #0f172a;">
-              <th style="padding: 3px 7px; text-align: left; font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; border-right: 1px solid #334155;">
+            <tr style="background: #0f284e; color: #ffffff; border-bottom: 1.5px solid #0f284e;">
+              <th style="padding: 4px 9px; text-align: left; font-family: 'Inter', sans-serif; font-size: ${plcHeaderFont}; font-weight: 900; text-transform: uppercase; letter-spacing: 0.45px; border-right: 1px solid #334155;">
                 Pearson Edexcel (1HI0) Topic Checklist &bull; Key Topic ${keyTopicNum}
               </th>
-              <th style="width: 14mm; padding: 3px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">
+              <th style="width: 15mm; padding: 4px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">
                 Taught
               </th>
-              <th style="width: 14mm; padding: 3px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; text-transform: uppercase;">
+              <th style="width: 15mm; padding: 4px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">
                 Revised
               </th>
             </tr>
@@ -1209,11 +1212,11 @@ function renderStandardBackCover({
   if (isCME || isEEE || isGcseColdWar || isAmericanWest) {
     const commentLineHeightMm = enquiries.length <= 3 ? '7.4' : '6.3';
     const q1ColHeader = isEEE
-      ? `Q1<span style="font-size: 5.7pt; color: #cbd5e1;">(/2)</span>`
-      : `Q1<span style="font-size: 5.7pt; color: #cbd5e1;">(/4)</span>`;
+      ? `Q1<span style="font-size: 5.9pt; color: #fde68a;">(/2)</span>`
+      : `Q1<span style="font-size: 5.9pt; color: #fde68a;">(/4)</span>`;
     const extColHeader = isEEE
-      ? `Q2 / Q3<span style="font-size: 5.7pt; color: #cbd5e1;">(/12&bull;16)</span>`
-      : `Q2 / Q3<span style="font-size: 5.7pt; color: #cbd5e1;">(/8)</span>`;
+      ? `Q2 / Q3<span style="font-size: 5.9pt; color: #fde68a;">(/12&bull;16)</span>`
+      : `Q2 / Q3<span style="font-size: 5.9pt; color: #fde68a;">(/8)</span>`;
     const q1RowLabel = isEEE ? 'Q1 Feat' : 'Q1 Conseq';
     const defaultQ1Marks = isEEE ? 2 : 4;
     const defaultExtMarks = isEEE ? 12 : 8;
@@ -1236,39 +1239,39 @@ function renderStandardBackCover({
           const wCol3Label = enq.wCol3Label || (isEEE ? '4&times;Q1' : 'Drill 2');
           const wCol3Marks = enq.wCol3Marks || (isEEE ? 8 : 4);
           return `
-            <div style="display: grid; grid-template-columns: 22mm 1fr 19mm 18mm 22mm; flex: 1; min-height: 0; ${rowBorder} background: #f8fafc;">
-              <div style="padding: 3px 3px; border-right: 1.4px solid #000000; display: flex; align-items: center; justify-content: center; text-align: center;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; text-transform: uppercase; color: #0f172a; line-height: 1.15;">
-                  Revision<br>Spread<br><span style="font-size: 6.0pt; color: #475569;">${enq.pages || 'pp. 12–13'}</span>
+            <div style="display: grid; grid-template-columns: 26mm 1fr 18mm 17mm 21mm; flex: 1; min-height: 0; ${rowBorder} background: #ffffff;">
+              <div style="padding: 4px 3px; border-right: 1.4px solid #000000; display: flex; align-items: center; justify-content: center; text-align: center;">
+                <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; color: #000000; line-height: 1.2;">
+                  Revision<br>Spread<br><span style="font-size: 6.4pt; color: #000000;">${enq.pages || 'pp. 12–13'}</span>
                 </div>
               </div>
               <div style="padding: 4px 7px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; min-height: 0; overflow: hidden;">
                 <div style="flex-shrink: 0;">
-                  <div style="font-family: 'Inter', sans-serif; font-weight: 900; color: #000000; font-size: 8.2pt; line-height: 1.18;">
+                  <div style="font-family: 'Inter', sans-serif; font-weight: 900; color: #000000; font-size: 8.4pt; line-height: 1.18;">
                     ${enq.code ? `${enq.code}: ` : ''}${enq.title}
                   </div>
-                  <div style="font-family: 'Georgia', serif; font-size: 6.8pt; color: #334155; font-style: italic; margin-top: 1px; line-height: 1.15;">
+                  <div style="font-family: 'Georgia', serif; font-size: 7.0pt; color: #000000; font-style: italic; margin-top: 1px; line-height: 1.16;">
                     ${enq.enquiryQuestion || (isEEE ? '8-event chronological order, 4-row cause-to-consequence matrix &amp; four 2-mark Q1 feature drills.' : 'Chronological sequencing, cause-to-consequence matrix &amp; two 4-mark consequence drills.')}
                   </div>
                 </div>
                 <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin-top: 3px;">
-                  <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.3px; color: #334155; flex-shrink: 0; line-height: 1.1;">
+                  <div style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; color: #000000; flex-shrink: 0; line-height: 1.1;">
                     Teacher Comments:
                   </div>
                   <div data-auto-lines data-line-height="${commentLineHeightMm}" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-evenly;"></div>
                 </div>
               </div>
               <div style="padding: 3px 2px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
-                <div style="font-size: 6.0pt; font-weight: 800; text-transform: uppercase; color: #475569; margin-bottom: 1.5px;">${wCol1Label}</div>
-                <span style="font-size: 8.6pt; font-weight: 900;"><span style="display: inline-block; border-bottom: 1.3px solid #000; width: 9mm; margin-right: 2px;">&nbsp;</span><strong>/ ${wCol1Marks}</strong></span>
+                <div style="font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${wCol1Label}</div>
+                <span style="font-size: 8.6pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 8.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${wCol1Marks}</strong></span>
               </div>
               <div style="padding: 3px 2px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
-                <div style="font-size: 6.0pt; font-weight: 800; text-transform: uppercase; color: #475569; margin-bottom: 1.5px;">${wCol2Label}</div>
-                <span style="font-size: 8.6pt; font-weight: 900;"><span style="display: inline-block; border-bottom: 1.3px solid #000; width: 8mm; margin-right: 2px;">&nbsp;</span><strong>/ ${wCol2Marks}</strong></span>
+                <div style="font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${wCol2Label}</div>
+                <span style="font-size: 8.6pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 7.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${wCol2Marks}</strong></span>
               </div>
               <div style="padding: 3px 2px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
-                <div style="font-size: 6.0pt; font-weight: 800; text-transform: uppercase; color: #475569; margin-bottom: 1.5px;">${wCol3Label}</div>
-                <span style="font-size: 8.6pt; font-weight: 900;"><span style="display: inline-block; border-bottom: 1.3px solid #000; width: 8mm; margin-right: 2px;">&nbsp;</span><strong>/ ${wCol3Marks}</strong></span>
+                <div style="font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${wCol3Label}</div>
+                <span style="font-size: 8.6pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 7.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${wCol3Marks}</strong></span>
               </div>
             </div>`;
         }
@@ -1278,45 +1281,47 @@ function renderStandardBackCover({
           : (enq.extType === 'Q2' ? 'Q2 Narr' : 'Q3 Imp');
 
         return `
-            <div style="display: grid; grid-template-columns: 22mm 1fr 19mm 18mm 22mm; flex: 1; min-height: 0; ${rowBorder} background: #ffffff;">
-              <!-- Col 1: HW Set/Due + 13.5mm Lesson QR -->
-              <div style="padding: 3px 2px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2.5px;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900; color: #000000; white-space: nowrap;">
-                  SET: <span style="display: inline-block; border-bottom: 1.2px solid #000000; width: 11.5mm;">&nbsp;</span>
+            <div style="display: grid; grid-template-columns: 26mm 1fr 18mm 17mm 21mm; flex: 1; min-height: 0; ${rowBorder} background: #ffffff;">
+              <!-- Col 1: HW Set/Due (Generous Top Headroom for Writing Dates) + 12.5mm Parent Quiz QR -->
+              <div style="padding: 15px 3px 6px 3px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: space-between; align-items: center;">
+                <div style="width: 100%; font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; color: #000000; display: flex; align-items: baseline; gap: 2px;">
+                  <span>SET:</span>
+                  <span style="flex: 1; border-bottom: 1.2px solid #000000; height: 10px;">&nbsp;</span>
                 </div>
-                <div style="width: 13.5mm; height: 13.5mm; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                  ${qrSvg}
+                <div style="display: flex; flex-direction: column; align-items: center; margin: 3px 0; flex-shrink: 0;">
+                  <div style="width: 12.5mm; height: 12.5mm; display: flex; align-items: center; justify-content: center;">
+                    ${qrSvg}
+                  </div>
+                  <span style="font-family: 'Inter', sans-serif; font-size: 5.2pt; font-weight: 900; color: #000000; text-transform: uppercase; letter-spacing: 0.2px; margin-top: 1.5px;">20-Q Quiz</span>
                 </div>
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900; color: #000000; white-space: nowrap;">
-                  DUE: <span style="display: inline-block; border-bottom: 1.2px solid #000000; width: 11.5mm;">&nbsp;</span>
+                <div style="width: 100%; font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; color: #000000; display: flex; align-items: baseline; gap: 2px;">
+                  <span>DUE:</span>
+                  <span style="flex: 1; border-bottom: 1.2px solid #000000; height: 10px;">&nbsp;</span>
                 </div>
               </div>
 
-              <!-- Col 2: Top Lesson Focus + Homework/Parent Sign-Off, with Teacher Comment Lines Underneath -->
+              <!-- Col 2: Top Lesson Focus + Parent 20-Question Quiz Sign-Off, with Teacher Comment Lines Underneath -->
               <div style="padding: 4px 7px 4px 7px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; min-height: 0; overflow: hidden;">
                 <div style="flex-shrink: 0;">
                   <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px;">
-                    <span style="font-family: 'Inter', sans-serif; font-weight: 900; color: #000000; font-size: 8.3pt; line-height: 1.16;">
+                    <span style="font-family: 'Inter', sans-serif; font-weight: 900; color: #000000; font-size: 8.5pt; line-height: 1.16;">
                       ${enq.code || `KT${keyTopicNum}.${enq.num}`}: ${enq.title}
                     </span>
-                    ${enq.pages ? `<span style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800; color: #334155; background: #f1f5f9; border: 0.8px solid #cbd5e1; padding: 0.5px 4px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">${enq.pages}</span>` : ''}
+                    ${enq.pages ? `<span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; color: #000000; background: #eff6ff; border: 1px solid #0f284e; padding: 0.5px 4.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">${enq.pages}</span>` : ''}
                   </div>
-                  ${enq.enquiryQuestion ? `<div style="font-family: 'Georgia', serif; font-size: 6.8pt; color: #334155; font-style: italic; margin-top: 1px; line-height: 1.14;">&ldquo;${enq.enquiryQuestion}&rdquo;</div>` : ''}
+                  ${enq.enquiryQuestion ? `<div style="font-family: 'Georgia', serif; font-size: 7.0pt; color: #000000; font-style: italic; margin-top: 1px; line-height: 1.15;">&ldquo;${enq.enquiryQuestion}&rdquo;</div>` : ''}
                 </div>
 
-                <div style="border-top: 1px dashed #94a3b8; border-bottom: 1px dashed #94a3b8; padding: 2px 0 2.5px 0; margin-top: 2px; display: flex; flex-direction: column; gap: 2px; flex-shrink: 0;">
-                  <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000;">
-                    <span><span style="font-size: 8.0pt;">&#9633;</span> Audio / Textbook Read</span>
-                    <span>Online Quiz: <span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 10mm; margin: 0 2px;">&nbsp;</span><strong>/ 10</strong></span>
-                  </div>
-                  <div style="display: flex; align-items: baseline; font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; color: #000000;">
-                    <span style="white-space: nowrap; margin-right: 5px;">Parent / Carer Sign:</span>
+                <div style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; padding: 3px 0; margin-top: 2.5px; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-shrink: 0; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; color: #000000;">
+                  <span style="white-space: nowrap;">Parent Quiz Score: <span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 9mm; margin: 0 2px;">&nbsp;</span><strong>/ 20</strong></span>
+                  <div style="flex: 1; display: flex; align-items: baseline; gap: 4px; min-width: 0;">
+                    <span style="white-space: nowrap;">Parent / Carer Sign:</span>
                     <div style="flex: 1; border-bottom: 1.3px solid #000000; height: 11px;"></div>
                   </div>
                 </div>
 
                 <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin-top: 2.5px;">
-                  <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.3px; color: #334155; flex-shrink: 0; line-height: 1.1;">
+                  <div style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; color: #000000; flex-shrink: 0; line-height: 1.1;">
                     Teacher Comments:
                   </div>
                   <div data-auto-lines data-line-height="${commentLineHeightMm}" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-evenly;"></div>
@@ -1325,20 +1330,20 @@ function renderStandardBackCover({
 
               <!-- Col 3: Do Now Starter -->
               <div style="padding: 3px 2px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-transform: uppercase; color: #475569; margin-bottom: 2px;">Do Now</div>
-                <span style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900;"><span style="display: inline-block; border-bottom: 1.3px solid #000; width: 9mm; margin-right: 2px;">&nbsp;</span><strong>/ ${enq.doNowMarks || 10}</strong></span>
+                <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">Do Now</div>
+                <span style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 8.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${enq.doNowMarks || 10}</strong></span>
               </div>
 
               <!-- Col 4: Q1 -->
               <div style="padding: 3px 2px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-transform: uppercase; color: #475569; margin-bottom: 2px;">${q1RowLabel}</div>
-                <span style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900;"><span style="display: inline-block; border-bottom: 1.3px solid #000; width: 8mm; margin-right: 2px;">&nbsp;</span><strong>/ ${enq.q1aMarks || defaultQ1Marks}</strong></span>
+                <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${q1RowLabel}</div>
+                <span style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 7.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${enq.q1aMarks || defaultQ1Marks}</strong></span>
               </div>
 
               <!-- Col 5: Q2 / Q3 -->
               <div style="padding: 3px 2px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-transform: uppercase; color: #0f172a; margin-bottom: 2px;">${enq.extLabel || fallbackExtLabel}</div>
-                <span style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900;"><span style="display: inline-block; border-bottom: 1.3px solid #000; width: 8.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${enq.extMarks || defaultExtMarks}</strong></span>
+                <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${enq.extLabel || fallbackExtLabel}</div>
+                <span style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 8mm; margin-right: 2px;">&nbsp;</span><strong>/ ${enq.extMarks || defaultExtMarks}</strong></span>
               </div>
             </div>`;
       })
@@ -1356,54 +1361,54 @@ function renderStandardBackCover({
 
     return `
   <!-- ====================================================================
-       PAGE ${totalPageCount}: OUTSIDE BACK COVER (Marking, Homework QR & Parent Record)
+       PAGE ${totalPageCount}: OUTSIDE BACK COVER (Marking, Homework QR & Parent Quiz Record)
        ==================================================================== -->
   <div class="page page-container verso-page" id="page-${totalPageCount}" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; gap: 3px;">
 
       <!-- 1. Top Neutral Department Header -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px;" data-department-name="The History Department">
+      <div style="border-bottom: 2px solid #0f284e; padding-bottom: 2px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 10.6pt; font-weight: 900; letter-spacing: 1.6px; text-transform: uppercase; color: #000000;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; color: #000000;">
-            Key Topic ${keyTopicNum} &bull; Marking, Homework &amp; Parent Record
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; color: #0f284e;">
+            Key Topic ${keyTopicNum} &bull; Marking, Parent Quiz &amp; Homework Record
           </span>
         </div>
       </div>
 
       <!-- 2. Pupil Name, Target Grade & Cold Mini-Mock Headline Bar -->
-      <div style="border: 1.5px solid #000000; border-radius: 3px; padding: 4px 8px; background: #ffffff; display: grid; grid-template-columns: 1.75fr 0.65fr 0.85fr 1.55fr; gap: 8px; align-items: center; flex-shrink: 0;">
+      <div style="border: 1.5px solid #0f284e; border-radius: 3px; padding: 4px 8px; background: #ffffff; display: grid; grid-template-columns: 1.75fr 0.65fr 0.85fr 1.55fr; gap: 8px; align-items: center; flex-shrink: 0;">
         <div style="display: flex; align-items: baseline; gap: 5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">Name:</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">Name:</span>
           <div style="border-bottom: 1.3px solid #000000; flex: 1; height: 13px;"></div>
         </div>
         <div style="display: flex; align-items: baseline; gap: 4px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">Class:</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">Class:</span>
           <div style="border-bottom: 1.3px solid #000000; flex: 1; height: 13px;"></div>
         </div>
         <div style="display: flex; align-items: center; justify-content: center; gap: 4px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; text-transform: uppercase;">Target:</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; text-transform: uppercase; color: #000000;">Target:</span>
           <div style="border: 1.4px solid #000000; border-radius: 2px; width: 24px; height: 18px;"></div>
         </div>
-        <div style="background: #f8fafc; border: 1.4px solid #000000; border-radius: 2.5px; padding: 2px 6px; display: flex; align-items: center; justify-content: space-between; gap: 5px;">
+        <div style="background: #eff6ff; border: 1.4px solid #0f284e; border-radius: 2.5px; padding: 2px 6px; display: flex; align-items: center; justify-content: space-between; gap: 5px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; color: #000000; white-space: nowrap;">Mini-Mock (pp. ${totalPageCount - 2}–${totalPageCount - 1}):</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; white-space: nowrap;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 8mm; margin-right: 2px;">&nbsp;</span>/ 16</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; white-space: nowrap;">Gr: <span style="display: inline-block; border: 1.2px solid #000000; width: 18px; height: 15px; vertical-align: middle; background: #ffffff;"></span></span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 8mm; margin-right: 2px;">&nbsp;</span>/ 16</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; color: #000000; white-space: nowrap;">Gr: <span style="display: inline-block; border: 1.2px solid #000000; width: 18px; height: 15px; vertical-align: middle; background: #ffffff;"></span></span>
         </div>
       </div>
 
-      <!-- 3. Per-Lesson Homework QR, Parent Sign-Off, Teacher Comments & Exam Practice Marking Grid -->
-      <div style="border: 1.5px solid #000000; border-radius: 3px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column; font-family: 'Inter', sans-serif;">
+      <!-- 3. Per-Lesson Homework QR, Parent 20-Q Quiz Sign-Off, Teacher Comments & Exam Practice Marking Grid -->
+      <div style="border: 1.5px solid #0f284e; border-radius: 3px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column; font-family: 'Inter', sans-serif;">
         <!-- Grid Header -->
-        <div style="display: grid; grid-template-columns: 22mm 1fr 19mm 18mm 22mm; border-bottom: 1.5px solid #000000; background: #0f172a; color: #ffffff; flex-shrink: 0;">
-          <div style="padding: 3.5px 2px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">HW &amp; QR</div>
-          <div style="padding: 3.5px 7px; border-right: 1px solid #334155;">
-            <div style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; line-height: 1.12;">Lesson Focus, Homework Sign-Off &amp; Teacher Comments</div>
-            <div style="font-size: 5.7pt; font-weight: 600; color: #cbd5e1; line-height: 1.1;">Scan QR for lesson audio &amp; 10-question recall quiz &bull; Parent/Carer signs when complete</div>
+        <div style="display: grid; grid-template-columns: 26mm 1fr 18mm 17mm 21mm; border-bottom: 1.5px solid #0f284e; background: #0f284e; color: #ffffff; flex-shrink: 0;">
+          <div style="padding: 4px 2px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">HW &amp; Quiz QR</div>
+          <div style="padding: 4px 7px; border-right: 1px solid rgba(255,255,255,0.25);">
+            <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; line-height: 1.14;">Lesson Focus, Parent 20-Question Quiz &amp; Teacher Comments</div>
+            <div style="font-size: 6.0pt; font-weight: 700; color: #fde68a; line-height: 1.15; margin-top: 1px;">Parents / Carers: Point your phone camera at the QR code to quiz your child (20 questions: this lesson + prior topics), record their score &amp; sign.</div>
           </div>
-          <div style="padding: 3.5px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">Do Now<span style="font-size: 5.7pt; color: #cbd5e1;">(/10)</span></div>
-          <div style="padding: 3.5px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">${q1ColHeader}</div>
-          <div style="padding: 3.5px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.7pt; font-weight: 900; text-transform: uppercase;">${extColHeader}</div>
+          <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Do Now<span style="font-size: 5.9pt; color: #fde68a;">(/10)</span></div>
+          <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">${q1ColHeader}</div>
+          <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase;">${extColHeader}</div>
         </div>
         <!-- Grid Body -->
         <div style="display: flex; flex-direction: column; flex: 1; min-height: 0;">

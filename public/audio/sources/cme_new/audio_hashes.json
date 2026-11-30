@@ -35,6 +35,34 @@
       "voiceKey": "female_historian",
       "badge": "UN Security Council Resolution 2…",
       "updatedAt": "2026-11-23T23:08:54.246Z"
+    },
+    "lesson_10_sD": {
+      "hash": "1e3cbd6a2e2dd59b",
+      "bytes": 139148,
+      "voiceKey": "female_historian",
+      "badge": "Official Inquiry Into the Sabra…",
+      "updatedAt": "2026-11-30T18:45:44.940Z"
+    },
+    "lesson_11_sB": {
+      "hash": "88a1947d67c0c7aa",
+      "bytes": 142316,
+      "voiceKey": "female_historian",
+      "badge": "Underground UNLU Leaflet Calling…",
+      "updatedAt": "2026-11-30T18:45:45.576Z"
+    },
+    "lesson_10_sA": {
+      "hash": "8c49d48af4e125bd",
+      "bytes": 109196,
+      "voiceKey": "male_historian",
+      "badge": "Yasser Arafat’s Speech to the UN…",
+      "updatedAt": "2026-11-30T18:45:53.563Z"
+    },
+    "lesson_11_sE": {
+      "hash": "3c1c05f66918d2e8",
+      "bytes": 122636,
+      "voiceKey": "male_historian",
+      "badge": "Yasser Arafat’s UN Statement Ren…",
+      "updatedAt": "2026-11-30T18:45:54.897Z"
     }
   }
 }

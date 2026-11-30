@@ -3316,10 +3316,10 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A3,
     },
     quickStoryPack: {
-      title: 'Conflict in the Middle East Guided Quick Story Pack (16p)',
+      title: 'Conflict in the Middle East Guided Quick Story Pack (20p)',
       label: 'Guided Quick Story Pack',
-      pages: '16 Pages',
-      desc: 'Saddle-stitch Listen & Fill-In revision pack across all 12 lessons with bare-bones word diagrams, first-letter blanks, Answer Key & 3-Step Checklist.',
+      pages: '20 Pages',
+      desc: 'Saddle-stitch Listen & Fill-In revision pack across all 13 lessons with bare-bones word diagrams, first-letter blanks, Answer Key & 3-Step Checklist.',
       htmlUrl: '/pdfs/cme_new/cme_new_Guided_Quick_Story_Pack.pdf',
       pdfUrl: '/pdfs/cme_new/cme_new_Guided_Quick_Story_Pack.pdf',
       downloadName: 'GCSE_Middle_East_Guided_Quick_Story_Pack.pdf',

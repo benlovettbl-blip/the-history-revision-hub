@@ -2839,6 +2839,74 @@ export function renderLesson(lesson) {
           t.addEventListener('click', () => setEra(Number(t.getAttribute('data-cw-era'))));
         });
         setEra(typeof cwBlock.default_index === 'number' ? cwBlock.default_index : eras.length - 1);
+      } else if (wType === 'stepper_cards') {
+        const steps = Array.isArray(cwBlock.steps) ? cwBlock.steps : [];
+        if (!steps.length) return;
+        const cards = rootEl.querySelectorAll('[data-sc-card]');
+        const pills = rootEl.querySelectorAll('[data-sc-pill]');
+        const showAllBtn = rootEl.querySelector('[data-sc-show-all]');
+        const navBar = rootEl.querySelector('[data-sc-nav]');
+        const prevBtn = rootEl.querySelector('[data-sc-prev]');
+        const nextBtn = rootEl.querySelector('[data-sc-next]');
+        let curIdx = typeof cwBlock.default_index === 'number' ? cwBlock.default_index : 0;
+        let showAll = false;
+
+        const syncCards = () => {
+          cards.forEach((c, ci) => {
+            c.style.display = showAll || ci === curIdx ? 'block' : 'none';
+            const hint = c.querySelector('.sc-tap-hint');
+            if (hint) hint.style.display = showAll ? 'none' : 'inline';
+            c.style.cursor = showAll ? 'default' : 'pointer';
+          });
+          pills.forEach((p, pi) => {
+            const active = !showAll && pi === curIdx;
+            p.style.background = active ? '#ea580c' : '#ffffff';
+            p.style.color = active ? '#ffffff' : '#334155';
+            p.style.borderColor = active ? '#ea580c' : '#cbd5e1';
+          });
+          if (navBar) navBar.style.display = showAll ? 'none' : 'flex';
+          if (showAllBtn) {
+            showAllBtn.textContent = showAll ? 'Single Step View' : `Show All (${steps.length})`;
+            showAllBtn.style.background = showAll ? '#0f172a' : '#f8fafc';
+            showAllBtn.style.color = showAll ? '#ffffff' : '#0f172a';
+          }
+        };
+
+        cards.forEach((c) => {
+          c.addEventListener('click', () => {
+            if (showAll) return;
+            curIdx = (curIdx + 1) % steps.length;
+            syncCards();
+          });
+        });
+        pills.forEach((p) => {
+          p.addEventListener('click', () => {
+            showAll = false;
+            curIdx = Number(p.getAttribute('data-sc-pill')) || 0;
+            syncCards();
+          });
+        });
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => {
+            showAll = false;
+            curIdx = (curIdx - 1 + steps.length) % steps.length;
+            syncCards();
+          });
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => {
+            showAll = false;
+            curIdx = (curIdx + 1) % steps.length;
+            syncCards();
+          });
+        }
+        if (showAllBtn) {
+          showAllBtn.addEventListener('click', () => {
+            showAll = !showAll;
+            syncCards();
+          });
+        }
+        syncCards();
       } else if (wType === 'causal_stepper' || Array.isArray(cwBlock.steps)) {
         const steps = Array.isArray(cwBlock.steps) ? cwBlock.steps : [];
         if (!steps.length) return;
@@ -3154,14 +3222,79 @@ export function renderLesson(lesson) {
     const renderConceptWidgetHTML = (cwBlock, sIndex) => {
       if (!cwBlock || typeof cwBlock !== 'object') return '';
       const cwId = `concept-widget-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${sIndex}`;
-      const eyebrow = cwBlock.eyebrow || 'Interactive Concept Diagram';
+      const eyebrow = cwBlock.eyebrow || 'Historical Mechanism';
 
       window.postRenderHooks.push(() => {
         const el = document.getElementById(cwId);
         if (el) {
-          bindConceptWidgetInstance(el, cwBlock, true);
+          bindConceptWidgetInstance(el, cwBlock, cwBlock.type !== 'stepper_cards');
         }
       });
+
+      if (cwBlock.type === 'stepper_cards') {
+        const steps = Array.isArray(cwBlock.steps) ? cwBlock.steps : [];
+        const total = steps.length;
+        return `
+          <div id="${cwId}" style="background:#ffffff;border:1.5px solid #cbd5e1;border-radius:14px;padding:15px 16px;box-shadow:0 4px 12px rgba(15,23,42,0.05);">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+              <span style="font-size:0.73rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:#9a3412;">
+                <i class="fa-solid fa-layer-group"></i> ${escHtmlSafe(eyebrow)}
+              </span>
+              <button type="button" class="no-print" data-sc-show-all="1" style="background:#f8fafc;border:1px solid #94a3b8;color:#0f172a;border-radius:7px;padding:4px 10px;font-size:0.75rem;font-weight:800;cursor:pointer;">
+                Show All (${total})
+              </button>
+            </div>
+            ${cwBlock.title ? `<div style="font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;font-weight:800;color:#0f172a;margin-bottom:10px;line-height:1.3;">${escHtmlSafe(cwBlock.title)}</div>` : ''}
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              ${steps
+                .map(
+                  (st, idx) => `
+                <div data-sc-card="${idx}" style="display:${idx === 0 ? 'block' : 'none'};background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);border:1.5px solid #fed7aa;border-left:5px solid #ea580c;border-radius:11px;padding:15px 17px;cursor:pointer;transition:border-color 0.15s ease;">
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+                    <span style="background:#ffedd5;color:#9a3412;font-size:0.72rem;font-weight:800;padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">
+                      Step ${idx + 1} of ${total}${st.kicker || st.date ? ` &bull; ${escHtmlSafe(st.kicker || st.date)}` : ''}
+                    </span>
+                    <span class="sc-tap-hint no-print" style="font-size:0.72rem;color:#64748b;font-weight:700;">Tap card for next &#9656;</span>
+                  </div>
+                  <div style="font-size:1.02rem;font-weight:800;color:#0f172a;margin-bottom:6px;line-height:1.35;">
+                    ${escHtmlSafe(st.heading || st.title || '')}
+                  </div>
+                  <p style="margin:0;font-size:0.95rem;line-height:1.6;color:#1e293b;">
+                    ${escHtmlSafe(st.body || st.prose || st.summary || '')}
+                  </p>
+                  ${
+                    st.so_what
+                      ? `<div style="margin-top:9px;padding:7px 10px;background:#fff7ed;border-left:3px solid #c2410c;border-radius:6px;font-size:0.86rem;line-height:1.45;color:#7c2d12;"><strong style="text-transform:uppercase;font-size:0.71rem;letter-spacing:0.04em;color:#9a3412;margin-right:4px;">&#10132; Why it mattered:</strong>${escHtmlSafe(st.so_what)}</div>`
+                      : ''
+                  }
+                </div>
+              `,
+                )
+                .join('')}
+            </div>
+            <div class="no-print" data-sc-nav="1" style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px;padding-top:9px;border-top:1px solid #f1f5f9;">
+              <button type="button" data-sc-prev="1" style="background:#f8fafc;border:1px solid #cbd5e1;color:#334155;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
+                &#9664; Prev
+              </button>
+              <div style="display:flex;gap:6px;align-items:center;">
+                ${steps
+                  .map(
+                    (_, idx) => `
+                  <button type="button" data-sc-pill="${idx}" style="width:28px;height:28px;border-radius:999px;border:1.5px solid ${idx === 0 ? '#ea580c' : '#cbd5e1'};background:${idx === 0 ? '#ea580c' : '#ffffff'};color:${idx === 0 ? '#ffffff' : '#334155'};font-size:0.78rem;font-weight:800;cursor:pointer;">
+                    ${idx + 1}
+                  </button>
+                `,
+                  )
+                  .join('')}
+              </div>
+              <button type="button" data-sc-next="1" style="background:#9a3412;border:1px solid #9a3412;color:#ffffff;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
+                Next &#9654;
+              </button>
+            </div>
+            ${cwBlock.caption ? `<div style="margin-top:9px;font-size:0.86rem;line-height:1.48;color:#475569;">${escHtmlSafe(cwBlock.caption)}</div>` : ''}
+          </div>
+        `;
+      }
 
       return `
         <div class="concept-widget-card" id="${cwId}">

@@ -516,7 +516,107 @@ export const unitSynopses = {
 };
 
 /**
- * Renders the Unit Synopsis card component
+ * Crisp, uniform 2-sentence desktop/mobile Home-tab hooks (30–45 words) for every KS3 & GCSE unit.
+ * Preserves the full literary `synopsis` above for print textbooks and teacher guides while keeping
+ * every unit Home tab concise, scannable, and visually uniform.
+ */
+export const UNIT_HOME_HOOKS = {
+  // === KEY STAGE 3 ===
+  medieval_england:
+    'Follow England’s violent transformation from the 1066 Norman Conquest through feudalism, castles, and royal clashes with the Church. Track how Magna Carta, the Black Death, and the Peasants’ Revolt challenged unchecked power.',
+  water_and_sanitation:
+    'Trace two thousand years of Britain’s battle against filth and waterborne disease, from Roman aqueducts to medieval lead conduits. Discover how John Snow and Joseph Bazalgette defeated cholera and rebuilt London from the sewers up.',
+  monarchy_religion_power:
+    'Explore how Henry VIII’s Break with Rome, the Spanish Armada, and the Gunpowder Plot plunged Britain into religious conflict. Follow Charles I’s clash with Parliament through civil war, regicide, and the 1689 Bill of Rights.',
+  first_british_empire:
+    'Investigate how chartered trade monopolies seized power in Mughal Bengal while Britain built an Atlantic plantation empire on chattel slavery. Follow fierce resistance from Queen Nanny, Haiti, and Sam Sharpe through to 1838 emancipation.',
+  industrialisation_and_empire:
+    'Discover how steam power, coal, and cotton mills turned Britain into the “Workshop of the World” at a steep human cost. Follow ordinary workers—from Peterloo to the Chartists—fighting for rights and the vote.',
+  second_british_empire:
+    'Examine how ironclad naval power and industrial wealth enabled Britain to govern a quarter of humanity across India and Africa. Weigh imperial claims of a “civilising mission” against rebellion, partition, and Dadabhai Naoroji’s drain-of-wealth critique.',
+  australia:
+    'Look beyond the colonial myth of terra nullius to explore 65,000 years of First Nations custodianship before the 1788 First Fleet. Trace convict transportation, Frontier Wars resistance, the Eureka Stockade, and 1901 Federation.',
+  great_war:
+    'Trace how German unification, imperial rivalry, the Dreadnought arms race, and rival alliances turned Europe into a powder keg. Follow the thirty-day July Crisis after Sarajevo that pulled the continent into total war.',
+  great_war_part2:
+    'Follow the Great War from 1914 enlistment to industrial trench warfare on the Western Front and the Somme. Examine the global sacrifice of Empire troops, life on the Home Front, and the bitter 1919 peace at Versailles.',
+  the_shoah:
+    'Begin with vibrant pre-war European Jewish life before tracing how Nazi racial laws stripped citizens of rights and led to industrial mass murder. Confront the Warsaw Ghetto, Auschwitz-Birkenau, armed resistance, rescue, and post-war justice.',
+  cold_war:
+    'Track the forty-five-year ideological standoff between the USA and USSR, from the Berlin Airlift and proxy wars to the Cuban Missile Crisis. Discover how deterrence, the Berlin Wall, and Gorbachev’s reforms ended the Cold War.',
+  post_war_britain:
+    'Explore how post-war Britain built the NHS, welcomed the Empire Windrush generation, and dismantled its global empire. Trace 1960s youth culture, Thatcher’s economic shake-up, and grassroots struggles for civil rights and equality.',
+
+  // === GCSE (EDEXCEL, AQA, OCR) ===
+  crime_punishment:
+    'Trace a thousand years of British justice from Anglo-Saxon wergild and trial by ordeal to Robert Peel’s police, Pentonville, and DNA profiling. Includes a street-level Historic Environment study of Victorian Whitechapel (c1870–c1900).',
+  edexcel_medicine:
+    'Follow a thousand-year struggle from medieval humoral theory and Renaissance anatomy to germ theory, penicillin, and DNA. Includes a frontline Historic Environment investigation into surgery and evacuation on the Western Front.',
+  weimar_nazi_germany:
+    'Trace Germany’s fragile Weimar democracy from Versailles and hyperinflation through its Golden Age to the 1929 Depression. Examine how Hitler dismantled democracy and reshaped German life through terror, propaganda, and conformity.',
+  eee:
+    'Follow Elizabeth I’s thirty-year battle to secure her throne against religious division, financial strain, and Catholic plots around Mary Queen of Scots. Trace Walsingham’s spies, English privateers, and the 1588 defeat of the Spanish Armada.',
+  aqa_germany:
+    'Trace fifty-five years of German upheaval from Kaiser Wilhelm II’s empire through World War One and the Weimar Republic. Examine how Depression brought Hitler to power and how terror, propaganda, war, and resistance shaped life under Nazi rule.',
+  aqa_conflict_interwar:
+    'Explore the twenty-one years between the 1918 Armistice and the outbreak of World War Two. Test the Treaty of Versailles, the League of Nations’ 1930s collapse, Hitler’s aggressive foreign policy, appeasement, and the Nazi-Soviet Pact.',
+  migrants_britain:
+    'Trace twelve centuries of migration shaping Britain’s cities, economy, and identity—from Viking York and Huguenot Spitalfields to Irish Liverpool and Bristol’s Bus Boycott. Includes a Historic Environment study of post-war Notting Hill (c1948–c1970).',
+  henry_viii_ministers:
+    'Investigate how Henry VIII and two common-born chief ministers—Cardinal Wolsey and Thomas Cromwell—rebuilt the English state. Track the Great Matter, the Break with Rome, the Dissolution of the Monasteries, and the Pilgrimage of Grace.',
+  anglo_saxon_norman:
+    'Follow England’s transformation from Edward the Confessor’s wealthy shires to William the Conqueror’s castle-studded feudal kingdom. Examine 1066, the Harrying of the North, Norman Church reform, the Domesday Book, and the 1088 crisis.',
+  american_west:
+    'Explore the collision between Plains Indigenous ways of life and relentless US westward expansion across sixty years. Trace the Oregon Trail, railroads, cattle barons, homesteaders, Little Bighorn, and the closure of the frontier.',
+  gcse_cold_war:
+    'Follow the breakdown of the wartime Grand Alliance into forty-five years of superpower tension across Berlin, Hungary, Cuba, and Prague. Trace 1970s Détente, Afghanistan, Gorbachev’s “New Thinking”, and the 1989–91 Soviet collapse.',
+  cme_new:
+    'Trace fifty years of conflict and diplomacy across the British Mandate’s end, the 1948 War, Suez, the Six-Day War, and Yom Kippur. Follow Palestinian displacement, Lebanon, the First Intifada, Camp David, and the Oslo Accords.',
+  usa:
+    'Investigate two simultaneous struggles that tore mid-century America apart: the Black Civil Rights movement from Brown v. Topeka to Black Power, and US escalation, guerrilla war, and mass anti-war protest over Vietnam (1954–75).',
+  ocr_persian_empire:
+    'Follow four Achaemenid kings—Cyrus, Cambyses, Darius, and Xerxes—who built the ancient world’s first multi-continental empire. Test Herodotus against Persian inscriptions and archaeology from Babylon and Persepolis to Marathon and Salamis.',
+  ocr_alexander:
+    'Follow Alexander the Great from Pella and Mieza across Granicus, Tyre, and Gaugamela to the edge of India and his mysterious death in Babylon. Weigh Plutarch, Arrian, and Diodorus against coins, mosaics, and Babylonian records.',
+  ocr_foundations_of_rome:
+    'Discover how Iron Age huts above the Tiber grew into a fiercely Republican city-state of consuls, tribunes, and bronze laws. Test Livy’s legends of Rome’s kings and early Republic directly against Palatine and Etruscan archaeology.',
+  ocr_cleopatra:
+    'Look beyond hostile Roman propaganda to weigh Cleopatra VII as scholar, strategist, and Egyptian ruler. Compare Plutarch, Virgil, and Dio against Dendera reliefs and Alexandrian coins through Caesar, Mark Antony, and Actium.',
+};
+
+/**
+ * Abbreviation-safe concise hook extractor (fallback when a unit lacks an explicit `home_hook`).
+ */
+function extractConciseHomeHook(rawText, maxSentences = 2, maxWords = 46) {
+  const clean = String(rawText || '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!clean) return '';
+  // Protect common historical abbreviations from splitting mid-sentence
+  const masked = clean.replace(/\b(c|St|Dr|Mr|Mrs|Ms|v|vs|AD|BC|U\.S|U\.K)\./g, '$1__DOT__');
+  const sentences = (masked.match(/[^.!?]+[.!?]+/g) || [masked]).map((s) =>
+    s.replace(/__DOT__/g, '.').trim(),
+  );
+  const picked = [];
+  let wordsSoFar = 0;
+  for (const s of sentences) {
+    const w = s.split(/\s+/).filter(Boolean).length;
+    if (picked.length > 0 && (picked.length >= maxSentences || wordsSoFar + w > maxWords)) break;
+    picked.push(s);
+    wordsSoFar += w;
+    if (picked.length >= maxSentences) break;
+  }
+  const result = picked.join(' ');
+  const resultWords = result.split(/\s+/).filter(Boolean);
+  if (resultWords.length > maxWords + 8) {
+    return `${resultWords.slice(0, maxWords).join(' ').replace(/[,;:—–-]+$/, '')}…`;
+  }
+  return result;
+}
+
+/**
+ * Renders the Uniform Unit Overview Card component across KS2, KS3, and GCSE.
+ * Every unit displays a concise 2-sentence hook (<= 46 words) + key milestone tags.
  * @param {Object} data - The unit data object
  * @param {string} [unitId] - The identifier of the active unit
  * @returns {string} HTML string for the synopsis card
@@ -537,17 +637,18 @@ export function renderUnitSynopsis(data, unitId) {
 
   if (!config && !customSynopsis) return '';
 
-  const synopsisText = customSynopsis || config?.synopsis || '';
-  if (!synopsisText) return '';
+  const fullSynopsisText = customSynopsis || config?.synopsis || '';
+  const explicitHook = data?.home_hook || UNIT_HOME_HOOKS[effectiveUnitId] || '';
+  if (!explicitHook && !fullSynopsisText) return '';
 
   const period = data?.period || config?.period || '';
   const periodBadge = period
-    ? `<span class="archival-shelfmark-stamp" style="font-size: 0.74rem; color: #64748b; border-color: #cbd5e1;">${period}</span>`
+    ? `<span class="archival-shelfmark-stamp" style="font-size: 0.74rem; color: #475569; border-color: #cbd5e1; background: #ffffff;">${period}</span>`
     : '';
+  const tags = Array.isArray(config?.tags) ? config.tags : [];
 
   if (isKs2UnitId(effectiveUnitId, data)) {
-    const shortHook = extractKs2ShortHook(synopsisText, 2, 44);
-    const tags = Array.isArray(config?.tags) ? config.tags : [];
+    const shortHook = explicitHook || extractKs2ShortHook(fullSynopsisText, 2, 44);
     const safeSpeakHook = shortHook
       .replace(/<[^>]+>/g, '')
       .replace(/\*([^*]+)\*/g, '$1')
@@ -557,28 +658,28 @@ export function renderUnitSynopsis(data, unitId) {
     const tagsHtml =
       tags.length > 0
         ? `
-        <div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;">
+        <div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:11px;">
           ${tags
             .map(
               (t) =>
-                `<span style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af;font-family:'Inter',sans-serif;font-size:0.78rem;font-weight:700;padding:4px 10px;border-radius:999px;">✨ ${t}</span>`,
+                `<span style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af;font-family:'Inter',sans-serif;font-size:0.76rem;font-weight:700;padding:3px 10px;border-radius:999px;">✨ ${t}</span>`,
             )
             .join('')}
         </div>`
         : '';
 
     return `
-      <div class="unit-synopsis-card ks2-synopsis-card" style="background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); border: 1.5px solid #cbd5e1; border-left: 5px solid #2563eb; border-radius: 12px; padding: 18px 22px; margin-bottom: 22px; box-shadow: 0 2px 10px rgba(15,23,42,0.04);">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
+      <div class="unit-synopsis-card ks2-synopsis-card" style="background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); border: 1.5px solid #cbd5e1; border-left: 5px solid #2563eb; border-radius: 12px; padding: 16px 20px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(15,23,42,0.04);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 8px;">
           <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-            <span style="background:#dbeafe;color:#1d4ed8;font-family:'Inter',sans-serif;font-size:0.73rem;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;padding:3px 9px;border-radius:6px;">🧭 What We Will Discover</span>
-            <button type="button" class="no-print" onclick="window.speakVocabWord && window.speakVocabWord('${safeSpeakHook}', this)" style="background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;border-radius:999px;padding:3px 10px;font-family:'Inter',sans-serif;font-size:0.75rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;">
+            <span style="background:#dbeafe;color:#1d4ed8;font-family:'Inter',sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;padding:3px 9px;border-radius:6px;">🧭 What We Will Discover</span>
+            <button type="button" class="no-print" onclick="window.speakVocabWord && window.speakVocabWord('${safeSpeakHook}', this)" style="background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;border-radius:999px;padding:3px 10px;font-family:'Inter',sans-serif;font-size:0.74rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;">
               <i class="fa-solid fa-volume-high"></i> Listen
             </button>
           </div>
           ${periodBadge}
         </div>
-        <p style="font-family: 'Inter', system-ui, sans-serif; font-size: 1.02rem; line-height: 1.6; color: #0f172a; margin: 0; font-weight: 500;">
+        <p style="font-family: 'Inter', system-ui, sans-serif; font-size: 0.98rem; line-height: 1.55; color: #0f172a; margin: 0; font-weight: 500;">
           ${shortHook.replace(/\*([^*]+)\*/g, '<em>$1</em>')}
         </p>
         ${tagsHtml}
@@ -586,18 +687,32 @@ export function renderUnitSynopsis(data, unitId) {
     `;
   }
 
+  const conciseHook = explicitHook || extractConciseHomeHook(fullSynopsisText, 2, 46);
+  const tagsHtml =
+    tags.length > 0
+      ? `
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:11px;">
+        ${tags
+          .map(
+            (t) =>
+              `<span style="background:#f1f5f9;border:1px solid #cbd5e1;color:#1e293b;font-family:'Inter',system-ui,sans-serif;font-size:0.74rem;font-weight:700;padding:3px 10px;border-radius:999px;">${t}</span>`,
+          )
+          .join('')}
+      </div>`
+      : '';
+
   return `
-    <div class="unit-synopsis-card" style="background: #fdfbf7; border: 1.5px solid #e2d9cc; border-left: 5px solid #1e3a8a; border-radius: 10px; padding: 20px 24px; margin-bottom: 26px; box-shadow: 0 2px 10px rgba(0,0,0,0.03);">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+    <div class="unit-synopsis-card uniform-home-overview" style="background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); border: 1.5px solid #e2e8f0; border-left: 5px solid #1e3a8a; border-radius: 10px; padding: 15px 20px; margin-bottom: 22px; box-shadow: 0 2px 8px rgba(15,23,42,0.03);">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 8px;">
         <div style="display: flex; align-items: center; gap: 8px;">
-          <span class="archival-seal" style="border-color: #1e3a8a; color: #1e3a8a; background: rgba(30, 58, 138, 0.07); font-size: 0.72rem;">HISTORICAL ENQUIRY</span>
-          <span class="archival-meta-tag" style="color: #475569; font-size: 0.74rem; letter-spacing: 0.08em;">UNIT NARRATIVE SYNOPSIS</span>
+          <span style="background: rgba(30, 58, 138, 0.08); border: 1px solid rgba(30, 58, 138, 0.22); color: #1e3a8a; font-family: 'Inter', system-ui, sans-serif; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; padding: 2.5px 8px; border-radius: 5px;">Unit Overview</span>
         </div>
         ${periodBadge}
       </div>
-      <p style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; line-height: 1.7; color: #1e293b; margin: 0; font-style: italic;">
-        &ldquo;${synopsisText}&rdquo;
+      <p style="font-family: 'Inter', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.55; color: #1e293b; margin: 0; font-weight: 500;">
+        ${conciseHook.replace(/\*([^*]+)\*/g, '<em>$1</em>')}
       </p>
+      ${tagsHtml}
     </div>
   `;
 }

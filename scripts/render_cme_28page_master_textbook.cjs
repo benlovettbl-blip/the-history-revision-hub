@@ -289,33 +289,19 @@ const QUIZ_QUESTIONS = {
     'In which two Beirut refugee camps did Lebanese Christian Phalangist militia massacre civilians in 1982?',
     'What judicial commission held Ariel Sharon indirectly responsible for the Beirut massacres?',
     'What Arabic word for "shaking off" describes the grassroots Palestinian uprising that erupted in 1987?',
-    'In which refugee camp in the Gaza Strip did the First Intifada begin in December 1987?',
-    'What Islamist militant movement was founded in Gaza by Sheikh Ahmed Yassin in 1987?',
+    'Which local underground leadership organised boycotts, strikes, and tax refusals during the Intifada?',
+    'What Islamist militant movement was founded in Gaza in December 1987, rejecting any peace deal?',
+    'What did Yasser Arafat explicitly renounce in his December 1988 UN speech in Geneva?',
     'In what Scandinavian city were secret peace talks hosted between Israeli and PLO negotiators in 1993?',
     'Where did Yitzhak Rabin and Yasser Arafat stage their historic public handshake in September 1993?',
     'In which city and month was Israeli Prime Minister Yitzhak Rabin assassinated in 1995?',
   ],
 };
 
-// 12 Canonical Disciplinary Enquiries Editorial Metadata
+// 12 Canonical Disciplinary Enquiries Editorial Metadata (Examinable 1945–95 Lessons: lesson_1..lesson_12)
 const ENQUIRY_EDITORIAL = [
   {
     num: 1,
-    ktCode: 'KT 1.0',
-    ktGroup: 'KEY TOPIC 1 (1915–1963)',
-    title: 'Imperial Promises & The British Mandate, 1915–1939',
-    shortTitle: 'Imperial Promises & British Mandate',
-    enquiryQuestion:
-      'How did contradictory British wartime promises and rising migration ignite conflict in Mandatory Palestine before 1939?',
-    versoSubtitle: 'Part I: McMahon-Hussein Letters, Sykes-Picot & The Balfour Declaration (1915–1917)',
-    rectoSubtitle:
-      'Part II: The British Mandate, Rising Immigration & The Arab Revolt (1920–1939)',
-    rectoAnchor:
-      'Irreconcilable British wartime pledges to Arabs and Zionists, compounded by surging 1930s Jewish immigration from Nazi Europe, provoked the 1936–39 Arab Revolt and the restrictive 1939 White Paper.',
-    densityClass: 'spread-density-medium',
-  },
-  {
-    num: 2,
     ktCode: 'KT 1.1',
     ktGroup: 'KEY TOPIC 1 (1945–1963)',
     title: 'The Post-War Crisis & The End of the British Mandate, 1945–1947',
@@ -330,7 +316,7 @@ const ENQUIRY_EDITORIAL = [
     densityClass: 'spread-density-medium',
   },
   {
-    num: 3,
+    num: 2,
     ktCode: 'KT 1.2',
     ktGroup: 'KEY TOPIC 1 (1945–1963)',
     title: 'The Creation of Israel, The 1948–49 War & The Nakba',
@@ -344,7 +330,7 @@ const ENQUIRY_EDITORIAL = [
     densityClass: 'spread-density-medium',
   },
   {
-    num: 4,
+    num: 3,
     ktCode: 'KT 1.3',
     ktGroup: 'KEY TOPIC 1 (1945–1963)',
     title: 'Increased Tension, Nasser, and the Suez Crisis, 1955–1963',
@@ -358,7 +344,7 @@ const ENQUIRY_EDITORIAL = [
     densityClass: 'spread-density-medium',
   },
   {
-    num: 5,
+    num: 4,
     ktCode: 'KT 2.1',
     ktGroup: 'KEY TOPIC 2 (1964–1973)',
     title: 'The Outbreak of the Six-Day War (1964–1967)',
@@ -372,7 +358,7 @@ const ENQUIRY_EDITORIAL = [
     densityClass: 'spread-density-light',
   },
   {
-    num: 6,
+    num: 5,
     ktCode: 'KT 2.2',
     ktGroup: 'KEY TOPIC 2 (1964–1973)',
     title: 'The Course of the Six-Day War (May–June 1967)',
@@ -386,7 +372,7 @@ const ENQUIRY_EDITORIAL = [
     densityClass: 'spread-density-ultra-light',
   },
   {
-    num: 7,
+    num: 6,
     ktCode: 'KT 2.3',
     ktGroup: 'KEY TOPIC 2 (1964–1973)',
     title: 'Conquered Territories & "Land for Peace" (1967)',
@@ -400,7 +386,7 @@ const ENQUIRY_EDITORIAL = [
     densityClass: 'spread-density-ultra-light',
   },
   {
-    num: 8,
+    num: 7,
     ktCode: 'KT 2.4',
     ktGroup: 'KEY TOPIC 2 (1964–1973)',
     title: 'The Rise of Palestinian Resistance: The PLO, Black September & Munich (1968–1972)',
@@ -414,7 +400,7 @@ const ENQUIRY_EDITORIAL = [
     densityClass: 'spread-density-medium',
   },
   {
-    num: 9,
+    num: 8,
     ktCode: 'KT 2.5',
     ktGroup: 'KEY TOPIC 2 (1964–1973)',
     title: 'The War of Attrition & The Yom Kippur War (1969–1973)',
@@ -428,39 +414,53 @@ const ENQUIRY_EDITORIAL = [
     densityClass: 'spread-density-medium',
   },
   {
-    num: 10,
+    num: 9,
     ktCode: 'KT 3.1',
     ktGroup: 'KEY TOPIC 3 (1974–1995)',
-    title: 'Diplomatic Negotiations: From Shuttle Diplomacy to Camp David, 1974–1979',
+    title: 'Diplomatic Negotiations: From Shuttle Diplomacy to Camp David, 1974–1981',
     shortTitle: 'Shuttle Diplomacy to Camp David',
     enquiryQuestion:
       'How did bilateral diplomacy between Egypt and Israel achieve peace, while leaving the Palestinian issue unresolved?',
     versoSubtitle: 'Part I: Kissinger’s Step-by-Step Diplomacy & Sadat’s Historic Journey',
     rectoSubtitle: 'Part II: The Camp David Accords, The 1979 Treaty & Arab Backlash',
     rectoAnchor:
-      'Sadat’s courageous bilateral gamble recovered the Sinai and neutralised Israel’s most powerful military foe, but isolated Egypt from the Arab world while postponing the unresolved core issue of Palestinian sovereignty.',
+      'Sadat’s courageous bilateral gamble recovered the Sinai and neutralised Israel’s most powerful military foe, but isolated Egypt from the Arab world while postponing Palestinian statehood.',
     densityClass: 'spread-density-dense',
+  },
+  {
+    num: 10,
+    ktCode: 'KT 3.2',
+    ktGroup: 'KEY TOPIC 3 (1974–1995)',
+    title: 'The PLO in Lebanon & The 1982 Invasion, 1974–1985',
+    shortTitle: 'PLO in Lebanon & 1982 Invasion',
+    enquiryQuestion:
+      'Did Israel’s 1982 invasion of Lebanon solve its northern security problem or create a deeper crisis?',
+    versoSubtitle: 'Part I: Arafat’s 1974 UN Speech, Fatahland, Operation Litani & Siege of Beirut',
+    rectoSubtitle: 'Part II: Sabra and Shatila Massacres, 1985 Buffer Zone & Rise of Hezbollah',
+    rectoAnchor:
+      'Operation Peace for Galilee exiled the PLO to distant Tunis and stopped PLO rocket raids from Lebanon, yet Sabra and Shatila damaged Israel’s global standing and southern occupation fuelled Hezbollah.',
+    densityClass: 'spread-density-medium',
   },
   {
     num: 11,
-    ktCode: 'KT 3.2',
+    ktCode: 'KT 3.3',
     ktGroup: 'KEY TOPIC 3 (1974–1995)',
-    title: 'The Palestinian Issue: Lebanon, Sabra & Shatila, and the First Intifada, 1974–1993',
-    shortTitle: 'Lebanon & The First Intifada',
+    title: 'The Occupied Territories, First Intifada & 1988 UN Speech, 1987–1993',
+    shortTitle: 'First Intifada & 1988 UN Speech',
     enquiryQuestion:
-      'How did the trauma of the 1982 Lebanon War and the eruption of the First Intifada redefine the Palestinian struggle?',
-    versoSubtitle: 'Part I: Operation Peace for Galilee, The Siege of Beirut & Sabra and Shatila',
-    rectoSubtitle: 'Part II: The Iron Fist, The Stones of the Intifada & The 1988 Turn',
+      'How did a stone-throwing uprising in Gaza and Arafat’s 1988 UN speech transform the search for peace?',
+    versoSubtitle: 'Part I: Occupied Territories, December 1987 Outbreak, UNLU Boycotts & Media Impact',
+    rectoSubtitle: 'Part II: Arafat’s 1988 UN Renunciation of Terrorism & Opening of US–PLO Talks',
     rectoAnchor:
-      'The devastation of the 1982 Lebanon War failed to eradicate Palestinian nationalism, which erupted from within the occupied territories in 1987 as a mass popular uprising that shattered the status quo.',
-    densityClass: 'spread-density-dense',
+      'Five years of grassroots protest shifted world television sympathy and strained Israeli rule, while Arafat’s December 1988 acceptance of Resolution 242 and renunciation of terror unlocked official US–PLO talks.',
+    densityClass: 'spread-density-medium',
   },
   {
     num: 12,
-    ktCode: 'KT 3.3',
+    ktCode: 'KT 3.4',
     ktGroup: 'KEY TOPIC 3 (1974–1995)',
-    title: 'Attempts at a Solution: From the Oslo Accords to Oslo II, 1988–1995',
-    shortTitle: 'Attempts at a Solution: Oslo to Oslo II',
+    title: 'Superpower Shifts, the Oslo Accords & Oslo II, 1989–1995',
+    shortTitle: 'Madrid, Oslo Accords & Oslo II',
     enquiryQuestion:
       'Why did the Oslo Accords bring historic hope for peace, yet fail to resolve the conflict?',
     versoSubtitle: 'Part I: Post-Cold War Realignment, Madrid & The Secret Oslo Channel',
@@ -556,15 +556,16 @@ function generateInsideFrontCover(unitData) {
   ];
 
   const ktLessonSlices = [
-    { start: 0, count: 4, ktNum: 1 },
-    { start: 4, count: 5, ktNum: 2 },
-    { start: 9, count: 3, ktNum: 3 },
+    { start: 0, count: 3, ktNum: 1 },
+    { start: 3, count: 5, ktNum: 2 },
+    { start: 8, count: 4, ktNum: 3 },
   ];
 
   let html = '';
+  const examinableLessons = unitData.lessons.length > 12 ? unitData.lessons.slice(1) : unitData.lessons;
 
   ktLessonSlices.forEach(({ start, count, ktNum }, ktIdx) => {
-    const ktLessons = unitData.lessons.slice(start, start + count);
+    const ktLessons = examinableLessons.slice(start, start + count);
     const rowsHtml = ktLessons
       .map((l, idx) => {
         const globalIdx = start + idx;
@@ -655,8 +656,9 @@ function buildCmeHtml() {
   // 3. 12 ENQUIRY SPREADS (Pages 4–27)
   let spreadsHtml = '';
 
+  const examinableLessons = unitData.lessons.length > 12 ? unitData.lessons.slice(1) : unitData.lessons;
   ENQUIRY_EDITORIAL.forEach((config, idx) => {
-    const lesson = unitData.lessons[idx];
+    const lesson = examinableLessons[idx];
     const num = config.num;
     const versoPage = num * 2 + 2;
     const rectoPage = versoPage + 1;

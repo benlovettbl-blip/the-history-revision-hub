@@ -1442,6 +1442,21 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
   console.log(`🎉 [Studio Media Engine · ${unitId}] Synthesized ${ttsJobs.length} clip(s) & locked SHA-256 hashes!`);
 }
 
+function autoSyncAudioToR2IfConfigured(skipR2) {
+  if (skipR2) return;
+  const r2Script = path.join(ROOT, 'scripts', 'sync_audio_to_r2.mjs');
+  const hasR2Creds =
+    fs.existsSync(path.join(ROOT, '.env.r2')) ||
+    Boolean(process.env.R2_ACCESS_KEY_ID && process.env.R2_SECRET_ACCESS_KEY) ||
+    Boolean(process.env.CLOUDFLARE_API_TOKEN);
+  if (!fs.existsSync(r2Script) || !hasR2Creds) return;
+  console.log('\n☁️  [Auto R2 Sync] Delta-syncing any new/updated audio files to Cloudflare R2 (media.historyrevisionhub.co.uk)...');
+  const res = spawnSync(process.execPath, [r2Script], { cwd: ROOT, stdio: 'inherit' });
+  if (res.status !== 0) {
+    console.warn('⚠️  [Auto R2 Sync] R2 upload exited with non-zero status; re-run `npm run sync:audio:r2` when online.');
+  }
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const runAll = args.includes('--all');
@@ -1451,20 +1466,23 @@ async function main() {
     forceAudio: args.includes('--force-audio'),
     skipTts: args.includes('--skip-tts'),
   };
+  const skipR2 = args.includes('--skip-r2') || opts.skipTts;
 
   if (runAll) {
     for (const u of Object.keys(UNIT_VOICE_ASSIGNMENTS)) {
       await syncSingleUnit(u, opts);
     }
+    autoSyncAudioToR2IfConfigured(skipR2);
     return;
   }
 
   if (!unitId) {
-    console.error('Usage: node scripts/sync_unit_studio_media.mjs <unit_id|--all> [--init-audio] [--force-audio] [--skip-tts]');
+    console.error('Usage: node scripts/sync_unit_studio_media.mjs <unit_id|--all> [--init-audio] [--force-audio] [--skip-tts] [--skip-r2]');
     process.exit(1);
   }
 
   await syncSingleUnit(unitId, opts);
+  autoSyncAudioToR2IfConfigured(skipR2);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

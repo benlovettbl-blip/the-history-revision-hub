@@ -1227,90 +1227,363 @@
       "id": "cme_l10_banner",
       "mode": "banner_intro",
       "voiceKey": "male_historian",
+      "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
         "cme_new_lesson_10_banner"
       ],
-      "title": "Multinational Force Lookout Bunker in Divided Beirut (1982–1983)",
-      "eyebrow": "ARCHIVAL CONTEXT • BEIRUT, LEBANON, 1982",
-      "image": "/images/cme_new/kt3/cme_l10_banner_beirut_bunker_lookout_1982.jpg",
-      "credit": "U.S. Department of Defense Official Photographer, 24th Marine Amphibious Unit Bunker Lookout in Beirut, 1982–1983 • U.S. National Archives / DPLA (Public Domain)",
-      "styleSuffix": "speaking with quiet, measured documentary seriousness and impartial historical poise",
+      "title": "Refugee Children Watching a Bulldozer in Ein El Hilweh Camp, Sidon (Summer 1982)",
+      "eyebrow": "EXTENDED ARCHIVAL SCENE • EIN EL HILWEH CAMP, LEBANON, 1982",
+      "image": "/images/cme_new/kt3/cme_l10_banner_ein_el_hilweh_children_1982.jpg",
+      "credit": "UNRWA Photo Archive, Palestinian Refugee Children Watching Rubble Clearance in Ein El Hilweh Camp Near Sidon During the 1982 Lebanon War (CC BY-SA 3.0 IGO)",
+      "styleSuffix": "speaking with quiet, unhurried documentary gravity and humane historical poise",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Through the Bunker Slit",
-          "scale": 1.95,
-          "originX": 48,
-          "originY": 46,
-          "text": "Lebanon, 1982. Peer over this American Marine’s shoulder through a narrow slit in a sandbagged Beirut bunker, watching a divided city braced for another round of shelling."
+          "label": "1. Inside the Darkened Shelter",
+          "scale": 1.9,
+          "originX": 36,
+          "originY": 74,
+          "text": "Summer 1982, inside Ein El Hilweh Palestinian refugee camp near Sidon in southern Lebanon. Four children stand silhouetted inside the jagged concrete wall of a blasted home."
         },
         {
           "id": "b2",
-          "label": "2. Binoculars & Range Card",
+          "label": "2. Iron Bars & Broken Wood",
           "scale": 2.15,
-          "originX": 70,
-          "originY": 52,
-          "text": "Beside his black binoculars rests a mounted machine gun and a hand-drawn range card pinned onto the sandbag, marking streets where rival militias and armies clashed."
+          "originX": 80,
+          "originY": 46,
+          "text": "To the right, a splintered wooden shutter hangs open beside bent iron window bars, framing the bright glare and choking dust of the camp street outside."
         },
         {
           "id": "b3",
-          "label": "3. War’s Ripple Effect",
-          "scale": 1.9,
+          "label": "3. Bulldozer in the Dust",
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 48,
+          "text": "Just beyond the children, a heavy tracked bulldozer shoves through collapsed concrete slabs and twisted steel left by fierce fighting during Israel’s June 1982 invasion."
+        },
+        {
+          "id": "b4",
+          "label": "4. Shattered Rooftops",
+          "scale": 2,
           "originX": 30,
-          "originY": 34,
-          "text": "Israel invaded Lebanon hoping to end PLO attacks from the north, while Palestinian refugees faced siege and displacement. Before we read on, how did this war reshape the struggle?"
+          "originY": 36,
+          "text": "Across the background stand damaged apartment blocks and tangled overhead wires in a camp where PLO fighters had built schools, clinics, and armed bases."
+        },
+        {
+          "id": "b5",
+          "label": "5. Security or Deeper Crisis?",
+          "scale": 1.55,
+          "originX": 48,
+          "originY": 56,
+          "text": "Israel sent tanks north promising a swift forty-kilometre push to stop PLO rockets. Why instead did the war end in a Beirut siege, global outrage, and new enemies?"
         }
-      ],
-      "tone": "solemn"
+      ]
     },
     {
       "id": "cme_l10_cameo",
       "mode": "cameo_intro",
       "voiceKey": "female_historian",
+      "tone": "solemn",
       "ctaLabel": "Archival Context",
       "matchSourceIds": [
         "cme_new_lesson_10_cameo"
       ],
-      "title": "US Navy Landing Craft Evacuating Civilians from Lebanon (24 June 1982)",
-      "eyebrow": "PORTRAIT DETECTIVE CLUE • LEBANESE COAST, JUNE 1982",
-      "image": "/images/cme_new/kt3/cme_l10_iconic_lebanon_sea_evacuation_1982.jpg",
-      "credit": "United States Navy Photographer, Utility Landing Craft Evacuating Civilians from a Lebanese Harbour (24 June 1982) • U.S. National Archives, DPLA 3172360530e772ce9695359d28e94d97 (Public Domain)",
-      "styleSuffix": "speaking with quiet, measured documentary seriousness and humane historical dignity",
+      "title": "Palestinian Mother and Her Children Amid Ruins in El Buss Camp, Tyre (June 1982)",
+      "eyebrow": "HUMAN WITNESS CLUE • EL BUSS CAMP, TYRE, JUNE 1982",
+      "image": "/images/cme_new/kt3/cme_l10_iconic_el_buss_mother_1982.jpg",
+      "credit": "George Nehmeh / UNRWA Photo Archive, Palestinian Mother and Children Amid Destroyed Homes in El Buss Camp, Tyre, June 1982 (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with quiet empathy, measured documentary seriousness, and impartial dignity",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Suitcases on Steel Deck",
-          "scale": 1.95,
-          "originX": 48,
-          "originY": 66,
-          "text": "24 June 1982, off the Lebanese coast. Anxious families crowd the grey steel deck of an American landing craft beside leather suitcases and green canvas kitbags."
+          "label": "1. Raised Hand in Anguish",
+          "scale": 2,
+          "originX": 56,
+          "originY": 46,
+          "text": "June 1982, in El Buss camp near the coastal town of Tyre. A Palestinian mother closes her eyes in grief, raising her ringed right hand beside ruined homes."
         },
         {
           "id": "b2",
-          "label": "2. Roll Call & Cameras",
-          "scale": 2.15,
-          "originX": 80,
-          "originY": 88,
-          "text": "At the bottom corner, a white-capped sailor ticks names off a clipboard while a press photographer perches on the steel rail above, filming people fleeing the fighting."
+          "label": "2. Two Young Brothers",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 54,
+          "text": "On her hip rests a curly-haired toddler sucking a white dummy, while her older son stands quietly beside crumpled corrugated tin roofing on the left."
         },
         {
           "id": "b3",
-          "label": "3. From Beirut to Gaza",
+          "label": "3. Caught Between Armies",
           "scale": 1.9,
-          "originX": 42,
-          "originY": 26,
-          "text": "Behind them rise the sunlit hills of Beirut, caught in a widening regional war. As fighters and civilians left by sea, what would happen to Palestinians still inside Gaza and the West Bank?"
+          "originX": 36,
+          "originY": 28,
+          "text": "Behind them gapes a concrete house stripped of its front wall. Why did the PLO’s move from Jordan into Lebanon trap civilian families at the centre of war?"
         }
-      ],
-      "tone": "solemn"
+      ]
     },
     {
-      "id": "cme_l10_src",
+      "id": "cme_l10_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cme_l11_source_b"
+      ],
+      "matchImageSubstrings": [
+        "cme_operation_litani_1978_map"
+      ],
+      "title": "Israeli Armoured Patrol Beside Lebanese Villagers During Operation Litani (March 1978)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SOUTHERN LEBANON, MARCH 1978",
+      "image": "/images/cme_operation_litani_1978_map.jpg",
+      "credit": "Sa’ar Ya’acov / Israel Government Press Office, IDF Troops and Lebanese Civilians During Operation Litani, March 1978 (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with crisp analytical clarity, unpacking visual details on the ground",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crouched by the Village Wall",
+          "scale": 2.1,
+          "originX": 44,
+          "originY": 66,
+          "text": "Look closely at the base of the whitewashed village wall: Lebanese women in headscarves and small children crouch together only paces from steel tank tracks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armoured Carrier Overhead",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 32,
+          "text": "Towering above them sits an Israeli M113 armoured carrier with tall radio aerials and a helmeted lookout scanning the hills four days after the Coastal Road bus attack."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why UNIFIL Did Not End Raids",
+          "scale": 1.95,
+          "originX": 70,
+          "originY": 52,
+          "text": "Twenty-six thousand Israeli troops pushed PLO fighters north of the Litani River before UNIFIL peacekeepers arrived, yet long-range rockets still kept northern Israel in reach."
+        }
+      ]
+    },
+    {
+      "id": "cme_l10_src_c",
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cme_l11_source_d"
+        "cme_l11_source_c"
+      ],
+      "matchImageSubstrings": [
+        "sharon_beirut_1982"
+      ],
+      "title": "Defence Minister Ariel Sharon Studying Beirut Maps Above Besieged West Beirut (Summer 1982)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • OVERLOOKING WEST BEIRUT, 1982",
+      "image": "/units/cme_new/assets/sharon_beirut_1982.jpg",
+      "credit": "Israel Government Press Office, Defence Minister Ariel Sharon Overlooking Besieged West Beirut, Summer 1982 (Educational Source Study)",
+      "styleSuffix": "speaking with measured documentary authority, highlighting strategic and political tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Minister in Open-Necked Shirt",
+          "scale": 2,
+          "originX": 28,
+          "originY": 44,
+          "text": "Notice first that Ariel Sharon wears a plain white civilian shirt, not uniform: as Israel’s Defence Minister, he personally pushed the 1982 advance all the way to Beirut."
+        },
+        {
+          "id": "b2",
+          "label": "2. Street Map & Binoculars",
+          "scale": 2.1,
+          "originX": 78,
+          "originY": 74,
+          "text": "Spread across the concrete parapet lies a street map of Beirut beside an officer peering through binoculars, planning artillery and air pressure on PLO positions."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dense Apartment Skyline",
+          "scale": 2.15,
+          "originX": 65,
+          "originY": 14,
+          "text": "Scan the crowded apartment blocks stretching across the skyline. Bombarding a packed Arab capital for ten weeks expelled Arafat to Tunis, yet cost Israel dearly in world opinion."
+        }
+      ]
+    },
+    {
+      "id": "cme_l10_src_e",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "cme_l11_source_e"
+      ],
+      "matchImageSubstrings": [
+        "cme_l10_us_marines_beirut_1983"
+      ],
+      "title": "US Marines Guarding a Razor-Wire Checkpoint at Beirut Airport (1983)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BEIRUT INTERNATIONAL AIRPORT, 1983",
+      "image": "/images/upgraded/gcse-cw-cme/cme_l10_us_marines_beirut_1983.jpg",
+      "credit": "U.S. Marine Corps / Department of Defense, Marines at a Razor-Wire Guard Post in Beirut, 1983 • U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with calm documentary precision, tracing unintended consequences",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Framed by Razor Wire",
+          "scale": 1.85,
+          "originX": 32,
+          "originY": 44,
+          "text": "Jagged coils of steel razor wire fill the foreground around a makeshift wooden guard post manned by American Marines in flak vests in 1983."
+        },
+        {
+          "id": "b2",
+          "label": "2. Field Radio & Sea Knight",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 48,
+          "text": "Beside their field radio and logbook, a twin-rotor Marine helicopter sits on the Beirut airport runway beneath hills held by rival Lebanese militias."
+        },
+        {
+          "id": "b3",
+          "label": "3. A New Enemy Emerges",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 36,
+          "text": "Multinational troops had arrived to oversee the PLO’s exit, yet Lebanon’s civil war soon drove Western forces out and saw Hezbollah rise against Israel’s southern buffer zone."
+        }
+      ]
+    },
+    {
+      "id": "cme_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "cme_new_lesson_11_banner"
+      ],
+      "title": "Stones, Oil-Drum Barricades, and Shuttered Shops in Gaza (December 1987)",
+      "eyebrow": "EXTENDED ARCHIVAL SCENE • GAZA STRIP, DECEMBER 1987",
+      "image": "/images/cme_new/kt3/cme_l11_banner_gaza_barricade_dec_1987.jpg",
+      "credit": "Efi Sharir / Dan Hadani Archive, Street Barricades in the Gaza Strip at the Outbreak of the First Intifada, December 1987 • National Library of Israel (CC BY 4.0)",
+      "styleSuffix": "speaking with measured documentary immediacy and impartial historical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stones Across the Road",
+          "scale": 2,
+          "originX": 48,
+          "originY": 74,
+          "text": "December 1987, inside the Gaza Strip. Fist-sized stones and an overturned rusted oil drum litter a sandy camp road days after a fatal Israeli army lorry crash."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bolted Green Shutters",
+          "scale": 2.1,
+          "originX": 20,
+          "originY": 40,
+          "text": "On the left, beneath an Arabic moneychanger sign, heavy green shop shutters stand bolted shut while a small boy in a striped jumper grips a stone."
+        },
+        {
+          "id": "b3",
+          "label": "3. Burning Barricades Ahead",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 38,
+          "text": "Further up the street, pale smoke drifts from burning brushwood and oil drums blocking Israeli military jeeps as crowds gather in the haze."
+        },
+        {
+          "id": "b4",
+          "label": "4. From Gaza to Geneva",
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 60,
+          "text": "With Yasser Arafat exiled far away in Tunis, how did an unplanned grassroots uprising of local youths and shopkeepers force world diplomacy to shift within a year?"
+        }
+      ]
+    },
+    {
+      "id": "cme_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cme_new_lesson_11_cameo"
+      ],
+      "title": "Yasser Arafat Addressing European Parliamentarians Ahead of Geneva (September 1988)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • STRASBOURG TO GENEVA, AUTUMN 1988",
+      "image": "/images/cme_arafat_strasbourg_1988.jpg",
+      "credit": "© European Union 1988 – European Parliament Multimedia Archive, Yasser Arafat in Strasbourg, September 1988 (Attribution Reuse Licence)",
+      "styleSuffix": "speaking with crisp broadcast poise and an eye for revealing diplomatic details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lapel Badge on Olive Cloth",
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 88,
+          "text": "Autumn 1988, in Strasbourg. Spot the round parliamentary visitor badge pinned onto Yasser Arafat’s olive military-style jacket as he courts Western diplomats."
+        },
+        {
+          "id": "b2",
+          "label": "2. Keffiyeh at the Table",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 36,
+          "text": "Framed by his black-and-white chequered keffiyeh, Arafat faces European cameras nine months into the First Intifada that had erupted without him."
+        },
+        {
+          "id": "b3",
+          "label": "3. Words Washington Demanded",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 86,
+          "text": "Beside the conference water bottles, a huge decision loomed: would Arafat publicly accept Israel’s right to exist and renounce terrorism to unlock talks with America?"
+        }
+      ]
+    },
+    {
+      "id": "cme_l11_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cme_l12_source_a"
+      ],
+      "matchImageSubstrings": [
+        "cme_1967_occupied_territories_cia_map"
+      ],
+      "title": "Strategic Map Briefing: Israel, the West Bank, and the Gaza Strip (1967–1987)",
+      "eyebrow": "GUIDED MAP BRIEFING • THE OCCUPIED TERRITORIES BY 1987",
+      "image": "/images/cme_1967_occupied_territories_cia_map.png",
+      "credit": "U.S. Central Intelligence Agency Cartographic Division, Israel and the Occupied Territories Reference Map (Public Domain)",
+      "styleSuffix": "speaking like a clear, authoritative broadcast geographer guiding the eye from coast to hills",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowded Coastal Gaza",
+          "scale": 2.25,
+          "originX": 35,
+          "originY": 51,
+          "text": "Start on the southwest coast at the narrow green strip of Gaza, wedged against the Mediterranean and Egypt, where dense refugee camps exploded into protest in December 1987."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Separated West Bank",
+          "scale": 2.15,
+          "originX": 66,
+          "originY": 36,
+          "text": "Now follow the map northeast across Israeli territory to the much larger West Bank hills around Nablus, Ramallah, and Hebron, under Israeli military rule since 1967."
+        },
+        {
+          "id": "b3",
+          "label": "3. Checkpoints & Settlements",
+          "scale": 2.25,
+          "originY": 43,
+          "originX": 60,
+          "text": "Look where the dashed 1949 armistice line loops tightly around Jerusalem: expanding subsidised Jewish settlements and daily army checkpoints convinced Palestinians occupation was becoming permanent."
+        }
+      ]
+    },
+    {
+      "id": "cme_l11_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "cme_l12_source_c"
       ],
       "matchImageSubstrings": [
         "cme_rabin_gaza_1987"
@@ -1348,12 +1621,12 @@
       ]
     },
     {
-      "id": "cme_l11_banner",
+      "id": "cme_l12_banner",
       "mode": "banner_intro",
       "voiceKey": "female_historian",
       "ctaLabel": "Enter the Scene",
       "matchSourceIds": [
-        "cme_new_lesson_11_banner"
+        "cme_new_lesson_12_banner"
       ],
       "title": "Behind the Oslo I Signing Table — Facing 3,000 Guests & World Cameras (13 September 1993)",
       "eyebrow": "LESSON SCENE SETTER • WHITE HOUSE SOUTH LAWN, 1993",
@@ -1388,12 +1661,12 @@
       ]
     },
     {
-      "id": "cme_l11_cameo",
+      "id": "cme_l12_cameo",
       "mode": "cameo_intro",
       "voiceKey": "male_historian",
       "ctaLabel": "Oslo II Clue",
       "matchSourceIds": [
-        "cme_new_lesson_11_cameo"
+        "cme_new_lesson_12_cameo"
       ],
       "title": "Rabin, Mubarak, King Hussein, Clinton, and Arafat Before Signing Oslo II (28 September 1995)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • WHITE HOUSE, 28 SEPTEMBER 1995",
@@ -1428,11 +1701,11 @@
       ]
     },
     {
-      "id": "cme_l11_src",
+      "id": "cme_l12_src",
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cme_l12_source_d"
+        "cme_l13_source_d"
       ],
       "matchImageSubstrings": [
         "cme_oslo_ii_official_map"

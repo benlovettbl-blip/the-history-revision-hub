@@ -1893,2122 +1893,2122 @@ export const WORKBOOK_TIMELINE_DATA = {
     }
   ],
   "migrants_britain": [
-      {
-          "lessonIndex": 0,
-          "lessonId": "lesson_1",
-          "milestoneBadge": "KT 1.1 (c800–present)",
-          "date": "c800–present",
-          "title": "Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Fertile Soil, Silver & the Great Heathen Army",
-              "📌 Duke William’s Invasion & Elite Conquest",
-              "📌 Two Contrasting Blueprints of Medieval Migration"
-          ],
-          "conceptTitle": "Vikings & Normans — Conquest, La",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Fertile Soil, Silver & the Great Heathen Army"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Duke William’s Invasion & Elite Conquest"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Two Contrasting Blueprints of Medieval Migration"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100."
-      },
-      {
-          "lessonIndex": 1,
-          "lessonId": "lesson_2",
-          "milestoneBadge": "KT 1.2 (c800–present)",
-          "date": "c800–present",
-          "title": "Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Usury Bans & the Need for Royal Finance",
-              "📌 Lombard Merchant-Bankers & Royal Credit",
-              "📌 England Inside Catholic Christendom"
-          ],
-          "conceptTitle": "Royal Finance, Jewish Communitie",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Usury Bans & the Need for Royal Finance"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Lombard Merchant-Bankers & Royal Credit"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "England Inside Catholic Christendom"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500."
-      },
-      {
-          "lessonIndex": 2,
-          "lessonId": "lesson_3",
-          "milestoneBadge": "KT 1.3 (c800–present)",
-          "date": "c800–present",
-          "title": "‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Blood Libels, Tallages & the 1290 Edict of Expulsion",
-              "📌 Legal Status of ‘Alien’, Denization & the 1440 Subsidy",
-              "📌 Impact on Culture, Language, Trade & Stone"
-          ],
-          "conceptTitle": "‘Alien’ Status, the 1290 Expulsi",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Blood Libels, Tallages & the 1290 Edict of Expulsion"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Legal Status of ‘Alien’, Denization & the 1440 Subsidy"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Impact on Culture, Language, Trade & Stone"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500."
-      },
-      {
-          "lessonIndex": 3,
-          "lessonId": "lesson_4",
-          "milestoneBadge": "KT 1.4 (c800–present)",
-          "date": "c800–present",
-          "title": "KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Capture of Eoforwic & Strategic River Crossroads",
-              "📌 Global Trade Links from Dublin to Samarkand",
-              "📌 Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy"
-          ],
-          "conceptTitle": "KT 1.3 Case Study: The City of Y",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Capture of Eoforwic & Strategic River Crossroads"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Global Trade Links from Dublin to Samarkand"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066."
-      },
-      {
-          "lessonIndex": 4,
-          "lessonId": "lesson_5",
-          "milestoneBadge": "KT 2.1 (c800–present)",
-          "date": "c800–present",
-          "title": "Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Protestant England & Continental Religious Refugees",
-              "📌 Privateering, Global Trading Companies & Asian Sailors",
-              "📌 Settlement Patterns Across Ports & Textile Towns"
-          ],
-          "conceptTitle": "Protestant England, Global Tradi",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Protestant England & Continental Religious Refugees"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Privateering, Global Trading Companies & Asian Sailors"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Settlement Patterns Across Ports & Textile Towns"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700."
-      },
-      {
-          "lessonIndex": 5,
-          "lessonId": "lesson_6",
-          "milestoneBadge": "KT 2.2 (c800–present)",
-          "date": "c800–present",
-          "title": "Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Evil May Day, Guild Jealousy & Closing the Steelyard",
-              "📌 Cornelius Vermuyden & Fenland Agriculture",
-              "📌 Printing, Court Art, Science & the Bank of England"
-          ],
-          "conceptTitle": "Authorities, Hostility & Migrant",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Evil May Day, Guild Jealousy & Closing the Steelyard"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Cornelius Vermuyden & Fenland Agriculture"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Printing, Court Art, Science & the Bank of England"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700."
-      },
-      {
-          "lessonIndex": 6,
-          "lessonId": "lesson_7",
-          "milestoneBadge": "KT 2.3 (c800–present)",
-          "date": "c800–present",
-          "title": "KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Silted Harbour & the 1561 Sandwich Invitation",
-              "📌 Local Guild Friction & Retail Bans in Sandwich",
-              "📌 Mutual Benefit, Patriotism & Gradual Integration"
-          ],
-          "conceptTitle": "KT 2.3 Case Study: Flemish & Wal",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Silted Harbour & the 1561 Sandwich Invitation"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Local Guild Friction & Retail Bans in Sandwich"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Mutual Benefit, Patriotism & Gradual Integration"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury."
-      },
-      {
-          "lessonIndex": 7,
-          "lessonId": "lesson_8",
-          "milestoneBadge": "KT 2.4 (c800–present)",
-          "date": "c800–present",
-          "title": "KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Dragonnades & Revocation of the Edict of Nantes",
-              "📌 Spitalfields Silk, Soho Luxury & Provincial Hubs",
-              "📌 Mild Friction & Rapid Protestant Assimilation"
-          ],
-          "conceptTitle": "KT 2.3 Case Study: The Experienc",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Dragonnades & Revocation of the Edict of Nantes"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Spitalfields Silk, Soho Luxury & Provincial Hubs"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Mild Friction & Rapid Protestant Assimilation"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England."
-      },
-      {
-          "lessonIndex": 8,
-          "lessonId": "lesson_9",
-          "milestoneBadge": "KT 3.1 (c800–present)",
-          "date": "c800–present",
-          "title": "Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 The Industrial Revolution, Urbanisation & Mass Labour",
-              "📌 Growth of the British Empire — Lascars, Ayahs & Pioneers",
-              "📌 Patterns of Settlement Across Ports, Mills & Quarters"
-          ],
-          "conceptTitle": "Industrialisation, Empire, Trans",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "The Industrial Revolution, Urbanisation & Mass Labour"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Growth of the British Empire — Lascars, Ayahs & Pioneers"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Patterns of Settlement Across Ports, Mills & Quarters"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900."
-      },
-      {
-          "lessonIndex": 9,
-          "lessonId": "lesson_10",
-          "milestoneBadge": "KT 3.2 (c800–present)",
-          "date": "c800–present",
-          "title": "Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Hostile Press, Anti-Irish Riots & Imperial Orientalism",
-              "📌 Trade and Industry — Navvies, Chemists, Retail & Finance",
-              "📌 Reshaping the Urban Environment Across Britain"
-          ],
-          "conceptTitle": "Migrant Experience & Impact — Ho",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Hostile Press, Anti-Irish Riots & Imperial Orientalism"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Trade and Industry — Navvies, Chemists, Retail & Finance"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Reshaping the Urban Environment Across Britain"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900."
-      },
-      {
-          "lessonIndex": 10,
-          "lessonId": "lesson_11",
-          "milestoneBadge": "KT 3.3 (c800–present)",
-          "date": "c800–present",
-          "title": "KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Liverpool’s Global Docks & Dual Role in Migration",
-              "📌 Cellar Slums, Typhus, Casual Dock Stands & Sectarianism",
-              "📌 Evaluating Liverpool’s Transformation by 1900"
-          ],
-          "conceptTitle": "KT 3.3 Case Study: Liverpool in ",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Liverpool’s Global Docks & Dual Role in Migration"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Cellar Slums, Typhus, Casual Dock Stands & Sectarianism"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Evaluating Liverpool’s Transformation by 1900"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration."
-      },
-      {
-          "lessonIndex": 11,
-          "lessonId": "lesson_12",
-          "milestoneBadge": "KT 3.4 (c800–present)",
-          "date": "c800–present",
-          "title": "KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Tsarist Pogroms, the May Laws & Whitechapel Arrival",
-              "📌 Garret ‘Sweating’ Workshops — Tailoring, Boots & Strikes",
-              "📌 Rent Tensions, the British Brothers’ League & Royal Commission"
-          ],
-          "conceptTitle": "KT 3.3 Case Study: Jewish Migran",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Tsarist Pogroms, the May Laws & Whitechapel Arrival"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Garret ‘Sweating’ Workshops — Tailoring, Boots & Strikes"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Rent Tensions, the British Brothers’ League & Royal Commission"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900."
-      },
-      {
-          "lessonIndex": 12,
-          "lessonId": "lesson_13",
-          "milestoneBadge": "KT 4.1 (c800–present)",
-          "date": "c800–present",
-          "title": "World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present",
-          "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Ending the Open Door — The Aliens Act (1905)",
-              "📌 From Open CUKC Citizenship (1948) to Restrictive Gatekeeping",
-              "📌 EU Membership, Brexit & Global Refugees and Asylum Seekers"
-          ],
-          "conceptTitle": "World Wars, Decolonisation, EU M",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Ending the Open Door — The Aliens Act (1905)"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "From Open CUKC Citizenship (1948) to Restrictive Gatekeeping"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "EU Membership, Brexit & Global Refugees and Asylum Seekers"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present."
-      },
-      {
-          "lessonIndex": 13,
-          "lessonId": "lesson_14",
-          "milestoneBadge": "KT 4.2 (c800–present)",
-          "date": "c800–present",
-          "title": "Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present",
-          "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
-          "desc": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Building the NHS, Public Services & the Post-War Economy",
-              "📌 Equal Rights Movements & the Race Relations Acts (1965–1976)",
-              "📌 Reshaping Culture & the Urban Environment Across Modern Britain"
-          ],
-          "conceptTitle": "Experience & Impact — Public Ser",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Building the NHS, Public Services & the Post-War Economy"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Equal Rights Movements & the Race Relations Acts (1965–1976)"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Reshaping Culture & the Urban Environment Across Modern Britain"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present."
-      },
-      {
-          "lessonIndex": 14,
-          "lessonId": "lesson_15",
-          "milestoneBadge": "KT 4.3 (c800–present)",
-          "date": "c800–present",
-          "title": "KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott",
-          "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
-          "desc": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Post-War Recruitment, Housing Bars & St Paul’s Community",
-              "📌 WIDC, Paul Stephenson & Guy Bailey’s Test Interview",
-              "📌 Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy"
-          ],
-          "conceptTitle": "KT 4.3 Case Study: Bristol in th",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Post-War Recruitment, Housing Bars & St Paul’s Community"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "WIDC, Paul Stephenson & Guy Bailey’s Test Interview"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott."
-      },
-      {
-          "lessonIndex": 15,
-          "lessonId": "lesson_16",
-          "milestoneBadge": "KT 4.4 (c800–present)",
-          "date": "c800–present",
-          "title": "KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945",
-          "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
-          "desc": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Post-War Hosiery & Foundry Labour in Highfields",
-              "📌 Imperial Typewriters Strike (1974) & Defeating the National Front",
-              "📌 Diwali, Keith Vaz MP & Britain’s Plural City"
-          ],
-          "conceptTitle": "KT 4.3 Case Study: Experience of",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Post-War Hosiery & Foundry Labour in Highfields"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Imperial Typewriters Strike (1974) & Defeating the National Front"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Diwali, Keith Vaz MP & Britain’s Plural City"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945."
-      },
-      {
-          "lessonIndex": 16,
-          "lessonId": "lesson_17",
-          "milestoneBadge": "KT 5.1 (c800–present)",
-          "date": "c800–present",
-          "title": "Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
-          "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Post-War Reconstruction, Commonwealth Links & Notting Hill Context",
-              "📌 The 1957 Rent Act & Slum Landlord Peter Rachman",
-              "📌 Development of Portobello Road Market & Everyday W11"
-          ],
-          "conceptTitle": "Post-War Notting Hill — Caribbea",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Post-War Reconstruction, Commonwealth Links & Notting Hill Context"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "The 1957 Rent Act & Slum Landlord Peter Rachman"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Development of Portobello Road Market & Everyday W11"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road."
-      },
-      {
-          "lessonIndex": 17,
-          "lessonId": "lesson_18",
-          "milestoneBadge": "KT 5.2 (c800–present)",
-          "date": "c800–present",
-          "title": "Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
-          "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
-          "desc": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Caribbean Food, Shops, Markets & Early Cafes",
-              "📌 Basement Shebeens, Blues Parties, Nightclubs & Police Friction",
-              "📌 Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes"
-          ],
-          "conceptTitle": "Caribbean Culture in Notting Hil",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Caribbean Food, Shops, Markets & Early Cafes"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Basement Shebeens, Blues Parties, Nightclubs & Police Friction"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes."
-      },
-      {
-          "lessonIndex": 18,
-          "lessonId": "lesson_19",
-          "milestoneBadge": "KT 5.3 (c800–present)",
-          "date": "c800–present",
-          "title": "Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
-          "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Racism, ‘Sus’ Policing & Far-Right Agitation in W11",
-              "📌 Justice Salmon’s Sentences & Official Denial vs Reality",
-              "📌 Oswald Mosley’s Union Movement & the 1959 Election Defeat"
-          ],
-          "conceptTitle": "Racism, Policing, the 1958 Notti",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Racism, ‘Sus’ Policing & Far-Right Agitation in W11"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Justice Salmon’s Sentences & Official Denial vs Reality"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Oswald Mosley’s Union Movement & the 1959 Election Defeat"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign."
-      },
-      {
-          "lessonIndex": 19,
-          "lessonId": "lesson_20",
-          "milestoneBadge": "KT 5.4 (c800–present)",
-          "date": "c800–present",
-          "title": "KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources",
-          "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
-          "desc": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Claudia Jones, the West Indian Gazette & ‘A People’s Art’",
-              "📌 The British Black Panthers & Police Raids on the Mangrove",
-              "📌 Investigating Notting Hill Using Local & National Archival Sources"
-          ],
-          "conceptTitle": "KT 5.1–5.2: Black Activism & Enq",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Claudia Jones, the West Indian Gazette & ‘A People’s Art’"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "The British Black Panthers & Police Raids on the Mangrove"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Investigating Notting Hill Using Local & National Archival Sources"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources."
-      }
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "milestoneBadge": "KT 1.1 (c800–present)",
+      "date": "c800–present",
+      "title": "Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Fertile Soil, Silver & the Great Heathen Army",
+        "📌 Duke William’s Invasion & Elite Conquest",
+        "📌 Two Contrasting Blueprints of Medieval Migration"
+      ],
+      "conceptTitle": "Vikings & Normans — Conquest, La",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Fertile Soil, Silver & the Great Heathen Army"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Duke William’s Invasion & Elite Conquest"
+        },
+        {
+          "label": "Consequence",
+          "value": "Two Contrasting Blueprints of Medieval Migration"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "milestoneBadge": "KT 1.2 (c800–present)",
+      "date": "c800–present",
+      "title": "Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Usury Bans & the Need for Royal Finance",
+        "📌 Lombard Merchant-Bankers & Royal Credit",
+        "📌 England Inside Catholic Christendom"
+      ],
+      "conceptTitle": "Royal Finance, Jewish Communitie",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Usury Bans & the Need for Royal Finance"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Lombard Merchant-Bankers & Royal Credit"
+        },
+        {
+          "label": "Consequence",
+          "value": "England Inside Catholic Christendom"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "milestoneBadge": "KT 1.3 (c800–present)",
+      "date": "c800–present",
+      "title": "‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Blood Libels, Tallages & the 1290 Edict of Expulsion",
+        "📌 Legal Status of ‘Alien’, Denization & the 1440 Subsidy",
+        "📌 Impact on Culture, Language, Trade & Stone"
+      ],
+      "conceptTitle": "‘Alien’ Status, the 1290 Expulsi",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Blood Libels, Tallages & the 1290 Edict of Expulsion"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Legal Status of ‘Alien’, Denization & the 1440 Subsidy"
+        },
+        {
+          "label": "Consequence",
+          "value": "Impact on Culture, Language, Trade & Stone"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "milestoneBadge": "KT 1.4 (c800–present)",
+      "date": "c800–present",
+      "title": "KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Capture of Eoforwic & Strategic River Crossroads",
+        "📌 Global Trade Links from Dublin to Samarkand",
+        "📌 Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy"
+      ],
+      "conceptTitle": "KT 1.3 Case Study: The City of Y",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Capture of Eoforwic & Strategic River Crossroads"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Global Trade Links from Dublin to Samarkand"
+        },
+        {
+          "label": "Consequence",
+          "value": "Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "milestoneBadge": "KT 2.1 (c800–present)",
+      "date": "c800–present",
+      "title": "Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Protestant England & Continental Religious Refugees",
+        "📌 Privateering, Global Trading Companies & Asian Sailors",
+        "📌 Settlement Patterns Across Ports & Textile Towns"
+      ],
+      "conceptTitle": "Protestant England, Global Tradi",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Protestant England & Continental Religious Refugees"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Privateering, Global Trading Companies & Asian Sailors"
+        },
+        {
+          "label": "Consequence",
+          "value": "Settlement Patterns Across Ports & Textile Towns"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "KT 2.2 (c800–present)",
+      "date": "c800–present",
+      "title": "Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Evil May Day, Guild Jealousy & Closing the Steelyard",
+        "📌 Cornelius Vermuyden & Fenland Agriculture",
+        "📌 Printing, Court Art, Science & the Bank of England"
+      ],
+      "conceptTitle": "Authorities, Hostility & Migrant",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Evil May Day, Guild Jealousy & Closing the Steelyard"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Cornelius Vermuyden & Fenland Agriculture"
+        },
+        {
+          "label": "Consequence",
+          "value": "Printing, Court Art, Science & the Bank of England"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "KT 2.3 (c800–present)",
+      "date": "c800–present",
+      "title": "KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Silted Harbour & the 1561 Sandwich Invitation",
+        "📌 Local Guild Friction & Retail Bans in Sandwich",
+        "📌 Mutual Benefit, Patriotism & Gradual Integration"
+      ],
+      "conceptTitle": "KT 2.3 Case Study: Flemish & Wal",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Silted Harbour & the 1561 Sandwich Invitation"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Local Guild Friction & Retail Bans in Sandwich"
+        },
+        {
+          "label": "Consequence",
+          "value": "Mutual Benefit, Patriotism & Gradual Integration"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_8",
+      "milestoneBadge": "KT 2.4 (c800–present)",
+      "date": "c800–present",
+      "title": "KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Dragonnades & Revocation of the Edict of Nantes",
+        "📌 Spitalfields Silk, Soho Luxury & Provincial Hubs",
+        "📌 Mild Friction & Rapid Protestant Assimilation"
+      ],
+      "conceptTitle": "KT 2.3 Case Study: The Experienc",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Dragonnades & Revocation of the Edict of Nantes"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Spitalfields Silk, Soho Luxury & Provincial Hubs"
+        },
+        {
+          "label": "Consequence",
+          "value": "Mild Friction & Rapid Protestant Assimilation"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "milestoneBadge": "KT 3.1 (c800–present)",
+      "date": "c800–present",
+      "title": "Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The Industrial Revolution, Urbanisation & Mass Labour",
+        "📌 Growth of the British Empire — Lascars, Ayahs & Pioneers",
+        "📌 Patterns of Settlement Across Ports, Mills & Quarters"
+      ],
+      "conceptTitle": "Industrialisation, Empire, Trans",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Industrial Revolution, Urbanisation & Mass Labour"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Growth of the British Empire — Lascars, Ayahs & Pioneers"
+        },
+        {
+          "label": "Consequence",
+          "value": "Patterns of Settlement Across Ports, Mills & Quarters"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "milestoneBadge": "KT 3.2 (c800–present)",
+      "date": "c800–present",
+      "title": "Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Hostile Press, Anti-Irish Riots & Imperial Orientalism",
+        "📌 Trade and Industry — Navvies, Chemists, Retail & Finance",
+        "📌 Reshaping the Urban Environment Across Britain"
+      ],
+      "conceptTitle": "Migrant Experience & Impact — Ho",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Hostile Press, Anti-Irish Riots & Imperial Orientalism"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Trade and Industry — Navvies, Chemists, Retail & Finance"
+        },
+        {
+          "label": "Consequence",
+          "value": "Reshaping the Urban Environment Across Britain"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "milestoneBadge": "KT 3.3 (c800–present)",
+      "date": "c800–present",
+      "title": "KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Liverpool’s Global Docks & Dual Role in Migration",
+        "📌 Cellar Slums, Typhus, Casual Dock Stands & Sectarianism",
+        "📌 Evaluating Liverpool’s Transformation by 1900"
+      ],
+      "conceptTitle": "KT 3.3 Case Study: Liverpool in ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Liverpool’s Global Docks & Dual Role in Migration"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Cellar Slums, Typhus, Casual Dock Stands & Sectarianism"
+        },
+        {
+          "label": "Consequence",
+          "value": "Evaluating Liverpool’s Transformation by 1900"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "milestoneBadge": "KT 3.4 (c800–present)",
+      "date": "c800–present",
+      "title": "KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Tsarist Pogroms, the May Laws & Whitechapel Arrival",
+        "📌 Garret ‘Sweating’ Workshops — Tailoring, Boots & Strikes",
+        "📌 Rent Tensions, the British Brothers’ League & Royal Commission"
+      ],
+      "conceptTitle": "KT 3.3 Case Study: Jewish Migran",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Tsarist Pogroms, the May Laws & Whitechapel Arrival"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Garret ‘Sweating’ Workshops — Tailoring, Boots & Strikes"
+        },
+        {
+          "label": "Consequence",
+          "value": "Rent Tensions, the British Brothers’ League & Royal Commission"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900."
+    },
+    {
+      "lessonIndex": 12,
+      "lessonId": "lesson_13",
+      "milestoneBadge": "KT 4.1 (c800–present)",
+      "date": "c800–present",
+      "title": "World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present",
+      "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Ending the Open Door — The Aliens Act (1905)",
+        "📌 From Open CUKC Citizenship (1948) to Restrictive Gatekeeping",
+        "📌 EU Membership, Brexit & Global Refugees and Asylum Seekers"
+      ],
+      "conceptTitle": "World Wars, Decolonisation, EU M",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Ending the Open Door — The Aliens Act (1905)"
+        },
+        {
+          "label": "Turning Point",
+          "value": "From Open CUKC Citizenship (1948) to Restrictive Gatekeeping"
+        },
+        {
+          "label": "Consequence",
+          "value": "EU Membership, Brexit & Global Refugees and Asylum Seekers"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present."
+    },
+    {
+      "lessonIndex": 13,
+      "lessonId": "lesson_14",
+      "milestoneBadge": "KT 4.2 (c800–present)",
+      "date": "c800–present",
+      "title": "Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present",
+      "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+      "desc": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Building the NHS, Public Services & the Post-War Economy",
+        "📌 Equal Rights Movements & the Race Relations Acts (1965–1976)",
+        "📌 Reshaping Culture & the Urban Environment Across Modern Britain"
+      ],
+      "conceptTitle": "Experience & Impact — Public Ser",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Building the NHS, Public Services & the Post-War Economy"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Equal Rights Movements & the Race Relations Acts (1965–1976)"
+        },
+        {
+          "label": "Consequence",
+          "value": "Reshaping Culture & the Urban Environment Across Modern Britain"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present."
+    },
+    {
+      "lessonIndex": 14,
+      "lessonId": "lesson_15",
+      "milestoneBadge": "KT 4.3 (c800–present)",
+      "date": "c800–present",
+      "title": "KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott",
+      "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Post-War Recruitment, Housing Bars & St Paul’s Community",
+        "📌 WIDC, Paul Stephenson & Guy Bailey’s Test Interview",
+        "📌 Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy"
+      ],
+      "conceptTitle": "KT 4.3 Case Study: Bristol in th",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Post-War Recruitment, Housing Bars & St Paul’s Community"
+        },
+        {
+          "label": "Turning Point",
+          "value": "WIDC, Paul Stephenson & Guy Bailey’s Test Interview"
+        },
+        {
+          "label": "Consequence",
+          "value": "Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott."
+    },
+    {
+      "lessonIndex": 15,
+      "lessonId": "lesson_16",
+      "milestoneBadge": "KT 4.4 (c800–present)",
+      "date": "c800–present",
+      "title": "KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945",
+      "pageRef": "KT4 Workbook Centrefold • pp. 8–9",
+      "desc": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Post-War Hosiery & Foundry Labour in Highfields",
+        "📌 Imperial Typewriters Strike (1974) & Defeating the National Front",
+        "📌 Diwali, Keith Vaz MP & Britain’s Plural City"
+      ],
+      "conceptTitle": "KT 4.3 Case Study: Experience of",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Post-War Hosiery & Foundry Labour in Highfields"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Imperial Typewriters Strike (1974) & Defeating the National Front"
+        },
+        {
+          "label": "Consequence",
+          "value": "Diwali, Keith Vaz MP & Britain’s Plural City"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 4 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945."
+    },
+    {
+      "lessonIndex": 16,
+      "lessonId": "lesson_17",
+      "milestoneBadge": "KT 5.1 (c800–present)",
+      "date": "c800–present",
+      "title": "Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
+      "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Post-War Reconstruction, Commonwealth Links & Notting Hill Context",
+        "📌 The 1957 Rent Act & Slum Landlord Peter Rachman",
+        "📌 Development of Portobello Road Market & Everyday W11"
+      ],
+      "conceptTitle": "Post-War Notting Hill — Caribbea",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Post-War Reconstruction, Commonwealth Links & Notting Hill Context"
+        },
+        {
+          "label": "Turning Point",
+          "value": "The 1957 Rent Act & Slum Landlord Peter Rachman"
+        },
+        {
+          "label": "Consequence",
+          "value": "Development of Portobello Road Market & Everyday W11"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road."
+    },
+    {
+      "lessonIndex": 17,
+      "lessonId": "lesson_18",
+      "milestoneBadge": "KT 5.2 (c800–present)",
+      "date": "c800–present",
+      "title": "Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
+      "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Caribbean Food, Shops, Markets & Early Cafes",
+        "📌 Basement Shebeens, Blues Parties, Nightclubs & Police Friction",
+        "📌 Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes"
+      ],
+      "conceptTitle": "Caribbean Culture in Notting Hil",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Caribbean Food, Shops, Markets & Early Cafes"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Basement Shebeens, Blues Parties, Nightclubs & Police Friction"
+        },
+        {
+          "label": "Consequence",
+          "value": "Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes."
+    },
+    {
+      "lessonIndex": 18,
+      "lessonId": "lesson_19",
+      "milestoneBadge": "KT 5.3 (c800–present)",
+      "date": "c800–present",
+      "title": "Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
+      "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Racism, ‘Sus’ Policing & Far-Right Agitation in W11",
+        "📌 Justice Salmon’s Sentences & Official Denial vs Reality",
+        "📌 Oswald Mosley’s Union Movement & the 1959 Election Defeat"
+      ],
+      "conceptTitle": "Racism, Policing, the 1958 Notti",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Racism, ‘Sus’ Policing & Far-Right Agitation in W11"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Justice Salmon’s Sentences & Official Denial vs Reality"
+        },
+        {
+          "label": "Consequence",
+          "value": "Oswald Mosley’s Union Movement & the 1959 Election Defeat"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign."
+    },
+    {
+      "lessonIndex": 19,
+      "lessonId": "lesson_20",
+      "milestoneBadge": "KT 5.4 (c800–present)",
+      "date": "c800–present",
+      "title": "KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources",
+      "pageRef": "KT5 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Claudia Jones, the West Indian Gazette & ‘A People’s Art’",
+        "📌 The British Black Panthers & Police Raids on the Mangrove",
+        "📌 Investigating Notting Hill Using Local & National Archival Sources"
+      ],
+      "conceptTitle": "KT 5.1–5.2: Black Activism & Enq",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Claudia Jones, the West Indian Gazette & ‘A People’s Art’"
+        },
+        {
+          "label": "Turning Point",
+          "value": "The British Black Panthers & Police Raids on the Mangrove"
+        },
+        {
+          "label": "Consequence",
+          "value": "Investigating Notting Hill Using Local & National Archival Sources"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 5 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources."
+    }
   ],
   "henry_viii_ministers": [
-      {
-          "lessonIndex": 0,
-          "lessonId": "lesson_1",
-          "milestoneBadge": "KT 1.1 (1509–40)",
-          "date": "1509–40",
-          "title": "Tudor England in 1509 — Society, Government & the Young Henry VIII",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "What kind of kingdom did the eighteen-year-old Henry VIII inherit in April 1509, and how did he choose to rule it?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Tudor England in 1509 — Society, Government & the Young Henry VIII on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 English Society in 1509",
-              "📌 Young Henry’s Accession to the Throne",
-              "📌 Views on Sovereignty & Monarchy"
-          ],
-          "conceptTitle": "Tudor England in 1509 — Society,",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "English Society in 1509"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Young Henry’s Accession to the Throne"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Views on Sovereignty & Monarchy"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Tudor England in 1509 — Society, Government & the Young Henry VIII."
-      },
-      {
-          "lessonIndex": 1,
-          "lessonId": "lesson_2",
-          "milestoneBadge": "KT 1.2 (1509–40)",
-          "date": "1509–40",
-          "title": "Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Wolsey’s Rise, Roles & Wealth",
-              "📌 Star Chamber Justice & Enclosures",
-              "📌 The Amicable Grant Crisis (1525)"
-          ],
-          "conceptTitle": "Cardinal Wolsey’s Rise to Power,",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Wolsey’s Rise, Roles & Wealth"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Star Chamber Justice & Enclosures"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "The Amicable Grant Crisis (1525)"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26."
-      },
-      {
-          "lessonIndex": 2,
-          "lessonId": "lesson_3",
-          "milestoneBadge": "KT 1.3 (1509–40)",
-          "date": "1509–40",
-          "title": "Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did Wolsey’s dazzling diplomacy of 1518–20 unravel into costly failure during the 1520s?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Foreign Policy Aims & 1513 Victories",
-              "📌 The ‘Field of the Cloth of Gold’ (1520)",
-              "📌 Increasing Difficulties in the 1520s"
-          ],
-          "conceptTitle": "Wolsey’s Foreign Policy — Treaty",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Foreign Policy Aims & 1513 Victories"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "The ‘Field of the Cloth of Gold’ (1520)"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Increasing Difficulties in the 1520s"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties."
-      },
-      {
-          "lessonIndex": 3,
-          "lessonId": "lesson_4",
-          "milestoneBadge": "KT 1.4 (1509–40)",
-          "date": "1509–40",
-          "title": "Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Catherine of Aragon & the Succession",
-              "📌 Opposition: Catherine, Charles V & Clement VII",
-              "📌 The Boleyns, Praemunire & Wolsey’s Fall"
-          ],
-          "conceptTitle": "Catherine of Aragon, the Success",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Catherine of Aragon & the Succession"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Opposition: Catherine, Charles V & Clement VII"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "The Boleyns, Praemunire & Wolsey’s Fall"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29."
-      },
-      {
-          "lessonIndex": 4,
-          "lessonId": "lesson_5",
-          "milestoneBadge": "KT 2.1 (1509–40)",
-          "date": "1509–40",
-          "title": "Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Early Career & Service to Wolsey",
-              "📌 Handling of the King’s Annulment",
-              "📌 Role as the King’s Chief Minister"
-          ],
-          "conceptTitle": "Thomas Cromwell’s Rise to Power,",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Early Career & Service to Wolsey"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Handling of the King’s Annulment"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Role as the King’s Chief Minister"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34."
-      },
-      {
-          "lessonIndex": 5,
-          "lessonId": "lesson_6",
-          "milestoneBadge": "KT 2.2 (1509–40)",
-          "date": "1509–40",
-          "title": "The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Miscarriages & Catherine’s Death",
-              "📌 Marriage to Jane Seymour & Seymour Rise",
-              "📌 Jane Seymour’s Death & Foreign Search"
-          ],
-          "conceptTitle": "The Fall of Anne Boleyn, Marriag",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Miscarriages & Catherine’s Death"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Marriage to Jane Seymour & Seymour Rise"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Jane Seymour’s Death & Foreign Search"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37."
-      },
-      {
-          "lessonIndex": 6,
-          "lessonId": "lesson_7",
-          "milestoneBadge": "KT 2.3 (1509–40)",
-          "date": "1509–40",
-          "title": "Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Taxing the Church & Valor Survey",
-              "📌 Privy Council & Unifying the Realm",
-              "📌 Debating the ‘Tudor Revolution’"
-          ],
-          "conceptTitle": "Cromwell and Government — Royal ",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Taxing the Church & Valor Survey"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Privy Council & Unifying the Realm"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Debating the ‘Tudor Revolution’"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40."
-      },
-      {
-          "lessonIndex": 7,
-          "lessonId": "lesson_8",
-          "milestoneBadge": "KT 2.4 (1509–40)",
-          "date": "1509–40",
-          "title": "The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 1538 Invasion Scare & Cleves Treaty",
-              "📌 Rochester Humiliation & Cleves Fiasco",
-              "📌 Attainder, Execution & Henry’s Regret"
-          ],
-          "conceptTitle": "The Cleves Marriage, the Duke of",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "1538 Invasion Scare & Cleves Treaty"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Rochester Humiliation & Cleves Fiasco"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Attainder, Execution & Henry’s Regret"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40."
-      },
-      {
-          "lessonIndex": 8,
-          "lessonId": "lesson_9",
-          "milestoneBadge": "KT 3.1 (1509–40)",
-          "date": "1509–40",
-          "title": "Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did Pope Leo X’s ‘Defender of the Faith’ break permanently with Rome by 1534, and how did Cromwell enforce obedience?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Henry as ‘Defender of the Faith’",
-              "📌 Acts of Succession & Supremacy (1534)",
-              "📌 Schism Without Lutheranism"
-          ],
-          "conceptTitle": "Defender of the Faith, the Break",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Henry as ‘Defender of the Faith’"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Acts of Succession & Supremacy (1534)"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Schism Without Lutheranism"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34."
-      },
-      {
-          "lessonIndex": 9,
-          "lessonId": "lesson_10",
-          "milestoneBadge": "KT 3.2 (1509–40)",
-          "date": "1509–40",
-          "title": "Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did high-profile Catholics die opposing Supremacy, and how far did Cranmer and Cromwell reform the English Church?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Elizabeth Barton & Bishop John Fisher",
-              "📌 Carthusian Martyrs & Muted Wider Dissent",
-              "📌 The Great Bible vs Six Articles Brake"
-          ],
-          "conceptTitle": "Opposition & Doctrinal Impact — ",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Elizabeth Barton & Bishop John Fisher"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Carthusian Martyrs & Muted Wider Dissent"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "The Great Bible vs Six Articles Brake"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39."
-      },
-      {
-          "lessonIndex": 10,
-          "lessonId": "lesson_11",
-          "milestoneBadge": "KT 3.3 (1509–40)",
-          "date": "1509–40",
-          "title": "The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Role of Religious Houses Locally",
-              "📌 Two Waves: 1536 Lesser & 1539 Greater",
-              "📌 Who Lost Out? Nuns, Poor & Culture"
-          ],
-          "conceptTitle": "The Dissolution of the Monasteri",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Role of Religious Houses Locally"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Two Waves: 1536 Lesser & 1539 Greater"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Who Lost Out? Nuns, Poor & Culture"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40."
-      },
-      {
-          "lessonIndex": 11,
-          "lessonId": "lesson_12",
-          "milestoneBadge": "KT 3.4 (1509–40)",
-          "date": "1509–40",
-          "title": "The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Reasons for the 1536 Uprising",
-              "📌 Pontefract Articles & Norfolk’s Truce",
-              "📌 Significance of the 1536 Uprising"
-          ],
-          "conceptTitle": "The Pilgrimage of Grace, 1536–37",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Reasons for the 1536 Uprising"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Pontefract Articles & Norfolk’s Truce"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Significance of the 1536 Uprising"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk."
-      }
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "milestoneBadge": "KT 1.1 (1509–40)",
+      "date": "1509–40",
+      "title": "Tudor England in 1509 — Society, Government & the Young Henry VIII",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "What kind of kingdom did the eighteen-year-old Henry VIII inherit in April 1509, and how did he choose to rule it?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Tudor England in 1509 — Society, Government & the Young Henry VIII on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 English Society in 1509",
+        "📌 Young Henry’s Accession to the Throne",
+        "📌 Views on Sovereignty & Monarchy"
+      ],
+      "conceptTitle": "Tudor England in 1509 — Society,",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "English Society in 1509"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Young Henry’s Accession to the Throne"
+        },
+        {
+          "label": "Consequence",
+          "value": "Views on Sovereignty & Monarchy"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Tudor England in 1509 — Society, Government & the Young Henry VIII."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "milestoneBadge": "KT 1.2 (1509–40)",
+      "date": "1509–40",
+      "title": "Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Wolsey’s Rise, Roles & Wealth",
+        "📌 Star Chamber Justice & Enclosures",
+        "📌 The Amicable Grant Crisis (1525)"
+      ],
+      "conceptTitle": "Cardinal Wolsey’s Rise to Power,",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Wolsey’s Rise, Roles & Wealth"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Star Chamber Justice & Enclosures"
+        },
+        {
+          "label": "Consequence",
+          "value": "The Amicable Grant Crisis (1525)"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "milestoneBadge": "KT 1.3 (1509–40)",
+      "date": "1509–40",
+      "title": "Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Wolsey’s dazzling diplomacy of 1518–20 unravel into costly failure during the 1520s?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Foreign Policy Aims & 1513 Victories",
+        "📌 The ‘Field of the Cloth of Gold’ (1520)",
+        "📌 Increasing Difficulties in the 1520s"
+      ],
+      "conceptTitle": "Wolsey’s Foreign Policy — Treaty",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Foreign Policy Aims & 1513 Victories"
+        },
+        {
+          "label": "Turning Point",
+          "value": "The ‘Field of the Cloth of Gold’ (1520)"
+        },
+        {
+          "label": "Consequence",
+          "value": "Increasing Difficulties in the 1520s"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "milestoneBadge": "KT 1.4 (1509–40)",
+      "date": "1509–40",
+      "title": "Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Catherine of Aragon & the Succession",
+        "📌 Opposition: Catherine, Charles V & Clement VII",
+        "📌 The Boleyns, Praemunire & Wolsey’s Fall"
+      ],
+      "conceptTitle": "Catherine of Aragon, the Success",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Catherine of Aragon & the Succession"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Opposition: Catherine, Charles V & Clement VII"
+        },
+        {
+          "label": "Consequence",
+          "value": "The Boleyns, Praemunire & Wolsey’s Fall"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "milestoneBadge": "KT 2.1 (1509–40)",
+      "date": "1509–40",
+      "title": "Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Early Career & Service to Wolsey",
+        "📌 Handling of the King’s Annulment",
+        "📌 Role as the King’s Chief Minister"
+      ],
+      "conceptTitle": "Thomas Cromwell’s Rise to Power,",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Early Career & Service to Wolsey"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Handling of the King’s Annulment"
+        },
+        {
+          "label": "Consequence",
+          "value": "Role as the King’s Chief Minister"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "KT 2.2 (1509–40)",
+      "date": "1509–40",
+      "title": "The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Miscarriages & Catherine’s Death",
+        "📌 Marriage to Jane Seymour & Seymour Rise",
+        "📌 Jane Seymour’s Death & Foreign Search"
+      ],
+      "conceptTitle": "The Fall of Anne Boleyn, Marriag",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Miscarriages & Catherine’s Death"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Marriage to Jane Seymour & Seymour Rise"
+        },
+        {
+          "label": "Consequence",
+          "value": "Jane Seymour’s Death & Foreign Search"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "KT 2.3 (1509–40)",
+      "date": "1509–40",
+      "title": "Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Taxing the Church & Valor Survey",
+        "📌 Privy Council & Unifying the Realm",
+        "📌 Debating the ‘Tudor Revolution’"
+      ],
+      "conceptTitle": "Cromwell and Government — Royal ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Taxing the Church & Valor Survey"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Privy Council & Unifying the Realm"
+        },
+        {
+          "label": "Consequence",
+          "value": "Debating the ‘Tudor Revolution’"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_8",
+      "milestoneBadge": "KT 2.4 (1509–40)",
+      "date": "1509–40",
+      "title": "The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 1538 Invasion Scare & Cleves Treaty",
+        "📌 Rochester Humiliation & Cleves Fiasco",
+        "📌 Attainder, Execution & Henry’s Regret"
+      ],
+      "conceptTitle": "The Cleves Marriage, the Duke of",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "1538 Invasion Scare & Cleves Treaty"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Rochester Humiliation & Cleves Fiasco"
+        },
+        {
+          "label": "Consequence",
+          "value": "Attainder, Execution & Henry’s Regret"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "milestoneBadge": "KT 3.1 (1509–40)",
+      "date": "1509–40",
+      "title": "Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Pope Leo X’s ‘Defender of the Faith’ break permanently with Rome by 1534, and how did Cromwell enforce obedience?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Henry as ‘Defender of the Faith’",
+        "📌 Acts of Succession & Supremacy (1534)",
+        "📌 Schism Without Lutheranism"
+      ],
+      "conceptTitle": "Defender of the Faith, the Break",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Henry as ‘Defender of the Faith’"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Acts of Succession & Supremacy (1534)"
+        },
+        {
+          "label": "Consequence",
+          "value": "Schism Without Lutheranism"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "milestoneBadge": "KT 3.2 (1509–40)",
+      "date": "1509–40",
+      "title": "Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did high-profile Catholics die opposing Supremacy, and how far did Cranmer and Cromwell reform the English Church?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Elizabeth Barton & Bishop John Fisher",
+        "📌 Carthusian Martyrs & Muted Wider Dissent",
+        "📌 The Great Bible vs Six Articles Brake"
+      ],
+      "conceptTitle": "Opposition & Doctrinal Impact — ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Elizabeth Barton & Bishop John Fisher"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Carthusian Martyrs & Muted Wider Dissent"
+        },
+        {
+          "label": "Consequence",
+          "value": "The Great Bible vs Six Articles Brake"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "milestoneBadge": "KT 3.3 (1509–40)",
+      "date": "1509–40",
+      "title": "The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Role of Religious Houses Locally",
+        "📌 Two Waves: 1536 Lesser & 1539 Greater",
+        "📌 Who Lost Out? Nuns, Poor & Culture"
+      ],
+      "conceptTitle": "The Dissolution of the Monasteri",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Role of Religious Houses Locally"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Two Waves: 1536 Lesser & 1539 Greater"
+        },
+        {
+          "label": "Consequence",
+          "value": "Who Lost Out? Nuns, Poor & Culture"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "milestoneBadge": "KT 3.4 (1509–40)",
+      "date": "1509–40",
+      "title": "The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Reasons for the 1536 Uprising",
+        "📌 Pontefract Articles & Norfolk’s Truce",
+        "📌 Significance of the 1536 Uprising"
+      ],
+      "conceptTitle": "The Pilgrimage of Grace, 1536–37",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Reasons for the 1536 Uprising"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Pontefract Articles & Norfolk’s Truce"
+        },
+        {
+          "label": "Consequence",
+          "value": "Significance of the 1536 Uprising"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk."
+    }
   ],
   "anglo_saxon_norman": [
-      {
-          "lessonIndex": 0,
-          "lessonId": "lesson_1",
-          "milestoneBadge": "KT 1.1 (c1060–88)",
-          "date": "c1060–88",
-          "title": "Anglo-Saxon Society, Economy & the Earldoms, c1060",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "How was Anglo-Saxon England governed, structured, and enriched around c1060?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Anglo-Saxon Society, Economy & the Earldoms, c1060 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Ranks of Anglo-Saxon Society",
-              "📌 Earldoms & Local Shire Government",
-              "📌 Economy, Burhs & Church Influence"
-          ],
-          "conceptTitle": "Anglo-Saxon Society, Economy & t",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Ranks of Anglo-Saxon Society"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Earldoms & Local Shire Government"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Economy, Burhs & Church Influence"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Anglo-Saxon Society, Economy & the Earldoms, c1060."
-      },
-      {
-          "lessonIndex": 1,
-          "lessonId": "lesson_2",
-          "milestoneBadge": "KT 1.2 (c1060–88)",
-          "date": "c1060–88",
-          "title": "The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Power of the House of Godwin",
-              "📌 Breton Campaign & Sacred Oath",
-              "📌 Death of Edward & Succession Crisis"
-          ],
-          "conceptTitle": "The House of Godwin, Tostig’s Ex",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Power of the House of Godwin"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Breton Campaign & Sacred Oath"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Death of Edward & Succession Crisis"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis."
-      },
-      {
-          "lessonIndex": 2,
-          "lessonId": "lesson_3",
-          "milestoneBadge": "KT 1.3 (c1060–88)",
-          "date": "c1060–88",
-          "title": "Rival Claimants, Gate Fulford & Stamford Bridge, 1066",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Rival Claimants, Gate Fulford & Stamford Bridge, 1066 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Four Rival Claimants in 1066",
-              "📌 Battle of Gate Fulford",
-              "📌 Significance of the Northern Battles"
-          ],
-          "conceptTitle": "Rival Claimants, Gate Fulford & ",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Four Rival Claimants in 1066"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Battle of Gate Fulford"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Significance of the Northern Battles"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Rival Claimants, Gate Fulford & Stamford Bridge, 1066."
-      },
-      {
-          "lessonIndex": 3,
-          "lessonId": "lesson_4",
-          "milestoneBadge": "KT 1.4 (c1060–88)",
-          "date": "c1060–88",
-          "title": "The Battle of Hastings — Troops, Tactics & the March on London, 1066",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Battle of Hastings — Troops, Tactics & the March on London, 1066 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Pevensey Raids & Harold’s Rush",
-              "📌 Breton Panic & William Unmasked",
-              "📌 The March on London"
-          ],
-          "conceptTitle": "The Battle of Hastings — Troops,",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Pevensey Raids & Harold’s Rush"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Breton Panic & William Unmasked"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "The March on London"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Battle of Hastings — Troops, Tactics & the March on London, 1066."
-      },
-      {
-          "lessonIndex": 4,
-          "lessonId": "lesson_5",
-          "milestoneBadge": "KT 2.1 (c1060–88)",
-          "date": "c1060–88",
-          "title": "Submission of the Earls, Marcher Earldoms & Castles, 1066–68",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Submission of the Earls, Marcher Earldoms & Castles, 1066–68 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Submission of the Earls & Coronation",
-              "📌 Marcher Earldoms on the Borderlands",
-              "📌 Military & Psychological Importance"
-          ],
-          "conceptTitle": "Submission of the Earls, Marcher",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Submission of the Earls & Coronation"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Marcher Earldoms on the Borderlands"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Military & Psychological Importance"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Submission of the Earls, Marcher Earldoms & Castles, 1066–68."
-      },
-      {
-          "lessonIndex": 5,
-          "lessonId": "lesson_6",
-          "milestoneBadge": "KT 2.2 (c1060–88)",
-          "date": "c1060–88",
-          "title": "Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Gytha & the Siege of Exeter",
-              "📌 Edgar Aethling & Northern Rebellions",
-              "📌 Why Anglo-Saxon Resistance Failed"
-          ],
-          "conceptTitle": "Anglo-Saxon Resistance — Exeter,",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Gytha & the Siege of Exeter"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Edgar Aethling & Northern Rebellions"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Why Anglo-Saxon Resistance Failed"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71."
-      },
-      {
-          "lessonIndex": 6,
-          "lessonId": "lesson_7",
-          "milestoneBadge": "KT 2.3 (c1060–88)",
-          "date": "c1060–88",
-          "title": "The Harrying of the North (1069–70) & Changes in Landownership",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Harrying of the North (1069–70) & Changes in Landownership on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Reasons & Features of the Harrying",
-              "📌 Changes in Landownership to Normans",
-              "📌 How William Maintained Royal Power"
-          ],
-          "conceptTitle": "The Harrying of the North (1069–",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Reasons & Features of the Harrying"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Changes in Landownership to Normans"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "How William Maintained Royal Power"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Harrying of the North (1069–70) & Changes in Landownership."
-      },
-      {
-          "lessonIndex": 7,
-          "lessonId": "lesson_8",
-          "milestoneBadge": "KT 2.4 (c1060–88)",
-          "date": "c1060–88",
-          "title": "The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Conspirators & Causes of 1075",
-              "📌 Defeat of the Revolt & Execution of Waltheof",
-              "📌 Key Topic 2 Synthesis: Securing the Kingdom"
-          ],
-          "conceptTitle": "The Revolt of the Earls (1075), ",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Conspirators & Causes of 1075"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Defeat of the Revolt & Execution of Waltheof"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Key Topic 2 Synthesis: Securing the Kingdom"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power."
-      },
-      {
-          "lessonIndex": 8,
-          "lessonId": "lesson_9",
-          "milestoneBadge": "KT 3.1 (c1060–88)",
-          "date": "c1060–88",
-          "title": "The Feudal System, Tenants-in-Chief & Norman Government",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "How deeply did feudalism and centralisation transform English landholding and government?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Feudal System, Tenants-in-Chief & Norman Government on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Feudal Hierarchy & Homage",
-              "📌 Centralisation of Power & Royal Demesne",
-              "📌 Continuity vs Change in Government"
-          ],
-          "conceptTitle": "The Feudal System, Tenants-in-Ch",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Feudal Hierarchy & Homage"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Centralisation of Power & Royal Demesne"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Continuity vs Change in Government"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Feudal System, Tenants-in-Chief & Norman Government."
-      },
-      {
-          "lessonIndex": 9,
-          "lessonId": "lesson_10",
-          "milestoneBadge": "KT 3.2 (c1060–88)",
-          "date": "c1060–88",
-          "title": "Lanfranc’s Reforms of the Church & Norman Aristocratic Culture",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Lanfranc’s Reforms of the Church & Norman Aristocratic Culture on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Lanfranc’s Reforms & Organisation",
-              "📌 Church-State Relations Under William I",
-              "📌 Rise & Fall of Bishop Odo of Bayeux"
-          ],
-          "conceptTitle": "Lanfranc’s Reforms of the Church",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Lanfranc’s Reforms & Organisation"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Church-State Relations Under William I"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Rise & Fall of Bishop Odo of Bayeux"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Lanfranc’s Reforms of the Church & Norman Aristocratic Culture."
-      },
-      {
-          "lessonIndex": 10,
-          "lessonId": "lesson_11",
-          "milestoneBadge": "KT 3.3 (c1060–88)",
-          "date": "c1060–88",
-          "title": "The Forest Laws, the Sheriff & Domesday Book, 1086",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did William enforce harsh Forest laws and compile Domesday Book in 1086?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Forest Laws, the Sheriff & Domesday Book, 1086 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 The Royal Forest & Forest Laws",
-              "📌 Why & How Domesday Was Compiled",
-              "📌 Military Significance & Oath of Salisbury"
-          ],
-          "conceptTitle": "The Forest Laws, the Sheriff & D",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "The Royal Forest & Forest Laws"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Why & How Domesday Was Compiled"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Military Significance & Oath of Salisbury"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Forest Laws, the Sheriff & Domesday Book, 1086."
-      },
-      {
-          "lessonIndex": 11,
-          "lessonId": "lesson_12",
-          "milestoneBadge": "KT 3.4 (c1060–88)",
-          "date": "c1060–88",
-          "title": "William I’s Personality, Robert Curthose & the 1087–88 Succession",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion?",
-          "sketchPrompt": "Branch out Causes, Key Actors & Consequences for William I’s Personality, Robert Curthose & the 1087–88 Succession on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 William I’s Character & Personality",
-              "📌 William’s Death & Disputed Succession",
-              "📌 William Rufus & Defeat of Robert and Odo"
-          ],
-          "conceptTitle": "William I’s Personality, Robert ",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "William I’s Character & Personality"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "William’s Death & Disputed Succession"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "William Rufus & Defeat of Robert and Odo"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for William I’s Personality, Robert Curthose & the 1087–88 Succession."
-      }
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "milestoneBadge": "KT 1.1 (c1060–88)",
+      "date": "c1060–88",
+      "title": "Anglo-Saxon Society, Economy & the Earldoms, c1060",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How was Anglo-Saxon England governed, structured, and enriched around c1060?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Anglo-Saxon Society, Economy & the Earldoms, c1060 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Ranks of Anglo-Saxon Society",
+        "📌 Earldoms & Local Shire Government",
+        "📌 Economy, Burhs & Church Influence"
+      ],
+      "conceptTitle": "Anglo-Saxon Society, Economy & t",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Ranks of Anglo-Saxon Society"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Earldoms & Local Shire Government"
+        },
+        {
+          "label": "Consequence",
+          "value": "Economy, Burhs & Church Influence"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Anglo-Saxon Society, Economy & the Earldoms, c1060."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "milestoneBadge": "KT 1.2 (c1060–88)",
+      "date": "c1060–88",
+      "title": "The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Power of the House of Godwin",
+        "📌 Breton Campaign & Sacred Oath",
+        "📌 Death of Edward & Succession Crisis"
+      ],
+      "conceptTitle": "The House of Godwin, Tostig’s Ex",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Power of the House of Godwin"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Breton Campaign & Sacred Oath"
+        },
+        {
+          "label": "Consequence",
+          "value": "Death of Edward & Succession Crisis"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The House of Godwin, Tostig’s Exile & the 1066 Succession Crisis."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "milestoneBadge": "KT 1.3 (c1060–88)",
+      "date": "c1060–88",
+      "title": "Rival Claimants, Gate Fulford & Stamford Bridge, 1066",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Harold survive two rival invasions in September 1066 yet leave southern England exposed?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Rival Claimants, Gate Fulford & Stamford Bridge, 1066 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Four Rival Claimants in 1066",
+        "📌 Battle of Gate Fulford",
+        "📌 Significance of the Northern Battles"
+      ],
+      "conceptTitle": "Rival Claimants, Gate Fulford & ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Four Rival Claimants in 1066"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Battle of Gate Fulford"
+        },
+        {
+          "label": "Consequence",
+          "value": "Significance of the Northern Battles"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Rival Claimants, Gate Fulford & Stamford Bridge, 1066."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "milestoneBadge": "KT 1.4 (c1060–88)",
+      "date": "c1060–88",
+      "title": "The Battle of Hastings — Troops, Tactics & the March on London, 1066",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Battle of Hastings — Troops, Tactics & the March on London, 1066 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Pevensey Raids & Harold’s Rush",
+        "📌 Breton Panic & William Unmasked",
+        "📌 The March on London"
+      ],
+      "conceptTitle": "The Battle of Hastings — Troops,",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Pevensey Raids & Harold’s Rush"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Breton Panic & William Unmasked"
+        },
+        {
+          "label": "Consequence",
+          "value": "The March on London"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Battle of Hastings — Troops, Tactics & the March on London, 1066."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "milestoneBadge": "KT 2.1 (c1060–88)",
+      "date": "c1060–88",
+      "title": "Submission of the Earls, Marcher Earldoms & Castles, 1066–68",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Submission of the Earls, Marcher Earldoms & Castles, 1066–68 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Submission of the Earls & Coronation",
+        "📌 Marcher Earldoms on the Borderlands",
+        "📌 Military & Psychological Importance"
+      ],
+      "conceptTitle": "Submission of the Earls, Marcher",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Submission of the Earls & Coronation"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Marcher Earldoms on the Borderlands"
+        },
+        {
+          "label": "Consequence",
+          "value": "Military & Psychological Importance"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Submission of the Earls, Marcher Earldoms & Castles, 1066–68."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "KT 2.2 (c1060–88)",
+      "date": "c1060–88",
+      "title": "Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Gytha & the Siege of Exeter",
+        "📌 Edgar Aethling & Northern Rebellions",
+        "📌 Why Anglo-Saxon Resistance Failed"
+      ],
+      "conceptTitle": "Anglo-Saxon Resistance — Exeter,",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Gytha & the Siege of Exeter"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Edgar Aethling & Northern Rebellions"
+        },
+        {
+          "label": "Consequence",
+          "value": "Why Anglo-Saxon Resistance Failed"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Anglo-Saxon Resistance — Exeter, Edwin & Morcar, York & Ely, 1068–71."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "KT 2.3 (c1060–88)",
+      "date": "c1060–88",
+      "title": "The Harrying of the North (1069–70) & Changes in Landownership",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How did the Harrying of the North and the revolution in landownership secure William’s power by 1087?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Harrying of the North (1069–70) & Changes in Landownership on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Reasons & Features of the Harrying",
+        "📌 Changes in Landownership to Normans",
+        "📌 How William Maintained Royal Power"
+      ],
+      "conceptTitle": "The Harrying of the North (1069–",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Reasons & Features of the Harrying"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Changes in Landownership to Normans"
+        },
+        {
+          "label": "Consequence",
+          "value": "How William Maintained Royal Power"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Harrying of the North (1069–70) & Changes in Landownership."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_8",
+      "milestoneBadge": "KT 2.4 (c1060–88)",
+      "date": "c1060–88",
+      "title": "The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Conspirators & Causes of 1075",
+        "📌 Defeat of the Revolt & Execution of Waltheof",
+        "📌 Key Topic 2 Synthesis: Securing the Kingdom"
+      ],
+      "conceptTitle": "The Revolt of the Earls (1075), ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Conspirators & Causes of 1075"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Defeat of the Revolt & Execution of Waltheof"
+        },
+        {
+          "label": "Consequence",
+          "value": "Key Topic 2 Synthesis: Securing the Kingdom"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Revolt of the Earls (1075), Waltheof’s Execution & Royal Power."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "milestoneBadge": "KT 3.1 (c1060–88)",
+      "date": "c1060–88",
+      "title": "The Feudal System, Tenants-in-Chief & Norman Government",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "How deeply did feudalism and centralisation transform English landholding and government?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Feudal System, Tenants-in-Chief & Norman Government on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Feudal Hierarchy & Homage",
+        "📌 Centralisation of Power & Royal Demesne",
+        "📌 Continuity vs Change in Government"
+      ],
+      "conceptTitle": "The Feudal System, Tenants-in-Ch",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Feudal Hierarchy & Homage"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Centralisation of Power & Royal Demesne"
+        },
+        {
+          "label": "Consequence",
+          "value": "Continuity vs Change in Government"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Feudal System, Tenants-in-Chief & Norman Government."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "milestoneBadge": "KT 3.2 (c1060–88)",
+      "date": "c1060–88",
+      "title": "Lanfranc’s Reforms of the Church & Norman Aristocratic Culture",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Lanfranc’s Reforms of the Church & Norman Aristocratic Culture on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Lanfranc’s Reforms & Organisation",
+        "📌 Church-State Relations Under William I",
+        "📌 Rise & Fall of Bishop Odo of Bayeux"
+      ],
+      "conceptTitle": "Lanfranc’s Reforms of the Church",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Lanfranc’s Reforms & Organisation"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Church-State Relations Under William I"
+        },
+        {
+          "label": "Consequence",
+          "value": "Rise & Fall of Bishop Odo of Bayeux"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Lanfranc’s Reforms of the Church & Norman Aristocratic Culture."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "milestoneBadge": "KT 3.3 (c1060–88)",
+      "date": "c1060–88",
+      "title": "The Forest Laws, the Sheriff & Domesday Book, 1086",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did William enforce harsh Forest laws and compile Domesday Book in 1086?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for The Forest Laws, the Sheriff & Domesday Book, 1086 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The Royal Forest & Forest Laws",
+        "📌 Why & How Domesday Was Compiled",
+        "📌 Military Significance & Oath of Salisbury"
+      ],
+      "conceptTitle": "The Forest Laws, the Sheriff & D",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Royal Forest & Forest Laws"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Why & How Domesday Was Compiled"
+        },
+        {
+          "label": "Consequence",
+          "value": "Military Significance & Oath of Salisbury"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for The Forest Laws, the Sheriff & Domesday Book, 1086."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "milestoneBadge": "KT 3.4 (c1060–88)",
+      "date": "c1060–88",
+      "title": "William I’s Personality, Robert Curthose & the 1087–88 Succession",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for William I’s Personality, Robert Curthose & the 1087–88 Succession on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 William I’s Character & Personality",
+        "📌 William’s Death & Disputed Succession",
+        "📌 William Rufus & Defeat of Robert and Odo"
+      ],
+      "conceptTitle": "William I’s Personality, Robert ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "William I’s Character & Personality"
+        },
+        {
+          "label": "Turning Point",
+          "value": "William’s Death & Disputed Succession"
+        },
+        {
+          "label": "Consequence",
+          "value": "William Rufus & Defeat of Robert and Odo"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for William I’s Personality, Robert Curthose & the 1087–88 Succession."
+    }
   ],
   "american_west": [
     {
-        "lessonIndex": 0,
-        "lessonId": "lesson_1",
-        "milestoneBadge": "KT 1.1 (c1835 – Honour & Raids)",
-        "date": "c1835 – Honour & Raids",
-        "title": "Indigenous Peoples of the Plains — Beliefs & Ways of Life",
-        "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-        "desc": "How did buffalo hunting, social structures, and spiritual beliefs sustain Indigenous nations on the Plains?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Indigenous Peoples of the Plains — Beliefs & Ways of Life on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 Nations, Bands & Council Leadership on the Plains",
-            "📌 Nomadic Mobility: The Tipi & the Travois",
-            "📌 Horses, Counting Coup & Attitudes to War and Property"
-        ],
-        "conceptTitle": "Indigenous Peoples of the Plains",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "Nations, Bands & Council Leadership on the Plains"
-            },
-            {
-                "label": "Turning Point",
-                "value": "Nomadic Mobility: The Tipi & the Travois"
-            },
-            {
-                "label": "Consequence",
-                "value": "Horses, Counting Coup & Attitudes to War and Property"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Indigenous Peoples of the Plains — Beliefs & Ways of Life."
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "milestoneBadge": "KT 1.1 (c1835 – Honour & Raids)",
+      "date": "c1835 – Honour & Raids",
+      "title": "Indigenous Peoples of the Plains — Beliefs & Ways of Life",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "How did buffalo hunting, social structures, and spiritual beliefs sustain Indigenous nations on the Plains?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Indigenous Peoples of the Plains — Beliefs & Ways of Life on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Nations, Bands & Council Leadership on the Plains",
+        "📌 Nomadic Mobility: The Tipi & the Travois",
+        "📌 Horses, Counting Coup & Attitudes to War and Property"
+      ],
+      "conceptTitle": "Indigenous Peoples of the Plains",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Nations, Bands & Council Leadership on the Plains"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Nomadic Mobility: The Tipi & the Travois"
+        },
+        {
+          "label": "Consequence",
+          "value": "Horses, Counting Coup & Attitudes to War and Property"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Indigenous Peoples of the Plains — Beliefs & Ways of Life."
     },
     {
-        "lessonIndex": 1,
-        "lessonId": "lesson_2",
-        "milestoneBadge": "KT 1.2 (1836–45 – c1836–60)",
-        "date": "1836–45 – c1836–60",
-        "title": "Migration & Early Settlement, 1836–50",
-        "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-        "desc": "Why did pioneers risk the Oregon Trail, and why did Brigham Young’s Mormons succeed?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Migration & Early Settlement, 1836–50 on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 Push-Pull Factors, Manifest Destiny & the Oregon Trail",
-            "📌 Brigham Young & the Mormon Migration of 1846–47",
-            "📌 Development & Problems of Early Settlement on the Plains"
-        ],
-        "conceptTitle": "Migration & Early Settlement, 18",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "Push-Pull Factors, Manifest Destiny & the Oregon Trail"
-            },
-            {
-                "label": "Turning Point",
-                "value": "Brigham Young & the Mormon Migration of 1846–47"
-            },
-            {
-                "label": "Consequence",
-                "value": "Development & Problems of Early Settlement on the Plains"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Migration & Early Settlement, 1836–50."
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "milestoneBadge": "KT 1.2 (1836–45 – c1836–60)",
+      "date": "1836–45 – c1836–60",
+      "title": "Migration & Early Settlement, 1836–50",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did pioneers risk the Oregon Trail, and why did Brigham Young’s Mormons succeed?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Migration & Early Settlement, 1836–50 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Push-Pull Factors, Manifest Destiny & the Oregon Trail",
+        "📌 Brigham Young & the Mormon Migration of 1846–47",
+        "📌 Development & Problems of Early Settlement on the Plains"
+      ],
+      "conceptTitle": "Migration & Early Settlement, 18",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Push-Pull Factors, Manifest Destiny & the Oregon Trail"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Brigham Young & the Mormon Migration of 1846–47"
+        },
+        {
+          "label": "Consequence",
+          "value": "Development & Problems of Early Settlement on the Plains"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Migration & Early Settlement, 1836–50."
     },
     {
-        "lessonIndex": 2,
-        "lessonId": "lesson_3",
-        "milestoneBadge": "KT 1.3 (1849–52 – By 1861–62)",
-        "date": "1849–52 – By 1861–62",
-        "title": "Early Settlement Problems & Frontier Lawlessness",
-        "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-        "desc": "Why was early Plains farming so hard, and why were mining camps so lawless?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Early Settlement Problems & Frontier Lawlessness on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 Boomtown Growth, Claim Jumping & Camp Violence",
-            "📌 Road Agents, Express Gold Shipments & Miners’ Courts",
-            "📌 Telegraph Links & the Limits of Early Frontier Justice"
-        ],
-        "conceptTitle": "Early Settlement Problems & Fron",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "Boomtown Growth, Claim Jumping & Camp Violence"
-            },
-            {
-                "label": "Turning Point",
-                "value": "Road Agents, Express Gold Shipments & Miners’ Courts"
-            },
-            {
-                "label": "Consequence",
-                "value": "Telegraph Links & the Limits of Early Frontier Justice"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Early Settlement Problems & Frontier Lawlessness."
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "milestoneBadge": "KT 1.3 (1849–52 – By 1861–62)",
+      "date": "1849–52 – By 1861–62",
+      "title": "Early Settlement Problems & Frontier Lawlessness",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why was early Plains farming so hard, and why were mining camps so lawless?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Early Settlement Problems & Frontier Lawlessness on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Boomtown Growth, Claim Jumping & Camp Violence",
+        "📌 Road Agents, Express Gold Shipments & Miners’ Courts",
+        "📌 Telegraph Links & the Limits of Early Frontier Justice"
+      ],
+      "conceptTitle": "Early Settlement Problems & Fron",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Boomtown Growth, Claim Jumping & Camp Violence"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Road Agents, Express Gold Shipments & Miners’ Courts"
+        },
+        {
+          "label": "Consequence",
+          "value": "Telegraph Links & the Limits of Early Frontier Justice"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Early Settlement Problems & Frontier Lawlessness."
     },
     {
-        "lessonIndex": 3,
-        "lessonId": "lesson_4",
-        "milestoneBadge": "KT 1.4 (1834–48 – 1851–59)",
-        "date": "1834–48 – 1851–59",
-        "title": "US Policy, the Permanent Indian Frontier & the 1851 Treaties",
-        "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-        "desc": "Why did mass migration break the Permanent Indian Frontier and destabilise the 1851 treaties?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for US Policy, the Permanent Indian Frontier & the 1851 Treaties on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 The 1834 Permanent Indian Frontier & Contradictory US Policy",
-            "📌 The Indian Appropriations Act (February 1851)",
-            "📌 Broken Promises & Why the 1851 Settlement Unravelled"
-        ],
-        "conceptTitle": "US Policy, the Permanent Indian ",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "The 1834 Permanent Indian Frontier & Contradictory US Policy"
-            },
-            {
-                "label": "Turning Point",
-                "value": "The Indian Appropriations Act (February 1851)"
-            },
-            {
-                "label": "Consequence",
-                "value": "Broken Promises & Why the 1851 Settlement Unravelled"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for US Policy, the Permanent Indian Frontier & the 1851 Treaties."
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "milestoneBadge": "KT 1.4 (1834–48 – 1851–59)",
+      "date": "1834–48 – 1851–59",
+      "title": "US Policy, the Permanent Indian Frontier & the 1851 Treaties",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did mass migration break the Permanent Indian Frontier and destabilise the 1851 treaties?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for US Policy, the Permanent Indian Frontier & the 1851 Treaties on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The 1834 Permanent Indian Frontier & Contradictory US Policy",
+        "📌 The Indian Appropriations Act (February 1851)",
+        "📌 Broken Promises & Why the 1851 Settlement Unravelled"
+      ],
+      "conceptTitle": "US Policy, the Permanent Indian ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The 1834 Permanent Indian Frontier & Contradictory US Policy"
+        },
+        {
+          "label": "Turning Point",
+          "value": "The Indian Appropriations Act (February 1851)"
+        },
+        {
+          "label": "Consequence",
+          "value": "Broken Promises & Why the 1851 Settlement Unravelled"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for US Policy, the Permanent Indian Frontier & the 1851 Treaties."
     },
     {
-        "lessonIndex": 4,
-        "lessonId": "lesson_5",
-        "milestoneBadge": "KT 2.1 (1862–69 – By 1876)",
-        "date": "1862–69 – By 1876",
-        "title": "Railroads, the 1862 Homestead Act & Farming Solutions",
-        "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-        "desc": "How far did the 1862 Acts, railroads, and new technology solve homesteaders’ problems?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Railroads, the 1862 Homestead Act & Farming Solutions on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 The Pacific Railroad Act (1862) & Promontory Summit (1869)",
-            "📌 Living on the Plains & the Timber Culture Act (1873)",
-            "📌 How Railroads & Homesteads Reshaped the Plains by 1876"
-        ],
-        "conceptTitle": "Railroads, the 1862 Homestead Ac",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "The Pacific Railroad Act (1862) & Promontory Summit (1869)"
-            },
-            {
-                "label": "Turning Point",
-                "value": "Living on the Plains & the Timber Culture Act (1873)"
-            },
-            {
-                "label": "Consequence",
-                "value": "How Railroads & Homesteads Reshaped the Plains by 1876"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Railroads, the 1862 Homestead Act & Farming Solutions."
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "milestoneBadge": "KT 2.1 (1862–69 – By 1876)",
+      "date": "1862–69 – By 1876",
+      "title": "Railroads, the 1862 Homestead Act & Farming Solutions",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How far did the 1862 Acts, railroads, and new technology solve homesteaders’ problems?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Railroads, the 1862 Homestead Act & Farming Solutions on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The Pacific Railroad Act (1862) & Promontory Summit (1869)",
+        "📌 Living on the Plains & the Timber Culture Act (1873)",
+        "📌 How Railroads & Homesteads Reshaped the Plains by 1876"
+      ],
+      "conceptTitle": "Railroads, the 1862 Homestead Ac",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Pacific Railroad Act (1862) & Promontory Summit (1869)"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Living on the Plains & the Timber Culture Act (1873)"
+        },
+        {
+          "label": "Consequence",
+          "value": "How Railroads & Homesteads Reshaped the Plains by 1876"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Railroads, the 1862 Homestead Act & Farming Solutions."
     },
     {
-        "lessonIndex": 5,
-        "lessonId": "lesson_6",
-        "milestoneBadge": "KT 2.2 (1865–66 – 1870–76)",
-        "date": "1865–66 – 1870–76",
-        "title": "Growth of Ranching, Cowboys & Cattle Barons",
-        "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-        "desc": "How did railroads, Abilene, and open-range ranching transform cowboys and the cattle industry?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Growth of Ranching, Cowboys & Cattle Barons on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 Post-Civil War Texas Longhorns & the Texas Fever Quarantine",
-            "📌 John Iliff & Open-Range Ranching on the Great Plains",
-            "📌 Growing Friction: Relations Between Ranchers and Homesteaders"
-        ],
-        "conceptTitle": "Growth of Ranching, Cowboys & Ca",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "Post-Civil War Texas Longhorns & the Texas Fever Quarantine"
-            },
-            {
-                "label": "Turning Point",
-                "value": "John Iliff & Open-Range Ranching on the Great Plains"
-            },
-            {
-                "label": "Consequence",
-                "value": "Growing Friction: Relations Between Ranchers and Homesteaders"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Growth of Ranching, Cowboys & Cattle Barons."
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "KT 2.2 (1865–66 – 1870–76)",
+      "date": "1865–66 – 1870–76",
+      "title": "Growth of Ranching, Cowboys & Cattle Barons",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How did railroads, Abilene, and open-range ranching transform cowboys and the cattle industry?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Growth of Ranching, Cowboys & Cattle Barons on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Post-Civil War Texas Longhorns & the Texas Fever Quarantine",
+        "📌 John Iliff & Open-Range Ranching on the Great Plains",
+        "📌 Growing Friction: Relations Between Ranchers and Homesteaders"
+      ],
+      "conceptTitle": "Growth of Ranching, Cowboys & Ca",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Post-Civil War Texas Longhorns & the Texas Fever Quarantine"
+        },
+        {
+          "label": "Turning Point",
+          "value": "John Iliff & Open-Range Ranching on the Great Plains"
+        },
+        {
+          "label": "Consequence",
+          "value": "Growing Friction: Relations Between Ranchers and Homesteaders"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Growth of Ranching, Cowboys & Cattle Barons."
     },
     {
-        "lessonIndex": 6,
-        "lessonId": "lesson_7",
-        "milestoneBadge": "KT 2.3 (1866–72 – By 1876)",
-        "date": "1866–72 – By 1876",
-        "title": "Law & Order in Cow Towns & Railroad Settlements",
-        "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-        "desc": "How effectively did marshals, gun bans, and federal courts tame cow towns by 1876?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Law & Order in Cow Towns & Railroad Settlements on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 \"Hell on Wheels\" Railroad Camps & Booming Kansas Cow Towns",
-            "📌 Train Robbers & the Rise of the Pinkerton Detective Agency",
-            "📌 Settled Families, Voter Pressure & Why Violence Still Flared"
-        ],
-        "conceptTitle": "Law & Order in Cow Towns & Railr",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "\"Hell on Wheels\" Railroad Camps & Booming Kansas Cow Towns"
-            },
-            {
-                "label": "Turning Point",
-                "value": "Train Robbers & the Rise of the Pinkerton Detective Agency"
-            },
-            {
-                "label": "Consequence",
-                "value": "Settled Families, Voter Pressure & Why Violence Still Flared"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Law & Order in Cow Towns & Railroad Settlements."
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "KT 2.3 (1866–72 – By 1876)",
+      "date": "1866–72 – By 1876",
+      "title": "Law & Order in Cow Towns & Railroad Settlements",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "How effectively did marshals, gun bans, and federal courts tame cow towns by 1876?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Law & Order in Cow Towns & Railroad Settlements on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 \"Hell on Wheels\" Railroad Camps & Booming Kansas Cow Towns",
+        "📌 Train Robbers & the Rise of the Pinkerton Detective Agency",
+        "📌 Settled Families, Voter Pressure & Why Violence Still Flared"
+      ],
+      "conceptTitle": "Law & Order in Cow Towns & Railr",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "\"Hell on Wheels\" Railroad Camps & Booming Kansas Cow Towns"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Train Robbers & the Rise of the Pinkerton Detective Agency"
+        },
+        {
+          "label": "Consequence",
+          "value": "Settled Families, Voter Pressure & Why Violence Still Flared"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Law & Order in Cow Towns & Railroad Settlements."
     },
     {
-        "lessonIndex": 7,
-        "lessonId": "lesson_8",
-        "milestoneBadge": "KT 2.4 (1862–75 – 1869–75)",
-        "date": "1862–75 – 1869–75",
-        "title": "Plains Wars & Changing Indigenous Lives, 1862–75",
-        "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-        "desc": "Why did broken treaties and gold rushes trigger Plains wars between 1862 and 1875?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Plains Wars & Changing Indigenous Lives, 1862–75 on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 Railroads, Cattle & Gold Prospecting Disrupt Plains Life",
-            "📌 Colorado Gold & the Sand Creek Massacre (29 November 1864)",
-            "📌 Grant’s Peace Policy (1869) & the 1874 Black Hills Gold Breach"
-        ],
-        "conceptTitle": "Plains Wars & Changing Indigenou",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "Railroads, Cattle & Gold Prospecting Disrupt Plains Life"
-            },
-            {
-                "label": "Turning Point",
-                "value": "Colorado Gold & the Sand Creek Massacre (29 November 1864)"
-            },
-            {
-                "label": "Consequence",
-                "value": "Grant’s Peace Policy (1869) & the 1874 Black Hills Gold Breach"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Plains Wars & Changing Indigenous Lives, 1862–75."
+      "lessonIndex": 7,
+      "lessonId": "lesson_8",
+      "milestoneBadge": "KT 2.4 (1862–75 – 1869–75)",
+      "date": "1862–75 – 1869–75",
+      "title": "Plains Wars & Changing Indigenous Lives, 1862–75",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did broken treaties and gold rushes trigger Plains wars between 1862 and 1875?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Plains Wars & Changing Indigenous Lives, 1862–75 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Railroads, Cattle & Gold Prospecting Disrupt Plains Life",
+        "📌 Colorado Gold & the Sand Creek Massacre (29 November 1864)",
+        "📌 Grant’s Peace Policy (1869) & the 1874 Black Hills Gold Breach"
+      ],
+      "conceptTitle": "Plains Wars & Changing Indigenou",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Railroads, Cattle & Gold Prospecting Disrupt Plains Life"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Colorado Gold & the Sand Creek Massacre (29 November 1864)"
+        },
+        {
+          "label": "Consequence",
+          "value": "Grant’s Peace Policy (1869) & the 1874 Black Hills Gold Breach"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Plains Wars & Changing Indigenous Lives, 1862–75."
     },
     {
-        "lessonIndex": 8,
-        "lessonId": "lesson_9",
-        "milestoneBadge": "KT 3.1 (1876–90 – 1889–93)",
-        "date": "1876–90 – 1889–93",
-        "title": "Farming Technology, the 1886–87 Winter & Exodusters",
-        "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-        "desc": "Why did the open range end while dry farming, Exodusters, and Oklahoma closed the frontier?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Farming Technology, the 1886–87 Winter & Exodusters on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 Mass-Produced Farm Technology & New Methods After 1876",
-            "📌 Smaller Fenced Ranches & Changing Ranching Practices",
-            "📌 The Oklahoma Land Rush (1889–93) & Closure of the Frontier"
-        ],
-        "conceptTitle": "Farming Technology, the 1886–87 ",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "Mass-Produced Farm Technology & New Methods After 1876"
-            },
-            {
-                "label": "Turning Point",
-                "value": "Smaller Fenced Ranches & Changing Ranching Practices"
-            },
-            {
-                "label": "Consequence",
-                "value": "The Oklahoma Land Rush (1889–93) & Closure of the Frontier"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Farming Technology, the 1886–87 Winter & Exodusters."
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "milestoneBadge": "KT 3.1 (1876–90 – 1889–93)",
+      "date": "1876–90 – 1889–93",
+      "title": "Farming Technology, the 1886–87 Winter & Exodusters",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did the open range end while dry farming, Exodusters, and Oklahoma closed the frontier?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Farming Technology, the 1886–87 Winter & Exodusters on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Mass-Produced Farm Technology & New Methods After 1876",
+        "📌 Smaller Fenced Ranches & Changing Ranching Practices",
+        "📌 The Oklahoma Land Rush (1889–93) & Closure of the Frontier"
+      ],
+      "conceptTitle": "Farming Technology, the 1886–87 ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Mass-Produced Farm Technology & New Methods After 1876"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Smaller Fenced Ranches & Changing Ranching Practices"
+        },
+        {
+          "label": "Consequence",
+          "value": "The Oklahoma Land Rush (1889–93) & Closure of the Frontier"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Farming Technology, the 1886–87 Winter & Exodusters."
     },
     {
-        "lessonIndex": 9,
-        "lessonId": "lesson_10",
-        "milestoneBadge": "KT 3.2 (1878–81 – 1892–95)",
-        "date": "1878–81 – 1892–95",
-        "title": "Sheriffs, Billy the Kid, OK Corral & the Johnson County War",
-        "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-        "desc": "Why did rivalries between cattle barons and small settlers spark Tombstone and Johnson County violence?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Sheriffs, Billy the Kid, OK Corral & the Johnson County War on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 Billy the Kid & the Lincoln County War (1878–81)",
-            "📌 Causes of the Johnson County War in Wyoming (1889–92)",
-            "📌 Bought Acquittals & Public Turning Against Vigilante Violence"
-        ],
-        "conceptTitle": "Sheriffs, Billy the Kid, OK Corr",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "Billy the Kid & the Lincoln County War (1878–81)"
-            },
-            {
-                "label": "Turning Point",
-                "value": "Causes of the Johnson County War in Wyoming (1889–92)"
-            },
-            {
-                "label": "Consequence",
-                "value": "Bought Acquittals & Public Turning Against Vigilante Violence"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Sheriffs, Billy the Kid, OK Corral & the Johnson County War."
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "milestoneBadge": "KT 3.2 (1878–81 – 1892–95)",
+      "date": "1878–81 – 1892–95",
+      "title": "Sheriffs, Billy the Kid, OK Corral & the Johnson County War",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Why did rivalries between cattle barons and small settlers spark Tombstone and Johnson County violence?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Sheriffs, Billy the Kid, OK Corral & the Johnson County War on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Billy the Kid & the Lincoln County War (1878–81)",
+        "📌 Causes of the Johnson County War in Wyoming (1889–92)",
+        "📌 Bought Acquittals & Public Turning Against Vigilante Violence"
+      ],
+      "conceptTitle": "Sheriffs, Billy the Kid, OK Corr",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Billy the Kid & the Lincoln County War (1878–81)"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Causes of the Johnson County War in Wyoming (1889–92)"
+        },
+        {
+          "label": "Consequence",
+          "value": "Bought Acquittals & Public Turning Against Vigilante Violence"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Sheriffs, Billy the Kid, OK Corral & the Johnson County War."
     },
     {
-        "lessonIndex": 10,
-        "lessonId": "lesson_11",
-        "milestoneBadge": "KT 3.3 (Jan–June 1876 – 29 Dec 1890)",
-        "date": "Jan–June 1876 – 29 Dec 1890",
-        "title": "Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890)",
-        "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-        "desc": "How did victory at the Little Bighorn in 1876 lead to Wounded Knee by 1890?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890) on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 The 1876 Campaign & Battle of the Rosebud (17 June 1876)",
-            "📌 The Impact of Little Bighorn: Winter War & Seizure of Pahá Sápa",
-            "📌 Čhaŋkpé Ópi: The Wounded Knee Massacre (29 December 1890)"
-        ],
-        "conceptTitle": "Little Bighorn (1876), the Ghost",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "The 1876 Campaign & Battle of the Rosebud (17 June 1876)"
-            },
-            {
-                "label": "Turning Point",
-                "value": "The Impact of Little Bighorn: Winter War & Seizure of Pahá Sápa"
-            },
-            {
-                "label": "Consequence",
-                "value": "Čhaŋkpé Ópi: The Wounded Knee Massacre (29 December 1890)"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890)."
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "milestoneBadge": "KT 3.3 (Jan–June 1876 – 29 Dec 1890)",
+      "date": "Jan–June 1876 – 29 Dec 1890",
+      "title": "Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890)",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "How did victory at the Little Bighorn in 1876 lead to Wounded Knee by 1890?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890) on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The 1876 Campaign & Battle of the Rosebud (17 June 1876)",
+        "📌 The Impact of Little Bighorn: Winter War & Seizure of Pahá Sápa",
+        "📌 Čhaŋkpé Ópi: The Wounded Knee Massacre (29 December 1890)"
+      ],
+      "conceptTitle": "Little Bighorn (1876), the Ghost",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The 1876 Campaign & Battle of the Rosebud (17 June 1876)"
+        },
+        {
+          "label": "Turning Point",
+          "value": "The Impact of Little Bighorn: Winter War & Seizure of Pahá Sápa"
+        },
+        {
+          "label": "Consequence",
+          "value": "Čhaŋkpé Ópi: The Wounded Knee Massacre (29 December 1890)"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890)."
     },
     {
-        "lessonIndex": 11,
-        "lessonId": "lesson_12",
-        "milestoneBadge": "KT 3.4 (1871–83 – By 1895)",
-        "date": "1871–83 – By 1895",
-        "title": "Extermination of the Buffalo, Reservations & the Dawes Act (1887)",
-        "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-        "desc": "How did buffalo extermination, reservations, and the 1887 Dawes Act destroy Plains independence?",
-        "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Extermination of the Buffalo, Reservations & the Dawes Act (1887) on your Centrefold Mind-Map Canvas",
-        "sketchIdeas": [
-            "📌 Industrial Hunting & Extermination of the Buffalo (1871–83)",
-            "📌 Banning Spiritual Ceremonies & Off-Reservation Boarding Schools",
-            "📌 By 1895: Dispossession, Survival & Cultural Resilience"
-        ],
-        "conceptTitle": "Extermination of the Buffalo, Re",
-        "branches": [
-            {
-                "label": "Catalyst",
-                "value": "Industrial Hunting & Extermination of the Buffalo (1871–83)"
-            },
-            {
-                "label": "Turning Point",
-                "value": "Banning Spiritual Ceremonies & Off-Reservation Boarding Schools"
-            },
-            {
-                "label": "Consequence",
-                "value": "By 1895: Dispossession, Survival & Cultural Resilience"
-            }
-        ],
-        "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Extermination of the Buffalo, Reservations & the Dawes Act (1887)."
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "milestoneBadge": "KT 3.4 (1871–83 – By 1895)",
+      "date": "1871–83 – By 1895",
+      "title": "Extermination of the Buffalo, Reservations & the Dawes Act (1887)",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "How did buffalo extermination, reservations, and the 1887 Dawes Act destroy Plains independence?",
+      "sketchPrompt": "Branch out Causes, Key Actors & Consequences for Extermination of the Buffalo, Reservations & the Dawes Act (1887) on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Industrial Hunting & Extermination of the Buffalo (1871–83)",
+        "📌 Banning Spiritual Ceremonies & Off-Reservation Boarding Schools",
+        "📌 By 1895: Dispossession, Survival & Cultural Resilience"
+      ],
+      "conceptTitle": "Extermination of the Buffalo, Re",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Industrial Hunting & Extermination of the Buffalo (1871–83)"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Banning Spiritual Ceremonies & Off-Reservation Boarding Schools"
+        },
+        {
+          "label": "Consequence",
+          "value": "By 1895: Dispossession, Survival & Cultural Resilience"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for Extermination of the Buffalo, Reservations & the Dawes Act (1887)."
     }
-],
+  ],
   "gcse_cold_war": [
-      {
-          "lessonIndex": 0,
-          "lessonId": "lesson_1",
-          "milestoneBadge": "KT 1.1 (1941–1943–Aug 1945)",
-          "date": "1941–1943 – Aug 1945",
-          "title": "The Grand Alliance & Wartime Conferences, 1941–45",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain how ideological clashes, leadership changes, and the atomic bomb fractured the Grand Alliance between 1941 and August 1945.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Grand Alliance & Wartime Conferences, 1941–45 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Ideological Rivals in a Marriage of Convenience",
-              "📌 The Tehran Conference & Early Compromises",
-              "📌 The Yalta Conference at the Peak of Unity"
-          ],
-          "conceptTitle": "The Grand Alliance & Wartime Con",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Ideological Rivals in a Marriage of Convenience"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "The Yalta Conference at the Peak of Unity"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Atomic Diplomacy & The End of Trust"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Grand Alliance & Wartime Conferences, 1941–45."
-      },
-      {
-          "lessonIndex": 1,
-          "lessonId": "lesson_2",
-          "milestoneBadge": "KT 1.2 (Feb–Sept 1946–1947–Jan 1949)",
-          "date": "Feb–Sept 1946 – 1947–Jan 1949",
-          "title": "Telegrams, Satellite States, Truman Doctrine & Marshall Plan, 1946–48",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain how the 1946 telegrams, Soviet satellite states, the Truman Doctrine, and the Marshall Plan split Europe into two ideological and economic camps.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for Telegrams, Satellite States, Truman Doctrine & Marshall Plan, 1946–48 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 The War of Words: Kennan & Novikov Telegrams",
-              "📌 Churchill’s Iron Curtain & Soviet Satellite States",
-              "📌 The Truman Doctrine & Containment (March 1947)"
-          ],
-          "conceptTitle": "Telegrams, Satellite States, Tru",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "The War of Words: Kennan & Novikov Telegrams"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "The Truman Doctrine & Containment (March 1947)"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Stalin’s Counter-Bloc: Cominform & Comecon"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Telegrams, Satellite States, Truman Doctrine & Marshall Plan, 1946–48."
-      },
-      {
-          "lessonIndex": 2,
-          "lessonId": "lesson_3",
-          "milestoneBadge": "KT 1.3 (June 1948–1949–May 1955)",
-          "date": "June 1948 – 1949–May 1955",
-          "title": "The Berlin Crisis (1948–49), NATO, Arms Race & Warsaw Pact",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain the causes, events, and consequences of the 1948–49 Berlin Crisis, including the creation of West and East Germany, NATO, the H-bomb arms race, and the Warsaw Pact.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Berlin Crisis (1948–49), NATO, Arms Race & Warsaw Pact on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Bizonia, Trizonia & The Deutschmark Trigger",
-              "📌 Operation Vittles & The Berlin Airlift",
-              "📌 Two German States: FRG & GDR (1949)"
-          ],
-          "conceptTitle": "The Berlin Crisis (1948–49), NAT",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Bizonia, Trizonia & The Deutschmark Trigger"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Two German States: FRG & GDR (1949)"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "The Nuclear Arms Race & The Warsaw Pact (1949–55)"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Berlin Crisis (1948–49), NATO, Arms Race & Warsaw Pact."
-      },
-      {
-          "lessonIndex": 3,
-          "lessonId": "lesson_4",
-          "milestoneBadge": "KT 1.4 (1949–Oct 1956–Nov 1956–1958)",
-          "date": "1949–Oct 1956 – Nov 1956–1958",
-          "title": "The Hungarian Uprising & International Reaction, 1956",
-          "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain the causes of the October 1956 Hungarian Uprising, why Imre Nagy’s reforms triggered Khrushchev’s invasion, and why Western powers took no military action.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Hungarian Uprising & International Reaction, 1956 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
-              "📌 Imre Nagy’s Reforms & Leaving the Warsaw Pact",
-              "📌 Operation Whirlwind: Khrushchev’s Tank Invasion"
-          ],
-          "conceptTitle": "The Hungarian Uprising & Interna",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\""
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Operation Whirlwind: Khrushchev’s Tank Invasion"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Western Inaction, Suez & Cold War Consequences"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Hungarian Uprising & International Reaction, 1956."
-      },
-      {
-          "lessonIndex": 4,
-          "lessonId": "lesson_5",
-          "milestoneBadge": "KT 2.1 (Nov 1958–1961–June 1963)",
-          "date": "Nov 1958 – 1961–June 1963",
-          "title": "The Berlin Crisis, Summit Meetings & Construction of the Berlin Wall, 1958–63",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain why the East German refugee crisis triggered Khrushchev’s 1958 Berlin Ultimatum, why summit diplomacy failed between 1959 and 1961, and how the Berlin Wall transformed US–Soviet relations.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Berlin Crisis, Summit Meetings & Construction of the Berlin Wall, 1958–63 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 The East German Refugee Crisis & Brain Drain",
-              "📌 Geneva, Camp David & The U-2 Crisis",
-              "📌 Kennedy & Khrushchev at the Vienna Summit"
-          ],
-          "conceptTitle": "The Berlin Crisis, Summit Meetin",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "The East German Refugee Crisis & Brain Drain"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Kennedy & Khrushchev at the Vienna Summit"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Impact on Superpower Relations & Kennedy in Berlin"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Berlin Crisis, Summit Meetings & Construction of the Berlin Wall, 1958–63."
-      },
-      {
-          "lessonIndex": 5,
-          "lessonId": "lesson_6",
-          "milestoneBadge": "KT 2.2 (Jan 1959–1960–1963–1968)",
-          "date": "Jan 1959–1960 – 1963–1968",
-          "title": "The Cuban Revolution, Bay of Pigs & The Thirteen Days, 1959–62",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain how Castro’s 1959 revolution and the 1961 Bay of Pigs fiasco led to Soviet missiles on Cuba, how Kennedy and Khrushchev resolved the Thirteen Days, and how the crisis produced major nuclear treaties by 1968.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Cuban Revolution, Bay of Pigs & The Thirteen Days, 1959–62 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 The Cuban Revolution & Castro’s Shift Toward Moscow",
-              "📌 The Bay of Pigs Invasion & Soviet Missiles",
-              "📌 U-2 Discovery & Kennedy’s Naval Quarantine"
-          ],
-          "conceptTitle": "The Cuban Revolution, Bay of Pig",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "The Cuban Revolution & Castro’s Shift Toward Moscow"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "U-2 Discovery & Kennedy’s Naval Quarantine"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "The Hotline, Nuclear Treaties & Long-Term Consequences"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Cuban Revolution, Bay of Pigs & The Thirteen Days, 1959–62."
-      },
-      {
-          "lessonIndex": 6,
-          "lessonId": "lesson_7",
-          "milestoneBadge": "KT 2.3 (1957–Oct 1967–July–13 Aug 1968)",
-          "date": "1957–Oct 1967 – July–13 Aug 1968",
-          "title": "Opposition in Czechoslovakia & Dubček’s Prague Spring, 1968",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain why long-term opposition under Antonín Novotný produced Dubček’s 1968 Prague Spring reforms and why those reforms alarmed Moscow despite Czechoslovak loyalty to the Warsaw Pact.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for Opposition in Czechoslovakia & Dubček’s Prague Spring, 1968 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Stalinist Stagnation Under Antonín Novotný",
-              "📌 Alexander Dubček & the Action Programme",
-              "📌 Warsaw Pact Loyalty & Radical Calls for Pluralism"
-          ],
-          "conceptTitle": "Opposition in Czechoslovakia & D",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Stalinist Stagnation Under Antonín Novotný"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Warsaw Pact Loyalty & Radical Calls for Pluralism"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "The Warsaw Letter & Summer Diplomatic Pressure"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Opposition in Czechoslovakia & Dubček’s Prague Spring, 1968."
-      },
-      {
-          "lessonIndex": 7,
-          "lessonId": "lesson_8",
-          "milestoneBadge": "KT 2.4 (20–21 Aug 1968–1968–1970)",
-          "date": "20–21 Aug 1968 – 1968–1970",
-          "title": "The Soviet Invasion of Czechoslovakia, Brezhnev Doctrine & International Reaction, 1968–70",
-          "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain how Warsaw Pact forces crushed the Prague Spring in August 1968, how the Brezhnev Doctrine enforced one-party rule, and why the invasion split world communism while eliciting only verbal US protest.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Soviet Invasion of Czechoslovakia, Brezhnev Doctrine & International Reaction, 1968–70 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 The Warsaw Pact Invasion of August 1968",
-              "📌 Passive Resistance on the Streets of Prague",
-              "📌 The Moscow Protocol & Gustáv Husák’s Normalisation"
-          ],
-          "conceptTitle": "The Soviet Invasion of Czechoslo",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "The Warsaw Pact Invasion of August 1968"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "The Moscow Protocol & Gustáv Husák’s Normalisation"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Western Restraint & Splits in World Communism"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Soviet Invasion of Czechoslovakia, Brezhnev Doctrine & International Reaction, 1968–70."
-      },
-      {
-          "lessonIndex": 8,
-          "lessonId": "lesson_9",
-          "milestoneBadge": "KT 3.1 (1970–1972–1977–1979)",
-          "date": "1970–1972 – 1977–1979",
-          "title": "Détente in the 1970s — SALT 1, the Helsinki Accords & SALT 2, 1970–79",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain why both superpowers pursued Détente in the 1970s and evaluate the achievements and limits of SALT 1, the Helsinki Accords, and SALT 2.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for Détente in the 1970s — SALT 1, the Helsinki Accords & SALT 2, 1970–79 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Superpower Pressures Behind Détente",
-              "📌 The Moscow Summit & SALT 1 Agreements",
-              "📌 Symbolic Thaw & Space Cooperation"
-          ],
-          "conceptTitle": "Détente in the 1970s — SALT 1, t",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Superpower Pressures Behind Détente"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Symbolic Thaw & Space Cooperation"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Carter, SALT 2 & Strained Détente"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Détente in the 1970s — SALT 1, the Helsinki Accords & SALT 2, 1970–79."
-      },
-      {
-          "lessonIndex": 9,
-          "lessonId": "lesson_10",
-          "milestoneBadge": "KT 3.2 (1978–Dec 1979–23 Mar 1983–1985)",
-          "date": "1978–Dec 1979 – 23 Mar 1983–1985",
-          "title": "Soviet Invasion of Afghanistan, Olympic Boycotts & Reagan’s ‘Second Cold War’, 1979–85",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain why the USSR invaded Afghanistan in December 1979 and analyse how the Carter Doctrine, Olympic boycotts, and Ronald Reagan’s ‘Second Cold War’ escalated tension to 1985.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for Soviet Invasion of Afghanistan, Olympic Boycotts & Reagan’s ‘Second Cold War’, 1979–85 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Crisis in Kabul & The Soviet Invasion",
-              "📌 The Carter Doctrine & Death of Détente",
-              "📌 Tit-for-Tat Olympic Boycotts"
-          ],
-          "conceptTitle": "Soviet Invasion of Afghanistan, ",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Crisis in Kabul & The Soviet Invasion"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Tit-for-Tat Olympic Boycotts"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Star Wars (SDI) & Soviet Economic Strain"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Soviet Invasion of Afghanistan, Olympic Boycotts & Reagan’s ‘Second Cold War’, 1979–85."
-      },
-      {
-          "lessonIndex": 10,
-          "lessonId": "lesson_11",
-          "milestoneBadge": "KT 3.3 (1985–April 1986–1988–Dec 1989)",
-          "date": "1985–April 1986 – 1988–Dec 1989",
-          "title": "Gorbachev’s ‘New Thinking’ & The Superpower Summits, 1985–89",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain why domestic crisis inside the USSR drove Gorbachev’s ‘New Thinking’ and how summit diplomacy with Reagan and Bush ended superpower confrontation by 1989.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for Gorbachev’s ‘New Thinking’ & The Superpower Summits, 1985–89 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 Soviet Crisis & Exhaustion by 1985",
-              "📌 Gorbachev’s Perestroika, Glasnost & Reform",
-              "📌 Geneva, Reykjavik & Early Summit Diplomacy"
-          ],
-          "conceptTitle": "Gorbachev’s ‘New Thinking’ & The",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "Soviet Crisis & Exhaustion by 1985"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Geneva, Reykjavik & Early Summit Diplomacy"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "Leaving Afghanistan, UN Cuts & The Malta Summit"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Gorbachev’s ‘New Thinking’ & The Superpower Summits, 1985–89."
-      },
-      {
-          "lessonIndex": 11,
-          "lessonId": "lesson_12",
-          "milestoneBadge": "KT 3.4 (May–Oct 1989–Dec 1991)",
-          "date": "May–Oct 1989 – Dec 1991",
-          "title": "The Collapse of Eastern Europe, Fall of the Berlin Wall & End of the USSR, 1989–91",
-          "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
-          "desc": "Explain how Gorbachev’s abandonment of the Brezhnev Doctrine triggered the 1989 revolutions and fall of the Berlin Wall, dissolved the Warsaw Pact, and led to the collapse of the USSR in December 1991.",
-          "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Collapse of Eastern Europe, Fall of the Berlin Wall & End of the USSR, 1989–91 on your Centrefold Mind-Map Canvas",
-          "sketchIdeas": [
-              "📌 The Sinatra Doctrine & Upheaval in Poland and Hungary",
-              "📌 East German Protests & Fall of the Berlin Wall",
-              "📌 Eastern European Revolutions, Reunification & The Warsaw Pact"
-          ],
-          "conceptTitle": "The Collapse of Eastern Europe, ",
-          "branches": [
-              {
-                  "label": "Catalyst",
-                  "value": "The Sinatra Doctrine & Upheaval in Poland and Hungary"
-              },
-              {
-                  "label": "Turning Point",
-                  "value": "Eastern European Revolutions, Reunification & The Warsaw Pact"
-              },
-              {
-                  "label": "Consequence",
-                  "value": "The CIS, Gorbachev’s Resignation & End of the USSR"
-              }
-          ],
-          "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Collapse of Eastern Europe, Fall of the Berlin Wall & End of the USSR, 1989–91."
-      }
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "milestoneBadge": "KT 1.1 (1941–1943–Aug 1945)",
+      "date": "1941–1943 – Aug 1945",
+      "title": "The Grand Alliance & Wartime Conferences, 1941–45",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain how ideological clashes, leadership changes, and the atomic bomb fractured the Grand Alliance between 1941 and August 1945.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Grand Alliance & Wartime Conferences, 1941–45 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Ideological Rivals in a Marriage of Convenience",
+        "📌 The Tehran Conference & Early Compromises",
+        "📌 The Yalta Conference at the Peak of Unity"
+      ],
+      "conceptTitle": "The Grand Alliance & Wartime Con",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Ideological Rivals in a Marriage of Convenience"
+        },
+        {
+          "label": "Turning Point",
+          "value": "The Yalta Conference at the Peak of Unity"
+        },
+        {
+          "label": "Consequence",
+          "value": "Atomic Diplomacy & The End of Trust"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Grand Alliance & Wartime Conferences, 1941–45."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "milestoneBadge": "KT 1.2 (Feb–Sept 1946–1947–Jan 1949)",
+      "date": "Feb–Sept 1946 – 1947–Jan 1949",
+      "title": "Telegrams, Satellite States, Truman Doctrine & Marshall Plan, 1946–48",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain how the 1946 telegrams, Soviet satellite states, the Truman Doctrine, and the Marshall Plan split Europe into two ideological and economic camps.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for Telegrams, Satellite States, Truman Doctrine & Marshall Plan, 1946–48 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The War of Words: Kennan & Novikov Telegrams",
+        "📌 Churchill’s Iron Curtain & Soviet Satellite States",
+        "📌 The Truman Doctrine & Containment (March 1947)"
+      ],
+      "conceptTitle": "Telegrams, Satellite States, Tru",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The War of Words: Kennan & Novikov Telegrams"
+        },
+        {
+          "label": "Turning Point",
+          "value": "The Truman Doctrine & Containment (March 1947)"
+        },
+        {
+          "label": "Consequence",
+          "value": "Stalin’s Counter-Bloc: Cominform & Comecon"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Telegrams, Satellite States, Truman Doctrine & Marshall Plan, 1946–48."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "milestoneBadge": "KT 1.3 (June 1948–1949–May 1955)",
+      "date": "June 1948 – 1949–May 1955",
+      "title": "The Berlin Crisis (1948–49), NATO, Arms Race & Warsaw Pact",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain the causes, events, and consequences of the 1948–49 Berlin Crisis, including the creation of West and East Germany, NATO, the H-bomb arms race, and the Warsaw Pact.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Berlin Crisis (1948–49), NATO, Arms Race & Warsaw Pact on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Bizonia, Trizonia & The Deutschmark Trigger",
+        "📌 Operation Vittles & The Berlin Airlift",
+        "📌 Two German States: FRG & GDR (1949)"
+      ],
+      "conceptTitle": "The Berlin Crisis (1948–49), NAT",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Bizonia, Trizonia & The Deutschmark Trigger"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Two German States: FRG & GDR (1949)"
+        },
+        {
+          "label": "Consequence",
+          "value": "The Nuclear Arms Race & The Warsaw Pact (1949–55)"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Berlin Crisis (1948–49), NATO, Arms Race & Warsaw Pact."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "milestoneBadge": "KT 1.4 (1949–Oct 1956–Nov 1956–1958)",
+      "date": "1949–Oct 1956 – Nov 1956–1958",
+      "title": "The Hungarian Uprising & International Reaction, 1956",
+      "pageRef": "KT1 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain the causes of the October 1956 Hungarian Uprising, why Imre Nagy’s reforms triggered Khrushchev’s invasion, and why Western powers took no military action.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Hungarian Uprising & International Reaction, 1956 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
+        "📌 Imre Nagy’s Reforms & Leaving the Warsaw Pact",
+        "📌 Operation Whirlwind: Khrushchev’s Tank Invasion"
+      ],
+      "conceptTitle": "The Hungarian Uprising & Interna",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\""
+        },
+        {
+          "label": "Turning Point",
+          "value": "Operation Whirlwind: Khrushchev’s Tank Invasion"
+        },
+        {
+          "label": "Consequence",
+          "value": "Western Inaction, Suez & Cold War Consequences"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 1 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Hungarian Uprising & International Reaction, 1956."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "milestoneBadge": "KT 2.1 (Nov 1958–1961–June 1963)",
+      "date": "Nov 1958 – 1961–June 1963",
+      "title": "The Berlin Crisis, Summit Meetings & Construction of the Berlin Wall, 1958–63",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain why the East German refugee crisis triggered Khrushchev’s 1958 Berlin Ultimatum, why summit diplomacy failed between 1959 and 1961, and how the Berlin Wall transformed US–Soviet relations.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Berlin Crisis, Summit Meetings & Construction of the Berlin Wall, 1958–63 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The East German Refugee Crisis & Brain Drain",
+        "📌 Geneva, Camp David & The U-2 Crisis",
+        "📌 Kennedy & Khrushchev at the Vienna Summit"
+      ],
+      "conceptTitle": "The Berlin Crisis, Summit Meetin",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The East German Refugee Crisis & Brain Drain"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Kennedy & Khrushchev at the Vienna Summit"
+        },
+        {
+          "label": "Consequence",
+          "value": "Impact on Superpower Relations & Kennedy in Berlin"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Berlin Crisis, Summit Meetings & Construction of the Berlin Wall, 1958–63."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "KT 2.2 (Jan 1959–1960–1963–1968)",
+      "date": "Jan 1959–1960 – 1963–1968",
+      "title": "The Cuban Revolution, Bay of Pigs & The Thirteen Days, 1959–62",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain how Castro’s 1959 revolution and the 1961 Bay of Pigs fiasco led to Soviet missiles on Cuba, how Kennedy and Khrushchev resolved the Thirteen Days, and how the crisis produced major nuclear treaties by 1968.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Cuban Revolution, Bay of Pigs & The Thirteen Days, 1959–62 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The Cuban Revolution & Castro’s Shift Toward Moscow",
+        "📌 The Bay of Pigs Invasion & Soviet Missiles",
+        "📌 U-2 Discovery & Kennedy’s Naval Quarantine"
+      ],
+      "conceptTitle": "The Cuban Revolution, Bay of Pig",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Cuban Revolution & Castro’s Shift Toward Moscow"
+        },
+        {
+          "label": "Turning Point",
+          "value": "U-2 Discovery & Kennedy’s Naval Quarantine"
+        },
+        {
+          "label": "Consequence",
+          "value": "The Hotline, Nuclear Treaties & Long-Term Consequences"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Cuban Revolution, Bay of Pigs & The Thirteen Days, 1959–62."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "KT 2.3 (1957–Oct 1967–July–13 Aug 1968)",
+      "date": "1957–Oct 1967 – July–13 Aug 1968",
+      "title": "Opposition in Czechoslovakia & Dubček’s Prague Spring, 1968",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain why long-term opposition under Antonín Novotný produced Dubček’s 1968 Prague Spring reforms and why those reforms alarmed Moscow despite Czechoslovak loyalty to the Warsaw Pact.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for Opposition in Czechoslovakia & Dubček’s Prague Spring, 1968 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Stalinist Stagnation Under Antonín Novotný",
+        "📌 Alexander Dubček & the Action Programme",
+        "📌 Warsaw Pact Loyalty & Radical Calls for Pluralism"
+      ],
+      "conceptTitle": "Opposition in Czechoslovakia & D",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Stalinist Stagnation Under Antonín Novotný"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Warsaw Pact Loyalty & Radical Calls for Pluralism"
+        },
+        {
+          "label": "Consequence",
+          "value": "The Warsaw Letter & Summer Diplomatic Pressure"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Opposition in Czechoslovakia & Dubček’s Prague Spring, 1968."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_8",
+      "milestoneBadge": "KT 2.4 (20–21 Aug 1968–1968–1970)",
+      "date": "20–21 Aug 1968 – 1968–1970",
+      "title": "The Soviet Invasion of Czechoslovakia, Brezhnev Doctrine & International Reaction, 1968–70",
+      "pageRef": "KT2 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain how Warsaw Pact forces crushed the Prague Spring in August 1968, how the Brezhnev Doctrine enforced one-party rule, and why the invasion split world communism while eliciting only verbal US protest.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Soviet Invasion of Czechoslovakia, Brezhnev Doctrine & International Reaction, 1968–70 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The Warsaw Pact Invasion of August 1968",
+        "📌 Passive Resistance on the Streets of Prague",
+        "📌 The Moscow Protocol & Gustáv Husák’s Normalisation"
+      ],
+      "conceptTitle": "The Soviet Invasion of Czechoslo",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Warsaw Pact Invasion of August 1968"
+        },
+        {
+          "label": "Turning Point",
+          "value": "The Moscow Protocol & Gustáv Husák’s Normalisation"
+        },
+        {
+          "label": "Consequence",
+          "value": "Western Restraint & Splits in World Communism"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 2 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Soviet Invasion of Czechoslovakia, Brezhnev Doctrine & International Reaction, 1968–70."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "milestoneBadge": "KT 3.1 (1970–1972–1977–1979)",
+      "date": "1970–1972 – 1977–1979",
+      "title": "Détente in the 1970s — SALT 1, the Helsinki Accords & SALT 2, 1970–79",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain why both superpowers pursued Détente in the 1970s and evaluate the achievements and limits of SALT 1, the Helsinki Accords, and SALT 2.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for Détente in the 1970s — SALT 1, the Helsinki Accords & SALT 2, 1970–79 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Superpower Pressures Behind Détente",
+        "📌 The Moscow Summit & SALT 1 Agreements",
+        "📌 Symbolic Thaw & Space Cooperation"
+      ],
+      "conceptTitle": "Détente in the 1970s — SALT 1, t",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Superpower Pressures Behind Détente"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Symbolic Thaw & Space Cooperation"
+        },
+        {
+          "label": "Consequence",
+          "value": "Carter, SALT 2 & Strained Détente"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Détente in the 1970s — SALT 1, the Helsinki Accords & SALT 2, 1970–79."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "milestoneBadge": "KT 3.2 (1978–Dec 1979–23 Mar 1983–1985)",
+      "date": "1978–Dec 1979 – 23 Mar 1983–1985",
+      "title": "Soviet Invasion of Afghanistan, Olympic Boycotts & Reagan’s ‘Second Cold War’, 1979–85",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain why the USSR invaded Afghanistan in December 1979 and analyse how the Carter Doctrine, Olympic boycotts, and Ronald Reagan’s ‘Second Cold War’ escalated tension to 1985.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for Soviet Invasion of Afghanistan, Olympic Boycotts & Reagan’s ‘Second Cold War’, 1979–85 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Crisis in Kabul & The Soviet Invasion",
+        "📌 The Carter Doctrine & Death of Détente",
+        "📌 Tit-for-Tat Olympic Boycotts"
+      ],
+      "conceptTitle": "Soviet Invasion of Afghanistan, ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Crisis in Kabul & The Soviet Invasion"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Tit-for-Tat Olympic Boycotts"
+        },
+        {
+          "label": "Consequence",
+          "value": "Star Wars (SDI) & Soviet Economic Strain"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Soviet Invasion of Afghanistan, Olympic Boycotts & Reagan’s ‘Second Cold War’, 1979–85."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "milestoneBadge": "KT 3.3 (1985–April 1986–1988–Dec 1989)",
+      "date": "1985–April 1986 – 1988–Dec 1989",
+      "title": "Gorbachev’s ‘New Thinking’ & The Superpower Summits, 1985–89",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain why domestic crisis inside the USSR drove Gorbachev’s ‘New Thinking’ and how summit diplomacy with Reagan and Bush ended superpower confrontation by 1989.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for Gorbachev’s ‘New Thinking’ & The Superpower Summits, 1985–89 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 Soviet Crisis & Exhaustion by 1985",
+        "📌 Gorbachev’s Perestroika, Glasnost & Reform",
+        "📌 Geneva, Reykjavik & Early Summit Diplomacy"
+      ],
+      "conceptTitle": "Gorbachev’s ‘New Thinking’ & The",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Soviet Crisis & Exhaustion by 1985"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Geneva, Reykjavik & Early Summit Diplomacy"
+        },
+        {
+          "label": "Consequence",
+          "value": "Leaving Afghanistan, UN Cuts & The Malta Summit"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for Gorbachev’s ‘New Thinking’ & The Superpower Summits, 1985–89."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "milestoneBadge": "KT 3.4 (May–Oct 1989–Dec 1991)",
+      "date": "May–Oct 1989 – Dec 1991",
+      "title": "The Collapse of Eastern Europe, Fall of the Berlin Wall & End of the USSR, 1989–91",
+      "pageRef": "KT3 Workbook Centrefold • pp. 8–9",
+      "desc": "Explain how Gorbachev’s abandonment of the Brezhnev Doctrine triggered the 1989 revolutions and fall of the Berlin Wall, dissolved the Warsaw Pact, and led to the collapse of the USSR in December 1991.",
+      "sketchPrompt": "Branch out Causes, Leaders & Consequences for The Collapse of Eastern Europe, Fall of the Berlin Wall & End of the USSR, 1989–91 on your Centrefold Mind-Map Canvas",
+      "sketchIdeas": [
+        "📌 The Sinatra Doctrine & Upheaval in Poland and Hungary",
+        "📌 East German Protests & Fall of the Berlin Wall",
+        "📌 Eastern European Revolutions, Reunification & The Warsaw Pact"
+      ],
+      "conceptTitle": "The Collapse of Eastern Europe, ",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Sinatra Doctrine & Upheaval in Poland and Hungary"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Eastern European Revolutions, Reunification & The Warsaw Pact"
+        },
+        {
+          "label": "Consequence",
+          "value": "The CIS, Gorbachev’s Resignation & End of the USSR"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Leaders on the left and Direct Consequences on the right for The Collapse of Eastern Europe, Fall of the Berlin Wall & End of the USSR, 1989–91."
+    }
   ],
   "cme_new": [
     {
@@ -4325,41 +4325,72 @@ export const WORKBOOK_TIMELINE_DATA = {
     {
       "lessonIndex": 10,
       "lessonId": "lesson_10",
-      "milestoneBadge": "Milestones 4 & 5 (1982–1993)",
-      "date": "1982–1993",
-      "title": "1982 Lebanon War, Sabra & Shatila & The First Intifada",
+      "milestoneBadge": "Milestone 3 (1974–1985)",
+      "date": "1974–1985",
+      "title": "Arafat’s 1974 UN Speech, Operation Litani & 1982 Lebanon War",
       "pageRef": "Workbook • KT 3.2",
-      "desc": "Israel’s 1982 invasion of Lebanon expels the PLO to Tunis amid the Sabra and Shatila massacre; in December 1987 the grassroots First Intifada erupts, leading to Arafat’s 1988 Geneva renunciation of terrorism.",
-      "sketchPrompt": "Sketch Palestinian youth facing an Israeli tank and Arafat Geneva speech",
+      "desc": "Arafat’s 1974 UN speech wins PLO observer status; cross-border raids from southern Lebanon trigger Operation Litani (1978) and Operation Peace for Galilee (1982), exiling the PLO to Tunis amid the Sabra and Shatila outrage and rise of Hezbollah.",
+      "sketchPrompt": "Sketch olive branch & gun podium (1974) and PLO sea evacuation from Beirut to Tunis (1982)",
       "sketchIdeas": [
-        "🪨 Palestinian stone-thrower facing armoured vehicle",
-        "🎙️ Arafat at UN General Assembly in Geneva",
-        "📜 Renunciation of terrorism charter"
+        "🌿 Arafat UN podium (1974)",
+        "🛡️ Litani River UNIFIL buffer (1978)",
+        "🚢 PLO sea withdrawal from Beirut to Tunis (1982)"
       ],
-      "conceptTitle": "First Intifada & Recognition",
+      "conceptTitle": "Lebanon War & Aftermath",
       "branches": [
         {
-          "label": "Spontaneous Revolt",
-          "value": "Jabalia camp incident ignites strikes, boycotts, and civil defiance"
+          "label": "1974 UN Speech",
+          "value": "PLO wins official UN observer status (\"olive branch & gun\")"
         },
         {
-          "label": "Iron Fist Policy",
-          "value": "Rabin orders military force to break bones, drawing world criticism"
+          "label": "1982 Beirut Siege",
+          "value": "Sharon forces Arafat & 14,000 fighters out to Tunis"
         },
         {
-          "label": "Geneva Breakthrough",
-          "value": "Dec 1988 Arafat recognises Israel and opens dialogue with US"
+          "label": "Sabra & Hezbollah",
+          "value": "Camp massacre sparks global outcry; Hezbollah rises in south"
         }
       ],
-      "fullMissionText": "Turn to Pages 2–3 (Key Topic 3.4). In Milestone 5, sketch the stone-throwing youth facing an Israeli tank and annotate Arafat’s 1988 Geneva renunciation of terrorism."
+      "fullMissionText": "Turn to Pages 4–5 (Key Topic 3.2). Sketch Arafat’s 1974 UN podium and trace the 1982 sea evacuation from Beirut to Tunis alongside the southern buffer zone."
     },
     {
       "lessonIndex": 11,
       "lessonId": "lesson_11",
+      "milestoneBadge": "Milestones 4 & 5 (1987–1993)",
+      "date": "1987–1993",
+      "title": "The First Palestinian Intifada & Arafat’s 1988 UN Speech",
+      "pageRef": "Workbook • KT 3.3",
+      "desc": "Twenty years of checkpoints and Jewish settlements ignite the December 1987 First Intifada led locally by UNLU boycotts and strikes; TV footage shifts US opinion and Arafat renounces terrorism at the UN in December 1988.",
+      "sketchPrompt": "Sketch UNLU strike leaflet and Arafat’s December 1988 Geneva UN podium",
+      "sketchIdeas": [
+        "📄 UNLU boycott & strike leaflet",
+        "📺 TV camera filming Gaza protests",
+        "🎙️ Arafat renouncing terrorism in Geneva (Dec 1988)"
+      ],
+      "conceptTitle": "Grassroots Revolt & 1988 Pivot",
+      "branches": [
+        {
+          "label": "UNLU Boycotts",
+          "value": "Local strikes, tax refusals & boycotts strain Israel’s economy"
+        },
+        {
+          "label": "Media & Hamas",
+          "value": "TV shifts US sympathy while Islamist Hamas forms in Gaza"
+        },
+        {
+          "label": "Dec 1988 UN Speech",
+          "value": "Arafat accepts Res 242 & renounces terror → US–PLO talks open"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 6–7 (Key Topic 3.3). Annotate how UNLU boycotts and US television coverage combined with Arafat’s December 1988 UN speech to unlock US–PLO talks."
+    },
+    {
+      "lessonIndex": 12,
+      "lessonId": "lesson_12",
       "milestoneBadge": "Milestone 6 (1993–1995)",
       "date": "1993–1995",
       "title": "The Oslo Accords & The Assassination of Rabin",
-      "pageRef": "Workbook • KT 3.3",
+      "pageRef": "Workbook • KT 3.4",
       "desc": "Secret Norwegian negotiations produce the 1993 Oslo Accords and the historic Rabin-Arafat White House handshake; on 4 November 1995, Prime Minister Yitzhak Rabin is assassinated at a peace rally in Tel Aviv by a right-wing Israeli extremist.",
       "sketchPrompt": "Sketch Oslo partition map of Areas A, B, and C and Rabin memorial flame",
       "sketchIdeas": [
@@ -6217,9 +6248,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Anglo-Saxon Community Justice",
       "branches": [
-        { "label": "Catalyst", "value": "Rural village kinship & written royal law codes" },
-        { "label": "Turning Point", "value": "Ten-man tithings, hue and cry & trials by ordeal" },
-        { "label": "Consequence", "value": "Saxon Wergild compensation prevents lethal feuds" }
+        {
+          "label": "Catalyst",
+          "value": "Rural village kinship & written royal law codes"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Ten-man tithings, hue and cry & trials by ordeal"
+        },
+        {
+          "label": "Consequence",
+          "value": "Saxon Wergild compensation prevents lethal feuds"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 1 Pupil Workbook. Add KT 1.1 (c1000–1066) to your Synoptic Timeline & Factor Matrix: link Community, Church, and Royal Lawmakers across tithings, the hue and cry, and the Saxon Wergild."
     },
@@ -6239,9 +6279,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Norman Royal Deterrence",
       "branches": [
-        { "label": "Catalyst", "value": "1066 Conquest & 1068–70 Anglo-Saxon rebellions" },
-        { "label": "Turning Point", "value": "Forest Laws, Murdrum fine & ending Wergild" },
-        { "label": "Consequence", "value": "Poaching becomes a ‘social’ crime; royal terror rises" }
+        {
+          "label": "Catalyst",
+          "value": "1066 Conquest & 1068–70 Anglo-Saxon rebellions"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Forest Laws, Murdrum fine & ending Wergild"
+        },
+        {
+          "label": "Consequence",
+          "value": "Poaching becomes a ‘social’ crime; royal terror rises"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 1 Pupil Workbook. Plot 1066–c1100 on your Synoptic Timeline & Factor Matrix, separating Norman royal changes from surviving Anglo-Saxon community policing."
     },
@@ -6261,9 +6310,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Royal Centralisation (1154–1500)",
       "branches": [
-        { "label": "Catalyst", "value": "Growing towns & 1348 Black Death labour upheaval" },
-        { "label": "Turning Point", "value": "1166 Common Law judges & 1361 Justices of the Peace" },
-        { "label": "Consequence", "value": "Crown magistrates overtake local manor/hundred courts" }
+        {
+          "label": "Catalyst",
+          "value": "Growing towns & 1348 Black Death labour upheaval"
+        },
+        {
+          "label": "Turning Point",
+          "value": "1166 Common Law judges & 1361 Justices of the Peace"
+        },
+        {
+          "label": "Consequence",
+          "value": "Crown magistrates overtake local manor/hundred courts"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 1 Pupil Workbook. Map 1166, 1285, 1351, and 1361 onto your Synoptic Timeline & Factor Matrix under Government & Lawmakers."
     },
@@ -6283,9 +6341,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Medieval Church Influence",
       "branches": [
-        { "label": "Catalyst", "value": "Christian belief in moral reform & papal authority" },
-        { "label": "Turning Point", "value": "Sanctuary, Benefit of Clergy & Nov 1215 Ordeal Ban" },
-        { "label": "Consequence", "value": "Two-tier clerical loopholes alongside 1219 trial juries" }
+        {
+          "label": "Catalyst",
+          "value": "Christian belief in moral reform & papal authority"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Sanctuary, Benefit of Clergy & Nov 1215 Ordeal Ban"
+        },
+        {
+          "label": "Consequence",
+          "value": "Two-tier clerical loopholes alongside 1219 trial juries"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 1 Pupil Workbook. Complete your KT1 Synoptic Timeline & Factor Matrix by evaluating how the Church both shielded criminals and modernised English trials in 1215."
     },
@@ -6305,9 +6372,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Tudor Heresy & Treason",
       "branches": [
-        { "label": "Catalyst", "value": "1534 Break with Rome & dynastic religious swings" },
-        { "label": "Turning Point", "value": "Marian burnings, 1570 Papal Bull & 1576/1623 limits" },
-        { "label": "Consequence", "value": "Conscience criminalised; secular Crown eclipses Church" }
+        {
+          "label": "Catalyst",
+          "value": "1534 Break with Rome & dynastic religious swings"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Marian burnings, 1570 Papal Bull & 1576/1623 limits"
+        },
+        {
+          "label": "Consequence",
+          "value": "Conscience criminalised; secular Crown eclipses Church"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 2 Pupil Workbook. Add KT 2.1 (c1500–1623) to your Synoptic Timeline & Factor Matrix, linking Church/Religion and Government."
     },
@@ -6327,9 +6403,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Vagabondage & Town Watches",
       "branches": [
-        { "label": "Catalyst", "value": "Population surge, enclosures & closed monasteries" },
-        { "label": "Turning Point", "value": "1547 branding -> 1601 Deserving vs Undeserving Poor" },
-        { "label": "Consequence", "value": "Bridewell Houses of Correction & bell-ringing watchmen" }
+        {
+          "label": "Catalyst",
+          "value": "Population surge, enclosures & closed monasteries"
+        },
+        {
+          "label": "Turning Point",
+          "value": "1547 branding -> 1601 Deserving vs Undeserving Poor"
+        },
+        {
+          "label": "Consequence",
+          "value": "Bridewell Houses of Correction & bell-ringing watchmen"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 2 Pupil Workbook. Map vagabondage (1495–1601) and town watchmen onto your Synoptic Timeline & Factor Matrix under Poverty/Economy and Media."
     },
@@ -6349,9 +6434,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Treason Terror & Transportation",
       "branches": [
-        { "label": "Catalyst", "value": "Catholic recusancy fines & Catesby/Fawkes 1605 plot" },
-        { "label": "Turning Point", "value": "1606 quartering spectacle + c1615 Virginia convict ships" },
-        { "label": "Consequence", "value": "1606 Popish Recusants Act & 50 capital crimes by 1688" }
+        {
+          "label": "Catalyst",
+          "value": "Catholic recusancy fines & Catesby/Fawkes 1605 plot"
+        },
+        {
+          "label": "Turning Point",
+          "value": "1606 quartering spectacle + c1615 Virginia convict ships"
+        },
+        {
+          "label": "Consequence",
+          "value": "1606 Popish Recusants Act & 50 capital crimes by 1688"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 2 Pupil Workbook. Add the 1605 Gunpowder Plotters, c1615 North American transportation, and 1688 Bloody Code to your Synoptic Timeline & Factor Matrix."
     },
@@ -6371,9 +6465,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "1645–47 East Anglian Witch-Hunts",
       "branches": [
-        { "label": "Catalyst", "value": "1604 Witchcraft Act, Civil War chaos & widow poverty" },
-        { "label": "Turning Point", "value": "Hopkins’s paid pricking, swimming & sleep deprivation" },
-        { "label": "Consequence", "value": "112+ hanged before 1647 assizes & 1660 Royal Society" }
+        {
+          "label": "Catalyst",
+          "value": "1604 Witchcraft Act, Civil War chaos & widow poverty"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Hopkins’s paid pricking, swimming & sleep deprivation"
+        },
+        {
+          "label": "Consequence",
+          "value": "112+ hanged before 1647 assizes & 1660 Royal Society"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 2 Pupil Workbook. Complete your KT2 Synoptic Timeline & Factor Matrix by mapping all five causal factors behind the 1645–47 witch-hunts."
     },
@@ -6393,9 +6496,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Highwaymen, Poachers & Smugglers",
       "branches": [
-        { "label": "Catalyst", "value": "Turnpike cash coaches, enclosures & steep import taxes" },
-        { "label": "Turning Point", "value": "1723 Black Act & 1772 Highway Act fail as deterrence" },
-        { "label": "Consequence", "value": "Horse Patrols, banks, railways & 1840s free trade end boom" }
+        {
+          "label": "Catalyst",
+          "value": "Turnpike cash coaches, enclosures & steep import taxes"
+        },
+        {
+          "label": "Turning Point",
+          "value": "1723 Black Act & 1772 Highway Act fail as deterrence"
+        },
+        {
+          "label": "Consequence",
+          "value": "Horse Patrols, banks, railways & 1840s free trade end boom"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 3 Pupil Workbook. Add KT 3.1 (c1700–1850) to your Synoptic Timeline & Factor Matrix, separating rise factors from decline factors."
     },
@@ -6415,9 +6527,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Redefining Crime (1736 & 1834)",
       "branches": [
-        { "label": "Catalyst", "value": "Enlightenment science (1736) vs landowner union fear (1834)" },
-        { "label": "Turning Point", "value": "Tolpuddle six convicted under 1797 Unlawful Oaths Act" },
-        { "label": "Consequence", "value": "100,000 protesters & 800k signatures win 1836 pardon" }
+        {
+          "label": "Catalyst",
+          "value": "Enlightenment science (1736) vs landowner union fear (1834)"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Tolpuddle six convicted under 1797 Unlawful Oaths Act"
+        },
+        {
+          "label": "Consequence",
+          "value": "100,000 protesters & 800k signatures win 1836 pardon"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 3 Pupil Workbook. Plot 1736 and 1834–36 on your Synoptic Timeline & Factor Matrix to show how elite and working-class attitudes reshaped the law."
     },
@@ -6437,9 +6558,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Birth of Modern Policing",
       "branches": [
-        { "label": "Catalyst", "value": "Rapid industrial urbanisation & 1749 Bow Street prototype" },
-        { "label": "Turning Point", "value": "Peel’s 1829 Metropolitan Police (‘policing by consent’)" },
-        { "label": "Consequence", "value": "1856 compulsory inspected forces & 1878 plain-clothes CID" }
+        {
+          "label": "Catalyst",
+          "value": "Rapid industrial urbanisation & 1749 Bow Street prototype"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Peel’s 1829 Metropolitan Police (‘policing by consent’)"
+        },
+        {
+          "label": "Consequence",
+          "value": "1856 compulsory inspected forces & 1878 plain-clothes CID"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 3 Pupil Workbook. Add 1749, 1829, 1842, 1856, and 1878 to your Synoptic Timeline & Factor Matrix under Individuals and Government."
     },
@@ -6459,9 +6589,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Victorian Penal Transformation",
       "branches": [
-        { "label": "Catalyst", "value": "Bloody Code failure, Howard/Fry & Australia ending (1868)" },
-        { "label": "Turning Point", "value": "1842 Pentonville Model Prison Separate System cells" },
-        { "label": "Consequence", "value": "Solitude psychosis triggers 1865 Silent hard-labour regime" }
+        {
+          "label": "Catalyst",
+          "value": "Bloody Code failure, Howard/Fry & Australia ending (1868)"
+        },
+        {
+          "label": "Turning Point",
+          "value": "1842 Pentonville Model Prison Separate System cells"
+        },
+        {
+          "label": "Consequence",
+          "value": "Solitude psychosis triggers 1865 Silent hard-labour regime"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 3 Pupil Workbook. Complete your KT3 Synoptic Timeline & Factor Matrix across 1777, 1823, 1842, 1865, and 1868."
     },
@@ -6481,9 +6620,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Modern Crime Redefinitions",
       "branches": [
-        { "label": "Catalyst", "value": "Internet/cars technology & multicultural social attitudes" },
-        { "label": "Turning Point", "value": "1967–71 liberal/drug laws & 1968–2006 hate-crime statutes" },
-        { "label": "Consequence", "value": "Global digital fraud alongside tougher hate-crime tariffs" }
+        {
+          "label": "Catalyst",
+          "value": "Internet/cars technology & multicultural social attitudes"
+        },
+        {
+          "label": "Turning Point",
+          "value": "1967–71 liberal/drug laws & 1968–2006 hate-crime statutes"
+        },
+        {
+          "label": "Consequence",
+          "value": "Global digital fraud alongside tougher hate-crime tariffs"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 4 Pupil Workbook. Add KT 4.1 milestones (1934, 1967, 1968, 1971, 2005–06) to your Synoptic Timeline & Factor Matrix."
     },
@@ -6503,9 +6651,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "DNA, Tech & Prevention",
       "branches": [
-        { "label": "Catalyst", "value": "Forensic science breakthroughs & complex global crime" },
-        { "label": "Turning Point", "value": "1984 DNA profiling (1995 Database) & specialist NCA units" },
-        { "label": "Consequence", "value": "Microscopic proof balanced with Neighbourhood Watch/PCSOs" }
+        {
+          "label": "Catalyst",
+          "value": "Forensic science breakthroughs & complex global crime"
+        },
+        {
+          "label": "Turning Point",
+          "value": "1984 DNA profiling (1995 Database) & specialist NCA units"
+        },
+        {
+          "label": "Consequence",
+          "value": "Microscopic proof balanced with Neighbourhood Watch/PCSOs"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 4 Pupil Workbook. Plot 1901, 1937, 1974, 1982, 1984/95, and 2002 on your Synoptic Timeline & Factor Matrix."
     },
@@ -6525,9 +6682,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "COs, Youth & Non-Custodial Reform",
       "branches": [
-        { "label": "Catalyst", "value": "Total war conscription (1916/1939) & rehabilitation ethos" },
-        { "label": "Turning Point", "value": "WWII civilian tribunals, 1933 open prisons & 1948 Act" },
-        { "label": "Consequence", "value": "Youth separation & non-custodial payback alongside custody" }
+        {
+          "label": "Catalyst",
+          "value": "Total war conscription (1916/1939) & rehabilitation ethos"
+        },
+        {
+          "label": "Turning Point",
+          "value": "WWII civilian tribunals, 1933 open prisons & 1948 Act"
+        },
+        {
+          "label": "Consequence",
+          "value": "Youth separation & non-custodial payback alongside custody"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 4 Pupil Workbook. Map 1902, 1907, 1916, 1933, 1939, 1948, and 1972 onto your Synoptic Timeline & Factor Matrix."
     },
@@ -6547,9 +6713,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Ending the Gallows (1950–98)",
       "branches": [
-        { "label": "Catalyst", "value": "1950–55 shock executions (Evans, Bentley & Ellis)" },
-        { "label": "Turning Point", "value": "1957 Homicide Act anomalies & Silverman’s 1965 free vote" },
-        { "label": "Consequence", "value": "Permanent murder abolition (1969) & total 1998 abolition" }
+        {
+          "label": "Catalyst",
+          "value": "1950–55 shock executions (Evans, Bentley & Ellis)"
+        },
+        {
+          "label": "Turning Point",
+          "value": "1957 Homicide Act anomalies & Silverman’s 1965 free vote"
+        },
+        {
+          "label": "Consequence",
+          "value": "Permanent murder abolition (1969) & total 1998 abolition"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 4 Pupil Workbook. Complete your KT4 Synoptic Timeline & Factor Matrix across 1950, 1953, 1955, 1957, 1965, and 1998."
     },
@@ -6569,9 +6744,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Whitechapel Housing & Poverty",
       "branches": [
-        { "label": "Catalyst", "value": "Rookery overcrowding, soot & sweated low-pay trades" },
-        { "label": "Turning Point", "value": "1875 slum clearance & 1881 Peabody Estate price out poor" },
-        { "label": "Consequence", "value": "Fear of punitive workhouse drives theft & prostitution" }
+        {
+          "label": "Catalyst",
+          "value": "Rookery overcrowding, soot & sweated low-pay trades"
+        },
+        {
+          "label": "Turning Point",
+          "value": "1875 slum clearance & 1881 Peabody Estate price out poor"
+        },
+        {
+          "label": "Consequence",
+          "value": "Fear of punitive workhouse drives theft & prostitution"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 5 (Whitechapel) Pupil Workbook. Log housing, common lodging houses, the 1881 Peabody Estate, and workhouses alongside Charles Booth’s 1889 survey and census returns."
     },
@@ -6591,9 +6775,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Whitechapel Migrant Tensions",
       "branches": [
-        { "label": "Catalyst", "value": "Casual unemployment & 1881 Russian pogrom refugee influx" },
-        { "label": "Turning Point", "value": "Sweatshop competition, language gaps & radical clubs" },
-        { "label": "Consequence", "value": "‘Leather Apron’ scapegoating & attacks on Jewish people" }
+        {
+          "label": "Catalyst",
+          "value": "Casual unemployment & 1881 Russian pogrom refugee influx"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Sweatshop competition, language gaps & radical clubs"
+        },
+        {
+          "label": "Consequence",
+          "value": "‘Leather Apron’ scapegoating & attacks on Jewish people"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 5 (Whitechapel) Pupil Workbook. Connect migration patterns and fluctuating population to local employment, Board of Guardians, and Special Branch sources."
     },
@@ -6613,9 +6806,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "Policing Whitechapel (H Division)",
       "branches": [
-        { "label": "Catalyst", "value": "Home Office Met control, recruit turnover & 1887 riots" },
-        { "label": "Turning Point", "value": "575 H Division constables walk rigid routes in dark mazes" },
-        { "label": "Consequence", "value": "Witness silence, gang rackets & street danger hinder beats" }
+        {
+          "label": "Catalyst",
+          "value": "Home Office Met control, recruit turnover & 1887 riots"
+        },
+        {
+          "label": "Turning Point",
+          "value": "575 H Division constables walk rigid routes in dark mazes"
+        },
+        {
+          "label": "Consequence",
+          "value": "Witness silence, gang rackets & street danger hinder beats"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 5 (Whitechapel) Pupil Workbook. Add H Division beat logs, MEPO personnel registers, and Thames Police Court records to your Archival Source Matrix."
     },
@@ -6635,9 +6837,18 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "conceptTitle": "1888 Investigation & Sources",
       "branches": [
-        { "label": "Catalyst", "value": "Autumn 1888 murders test pre-forensic CID detection" },
-        { "label": "Turning Point", "value": "Met/City Goulston St clash + press hoaxes & Vigilantes" },
-        { "label": "Consequence", "value": "Killer uncaught; post-1888 Bertillon & telephone reforms" }
+        {
+          "label": "Catalyst",
+          "value": "Autumn 1888 murders test pre-forensic CID detection"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Met/City Goulston St clash + press hoaxes & Vigilantes"
+        },
+        {
+          "label": "Consequence",
+          "value": "Killer uncaught; post-1888 Bertillon & telephone reforms"
+        }
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 5 (Whitechapel) Pupil Workbook. Complete your Local vs National Source Matrix so you can pair any Q2(b) follow-up question with an exact contemporary archive."
     }

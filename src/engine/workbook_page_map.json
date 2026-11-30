@@ -208,7 +208,7 @@
       "page": 2,
       "endPage": 3,
       "spread": "pp. 2–3",
-      "booklet": "Key Topic 3 Booklet (12p)",
+      "booklet": "Key Topic 3 Booklet (16p)",
       "unitId": "cme_new",
       "lessonIndex": 9
     },
@@ -216,17 +216,25 @@
       "page": 4,
       "endPage": 5,
       "spread": "pp. 4–5",
-      "booklet": "Key Topic 3 Booklet (12p)",
+      "booklet": "Key Topic 3 Booklet (16p)",
       "unitId": "cme_new",
       "lessonIndex": 10
     },
     "lesson_11": {
-      "page": 8,
-      "endPage": 9,
-      "spread": "pp. 8–9",
-      "booklet": "Key Topic 3 Booklet (12p)",
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 3 Booklet (16p)",
       "unitId": "cme_new",
       "lessonIndex": 11
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 3 Booklet (16p)",
+      "unitId": "cme_new",
+      "lessonIndex": 12
     }
   },
   "cold_war": {
@@ -598,57 +606,57 @@
   "first_british_empire": {
     "lesson_1": {
       "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Pupil Workbook",
+      "endPage": 5,
+      "spread": "pp. 2–5",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 0
     },
     "lesson_2": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Pupil Workbook",
+      "page": 6,
+      "endPage": 9,
+      "spread": "pp. 6–9",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 1
     },
     "lesson_3": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Pupil Workbook",
+      "page": 10,
+      "endPage": 13,
+      "spread": "pp. 10–13",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 2
     },
     "lesson_4": {
-      "page": 8,
-      "endPage": 9,
-      "spread": "pp. 8–9",
-      "booklet": "Pupil Workbook",
+      "page": 14,
+      "endPage": 17,
+      "spread": "pp. 14–17",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 3
     },
     "lesson_5": {
-      "page": 12,
-      "endPage": 13,
-      "spread": "pp. 12–13",
-      "booklet": "Pupil Workbook",
+      "page": 18,
+      "endPage": 21,
+      "spread": "pp. 18–21",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 4
     },
     "lesson_6": {
-      "page": 14,
-      "endPage": 15,
-      "spread": "pp. 14–15",
-      "booklet": "Pupil Workbook",
+      "page": 22,
+      "endPage": 25,
+      "spread": "pp. 22–25",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 5
     },
     "lesson_7": {
-      "page": 16,
-      "endPage": 17,
-      "spread": "pp. 16–17",
-      "booklet": "Pupil Workbook",
+      "page": 26,
+      "endPage": 29,
+      "spread": "pp. 26–29",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 6
     }

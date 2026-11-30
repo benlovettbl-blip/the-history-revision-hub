@@ -142,69 +142,175 @@ const GCSE_TEXTBOOK_REGISTRY = {
   },
 
   cme_new_KT3: {
-    key: 'cme_new_KT3',
-    unitId: 'cme_new',
-    editionId: 'KT3',
-    template: '12p_3spreads',
-    lessonIndices: [9, 10, 11],
-    htmlNames: ['textbook_KT3_PUBLISHER.html', 'textbook_KT3.html'],
-    pdfName: 'cme_new_textbook_KT3.pdf',
-    seriesKicker: 'PEARSON EDEXCEL GCSE (9–1) · PAPER 2 PERIOD STUDY · KEY TOPIC 3',
-    unitKicker: 'CONFLICT IN THE MIDDLE EAST · KT3: ATTEMPTS AT A SOLUTION (1974–1995)',
-    coverTitle: 'Attempts at a Solution',
-    coverSubtitle: 'Shuttle Diplomacy, Camp David, 1982 Lebanon War, First Intifada & the Oslo Accords',
-    period: '1974–1995',
-    accent: '#1d4ed8',
-    accentDark: '#1e3a8a',
-    accentSoft: '#dbeafe',
-    accentTint: '#eff6ff',
-    secondary: '#0f766e',
-    heroImage: '/images/cme_nobel_peace_prize_oslo_1994.jpg',
-    heroLayout: 'wide',
-    heroFit: 'contain',
-    heroBg: '#271f16',
-    heroCaption: 'Yasser Arafat, Shimon Peres, and Yitzhak Rabin displaying their Nobel Peace Prize medals in Oslo, 10 December 1994.',
-    synopsis: 'Follow the turbulent twenty-year search for peace after Yom Kippur. Trace Kissinger’s shuttle diplomacy, Sadat’s historic flight to Jerusalem, and the 1978–79 Camp David treaty; examine why unresolved Palestinian statehood erupted in the 1982 Lebanon War and the 1987 First Intifada; and evaluate the breakthrough and fragile limits of the 1993–95 Oslo Accords up to Rabin’s assassination.',
-    driveTargets: [
-      'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 2 - Conflict in the Middle East\\Conflict in the Middle East Master Textbook (KT3).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 2 - Conflict in the Middle East Master Textbook (KT3).pdf',
+    "key": "cme_new_KT3",
+    "unitId": "cme_new",
+    "editionId": "KT3",
+    "template": "12p_4spreads",
+    "lessonIndices": [
+      9,
+      10,
+      11,
+      12
     ],
-    milestonesHeading: 'Ten Defining Turning Points of Key Topic 3 (1974–1995)',
-    milestonesSub: 'From Kissinger’s shuttle diplomacy and Camp David to Lebanon, the First Intifada, and Oslo.',
-    milestones: [
-      { date: '1974–1975', stage: 'Enquiry 1', title: 'Kissinger’s Shuttle Diplomacy & Arafat at the UN', desc: 'US Secretary of State brokers Sinai I/II and Golan disengagements; Arafat’s Nov 1974 "olive branch" speech wins PLO UN observer status.' },
-      { date: '19 Nov 1977', stage: 'Enquiry 1', title: 'Sadat’s Historic Visit to Jerusalem', desc: 'Egyptian President Anwar Sadat flies to Israel and addresses the Knesset, breaking the psychological barrier to Arab-Israeli peace.' },
-      { date: 'Sept 1978–Mar 1979', stage: 'Enquiry 1', title: 'Camp David Accords & Egypt-Israel Peace Treaty', desc: 'Jimmy Carter hosts Sadat and Menachem Begin for 13 days; Israel returns Sinai for full peace, while Egypt is expelled from the Arab League.' },
-      { date: '6 Jun 1982', stage: 'Enquiry 2', title: 'Operation Peace for Galilee (Invasion of Lebanon)', desc: 'Defence Minister Ariel Sharon pushes the IDF all the way to Beirut to destroy the PLO, forcing PLO fighters to evacuate to Tunis.' },
-      { date: 'Sept 1982', stage: 'Enquiry 2', title: 'Sabra & Shatila Massacres and Kahan Commission', desc: 'Lebanese Phalangist militiamen kill hundreds of Palestinian refugees while IDF flares light the camps; 400,000 Israelis protest in Tel Aviv.' },
-      { date: 'Dec 1987', stage: 'Enquiry 2', title: 'Outbreak of the First Intifada & Rise of Hamas', desc: 'An IDF lorry collision in Jabalia sparks grassroots Palestinian civil disobedience, strikes, and stone-throwing; Sheikh Yassin founds Hamas.' },
-      { date: 'Nov 1988', stage: 'Enquiry 3', title: 'Algiers Declaration: Arafat Accepts Two-State Principle', desc: 'After Jordan renounces West Bank claims, the PNC proclaims Palestinian statehood alongside UN Resolution 242 and renounces terrorism.' },
-      { date: '1991–1992', stage: 'Enquiry 3', title: 'Gulf War, Soviet Collapse & Madrid Peace Conference', desc: 'PLO backing for Saddam Hussein bankrupts Arafat; Labour leader Yitzhak Rabin wins Israel’s June 1992 election pledging peace.' },
-      { date: '13 Sept 1993', stage: 'Enquiry 3', title: 'Oslo I Declaration of Principles on the White House Lawn', desc: 'Secret Norwegian back-channel talks achieve mutual Israel-PLO recognition and launch the Palestinian Authority in Gaza and Jericho.' },
-      { date: 'Sept–Nov 1995', stage: 'Enquiry 3', title: 'Oslo II West Bank Zones (A, B, C) & Assassination of Rabin', desc: 'Interim West Bank division faces Hamas bus bombings and extremist settler fury, culminating in Yigal Amir’s murder of Rabin on 4 Nov 1995.' },
+    "htmlNames": [
+      "textbook_KT3_PUBLISHER.html",
+      "textbook_KT3.html"
     ],
-    referencePage: {
-      kicker: 'SPECIFICATION DOSSIER · KEY INDIVIDUALS & CORE TERMINOLOGY (KT3)',
-      heading: 'Key Historical Actors & Essential Concepts (1974–1995)',
-      figures: [
-        { name: 'Henry Kissinger & Jimmy Carter', role: 'US Peacemakers', detail: 'Kissinger’s 1974–75 shuttle diplomacy separated armies; Carter’s personal mediation saved the 1978 Camp David summit.' },
-        { name: 'Anwar Sadat & Menachem Begin', role: 'Camp David Signatories', detail: 'Shared the 1978 Nobel Peace Prize for trading Sinai for full diplomatic recognition; Sadat was assassinated by extremists in 1981.' },
-        { name: 'Ariel Sharon (1928–2014)', role: 'Israeli Defence Minister (1981–83)', detail: 'Expanded the 1982 Lebanon invasion to Beirut; removed as Defence Minister after the Kahan Commission found indirect responsibility.' },
-        { name: 'Sheikh Ahmed Yassin (1937–2004)', role: 'Co-Founder of Hamas (1987)', detail: 'Established Hamas in Gaza at the start of the First Intifada, rejecting secular PLO compromises and any recognition of Israel.' },
-        { name: 'Yitzhak Rabin & Shimon Peres', role: 'Architects of Oslo', detail: 'Authorised secret Norwegian talks with the PLO, signed Oslo I & II, and made peace with Jordan (1994) before Rabin’s murder.' },
-        { name: 'Bill Clinton (b. 1946)', role: 'US President (1993–2001)', detail: 'Hosted the historic 13 September 1993 White House handshake between Rabin and Arafat and the 1995 Oslo II signing.' },
+    "pdfName": "cme_new_textbook_KT3.pdf",
+    "seriesKicker": "THE HISTORY REVISION HUB · GCSE PAPER 2 PERIOD STUDY · KEY TOPIC 3",
+    "unitKicker": "CONFLICT IN THE MIDDLE EAST · KT3: ATTEMPTS AT A SOLUTION (1974–1995)",
+    "coverTitle": "Attempts at a Solution",
+    "coverSubtitle": "Shuttle Diplomacy, Camp David, 1982 Lebanon War, First Intifada, 1988 UN Speech & Oslo",
+    "period": "1974–1995",
+    "accent": "#1d4ed8",
+    "accentDark": "#1e3a8a",
+    "accentSoft": "#dbeafe",
+    "accentTint": "#eff6ff",
+    "secondary": "#0f766e",
+    "heroImage": "/images/cme_nobel_peace_prize_oslo_1994.jpg",
+    "heroLayout": "wide",
+    "heroFit": "contain",
+    "heroBg": "#271f16",
+    "heroCaption": "Yasser Arafat, Shimon Peres, and Yitzhak Rabin displaying their Nobel Peace Prize medals in Oslo, 10 December 1994.",
+    "synopsis": "Follow the turbulent twenty-year search for peace after Yom Kippur. Trace Kissinger’s shuttle diplomacy, Sadat’s historic flight to Jerusalem, and the 1978–79 Camp David treaty; examine why unresolved Palestinian statehood erupted in the 1982 Lebanon War and the 1987 First Intifada; and evaluate the breakthrough and fragile limits of the 1993–95 Oslo Accords up to Rabin’s assassination.",
+    "driveTargets": [
+      "G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 2 - Conflict in the Middle East\\Conflict in the Middle East Master Textbook (KT3).pdf",
+      "G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 2 - Conflict in the Middle East Master Textbook (KT3).pdf"
+    ],
+    "milestonesHeading": "Ten Defining Turning Points of Key Topic 3 (1974–1995)",
+    "milestonesSub": "From Kissinger’s shuttle diplomacy and Camp David to Lebanon, the First Intifada, and Oslo.",
+    "milestones": [
+      {
+        "date": "1973–1975",
+        "stage": "Enquiry 1",
+        "title": "Oil Crisis & Kissinger’s Shuttle Diplomacy",
+        "desc": "OPEC’s oil embargo pushes Henry Kissinger to broker Sinai I/II and Golan pullbacks, reopening the Suez Canal in June 1975."
+      },
+      {
+        "date": "1977–1979",
+        "stage": "Enquiry 1",
+        "title": "Sadat in Jerusalem, Camp David & 1979 Peace Treaty",
+        "desc": "Sadat’s Knesset visit and Carter’s Camp David summit return Sinai to Egypt for recognition, though Egypt is suspended by the Arab League."
+      },
+      {
+        "date": "Nov 1974 & 1978",
+        "stage": "Enquiry 2",
+        "title": "Arafat’s 1974 UN Speech, Fatahland & Operation Litani",
+        "desc": "Arafat wins PLO UN observer status; PLO bases in southern Lebanon spark the 1978 Coastal Road raid, Operation Litani, and UNIFIL."
+      },
+      {
+        "date": "June–Sept 1982",
+        "stage": "Enquiry 2",
+        "title": "Operation Peace for Galilee & Siege of West Beirut",
+        "desc": "Ariel Sharon pushes Israeli forces to Beirut, besieging PLO headquarters for two months until US mediation evacuates the PLO to Tunis."
+      },
+      {
+        "date": "Sept 1982–1985",
+        "stage": "Enquiry 2",
+        "title": "Sabra & Shatila Massacres, Buffer Zone & Hezbollah",
+        "desc": "Phalangist camp killings provoke global outrage and the Kahan Inquiry; Israel keeps a 1985 southern buffer zone facing Hezbollah."
+      },
+      {
+        "date": "Dec 1987–1993",
+        "stage": "Enquiry 3",
+        "title": "Outbreak of the First Intifada, UNLU Boycotts & Hamas",
+        "desc": "A Gaza IDF lorry crash ignites five years of strikes, boycotts, and stone-throwing that shift US TV opinion as Hamas forms in Gaza."
+      },
+      {
+        "date": "July–Dec 1988",
+        "stage": "Enquiry 3",
+        "title": "Jordan Drops West Bank Claim & Arafat’s 1988 UN Speech",
+        "desc": "Speaking to the UN in Geneva, Arafat accepts a two-state deal, endorses Resolution 242, and renounces terror, opening US–PLO talks."
+      },
+      {
+        "date": "1989–1992",
+        "stage": "Enquiry 4",
+        "title": "End of Cold War, 1991 Gulf War, Madrid & Rabin Elected",
+        "desc": "Soviet collapse and Arafat’s Gulf War misstep weaken the PLO; US-led Madrid talks and Rabin’s 1992 election open the path to compromise."
+      },
+      {
+        "date": "Sept 1993–1994",
+        "stage": "Enquiry 4",
+        "title": "Oslo I Handshake, Palestinian Authority & Jordan Treaty",
+        "desc": "Secret Norwegian talks achieve mutual Israel–PLO recognition, PNA self-rule in Gaza/Jericho, and the 1994 Israel–Jordan Peace Treaty."
+      },
+      {
+        "date": "Sept–Nov 1995",
+        "stage": "Enquiry 4",
+        "title": "Oslo II West Bank Zones (A, B, C) & Rabin Assassinated",
+        "desc": "Interim West Bank division faces Hamas bus bombings and extremist settler fury, culminating in Yigal Amir’s murder of Rabin on 4 Nov 1995."
+      }
+    ],
+    "referencePage": {
+      "kicker": "SPECIFICATION DOSSIER · KEY INDIVIDUALS & CORE TERMINOLOGY (KT3)",
+      "heading": "Key Historical Actors & Essential Concepts (1974–1995)",
+      "figures": [
+        {
+          "name": "Henry Kissinger & Jimmy Carter",
+          "role": "US Mediators (1974–1979)",
+          "detail": "Kissinger’s 1974–75 shuttle diplomacy separated armies and reopened Suez; Carter’s personal mediation secured the 1978 Camp David Accords."
+        },
+        {
+          "name": "Anwar Sadat & Menachem Begin",
+          "role": "Camp David Signatories",
+          "detail": "Signed the 1979 Treaty of Washington returning Sinai to Egypt for recognition; Sadat was assassinated by extremists in October 1981."
+        },
+        {
+          "name": "Ariel Sharon (1928–2014)",
+          "role": "Israeli Defence Minister (1981–83)",
+          "detail": "Directed Operation Peace for Galilee up to Beirut in 1982; forced to resign after the 1983 Kahan Commission on Sabra and Shatila."
+        },
+        {
+          "name": "Yasser Arafat (1929–2004)",
+          "role": "PLO Chairman (1969–2004)",
+          "detail": "Won UN observer status in 1974, evacuated Beirut to Tunis in 1982, renounced terrorism at the UN in 1988, and signed Oslo I & II."
+        },
+        {
+          "name": "Yitzhak Rabin (1922–1995)",
+          "role": "Israeli Defence Minister & Prime Minister",
+          "detail": "Enforced tough countermeasures during the Intifada before signing Oslo I (1993), peace with Jordan (1994), and Oslo II; assassinated Nov 1995."
+        },
+        {
+          "name": "Bill Clinton & King Hussein",
+          "role": "1993–95 Peace Partners",
+          "detail": "Clinton hosted the 1993 Oslo I White House handshake and 1995 Oslo II signing; Hussein dropped Jordan’s West Bank claim (1988) and made peace in 1994."
+        }
       ],
-      terms: [
-        { term: 'Shuttle Diplomacy (1974–75)', def: 'Kissinger’s step-by-step flights between Cairo, Jerusalem, and Damascus securing military disengagement.' },
-        { term: 'Camp David Accords (1978)', def: 'Two-part agreement establishing peace with Egypt while leaving Palestinian "autonomy" unresolved.' },
-        { term: 'Operation Peace for Galilee', def: 'June 1982 Israeli invasion of Lebanon aimed at expelling the PLO and installing a friendly Beirut government.' },
-        { term: 'First Intifada (1987–93)', def: 'Sustained grassroots Palestinian uprising ("shaking off") of strikes, boycotts, and youths facing armed soldiers.' },
-        { term: 'Hamas (1987)', def: 'Islamist Palestinian movement opposing the Oslo peace process through armed attacks and suicide bombings.' },
-        { term: 'Oslo I Accords (1993)', def: 'Mutual Israel-PLO recognition creating an interim Palestinian National Authority over Gaza and Jericho.' },
-        { term: 'Oslo II Areas A, B & C (1995)', def: 'Divided the West Bank into Palestinian-run towns (A), joint control (B), and 60% full Israeli control (C).' },
-        { term: 'Final-Status Issues', def: 'Unresolved core questions deferred by Oslo: Jerusalem, refugees, settlements, borders, and water.' },
-      ],
-    },
+      "terms": [
+        {
+          "term": "UN Observer Status (1974)",
+          "def": "Official voice at the UN won by Arafat’s \"olive branch and gun\" speech after Arab League recognition."
+        },
+        {
+          "term": "Operation Litani (1978)",
+          "def": "March 1978 Israeli reprisal up to the Litani River after the Coastal Road bus attack; followed by UNIFIL peacekeepers."
+        },
+        {
+          "term": "Operation Peace for Galilee (1982)",
+          "def": "Full-scale June 1982 invasion of Lebanon that besieged West Beirut and forced the PLO to evacuate by sea to Tunis."
+        },
+        {
+          "term": "Sabra & Shatila & Hezbollah",
+          "def": "Sept 1982 camp killings by Phalangist militia sparked global outrage; southern occupation fuelled Iranian-backed Hezbollah."
+        },
+        {
+          "term": "First Intifada & UNLU (1987–93)",
+          "def": "Grassroots Palestinian uprising (\"shaking off\") combining stone-throwing with UNLU strikes, boycotts, and tax refusals."
+        },
+        {
+          "term": "1988 UN Speech & Two-State Deal",
+          "def": "Arafat’s Geneva acceptance of UN Resolution 242 and renunciation of terror, unlocking official US–PLO talks."
+        },
+        {
+          "term": "Oslo I Accords & PNA (1993–94)",
+          "def": "Mutual Israel–PLO recognition creating an interim Palestinian National Authority starting in Gaza and Jericho."
+        },
+        {
+          "term": "Oslo II Areas A, B & C (1995)",
+          "def": "Divided the West Bank into Palestinian towns (A), joint control (B), and Israeli control (C), while deferring final-status issues."
+        }
+      ]
+    }
   },
 
   // =========================================================================

@@ -59,7 +59,7 @@ function isKs2DiagUnit(unitId, unitData) {
 /**
  * Partitions lessons and extracts 20 questions evenly distributed across eras/key topics.
  */
-export function sampleDiagnosticQuestions(unitId, unitData, topicFilter = null) {
+export function sampleDiagnosticQuestions(unitId, unitData, topicFilter = null, options = {}) {
   const lessons = unitData.lessons || unitData.subtopics || [];
   if (!lessons || lessons.length === 0) return [];
 
@@ -174,11 +174,77 @@ export function sampleDiagnosticQuestions(unitId, unitData, topicFilter = null) 
   let isSingleLesson = false;
 
   if (cleanFilter && cleanFilter !== 'all' && cleanFilter !== 'full') {
-    // 1. Direct lesson ID match (e.g. "lesson_1", "lesson_10")
-    const matchedLesson = lessons.find((l) => {
+    // 1. Direct lesson ID / slug / alias match (e.g. "lesson_1", "kt3.1-shuttle-camp-david")
+    const matchedLessonIdx = lessons.findIndex((l) => {
       const lId = String(l.id || '').toLowerCase();
-      return lId === cleanFilter;
+      const lSlug = String(l.slug || '').toLowerCase();
+      const aliases = Array.isArray(l.alias_ids)
+        ? l.alias_ids.map((a) => String(a || '').toLowerCase())
+        : [];
+      return lId === cleanFilter || lSlug === cleanFilter || aliases.includes(cleanFilter);
     });
+    const matchedLesson = matchedLessonIdx >= 0 ? lessons[matchedLessonIdx] : null;
+
+    if (matchedLesson && options && options.cumulative) {
+      // Cumulative Spaced-Retrieval Mode (Parent/Pupil Homework QR):
+      // 14 questions from the target lesson + 6 spaced-retrieval questions from earlier lessons (20 total)
+      const extractFromLessons = (lessonArr) => {
+        const out = [];
+        lessonArr.forEach((l) => {
+          const qList =
+            (l.quick_quiz && Array.isArray(l.quick_quiz) && l.quick_quiz) ||
+            (l.quiz && Array.isArray(l.quiz) && l.quiz) ||
+            (l.quiz_questions && Array.isArray(l.quiz_questions) && l.quiz_questions) ||
+            [];
+          qList.forEach((q) => {
+            const ans = resolveAnswerString(q);
+            const prompt = q.question || q.q;
+            if (prompt && ans && q.options && Array.isArray(q.options) && q.options.length >= 2) {
+              out.push({
+                prompt: prompt.trim(),
+                answer: ans,
+                options: [...q.options],
+                explanation: q.explanation || `Core historical knowledge from ${l.title}.`,
+                lessonTitle: l.title,
+                eraId: l.id,
+                eraTitle: l.title,
+              });
+            }
+          });
+        });
+        return out;
+      };
+
+      const currentPool = shuffleArray(extractFromLessons([matchedLesson]));
+      const priorLessons = lessons.slice(0, matchedLessonIdx);
+      const priorPool = shuffleArray(extractFromLessons(priorLessons));
+
+      const targetPrior = priorPool.length > 0 ? Math.min(6, priorPool.length) : 0;
+      const targetCurrent = 20 - targetPrior;
+
+      const chosen = [
+        ...currentPool.slice(0, targetCurrent),
+        ...priorPool.slice(0, targetPrior),
+      ];
+      // Backfill to 20 if current lesson had fewer than targetCurrent
+      if (chosen.length < 20) {
+        const used = new Set(chosen.map((q) => q.prompt));
+        const extra = [...currentPool, ...priorPool].filter((q) => !used.has(q.prompt));
+        chosen.push(...extra.slice(0, 20 - chosen.length));
+      }
+
+      return shuffleArray(chosen).map((q, idx) => ({
+        diagnosticId: idx + 1,
+        eraId: q.eraId,
+        eraTitle: q.eraTitle,
+        workbookId: matchedLesson.id,
+        lessonTitle: q.lessonTitle,
+        prompt: q.prompt,
+        options: shuffleArray(q.options),
+        answer: q.answer,
+        explanation: q.explanation,
+      }));
+    }
 
     if (matchedLesson) {
       isSingleLesson = true;
@@ -471,7 +537,7 @@ function handleDiagnosticKeydown(e) {
 /**
  * Launches the interactive Diagnostic Benchmark Modal.
  */
-export function startDiagnosticBenchmark(unitId, topicFilter = null) {
+export function startDiagnosticBenchmark(unitId, topicFilter = null, options = {}) {
   if (typeof window !== 'undefined' && typeof window.cancelSpeech === 'function') {
     window.cancelSpeech();
   }
@@ -512,7 +578,7 @@ export function startDiagnosticBenchmark(unitId, topicFilter = null) {
     unitData = state.activeUnitData || window.currentUnitData || {};
   }
 
-  const questions = sampleDiagnosticQuestions(unitId, unitData, topicFilter);
+  const questions = sampleDiagnosticQuestions(unitId, unitData, topicFilter, options);
 
   if (!questions || questions.length === 0) {
     console.warn('No multiple-choice questions found for selection:', unitId, topicFilter);

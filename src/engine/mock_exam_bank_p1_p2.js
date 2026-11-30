@@ -707,8 +707,8 @@ export const MOCK_BANK_P1_P2 = {
                 "text": "One consequence of Operation Litani in March 1978 was the creation of a UNIFIL buffer zone that failed to stop cross-border rocket fire, paving the way for Israel’s June 1982 invasion of Lebanon. Although 25,000 IDF troops pushed to the Litani River and UN Resolution 425 deployed peacekeepers, PLO fighters retreated north intact and resumed shelling Galilee."
               },
               {
-                "label": "Option B (4/4): Heavy Displacement & South Lebanon Militia Buffer",
-                "text": "One consequence of Operation Litani in March 1978 was severe civilian displacement in southern Lebanon and Israeli backing for Major Saad Haddad’s Christian South Lebanon Army. Seven days of artillery and air strikes killed over 1,100 people and displaced 200,000 Lebanese and Palestinian residents, deepening sectarian resentment along Israel’s northern frontier."
+                "label": "Option B (4/4): Heavy Displacement & Southern Militia Buffer",
+                "text": "One consequence of Operation Litani in March 1978 was severe civilian displacement in southern Lebanon and Israeli backing for allied Lebanese Christian militias along the border. Seven days of artillery and air strikes killed over 1,100 people and displaced 200,000 Lebanese and Palestinian residents, deepening resentment along Israel’s northern frontier."
               }
             ]
           }
@@ -726,10 +726,81 @@ export const MOCK_BANK_P1_P2 = {
         "questionText": "Write a narrative account analysing Israeli military involvement in Lebanon between 1978 and 1983.",
         "stimulus": [
           "Operation Litani (1978)",
-          "The Sabra and Shatila massacre (1982)"
+          "The Sabra and Shatila massacres (1982)"
         ],
         "sourceExtract": "",
-        "modelAnswer": "Israeli military involvement began in March 1978 when Prime Minister Menachem Begin launched Operation Litani following the Coastal Road attack. Over 25,000 Israeli soldiers advanced to the Litani River to push PLO fedayeen away from the border. Although UN Security Council Resolution 425 established UNIFIL and a Christian militia buffer zone, cross-border rocket fire persisted, convincing Defence Minister Ariel Sharon that only total military destruction of the PLO could guarantee Israeli security.<br><br>Consequently, this tension escalated into a full-scale invasion in June 1982 under the pretext of the attempted assassination of Ambassador Shlomo Argov. Sharon launched Operation Peace for Galilee, deceptively telling the cabinet troops would advance only 40 kilometres, but instead driving sixty miles to lay siege to West Beirut. Relentless artillery bombardment and air strikes eventually forced Yasser Arafat and thousands of PLO fighters to evacuate Lebanon for Tunis.<br><br>Finally, this operation culminated in disaster in September 1982 following the assassination of Lebanese President Gemayel. Israeli forces permitted Christian Phalangist militias into the Sabra and Shatila refugee camps, resulting in the slaughter of hundreds of civilians under IDF illumination flares. Unprecedented protests of 400,000 people in Tel Aviv forced the Kahan Commission inquiry, compelling Sharon to resign and leaving Israel bogged down in Lebanon.",
+        "modelAnswer": "Israeli military involvement began in March 1978 when Prime Minister Menachem Begin launched Operation Litani four days after the PLO’s Coastal Road bus attack. Around 26,000 Israeli soldiers advanced to the Litani River to push PLO fighters away from the northern border. Although UN peacekeepers (UNIFIL) deployed as Israel pulled back, long-range PLO rocket fire into northern Israel continued, convincing Defence Minister Ariel Sharon that only expelling the PLO from Lebanon altogether would secure the border.<br><br>Consequently, fighting escalated into a full-scale invasion in June 1982 after Palestinian extremists shot Israel’s ambassador in London. Launching Operation Peace for Galilee, Sharon promised a limited forty-kilometre advance, yet drove Israeli tanks all the way to West Beirut. Ten weeks of heavy shelling and air strikes cut off supplies to Beirut until US mediators oversaw the evacuation of Yasser Arafat and 14,000 PLO fighters across the Mediterranean to Tunis.<br><br>Finally, the invasion ended in bitter controversy in September 1982 after Lebanon’s newly elected Christian president was assassinated. Israeli commanders allowed allied Lebanese Christian Phalange militiamen inside the sealed Sabra and Shatila refugee camps, where hundreds of Palestinian civilians were murdered. Mass protests of 400,000 Israelis in Tel Aviv forced an official inquiry—the Kahan Commission—which held Sharon indirectly responsible and forced his resignation in February 1983.",
+        "pdfUrl": "",
+        "mockUrl": "/units/cme_new/"
+      }
+    ],
+    "lesson_11": [
+      {
+        "id": "lesson_11_intifada_q1",
+        "mockId": "cme_canonical_practice",
+        "qCode": "1(a)",
+        "mockTitle": "Edexcel-Style Specification Practice Station",
+        "paperCode": "Option P5 (1HI0/P5)",
+        "type": "4-Mark Consequence",
+        "marks": 4,
+        "targetMins": 5,
+        "questionText": "Explain one consequence of expanding Jewish settlements in the occupied territories before 1987.",
+        "stimulus": [],
+        "sourceExtract": "",
+        "modelAnswer": "One consequence of expanding Jewish settlements in Gaza and the West Bank before 1987 was deepening Palestinian anger over land confiscations, which helped spark the First Intifada in December 1987. Watching government-subsidised settler towns receive superior housing, roads, and water while Arab families faced daily army checkpoints convinced young Palestinians that occupation would never end peacefully.",
+        "pdfUrl": "",
+        "mockUrl": "/units/cme_new/",
+        "model_tiers": {
+          "tier_1m": {
+            "title": "1/4 Assertion",
+            "score": "1 / 4 Marks",
+            "level": "Level 1 Bottom (Assertion)",
+            "text": "One consequence of building Jewish settlements in the occupied territories was that Palestinians became very angry about losing their land.",
+            "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). General statement lacking specific detail on government subsidies, water/housing inequality, or the outbreak of the December 1987 Intifada."
+          },
+          "tier_2m": {
+            "title": "2/4 Basic Knowledge",
+            "score": "2 / 4 Marks",
+            "level": "Level 1 Top (Supported Statement)",
+            "text": "One consequence of expanding Jewish settlements in the West Bank and Gaza was that Arab land was confiscated to build subsidised settler towns with better roads and water supplies.",
+            "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual detail, needing an explicit causal link to boiling resentment and the outbreak of the First Intifada in December 1987."
+          },
+          "tier_4m": {
+            "title": "4/4 Grade 9 Exam ★",
+            "score": "4 / 4 Marks",
+            "level": "Level 2 Top (Pearson Exam Standard)",
+            "badge": "Edexcel Benchmark",
+            "text": "One consequence of expanding Jewish settlements in Gaza and the West Bank before 1987 was deepening Palestinian anger over land confiscations, which helped spark the First Intifada in December 1987. Watching government-subsidised settler towns receive superior housing, roads, and water while Arab families faced daily army checkpoints convinced young Palestinians that occupation would never end peacefully.",
+            "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m. Develops ONE focused consequence in two crisp sentences with precise historical evidence and an explicit causal outcome.",
+            "options": [
+              {
+                "label": "Option A (4/4): Land Confiscation & Inequality → Outbreak of December 1987 Intifada",
+                "text": "One consequence of expanding Jewish settlements in Gaza and the West Bank before 1987 was deepening Palestinian anger over land confiscations, which helped spark the First Intifada in December 1987. Watching government-subsidised settler towns receive superior housing, roads, and water while Arab families faced daily army checkpoints convinced young Palestinians that occupation would never end peacefully."
+              },
+              {
+                "label": "Option B (4/4): Heavier Military Checkpoints & Security Policing",
+                "text": "One consequence of expanding Jewish settlements across the West Bank and Gaza was a major increase in Israeli military checkpoints, curfews, and patrols to protect settlers. Guarding scattered settler communities alongside crowded Palestinian refugee camps multiplied daily friction between Israeli soldiers and local Arab residents."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "lesson_11_intifada_q2",
+        "mockId": "cme_canonical_practice",
+        "qCode": "2",
+        "mockTitle": "Edexcel-Style Specification Practice Station",
+        "paperCode": "Option P5 (1HI0/P5)",
+        "type": "8-Mark Narrative Account",
+        "marks": 8,
+        "targetMins": 12,
+        "questionText": "Write a narrative account analysing the key events of the First Palestinian Intifada and Arafat’s diplomatic shift in 1987–88.",
+        "stimulus": [
+          "Outbreak of protests in Gaza (December 1987)",
+          "Arafat’s UN speech in Geneva (December 1988)"
+        ],
+        "sourceExtract": "",
+        "modelAnswer": "The uprising began spontaneously in December 1987 after an Israeli army lorry crashed into vans carrying Palestinian workers in Gaza, killing four men. Rumours that the crash was deliberate revenge sparked mass funeral protests that spread rapidly across Gaza and the West Bank into the First Palestinian Intifada. Taken by surprise in distant Tunis, the PLO watched local leaders form the underground UNLU, organising disciplined commercial strikes, boycotts of Israeli goods, and tax refusals.<br><br>Consequently, Israeli Defence Minister Yitzhak Rabin ordered a tough military crackdown using curfews, mass arrests, tear gas, and beatings to restore order. Rather than crushing the protests, television footage of armed soldiers confronting stone-throwing teenagers damaged Israel’s image on Western news, while inside Gaza a militant Islamist group—Hamas—emerged rejecting any compromise with Israel. Facing pressure from grassroots leaders at home and a rival in Hamas, Yasser Arafat realised the exiled PLO had to seize diplomatic momentum.<br><br>Finally, after King Hussein of Jordan gave up Jordan’s claim to the West Bank in July 1988, Arafat announced in November 1988 that the PLO backed a two-state solution alongside Israel. Addressing a special UN session in Geneva in December 1988, Arafat explicitly accepted UN Resolution 242, recognised Israel’s right to exist, and renounced all forms of terrorism—persuading Washington to lift its thirteen-year ban and open official US–PLO dialogue within hours.",
         "pdfUrl": "",
         "mockUrl": "/units/cme_new/"
       },
@@ -745,12 +816,12 @@ export const MOCK_BANK_P1_P2 = {
         "questionText": "Explain the importance of the First Intifada (1987–93) for international attitudes towards the Palestine issue.",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "One reason the First Intifada was of profound importance for international attitudes was that television coverage dramatically transformed the global perception of Palestinians from aggressors into victims of military occupation. Before 1987, Western governments and media primarily associated the Palestinian movement with cross-border terrorism, hijackings, and guerrilla warfare. However, worldwide television broadcasts showing unarmed Palestinian youths armed only with stones confronting heavily armed IDF soldiers—alongside Defence Minister Yitzhak Rabin's controversial 'Iron Fist' policy of breaking the bones of protesters—shattered Israel's moral image abroad and generated unprecedented global sympathy for the Palestinian population.<br><br>Furthermore, the Intifada was decisive because it created irresistible international diplomatic pressure that compelled both Yasser Arafat and the United States to alter their policies. Realising that grassroots resistance inside the territories was eclipsing the exiled PLO leadership, Arafat addressed the UN General Assembly in Geneva in December 1988, formally renouncing terrorism and accepting UN Resolutions 242 and 338. By meeting long-standing American conditions, this concession forced the US government to open direct diplomatic dialogue with the PLO, fundamentally legitimising the Palestinian struggle on the international stage and laying the direct groundwork for the 1991 Madrid Conference.",
+        "modelAnswer": "One reason the First Intifada was of profound importance for international attitudes was that television coverage transformed global perceptions of Palestinians from armed guerrillas into civilians resisting military occupation. Before December 1987, Western governments and media largely associated the Palestinian cause with hijackings and cross-border raids. However, nightly television broadcasts showing unarmed Palestinian youths throwing stones at Israeli tanks—alongside Defence Minister Yitzhak Rabin’s harsh policing—eroded Israel’s traditional support in Western media and generated widespread international sympathy for Palestinians.<br><br>Furthermore, the Intifada was decisive because it created diplomatic pressure that pushed both Yasser Arafat and the United States toward direct talks. Realising that local UNLU organisers inside Gaza and the West Bank were overtaking the exiled PLO in Tunis, Arafat addressed the UN General Assembly in Geneva in December 1988, formally renouncing terrorism and accepting UN Resolution 242. Meeting Washington’s long-standing conditions persuaded the US government to end its thirteen-year boycott and open official US–PLO dialogue, paving the way for the 1991 Madrid Conference and 1993 Oslo Accords.",
         "pdfUrl": "",
         "mockUrl": "/units/cme_new/"
       }
     ],
-    "lesson_11": [
+    "lesson_12": [
       {
         "id": "lesson_13_can_q1",
         "mockId": "cme_canonical_practice",

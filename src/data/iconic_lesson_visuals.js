@@ -1181,11 +1181,16 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Israeli Prime Minister Menachem Begin, US President Jimmy Carter, and Egyptian President Anwar Sadat standing together outside Aspen Lodge at Camp David (7 September 1978)",
     },
     lesson_10: {
-      cardImage: "/images/cme_new/kt3/cme_l10_iconic_lebanon_sea_evacuation_1982.jpg",
-      heroCameo: "/images/cme_new/kt3/cme_l10_iconic_lebanon_sea_evacuation_1982.jpg",
-      cameoAlt: "US Navy utility landing craft evacuating civilians and foreign personnel across a Lebanese harbour against the backdrop of Mount Lebanon during the June 1982 invasion of Lebanon",
+      cardImage: "/images/cme_new/kt3/cme_l10_iconic_el_buss_mother_1982.jpg",
+      heroCameo: "/images/cme_new/kt3/cme_l10_iconic_el_buss_mother_1982.jpg",
+      cameoAlt: "A Palestinian mother holding her toddler beside her young son amid the flattened ruins of homes in El Buss refugee camp, Tyre, Lebanon, after the June 1982 Israeli invasion (George Nehmeh / UNRWA Archive, CC BY-SA 4.0)",
     },
     lesson_11: {
+      cardImage: "/images/cme_plate_jabalia_intifada_roadblock_1988.jpg",
+      heroCameo: "/images/cme_arafat_strasbourg_1988.jpg",
+      cameoAlt: "PLO Chairman Yasser Arafat during his autumn–winter 1988 diplomatic campaign culminating in his December 1988 UN address in Geneva renouncing terrorism and accepting UN Resolution 242",
+    },
+    lesson_12: {
       cardImage: "/images/cme_oslo_handshake_1993.jpg",
       heroCameo: "/images/cme_new/kt3/cme_l11_cameo_oslo_ii_leaders_white_house_1995.jpg",
       cameoAlt: "Prime Minister Yitzhak Rabin, President Hosni Mubarak, King Hussein of Jordan, President Bill Clinton, and PLO Chairman Yasser Arafat inside the White House ahead of signing the Oslo II Interim Agreement (28 September 1995)",

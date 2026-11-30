@@ -24,6 +24,7 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 4. **Strict Unit Containment, Explicit Sign-Off & Data Loss Prevention:**
    - **Always Ask Before Editing Units:** Never rewrite, TTS-synthesize, or recompile curriculum units unprompted—confirm target unit(s) first. Touch only the requested unit (`unitId` guards); back up to `temp_backups/` before destructive ops; validate JS/JSON syntax before `node scripts/sync_unit.cjs <unit_id>` (never global `npm run sync`).
    - **SOW, Glossary & Desk-Copy Freeze:** Sync `src/scheme_of_work_data.js`, `data/teacher_guidance/<unit_id>.json`, and `data/glossary/<unit_id>.json` with every unit; freeze prose/PDFs during active desk-copy windows (`schedule` cron + `.agents/task.md`).
+   - **Automatic Cloudflare R2 Audio Sync (Zero Memory Burden):** Whenever ANY audio file under `public/audio/` (`.mp3`, `.ogg`, or `timings.json`) is generated or modified, you MUST automatically run `npm run sync:audio:r2` (delta-uploads only changed files to `media.historyrevisionhub.co.uk` using gitignored `.env.r2`) — never expect the user to remember it.
 
 ---
 

@@ -174,6 +174,48 @@ function renderColdMiniMockKeySection(booklet) {
     </div>`;
 }
 
+function renderWorkoutKeySection(booklet) {
+  const wk = booklet.kt1Workout;
+  if (!wk) return '';
+  const seqRows = (wk.chronologyItems || [])
+    .slice()
+    .sort((a, b) => a.answerOrder - b.answerOrder)
+    .map(
+      (it) =>
+        `<tr><td style="font-weight:800;width:60px;">#${it.answerOrder} (${it.letter})</td><td style="font-weight:700;width:110px;">${it.answerDate}</td><td>${it.event}</td></tr>`,
+    )
+    .join('\n');
+  const ccRows = (wk.causeConsequenceRows || [])
+    .map((r) => `<tr><td style="font-weight:700;width:45%;">${r.cause}</td><td>${r.answer}</td></tr>`)
+    .join('\n');
+  return `
+    <div class="q-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook Pages 12–13 &bull; Consolidation Workout</span>
+        <span class="spec-pill">Key Topic ${booklet.keyTopicNum} Chronology, Causation &amp; Consequence Drills</span>
+      </div>
+      <div class="q-title">${wk.titleLeft}</div>
+      <table class="level-table" style="margin-bottom: 12px;">
+        <thead><tr><th>Order</th><th>Date</th><th>Event</th></tr></thead>
+        <tbody>${seqRows}</tbody>
+      </table>
+      <table class="level-table" style="margin-bottom: 12px;">
+        <thead><tr><th>Trigger / Cause</th><th>Direct Historical Consequence</th></tr></thead>
+        <tbody>${ccRows}</tbody>
+      </table>
+      <div class="sub-q-block">
+        <div class="sub-q-header"><span>Page 13 &bull; Consequence Drill 1 [4 Marks]</span></div>
+        <div class="stem-line">${wk.drill1.question}</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>${formatProseHtml(wk.drill1.wagoll)}</div>
+      </div>
+      <div class="sub-q-block" style="margin-top: 10px;">
+        <div class="sub-q-header"><span>Page 13 &bull; Consequence Drill 2 [4 Marks]</span></div>
+        <div class="stem-line">${wk.drill2.question}</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>${formatProseHtml(wk.drill2.wagoll)}</div>
+      </div>
+    </div>`;
+}
+
 function renderBookletMarkSchemeBody(booklet) {
   const totalPages = booklet.totalPages || 16;
   let out = `
@@ -195,7 +237,7 @@ function renderBookletMarkSchemeBody(booklet) {
         <span class="spec-pill">${booklet.cover.title} (${booklet.cover.date})</span>
       </div>
       <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Hinge Discussion Prompt:</strong> <em>${booklet.cover.hingeQuestion}</em>
+        <strong>Cover Class Discussion Prompt:</strong> <em>${booklet.cover.hingeQuestion}</em>
       </div>
     </div>
   `;
@@ -211,7 +253,11 @@ function renderBookletMarkSchemeBody(booklet) {
     out += renderLessonMarkSchemeSection(booklet.lessons[2], 6, 7);
     out += renderCentrefoldTimelineKeySection(booklet);
     out += renderLessonMarkSchemeSection(booklet.lessons[3], 10, 11);
-    out += renderLessonMarkSchemeSection(booklet.lessons[4], 12, 13);
+    if (booklet.lessons[4]) {
+      out += renderLessonMarkSchemeSection(booklet.lessons[4], 12, 13);
+    } else if (booklet.kt1Workout) {
+      out += renderWorkoutKeySection(booklet);
+    }
   }
 
   out += renderColdMiniMockKeySection(booklet);
