@@ -389,24 +389,9 @@ export async function handleChessSyncRequest(request, env) {
       }
     }
 
-    const [listed, rosterObj] = await Promise.all([
-      kv && typeof kv.list === 'function'
-        ? kv.list({ prefix: pPrefix, limit: 65 }).catch(() => ({ keys: [] }))
-        : Promise.resolve({ keys: [] }),
-      readStoreOrMemory(kv, rosterKey, { ids: [] }),
-    ]);
-
-    for (const entry of listed?.keys || []) {
-      const meta = entry.metadata;
-      if (meta && meta.id) {
-        const prev = pupilMap.get(meta.id);
-        if (!prev || (meta.ts || 0) >= (prev.ts || 0)) {
-          pupilMap.set(meta.id, meta);
-        }
-      }
-    }
-
-    const rosterIds = Array.isArray(rosterObj?.ids) ? rosterObj.ids.slice(0, 50) : [];
+    // Use roster index + direct kv.get() reads (100k/day free quota) instead of kv.list() (1k/day cap)
+    const rosterObj = await readStoreOrMemory(kv, rosterKey, { ids: [] });
+    const rosterIds = Array.isArray(rosterObj?.ids) ? rosterObj.ids.slice(0, 60) : [];
     if (kv && rosterIds.length > 0) {
       const directReads = await Promise.all(
         rosterIds.map((pid) => readStoreOrMemory(kv, scopedKey(`tlab_p_${tlCode}_${pid}`, roomParam), null)),
@@ -436,22 +421,8 @@ export async function handleChessSyncRequest(request, env) {
       }
     }
 
-    const [listed, rosterObj] = await Promise.all([
-      kv && typeof kv.list === 'function'
-        ? kv.list({ prefix: pPrefix, limit: 65 }).catch(() => ({ keys: [] }))
-        : Promise.resolve({ keys: [] }),
-      readStoreOrMemory(kv, rosterKey, { ids: [] }),
-    ]);
-
-    for (const entry of listed?.keys || []) {
-      const meta = entry.metadata;
-      if (meta && meta.id && !kickedSet.has(meta.id)) {
-        const prev = pupilMap.get(meta.id);
-        if (!prev || (meta.ts || 0) >= (prev.ts || 0)) {
-          pupilMap.set(meta.id, meta);
-        }
-      }
-    }
+    // Use roster index + direct kv.get() reads (100k/day free quota) instead of kv.list() (1k/day cap)
+    const rosterObj = await readStoreOrMemory(kv, rosterKey, { ids: [] });
 
     // Direct kv.get() reads by roster ID bypass kv.list() metadata staleness (30-60s lag)
     const rosterIds = Array.isArray(rosterObj?.ids)
@@ -1007,19 +978,7 @@ export async function handleChessSyncRequest(request, env) {
         : existing?.callsign || 'The Royal Castellan';
       let callsign = existing?.callsign || preferredWrCallsign;
       if (!existing?.callsign) {
-        const wrPrefix = scopedKey(`warroom_p_${wrCode}_`, roomParam);
-        const curWrPupils = [];
-        for (const [mKey, mVal] of memoryFallbackMap.entries()) {
-          if (mKey.startsWith(wrPrefix) && mVal && mVal.id) curWrPupils.push(mVal);
-        }
-        if (kv && typeof kv.list === 'function') {
-          try {
-            const listed = await kv.list({ prefix: wrPrefix, limit: 65 });
-            for (const entry of listed.keys || []) {
-              if (entry.metadata?.id) curWrPupils.push(entry.metadata);
-            }
-          } catch {}
-        }
+        const curWrPupils = await collectWarRoomPupils(wrCode, ctrl.kickedIds);
         callsign = pickUniqueRoomCallsign(preferredWrCallsign, curWrPupils, rawId);
       }
       const defaultFaction = ctrl.teamMode === 'houses' ? 'warrior' : 'wessex';

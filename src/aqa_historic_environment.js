@@ -10,6 +10,7 @@
  */
 
 import './aqa_historic_environment.css';
+import { resolveAudioUrl } from './engine/assets.js';
 
 const siteCache = new Map();
 let activeAudioEl = null;
@@ -41,7 +42,7 @@ function stopGuideAudio() {
 function playGuideVoice({ audioUrl, script, onEnd }) {
   stopGuideAudio();
   if (audioUrl) {
-    const audio = new Audio(audioUrl);
+    const audio = new Audio(resolveAudioUrl(audioUrl));
     activeAudioEl = audio;
     audio.onended = () => {
       activeAudioEl = null;

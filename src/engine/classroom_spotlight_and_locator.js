@@ -11,6 +11,7 @@
 import { UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { getWorkbookPageAnchor } from './workbook_page_map.js';
+import { resolveAudioUrl } from './assets.js';
 import {
   getLessonTextbookLocator,
   openDigitalTextbookReader,
@@ -1106,7 +1107,7 @@ function toggleSpotlightAudioPlayback(studioAudioUrl, proseEl) {
   };
 
   if (studioAudioUrl) {
-    const audio = new Audio(studioAudioUrl);
+    const audio = new Audio(resolveAudioUrl(studioAudioUrl));
     const rate = typeof window.getSpeechRate === 'function' ? window.getSpeechRate() : 1.0;
     audio.playbackRate = rate || 1.0;
     activeLessonSpotlightState.audioEl = audio;

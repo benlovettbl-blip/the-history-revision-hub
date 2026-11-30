@@ -22,6 +22,7 @@
  */
 
 import { DOMESDAY_VO_CLIPS } from './domesday_vo_manifest.js';
+import { resolveAudioUrl } from '../engine/assets.js';
 
 const STORAGE_MUTE_KEY = 'hh_domesday_audio_muted_v1';
 const STORAGE_MUSIC_ENABLED_KEY = 'hh_domesday_music_enabled_v1';
@@ -870,11 +871,11 @@ export class DomesdayAudioDirector {
         this.sharedVoEl.preload = 'auto';
       }
       const audio = this.sharedVoEl;
-      const studioUrl = `/audio/labs/domesday/${clipId}.mp3`;
+      const studioUrl = resolveAudioUrl(`/audio/labs/domesday/${clipId}.mp3`);
       const primaryUrl =
         customBlobUrl ||
         (this.voicePack === 'class_cast'
-          ? `/audio/labs/domesday/class_cast/${clipId}.mp3`
+          ? resolveAudioUrl(`/audio/labs/domesday/class_cast/${clipId}.mp3`)
           : studioUrl);
       let triedStudioFallback = primaryUrl === studioUrl;
 

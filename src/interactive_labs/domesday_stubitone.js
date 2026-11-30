@@ -21,6 +21,7 @@ import {
 } from './domesday_music.js';
 import { mountLivingDioramaFX } from './domesday_living_fx.js';
 import { renderSolentGisSvgHTML } from './solent_svg_map.js';
+import { resolveAudioUrl } from '../engine/assets.js';
 import {
   INITIAL_CHARTER_TILES,
   SOLVED_CHARTER_TILES,
@@ -86,7 +87,7 @@ function preloadUpcomingStageAssets(stepId) {
         img.decoding = 'async';
         img.src = url;
       } else if (url.endsWith('.mp3')) {
-        fetch(url, { cache: 'force-cache' }).catch(() => {});
+        fetch(resolveAudioUrl(url), { cache: 'force-cache' }).catch(() => {});
       }
     });
   };

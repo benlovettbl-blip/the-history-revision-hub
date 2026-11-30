@@ -8,6 +8,8 @@
  *  4. `bindNativeFullscreenSync`: Syncs hardware `Esc` native fullscreen exits cleanly back to UI state.
  */
 
+import { resolveAudioUrl } from '../engine/assets.js';
+
 export function isCoarseTouchUI() {
   return (
     typeof window !== 'undefined' &&
@@ -166,7 +168,7 @@ export function createStageAssetPreloader(stageMap) {
           img.decoding = 'async';
           img.src = url;
         } else if (url.endsWith('.mp3')) {
-          fetch(url, { cache: 'force-cache' }).catch(() => {});
+          fetch(resolveAudioUrl(url), { cache: 'force-cache' }).catch(() => {});
         }
       });
     };
