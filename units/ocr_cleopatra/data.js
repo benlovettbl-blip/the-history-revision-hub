@@ -1014,7 +1014,9 @@ export default {
           ],
           "question": "What can we learn from Set Source C about Cleopatra’s education, charm, and sense of humour?",
           "model_answer": "Set Source C reveals that Cleopatra was an exceptionally educated ruler whose \"inescapable charm\" came from persuasive speech and speaking nine languages—including native Egyptian—while Chapter 29 shows her playful, sharp-witted humour in rigging a salted fish onto Antony’s line.",
-          "source_context": "Notice how even Cleopatra’s salted-fish joke in Chapter 29 carries a shrewd political message: she flatters Antony as a conqueror of \"cities, kingdoms, and continents\" while subtly reminding him that Pharos and Canopus belong to her! Class Discussion: Why might Roman writers have exaggerated Cleopatra’s 'inescapable' conversational charm?"
+          "source_context": "Notice how even Cleopatra’s salted-fish joke in Chapter 29 carries a shrewd political message: she flatters Antony as a conqueror of \"cities, kingdoms, and continents\" while subtly reminding him that Pharos and Canopus belong to her! Class Discussion: Why might Roman writers have exaggerated Cleopatra’s 'inescapable' conversational charm?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_1_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -1036,7 +1038,7 @@ export default {
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Ptolemaic Family and Macedonian",
+            "heading": "Ptolemaic Family and Origins",
             "date": "69 BC",
             "img": "/images/ocr_ancient/cleo_pharos_coin.jpg",
             "mode": "contain",
@@ -1048,19 +1050,31 @@ export default {
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Likely Education, Upbringing",
+            "heading": "Royal Education and Character",
             "date": "69–51 BC",
             "img": "/images/ocr_ancient/cleo_edfu_temple.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "9 Tongues",
             "html": "Her likely education and upbringing beside Alexandria’s Mouseion shaped her character as depicted in the sources: Plutarch and Horace highlight her conversational charm, salted-fish humour, royal courage, and nine languages.",
             "spoken": "Her likely education and upbringing in Alexandria shaped her character as depicted in the sources, including her charm, her humour, her courage, and nine languages.",
-            "paired_prose_hash": "3c7d003bc6"
+            "paired_prose_hash": "3c7d003bc6",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cleopatra education and nine spoken languages",
+              "percent": 90,
+              "statText": "9",
+              "gaugeLabel": "TONGUES",
+              "ringColor": "#7c3aed",
+              "fromTitle": "EARLIER PTOLEMIES",
+              "fromSub": "Spoke Greek; used translators",
+              "toTitle": "MOUSEION UPBRINGING",
+              "toSub": "Wit, courage & 9 languages"
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Client States, Foreigners",
+            "heading": "Client States and Nile Grain",
             "date": "Source Portrait",
             "img": "/images/ocr_ancient/cleo_ptolemy_xii_coin.jpg",
             "mode": "contain",
@@ -1072,14 +1086,28 @@ export default {
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Overview of Rome in Egypt (59–55 BC)",
+            "heading": "Rome in Egypt (59–55 BC)",
             "date": "60s–50s BC",
             "img": "/images/ocr_ancient/cleo_vatican_marble_head.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Roman Clientage and Egypt’s Grain Wealth",
             "html": "An overview of Rome’s involvement in the 60s and 50s BC shows Auletes paying Caesar 6,000 talents (59 BC), fleeing over Cyprus (58 BC), and hiring Aulus Gabinius for 10,000 talents (55 BC), leaving Roman Gabinians in Alexandria.",
             "spoken": "An overview of Rome’s involvement in Egypt in the sixties and fifties BC shows Ptolemy the Twelfth borrowing thousands of talents and relying on Gabinian troops.",
-            "paired_prose_hash": "eb2d122c08"
+            "paired_prose_hash": "eb2d122c08",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Ptolemy XII Auletes bribes Caesar and hires Aulus Gabinius in 59 to 55 BC",
+              "leftTitle": "Ptolemy XII",
+              "leftRole": "Exiled King, 58 BC",
+              "leftNeed": "Pays Caesar 6,000t",
+              "leftGive": "Promises 10,000t",
+              "rightTitle": "Aulus Gabinius",
+              "rightRole": "Governor of Syria",
+              "rightNeed": "Invades in 55 BC",
+              "rightGive": "Leaves Gabinians",
+              "centerLabel": "DEBT",
+              "bottomNote": "59–55 BC: Bribes restore Auletes & garrison Alexandria"
+            }
           }
         ],
         "takeaway": "Cleopatra’s family combined Macedonian heritage and Egyptian pharaonic rule; her likely education and upbringing in Alexandria forged the charm, humour, and courage depicted in the sources, while Egypt’s importance economically and politically to Rome—despite Roman scorn for foreigners—trapped client king Ptolemy XII in debt during the 60s and 50s BC.",
@@ -1120,7 +1148,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Antony 27 (Prescribed Set Source)",
                 "provenance": "Plutarch describes Cleopatra’s conversational power and command of languages.",
-                "content": "For her beauty, so we are told, was not in itself altogether incomparable, nor such as to strike those who just saw her at once; yet conversing with her held an inescapable charm, and her presence, combined with the persuasiveness of her talk and the character surrounding all her dealings with others, left a deep sting behind. Sweetness rang in the very sound of her voice when she spoke; and turning her tongue easily, like an instrument of many strings, to whichever language she pleased, she dealt through interpreters with very few barbarians... even though the kings of Egypt before her had not even bothered to learn the Egyptian tongue."
+                "content": "For her beauty, so we are told, was not in itself altogether incomparable, nor such as to strike those who just saw her at once; yet conversing with her held an inescapable charm, and her presence, combined with the persuasiveness of her talk and the character surrounding all her dealings with others, left a deep sting behind. Sweetness rang in the very sound of her voice when she spoke; and turning her tongue easily, like an instrument of many strings, to whichever language she pleased, she dealt through interpreters with very few barbarians... even though the kings of Egypt before her had not even bothered to learn the Egyptian tongue.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_1_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "What can we learn from Passage A about Cleopatra’s character and abilities as a ruler? [5 marks]",
@@ -1137,7 +1167,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Antony 27 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Plutarch of Chaeronea (c. AD 110), moral biography pairing Mark Antony with Demetrius.",
-                "content": "For her beauty, so we are told, was not in itself altogether incomparable, nor such as to strike those who just saw her at once; yet conversing with her held an inescapable charm... turning her tongue easily, like an instrument of many strings, to whichever language she pleased, she dealt through interpreters with very few barbarians... even though the kings of Egypt before her had not even bothered to learn the Egyptian tongue."
+                "content": "For her beauty, so we are told, was not in itself altogether incomparable, nor such as to strike those who just saw her at once; yet conversing with her held an inescapable charm... turning her tongue easily, like an instrument of many strings, to whichever language she pleased, she dealt through interpreters with very few barbarians... even though the kings of Egypt before her had not even bothered to learn the Egyptian tongue.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_1_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Plutarch’s presentation of Cleopatra is. [5 marks]",
@@ -1977,7 +2009,9 @@ export default {
           ],
           "question": "What can we learn from Set Source A about why Julius Caesar turned against Ptolemy XIII’s court in October 48 BC?",
           "model_answer": "Set Source A shows that Ptolemy XIII’s advisers alienated Caesar twice: first by murdering Pompey, making Caesar turn away \"in loathing from Theodotus\", and second through Pothinus’ deliberate provocations—serving legionaries \"the oldest and worst grain\" and stalling over the 10-million-drachma debt—which drove Caesar to summon Cleopatra.",
-          "source_context": "Spot Plutarch’s balanced historiography in 48.3–48.4! He explicitly contrasts TWO ancient explanations for Caesar’s war in Egypt: passion for Cleopatra versus Pothinus’ plots and unpaid debt—even before Caesar had met Cleopatra! Class Discussion: Why did Pothinus put wooden and clay dishes on the royal banquet table?"
+          "source_context": "Spot Plutarch’s balanced historiography in 48.3–48.4! He explicitly contrasts TWO ancient explanations for Caesar’s war in Egypt: passion for Cleopatra versus Pothinus’ plots and unpaid debt—even before Caesar had met Cleopatra! Class Discussion: Why did Pothinus put wooden and clay dishes on the royal banquet table?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_2_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_1_2_plut_pompey_context",
@@ -1999,7 +2033,9 @@ export default {
           "ao3_agenda": "Demonstrates Plutarch’s honest willingness to record rival explanations while spotlighting court intrigue.",
           "question": "How useful is Set Source B for understanding Cleopatra’s expulsion and the outbreak of fighting in Alexandria?",
           "model_answer": "Set Source B is highly useful because it confirms that real power behind young Ptolemy XIII lay with \"the eunuch Pothinus\", who had \"driven out Cleopatra\" and killed Pompey, while honestly preserving rival ancient views on whether passion or Pothinus’ plots caused Caesar’s war.",
-          "source_context": "Whenever Plutarch writes \"some say... others blame...\", quote it in Q13 or Q15*! Examiners love candidates who show Plutarch weighing competing traditions rather than blindly accepting gossip. Class Discussion: Why could thirteen-year-old Ptolemy XIII not rule independently in 48 BC?"
+          "source_context": "Whenever Plutarch writes \"some say... others blame...\", quote it in Q13 or Q15*! Examiners love candidates who show Plutarch weighing competing traditions rather than blindly accepting gossip. Class Discussion: Why could thirteen-year-old Ptolemy XIII not rule independently in 48 BC?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_2_sB.mp3",
+          "studio_voice_label": "Set Source B"
         },
         {
           "id": "src_cleo_1_2_dio_42_siblings",
@@ -2021,7 +2057,9 @@ export default {
           "ao3_agenda": "Astute on Roman senatorial power politics, though suspicious of Cleopatra’s personal sway over Caesar.",
           "question": "What does Set Source C reveal about Cleopatra’s relationship with her younger brother Ptolemy XIV?",
           "model_answer": "Set Source C shows that Cleopatra’s marriage to her teenaged brother Ptolemy XIV was a purely formal concession to satisfy Alexandrian tradition, leaving him king \"in name at least\" while \"in reality Cleopatra was to hold all power alone\" backed by Caesar.",
-          "source_context": "Compare Cleopatra’s early mistake with Ptolemy XIII (dropping him openly in 51 BC, which triggered civil war) against her smarter approach with Ptolemy XIV in 47 BC (keeping him on coins and papyri while holding real power herself)! Class Discussion: Why did Caesar also fear handing Egypt to a Roman senator?"
+          "source_context": "Compare Cleopatra’s early mistake with Ptolemy XIII (dropping him openly in 51 BC, which triggered civil war) against her smarter approach with Ptolemy XIV in 47 BC (keeping him on coins and papyri while holding real power herself)! Class Discussion: Why did Caesar also fear handing Egypt to a Roman senator?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_2_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -2043,14 +2081,26 @@ export default {
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Death of Ptolemy XII and First Years",
+            "heading": "Death of Ptolemy XII and Solo Rule",
             "date": "Spring 51 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Auletes’ Will and First Years as Queen",
             "html": "After the death of Ptolemy XII in 51 BC, eighteen-year-old Cleopatra pushed aside ten-year-old Ptolemy XIII during her first years as queen, minting solo coins as Thea Philopator and honouring the Buchis bull.",
             "spoken": "After the death of Ptolemy the Twelfth in fifty-one BC, Cleopatra sidelined ten-year-old Ptolemy the Thirteenth during her first years as queen.",
-            "paired_prose_hash": "77c13cd16e"
+            "paired_prose_hash": "77c13cd16e",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cleopatra solo rule after death of Ptolemy XII in 51 BC",
+              "percent": 85,
+              "statText": "51 BC",
+              "gaugeLabel": "SOLO RULE",
+              "ringColor": "#0284c7",
+              "fromTitle": "AULETES’ JOINT WILL",
+              "fromSub": "Paired 18-yr queen & 10-yr king",
+              "toTitle": "THEA PHILOPATOR",
+              "toSub": "Solo coins & Buchis bull honours"
+            }
           },
           {
             "badge": "Stage 2",
@@ -2067,7 +2117,7 @@ export default {
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Civil War Between Cleopatra",
+            "heading": "Civil War with Ptolemy XIII",
             "date": "49–48 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
             "mode": "contain",
@@ -2082,11 +2132,37 @@ export default {
             "heading": "Relationship with Her Brothers",
             "date": "51–41 BC",
             "img": "/images/ocr_ancient/cleo_nile_mosaic.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Pompey’s Murder and Caesar in Alexandria",
             "html": "Cleopatra’s relationship with her brothers and Arsinoe stayed ruthless because courtiers used siblings as rivals: Ptolemy XIII drowned (47 BC), Arsinoe IV was exiled then executed (41 BC), and boy Ptolemy XIV died in 44 BC.",
             "spoken": "Cleopatra’s relationship with her brothers and Arsinoe stayed tense: Ptolemy the Thirteenth drowned, rival queen Arsinoe was later executed at Ephesus, and boy co-ruler Ptolemy the Fourteenth died in forty-four BC.",
-            "paired_prose_hash": "1230395785"
+            "paired_prose_hash": "1230395785",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Cleopatra rivalry with brother kings and sister Arsinoe IV",
+              "leftHeader": "BROTHER CO-RULERS",
+              "leftItems": [
+                {
+                  "title": "Ptolemy XIII",
+                  "sub": "Drowned in Nile, 47 BC"
+                },
+                {
+                  "title": "Ptolemy XIV",
+                  "sub": "Boy king died in 44 BC"
+                }
+              ],
+              "rightHeader": "RIVAL SISTER",
+              "rightItems": [
+                {
+                  "title": "Arsinoe IV Exiled",
+                  "sub": "Led in 46 BC triumph"
+                },
+                {
+                  "title": "Executed (41 BC)",
+                  "sub": "Slain at Ephesus temple"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Following the death of Ptolemy XII in 51 BC and Cleopatra’s turbulent first years as queen (Bibulus’ murdered sons and the 50 BC low Nile flood), regents Pothinus, Achillas, and Theodotus sparked civil war between Cleopatra and Ptolemy XIII, murdered Pompey off Pelusium in 48 BC, and exposed the bitter dynastic rivalry binding Cleopatra to her brothers and Arsinoe.",
@@ -2127,7 +2203,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Caesar 48 (Prescribed Set Source)",
                 "provenance": "Plutarch describes Caesar’s arrival in Alexandria in October 48 BC and his clash with Pothinus.",
-                "content": "To the Roman soldiers Pothinus distributed the oldest and worst grain, telling them they must put up with it quietly since they were eating what belonged to others; and at royal banquets he set out wooden and earthenware dishes, claiming that all the gold and silver plate had been handed over to pay a debt! For the present king’s father owed Caesar seventeen million five hundred thousand drachmas... When Caesar demanded ten million now to feed his army, Pothinus urged him to leave and accomplish his great affairs first; Caesar snapped back that he had no need whatever of Egyptians as advisers, and secretly summoned Cleopatra from the countryside."
+                "content": "To the Roman soldiers Pothinus distributed the oldest and worst grain, telling them they must put up with it quietly since they were eating what belonged to others; and at royal banquets he set out wooden and earthenware dishes, claiming that all the gold and silver plate had been handed over to pay a debt! For the present king’s father owed Caesar seventeen million five hundred thousand drachmas... When Caesar demanded ten million now to feed his army, Pothinus urged him to leave and accomplish his great affairs first; Caesar snapped back that he had no need whatever of Egyptians as advisers, and secretly summoned Cleopatra from the countryside.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_2_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "What can we learn from Passage A about the causes of tension between Julius Caesar and Ptolemy XIII’s court in 48 BC? [5 marks]",
@@ -2144,7 +2222,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Caesar 48 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Plutarch of Chaeronea (c. AD 105–115), Life of Caesar 48.",
-                "content": "As for the war there, some say it was not necessary, but fought out of passion for Cleopatra in a way both inglorious and perilous for him; others cast the blame upon the king’s ministers, and especially upon the eunuch Pothinus... For the present king’s father owed Caesar seventeen million five hundred thousand drachmas... Caesar snapped back that he had no need whatever of Egyptians as advisers, and secretly summoned Cleopatra from the countryside."
+                "content": "As for the war there, some say it was not necessary, but fought out of passion for Cleopatra in a way both inglorious and perilous for him; others cast the blame upon the king’s ministers, and especially upon the eunuch Pothinus... For the present king’s father owed Caesar seventeen million five hundred thousand drachmas... Caesar snapped back that he had no need whatever of Egyptians as advisers, and secretly summoned Cleopatra from the countryside.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_2_sB.mp3",
+                "studio_voice_label": "Set Source B"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Plutarch’s account of why Caesar intervened in Egypt is. [5 marks]",
@@ -2996,7 +3076,9 @@ export default {
           ],
           "question": "What can we learn from Set Source A about Cleopatra’s character and how she won Caesar’s support?",
           "model_answer": "Set Source A shows Cleopatra’s remarkable physical courage and tactical ingenuity—risking capture inside a strapped \"bed-sack\" carried by Apollodorus—and indicates Caesar backed her not for passive beauty, but because he was \"captivated\" by her bold plan and \"charming conversation\".",
-          "source_context": "Look closely at Plutarch’s own caution word \"it is said\" on the bed-sack story—and note that modern historians think dockyard warehouses of papyrus scrolls burned rather than the entire Great Library! Class Discussion: Why does Cassius Dio omit the bed-sack story while Plutarch highlights it?"
+          "source_context": "Look closely at Plutarch’s own caution word \"it is said\" on the bed-sack story—and note that modern historians think dockyard warehouses of papyrus scrolls burned rather than the entire Great Library! Class Discussion: Why does Cassius Dio omit the bed-sack story while Plutarch highlights it?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_3_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_1_3_dio_42",
@@ -3030,7 +3112,9 @@ export default {
           ],
           "question": "Using details from Set Source B, evaluate how accurate Cassius Dio’s explanation of Caesar’s settlement in Egypt in 47 BC is.",
           "model_answer": "Cassius Dio accurately grasps both Roman geopolitics—that Caesar feared a \"Roman senator\" seizing rich Egypt—and Alexandrian sensitivity toward female solo rule, making marriage to boy Ptolemy XIV \"at least in name\" historically convincing; however, writing over two centuries later, Dio’s claim in 42.45 that Caesar lazily neglected Rome understates Caesar’s practical need to stabilise Egypt with three legions first.",
-          "source_context": "Notice how Dio 42.44 gives you BOTH sides of a 10m or 20m Caesar essay in four sentences: hard political strategy (stopping a rival Roman governor) AND personal favour toward Cleopatra! Class Discussion: Why was leaving three Roman legions in Alexandria just as helpful to Caesar as it was to Cleopatra?"
+          "source_context": "Notice how Dio 42.44 gives you BOTH sides of a 10m or 20m Caesar essay in four sentences: hard political strategy (stopping a rival Roman governor) AND personal favour toward Cleopatra! Class Discussion: Why was leaving three Roman legions in Alexandria just as helpful to Caesar as it was to Cleopatra?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_3_sB.mp3",
+          "studio_voice_label": "Set Source B"
         },
         {
           "id": "src_cleo_1_3_suet_52",
@@ -3064,7 +3148,9 @@ export default {
           ],
           "question": "What makes Suetonius’ account of Caesarion’s paternity in Set Source C so valuable to historians?",
           "model_answer": "Rather than stating one dogmatic opinion, Suetonius preserves both rival propaganda camps after 44 BC: Mark Antony telling the Senate Caesar acknowledged Caesarion (undermining Octavian’s adoptive claim) versus Caesar’s friend Gaius Oppius publishing a book denying paternity—proving the claim was taken seriously enough in Rome to demand an official rebuttal.",
-          "source_context": "Examiner Gold Dust: Think about Gaius Oppius’ motive! After 44 BC, Oppius backed nineteen-year-old Octavian as Caesar’s adopted son—so Oppius HAD to publish a book denying that Cleopatra’s biological son Caesarion was truly Caesar’s! Class Discussion: Why was Helvius Cinna’s rumoured polygamy law explosive in Republican Rome?"
+          "source_context": "Examiner Gold Dust: Think about Gaius Oppius’ motive! After 44 BC, Oppius backed nineteen-year-old Octavian as Caesar’s adopted son—so Oppius HAD to publish a book denying that Cleopatra’s biological son Caesarion was truly Caesar’s! Class Discussion: Why was Helvius Cinna’s rumoured polygamy law explosive in Republican Rome?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_3_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -3086,7 +3172,7 @@ export default {
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Initial Meeting and Decision",
+            "heading": "Meeting Caesar and His Support",
             "date": "Oct 48 BC",
             "img": "/images/ocr_ancient/cleo_caesar_tusculum.jpg",
             "mode": "contain",
@@ -3098,14 +3184,26 @@ export default {
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Alexandrian War and Battle",
+            "heading": "Alexandrian War and Nile Battle",
             "date": "48–47 BC",
             "img": "/images/ocr_ancient/cleo_pharos_coin.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Caesar’s Decision and Outbreak of War",
             "html": "Besieged by Achillas and Arsinoe IV for four months, Caesar executed Pothinus, burned the harbour fleet, swam to safety at Pharos, and defeated Ptolemy XIII on the Nile with Mithridates’ relief force.",
             "spoken": "During the four-month Alexandrian War, Caesar executed Pothinus, burned the harbour ships, and defeated Ptolemy the Thirteenth at the Battle of the Nile.",
-            "paired_prose_hash": "53380170b0"
+            "paired_prose_hash": "53380170b0",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Four-month Alexandrian War siege and Battle of the Nile",
+              "percent": 75,
+              "statText": "4 MOS",
+              "gaugeLabel": "SIEGE",
+              "ringColor": "#d97706",
+              "fromTitle": "BESIEGED AT PHAROS",
+              "fromSub": "Achillas & Arsinoe trap Caesar",
+              "toTitle": "BATTLE OF THE NILE",
+              "toSub": "Mithridates aids 47 BC victory"
+            }
           },
           {
             "badge": "Stage 3",
@@ -3122,14 +3220,40 @@ export default {
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "The Birth of Caesarion (Ptolemy XV)",
+            "heading": "Birth of Caesarion (Ptolemy XV)",
             "date": "Summer 47 BC",
             "img": "/images/ocr_ancient/cleo_caesar_tusculum.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Co-Rule, Three Legions and Nile Barge",
             "html": "The birth of Caesarion gave Egypt a male Ptolemaic heir while sparking Roman debate in Suetonius 52 between Mark Antony (claiming Caesar acknowledged him) and Gaius Oppius’ denial book.",
             "spoken": "The birth of Caesarion in summer forty-seven BC gave Cleopatra a male Ptolemaic heir while sparking paternity clashes between Mark Antony and Gaius Oppius.",
-            "paired_prose_hash": "37c6ed94fa"
+            "paired_prose_hash": "37c6ed94fa",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Roman debate over paternity of Caesarion in Suetonius 52",
+              "leftHeader": "PATERNITY CLAIMED",
+              "leftItems": [
+                {
+                  "title": "Ptolemy XV Caesar",
+                  "sub": "Gave Egypt a male heir"
+                },
+                {
+                  "title": "Mark Antony’s Claim",
+                  "sub": "Told Senate Caesar knew"
+                }
+              ],
+              "rightHeader": "ROMAN DENIAL",
+              "rightItems": [
+                {
+                  "title": "Gaius Oppius’ Book",
+                  "sub": "Denied Caesar was father"
+                },
+                {
+                  "title": "Suetonius Divus 52",
+                  "sub": "Records fierce Roman row"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Cleopatra’s bold initial meeting with Caesar inside Apollodorus’ bed-sack won Caesar’s decision to support her through the 48–47 BC Alexandrian War; their personal and political relationship reshaped both Rome and Egypt (Cyprus, three legions, and the Nile state barge) and culminated in the birth of Caesarion in summer 47 BC.",
@@ -3170,7 +3294,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Suetonius, Life of Julius Caesar 52 (Prescribed Set Source)",
                 "provenance": "Suetonius describes Caesar’s relationship with Cleopatra and debates over Caesarion.",
-                "content": "But above all he loved Cleopatra, with whom he often prolonged feasts right through to dawn, and he would have sailed through Egypt with her in her state barge almost to Ethiopia, had his army not refused to follow him... and he allowed her to call the son born to her by his own name. Mark Antony even asserted before the Senate that Caesar had acknowledged the boy as his own... of these, Gaius Oppius—treating the claim as something requiring public refutation and defence—published a book arguing that the boy whom Cleopatra called Caesar’s son was not in fact his."
+                "content": "But above all he loved Cleopatra, with whom he often prolonged feasts right through to dawn, and he would have sailed through Egypt with her in her state barge almost to Ethiopia, had his army not refused to follow him... and he allowed her to call the son born to her by his own name. Mark Antony even asserted before the Senate that Caesar had acknowledged the boy as his own... of these, Gaius Oppius—treating the claim as something requiring public refutation and defence—published a book arguing that the boy whom Cleopatra called Caesar’s son was not in fact his.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_3_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "What can we learn from Passage A about Caesar’s relationship with Cleopatra and Roman reactions to Caesarion? [5 marks]",
@@ -3187,7 +3313,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Suetonius, Life of Julius Caesar 52 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Suetonius (c. AD 120), Hadrian’s imperial archivist.",
-                "content": "But above all he loved Cleopatra, with whom he often prolonged feasts right through to dawn, and he would have sailed through Egypt with her in her state barge almost to Ethiopia, had his army not refused to follow him... Mark Antony even asserted before the Senate that Caesar had acknowledged the boy as his own... Gaius Oppius—treating the claim as something requiring public refutation and defence—published a book arguing that the boy whom Cleopatra called Caesar’s son was not in fact his."
+                "content": "But above all he loved Cleopatra, with whom he often prolonged feasts right through to dawn, and he would have sailed through Egypt with her in her state barge almost to Ethiopia, had his army not refused to follow him... Mark Antony even asserted before the Senate that Caesar had acknowledged the boy as his own... Gaius Oppius—treating the claim as something requiring public refutation and defence—published a book arguing that the boy whom Cleopatra called Caesar’s son was not in fact his.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_3_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Suetonius’ account of these events is. [5 marks]",
@@ -4168,11 +4296,25 @@ export default {
             "heading": "Graeco-Egyptian Public Persona",
             "date": "Cultural Dualism",
             "img": "/images/ocr_ancient/cleo_isis_horus_met.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Dual Image",
             "html": "Cleopatra’s Graeco-Egyptian public persona and representation in the archaeological sources addressed two audiences: a diademed Hellenistic monarch for Greeks and a uraeus-crowned sacred queen for Egyptians.",
             "spoken": "Cleopatra’s Graeco-Egyptian public persona and representation in the archaeological sources spoke fluently to both Greeks and native Egyptians.",
-            "paired_prose_hash": "a87513f922"
+            "paired_prose_hash": "a87513f922",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Cleopatra dual Graeco-Egyptian public persona",
+              "leftTitle": "Greek Audience",
+              "leftRole": "Hellenistic World",
+              "leftNeed": "Broad royal diadem",
+              "leftGive": "Greek coin legends",
+              "rightTitle": "Egyptian Subjects",
+              "rightRole": "Nile Priesthoods",
+              "rightNeed": "Sacred uraeus cobra",
+              "rightGive": "Temple wall reliefs",
+              "centerLabel": "ROLES",
+              "bottomNote": "Archaeology shows tailored royal styles for two peoples"
+            }
           },
           {
             "badge": "Stage 2",
@@ -4180,16 +4322,42 @@ export default {
             "heading": "Stern Hellenistic Coinage Realism",
             "date": "50/49–39 BC",
             "img": "/images/ocr_ancient/cleo_dendera_turin_cc0.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Ascalon Coin",
             "html": "On her British Museum Ascalon silver coin, Cleopatra wears the Macedonian diadem and melon hair bun with a prominent hooked nose echoing Ptolemy XII Auletes to project dynastic authority over beauty.",
             "spoken": "On her Ascalon silver coin, Cleopatra’s royal diadem, melon bun, and hooked nose projected stern dynastic legitimacy from her father.",
-            "paired_prose_hash": "23f2520609"
+            "paired_prose_hash": "23f2520609",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Ascalon silver coin realism versus later beauty myth",
+              "leftHeader": "ASCALON SILVER COIN",
+              "leftItems": [
+                {
+                  "title": "Diadem & Melon Bun",
+                  "sub": "Macedonian royal styling"
+                },
+                {
+                  "title": "Auletes’ Hooked Nose",
+                  "sub": "Signals lawful bloodline"
+                }
+              ],
+              "rightHeader": "ROMAN SEDUCER MYTH",
+              "rightItems": [
+                {
+                  "title": "Glamour Stereotype",
+                  "sub": "Absent on her own coins"
+                },
+                {
+                  "title": "Dynastic Authority",
+                  "sub": "Ranked power above looks"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Promotion of Isis and Its Rationale",
+            "heading": "Promoting Isis as Patron Goddess",
             "date": "47–30 BC",
             "img": "/images/ocr_ancient/cleo_dendera_stone.jpg",
             "mode": "contain",
@@ -5096,7 +5264,9 @@ export default {
           "ao3_agenda": "Notice how every language Plutarch lists—Ethiopian, Hebrew, Arab, Syrian, Median, Parthian—matches the exact Nile, Red Sea, and Levantine regions Egypt traded with or claimed!",
           "question": "How does Set Source A help explain both Cleopatra’s popularity in Egypt and her foreign ambitions?",
           "model_answer": "Domestically, learning \"the Egyptian tongue\"—unlike all earlier Ptolemies—earned deep loyalty from native Egyptian priests and villagers; abroad, speaking directly without interpreters to \"Hebrews, Arabs, Syrians, Medes, and Parthians\" equipped her to govern newly expanded Levantine and Red Sea territories.",
-          "source_context": "Look at the geography of Plutarch’s language list! Ethiopians and Troglodytes = southern Nile & Red Sea trade; Hebrews, Arabs, and Syrians = the exact 37 BC Antioch territorial grants! Class Discussion: Why had earlier Ptolemaic kings refused to learn Egyptian for over two centuries?"
+          "source_context": "Look at the geography of Plutarch’s language list! Ethiopians and Troglodytes = southern Nile & Red Sea trade; Hebrews, Arabs, and Syrians = the exact 37 BC Antioch territorial grants! Class Discussion: Why had earlier Ptolemaic kings refused to learn Egyptian for over two centuries?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_2_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_2_2_dendera_lepsius",
@@ -5155,7 +5325,9 @@ export default {
           "ao3_agenda": "Notice Plutarch’s crucial admission mid-passage: Antony appointed client kings across the whole East (like Herod!), proving Cleopatra’s grants fitted sensible Roman client strategy even though Plutarch frames them around passion.",
           "question": "What can we learn from Set Source C about the scale and significance of Cleopatra’s territorial expansion?",
           "model_answer": "Set Source C shows Cleopatra recovered the historic Ptolemaic coastline—\"Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia\"—plus Judaea’s lucrative \"balsam-producing region\" and Red Sea trade routes, strengthening Egypt’s timber and commercial wealth while provoking Roman resentment.",
-          "source_context": "Read Plutarch’s second sentence carefully! Even Plutarch admits Antony reorganised lots of eastern client rulers—yet Roman prejudice hated seeing rich territories entrusted to an Egyptian queen. Class Discussion: Why did treeless Egypt prize 'a large part of Cilicia' above almost every other gift?"
+          "source_context": "Read Plutarch’s second sentence carefully! Even Plutarch admits Antony reorganised lots of eastern client rulers—yet Roman prejudice hated seeing rich territories entrusted to an Egyptian queen. Class Discussion: Why did treeless Egypt prize 'a large part of Cilicia' above almost every other gift?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_2_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -5177,7 +5349,7 @@ export default {
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Cleopatra’s Relationship with Her",
+            "heading": "Cleopatra and Egyptian Subjects",
             "date": "51–30 BC",
             "img": "/images/ocr_ancient/cleo_edfu_temple.jpg",
             "mode": "contain",
@@ -5189,7 +5361,7 @@ export default {
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Famine Granaries and Co-Ruler",
+            "heading": "Famine Granaries and Co-Rule",
             "date": "44–41 BC",
             "img": "/images/ocr_ancient/cleo_nile_mosaic.jpg",
             "mode": "contain",
@@ -5204,23 +5376,63 @@ export default {
             "heading": "Expansion of Egyptian Territory",
             "date": "47 & 37 BC",
             "img": "/images/ocr_ancient/cleo_dendera_relief.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Famine Relief and Elevating Caesarion",
             "html": "The expansion of Egyptian territory under Cleopatra restored Cyprus via Caesar (47 BC) and added Phoenicia, Coele-Syria, Rough Cilicia, Nabataean Red Sea strips, and Jericho balsam via Antony (37 BC).",
             "spoken": "The expansion of Egyptian territory under Cleopatra recovered Cyprus under Caesar and added Phoenicia, Coele-Syria, Cilicia, and Jericho under Antony.",
-            "paired_prose_hash": "ebf87e55f1"
+            "paired_prose_hash": "ebf87e55f1",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Territorial expansion of Egypt under Caesar and Antony",
+              "kicker": "47 & 37 BC • PTOLEMAIC RECOVERY",
+              "steps": [
+                {
+                  "label": "Cyprus (47 BC)",
+                  "sub1": "Restored to rule",
+                  "sub2": "by Julius Caesar",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Levant Coasts",
+                  "sub1": "Phoenicia, Syria",
+                  "sub2": "& Rough Cilicia",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Jericho Groves",
+                  "sub1": "Balsam groves &",
+                  "sub2": "Red Sea strips",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Ship-Timber, Balsam and Ptolemaic",
+            "heading": "Ship-Timber, Balsam and Wealth",
             "date": "47–34 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Timber and Gold",
             "html": "Rough Cilicia supplied cedar and pine timber for 200 Egyptian warships, while leasing Jericho’s balsam groves to Herod brought 200 talents yearly and boosted Alexandria’s pride.",
             "spoken": "Cilician ship-timber built two hundred warships and Jericho balsam leases paid two hundred talents yearly into Egypt’s treasury.",
-            "paired_prose_hash": "8b49cb6dfb"
+            "paired_prose_hash": "8b49cb6dfb",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Cilician ship-timber for 200 warships and 200 talents balsam rent",
+              "percent": 85,
+              "statText": "200",
+              "gaugeLabel": "WARSHIPS",
+              "ringColor": "#0284c7",
+              "fromTitle": "CILICIAN FORESTS",
+              "fromSub": "Cedar & pine for 200 warships",
+              "toTitle": "JERICHO BALSAM RENT",
+              "toSub": "Herod pays 200 talents yearly"
+            }
           }
         ],
         "takeaway": "Cleopatra’s relationship with her subjects combined native Egyptian loyalty (speaking Egyptian in Plutarch Antony 27, Dendera reliefs, and 43–41 BC famine relief) with Alexandrian civic pride after Caesarion became co-ruler in 44 BC, reinforced by the dramatic expansion of Egyptian territory across Cyprus (47 BC) and the Levant, Cilicia, and Jericho (37 BC).",
@@ -5261,7 +5473,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Antony 36 (Prescribed Set Source)",
                 "provenance": "Plutarch describes Mark Antony’s territorial grants to Cleopatra in 37 BC.",
-                "content": "Sending Fontejus Capito to bring Cleopatra into Syria, Antony rewarded her on arrival with no small or trivial additions, but granted her Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia, and furthermore the balsam-producing region of Judaea together with all that part of Nabataean Arabia which slopes toward the outer [Red] sea. These gifts angered the Romans intensely—even though Antony frequently handed out tetrarchies and kingdoms of great nations to private individuals..."
+                "content": "Sending Fontejus Capito to bring Cleopatra into Syria, Antony rewarded her on arrival with no small or trivial additions, but granted her Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia, and furthermore the balsam-producing region of Judaea together with all that part of Nabataean Arabia which slopes toward the outer [Red] sea. These gifts angered the Romans intensely—even though Antony frequently handed out tetrarchies and kingdoms of great nations to private individuals...",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_2_sC.mp3",
+                "studio_voice_label": "Set Source C"
               }
             ],
             "question": "What can we learn from Passage A about the expansion of Egyptian territory under Cleopatra and Roman reactions to it? [5 marks]",
@@ -5278,7 +5492,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Antony 36 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Plutarch of Chaeronea (c. AD 110), Life of Antony 36.",
-                "content": "Antony rewarded her on arrival with no small or trivial additions, but granted her Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia, and furthermore the balsam-producing region of Judaea together with all that part of Nabataean Arabia which slopes toward the outer [Red] sea. These gifts angered the Romans intensely—even though Antony frequently handed out tetrarchies and kingdoms of great nations to private individuals..."
+                "content": "Antony rewarded her on arrival with no small or trivial additions, but granted her Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia, and furthermore the balsam-producing region of Judaea together with all that part of Nabataean Arabia which slopes toward the outer [Red] sea. These gifts angered the Romans intensely—even though Antony frequently handed out tetrarchies and kingdoms of great nations to private individuals...",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Plutarch’s presentation of these territorial grants is. [5 marks]",
@@ -6105,7 +6321,9 @@ export default {
           "ao3_agenda": "Exaggerates Cleopatra as \"worst of all\" causes of anger toward Caesar—writing 250 years later, Dio overplays foreign scandal relative to Caesar’s life dictatorship, though Cicero 15.15 confirms elite dislike!",
           "question": "Using details from Set Source A, evaluate how accurate Cassius Dio’s account of the impact of Cleopatra’s visit to Rome is.",
           "model_answer": "Dio accurately records the concrete constitutional outcome—that Cleopatra \"came to the city with her husband\" (Ptolemy XIV) and Caesar \"enrolled them among the friends and allies of the Roman people\"—and Cicero 15.15 corroborates elite resentment at her stay in Caesar’s trans-Tiber villa; however, claiming Cleopatra was \"worst of all\" grievances exaggerates her impact compared to Caesar becoming Dictator for Life.",
-          "source_context": "Spot the exaggeration word \"worst of all\"! Brutus and Cassius killed Caesar primarily to restore the Republic from Dictator Perpetuo—not simply because Cleopatra stayed across the Tiber. Class Discussion: Why did Caesar still push through official Senate recognition despite Roman gossip?"
+          "source_context": "Spot the exaggeration word \"worst of all\"! Brutus and Cassius killed Caesar primarily to restore the Republic from Dictator Perpetuo—not simply because Cleopatra stayed across the Tiber. Class Discussion: Why did Caesar still push through official Senate recognition despite Roman gossip?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_3_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_2_3_cicero",
@@ -6127,7 +6345,9 @@ export default {
           "ao3_agenda": "Wounded Republican pride and academic ego: notice Cicero NEVER calls Cleopatra a seductress or sorceress—he hates her because she acted like a superior Hellenistic monarch rather than flattering a former Roman consul!",
           "question": "What makes Set Source B uniquely valuable for understanding Cleopatra’s reception in Rome—and what are its limits?",
           "model_answer": "Set Source B is uniquely valuable as our sole contemporary eyewitness prose text (June 44 BC), proving conservative senators resented \"the arrogance of the Queen herself\" inside \"the gardens across the Tiber\" rather than Augustan seduction tropes; its limit is Cicero’s bruised personal vanity over Ammonius’ undelivered \"scholarly matters\", representing one snubbed Republican senator rather than all Romans.",
-          "source_context": "STAR EXAM SOURCE: Memorise \"I detest the Queen\" and \"arrogance of the Queen herself\"!Notice that in 44 BC Cicero does NOT accuse Cleopatra of seduction or witchcraft—that came later under Octavian’s 30s BC propaganda! Class Discussion: Why would Cleopatra’s normal court etiquette in Alexandria look like 'arrogance' to a Roman senator?"
+          "source_context": "STAR EXAM SOURCE: Memorise \"I detest the Queen\" and \"arrogance of the Queen herself\"!Notice that in 44 BC Cicero does NOT accuse Cleopatra of seduction or witchcraft—that came later under Octavian’s 30s BC propaganda! Class Discussion: Why would Cleopatra’s normal court etiquette in Alexandria look like 'arrogance' to a Roman senator?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_3_sB.mp3",
+          "studio_voice_label": "Set Source B"
         },
         {
           "id": "src_cleo_2_3_suet_52_rome",
@@ -6149,7 +6369,9 @@ export default {
           "ao3_agenda": "Whether Cinna’s bill was real or an anti-Caesarian smear, Suetonius preserves the exact fear—royal polygamy and eastern heirs—that inflamed Rome in 44 BC.",
           "question": "What can we learn from Set Source C about why Cleopatra’s presence in Rome alarmed Republican politicians?",
           "model_answer": "Set Source C shows Caesar publicly \"loading her with the highest honours\" and letting Caesarion bear \"his own name\", while tribune Helvius Cinna’s rumoured bill letting Caesar marry \"whichever wives—and as many—as he wished\" alarmed Republicans who feared Caesar planned royal polygamy and dynastic rule.",
-          "source_context": "Remember: Caesar’s actual Roman will adopted Octavian and never mentioned Cinna’s bill—suggesting the rumoured polygamy law may have been exaggerated by Caesar’s enemies to justify the Ides of March! Class Discussion: How does Suetonius’ claim that Caesar 'did not send her back' clash with what actually drove Cleopatra home in April 44 BC?"
+          "source_context": "Remember: Caesar’s actual Roman will adopted Octavian and never mentioned Cinna’s bill—suggesting the rumoured polygamy law may have been exaggerated by Caesar’s enemies to justify the Ides of March! Class Discussion: How does Suetonius’ claim that Caesar 'did not send her back' clash with what actually drove Cleopatra home in April 44 BC?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_3_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -6171,7 +6393,7 @@ export default {
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Cleopatra’s Visit to Rome and Senate",
+            "heading": "Visit to Rome and Senate Treaty",
             "date": "46 BC",
             "img": "/images/ocr_ancient/cleo_venus_genetrix.jpg",
             "mode": "contain",
@@ -6183,26 +6405,68 @@ export default {
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Scandal Over Villa and Venus",
+            "heading": "Roman Villa and Venus Statue",
             "date": "46–45 BC",
             "img": "/images/ocr_ancient/cleo_cicero_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Horti Caesaris",
             "html": "Cassius Dio 43.27 and Suetonius 52 show Caesar housing her across the Tiber, placing her golden statue in the Temple of Venus Genetrix, and sparking rumours of Helvius Cinna’s polygamy bill.",
             "spoken": "Housing Cleopatra across the Tiber and placing her golden statue inside the Temple of Venus Genetrix outraged traditional Romans.",
-            "paired_prose_hash": "b4676a1fd3"
+            "paired_prose_hash": "b4676a1fd3",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Scandal in Rome over Tiber villa, Venus statue and Cinna rumour",
+              "kicker": "46–45 BC • PROVOCATION IN ROME",
+              "steps": [
+                {
+                  "label": "Tiber Villa",
+                  "sub1": "Housed across",
+                  "sub2": "Tiber by Caesar",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Golden Statue",
+                  "sub1": "Placed inside",
+                  "sub2": "Venus Genetrix",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Cinna Rumour",
+                  "sub1": "Whispered bill",
+                  "sub2": "for royal heirs",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Frosty Reception in Cicero Ad",
+            "heading": "Frosty Reception in Cicero",
             "date": "June 44 BC",
             "img": "/images/ocr_ancient/cleo_eid_mar_coin.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Cicero’s Letter: 'I Detest the Queen'",
             "html": "Eyewitness senator Cicero captured her hostile reception in Rome, writing 'I detest the Queen' over Ammonius’ undelivered scholarly books and 'the arrogance of the Queen herself'.",
             "spoken": "Eyewitness Cicero captured her frosty reception in Rome, writing I detest the Queen and complaining bitterly of her royal arrogance.",
-            "paired_prose_hash": "608d245135"
+            "paired_prose_hash": "608d245135",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Cicero hostile letters regarding Cleopatra and envoy Ammonius",
+              "leftTitle": "Senator Cicero",
+              "leftRole": "Ad Atticum 15.15",
+              "leftNeed": "Promised rare books",
+              "leftGive": "Writes I detest her",
+              "rightTitle": "Queen Cleopatra",
+              "rightRole": "Envoy Ammonius",
+              "rightNeed": "Regal court pride",
+              "rightGive": "Gifts left ungiven",
+              "centerLabel": "SNUB",
+              "bottomNote": "June 44 BC: Cicero fumes at royal arrogance in Rome"
+            }
           },
           {
             "badge": "Outcome",
@@ -6255,7 +6519,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Cicero, Letter to Atticus 15.15 (Prescribed Set Source)",
                 "provenance": "Cicero writes privately to his friend Atticus in June 44 BC recalling Cleopatra’s stay in Rome.",
-                "content": "I detest the Queen. Ammonius, the guarantor of her promises, knows I have good reason to say so—for the things she promised me were purely scholarly matters and thoroughly fitting for my dignity... As for the arrogance of the Queen herself, when she was staying in the gardens across the Tiber, I cannot recall it without intense pain. So let me have nothing whatever to do with that crowd!"
+                "content": "I detest the Queen. Ammonius, the guarantor of her promises, knows I have good reason to say so—for the things she promised me were purely scholarly matters and thoroughly fitting for my dignity... As for the arrogance of the Queen herself, when she was staying in the gardens across the Tiber, I cannot recall it without intense pain. So let me have nothing whatever to do with that crowd!",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_3_sB.mp3",
+                "studio_voice_label": "Set Source B"
               }
             ],
             "question": "What can we learn from Passage A about Cleopatra’s reception among Roman senators during her visit to Rome? [5 marks]",
@@ -6272,7 +6538,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Cicero, Letter to Atticus 15.15 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Marcus Tullius Cicero, private correspondence written June 44 BC.",
-                "content": "I detest the Queen. Ammonius, the guarantor of her promises, knows I have good reason to say so—for the things she promised me were purely scholarly matters and thoroughly fitting for my dignity... As for the arrogance of the Queen herself, when she was staying in the gardens across the Tiber, I cannot recall it without intense pain."
+                "content": "I detest the Queen. Ammonius, the guarantor of her promises, knows I have good reason to say so—for the things she promised me were purely scholarly matters and thoroughly fitting for my dignity... As for the arrogance of the Queen herself, when she was staying in the gardens across the Tiber, I cannot recall it without intense pain.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_3_sB.mp3",
+                "studio_voice_label": "Set Source B"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate and useful Cicero’s letter is for understanding Cleopatra’s reception in Rome. [5 marks]",
@@ -7119,7 +7387,9 @@ export default {
           ],
           "question": "What can we learn from Set Source A about Antony’s political position in 41 BC and why Cleopatra felt confident meeting him?",
           "model_answer": "Set Source A shows Antony held supreme authority in the Roman East—hailed at Ephesus as \"Dionysus\" while taxing Asia heavily to fund \"the Parthian war\"—and reveals Cleopatra felt confident because envoy Quintus Dellius assured her Antony was approachable and, aged twenty-eight, she combined wealth Antony needed with mature diplomatic \"cleverness and subtlety in speech\".",
-          "source_context": "Examiner Gold Dust: Quintus Dellius himself wrote a history of Antony’s eastern wars that Plutarch read! That means Chapter 25’s account of Dellius’ meeting with Cleopatra goes straight back to the actual envoy in the room! Class Discussion: Why was Ephesus hailing Antony as 'Dionysus' the exact clue Cleopatra needed to plan her Tarsus costume?"
+          "source_context": "Examiner Gold Dust: Quintus Dellius himself wrote a history of Antony’s eastern wars that Plutarch read! That means Chapter 25’s account of Dellius’ meeting with Cleopatra goes straight back to the actual envoy in the room! Class Discussion: Why was Ephesus hailing Antony as 'Dionysus' the exact clue Cleopatra needed to plan her Tarsus costume?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_1_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_3_1_plut_26_27",
@@ -7153,7 +7423,9 @@ export default {
           ],
           "question": "Using details from Set Source B, evaluate how accurate Plutarch’s interpretation of Cleopatra’s arrival at Tarsus is.",
           "model_answer": "Plutarch’s vivid physical details—the \"gilded stern, purple sails\" and slogan \"Aphrodite had come to revel with Dionysus for the good of Asia\"—accurately reflect Hellenistic royal pageantry (echoing Suetonius 52’s Nile barge and Antony’s Ephesus Dionysus entry in Ch. 24); however, interpreting her delay and display purely as \"lofty disdain and mockery\" to seduce a gullible Roman misses her serious diplomatic purpose: proving Egypt’s intact treasury and negotiating aboard her own vessel as an equal ally.",
-          "source_context": "Notice what Plutarch leaves OUT of Chapters 26–27! While dazzling readers with purple sails and chandeliers, Plutarch omits the ruthless political treaty signed at Tarsus (executing rival Arsinoe IV at Ephesus, attested in Appian and Josephus!). Class Discussion: Why did making Antony board her ship FIRST matter politically?"
+          "source_context": "Notice what Plutarch leaves OUT of Chapters 26–27! While dazzling readers with purple sails and chandeliers, Plutarch omits the ruthless political treaty signed at Tarsus (executing rival Arsinoe IV at Ephesus, attested in Appian and Josephus!). Class Discussion: Why did making Antony board her ship FIRST matter politically?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_1_sB.mp3",
+          "studio_voice_label": "Set Source B"
         },
         {
           "id": "src_cleo_3_1_plut_28_29",
@@ -7175,7 +7447,9 @@ export default {
           "ao3_agenda": "Strongest example of Plutarch’s moralising lens ('wasting time'), unfairly ignoring that Roman legions could not campaign across Syrian/Armenian mountains in winter anyway.",
           "question": "How does Set Source C illustrate both a major strength and a major limitation of Plutarch as an ancient historian?",
           "model_answer": "Set Source C shows Plutarch’s strength in naming his direct eyewitness chain—physician \"Philotas\" telling Plutarch’s grandfather Lamprias about \"eight wild boars roasting\" for the \"Inimitable Livers\"—giving authentic colour to Alexandrian court wealth; its limitation is Plutarch’s moral bias, claiming Antony recklessly \"let himself be carried off\" and wasted \"time\", ignoring that ancient armies routinely halted eastern campaigns during winter.",
-          "source_context": "MEMORISE PHILOTAS! Naming 'Philotas of Amphissa, friend of Plutarch’s grandfather Lamprias' on Q13 or Q15* instantly lifts your AO3 evaluation into Level 5 because it shows EXACTLY how Plutarch gathered his Alexandrian stories! Class Discussion: Is roasting eight boars for twelve guests trustworthy evidence of court wealth, or cook’s boasting?"
+          "source_context": "MEMORISE PHILOTAS! Naming 'Philotas of Amphissa, friend of Plutarch’s grandfather Lamprias' on Q13 or Q15* instantly lifts your AO3 evaluation into Level 5 because it shows EXACTLY how Plutarch gathered his Alexandrian stories! Class Discussion: Is roasting eight boars for twelve guests trustworthy evidence of court wealth, or cook’s boasting?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_1_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -7197,7 +7471,7 @@ export default {
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Mark Antony’s Position After",
+            "heading": "Antony’s Position After 44 BC",
             "date": "44–42 BC",
             "img": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
             "mode": "contain",
@@ -7209,7 +7483,7 @@ export default {
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Dionysus at Ephesus and Dellius’",
+            "heading": "Dionysus at Ephesus and Summons",
             "date": "Spring 41 BC",
             "img": "/images/ocr_ancient/cleo_tarsus_gate.jpg",
             "mode": "contain",
@@ -7221,26 +7495,68 @@ export default {
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Cleopatra’s Meeting with Mark Antony",
+            "heading": "Meeting Mark Antony at Tarsus",
             "date": "Summer 41 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Aphrodite Barge on the River Cydnus",
             "html": "Cleopatra’s meeting with Mark Antony at Tarsus staged her arrival up the Cydnus on a gilded, purple-sailed barge dressed as Aphrodite-Isis greeting Dionysus-Osiris as royal equals.",
             "spoken": "Cleopatra’s meeting with Mark Antony at Tarsus used her purple-sailed Aphrodite barge to greet Dionysus-Antony as a divine equal.",
-            "paired_prose_hash": "3bbfdb8e11"
+            "paired_prose_hash": "3bbfdb8e11",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Cleopatra and Mark Antony meeting as royal equals at Tarsus in 41 BC",
+              "leftTitle": "Cleopatra VII",
+              "leftRole": "Aphrodite-Isis",
+              "leftNeed": "Purple-sailed barge",
+              "leftGive": "Hosts royal feasts",
+              "rightTitle": "Mark Antony",
+              "rightRole": "Dionysus-Osiris",
+              "rightNeed": "Parthian war funds",
+              "rightGive": "Greets as equal",
+              "centerLabel": "41 BC",
+              "bottomNote": "River Cydnus at Tarsus: Aphrodite comes to feast Dionysus"
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Arsinoe’s Execution and Winter",
+            "heading": "Arsinoe’s Death and Winter Court",
             "date": "41–40 BC",
             "img": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Arsinoe’s Execution and Parthian Pact",
             "html": "Antony ordered rival Arsinoe IV executed at Ephesus in return for Parthian funding, then wintered with Cleopatra’s 'Inimitable Livers' in Alexandria (Philotas’ eight boars) until 40 BC crises.",
             "spoken": "Antony ordered Arsinoe executed at Ephesus for Parthian aid and wintered in Alexandria’s Inimitable Livers club until forty BC.",
-            "paired_prose_hash": "646518483e"
+            "paired_prose_hash": "646518483e",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Execution of Arsinoe IV and winter in Alexandria 41 to 40 BC",
+              "kicker": "41–40 BC • PACT SEALED AT ALEXANDRIA",
+              "steps": [
+                {
+                  "label": "Ephesus Order",
+                  "sub1": "Antony executes",
+                  "sub2": "rival Arsinoe IV",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Winter Feasts",
+                  "sub1": "Inimitable club",
+                  "sub2": "8-boar banquets",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "40 BC Crises",
+                  "sub1": "Parthian war &",
+                  "sub2": "Perusia call him",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Mark Antony’s position in Roman politics after Caesar’s death moved from Mutina to the Second Triumvirate (43 BC), victory at Philippi (42 BC), and ruling the East; needing Egyptian wealth for Parthia, Cleopatra’s meeting with Mark Antony at Tarsus (41 BC) aboard her Aphrodite barge forged an alliance executing Arsinoe IV and wintering in Alexandria (Plutarch Antony 24–29).",
@@ -7281,7 +7597,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Antony 26 (Prescribed Set Source)",
                 "provenance": "Plutarch describes Cleopatra’s arrival on the River Cydnus to meet Mark Antony at Tarsus in 41 BC.",
-                "content": "She sailed up the River Cydnus in a barge with a gilded stern, purple sails spread wide to the breeze, and silver oars pulled in time to the music of flutes blended with pipes and lyres. She herself reclined beneath a canopy embroidered with gold, adorned like Aphrodite in a painting... Crowds streamed straight out of the marketplace until at last Antony was left sitting completely alone upon his tribunal; and a rumour spread on every tongue that Aphrodite had come to revel with Dionysus for the good of Asia. When Antony sent to invite her to supper, she asked that he should come to her instead; wishing immediately to show his courtesy and goodwill, Antony obeyed and went."
+                "content": "She sailed up the River Cydnus in a barge with a gilded stern, purple sails spread wide to the breeze, and silver oars pulled in time to the music of flutes blended with pipes and lyres. She herself reclined beneath a canopy embroidered with gold, adorned like Aphrodite in a painting... Crowds streamed straight out of the marketplace until at last Antony was left sitting completely alone upon his tribunal; and a rumour spread on every tongue that Aphrodite had come to revel with Dionysus for the good of Asia. When Antony sent to invite her to supper, she asked that he should come to her instead; wishing immediately to show his courtesy and goodwill, Antony obeyed and went.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_1_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "What can we learn from Passage A about how Cleopatra approached her meeting with Mark Antony at Tarsus? [5 marks]",
@@ -7298,7 +7616,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Antony 26 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Plutarch of Chaeronea (c. AD 110), Life of Antony 26.",
-                "content": "Though she received many letters of summons both from Antony himself and from his friends, she treated them with such lofty disdain and mockery that she sailed up the River Cydnus in a barge with a gilded stern, purple sails spread wide... adorned like Aphrodite in a painting... and a rumour spread on every tongue that Aphrodite had come to revel with Dionysus for the good of Asia."
+                "content": "Though she received many letters of summons both from Antony himself and from his friends, she treated them with such lofty disdain and mockery that she sailed up the River Cydnus in a barge with a gilded stern, purple sails spread wide... adorned like Aphrodite in a painting... and a rumour spread on every tongue that Aphrodite had come to revel with Dionysus for the good of Asia.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_1_sB.mp3",
+                "studio_voice_label": "Set Source B"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Plutarch’s presentation of the meeting at Tarsus is. [5 marks]",
@@ -8138,7 +8458,9 @@ export default {
           ],
           "question": "What can we learn from Set Source A about Mark Antony’s relationship with Rome and Octavia between 40 and 38 BC?",
           "model_answer": "Set Source A proves Antony was not permanently controlled by Cleopatra after Tarsus: he divided the empire rationally at Brundisium (\"making the Ionian Sea their boundary\"), married Octavian’s sister Octavia as a \"saving bond of harmony\", and lived contentedly with her in Athens for over three years.",
-          "source_context": "Use Chapters 30–33 in any 20-mark essay to demolish lazy claims that Antony 'abandoned Rome the day he met Cleopatra at Tarsus'—he stayed away from Cleopatra for three and a half years! Class Discussion: Why might Plutarch suggest Cleopatra secretly paid that 'Egyptian astrologer' to tell Antony to stay far away from Octavian?"
+          "source_context": "Use Chapters 30–33 in any 20-mark essay to demolish lazy claims that Antony 'abandoned Rome the day he met Cleopatra at Tarsus'—he stayed away from Cleopatra for three and a half years! Class Discussion: Why might Plutarch suggest Cleopatra secretly paid that 'Egyptian astrologer' to tell Antony to stay far away from Octavian?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_2_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_3_2_plut_36_37",
@@ -8172,7 +8494,9 @@ export default {
           ],
           "question": "Using details from Set Source B, evaluate how fair Plutarch’s explanation of Antony’s actions in 37–36 BC is.",
           "model_answer": "Plutarch accurately records the concrete political steps at Antioch—granting \"Phoenicia, Coele-Syria, Cyprus, a large part of Cilicia\", acknowledging twins \"Helios ('Sun') and Selene ('Moon')\", and losing \"three hundred wagons\" of siege engines in Parthia; however, comparing Antony to Plato’s wild horse driven solely by \"haste to get back to winter with Cleopatra\" unfairly ignores that Octavian had broken the Treaty of Tarentum by withholding 20,000 legionaries, making Egyptian financial and naval backing essential.",
-          "source_context": "Look at Plutarch’s literary clue \"like the disobedient, unmanageable horse of the soul in Plato\"! Whenever Plutarch quotes Plato, your AO3 radar should light up: he is writing Greek moral philosophy, not neutral military analysis! Class Discussion: Why did acknowledging foreign twins 'Sun' and 'Moon' offend Romans even more than handing over Cilician forests?"
+          "source_context": "Look at Plutarch’s literary clue \"like the disobedient, unmanageable horse of the soul in Plato\"! Whenever Plutarch quotes Plato, your AO3 radar should light up: he is writing Greek moral philosophy, not neutral military analysis! Class Discussion: Why did acknowledging foreign twins 'Sun' and 'Moon' offend Romans even more than handing over Cilician forests?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_2_sB.mp3",
+          "studio_voice_label": "Set Source B"
         },
         {
           "id": "src_cleo_3_2_plut_51_53_vell",
@@ -8211,7 +8535,9 @@ export default {
           ],
           "question": "Compare how Velleius 2.82 and Plutarch 51 & 53 explain Antony’s growing closeness to Cleopatra in 36–35 BC.",
           "model_answer": "Both writers blame moral weakness—Velleius 2.82 attacking Antony’s \"vices\" as \"his love for Cleopatra burned warmer\" and Plutarch 53 claiming tears \"melted and unmanned Antony\"—yet Plutarch 51–53 is far richer because he reveals Octavian’s cynical trap sending Octavia with just 2,000 troops and confirms Cleopatra brought vital \"clothing and money\" to Leucocome after Antony lost a quarter of his army.",
-          "source_context": "Do the maths on Plutarch 53! At Tarentum (37 BC) Octavian owed Antony 20,000 legionaries for 120 ships—yet in 35 BC he sent Octavia with only 2,000 men! Antony HAD to stick with Egypt’s rich treasury to survive! Class Discussion: Why does Plutarch say Octavia’s noble refusal to leave Antony’s Roman house actually hurt Antony unintentionally?"
+          "source_context": "Do the maths on Plutarch 53! At Tarentum (37 BC) Octavian owed Antony 20,000 legionaries for 120 ships—yet in 35 BC he sent Octavia with only 2,000 men! Antony HAD to stick with Egypt’s rich treasury to survive! Class Discussion: Why does Plutarch say Octavia’s noble refusal to leave Antony’s Roman house actually hurt Antony unintentionally?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_2_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -8245,7 +8571,7 @@ export default {
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Tarentum Breach and Antioch Reunion",
+            "heading": "Tarentum and Antioch Reunion",
             "date": "37 BC",
             "img": "/images/ocr_ancient/cleo_antony_cleo_antioch_coin.jpg",
             "mode": "contain",
@@ -8257,26 +8583,64 @@ export default {
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Parthian Defeat, Leucocome",
+            "heading": "Parthian Defeat and Leucocome",
             "date": "36–35 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Parthian Disaster and Leucocome",
             "html": "After losing over 20,000 men in Parthia (Velleius 2.82), Antony relied on Cleopatra’s cash and clothing at Leucocome (Plutarch 51) and turned Octavia back at Athens in 35 BC (Plutarch 53).",
             "spoken": "After heavy Parthian losses, Antony relied on Cleopatra’s supplies at Leucocome and sent Octavia back from Athens in thirty-five BC.",
-            "paired_prose_hash": "12133f7828"
+            "paired_prose_hash": "12133f7828",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Antony loses over 20,000 soldiers in Parthia before Leucocome relief",
+              "percent": 68,
+              "statText": "20K+",
+              "gaugeLabel": "LOST MEN",
+              "ringColor": "#dc2626",
+              "fromTitle": "PARTHIAN DISASTER",
+              "fromSub": "20,000+ lost on 36 BC retreat",
+              "toTitle": "LEUCOCOME RELIEF",
+              "toSub": "Cleopatra brings pay & clothes"
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Significance for Both Egypt and Rome",
+            "heading": "Impact on Both Egypt and Rome",
             "date": "Spring 35 BC",
             "img": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Dual Impact",
             "html": "The political and personal relationship held deep significance for both Egypt and Rome: Egypt gained security, ship-timber, and revived empire, while snubbing virtuous Octavia handed Octavian moral victory in Italy.",
             "spoken": "Their political and personal relationship held major significance for both Egypt and Rome, strengthening Egypt while wrecking Antony’s support in Italy.",
-            "paired_prose_hash": "6dd87117f0"
+            "paired_prose_hash": "6dd87117f0",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Significance of alliance for both Egypt and Rome by 35 BC",
+              "leftHeader": "GAINS FOR EGYPT",
+              "leftItems": [
+                {
+                  "title": "Revived Empire",
+                  "sub": "Timber, ports & security"
+                },
+                {
+                  "title": "Roman Protection",
+                  "sub": "Backed by Antony’s army"
+                }
+              ],
+              "rightHeader": "COST IN ROME",
+              "rightItems": [
+                {
+                  "title": "Octavia Turned Back",
+                  "sub": "Snubbed at Athens, 35 BC"
+                },
+                {
+                  "title": "Propaganda Gift",
+                  "sub": "Won Octavian moral edge"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "The development of the political and personal relationship between Cleopatra and Mark Antony paused during his Brundisium marriage to Octavia (40–37 BC), reignited at Antioch after Tarentum (37 BC), deepened through Cleopatra’s Leucocome rescue after his 36 BC Parthian disaster and 35 BC Athens snub of Octavia, and carried profound significance for both Egypt and Rome.",
@@ -8317,7 +8681,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Antony 53 (Prescribed Set Source)",
                 "provenance": "Plutarch describes Octavia’s 35 BC journey to Athens and Cleopatra’s reaction.",
-                "content": "In Rome, Octavia begged her brother Octavian for permission to sail to Antony; Octavian consented—most writers say not to please her, but so that if she were neglected and insulted, it might give him a plausible ground for war! Reaching Athens, Octavia received letters from Antony ordering her to stop there while sending forward the clothing, beasts, money, and two thousand picked soldiers... Cleopatra perceived Octavia was marching into a contest directly against her... At last they so softened and unmanned Antony that, fearing Cleopatra might starve herself to death, he abandoned his Median campaign and returned to Alexandria."
+                "content": "In Rome, Octavia begged her brother Octavian for permission to sail to Antony; Octavian consented—most writers say not to please her, but so that if she were neglected and insulted, it might give him a plausible ground for war! Reaching Athens, Octavia received letters from Antony ordering her to stop there while sending forward the clothing, beasts, money, and two thousand picked soldiers... Cleopatra perceived Octavia was marching into a contest directly against her... At last they so softened and unmanned Antony that, fearing Cleopatra might starve herself to death, he abandoned his Median campaign and returned to Alexandria.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_2_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "What can we learn from Passage A about the rivalry surrounding Mark Antony in 35 BC? [5 marks]",
@@ -8334,7 +8700,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Antony 53 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Plutarch of Chaeronea (c. AD 110), Life of Antony 53.",
-                "content": "Octavian consented—most writers say not to please her, but so that if she were neglected and insulted, it might give him a plausible ground for war!... Cleopatra feigned lovesick wasting, thinning her body with sparse food, gazing in rapture whenever Antony entered, letting tears trickle as he departed... At last they so softened and unmanned Antony that, fearing Cleopatra might starve herself to death, he abandoned his Median campaign and returned to Alexandria."
+                "content": "Octavian consented—most writers say not to please her, but so that if she were neglected and insulted, it might give him a plausible ground for war!... Cleopatra feigned lovesick wasting, thinning her body with sparse food, gazing in rapture whenever Antony entered, letting tears trickle as he departed... At last they so softened and unmanned Antony that, fearing Cleopatra might starve herself to death, he abandoned his Median campaign and returned to Alexandria.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Plutarch’s account of why Antony rejected Octavia in 35 BC is. [5 marks]",
@@ -9174,7 +9542,9 @@ export default {
           ],
           "question": "What can we learn from Set Source A about both sides’ grievances in 34–32 BC?",
           "model_answer": "Set Source A shows Octavian attacked Antony over eastern royal pageantry—setting \"two golden thrones\" in Alexandria, promoting \"Caesarion\" as Caesar’s son, and \"ordering Octavia evicted\"—yet it also proves Antony held genuine political grievances against Octavian for monopolising Sicily, Lepidus’ legions, and Italian veteran land.",
-          "source_context": "Never forget Plutarch 55 in a 'causes of war' essay! Antony’s four counter-charges against Octavian prove that Octavian was aggressively monopolising the West long before Actium! Class Discussion: Why was Canidius’ military argument at Ephesus (Ch. 56)—that Cleopatra paid 20,000 talents and 200 ships—actually hard for Antony to ignore?"
+          "source_context": "Never forget Plutarch 55 in a 'causes of war' essay! Antony’s four counter-charges against Octavian prove that Octavian was aggressively monopolising the West long before Actium! Class Discussion: Why was Canidius’ military argument at Ephesus (Ch. 56)—that Cleopatra paid 20,000 talents and 200 ships—actually hard for Antony to ignore?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_3_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_3_3_plut_58_59",
@@ -9208,7 +9578,9 @@ export default {
           ],
           "question": "Using details from Set Source B, evaluate how reliable Octavian’s 32 BC propaganda charges against Antony and Cleopatra were.",
           "model_answer": "Set Source B proves Octavian mixed genuine political ammunition with blatant fabrications: while Titius and Plancus had personally witnessed Antony’s will (making the <mark class=\"ocr-quote-green\">\"Alexandria to Cleopatra\"</mark> burial clause probably genuine, though illegally seized from the Vestals and possibly forged in spots), Plutarch explicitly warns that <mark class=\"ocr-quote-green\">\"most of Calvisius’ accusations were widely thought to be lies\"</mark> invented alongside witchcraft claims so Octavian could declare war on foreign Cleopatra rather than Roman Antony.",
-          "source_context": "GOLD-STANDARD AO3 QUOTE: Memorise \"most of Calvisius’ accusations were widely thought to be lies\"! Quoting Plutarch himself exposing Augustan fake news in Chapter 59 scores instant top-band AO3 marks! Class Discussion: Why was Octavian’s decision to declare war ONLY on Cleopatra—and not on Mark Antony—a political masterstroke?"
+          "source_context": "GOLD-STANDARD AO3 QUOTE: Memorise \"most of Calvisius’ accusations were widely thought to be lies\"! Quoting Plutarch himself exposing Augustan fake news in Chapter 59 scores instant top-band AO3 marks! Class Discussion: Why was Octavian’s decision to declare war ONLY on Cleopatra—and not on Mark Antony—a political masterstroke?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_3_sB.mp3",
+          "studio_voice_label": "Set Source B"
         },
         {
           "id": "src_cleo_3_3_denarius",
@@ -9301,16 +9673,44 @@ export default {
             "heading": "Regina Regum Silver Denarius",
             "date": "32 BC Coin",
             "img": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "The Donations of Alexandria",
             "html": "Antony minted Roman silver denarii pairing ARMENIA DEVICTA with diademed Cleopatra as REGINA REGUM (warship prow) and evicted weeping Octavia from his Roman house (Plutarch 57).",
             "spoken": "In thirty-two BC Antony stamped Cleopatra as Queen of Kings onto Roman silver denarii and evicted virtuous Octavia from his Roman home.",
-            "paired_prose_hash": "4266c8716c"
+            "paired_prose_hash": "4266c8716c",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Joint silver denarius and formal divorce of Octavia in 32 BC",
+              "kicker": "32 BC • COINAGE & DIVORCE BREACH",
+              "steps": [
+                {
+                  "label": "Joint Denarius",
+                  "sub1": "ARMENIA DEVICTA",
+                  "sub2": "minted on silver",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Regina Regum",
+                  "sub1": "Cleopatra & prow",
+                  "sub2": "on reverse side",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Octavia Ousted",
+                  "sub1": "Divorced & cast",
+                  "sub2": "from Roman home",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Plancus Defects and the Seized",
+            "heading": "Plancus Defects and Seized Will",
             "date": "Summer 32 BC",
             "img": "/images/ocr_ancient/cleo_armenia_denarius_obv.jpg",
             "mode": "contain",
@@ -9325,11 +9725,37 @@ export default {
             "heading": "Role Played by Cleopatra",
             "date": "Late 32 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Plancus’ Defection and Antony’s Will",
             "html": "While two rival Triumvirs made clash likely, the role played by Cleopatra in the breakdown of Mark Antony and Octavian’s relationship gave Octavian (and Calvisius’ lies) a foreign queen to declare war against.",
             "spoken": "The role played by Cleopatra in the breakdown of Mark Antony and Octavian’s relationship gave Octavian the ideal foreign enemy to declare war upon.",
-            "paired_prose_hash": "0ecee8d307"
+            "paired_prose_hash": "0ecee8d307",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Underlying Triumviral rivalry versus Cleopatra pretext in 32 BC",
+              "leftHeader": "TRIUMVIR RIVALRY",
+              "leftItems": [
+                {
+                  "title": "Two Ambitions",
+                  "sub": "Clash for sole rule"
+                },
+                {
+                  "title": "Caesarion’s Claim",
+                  "sub": "Rivalled adoptive heir"
+                }
+              ],
+              "rightHeader": "OCTAVIAN’S PRETEXT",
+              "rightItems": [
+                {
+                  "title": "Calvisius’ Lies",
+                  "sub": "Slandered Antony in Rome"
+                },
+                {
+                  "title": "Foreign Target",
+                  "sub": "War framed vs Cleopatra"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "The role played by Cleopatra in the breakdown of Mark Antony and Octavian’s relationship accelerated sharply through the 34 BC Donations of Alexandria (crowning Caesarion), the 32 BC Regina Regum silver denarius, Octavia’s eviction, and staying at Ephesus (driving Plancus to reveal Antony’s Vestal will)—handing Octavian ideal propaganda for an already inevitable power struggle.",
@@ -10211,7 +10637,9 @@ export default {
           ],
           "question": "What can we learn from Set Source A about Cleopatra’s importance to Antony’s war preparations and Octavian’s propaganda?",
           "model_answer": "Set Source A proves Cleopatra was financially and militarily indispensable—furnishing \"two hundred\" warships, \"twenty thousand talents\", and army grain—while simultaneously giving Octavian his political opening to pass a decree \"to wage war against Cleopatra\" by claiming Antony had been \"drugged by potions\".",
-          "source_context": "On Q13, ALWAYS critique Chapter 60’s omens (the swallows on the Antonias and toppled Dionysus statue): Plutarch includes retrospective portents to build tragic doom, whereas his military list of eastern client kings in Ch. 61 comes from solid campaign records! Class Discussion: Why was King Herod of Judaea actually lucky NOT to be at Actium in person?"
+          "source_context": "On Q13, ALWAYS critique Chapter 60’s omens (the swallows on the Antonias and toppled Dionysus statue): Plutarch includes retrospective portents to build tragic doom, whereas his military list of eastern client kings in Ch. 61 comes from solid campaign records! Class Discussion: Why was King Herod of Judaea actually lucky NOT to be at Actium in person?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_4_1_plut_62_63",
@@ -10233,7 +10661,9 @@ export default {
           "ao3_agenda": "Plutarch’s phrase 'appendage of the woman' is pure Roman patriarchal hostility: in truth, once Agrippa blockaded Actium’s peninsula by sea and Octavian’s fortified hill camp refused open land battle, breaking out by sea was the ONLY way to save Cleopatra’s treasury and surviving ships!",
           "question": "Using details from Set Source B, evaluate how accurate Plutarch’s explanation of why Antony fought at sea at Actium is.",
           "model_answer": "Plutarch’s logistical details—captains \"kidnapping travellers, mule-drivers, harvest reapers\" for undermanned hulls (corroborated by his own great-grandfather Nicarchus in Greece), Agrippa storming Methone, and Canidius urging land retreat—are highly accurate; however, claiming Antony fought at sea solely as \"an appendage of the woman\" ignores strategic reality: hemmed into a malarial peninsula where Octavian refused open land battle, only a naval breakout could save their war chest.",
-          "source_context": "Spot the contradiction in Plutarch 63! If Cleopatra was ONLY thinking cowardly about flight, why did Antony load sails onto the warships too (Ch. 64)? Modern historians argue BOTH leaders agreed on a strategic naval breakout back to Egypt once malaria ruined Actium! Class Discussion: Why did Octavian smartly refuse Antony’s invitations to fight an open land battle outside Actium?"
+          "source_context": "Spot the contradiction in Plutarch 63! If Cleopatra was ONLY thinking cowardly about flight, why did Antony load sails onto the warships too (Ch. 64)? Modern historians argue BOTH leaders agreed on a strategic naval breakout back to Egypt once malaria ruined Actium! Class Discussion: Why did Octavian smartly refuse Antony’s invitations to fight an open land battle outside Actium?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_sB.mp3",
+          "studio_voice_label": "Set Source B"
         },
         {
           "id": "src_cleo_4_1_vell_83_84",
@@ -10255,7 +10685,9 @@ export default {
           "ao3_agenda": "Loyalist imperial hindsight ('victory was already completely certain'), yet militarily sharper than Virgil on Agrippa’s pre-battle victories!",
           "question": "Why is Set Source C such valuable military evidence for explaining the outcome at Actium?",
           "model_answer": "Despite loyalist hindsight praising Octavian, military officer Velleius accurately pinpoints why the campaign was won before 2 September: \"Marcus Agrippa had stormed Leucas, captured Patrae, occupied Corinth, and twice routed the enemy’s fleet\", leaving \"Antony’s rowers... perishing of starvation\" and triggering the defections of Amyntas, Dellius, and Domitius.",
-          "source_context": "Pair Velleius 2.84 with Plutarch 62–63 in EVERY Actium essay! Velleius names the exact three ports Agrippa seized after Methone—Leucas, Patrae, and Corinth—proving Agrippa strangled Antony’s supply lines long before battle day! Class Discussion: Even though Plancus defected to Octavian’s side, why does Tiberian senator Velleius still mock Plancus viciously in 2.83?"
+          "source_context": "Pair Velleius 2.84 with Plutarch 62–63 in EVERY Actium essay! Velleius names the exact three ports Agrippa seized after Methone—Leucas, Patrae, and Corinth—proving Agrippa strangled Antony’s supply lines long before battle day! Class Discussion: Even though Plancus defected to Octavian’s side, why does Tiberian senator Velleius still mock Plancus viciously in 2.83?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -10277,7 +10709,7 @@ export default {
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Causes of War and Targeting",
+            "heading": "Causes of War on Cleopatra",
             "date": "Late 32 BC",
             "img": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
             "mode": "contain",
@@ -10301,26 +10733,68 @@ export default {
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Agrippa Storms Methone, Leucas",
+            "heading": "Agrippa Storms Methone and Ports",
             "date": "Spring 31 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Divided Command and Sea Strategy",
             "html": "Admiral Marcus Agrippa struck south to storm Methone and seized Leucas, Patrae, and Corinth (Velleius 2.84), cutting Egyptian grain convoys and trapping Antony’s fleet inside the Ambracian Gulf at Actium.",
             "spoken": "Admiral Marcus Agrippa stormed Methone, Leucas, Patrae, and Corinth, cutting Egyptian grain ships and blockading Actium.",
-            "paired_prose_hash": "d9d4296355"
+            "paired_prose_hash": "d9d4296355",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Agrippa naval campaign trapping Antony fleet at Actium in 31 BC",
+              "kicker": "SPRING 31 BC • AGRIPPA’S BLOCKADE",
+              "steps": [
+                {
+                  "label": "Methone Raid",
+                  "sub1": "Agrippa strikes",
+                  "sub2": "southern base",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Seizes Ports",
+                  "sub1": "Leucas, Patrae",
+                  "sub2": "& Corinth fall",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Trapped at Sea",
+                  "sub1": "Nile grain cut",
+                  "sub2": "inside Actium",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
             "isOutcome": true,
-            "heading": "Malaria, Defections and Sea Breakout",
+            "heading": "Malaria, Defections and Breakout",
             "date": "Summer 31 BC",
             "img": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Agrippa Captures Methone and Corinth",
             "html": "As malaria and famine killed rowers and Dellius, Amyntas, Deiotarus, and Domitius defected, Canidius urged marching inland—yet Cleopatra and Antony chose a sea breakout.",
             "spoken": "Ravaged by malaria and defections inside Actium camp, Antony rejected Canidius’ land retreat and backed Cleopatra’s sea breakout.",
-            "paired_prose_hash": "c6bce94665"
+            "paired_prose_hash": "c6bce94665",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "War council clash between Canidius land retreat and Cleopatra sea breakout",
+              "leftTitle": "General Canidius",
+              "leftRole": "Roman Land Chief",
+              "leftNeed": "Leave trapped ships",
+              "leftGive": "March inland east",
+              "rightTitle": "Queen Cleopatra",
+              "rightRole": "Fleet Paymaster",
+              "rightNeed": "Save Egyptian ships",
+              "rightGive": "Break out by sea",
+              "centerLabel": "SPLIT",
+              "bottomNote": "Summer 31 BC: Disease & defections precede sea breakout"
+            }
           }
         ],
         "takeaway": "The causes of the war between Octavian and Antony and Cleopatra combined Triumviral rivalry with the Donations, Octavia’s divorce, and Antony’s Vestal will—letting Octavian declare war on Cleopatra alone; during preparations for the battle, Marcus Agrippa stormed Methone, Leucas, Patrae, and Corinth, starving Antony’s undercrewed 500-ship fleet and sparking mass defections before Actium.",
@@ -10361,7 +10835,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Velleius Paterculus, Roman History 2.84 (Prescribed Set Source)",
                 "provenance": "Velleius describes conditions inside both camps before the Battle of Actium in 31 BC.",
-                "content": "Victory was already completely certain long before the battle was fought! On Caesar’s [Octavian’s] side soldiers and commander burned with vigour; on Antony’s side everything lay drooping and feeble. Antony’s rowers were perishing of starvation, forcing desertions daily; King Amyntas followed the better and more useful side; Dellius stayed true to his habit of switching masters; and eminent Cn. Domitius crossed over despite grave risk! Before Caesar even crossed, Marcus Agrippa had stormed Leucas, captured Patrae, occupied Corinth, and twice routed the enemy’s fleet before the final clash."
+                "content": "Victory was already completely certain long before the battle was fought! On Caesar’s [Octavian’s] side soldiers and commander burned with vigour; on Antony’s side everything lay drooping and feeble. Antony’s rowers were perishing of starvation, forcing desertions daily; King Amyntas followed the better and more useful side; Dellius stayed true to his habit of switching masters; and eminent Cn. Domitius crossed over despite grave risk! Before Caesar even crossed, Marcus Agrippa had stormed Leucas, captured Patrae, occupied Corinth, and twice routed the enemy’s fleet before the final clash.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "What can we learn from Passage A about why Antony and Cleopatra’s position weakened so badly before the Battle of Actium? [5 marks]",
@@ -10378,7 +10854,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Velleius Paterculus, Roman History 2.84 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Velleius Paterculus (AD 30), loyalist history written under Emperor Tiberius.",
-                "content": "Victory was already completely certain long before the battle was fought! On Caesar’s side soldiers and commander burned with vigour; on Antony’s side everything lay drooping and feeble. Antony’s rowers were perishing of starvation, forcing desertions daily; King Amyntas followed the better and more useful side... Marcus Agrippa had stormed Leucas, captured Patrae, occupied Corinth, and twice routed the enemy’s fleet."
+                "content": "Victory was already completely certain long before the battle was fought! On Caesar’s side soldiers and commander burned with vigour; on Antony’s side everything lay drooping and feeble. Antony’s rowers were perishing of starvation, forcing desertions daily; King Amyntas followed the better and more useful side... Marcus Agrippa had stormed Leucas, captured Patrae, occupied Corinth, and twice routed the enemy’s fleet.",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Velleius Paterculus’ account of the run-up to Actium is. [5 marks]",
@@ -11225,7 +11703,9 @@ export default {
           ],
           "question": "How does Set Source A contain internal evidence that challenges Plutarch’s own claim that Antony fled Actium purely on romantic impulse?",
           "model_answer": "In Chapter 66 Plutarch moralises that Antony impulsively betrayed his men because \"a lover’s soul lives inside another’s body\", yet in Chapter 64 Plutarch himself records that before battle Antony \"compelled them to put the sails on board\"—proving Antony and Cleopatra had pre-planned a naval breakout with her 60 treasury ships rather than acting on sudden lovesick panic.",
-          "source_context": "TOP-BAND EXAM MOVE: Pointing out how Plutarch 64 ('put the sails on board') undercuts Plutarch 66 ('lover’s soul')—AND naming Augustus’ Memoirs + great-grandfather Nicarchus in Ch. 68—is pure Grade 9 AO3 gold! Class Discussion: Why did Antony’s scarred centurion beg him not to trust 'wretched planks of wood'?"
+          "source_context": "TOP-BAND EXAM MOVE: Pointing out how Plutarch 64 ('put the sails on board') undercuts Plutarch 66 ('lover’s soul')—AND naming Augustus’ Memoirs + great-grandfather Nicarchus in Ch. 68—is pure Grade 9 AO3 gold! Class Discussion: Why did Antony’s scarred centurion beg him not to trust 'wretched planks of wood'?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_2_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_4_2_vell_84_86",
@@ -11247,7 +11727,9 @@ export default {
           "ao3_agenda": "Notice WHY Velleius praises Antony’s ordinary Roman soldiers ('everything... lost except the soldiers') while trashing Cleopatra and Antony: those nineteen surrendered legions were integrated into Augustus’ own imperial army, so Augustan history honoured the Roman troops while blaming their 'enslaved' general!",
           "question": "Using details from Set Source B, evaluate how accurate Velleius Paterculus’ portrayal of the Battle of Actium is.",
           "model_answer": "Velleius accurately records the command layout (Octavian right, Agrippa left, Canidius ashore) and the stubborn resistance of Antony’s fleet and legions after Antony departed; however, his rhetorical slogan—\"one fighting to save the world, the other to ruin it\"—and calling Antony a simple \"deserter\" reflect heavy pro-Augustan/Tiberian bias, ignoring Plutarch 64’s loaded sails that point to a strategic treasury breakout.",
-          "source_context": "Clever AO3 Insight: Why did Velleius praise Antony’s Roman soldiers so warmly? Because after Actium, Octavian absorbed and settled those soldiers in his own legions—honouring their bravery healed civil-war wounds while heaping all blame onto Cleopatra! Class Discussion: How far does Velleius exaggerate Octavian’s 'astonishing clemency' in 2.86?"
+          "source_context": "Clever AO3 Insight: Why did Velleius praise Antony’s Roman soldiers so warmly? Because after Actium, Octavian absorbed and settled those soldiers in his own legions—honouring their bravery healed civil-war wounds while heaping all blame onto Cleopatra! Class Discussion: How far does Velleius exaggerate Octavian’s 'astonishing clemency' in 2.86?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_2_sB.mp3",
+          "studio_voice_label": "Set Source B"
         },
         {
           "id": "src_cleo_4_2_virgil",
@@ -11281,7 +11763,9 @@ export default {
           ],
           "question": "Why is Set Source C (Virgil’s Aeneid 8) historically inaccurate as a battle report, yet priceless evidence for historians?",
           "model_answer": "As a literal battle report Virgil is deeply inaccurate epic myth—claiming \"Actian Apollo bent his bow\" to win the battle without bloodshed while falsely pretending \"the Senate and People\" stood united behind Augustus (erasing the ~300 Roman senators and 19 Roman legions fighting for Antony!); yet as contemporary propaganda written under Augustus’ patronage, it is priceless proof of how Augustus recast a Roman civil war into a holy Western crusade against \"barking Anubis\" and an unnamed \"Egyptian wife\".",
-          "source_context": "COMPARE DENDERA vs VIRGIL ON Q15*! At Dendera (KT 2.1), Cleopatra shakes the sacred sistrum rattle piously before Hathor and Horus; in Virgil 8.696, that exact same sistrum is mocked alongside 'barking Anubis' and 'twin snakes' as barbaric madness! Class Discussion: Why does Virgil refuse even once to write the name 'Cleopatra'?"
+          "source_context": "COMPARE DENDERA vs VIRGIL ON Q15*! At Dendera (KT 2.1), Cleopatra shakes the sacred sistrum rattle piously before Hathor and Horus; in Virgil 8.696, that exact same sistrum is mocked alongside 'barking Anubis' and 'twin snakes' as barbaric madness! Class Discussion: Why does Virgil refuse even once to write the name 'Cleopatra'?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_2_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -11327,14 +11811,26 @@ export default {
           {
             "badge": "Stage 3",
             "isOutcome": false,
-            "heading": "Outcome and Reasons Described",
+            "heading": "Actium Outcome and Key Reasons",
             "date": "Afternoon, 2 Sept 31 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "300 Ships",
             "html": "The outcome cost Antony 300 captured ships (<=5,000 dead) and 19 surrendered legions; reasons as described by the sources mix cowardly passion (Plutarch 66; Velleius 2.85) with Agrippa’s blockade, malaria, and agile Liburnians.",
             "spoken": "The outcome and reasons for it as described by the sources blend moralising attacks on passion with Agrippa’s blockade, malaria, and nimble Liburnians.",
-            "paired_prose_hash": "402c2d8e4c"
+            "paired_prose_hash": "402c2d8e4c",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Outcome of Battle of Actium with 300 captured ships and 19 legions",
+              "percent": 80,
+              "statText": "300",
+              "gaugeLabel": "SHIPS",
+              "ringColor": "#dc2626",
+              "fromTitle": "FLEET & ARMY LOST",
+              "fromSub": "300 ships & 19 legions yield",
+              "toTitle": "REASONS IN SOURCES",
+              "toSub": "Blockade, disease & Liburnians"
+            }
           },
           {
             "badge": "Outcome",
@@ -11342,11 +11838,37 @@ export default {
             "heading": "Different Views of the Battle",
             "date": "Sept 31 BC",
             "img": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "3 Views",
             "html": "Different views of the battle in the sources span Plutarch’s moral tragedy (Nicarchus and loaded sails), Velleius’ praise of Roman troops and Octavian’s clemency, and Virgil’s Aeneid 8 cosmic clash of Actian Apollo vs barking Anubis.",
             "spoken": "Different views of the battle in the sources contrast Plutarch’s tragedy and Velleius’ loyalist history with Virgil’s Shield of Aeneas.",
-            "paired_prose_hash": "7a298d7584"
+            "paired_prose_hash": "7a298d7584",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Competing ancient views of Battle of Actium in Plutarch, Velleius and Virgil",
+              "leftHeader": "HISTORICAL SOURCES",
+              "leftItems": [
+                {
+                  "title": "Plutarch Antony",
+                  "sub": "Loaded sails vs passion"
+                },
+                {
+                  "title": "Velleius 2.85",
+                  "sub": "Praises Roman clemency"
+                }
+              ],
+              "rightHeader": "AUGUSTAN POETRY",
+              "rightItems": [
+                {
+                  "title": "Virgil Aeneid 8",
+                  "sub": "Cosmic West vs East war"
+                },
+                {
+                  "title": "Apollo vs Anubis",
+                  "sub": "Roman gods rout Egypt"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "On 2 September 31 BC, key events of the battle pitted Mark Antony and Cleopatra (with loaded sails on 60 treasury ships) against Octavian and Agrippa’s enveloping Liburnians; the outcome (300 ships and 19 legions lost) and reasons for it as described by the sources clash sharply across different views of the battle in the sources—from Plutarch’s loaded-sails tragedy and Velleius’ soldier praise to Virgil’s Apollo vs barking Anubis epic.",
@@ -11387,7 +11909,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Virgil, Aeneid 8.678–706 (Prescribed Set Source)",
                 "provenance": "Virgil describes the carving of the Battle of Actium at the centre of Aeneas’ divine shield.",
-                "content": "On one side stands Augustus Caesar leading the Italians into battle together with the Senate and People, the household gods, and the great gods... elsewhere Agrippa, favoured by winds and gods, towers proudly wearing the naval crown! On the other side comes Antony with barbaric wealth and motley weapons... and following him (shameful outrage!) his Egyptian wife! Monstrous gods of every shape and barking Anubis brandish weapons against Neptune, Venus, and Minerva! Viewing this from above, Actian Apollo bent his bow: panicked by that terror, all Egypt, Indians, Arabs, and Sabaeans turned their backs in flight!"
+                "content": "On one side stands Augustus Caesar leading the Italians into battle together with the Senate and People, the household gods, and the great gods... elsewhere Agrippa, favoured by winds and gods, towers proudly wearing the naval crown! On the other side comes Antony with barbaric wealth and motley weapons... and following him (shameful outrage!) his Egyptian wife! Monstrous gods of every shape and barking Anubis brandish weapons against Neptune, Venus, and Minerva! Viewing this from above, Actian Apollo bent his bow: panicked by that terror, all Egypt, Indians, Arabs, and Sabaeans turned their backs in flight!",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_2_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "What can we learn from Passage A about how Augustus wanted Romans to remember the Battle of Actium? [5 marks]",
@@ -11404,7 +11928,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Virgil, Aeneid 8.678–706 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Virgil (composed 29–19 BC), Roman foundation epic written under Augustus and Maecenas’ patronage.",
-                "content": "On one side stands Augustus Caesar leading the Italians into battle together with the Senate and People... elsewhere Agrippa, favoured by winds and gods, towers proudly wearing the naval crown! On the other side comes Antony with barbaric wealth... and following him (shameful outrage!) his Egyptian wife! Monstrous gods of every shape and barking Anubis brandish weapons... Viewing this from above, Actian Apollo bent his bow: panicked by that terror, all Egypt, Indians, Arabs, and Sabaeans turned their backs in flight!"
+                "content": "On one side stands Augustus Caesar leading the Italians into battle together with the Senate and People... elsewhere Agrippa, favoured by winds and gods, towers proudly wearing the naval crown! On the other side comes Antony with barbaric wealth... and following him (shameful outrage!) his Egyptian wife! Monstrous gods of every shape and barking Anubis brandish weapons... Viewing this from above, Actian Apollo bent his bow: panicked by that terror, all Egypt, Indians, Arabs, and Sabaeans turned their backs in flight!",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Virgil’s portrayal of the Battle of Actium is. [5 marks]",
@@ -12245,7 +12771,9 @@ export default {
           ],
           "question": "How can historians separate literary invention from eyewitness reality inside Set Source A (Plutarch, Antony 72–79)?",
           "model_answer": "Supernatural scenes like Chapter 75’s invisible Dionysian music leaving Alexandria at midnight are retrospective literary omens completing Plutarch’s tragic arc from Ephesus (Ch. 24); by contrast, the physical mausoleum details in Chapters 77–79—bolted portcullis doors, Cleopatra, Iras, and Charmion hauling Antony up on ropes, and Proculeius’ ladder while Gallus talked at the grille—carry strong eyewitness accuracy from Cleopatra’s doctor Olympus and Roman officer Proculeius.",
-          "source_context": "Contrast Ch. 75 (ghost music = tragic omen!) against Ch. 77–79 (ropes + ladder = eyewitness Olympus!) in Q13 or Q15*! That shows examiners you judge EACH detail inside Plutarch on its specific provenance rather than labelling the whole book 'reliable' or 'unreliable'. Class Discussion: Why was Octavian so terrified of Cleopatra lighting the torchwood inside her mausoleum?"
+          "source_context": "Contrast Ch. 75 (ghost music = tragic omen!) against Ch. 77–79 (ropes + ladder = eyewitness Olympus!) in Q13 or Q15*! That shows examiners you judge EACH detail inside Plutarch on its specific provenance rather than labelling the whole book 'reliable' or 'unreliable'. Class Discussion: Why was Octavian so terrified of Cleopatra lighting the torchwood inside her mausoleum?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_3_sA.mp3",
+          "studio_voice_label": "Set Source A"
         },
         {
           "id": "src_cleo_4_3_plut_81_86",
@@ -12279,7 +12807,9 @@ export default {
           ],
           "question": "Why is Plutarch’s account of Cleopatra’s death in Set Source B considered some of the strongest historical writing in the Depth Study?",
           "model_answer": "First, Plutarch explicitly names his primary inside witness—\"Olympus her personal physician\", who published a contemporary memoir of her final days; second, rather than pretending omniscience inside a locked room, Plutarch states frankly that \"no one knows the truth of her death\", carefully weighing the fig-basket asp against the hollow-hairpin poison and noting the two faint arm pricks and Octavian’s triumph effigy.",
-          "source_context": "STAR EXAM QUOTES: Memorise BOTH \"Olympus her personal physician... published a history\" (Ch. 82) AND \"no one knows the truth of her death\" (Ch. 86)! Notice too why Cleopatra loved the asp symbol even if she used poison: the Egyptian cobra WAS the pharaonic uraeus of Isis conferring royal immortality! Class Discussion: How did Cleopatra turn the tables and trick Octavian during the Seleucus jewellery scene in Ch. 83?"
+          "source_context": "STAR EXAM QUOTES: Memorise BOTH \"Olympus her personal physician... published a history\" (Ch. 82) AND \"no one knows the truth of her death\" (Ch. 86)! Notice too why Cleopatra loved the asp symbol even if she used poison: the Egyptian cobra WAS the pharaonic uraeus of Isis conferring royal immortality! Class Discussion: How did Cleopatra turn the tables and trick Octavian during the Seleucus jewellery scene in Ch. 83?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_3_sB.mp3",
+          "studio_voice_label": "Set Source B"
         },
         {
           "id": "src_cleo_4_3_horace_vell",
@@ -12313,7 +12843,9 @@ export default {
           ],
           "question": "Why does Augustan court poet Horace shift from cursing Cleopatra as a 'fatal monster' to praising her as 'no humble woman' in Set Source C?",
           "model_answer": "In lines 1–21 Horace echoes official 32–31 BC Augustan war propaganda—justifying war by claiming a wine-crazed \"fatal monster\" plotted \"wild ruin for the Capitol\" (conveniently never mentioning fellow Roman Mark Antony!); once Cleopatra is safely dead, praising her fearless refusal to march in Octavian’s triumph as \"no humble woman\" honours Roman admiration for noble suicide and magnifies Augustus’ glory in vanquishing so formidable a royal enemy.",
-          "source_context": "SPOT BOTH EXAM GOLD NUGGETS IN SOURCE C: (1) Horace NEVER mentions Mark Antony once in the entire poem—erasing Roman civil war completely! (2) Velleius 2.87’s boast that Octavian executed 'nobody' is refuted by Plutarch 81 (Antyllus and Caesarion executed!). Class Discussion: Which image of Cleopatra lingered longer in world history—Octavian’s 'fatal monster' or Horace’s 'no humble woman'?"
+          "source_context": "SPOT BOTH EXAM GOLD NUGGETS IN SOURCE C: (1) Horace NEVER mentions Mark Antony once in the entire poem—erasing Roman civil war completely! (2) Velleius 2.87’s boast that Octavian executed 'nobody' is refuted by Plutarch 81 (Antyllus and Caesarion executed!). Class Discussion: Which image of Cleopatra lingered longer in world history—Octavian’s 'fatal monster' or Horace’s 'no humble woman'?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_3_sC.mp3",
+          "studio_voice_label": "Set Source C"
         }
       ],
       "visual_story_sheet": {
@@ -12335,7 +12867,7 @@ export default {
           {
             "badge": "Stage 1",
             "isOutcome": false,
-            "heading": "Impact on Cleopatra’s and Antony’s",
+            "heading": "Impact on Cleopatra and Antony",
             "date": "31–30 BC",
             "img": "/images/ocr_ancient/cleo_aegypto_capta_coin.jpg",
             "mode": "contain",
@@ -12347,7 +12879,7 @@ export default {
           {
             "badge": "Stage 2",
             "isOutcome": false,
-            "heading": "Fleet Defection and Mark Antony’s",
+            "heading": "Fleet Defection and Antony’s End",
             "date": "1 Aug 30 BC",
             "img": "/images/ocr_ancient/cleo_aegypto_capta_denarius.jpg",
             "mode": "contain",
@@ -12362,11 +12894,39 @@ export default {
             "heading": "Method of Cleopatra’s Suicide",
             "date": "Aug 30 BC",
             "img": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Proculeius, Dolabella and Cleopatra’s Suicide",
             "html": "Captured via Proculeius’ ladder and warned by Dolabella of Octavian’s Roman triumph, reasons for her actions centred on royal honour; on the method of Cleopatra’s suicide, Plutarch 85–86 weighs an asp in figs against hairpin poison.",
             "spoken": "Warned by Dolabella of Octavian’s triumph, Cleopatra chose royal death—with Plutarch weighing an asp in figs against hairpin poison as the method of Cleopatra’s suicide.",
-            "paired_prose_hash": "f5be02622d"
+            "paired_prose_hash": "f5be02622d",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Capture of Cleopatra in mausoleum and accounts of her death in August 30 BC",
+              "kicker": "AUG 30 BC • CAPTURE & ROYAL DEATH",
+              "steps": [
+                {
+                  "label": "Ladder Entry",
+                  "sub1": "Proculeius takes",
+                  "sub2": "mausoleum, 30 BC",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Triumph Warn",
+                  "sub1": "Dolabella warns",
+                  "sub2": "of Roman parade",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Asp or Poison",
+                  "sub1": "Plutarch weighs",
+                  "sub2": "two accounts",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Outcome",
@@ -12374,11 +12934,25 @@ export default {
             "heading": "Significance of the Suicides",
             "date": "Aug 30–28 BC",
             "img": "/images/ocr_ancient/cleo_aegypto_capta_coin.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "AEGYPTO CAPTA",
             "html": "The significance of the suicides for Octavian was immense: sparing him executing Antony or risking crowd pity, freeing him to execute Caesarion and seize Egypt’s gold, and letting Horace Odes 1.37 praise 'no humble woman'.",
             "spoken": "The significance of the suicides for Octavian handed him Egypt’s treasury and Caesarion’s removal while Horace praised no humble woman.",
-            "paired_prose_hash": "5ebf494781"
+            "paired_prose_hash": "5ebf494781",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Significance of suicides for Cleopatra royal honour and Octavian political victory",
+              "leftTitle": "Cleopatra’s End",
+              "leftRole": "Royal Defiance",
+              "leftNeed": "Escapes Rome chains",
+              "leftGive": "Horace: noble queen",
+              "rightTitle": "Octavian’s Gain",
+              "rightRole": "Sole Roman Master",
+              "rightNeed": "Spared crowd pity",
+              "rightGive": "Takes Egypt & gold",
+              "centerLabel": "IMPACT",
+              "bottomNote": "Aug 30 BC: Caesarion killed; Egypt annexed as prize"
+            }
           }
         ],
         "takeaway": "Actium’s impact on Cleopatra’s and Antony’s careers left them isolated in Alexandria; after fleet desertion triggered Mark Antony’s suicide (1 August 30 BC), Dolabella’s triumph warning drove Cleopatra’s actions—though Plutarch admits uncertainty over the method of Cleopatra’s suicide (asp vs hairpin poison)—and the significance of the suicides for Octavian secured Egypt’s wealth, Caesarion’s removal, and Horace Odes 1.37’s tribute.",
@@ -12419,7 +12993,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Horace, Odes 1.37 (Prescribed Set Source)",
                 "provenance": "Augustan lyric poet Horace celebrates news of Cleopatra’s death in 30 BC.",
-                "content": "Now is the time to drink, now to beat the earth with free foot!... while a crazed Queen was plotting wild ruin for the Capitol and death for the Empire with her polluted flock of diseased men... seeking to clamp chains upon that fatal monster! Yet she, seeking to perish more nobly, neither shuddered at the sword with womanish fear nor fled on swift ship to hidden shores; daring to gaze upon her fallen palace with serene face, brave enough to handle fierce serpents and drink dark venom deep into her body, she grew fiercer still once resolved on death—scorning indeed to be led in proud triumph aboard savage Liburnian ships as a deposed queen: no humble woman!"
+                "content": "Now is the time to drink, now to beat the earth with free foot!... while a crazed Queen was plotting wild ruin for the Capitol and death for the Empire with her polluted flock of diseased men... seeking to clamp chains upon that fatal monster! Yet she, seeking to perish more nobly, neither shuddered at the sword with womanish fear nor fled on swift ship to hidden shores; daring to gaze upon her fallen palace with serene face, brave enough to handle fierce serpents and drink dark venom deep into her body, she grew fiercer still once resolved on death—scorning indeed to be led in proud triumph aboard savage Liburnian ships as a deposed queen: no humble woman!",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_3_ep2_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "What can we learn from Passage A about Roman attitudes toward Cleopatra and the reasons for her suicide? [5 marks]",
@@ -12436,7 +13012,9 @@ export default {
                 "letter": "A",
                 "title": "Passage A: Horace, Odes 1.37 (Same Prescribed Set Source as Question 12)",
                 "provenance": "Horace (composed c. 30–23 BC), Augustan poet sponsored by Maecenas.",
-                "content": "While a crazed Queen was plotting wild ruin for the Capitol and death for the Empire with her polluted flock of diseased men... seeking to clamp chains upon that fatal monster! Yet she, seeking to perish more nobly, neither shuddered at the sword with womanish fear... brave enough to handle fierce serpents and drink dark venom deep into her body... scorning indeed to be led in proud triumph aboard savage Liburnian ships as a deposed queen: no humble woman!"
+                "content": "While a crazed Queen was plotting wild ruin for the Capitol and death for the Empire with her polluted flock of diseased men... seeking to clamp chains upon that fatal monster! Yet she, seeking to perish more nobly, neither shuddered at the sword with womanish fear... brave enough to handle fierce serpents and drink dark venom deep into her body... scorning indeed to be led in proud triumph aboard savage Liburnian ships as a deposed queen: no humble woman!",
+                "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_3_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Horace’s presentation of Cleopatra and her death is. [5 marks]",

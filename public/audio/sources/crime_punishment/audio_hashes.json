@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_5_2_sE": {
+      "hash": "460932db8272ab66",
+      "bytes": 111884,
+      "voiceKey": "male_historian",
+      "badge": "East London Observer Report on A…",
+      "updatedAt": "2026-11-29T23:51:13.667Z"
+    },
+    "lesson_5_3_sC": {
+      "hash": "44afec842790c61e",
+      "bytes": 102956,
+      "voiceKey": "male_historian",
+      "badge": "Metropolitan Police Instruction…",
+      "updatedAt": "2026-11-29T23:51:14.079Z"
+    },
+    "lesson_5_3_sE": {
+      "hash": "f5844686ee3a97a1",
+      "bytes": 113516,
+      "voiceKey": "male_historian",
+      "badge": "Thames Police Court Testimony on…",
+      "updatedAt": "2026-11-29T23:51:14.469Z"
+    },
+    "lesson_5_4_sC": {
+      "hash": "786a94b45681a7ed",
+      "bytes": 127724,
+      "voiceKey": "male_historian",
+      "badge": "Coroner Wynne Baxter & Surgeon D…",
+      "updatedAt": "2026-11-29T23:51:14.875Z"
+    },
+    "root_xams_1_section_a_questions_3_s2": {
+      "hash": "c8a1d52a3e32ba9e",
+      "bytes": 122060,
+      "voiceKey": "male_historian",
+      "badge": "Living Archive · Primary Record",
+      "updatedAt": "2026-11-29T23:51:15.266Z"
+    },
+    "lesson_1_3_sE": {
+      "hash": "c2213bfad46aa679",
+      "bytes": 116780,
+      "voiceKey": "male_historian",
+      "badge": "Rebel Priest John Ball’s Speech…",
+      "updatedAt": "2026-11-29T23:51:47.967Z"
+    },
+    "lesson_1_4_sB": {
+      "hash": "f2965c556c43a438",
+      "bytes": 94892,
+      "voiceKey": "male_historian",
+      "badge": "Canon 18 of the Fourth Lateran C…",
+      "updatedAt": "2026-11-29T23:51:48.336Z"
+    },
+    "lesson_1_4_sC": {
+      "hash": "4c2ca2921c38ed2e",
+      "bytes": 120716,
+      "voiceKey": "male_historian",
+      "badge": "Durham Cathedral Sanctuary Regis…",
+      "updatedAt": "2026-11-29T23:51:48.724Z"
+    },
+    "lesson_2_1_sA": {
+      "hash": "f61ac5a7d364af1c",
+      "bytes": 121964,
+      "voiceKey": "male_historian",
+      "badge": "Anne Askew’s Smuggled Account of…",
+      "updatedAt": "2026-11-29T23:51:49.127Z"
+    },
+    "lesson_2_1_sE": {
+      "hash": "30a3b3b8d1566de9",
+      "bytes": 117740,
+      "voiceKey": "male_historian",
+      "badge": "Game Act (1671) Restricting Hunt…",
+      "updatedAt": "2026-11-29T23:51:49.508Z"
+    },
+    "lesson_2_2_sA": {
+      "hash": "b143336c8317a9d8",
+      "bytes": 114188,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Harman on the \"Counterfei…",
+      "updatedAt": "2026-11-29T23:51:49.910Z"
+    },
+    "lesson_2_2_sC": {
+      "hash": "e94ad07977ae198c",
+      "bytes": 102380,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Dekker’s The Bellman of L…",
+      "updatedAt": "2026-11-29T23:51:50.292Z"
+    },
+    "lesson_2_3_sB": {
+      "hash": "ca2a2c9cffa60502",
+      "bytes": 75308,
+      "voiceKey": "male_historian",
+      "badge": "King James I’s Torture Warrant A…",
+      "updatedAt": "2026-11-29T23:51:50.600Z"
+    },
+    "lesson_2_3_sD": {
+      "hash": "8dc55678a369fdeb",
+      "bytes": 120524,
+      "voiceKey": "male_historian",
+      "badge": "King James I’s Commission Introd…",
+      "updatedAt": "2026-11-29T23:51:57.176Z"
+    },
+    "lesson_2_3_sE": {
+      "hash": "7be6dfd69213e14e",
+      "bytes": 92972,
+      "voiceKey": "male_historian",
+      "badge": "Transported Servant’s Letter fro…",
+      "updatedAt": "2026-11-29T23:51:57.497Z"
+    },
+    "lesson_2_4_sA": {
+      "hash": "f16e63f1d15bf0b8",
+      "bytes": 79148,
+      "voiceKey": "male_historian",
+      "badge": "King James I’s Daemonologie Defe…",
+      "updatedAt": "2026-11-29T23:51:57.827Z"
+    },
+    "lesson_2_4_sC": {
+      "hash": "d2e44622ae1adf28",
+      "bytes": 120140,
+      "voiceKey": "male_historian",
+      "badge": "Vicar John Gaule Condemns Witchf…",
+      "updatedAt": "2026-11-29T23:51:58.252Z"
+    },
+    "lesson_2_4_sE": {
+      "hash": "6f7cd48a8ed970cd",
+      "bytes": 115052,
+      "voiceKey": "male_historian",
+      "badge": "Suffolk Assize Record",
+      "updatedAt": "2026-11-29T23:51:58.703Z"
+    },
+    "lesson_3_1_sC": {
+      "hash": "386bf47048231732",
+      "bytes": 139340,
+      "voiceKey": "male_historian",
+      "badge": "The Waltham Black Act (1723) Aga…",
+      "updatedAt": "2026-11-29T23:51:59.138Z"
+    },
+    "lesson_3_1_sE": {
+      "hash": "e871a70ae61a8ff0",
+      "bytes": 97772,
+      "voiceKey": "male_historian",
+      "badge": "Horace Walpole on Being Shot at…",
+      "updatedAt": "2026-11-29T23:51:59.487Z"
+    },
+    "lesson_3_2_sA": {
+      "hash": "65bcb50cd06a5ac5",
+      "bytes": 128492,
+      "voiceKey": "male_historian",
+      "badge": "The Witchcraft Act (1736) Repeal…",
+      "updatedAt": "2026-11-29T23:51:59.960Z"
+    },
+    "lesson_1_1_sB": {
+      "hash": "3bac1b726b7a22dd",
+      "bytes": 137708,
+      "voiceKey": "male_historian",
+      "badge": "King Alfred’s Law Code on Wergil…",
+      "updatedAt": "2026-11-29T23:52:01.160Z"
+    },
+    "lesson_1_1_sC": {
+      "hash": "65350439e097174c",
+      "bytes": 119180,
+      "voiceKey": "male_historian",
+      "badge": "Laws of King Cnut on Tithings &…",
+      "updatedAt": "2026-11-29T23:52:01.577Z"
+    },
+    "lesson_1_1_sE": {
+      "hash": "4b4d50330a37ec98",
+      "bytes": 105356,
+      "voiceKey": "male_historian",
+      "badge": "Village Ploughman’s Voice in Ælf…",
+      "updatedAt": "2026-11-29T23:52:01.971Z"
+    },
+    "lesson_1_2_sB": {
+      "hash": "1a27a634cb1cbb31",
+      "bytes": 125516,
+      "voiceKey": "male_historian",
+      "badge": "The Peterborough (Anglo-Saxon) C…",
+      "updatedAt": "2026-11-29T23:52:02.375Z"
+    },
+    "lesson_1_2_sC": {
+      "hash": "8f23bfc702c094be",
+      "bytes": 123116,
+      "voiceKey": "male_historian",
+      "badge": "Laws of William the Conqueror on…",
+      "updatedAt": "2026-11-29T23:52:02.757Z"
+    },
+    "lesson_1_2_sE": {
+      "hash": "976843c17cc59036",
+      "bytes": 106028,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis on the Harrying…",
+      "updatedAt": "2026-11-29T23:52:03.167Z"
+    },
+    "lesson_1_3_sB": {
+      "hash": "c16c1e4f346eb40f",
+      "bytes": 129836,
+      "voiceKey": "male_historian",
+      "badge": "Statute of Winchester (1285) on…",
+      "updatedAt": "2026-11-29T23:52:03.624Z"
+    },
+    "lesson_1_3_sC": {
+      "hash": "c31bf7558da417ca",
+      "bytes": 133388,
+      "voiceKey": "male_historian",
+      "badge": "The Statute of Labourers (1351)…",
+      "updatedAt": "2026-11-29T23:52:04.046Z"
+    },
+    "lesson_4_2_sD": {
+      "hash": "c8fa28f840f17e67",
+      "bytes": 122540,
+      "voiceKey": "male_historian",
+      "badge": "Sir Alec Jeffreys Recalls the 19…",
+      "updatedAt": "2026-11-29T23:52:04.579Z"
+    },
+    "lesson_4_2_sE": {
+      "hash": "785b2b0c83c55070",
+      "bytes": 115916,
+      "voiceKey": "male_historian",
+      "badge": "Home Office Neighbourhood Watch…",
+      "updatedAt": "2026-11-29T23:52:04.980Z"
+    },
+    "lesson_4_3_sC": {
+      "hash": "9459de256d734760",
+      "bytes": 103148,
+      "voiceKey": "male_historian",
+      "badge": "Second World War Conscientious O…",
+      "updatedAt": "2026-11-29T23:52:05.360Z"
+    },
+    "lesson_4_3_sD": {
+      "hash": "a1e210c042990b8c",
+      "bytes": 119756,
+      "voiceKey": "male_historian",
+      "badge": "Prison Commissioner Sir Alexande…",
+      "updatedAt": "2026-11-29T23:52:05.812Z"
+    },
+    "lesson_4_4_sB": {
+      "hash": "4c986e149fca1521",
+      "bytes": 160172,
+      "voiceKey": "male_historian",
+      "badge": "Old Bailey Evidence and Lord Bin…",
+      "updatedAt": "2026-11-29T23:52:06.323Z"
+    },
+    "lesson_4_4_sC": {
+      "hash": "1ecc6bb78f67f60d",
+      "bytes": 102476,
+      "voiceKey": "male_historian",
+      "badge": "Labour MPs Reginald Paget and Sy…",
+      "updatedAt": "2026-11-29T23:52:06.701Z"
+    },
+    "lesson_5_1_sE": {
+      "hash": "c3dd168e88d6a5d7",
+      "bytes": 116012,
+      "voiceKey": "male_historian",
+      "badge": "Matchbox Maker & Casual-Ward Inm…",
+      "updatedAt": "2026-11-29T23:52:07.079Z"
+    },
+    "lesson_5_2_sC": {
+      "hash": "0718f97fd5cf9503",
+      "bytes": 109292,
+      "voiceKey": "male_historian",
+      "badge": "Polish-Jewish Refugee Tailor Abr…",
+      "updatedAt": "2026-11-29T23:52:07.470Z"
+    },
+    "lesson_3_2_sC": {
+      "hash": "63d94f84fecbc2d5",
+      "bytes": 164972,
+      "voiceKey": "male_historian",
+      "badge": "George Loveless’s Courtroom Stat…",
+      "updatedAt": "2026-11-29T23:52:08.071Z"
+    },
+    "lesson_3_2_sE": {
+      "hash": "407b47e6b1dd5864",
+      "bytes": 109004,
+      "voiceKey": "male_historian",
+      "badge": "The Times Reports on the Copenha…",
+      "updatedAt": "2026-11-29T23:52:08.448Z"
+    },
+    "lesson_3_3_sB": {
+      "hash": "3e5de7936e47e984",
+      "bytes": 141260,
+      "voiceKey": "male_historian",
+      "badge": "Metropolitan Police General Inst…",
+      "updatedAt": "2026-11-29T23:52:08.895Z"
+    },
+    "lesson_3_3_sD": {
+      "hash": "4b561d59b126b82e",
+      "bytes": 97580,
+      "voiceKey": "male_historian",
+      "badge": "Royal Commission Report Recommen…",
+      "updatedAt": "2026-11-29T23:52:09.255Z"
+    },
+    "lesson_3_3_sE": {
+      "hash": "77abad57fa117231",
+      "bytes": 86924,
+      "voiceKey": "male_historian",
+      "badge": "Charles Dickens Praises Scotland…",
+      "updatedAt": "2026-11-29T23:52:09.617Z"
+    },
+    "lesson_3_4_sE": {
+      "hash": "9c5c7f54547fde4c",
+      "bytes": 121004,
+      "voiceKey": "male_historian",
+      "badge": "Charles Dickens’s Letter to The…",
+      "updatedAt": "2026-11-29T23:52:10.039Z"
+    },
+    "lesson_4_1_sC": {
+      "hash": "b61b85b34f0f4f1e",
+      "bytes": 161708,
+      "voiceKey": "male_historian",
+      "badge": "Race Relations Act (1968) and Cr…",
+      "updatedAt": "2026-11-29T23:52:10.542Z"
+    },
+    "lesson_4_1_sE": {
+      "hash": "0d472f54593f99a2",
+      "bytes": 158828,
+      "voiceKey": "male_historian",
+      "badge": "Contrasting Statutory Shifts",
+      "updatedAt": "2026-11-29T23:52:11.026Z"
+    },
+    "lesson_1_4_sE": {
+      "hash": "2d68ec40a140ac62",
+      "bytes": 129068,
+      "voiceKey": "female_historian",
+      "badge": "Bedfordshire Assize Roll on Bene…",
+      "updatedAt": "2026-11-30T00:02:54.828Z"
+    },
+    "lesson_2_1_sB": {
+      "hash": "7f5ad1533d85ad3a",
+      "bytes": 143468,
+      "voiceKey": "female_historian",
+      "badge": "Elizabethan Act Against Jesuits…",
+      "updatedAt": "2026-11-30T00:02:55.275Z"
+    },
+    "lesson_2_1_sC": {
+      "hash": "451e6167bf7fba00",
+      "bytes": 106892,
+      "voiceKey": "female_historian",
+      "badge": "Venetian Ambassador’s Report on…",
+      "updatedAt": "2026-11-30T00:02:55.720Z"
+    },
+    "lesson_2_2_sB": {
+      "hash": "780e5e3347023941",
+      "bytes": 119660,
+      "voiceKey": "female_historian",
+      "badge": "Norwich Census of the Poor (1570)",
+      "updatedAt": "2026-11-30T00:02:56.163Z"
+    },
+    "lesson_2_2_sE": {
+      "hash": "3dff6f374340fdd4",
+      "bytes": 135884,
+      "voiceKey": "female_historian",
+      "badge": "Elizabethan Act for the Relief o…",
+      "updatedAt": "2026-11-30T00:02:56.753Z"
+    },
+    "lesson_2_4_sB": {
+      "hash": "0d513ae3dc0ba697",
+      "bytes": 140300,
+      "voiceKey": "female_historian",
+      "badge": "Matthew Hopkins’s The Discovery…",
+      "updatedAt": "2026-11-30T00:02:57.377Z"
+    },
+    "lesson_3_1_sB": {
+      "hash": "ac565b89b8315b73",
+      "bytes": 112940,
+      "voiceKey": "female_historian",
+      "badge": "Parson James Woodforde’s Diary o…",
+      "updatedAt": "2026-11-30T00:02:57.847Z"
+    },
+    "lesson_3_2_sB": {
+      "hash": "45e0f6848e44d204",
+      "bytes": 131852,
+      "voiceKey": "female_historian",
+      "badge": "Squire James Frampton’s Warning…",
+      "updatedAt": "2026-11-30T00:02:58.443Z"
+    },
+    "lesson_3_4_sB": {
+      "hash": "ef19f364128c0587",
+      "bytes": 141068,
+      "voiceKey": "female_historian",
+      "badge": "John Howard’s The State of the P…",
+      "updatedAt": "2026-11-30T00:03:44.798Z"
+    },
+    "lesson_3_4_sD": {
+      "hash": "a80b10f026f95b34",
+      "bytes": 143948,
+      "voiceKey": "female_historian",
+      "badge": "Henry Mayhew Visiting Masked Pri…",
+      "updatedAt": "2026-11-30T00:03:45.274Z"
+    },
+    "lesson_4_1_sB": {
+      "hash": "e15359e068486b6a",
+      "bytes": 136556,
+      "voiceKey": "female_historian",
+      "badge": "Ministry of Transport Public Cam…",
+      "updatedAt": "2026-11-30T00:03:45.765Z"
+    },
+    "lesson_4_2_sB": {
+      "hash": "25044066228aab35",
+      "bytes": 115820,
+      "voiceKey": "female_historian",
+      "badge": "Pioneer Policewoman Edith Smith’…",
+      "updatedAt": "2026-11-30T00:03:46.315Z"
+    },
+    "lesson_4_3_sB": {
+      "hash": "591c1e7efbed64ab",
+      "bytes": 103820,
+      "voiceKey": "female_historian",
+      "badge": "Quaker Absolutist Stephen Hobhou…",
+      "updatedAt": "2026-11-30T00:03:46.760Z"
+    },
+    "lesson_4_4_sD": {
+      "hash": "c798692cbdfbd6d2",
+      "bytes": 111116,
+      "voiceKey": "female_historian",
+      "badge": "Iris Bentley on Standing Outside…",
+      "updatedAt": "2026-11-30T00:03:47.169Z"
+    },
+    "lesson_5_1_sB": {
+      "hash": "b22ca94eecca8513",
+      "bytes": 169772,
+      "voiceKey": "female_historian",
+      "badge": "Medical Officer of Health Dr Joh…",
+      "updatedAt": "2026-11-30T00:03:47.667Z"
+    },
+    "lesson_5_1_sD": {
+      "hash": "5bc5fc60698b84cb",
+      "bytes": 116396,
+      "voiceKey": "female_historian",
+      "badge": "Dr Thomas Barnardo Recalls Findi…",
+      "updatedAt": "2026-11-30T00:03:48.072Z"
+    },
+    "lesson_5_2_sB": {
+      "hash": "4daa80a4fffa3b3d",
+      "bytes": 132716,
+      "voiceKey": "female_historian",
+      "badge": "Hugh Edward Hoare’s Eyewitness A…",
+      "updatedAt": "2026-11-30T00:04:26.363Z"
+    },
+    "lesson_5_3_sB": {
+      "hash": "ec22f6eabe921efe",
+      "bytes": 114092,
+      "voiceKey": "female_historian",
+      "badge": "H Division Night Sergeant’s Beat…",
+      "updatedAt": "2026-11-30T00:04:26.819Z"
+    },
+    "lesson_5_4_sD": {
+      "hash": "3a7c9a64e488668c",
+      "bytes": 112076,
+      "voiceKey": "female_historian",
+      "badge": "George Lusk’s Whitechapel Vigila…",
+      "updatedAt": "2026-11-30T00:04:27.273Z"
+    },
+    "root_xams_1_section_a_questions_3_s1": {
+      "hash": "ee72aec96af76c1a",
+      "bytes": 82028,
+      "voiceKey": "female_historian",
+      "badge": "Living Archive · Primary Record",
+      "updatedAt": "2026-11-30T00:04:27.648Z"
+    }
+  }
+}

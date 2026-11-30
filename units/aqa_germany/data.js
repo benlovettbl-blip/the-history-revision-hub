@@ -732,7 +732,9 @@ window.UNIT_DATA = {
           },
           "quote": "We have fought for our place in the sun and won it. Our future lies upon the water. Every new German warship is a pledge of peace and a shield for German trade across the globe.",
           "text": "We have fought for our place in the sun and won it. Our future lies upon the water. Every new German warship is a pledge of peace and a shield for German trade across the globe.",
-          "content": "We have fought for our place in the sun and won it. Our future lies upon the water. Every new German warship is a pledge of peace and a shield for German trade across the globe."
+          "content": "We have fought for our place in the sun and won it. Our future lies upon the water. Every new German warship is a pledge of peace and a shield for German trade across the globe.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_1_sA.mp3",
+          "studio_voice_label": "Kaiser Wilhelm II on His \"Place…"
         },
         {
           "id": "aqa_germany_l1_source_b",
@@ -775,7 +777,9 @@ window.UNIT_DATA = {
           },
           "quote": "Millions of German workers pay indirect taxes on their bread, coffee, and salt so that battleships can be launched and Prussian generals can parade. Give the people real parliamentary government, not higher food prices.",
           "text": "Millions of German workers pay indirect taxes on their bread, coffee, and salt so that battleships can be launched and Prussian generals can parade. Give the people real parliamentary government, not higher food prices.",
-          "content": "Millions of German workers pay indirect taxes on their bread, coffee, and salt so that battleships can be launched and Prussian generals can parade. Give the people real parliamentary government, not higher food prices."
+          "content": "Millions of German workers pay indirect taxes on their bread, coffee, and salt so that battleships can be launched and Prussian generals can parade. Give the people real parliamentary government, not higher food prices.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_1_sC.mp3",
+          "studio_voice_label": "August Bebel Addresses the Reich…"
         },
         {
           "id": "aqa_germany_l1_source_d",
@@ -818,7 +822,9 @@ window.UNIT_DATA = {
           },
           "quote": "When a young Prussian lieutenant insulted townspeople in Alsace and arrested citizens without a warrant, the Reichstag voted overwhelmingly to condemn the Chancellor—yet the Kaiser praised the army and nothing changed.",
           "text": "When a young Prussian lieutenant insulted townspeople in Alsace and arrested citizens without a warrant, the Reichstag voted overwhelmingly to condemn the Chancellor—yet the Kaiser praised the army and nothing changed.",
-          "content": "When a young Prussian lieutenant insulted townspeople in Alsace and arrested citizens without a warrant, the Reichstag voted overwhelmingly to condemn the Chancellor—yet the Kaiser praised the army and nothing changed."
+          "content": "When a young Prussian lieutenant insulted townspeople in Alsace and arrested citizens without a warrant, the Reichstag voted overwhelmingly to condemn the Chancellor—yet the Kaiser praised the army and nothing changed.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_1_sE.mp3",
+          "studio_voice_label": "A Berliner Recalls the 1913 Zabe…"
         }
       ],
       "vocab": [
@@ -1622,18 +1628,31 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Kaiser Wilhelm II & the Imperial C",
+            "heading": "Kaiser Wilhelm & Imperial Rule",
             "date": "1888–1890",
             "img": "/images/aqa_germany/l01_b1_wilhelm_ii_tangier_1905.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1890 Dismissal of Bismarck • Personal Rule",
             "html": "<strong>Kaiser Wilhelm II</strong>’s impulsive <strong>character</strong> shaped <strong>personal rule</strong> through the <strong>imperial constitution</strong>, controlling the <strong>Chancellor</strong> and <strong>Bundesrat</strong> above the <strong>Reichstag</strong>.",
             "spoken": "Kaiser Wilhelm II & the Imperial Constitution. Kaiser Wilhelm II ’s impulsive character shaped personal rule through the imperial constitution , controlling the Chancellor and Bundesrat above the Reichstag .",
-            "question": "How did the imperial constitution support Kaiser Wilhelm II’s personal rule?"
+            "question": "How did the imperial constitution support Kaiser Wilhelm II’s personal rule?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Kaiser & Elites",
+              "leftRole": "Personal Rule",
+              "leftNeed": "Controls Chancellor",
+              "leftGive": "Commands Bundesrat",
+              "rightTitle": "Elected Reichstag",
+              "rightRole": "Men Aged 25+ Vote",
+              "rightNeed": "Votes annual budget",
+              "rightGive": "Cannot sack Kaiser",
+              "centerLabel": "POWER",
+              "bottomNote": "1890: Wilhelm II sacks Bismarck to rule through allies"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Rapid Industrialisation & Social T",
+            "heading": "Rapid Industry & Social Change",
             "date": "1890–1914",
             "img": "/images/aqa_germany/l01_b2_krupp_steelworks_essen_1900.jpg",
             "mode": "contain",
@@ -1644,25 +1663,63 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 3",
-            "heading": "Growth of Parliamentary Government",
+            "heading": "Parliamentary Growth & the SPD",
             "date": "1890–1912",
             "img": "/images/aqa_germany/ki_august_bebel_spd.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "110 SPD Seats (1912) • 3.3m Union Members",
             "html": "Backed by trade unions, the <strong>Social Democratic Party (SPD)</strong> became the largest Reichstag party in 1912, pushing for genuine <strong>parliamentary government</strong>.",
             "spoken": "Growth of Parliamentary Government & the SPD. Backed by trade unions, the Social Democratic Party (SPD) became the largest Reichstag party in 1912, pushing for genuine parliamentary government .",
-            "question": "Why did the growth of the SPD alarm Kaiser Wilhelm II by 1912?"
+            "question": "Why did the growth of the SPD alarm Kaiser Wilhelm II by 1912?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 78,
+              "statText": "110",
+              "gaugeLabel": "SPD SEATS",
+              "ringColor": "#dc2626",
+              "fromTitle": "3.3M UNION WORKERS",
+              "fromSub": "Crowded cities demand reform",
+              "toTitle": "LARGEST PARTY (1912)",
+              "toSub": "110 SPD MPs push democracy"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Prussian Militarism & Weltpolitik",
             "date": "1890–1911",
             "img": "/images/aqa_germany/l01_b4_sms_nassau_dreadnought.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1897 Weltpolitik • \"Place in the Sun\"",
             "html": "<strong>Prussian militarism</strong> glorified army officers, while <strong>Weltpolitik</strong> pursued overseas colonies to build national prestige and undercut the SPD.",
             "spoken": "Prussian Militarism & Weltpolitik. Prussian militarism glorified army officers, while Weltpolitik pursued overseas colonies to build national prestige and undercut the SPD.",
-            "question": "Why did Wilhelm II embrace Prussian militarism and Weltpolitik?"
+            "question": "Why did Wilhelm II embrace Prussian militarism and Weltpolitik?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1897 • MILITARISM & WELTPOLITIK",
+              "steps": [
+                {
+                  "label": "Prussian Army",
+                  "sub1": "Officers prized",
+                  "sub2": "obedience & rank",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Weltpolitik",
+                  "sub1": "Overseas empire",
+                  "sub2": "Place in the Sun",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Rivalries Grow",
+                  "sub1": "Rallies patriots",
+                  "sub2": "undercuts SPD",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
@@ -1680,11 +1737,36 @@ window.UNIT_DATA = {
             "heading": "KT 1.1 Exam Link",
             "date": "AQA 8145/1A/B • KT 1.1",
             "img": "/images/aqa_germany/l01_banner_imperial_reichstag_1900.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q4 (4m) + Q5 (8m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>Kaiser Wilhelm II & the Imperial Constitution</strong> through to <strong>Tirpitz & the Navy Laws</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.1. Connect Kaiser Wilhelm II & the Imperial Constitution through to Tirpitz & the Navy Laws with precise dates and causal links."
+            "spoken": "Exam Link for KT 1.1. Connect Kaiser Wilhelm II & the Imperial Constitution through to Tirpitz & the Navy Laws with precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "AUTOCRACY & EMPIRE",
+              "leftItems": [
+                {
+                  "title": "Kaiser & Bundesrat",
+                  "sub": "Personal rule from 1890"
+                },
+                {
+                  "title": "Five Navy Laws",
+                  "sub": "1898–1912 fleet & debt"
+                }
+              ],
+              "rightHeader": "PRESSURE BELOW",
+              "rightItems": [
+                {
+                  "title": "Industrial Boom",
+                  "sub": "Steel & chemical giant"
+                },
+                {
+                  "title": "SPD Surge (1912)",
+                  "sub": "110 seats & tax clashes"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1890–1914, Five Navy Laws between 1898 and 1912 built a massive High Seas Fleet that triggered an Anglo-German naval race, pushed national debt to 5 billion marks, and forced taxes onto rich elites.",
@@ -1701,23 +1783,14 @@ window.UNIT_DATA = {
           {
             "term": "Bundesrat",
             "def": "The upper house of regional state representatives dominated by conservative Prussia, holding veto power over new laws."
-          },
-          {
-            "term": "Industrialisation",
-            "def": "The rapid expansion of coal mining, steelworks, chemical plants, and factories that turned Germany into an economic giant by 1914."
-          },
-          {
-            "term": "Social Democratic Party",
-            "def": "Germany’s main socialist party (SPD), backed by trade unions, campaigning for workers’ rights and parliamentary democracy."
-          },
-          {
-            "term": "Prussian militarism",
-            "def": "The cultural and political dominance of aristocratic Prussian army officers who prized obedience, discipline, and military prestige."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_01_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_01_visual_story.html",
+        "num": "01",
+        "ktBadge": "Key Topic 1.1 • Lesson 1",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "What posed the biggest threat to Kaiser Wilhelm II’s personal rule between 1890 and 1914?",
@@ -2103,7 +2176,9 @@ window.UNIT_DATA = {
           },
           "quote": "We stood three hours in freezing rain for two shrivelled turnips and a handful of grey flour. My children’s ribs show through their coats. Everyone in the queue whispers that the war must end before we all starve.",
           "text": "We stood three hours in freezing rain for two shrivelled turnips and a handful of grey flour. My children’s ribs show through their coats. Everyone in the queue whispers that the war must end before we all starve.",
-          "content": "We stood three hours in freezing rain for two shrivelled turnips and a handful of grey flour. My children’s ribs show through their coats. Everyone in the queue whispers that the war must end before we all starve."
+          "content": "We stood three hours in freezing rain for two shrivelled turnips and a handful of grey flour. My children’s ribs show through their coats. Everyone in the queue whispers that the war must end before we all starve.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_2_sB.mp3",
+          "studio_voice_label": "A Berlin Mother’s Diary During t…"
         },
         {
           "id": "aqa_germany_l2_source_c",
@@ -2146,7 +2221,9 @@ window.UNIT_DATA = {
           },
           "quote": "Gentlemen and Ladies! This is the first time a woman is allowed to speak to the German people as a free and equal citizen in parliament. Women did not receive the vote as a gift; we earned it through our work and sacrifice.",
           "text": "Gentlemen and Ladies! This is the first time a woman is allowed to speak to the German people as a free and equal citizen in parliament. Women did not receive the vote as a gift; we earned it through our work and sacrifice.",
-          "content": "Gentlemen and Ladies! This is the first time a woman is allowed to speak to the German people as a free and equal citizen in parliament. Women did not receive the vote as a gift; we earned it through our work and sacrifice."
+          "content": "Gentlemen and Ladies! This is the first time a woman is allowed to speak to the German people as a free and equal citizen in parliament. Women did not receive the vote as a gift; we earned it through our work and sacrifice.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_2_sD.mp3",
+          "studio_voice_label": "Marie Juchacz’s Historic Speech…"
         },
         {
           "id": "aqa_germany_l2_source_e",
@@ -3151,18 +3228,45 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "War Weariness, Blockade & Economic",
+            "heading": "War Weariness, Blockade & Hunger",
             "date": "1914–1918",
             "img": "/images/aqa_germany/l02_b1_german_trench_western_front.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "2m Soldiers Dead • 400,000+ Blockade Deaths",
             "html": "The <strong>First World War</strong> brought deep <strong>war weariness</strong> and severe <strong>economic problems</strong> as the <strong>British naval blockade</strong> caused mass hunger.",
             "spoken": "War Weariness, Blockade & Economic Collapse. The First World War brought deep war weariness and severe economic problems as the British naval blockade caused mass hunger.",
-            "question": "How did the First World War and British naval blockade devastate Germany?"
+            "question": "How did the First World War and British naval blockade devastate Germany?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1914–18 • BLOCKADE & HOME COLLAPSE",
+              "steps": [
+                {
+                  "label": "Naval Blockade",
+                  "sub1": "Britain cuts off",
+                  "sub2": "food & supplies",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Mass Hunger",
+                  "sub1": "400,000+ die of",
+                  "sub2": "starvation & flu",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "War Weariness",
+                  "sub1": "2m troops dead",
+                  "sub2": "strikes erupt",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "The 1918 Kiel Mutiny & German Revo",
+            "heading": "1918 Kiel Mutiny & Revolution",
             "date": "October–November 1918",
             "img": "/images/aqa_germany/l02_b2_kiel_mutiny_1918.jpg",
             "mode": "contain",
@@ -3173,7 +3277,7 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 3",
-            "heading": "Abdication of Kaiser Wilhelm II &",
+            "heading": "Kaiser’s Abdication (Nov 1918)",
             "date": "9 November 1918",
             "img": "/images/aqa_germany/l02_b3_wilhelm_ii_eijsden_exile_1918.jpg",
             "mode": "contain",
@@ -3184,36 +3288,85 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 4",
-            "heading": "The Armistice & the \"Stab in the B",
+            "heading": "Armistice & ‘Stab in the Back’",
             "date": "11 November 1918",
             "img": "/images/aqa_germany/l02_src_e_dolchstoss_postcard_1919.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "11 Nov 1918 • \"November Criminals\" Slur",
             "html": "Civilians signed the <strong>November 1918 armistice</strong>, allowing defeated generals to spread the <strong>\"stab in the back\" myth (Dolchstoss)</strong> against democracy.",
             "spoken": "The Armistice & the \"Stab in the Back\" Myth. Civilians signed the November 1918 armistice , allowing defeated generals to spread the \"stab in the back\" myth (Dolchstoss) against democracy.",
-            "question": "Why did the November 1918 armistice fuel the \"stab in the back\" myth?"
+            "question": "Why did the November 1918 armistice fuel the \"stab in the back\" myth?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Civilian Leaders",
+              "leftRole": "Nov 1918 Armistice",
+              "leftNeed": "Halt front slaughter",
+              "leftGive": "Sign 11 Nov truce",
+              "rightTitle": "Defeated Generals",
+              "rightRole": "Army High Command",
+              "rightNeed": "Shift war blame",
+              "rightGive": "Spread Dolchstoss",
+              "centerLabel": "MYTH",
+              "bottomNote": "11 Nov 1918: Democrats smeared as \"November Criminals\""
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Creation of the Weimar Republic",
             "date": "January–February 1919",
             "img": "/images/aqa_germany/l02_b5_weimar_assembly_1919.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "83% Turnout • Women Vote First Time (Jan 1919)",
             "html": "After securing army support, Ebert held January 1919 elections—including women—leading to the <strong>creation of the Weimar Republic</strong>.",
             "spoken": "Creation of the Weimar Republic. After securing army support, Ebert held January 1919 elections—including women—leading to the creation of the Weimar Republic .",
-            "question": "How was the Weimar Republic created amidst the chaos of early 1919?"
+            "question": "How was the Weimar Republic created amidst the chaos of early 1919?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 83,
+              "statText": "83%",
+              "gaugeLabel": "TURNOUT",
+              "ringColor": "#7c3aed",
+              "fromTitle": "EBERT SECURES ORDER",
+              "fromSub": "Pact with army halts chaos",
+              "toTitle": "JAN 1919 ELECTIONS",
+              "toSub": "Women vote; Weimar Republic born"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.2 Exam Link",
             "date": "AQA 8145/1A/B • KT 1.2",
             "img": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q1–Q3 Interps + Q4 (4m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>War Weariness, Blockade & Economic Collapse</strong> through to <strong>Creation of the Weimar Republic</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.2. Connect War Weariness, Blockade & Economic Collapse through to Creation of the Weimar Republic with precise dates and causal links."
+            "spoken": "Exam Link for KT 1.2. Connect War Weariness, Blockade & Economic Collapse through to Creation of the Weimar Republic with precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1918 COLLAPSE",
+              "leftItems": [
+                {
+                  "title": "Blockade & Hunger",
+                  "sub": "400,000+ civilian deaths"
+                },
+                {
+                  "title": "Kiel & Abdication",
+                  "sub": "9 Nov 1918 monarchy ends"
+                }
+              ],
+              "rightHeader": "1919 REPUBLIC",
+              "rightItems": [
+                {
+                  "title": "11 Nov Armistice",
+                  "sub": "Dolchstoss myth begins"
+                },
+                {
+                  "title": "Jan 1919 Vote",
+                  "sub": "83% turnout creates rule"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1914–1919, Friedrich Ebert struck the Ebert-Groener Pact for army backing, held democratic January 1919 elections with women voting for the first time, and opened the National Assembly safely in Weimar.",
@@ -3230,23 +3383,14 @@ window.UNIT_DATA = {
           {
             "term": "Kiel Mutiny",
             "def": "The late October 1918 revolt of German sailors who refused suicidal orders to attack Britain, sparking the German Revolution."
-          },
-          {
-            "term": "Abdication",
-            "def": "The formal surrender of a monarch’s throne, forced upon Kaiser Wilhelm II on 9 November 1918."
-          },
-          {
-            "term": "Armistice",
-            "def": "The ceasefire agreement signed on 11 November 1918 that halted fighting in the First World War."
-          },
-          {
-            "term": "Dolchstoss",
-            "def": "The false \"stab in the back\" myth claiming civilians—not the defeated army—betrayed Germany in November 1918."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_02_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_02_visual_story.html",
+        "num": "02",
+        "ktBadge": "Key Topic 1.2 • Lesson 2",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "Which legacy of November 1918 crippled the newborn Weimar Republic most severely?",
@@ -3594,7 +3738,9 @@ window.UNIT_DATA = {
           },
           "quote": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights.",
           "text": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights.",
-          "content": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights."
+          "content": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_3_sB.mp3",
+          "studio_voice_label": "Article 48 of the Weimar Constit…"
         },
         {
           "id": "aqa_germany_l3_source_c",
@@ -3659,7 +3805,9 @@ window.UNIT_DATA = {
           },
           "quote": "You may pronounce us guilty a thousand times over, yet the goddess of the eternal court of history will smile and tear to tatters the prosecutor’s brief and this court’s verdict, for she acquits us.",
           "text": "You may pronounce us guilty a thousand times over, yet the goddess of the eternal court of history will smile and tear to tatters the prosecutor’s brief and this court’s verdict, for she acquits us.",
-          "content": "You may pronounce us guilty a thousand times over, yet the goddess of the eternal court of history will smile and tear to tatters the prosecutor’s brief and this court’s verdict, for she acquits us."
+          "content": "You may pronounce us guilty a thousand times over, yet the goddess of the eternal court of history will smile and tear to tatters the prosecutor’s brief and this court’s verdict, for she acquits us.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_3_sE.mp3",
+          "studio_voice_label": "Hitler Addresses the Munich Trea…"
         }
       ],
       "vocab": [
@@ -4452,40 +4600,89 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Weimar Constitution: Strengths & W",
+            "heading": "Weimar Constitution & Article 48",
             "date": "August 1919",
             "img": "/images/aqa_germany/l03_b1_weimar_constitution_1919.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Age 20+ Vote • 9 Coalitions (1919–1923)",
             "html": "The <strong>Weimar Constitution</strong> balanced a <strong>President and Chancellor</strong> with civil rights, yet <strong>proportional representation</strong> and <strong>Article 48</strong> created instability.",
             "spoken": "Weimar Constitution: Strengths & Weaknesses. The Weimar Constitution balanced a President and Chancellor with civil rights, yet proportional representation and Article 48 created instability.",
-            "question": "What were the main strengths and weaknesses of the Weimar Constitution?"
+            "question": "What were the main strengths and weaknesses of the Weimar Constitution?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "DEMOCRATIC RIGHTS",
+              "leftItems": [
+                {
+                  "title": "Equal Votes (20+)",
+                  "sub": "Men & women elect MPs"
+                },
+                {
+                  "title": "Civil Liberties",
+                  "sub": "Balanced President & law"
+                }
+              ],
+              "rightHeader": "✗ STRUCTURAL FLAWS",
+              "rightItems": [
+                {
+                  "title": "Proportional Rep.",
+                  "sub": "9 coalitions (1919–23)"
+                },
+                {
+                  "title": "Article 48 Decrees",
+                  "sub": "Emergency rule bypass"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Impact of the Treaty of Versailles",
+            "heading": "Impact of the Versailles Treaty",
             "date": "June 1919",
             "img": "/images/aqa_germany/l03_b2_versailles_signing_1919.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "13% Land Lost • 100,000 Army • £6.6bn Reparations",
             "html": "The <strong>Treaty of Versailles (1919)</strong> imposed harsh <strong>territorial</strong>, <strong>military</strong>, <strong>war guilt</strong>, and <strong>reparations terms</strong>, outraging Germans.",
             "spoken": "Impact of the Treaty of Versailles (1919). The Treaty of Versailles (1919) imposed harsh territorial , military , war guilt , and reparations terms , outraging Germans.",
-            "question": "Why did the terms of the Treaty of Versailles outrage Germans in 1919?"
+            "question": "Why did the terms of the Treaty of Versailles outrage Germans in 1919?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 87,
+              "statText": "£6.6bn",
+              "gaugeLabel": "DEBT BILL",
+              "ringColor": "#dc2626",
+              "fromTitle": "LAND & ARMY LOSSES",
+              "fromSub": "13% land lost; 100,000 army cap",
+              "toTitle": "WAR GUILT & OUTRAGE",
+              "toSub": "Article 231 & £6.6bn reparations"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Spartacist Uprising (1919) & Kapp",
+            "heading": "Spartacist Revolt & Kapp Putsch",
             "date": "1919–1920",
             "img": "/images/aqa_germany/l03_b3_spartacist_barricades_1919.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Jan 1919 Spartacists • Mar 1920 Kapp Putsch",
             "html": "Violent <strong>political uprisings</strong> struck from left and right: the communist <strong>Spartacist Uprising (1919)</strong> and the nationalist <strong>Kapp Putsch (1920)</strong>.",
             "spoken": "Spartacist Uprising (1919) & Kapp Putsch (1920). Violent political uprisings struck from left and right: the communist Spartacist Uprising (1919) and the nationalist Kapp Putsch (1920) .",
-            "question": "How did the Spartacist Uprising and Kapp Putsch threaten the republic?"
+            "question": "How did the Spartacist Uprising and Kapp Putsch threaten the republic?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Spartacist Left",
+              "leftRole": "Jan 1919 Berlin",
+              "leftNeed": "Communist revolt",
+              "leftGive": "Crushed by Freikorps",
+              "rightTitle": "Kapp Putsch Right",
+              "rightRole": "Mar 1920 Berlin",
+              "rightNeed": "Nationalist coup",
+              "rightGive": "Stopped by strike",
+              "centerLabel": "CLASH",
+              "bottomNote": "Army refused to fire on Kapp; Berlin workers saved Weimar"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Occupation of the Ruhr & Hyperinfl",
+            "heading": "1923 Ruhr Crisis & Hyperinflation",
             "date": "January–November 1923",
             "img": "/images/aqa_germany/l03_b4_hyperinflation_children_1923.jpg",
             "mode": "contain",
@@ -4496,7 +4693,7 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 5",
-            "heading": "Adolf Hitler & the Munich Putsch (",
+            "heading": "Hitler & the Munich Putsch (1923)",
             "date": "8–9 November 1923",
             "img": "/images/aqa_germany/l03_b5_munich_putsch_marienplatz_1923.jpg",
             "mode": "contain",
@@ -4510,11 +4707,38 @@ window.UNIT_DATA = {
             "heading": "KT 1.3 Exam Link",
             "date": "AQA 8145/1A/B • KT 1.3",
             "img": "/images/aqa_germany/l03_banner_ruhr_occupation_dortmund_1923.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q4 (4m) + Q5 (8m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>Weimar Constitution: Strengths & Weaknesses</strong> through to <strong>Adolf Hitler & the Munich Putsch (1923)</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.3. Connect Weimar Constitution: Strengths & Weaknesses through to Adolf Hitler & the Munich Putsch (1923) with precise dates and causal links."
+            "spoken": "Exam Link for KT 1.3. Connect Weimar Constitution: Strengths & Weaknesses through to Adolf Hitler & the Munich Putsch (1923) with precise dates and causal links.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1919–23 • WEIMAR CRISIS CHAIN",
+              "steps": [
+                {
+                  "label": "1919 Treaty",
+                  "sub1": "£6.6bn debt &",
+                  "sub2": "PR / Art. 48",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1923 Ruhr Hit",
+                  "sub1": "Money printing",
+                  "sub2": "200bn mark loaf",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Munich Putsch",
+                  "sub1": "Nov 1923 fails",
+                  "sub2": "legal vote shift",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1919–1923, Bavarian police crushed the November 1923 Munich Putsch after leaders von Kahr and Lossow withdrew backing, yet Hitler’s treason trial gave him nationwide fame and nine months in Landsberg to write Mein Kampf.",
@@ -4531,23 +4755,14 @@ window.UNIT_DATA = {
           {
             "term": "Treaty of Versailles",
             "def": "The harsh 1919 peace treaty imposing territorial losses, military limits, war guilt, and reparations on Germany."
-          },
-          {
-            "term": "Reparations",
-            "def": "Compensation payments fixed at £6.6 billion in 1921 that Germany was forced to pay the Allies for First World War damage."
-          },
-          {
-            "term": "Spartacist Uprising",
-            "def": "The failed January 1919 communist revolt in Berlin led by Rosa Luxemburg and Karl Liebknecht."
-          },
-          {
-            "term": "Freikorps",
-            "def": "Heavily armed right-wing volunteer units of former soldiers who crushed left-wing revolts and later backed the Kapp Putsch."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_03_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_03_visual_story.html",
+        "num": "03",
+        "ktBadge": "Key Topic 1.3 • Lesson 3",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "Which crisis of 1919–1923 left the deepest permanent scar on the Weimar Republic?",
@@ -4911,7 +5126,9 @@ window.UNIT_DATA = {
           },
           "quote": "The German economy is doing well only on the surface. Germany is in fact dancing on a volcano. If the short-term American credits are called in, a large section of our economy would collapse.",
           "text": "The German economy is doing well only on the surface. Germany is in fact dancing on a volcano. If the short-term American credits are called in, a large section of our economy would collapse.",
-          "content": "The German economy is doing well only on the surface. Germany is in fact dancing on a volcano. If the short-term American credits are called in, a large section of our economy would collapse."
+          "content": "The German economy is doing well only on the surface. Germany is in fact dancing on a volcano. If the short-term American credits are called in, a large section of our economy would collapse.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_4_sA.mp3",
+          "studio_voice_label": "Gustav Stresemann Warns of \"Danc…"
         },
         {
           "id": "aqa_germany_l4_source_b",
@@ -4954,7 +5171,9 @@ window.UNIT_DATA = {
           },
           "quote": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside.",
           "text": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside.",
-          "content": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside."
+          "content": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_4_sC.mp3",
+          "studio_voice_label": "A Conservative Critic Attacks Be…"
         },
         {
           "id": "aqa_germany_l4_source_d",
@@ -5984,26 +6203,66 @@ window.UNIT_DATA = {
             "heading": "Gustav Stresemann & the Rentenmark",
             "date": "Autumn 1923",
             "img": "/images/aqa_germany/l04_b1_rentenmark_1923.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Nov 1923 Rentenmark • Inflation Halted",
             "html": "<strong>Economic recovery</strong> began under <strong>Gustav Stresemann</strong>, who ended Ruhr strikes and launched the <strong>Rentenmark</strong> in November 1923.",
             "spoken": "Gustav Stresemann & the Rentenmark. Economic recovery began under Gustav Stresemann , who ended Ruhr strikes and launched the Rentenmark in November 1923.",
-            "question": "How did Gustav Stresemann end hyperinflation in late 1923?"
+            "question": "How did Gustav Stresemann end hyperinflation in late 1923?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "AUTUMN 1923 • STRESEMANN STABILISES",
+              "steps": [
+                {
+                  "label": "Ends Strikes",
+                  "sub1": "Calls off Ruhr",
+                  "sub2": "passive strike",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Rentenmark",
+                  "sub1": "Nov 1923 new",
+                  "sub2": "backed currency",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Prices Steady",
+                  "sub1": "Hyperinflation",
+                  "sub2": "halted fast",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "The Dawes Plan (1924) & Young Plan",
+            "heading": "Dawes (1924) & Young (1929) Plans",
             "date": "1924 & 1929",
             "img": "/images/aqa_germany/l04_b2_dawes_bond_1924.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "800m Marks Loan (1924) • Reparations Cut to £2bn (1929)",
             "html": "The <strong>Dawes Plan (1924)</strong> brought US loans and Ruhr exit, and the <strong>Young Plan (1929)</strong> slashed reparations—yet left Germany dependent on US credit.",
             "spoken": "The Dawes Plan (1924) & Young Plan (1929). The Dawes Plan (1924) brought US loans and Ruhr exit, and the Young Plan (1929) slashed reparations—yet left Germany dependent on US credit.",
-            "question": "Why were the Dawes and Young Plans both a triumph and a risk?"
+            "question": "Why were the Dawes and Young Plans both a triumph and a risk?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Dawes Plan (1924)",
+              "leftRole": "US Credit Rescue",
+              "leftNeed": "800m mark US loan",
+              "leftGive": "French leave Ruhr",
+              "rightTitle": "Young Plan (1929)",
+              "rightRole": "Debt Reduction",
+              "rightNeed": "Bill cut to £2bn",
+              "rightGive": "59 years to pay",
+              "centerLabel": "LOANS",
+              "bottomNote": "Recovery relied dangerously on short-term American loans"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "International Rehabilitation: Loca",
+            "heading": "Locarno Pact & League of Nations",
             "date": "1925–1928",
             "img": "/images/aqa_germany/l04_b3_stresemann_geneva_1926.jpg",
             "mode": "contain",
@@ -6014,7 +6273,7 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 4",
-            "heading": "Weimar Culture: Bauhaus, Cinema &",
+            "heading": "Bauhaus, Cinema & Cabaret Culture",
             "date": "1924–1929",
             "img": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
             "mode": "contain",
@@ -6025,25 +6284,61 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 5",
-            "heading": "Traditionalist Opposition & Hidden",
+            "heading": "Right-Wing Anger & Hidden Cracks",
             "date": "1925–1929",
             "img": "/images/aqa_germany/l04_src_e_anti_young_plan_poster_1929.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "2.6% Nazi Vote (1928) • Farm Slump & Hindenburg",
             "html": "Despite stability, fierce <strong>traditionalist opposition</strong> attacked modern culture, farmers faced falling prices, and Stresemann warned of \"dancing on a volcano\".",
             "spoken": "Traditionalist Opposition & Hidden Cracks. Despite stability, fierce traditionalist opposition attacked modern culture, farmers faced falling prices, and Stresemann warned of \"dancing on a volcano\".",
-            "question": "Why did traditionalist opposition and economic cracks threaten Weimar by 1929?"
+            "question": "Why did traditionalist opposition and economic cracks threaten Weimar by 1929?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SURFACE STABILITY",
+              "leftItems": [
+                {
+                  "title": "2.6% Nazi Vote",
+                  "sub": "Fringe party in 1928"
+                },
+                {
+                  "title": "Global Respect",
+                  "sub": "Locarno & League seat"
+                }
+              ],
+              "rightHeader": "✗ HIDDEN CRACKS",
+              "rightItems": [
+                {
+                  "title": "Culture Backlash",
+                  "sub": "Right hated modern art"
+                },
+                {
+                  "title": "US Loan Volcano",
+                  "sub": "Farm slump & US debt"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.4 Exam Link",
             "date": "AQA 8145/1A/B • KT 1.4",
             "img": "/images/aqa_germany/l04_banner_locarno_treaties_1925.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q1–Q3 Interps + Q4 (4m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>Gustav Stresemann & the Rentenmark</strong> through to <strong>Traditionalist Opposition & Hidden Cracks</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.4. Connect Gustav Stresemann & the Rentenmark through to Traditionalist Opposition & Hidden Cracks with precise dates and causal links."
+            "spoken": "Exam Link for KT 1.4. Connect Gustav Stresemann & the Rentenmark through to Traditionalist Opposition & Hidden Cracks with precise dates and causal links.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 26,
+              "statText": "2.6%",
+              "gaugeLabel": "1928 NAZI",
+              "ringColor": "#0284c7",
+              "fromTitle": "1923–28 STRESEMANN ERA",
+              "fromSub": "Rentenmark, Dawes & Locarno",
+              "toTitle": "DANCING ON A VOLCANO",
+              "toSub": "Dependent on recallable US loans"
+            }
           }
         ],
         "takeaway": "Across 1924–1929, Rural conservatives, churches, and nationalists mounted fierce traditionalist opposition against Berlin cabaret and Bauhaus modernism, while falling farm prices, weak coalitions, and Hindenburg’s 1925 election exposed deep cracks.",
@@ -6060,23 +6355,14 @@ window.UNIT_DATA = {
           {
             "term": "Young Plan",
             "def": "The 1929 agreement reducing total German reparations from £6.6 billion to £2 billion with payments spread to 1988."
-          },
-          {
-            "term": "Locarno Pact",
-            "def": "The 1925 treaty in which Germany freely accepted its western borders with France and Belgium, improving European relations."
-          },
-          {
-            "term": "League of Nations",
-            "def": "The international peacekeeping organisation which Germany joined with a permanent Council seat in September 1926."
-          },
-          {
-            "term": "Kellogg-Briand Pact",
-            "def": "The 1928 international agreement signed by Germany and sixty-one other nations promising not to use war to settle disputes."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_04_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_04_visual_story.html",
+        "num": "04",
+        "ktBadge": "Key Topic 1.4 • Lesson 4",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "Which verdict best describes the Weimar Republic during the Stresemann years (1924–1929)?",
@@ -6478,7 +6764,9 @@ window.UNIT_DATA = {
           },
           "quote": "Along the canals and railway arches of Berlin, whole families huddle inside cardboard shacks built from packing crates. Respectable clerks in frayed collars queue silently beside factory hands for a single ladle of watery pea soup.",
           "text": "Along the canals and railway arches of Berlin, whole families huddle inside cardboard shacks built from packing crates. Respectable clerks in frayed collars queue silently beside factory hands for a single ladle of watery pea soup.",
-          "content": "Along the canals and railway arches of Berlin, whole families huddle inside cardboard shacks built from packing crates. Respectable clerks in frayed collars queue silently beside factory hands for a single ladle of watery pea soup."
+          "content": "Along the canals and railway arches of Berlin, whole families huddle inside cardboard shacks built from packing crates. Respectable clerks in frayed collars queue silently beside factory hands for a single ladle of watery pea soup.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_5_sA.mp3",
+          "studio_voice_label": "A British Journalist Describes B…"
         },
         {
           "id": "aqa_germany_l5_source_b",
@@ -6521,7 +6809,9 @@ window.UNIT_DATA = {
           },
           "quote": "1930: 98 Reichstag laws passed, 5 Presidential decrees (Reichstag sat 94 days). 1931: 34 Reichstag laws passed, 44 Presidential decrees (42 days). 1932: 5 Reichstag laws passed, 66 Presidential decrees (13 days).",
           "text": "1930: 98 Reichstag laws passed, 5 Presidential decrees (Reichstag sat 94 days). 1931: 34 Reichstag laws passed, 44 Presidential decrees (42 days). 1932: 5 Reichstag laws passed, 66 Presidential decrees (13 days).",
-          "content": "1930: 98 Reichstag laws passed, 5 Presidential decrees (Reichstag sat 94 days). 1931: 34 Reichstag laws passed, 44 Presidential decrees (42 days). 1932: 5 Reichstag laws passed, 66 Presidential decrees (13 days)."
+          "content": "1930: 98 Reichstag laws passed, 5 Presidential decrees (Reichstag sat 94 days). 1931: 34 Reichstag laws passed, 44 Presidential decrees (42 days). 1932: 5 Reichstag laws passed, 66 Presidential decrees (13 days).",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_5_sC.mp3",
+          "studio_voice_label": "Reichstag Laws vs Article 48 Pre…"
         },
         {
           "id": "aqa_germany_l5_source_d",
@@ -6564,7 +6854,9 @@ window.UNIT_DATA = {
           },
           "quote": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread.",
           "text": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread.",
-          "content": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread."
+          "content": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_5_sE.mp3",
+          "studio_voice_label": "An Unemployed Ruhr Miner Critici…"
         }
       ],
       "vocab": [
@@ -7357,18 +7649,45 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "The Wall Street Crash & US Loan Re",
+            "heading": "Wall Street Crash & Recalled Loans",
             "date": "October 1929",
             "img": "/images/aqa_germany/l05_b1_wall_street_crash_1929.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Oct 1929 Crash • 90-Day US Loans Recalled",
             "html": "The October 1929 <strong>Wall Street Crash</strong> sparked the <strong>Great Depression</strong> as frantic <strong>US loan recalls</strong> drained money from German industry.",
             "spoken": "The Wall Street Crash & US Loan Recalls. The October 1929 Wall Street Crash sparked the Great Depression as frantic US loan recalls drained money from German industry.",
-            "question": "Why did the October 1929 Wall Street Crash hit Germany harder than most nations?"
+            "question": "Why did the October 1929 Wall Street Crash hit Germany harder than most nations?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "OCT 1929 • CRASH HITS GERMANY",
+              "steps": [
+                {
+                  "label": "US Crash",
+                  "sub1": "Wall St plunges",
+                  "sub2": "in Oct 1929",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Loans Recalled",
+                  "sub1": "US banks demand",
+                  "sub2": "90-day cash back",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Industry Slump",
+                  "sub1": "German factories",
+                  "sub2": "& trade collapse",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Bank Failures, 6 Million Unemploye",
+            "heading": "Bank Collapse & 6m Unemployed",
             "date": "1930–1932",
             "img": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
             "mode": "contain",
@@ -7379,29 +7698,53 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 3",
-            "heading": "Collapse of Müller & Brüning’s \"Hu",
+            "heading": "Fall of Müller & Brüning’s Cuts",
             "date": "March 1930–May 1932",
             "img": "/images/aqa_germany/ki_heinrich_bruning.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Mar 1930 Coalition Split • 66 Decrees (1932)",
             "html": "<strong>Weimar governments</strong> failed under <strong>Müller</strong> (split over benefits) and <strong>Brüning</strong>, whose tax hikes and benefit cuts branded him the \"Hunger Chancellor\".",
             "spoken": "Collapse of Müller & Brüning’s \"Hunger\" Rule. Weimar governments failed under Müller (split over benefits) and Brüning , whose tax hikes and benefit cuts branded him the \"Hunger Chancellor\".",
-            "question": "Why did the governments of Müller and Brüning fail to solve the Depression?"
+            "question": "Why did the governments of Müller and Brüning fail to solve the Depression?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Müller Coalition",
+              "leftRole": "Resigns Mar 1930",
+              "leftNeed": "Jobless bill soars",
+              "leftGive": "Splits on benefits",
+              "rightTitle": "Heinrich Brüning",
+              "rightRole": "Hunger Chancellor",
+              "rightNeed": "Hikes taxes high",
+              "rightGive": "Slashes benefits",
+              "centerLabel": "SPLIT",
+              "bottomNote": "Austerity deepened misery and broke parliamentary rule"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Growing Reliance on Article 48 Dec",
+            "heading": "Rule by Article 48 Decrees",
             "date": "1930–1932",
             "img": "/images/aqa_germany/l05_b4_papen_schleicher_cabinet_1932.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "5 Decrees (1930) → 66 Decrees (1932)",
             "html": "Successive Chancellors—<strong>Brüning</strong>, <strong>Papen</strong>, and <strong>Schleicher</strong>—turned to heavy <strong>reliance on Article 48</strong>, reducing the Reichstag to just 13 days in 1932.",
             "spoken": "Growing Reliance on Article 48 Decrees. Successive Chancellors— Brüning , Papen , and Schleicher —turned to heavy reliance on Article 48 , reducing the Reichstag to just 13 days in 1932.",
-            "question": "How did reliance on Article 48 weaken democracy from 1930 to 1932?"
+            "question": "How did reliance on Article 48 weaken democracy from 1930 to 1932?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 88,
+              "statText": "66",
+              "gaugeLabel": "DECREES",
+              "ringColor": "#dc2626",
+              "fromTitle": "1930: 5 DECREES USED",
+              "fromSub": "Reichstag still debated laws",
+              "toTitle": "1932: 13 SITTING DAYS",
+              "toSub": "Brüning, Papen & Schleicher rule"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Political Polarisation & Rise of E",
+            "heading": "Polarisation & Extremist Surge",
             "date": "1930–1932",
             "img": "/images/aqa_germany/l05_src_b_unemployed_sa_kitchen_1932.jpg",
             "mode": "contain",
@@ -7415,11 +7758,36 @@ window.UNIT_DATA = {
             "heading": "KT 2.1 Exam Link",
             "date": "AQA 8145/1A/B • KT 2.1",
             "img": "/images/aqa_germany/l05_banner_berlin_bank_run_1931.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q4 (4m) + Q5 (8m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>The Wall Street Crash & US Loan Recalls</strong> through to <strong>Political Polarisation & Rise of Extremists</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.1. Connect The Wall Street Crash & US Loan Recalls through to Political Polarisation & Rise of Extremists with precise dates and causal links."
+            "spoken": "Exam Link for KT 2.1. Connect The Wall Street Crash & US Loan Recalls through to Political Polarisation & Rise of Extremists with precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ECONOMIC SLUMP",
+              "leftItems": [
+                {
+                  "title": "1929 Loan Recall",
+                  "sub": "US credit drained fast"
+                },
+                {
+                  "title": "6m Unemployed",
+                  "sub": "1931 banks fail & hunger"
+                }
+              ],
+              "rightHeader": "✗ WEIMAR COLLAPSE",
+              "rightItems": [
+                {
+                  "title": "Article 48 Rule",
+                  "sub": "66 decrees bypass MPs"
+                },
+                {
+                  "title": "230 Nazi Seats",
+                  "sub": "Voters flee moderates"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1929–1932, As moderate parties failed to stop 6 million unemployed and ruled through hated Article 48 cuts, desperate voters abandoned the centre for the Communist KPD or the Nazi Party’s bold promises.",
@@ -7436,23 +7804,14 @@ window.UNIT_DATA = {
           {
             "term": "US loan recalls",
             "def": "Demands by panicked American banks after October 1929 for German businesses and cities to repay Dawes loans immediately."
-          },
-          {
-            "term": "Bank failures",
-            "def": "The collapse of major German financial institutions such as the Danat Bank in July 1931, wiping out deposits and credit."
-          },
-          {
-            "term": "Mass unemployment",
-            "def": "Joblessness soaring to six million Germans by early 1932—roughly one in three workers—accompanied by severe poverty."
-          },
-          {
-            "term": "Hunger Chancellor",
-            "def": "The bitter public nickname for Chancellor Heinrich Brüning (1930–32) after he raised taxes and cut unemployment benefits."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_05_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_05_visual_story.html",
+        "num": "05",
+        "ktBadge": "Key Topic 2.1 • Lesson 5",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "What did the most damage to Weimar democracy between 1929 and 1932?",
@@ -7838,7 +8197,9 @@ window.UNIT_DATA = {
           },
           "quote": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts.",
           "text": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts.",
-          "content": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts."
+          "content": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_6_sB.mp3",
+          "studio_voice_label": "A North German Farmer Explains H…"
         },
         {
           "id": "aqa_germany_l6_source_c",
@@ -7881,7 +8242,9 @@ window.UNIT_DATA = {
           },
           "quote": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together.",
           "text": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together.",
-          "content": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together."
+          "content": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_6_sD.mp3",
+          "studio_voice_label": "A Communist Worker’s Leaflet Att…"
         },
         {
           "id": "aqa_germany_l6_source_e",
@@ -7902,7 +8265,9 @@ window.UNIT_DATA = {
           },
           "quote": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order.",
           "text": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order.",
-          "content": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order."
+          "content": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_6_sE.mp3",
+          "studio_voice_label": "A Berlin Shopkeeper Recalls Seei…"
         }
       ],
       "vocab": [
@@ -8885,18 +9250,45 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Appeal of Adolf Hitler & the 25-Po",
+            "heading": "Hitler’s Appeal & 25-Point Plan",
             "date": "1920–1932",
             "img": "/images/aqa_germany/l06_b1_25_point_programme_1920.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "25-Point Programme • 1932 \"Hitler Over Germany\"",
             "html": "The <strong>appeal of Adolf Hitler</strong> and the <strong>Nazi Party</strong> combined fiery speeches with the <strong>25-Point Programme</strong> promising jobs and tearing up Versailles.",
             "spoken": "Appeal of Adolf Hitler & the 25-Point Programme. The appeal of Adolf Hitler and the Nazi Party combined fiery speeches with the 25-Point Programme promising jobs and tearing up Versailles.",
-            "question": "What made Adolf Hitler and the 25-Point Programme appealing to angry voters?"
+            "question": "What made Adolf Hitler and the 25-Point Programme appealing to angry voters?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1920–32 • HITLER & NAZI PROMISES",
+              "steps": [
+                {
+                  "label": "25-Point Plan",
+                  "sub1": "Scrap Versailles",
+                  "sub2": "& promise work",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Fiery Oratory",
+                  "sub1": "Hitler projects",
+                  "sub2": "strong saviour",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1932 Air Tour",
+                  "sub1": "Flies 50 cities",
+                  "sub2": "across Germany",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Modern Propaganda Under Joseph Goe",
+            "heading": "Goebbels & Nazi Mass Propaganda",
             "date": "1929–1932",
             "img": "/images/aqa_germany/l06_b2_hitler_goebbels_lustgarten_1932.jpg",
             "mode": "contain",
@@ -8918,36 +9310,85 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 4",
-            "heading": "Why Different Social Groups Backed",
+            "heading": "Why Key Social Groups Voted Nazi",
             "date": "1930–1932",
             "img": "/images/aqa_germany/l06_src_c_nazi_election_poster_1932.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "37.3% Vote (July 1932) • Cross-Class Reach",
             "html": "Diverse <strong>social groups</strong>—<strong>middle classes</strong>, <strong>farmers</strong>, <strong>industrialists</strong>, and some <strong>unemployed workers</strong>—<strong>backed</strong> the Nazis for distinct reasons.",
             "spoken": "Why Different Social Groups Backed the Nazis. Diverse social groups — middle classes , farmers , industrialists , and some unemployed workers — backed the Nazis for distinct reasons.",
-            "question": "Why did different social groups back the Nazis by 1932?"
+            "question": "Why did different social groups back the Nazis by 1932?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 37,
+              "statText": "37.3%",
+              "gaugeLabel": "JULY 1932",
+              "ringColor": "#d97706",
+              "fromTitle": "MIDDLE CLASS & FARMERS",
+              "fromSub": "Feared savings loss & slump",
+              "toTitle": "CROSS-CLASS BACKING",
+              "toSub": "Business cash + jobless votes"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Growth of the KPD & Fear of Commun",
+            "heading": "Growth of KPD & Fear of Communism",
             "date": "1929–1932",
             "img": "/images/aqa_germany/l06_b5_kpd_liebknecht_haus_march.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "100 KPD Seats (Nov 1932) • Divided Left",
             "html": "The surge of the <strong>German Communist Party (KPD)</strong> to 100 seats intensified <strong>fear of Communism</strong> among elites and prevented a united SPD–KPD alliance.",
             "spoken": "Growth of the KPD & Fear of Communism. The surge of the German Communist Party (KPD) to 100 seats intensified fear of Communism among elites and prevented a united SPD–KPD alliance.",
-            "question": "How did the growth of the KPD and fear of Communism help the Nazis?"
+            "question": "How did the growth of the KPD and fear of Communism help the Nazis?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Surging KPD",
+              "leftRole": "100 Seats (Nov 32)",
+              "leftNeed": "Backs revolution",
+              "leftGive": "Refuses SPD pact",
+              "rightTitle": "Fearful Elites",
+              "rightRole": "Bosses & Landowners",
+              "rightNeed": "Dread Red takeover",
+              "rightGive": "Fund Nazi barrier",
+              "centerLabel": "FEAR",
+              "bottomNote": "Divided left (SPD vs KPD) could not unite to block Hitler"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.2 Exam Link",
             "date": "AQA 8145/1A/B • KT 2.2",
             "img": "/images/aqa_germany/l06_banner_potsdam_hitler_rally_1932.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q1–Q3 Interps + Q4 (4m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>Appeal of Adolf Hitler & the 25-Point Programme</strong> through to <strong>Growth of the KPD & Fear of Communism</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.2. Connect Appeal of Adolf Hitler & the 25-Point Programme through to Growth of the KPD & Fear of Communism with precise dates and causal links."
+            "spoken": "Exam Link for KT 2.2. Connect Appeal of Adolf Hitler & the 25-Point Programme through to Growth of the KPD & Fear of Communism with precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "PROPAGANDA & APPEAL",
+              "leftItems": [
+                {
+                  "title": "Hitler & Goebbels",
+                  "sub": "13.7m votes (July 1932)"
+                },
+                {
+                  "title": "Tailored Slogans",
+                  "sub": "Farmers & middle class"
+                }
+              ],
+              "rightHeader": "FORCE & RED FEAR",
+              "rightItems": [
+                {
+                  "title": "400,000 SA Men",
+                  "sub": "Street terror vs rivals"
+                },
+                {
+                  "title": "100 KPD Seats",
+                  "sub": "Split left & elite panic"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1929–1932, As the German Communist Party (KPD) surged to 100 seats by November 1932, intense fear of Communism drove property owners and business elites to Hitler while bitter KPD hostility to the SPD blocked a united left.",
@@ -8964,23 +9405,14 @@ window.UNIT_DATA = {
           {
             "term": "SA (Sturmabteilung)",
             "def": "The Nazi Party’s brown-shirted paramilitary force, reaching 400,000 men by 1932, which staged rallies and attacked opponents."
-          },
-          {
-            "term": "Mittelstand",
-            "def": "Germany’s traditional lower-middle class of small shopkeepers, artisans, and clerks who formed the core of Nazi voters."
-          },
-          {
-            "term": "Industrialists",
-            "def": "Wealthy factory, steel, and coal owners such as Fritz Thyssen who funded the Nazis to block Communism and crush unions."
-          },
-          {
-            "term": "German Communist Party",
-            "def": "The revolutionary Marxist KPD led by Ernst Thälmann, rising to 100 Reichstag seats by November 1932."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_06_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_06_visual_story.html",
+        "num": "06",
+        "ktBadge": "Key Topic 2.2 • Lesson 6",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "Which factor mattered most in lifting the Nazi Party from 12 seats in 1928 to 230 seats in July 1932?",
@@ -9344,7 +9776,9 @@ window.UNIT_DATA = {
           },
           "quote": "May 1928: NSDAP 12 seats, SPD 153, KPD 54. Sept 1930: NSDAP 107, SPD 143, KPD 77. July 1932: NSDAP 230, SPD 133, KPD 89. Nov 1932: NSDAP 196, SPD 121, KPD 100 (Total seats: 584–608).",
           "text": "May 1928: NSDAP 12 seats, SPD 153, KPD 54. Sept 1930: NSDAP 107, SPD 143, KPD 77. July 1932: NSDAP 230, SPD 133, KPD 89. Nov 1932: NSDAP 196, SPD 121, KPD 100 (Total seats: 584–608).",
-          "content": "May 1928: NSDAP 12 seats, SPD 153, KPD 54. Sept 1930: NSDAP 107, SPD 143, KPD 77. July 1932: NSDAP 230, SPD 133, KPD 89. Nov 1932: NSDAP 196, SPD 121, KPD 100 (Total seats: 584–608)."
+          "content": "May 1928: NSDAP 12 seats, SPD 153, KPD 54. Sept 1930: NSDAP 107, SPD 143, KPD 77. July 1932: NSDAP 230, SPD 133, KPD 89. Nov 1932: NSDAP 196, SPD 121, KPD 100 (Total seats: 584–608).",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_7_sA.mp3",
+          "studio_voice_label": "Reichstag Election Results"
         },
         {
           "id": "aqa_germany_l7_source_b",
@@ -9387,7 +9821,9 @@ window.UNIT_DATA = {
           },
           "quote": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak.",
           "text": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak.",
-          "content": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak."
+          "content": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_7_sC.mp3",
+          "studio_voice_label": "Franz von Papen’s Infamous Boast…"
         },
         {
           "id": "aqa_germany_l7_source_d",
@@ -9430,7 +9866,9 @@ window.UNIT_DATA = {
           },
           "quote": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group will eliminate the weaknesses of parliamentary government.",
           "text": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group will eliminate the weaknesses of parliamentary government.",
-          "content": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group will eliminate the weaknesses of parliamentary government."
+          "content": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group will eliminate the weaknesses of parliamentary government.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_7_sE.mp3",
+          "studio_voice_label": "Industrialists’ Petition Urging…"
         }
       ],
       "vocab": [
@@ -10223,40 +10661,103 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Electoral Breakthroughs of 1930 &",
+            "heading": "Nazi Breakthroughs (1930 & 1932)",
             "date": "1930–July 1932",
             "img": "/images/aqa_germany/l06_banner_potsdam_hitler_rally_1932.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "107 (1930) → 230 (July 1932) → 196 (Nov 1932)",
             "html": "The <strong>electoral breakthroughs of 1930 and 1932</strong> made the Nazis Germany’s largest party (230 seats), creating total <strong>political deadlock in the Reichstag</strong>.",
             "spoken": "Electoral Breakthroughs of 1930 & 1932. The electoral breakthroughs of 1930 and 1932 made the Nazis Germany’s largest party (230 seats), creating total political deadlock in the Reichstag .",
-            "question": "What did the electoral breakthroughs of 1930 and 1932 achieve for Hitler?"
+            "question": "What did the electoral breakthroughs of 1930 and 1932 achieve for Hitler?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 72,
+              "statText": "230",
+              "gaugeLabel": "NAZI MPS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "1930 BREAKTHROUGH",
+              "fromSub": "Nazi seats leap to 107 MPs",
+              "toTitle": "JULY–NOV 1932 DEADLOCK",
+              "toSub": "230 then 196 seats block rule"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Political Deadlock in the Reichsta",
+            "heading": "Reichstag Deadlock & Nov Setback",
             "date": "July–November 1932",
             "img": "/images/aqa_germany/l07_b2_franz_von_papen_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "512–42 Vote Against Papen • Nazis Drop to 196",
             "html": "<strong>Franz von Papen</strong> suffered a 512–42 defeat amid <strong>political deadlock in the Reichstag</strong>; even after Nazi seats fell to 196 in Nov 1932, no majority existed.",
             "spoken": "Political Deadlock in the Reichstag & Nazi Setback. Franz von Papen suffered a 512–42 defeat amid political deadlock in the Reichstag ; even after Nazi seats fell to 196 in Nov 1932, no majority existed.",
-            "question": "Why did political deadlock grip the Reichstag despite November 1932 losses?"
+            "question": "Why did political deadlock grip the Reichstag despite November 1932 losses?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "PAPEN ISOLATED",
+              "leftItems": [
+                {
+                  "title": "512–42 Defeat",
+                  "sub": "Zero Reichstag backing"
+                },
+                {
+                  "title": "Rule by Decree",
+                  "sub": "Relied on Hindenburg"
+                }
+              ],
+              "rightHeader": "NOV 1932 VOTE",
+              "rightItems": [
+                {
+                  "title": "Nazis Drop to 196",
+                  "sub": "Lost 2m votes & cash"
+                },
+                {
+                  "title": "Still Largest Party",
+                  "sub": "No majority possible"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Kurt von Schleicher’s Failed Chanc",
+            "heading": "Schleicher’s Failed Chancellorship",
             "date": "December 1932–January 1933",
             "img": "/images/aqa_germany/ki_paul_von_hindenburg.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Dec 1932–28 Jan 1933 • 57 Days in Office",
             "html": "Army schemer <strong>Kurt von Schleicher</strong> failed to split the Nazis or win Reichstag backing; denied emergency powers by <strong>President Hindenburg</strong>, he resigned.",
             "spoken": "Kurt von Schleicher’s Failed Chancellorship. Army schemer Kurt von Schleicher failed to split the Nazis or win Reichstag backing; denied emergency powers by President Hindenburg , he resigned.",
-            "question": "Why did Kurt von Schleicher’s government collapse in January 1933?"
+            "question": "Why did Kurt von Schleicher’s government collapse in January 1933?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "DEC 1932–JAN 1933 • 57-DAY FAILURE",
+              "steps": [
+                {
+                  "label": "Split Fails",
+                  "sub1": "Schleicher tries",
+                  "sub2": "to divide Nazis",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Decrees Denied",
+                  "sub1": "Hindenburg says",
+                  "sub2": "no to emergency",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "28 Jan Exit",
+                  "sub1": "Resigns after",
+                  "sub2": "only 57 days",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Backstairs Intrigue: Papen’s Fatal",
+            "heading": "Papen’s Backstairs Deal (Jan 1933)",
             "date": "4–29 January 1933",
             "img": "/images/aqa_germany/l07_b4_first_hitler_cabinet_30jan1933.jpg",
             "mode": "contain",
@@ -10267,7 +10768,7 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 5",
-            "heading": "Hitler Appointed Chancellor (30 Ja",
+            "heading": "Hitler Made Chancellor (Jan 1933)",
             "date": "30 January 1933",
             "img": "/images/aqa_germany/l07_b5_torchlight_parade_30jan1933.jpg",
             "mode": "contain",
@@ -10281,11 +10782,24 @@ window.UNIT_DATA = {
             "heading": "KT 2.3 Exam Link",
             "date": "AQA 8145/1A/B • KT 2.3",
             "img": "/images/aqa_germany/l07_banner_brandenburg_gate_30jan1933.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q4 (4m) + Q5 (8m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>Electoral Breakthroughs of 1930 & 1932</strong> through to <strong>Hitler Appointed Chancellor (30 January 1933)</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.3. Connect Electoral Breakthroughs of 1930 & 1932 through to Hitler Appointed Chancellor (30 January 1933) with precise dates and causal links."
+            "spoken": "Exam Link for KT 2.3. Connect Electoral Breakthroughs of 1930 & 1932 through to Hitler Appointed Chancellor (30 January 1933) with precise dates and causal links.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Papen & Elites",
+              "leftRole": "Conservative Plot",
+              "leftNeed": "9 of 12 cabinet",
+              "leftGive": "Claim they control",
+              "rightTitle": "Hitler & Göring",
+              "rightRole": "30 Jan 1933 Deal",
+              "rightNeed": "Chancellorship",
+              "rightGive": "Seize police power",
+              "centerLabel": "PLOT",
+              "bottomNote": "30 Jan 1933: Backstairs intrigue handed Hitler legal power"
+            }
           }
         ],
         "takeaway": "Across 1930–Jan 1933, Although Nazis held only three cabinet posts on 30 January 1933, Hitler became Chancellor while Wilhelm Frick and Hermann Göring controlled the national and Prussian police—giving Nazis lethal state power.",
@@ -10302,23 +10816,14 @@ window.UNIT_DATA = {
           {
             "term": "Backstairs intrigue",
             "def": "Secret, behind-the-scenes political scheming by conservative insiders—Papen, Schleicher, and Hindenburg’s circle—that handed Hitler power."
-          },
-          {
-            "term": "Franz von Papen",
-            "def": "Conservative aristocrat, 1932 Chancellor, and Vice-Chancellor in 1933 who struck the secret deal convincing Hindenburg to appoint Hitler."
-          },
-          {
-            "term": "Kurt von Schleicher",
-            "def": "Scheming army general and Germany’s final Weimar Chancellor (Dec 1932–Jan 1933) whose failed bid to split the Nazis triggered Papen’s plot."
-          },
-          {
-            "term": "Paul von Hindenburg",
-            "def": "Elderly Imperial war hero and Reich President (1925–34) who held Article 48 powers and reluctantly appointed Hitler Chancellor."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_07_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_07_visual_story.html",
+        "num": "07",
+        "ktBadge": "Key Topic 2.3 • Lesson 7",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "Who made the biggest fatal blunder leading to Hitler’s appointment on 30 January 1933?",
@@ -10704,7 +11209,9 @@ window.UNIT_DATA = {
           },
           "quote": "You can take our freedom and our lives, but you cannot take our honour. We German Social Democrats pledge ourselves in this historic hour to the principles of humanity and justice, of freedom and socialism. No Enabling Act gives you the power to destroy ideas that are eternal.",
           "text": "You can take our freedom and our lives, but you cannot take our honour. We German Social Democrats pledge ourselves in this historic hour to the principles of humanity and justice, of freedom and socialism. No Enabling Act gives you the power to destroy ideas that are eternal.",
-          "content": "You can take our freedom and our lives, but you cannot take our honour. We German Social Democrats pledge ourselves in this historic hour to the principles of humanity and justice, of freedom and socialism. No Enabling Act gives you the power to destroy ideas that are eternal."
+          "content": "You can take our freedom and our lives, but you cannot take our honour. We German Social Democrats pledge ourselves in this historic hour to the principles of humanity and justice, of freedom and socialism. No Enabling Act gives you the power to destroy ideas that are eternal.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_8_sB.mp3",
+          "studio_voice_label": "SPD Leader Otto Wels Defies the…"
         },
         {
           "id": "aqa_germany_l8_source_c",
@@ -10747,7 +11254,9 @@ window.UNIT_DATA = {
           },
           "quote": "If anyone reproaches me and asks why I did not resort to the regular courts of justice, then all I can say is this: in this hour I was responsible for the fate of the German people, and thereby I became the Supreme Judge of the German people.",
           "text": "If anyone reproaches me and asks why I did not resort to the regular courts of justice, then all I can say is this: in this hour I was responsible for the fate of the German people, and thereby I became the Supreme Judge of the German people.",
-          "content": "If anyone reproaches me and asks why I did not resort to the regular courts of justice, then all I can say is this: in this hour I was responsible for the fate of the German people, and thereby I became the Supreme Judge of the German people."
+          "content": "If anyone reproaches me and asks why I did not resort to the regular courts of justice, then all I can say is this: in this hour I was responsible for the fate of the German people, and thereby I became the Supreme Judge of the German people.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_8_sD.mp3",
+          "studio_voice_label": "Hitler Justifies the Night of th…"
         },
         {
           "id": "aqa_germany_l8_source_e",
@@ -10768,7 +11277,9 @@ window.UNIT_DATA = {
           },
           "quote": "I swear by God this sacred oath, that I will render unconditional obedience to Adolf Hitler, the Führer of the German Reich and people, Supreme Commander of the Armed Forces, and will be ready as a brave soldier to risk my life at any time for this oath.",
           "text": "I swear by God this sacred oath, that I will render unconditional obedience to Adolf Hitler, the Führer of the German Reich and people, Supreme Commander of the Armed Forces, and will be ready as a brave soldier to risk my life at any time for this oath.",
-          "content": "I swear by God this sacred oath, that I will render unconditional obedience to Adolf Hitler, the Führer of the German Reich and people, Supreme Commander of the Armed Forces, and will be ready as a brave soldier to risk my life at any time for this oath."
+          "content": "I swear by God this sacred oath, that I will render unconditional obedience to Adolf Hitler, the Führer of the German Reich and people, Supreme Commander of the Armed Forces, and will be ready as a brave soldier to risk my life at any time for this oath.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_8_sE.mp3",
+          "studio_voice_label": "The German Armed Forces Personal…"
         }
       ],
       "vocab": [
@@ -11751,7 +12262,7 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "The Reichstag Fire & Reichstag Fir",
+            "heading": "Reichstag Fire & Emergency Decree",
             "date": "27–28 February 1933",
             "img": "/images/aqa_germany/l08_b1_reichstag_fire_flames_1933.jpg",
             "mode": "contain",
@@ -11765,26 +12276,64 @@ window.UNIT_DATA = {
             "heading": "The Enabling Act (March 1933)",
             "date": "23 March 1933",
             "img": "/images/aqa_germany/l08_b2_kroll_opera_enabling_act_1933.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "444–94 Vote • Only 94 SPD Deputies Voted No",
             "html": "Intimidating deputies at the Kroll Opera House, Hitler passed <strong>the Enabling Act (March 1933)</strong>, completing the legal <strong>elimination of democracy</strong>.",
             "spoken": "The Enabling Act (March 1933). Intimidating deputies at the Kroll Opera House, Hitler passed the Enabling Act (March 1933) , completing the legal elimination of democracy .",
-            "question": "How did Hitler secure the passing of the Enabling Act in March 1933?"
+            "question": "How did Hitler secure the passing of the Enabling Act in March 1933?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 82,
+              "statText": "444",
+              "gaugeLabel": "FOR ACT",
+              "ringColor": "#dc2626",
+              "fromTitle": "23 MAR 1933 KROLL VOTE",
+              "fromSub": "444–94 vote; only SPD voted No",
+              "toTitle": "DEMOCRACY DESTROYED",
+              "toSub": "Hitler makes laws for 4 years"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Gleichschaltung: Banning Trade Uni",
+            "heading": "Banning Unions & Rival Parties",
             "date": "April–July 1933",
             "img": "/images/aqa_germany/l08_src_a_reichstag_fire_decree_1933.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "2 May 1933 Unions Banned • 14 July One-Party State",
             "html": "Under <strong>Gleichschaltung</strong>, Hitler oversaw the <strong>banning of trade unions and political parties</strong> by July 1933, establishing a one-party <strong>dictatorship</strong>.",
             "spoken": "Gleichschaltung: Banning Trade Unions & Political Parties. Under Gleichschaltung , Hitler oversaw the banning of trade unions and political parties by July 1933, establishing a one-party dictatorship .",
-            "question": "How did Gleichschaltung turn Germany into a one-party state by July 1933?"
+            "question": "How did Gleichschaltung turn Germany into a one-party state by July 1933?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "APR–JULY 1933 • GLEICHSCHALTUNG",
+              "steps": [
+                {
+                  "label": "2 May Unions",
+                  "sub1": "Trade unions",
+                  "sub2": "raided & banned",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Parties Shut",
+                  "sub1": "SPD & rivals",
+                  "sub2": "outlawed fast",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "14 July Law",
+                  "sub1": "Nazis become",
+                  "sub2": "sole legal party",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "The Night of the Long Knives (June",
+            "heading": "Night of the Long Knives (1934)",
             "date": "30 June 1934",
             "img": "/images/aqa_germany/l08_b4_hitler_rohm_nuremberg_1933.jpg",
             "mode": "contain",
@@ -11795,25 +12344,63 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 5",
-            "heading": "Death of Hindenburg & the Army Oat",
+            "heading": "Hindenburg’s Death & Army Oath",
             "date": "2 August 1934",
             "img": "/images/aqa_germany/l08_b5_hindenburg_funeral_1934.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "2 Aug 1934 Führer • 89.9% Plebiscite Approval",
             "html": "After the <strong>death of Hindenburg</strong> in August 1934, Hitler declared himself <strong>Führer</strong> and bound soldiers via the personal <strong>Army Oath</strong>, sealing his <strong>dictatorship</strong>.",
             "spoken": "Death of Hindenburg & the Army Oath to the Führer. After the death of Hindenburg in August 1934, Hitler declared himself Führer and bound soldiers via the personal Army Oath , sealing his dictatorship .",
-            "question": "How did the death of Hindenburg complete Hitler’s dictatorship in August 1934?"
+            "question": "How did the death of Hindenburg complete Hitler’s dictatorship in August 1934?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Adolf Hitler",
+              "leftRole": "Führer (2 Aug 1934)",
+              "leftNeed": "Crushes Röhm SA",
+              "leftGive": "Merges top posts",
+              "rightTitle": "German Army",
+              "rightRole": "Officer Corps",
+              "rightNeed": "Sole armed force",
+              "rightGive": "Swears Hitler oath",
+              "centerLabel": "OATH",
+              "bottomNote": "2 Aug 1934: Army personal oath seals absolute Führer rule"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.4 Exam Link",
             "date": "AQA 8145/1A/B • KT 2.4",
             "img": "/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q1–Q3 Interps + Q4 (4m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>The Reichstag Fire & Reichstag Fire Decree</strong> through to <strong>Death of Hindenburg & the Army Oath to the Führer</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.4. Connect The Reichstag Fire & Reichstag Fire Decree through to Death of Hindenburg & the Army Oath to the Führer with precise dates and causal links."
+            "spoken": "Exam Link for KT 2.4. Connect The Reichstag Fire & Reichstag Fire Decree through to Death of Hindenburg & the Army Oath to the Führer with precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1933 LEGAL SEIZURE",
+              "leftItems": [
+                {
+                  "title": "28 Feb Fire Decree",
+                  "sub": "4,000 Communists jailed"
+                },
+                {
+                  "title": "23 Mar Enabling Act",
+                  "sub": "Unions & parties banned"
+                }
+              ],
+              "rightHeader": "1934 TOTAL POWER",
+              "rightItems": [
+                {
+                  "title": "30 June SA Purge",
+                  "sub": "Röhm & rivals executed"
+                },
+                {
+                  "title": "2 Aug Führer Oath",
+                  "sub": "Army bound to Hitler"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across Feb 1933–Aug 1934, Upon the death of Hindenburg on 2 August 1934, Hitler merged President and Chancellor to become supreme Führer and required every soldier to swear the personal Army Oath to the Führer.",
@@ -11830,23 +12417,14 @@ window.UNIT_DATA = {
           {
             "term": "Gleichschaltung",
             "def": "The Nazi policy of \"coordination\" bringing state parliaments, courts, unions, and parties under total Nazi control."
-          },
-          {
-            "term": "German Labour Front",
-            "def": "The Nazi state workers’ organisation (DAF) led by Robert Ley that replaced banned trade unions in May 1933."
-          },
-          {
-            "term": "One-party state",
-            "def": "The political dictatorship created on 14 July 1933 when all political parties except the Nazi Party were outlawed."
-          },
-          {
-            "term": "Night of the Long Knives",
-            "def": "The bloody 30 June 1934 SS purge in which Hitler executed SA leader Ernst Röhm and political rivals to win army loyalty."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_08_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_08_visual_story.html",
+        "num": "08",
+        "ktBadge": "Key Topic 2.4 • Lesson 8",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "Which single milestone between 1933 and 1934 truly locked Hitler’s dictatorship beyond reversal?",
@@ -12210,7 +12788,9 @@ window.UNIT_DATA = {
           },
           "quote": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons.",
           "text": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons.",
-          "content": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons."
+          "content": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_9_sA.mp3",
+          "studio_voice_label": "Hermann Göring’s \"Guns Before Bu…"
         },
         {
           "id": "aqa_germany_l9_source_b",
@@ -12253,7 +12833,9 @@ window.UNIT_DATA = {
           },
           "quote": "People have work again and are terrified of returning to the misery of 1932, so they keep quiet. Yet inside the machine shops, men mutter bitterly about ten-hour shifts, higher sausage prices, and DAF deductions taken straight from their pay packets.",
           "text": "People have work again and are terrified of returning to the misery of 1932, so they keep quiet. Yet inside the machine shops, men mutter bitterly about ten-hour shifts, higher sausage prices, and DAF deductions taken straight from their pay packets.",
-          "content": "People have work again and are terrified of returning to the misery of 1932, so they keep quiet. Yet inside the machine shops, men mutter bitterly about ten-hour shifts, higher sausage prices, and DAF deductions taken straight from their pay packets."
+          "content": "People have work again and are terrified of returning to the misery of 1932, so they keep quiet. Yet inside the machine shops, men mutter bitterly about ten-hour shifts, higher sausage prices, and DAF deductions taken straight from their pay packets.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_9_sC.mp3",
+          "studio_voice_label": "Sopade Exiled SPD Report on Fact…"
         },
         {
           "id": "aqa_germany_l9_source_d",
@@ -12296,7 +12878,9 @@ window.UNIT_DATA = {
           },
           "quote": "Night after night the sirens wailed until the whole sky burned orange. Asphalt melted beneath our shoes as hurricane winds sucked trees and people toward the flames. By morning, streets of apartment blocks had vanished into grey ash.",
           "text": "Night after night the sirens wailed until the whole sky burned orange. Asphalt melted beneath our shoes as hurricane winds sucked trees and people toward the flames. By morning, streets of apartment blocks had vanished into grey ash.",
-          "content": "Night after night the sirens wailed until the whole sky burned orange. Asphalt melted beneath our shoes as hurricane winds sucked trees and people toward the flames. By morning, streets of apartment blocks had vanished into grey ash."
+          "content": "Night after night the sirens wailed until the whole sky burned orange. Asphalt melted beneath our shoes as hurricane winds sucked trees and people toward the flames. By morning, streets of apartment blocks had vanished into grey ash.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_9_sE.mp3",
+          "studio_voice_label": "A Hamburg Survivor Recalls the J…"
         }
       ],
       "vocab": [
@@ -13089,29 +13673,69 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Public Works, RAD & Schacht’s New",
+            "heading": "Public Works, RAD & the New Plan",
             "date": "1933–1936",
             "img": "/images/aqa_germany/l09_b1_rad_appell_spades.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "6m Jobless (1933) → Under 1m (1937)",
             "html": "<strong>Nazi economic policies</strong> cut joblessness via <strong>public works (autobahns)</strong>, the compulsory <strong>Reich Labour Service (RAD)</strong>, and <strong>Schacht’s New Plan</strong>.",
             "spoken": "Public Works, RAD & Schacht’s New Plan. Nazi economic policies cut joblessness via public works (autobahns) , the compulsory Reich Labour Service (RAD) , and Schacht’s New Plan .",
-            "question": "How did public works, the RAD, and Schacht’s New Plan cut unemployment?"
+            "question": "How did public works, the RAD, and Schacht’s New Plan cut unemployment?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1933–36 • CUTTING UNEMPLOYMENT",
+              "steps": [
+                {
+                  "label": "Public Works",
+                  "sub1": "Autobahns, homes",
+                  "sub2": "& state spending",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Compulsory RAD",
+                  "sub1": "Men 18–25 camp",
+                  "sub2": "labour service",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Schacht Plan",
+                  "sub1": "Trade deals cut",
+                  "sub2": "jobless under 1m",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Rearmament & Göring’s Four-Year Pl",
+            "heading": "Rearmament & Four-Year Plan (1936)",
             "date": "1935–1939",
             "img": "/images/aqa_germany/l09_b3_goering_nuremberg_1937.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1935 Conscription • 1936 Four-Year Plan (\"Autarky\")",
             "html": "Mass <strong>rearmament</strong> and <strong>Göring’s Four-Year Plan (1936)</strong> pursued <strong>self-sufficiency</strong> (\"autarky\"), putting \"guns before butter\" by 1939.",
             "spoken": "Rearmament & Göring’s Four-Year Plan (1936). Mass rearmament and Göring’s Four-Year Plan (1936) pursued self-sufficiency (\"autarky\"), putting \"guns before butter\" by 1939.",
-            "question": "Why did Göring’s Four-Year Plan (1936) focus on rearmament and \"autarky\"?"
+            "question": "Why did Göring’s Four-Year Plan (1936) focus on rearmament and \"autarky\"?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "1935 Rearmament",
+              "leftRole": "Conscription Back",
+              "leftNeed": "Huge arms factories",
+              "leftGive": "Army swells fast",
+              "rightTitle": "Four-Year Plan",
+              "rightRole": "Göring (1936)",
+              "rightNeed": "Chases autarky",
+              "rightGive": "Guns before butter",
+              "centerLabel": "WAR",
+              "bottomNote": "Synthetic oil & rubber fell short; imports still needed"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Workers Under the DAF, Strength Th",
+            "heading": "DAF, Strength Through Joy & KdF",
             "date": "1933–1939",
             "img": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
             "mode": "contain",
@@ -13122,18 +13746,29 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 4",
-            "heading": "Impact of the Second World War: Ra",
+            "heading": "Wartime Rationing & Total War",
             "date": "1939–1943",
             "img": "/images/aqa_germany/l09_src_d_german_ration_card_ww2.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1939 Rationing • Feb 1943 Total War • 7m Forced Workers",
             "html": "The <strong>Second World War (1939–1945)</strong> imposed strict <strong>rationing</strong>, acute <strong>labour shortages</strong>, and—after Stalingrad in 1943—ruthless <strong>total war</strong>.",
             "spoken": "Impact of the Second World War: Rationing & Total War. The Second World War (1939–1945) imposed strict rationing , acute labour shortages , and—after Stalingrad in 1943—ruthless total war .",
-            "question": "How did the Second World War bring rationing and total war to Germany?"
+            "question": "How did the Second World War bring rationing and total war to Germany?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "7m",
+              "gaugeLabel": "FORCED",
+              "ringColor": "#d97706",
+              "fromTitle": "1939 STRICT RATIONING",
+              "fromSub": "Food, clothes & fuel stamps",
+              "toTitle": "FEB 1943 TOTAL WAR",
+              "toSub": "Post-Stalingrad + 7m forced work"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Allied Bombing, Refugees & Total C",
+            "heading": "Allied Bombing, Refugees & Ruin",
             "date": "1943–May 1945",
             "img": "/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg",
             "mode": "contain",
@@ -13147,11 +13782,36 @@ window.UNIT_DATA = {
             "heading": "KT 3.1 Exam Link",
             "date": "AQA 8145/1A/B • KT 3.1",
             "img": "/images/aqa_germany/l09_banner_kdf_ship_passengers_1934.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q4 (4m) + Q5 (8m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>Public Works, RAD & Schacht’s New Plan</strong> through to <strong>Allied Bombing, Refugees & Total Collapse</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.1. Connect Public Works, RAD & Schacht’s New Plan through to Allied Bombing, Refugees & Total Collapse with precise dates and causal links."
+            "spoken": "Exam Link for KT 3.1. Connect Public Works, RAD & Schacht’s New Plan through to Allied Bombing, Refugees & Total Collapse with precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1933–39 WAR ECONOMY",
+              "leftItems": [
+                {
+                  "title": "RAD & Schacht Plan",
+                  "sub": "Autobahns cut jobless"
+                },
+                {
+                  "title": "DAF & Four-Year Plan",
+                  "sub": "No strikes; autarky push"
+                }
+              ],
+              "rightHeader": "1939–45 HOME RUIN",
+              "rightItems": [
+                {
+                  "title": "Rations & Total War",
+                  "sub": "1939 cards & 1943 shift"
+                },
+                {
+                  "title": "Bombing & Refugees",
+                  "sub": "500k dead; 7.5m homeless"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1933–1945, Intensive Allied bombing devastated cities like Hamburg and Dresden, killing around 500,000 civilians and leaving millions homeless, while millions of refugees fled westward in freezing conditions as the Third Reich collapsed in May 1945.",
@@ -13168,23 +13828,14 @@ window.UNIT_DATA = {
           {
             "term": "Four-Year Plan",
             "def": "Hermann Göring’s 1936 economic drive ordering Germany to rearm rapidly and achieve self-sufficiency ready for war by 1940."
-          },
-          {
-            "term": "Autarky",
-            "def": "Economic self-sufficiency—producing synthetic oil, rubber, and food at home so enemy blockades could never starve Germany."
-          },
-          {
-            "term": "German Labour Front",
-            "def": "The Nazi workers’ body (DAF) replacing banned trade unions, outlawing strikes while setting wages and long hours."
-          },
-          {
-            "term": "Strength Through Joy",
-            "def": "The DAF leisure scheme (KdF) providing cheap theatre tickets, hikes, cruises, and the unfulfilled Volkswagen savings plan."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_09_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_09_visual_story.html",
+        "num": "09",
+        "ktBadge": "Key Topic 3.1 • Lesson 9",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "How should a historian summarise the impact of Nazi economic policies on ordinary Germans (1933–1945)?",
@@ -13570,7 +14221,9 @@ window.UNIT_DATA = {
           },
           "quote": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?",
           "text": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?",
-          "content": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?"
+          "content": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark marriage loans for healthy young families could be paid each year with that money?",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_10_sB.mp3",
+          "studio_voice_label": "A Nazi School Maths Problem (c. 1936)"
         },
         {
           "id": "aqa_germany_l10_source_c",
@@ -13613,7 +14266,9 @@ window.UNIT_DATA = {
           },
           "quote": "At fourteen I loved wearing the white BDM blouse, singing on summer hikes, and escaping my father’s strict household for the first time. Only much later did I realise how cleverly those campfires had trained us never to ask awkward questions about our Jewish neighbours disappearing.",
           "text": "At fourteen I loved wearing the white BDM blouse, singing on summer hikes, and escaping my father’s strict household for the first time. Only much later did I realise how cleverly those campfires had trained us never to ask awkward questions about our Jewish neighbours disappearing.",
-          "content": "At fourteen I loved wearing the white BDM blouse, singing on summer hikes, and escaping my father’s strict household for the first time. Only much later did I realise how cleverly those campfires had trained us never to ask awkward questions about our Jewish neighbours disappearing."
+          "content": "At fourteen I loved wearing the white BDM blouse, singing on summer hikes, and escaping my father’s strict household for the first time. Only much later did I realise how cleverly those campfires had trained us never to ask awkward questions about our Jewish neighbours disappearing.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_10_sD.mp3",
+          "studio_voice_label": "A Former BDM Girl Recalls Her Mi…"
         },
         {
           "id": "aqa_germany_l10_source_e",
@@ -14618,29 +15273,67 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Women & the Family: Kinder, Küche,",
+            "heading": "Women: Kinder, Küche, Kirche",
             "date": "1933–1939",
             "img": "/images/aqa_germany/l10_b1_mothers_cross_award.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1,000 RM Marriage Loan • Gold Cross = 8+ Children",
             "html": "Nazi policy toward <strong>women</strong> and the <strong>family</strong> enforced <strong>Kinder, Küche, Kirche</strong> using <strong>marriage loans</strong> and the <strong>Mother’s Cross</strong>.",
             "spoken": "Women & the Family: Kinder, Küche, Kirche. Nazi policy toward women and the family enforced Kinder, Küche, Kirche using marriage loans and the Mother’s Cross .",
-            "question": "How did the Nazis try to reshape women and family life from 1933?"
+            "question": "How did the Nazis try to reshape women and family life from 1933?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1933–39 • KINDER, KÜCHE, KIRCHE",
+              "steps": [
+                {
+                  "label": "Job Sacking",
+                  "sub1": "Female doctors &",
+                  "sub2": "civil servants",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "1,000 RM Loans",
+                  "sub1": "Marriage loans",
+                  "sub2": "if wives quit",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Mother’s Cross",
+                  "sub1": "Gold medal for",
+                  "sub2": "8+ children",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Limits & Wartime Reversal of Polic",
+            "heading": "Wartime Reversal of Women’s Roles",
             "date": "1937–1945",
             "img": "/images/aqa_germany/l10_src_a_mutter_und_kind_poster_1934.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1937 Loan Ban Dropped • 3m Extra Women in War Work",
             "html": "Rearmament and war caused a sharp <strong>wartime reversal</strong>, forcing the Nazis to pull millions of <strong>women</strong> back into factories, farms, and air defence.",
             "spoken": "Limits & Wartime Reversal of Policies on Women. Rearmament and war caused a sharp wartime reversal , forcing the Nazis to pull millions of women back into factories, farms, and air defence.",
-            "question": "Why did Nazi policies toward women undergo a major wartime reversal?"
+            "question": "Why did Nazi policies toward women undergo a major wartime reversal?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 75,
+              "statText": "+3m",
+              "gaugeLabel": "WOMEN",
+              "ringColor": "#0284c7",
+              "fromTitle": "1933 STAY-AT-HOME RULE",
+              "fromSub": "Loans barred married women work",
+              "toTitle": "1937–45 WAR REVERSAL",
+              "toSub": "3m extra women in war factories"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Education: Teachers & the Nazi Cur",
+            "heading": "Nazi Teachers & School Curriculum",
             "date": "1933–1945",
             "img": "/images/aqa_germany/l10_b2_hj_march_camp_1937.jpg",
             "mode": "contain",
@@ -14651,7 +15344,7 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 4",
-            "heading": "Hitler Youth & the League of Germa",
+            "heading": "Hitler Youth & League of Maidens",
             "date": "1933–1945",
             "img": "/images/aqa_germany/l10_b3_bdm_danzig_1937.jpg",
             "mode": "contain",
@@ -14662,25 +15355,63 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 5",
-            "heading": "Control of Religion: Concordat, Re",
+            "heading": "Concordat, Reich & Rebel Churches",
             "date": "1933–1945",
             "img": "/images/aqa_germany/l10_b5_reichskonkordat_rome_1933.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1933 Concordat Broken • 6,000 Pastors in Confessional Church",
             "html": "Nazi <strong>control of religion</strong> used the 1933 <strong>Concordat</strong> with the <strong>Catholic Church</strong> and the pro-Nazi <strong>Reich Church</strong>, opposed by <strong>Martin Niemöller</strong>’s <strong>Confessional Church</strong>.",
             "spoken": "Control of Religion: Concordat, Reich Church & Confessional Church. Nazi control of religion used the 1933 Concordat with the Catholic Church and the pro-Nazi Reich Church , opposed by Martin Niemöller ’s Confessional Church .",
-            "question": "How did the Nazis try to control Catholic and Protestant churches?"
+            "question": "How did the Nazis try to control Catholic and Protestant churches?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Nazi Church Grip",
+              "leftRole": "Concordat & Reich",
+              "leftNeed": "1933 Vatican deal",
+              "leftGive": "Pro-Nazi Reich Ch.",
+              "rightTitle": "Christian Dissent",
+              "rightRole": "Confessional Ch.",
+              "rightNeed": "Martin Niemöller",
+              "rightGive": "6,000 pastors defy",
+              "centerLabel": "FAITH",
+              "bottomNote": "Hitler broke 1933 Concordat and jailed Pastor Niemöller"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.2 Exam Link",
             "date": "AQA 8145/1A/B • KT 3.2",
             "img": "/images/aqa_germany/l10_banner_hitler_youth_nuremberg_1935.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q1–Q3 Interps + Q4 (4m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>Women & the Family: Kinder, Küche, Kirche</strong> through to <strong>Control of Religion: Concordat, Reich Church & Confessional Church</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.2. Connect Women & the Family: Kinder, Küche, Kirche through to Control of Religion: Concordat, Reich Church & Confessional Church with precise dates and causal links."
+            "spoken": "Exam Link for KT 3.2. Connect Women & the Family: Kinder, Küche, Kirche through to Control of Religion: Concordat, Reich Church & Confessional Church with precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "WOMEN & SCHOOLS",
+              "leftItems": [
+                {
+                  "title": "3 Ks to War Work",
+                  "sub": "Loans & Mother’s Cross"
+                },
+                {
+                  "title": "97% Nazi Teachers",
+                  "sub": "Race, PE & war lessons"
+                }
+              ],
+              "rightHeader": "YOUTH & CHURCHES",
+              "rightItems": [
+                {
+                  "title": "HJ & BDM (8m)",
+                  "sub": "Compulsory by 1936/39"
+                },
+                {
+                  "title": "Church Conflict",
+                  "sub": "Concordat vs Niemöller"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1933–1945, Hitler signed the 1933 Concordat with the Catholic Church before breaking it, and set up the pro-Nazi Protestant Reich Church—yet Martin Niemöller’s Confessional Church and Catholic bishops resisted total control.",
@@ -14697,23 +15428,14 @@ window.UNIT_DATA = {
           {
             "term": "Mother’s Cross",
             "def": "Bronze, silver, and gold medals awarded from 1938 to German mothers bearing four, six, or eight or more children."
-          },
-          {
-            "term": "Nazi curriculum",
-            "def": "Rewritten school lessons centring on Race Studies, military Physical Education, German nationalism, and obedience to Hitler."
-          },
-          {
-            "term": "Hitler Youth",
-            "def": "The compulsory Nazi youth movement training boys aged 14–18 in camping, marching, shooting, and loyalty to Hitler."
-          },
-          {
-            "term": "League of German Maidens",
-            "def": "The compulsory Nazi youth organisation (BDM) training teenage girls in physical fitness, cooking, childcare, and motherhood."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_10_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_10_visual_story.html",
+        "num": "10",
+        "ktBadge": "Key Topic 3.2 • Lesson 10",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "In which area of German social life did Nazi ideology clash hardest with reality between 1933 and 1945?",
@@ -15143,7 +15865,9 @@ window.UNIT_DATA = {
           },
           "quote": "19 September 1941: Yesterday the Jewish star came into force. Every walk down the street is now torture. Yet twice today quiet strangers slipped past me in the fog and whispered, \"Do not lose heart—these gangsters will fall.\"",
           "text": "19 September 1941: Yesterday the Jewish star came into force. Every walk down the street is now torture. Yet twice today quiet strangers slipped past me in the fog and whispered, \"Do not lose heart—these gangsters will fall.\"",
-          "content": "19 September 1941: Yesterday the Jewish star came into force. Every walk down the street is now torture. Yet twice today quiet strangers slipped past me in the fog and whispered, \"Do not lose heart—these gangsters will fall.\""
+          "content": "19 September 1941: Yesterday the Jewish star came into force. Every walk down the street is now torture. Yet twice today quiet strangers slipped past me in the fog and whispered, \"Do not lose heart—these gangsters will fall.\"",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_11_sD.mp3",
+          "studio_voice_label": "Victor Klemperer’s Dresden Diary…"
         },
         {
           "id": "aqa_germany_l11_source_e",
@@ -15958,18 +16682,43 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Nazi Racial Ideology, Eugenics & P",
+            "heading": "Racial Ideology & Minorities",
             "date": "1933–1941",
             "img": "/images/aqa_germany/l11_b1_neues_volk_eugenics_1937.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "350,000 Sterilised • 70,000+ Murdered in T4",
             "html": "<strong>Nazi racial ideology</strong> and eugenics glorified an <strong>‘Aryan’ master race</strong>, targeting <strong>disabled people (T4 programme)</strong>, <strong>Roma and Sinti</strong>, and <strong>gay men</strong>.",
             "spoken": "Nazi Racial Ideology, Eugenics & Persecuted Minorities. Nazi racial ideology and eugenics glorified an ‘Aryan’ master race , targeting disabled people (T4 programme) , Roma and Sinti , and gay men .",
-            "question": "How did Nazi racial ideology target disabled people, Roma and Sinti, and gay men?"
+            "question": "How did Nazi racial ideology target disabled people, Roma and Sinti, and gay men?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "EUGENICS & T4",
+              "leftItems": [
+                {
+                  "title": "350,000 Sterilised",
+                  "sub": "1933 Hereditary Law"
+                },
+                {
+                  "title": "T4 Murder (70,000+)",
+                  "sub": "Disabled people killed"
+                }
+              ],
+              "rightHeader": "PERSECUTED GROUPS",
+              "rightItems": [
+                {
+                  "title": "Roma & Sinti",
+                  "sub": "Registration & camps"
+                },
+                {
+                  "title": "Gay Men Targeted",
+                  "sub": "Arrests & prison terms"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Escalating Persecution of Jews: 19",
+            "heading": "1933 Boycott & Nuremberg Laws",
             "date": "1933–1935",
             "img": "/images/aqa_germany/l11_b2_sa_boycott_shop_1933.jpg",
             "mode": "contain",
@@ -15980,18 +16729,45 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 3",
-            "heading": "Kristallnacht (Night of Broken Gla",
+            "heading": "Kristallnacht (November 1938)",
             "date": "9–10 November 1938",
             "img": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "250+ Synagogues Burned • 30,000 Men Arrested",
             "html": "<strong>Kristallnacht (November 1938)</strong> marked a violent turning point: Nazi mobs burned synagogues, smashed 7,500 shops, jailed 30,000 Jewish men, and fined Jews 1 billion marks.",
             "spoken": "Kristallnacht (Night of Broken Glass, November 1938). Kristallnacht (November 1938) marked a violent turning point: Nazi mobs burned synagogues, smashed 7,500 shops, jailed 30,000 Jewish men, and fined Jews 1 billion marks.",
-            "question": "Why was Kristallnacht in November 1938 a devastating turning point?"
+            "question": "Why was Kristallnacht in November 1938 a devastating turning point?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "9–10 NOV 1938 • KRISTALLNACHT",
+              "steps": [
+                {
+                  "label": "State Pogrom",
+                  "sub1": "250+ synagogues",
+                  "sub2": "& 7,500 shops",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "30,000 Jailed",
+                  "sub1": "Jewish men sent",
+                  "sub2": "to brutal camps",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1bn Mark Fine",
+                  "sub1": "Jewish community",
+                  "sub2": "forced to pay",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Wartime Escalation: Ghettos & Eins",
+            "heading": "Ghettos & Einsatzgruppen Squads",
             "date": "1939–1941",
             "img": "/images/aqa_germany/l11_b3_warsaw_ghetto_wall_1940.jpg",
             "mode": "contain",
@@ -16002,25 +16778,49 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 5",
-            "heading": "The Wannsee Conference (1942) & th",
+            "heading": "Wannsee & the ‘Final Solution’",
             "date": "January 1942–1945",
             "img": "/images/aqa_germany/l11_b4_wannsee_conference_villa.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "20 Jan 1942 Wannsee • 6 Million Jews Murdered",
             "html": "At the <strong>Wannsee Conference (1942)</strong>, SS and state officials coordinated the <strong>‘Final Solution’</strong>, deporting millions to extermination camps like Auschwitz-Birkenau.",
             "spoken": "The Wannsee Conference (1942) & the \"Final Solution\". At the Wannsee Conference (1942) , SS and state officials coordinated the ‘Final Solution’ , deporting millions to extermination camps like Auschwitz-Birkenau.",
-            "question": "What was coordinated at the January 1942 Wannsee Conference?"
+            "question": "What was coordinated at the January 1942 Wannsee Conference?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "SS Leadership",
+              "leftRole": "20 Jan 1942 Wannsee",
+              "leftNeed": "Coordinate genocide",
+              "leftGive": "Run death camps",
+              "rightTitle": "State Ministries",
+              "rightRole": "Civil & Rail Chiefs",
+              "rightNeed": "Legal & rail plans",
+              "rightGive": "Mass deportations",
+              "centerLabel": "1942",
+              "bottomNote": "6 million Jews murdered in camps incl. Auschwitz-Birkenau"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.3 Exam Link",
             "date": "AQA 8145/1A/B • KT 3.3",
             "img": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q4 (4m) + Q5 (8m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>Nazi Racial Ideology, Eugenics & Persecuted Minorities</strong> through to <strong>The Wannsee Conference (1942) & the \"Final Solution\"</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.3. Connect Nazi Racial Ideology, Eugenics & Persecuted Minorities through to The Wannsee Conference (1942) & the \"Final Solution\" with precise dates and causal links."
+            "spoken": "Exam Link for KT 3.3. Connect Nazi Racial Ideology, Eugenics & Persecuted Minorities through to The Wannsee Conference (1942) & the \"Final Solution\" with precise dates and causal links.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "KT 3.3",
+              "gaugeLabel": "1933–45",
+              "ringColor": "#334155",
+              "fromTitle": "1933–38 PERSECUTION",
+              "fromSub": "Boycotts, 1935 Laws & Nov 1938",
+              "toTitle": "1939–45 ESCALATION",
+              "toSub": "Ghettos, Einsatzgruppen, Wannsee"
+            }
           }
         ],
         "takeaway": "Across 1933–1945, Chaired by Reinhard Heydrich in Berlin, the January 1942 Wannsee Conference coordinated German ministries and railways to deport eleven million European Jews to extermination camps like Auschwitz-Birkenau in the \"Final Solution\", murdering six million.",
@@ -16037,23 +16837,14 @@ window.UNIT_DATA = {
           {
             "term": "T4 programme",
             "def": "The secret Nazi programme from 1939 that murdered over 70,000 disabled adults and 5,000 children using injections and gas."
-          },
-          {
-            "term": "Nuremberg Laws",
-            "def": "The September 1935 statutes stripping German Jews of citizenship and outlawing marriage between Jews and non-Jews."
-          },
-          {
-            "term": "Kristallnacht",
-            "def": "The state-directed 9–10 November 1938 pogrom burning synagogues, wrecking 7,500 Jewish shops, and jailing 30,000 men."
-          },
-          {
-            "term": "Ghettos",
-            "def": "Walled, overcrowded urban zones in Nazi-occupied Poland (such as Warsaw) where Jews faced starvation and disease from 1939."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_11_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_11_visual_story.html",
+        "num": "11",
+        "ktBadge": "Key Topic 3.3 • Lesson 11",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "Which moment between 1933 and 1942 marks the sharpest escalation in Nazi racial persecution?",
@@ -16467,7 +17258,9 @@ window.UNIT_DATA = {
           },
           "quote": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history.",
           "text": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history.",
-          "content": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history."
+          "content": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the world and history.",
+          "studio_audio": "/audio/sources/aqa_germany/lesson_12_sE.mp3",
+          "studio_voice_label": "Colonel Claus von Stauffenberg’s…"
         }
       ],
       "vocab": [
@@ -17450,29 +18243,67 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "The Police State: SS, Gestapo, Cam",
+            "heading": "Police State: SS, Gestapo & Camps",
             "date": "1933–1945",
             "img": "/images/aqa_germany/l12_b1_himmler_heydrich_1938.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "~30,000 Gestapo Agents • 225,000 Political Prisoners",
             "html": "The <strong>police state</strong> combined the <strong>SS (Himmler)</strong>, <strong>Gestapo</strong> secret police, brutal <strong>concentration camps</strong>, and loyal <strong>Nazi courts</strong>.",
             "spoken": "The Police State: SS, Gestapo, Camps & Nazi Courts. The police state combined the SS (Himmler) , Gestapo secret police, brutal concentration camps , and loyal Nazi courts .",
-            "question": "How did the SS, Gestapo, concentration camps, and Nazi courts enforce fear?"
+            "question": "How did the SS, Gestapo, concentration camps, and Nazi courts enforce fear?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1933–45 • MACHINERY OF TERROR",
+              "steps": [
+                {
+                  "label": "SS & Gestapo",
+                  "sub1": "Himmler’s SS &",
+                  "sub2": "30,000 agents",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Nazi Courts",
+                  "sub1": "People’s Court",
+                  "sub2": "loyal judges",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Brutal Camps",
+                  "sub1": "225,000 jailed",
+                  "sub2": "without trial",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Propaganda & Censorship: Goebbels,",
+            "heading": "Goebbels, Rallies, Radio & Press",
             "date": "1933–1945",
             "img": "/images/aqa_germany/l12_b2_speer_cathedral_of_light_1937.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "70% Homes Had Radio (1939) • 1,600+ Papers Shut",
             "html": "<strong>Propaganda and censorship</strong> under <strong>Goebbels</strong> dominated <strong>rallies</strong>, cheap <strong>radio</strong>, controlled <strong>press</strong>, and emotional <strong>cinema</strong>.",
             "spoken": "Propaganda & Censorship: Goebbels, Rallies, Radio, Press & Cinema. Propaganda and censorship under Goebbels dominated rallies , cheap radio , controlled press , and emotional cinema .",
-            "question": "How did Goebbels use rallies, radio, press, and cinema to control public opinion?"
+            "question": "How did Goebbels use rallies, radio, press, and cinema to control public opinion?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 70,
+              "statText": "70%",
+              "gaugeLabel": "RADIOS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "1,600+ PAPERS SHUT",
+              "fromSub": "Goebbels censors press & films",
+              "toTitle": "70% HOMES HAD RADIO",
+              "toSub": "Cheap radios & Nuremberg rallies"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "1936 Berlin Olympics & Nazi Culture",
+            "heading": "1936 Olympics & Nazi Culture",
             "date": "1933–1939",
             "img": "/images/aqa_germany/l12_b3_jesse_owens_berlin_1936.jpg",
             "mode": "contain",
@@ -17483,18 +18314,43 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 4",
-            "heading": "Youth & Church Opposition: Edelwei",
+            "heading": "Edelweiss Pirates & Church Dissent",
             "date": "1936–1945",
             "img": "/images/aqa_germany/l12_b4_white_rose_memorial_munich.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Youth Defiance • Cologne Hangings (1944) • Bonhoeffer (1945)",
             "html": "Courageous <strong>opposition and resistance</strong> came from <strong>Edelweiss Pirates</strong>, <strong>Swing Youth</strong>, and pastor <strong>Dietrich Bonhoeffer</strong>.",
             "spoken": "Youth & Church Opposition: Edelweiss Pirates, Swing Youth & Bonhoeffer. Courageous opposition and resistance came from Edelweiss Pirates , Swing Youth , and pastor Dietrich Bonhoeffer .",
-            "question": "How did Edelweiss Pirates, Swing Youth, and Bonhoeffer show resistance?"
+            "question": "How did Edelweiss Pirates, Swing Youth, and Bonhoeffer show resistance?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "YOUTH DEFIANCE",
+              "leftItems": [
+                {
+                  "title": "Edelweiss Pirates",
+                  "sub": "Anti-HJ hikes & clashes"
+                },
+                {
+                  "title": "Swing Youth",
+                  "sub": "Banned jazz & UK styles"
+                }
+              ],
+              "rightHeader": "CHURCH RESISTANCE",
+              "rightItems": [
+                {
+                  "title": "Dietrich Bonhoeffer",
+                  "sub": "Pastor aided resistance"
+                },
+                {
+                  "title": "Executed Apr 1945",
+                  "sub": "Martyred at Flossenbürg"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "The White Rose Group & the July Bo",
+            "heading": "White Rose & July Bomb Plot (1944)",
             "date": "1942–1944",
             "img": "/images/aqa_germany/l12_b5_july_bomb_plot_1944_wolfs_lair.jpg",
             "mode": "contain",
@@ -17508,11 +18364,24 @@ window.UNIT_DATA = {
             "heading": "KT 3.4 Exam Link",
             "date": "AQA 8145/1A/B • KT 3.4",
             "img": "/images/aqa_germany/l12_banner_august_landmesser_1936.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q1–Q3 Interps + Q4 (4m) + Q6 (12m)",
             "html": "For AQA Paper 1 Sec A, connect <strong>The Police State: SS, Gestapo, Camps & Nazi Courts</strong> through to <strong>The White Rose Group & the July Bomb Plot (1944)</strong> with precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.4. Connect The Police State: SS, Gestapo, Camps & Nazi Courts through to The White Rose Group & the July Bomb Plot (1944) with precise dates and causal links."
+            "spoken": "Exam Link for KT 3.4. Connect The Police State: SS, Gestapo, Camps & Nazi Courts through to The White Rose Group & the July Bomb Plot (1944) with precise dates and causal links.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Terror & Media",
+              "leftRole": "SS, Gestapo, Radio",
+              "leftNeed": "Camps & courts",
+              "leftGive": "Goebbels censorship",
+              "rightTitle": "Brave Resistance",
+              "rightRole": "Youth, Faith, Army",
+              "rightNeed": "White Rose (1943)",
+              "rightGive": "July Bomb (1944)",
+              "centerLabel": "CLASH",
+              "bottomNote": "Terror & censorship vs White Rose, church & July Bomb Plot"
+            }
           }
         ],
         "takeaway": "Across 1933–1945, Munich students Sophie and Hans Scholl of the White Rose distributed anti-Nazi leaflets exposing mass murder until caught and executed in 1943; Colonel Stauffenberg’s July Bomb Plot (1944) missed killing Hitler behind a heavy oak table, triggering 5,000 executions.",
@@ -17529,23 +18398,14 @@ window.UNIT_DATA = {
           {
             "term": "Gestapo",
             "def": "The feared Nazi secret state police able to arrest suspects without warrants using networks of citizen informers."
-          },
-          {
-            "term": "Volksempfänger",
-            "def": "The cheap, short-range \"People’s Receiver\" radio placed in 70% of German homes to broadcast Nazi speeches and block foreign stations."
-          },
-          {
-            "term": "1936 Berlin Olympics",
-            "def": "The international sporting showcase used by Goebbels to project Nazi prestige despite African-American Jesse Owens winning four golds."
-          },
-          {
-            "term": "Edelweiss Pirates",
-            "def": "Working-class youth gangs in Rhineland cities who mocked and fought Hitler Youth patrols and aided wartime deserters."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_12_visual_story.html"
+        "htmlUrl": "/units/aqa_germany/visual_sheets/lesson_12_visual_story.html",
+        "num": "12",
+        "ktBadge": "Key Topic 3.4 • Lesson 12",
+        "provenanceNote": "Bundesarchiv, USHMM, IWM & Library of Congress (Zero AI Imagery)"
       },
       "four_corners": {
         "prompt": "Which resistance group posed the most serious moral or practical challenge to the Nazi dictatorship?",

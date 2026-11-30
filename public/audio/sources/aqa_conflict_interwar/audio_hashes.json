@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_sA": {
+      "hash": "63cbef8978e4922c",
+      "bytes": 86156,
+      "voiceKey": "male_historian",
+      "badge": "Woodrow Wilson’s Fourteen Points…",
+      "updatedAt": "2026-11-29T23:56:45.239Z"
+    },
+    "lesson_1_sE": {
+      "hash": "fe008bc5283ee553",
+      "bytes": 76364,
+      "voiceKey": "male_historian",
+      "badge": "An American Delegate Describes t…",
+      "updatedAt": "2026-11-29T23:56:45.568Z"
+    },
+    "lesson_2_sA": {
+      "hash": "174bfd77fad9cfe6",
+      "bytes": 95180,
+      "voiceKey": "male_historian",
+      "badge": "Article 231 of the Treaty of Ver…",
+      "updatedAt": "2026-11-29T23:57:27.322Z"
+    },
+    "lesson_2_sC": {
+      "hash": "3220bb0d0a820676",
+      "bytes": 83564,
+      "voiceKey": "male_historian",
+      "badge": "British Newspaper Headline on th…",
+      "updatedAt": "2026-11-29T23:57:27.720Z"
+    },
+    "lesson_2_sE": {
+      "hash": "b04d930906c5f138",
+      "bytes": 63212,
+      "voiceKey": "male_historian",
+      "badge": "A Resident of Danzig Writes Abou…",
+      "updatedAt": "2026-11-29T23:57:28.107Z"
+    },
+    "lesson_3_sA": {
+      "hash": "175dc1bd50045c59",
+      "bytes": 87404,
+      "voiceKey": "male_historian",
+      "badge": "German Newspaper \"Deutsche Zeitu…",
+      "updatedAt": "2026-11-29T23:57:28.537Z"
+    },
+    "lesson_3_sC": {
+      "hash": "3281b06c9bbed3a9",
+      "bytes": 79436,
+      "voiceKey": "male_historian",
+      "badge": "US Senator Henry Cabot Lodge Opp…",
+      "updatedAt": "2026-11-29T23:57:28.910Z"
+    },
+    "lesson_3_sE": {
+      "hash": "ac5d8b64accd1b39",
+      "bytes": 84140,
+      "voiceKey": "male_historian",
+      "badge": "President Tomáš Masaryk Welcomes…",
+      "updatedAt": "2026-11-29T23:57:29.323Z"
+    },
+    "lesson_4_sA": {
+      "hash": "ae3ef87c4cd7a0c1",
+      "bytes": 79436,
+      "voiceKey": "male_historian",
+      "badge": "John Maynard Keynes (1919)",
+      "updatedAt": "2026-11-29T23:57:29.751Z"
+    },
+    "lesson_4_sC": {
+      "hash": "f7f97fde037ce76c",
+      "bytes": 92108,
+      "voiceKey": "male_historian",
+      "badge": "French Prime Minister Georges Cl…",
+      "updatedAt": "2026-11-29T23:57:30.182Z"
+    },
+    "lesson_7_sC": {
+      "hash": "fec142e8223d693e",
+      "bytes": 74156,
+      "voiceKey": "male_historian",
+      "badge": "A British Trade Unionist on the…",
+      "updatedAt": "2026-11-29T23:57:58.367Z"
+    },
+    "lesson_7_sE": {
+      "hash": "0f1cca5e6897de3d",
+      "bytes": 66668,
+      "voiceKey": "male_historian",
+      "badge": "German Foreign Ministry Statemen…",
+      "updatedAt": "2026-11-29T23:57:58.695Z"
+    },
+    "lesson_8_sA": {
+      "hash": "9f590da30a849044",
+      "bytes": 87308,
+      "voiceKey": "male_historian",
+      "badge": "Summary of the Lytton Report on…",
+      "updatedAt": "2026-11-29T23:57:59.054Z"
+    },
+    "lesson_8_sC": {
+      "hash": "196f2d05cf8a4f8c",
+      "bytes": 92876,
+      "voiceKey": "male_historian",
+      "badge": "Emperor Haile Selassie’s Speech…",
+      "updatedAt": "2026-11-29T23:57:59.402Z"
+    },
+    "lesson_8_sE": {
+      "hash": "2a35603d31bba639",
+      "bytes": 78092,
+      "voiceKey": "male_historian",
+      "badge": "British Foreign Secretary Sir Sa…",
+      "updatedAt": "2026-11-29T23:57:59.790Z"
+    },
+    "lesson_9_sA": {
+      "hash": "32a808713bbad80a",
+      "bytes": 93068,
+      "voiceKey": "male_historian",
+      "badge": "Adolf Hitler’s \"Mein Kampf\" on G…",
+      "updatedAt": "2026-11-29T23:58:00.222Z"
+    },
+    "lesson_9_sB": {
+      "hash": "ca82d5009504f6f7",
+      "bytes": 54956,
+      "voiceKey": "male_historian",
+      "badge": "British Politician Lord Lothian…",
+      "updatedAt": "2026-11-29T23:58:00.529Z"
+    },
+    "lesson_9_sD": {
+      "hash": "d04ccb8b3a754560",
+      "bytes": 76364,
+      "voiceKey": "male_historian",
+      "badge": "Adolf Hitler Reflects Privately…",
+      "updatedAt": "2026-11-29T23:58:00.859Z"
+    },
+    "lesson_9_sE": {
+      "hash": "7e0130a6f84c6f0a",
+      "bytes": 62540,
+      "voiceKey": "male_historian",
+      "badge": "French Foreign Minister Pierre-É…",
+      "updatedAt": "2026-11-29T23:58:06.110Z"
+    },
+    "lesson_10_sA": {
+      "hash": "b6c709df1be71097",
+      "bytes": 88460,
+      "voiceKey": "male_historian",
+      "badge": "British Journalist George Steer…",
+      "updatedAt": "2026-11-29T23:58:06.508Z"
+    },
+    "lesson_10_sE": {
+      "hash": "183820fe51f1fdb9",
+      "bytes": 62636,
+      "voiceKey": "male_historian",
+      "badge": "Nazi Secret Instructions to Sude…",
+      "updatedAt": "2026-11-29T23:58:06.829Z"
+    },
+    "lesson_11_sA": {
+      "hash": "657321566c2db9db",
+      "bytes": 82220,
+      "voiceKey": "male_historian",
+      "badge": "Neville Chamberlain’s Radio Broa…",
+      "updatedAt": "2026-11-29T23:58:07.202Z"
+    },
+    "lesson_11_sB": {
+      "hash": "f148dcd88e62a9ba",
+      "bytes": 87116,
+      "voiceKey": "male_historian",
+      "badge": "Winston Churchill Condemns the M…",
+      "updatedAt": "2026-11-29T23:58:07.559Z"
+    },
+    "lesson_11_sE": {
+      "hash": "0711abec0a05e154",
+      "bytes": 75308,
+      "voiceKey": "male_historian",
+      "badge": "Soviet Foreign Minister Maxim Li…",
+      "updatedAt": "2026-11-29T23:58:07.895Z"
+    },
+    "lesson_12_sC": {
+      "hash": "059792157db39d10",
+      "bytes": 94316,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Stalin Justifies the Nazi…",
+      "updatedAt": "2026-11-29T23:58:08.263Z"
+    },
+    "lesson_12_sE": {
+      "hash": "6f9959092343c2ca",
+      "bytes": 92012,
+      "voiceKey": "male_historian",
+      "badge": "Historian A. J. P. Taylor vs Ort…",
+      "updatedAt": "2026-11-29T23:58:08.646Z"
+    },
+    "lesson_4_sE": {
+      "hash": "57dfcd0617a5bdf4",
+      "bytes": 85580,
+      "voiceKey": "male_historian",
+      "badge": "Historian Margaret MacMillan on…",
+      "updatedAt": "2026-11-29T23:58:18.589Z"
+    },
+    "lesson_5_sA": {
+      "hash": "f8b754851ac8201a",
+      "bytes": 100364,
+      "voiceKey": "male_historian",
+      "badge": "Articles 10 & 16 of the Covenant…",
+      "updatedAt": "2026-11-29T23:58:19.172Z"
+    },
+    "lesson_5_sC": {
+      "hash": "12ef92de7def1ea3",
+      "bytes": 78188,
+      "voiceKey": "male_historian",
+      "badge": "British Foreign Secretary Lord B…",
+      "updatedAt": "2026-11-29T23:58:19.588Z"
+    },
+    "lesson_5_sE": {
+      "hash": "d74efc254cc38056",
+      "bytes": 68012,
+      "voiceKey": "male_historian",
+      "badge": "A French Diplomat Explains Franc…",
+      "updatedAt": "2026-11-29T23:58:19.981Z"
+    },
+    "lesson_6_sA": {
+      "hash": "74304c16cfad73fb",
+      "bytes": 69164,
+      "voiceKey": "male_historian",
+      "badge": "Fridtjof Nansen Appeals to the L…",
+      "updatedAt": "2026-11-29T23:58:20.408Z"
+    },
+    "lesson_6_sC": {
+      "hash": "de63c89656ca9587",
+      "bytes": 94988,
+      "voiceKey": "male_historian",
+      "badge": "Greek Foreign Ministry Statement…",
+      "updatedAt": "2026-11-29T23:58:20.982Z"
+    },
+    "lesson_6_sE": {
+      "hash": "bf8b7909d362ed46",
+      "bytes": 75308,
+      "voiceKey": "male_historian",
+      "badge": "Benito Mussolini Defies Geneva O…",
+      "updatedAt": "2026-11-29T23:58:21.426Z"
+    },
+    "lesson_7_sA": {
+      "hash": "b179ed28405609fa",
+      "bytes": 72236,
+      "voiceKey": "male_historian",
+      "badge": "Gustav Stresemann Addresses the…",
+      "updatedAt": "2026-11-29T23:58:21.835Z"
+    },
+    "lesson_1_sB": {
+      "hash": "7347ec57a3378d04",
+      "bytes": 86444,
+      "voiceKey": "female_historian",
+      "badge": "Georges Clemenceau Opens the Par…",
+      "updatedAt": "2026-11-30T00:06:15.803Z"
+    },
+    "lesson_1_sD": {
+      "hash": "54c4efd432218eea",
+      "bytes": 96620,
+      "voiceKey": "female_historian",
+      "badge": "David Lloyd George’s Fontaineble…",
+      "updatedAt": "2026-11-30T00:06:16.234Z"
+    },
+    "lesson_10_sD": {
+      "hash": "caf51f698dabe571",
+      "bytes": 73868,
+      "voiceKey": "female_historian",
+      "badge": "British Prime Minister Neville C…",
+      "updatedAt": "2026-11-30T00:11:30.461Z"
+    },
+    "lesson_11_sD": {
+      "hash": "ff1630d3498182af",
+      "bytes": 87116,
+      "voiceKey": "female_historian",
+      "badge": "Independent MP Eleanor Rathbone…",
+      "updatedAt": "2026-11-30T00:11:30.845Z"
+    },
+    "lesson_12_sB": {
+      "hash": "8e18157807f9f659",
+      "bytes": 74540,
+      "voiceKey": "female_historian",
+      "badge": "Secret Additional Protocol of th…",
+      "updatedAt": "2026-11-30T00:11:31.162Z"
+    },
+    "lesson_12_sD": {
+      "hash": "3c8875c4e9c47c71",
+      "bytes": 123020,
+      "voiceKey": "female_historian",
+      "badge": "Neville Chamberlain’s Radio Broa…",
+      "updatedAt": "2026-11-30T00:11:31.544Z"
+    },
+    "lesson_2_sB": {
+      "hash": "e1519a7dcffd21c2",
+      "bytes": 99404,
+      "voiceKey": "female_historian",
+      "badge": "German Foreign Minister Ulrich v…",
+      "updatedAt": "2026-11-30T00:11:35.359Z"
+    },
+    "lesson_2_sD": {
+      "hash": "103dffd7fcacaa09",
+      "bytes": 89132,
+      "voiceKey": "female_historian",
+      "badge": "Treaty of Versailles Military Cl…",
+      "updatedAt": "2026-11-30T00:11:35.721Z"
+    },
+    "lesson_3_sB": {
+      "hash": "411ae74835ee526e",
+      "bytes": 68588,
+      "voiceKey": "female_historian",
+      "badge": "French Marshal Ferdinand Foch’s…",
+      "updatedAt": "2026-11-30T00:11:36.043Z"
+    },
+    "lesson_3_sD": {
+      "hash": "f3fcc14eaec0bddf",
+      "bytes": 73676,
+      "voiceKey": "female_historian",
+      "badge": "A Hungarian Protest Poster Again…",
+      "updatedAt": "2026-11-30T00:11:36.400Z"
+    },
+    "lesson_4_sD": {
+      "hash": "1d52d152e2a8b0a3",
+      "bytes": 87980,
+      "voiceKey": "female_historian",
+      "badge": "Terms of Germany’s Treaty of Bre…",
+      "updatedAt": "2026-11-30T00:11:36.765Z"
+    },
+    "lesson_6_sD": {
+      "hash": "bb9fea404183eaba",
+      "bytes": 84140,
+      "voiceKey": "female_historian",
+      "badge": "Dame Rachel Crowdy Reports on th…",
+      "updatedAt": "2026-11-30T00:11:37.105Z"
+    },
+    "lesson_7_sB": {
+      "hash": "f6f68470143664a9",
+      "bytes": 78668,
+      "voiceKey": "female_historian",
+      "badge": "Text of the Kellogg-Briand Pact…",
+      "updatedAt": "2026-11-30T00:11:37.447Z"
+    },
+    "lesson_10_sB": {
+      "hash": "4e378d18f9abd8a7",
+      "bytes": 84716,
+      "voiceKey": "female_historian",
+      "badge": "Austrian Chancellor Kurt Schusch…",
+      "updatedAt": "2026-11-30T00:11:37.778Z"
+    }
+  }
+}

@@ -749,7 +749,9 @@ export default {
           },
           "quote": "Most humbly beseecheth Your Highness your true and faithful servant John Blanke, one of your trumpeters, that whereas his fellow Dominic deceased had sixteen pence by the day, and your orator hath now but eight pence... it may please Your Grace to grant unto him the said room and wages of sixteen pence the day.",
           "text": "Most humbly beseecheth Your Highness your true and faithful servant John Blanke, one of your trumpeters, that whereas his fellow Dominic deceased had sixteen pence by the day, and your orator hath now but eight pence... it may please Your Grace to grant unto him the said room and wages of sixteen pence the day.",
-          "content": "Most humbly beseecheth Your Highness your true and faithful servant John Blanke, one of your trumpeters, that whereas his fellow Dominic deceased had sixteen pence by the day, and your orator hath now but eight pence... it may please Your Grace to grant unto him the said room and wages of sixteen pence the day."
+          "content": "Most humbly beseecheth Your Highness your true and faithful servant John Blanke, one of your trumpeters, that whereas his fellow Dominic deceased had sixteen pence by the day, and your orator hath now but eight pence... it may please Your Grace to grant unto him the said room and wages of sixteen pence the day.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_1_sB.mp3",
+          "studio_voice_label": "Signed Wage Petition of Black Ro…"
         },
         {
           "id": "h8m_l1_source_c",
@@ -792,7 +794,9 @@ export default {
           },
           "quote": "His Majesty is the handsomest potentate I ever set eyes on; above the usual height, with an extremely fine calf to his leg, his complexion very fair and bright, with auburn hair... He speaks French, English, and Latin, plays well on the lute and harpsichord, and jousts marvellously.",
           "text": "His Majesty is the handsomest potentate I ever set eyes on; above the usual height, with an extremely fine calf to his leg, his complexion very fair and bright, with auburn hair... He speaks French, English, and Latin, plays well on the lute and harpsichord, and jousts marvellously.",
-          "content": "His Majesty is the handsomest potentate I ever set eyes on; above the usual height, with an extremely fine calf to his leg, his complexion very fair and bright, with auburn hair... He speaks French, English, and Latin, plays well on the lute and harpsichord, and jousts marvellously."
+          "content": "His Majesty is the handsomest potentate I ever set eyes on; above the usual height, with an extremely fine calf to his leg, his complexion very fair and bright, with auburn hair... He speaks French, English, and Latin, plays well on the lute and harpsichord, and jousts marvellously.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_1_sD.mp3",
+          "studio_voice_label": "Venetian Ambassador Piero Pasqua…"
         },
         {
           "id": "h8m_l1_source_e",
@@ -813,7 +817,9 @@ export default {
           },
           "quote": "Poor husbandmen of the hundred dare scarcely complain at the Quarter Sessions, for the same gentlemen who hedge in the village commons sit upon the King’s bench as Justices of the Peace to judge their own neighbours.",
           "text": "Poor husbandmen of the hundred dare scarcely complain at the Quarter Sessions, for the same gentlemen who hedge in the village commons sit upon the King’s bench as Justices of the Peace to judge their own neighbours.",
-          "content": "Poor husbandmen of the hundred dare scarcely complain at the Quarter Sessions, for the same gentlemen who hedge in the village commons sit upon the King’s bench as Justices of the Peace to judge their own neighbours."
+          "content": "Poor husbandmen of the hundred dare scarcely complain at the Quarter Sessions, for the same gentlemen who hedge in the village commons sit upon the King’s bench as Justices of the Peace to judge their own neighbours.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_1_sE.mp3",
+          "studio_voice_label": "Shire Quarter Sessions Complaint…"
         }
       ],
       "vocab": [
@@ -1531,15 +1537,28 @@ export default {
             "heading": "Tudor Government in 1509",
             "date": "1509",
             "img": "/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "0 Standing Army • Unpaid Shire JPs",
             "html": "Tudor <strong>government</strong> balanced the <strong>Royal Council</strong> and intimate <strong>Privy Chamber</strong> with occasional Parliaments and unpaid county <strong>Justices of the Peace</strong>.",
             "spoken": "Tudor Government in 1509. Tudor government balanced the Royal Council and intimate Privy Chamber with occasional Parliaments and unpaid county Justices of the Peace .",
-            "question": "How did the Royal Council, Parliament, and Justices of the Peace govern?"
+            "question": "How did the Royal Council, Parliament, and Justices of the Peace govern?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "King & Court",
+              "leftRole": "Council & Chamber",
+              "leftNeed": "No standing army",
+              "leftGive": "Sets royal policy",
+              "rightTitle": "Shires & MPs",
+              "rightRole": "Parliament & JPs",
+              "rightNeed": "Unpaid gentry JPs",
+              "rightGive": "Vote rare taxes",
+              "centerLabel": "RULE",
+              "bottomNote": "Crown relied on unpaid county JPs & rare Parliaments"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Young Henry’s Accession to the Thr",
+            "heading": "Young Henry’s 1509 Accession",
             "date": "April–June 1509",
             "img": "/images/henry_viii_ministers/l01_b1_young_henry_viii_1509.jpg",
             "mode": "contain",
@@ -1550,36 +1569,99 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Renaissance Character & Personal S",
+            "heading": "Renaissance King & Courtly Style",
             "date": "1509–1514",
             "img": "/images/henry_viii_ministers/l01_b3_henry_viii_walker_full_length.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "3–5 Masses Daily & Dislike of State Routine",
             "html": "Henry’s energetic <strong>character</strong> as a <strong>Renaissance Prince</strong> meant his <strong>personal style</strong> as <strong>monarch</strong> favoured jousts and music over routine paperwork.",
             "spoken": "Renaissance Character & Personal Style. Henry’s energetic character as a Renaissance Prince meant his personal style as monarch favoured jousts and music over routine paperwork.",
-            "question": "How did Henry’s character shape his personal style of government?"
+            "question": "How did Henry’s character shape his personal style of government?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "RENAISSANCE PRINCE",
+              "leftItems": [
+                {
+                  "title": "Jousts & Music",
+                  "sub": "Athletic courtier king"
+                },
+                {
+                  "title": "Pious Catholic",
+                  "sub": "Heard 3–5 Masses daily"
+                }
+              ],
+              "rightHeader": "PART-TIME RULER",
+              "rightItems": [
+                {
+                  "title": "Hated Paperwork",
+                  "sub": "Avoided routine tasks"
+                },
+                {
+                  "title": "Delegated Power",
+                  "sub": "Opened path for Wolsey"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Views on Sovereignty & Monarchy",
             "date": "1509–1515",
             "img": "/images/henry_viii_ministers/l01_b5_henry_viii_gold_sovereign.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Closed Imperial Crown & Claim to France",
             "html": "Henry’s <strong>views</strong> on <strong>sovereignty</strong> and <strong>monarchy</strong> rested on <strong>divine right</strong>, royal magnificence, and reconquering Henry V’s lost lands in France.",
             "spoken": "Views on Sovereignty & Monarchy. Henry’s views on sovereignty and monarchy rested on divine right , royal magnificence, and reconquering Henry V’s lost lands in France.",
-            "question": "What were Henry’s core views on sovereignty and monarchy?"
+            "question": "What were Henry’s core views on sovereignty and monarchy?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "1509",
+              "gaugeLabel": "CROWN",
+              "ringColor": "#b45309",
+              "fromTitle": "DIVINE RIGHT KINGSHIP",
+              "fromSub": "Answered to God alone",
+              "toTitle": "FRENCH WAR AMBITION",
+              "toSub": "Reclaim Henry V’s lost lands"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.1 Exam Link",
             "date": "Exam Link • KT 1.1",
             "img": "/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 12m",
             "html": "For Paper 2 Option B3, connect <strong>English Society in 1509</strong> through to <strong>Views on Sovereignty & Monarchy</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.1. Connect English Society in 1509 through to Views on Sovereignty & Monarchy using precise dates and causal links."
+            "spoken": "Exam Link for KT 1.1. Connect English Society in 1509 through to Views on Sovereignty & Monarchy using precise dates and causal links.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "KT 1.1 • SOCIETY TO SOVEREIGNTY",
+              "steps": [
+                {
+                  "label": "1509 Society",
+                  "sub1": "Chain of Being",
+                  "sub2": "& unpaid JPs",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Young Henry",
+                  "sub1": "Weds Catherine;",
+                  "sub2": "hates routine",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Imperial Aim",
+                  "sub1": "Divine right &",
+                  "sub2": "claim to France",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1509–1515, Henry believed passionately in divine-right sovereignty—that he answered to God alone as supreme ruler—and saw winning battlefield glory over France as the true measure of a great English king.",
@@ -1992,7 +2074,9 @@ export default {
           },
           "quote": "In the Chamber of Stars / All matters there he mars; / Clapping his rod on the board, / No man dare speak a word... / However the game go, / Whatsoever they say, / He ruleth all the roast / With bragging and with boast, / Born up on every side / With pomp and with pride!",
           "text": "In the Chamber of Stars / All matters there he mars; / Clapping his rod on the board, / No man dare speak a word... / However the game go, / Whatsoever they say, / He ruleth all the roast / With bragging and with boast, / Born up on every side / With pomp and with pride!",
-          "content": "In the Chamber of Stars / All matters there he mars; / Clapping his rod on the board, / No man dare speak a word... / However the game go, / Whatsoever they say, / He ruleth all the roast / With bragging and with boast, / Born up on every side / With pomp and with pride!"
+          "content": "In the Chamber of Stars / All matters there he mars; / Clapping his rod on the board, / No man dare speak a word... / However the game go, / Whatsoever they say, / He ruleth all the roast / With bragging and with boast, / Born up on every side / With pomp and with pride!",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_2_sB.mp3",
+          "studio_voice_label": "Poet John Skelton’s Satire Why C…"
         },
         {
           "id": "h8m_l2_source_c",
@@ -2013,7 +2097,9 @@ export default {
           },
           "quote": "Then the Duke of Norfolk demanded of the four thousand poor men at Lavenham who was their captain, that he might speak for them all. Then stepped forth an aged weaver named John Grene and answered: ‘My Lord, since you ask who is our captain, forsooth his name is Poverty; for he and his cousin Necessity have brought us to this doing!’",
           "text": "Then the Duke of Norfolk demanded of the four thousand poor men at Lavenham who was their captain, that he might speak for them all. Then stepped forth an aged weaver named John Grene and answered: ‘My Lord, since you ask who is our captain, forsooth his name is Poverty; for he and his cousin Necessity have brought us to this doing!’",
-          "content": "Then the Duke of Norfolk demanded of the four thousand poor men at Lavenham who was their captain, that he might speak for them all. Then stepped forth an aged weaver named John Grene and answered: ‘My Lord, since you ask who is our captain, forsooth his name is Poverty; for he and his cousin Necessity have brought us to this doing!’"
+          "content": "Then the Duke of Norfolk demanded of the four thousand poor men at Lavenham who was their captain, that he might speak for them all. Then stepped forth an aged weaver named John Grene and answered: ‘My Lord, since you ask who is our captain, forsooth his name is Poverty; for he and his cousin Necessity have brought us to this doing!’",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_2_sC.mp3",
+          "studio_voice_label": "Voices of Lavenham Clothworkers…"
         },
         {
           "id": "h8m_l2_source_d",
@@ -2034,7 +2120,9 @@ export default {
           },
           "quote": "Humbly complaineth unto your good Grace your poor daily bedewoman Joan Warde, widow, that Sir John hath plucked down three plough-houses in our township and hedged in forty acres of common pasture with quickset thorns, whereby twelve poor folk have lost their cattle-grazing and beg their bread.",
           "text": "Humbly complaineth unto your good Grace your poor daily bedewoman Joan Warde, widow, that Sir John hath plucked down three plough-houses in our township and hedged in forty acres of common pasture with quickset thorns, whereby twelve poor folk have lost their cattle-grazing and beg their bread.",
-          "content": "Humbly complaineth unto your good Grace your poor daily bedewoman Joan Warde, widow, that Sir John hath plucked down three plough-houses in our township and hedged in forty acres of common pasture with quickset thorns, whereby twelve poor folk have lost their cattle-grazing and beg their bread."
+          "content": "Humbly complaineth unto your good Grace your poor daily bedewoman Joan Warde, widow, that Sir John hath plucked down three plough-houses in our township and hedged in forty acres of common pasture with quickset thorns, whereby twelve poor folk have lost their cattle-grazing and beg their bread.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_2_sD.mp3",
+          "studio_voice_label": "Village Widow’s Star Chamber Pet…"
         },
         {
           "id": "h8m_l2_source_e",
@@ -2765,33 +2853,82 @@ export default {
             "heading": "Wolsey’s Rise, Roles & Wealth",
             "date": "1509–1518",
             "img": "/images/henry_viii_ministers/l02_b1_christ_church_tom_quad_oxford.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£35,000+ Annual Income • Hampton Court",
             "html": "Driven by tireless <strong>personality</strong>, <strong>Wolsey</strong> achieved a meteoric <strong>rise</strong> to <strong>power</strong>, amassing vast <strong>wealth</strong> at Hampton Court and Cardinal College.",
             "spoken": "Wolsey’s Rise, Roles & Wealth. Driven by tireless personality , Wolsey achieved a meteoric rise to power , amassing vast wealth at Hampton Court and Cardinal College.",
-            "question": "Why did Thomas Wolsey rise to dominate Church and state by 1518?"
+            "question": "Why did Thomas Wolsey rise to dominate Church and state by 1518?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 90,
+              "statText": "£35k+",
+              "gaugeLabel": "INCOME",
+              "ringColor": "#dc2626",
+              "fromTitle": "IPSWICH BUTCHER’S SON",
+              "fromSub": "1513 French war quartermaster",
+              "toTitle": "CARDINAL & ALTER REX",
+              "toSub": "Lord Chancellor & Papal Legate"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Reforming Royal Finance: The Subsi",
+            "heading": "Reforming Finance: Tudor Subsidy",
             "date": "1513–1523",
             "img": "/images/henry_viii_ministers/l02_src_a_wolsey_arms_terracotta.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£322,000 Subsidies + £260,000 Loans",
             "html": "Wolsey’s domestic <strong>reforms</strong> in <strong>finance</strong> replaced frozen medieval taxes with the income-assessed <strong>Tudor subsidy</strong> and the 1522 wealth survey.",
             "spoken": "Reforming Royal Finance: The Subsidy. Wolsey’s domestic reforms in finance replaced frozen medieval taxes with the income-assessed Tudor subsidy and the 1522 wealth survey.",
-            "question": "How did Wolsey reform royal finance through the Tudor subsidy?"
+            "question": "How did Wolsey reform royal finance through the Tudor subsidy?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SUBSIDY REFORM",
+              "leftItems": [
+                {
+                  "title": "Income Assessed",
+                  "sub": "Replaced frozen 15ths"
+                },
+                {
+                  "title": "£322k Raised",
+                  "sub": "1522 wealth survey"
+                }
+              ],
+              "rightHeader": "FISCAL SHORTFALL",
+              "rightItems": [
+                {
+                  "title": "£260k Forced Loan",
+                  "sub": "Unrepaid 1522–23 debt"
+                },
+                {
+                  "title": "1523 Parliament",
+                  "sub": "MPs resisted full tax"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Star Chamber Justice & Enclosures",
             "date": "1515–1529",
             "img": "/images/henry_viii_ministers/l02_b3_court_of_star_chamber_westminster.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "120 Cases/Yr in Star Chamber • 264 Prosecuted",
             "html": "Wolsey promoted fair <strong>justice</strong> in the <strong>Court of Star Chamber</strong> and investigated illegal <strong>enclosures</strong> in 1517, angering wealthy landowners.",
             "spoken": "Star Chamber Justice & Enclosures. Wolsey promoted fair justice in the Court of Star Chamber and investigated illegal enclosures in 1517, angering wealthy landowners.",
-            "question": "How effective were Wolsey’s reforms in justice and enclosures?"
+            "question": "How effective were Wolsey’s reforms in justice and enclosures?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Star Chamber",
+              "leftRole": "120 Cases a Year",
+              "leftNeed": "Cheap fair courts",
+              "leftGive": "264 land lawsuits",
+              "rightTitle": "Landed Elites",
+              "rightRole": "Nobles & Gentry",
+              "rightNeed": "Fence sheep land",
+              "rightGive": "Resent “lowborn”",
+              "centerLabel": "CLASH",
+              "bottomNote": "1523: Wolsey forced to drop enclosure bans for war tax"
+            }
           },
           {
             "badge": "Stage 4",
@@ -2820,11 +2957,38 @@ export default {
             "heading": "KT 1.2 Exam Link",
             "date": "Exam Link • KT 1.2",
             "img": "/images/henry_viii_ministers/l02_banner_hampton_court_tudor_gatehouse.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 16m",
             "html": "For Paper 2 Option B3, connect <strong>Wolsey’s Rise, Roles & Wealth</strong> through to <strong>The Amicable Grant Crisis (1525)</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.2. Connect Wolsey’s Rise, Roles & Wealth through to The Amicable Grant Crisis (1525) using precise dates and causal links."
+            "spoken": "Exam Link for KT 1.2. Connect Wolsey’s Rise, Roles & Wealth through to The Amicable Grant Crisis (1525) using precise dates and causal links.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "KT 1.2 • REFORM TO AMICABLE GRANT",
+              "steps": [
+                {
+                  "label": "Rise & Subsidy",
+                  "sub1": "£322k tax &",
+                  "sub2": "Star Chamber",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Amicable Grant",
+                  "sub1": "4,000 Lavenham",
+                  "sub2": "rebels resist",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Trust Damaged",
+                  "sub1": "£0 raised &",
+                  "sub2": "Wolsey blamed",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1509–1526, Demanded without Parliament in spring 1525 to invade France after Pavia, the Amicable Grant sparked widespread tax refusal and a 4,000-strong rising of Lavenham clothworkers, forcing Henry to cancel the tax and publicly blame Wolsey.",
@@ -3229,7 +3393,9 @@ export default {
           },
           "quote": "Cardinal Wolsey alone transacted this entire business of the Universal Peace with the French envoys; the King never meddled until all was concluded... Never in our memory hath any Christian monarch gained greater honour than the King of England by this league concluded in his capital.",
           "text": "Cardinal Wolsey alone transacted this entire business of the Universal Peace with the French envoys; the King never meddled until all was concluded... Never in our memory hath any Christian monarch gained greater honour than the King of England by this league concluded in his capital.",
-          "content": "Cardinal Wolsey alone transacted this entire business of the Universal Peace with the French envoys; the King never meddled until all was concluded... Never in our memory hath any Christian monarch gained greater honour than the King of England by this league concluded in his capital."
+          "content": "Cardinal Wolsey alone transacted this entire business of the Universal Peace with the French envoys; the King never meddled until all was concluded... Never in our memory hath any Christian monarch gained greater honour than the King of England by this league concluded in his capital.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_3_sC.mp3",
+          "studio_voice_label": "Venetian Ambassador Sebastian Gi…"
         },
         {
           "id": "h8m_l3_source_d",
@@ -3250,7 +3416,9 @@ export default {
           },
           "quote": "The frost bit so sore that many poor soldiers lost their toes and fingers in the ditches before Montdidier, having neither pay nor dry bread; wherefore the Welsh and English billmen cried openly they would return to Calais rather than perish in barren France.",
           "text": "The frost bit so sore that many poor soldiers lost their toes and fingers in the ditches before Montdidier, having neither pay nor dry bread; wherefore the Welsh and English billmen cried openly they would return to Calais rather than perish in barren France.",
-          "content": "The frost bit so sore that many poor soldiers lost their toes and fingers in the ditches before Montdidier, having neither pay nor dry bread; wherefore the Welsh and English billmen cried openly they would return to Calais rather than perish in barren France."
+          "content": "The frost bit so sore that many poor soldiers lost their toes and fingers in the ditches before Montdidier, having neither pay nor dry bread; wherefore the Welsh and English billmen cried openly they would return to Calais rather than perish in barren France.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_3_sD.mp3",
+          "studio_voice_label": "Freezing English Foot-Soldiers R…"
         },
         {
           "id": "h8m_l3_source_e",
@@ -3271,7 +3439,9 @@ export default {
           },
           "quote": "In Wiltshire, Kent, and Essex the poor women spinners and carders of wool weep at the market cross, because the merchants of Blackwell Hall buy no broad-cloths while the Emperor’s ports at Antwerp stand shut against Englishmen.",
           "text": "In Wiltshire, Kent, and Essex the poor women spinners and carders of wool weep at the market cross, because the merchants of Blackwell Hall buy no broad-cloths while the Emperor’s ports at Antwerp stand shut against Englishmen.",
-          "content": "In Wiltshire, Kent, and Essex the poor women spinners and carders of wool weep at the market cross, because the merchants of Blackwell Hall buy no broad-cloths while the Emperor’s ports at Antwerp stand shut against Englishmen."
+          "content": "In Wiltshire, Kent, and Essex the poor women spinners and carders of wool weep at the market cross, because the merchants of Blackwell Hall buy no broad-cloths while the Emperor’s ports at Antwerp stand shut against Englishmen.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_3_sE.mp3",
+          "studio_voice_label": "Cloth-Spinners’ Distress During…"
         }
       ],
       "vocab": [
@@ -3975,29 +4145,65 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Foreign Policy Aims & 1513 Victori",
+            "heading": "Foreign Policy & 1513 Victories",
             "date": "1512–1515",
             "img": "/images/henry_viii_ministers/l03_b1_battle_of_spurs_1513.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£900,000 Spent in 1512–14 War",
             "html": "The core <strong>aims</strong> of <strong>Wolsey’s foreign policy</strong> sought glory for Henry while avoiding isolation between <strong>France</strong> and the <strong>Holy Roman Empire</strong>.",
             "spoken": "Foreign Policy Aims & 1513 Victories. The core aims of Wolsey’s foreign policy sought glory for Henry while avoiding isolation between France and the Holy Roman Empire .",
-            "question": "What were Wolsey’s foreign policy aims after Henry’s 1513 French war?"
+            "question": "What were Wolsey’s foreign policy aims after Henry’s 1513 French war?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1513 VICTORIES",
+              "leftItems": [
+                {
+                  "title": "Battle of Spurs",
+                  "sub": "Thérouanne & Tournai"
+                },
+                {
+                  "title": "Flodden Field",
+                  "sub": "James IV of Scots slain"
+                }
+              ],
+              "rightHeader": "STRATEGIC COST",
+              "rightItems": [
+                {
+                  "title": "£900,000 Spent",
+                  "sub": "Henry VII chest drained"
+                },
+                {
+                  "title": "Minor Power",
+                  "sub": "Outmatched by rivals"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Success: The Treaty of London (151",
+            "heading": "The Treaty of London (1518)",
             "date": "October 1518",
             "img": "/images/henry_viii_ministers/l03_b2_francis_i_clouet_louvre.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "20 Rulers Signed Individually in London",
             "html": "Among Wolsey’s greatest diplomatic <strong>successes</strong>, the October 1518 <strong>Treaty of London</strong> united twenty European states in ‘universal peace’ around Henry.",
             "spoken": "Success: The Treaty of London (1518). Among Wolsey’s greatest diplomatic successes , the October 1518 Treaty of London united twenty European states in ‘universal peace’ around Henry.",
-            "question": "Why was the Treaty of London in October 1518 Wolsey’s finest triumph?"
+            "question": "Why was the Treaty of London in October 1518 Wolsey’s finest triumph?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "20",
+              "gaugeLabel": "RULERS",
+              "ringColor": "#0284c7",
+              "fromTitle": "ISOLATED IN EUROPE",
+              "fromSub": "Excluded by 1517 Cambrai pact",
+              "toTitle": "UNIVERSAL PEACE (1518)",
+              "toSub": "20 states sign in London"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "The ‘Field of the Cloth of Gold’ (",
+            "heading": "Field of the Cloth of Gold (1520)",
             "date": "June 1520",
             "img": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
             "mode": "contain",
@@ -4008,7 +4214,7 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Habsburg Alliance & Betrayal at Pa",
+            "heading": "Habsburg Pact & Betrayal at Pavia",
             "date": "1521–1525",
             "img": "/images/henry_viii_ministers/l03_b4_emperor_charles_v_titian.jpg",
             "mode": "contain",
@@ -4019,25 +4225,65 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Increasing Difficulties in the 152",
+            "heading": "Growing Difficulties in the 1520s",
             "date": "1525–1529",
             "img": "/images/henry_viii_ministers/l03_src_b_battle_of_pavia_1525.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "May 1527 Sack of Rome • Aug 1529 Cambrai",
             "html": "Wolsey’s <strong>failures</strong> and <strong>difficulties</strong> in the <strong>1520s</strong> culminated in the 1527 Sack of Rome, a failed 1528 cloth embargo, and exclusion at Cambrai in 1529.",
             "spoken": "Increasing Difficulties in the 1520s. Wolsey’s failures and difficulties in the 1520s culminated in the 1527 Sack of Rome, a failed 1528 cloth embargo, and exclusion at Cambrai in 1529.",
-            "question": "Why did Wolsey face increasing difficulties in the late 1520s?"
+            "question": "Why did Wolsey face increasing difficulties in the late 1520s?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1525–29 • DIPLOMATIC COLLAPSE",
+              "steps": [
+                {
+                  "label": "Pavia Snub",
+                  "sub1": "Charles V dumps",
+                  "sub2": "Henry in 1525",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Sack of Rome",
+                  "sub1": "May 1527 troops",
+                  "sub2": "capture Pope",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "1529 Cambrai",
+                  "sub1": "Rivals make",
+                  "sub2": "peace; isolated",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.3 Exam Link",
             "date": "Exam Link • KT 1.3",
             "img": "/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 12m",
             "html": "For Paper 2 Option B3, connect <strong>Foreign Policy Aims & 1513 Victories</strong> through to <strong>Increasing Difficulties in the 1520s</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.3. Connect Foreign Policy Aims & 1513 Victories through to Increasing Difficulties in the 1520s using precise dates and causal links."
+            "spoken": "Exam Link for KT 1.3. Connect Foreign Policy Aims & 1513 Victories through to Increasing Difficulties in the 1520s using precise dates and causal links.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "1518–20 Peak",
+              "leftRole": "Honest Broker",
+              "leftNeed": "Treaty of London",
+              "leftGive": "Cloth of Gold",
+              "rightTitle": "1525–29 Ruin",
+              "rightRole": "Habsburg Trap",
+              "rightNeed": "£430k war waste",
+              "rightGive": "Sack of Rome",
+              "centerLabel": "SHIFT",
+              "bottomNote": "1529 Cambrai peace left England isolated & Pope captive"
+            }
           }
         ],
         "takeaway": "Across 1512–1529, Switching to France via the Treaties of the More (1525) and Westminster (1527) brought diplomatic failures: Imperial troops sacked Rome in May 1527, the 1528 Netherlands trade embargo hurt English clothiers, and France made peace behind Wolsey’s back at Cambrai in August 1529.",
@@ -4398,7 +4644,9 @@ export default {
           },
           "quote": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
           "text": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
-          "content": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man."
+          "content": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sA.mp3",
+          "studio_voice_label": "Queen Catherine of Aragon’s Spee…"
         },
         {
           "id": "h8m_l4_source_b",
@@ -4441,7 +4689,9 @@ export default {
           },
           "quote": "The common people, and above all the women of this city of London, bear marvellous love toward the Queen, crying openly in the streets that they care not for Nan Bullen and would gladly tear the Cardinal’s scarlet coat should any harm befall Queen Catherine or the Lady Mary.",
           "text": "The common people, and above all the women of this city of London, bear marvellous love toward the Queen, crying openly in the streets that they care not for Nan Bullen and would gladly tear the Cardinal’s scarlet coat should any harm befall Queen Catherine or the Lady Mary.",
-          "content": "The common people, and above all the women of this city of London, bear marvellous love toward the Queen, crying openly in the streets that they care not for Nan Bullen and would gladly tear the Cardinal’s scarlet coat should any harm befall Queen Catherine or the Lady Mary."
+          "content": "The common people, and above all the women of this city of London, bear marvellous love toward the Queen, crying openly in the streets that they care not for Nan Bullen and would gladly tear the Cardinal’s scarlet coat should any harm befall Queen Catherine or the Lady Mary.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sC.mp3",
+          "studio_voice_label": "Ordinary London Women Cheer Quee…"
         },
         {
           "id": "h8m_l4_source_d",
@@ -4484,7 +4734,9 @@ export default {
           },
           "quote": "Master Kingston, I see the matter against me how it is framed; but if I had served God as diligently as I have done the King, He would not have given me over in my grey hairs. He is a prince of a royal courage, and rather than he will either miss or want any part of his will or appetite, he will put the loss of one half of his realm in danger.",
           "text": "Master Kingston, I see the matter against me how it is framed; but if I had served God as diligently as I have done the King, He would not have given me over in my grey hairs. He is a prince of a royal courage, and rather than he will either miss or want any part of his will or appetite, he will put the loss of one half of his realm in danger.",
-          "content": "Master Kingston, I see the matter against me how it is framed; but if I had served God as diligently as I have done the King, He would not have given me over in my grey hairs. He is a prince of a royal courage, and rather than he will either miss or want any part of his will or appetite, he will put the loss of one half of his realm in danger."
+          "content": "Master Kingston, I see the matter against me how it is framed; but if I had served God as diligently as I have done the King, He would not have given me over in my grey hairs. He is a prince of a royal courage, and rather than he will either miss or want any part of his will or appetite, he will put the loss of one half of his realm in danger.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sE.mp3",
+          "studio_voice_label": "Dying Cardinal Wolsey’s Final Wo…"
         }
       ],
       "vocab": [
@@ -5190,14 +5442,25 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Catherine of Aragon & the Successi",
+            "heading": "Catherine of Aragon & Succession",
             "date": "1509–1527",
             "img": "/images/henry_viii_ministers/l04_b1_arthur_prince_of_wales_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "6 Pregnancies • 1 Surviving Child (Mary, 1516)",
             "html": "Once <strong>Catherine of Aragon</strong> passed forty with only Princess Mary surviving, securing the male Tudor <strong>succession</strong> became Henry’s obsession.",
             "spoken": "Catherine of Aragon & the Succession. Once Catherine of Aragon passed forty with only Princess Mary surviving, securing the male Tudor succession became Henry’s obsession.",
-            "question": "Why did Catherine of Aragon’s pregnancies create a succession crisis?"
+            "question": "Why did Catherine of Aragon’s pregnancies create a succession crisis?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 17,
+              "statText": "1/6",
+              "gaugeLabel": "SURVIVED",
+              "ringColor": "#dc2626",
+              "fromTitle": "SIX ROYAL PREGNANCIES",
+              "fromSub": "Infant sons died young",
+              "toTitle": "ONLY PRINCESS MARY",
+              "toSub": "Henry feared civil war return"
+            }
           },
           {
             "badge": "Stage 2",
@@ -5212,29 +5475,69 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "Opposition: Catherine, Charles V &",
+            "heading": "Catherine, Charles V & Clement VII",
             "date": "1527–1528",
             "img": "/images/henry_viii_ministers/l04_b3_pope_clement_vii_piombo.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "May 1527 Rome Sacked • Campeggio Sent to Delay",
             "html": "Fierce <strong>opposition</strong> from Catherine and Charles V forced fearful <strong>Pope Clement VII</strong> to stall Wolsey’s <strong>attempts</strong> at every turn.",
             "spoken": "Opposition: Catherine, Charles V & Clement VII. Fierce opposition from Catherine and Charles V forced fearful Pope Clement VII to stall Wolsey’s attempts at every turn.",
-            "question": "Why did Catherine and Pope Clement VII block Wolsey’s annulment attempts?"
+            "question": "Why did Catherine and Pope Clement VII block Wolsey’s annulment attempts?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Queen Catherine",
+              "leftRole": "Valid Wife (1509)",
+              "leftNeed": "Arthur unconsumm.",
+              "leftGive": "Guards Mary claim",
+              "rightTitle": "Charles V & Pope",
+              "rightRole": "Nephew & Prisoner",
+              "rightNeed": "Holds Rome (1527)",
+              "rightGive": "Campeggio stalls",
+              "centerLabel": "BLOCK",
+              "bottomNote": "Habsburg control of Rome blocked Wolsey’s annulment bid"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Failure of the Blackfriars Court (",
+            "heading": "Failure at Blackfriars (1529)",
             "date": "June–July 1529",
             "img": "/images/henry_viii_ministers/l04_banner_castel_sant_angelo_rome.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "21 June Catherine Kneels • 30 July Adjourned",
             "html": "The <strong>failure</strong> of the <strong>divorce proceedings</strong> at Blackfriars in July <strong>1529</strong> saw Campeggio adjourn court and Clement VII recall Henry’s suit to Rome.",
             "spoken": "Failure of the Blackfriars Court (1529). The failure of the divorce proceedings at Blackfriars in July 1529 saw Campeggio adjourn court and Clement VII recall Henry’s suit to Rome.",
-            "question": "Why did the Blackfriars divorce proceedings collapse in July 1529?"
+            "question": "Why did the Blackfriars divorce proceedings collapse in July 1529?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "JUNE–JULY 1529 • BLACKFRIARS COLLAPSE",
+              "steps": [
+                {
+                  "label": "21 June Plea",
+                  "sub1": "Catherine kneels",
+                  "sub2": "& appeals Rome",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "30 July Halt",
+                  "sub1": "Campeggio shuts",
+                  "sub2": "court for summer",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Suit Recalled",
+                  "sub1": "Clement VII",
+                  "sub2": "moves case Rome",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "The Boleyns, Praemunire & Wolsey’s",
+            "heading": "Praemunire & Wolsey’s Fall (1529)",
             "date": "Oct 1529–Nov 1530",
             "img": "/images/henry_viii_ministers/ki_cardinal_wolsey_portrait.jpg",
             "mode": "contain",
@@ -5248,11 +5551,36 @@ export default {
             "heading": "KT 1.4 Exam Link",
             "date": "Exam Link • KT 1.4",
             "img": "/images/henry_viii_ministers/l04_banner_castel_sant_angelo_rome.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 16m",
             "html": "For Paper 2 Option B3, connect <strong>Catherine of Aragon & the Succession</strong> through to <strong>The Boleyns, Praemunire & Wolsey’s Fall</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.4. Connect Catherine of Aragon & the Succession through to The Boleyns, Praemunire & Wolsey’s Fall using precise dates and causal links."
+            "spoken": "Exam Link for KT 1.4. Connect Catherine of Aragon & the Succession through to The Boleyns, Praemunire & Wolsey’s Fall using precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ANNULMENT FAILURE",
+              "leftItems": [
+                {
+                  "title": "Blackfriars Halt",
+                  "sub": "Case recalled to Rome"
+                },
+                {
+                  "title": "Cambrai Isolation",
+                  "sub": "Charles V held the Pope"
+                }
+              ],
+              "rightHeader": "COURT FACTION",
+              "rightItems": [
+                {
+                  "title": "Boleyn & Nobles",
+                  "sub": "Norfolk & Suffolk plot"
+                },
+                {
+                  "title": "1529 Praemunire",
+                  "sub": "Stripped & died Nov 1530"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1527–1530, Convinced Wolsey was secretly stalling to help the Pope, Anne Boleyn, her father Wiltshire, and the Dukes of Norfolk and Suffolk turned Henry against him: indicted for Praemunire in October 1529, stripped of Lord Chancellorship and York Place, Wolsey was arrested for treason in November 1530 and died at Leicester Abbey.",
@@ -5613,7 +5941,9 @@ export default {
           },
           "quote": "Where by divers sundry old authentic histories and chronicles, it is manifestly declared and expressed that this realm of England is an empire, and so hath been accepted in the world, governed by one supreme head and king having the dignity and royal estate of the imperial crown of the same, unto whom a body politic compact of all sorts and degrees of people... be bounden to bear next to God a natural and humble obedience.",
           "text": "Where by divers sundry old authentic histories and chronicles, it is manifestly declared and expressed that this realm of England is an empire, and so hath been accepted in the world, governed by one supreme head and king having the dignity and royal estate of the imperial crown of the same, unto whom a body politic compact of all sorts and degrees of people... be bounden to bear next to God a natural and humble obedience.",
-          "content": "Where by divers sundry old authentic histories and chronicles, it is manifestly declared and expressed that this realm of England is an empire, and so hath been accepted in the world, governed by one supreme head and king having the dignity and royal estate of the imperial crown of the same, unto whom a body politic compact of all sorts and degrees of people... be bounden to bear next to God a natural and humble obedience."
+          "content": "Where by divers sundry old authentic histories and chronicles, it is manifestly declared and expressed that this realm of England is an empire, and so hath been accepted in the world, governed by one supreme head and king having the dignity and royal estate of the imperial crown of the same, unto whom a body politic compact of all sorts and degrees of people... be bounden to bear next to God a natural and humble obedience.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_5_sA.mp3",
+          "studio_voice_label": "Preamble to Cromwell’s Act in Re…"
         },
         {
           "id": "h8m_l5_source_b",
@@ -5678,7 +6008,9 @@ export default {
           },
           "quote": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’.",
           "text": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’.",
-          "content": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’."
+          "content": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A as ‘Ha! Ha!’.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_5_sD.mp3",
+          "studio_voice_label": "Londoners’ Frosty Silence at Que…"
         },
         {
           "id": "h8m_l5_source_e",
@@ -5699,7 +6031,9 @@ export default {
           },
           "quote": "Master Cromwell was in his youth an ill-conditioned ruffian in Italy, afterward servant to the late Cardinal... Yet he is a man of fine wit, pleasant face, and fluent speech in several tongues, wonderfully hospitable in his house, and manages more business in an hour than all the rest of the Council in a week.",
           "text": "Master Cromwell was in his youth an ill-conditioned ruffian in Italy, afterward servant to the late Cardinal... Yet he is a man of fine wit, pleasant face, and fluent speech in several tongues, wonderfully hospitable in his house, and manages more business in an hour than all the rest of the Council in a week.",
-          "content": "Master Cromwell was in his youth an ill-conditioned ruffian in Italy, afterward servant to the late Cardinal... Yet he is a man of fine wit, pleasant face, and fluent speech in several tongues, wonderfully hospitable in his house, and manages more business in an hour than all the rest of the Council in a week."
+          "content": "Master Cromwell was in his youth an ill-conditioned ruffian in Italy, afterward servant to the late Cardinal... Yet he is a man of fine wit, pleasant face, and fluent speech in several tongues, wonderfully hospitable in his house, and manages more business in an hour than all the rest of the Council in a week.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_5_sE.mp3",
+          "studio_voice_label": "Imperial Ambassador Eustace Chap…"
         }
       ],
       "vocab": [
@@ -6406,15 +6740,42 @@ export default {
             "heading": "Early Career & Service to Wolsey",
             "date": "c1485–1529",
             "img": "/images/henry_viii_ministers/l05_b1_ipswich_wolsey_gate_tudor.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "3 Languages • 29 Small Priories Dissolved for Wolsey",
             "html": "Shaped by a shrewd <strong>personality</strong> and varied <strong>early career</strong>, <strong>Cromwell</strong> rose through loyal <strong>service to Wolsey</strong>.",
             "spoken": "Early Career & Service to Wolsey. Shaped by a shrewd personality and varied early career , Cromwell rose through loyal service to Wolsey .",
-            "question": "How did Cromwell’s early career and service to Wolsey train him for power?"
+            "question": "How did Cromwell’s early career and service to Wolsey train him for power?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "C1485–1529 • PUTNEY TO WESTMINSTER",
+              "steps": [
+                {
+                  "label": "Europe Years",
+                  "sub1": "Soldier, banker",
+                  "sub2": "& 3 languages",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Merchant Law",
+                  "sub1": "Common lawyer &",
+                  "sub2": "city lender",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Wolsey’s Aide",
+                  "sub1": "Closed 29 small",
+                  "sub2": "priories (1520s)",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Election as MP & Royal Council Seat",
+            "heading": "MP in 1529 & Royal Council Seat",
             "date": "Nov 1529–1531",
             "img": "/images/henry_viii_ministers/l05_b2_archbishop_warham_holbein.jpg",
             "mode": "contain",
@@ -6428,22 +6789,60 @@ export default {
             "heading": "Handling of the King’s Annulment",
             "date": "1532–May 1533",
             "img": "/images/henry_viii_ministers/l05_b4_great_seal_henry_viii.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "March 1533 Appeals Act • 23 May Annulment",
             "html": "Cromwell’s decisive <strong>handling of the king’s annulment</strong> used Parliament’s 1533 <strong>Act in Restraint of Appeals</strong> so Cranmer could annul Catherine’s marriage in England.",
             "spoken": "Handling of the King’s Annulment. Cromwell’s decisive handling of the king’s annulment used Parliament’s 1533 Act in Restraint of Appeals so Cranmer could annul Catherine’s marriage in England.",
-            "question": "How did Cromwell’s handling of the king’s annulment break the deadlock?"
+            "question": "How did Cromwell’s handling of the king’s annulment break the deadlock?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Parliament Law",
+              "leftRole": "Appeals Act (1533)",
+              "leftNeed": "Bans Rome appeals",
+              "leftGive": "“Realm an Empire”",
+              "rightTitle": "Dunstable Court",
+              "rightRole": "Archbishop Cranmer",
+              "rightNeed": "23 May annulment",
+              "rightGive": "1 June Anne crowned",
+              "centerLabel": "1533",
+              "bottomNote": "Statute law moved marriage judgment from Rome to England"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "‘This Realm Is an Empire’ & Influe",
+            "heading": "‘This Realm Is an Empire’ (1533)",
             "date": "1533–1534",
             "img": "/images/henry_viii_ministers/l05_b4_great_seal_henry_viii.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "‘This Realm of England Is an Empire’ (1533)",
             "html": "Delivering imperial sovereignty through statute gave Cromwell unrivalled <strong>influence over Henry</strong> without repeating Wolsey’s flashy pride.",
             "spoken": "‘This Realm Is an Empire’ & Influence. Delivering imperial sovereignty through statute gave Cromwell unrivalled influence over Henry without repeating Wolsey’s flashy pride.",
-            "question": "How did Cromwell build lasting political influence over Henry?"
+            "question": "How did Cromwell build lasting political influence over Henry?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "CROMWELL’S METHOD",
+              "leftItems": [
+                {
+                  "title": "Statute Law",
+                  "sub": "King-in-Parliament rule"
+                },
+                {
+                  "title": "Modest Style",
+                  "sub": "No rival palace pomp"
+                }
+              ],
+              "rightHeader": "WOLSEY’S FLAW",
+              "rightItems": [
+                {
+                  "title": "Papal Diplomacy",
+                  "sub": "Relied on captive Pope"
+                },
+                {
+                  "title": "Alter Rex Pride",
+                  "sub": "Stirred noble jealousy"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
@@ -6461,11 +6860,22 @@ export default {
             "heading": "KT 2.1 Exam Link",
             "date": "Exam Link • KT 2.1",
             "img": "/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 12m",
             "html": "For Paper 2 Option B3, connect <strong>Early Career & Service to Wolsey</strong> through to <strong>Role as the King’s Chief Minister</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.1. Connect Early Career & Service to Wolsey through to Role as the King’s Chief Minister using precise dates and causal links."
+            "spoken": "Exam Link for KT 2.1. Connect Early Career & Service to Wolsey through to Role as the King’s Chief Minister using precise dates and causal links.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "1533",
+              "gaugeLabel": "APPEALS",
+              "ringColor": "#0284c7",
+              "fromTitle": "DEADLOCK AT ROME",
+              "fromSub": "Wolsey’s canon law failed",
+              "toTitle": "CHIEF MINISTER POWER",
+              "toSub": "Secretary & Vicegerent (1535)"
+            }
           }
         ],
         "takeaway": "Across 1529–1534, Without ever becoming Lord Chancellor or Archbishop, Cromwell exercised power as Chief Minister through interlocking offices—Chancellor of the Exchequer (1533), Principal Secretary and Master of the Rolls (1534), Vicegerent in Spirituals (1535), and Lord Privy Seal (1536).",
@@ -6826,7 +7236,9 @@ export default {
           },
           "quote": "This morning the Queen sent for me and asked if she should die without justice; and when I told her the poorest subject of the King had justice, she laughed aloud and said she heard say the executioner from Calais was very subtle, ‘and I have a little neck’, putting her hands about it and laughing heartily.",
           "text": "This morning the Queen sent for me and asked if she should die without justice; and when I told her the poorest subject of the King had justice, she laughed aloud and said she heard say the executioner from Calais was very subtle, ‘and I have a little neck’, putting her hands about it and laughing heartily.",
-          "content": "This morning the Queen sent for me and asked if she should die without justice; and when I told her the poorest subject of the King had justice, she laughed aloud and said she heard say the executioner from Calais was very subtle, ‘and I have a little neck’, putting her hands about it and laughing heartily."
+          "content": "This morning the Queen sent for me and asked if she should die without justice; and when I told her the poorest subject of the King had justice, she laughed aloud and said she heard say the executioner from Calais was very subtle, ‘and I have a little neck’, putting her hands about it and laughing heartily.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_6_sA.mp3",
+          "studio_voice_label": "Tower Constable Sir William King…"
         },
         {
           "id": "h8m_l6_source_b",
@@ -6869,7 +7281,9 @@ export default {
           },
           "quote": "Right trusty and wellbeloved, we greet you well; and forasmuch as by the inestimable goodness and grace of Almighty God, we be delivered and brought in childbed of a Prince, conceived in most lawful matrimony between my Lord the King’s Majesty and us... we have thought good to certify you of the same.",
           "text": "Right trusty and wellbeloved, we greet you well; and forasmuch as by the inestimable goodness and grace of Almighty God, we be delivered and brought in childbed of a Prince, conceived in most lawful matrimony between my Lord the King’s Majesty and us... we have thought good to certify you of the same.",
-          "content": "Right trusty and wellbeloved, we greet you well; and forasmuch as by the inestimable goodness and grace of Almighty God, we be delivered and brought in childbed of a Prince, conceived in most lawful matrimony between my Lord the King’s Majesty and us... we have thought good to certify you of the same."
+          "content": "Right trusty and wellbeloved, we greet you well; and forasmuch as by the inestimable goodness and grace of Almighty God, we be delivered and brought in childbed of a Prince, conceived in most lawful matrimony between my Lord the King’s Majesty and us... we have thought good to certify you of the same.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_6_sC.mp3",
+          "studio_voice_label": "Queen Jane Seymour’s Official Le…"
         },
         {
           "id": "h8m_l6_source_d",
@@ -6890,7 +7304,9 @@ export default {
           },
           "quote": "I do recognize, accept, take, repute, and knowledge the King’s Highness to be Supreme Head in earth under Christ of the Church of England, and do utterly refuse the Bishop of Rome’s pretended authority... and I do freely knowledge that the marriage heretofore had between His Majesty and my mother, the late Princess Dowager, was by God’s law incestuous and unlawful.",
           "text": "I do recognize, accept, take, repute, and knowledge the King’s Highness to be Supreme Head in earth under Christ of the Church of England, and do utterly refuse the Bishop of Rome’s pretended authority... and I do freely knowledge that the marriage heretofore had between His Majesty and my mother, the late Princess Dowager, was by God’s law incestuous and unlawful.",
-          "content": "I do recognize, accept, take, repute, and knowledge the King’s Highness to be Supreme Head in earth under Christ of the Church of England, and do utterly refuse the Bishop of Rome’s pretended authority... and I do freely knowledge that the marriage heretofore had between His Majesty and my mother, the late Princess Dowager, was by God’s law incestuous and unlawful."
+          "content": "I do recognize, accept, take, repute, and knowledge the King’s Highness to be Supreme Head in earth under Christ of the Church of England, and do utterly refuse the Bishop of Rome’s pretended authority... and I do freely knowledge that the marriage heretofore had between His Majesty and my mother, the late Princess Dowager, was by God’s law incestuous and unlawful.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_6_sD.mp3",
+          "studio_voice_label": "Lady Mary’s Forced Submission Le…"
         },
         {
           "id": "h8m_l6_source_e",
@@ -6911,7 +7327,9 @@ export default {
           },
           "quote": "Please it Your Lordship to understand that yesterday afternoon the Queen’s Grace had a natural lax, through which she grew exceedingly weak, having scarce slept two hours all night; and her confessor hath been with her this morning preparing to administer the Blessed Sacrament of Extreme Unction.",
           "text": "Please it Your Lordship to understand that yesterday afternoon the Queen’s Grace had a natural lax, through which she grew exceedingly weak, having scarce slept two hours all night; and her confessor hath been with her this morning preparing to administer the Blessed Sacrament of Extreme Unction.",
-          "content": "Please it Your Lordship to understand that yesterday afternoon the Queen’s Grace had a natural lax, through which she grew exceedingly weak, having scarce slept two hours all night; and her confessor hath been with her this morning preparing to administer the Blessed Sacrament of Extreme Unction."
+          "content": "Please it Your Lordship to understand that yesterday afternoon the Queen’s Grace had a natural lax, through which she grew exceedingly weak, having scarce slept two hours all night; and her confessor hath been with her this morning preparing to administer the Blessed Sacrament of Extreme Unction.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_6_sE.mp3",
+          "studio_voice_label": "Royal Physicians’ Bulletin on Qu…"
         }
       ],
       "vocab": [
@@ -7620,15 +8038,42 @@ export default {
             "heading": "Miscarriages & Catherine’s Death",
             "date": "1533–Jan 1536",
             "img": "/images/henry_viii_ministers/l06_b1_anne_boleyn_gateway_hampton_court.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "7 Jan Catherine Dies • 29 Jan Male Foetus Lost",
             "html": "Key <strong>reasons</strong> for the <strong>fall</strong> of <strong>Anne Boleyn</strong> began with Catherine’s January 1536 death and Anne miscarrying a male foetus.",
             "spoken": "Miscarriages & Catherine’s Death. Key reasons for the fall of Anne Boleyn began with Catherine’s January 1536 death and Anne miscarrying a male foetus.",
-            "question": "Why had Henry turned against Anne Boleyn by January 1536?"
+            "question": "Why had Henry turned against Anne Boleyn by January 1536?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "JAN 1536 • ANNE BOLEYN VULNERABLE",
+              "steps": [
+                {
+                  "label": "7 Jan 1536",
+                  "sub1": "Catherine dies;",
+                  "sub2": "free to remarry",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "24 Jan Joust",
+                  "sub1": "Henry unhorsed,",
+                  "sub2": "out for 2 hours",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "29 Jan Loss",
+                  "sub1": "Anne miscarries",
+                  "sub2": "a male foetus",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Cromwell’s Role in Anne Boleyn’s F",
+            "heading": "Cromwell & Anne Boleyn’s Fall",
             "date": "April–19 May 1536",
             "img": "/images/henry_viii_ministers/ki_anne_boleyn_npg_portrait.jpg",
             "mode": "contain",
@@ -7639,7 +8084,7 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "Marriage to Jane Seymour & Seymour",
+            "heading": "Jane Seymour & the Seymour Rise",
             "date": "May–July 1536",
             "img": "/images/henry_viii_ministers/ki_jane_seymour_holbein_1536.jpg",
             "mode": "contain",
@@ -7650,36 +8095,85 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Birth of the Male Heir: Prince Edw",
+            "heading": "Birth of Prince Edward (1537)",
             "date": "12 October 1537",
             "img": "/images/henry_viii_ministers/l06_b3_prince_edward_holbein_1538.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "12 Oct 1537 • 2,000 Gun Salutes from Tower",
             "html": "On 12 October 1537 Jane delivered the longed-for male <strong>heir</strong>, <strong>Prince Edward</strong>, securing the Tudor dynasty’s future.",
             "spoken": "Birth of the Male Heir: Prince Edward. On 12 October 1537 Jane delivered the longed-for male heir , Prince Edward , securing the Tudor dynasty’s future.",
-            "question": "Why was the birth of Prince Edward in October 1537 so significant?"
+            "question": "Why was the birth of Prince Edward in October 1537 so significant?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "1537",
+              "gaugeLabel": "HEIR",
+              "ringColor": "#059669",
+              "fromTitle": "28-YEAR HEIR CRISIS",
+              "fromSub": "Two daughters; disputed claims",
+              "toTitle": "PRINCE EDWARD BORN",
+              "toSub": "12 Oct 1537 at Hampton Court"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Jane Seymour’s Death & Foreign Sea",
+            "heading": "Jane’s Death & Foreign Bride Hunt",
             "date": "24 October 1537",
             "img": "/images/henry_viii_ministers/l06_b4_whitehall_cartoon_holbein.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Died 24 Oct 1537 • Buried at St George’s Windsor",
             "html": "Jane’s tragic <strong>death</strong> twelve days after childbirth enshrined her as Henry’s favourite wife while forcing Cromwell into a risky foreign bride search.",
             "spoken": "Jane Seymour’s Death & Foreign Search. Jane’s tragic death twelve days after childbirth enshrined her as Henry’s favourite wife while forcing Cromwell into a risky foreign bride search.",
-            "question": "Why did Queen Jane’s sudden death in October 1537 endanger Cromwell?"
+            "question": "Why did Queen Jane’s sudden death in October 1537 endanger Cromwell?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Jane’s Legacy",
+              "leftRole": "Died 24 Oct 1537",
+              "leftNeed": "Delivered a son",
+              "leftGive": "Buried by Henry",
+              "rightTitle": "Cromwell’s Task",
+              "rightRole": "Foreign Bride Hunt",
+              "rightNeed": "Anti-Papal ally",
+              "rightGive": "Leads to Cleves",
+              "centerLabel": "1537",
+              "bottomNote": "Jane’s death left Henry widowed & sparked a bride search"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.2 Exam Link",
             "date": "Exam Link • KT 2.2",
             "img": "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 16m",
             "html": "For Paper 2 Option B3, connect <strong>Miscarriages & Catherine’s Death</strong> through to <strong>Jane Seymour’s Death & Foreign Search</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.2. Connect Miscarriages & Catherine’s Death through to Jane Seymour’s Death & Foreign Search using precise dates and causal links."
+            "spoken": "Exam Link for KT 2.2. Connect Miscarriages & Catherine’s Death through to Jane Seymour’s Death & Foreign Search using precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "FALL OF ANNE (1536)",
+              "leftItems": [
+                {
+                  "title": "Lost Male Foetus",
+                  "sub": "Jan 1536 miscarriage"
+                },
+                {
+                  "title": "Cromwell Coup",
+                  "sub": "Treason trial May 1536"
+                }
+              ],
+              "rightHeader": "JANE SEYMOUR (1536–37)",
+              "rightItems": [
+                {
+                  "title": "Obedient Consort",
+                  "sub": "Reconciled Lady Mary"
+                },
+                {
+                  "title": "Prince Edward",
+                  "sub": "Born Oct 1537; Jane dies"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1536–1537, Dying of postnatal fever twelve days after childbirth on 24 October 1537, Jane was buried beside Henry’s future tomb at Windsor and immortalised on Holbein’s Whitehall mural—pushing Cromwell to seek a Protestant-leaning foreign fourth marriage that ultimately destroyed him.",
@@ -8062,7 +8556,9 @@ export default {
           },
           "quote": "Item, to remember the King for the dissolution of all the monasteries whereof the yearly value is under £200... Item, to send for the Speaker of the Commons touching the Bill for the Franchises and Wales... Item, to examine the goldsmith of Cheapside touching Clipping of the King’s coin... Item, what the King will have done with the Lady Mary.",
           "text": "Item, to remember the King for the dissolution of all the monasteries whereof the yearly value is under £200... Item, to send for the Speaker of the Commons touching the Bill for the Franchises and Wales... Item, to examine the goldsmith of Cheapside touching Clipping of the King’s coin... Item, what the King will have done with the Lady Mary.",
-          "content": "Item, to remember the King for the dissolution of all the monasteries whereof the yearly value is under £200... Item, to send for the Speaker of the Commons touching the Bill for the Franchises and Wales... Item, to examine the goldsmith of Cheapside touching Clipping of the King’s coin... Item, what the King will have done with the Lady Mary."
+          "content": "Item, to remember the King for the dissolution of all the monasteries whereof the yearly value is under £200... Item, to send for the Speaker of the Commons touching the Bill for the Franchises and Wales... Item, to examine the goldsmith of Cheapside touching Clipping of the King’s coin... Item, what the King will have done with the Lady Mary.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_7_sA.mp3",
+          "studio_voice_label": "Thomas Cromwell’s Private ‘Remem…"
         },
         {
           "id": "h8m_l7_source_b",
@@ -8105,7 +8601,9 @@ export default {
           },
           "quote": "His Highness’s dominion, principality, and country of Wales justly and righteously is, and ever hath been incorporated, annexed, united, and subject to and under the Imperial Crown of this realm... and all the King’s subjects there shall enjoy and inherit all and singular freedoms, liberties, laws, and privileges of this realm, and send knights and burgesses to every Parliament at Westminster.",
           "text": "His Highness’s dominion, principality, and country of Wales justly and righteously is, and ever hath been incorporated, annexed, united, and subject to and under the Imperial Crown of this realm... and all the King’s subjects there shall enjoy and inherit all and singular freedoms, liberties, laws, and privileges of this realm, and send knights and burgesses to every Parliament at Westminster.",
-          "content": "His Highness’s dominion, principality, and country of Wales justly and righteously is, and ever hath been incorporated, annexed, united, and subject to and under the Imperial Crown of this realm... and all the King’s subjects there shall enjoy and inherit all and singular freedoms, liberties, laws, and privileges of this realm, and send knights and burgesses to every Parliament at Westminster."
+          "content": "His Highness’s dominion, principality, and country of Wales justly and righteously is, and ever hath been incorporated, annexed, united, and subject to and under the Imperial Crown of this realm... and all the King’s subjects there shall enjoy and inherit all and singular freedoms, liberties, laws, and privileges of this realm, and send knights and burgesses to every Parliament at Westminster.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_7_sC.mp3",
+          "studio_voice_label": "Opening Clauses of the Laws in W…"
         },
         {
           "id": "h8m_l7_source_d",
@@ -8126,7 +8624,9 @@ export default {
           },
           "quote": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour.",
           "text": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour.",
-          "content": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour."
+          "content": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang cattle-thieves without price or favour.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_7_sD.mp3",
+          "studio_voice_label": "Border Tenants Welcome Royal Cou…"
         },
         {
           "id": "h8m_l7_source_e",
@@ -8147,7 +8647,9 @@ export default {
           },
           "quote": "For the true and sure governance of all honors, castles, manors, lands, and tenements coming to the King’s Highness by the suppression of religious houses, there shall be one continual court of record called the Court of the Augmentations of the Revenues of the King’s Crown, having one Chancellor, one Treasurer, one Attorney, ten particular Auditors, and seventeen Receivers.",
           "text": "For the true and sure governance of all honors, castles, manors, lands, and tenements coming to the King’s Highness by the suppression of religious houses, there shall be one continual court of record called the Court of the Augmentations of the Revenues of the King’s Crown, having one Chancellor, one Treasurer, one Attorney, ten particular Auditors, and seventeen Receivers.",
-          "content": "For the true and sure governance of all honors, castles, manors, lands, and tenements coming to the King’s Highness by the suppression of religious houses, there shall be one continual court of record called the Court of the Augmentations of the Revenues of the King’s Crown, having one Chancellor, one Treasurer, one Attorney, ten particular Auditors, and seventeen Receivers."
+          "content": "For the true and sure governance of all honors, castles, manors, lands, and tenements coming to the King’s Highness by the suppression of religious houses, there shall be one continual court of record called the Court of the Augmentations of the Revenues of the King’s Crown, having one Chancellor, one Treasurer, one Attorney, ten particular Auditors, and seventeen Receivers.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_7_sE.mp3",
+          "studio_voice_label": "Statute Establishing the Court o…"
         }
       ],
       "vocab": [
@@ -8862,25 +9364,65 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Specialised Bureaucratic Revenue C",
+            "heading": "New Bureaucratic Revenue Courts",
             "date": "1536–1540",
             "img": "/images/henry_viii_ministers/l07_b2_sir_richard_rich_holbein.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "4 Specialised Courts • Income >£250,000/Yr",
             "html": "To manage surging monastic lands, Cromwell created audited bureaucratic departments led by the 1536 <strong>Court of Augmentations</strong>.",
             "spoken": "Specialised Bureaucratic Revenue Courts. To manage surging monastic lands, Cromwell created audited bureaucratic departments led by the 1536 Court of Augmentations .",
-            "question": "Why did Cromwell create specialised revenue courts like Augmentations?"
+            "question": "Why did Cromwell create specialised revenue courts like Augmentations?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1535–40 • MODERN REVENUE COURTS",
+              "steps": [
+                {
+                  "label": "Valor Survey",
+                  "sub1": "1535 audit of",
+                  "sub2": "Church wealth",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "4 New Courts",
+                  "sub1": "Augmentations &",
+                  "sub2": "First Fruits",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "£250k+ Income",
+                  "sub1": "Audited rules,",
+                  "sub2": "not one man",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Privy Council & Unifying the Realm",
             "date": "1536–1540",
             "img": "/images/henry_viii_ministers/l07_src_b_tudor_silver_groat_henry_viii.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "~20 Privy Councillors • 1536 Wales & Liberties Acts",
             "html": "Cromwell’s <strong>reform</strong> of <strong>government</strong> forged a compact twenty-man <strong>Privy Council</strong>, united Wales, and strengthened York’s Council of the North.",
             "spoken": "Privy Council & Unifying the Realm. Cromwell’s reform of government forged a compact twenty-man Privy Council , united Wales, and strengthened York’s Council of the North.",
-            "question": "How did Cromwell reform the Privy Council and outlying regions?"
+            "question": "How did Cromwell reform the Privy Council and outlying regions?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Privy Council",
+              "leftRole": "~20 Trained Men",
+              "leftNeed": "Fixed agendas",
+              "leftGive": "Dedicated clerk",
+              "rightTitle": "Border Realms",
+              "rightRole": "Wales & The North",
+              "rightNeed": "1536 Wales Act",
+              "rightGive": "Council at York",
+              "centerLabel": "UNITY",
+              "bottomNote": "Compact 20-man Privy Council & uniform law across England"
+            }
           },
           {
             "badge": "Stage 4",
@@ -8898,22 +9440,58 @@ export default {
             "heading": "Debating the ‘Tudor Revolution’",
             "date": "1534–1540",
             "img": "/images/henry_viii_ministers/l07_banner_westminster_hall_roof.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "0 Chief Ministers Appointed After July 1540",
             "html": "Cromwell built self-running departments and a <strong>Privy Council</strong> that outlived him, yet Tudor politics still turned on Henry’s personal mood.",
             "spoken": "Debating the ‘Tudor Revolution’. Cromwell built self-running departments and a Privy Council that outlived him, yet Tudor politics still turned on Henry’s personal mood.",
-            "question": "How completely had Cromwell modernised Tudor government by 1540?"
+            "question": "How completely had Cromwell modernised Tudor government by 1540?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ELTON: REVOLUTION",
+              "leftItems": [
+                {
+                  "title": "Bureaucratic State",
+                  "sub": "Self-running courts"
+                },
+                {
+                  "title": "Privy Council",
+                  "sub": "Outlived Cromwell 1540"
+                }
+              ],
+              "rightHeader": "MODERN REVISION",
+              "rightItems": [
+                {
+                  "title": "Personal Monarchy",
+                  "sub": "Turned on Henry’s mood"
+                },
+                {
+                  "title": "Ad-Hoc Pragmatism",
+                  "sub": "Built for cash & land"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.3 Exam Link",
             "date": "Exam Link • KT 2.3",
             "img": "/images/henry_viii_ministers/l07_banner_westminster_hall_roof.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 12m",
             "html": "For Paper 2 Option B3, connect <strong>Taxing the Church & Valor Survey</strong> through to <strong>Debating the ‘Tudor Revolution’</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.3. Connect Taxing the Church & Valor Survey through to Debating the ‘Tudor Revolution’ using precise dates and causal links."
+            "spoken": "Exam Link for KT 2.3. Connect Taxing the Church & Valor Survey through to Debating the ‘Tudor Revolution’ using precise dates and causal links.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 92,
+              "statText": "137",
+              "gaugeLabel": "STATUTES",
+              "ringColor": "#7c3aed",
+              "fromTitle": "HOUSEHOLD CHAMBER RULE",
+              "fromSub": "Informal cash & rare MPs",
+              "toTitle": "KING-IN-PARLIAMENT",
+              "toSub": "7 sessions reshaped realm & law"
+            }
           }
         ],
         "takeaway": "Across 1534–1540, Cromwell modernised finance, unified Welsh/northern jurisdictions, elevated statute law, and built a Privy Council so self-sustaining Henry never needed another single Chief Minister after 1540—yet patronage, Privy Chamber access, and Henry’s personal whim remained decisive.",
@@ -9296,7 +9874,9 @@ export default {
           },
           "quote": "Written at the Tower this Wednesday the last of June, with the heavy heart and trembling hand of your Highness’s most heavy and most miserable prisoner and poor slave, Thomas Cromwell. Most gracious Prince, I cry for mercy, mercy, mercy!",
           "text": "Written at the Tower this Wednesday the last of June, with the heavy heart and trembling hand of your Highness’s most heavy and most miserable prisoner and poor slave, Thomas Cromwell. Most gracious Prince, I cry for mercy, mercy, mercy!",
-          "content": "Written at the Tower this Wednesday the last of June, with the heavy heart and trembling hand of your Highness’s most heavy and most miserable prisoner and poor slave, Thomas Cromwell. Most gracious Prince, I cry for mercy, mercy, mercy!"
+          "content": "Written at the Tower this Wednesday the last of June, with the heavy heart and trembling hand of your Highness’s most heavy and most miserable prisoner and poor slave, Thomas Cromwell. Most gracious Prince, I cry for mercy, mercy, mercy!",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_8_sB.mp3",
+          "studio_voice_label": "Imprisoned Thomas Cromwell’s Des…"
         },
         {
           "id": "h8m_l8_source_c",
@@ -9317,7 +9897,9 @@ export default {
           },
           "quote": "My dear brother, it hath pleased the King’s Highness to have our marriage tried by the clergy of this realm, who have found it invalid for lack of inward consent; whereunto I have freely given my assent, His Majesty having lovingly adopted me as his dearest sister and endowed me richly with palaces and four thousand pounds yearly, so that I abide gladly here in England.",
           "text": "My dear brother, it hath pleased the King’s Highness to have our marriage tried by the clergy of this realm, who have found it invalid for lack of inward consent; whereunto I have freely given my assent, His Majesty having lovingly adopted me as his dearest sister and endowed me richly with palaces and four thousand pounds yearly, so that I abide gladly here in England.",
-          "content": "My dear brother, it hath pleased the King’s Highness to have our marriage tried by the clergy of this realm, who have found it invalid for lack of inward consent; whereunto I have freely given my assent, His Majesty having lovingly adopted me as his dearest sister and endowed me richly with palaces and four thousand pounds yearly, so that I abide gladly here in England."
+          "content": "My dear brother, it hath pleased the King’s Highness to have our marriage tried by the clergy of this realm, who have found it invalid for lack of inward consent; whereunto I have freely given my assent, His Majesty having lovingly adopted me as his dearest sister and endowed me richly with palaces and four thousand pounds yearly, so that I abide gladly here in England.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_8_sC.mp3",
+          "studio_voice_label": "Anne of Cleves’s Letter to Her B…"
         },
         {
           "id": "h8m_l8_source_d",
@@ -9360,7 +9942,9 @@ export default {
           },
           "quote": "The King has grown pensive and irritable since the death of the Lord Privy Seal, sometimes reproaching his ministers directly that upon light pretexts, and by false accusations, they made him put to death the most faithful servant he ever had.",
           "text": "The King has grown pensive and irritable since the death of the Lord Privy Seal, sometimes reproaching his ministers directly that upon light pretexts, and by false accusations, they made him put to death the most faithful servant he ever had.",
-          "content": "The King has grown pensive and irritable since the death of the Lord Privy Seal, sometimes reproaching his ministers directly that upon light pretexts, and by false accusations, they made him put to death the most faithful servant he ever had."
+          "content": "The King has grown pensive and irritable since the death of the Lord Privy Seal, sometimes reproaching his ministers directly that upon light pretexts, and by false accusations, they made him put to death the most faithful servant he ever had.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_8_sE.mp3",
+          "studio_voice_label": "French Ambassador Charles de Mar…"
         }
       ],
       "vocab": [
@@ -10066,7 +10650,7 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "1538 Invasion Scare & Cleves Treaty",
+            "heading": "1538 Scare & the Cleves Treaty",
             "date": "1538–Oct 1539",
             "img": "/images/henry_viii_ministers/ki_anne_of_cleves_holbein_1539.jpg",
             "mode": "contain",
@@ -10077,25 +10661,77 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Religious Backlash: Six Articles (",
+            "heading": "Conservative Act of Six Articles",
             "date": "May–Nov 1539",
             "img": "/images/henry_viii_ministers/l08_b2_stephen_gardiner_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "June 1539 Six Articles • 2 Reform Bishops Resign",
             "html": "Backed by Norfolk and <strong>Stephen Gardiner</strong>, June 1539’s Catholic <strong>Act of Six Articles</strong> exposed growing religious distance between Henry and Cromwell.",
             "spoken": "Religious Backlash: Six Articles (1539). Backed by Norfolk and Stephen Gardiner , June 1539’s Catholic Act of Six Articles exposed growing religious distance between Henry and Cromwell.",
-            "question": "How did the 1539 Act of Six Articles weaken Cromwell’s position?"
+            "question": "How did the 1539 Act of Six Articles weaken Cromwell’s position?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "NORFOLK & GARDINER",
+              "leftItems": [
+                {
+                  "title": "Six Articles 1539",
+                  "sub": "Transubstantiation kept"
+                },
+                {
+                  "title": "Clerical Celibacy",
+                  "sub": "2 reform bishops quit"
+                }
+              ],
+              "rightHeader": "CROMWELL EXPOSED",
+              "rightItems": [
+                {
+                  "title": "Evangelical Ally",
+                  "sub": "Out of step with Henry"
+                },
+                {
+                  "title": "Calais Preachers",
+                  "sub": "Accused of heresy aid"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Rochester Humiliation & Cleves Fia",
+            "heading": "Rochester & the Cleves Fiasco",
             "date": "Jan–July 1540",
             "img": "/images/henry_viii_ministers/l08_b3_anne_of_cleves_house_lewes.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1 Jan Rochester Fiasco • 6 Jan Unconsummated Wedding",
             "html": "The <strong>significance</strong> of Henry’s unconsummated <strong>marriage</strong> to <strong>Anne of Cleves</strong> lay in humiliating Henry at Rochester and turning him against Cromwell.",
             "spoken": "Rochester Humiliation & Cleves Fiasco. The significance of Henry’s unconsummated marriage to Anne of Cleves lay in humiliating Henry at Rochester and turning him against Cromwell.",
-            "question": "Why was Henry’s marriage to Anne of Cleves so damaging to Cromwell?"
+            "question": "Why was Henry’s marriage to Anne of Cleves so damaging to Cromwell?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "JAN–JULY 1540 • THE CLEVES FIASCO",
+              "steps": [
+                {
+                  "label": "1 Jan Disguise",
+                  "sub1": "Anne recoils at",
+                  "sub2": "Rochester room",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "6 Jan Wedding",
+                  "sub1": "Unconsummated;",
+                  "sub2": "King furious",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Truce Breaks",
+                  "sub1": "Cleves unneeded",
+                  "sub2": "by spring 1540",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -10110,25 +10746,49 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Attainder, Execution & Henry’s Reg",
+            "heading": "Cromwell’s Execution & Regret",
             "date": "June–28 July 1540",
             "img": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "9 July Cleves Annulled • 28 July Executed",
             "html": "Condemned without trial by Attainder after testifying for the Cleves annulment, Cromwell’s <strong>fall</strong> ended on Tower Hill on 28 July <strong>1540</strong>.",
             "spoken": "Attainder, Execution & Henry’s Regret. Condemned without trial by Attainder after testifying for the Cleves annulment, Cromwell’s fall ended on Tower Hill on 28 July 1540 .",
-            "question": "Why was Cromwell condemned by Attainder and mourned too late by Henry?"
+            "question": "Why was Cromwell condemned by Attainder and mourned too late by Henry?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Norfolk Faction",
+              "leftRole": "Conservative Plot",
+              "leftNeed": "Catherine Howard",
+              "leftGive": "10 June arrest",
+              "rightTitle": "Act of Attainder",
+              "rightRole": "Condemned Unheard",
+              "rightNeed": "9 July annulment",
+              "rightGive": "28 July executed",
+              "centerLabel": "1540",
+              "bottomNote": "Henry wed Howard on 28 July—yet soon regretted Cromwell"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.4 Exam Link",
             "date": "Exam Link • KT 2.4",
             "img": "/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 16m",
             "html": "For Paper 2 Option B3, connect <strong>1538 Invasion Scare & Cleves Treaty</strong> through to <strong>Attainder, Execution & Henry’s Regret</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.4. Connect 1538 Invasion Scare & Cleves Treaty through to Attainder, Execution & Henry’s Regret using precise dates and causal links."
+            "spoken": "Exam Link for KT 2.4. Connect 1538 Invasion Scare & Cleves Treaty through to Attainder, Execution & Henry’s Regret using precise dates and causal links.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "1540",
+              "gaugeLabel": "FALL",
+              "ringColor": "#dc2626",
+              "fromTitle": "EARL OF ESSEX (APRIL)",
+              "fromSub": "Seemed secure in spring 1540",
+              "toTitle": "TOWER HILL (28 JULY)",
+              "toSub": "Cleves fiasco & Norfolk plot"
+            }
           }
         ],
         "takeaway": "Across 1538–July 1540, Condemned without open trial by a Parliamentary Act of Attainder for heresy and treason—kept alive briefly only to write testimony confirming Henry never consummated the Cleves union (annulled 9 July)—Cromwell was beheaded on Tower Hill on 28 July 1540, the very day Henry wed Catherine Howard, though Henry soon regretted his death.",
@@ -10541,7 +11201,9 @@ export default {
           },
           "quote": "Albeit the King’s Majesty justly and rightfully is and oweth to be the Supreme Head of the Church of England, and so is recognised by the clergy of this realm in their Convocations; yet nevertheless for corroboration and confirmation thereof... be it enacted by authority of this present Parliament that the King our Sovereign Lord, his heirs and successors kings of this realm, shall be taken, accepted, and reputed the only Supreme Head in earth of the Church of England called Anglicana Ecclesia.",
           "text": "Albeit the King’s Majesty justly and rightfully is and oweth to be the Supreme Head of the Church of England, and so is recognised by the clergy of this realm in their Convocations; yet nevertheless for corroboration and confirmation thereof... be it enacted by authority of this present Parliament that the King our Sovereign Lord, his heirs and successors kings of this realm, shall be taken, accepted, and reputed the only Supreme Head in earth of the Church of England called Anglicana Ecclesia.",
-          "content": "Albeit the King’s Majesty justly and rightfully is and oweth to be the Supreme Head of the Church of England, and so is recognised by the clergy of this realm in their Convocations; yet nevertheless for corroboration and confirmation thereof... be it enacted by authority of this present Parliament that the King our Sovereign Lord, his heirs and successors kings of this realm, shall be taken, accepted, and reputed the only Supreme Head in earth of the Church of England called Anglicana Ecclesia."
+          "content": "Albeit the King’s Majesty justly and rightfully is and oweth to be the Supreme Head of the Church of England, and so is recognised by the clergy of this realm in their Convocations; yet nevertheless for corroboration and confirmation thereof... be it enacted by authority of this present Parliament that the King our Sovereign Lord, his heirs and successors kings of this realm, shall be taken, accepted, and reputed the only Supreme Head in earth of the Church of England called Anglicana Ecclesia.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_9_sB.mp3",
+          "studio_voice_label": "Verbatim Text of the Act of Supr…"
         },
         {
           "id": "h8m_l9_source_c",
@@ -10584,7 +11246,9 @@ export default {
           },
           "quote": "If any person or persons, after the first day of February next coming, do maliciously wish, will, or desire, by words or writing, or by craft imagine, invent, practise, or attempt any bodily harm to be done or committed to the King’s most royal person, the Queen’s, or their heirs apparent, or to deprive them of the dignity, title, or name of their royal estates, or slanderously and maliciously publish and pronounce, by express writing or words, that the King our Sovereign Lord should be heretic, schismatic, tyrant, infidel, or usurper of the crown... every such person shall be adjudged high traitors.",
           "text": "If any person or persons, after the first day of February next coming, do maliciously wish, will, or desire, by words or writing, or by craft imagine, invent, practise, or attempt any bodily harm to be done or committed to the King’s most royal person, the Queen’s, or their heirs apparent, or to deprive them of the dignity, title, or name of their royal estates, or slanderously and maliciously publish and pronounce, by express writing or words, that the King our Sovereign Lord should be heretic, schismatic, tyrant, infidel, or usurper of the crown... every such person shall be adjudged high traitors.",
-          "content": "If any person or persons, after the first day of February next coming, do maliciously wish, will, or desire, by words or writing, or by craft imagine, invent, practise, or attempt any bodily harm to be done or committed to the King’s most royal person, the Queen’s, or their heirs apparent, or to deprive them of the dignity, title, or name of their royal estates, or slanderously and maliciously publish and pronounce, by express writing or words, that the King our Sovereign Lord should be heretic, schismatic, tyrant, infidel, or usurper of the crown... every such person shall be adjudged high traitors."
+          "content": "If any person or persons, after the first day of February next coming, do maliciously wish, will, or desire, by words or writing, or by craft imagine, invent, practise, or attempt any bodily harm to be done or committed to the King’s most royal person, the Queen’s, or their heirs apparent, or to deprive them of the dignity, title, or name of their royal estates, or slanderously and maliciously publish and pronounce, by express writing or words, that the King our Sovereign Lord should be heretic, schismatic, tyrant, infidel, or usurper of the crown... every such person shall be adjudged high traitors.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_9_sD.mp3",
+          "studio_voice_label": "Verbatim Text of Cromwell’s Trea…"
         },
         {
           "id": "h8m_l9_source_e",
@@ -10605,7 +11269,9 @@ export default {
           },
           "quote": "Memorandum that Joan Aylmer, wife of John the brewer of Chelmsford, sitting by the ale-bench upon Sunday after evensong, said before three neighbours that it was never merry in England since the King put away good Queen Catherine and took Nan Bullen to wife; whereupon the constable brought her before Sir Thomas Darcy, Justice of the Peace.",
           "text": "Memorandum that Joan Aylmer, wife of John the brewer of Chelmsford, sitting by the ale-bench upon Sunday after evensong, said before three neighbours that it was never merry in England since the King put away good Queen Catherine and took Nan Bullen to wife; whereupon the constable brought her before Sir Thomas Darcy, Justice of the Peace.",
-          "content": "Memorandum that Joan Aylmer, wife of John the brewer of Chelmsford, sitting by the ale-bench upon Sunday after evensong, said before three neighbours that it was never merry in England since the King put away good Queen Catherine and took Nan Bullen to wife; whereupon the constable brought her before Sir Thomas Darcy, Justice of the Peace."
+          "content": "Memorandum that Joan Aylmer, wife of John the brewer of Chelmsford, sitting by the ale-bench upon Sunday after evensong, said before three neighbours that it was never merry in England since the King put away good Queen Catherine and took Nan Bullen to wife; whereupon the constable brought her before Sir Thomas Darcy, Justice of the Peace.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_9_sE.mp3",
+          "studio_voice_label": "Tavern Informer’s Deposition Aga…"
         }
       ],
       "vocab": [
@@ -11312,26 +11978,64 @@ export default {
             "heading": "Henry as ‘Defender of the Faith’",
             "date": "1517–1521",
             "img": "/images/henry_viii_ministers/l09_b1_assertio_septem_sacramentorum_1521.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "May 1521 Book • Oct 1521 Fidei Defensor",
             "html": "Writing against Martin Luther in 1521 won <strong>Henry</strong> the prized papal title <strong>Defender of the Faith</strong> from Pope Leo X.",
             "spoken": "Henry as ‘Defender of the Faith’. Writing against Martin Luther in 1521 won Henry the prized papal title Defender of the Faith from Pope Leo X.",
-            "question": "How did Henry VIII earn the title ‘Defender of the Faith’ in 1521?"
+            "question": "How did Henry VIII earn the title ‘Defender of the Faith’ in 1521?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "1521",
+              "gaugeLabel": "TITLE",
+              "ringColor": "#b45309",
+              "fromTitle": "ATTACKED LUTHER (1521)",
+              "fromSub": "Defended Seven Sacraments",
+              "toTitle": "DEFENDER OF THE FAITH",
+              "toSub": "Awarded by Pope Leo X"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Campaign Against Pope & Catholic C",
+            "heading": "Attack on the Pope & Clergy",
             "date": "1529–1533",
             "img": "/images/henry_viii_ministers/l09_src_a_pope_leo_x_raphael.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1529 Fee Caps • 1532 Annates • 1533 Appeals",
             "html": "Henry’s <strong>reasons</strong> for his <strong>campaign against the Pope</strong> and <strong>Catholic Church</strong> evolved from annulment blackmail into claiming imperial sovereignty and Church wealth.",
             "spoken": "Campaign Against Pope & Catholic Church. Henry’s reasons for his campaign against the Pope and Catholic Church evolved from annulment blackmail into claiming imperial sovereignty and Church wealth.",
-            "question": "Why did Henry campaign against the Pope and the Catholic Church in 1529–33?"
+            "question": "Why did Henry campaign against the Pope and the Catholic Church in 1529–33?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1529–33 • ESCALATING PRESSURE ON ROME",
+              "steps": [
+                {
+                  "label": "1529–31 Fines",
+                  "sub1": "Fee caps & £118k",
+                  "sub2": "Praemunire fine",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1532 Annates",
+                  "sub1": "Submission of",
+                  "sub2": "the Clergy",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1533 Appeals",
+                  "sub1": "Bans Rome courts",
+                  "sub2": "permanently",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Acts of Succession & Supremacy (15",
+            "heading": "Succession & Supremacy Acts (1534)",
             "date": "March–Nov 1534",
             "img": "/images/henry_viii_ministers/l09_b4_coverdale_bible_1535_title_page.jpg",
             "mode": "contain",
@@ -11345,11 +12049,24 @@ export default {
             "heading": "Enforcement: Oaths & Treason Laws",
             "date": "Spring–Nov 1534",
             "img": "/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Spring 1534 Oath • Nov 1534 Spoken Treason",
             "html": "<strong>Cromwell</strong> drove strict <strong>enforcement</strong> through the compulsory <strong>use</strong> of <strong>oaths</strong> and November 1534 <strong>treason laws</strong> punishing spoken words.",
             "spoken": "Enforcement: Oaths & Treason Laws. Cromwell drove strict enforcement through the compulsory use of oaths and November 1534 treason laws punishing spoken words.",
-            "question": "How did Cromwell use oaths and treason laws for enforcement in 1534?"
+            "question": "How did Cromwell use oaths and treason laws for enforcement in 1534?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Succession Oath",
+              "leftRole": "Spring 1534 Test",
+              "leftNeed": "Back Anne’s heirs",
+              "leftGive": "Reject Papal rule",
+              "rightTitle": "Treason Act",
+              "rightRole": "November 1534 Law",
+              "rightNeed": "Spoken words kill",
+              "rightGive": "“Heretic/Tyrant”",
+              "centerLabel": "LAW",
+              "bottomNote": "Spoken words calling Henry a heretic became high treason"
+            }
           },
           {
             "badge": "Stage 5",
@@ -11367,11 +12084,36 @@ export default {
             "heading": "KT 3.1 Exam Link",
             "date": "Exam Link • KT 3.1",
             "img": "/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 12m",
             "html": "For Paper 2 Option B3, connect <strong>Henry as ‘Defender of the Faith’</strong> through to <strong>Schism Without Lutheranism</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.1. Connect Henry as ‘Defender of the Faith’ through to Schism Without Lutheranism using precise dates and causal links."
+            "spoken": "Exam Link for KT 3.1. Connect Henry as ‘Defender of the Faith’ through to Schism Without Lutheranism using precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "JURISDICTIONAL BREAK",
+              "leftItems": [
+                {
+                  "title": "Supreme Head 1534",
+                  "sub": "Pope now Bishop of Rome"
+                },
+                {
+                  "title": "Oaths & Treason",
+                  "sub": "Spoken dissent punished"
+                }
+              ],
+              "rightHeader": "CATHOLIC DOCTRINE KEPT",
+              "rightItems": [
+                {
+                  "title": "Latin Mass Intact",
+                  "sub": "Seven sacraments kept"
+                },
+                {
+                  "title": "Not Lutheran",
+                  "sub": "Traditional worship held"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1521–1534, By late 1534 England had enacted a constitutional schism—downgrading the Pope to mere ‘Bishop of Rome’ and transferring jurisdiction and taxes to Henry—yet Latin Mass, seven sacraments, clerical celibacy, and purgatory remained orthodox Catholic.",
@@ -11732,7 +12474,9 @@ export default {
           },
           "quote": "She revealed openly unto diverse prelates and subjects that God had shown her by revelation that in case the King’s Highness proceeded to the divorce of Queen Catherine and married another wife during her life, His Majesty should no longer be King of this realm by the space of one month, and in the reputation of Almighty God should not be a King one day nor one hour, but should die a villain’s death.",
           "text": "She revealed openly unto diverse prelates and subjects that God had shown her by revelation that in case the King’s Highness proceeded to the divorce of Queen Catherine and married another wife during her life, His Majesty should no longer be King of this realm by the space of one month, and in the reputation of Almighty God should not be a King one day nor one hour, but should die a villain’s death.",
-          "content": "She revealed openly unto diverse prelates and subjects that God had shown her by revelation that in case the King’s Highness proceeded to the divorce of Queen Catherine and married another wife during her life, His Majesty should no longer be King of this realm by the space of one month, and in the reputation of Almighty God should not be a King one day nor one hour, but should die a villain’s death."
+          "content": "She revealed openly unto diverse prelates and subjects that God had shown her by revelation that in case the King’s Highness proceeded to the divorce of Queen Catherine and married another wife during her life, His Majesty should no longer be King of this realm by the space of one month, and in the reputation of Almighty God should not be a King one day nor one hour, but should die a villain’s death.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_10_sA.mp3",
+          "studio_voice_label": "Prophecy of Elizabeth Barton (1534)"
         },
         {
           "id": "h8m_l10_source_b",
@@ -11775,7 +12519,9 @@ export default {
           },
           "quote": "Our Lord bless you, good daughter, and your good husband, and your little boy... I never liked your manner toward me better than when you kissed me last, for I love when daughterly love and dear charity hath no leisure to look to worldly courtesy. Farewell, my dear child, and pray for me, and I shall for you and all your friends, that we may merrily meet in heaven.",
           "text": "Our Lord bless you, good daughter, and your good husband, and your little boy... I never liked your manner toward me better than when you kissed me last, for I love when daughterly love and dear charity hath no leisure to look to worldly courtesy. Farewell, my dear child, and pray for me, and I shall for you and all your friends, that we may merrily meet in heaven.",
-          "content": "Our Lord bless you, good daughter, and your good husband, and your little boy... I never liked your manner toward me better than when you kissed me last, for I love when daughterly love and dear charity hath no leisure to look to worldly courtesy. Farewell, my dear child, and pray for me, and I shall for you and all your friends, that we may merrily meet in heaven."
+          "content": "Our Lord bless you, good daughter, and your good husband, and your little boy... I never liked your manner toward me better than when you kissed me last, for I love when daughterly love and dear charity hath no leisure to look to worldly courtesy. Farewell, my dear child, and pray for me, and I shall for you and all your friends, that we may merrily meet in heaven.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_10_sC.mp3",
+          "studio_voice_label": "Sir Thomas More’s Final Charcoal…"
         },
         {
           "id": "h8m_l10_source_d",
@@ -11818,7 +12564,9 @@ export default {
           },
           "quote": "Item, that ye shall provide before Easter next one book of the whole Bible of the largest volume in English, and the same set up in some convenient place within the said church that ye have cure of, whereas your parishioners may most commodiously resort to the same and read it... Item, that ye shall suffer from henceforth no candles, tapers, or images of wax to be set afore any image or picture, save only the light before the Sacrament of the Altar.",
           "text": "Item, that ye shall provide before Easter next one book of the whole Bible of the largest volume in English, and the same set up in some convenient place within the said church that ye have cure of, whereas your parishioners may most commodiously resort to the same and read it... Item, that ye shall suffer from henceforth no candles, tapers, or images of wax to be set afore any image or picture, save only the light before the Sacrament of the Altar.",
-          "content": "Item, that ye shall provide before Easter next one book of the whole Bible of the largest volume in English, and the same set up in some convenient place within the said church that ye have cure of, whereas your parishioners may most commodiously resort to the same and read it... Item, that ye shall suffer from henceforth no candles, tapers, or images of wax to be set afore any image or picture, save only the light before the Sacrament of the Altar."
+          "content": "Item, that ye shall provide before Easter next one book of the whole Bible of the largest volume in English, and the same set up in some convenient place within the said church that ye have cure of, whereas your parishioners may most commodiously resort to the same and read it... Item, that ye shall suffer from henceforth no candles, tapers, or images of wax to be set afore any image or picture, save only the light before the Sacrament of the Altar.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_10_sE.mp3",
+          "studio_voice_label": "Thomas Cromwell’s Second Royal I…"
         }
       ],
       "vocab": [
@@ -12524,18 +13272,31 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Elizabeth Barton & Bishop John Fis",
+            "heading": "Elizabeth Barton & Bishop Fisher",
             "date": "1533–June 1535",
             "img": "/images/henry_viii_ministers/ki_john_fisher_holbein.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Apr 1534 Barton Hanged • 22 Jun 1535 Fisher Beheaded",
             "html": "Early opposition came from visionary <strong>Elizabeth Barton</strong>—the <strong>Nun of Kent</strong>—and Rochester’s principled bishop <strong>John Fisher</strong>.",
             "spoken": "Elizabeth Barton & Bishop John Fisher. Early opposition came from visionary Elizabeth Barton —the Nun of Kent —and Rochester’s principled bishop John Fisher .",
-            "question": "Why did Elizabeth Barton and Bishop John Fisher oppose Henry?"
+            "question": "Why did Elizabeth Barton and Bishop John Fisher oppose Henry?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Elizabeth Barton",
+              "leftRole": "The Nun of Kent",
+              "leftNeed": "Prophesied doom",
+              "leftGive": "Hanged Apr 1534",
+              "rightTitle": "Bishop Fisher",
+              "rightRole": "Bishop of Rochester",
+              "rightNeed": "Refused 1534 Oath",
+              "rightGive": "Executed Jun 1535",
+              "centerLabel": "DEFY",
+              "bottomNote": "Pope Paul III named Fisher Cardinal days before execution"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Significance of Sir Thomas More’s",
+            "heading": "Sir Thomas More’s Trial & Stand",
             "date": "April 1534–6 July 1535",
             "img": "/images/henry_viii_ministers/l10_b2_thomas_more_family_lockey_holbein.jpg",
             "mode": "contain",
@@ -12546,14 +13307,25 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "Carthusian Martyrs & Muted Wider D",
+            "heading": "Carthusian Martyrs & Muted Dissent",
             "date": "1534–1536",
             "img": "/images/henry_viii_ministers/l10_b3_london_charterhouse_tudor.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "18 Carthusians Killed/Starved • 1/26 Bishops Resisted",
             "html": "Executing London’s devout <strong>Charterhouse</strong> monks alongside Fisher and More deterred elite critics while familiar parish Masses muted popular anger.",
             "spoken": "Carthusian Martyrs & Muted Wider Dissent. Executing London’s devout Charterhouse monks alongside Fisher and More deterred elite critics while familiar parish Masses muted popular anger.",
-            "question": "Why did the Carthusians suffer while wider opposition stayed limited?"
+            "question": "Why did the Carthusians suffer while wider opposition stayed limited?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 96,
+              "statText": "1/26",
+              "gaugeLabel": "BISHOPS",
+              "ringColor": "#dc2626",
+              "fromTitle": "ELITE CATHOLIC MARTYRS",
+              "fromSub": "18 Carthusians, Fisher & More",
+              "toTitle": "MUTED POPULAR DISSENT",
+              "toSub": "25/26 bishops & parishes obeyed"
+            }
           },
           {
             "badge": "Stage 4",
@@ -12568,25 +13340,77 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "The Great Bible vs Six Articles Br",
+            "heading": "Great Bible vs Six Articles Brake",
             "date": "1538–1540",
             "img": "/images/henry_viii_ministers/l10_b5_great_bible_frontispiece_1539.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Apr 1539 Great Bible • Jun 1539 Six Articles",
             "html": "By 1540 every parish held the English <strong>Great Bible</strong>, yet Henry’s 1539 Six Articles preserved Catholic Mass and forced Cranmer’s wife abroad.",
             "spoken": "The Great Bible vs Six Articles Brake. By 1540 every parish held the English Great Bible , yet Henry’s 1539 Six Articles preserved Catholic Mass and forced Cranmer’s wife abroad.",
-            "question": "How far had England’s Church changed between the Great Bible and Six Articles?"
+            "question": "How far had England’s Church changed between the Great Bible and Six Articles?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "EVANGELICAL GAINS",
+              "leftItems": [
+                {
+                  "title": "1536 Ten Articles",
+                  "sub": "3 core sacraments named"
+                },
+                {
+                  "title": "1539 Great Bible",
+                  "sub": "English Bible in church"
+                }
+              ],
+              "rightHeader": "1539 CATHOLIC BRAKE",
+              "rightItems": [
+                {
+                  "title": "Six Articles Act",
+                  "sub": "Transubstantiation law"
+                },
+                {
+                  "title": "Clerical Celibacy",
+                  "sub": "Cranmer’s wife sent away"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.2 Exam Link",
             "date": "Exam Link • KT 3.2",
             "img": "/images/henry_viii_ministers/l10_banner_canterbury_cathedral_nave.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 16m",
             "html": "For Paper 2 Option B3, connect <strong>Elizabeth Barton & Bishop John Fisher</strong> through to <strong>The Great Bible vs Six Articles Brake</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.2. Connect Elizabeth Barton & Bishop John Fisher through to The Great Bible vs Six Articles Brake using precise dates and causal links."
+            "spoken": "Exam Link for KT 3.2. Connect Elizabeth Barton & Bishop John Fisher through to The Great Bible vs Six Articles Brake using precise dates and causal links.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "KT 3.2 • MARTYRS TO DOCTRINAL SWING",
+              "steps": [
+                {
+                  "label": "1534–35 Terror",
+                  "sub1": "Barton, Fisher",
+                  "sub2": "& More executed",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "1536–38 Reform",
+                  "sub1": "Ten Articles &",
+                  "sub2": "shrines stripped",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1539 Reversal",
+                  "sub1": "Great Bible vs",
+                  "sub2": "Six Articles Act",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1533–1539, Cromwell and Cranmer’s greatest triumph placed the English Great Bible (1539, built on martyred William Tyndale’s translation) on lecterns in every parish church—yet Henry’s 1537 Bishops’ Book and 1539 Six Articles kept Catholic Mass and celibacy intact, forcing Cranmer to send his secret German wife abroad.",
@@ -12977,7 +13801,9 @@ export default {
           },
           "quote": "Please it Your Goodness to understand that this Friday we came to Fountains Abbey, where we found the Abbot a very fool and a miserable idiot, keeping six whores privately and wasting the timber of the house... And from Maiden Bradley I send you herewith Saint Agatha’s girdle and Our Lady’s milk, wherewith foolish women have long been deceived.",
           "text": "Please it Your Goodness to understand that this Friday we came to Fountains Abbey, where we found the Abbot a very fool and a miserable idiot, keeping six whores privately and wasting the timber of the house... And from Maiden Bradley I send you herewith Saint Agatha’s girdle and Our Lady’s milk, wherewith foolish women have long been deceived.",
-          "content": "Please it Your Goodness to understand that this Friday we came to Fountains Abbey, where we found the Abbot a very fool and a miserable idiot, keeping six whores privately and wasting the timber of the house... And from Maiden Bradley I send you herewith Saint Agatha’s girdle and Our Lady’s milk, wherewith foolish women have long been deceived."
+          "content": "Please it Your Goodness to understand that this Friday we came to Fountains Abbey, where we found the Abbot a very fool and a miserable idiot, keeping six whores privately and wasting the timber of the house... And from Maiden Bradley I send you herewith Saint Agatha’s girdle and Our Lady’s milk, wherewith foolish women have long been deceived.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sA.mp3",
+          "studio_voice_label": "Royal Visitor Dr Richard Layton’…"
         },
         {
           "id": "h8m_l11_source_b",
@@ -12998,7 +13824,9 @@ export default {
           },
           "quote": "At the monastery of nuns at Lacock in Wiltshire we found no manner of slander or evil fame, the Abbess Joan Temmes and her seventeen sisters being of clean, virtuous living, keeping good hospitality for the poor of the shire, and bringing up gentlemen’s daughters right virtuously in reading and needlework.",
           "text": "At the monastery of nuns at Lacock in Wiltshire we found no manner of slander or evil fame, the Abbess Joan Temmes and her seventeen sisters being of clean, virtuous living, keeping good hospitality for the poor of the shire, and bringing up gentlemen’s daughters right virtuously in reading and needlework.",
-          "content": "At the monastery of nuns at Lacock in Wiltshire we found no manner of slander or evil fame, the Abbess Joan Temmes and her seventeen sisters being of clean, virtuous living, keeping good hospitality for the poor of the shire, and bringing up gentlemen’s daughters right virtuously in reading and needlework."
+          "content": "At the monastery of nuns at Lacock in Wiltshire we found no manner of slander or evil fame, the Abbess Joan Temmes and her seventeen sisters being of clean, virtuous living, keeping good hospitality for the poor of the shire, and bringing up gentlemen’s daughters right virtuously in reading and needlework.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sB.mp3",
+          "studio_voice_label": "County Gentry Commissioners Plea…"
         },
         {
           "id": "h8m_l11_source_c",
@@ -13041,7 +13869,9 @@ export default {
           },
           "quote": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’",
           "text": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’",
-          "content": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’"
+          "content": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from the church when he thought well of the monks, he answered: ‘What should I do? Might I not as well have some profit of the spoil of the abbey as others, seeing all would go to naught?’",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sD.mp3",
+          "studio_voice_label": "Eyewitness Account of the Stripp…"
         },
         {
           "id": "h8m_l11_source_e",
@@ -13062,7 +13892,9 @@ export default {
           },
           "quote": "Most dread Sovereign Lord, the poor, sick, blind, aged, and impotent persons lying pitifully in the open streets of your City of London increase daily for lack of succour, since the suppression of St Bartholomew’s, St Thomas’s, and St Mary Spital, wherein hundreds of poor diseased folk had warm beds and meat.",
           "text": "Most dread Sovereign Lord, the poor, sick, blind, aged, and impotent persons lying pitifully in the open streets of your City of London increase daily for lack of succour, since the suppression of St Bartholomew’s, St Thomas’s, and St Mary Spital, wherein hundreds of poor diseased folk had warm beds and meat.",
-          "content": "Most dread Sovereign Lord, the poor, sick, blind, aged, and impotent persons lying pitifully in the open streets of your City of London increase daily for lack of succour, since the suppression of St Bartholomew’s, St Thomas’s, and St Mary Spital, wherein hundreds of poor diseased folk had warm beds and meat."
+          "content": "Most dread Sovereign Lord, the poor, sick, blind, aged, and impotent persons lying pitifully in the open streets of your City of London increase daily for lack of succour, since the suppression of St Bartholomew’s, St Thomas’s, and St Mary Spital, wherein hundreds of poor diseased folk had warm beds and meat.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_11_sE.mp3",
+          "studio_voice_label": "Mayor and Citizens of London Pet…"
         }
       ],
       "vocab": [
@@ -13777,29 +14609,67 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Reasons & 1535 Visitation Commissi",
+            "heading": "Reasons & 1535 Monastic Visits",
             "date": "1535–Feb 1536",
             "img": "/images/henry_viii_ministers/l11_src_c_roche_abbey_yorkshire.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£160k/Yr Monastic Income • Autumn 1535 Visits",
             "html": "Financial, political, and religious <strong>reasons</strong> for the <strong>dissolutions</strong> were backed by scandalous <strong>findings</strong> from Cromwell’s <strong>commissions</strong> in <strong>1535</strong>.",
             "spoken": "Reasons & 1535 Visitation Commissions. Financial, political, and religious reasons for the dissolutions were backed by scandalous findings from Cromwell’s commissions in 1535 .",
-            "question": "How did financial motives and the 1535 commissions drive dissolution?"
+            "question": "How did financial motives and the 1535 commissions drive dissolution?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 88,
+              "statText": "£160k",
+              "gaugeLabel": "INCOME",
+              "ringColor": "#d97706",
+              "fromTitle": "AUTUMN 1535 VISITS",
+              "fromSub": "Compendium Compertorum dossier",
+              "toTitle": "THREE CORE MOTIVES",
+              "toSub": "War funds, loyalty & relics"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Two Waves: 1536 Lesser & 1539 Grea",
+            "heading": "1536 Lesser & 1539 Greater Acts",
             "date": "1536–March 1540",
             "img": "/images/henry_viii_ministers/l11_b3_fountains_abbey_ruins_yorkshire.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1536 (<£200) • Nov 1539 3 Abbots Executed • Mar 1540 Last",
             "html": "Closing lesser houses under £200 in 1536 expanded after the northern rising into total suppression by March 1540.",
             "spoken": "Two Waves: 1536 Lesser & 1539 Greater. Closing lesser houses under £200 in 1536 expanded after the northern rising into total suppression by March 1540.",
-            "question": "How did closing lesser monasteries in 1536 lead to ending all abbeys?"
+            "question": "How did closing lesser monasteries in 1536 lead to ending all abbeys?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1536–40 • TWO WAVES OF DISSOLUTION",
+              "steps": [
+                {
+                  "label": "1536 Lesser",
+                  "sub1": "Houses <£200/yr",
+                  "sub2": "closed by Act",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1539 Greater",
+                  "sub1": "3 rebel abbots",
+                  "sub2": "executed Nov 39",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "March 1540",
+                  "sub1": "Waltham falls;",
+                  "sub2": "800+ gone total",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Who Benefited? Crown, Nobles & Gen",
+            "heading": "Winners: Crown, Nobles & Gentry",
             "date": "1536–1540s",
             "img": "/images/henry_viii_ministers/l11_b4_lacock_abbey_cloisters.jpg",
             "mode": "contain",
@@ -13813,22 +14683,60 @@ export default {
             "heading": "Who Lost Out? Nuns, Poor & Culture",
             "date": "1536–1540s",
             "img": "/images/henry_viii_ministers/l11_banner_rievaulx_abbey_ruins.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "~2,000 Nuns (£2–£3/Yr) • 800+ Libraries Dispersed",
             "html": "Weighing who <strong>lost out</strong> highlights destitute nuns, unpensioned friars, alms-poor <strong>losers</strong>, and ruined monastic libraries.",
             "spoken": "Who Lost Out? Nuns, Poor & Culture. Weighing who lost out highlights destitute nuns, unpensioned friars, alms-poor losers , and ruined monastic libraries.",
-            "question": "Who lost out socially, spiritually, and culturally when abbeys closed?"
+            "question": "Who lost out socially, spiritually, and culturally when abbeys closed?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "BENEFICIARIES",
+              "leftItems": [
+                {
+                  "title": "Crown (£1.3m)",
+                  "sub": "Land sales funded wars"
+                },
+                {
+                  "title": "Gentry & Nobles",
+                  "sub": "Bought monastic estates"
+                }
+              ],
+              "rightHeader": "LOSERS & HARDSHIP",
+              "rightItems": [
+                {
+                  "title": "~2,000 Nuns & Poor",
+                  "sub": "Tiny £2–£3/yr & no alms"
+                },
+                {
+                  "title": "800+ Libraries",
+                  "sub": "Books & glass destroyed"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.3 Exam Link",
             "date": "Exam Link • KT 3.3",
             "img": "/images/henry_viii_ministers/l11_banner_rievaulx_abbey_ruins.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 12m",
             "html": "For Paper 2 Option B3, connect <strong>Role of Religious Houses Locally</strong> through to <strong>Who Lost Out? Nuns, Poor & Culture</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.3. Connect Role of Religious Houses Locally through to Who Lost Out? Nuns, Poor & Culture using precise dates and causal links."
+            "spoken": "Exam Link for KT 3.3. Connect Role of Religious Houses Locally through to Who Lost Out? Nuns, Poor & Culture using precise dates and causal links.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Crown Motive",
+              "leftRole": "1535–40 Seizure",
+              "leftNeed": "Fortify coastline",
+              "leftGive": "Sell off estates",
+              "rightTitle": "Social Impact",
+              "rightRole": "Permanent Shift",
+              "rightNeed": "Gentry buy abbey",
+              "rightGive": "Alms & books lost",
+              "centerLabel": "800+",
+              "bottomNote": "Selling abbey land tied English gentry to the Reformation"
+            }
           }
         ],
         "takeaway": "Across 1535–1540, Severe losers included ~2,000 nuns (given tiny £2–£3 pensions, barred from becoming parish priests, and banned from marrying under the 1539 Six Articles), unpensioned friars, sacked monastic servants, tenants facing rack-renting/enclosures, destitute beggars losing charity and hospitals, and England’s medieval heritage of books and architecture.",
@@ -14211,7 +15119,9 @@ export default {
           },
           "quote": "Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth save only for the maintenance of God’s faith and Church militant preserved, the preservation of the King’s person and his issue, the purifying of the nobility, and to expulse all villain blood and evil councillors against the commonwealth from His Grace and his Privy Council of the same; not for any private profit, nor to do displeasure to any private person, nor to slay nor murder through envy.",
           "text": "Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth save only for the maintenance of God’s faith and Church militant preserved, the preservation of the King’s person and his issue, the purifying of the nobility, and to expulse all villain blood and evil councillors against the commonwealth from His Grace and his Privy Council of the same; not for any private profit, nor to do displeasure to any private person, nor to slay nor murder through envy.",
-          "content": "Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth save only for the maintenance of God’s faith and Church militant preserved, the preservation of the King’s person and his issue, the purifying of the nobility, and to expulse all villain blood and evil councillors against the commonwealth from His Grace and his Privy Council of the same; not for any private profit, nor to do displeasure to any private person, nor to slay nor murder through envy."
+          "content": "Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth save only for the maintenance of God’s faith and Church militant preserved, the preservation of the King’s person and his issue, the purifying of the nobility, and to expulse all villain blood and evil councillors against the commonwealth from His Grace and his Privy Council of the same; not for any private profit, nor to do displeasure to any private person, nor to slay nor murder through envy.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sB.mp3",
+          "studio_voice_label": "The Pilgrims’ Oath Drafted by Ro…"
         },
         {
           "id": "h8m_l12_source_c",
@@ -14232,7 +15142,9 @@ export default {
           },
           "quote": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down.",
           "text": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down.",
-          "content": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down."
+          "content": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary may be made legitimate... 4. To have the suppressed abbeys restored unto their houses, lands, and goods... 8. To have the Lord Cromwell, the Lord Chancellor Audley, and Sir Richard Rich receive condign punishment as subverters of the good laws of this realm... 13. The statute for enclosures and intakes to be put in execution, and all intakes since the fourth year of Henry VII pulled down.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sC.mp3",
+          "studio_voice_label": "Extracts from the Twenty-Four Po…"
         },
         {
           "id": "h8m_l12_source_d",
@@ -14253,7 +15165,9 @@ export default {
           },
           "quote": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!",
           "text": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!",
-          "content": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!"
+          "content": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you, contrary to God’s law and man’s law, to rule your Prince, whom ye are bound by all laws to obey and serve!",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sD.mp3",
+          "studio_voice_label": "King Henry VIII’s Furious Printe…"
         },
         {
           "id": "h8m_l12_source_e",
@@ -14274,7 +15188,9 @@ export default {
           },
           "quote": "In Westmorland and Craven diverse wives and widows of the parish gathered with staves to keep the King’s bailiffs from shutting the abbey gates; and after the Duke of Norfolk caused seventy-four poor men of Cumberland and Westmorland to be hanged on trees and gibbets in their own villages, their wives and mothers came secretly by night and cut down the dead bodies to give them Christian burial in consecrated churchyards.",
           "text": "In Westmorland and Craven diverse wives and widows of the parish gathered with staves to keep the King’s bailiffs from shutting the abbey gates; and after the Duke of Norfolk caused seventy-four poor men of Cumberland and Westmorland to be hanged on trees and gibbets in their own villages, their wives and mothers came secretly by night and cut down the dead bodies to give them Christian burial in consecrated churchyards.",
-          "content": "In Westmorland and Craven diverse wives and widows of the parish gathered with staves to keep the King’s bailiffs from shutting the abbey gates; and after the Duke of Norfolk caused seventy-four poor men of Cumberland and Westmorland to be hanged on trees and gibbets in their own villages, their wives and mothers came secretly by night and cut down the dead bodies to give them Christian burial in consecrated churchyards."
+          "content": "In Westmorland and Craven diverse wives and widows of the parish gathered with staves to keep the King’s bailiffs from shutting the abbey gates; and after the Duke of Norfolk caused seventy-four poor men of Cumberland and Westmorland to be hanged on trees and gibbets in their own villages, their wives and mothers came secretly by night and cut down the dead bodies to give them Christian burial in consecrated churchyards.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_12_sE.mp3",
+          "studio_voice_label": "Northern Women Lead Nighttime Re…"
         }
       ],
       "vocab": [
@@ -14991,18 +15907,29 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Lincolnshire & Robert Aske in York",
+            "heading": "Lincolnshire & Aske in Yorkshire",
             "date": "1–18 October 1536",
             "img": "/images/henry_viii_ministers/l12_b2_beverley_minster_yorkshire.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "10,000 in Lincs • 30,000+ Yorkshire Pilgrims",
             "html": "Tracing key <strong>events</strong> of the <strong>rebellions</strong> in <strong>Lincolnshire</strong> and <strong>Yorkshire</strong> shows lawyer <strong>Robert Aske</strong> rallying 30,000 Pilgrims into York.",
             "spoken": "Lincolnshire & Robert Aske in Yorkshire. Tracing key events of the rebellions in Lincolnshire and Yorkshire shows lawyer Robert Aske rallying 30,000 Pilgrims into York.",
-            "question": "How did rebellion spread from Lincolnshire to Yorkshire under Robert Aske?"
+            "question": "How did rebellion spread from Lincolnshire to Yorkshire under Robert Aske?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "30k+",
+              "gaugeLabel": "PILGRIMS",
+              "ringColor": "#0284c7",
+              "fromTitle": "LINCS RISING (1 OCT)",
+              "fromSub": "10,000 rise at Louth & disperse",
+              "toTitle": "YORKSHIRE (ASKE LEADS)",
+              "toSub": "Five Wounds banner enters York"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Pontefract Articles & Norfolk’s Tr",
+            "heading": "Pontefract Demands & Norfolk Truce",
             "date": "Oct–Dec 1536",
             "img": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
             "mode": "contain",
@@ -15013,36 +15940,101 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Bigod’s Rising & Reasons for Failu",
+            "heading": "Bigod’s Rising & Why It Failed",
             "date": "Jan–July 1537",
             "img": "/images/henry_viii_ministers/l12_b4_jervaulx_abbey_ruins_yorkshire.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Jan 1537 Bigod Excuse • ~178 Rebels Executed",
             "html": "Core <strong>reasons</strong> for the <strong>failure</strong> of the <strong>Pilgrimage of Grace</strong> were Aske trusting Henry’s word and Bigod’s January 1537 rising letting Norfolk hang 178 rebels.",
             "spoken": "Bigod’s Rising & Reasons for Failure. Core reasons for the failure of the Pilgrimage of Grace were Aske trusting Henry’s word and Bigod’s January 1537 rising letting Norfolk hang 178 rebels.",
-            "question": "Why did the Pilgrimage of Grace fail disastrously by summer 1537?"
+            "question": "Why did the Pilgrimage of Grace fail disastrously by summer 1537?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "DEC 1536–JULY 1537 • TRUCE TO REPRISAL",
+              "steps": [
+                {
+                  "label": "Dec 1536 Truce",
+                  "sub1": "Aske trusts King",
+                  "sub2": "& disbands host",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Jan 1537 Bigod",
+                  "sub1": "East Riding plot",
+                  "sub2": "hands pretext",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "178 Executed",
+                  "sub1": "Martial law &",
+                  "sub2": "Aske executed",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Significance of the 1536 Uprising",
             "date": "1537–1540",
             "img": "/images/henry_viii_ministers/l12_banner_york_micklegate_bar_walls.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "~40,000 Rebels • 0 Concessions Kept • 1540 Abbeys Gone",
             "html": "The <strong>significance</strong> of the <strong>uprising</strong> lay in proving Tudor vulnerability while accelerating abbey closures and strengthening York’s Council of the North.",
             "spoken": "Significance of the 1536 Uprising. The significance of the uprising lay in proving Tudor vulnerability while accelerating abbey closures and strengthening York’s Council of the North.",
-            "question": "What was the long-term significance of the Pilgrimage of Grace?"
+            "question": "What was the long-term significance of the Pilgrimage of Grace?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SERIOUS THREAT",
+              "leftItems": [
+                {
+                  "title": "~40,000 Rallied",
+                  "sub": "Outnumbered Norfolk 4:1"
+                },
+                {
+                  "title": "Cross-Class Unity",
+                  "sub": "Commons, clergy, gentry"
+                }
+              ],
+              "rightHeader": "CROWN TRIUMPH",
+              "rightItems": [
+                {
+                  "title": "0 Promises Kept",
+                  "sub": "Abbey closures sped up"
+                },
+                {
+                  "title": "Council of North",
+                  "sub": "Reorganised at York 1537"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.4 Exam Link",
             "date": "Exam Link • KT 3.4",
             "img": "/images/henry_viii_ministers/l12_banner_york_micklegate_bar_walls.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B3 • 4m + 16m",
             "html": "For Paper 2 Option B3, connect <strong>Reasons for the 1536 Uprising</strong> through to <strong>Significance of the 1536 Uprising</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.4. Connect Reasons for the 1536 Uprising through to Significance of the 1536 Uprising using precise dates and causal links."
+            "spoken": "Exam Link for KT 3.4. Connect Reasons for the 1536 Uprising through to Significance of the 1536 Uprising using precise dates and causal links.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Robert Aske",
+              "leftRole": "30,000+ Pilgrims",
+              "leftNeed": "Save monasteries",
+              "leftGive": "Oust Cromwell",
+              "rightTitle": "Duke of Norfolk",
+              "rightRole": "8,000 Royal Troops",
+              "rightNeed": "Stall at Doncaster",
+              "rightGive": "Crush in 1537",
+              "centerLabel": "TRUCE",
+              "bottomNote": "Doncaster truce & Bigod’s revolt doomed the 1536 rising"
+            }
           }
         ],
         "takeaway": "Across Oct 1536–July 1537, Although the largest popular rebellion in Tudor history (~40,000 rebels across Lincoln and the North), its defeat backfired on rebel aims: instead of saving monasteries or ousting Cromwell, it accelerated the total dissolution of great abbeys by 1540, reorganised a permanent Council of the North at York (1537), and proved Henry survived only because southern nobles and Norfolk stayed loyal.",

@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_sC": {
+      "hash": "07a97b4965dfb01a",
+      "bytes": 121004,
+      "voiceKey": "male_historian",
+      "badge": "Francis Parkman Observing a Lako…",
+      "updatedAt": "2026-11-29T23:53:30.417Z"
+    },
+    "lesson_1_sE": {
+      "hash": "fd37ea4f24819c36",
+      "bytes": 105932,
+      "voiceKey": "male_historian",
+      "badge": "Chief Ten Bears (Comanche) at th…",
+      "updatedAt": "2026-11-29T23:53:30.883Z"
+    },
+    "lesson_2_sA": {
+      "hash": "eb9d31ae42b7cd42",
+      "bytes": 92588,
+      "voiceKey": "male_historian",
+      "badge": "John L. O’Sullivan Coining \"Mani…",
+      "updatedAt": "2026-11-29T23:53:31.312Z"
+    },
+    "lesson_2_sC": {
+      "hash": "0823eed8ba693de1",
+      "bytes": 99116,
+      "voiceKey": "male_historian",
+      "badge": "Thirteen-Year-Old Virginia Reed’…",
+      "updatedAt": "2026-11-29T23:53:31.735Z"
+    },
+    "lesson_7_sA": {
+      "hash": "a4e341f6b99b404f",
+      "bytes": 109196,
+      "voiceKey": "male_historian",
+      "badge": "Abilene Gun-Control Ordinance En…",
+      "updatedAt": "2026-11-29T23:53:32.359Z"
+    },
+    "lesson_7_sC": {
+      "hash": "a53306d56d3b3887",
+      "bytes": 118508,
+      "voiceKey": "male_historian",
+      "badge": "Allan Pinkerton on Pursuing Rail…",
+      "updatedAt": "2026-11-29T23:53:32.825Z"
+    },
+    "lesson_7_sE": {
+      "hash": "a74afc3ca8d1972c",
+      "bytes": 118988,
+      "voiceKey": "male_historian",
+      "badge": "Federal Judge Isaac C. Parker’s…",
+      "updatedAt": "2026-11-29T23:53:33.243Z"
+    },
+    "lesson_8_sA": {
+      "hash": "107c5be458f33f30",
+      "bytes": 168908,
+      "voiceKey": "male_historian",
+      "badge": "Chief Little Crow (*Taoyateduta*…",
+      "updatedAt": "2026-11-29T23:53:33.798Z"
+    },
+    "lesson_8_sC": {
+      "hash": "2fe853f3d370692a",
+      "bytes": 138380,
+      "voiceKey": "male_historian",
+      "badge": "Captain Silas Soule’s Eyewitness…",
+      "updatedAt": "2026-11-29T23:53:34.293Z"
+    },
+    "lesson_9_sC": {
+      "hash": "ef08219561c078f4",
+      "bytes": 128396,
+      "voiceKey": "male_historian",
+      "badge": "Montana Rancher Granville Stuart…",
+      "updatedAt": "2026-11-29T23:53:34.779Z"
+    },
+    "lesson_9_sE": {
+      "hash": "56b0153d7e3c632d",
+      "bytes": 110924,
+      "voiceKey": "male_historian",
+      "badge": "US Superintendent of the Census…",
+      "updatedAt": "2026-11-29T23:53:35.197Z"
+    },
+    "lesson_10_sA": {
+      "hash": "3a83a83723313e57",
+      "bytes": 125228,
+      "voiceKey": "male_historian",
+      "badge": "Billy the Kid’s Handwritten Lett…",
+      "updatedAt": "2026-11-29T23:53:35.659Z"
+    },
+    "lesson_3_sC": {
+      "hash": "e741f8b08f5a4d5b",
+      "bytes": 106028,
+      "voiceKey": "male_historian",
+      "badge": "Norman Asing’s Open Letter Prote…",
+      "updatedAt": "2026-11-29T23:53:36.175Z"
+    },
+    "lesson_3_sE": {
+      "hash": "9b97e466f3e6ef22",
+      "bytes": 127340,
+      "voiceKey": "male_historian",
+      "badge": "Constitution of the San Francisc…",
+      "updatedAt": "2026-11-29T23:53:36.623Z"
+    },
+    "lesson_4_sA": {
+      "hash": "2d65cf1133e6ba65",
+      "bytes": 113516,
+      "voiceKey": "male_historian",
+      "badge": "The Indian Trade and Intercourse…",
+      "updatedAt": "2026-11-29T23:53:37.078Z"
+    },
+    "lesson_4_sC": {
+      "hash": "e29d2682710a0ff3",
+      "bytes": 100460,
+      "voiceKey": "male_historian",
+      "badge": "Lakota Council Protest Over Appo…",
+      "updatedAt": "2026-11-29T23:53:37.496Z"
+    },
+    "lesson_5_sC": {
+      "hash": "ed3053ad774847fb",
+      "bytes": 118988,
+      "voiceKey": "male_historian",
+      "badge": "Mattie V. Oblinger’s Letter From…",
+      "updatedAt": "2026-11-29T23:53:37.942Z"
+    },
+    "lesson_5_sE": {
+      "hash": "7f767e6cae6651f8",
+      "bytes": 102572,
+      "voiceKey": "male_historian",
+      "badge": "Union Pacific Railroad Land Depa…",
+      "updatedAt": "2026-11-29T23:53:38.338Z"
+    },
+    "lesson_6_sA": {
+      "hash": "6a9b31c7cf9b577b",
+      "bytes": 142988,
+      "voiceKey": "male_historian",
+      "badge": "Joseph G. McCoy on Transforming…",
+      "updatedAt": "2026-11-29T23:53:38.817Z"
+    },
+    "lesson_6_sC": {
+      "hash": "e1ec7828bb4adf5c",
+      "bytes": 119276,
+      "voiceKey": "male_historian",
+      "badge": "Nat Love’s Memoir of a Midnight…",
+      "updatedAt": "2026-11-29T23:53:39.466Z"
+    },
+    "lesson_10_sC": {
+      "hash": "51df6f66f31e976c",
+      "bytes": 126956,
+      "voiceKey": "male_historian",
+      "badge": "Wyatt Earp’s Sworn Testimony Def…",
+      "updatedAt": "2026-11-29T23:55:28.992Z"
+    },
+    "lesson_11_sC": {
+      "hash": "162209dd9c2bdd41",
+      "bytes": 132236,
+      "voiceKey": "male_historian",
+      "badge": "Paiute Prophet Wovoka’s \"Messiah…",
+      "updatedAt": "2026-11-29T23:55:29.448Z"
+    },
+    "lesson_11_sE": {
+      "hash": "7b4698ccf937f038",
+      "bytes": 140588,
+      "voiceKey": "male_historian",
+      "badge": "Oglala Chief American Horse’s Te…",
+      "updatedAt": "2026-11-29T23:55:29.886Z"
+    },
+    "lesson_12_sE": {
+      "hash": "c424eadb0800d3fa",
+      "bytes": 168140,
+      "voiceKey": "male_historian",
+      "badge": "Sections 1 and 5 of the Dawes Ge…",
+      "updatedAt": "2026-11-29T23:55:30.343Z"
+    },
+    "lesson_1_sB": {
+      "hash": "34dfb7e4f8cfec1c",
+      "bytes": 168812,
+      "voiceKey": "female_historian",
+      "badge": "Luther Standing Bear (Oglala Lak…",
+      "updatedAt": "2026-11-30T00:05:03.499Z"
+    },
+    "lesson_2_sD": {
+      "hash": "1bf221597afd0486",
+      "bytes": 106316,
+      "voiceKey": "female_historian",
+      "badge": "Amelia Stewart Knight’s Oregon T…",
+      "updatedAt": "2026-11-30T00:05:03.920Z"
+    },
+    "lesson_3_sB": {
+      "hash": "2724b502a7e9b51b",
+      "bytes": 113996,
+      "voiceKey": "female_historian",
+      "badge": "Louise Clappe (\"Dame Shirley\") o…",
+      "updatedAt": "2026-11-30T00:05:41.804Z"
+    },
+    "lesson_4_sB": {
+      "hash": "40b7d64f912e1ccb",
+      "bytes": 189452,
+      "voiceKey": "female_historian",
+      "badge": "Articles 2",
+      "updatedAt": "2026-11-30T00:05:42.341Z"
+    },
+    "lesson_4_sD": {
+      "hash": "a59630cad52efcb1",
+      "bytes": 110540,
+      "voiceKey": "female_historian",
+      "badge": "Commissioner of Indian Affairs L…",
+      "updatedAt": "2026-11-30T00:05:42.741Z"
+    },
+    "lesson_5_sB": {
+      "hash": "144572992d4cbcdb",
+      "bytes": 156716,
+      "voiceKey": "female_historian",
+      "badge": "Sections 1 and 2 of the Homestea…",
+      "updatedAt": "2026-11-30T00:05:43.185Z"
+    },
+    "lesson_6_sD": {
+      "hash": "47915fcb6cde885f",
+      "bytes": 120812,
+      "voiceKey": "female_historian",
+      "badge": "Colorado Newspaper Tribute to Jo…",
+      "updatedAt": "2026-11-30T00:05:43.619Z"
+    },
+    "lesson_7_sB": {
+      "hash": "3f890701eb98e6aa",
+      "bytes": 124076,
+      "voiceKey": "female_historian",
+      "badge": "Abilene Chronicle Report on Dism…",
+      "updatedAt": "2026-11-30T00:05:44.010Z"
+    },
+    "lesson_8_sD": {
+      "hash": "35c2ac3d4b297b60",
+      "bytes": 174668,
+      "voiceKey": "female_historian",
+      "badge": "Chief Red Cloud’s Speech at Coop…",
+      "updatedAt": "2026-11-30T00:05:44.518Z"
+    },
+    "lesson_9_sB": {
+      "hash": "e5dd7c4fdd7da076",
+      "bytes": 151916,
+      "voiceKey": "female_historian",
+      "badge": "Benjamin \"Pap\" Singleton’s Testi…",
+      "updatedAt": "2026-11-30T00:05:44.997Z"
+    },
+    "lesson_10_sD": {
+      "hash": "397cd7a5a16513b9",
+      "bytes": 129260,
+      "voiceKey": "female_historian",
+      "badge": "Nate Champion’s Blood-Stained Po…",
+      "updatedAt": "2026-11-30T00:06:29.748Z"
+    },
+    "lesson_11_sB": {
+      "hash": "76c31512789e9e4e",
+      "bytes": 131084,
+      "voiceKey": "female_historian",
+      "badge": "Moving Robe Woman (*Tashenamani*…",
+      "updatedAt": "2026-11-30T00:06:30.387Z"
+    },
+    "lesson_12_sB": {
+      "hash": "3ad79c070c4c5d4e",
+      "bytes": 117740,
+      "voiceKey": "female_historian",
+      "badge": "Sitting Bull’s Testimony to a US…",
+      "updatedAt": "2026-11-30T00:06:30.818Z"
+    },
+    "lesson_12_sC": {
+      "hash": "3afef82e19c11d77",
+      "bytes": 133772,
+      "voiceKey": "female_historian",
+      "badge": "Zitkála-Šá (Yankton Dakota) Reme…",
+      "updatedAt": "2026-11-30T00:06:31.392Z"
+    }
+  }
+}

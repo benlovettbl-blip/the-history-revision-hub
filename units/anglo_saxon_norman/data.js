@@ -756,7 +756,9 @@ export default {
           },
           "quote": "And it is our will that every free man who wishes to be entitled to clean oath and to wergild shall be brought into a hundred and into a tithing, if he is over twelve years old... And no one shall buy anything worth more than four pence, either livestock or other goods, unless he has the true witness of four men, whether within a burh or up in the country.",
           "text": "And it is our will that every free man who wishes to be entitled to clean oath and to wergild shall be brought into a hundred and into a tithing, if he is over twelve years old... And no one shall buy anything worth more than four pence, either livestock or other goods, unless he has the true witness of four men, whether within a burh or up in the country.",
-          "content": "And it is our will that every free man who wishes to be entitled to clean oath and to wergild shall be brought into a hundred and into a tithing, if he is over twelve years old... And no one shall buy anything worth more than four pence, either livestock or other goods, unless he has the true witness of four men, whether within a burh or up in the country."
+          "content": "And it is our will that every free man who wishes to be entitled to clean oath and to wergild shall be brought into a hundred and into a tithing, if he is over twelve years old... And no one shall buy anything worth more than four pence, either livestock or other goods, unless he has the true witness of four men, whether within a burh or up in the country.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_1_sB.mp3",
+          "studio_voice_label": "Secular Law Code of King Cnut Up…"
         },
         {
           "id": "asn_l1_source_c",
@@ -799,7 +801,9 @@ export default {
           },
           "quote": "Oh, my lord, I work very hard. I go out at daybreak, driving the oxen to the field, and I yoke them to the plough; however stark the winter is, I dare not stay hidden at home for fear of my lord... I must plough a full acre or more every day. Yes, truly, it is heavy labour, because I am not free.",
           "text": "Oh, my lord, I work very hard. I go out at daybreak, driving the oxen to the field, and I yoke them to the plough; however stark the winter is, I dare not stay hidden at home for fear of my lord... I must plough a full acre or more every day. Yes, truly, it is heavy labour, because I am not free.",
-          "content": "Oh, my lord, I work very hard. I go out at daybreak, driving the oxen to the field, and I yoke them to the plough; however stark the winter is, I dare not stay hidden at home for fear of my lord... I must plough a full acre or more every day. Yes, truly, it is heavy labour, because I am not free."
+          "content": "Oh, my lord, I work very hard. I go out at daybreak, driving the oxen to the field, and I yoke them to the plough; however stark the winter is, I dare not stay hidden at home for fear of my lord... I must plough a full acre or more every day. Yes, truly, it is heavy labour, because I am not free.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_1_sD.mp3",
+          "studio_voice_label": "Voices from the Soil"
         },
         {
           "id": "asn_l1_source_e",
@@ -820,7 +824,9 @@ export default {
           },
           "quote": "O God, the just judge, strong and patient, bless this iron arranged for the examination of hidden truth. If this man is innocent of the crime laid against him, let his hand remain unharmed; but if he is guilty and dares to swear falsely, let Your righteous power declare it openly upon his flesh.",
           "text": "O God, the just judge, strong and patient, bless this iron arranged for the examination of hidden truth. If this man is innocent of the crime laid against him, let his hand remain unharmed; but if he is guilty and dares to swear falsely, let Your righteous power declare it openly upon his flesh.",
-          "content": "O God, the just judge, strong and patient, bless this iron arranged for the examination of hidden truth. If this man is innocent of the crime laid against him, let his hand remain unharmed; but if he is guilty and dares to swear falsely, let Your righteous power declare it openly upon his flesh."
+          "content": "O God, the just judge, strong and patient, bless this iron arranged for the examination of hidden truth. If this man is innocent of the crime laid against him, let his hand remain unharmed; but if he is guilty and dares to swear falsely, let Your righteous power declare it openly upon his flesh.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_1_sE.mp3",
+          "studio_voice_label": "Priests’ Prayer Before Trial by…"
         }
       ],
       "vocab": [
@@ -1527,11 +1533,22 @@ export default {
             "heading": "Ranks of Anglo-Saxon Society",
             "date": "c1060",
             "img": "/images/anglo_saxon_norman/l01_b1_saxon_ploughmen_ms.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "4,000–5,000 Thegns & ~10% Enslaved Thralls",
             "html": "In c1060, the <strong>social system</strong> of <strong>Anglo-Saxon society</strong> ranked mighty <strong>earls</strong> above local warrior <strong>thegns</strong>, free <strong>ceorls</strong>, tied <strong>peasant farmers</strong>, and unfree <strong>slaves</strong>, yet rich ceorls could still climb upwards.",
             "spoken": "Ranks of Anglo-Saxon Society. In c1060, the social system of Anglo-Saxon society ranked mighty earls above local warrior thegns , free ceorls , tied peasant farmers , and unfree slaves , yet rich ceorls could still climb upwards.",
-            "question": "How was Anglo-Saxon society organised from earls down to slaves?"
+            "question": "How was Anglo-Saxon society organised from earls down to slaves?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 10,
+              "statText": "~10%",
+              "gaugeLabel": "THRALLS",
+              "ringColor": "#d97706",
+              "fromTitle": "TOP ELITE RANKS",
+              "fromSub": "Earls & 4,000–5,000 thegns",
+              "toTitle": "SOCIAL MOBILITY",
+              "toSub": "5+ hides raised ceorl to thegn"
+            }
           },
           {
             "badge": "Stage 2",
@@ -1549,22 +1566,60 @@ export default {
             "heading": "Earldoms & Local Shire Government",
             "date": "c1060",
             "img": "/images/anglo_saxon_norman/l01_b2_edward_sealed_writ.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "40 Shires & Monthly Hundred Courts",
             "html": "Regional <strong>earldoms</strong> such as Wessex, Mercia, and Northumbria worked alongside <strong>local government</strong> shires, where the king’s <strong>shire reeve</strong> collected geld taxes and ran courts across local hundreds.",
             "spoken": "Earldoms & Local Shire Government. Regional earldoms such as Wessex, Mercia, and Northumbria worked alongside local government shires, where the king’s shire reeve collected geld taxes and ran courts across local hundreds.",
-            "question": "How did earldoms and shire reeves run local government across England?"
+            "question": "How did earldoms and shire reeves run local government across England?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Great Earls",
+              "leftRole": "Wessex & Mercia",
+              "leftNeed": "Keep 3rd penny",
+              "leftGive": "Lead royal fyrd",
+              "rightTitle": "Shire Reeves",
+              "rightRole": "40 Royal Shires",
+              "rightNeed": "Gather geld taxes",
+              "rightGive": "Run hundred courts",
+              "centerLabel": "RULE",
+              "bottomNote": "Shire reeves balanced mighty earls on the king’s behalf"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Blood Feud, Wergild & Ordeals",
             "date": "c1060",
             "img": "/images/anglo_saxon_norman/l01_b4_wareham_burh_ramparts.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1,200s Thegn Wergild vs 200s Ceorl Wergild",
             "html": "Without police, the <strong>legal system</strong> bound men aged twelve and over into ten-man <strong>tithings</strong>, raised the <strong>hue and cry</strong>, replaced <strong>blood feud</strong> killings with <strong>wergild</strong> fines, and used church ordeals.",
             "spoken": "Blood Feud, Wergild & Ordeals. Without police, the legal system bound men aged twelve and over into ten-man tithings , raised the hue and cry , replaced blood feud killings with wergild fines, and used church ordeals.",
-            "question": "How did tithings, wergild, and ordeals enforce the legal system?"
+            "question": "How did tithings, wergild, and ordeals enforce the legal system?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "COMMUNITY LAW",
+              "leftItems": [
+                {
+                  "title": "10-Man Tithings",
+                  "sub": "Men 12+ policed kin"
+                },
+                {
+                  "title": "Hue and Cry",
+                  "sub": "Villagers chased thieves"
+                }
+              ],
+              "rightHeader": "PEACE & ORDEALS",
+              "rightItems": [
+                {
+                  "title": "Wergild Fines",
+                  "sub": "1,200s thegn vs 200s"
+                },
+                {
+                  "title": "Church Ordeals",
+                  "sub": "Hot iron & water test"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
@@ -1582,11 +1637,38 @@ export default {
             "heading": "KT 1.1 Exam Link",
             "date": "Exam Link • KT 1.1",
             "img": "/images/anglo_saxon_norman/l01_banner_west_stow_village.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 12m",
             "html": "For Paper 2 Option B1, connect <strong>Ranks of Anglo-Saxon Society</strong> through to <strong>Economy, Burhs & Church Influence</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.1. Connect Ranks of Anglo-Saxon Society through to Economy, Burhs & Church Influence using precise dates and causal links."
+            "spoken": "Exam Link for KT 1.1. Connect Ranks of Anglo-Saxon Society through to Economy, Burhs & Church Influence using precise dates and causal links.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "KT 1.1 • ANGLO-SAXON KINGDOM c1060",
+              "steps": [
+                {
+                  "label": "Social Ranks",
+                  "sub1": "Earls, thegns,",
+                  "sub2": "ceorls & slaves",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Shire Rule",
+                  "sub1": "Writs, geld tax",
+                  "sub2": "& wergild courts",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Rich Burhs",
+                  "sub1": "Wool, burh mints",
+                  "sub2": "& Saxon Church",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across c1060, Farming villages and fortified burh towns made England’s economy rich through wool, grain, silver coins, and overseas trade, while bishops, monasteries, and local priests shaped daily beliefs.",
@@ -2081,7 +2163,9 @@ export default {
           },
           "quote": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
           "text": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
-          "content": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\""
+          "content": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sC.mp3",
+          "studio_voice_label": "Vita Ædwardi Regis on Edward’s D…"
         },
         {
           "id": "asn_l2_source_d",
@@ -2102,7 +2186,9 @@ export default {
           },
           "quote": "Soon after Michaelmas [October 1065] all the thegns in Yorkshire went to York and killed Earl Tostig’s housecarls—all that they could learn of—and seized his treasure; for they said he had robbed God first and stripped of life and land all those over whom he could wield power.",
           "text": "Soon after Michaelmas [October 1065] all the thegns in Yorkshire went to York and killed Earl Tostig’s housecarls—all that they could learn of—and seized his treasure; for they said he had robbed God first and stripped of life and land all those over whom he could wield power.",
-          "content": "Soon after Michaelmas [October 1065] all the thegns in Yorkshire went to York and killed Earl Tostig’s housecarls—all that they could learn of—and seized his treasure; for they said he had robbed God first and stripped of life and land all those over whom he could wield power."
+          "content": "Soon after Michaelmas [October 1065] all the thegns in Yorkshire went to York and killed Earl Tostig’s housecarls—all that they could learn of—and seized his treasure; for they said he had robbed God first and stripped of life and land all those over whom he could wield power.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sD.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle on the 106…"
         },
         {
           "id": "asn_l2_source_e",
@@ -2123,7 +2209,9 @@ export default {
           },
           "quote": "Harold swore of his own free will to William in clear words: that he would act as Duke William’s vicar at King Edward’s court, that he would strive with all his authority and wealth to secure the English monarchy for William after Edward’s death, and that he would hand over Dover Castle with a garrison.",
           "text": "Harold swore of his own free will to William in clear words: that he would act as Duke William’s vicar at King Edward’s court, that he would strive with all his authority and wealth to secure the English monarchy for William after Edward’s death, and that he would hand over Dover Castle with a garrison.",
-          "content": "Harold swore of his own free will to William in clear words: that he would act as Duke William’s vicar at King Edward’s court, that he would strive with all his authority and wealth to secure the English monarchy for William after Edward’s death, and that he would hand over Dover Castle with a garrison."
+          "content": "Harold swore of his own free will to William in clear words: that he would act as Duke William’s vicar at King Edward’s court, that he would strive with all his authority and wealth to secure the English monarchy for William after Edward’s death, and that he would hand over Dover Castle with a garrison.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sE.mp3",
+          "studio_voice_label": "William of Poitiers on Harold’s…"
         }
       ],
       "vocab": [
@@ -2832,22 +2920,60 @@ export default {
             "heading": "Power of the House of Godwin",
             "date": "1053–1063",
             "img": "/images/anglo_saxon_norman/l02_b1_west_stow_hall.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£7,500 Godwin Income vs £6,000 Crown Land",
             "html": "After <strong>Harold Godwinson</strong> succeeded as <strong>Earl of Wessex</strong> in 1053, the <strong>House of Godwin</strong> expanded the <strong>power of the Godwins</strong> across Northumbria and East Anglia, earning more land income than Edward himself.",
             "spoken": "Power of the House of Godwin. After Harold Godwinson succeeded as Earl of Wessex in 1053, the House of Godwin expanded the power of the Godwins across Northumbria and East Anglia, earning more land income than Edward himself.",
-            "question": "How did the House of Godwin grow stronger than King Edward by 1063?"
+            "question": "How did the House of Godwin grow stronger than King Edward by 1063?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 56,
+              "statText": "£7.5k",
+              "gaugeLabel": "GODWINS",
+              "ringColor": "#b45309",
+              "fromTitle": "CROWN ESTATES (£6,000)",
+              "fromSub": "King Edward held less land",
+              "toTitle": "GODWIN LANDS (£7,500)",
+              "toSub": "Wessex, Northumbria & E. Anglia"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Harold’s Embassy to Normandy",
             "date": "1064",
             "img": "/images/anglo_saxon_norman/l02_b2_bayeux_ponthieu_scene5.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1064 Channel Wreck & Rescue in Ponthieu",
             "html": "During <strong>Harold Godwinson</strong>’s 1064 <strong>embassy to Normandy</strong>, Channel winds drove his ship onto Ponthieu, allowing Duke <strong>William of Normandy</strong> to rescue him and place him in political debt.",
             "spoken": "Harold’s Embassy to Normandy. During Harold Godwinson ’s 1064 embassy to Normandy , Channel winds drove his ship onto Ponthieu, allowing Duke William of Normandy to rescue him and place him in political debt.",
-            "question": "How did Harold Godwinson fall into William of Normandy’s hands in 1064?"
+            "question": "How did Harold Godwinson fall into William of Normandy’s hands in 1064?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1064 • EMBASSY & PONTHIEU CAPTURE",
+              "steps": [
+                {
+                  "label": "1064 Voyage",
+                  "sub1": "Harold sails out",
+                  "sub2": "across Channel",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Seized Ashore",
+                  "sub1": "Count Guy holds",
+                  "sub2": "him in Ponthieu",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Duke Rescues",
+                  "sub1": "William frees",
+                  "sub2": "him into debt",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -2865,15 +2991,28 @@ export default {
             "heading": "Rising Against Tostig & Exile",
             "date": "OCT–NOV 1065",
             "img": "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Oct–Nov 1065: Morcar Installed & Tostig Exiled",
             "html": "In October 1065, the <strong>rising against Tostig</strong> erupted over heavy taxes and murdered northern nobles; Harold backed peace over civil war, driving furious Tostig into <strong>exile</strong> in Flanders.",
             "spoken": "Rising Against Tostig & Exile. In October 1065, the rising against Tostig erupted over heavy taxes and murdered northern nobles; Harold backed peace over civil war, driving furious Tostig into exile in Flanders.",
-            "question": "Why did the 1065 rising against Tostig end in his exile?"
+            "question": "Why did the 1065 rising against Tostig end in his exile?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Northern Rebels",
+              "leftRole": "Oct 1065 Uprising",
+              "leftNeed": "Oust harsh Tostig",
+              "leftGive": "Install Earl Morcar",
+              "rightTitle": "Earl Harold",
+              "rightRole": "King’s Negotiator",
+              "rightNeed": "Avoid civil war",
+              "rightGive": "Accepts rebel terms",
+              "centerLabel": "EXILE",
+              "bottomNote": "Nov 1065: Furious Tostig exiled to Flanders, splitting kin"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Death of Edward & Succession Crisis",
+            "heading": "Edward’s Death & Succession Crisis",
             "date": "5 JAN 1066",
             "img": "/images/anglo_saxon_norman/l02_src_b_edward_funeral_westminster.jpg",
             "mode": "contain",
@@ -2887,11 +3026,36 @@ export default {
             "heading": "KT 1.2 Exam Link",
             "date": "Exam Link • KT 1.2",
             "img": "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 16m",
             "html": "For Paper 2 Option B1, connect <strong>Power of the House of Godwin</strong> through to <strong>Death of Edward & Succession Crisis</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.2. Connect Power of the House of Godwin through to Death of Edward & Succession Crisis using precise dates and causal links."
+            "spoken": "Exam Link for KT 1.2. Connect Power of the House of Godwin through to Death of Edward & Succession Crisis using precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ENGLISH CUSTOM",
+              "leftItems": [
+                {
+                  "title": "Deathbed Bequest",
+                  "sub": "5 Jan 1066 to Harold"
+                },
+                {
+                  "title": "Witan Approval",
+                  "sub": "Defend realm swiftly"
+                }
+              ],
+              "rightHeader": "NORMAN OATH CLAIM",
+              "rightItems": [
+                {
+                  "title": "1051 Promise",
+                  "sub": "Earlier pledge cited"
+                },
+                {
+                  "title": "1064 Relics Oath",
+                  "sub": "Papal banner secured"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1053–5 Jan 1066, When childless Edward the Confessor died on 5 January 1066, Anglo-Saxon succession rules had no automatic first-born rule, pitting Edward’s deathbed bequest to Harold against Edgar Aethling, William, and Hardrada.",
@@ -3366,7 +3530,9 @@ export default {
           },
           "quote": "Then Harold our King came upon the Norwegians unawares beyond the bridge, and they closed together there and continued fighting very fiercely until late in the day. And there was slain Harald Fairhair [Hardrada] King of Norway, and Earl Tostig, and a countless multitude of men... and the King granted peace to Olaf, the Norwegian king’s son, and they went to their ships with twenty-four vessels.",
           "text": "Then Harold our King came upon the Norwegians unawares beyond the bridge, and they closed together there and continued fighting very fiercely until late in the day. And there was slain Harald Fairhair [Hardrada] King of Norway, and Earl Tostig, and a countless multitude of men... and the King granted peace to Olaf, the Norwegian king’s son, and they went to their ships with twenty-four vessels.",
-          "content": "Then Harold our King came upon the Norwegians unawares beyond the bridge, and they closed together there and continued fighting very fiercely until late in the day. And there was slain Harald Fairhair [Hardrada] King of Norway, and Earl Tostig, and a countless multitude of men... and the King granted peace to Olaf, the Norwegian king’s son, and they went to their ships with twenty-four vessels."
+          "content": "Then Harold our King came upon the Norwegians unawares beyond the bridge, and they closed together there and continued fighting very fiercely until late in the day. And there was slain Harald Fairhair [Hardrada] King of Norway, and Earl Tostig, and a countless multitude of men... and the King granted peace to Olaf, the Norwegian king’s son, and they went to their ships with twenty-four vessels.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_3_sA.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle (C-Text) o…"
         },
         {
           "id": "asn_l3_source_b",
@@ -3409,7 +3575,9 @@ export default {
           },
           "quote": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\"",
           "text": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\"",
-          "content": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\""
+          "content": "Earl Tostig asked King Harold what offer he would make to his ally King Harald Sigurdsson [Hardrada] for his trouble. The rider answered: \"Seven feet of English ground, or as much more as he is taller than other men!\"",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_3_sC.mp3",
+          "studio_voice_label": "Evaluating Later Saga Memory"
         },
         {
           "id": "asn_l3_source_d",
@@ -3430,7 +3598,9 @@ export default {
           },
           "quote": "The young earls Edwin and Morcar met the Norwegians with a large army before the city of York at Fulford... Yet after fighting bravely at the start, more Englishmen were drowned in the river and deep marshy ditch than were slain on the field.",
           "text": "The young earls Edwin and Morcar met the Norwegians with a large army before the city of York at Fulford... Yet after fighting bravely at the start, more Englishmen were drowned in the river and deep marshy ditch than were slain on the field.",
-          "content": "The young earls Edwin and Morcar met the Norwegians with a large army before the city of York at Fulford... Yet after fighting bravely at the start, more Englishmen were drowned in the river and deep marshy ditch than were slain on the field."
+          "content": "The young earls Edwin and Morcar met the Norwegians with a large army before the city of York at Fulford... Yet after fighting bravely at the start, more Englishmen were drowned in the river and deep marshy ditch than were slain on the field.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_3_sD.mp3",
+          "studio_voice_label": "John of Worcester on the Marsh T…"
         },
         {
           "id": "asn_l3_source_e",
@@ -4181,44 +4351,120 @@ export default {
             "heading": "Battle of Gate Fulford",
             "date": "20 SEPT 1066",
             "img": "/images/anglo_saxon_norman/l03_b2_gokstad_viking_longship.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "20 Sept 1066: Heavy Northern Losses Outside York",
             "html": "The grim <strong>outcome</strong> of the Battle of <strong>Gate Fulford</strong> on <strong>20 September 1066</strong> saw Hardrada and Tostig defeat young Earls Edwin and Morcar outside York.",
             "spoken": "Battle of Gate Fulford. The grim outcome of the Battle of Gate Fulford on 20 September 1066 saw Hardrada and Tostig defeat young Earls Edwin and Morcar outside York.",
-            "question": "Why did Edwin and Morcar lose the Battle of Gate Fulford?"
+            "question": "Why did Edwin and Morcar lose the Battle of Gate Fulford?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Edwin & Morcar",
+              "leftRole": "Young Saxon Earls",
+              "leftNeed": "Block road to York",
+              "leftGive": "Pinned by marshland",
+              "rightTitle": "Hardrada & Tostig",
+              "rightRole": "300 Viking Ships",
+              "rightNeed": "Outflank Saxon line",
+              "rightGive": "Take York hostages",
+              "centerLabel": "CLASH",
+              "bottomNote": "20 Sept 1066: Heavy northern losses at Gate Fulford"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Battle of Stamford Bridge",
             "date": "25 SEPT 1066",
             "img": "/images/anglo_saxon_norman/l03_b4_stamford_bridge_derwent.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "25 Sept 1066: Only 24 of 300 Ships Returned Home",
             "html": "Marching 185 miles in five days, Harold caught the Vikings unarmoured at <strong>Stamford Bridge</strong> on <strong>25 September 1066</strong>, slaying both Hardrada and Tostig.",
             "spoken": "Battle of Stamford Bridge. Marching 185 miles in five days, Harold caught the Vikings unarmoured at Stamford Bridge on 25 September 1066 , slaying both Hardrada and Tostig.",
-            "question": "How did Harold crush Hardrada and Tostig at Stamford Bridge?"
+            "question": "How did Harold crush Hardrada and Tostig at Stamford Bridge?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 8,
+              "statText": "24/300",
+              "gaugeLabel": "SURVIVED",
+              "ringColor": "#0284c7",
+              "fromTitle": "185 MILES IN 5 DAYS",
+              "fromSub": "Harold surprises unarmoured camp",
+              "toTitle": "25 SEPT 1066 VICTORY",
+              "toSub": "Hardrada & Tostig both slain"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Significance of the Northern Battl",
+            "heading": "Impact of the Northern Battles",
             "date": "27–28 SEPT 1066",
             "img": "/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "28 Sept 1066: William Lands 250 Miles South",
             "html": "The <strong>significance</strong> of both northern battles proved immense: shattered Mercian and Northumbrian levies stayed behind, elite housecarls fell, and William landed unopposed at Pevensey on 28 September.",
             "spoken": "Significance of the Northern Battles. The significance of both northern battles proved immense: shattered Mercian and Northumbrian levies stayed behind, elite housecarls fell, and William landed unopposed at Pevensey on 28 September.",
-            "question": "Why were Gate Fulford and Stamford Bridge fatal for Harold later?"
+            "question": "Why were Gate Fulford and Stamford Bridge fatal for Harold later?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "NORTHERN COST",
+              "leftItems": [
+                {
+                  "title": "Housecarls Slain",
+                  "sub": "Elite troops depleted"
+                },
+                {
+                  "title": "Earls Exhausted",
+                  "sub": "Northern levies behind"
+                }
+              ],
+              "rightHeader": "SOUTHERN DANGER",
+              "rightItems": [
+                {
+                  "title": "Fyrd Disbanded",
+                  "sub": "Sent home on 8 Sept"
+                },
+                {
+                  "title": "Pevensey Landing",
+                  "sub": "William lands 28 Sept"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.3 Exam Link",
             "date": "Exam Link • KT 1.3",
             "img": "/images/anglo_saxon_norman/l03_banner_bayeux_norman_fleet.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 12m",
             "html": "For Paper 2 Option B1, connect <strong>Four Rival Claimants in 1066</strong> through to <strong>Significance of the Northern Battles</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.3. Connect Four Rival Claimants in 1066 through to Significance of the Northern Battles using precise dates and causal links."
+            "spoken": "Exam Link for KT 1.3. Connect Four Rival Claimants in 1066 through to Significance of the Northern Battles using precise dates and causal links.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "JAN–SEPT 1066 • TWO-FRONT INVASION",
+              "steps": [
+                {
+                  "label": "South Watch",
+                  "sub1": "Coast guarded",
+                  "sub2": "until 8 Sept",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "North Battles",
+                  "sub1": "Gate Fulford &",
+                  "sub2": "Stamford Bridge",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "South Exposed",
+                  "sub1": "William lands at",
+                  "sub2": "Pevensey 28 Sept",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across Jan–25 Sept 1066, Although Stamford Bridge destroyed the Viking threat, the northern battles weakened Edwin and Morcar’s levies, killed elite housecarls, left the south coast unguarded when William landed on 28 September, and bred fatal haste.",
@@ -4691,7 +4937,9 @@ export default {
           },
           "quote": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man.",
           "text": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man.",
-          "content": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man."
+          "content": "Realising that the enemy host could not be overcome without great loss while they stood wedged so tightly together, the Normans and their allies wheeled their horses round and deliberately feigned flight. Remembered how flight had given them victory shortly before, they rejoiced when thousands darted out in pursuit, then turned abruptly to encircle and cut them down to the last man.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_4_sB.mp3",
+          "studio_voice_label": "William of Poitiers on the Feign…"
         },
         {
           "id": "asn_l4_source_c",
@@ -4712,7 +4960,9 @@ export default {
           },
           "quote": "Count William came from Normandy to Pevensey on Michaelmas Eve, and as soon as they were fit they built a castle at Hastings town. This was then told to King Harold, and he gathered a great force and came against him at the grey apple-tree; and William came against him unawares before his folk were fully marshalled... And the French held the place of slaughter, just as God granted them for the people’s sins.",
           "text": "Count William came from Normandy to Pevensey on Michaelmas Eve, and as soon as they were fit they built a castle at Hastings town. This was then told to King Harold, and he gathered a great force and came against him at the grey apple-tree; and William came against him unawares before his folk were fully marshalled... And the French held the place of slaughter, just as God granted them for the people’s sins.",
-          "content": "Count William came from Normandy to Pevensey on Michaelmas Eve, and as soon as they were fit they built a castle at Hastings town. This was then told to King Harold, and he gathered a great force and came against him at the grey apple-tree; and William came against him unawares before his folk were fully marshalled... And the French held the place of slaughter, just as God granted them for the people’s sins."
+          "content": "Count William came from Normandy to Pevensey on Michaelmas Eve, and as soon as they were fit they built a castle at Hastings town. This was then told to King Harold, and he gathered a great force and came against him at the grey apple-tree; and William came against him unawares before his folk were fully marshalled... And the French held the place of slaughter, just as God granted them for the people’s sins.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_4_sC.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle (D-Text) o…"
         },
         {
           "id": "asn_l4_source_d",
@@ -4755,7 +5005,9 @@ export default {
           },
           "quote": "Harold’s mother Gytha, overwhelmed by grief after losing three sons in one day’s battle, sent messengers offering Duke William the weight of Harold’s body in pure gold if she might bury him. Yet William refused, declaring it wrong that a man whose greed had caused so many unburied deaths should receive royal burial.",
           "text": "Harold’s mother Gytha, overwhelmed by grief after losing three sons in one day’s battle, sent messengers offering Duke William the weight of Harold’s body in pure gold if she might bury him. Yet William refused, declaring it wrong that a man whose greed had caused so many unburied deaths should receive royal burial.",
-          "content": "Harold’s mother Gytha, overwhelmed by grief after losing three sons in one day’s battle, sent messengers offering Duke William the weight of Harold’s body in pure gold if she might bury him. Yet William refused, declaring it wrong that a man whose greed had caused so many unburied deaths should receive royal burial."
+          "content": "Harold’s mother Gytha, overwhelmed by grief after losing three sons in one day’s battle, sent messengers offering Duke William the weight of Harold’s body in pure gold if she might bury him. Yet William refused, declaring it wrong that a man whose greed had caused so many unburied deaths should receive royal burial.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_4_sE.mp3",
+          "studio_voice_label": "Gytha’s Grief"
         }
       ],
       "vocab": [
@@ -5464,22 +5716,58 @@ export default {
             "heading": "Pevensey Raids & Harold’s Rush",
             "date": "28 SEPT–13 OCT 1066",
             "img": "/images/anglo_saxon_norman/l04_b1_pevensey_castle_keep.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "190 Miles South & Only 5 Days in London",
             "html": "Landing at Pevensey, William built castles and burned Wessex manors to provoke battle, tempting Harold to march from London after just five days before full levies and archers gathered.",
             "spoken": "Pevensey Raids & Harold’s Rush. Landing at Pevensey, William built castles and burned Wessex manors to provoke battle, tempting Harold to march from London after just five days before full levies and archers gathered.",
-            "question": "Why did William burn Sussex and why did Harold rush from London?"
+            "question": "Why did William burn Sussex and why did Harold rush from London?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 78,
+              "statText": "5 Days",
+              "gaugeLabel": "IN LONDON",
+              "ringColor": "#dc2626",
+              "fromTitle": "PEVENSEY RAIDS",
+              "fromSub": "William burns Wessex manors",
+              "toTitle": "RUSHED MARCH SOUTH",
+              "toSub": "Left before full fyrd gathered"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Norman and English Troops on Senlac",
+            "heading": "Norman & English Troops on Senlac",
             "date": "14 OCT 1066 • 9 AM",
             "img": "/images/anglo_saxon_norman/l04_b2_bayeux_infantry_cavalry_scene52.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "~7,000 Foot Shield Wall vs ~2,000 Cavalry Knights",
             "html": "Comparing <strong>Norman and English troops</strong> on <strong>14 October 1066</strong>, Harold’s all-infantry shield wall of housecarls and fyrd faced William’s balanced archers, foot soldiers, and mounted knights.",
             "spoken": "Norman and English Troops on Senlac. Comparing Norman and English troops on 14 October 1066 , Harold’s all-infantry shield wall of housecarls and fyrd faced William’s balanced archers, foot soldiers, and mounted knights.",
-            "question": "How did Norman and English troops compare at the Battle of Hastings?"
+            "question": "How did Norman and English troops compare at the Battle of Hastings?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SAXON SHIELD WALL",
+              "leftItems": [
+                {
+                  "title": "Elite Housecarls",
+                  "sub": "Two-handed battleaxes"
+                },
+                {
+                  "title": "All-Foot Fyrd",
+                  "sub": "Few archers, zero horse"
+                }
+              ],
+              "rightHeader": "NORMAN MIXED ARMY",
+              "rightItems": [
+                {
+                  "title": "2,000 Knights",
+                  "sub": "Stirrups & couched lance"
+                },
+                {
+                  "title": "Archers & Foot",
+                  "sub": "Softened ridge line"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -5508,22 +5796,62 @@ export default {
             "heading": "The March on London",
             "date": "OCT–DEC 1066",
             "img": "/images/anglo_saxon_norman/l04_src_d_battle_abbey_gatehouse.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Oct–Dec 1066: Wide Scorched Loop to Berkhamsted",
             "html": "When London proclaimed Edgar Aethling, William launched the <strong>March on London</strong>, seizing Dover and Winchester while burning a wide arc through Wallingford to Berkhamsted until the earls submitted.",
             "spoken": "The March on London. When London proclaimed Edgar Aethling, William launched the March on London , seizing Dover and Winchester while burning a wide arc through Wallingford to Berkhamsted until the earls submitted.",
-            "question": "How did the March on London force the Witan to submit?"
+            "question": "How did the March on London force the Witan to submit?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "OCT–DEC 1066 • SCORCHED LOOP MARCH",
+              "steps": [
+                {
+                  "label": "Dover Seized",
+                  "sub1": "Secures Channel",
+                  "sub2": "& Kentish ports",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Thames Loop",
+                  "sub1": "Takes Winchester",
+                  "sub2": "& Wallingford",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Berkhamsted",
+                  "sub1": "Scorched ring",
+                  "sub2": "forces surrender",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.4 Exam Link",
             "date": "Exam Link • KT 1.4",
             "img": "/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 16m",
             "html": "For Paper 2 Option B1, connect <strong>Pevensey Raids & Harold’s Rush</strong> through to <strong>The March on London</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 1.4. Connect Pevensey Raids & Harold’s Rush through to The March on London using precise dates and causal links."
+            "spoken": "Exam Link for KT 1.4. Connect Pevensey Raids & Harold’s Rush through to The March on London using precise dates and causal links.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Harold’s Errors",
+              "leftRole": "Overstretched Army",
+              "leftNeed": "Rushed from London",
+              "leftGive": "Fyrd broke downhill",
+              "rightTitle": "William’s Skill",
+              "rightRole": "Flexible Command",
+              "rightNeed": "Unmasked at noon",
+              "rightGive": "2 feigned retreats",
+              "centerLabel": "14 OCT",
+              "bottomNote": "Combined arms, leadership & scorched march won the crown"
+            }
           }
         ],
         "takeaway": "Across 28 Sept–Dec 1066, When the Witan chose Edgar Aethling instead of surrendering immediately after Hastings, William conducted a destructive March on London via Dover, Canterbury, Winchester, and Wallingford until English leaders submitted at Berkhamsted.",
@@ -5973,7 +6301,9 @@ export default {
           },
           "quote": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies.",
           "text": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies.",
-          "content": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies."
+          "content": "For the fortifications which the Gauls call castles had been scarcely known in the English provinces; and on this account the English—although warlike and courageous—proved far too weak to withstand their enemies.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_5_sA.mp3",
+          "studio_voice_label": "Orderic Vitalis on Why England L…"
         },
         {
           "id": "asn_l5_source_b",
@@ -6016,7 +6346,9 @@ export default {
           },
           "quote": "They submitted out of necessity after the greatest damage had been done—and it was great folly that they had not done so earlier... And Bishop Odo and Earl William [FitzOsbern] stayed behind here and built castles widely across this nation, and oppressed the wretched folk; and ever afterward it grew much worse.",
           "text": "They submitted out of necessity after the greatest damage had been done—and it was great folly that they had not done so earlier... And Bishop Odo and Earl William [FitzOsbern] stayed behind here and built castles widely across this nation, and oppressed the wretched folk; and ever afterward it grew much worse.",
-          "content": "They submitted out of necessity after the greatest damage had been done—and it was great folly that they had not done so earlier... And Bishop Odo and Earl William [FitzOsbern] stayed behind here and built castles widely across this nation, and oppressed the wretched folk; and ever afterward it grew much worse."
+          "content": "They submitted out of necessity after the greatest damage had been done—and it was great folly that they had not done so earlier... And Bishop Odo and Earl William [FitzOsbern] stayed behind here and built castles widely across this nation, and oppressed the wretched folk; and ever afterward it grew much worse.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_5_sC.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle (D-Text) o…"
         },
         {
           "id": "asn_l5_source_d",
@@ -6059,7 +6391,9 @@ export default {
           },
           "quote": "In Cheshire the Bishop holds of the King what pertains to his bishopric; all the rest of the land of the county, Earl Hugh holds of the King with his men—so freely that he holds the whole shire in his own domain.",
           "text": "In Cheshire the Bishop holds of the King what pertains to his bishopric; all the rest of the land of the county, Earl Hugh holds of the King with his men—so freely that he holds the whole shire in his own domain.",
-          "content": "In Cheshire the Bishop holds of the King what pertains to his bishopric; all the rest of the land of the county, Earl Hugh holds of the King with his men—so freely that he holds the whole shire in his own domain."
+          "content": "In Cheshire the Bishop holds of the King what pertains to his bishopric; all the rest of the land of the county, Earl Hugh holds of the King with his men—so freely that he holds the whole shire in his own domain.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_5_sE.mp3",
+          "studio_voice_label": "Domesday Customs of the Marcher…"
         }
       ],
       "vocab": [
@@ -6763,51 +7097,127 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Submission of the Earls & Coronati",
+            "heading": "Earls Submit & 1066 Coronation",
             "date": "DEC 1066",
             "img": "/images/anglo_saxon_norman/l05_b1_berkhamsted_castle_plan.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "25 Dec 1066: Crowned King by Archbishop Ealdred",
             "html": "At Berkhamsted in December 1066, the <strong>submission of the earls</strong> saw Edgar Aethling, Edwin, Morcar, and Ealdred swear fealty before William’s dramatic Christmas Day coronation at Westminster.",
             "spoken": "Submission of the Earls & Coronation. At Berkhamsted in December 1066, the submission of the earls saw Edgar Aethling, Edwin, Morcar, and Ealdred swear fealty before William’s dramatic Christmas Day coronation at Westminster.",
-            "question": "Why did the submission of the earls happen in December 1066?"
+            "question": "Why did the submission of the earls happen in December 1066?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Saxon Leaders",
+              "leftRole": "Edgar & Earls",
+              "leftNeed": "Keep lands & titles",
+              "leftGive": "Swear fealty oath",
+              "rightTitle": "King William I",
+              "rightRole": "Crowned 25 Dec 1066",
+              "rightNeed": "Lawful succession",
+              "rightGive": "Promises fair laws",
+              "centerLabel": "OATH",
+              "bottomNote": "Berkhamsted submission led to Westminster coronation"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Rewarding Followers & Normandy Tour",
+            "heading": "Rewarding Followers & 1067 Return",
             "date": "1066–1067",
             "img": "/images/anglo_saxon_norman/l05_b1_berkhamsted_castle_plan.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "March 1067: Key English Earls Taken to Normandy",
             "html": "While <strong>rewarding followers</strong> with forfeited Godwin estates and heavy geld taxes, William confirmed loyal earls yet carried Edgar, Edwin, Morcar, and Stigand to Normandy as honoured hostages.",
             "spoken": "Rewarding Followers & Normandy Tour. While rewarding followers with forfeited Godwin estates and heavy geld taxes, William confirmed loyal earls yet carried Edgar, Edwin, Morcar, and Stigand to Normandy as honoured hostages.",
-            "question": "How did William balance rewarding followers with keeping English loyalty?"
+            "question": "How did William balance rewarding followers with keeping English loyalty?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1066–67 • PATRONAGE & HOSTAGE TOUR",
+              "steps": [
+                {
+                  "label": "Godwin Lands",
+                  "sub1": "Seized estates",
+                  "sub2": "pay Norman lords",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Heavy Geld Tax",
+                  "sub1": "Silver pays off",
+                  "sub2": "mercenary troops",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Normandy Tour",
+                  "sub1": "Mar 1067: earls",
+                  "sub2": "taken as guests",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Marcher Earldoms on the Borderlands",
+            "heading": "Marcher Earldoms on the Borders",
             "date": "1067–1071",
             "img": "/images/anglo_saxon_norman/l05_b3_chepstow_great_tower.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "3 Frontier Earldoms: Chester, Shrewsbury & Hereford",
             "html": "Focused on <strong>establishing control</strong> across turbulent Welsh <strong>borderlands</strong>, William created three compact <strong>Marcher earldoms</strong> at Chester, Shrewsbury, and Hereford under trusted Norman friends.",
             "spoken": "Marcher Earldoms on the Borderlands. Focused on establishing control across turbulent Welsh borderlands , William created three compact Marcher earldoms at Chester, Shrewsbury, and Hereford under trusted Norman friends.",
-            "question": "Why did William create Marcher earldoms along the Welsh borderlands?"
+            "question": "Why did William create Marcher earldoms along the Welsh borderlands?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "3 MARCHER EARLS",
+              "leftItems": [
+                {
+                  "title": "Chester & Hereford",
+                  "sub": "Hugh & FitzOsbern"
+                },
+                {
+                  "title": "Shrewsbury Border",
+                  "sub": "Roger de Montgomery"
+                }
+              ],
+              "rightHeader": "FRONTIER POWERS",
+              "rightItems": [
+                {
+                  "title": "Tax-Free Lands",
+                  "sub": "Kept own court revenues"
+                },
+                {
+                  "title": "Castle Licence",
+                  "sub": "Built forts without writ"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Key Features of Motte-and-Bailey C",
+            "heading": "Motte-and-Bailey Castle Features",
             "date": "1066–1087",
             "img": "/images/anglo_saxon_norman/l05_b4_shrewsbury_castle_march.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "4–8 Months to Build • ~500 Castles Across England",
             "html": "Rapid <strong>building of castles</strong> introduced <strong>key features</strong> novel to England: a steep earth <strong>motte</strong> crowned by a timber keep overlooking a palisaded <strong>bailey</strong> for warhorses and garrison troops.",
             "spoken": "Key Features of Motte-and-Bailey Castles. Rapid building of castles introduced key features novel to England: a steep earth motte crowned by a timber keep overlooking a palisaded bailey for warhorses and garrison troops.",
-            "question": "What were the key features of Norman motte-and-bailey castles?"
+            "question": "What were the key features of Norman motte-and-bailey castles?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "~500",
+              "gaugeLabel": "CASTLES",
+              "ringColor": "#0284c7",
+              "fromTitle": "4–8 MONTHS TO BUILD",
+              "fromSub": "Forced local Saxon peasant dig",
+              "toTitle": "MOTTE & BAILEY DESIGN",
+              "toSub": "Timber keep + palisaded yard"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Military & Psychological Importance",
+            "heading": "Military & Psychological Impact",
             "date": "1066–1087",
             "img": "/images/anglo_saxon_norman/l05_src_d_old_sarum_motte_bailey.jpg",
             "mode": "contain",
@@ -7277,7 +7687,9 @@ export default {
           },
           "quote": "The citizens of Exeter, where Harold’s mother Gytha was staying, sent word to the King: \"We will swear no oath of fealty to the King, nor admit him within our walls; we will only pay him the tribute which we used to pay to former kings according to ancient custom.\" William replied: \"It is not my custom to accept subjects on such conditions!\"",
           "text": "The citizens of Exeter, where Harold’s mother Gytha was staying, sent word to the King: \"We will swear no oath of fealty to the King, nor admit him within our walls; we will only pay him the tribute which we used to pay to former kings according to ancient custom.\" William replied: \"It is not my custom to accept subjects on such conditions!\"",
-          "content": "The citizens of Exeter, where Harold’s mother Gytha was staying, sent word to the King: \"We will swear no oath of fealty to the King, nor admit him within our walls; we will only pay him the tribute which we used to pay to former kings according to ancient custom.\" William replied: \"It is not my custom to accept subjects on such conditions!\""
+          "content": "The citizens of Exeter, where Harold’s mother Gytha was staying, sent word to the King: \"We will swear no oath of fealty to the King, nor admit him within our walls; we will only pay him the tribute which we used to pay to former kings according to ancient custom.\" William replied: \"It is not my custom to accept subjects on such conditions!\"",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_6_sA.mp3",
+          "studio_voice_label": "Orderic Vitalis on Exeter’s Defi…"
         },
         {
           "id": "asn_l6_source_b",
@@ -7298,7 +7710,9 @@ export default {
           },
           "quote": "Ignoring Bishop Aethelwine’s warning, Robert Cumin entered Durham with seven hundred soldiers who treated the city like a captured enemy town, killing several peasants of the church. At daybreak the Northumbrians burst through every gate, slew Cumin’s followers through the streets, and set fire to the house until Robert himself perished in the flames.",
           "text": "Ignoring Bishop Aethelwine’s warning, Robert Cumin entered Durham with seven hundred soldiers who treated the city like a captured enemy town, killing several peasants of the church. At daybreak the Northumbrians burst through every gate, slew Cumin’s followers through the streets, and set fire to the house until Robert himself perished in the flames.",
-          "content": "Ignoring Bishop Aethelwine’s warning, Robert Cumin entered Durham with seven hundred soldiers who treated the city like a captured enemy town, killing several peasants of the church. At daybreak the Northumbrians burst through every gate, slew Cumin’s followers through the streets, and set fire to the house until Robert himself perished in the flames."
+          "content": "Ignoring Bishop Aethelwine’s warning, Robert Cumin entered Durham with seven hundred soldiers who treated the city like a captured enemy town, killing several peasants of the church. At daybreak the Northumbrians burst through every gate, slew Cumin’s followers through the streets, and set fire to the house until Robert himself perished in the flames.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_6_sB.mp3",
+          "studio_voice_label": "Simeon of Durham on the Slaughte…"
         },
         {
           "id": "asn_l6_source_c",
@@ -7341,7 +7755,9 @@ export default {
           },
           "quote": "King William surrounded the Isle by water and land and ordered a causeway of trees, stones, and inflated cowhides built across the deep marsh at Aldreth. Yet when heavily armoured soldiers crowded eagerly onto the bridge after treasure, Hereward’s men struck from the reeds and the overloaded causeway sank beneath the mire.",
           "text": "King William surrounded the Isle by water and land and ordered a causeway of trees, stones, and inflated cowhides built across the deep marsh at Aldreth. Yet when heavily armoured soldiers crowded eagerly onto the bridge after treasure, Hereward’s men struck from the reeds and the overloaded causeway sank beneath the mire.",
-          "content": "King William surrounded the Isle by water and land and ordered a causeway of trees, stones, and inflated cowhides built across the deep marsh at Aldreth. Yet when heavily armoured soldiers crowded eagerly onto the bridge after treasure, Hereward’s men struck from the reeds and the overloaded causeway sank beneath the mire."
+          "content": "King William surrounded the Isle by water and land and ordered a causeway of trees, stones, and inflated cowhides built across the deep marsh at Aldreth. Yet when heavily armoured soldiers crowded eagerly onto the bridge after treasure, Hereward’s men struck from the reeds and the overloaded causeway sank beneath the mire.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_6_sD.mp3",
+          "studio_voice_label": "Liber Eliensis on William’s Sieg…"
         },
         {
           "id": "asn_l6_source_e",
@@ -8083,26 +8499,64 @@ export default {
             "heading": "Revolt of Earls Edwin and Morcar",
             "date": "SUMMER 1068",
             "img": "/images/anglo_saxon_norman/l06_b2_cliffords_tower_york.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1068: Castles Built at Warwick, Nottingham, York & Lincoln",
             "html": "The 1068 revolt of Earls <strong>Edwin and Morcar</strong> protested lost Mercian lands and a broken marriage promise, yet collapsed as <strong>Edwin and Morcar</strong> knelt at Warwick while Edgar fled to Scotland.",
             "spoken": "Revolt of Earls Edwin and Morcar. The 1068 revolt of Earls Edwin and Morcar protested lost Mercian lands and a broken marriage promise, yet collapsed as Edwin and Morcar knelt at Warwick while Edgar fled to Scotland.",
-            "question": "Why did the 1068 revolt of Earls Edwin and Morcar collapse fast?"
+            "question": "Why did the 1068 revolt of Earls Edwin and Morcar collapse fast?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "SUMMER 1068 • EDWIN & MORCAR REVOLT",
+              "steps": [
+                {
+                  "label": "Earls Flee",
+                  "sub1": "Shrunk lands &",
+                  "sub2": "broken marriage",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Warwick Fort",
+                  "sub1": "William marches",
+                  "sub2": "& builds castles",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Earls Submit",
+                  "sub1": "Kneel at Warwick",
+                  "sub2": "Edgar to Scots",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Edgar Aethling & Northern Rebellio",
+            "heading": "Edgar Aethling & Northern Revolt",
             "date": "JAN–SEPT 1069",
             "img": "/images/anglo_saxon_norman/l06_b2_cliffords_tower_york.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Sept 1069: 240 Danish Ships + 3,000 Garrison Troops Slain",
             "html": "Deadly <strong>rebellions in the North</strong> erupted in <strong>1069</strong>: after rebels killed Earl Robert Cumin at Durham, <strong>Edgar Aethling</strong> joined King Sweyn’s 240 Danish warships to storm York.",
             "spoken": "Edgar Aethling & Northern Rebellions. Deadly rebellions in the North erupted in 1069 : after rebels killed Earl Robert Cumin at Durham, Edgar Aethling joined King Sweyn’s 240 Danish warships to storm York.",
-            "question": "Why were the 1069 rebellions in the North so dangerous for William?"
+            "question": "Why were the 1069 rebellions in the North so dangerous for William?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "240",
+              "gaugeLabel": "WARSHIPS",
+              "ringColor": "#dc2626",
+              "fromTitle": "JAN 1069: DURHAM SLAIN",
+              "fromSub": "Robert Cumin killed in streets",
+              "toTitle": "SEPT 1069: YORK TAKEN",
+              "toSub": "Edgar & Danes slay 3,000 troops"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Hereward the Wake & Rebellion at E",
+            "heading": "Hereward the Wake & Revolt at Ely",
             "date": "1070–1071",
             "img": "/images/anglo_saxon_norman/l06_b4_viking_sword_and_axe.jpg",
             "mode": "contain",
@@ -8116,22 +8570,60 @@ export default {
             "heading": "Why Anglo-Saxon Resistance Failed",
             "date": "1068–1071",
             "img": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "By 1071: Morcar Jailed, Edwin Dead & Resistance Broken",
             "html": "Across 1068–71, fragmented rebel aims and mercenary Danish allies allowed William to isolate each uprising through cash diplomacy, rapid marches, castles, and scorched-earth terror.",
             "spoken": "Why Anglo-Saxon Resistance Failed. Across 1068–71, fragmented rebel aims and mercenary Danish allies allowed William to isolate each uprising through cash diplomacy, rapid marches, castles, and scorched-earth terror.",
-            "question": "Why did Anglo-Saxon resistance fail between 1068 and 1071?"
+            "question": "Why did Anglo-Saxon resistance fail between 1068 and 1071?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "REBEL WEAKNESSES",
+              "leftItems": [
+                {
+                  "title": "Divided Goals",
+                  "sub": "Never united nationwide"
+                },
+                {
+                  "title": "Unreliable Danes",
+                  "sub": "Took silver & sailed off"
+                }
+              ],
+              "rightHeader": "WILLIAM’S METHODS",
+              "rightItems": [
+                {
+                  "title": "Castles & Speed",
+                  "sub": "Fast marches & garrisons"
+                },
+                {
+                  "title": "Bribes & Terror",
+                  "sub": "Paid Danes & harried"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.2 Exam Link",
             "date": "Exam Link • KT 2.2",
             "img": "/images/anglo_saxon_norman/l06_banner_ely_cathedral_fens.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 16m",
             "html": "For Paper 2 Option B1, connect <strong>Gytha & the Siege of Exeter</strong> through to <strong>Why Anglo-Saxon Resistance Failed</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.2. Connect Gytha & the Siege of Exeter through to Why Anglo-Saxon Resistance Failed using precise dates and causal links."
+            "spoken": "Exam Link for KT 2.2. Connect Gytha & the Siege of Exeter through to Why Anglo-Saxon Resistance Failed using precise dates and causal links.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Saxon Rebels",
+              "leftRole": "Exeter, York & Ely",
+              "leftNeed": "Restore Saxon rule",
+              "leftGive": "Fought separately",
+              "rightTitle": "King William I",
+              "rightRole": "1068–71 Campaigns",
+              "rightNeed": "Crush each rising",
+              "rightGive": "Castles & cash deals",
+              "centerLabel": "DEFEAT",
+              "bottomNote": "By 1071: Ely betrayed, Morcar jailed & resistance broken"
+            }
           }
         ],
         "takeaway": "Across 1068–1071, Anglo-Saxon resistance failed because risings in Exeter, Mercia, York, and Ely never struck under one united leader, Danish fleets preferred silver bribes to conquest, and William combined rapid marches, castles, diplomacy, and terror.",
@@ -8560,7 +9052,9 @@ export default {
           },
           "quote": "Nowhere else had William shown such cruelty. Shamefully he gave way to wrath and made no effort to restrain his fury, punishing the innocent along with the guilty. He ordered crops and herds, tools and food of every kind to be burned to ashes, so that more than 100,000 Christian folk of both sexes and all ages perished of famine. In my writings I have often praised William, yet for this barbarous act I dare not praise him.",
           "text": "Nowhere else had William shown such cruelty. Shamefully he gave way to wrath and made no effort to restrain his fury, punishing the innocent along with the guilty. He ordered crops and herds, tools and food of every kind to be burned to ashes, so that more than 100,000 Christian folk of both sexes and all ages perished of famine. In my writings I have often praised William, yet for this barbarous act I dare not praise him.",
-          "content": "Nowhere else had William shown such cruelty. Shamefully he gave way to wrath and made no effort to restrain his fury, punishing the innocent along with the guilty. He ordered crops and herds, tools and food of every kind to be burned to ashes, so that more than 100,000 Christian folk of both sexes and all ages perished of famine. In my writings I have often praised William, yet for this barbarous act I dare not praise him."
+          "content": "Nowhere else had William shown such cruelty. Shamefully he gave way to wrath and made no effort to restrain his fury, punishing the innocent along with the guilty. He ordered crops and herds, tools and food of every kind to be burned to ashes, so that more than 100,000 Christian folk of both sexes and all ages perished of famine. In my writings I have often praised William, yet for this barbarous act I dare not praise him.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sA.mp3",
+          "studio_voice_label": "Orderic Vitalis Condemning the H…"
         },
         {
           "id": "asn_l7_source_b",
@@ -8581,7 +9075,9 @@ export default {
           },
           "quote": "Great numbers of old men, young folk, women, and little children fled in misery from the famine in Yorkshire and Staffordshire as far south as the town of Evesham. Abbot Aethelwig took pity upon all who reached him, feeding them daily as best he could, though many who had long gone starved died in the very act of eating.",
           "text": "Great numbers of old men, young folk, women, and little children fled in misery from the famine in Yorkshire and Staffordshire as far south as the town of Evesham. Abbot Aethelwig took pity upon all who reached him, feeding them daily as best he could, though many who had long gone starved died in the very act of eating.",
-          "content": "Great numbers of old men, young folk, women, and little children fled in misery from the famine in Yorkshire and Staffordshire as far south as the town of Evesham. Abbot Aethelwig took pity upon all who reached him, feeding them daily as best he could, though many who had long gone starved died in the very act of eating."
+          "content": "Great numbers of old men, young folk, women, and little children fled in misery from the famine in Yorkshire and Staffordshire as far south as the town of Evesham. Abbot Aethelwig took pity upon all who reached him, feeding them daily as best he could, though many who had long gone starved died in the very act of eating.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sB.mp3",
+          "studio_voice_label": "Abbot Aethelwig & Starving North…"
         },
         {
           "id": "asn_l7_source_c",
@@ -8602,7 +9098,9 @@ export default {
           },
           "quote": "Earl Tostig held Preston before 1066, with sixty-one outlying villages attached to it... Sixteen of these villages are inhabited by a few people, though how many live there is unknown. All the rest are waste [wasta]. Roger the Poitevin had it.",
           "text": "Earl Tostig held Preston before 1066, with sixty-one outlying villages attached to it... Sixteen of these villages are inhabited by a few people, though how many live there is unknown. All the rest are waste [wasta]. Roger the Poitevin had it.",
-          "content": "Earl Tostig held Preston before 1066, with sixty-one outlying villages attached to it... Sixteen of these villages are inhabited by a few people, though how many live there is unknown. All the rest are waste [wasta]. Roger the Poitevin had it."
+          "content": "Earl Tostig held Preston before 1066, with sixty-one outlying villages attached to it... Sixteen of these villages are inhabited by a few people, though how many live there is unknown. All the rest are waste [wasta]. Roger the Poitevin had it.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sC.mp3",
+          "studio_voice_label": "Yorkshire Domesday Entry for Pre…"
         },
         {
           "id": "asn_l7_source_d",
@@ -8623,7 +9121,9 @@ export default {
           },
           "quote": "Also he was very dignified: three times every year he wore his royal crown, as often as he was in England. At Easter he wore it at Winchester, at Whitsuntide at Westminster, and at Christmas at Gloucester; and then there were with him all the powerful men over all England—archbishops and bishops, abbots and earls, thegns and knights.",
           "text": "Also he was very dignified: three times every year he wore his royal crown, as often as he was in England. At Easter he wore it at Winchester, at Whitsuntide at Westminster, and at Christmas at Gloucester; and then there were with him all the powerful men over all England—archbishops and bishops, abbots and earls, thegns and knights.",
-          "content": "Also he was very dignified: three times every year he wore his royal crown, as often as he was in England. At Easter he wore it at Winchester, at Whitsuntide at Westminster, and at Christmas at Gloucester; and then there were with him all the powerful men over all England—archbishops and bishops, abbots and earls, thegns and knights."
+          "content": "Also he was very dignified: three times every year he wore his royal crown, as often as he was in England. At Easter he wore it at Winchester, at Whitsuntide at Westminster, and at Christmas at Gloucester; and then there were with him all the powerful men over all England—archbishops and bishops, abbots and earls, thegns and knights.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sD.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle (E-Text) o…"
         },
         {
           "id": "asn_l7_source_e",
@@ -8644,7 +9144,9 @@ export default {
           },
           "quote": "This Picot was a hungry lion, a prowling wolf, a crafty fox, a filthy pig, a shameless dog... He robbed the church of St Etheldreda of many estates and seized the common pasture of the townsfolk of Cambridge to build three watermills of his own.",
           "text": "This Picot was a hungry lion, a prowling wolf, a crafty fox, a filthy pig, a shameless dog... He robbed the church of St Etheldreda of many estates and seized the common pasture of the townsfolk of Cambridge to build three watermills of his own.",
-          "content": "This Picot was a hungry lion, a prowling wolf, a crafty fox, a filthy pig, a shameless dog... He robbed the church of St Etheldreda of many estates and seized the common pasture of the townsfolk of Cambridge to build three watermills of his own."
+          "content": "This Picot was a hungry lion, a prowling wolf, a crafty fox, a filthy pig, a shameless dog... He robbed the church of St Etheldreda of many estates and seized the common pasture of the townsfolk of Cambridge to build three watermills of his own.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_7_sE.mp3",
+          "studio_voice_label": "Petition of English Monks & Peas…"
         }
       ],
       "vocab": [
@@ -9362,15 +9864,40 @@ export default {
             "heading": "Immediate & Long-Term Impact",
             "date": "1070–1086",
             "img": "/images/anglo_saxon_norman/l07_src_b_yorkshire_circuit_map.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1086 Domesday: ~60% of Yorkshire Still Recorded as Waste",
             "html": "The <strong>immediate and long-term impact</strong> was catastrophic: winter famine killed tens of thousands and drove refugees south, while 60% of Yorkshire lay recorded as <em>wasta</em> in 1086.",
             "spoken": "Immediate & Long-Term Impact. The immediate and long-term impact was catastrophic: winter famine killed tens of thousands and drove refugees south, while 60% of Yorkshire lay recorded as wasta in 1086.",
-            "question": "What was the immediate and long-term impact of the Harrying?"
+            "question": "What was the immediate and long-term impact of the Harrying?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1069–70 WINTER",
+              "leftItems": [
+                {
+                  "title": "Mass Starvation",
+                  "sub": "Crops & livestock burned"
+                },
+                {
+                  "title": "Refugees South",
+                  "sub": "Families fled to Evesham"
+                }
+              ],
+              "rightHeader": "1086 DOMESDAY",
+              "rightItems": [
+                {
+                  "title": "60% Recorded Waste",
+                  "sub": "Manors lay unploughed"
+                },
+                {
+                  "title": "North Crippled",
+                  "sub": "Zero future Danish base"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Changes in Landownership to Normans",
+            "heading": "Shift in Landownership to Normans",
             "date": "1066–1087",
             "img": "/images/anglo_saxon_norman/ki_robert_de_mortain_bayeux.jpg",
             "mode": "contain",
@@ -9384,33 +9911,84 @@ export default {
             "heading": "How Land Tenure Tightened Control",
             "date": "1066–1087",
             "img": "/images/anglo_saxon_norman/l07_b4_domesday_warwickshire_folio.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "100% of Land Held Directly or Indirectly From the King",
             "html": "Ending independent Saxon bookland, William declared all English land belonged to the Crown—requiring royal <strong>relief</strong> fees on inheritance and threatening traitors with instant forfeiture.",
             "spoken": "How Land Tenure Tightened Control. Ending independent Saxon bookland, William declared all English land belonged to the Crown—requiring royal relief fees on inheritance and threatening traitors with instant forfeiture.",
-            "question": "How did new Norman land rules strengthen William’s grip on barons?"
+            "question": "How did new Norman land rules strengthen William’s grip on barons?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Saxon Bookland",
+              "leftRole": "Pre-1066 Custom",
+              "leftNeed": "Perpetual charters",
+              "leftGive": "Freely sold or split",
+              "rightTitle": "Norman Feudal Law",
+              "rightRole": "100% Crown Land",
+              "rightNeed": "Heirs pay relief fee",
+              "rightGive": "Rebels face forfeit",
+              "centerLabel": "TENURE",
+              "bottomNote": "Over 4,000 Saxon thegns lost estates to ~190 Norman lords"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "How William Maintained Royal Power",
             "date": "1066–1087",
             "img": "/images/anglo_saxon_norman/l08_b4_william_great_seal.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "3 Annual Crown-Wearings: Winchester, Westminster & Gloucester",
             "html": "William <strong>maintained royal power</strong> by pairing military strength and patronage with royal journeys, writs, re-minted silver coins, and three grand annual <strong>crown-wearings</strong>.",
             "spoken": "How William Maintained Royal Power. William maintained royal power by pairing military strength and patronage with royal journeys, writs, re-minted silver coins, and three grand annual crown-wearings .",
-            "question": "How did William maintain royal power beyond military force?"
+            "question": "How did William maintain royal power beyond military force?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1066–87 • PROJECTING ROYAL AUTHORITY",
+              "steps": [
+                {
+                  "label": "Royal Tours",
+                  "sub1": "Court travelled",
+                  "sub2": "across shires",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Crown Feasts",
+                  "sub1": "3 yearly courts",
+                  "sub2": "at cathedrals",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Coins & Seals",
+                  "sub1": "Silver pennies &",
+                  "sub2": "two-sided seal",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.3 Exam Link",
             "date": "Exam Link • KT 2.3",
             "img": "/images/anglo_saxon_norman/l07_b1_domesday_sneculfcros_yorkshire.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 12m",
             "html": "For Paper 2 Option B1, connect <strong>Reasons & Features of the Harrying</strong> through to <strong>How William Maintained Royal Power</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.3. Connect Reasons & Features of the Harrying through to How William Maintained Royal Power using precise dates and causal links."
+            "spoken": "Exam Link for KT 2.3. Connect Reasons & Features of the Harrying through to How William Maintained Royal Power using precise dates and causal links.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "<5%",
+              "gaugeLabel": "ENGLISH",
+              "ringColor": "#b45309",
+              "fromTitle": "HARRYING (1069–70)",
+              "fromSub": "Scorched Humber-to-Tees base",
+              "toTitle": "LAND TRANSFER BY 1086",
+              "toSub": "95%+ held by Crown & Normans"
+            }
           }
         ],
         "takeaway": "Across 1069–1087, Alongside military strength and castles, William maintained royal power through royal journeys, public crown-wearings three times a year at Winchester, Westminster, and Gloucester, uniform silver pennies, sealed writs, and collective oaths.",
@@ -9862,7 +10440,9 @@ export default {
           },
           "quote": "There was that bride-ale that was the ruin of many men: there Earl Roger gave his sister to Earl Ralph at Exning, and there was Earl Waltheof, and bishops and abbots, and they took counsel there how they might drive their lord the King out of his kingdom.",
           "text": "There was that bride-ale that was the ruin of many men: there Earl Roger gave his sister to Earl Ralph at Exning, and there was Earl Waltheof, and bishops and abbots, and they took counsel there how they might drive their lord the King out of his kingdom.",
-          "content": "There was that bride-ale that was the ruin of many men: there Earl Roger gave his sister to Earl Ralph at Exning, and there was Earl Waltheof, and bishops and abbots, and they took counsel there how they might drive their lord the King out of his kingdom."
+          "content": "There was that bride-ale that was the ruin of many men: there Earl Roger gave his sister to Earl Ralph at Exning, and there was Earl Waltheof, and bishops and abbots, and they took counsel there how they might drive their lord the King out of his kingdom.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sA.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle (E-Text) o…"
         },
         {
           "id": "asn_l8_source_b",
@@ -9883,7 +10463,9 @@ export default {
           },
           "quote": "I would gladly see you, my lord, as an angel of God, yet do not trouble yourself to cross the sea at this moment for such traitors! Earl Ralph and his followers have fled, our army pursues them daily, and within a few days we trust with God’s mercy to report Norwich Castle surrendered into your hands. Glory be to God on high: your kingdom is being cleansed of the filth of Bretons!",
           "text": "I would gladly see you, my lord, as an angel of God, yet do not trouble yourself to cross the sea at this moment for such traitors! Earl Ralph and his followers have fled, our army pursues them daily, and within a few days we trust with God’s mercy to report Norwich Castle surrendered into your hands. Glory be to God on high: your kingdom is being cleansed of the filth of Bretons!",
-          "content": "I would gladly see you, my lord, as an angel of God, yet do not trouble yourself to cross the sea at this moment for such traitors! Earl Ralph and his followers have fled, our army pursues them daily, and within a few days we trust with God’s mercy to report Norwich Castle surrendered into your hands. Glory be to God on high: your kingdom is being cleansed of the filth of Bretons!"
+          "content": "I would gladly see you, my lord, as an angel of God, yet do not trouble yourself to cross the sea at this moment for such traitors! Earl Ralph and his followers have fled, our army pursues them daily, and within a few days we trust with God’s mercy to report Norwich Castle surrendered into your hands. Glory be to God on high: your kingdom is being cleansed of the filth of Bretons!",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sB.mp3",
+          "studio_voice_label": "Archbishop Lanfranc’s Letter to…"
         },
         {
           "id": "asn_l8_source_c",
@@ -9904,7 +10486,9 @@ export default {
           },
           "quote": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately.",
           "text": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately.",
-          "content": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately."
+          "content": "It grieves me more than I can say to hear rumours of disloyalty concerning you, whom I love for your late father William FitzOsbern’s sake. Remember how gloriously your father served his lord; I beg and command you not to stain your noble lineage with the disgrace of treason, and come speak with me immediately.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sC.mp3",
+          "studio_voice_label": "Archbishop Lanfranc’s Warning Le…"
         },
         {
           "id": "asn_l8_source_d",
@@ -9925,7 +10509,9 @@ export default {
           },
           "quote": "Early in the morning while the townsfolk of Winchester still slept—lest they wake and rescue so noble a countryman—Norman guards led Earl Waltheof up St Giles’s Hill. Kneeling in prayer, he had reached the words \"Lead us not into temptation\" when the impatient executioner struck off his head; and men standing nearby swore they heard the severed head finish softly in a clear voice: \"But deliver us from evil. Amen.\"",
           "text": "Early in the morning while the townsfolk of Winchester still slept—lest they wake and rescue so noble a countryman—Norman guards led Earl Waltheof up St Giles’s Hill. Kneeling in prayer, he had reached the words \"Lead us not into temptation\" when the impatient executioner struck off his head; and men standing nearby swore they heard the severed head finish softly in a clear voice: \"But deliver us from evil. Amen.\"",
-          "content": "Early in the morning while the townsfolk of Winchester still slept—lest they wake and rescue so noble a countryman—Norman guards led Earl Waltheof up St Giles’s Hill. Kneeling in prayer, he had reached the words \"Lead us not into temptation\" when the impatient executioner struck off his head; and men standing nearby swore they heard the severed head finish softly in a clear voice: \"But deliver us from evil. Amen.\""
+          "content": "Early in the morning while the townsfolk of Winchester still slept—lest they wake and rescue so noble a countryman—Norman guards led Earl Waltheof up St Giles’s Hill. Kneeling in prayer, he had reached the words \"Lead us not into temptation\" when the impatient executioner struck off his head; and men standing nearby swore they heard the severed head finish softly in a clear voice: \"But deliver us from evil. Amen.\"",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sD.mp3",
+          "studio_voice_label": "Orderic Vitalis on the Execution…"
         },
         {
           "id": "asn_l8_source_e",
@@ -9946,7 +10532,9 @@ export default {
           },
           "quote": "After Earl Ralph sailed away toward Denmark to hasten foreign ships, his young bride Emma remained behind inside Norwich Castle, commanding the garrison steadfastly against daily assaults and siege engines until she secured sworn royal guarantees of life and safe passage overseas for all her followers.",
           "text": "After Earl Ralph sailed away toward Denmark to hasten foreign ships, his young bride Emma remained behind inside Norwich Castle, commanding the garrison steadfastly against daily assaults and siege engines until she secured sworn royal guarantees of life and safe passage overseas for all her followers.",
-          "content": "After Earl Ralph sailed away toward Denmark to hasten foreign ships, his young bride Emma remained behind inside Norwich Castle, commanding the garrison steadfastly against daily assaults and siege engines until she secured sworn royal guarantees of life and safe passage overseas for all her followers."
+          "content": "After Earl Ralph sailed away toward Denmark to hasten foreign ships, his young bride Emma remained behind inside Norwich Castle, commanding the garrison steadfastly against daily assaults and siege engines until she secured sworn royal guarantees of life and safe passage overseas for all her followers.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sE.mp3",
+          "studio_voice_label": "Female Agency Under Siege (1075)"
         }
       ],
       "vocab": [
@@ -10663,25 +11251,77 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Waltheof’s Confession & Lanfranc’s",
+            "heading": "Waltheof’s Confession & Lanfranc",
             "date": "SUMMER 1075",
             "img": "/images/anglo_saxon_norman/ki_bishop_odo_bayeux.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Zero Need for William to Return Until Autumn 1075",
             "html": "Prompted by Waltheof’s confession, Regent <strong>Lanfranc</strong> excommunicated Roger while English Bishop Wulfstan and Norman <strong>Bishop Odo</strong> blocked the Severn and besieged Emma inside Norwich Castle.",
             "spoken": "Waltheof’s Confession & Lanfranc’s Action. Prompted by Waltheof’s confession, Regent Lanfranc excommunicated Roger while English Bishop Wulfstan and Norman Bishop Odo blocked the Severn and besieged Emma inside Norwich Castle.",
-            "question": "How did Lanfranc and loyal English forces crush the 1075 revolt?"
+            "question": "How did Lanfranc and loyal English forces crush the 1075 revolt?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "SUMMER 1075 • LANFRANC HALTS REVOLT",
+              "steps": [
+                {
+                  "label": "Plot Confessed",
+                  "sub1": "Waltheof tells",
+                  "sub2": "Regent Lanfranc",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Severn Blocked",
+                  "sub1": "Wulfstan pins",
+                  "sub2": "Roger in West",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Norwich Siege",
+                  "sub1": "Odo traps Emma;",
+                  "sub2": "Danes come late",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Defeat of the Revolt & Execution o",
+            "heading": "Revolt Crushed & Waltheof Executed",
             "date": "AUTUMN 1075–MAY 1076",
             "img": "/images/anglo_saxon_norman/l08_b2_crowland_abbey_waltheof.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "31 May 1076: Only Senior Noble Executed by William",
             "html": "Following the <strong>defeat of the revolt</strong> and late Danish looting of York, William jailed Roger for life yet ordered the <strong>execution of Waltheof</strong> at Winchester on 31 May 1076.",
             "spoken": "Defeat of the Revolt & Execution of Waltheof. Following the defeat of the revolt and late Danish looting of York, William jailed Roger for life yet ordered the execution of Waltheof at Winchester on 31 May 1076.",
-            "question": "How did William punish the three rebels including Earl Waltheof?"
+            "question": "How did William punish the three rebels including Earl Waltheof?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "NORMAN REBELS",
+              "leftItems": [
+                {
+                  "title": "Ralph de Gael",
+                  "sub": "Fled to Brittany castles"
+                },
+                {
+                  "title": "Roger de Breteuil",
+                  "sub": "Lands seized; life jail"
+                }
+              ],
+              "rightHeader": "EARL WALTHEOF",
+              "rightItems": [
+                {
+                  "title": "Beheaded May 1076",
+                  "sub": "Executed at Winchester"
+                },
+                {
+                  "title": "Last Saxon Earl",
+                  "sub": "Harsher penalty than kin"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -10696,25 +11336,49 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Key Topic 2 Synthesis: Securing th",
+            "heading": "Securing the Anglo-Norman Kingdom",
             "date": "1066–1087",
             "img": "/images/anglo_saxon_norman/l08_b2_crowland_abbey_waltheof.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1076–87: ~75% of William’s Time Spent in Normandy",
             "html": "With castles, sheriffs, Norman landownership, and Lanfranc’s regency locked in place after 1075, England remained completely free of internal rebellion until William’s death in 1087.",
             "spoken": "Key Topic 2 Synthesis: Securing the Kingdom. With castles, sheriffs, Norman landownership, and Lanfranc’s regency locked in place after 1075, England remained completely free of internal rebellion until William’s death in 1087.",
-            "question": "Why did England face zero internal rebellions between 1076 and 1087?"
+            "question": "Why did England face zero internal rebellions between 1076 and 1087?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 75,
+              "statText": "75%",
+              "gaugeLabel": "IN FRANCE",
+              "ringColor": "#7c3aed",
+              "fromTitle": "1068–75 REBELLIONS",
+              "fromSub": "Saxon & baronial plots crushed",
+              "toTitle": "1076–87 INTERNAL PEACE",
+              "toSub": "Regents ruled safely for William"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.4 Exam Link",
             "date": "Exam Link • KT 2.4",
             "img": "/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 16m",
             "html": "For Paper 2 Option B1, connect <strong>Conspirators & Causes of 1075</strong> through to <strong>Key Topic 2 Synthesis: Securing the Kingdom</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 2.4. Connect Conspirators & Causes of 1075 through to Key Topic 2 Synthesis: Securing the Kingdom using precise dates and causal links."
+            "spoken": "Exam Link for KT 2.4. Connect Conspirators & Causes of 1075 through to Key Topic 2 Synthesis: Securing the Kingdom using precise dates and causal links.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "3 Rebel Earls",
+              "leftRole": "Exning Wedding Plot",
+              "leftNeed": "Resent lost powers",
+              "leftGive": "Wait for 200 Danes",
+              "rightTitle": "Anglo-Norman Rule",
+              "rightRole": "Lanfranc + Fyrd",
+              "rightNeed": "Saxons back Crown",
+              "rightGive": "Crush rising fast",
+              "centerLabel": "1075",
+              "bottomNote": "Proved English fyrd & regents now defended William’s crown"
+            }
           }
         ],
         "takeaway": "Across 1075–1076, Between 1076 and 1087 England saw zero internal revolts because 500 castles, northern devastation, 95% Norman landownership, Lanfranc’s regency, and Waltheof’s execution convinced both Saxons and Norman barons that rebellion could not succeed.",
@@ -11166,7 +11830,9 @@ export default {
           },
           "quote": "William, King of the English, to Aethelwig, Abbot of Evesham, greeting. I command you to summon all those who are under your charge and jurisdiction so that they bring before me at Clarendon on the octave of Pentecost the five knights whom you owe me in respect of your abbey, ready and equipped.",
           "text": "William, King of the English, to Aethelwig, Abbot of Evesham, greeting. I command you to summon all those who are under your charge and jurisdiction so that they bring before me at Clarendon on the octave of Pentecost the five knights whom you owe me in respect of your abbey, ready and equipped.",
-          "content": "William, King of the English, to Aethelwig, Abbot of Evesham, greeting. I command you to summon all those who are under your charge and jurisdiction so that they bring before me at Clarendon on the octave of Pentecost the five knights whom you owe me in respect of your abbey, ready and equipped."
+          "content": "William, King of the English, to Aethelwig, Abbot of Evesham, greeting. I command you to summon all those who are under your charge and jurisdiction so that they bring before me at Clarendon on the octave of Pentecost the five knights whom you owe me in respect of your abbey, ready and equipped.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_9_sA.mp3",
+          "studio_voice_label": "Royal Writ of William I Summonin…"
         },
         {
           "id": "asn_l9_source_b",
@@ -11187,7 +11853,9 @@ export default {
           },
           "quote": "In the early days after the Conquest, those English who survived used to lie in ambush in lonely woods for the hated Normans and slay them secretly whenever chance offered. Therefore King William enacted that if the murderer of a slain Frenchman was not produced within five days, the whole hundred where the body lay must pay forty-six marks of silver.",
           "text": "In the early days after the Conquest, those English who survived used to lie in ambush in lonely woods for the hated Normans and slay them secretly whenever chance offered. Therefore King William enacted that if the murderer of a slain Frenchman was not produced within five days, the whole hundred where the body lay must pay forty-six marks of silver.",
-          "content": "In the early days after the Conquest, those English who survived used to lie in ambush in lonely woods for the hated Normans and slay them secretly whenever chance offered. Therefore King William enacted that if the murderer of a slain Frenchman was not produced within five days, the whole hundred where the body lay must pay forty-six marks of silver."
+          "content": "In the early days after the Conquest, those English who survived used to lie in ambush in lonely woods for the hated Normans and slay them secretly whenever chance offered. Therefore King William enacted that if the murderer of a slain Frenchman was not produced within five days, the whole hundred where the body lay must pay forty-six marks of silver.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_9_sB.mp3",
+          "studio_voice_label": "Dialogus de Scaccario / Leges He…"
         },
         {
           "id": "asn_l9_source_c",
@@ -11230,7 +11898,9 @@ export default {
           },
           "quote": "Urse d’Abetot built the castle at Worcester right beside the monastery, so close that the castle moat cut straight across part of the monks’ burial ground. When Archbishop Ealdred heard of it, he confronted Urse to his face in rhyme: \"Hattest thou Urs [Bear]? Have thou God’s curse!\"",
           "text": "Urse d’Abetot built the castle at Worcester right beside the monastery, so close that the castle moat cut straight across part of the monks’ burial ground. When Archbishop Ealdred heard of it, he confronted Urse to his face in rhyme: \"Hattest thou Urs [Bear]? Have thou God’s curse!\"",
-          "content": "Urse d’Abetot built the castle at Worcester right beside the monastery, so close that the castle moat cut straight across part of the monks’ burial ground. When Archbishop Ealdred heard of it, he confronted Urse to his face in rhyme: \"Hattest thou Urs [Bear]? Have thou God’s curse!\""
+          "content": "Urse d’Abetot built the castle at Worcester right beside the monastery, so close that the castle moat cut straight across part of the monks’ burial ground. When Archbishop Ealdred heard of it, he confronted Urse to his face in rhyme: \"Hattest thou Urs [Bear]? Have thou God’s curse!\"",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_9_sD.mp3",
+          "studio_voice_label": "Worcester Cathedral Cartulary on…"
         },
         {
           "id": "asn_l9_source_e",
@@ -11251,7 +11921,9 @@ export default {
           },
           "quote": "Across the hundreds of Cambridgeshire, where nine hundred free sokemen and ceorls held land in the time of King Edward [1066] with power to sell or commend themselves to whichever lord they wished, now in 1086 barely two hundred and thirteen remain free; the rest perform week-work as villeins and bordars upon their lords’ manors.",
           "text": "Across the hundreds of Cambridgeshire, where nine hundred free sokemen and ceorls held land in the time of King Edward [1066] with power to sell or commend themselves to whichever lord they wished, now in 1086 barely two hundred and thirteen remain free; the rest perform week-work as villeins and bordars upon their lords’ manors.",
-          "content": "Across the hundreds of Cambridgeshire, where nine hundred free sokemen and ceorls held land in the time of King Edward [1066] with power to sell or commend themselves to whichever lord they wished, now in 1086 barely two hundred and thirteen remain free; the rest perform week-work as villeins and bordars upon their lords’ manors."
+          "content": "Across the hundreds of Cambridgeshire, where nine hundred free sokemen and ceorls held land in the time of King Edward [1066] with power to sell or commend themselves to whichever lord they wished, now in 1086 barely two hundred and thirteen remain free; the rest perform week-work as villeins and bordars upon their lords’ manors.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_9_sE.mp3",
+          "studio_voice_label": "Domesday Evidence of Falling Fre…"
         }
       ],
       "vocab": [
@@ -11966,36 +12638,87 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Knight Service & Peasant Labour Se",
+            "heading": "Knight Service & Peasant Labour",
             "date": "1066–1087",
             "img": "/images/anglo_saxon_norman/l09_b3_portchester_castle_keep.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "~5,000 Knights Owing 40 Days Unpaid Service Yearly",
             "html": "Roughly 5,000 <strong>knights</strong> performed forty days of unpaid <strong>knight service</strong> yearly, sustained across the manorial <strong>economy</strong> by peasants tied to weekly <strong>labour service</strong>.",
             "spoken": "Knight Service & Peasant Labour Service. Roughly 5,000 knights performed forty days of unpaid knight service yearly, sustained across the manorial economy by peasants tied to weekly labour service .",
-            "question": "What linked forty-day knight duty to peasant week-work?"
+            "question": "What linked forty-day knight duty to peasant week-work?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "~5,000",
+              "gaugeLabel": "KNIGHTS",
+              "ringColor": "#0284c7",
+              "fromTitle": "PEASANT LABOUR BASE",
+              "fromSub": "Villeins & bordars worked manor",
+              "toTitle": "40 DAYS UNPAID DUTY",
+              "toSub": "Armed knights guarded castles"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Centralisation of Power & Royal De",
+            "heading": "Centralised Power & Royal Demesne",
             "date": "1066–1087",
             "img": "/images/anglo_saxon_norman/ki_william_conqueror_bayeux.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Royal Demesne Doubled Edward’s Share + Regents Held Realm",
             "html": "After the Conquest, <strong>changes to government</strong> drove <strong>centralisation of power</strong> under <strong>centralised</strong> rule, limiting <strong>earls</strong>, expanding royal <strong>demesne</strong>, and relying on the <strong>role of the regents</strong> during William’s <strong>absences</strong>.",
             "spoken": "Centralisation of Power & Royal Demesne. After the Conquest, changes to government drove centralisation of power under centralised rule, limiting earls , expanding royal demesne , and relying on the role of the regents during William’s absences .",
-            "question": "Why did the demesne and regents centralise King William’s power?"
+            "question": "Why did the demesne and regents centralise King William’s power?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1066–87 • CENTRALISING ROYAL POWER",
+              "steps": [
+                {
+                  "label": "Smaller Earls",
+                  "sub1": "Wessex & Mercia",
+                  "sub2": "broken into bits",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Royal Demesne",
+                  "sub1": "King’s personal",
+                  "sub2": "land share x2",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Royal Regents",
+                  "sub1": "Odo & Lanfranc",
+                  "sub2": "govern absences",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Transformed Office of Sheriff",
             "date": "1066–1087",
             "img": "/images/anglo_saxon_norman/l09_b3_portchester_castle_keep.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "By 1071: Almost 100% Norman Sheriffs Across Shires",
             "html": "The <strong>office of sheriff</strong> grew far stronger after 1070: each Norman <strong>sheriff</strong> answered only to William, commanded royal castles, and pocketed surplus cash above the annual shire farm.",
             "spoken": "Transformed Office of Sheriff. The office of sheriff grew far stronger after 1070: each Norman sheriff answered only to William, commanded royal castles, and pocketed surplus cash above the annual shire farm.",
-            "question": "How did the office of sheriff grow stronger after 1066?"
+            "question": "How did the office of sheriff grow stronger after 1066?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Saxon Shire Reeve",
+              "leftRole": "Pre-1066 Official",
+              "leftNeed": "Worked under earl",
+              "leftGive": "Ran local courts",
+              "rightTitle": "Norman Sheriff",
+              "rightRole": "Answered to King",
+              "rightNeed": "Held royal castles",
+              "rightGive": "Kept tax surplus",
+              "centerLabel": "SHIFT",
+              "bottomNote": "By 1071 almost all sheriffs were powerful Norman barons"
+            }
           },
           {
             "badge": "Stage 5",
@@ -12013,11 +12736,36 @@ export default {
             "heading": "KT 3.1 Exam Link",
             "date": "Exam Link • KT 3.1",
             "img": "/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 12m",
             "html": "For Paper 2 Option B1, connect <strong>Feudal Hierarchy & Homage</strong> through to <strong>Continuity vs Change in Government</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.1. Connect Feudal Hierarchy & Homage through to Continuity vs Change in Government using precise dates and causal links."
+            "spoken": "Exam Link for KT 3.1. Connect Feudal Hierarchy & Homage through to Continuity vs Change in Government using precise dates and causal links.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SAXON CONTINUITY",
+              "leftItems": [
+                {
+                  "title": "Shires & Geld Tax",
+                  "sub": "Kept writs & tithings"
+                },
+                {
+                  "title": "Silver Coin Mints",
+                  "sub": "PAXS pennies re-minted"
+                }
+              ],
+              "rightHeader": "NORMAN CHANGES",
+              "rightItems": [
+                {
+                  "title": "Feudal Homage",
+                  "sub": "190 tenants-in-chief"
+                },
+                {
+                  "title": "Murdrum & Combat",
+                  "sub": "Latin writs & new laws"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1066–1087, Norman government kept Anglo-Saxon shires, hundreds, tithings, geld tax, writs, and silver mints, while centralising land under feudalism, shifting writs to Latin, and adding the murdrum fine and trial by combat.",
@@ -12490,7 +13238,9 @@ export default {
           },
           "quote": "Know that I have decided to amend the episcopal laws which up to my time in the kingdom of the English were not kept properly according to the precepts of the holy canons. Wherefore I command that no bishop or archdeacon shall henceforth hold pleas relating to episcopal laws inside the hundred court, nor bring a case which concerns the rule of souls to the judgement of secular men.",
           "text": "Know that I have decided to amend the episcopal laws which up to my time in the kingdom of the English were not kept properly according to the precepts of the holy canons. Wherefore I command that no bishop or archdeacon shall henceforth hold pleas relating to episcopal laws inside the hundred court, nor bring a case which concerns the rule of souls to the judgement of secular men.",
-          "content": "Know that I have decided to amend the episcopal laws which up to my time in the kingdom of the English were not kept properly according to the precepts of the holy canons. Wherefore I command that no bishop or archdeacon shall henceforth hold pleas relating to episcopal laws inside the hundred court, nor bring a case which concerns the rule of souls to the judgement of secular men."
+          "content": "Know that I have decided to amend the episcopal laws which up to my time in the kingdom of the English were not kept properly according to the precepts of the holy canons. Wherefore I command that no bishop or archdeacon shall henceforth hold pleas relating to episcopal laws inside the hundred court, nor bring a case which concerns the rule of souls to the judgement of secular men.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_10_sC.mp3",
+          "studio_voice_label": "William I’s Royal Ordinance Crea…"
         },
         {
           "id": "asn_l10_source_d",
@@ -12533,7 +13283,9 @@ export default {
           },
           "quote": "Your legate Hubert, Holy Father, has admonished me on your behalf to do fealty to you and your successors, and to think better regarding the money which my predecessors were accustomed to send to the Roman Church. One claim I have admitted; the other I have not admitted. I refused to do fealty, nor will I do it, because neither have I promised it, nor do I find that my predecessors ever performed it to your predecessors.",
           "text": "Your legate Hubert, Holy Father, has admonished me on your behalf to do fealty to you and your successors, and to think better regarding the money which my predecessors were accustomed to send to the Roman Church. One claim I have admitted; the other I have not admitted. I refused to do fealty, nor will I do it, because neither have I promised it, nor do I find that my predecessors ever performed it to your predecessors.",
-          "content": "Your legate Hubert, Holy Father, has admonished me on your behalf to do fealty to you and your successors, and to think better regarding the money which my predecessors were accustomed to send to the Roman Church. One claim I have admitted; the other I have not admitted. I refused to do fealty, nor will I do it, because neither have I promised it, nor do I find that my predecessors ever performed it to your predecessors."
+          "content": "Your legate Hubert, Holy Father, has admonished me on your behalf to do fealty to you and your successors, and to think better regarding the money which my predecessors were accustomed to send to the Roman Church. One claim I have admitted; the other I have not admitted. I refused to do fealty, nor will I do it, because neither have I promised it, nor do I find that my predecessors ever performed it to your predecessors.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_10_sE.mp3",
+          "studio_voice_label": "King William’s Letter Refusing F…"
         }
       ],
       "vocab": [
@@ -13242,37 +13994,86 @@ export default {
             "heading": "Lanfranc’s Reforms & Organisation",
             "date": "1070–1080",
             "img": "/images/anglo_saxon_norman/l10_b1_canterbury_cathedral_towers.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "By 1080: Only 1 Anglo-Saxon Bishop Left (Wulfstan)",
             "html": "Across the <strong>reign</strong> of William I, <strong>Lanfranc’s reforms</strong> drove the <strong>Normanisation</strong> of the <strong>Church in England</strong> and <strong>English Church</strong>, reshaping <strong>Church organisation and courts</strong>.",
             "spoken": "Lanfranc’s Reforms & Organisation. Across the reign of William I, Lanfranc’s reforms drove the Normanisation of the Church in England and English Church , reshaping Church organisation and courts .",
-            "question": "How did Lanfranc’s reforms reorganise the English Church after 1070?"
+            "question": "How did Lanfranc’s reforms reorganise the English Church after 1070?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 94,
+              "statText": "1 Left",
+              "gaugeLabel": "BY 1080",
+              "ringColor": "#059669",
+              "fromTitle": "STIGAND DEPOSED (1070)",
+              "fromSub": "Pluralism & simony condemned",
+              "toTitle": "NORMANISED HIERARCHY",
+              "toSub": "Synods, celibacy & Church courts"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Building of Churches & Cathedrals",
             "date": "1070–1088",
             "img": "/images/anglo_saxon_norman/l10_b2_winchester_norman_transept.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Every Major English Cathedral Rebuilt in Romanesque Stone",
             "html": "Monumental <strong>building of churches and cathedrals</strong> moved rural sees into fortified towns and raised soaring <strong>Romanesque</strong> stone arches at Canterbury, Winchester, Ely, and Durham.",
             "spoken": "Building of Churches & Cathedrals. Monumental building of churches and cathedrals moved rural sees into fortified towns and raised soaring Romanesque stone arches at Canterbury, Winchester, Ely, and Durham.",
-            "question": "Why did Normans rebuild cathedrals and move bishoprics to cities?"
+            "question": "Why did Normans rebuild cathedrals and move bishoprics to cities?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "URBAN RELOCATION",
+              "leftItems": [
+                {
+                  "title": "Rural Sees Moved",
+                  "sub": "Dorchester → Lincoln"
+                },
+                {
+                  "title": "Fortified Towns",
+                  "sub": "Selsey → Chichester"
+                }
+              ],
+              "rightHeader": "ROMANESQUE STONE",
+              "rightItems": [
+                {
+                  "title": "Soaring Arches",
+                  "sub": "Canterbury & Durham"
+                },
+                {
+                  "title": "Visible Conquest",
+                  "sub": "Awed English parishes"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Church-State Relations Under Willi",
+            "heading": "Church-State Relations & William I",
             "date": "1073–1087",
             "img": "/images/anglo_saxon_norman/l10_b1_canterbury_cathedral_towers.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1080: Paid Peter’s Pence Yet Refused Fealty to Rome",
             "html": "Managing <strong>Church-state relations</strong> firmly, William appointed bishops personally, vetted papal letters, and refused <strong>Pope Gregory VII</strong>’s 1080 demand for fealty while paying Peter’s Pence.",
             "spoken": "Church-State Relations Under William I. Managing Church-state relations firmly, William appointed bishops personally, vetted papal letters, and refused Pope Gregory VII ’s 1080 demand for fealty while paying Peter’s Pence.",
-            "question": "How did William control Church-state relations against papal claims?"
+            "question": "How did William control Church-state relations against papal claims?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "King William I",
+              "leftRole": "Master of Church",
+              "leftNeed": "Appoints bishops",
+              "leftGive": "Pays Peter’s Pence",
+              "rightTitle": "Pope Gregory VII",
+              "rightRole": "Papacy in Rome",
+              "rightNeed": "Demands 1080 oath",
+              "rightGive": "Refused by William",
+              "centerLabel": "LIMIT",
+              "bottomNote": "No papal letter or ban entered England without royal nod"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Norman Aristocracy, Culture & Lang",
+            "heading": "Norman Aristocracy & Language",
             "date": "1066–1088",
             "img": "/images/anglo_saxon_norman/l10_b4_st_johns_chapel_white_tower.jpg",
             "mode": "contain",
@@ -13283,7 +14084,7 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Rise & Fall of Bishop Odo of Bayeux",
+            "heading": "Rise & Fall of Bishop Odo",
             "date": "1066–1088",
             "img": "/images/anglo_saxon_norman/l10_src_d_bayeux_feast_pevensey.jpg",
             "mode": "contain",
@@ -13297,11 +14098,38 @@ export default {
             "heading": "KT 3.2 Exam Link",
             "date": "Exam Link • KT 3.2",
             "img": "/images/anglo_saxon_norman/l10_banner_durham_cathedral_nave.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 16m",
             "html": "For Paper 2 Option B1, connect <strong>Lanfranc’s Reforms & Organisation</strong> through to <strong>Rise & Fall of Bishop Odo of Bayeux</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.2. Connect Lanfranc’s Reforms & Organisation through to Rise & Fall of Bishop Odo of Bayeux using precise dates and causal links."
+            "spoken": "Exam Link for KT 3.2. Connect Lanfranc’s Reforms & Organisation through to Rise & Fall of Bishop Odo of Bayeux using precise dates and causal links.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1070–88 • CHURCH & ELITE CULTURE",
+              "steps": [
+                {
+                  "label": "Lanfranc Rules",
+                  "sub1": "Church courts &",
+                  "sub2": "Romanesque stone",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "French & Latin",
+                  "sub1": "Chivalry, forts",
+                  "sub2": "& elite language",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Odo Arrested",
+                  "sub1": "1082: jailed as",
+                  "sub2": "Earl of Kent",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1070–1087, William’s maternal half-brother Bishop Odo fought at Hastings, commissioned the Bayeux Tapestry, became Earl of Kent and second-richest landholder after the King, yet was arrested in 1082 as ‘Earl of Kent’ for tyranny and recruiting knights for Rome.",
@@ -13774,7 +14602,9 @@ export default {
           },
           "quote": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it.",
           "text": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it.",
-          "content": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it."
+          "content": "He set up great deer-reserves and laid down laws for them, that whosoever slew hart or hind should be blinded. He forbade killing the harts, and likewise the boars; so much did he love the tall deer as if he were their father! And he also ordained concerning the hares that they should go free. Rich men bemoaned it, and poor men shuddered at it.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_11_sA.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle Poem on Wi…"
         },
         {
           "id": "asn_l11_source_b",
@@ -13795,7 +14625,9 @@ export default {
           },
           "quote": "Then at midwinter the King was at Gloucester with his council... After this the King had great thought and very deep speech with his council about this land, how it was settled and with what sort of men. Then he sent his men over all England into every shire... So very narrowly did he have it investigated that there was not one single hide nor a yard of land—shameful though it is to tell, though he thought it no shame to do—not even one ox, nor one cow, nor one pig was left out that was not set down in his writing.",
           "text": "Then at midwinter the King was at Gloucester with his council... After this the King had great thought and very deep speech with his council about this land, how it was settled and with what sort of men. Then he sent his men over all England into every shire... So very narrowly did he have it investigated that there was not one single hide nor a yard of land—shameful though it is to tell, though he thought it no shame to do—not even one ox, nor one cow, nor one pig was left out that was not set down in his writing.",
-          "content": "Then at midwinter the King was at Gloucester with his council... After this the King had great thought and very deep speech with his council about this land, how it was settled and with what sort of men. Then he sent his men over all England into every shire... So very narrowly did he have it investigated that there was not one single hide nor a yard of land—shameful though it is to tell, though he thought it no shame to do—not even one ox, nor one cow, nor one pig was left out that was not set down in his writing."
+          "content": "Then at midwinter the King was at Gloucester with his council... After this the King had great thought and very deep speech with his council about this land, how it was settled and with what sort of men. Then he sent his men over all England into every shire... So very narrowly did he have it investigated that there was not one single hide nor a yard of land—shameful though it is to tell, though he thought it no shame to do—not even one ox, nor one cow, nor one pig was left out that was not set down in his writing.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_11_sB.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle on the Glo…"
         },
         {
           "id": "asn_l11_source_c",
@@ -13838,7 +14670,9 @@ export default {
           },
           "quote": "Here is subscribed the inquisition of lands as the King’s barons inquire into them—namely by the oath of the sheriff of the shire, and of all the barons and their Frenchmen, and of the whole hundred, the priest, the reeve, and six villeins of each village: what the manor is called; who held it in the time of King Edward; who holds it now; how many hides; how many ploughs... how much it was worth altogether, and how much now; and if more can be had than is now had!",
           "text": "Here is subscribed the inquisition of lands as the King’s barons inquire into them—namely by the oath of the sheriff of the shire, and of all the barons and their Frenchmen, and of the whole hundred, the priest, the reeve, and six villeins of each village: what the manor is called; who held it in the time of King Edward; who holds it now; how many hides; how many ploughs... how much it was worth altogether, and how much now; and if more can be had than is now had!",
-          "content": "Here is subscribed the inquisition of lands as the King’s barons inquire into them—namely by the oath of the sheriff of the shire, and of all the barons and their Frenchmen, and of the whole hundred, the priest, the reeve, and six villeins of each village: what the manor is called; who held it in the time of King Edward; who holds it now; how many hides; how many ploughs... how much it was worth altogether, and how much now; and if more can be had than is now had!"
+          "content": "Here is subscribed the inquisition of lands as the King’s barons inquire into them—namely by the oath of the sheriff of the shire, and of all the barons and their Frenchmen, and of the whole hundred, the priest, the reeve, and six villeins of each village: what the manor is called; who held it in the time of King Edward; who holds it now; how many hides; how many ploughs... how much it was worth altogether, and how much now; and if more can be had than is now had!",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_11_sD.mp3",
+          "studio_voice_label": "Ely Inquest Questionnaire Preser…"
         },
         {
           "id": "asn_l11_source_e",
@@ -14567,22 +15401,60 @@ export default {
             "heading": "The Royal Forest & Forest Laws",
             "date": "c1079–1087",
             "img": "/images/anglo_saxon_norman/l11_b1_new_forest_ancient_oak.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "c1079: ~30 Hampshire Villages Cleared for New Forest",
             "html": "Expanding the royal <strong>Forest</strong> around 1079 at Hampshire’s New Forest, the <strong>introduction</strong> of harsh <strong>Forest laws</strong> protected both hunted deer (venison) and woodland greenery (vert).",
             "spoken": "The Royal Forest & Forest Laws. Expanding the royal Forest around 1079 at Hampshire’s New Forest, the introduction of harsh Forest laws protected both hunted deer (venison) and woodland greenery (vert).",
-            "question": "How did the royal Forest and Forest laws restrict local communities?"
+            "question": "How did the royal Forest and Forest laws restrict local communities?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "VENISON & VERT",
+              "leftItems": [
+                {
+                  "title": "Protected Beasts",
+                  "sub": "Red, fallow & roe deer"
+                },
+                {
+                  "title": "Protected Woods",
+                  "sub": "No clearing or dogs"
+                }
+              ],
+              "rightHeader": "HARSH PENALTIES",
+              "rightItems": [
+                {
+                  "title": "~30 Villages Cleared",
+                  "sub": "c1079 Hampshire Forest"
+                },
+                {
+                  "title": "Blinding & Fines",
+                  "sub": "Hated symbol of tyranny"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Significance of the Forest Laws",
             "date": "1079–1087",
             "img": "/images/anglo_saxon_norman/l11_b2_new_forest_beech_pollard.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Blinding Penalty for Slaying the King’s Stag",
             "html": "The <strong>significance</strong> of the Forest laws was political, financial, and social: lucrative fines enriched Winchester’s treasury, barons bowed to royal wardens, and blinding starving poachers bred lasting hatred.",
             "spoken": "Significance of the Forest Laws. The significance of the Forest laws was political, financial, and social: lucrative fines enriched Winchester’s treasury, barons bowed to royal wardens, and blinding starving poachers bred lasting hatred.",
-            "question": "Why were the Forest laws of such significance for barons and peasants?"
+            "question": "Why were the Forest laws of such significance for barons and peasants?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Royal Treasury",
+              "leftRole": "Forest Courts",
+              "leftNeed": "Fines boost income",
+              "leftGive": "Nobles buy permits",
+              "rightTitle": "Peasants & Lords",
+              "rightRole": "Subject to Wardens",
+              "rightNeed": "Lost common woods",
+              "rightGive": "Bred bitter hatred",
+              "centerLabel": "FOREST",
+              "bottomNote": "Placed up to a quarter of land under special royal law"
+            }
           },
           {
             "badge": "Stage 3",
@@ -14608,25 +15480,63 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Military Significance & Oath of Sa",
+            "heading": "Military Impact & Salisbury Oath",
             "date": "1 AUG 1086",
             "img": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1 August 1086: Direct Oath of Fealty Sworn at Salisbury",
             "html": "Completing its military purpose on <strong>1 August 1086</strong> at <strong>Salisbury</strong>, William made every tenant-in-chief AND sub-tenant knight swear direct fealty to him before sailing to Normandy.",
             "spoken": "Military Significance & Oath of Salisbury. Completing its military purpose on 1 August 1086 at Salisbury , William made every tenant-in-chief AND sub-tenant knight swear direct fealty to him before sailing to Normandy.",
-            "question": "How did the Oath of Salisbury complete Domesday’s military goal?"
+            "question": "How did the Oath of Salisbury complete Domesday’s military goal?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 92,
+              "statText": "13,418",
+              "gaugeLabel": "PLACES",
+              "ringColor": "#7c3aed",
+              "fromTitle": "DEC 1085 INVASION FEAR",
+              "fromSub": "7 circuits & mixed local juries",
+              "toTitle": "1 AUG 1086 SALISBURY",
+              "toSub": "Sub-tenants swore direct fealty"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.3 Exam Link",
             "date": "Exam Link • KT 3.3",
             "img": "/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 12m",
             "html": "For Paper 2 Option B1, connect <strong>The Royal Forest & Forest Laws</strong> through to <strong>Military Significance & Oath of Salisbury</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.3. Connect The Royal Forest & Forest Laws through to Military Significance & Oath of Salisbury using precise dates and causal links."
+            "spoken": "Exam Link for KT 3.3. Connect The Royal Forest & Forest Laws through to Military Significance & Oath of Salisbury using precise dates and causal links.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1079–86 • FOREST, SURVEY & FEALTY",
+              "steps": [
+                {
+                  "label": "Forest Laws",
+                  "sub1": "c1079 royal law",
+                  "sub2": "& court revenues",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Domesday 1086",
+                  "sub1": "Tax & land audit",
+                  "sub2": "in 8 months",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Salisbury Oath",
+                  "sub1": "1 Aug 1086: all",
+                  "sub2": "vassals swear",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1079–Aug 1086, On 1 August 1086 at Salisbury (Old Sarum), as draft Domesday returns arrived, William summoned not only tenants-in-chief but every significant sub-tenant knight across England to swear direct fealty to him above their immediate lord.",
@@ -15078,7 +15988,9 @@ export default {
           },
           "quote": "This King William of whom we speak was a very wise man, and very powerful and more dignified and stronger than any of his predecessors were. He was mild to the good men who loved God, and stark beyond all measure to those men who resisted his will... Amongst other things is not to be forgotten the good peace that he made in this land, so that a man of any substance could travel unmolested over his kingdom with his bosom full of gold. Yet truly in his time people had much distress and very many sorrows: castles he had built, and poor men hard oppressed; the King was so very stark, and took from his subjects many a mark of gold and many a hundred pounds of silver, some by right and much by great unright for little need. He had fallen into covetousness, and greediness he loved above all.",
           "text": "This King William of whom we speak was a very wise man, and very powerful and more dignified and stronger than any of his predecessors were. He was mild to the good men who loved God, and stark beyond all measure to those men who resisted his will... Amongst other things is not to be forgotten the good peace that he made in this land, so that a man of any substance could travel unmolested over his kingdom with his bosom full of gold. Yet truly in his time people had much distress and very many sorrows: castles he had built, and poor men hard oppressed; the King was so very stark, and took from his subjects many a mark of gold and many a hundred pounds of silver, some by right and much by great unright for little need. He had fallen into covetousness, and greediness he loved above all.",
-          "content": "This King William of whom we speak was a very wise man, and very powerful and more dignified and stronger than any of his predecessors were. He was mild to the good men who loved God, and stark beyond all measure to those men who resisted his will... Amongst other things is not to be forgotten the good peace that he made in this land, so that a man of any substance could travel unmolested over his kingdom with his bosom full of gold. Yet truly in his time people had much distress and very many sorrows: castles he had built, and poor men hard oppressed; the King was so very stark, and took from his subjects many a mark of gold and many a hundred pounds of silver, some by right and much by great unright for little need. He had fallen into covetousness, and greediness he loved above all."
+          "content": "This King William of whom we speak was a very wise man, and very powerful and more dignified and stronger than any of his predecessors were. He was mild to the good men who loved God, and stark beyond all measure to those men who resisted his will... Amongst other things is not to be forgotten the good peace that he made in this land, so that a man of any substance could travel unmolested over his kingdom with his bosom full of gold. Yet truly in his time people had much distress and very many sorrows: castles he had built, and poor men hard oppressed; the King was so very stark, and took from his subjects many a mark of gold and many a hundred pounds of silver, some by right and much by great unright for little need. He had fallen into covetousness, and greediness he loved above all.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_12_sA.mp3",
+          "studio_voice_label": "Anglo-Saxon Chronicle (E-Text) O…"
         },
         {
           "id": "asn_l12_source_b",
@@ -15121,7 +16033,9 @@ export default {
           },
           "quote": "Robert demanded: \"Sir, my King, give me Normandy, as you promised long ago before all your barons!\" The King answered angrily: \"It is not my custom to strip off my clothes until I go to bed! So long as I live I will never hand over my native land, nor share the kingdom of England which I won with the sweat of my brow.\" And at Gerberoy, not recognising his father beneath his helmet, Robert pierced William’s arm with his lance and unhorsed him, before dismounting in horror on hearing his father’s voice.",
           "text": "Robert demanded: \"Sir, my King, give me Normandy, as you promised long ago before all your barons!\" The King answered angrily: \"It is not my custom to strip off my clothes until I go to bed! So long as I live I will never hand over my native land, nor share the kingdom of England which I won with the sweat of my brow.\" And at Gerberoy, not recognising his father beneath his helmet, Robert pierced William’s arm with his lance and unhorsed him, before dismounting in horror on hearing his father’s voice.",
-          "content": "Robert demanded: \"Sir, my King, give me Normandy, as you promised long ago before all your barons!\" The King answered angrily: \"It is not my custom to strip off my clothes until I go to bed! So long as I live I will never hand over my native land, nor share the kingdom of England which I won with the sweat of my brow.\" And at Gerberoy, not recognising his father beneath his helmet, Robert pierced William’s arm with his lance and unhorsed him, before dismounting in horror on hearing his father’s voice."
+          "content": "Robert demanded: \"Sir, my King, give me Normandy, as you promised long ago before all your barons!\" The King answered angrily: \"It is not my custom to strip off my clothes until I go to bed! So long as I live I will never hand over my native land, nor share the kingdom of England which I won with the sweat of my brow.\" And at Gerberoy, not recognising his father beneath his helmet, Robert pierced William’s arm with his lance and unhorsed him, before dismounting in horror on hearing his father’s voice.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_12_sC.mp3",
+          "studio_voice_label": "Orderic Vitalis on the Quarrel B…"
         },
         {
           "id": "asn_l12_source_d",
@@ -15164,7 +16078,9 @@ export default {
           },
           "quote": "Thirty thousand Englishmen had assembled freely for King William Rufus, shouting to the King: \"Bring halters! Hang up this traitor Bishop and his accomplices upon the gallows! Why let him go unharmed when perjury and tyranny have cost so many lives?\" And when Odo marched forth downcast from Rochester Castle as royal trumpets sounded victory, the English roared insults until he departed England forever.",
           "text": "Thirty thousand Englishmen had assembled freely for King William Rufus, shouting to the King: \"Bring halters! Hang up this traitor Bishop and his accomplices upon the gallows! Why let him go unharmed when perjury and tyranny have cost so many lives?\" And when Odo marched forth downcast from Rochester Castle as royal trumpets sounded victory, the English roared insults until he departed England forever.",
-          "content": "Thirty thousand Englishmen had assembled freely for King William Rufus, shouting to the King: \"Bring halters! Hang up this traitor Bishop and his accomplices upon the gallows! Why let him go unharmed when perjury and tyranny have cost so many lives?\" And when Odo marched forth downcast from Rochester Castle as royal trumpets sounded victory, the English roared insults until he departed England forever."
+          "content": "Thirty thousand Englishmen had assembled freely for King William Rufus, shouting to the King: \"Bring halters! Hang up this traitor Bishop and his accomplices upon the gallows! Why let him go unharmed when perjury and tyranny have cost so many lives?\" And when Odo marched forth downcast from Rochester Castle as royal trumpets sounded victory, the English roared insults until he departed England forever.",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_12_sE.mp3",
+          "studio_voice_label": "Orderic Vitalis on English Fyrd…"
         }
       ],
       "vocab": [
@@ -15870,18 +16786,43 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "William I’s Character & Personality",
+            "heading": "William I’s Character & Rule",
             "date": "1028–1087",
             "img": "/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1083 Death of Queen Matilda Removed Family Peacemaker",
             "html": "Shaped by a perilous childhood, William’s <strong>character and personality</strong> blended stern law-keeping, daily piety, and devotion to Queen Matilda with relentless greed for gold and refusal to share power.",
             "spoken": "William I’s Character & Personality. Shaped by a perilous childhood, William’s character and personality blended stern law-keeping, daily piety, and devotion to Queen Matilda with relentless greed for gold and refusal to share power.",
-            "question": "How did chroniclers judge William I’s character and personality?"
+            "question": "How did chroniclers judge William I’s character and personality?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "PIETY & ORDER",
+              "leftItems": [
+                {
+                  "title": "Devout Patron",
+                  "sub": "Built Caen twin abbeys"
+                },
+                {
+                  "title": "Loyal to Matilda",
+                  "sub": "1083 death hurt family"
+                }
+              ],
+              "rightHeader": "STERN & AVARICIOUS",
+              "rightItems": [
+                {
+                  "title": "Relentless Greed",
+                  "sub": "Monks condemned taxes"
+                },
+                {
+                  "title": "Shared Zero Power",
+                  "sub": "Sparked son’s revolt"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Robert Curthose & Revolt in Norman",
+            "heading": "Robert Curthose’s Normandy Revolt",
             "date": "1077–1080",
             "img": "/images/anglo_saxon_norman/ki_robert_curthose_effigy.jpg",
             "mode": "contain",
@@ -15892,14 +16833,41 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "William’s Death & Disputed Success",
+            "heading": "William’s Death & 1087 Succession",
             "date": "SEPT 1087",
             "img": "/images/anglo_saxon_norman/l12_b3_william_tomb_slab_caen.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "9 Sept 1087: Normandy to Robert, England to Rufus, £5,000 to Henry",
             "html": "Before <strong>William’s death</strong> on 9 <strong>September 1087</strong>, he left Normandy to Robert and sent <strong>William Rufus</strong> to Lanfranc for England—creating a <strong>disputed succession</strong> among cross-Channel barons.",
             "spoken": "William’s Death & Disputed Succession. Before William’s death on 9 September 1087 , he left Normandy to Robert and sent William Rufus to Lanfranc for England—creating a disputed succession among cross-Channel barons.",
-            "question": "Why did William’s death in September 1087 divide his barons?"
+            "question": "Why did William’s death in September 1087 divide his barons?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "9 SEPT 1087 • SPLIT ANGLO-NORMAN REALM",
+              "steps": [
+                {
+                  "label": "Normandy Split",
+                  "sub1": "Robert Curthose",
+                  "sub2": "inherits duchy",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "English Crown",
+                  "sub1": "William Rufus",
+                  "sub2": "sent to Lanfranc",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "£5,000 Silver",
+                  "sub1": "Youngest Henry",
+                  "sub2": "receives cash",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -15914,25 +16882,49 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "William Rufus & Defeat of Robert a",
+            "heading": "William Rufus Defeats Odo & Robert",
             "date": "SUMMER 1088",
             "img": "/images/anglo_saxon_norman/l12_b4_rochester_castle_siege_site.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Summer 1088: Odo Banished Forever as English Fyrd Cheers",
             "html": "Backed by Lanfranc and the English fyrd, <strong>William Rufus</strong> achieved total <strong>defeat of Robert and Odo</strong> in <strong>1088</strong> at Pevensey and Rochester while lethargic Robert never sailed.",
             "spoken": "William Rufus & Defeat of Robert and Odo. Backed by Lanfranc and the English fyrd, William Rufus achieved total defeat of Robert and Odo in 1088 at Pevensey and Rochester while lethargic Robert never sailed.",
-            "question": "How did William Rufus secure the defeat of Robert and Odo in 1088?"
+            "question": "How did William Rufus secure the defeat of Robert and Odo in 1088?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Odo & 6 Barons",
+              "leftRole": "Easter 1088 Rebels",
+              "leftNeed": "Want 1 lord: Robert",
+              "leftGive": "Robert fails to sail",
+              "rightTitle": "King William II",
+              "rightRole": "Rufus + Lanfranc",
+              "rightNeed": "Promises lower tax",
+              "rightGive": "English fyrd rallies",
+              "centerLabel": "1088",
+              "bottomNote": "Pevensey & Rochester fell; Odo banished from England"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.4 Exam Link",
             "date": "Exam Link • KT 3.4",
             "img": "/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 2 Option B1 • 4m + 16m",
             "html": "For Paper 2 Option B1, connect <strong>William I’s Character & Personality</strong> through to <strong>William Rufus & Defeat of Robert and Odo</strong> using precise dates and causal links.",
-            "spoken": "Exam Link for KT 3.4. Connect William I’s Character & Personality through to William Rufus & Defeat of Robert and Odo using precise dates and causal links."
+            "spoken": "Exam Link for KT 3.4. Connect William I’s Character & Personality through to William Rufus & Defeat of Robert and Odo using precise dates and causal links.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 60,
+              "statText": "6 / 10",
+              "gaugeLabel": "TOP LORDS",
+              "ringColor": "#dc2626",
+              "fromTitle": "1079 GERBEROY & 1087",
+              "fromSub": "Curthose feud split realm in two",
+              "toTitle": "SUMMER 1088 VICTORY",
+              "toSub": "Church & fyrd kept Rufus king"
+            }
           }
         ],
         "takeaway": "Across 1077–Summer 1088, Backed by Lanfranc and nearly all English bishops, William Rufus won over Roger de Montgomery through diplomacy, rallied the English fyrd by promising lower taxes, fair laws, and milder Forest rules, starved Pevensey and diseased Rochester into surrender while Robert failed to sail, and exiled Odo forever.",

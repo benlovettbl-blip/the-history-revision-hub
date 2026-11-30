@@ -732,7 +732,9 @@
           ],
           "question": "How closely does the Babylonian clay chronicle support Herodotus’ Greek story about why Astyages lost his throne in 550 BC?",
           "model_answer": "Both witnesses agree on the decisive political mechanism—Astyages lost not through sheer Persian numbers, but because his own Median troops \"mutinied against him\" and \"deserted openly to the Persians\", allowing Cyrus to capture Ecbatana.",
-          "source_context": "Comparing Near Eastern cuneiform tablets with Greek narrative histories is a superpower in OCR Ancient History: Herodotus dresses the coup in palace revenge drama around Harpagus, yet the core mutiny is independently confirmed on Babylonian clay. Class Discussion: Why did Cyrus spare Astyages’ life and keep Median generals like Harpagus in high command rather than executing them?"
+          "source_context": "Comparing Near Eastern cuneiform tablets with Greek narrative histories is a superpower in OCR Ancient History: Herodotus dresses the coup in palace revenge drama around Harpagus, yet the core mutiny is independently confirmed on Babylonian clay. Class Discussion: Why did Cyrus spare Astyages’ life and keep Median generals like Harpagus in high command rather than executing them?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_1_sA.mp3",
+          "studio_voice_label": "Nabonidus Chronicle II.1"
         },
         {
           "id": "src_persia_1_1_b",
@@ -801,7 +803,9 @@
           ],
           "question": "How do Myson’s amphora and Herodotus 1.53 illustrate Greek attitudes towards King Croesus’ downfall?",
           "model_answer": "Herodotus uses the famous riddle that Croesus \"would destroy a great empire\" to warn against human overconfidence, while Myson’s amphora portrays Croesus as a pious, dignified monarch pouring a sacred libation on the pyre whom Apollo rescues.",
-          "source_context": "Notice how Myson painted this vase forty years BEFORE Herodotus wrote his Histories—proving Greeks were already fascinated by Croesus’ pyre within living memory of 546 BC. Class Discussion: If Persian religion viewed fire as sacred and polluted by dead bodies, why might Greeks have invented the detail that Cyrus ordered the pyre?"
+          "source_context": "Notice how Myson painted this vase forty years BEFORE Herodotus wrote his Histories—proving Greeks were already fascinated by Croesus’ pyre within living memory of 546 BC. Class Discussion: If Persian religion viewed fire as sacred and polluted by dead bodies, why might Greeks have invented the detail that Cyrus ordered the pyre?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_1_sC.mp3",
+          "studio_voice_label": "Attic Red-Figure Amphora by Myso…"
         }
       ],
       "visual_story_sheet": {
@@ -958,7 +962,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, The Histories 1.79–80 (Hub Classroom Classics™ modern-English translation)",
                 "provenance": "Herodotus describes Cyrus’ response after the inconclusive battle at Pteria and Croesus’ retreat to Sardis (c. 546 BC).",
-                "content": "After the battle in Pteria, Croesus marched back to Sardis intending to call upon his Egyptian, Babylonian, and Spartan allies in the spring, so he disbanded all the foreign mercenaries who had fought for him, never imagining that Cyrus would march against Sardis after such a close fight. Yet as soon as Cyrus learned what Croesus had done, he marched rapidly on Sardis himself before Lydia’s forces could reassemble, becoming the very first messenger of his own arrival. Facing the fearless Lydian cavalry armed with long spears on the plain before Sardis, Cyrus acted on the advice of Harpagus the Mede: he gathered all the baggage camels that carried food and equipment, mounted cavalrymen upon them, and ordered them to advance ahead of the rest of his army directly towards Croesus’ horsemen."
+                "content": "After the battle in Pteria, Croesus marched back to Sardis intending to call upon his Egyptian, Babylonian, and Spartan allies in the spring, so he disbanded all the foreign mercenaries who had fought for him, never imagining that Cyrus would march against Sardis after such a close fight. Yet as soon as Cyrus learned what Croesus had done, he marched rapidly on Sardis himself before Lydia’s forces could reassemble, becoming the very first messenger of his own arrival. Facing the fearless Lydian cavalry armed with long spears on the plain before Sardis, Cyrus acted on the advice of Harpagus the Mede: he gathered all the baggage camels that carried food and equipment, mounted cavalrymen upon them, and ordered them to advance ahead of the rest of his army directly towards Croesus’ horsemen.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_1_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Herodotus’ account of why Cyrus defeated Croesus at Sardis is. [10 marks]",
@@ -975,7 +981,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, The Histories 1.79–80 (Same Passage A as Question 3)",
                 "provenance": "Herodotus describes Cyrus’ winter pursuit to Sardis and Harpagus’ camel stratagem on the plain before Sardis.",
-                "content": "After the battle in Pteria, Croesus marched back to Sardis intending to call upon his Egyptian, Babylonian, and Spartan allies in the spring, so he disbanded all the foreign mercenaries who had fought for him, never imagining that Cyrus would march against Sardis after such a close fight. Yet as soon as Cyrus learned what Croesus had done, he marched rapidly on Sardis himself before Lydia’s forces could reassemble, becoming the very first messenger of his own arrival. Facing the fearless Lydian cavalry armed with long spears on the plain before Sardis, Cyrus acted on the advice of Harpagus the Mede: he gathered all the baggage camels that carried food and equipment, mounted cavalrymen upon them, and ordered them to advance ahead of the rest of his army directly towards Croesus’ horsemen."
+                "content": "After the battle in Pteria, Croesus marched back to Sardis intending to call upon his Egyptian, Babylonian, and Spartan allies in the spring, so he disbanded all the foreign mercenaries who had fought for him, never imagining that Cyrus would march against Sardis after such a close fight. Yet as soon as Cyrus learned what Croesus had done, he marched rapidly on Sardis himself before Lydia’s forces could reassemble, becoming the very first messenger of his own arrival. Facing the fearless Lydian cavalry armed with long spears on the plain before Sardis, Cyrus acted on the advice of Harpagus the Mede: he gathered all the baggage camels that carried food and equipment, mounted cavalrymen upon them, and ordered them to advance ahead of the rest of his army directly towards Croesus’ horsemen.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_1_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain why Cyrus was able to expand Persian power so rapidly between 559 and c. 546 BC. [15 marks]",
@@ -1721,7 +1729,9 @@
           ],
           "question": "Why do historians trust the Nabonidus Chronicle over Herodotus on how Persian troops actually entered Babylon in October 539 BC?",
           "model_answer": "The contemporary Nabonidus Chronicle pinpoints the real military turning point—Cyrus \"did battle at Opis on the Tigris\"—after which Sippar and Babylon opened so Ugbaru \"entered Babylon without battle\", whereas Herodotus’ dramatic tale that Cyrus \"diverted the River Euphrates\" reflects later Greek storytelling.",
-          "source_context": "Notice that \"without battle\" applies specifically to entering the city of Babylon on 12 October—the bloody fighting had already happened days earlier at Opis! Class Discussion: Who inside Babylon stood to gain most by opening the gates peacefully to Ugbaru once Nabonidus lost at Opis?"
+          "source_context": "Notice that \"without battle\" applies specifically to entering the city of Babylon on 12 October—the bloody fighting had already happened days earlier at Opis! Class Discussion: Who inside Babylon stood to gain most by opening the gates peacefully to Ugbaru once Nabonidus lost at Opis?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_2_sA.mp3",
+          "studio_voice_label": "Nabonidus Chronicle III.12"
         },
         {
           "id": "src_persia_1_2_b",
@@ -1759,7 +1769,9 @@
           ],
           "question": "How does the Cyrus Cylinder show both Cyrus’ religious toleration AND his skill in royal propaganda?",
           "model_answer": "By writing in Babylonian cuneiform that Marduk chose him as a \"righteous ruler\" who entered \"sparing Babylon any calamity\", Cyrus flattered Esagila’s priesthood to legitimise seizing the throne from Nabonidus, while genuinely confirming that he \"restored them to their dwellings\" across Mesopotamia.",
-          "source_context": "Buried inside Babylon’s walls for Marduk and future kings to read, the Cyrus Cylinder echoed seventh-century BC inscriptions of Assyrian King Ashurbanipal almost phrase-for-phrase. Class Discussion: Why is calling the Cyrus Cylinder \"ancient Mesopotamian coronation propaganda\" much more historically accurate than calling it a \"modern human rights charter\"?"
+          "source_context": "Buried inside Babylon’s walls for Marduk and future kings to read, the Cyrus Cylinder echoed seventh-century BC inscriptions of Assyrian King Ashurbanipal almost phrase-for-phrase. Class Discussion: Why is calling the Cyrus Cylinder \"ancient Mesopotamian coronation propaganda\" much more historically accurate than calling it a \"modern human rights charter\"?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_2_sB.mp3",
+          "studio_voice_label": "The Cyrus Cylinder"
         },
         {
           "id": "src_persia_1_2_c",
@@ -1775,7 +1787,9 @@
           ],
           "question": "Compare Source C with the Cyrus Cylinder (Source B): why did both Babylonians and Jews believe their own supreme god had personally chosen Cyrus?",
           "model_answer": "Cyrus tailored his diplomacy to each subject culture—telling Babylonians Marduk grasped his hand while allowing Jews to believe Yahweh \"charged me to build him a house at Jerusalem\", earning devotion as Yahweh’s \"anointed\" while securing Judaea peacefully.",
-          "source_context": "Notice the striking parallel: on the Cyrus Cylinder Marduk \"takes Cyrus’ hand\", while in Isaiah 45:1 Yahweh says \"whose right hand I have grasped\"! Class Discussion: How did planting grateful returned exiles in Jerusalem help Persia strategically as it looked south-west towards independent Egypt?"
+          "source_context": "Notice the striking parallel: on the Cyrus Cylinder Marduk \"takes Cyrus’ hand\", while in Isaiah 45:1 Yahweh says \"whose right hand I have grasped\"! Class Discussion: How did planting grateful returned exiles in Jerusalem help Persia strategically as it looked south-west towards independent Egypt?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_2_sC.mp3",
+          "studio_voice_label": "Book of Ezra 1"
         }
       ],
       "visual_story_sheet": {
@@ -1930,7 +1944,9 @@
                 "letter": "A",
                 "title": "Passage A: The Cyrus Cylinder, lines 11–32 (Hub Classroom Classics™ modern-English translation)",
                 "provenance": "Baked-clay Akkadian cuneiform foundation inscription commissioned after Cyrus entered Babylon in October 539 BC.",
-                "content": "Marduk scanned and looked through all the countries, searching for a righteous ruler willing to take his hand. He pronounced the name of Cyrus, king of Anshan, declared him to be ruler of all the world... Without any battle, Marduk made him enter his town Babylon, sparing Babylon any calamity... My vast army marched peaceably into Babylon; I did not permit anyone to frighten the people of Sumer and Akkad. I returned the images of the gods to the sacred cities across the Tigris whose sanctuaries had long lain in ruins, and I gathered all their former inhabitants and restored them to their dwellings."
+                "content": "Marduk scanned and looked through all the countries, searching for a righteous ruler willing to take his hand. He pronounced the name of Cyrus, king of Anshan, declared him to be ruler of all the world... Without any battle, Marduk made him enter his town Babylon, sparing Babylon any calamity... My vast army marched peaceably into Babylon; I did not permit anyone to frighten the people of Sumer and Akkad. I returned the images of the gods to the sacred cities across the Tigris whose sanctuaries had long lain in ruins, and I gathered all their former inhabitants and restored them to their dwellings.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think the Cyrus Cylinder’s account of Cyrus’ takeover of Babylon is. [10 marks]",
@@ -1947,7 +1963,9 @@
                 "letter": "A",
                 "title": "Passage A: The Cyrus Cylinder, lines 11–32 (Same Passage A as Question 3)",
                 "provenance": "Baked-clay Akkadian cuneiform foundation inscription commissioned after Cyrus entered Babylon in October 539 BC.",
-                "content": "Marduk scanned and looked through all the countries, searching for a righteous ruler willing to take his hand. He pronounced the name of Cyrus, king of Anshan, declared him to be ruler of all the world... Without any battle, Marduk made him enter his town Babylon, sparing Babylon any calamity... My vast army marched peaceably into Babylon; I did not permit anyone to frighten the people of Sumer and Akkad. I returned the images of the gods to the sacred cities across the Tigris whose sanctuaries had long lain in ruins, and I gathered all their former inhabitants and restored them to their dwellings."
+                "content": "Marduk scanned and looked through all the countries, searching for a righteous ruler willing to take his hand. He pronounced the name of Cyrus, king of Anshan, declared him to be ruler of all the world... Without any battle, Marduk made him enter his town Babylon, sparing Babylon any calamity... My vast army marched peaceably into Babylon; I did not permit anyone to frighten the people of Sumer and Akkad. I returned the images of the gods to the sacred cities across the Tigris whose sanctuaries had long lain in ruins, and I gathered all their former inhabitants and restored them to their dwellings.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain how Cyrus’ attitude towards conquered peoples helped him govern and expand the Persian Empire. [15 marks]",
@@ -2738,7 +2756,9 @@
           ],
           "question": "How does Source B help historians test Herodotus’ story about what happened to Cyrus’ corpse in 530 BC?",
           "model_answer": "Arrian’s eyewitness-backed report that Pasargadae’s tomb held a \"golden coffin with Cyrus’ body\" inside the irrigated pairidaeza park proves that even if Cyrus fell fighting steppe nomads, Persian troops recovered his body rather than leaving his severed head with Queen Tomyris.",
-          "source_context": "Notice how Arrian also confirms Pasargadae’s lush irrigated *pairidaeza* park (\"grove of all kinds of trees and irrigated by running streams\")! Class Discussion: What impression of Cyrus was his modest tomb inscription (\"do not therefore begrudge me this monument\") designed to leave on future rulers?"
+          "source_context": "Notice how Arrian also confirms Pasargadae’s lush irrigated *pairidaeza* park (\"grove of all kinds of trees and irrigated by running streams\")! Class Discussion: What impression of Cyrus was his modest tomb inscription (\"do not therefore begrudge me this monument\") designed to leave on future rulers?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_3_sB.mp3",
+          "studio_voice_label": "The Tomb of Cyrus at Pasargadae…"
         },
         {
           "id": "src_persia_1_3_c",
@@ -2754,7 +2774,9 @@
           ],
           "question": "Why did Herodotus and Xenophon tell such completely opposite stories about the circumstances of Cyrus’ death?",
           "model_answer": "Herodotus admitted there were \"many stories told about the end of Cyrus’ life\" and selected Tomyris’ cry—\"I quench your thirst with blood\"—to illustrate his Greek moral theme that relentless imperial expansion ends in hubris, whereas Xenophon idealised Cyrus as a model philosopher-king dying peacefully at home.",
-          "source_context": "Look closely at Herodotus’ honest admission: \"Of the many stories told about the end of Cyrus’ life, this one seems to me the most convincing\"—a gift quote for OCR exams! Class Discussion: Why is Ctesias’ less theatrical version (Cyrus dying of a battle wound three days later while campaigning on the steppe, allowing his army to carry his body home to Pasargadae) favoured by many historians today?"
+          "source_context": "Look closely at Herodotus’ honest admission: \"Of the many stories told about the end of Cyrus’ life, this one seems to me the most convincing\"—a gift quote for OCR exams! Class Discussion: Why is Ctesias’ less theatrical version (Cyrus dying of a battle wound three days later while campaigning on the steppe, allowing his army to carry his body home to Pasargadae) favoured by many historians today?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_3_sC.mp3",
+          "studio_voice_label": "Herodotus"
         }
       ],
       "visual_story_sheet": {
@@ -2895,7 +2917,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, The Histories 1.214 (Hub Classroom Classics™ modern-English translation)",
                 "provenance": "Herodotus describes the final battle between Cyrus the Great and Queen Tomyris of the Massagetae in 530 BC.",
-                "content": "Most of the Persian army was destroyed right there by the Massagetae, and Cyrus himself fell, having reigned twenty-nine years in all. Queen Tomyris filled a wineskin with human blood and searched among the Persian dead for Cyrus’ corpse; when she found it, she thrust his head into the wineskin and insulted the dead king: \"Though I live and have conquered you in battle, you destroyed me by taking my son through trickery; so now, just as I threatened, I quench your thirst with blood!\" Of the many stories told about the end of Cyrus’ life, this one seems to me the most convincing."
+                "content": "Most of the Persian army was destroyed right there by the Massagetae, and Cyrus himself fell, having reigned twenty-nine years in all. Queen Tomyris filled a wineskin with human blood and searched among the Persian dead for Cyrus’ corpse; when she found it, she thrust his head into the wineskin and insulted the dead king: \"Though I live and have conquered you in battle, you destroyed me by taking my son through trickery; so now, just as I threatened, I quench your thirst with blood!\" Of the many stories told about the end of Cyrus’ life, this one seems to me the most convincing.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_3_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Herodotus’ account of the circumstances of Cyrus’ death is. [10 marks]",
@@ -2912,7 +2936,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, The Histories 1.214 (Same Passage A as Question 3)",
                 "provenance": "Herodotus describes Cyrus’ death fighting the Massagetae in 530 BC.",
-                "content": "Most of the Persian army was destroyed right there by the Massagetae, and Cyrus himself fell, having reigned twenty-nine years in all. Queen Tomyris filled a wineskin with human blood and searched among the Persian dead for Cyrus’ corpse; when she found it, she thrust his head into the wineskin and insulted the dead king: \"Though I live and have conquered you in battle, you destroyed me by taking my son through trickery; so now, just as I threatened, I quench your thirst with blood!\" Of the many stories told about the end of Cyrus’ life, this one seems to me the most convincing."
+                "content": "Most of the Persian army was destroyed right there by the Massagetae, and Cyrus himself fell, having reigned twenty-nine years in all. Queen Tomyris filled a wineskin with human blood and searched among the Persian dead for Cyrus’ corpse; when she found it, she thrust his head into the wineskin and insulted the dead king: \"Though I live and have conquered you in battle, you destroyed me by taking my son through trickery; so now, just as I threatened, I quench your thirst with blood!\" Of the many stories told about the end of Cyrus’ life, this one seems to me the most convincing.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_3_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain what Cyrus’ military campaigns and royal monuments reveal about his priorities as king between 559 and 530 BC. [15 marks]",
@@ -3626,7 +3652,9 @@
           ],
           "question": "What does Source A reveal about how Greeks and conquered Egyptians explained major imperial wars—and why does Herodotus reject the Egyptian version?",
           "model_answer": "Both stories personalise strategic conquest into royal family drama around Nitetis, while Herodotus rightly notes Egyptians \"distort the truth\" by claiming Cambyses was half-Egyptian simply to soothe national pride after being conquered by foreigners.",
-          "source_context": "Spot how shrewd Herodotus actually is here: he spots Egyptian patriotic spin (\"in this they distort the truth\") because Persian law forbade a bastard or non-Persian throne-seizer from succeeding when Cyrus was married to the noble Persian queen Cassandane! Class Discussion: Beyond personal grudges, why could Cambyses not safely leave a rich, fleet-owning Egypt independent on his south-western border?"
+          "source_context": "Spot how shrewd Herodotus actually is here: he spots Egyptian patriotic spin (\"in this they distort the truth\") because Persian law forbade a bastard or non-Persian throne-seizer from succeeding when Cyrus was married to the noble Persian queen Cassandane! Class Discussion: Beyond personal grudges, why could Cambyses not safely leave a rich, fleet-owning Egypt independent on his south-western border?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_1_sA.mp3",
+          "studio_voice_label": "Herodotus"
         },
         {
           "id": "src_persia_2_1_b",
@@ -3642,7 +3670,9 @@
           ],
           "question": "How does Source B challenge any stereotype that Cambyses II was merely a reckless, unthinking hothead?",
           "model_answer": "Far from charging blindly into the desert, Cambyses listened to specialist intelligence from Phanes, negotiated a diplomatic treaty with \"the King of the Arabs\", and secured thousands of water-filled camel-skins before marching.",
-          "source_context": "Keep this passage in your back pocket for 20-mark essays on Cambyses! Even Herodotus—who later paints Cambyses going mad inside Egypt—portrays his 526–525 BC invasion planning as textbook strategic brilliance. Class Discussion: How does Cambyses’ alliance with the Sinai Arabs echo Cyrus’ habit of working with local rulers rather than fighting everyone at once?"
+          "source_context": "Keep this passage in your back pocket for 20-mark essays on Cambyses! Even Herodotus—who later paints Cambyses going mad inside Egypt—portrays his 526–525 BC invasion planning as textbook strategic brilliance. Class Discussion: How does Cambyses’ alliance with the Sinai Arabs echo Cyrus’ habit of working with local rulers rather than fighting everyone at once?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_1_sB.mp3",
+          "studio_voice_label": "Herodotus"
         },
         {
           "id": "src_persia_2_1_c",
@@ -3658,7 +3688,9 @@
           ],
           "question": "In Source C, how closely did Cambyses’ initial treatment of defeated Pharaoh Psammetichus III follow Cyrus the Great’s imperial model?",
           "model_answer": "Just as Cyrus spared Astyages and Croesus, Herodotus notes that \"Persians are accustomed to honouring the sons of kings\" and admits Psammetichus might have governed Egypt as a client ruler had he not plotted rebellion.",
-          "source_context": "Herodotus even visited the Pelusium battlefield decades later and remarked that Persian skulls were thin (from wearing felt caps) while Egyptian skulls were rock-hard (from shaving their heads in the sun)! Class Discussion: Why was executing 2,000 Egyptian nobles ten-for-one after the murdered Mytilenean truce crew seen by ancients as calculated royal justice rather than madness?"
+          "source_context": "Herodotus even visited the Pelusium battlefield decades later and remarked that Persian skulls were thin (from wearing felt caps) while Egyptian skulls were rock-hard (from shaving their heads in the sun)! Class Discussion: Why was executing 2,000 Egyptian nobles ten-for-one after the murdered Mytilenean truce crew seen by ancients as calculated royal justice rather than madness?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_1_sC.mp3",
+          "studio_voice_label": "Herodotus"
         }
       ],
       "visual_story_sheet": {
@@ -3815,7 +3847,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, The Histories 3.4 & 3.9 (Hub Classroom Classics™ modern-English translation)",
                 "provenance": "Herodotus describes Phanes of Halicarnassus’ defection and Cambyses’ desert treaty with the Arabian king (525 BC).",
-                "content": "Among Amasis’ mercenaries was a man from Halicarnassus named Phanes, sharp in judgement and valiant in war. Angry with Amasis over something, Phanes escaped by ship from Egypt meaning to talk with Cambyses... Finding Cambyses perplexed about how to march across the waterless desert, Phanes explained all of Amasis’ affairs and advised him on the crossing: to send envoys to the King of the Arabs asking for safe passage. Once the Arabian king pledged friendship with Cambyses’ messengers, he filled all his camel-skins with water, loaded them onto every live camel he possessed, drove them into the arid region, and waited there for Cambyses’ army."
+                "content": "Among Amasis’ mercenaries was a man from Halicarnassus named Phanes, sharp in judgement and valiant in war. Angry with Amasis over something, Phanes escaped by ship from Egypt meaning to talk with Cambyses... Finding Cambyses perplexed about how to march across the waterless desert, Phanes explained all of Amasis’ affairs and advised him on the crossing: to send envoys to the King of the Arabs asking for safe passage. Once the Arabian king pledged friendship with Cambyses’ messengers, he filled all his camel-skins with water, loaded them onto every live camel he possessed, drove them into the arid region, and waited there for Cambyses’ army.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_1_sB.mp3",
+                "studio_voice_label": "Herodotus"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, what can we learn about why Cambyses’ invasion of Egypt in 525 BC succeeded? [10 marks]",
@@ -3832,7 +3866,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, The Histories 3.4 & 3.9 (Same Passage A as Question 3)",
                 "provenance": "Herodotus describes Phanes’ defection and the Arabian camel-water depots across the Sinai.",
-                "content": "Among Amasis’ mercenaries was a man from Halicarnassus named Phanes, sharp in judgement and valiant in war. Angry with Amasis over something, Phanes escaped by ship from Egypt meaning to talk with Cambyses... Finding Cambyses perplexed about how to march across the waterless desert, Phanes explained all of Amasis’ affairs and advised him on the crossing: to send envoys to the King of the Arabs asking for safe passage. Once the Arabian king pledged friendship with Cambyses’ messengers, he filled all his camel-skins with water, loaded them onto every live camel he possessed, drove them into the arid region, and waited there for Cambyses’ army."
+                "content": "Among Amasis’ mercenaries was a man from Halicarnassus named Phanes, sharp in judgement and valiant in war. Angry with Amasis over something, Phanes escaped by ship from Egypt meaning to talk with Cambyses... Finding Cambyses perplexed about how to march across the waterless desert, Phanes explained all of Amasis’ affairs and advised him on the crossing: to send envoys to the King of the Arabs asking for safe passage. Once the Arabian king pledged friendship with Cambyses’ messengers, he filled all his camel-skins with water, loaded them onto every live camel he possessed, drove them into the arid region, and waited there for Cambyses’ army.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_1_sB.mp3",
+                "studio_voice_label": "Herodotus"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain how far Cambyses’ methods in conquering Egypt resembled Cyrus the Great’s methods in Lydia and Babylon. [15 marks]",
@@ -4584,7 +4620,9 @@
           ],
           "question": "Look closely at the final claim in Source A (\"buried it secretly without Cambyses knowing\"): why is that specific detail a gift for historians testing Herodotus against archaeology?",
           "model_answer": "A \"secret\" burial would leave no monumental royal tomb—so finding Cambyses’ own giant inscribed granite sarcophagus and Year 6 royal Epitaph Stele inside the Serapeum at Saqqara directly refutes Herodotus’ claim that the priests hid the burial from him.",
-          "source_context": "Remember in Lesson 2.3 that Herodotus claims Cambyses later died from an accidental dagger wound in the EXACT SAME SPOT on his thigh—classic Greek tragic symmetry (hubris → nemesis)! Class Discussion: Why would Egyptian temple guides telling stories to Greek tourists love linking Cambyses’ death to stabbing their sacred bull?"
+          "source_context": "Remember in Lesson 2.3 that Herodotus claims Cambyses later died from an accidental dagger wound in the EXACT SAME SPOT on his thigh—classic Greek tragic symmetry (hubris → nemesis)! Class Discussion: Why would Egyptian temple guides telling stories to Greek tourists love linking Cambyses’ death to stabbing their sacred bull?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_2_sA.mp3",
+          "studio_voice_label": "Herodotus"
         },
         {
           "id": "src_persia_2_2_b",
@@ -4622,7 +4660,9 @@
           ],
           "question": "What can historians learn from Source B about Cambyses’ official policy towards Egyptian religion at Memphis in 524 BC?",
           "model_answer": "Using full pharaonic titles (\"Uniter of the Two Lands... Mesuti-Re\"), Cambyses funded fine linen, amulets, and a granite sarcophagus so the Apis bull was buried \"just as His Majesty commanded\"—proving active public respect for Memphis’ central cult.",
-          "source_context": "Careful historians note that a new Apis calf was born after this 524 BC funeral, though it lived well into Darius I’s reign (dying in Year 4 of Darius, 518 BC)—leaving almost zero chronological space for Cambyses to have murdered a calf! Class Discussion: Why was kneeling as \"Uniter of the Two Lands\" at Memphis just as smart for Cambyses as Cyrus bowing to Marduk at Babylon?"
+          "source_context": "Careful historians note that a new Apis calf was born after this 524 BC funeral, though it lived well into Darius I’s reign (dying in Year 4 of Darius, 518 BC)—leaving almost zero chronological space for Cambyses to have murdered a calf! Class Discussion: Why was kneeling as \"Uniter of the Two Lands\" at Memphis just as smart for Cambyses as Cyrus bowing to Marduk at Babylon?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_2_sB.mp3",
+          "studio_voice_label": "Sacred Apis Bull & Cambyses’ Yea…"
         },
         {
           "id": "src_persia_2_2_c",
@@ -4661,7 +4701,9 @@
           ],
           "question": "Why is Udjahorresnet’s statue (Source C) even more valuable to historians than a one-sided piece of royal propaganda?",
           "model_answer": "Unlike pure court flattery, Udjahorresnet honestly admits foreign soldiers initially squatted with \"houses and rubbish\" inside Neith’s temple during the invasion, making his testimony that Cambyses adopted \"Mesuti-Re\", evicted the troops, and \"bowed deeply... just as every king had done\" doubly credible.",
-          "source_context": "Look at his right wrist on the photograph: a genuine Persian royal bracelet carved right onto an Egyptian priestly statue! Class Discussion: Does Udjahorresnet’s collaboration make him a traitor to Egypt—or a realist who saved Sais’ temples and medical school from foreign troops?"
+          "source_context": "Look at his right wrist on the photograph: a genuine Persian royal bracelet carved right onto an Egyptian priestly statue! Class Discussion: Does Udjahorresnet’s collaboration make him a traitor to Egypt—or a realist who saved Sais’ temples and medical school from foreign troops?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_2_sC.mp3",
+          "studio_voice_label": "Green Basalt shrine-holding Stat…"
         }
       ],
       "visual_story_sheet": {
@@ -4816,7 +4858,9 @@
                 "letter": "A",
                 "title": "Passage A: Autobiography on the Statue of Udjahorresnet (Vatican Inv. 22690, Hub Classroom Classics™ translation)",
                 "provenance": "Hieroglyphic inscription of Egyptian former fleet commander and Chief Physician Udjahorresnet describing Cambyses II in Egypt (525–522 BC).",
-                "content": "When he ruled this entire land as King of Upper and Lower Egypt, he appointed me Chief Physician and caused me to stand beside him as friend and director of the palace; I composed his royal pharaonic titles, his name as King of Upper and Lower Egypt, Mesuti-Re (\"Offspring of Ra\"). I petitioned the Majesty of King Cambyses concerning all the foreigners who had settled inside the Temple of Neith, asking that they be driven out so the temple of Neith might stand again in all its splendour. His Majesty commanded that all the foreigners squatting in the Temple of Neith be expelled, that all their houses and rubbish be torn down, and that the temple be purified... And when King Cambyses came to Sais, His Majesty went in person into the Temple of Neith and bowed deeply before Her Majesty, just as every king had done."
+                "content": "When he ruled this entire land as King of Upper and Lower Egypt, he appointed me Chief Physician and caused me to stand beside him as friend and director of the palace; I composed his royal pharaonic titles, his name as King of Upper and Lower Egypt, Mesuti-Re (\"Offspring of Ra\"). I petitioned the Majesty of King Cambyses concerning all the foreigners who had settled inside the Temple of Neith, asking that they be driven out so the temple of Neith might stand again in all its splendour. His Majesty commanded that all the foreigners squatting in the Temple of Neith be expelled, that all their houses and rubbish be torn down, and that the temple be purified... And when King Cambyses came to Sais, His Majesty went in person into the Temple of Neith and bowed deeply before Her Majesty, just as every king had done.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, what can we learn about Cambyses’ attitude towards the Egyptians and their culture? [10 marks]",
@@ -4833,7 +4877,9 @@
                 "letter": "A",
                 "title": "Passage A: Autobiography on the Statue of Udjahorresnet (Same Passage A as Question 3)",
                 "provenance": "Hieroglyphic inscription of Udjahorresnet on Cambyses II at Sais.",
-                "content": "When he ruled this entire land as King of Upper and Lower Egypt, he appointed me Chief Physician and caused me to stand beside him as friend and director of the palace; I composed his royal pharaonic titles, his name as King of Upper and Lower Egypt, Mesuti-Re (\"Offspring of Ra\"). I petitioned the Majesty of King Cambyses concerning all the foreigners who had settled inside the Temple of Neith, asking that they be driven out so the temple of Neith might stand again in all its splendour. His Majesty commanded that all the foreigners squatting in the Temple of Neith be expelled, that all their houses and rubbish be torn down, and that the temple be purified... And when King Cambyses came to Sais, His Majesty went in person into the Temple of Neith and bowed deeply before Her Majesty, just as every king had done."
+                "content": "When he ruled this entire land as King of Upper and Lower Egypt, he appointed me Chief Physician and caused me to stand beside him as friend and director of the palace; I composed his royal pharaonic titles, his name as King of Upper and Lower Egypt, Mesuti-Re (\"Offspring of Ra\"). I petitioned the Majesty of King Cambyses concerning all the foreigners who had settled inside the Temple of Neith, asking that they be driven out so the temple of Neith might stand again in all its splendour. His Majesty commanded that all the foreigners squatting in the Temple of Neith be expelled, that all their houses and rubbish be torn down, and that the temple be purified... And when King Cambyses came to Sais, His Majesty went in person into the Temple of Neith and bowed deeply before Her Majesty, just as every king had done.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain why ancient Greek and Egyptian evidence gives such conflicting pictures of Cambyses’ rule in Egypt. [15 marks]",
@@ -5567,7 +5613,9 @@
           ],
           "question": "Compare Herodotus and Bisitun in Source A: what suspicious gap appears in BOTH accounts of 522 BC?",
           "model_answer": "Herodotus turns Cambyses’ death into neat divine payback in the \"exact spot\" as the Apis bull, while Darius claims Bardiya was killed yet \"it did not become known to the people\" before saying cryptically \"Cambyses died his own death\"—conveniently removing both sons of Cyrus without witnesses.",
-          "source_context": "Spot how Herodotus’ Syrian \"Ecbatana\" oracle repeats the exact same Greek narrative trick as Croesus misreading Delphi in Lesson 1.1! Class Discussion: What might Darius’ strange phrase \"Cambyses died his own death\" (accident, suicide, or natural causes) have been written to deny?"
+          "source_context": "Spot how Herodotus’ Syrian \"Ecbatana\" oracle repeats the exact same Greek narrative trick as Croesus misreading Delphi in Lesson 1.1! Class Discussion: What might Darius’ strange phrase \"Cambyses died his own death\" (accident, suicide, or natural causes) have been written to deny?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_3_sA.mp3",
+          "studio_voice_label": "Herodotus"
         },
         {
           "id": "src_persia_2_3_b",
@@ -5617,7 +5665,9 @@
           ],
           "question": "Why did Darius carve Source B 100 metres up an inaccessible cliff—and even send papyrus translations to soldiers in Egypt?",
           "model_answer": "Because Darius came from a distant cousin’s branch of the royal family rather than being Cyrus’ son, broadcasting across the empire that \"I, with a few men, slew that Gaumata\" and ruled \"By the favour of Ahuramazda\" prevented rivals from erasing or challenging his version of 522 BC.",
-          "source_context": "Archaeologists found fragments of an Aramaic papyrus copy of this exact Bisitun text at Elephantine in southern Egypt! Class Discussion: Look at Darius’ claim that \"Nobody dared say anything... lest they recognise: He is not Bardiya\"—isn’t that the cleverest excuse in history for why everyone had called the dead king Bardiya while he was alive?"
+          "source_context": "Archaeologists found fragments of an Aramaic papyrus copy of this exact Bisitun text at Elephantine in southern Egypt! Class Discussion: Look at Darius’ claim that \"Nobody dared say anything... lest they recognise: He is not Bardiya\"—isn’t that the cleverest excuse in history for why everyone had called the dead king Bardiya while he was alive?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_3_sB.mp3",
+          "studio_voice_label": "Darius I’s Bisitun (Behistun) Ro…"
         },
         {
           "id": "src_persia_2_3_c",
@@ -5633,7 +5683,9 @@
           ],
           "question": "How does Source C accidentally preserve a major clue explaining why powerful Persian aristocrats wanted Smerdis/Bardiya dead?",
           "model_answer": "Herodotus reveals that the ruler granted subjects \"three years’ freedom from military service and from tribute\" so \"every nation in Asia mourned for him except the Persians\"—showing his popular tax-cuts delighted provinces while hurting tax-exempt Persian nobles’ war-booty and estates.",
-          "source_context": "Notice the contradiction between Source B and Source C: at Bisitun (§14) Darius claims Gaumata *stole* people’s herds and houses, whereas Herodotus (3.67) admits every nation in Asia *mourned* him because he cancelled tribute for three years! Class Discussion: Which parts of Herodotus’ story sound like genuine political history, and which parts (feeling for severed ears in the dark; a horse neighing at dawn) sound like aristocratic fireside folklore?"
+          "source_context": "Notice the contradiction between Source B and Source C: at Bisitun (§14) Darius claims Gaumata *stole* people’s herds and houses, whereas Herodotus (3.67) admits every nation in Asia *mourned* him because he cancelled tribute for three years! Class Discussion: Which parts of Herodotus’ story sound like genuine political history, and which parts (feeling for severed ears in the dark; a horse neighing at dawn) sound like aristocratic fireside folklore?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_3_sC.mp3",
+          "studio_voice_label": "Herodotus"
         }
       ],
       "visual_story_sheet": {
@@ -5786,7 +5838,9 @@
                 "letter": "A",
                 "title": "Passage A: Darius I’s Bisitun Inscription §11 & §13 (Hub Classroom Classics™ modern-English translation)",
                 "provenance": "Trilingual royal rock inscription carved on Mount Bisitun in Media around 520 BC.",
-                "content": "Cambyses had a brother named Bardiya, of the same mother and the same father as Cambyses. Afterwards, Cambyses slew that Bardiya. When Cambyses slew Bardiya, it did not become known to the people that Bardiya had been slain. Then Cambyses went to Egypt... Afterwards, there was a certain man, a Magian, Gaumata by name; he lied to the people, saying: \"I am Bardiya, the son of Cyrus.\"... Afterwards, Cambyses died his own death... Nobody dared say anything about Gaumata the Magian until I arrived. Then I prayed to Ahuramazda; Ahuramazda bore me aid... I, with a few men, slew that Gaumata the Magian and his foremost followers at the fortress called Sikayauvati in Media; I stripped the kingship from him. By the favour of Ahuramazda I became King."
+                "content": "Cambyses had a brother named Bardiya, of the same mother and the same father as Cambyses. Afterwards, Cambyses slew that Bardiya. When Cambyses slew Bardiya, it did not become known to the people that Bardiya had been slain. Then Cambyses went to Egypt... Afterwards, there was a certain man, a Magian, Gaumata by name; he lied to the people, saying: \"I am Bardiya, the son of Cyrus.\"... Afterwards, Cambyses died his own death... Nobody dared say anything about Gaumata the Magian until I arrived. Then I prayed to Ahuramazda; Ahuramazda bore me aid... I, with a few men, slew that Gaumata the Magian and his foremost followers at the fortress called Sikayauvati in Media; I stripped the kingship from him. By the favour of Ahuramazda I became King.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_3_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how convincing you find Darius’ account of how he came to the Persian throne in 522 BC. [10 marks]",
@@ -5803,7 +5857,9 @@
                 "letter": "A",
                 "title": "Passage A: Darius I’s Bisitun Inscription §11 & §13 (Same Passage A as Question 3)",
                 "provenance": "Trilingual royal rock inscription carved on Mount Bisitun in Media around 520 BC.",
-                "content": "Cambyses had a brother named Bardiya, of the same mother and the same father as Cambyses. Afterwards, Cambyses slew that Bardiya. When Cambyses slew Bardiya, it did not become known to the people that Bardiya had been slain. Then Cambyses went to Egypt... Afterwards, there was a certain man, a Magian, Gaumata by name; he lied to the people, saying: \"I am Bardiya, the son of Cyrus.\"... Afterwards, Cambyses died his own death... Nobody dared say anything about Gaumata the Magian until I arrived. Then I prayed to Ahuramazda; Ahuramazda bore me aid... I, with a few men, slew that Gaumata the Magian and his foremost followers at the fortress called Sikayauvati in Media; I stripped the kingship from him. By the favour of Ahuramazda I became King."
+                "content": "Cambyses had a brother named Bardiya, of the same mother and the same father as Cambyses. Afterwards, Cambyses slew that Bardiya. When Cambyses slew Bardiya, it did not become known to the people that Bardiya had been slain. Then Cambyses went to Egypt... Afterwards, there was a certain man, a Magian, Gaumata by name; he lied to the people, saying: \"I am Bardiya, the son of Cyrus.\"... Afterwards, Cambyses died his own death... Nobody dared say anything about Gaumata the Magian until I arrived. Then I prayed to Ahuramazda; Ahuramazda bore me aid... I, with a few men, slew that Gaumata the Magian and his foremost followers at the fortress called Sikayauvati in Media; I stripped the kingship from him. By the favour of Ahuramazda I became King.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_3_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain the methods Darius I used to legitimise his rule after seizing power in 522 BC. [15 marks]",
@@ -6549,7 +6605,9 @@
           ],
           "question": "Compare Bisitun and Herodotus in Source A: why do historians trust Bisitun’s timeline for Babylon’s recapture while treating Zopyrus’ self-mutilation with caution?",
           "model_answer": "Contemporary Babylonian clay tablets and Bisitun confirm Darius quickly defeated Nidintu-Bel in December 522 BC after crossing the Tigris on \"floats of skin\", whereas Herodotus merges two short Babylonian revolts into one twenty-month siege embellished with heroic family folklore from Zopyrus’ descendants.",
-          "source_context": "Notice that Herodotus’ close informant in Athens may have been Zopyrus’ own grandson (also named Zopyrus!), who naturally glorified his grandfather’s loyalty! Class Discussion: Even if Zopyrus’ sliced-off nose is family legend, what grim detail at the end of Herodotus’ story matches Darius’ harsher treatment of rebel leaders?"
+          "source_context": "Notice that Herodotus’ close informant in Athens may have been Zopyrus’ own grandson (also named Zopyrus!), who naturally glorified his grandfather’s loyalty! Class Discussion: Even if Zopyrus’ sliced-off nose is family legend, what grim detail at the end of Herodotus’ story matches Darius’ harsher treatment of rebel leaders?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_1_sA.mp3",
+          "studio_voice_label": "Bisitun Inscription §18"
         },
         {
           "id": "src_persia_3_1_b",
@@ -6593,7 +6651,9 @@
           ],
           "question": "How do both the Apadana relief and the Susa Charter (DSf) in Source B promote Darius’ ideal vision of the Persian Empire?",
           "model_answer": "Both celebrate peaceful multicultural cooperation under Ahuramazda: the Susa Charter boasts that \"Ionians and Sardians\", \"Babylonians\", and \"Medes and Egyptians\" pooled materials \"from afar\", while the Apadana relief depicts unchained subject nations bringing regional gifts in calm dignity.",
-          "source_context": "Compare this Persepolis relief with Darius’ earlier Bisitun cliff relief from Lesson 2.3: at Bisitun rebel kings wore neck-ropes, whereas at Persepolis envoys walk tall! Class Discussion: Why did Darius switch from carving defeated enemies at Bisitun to carving smiling gift-bearers at Persepolis?"
+          "source_context": "Compare this Persepolis relief with Darius’ earlier Bisitun cliff relief from Lesson 2.3: at Bisitun rebel kings wore neck-ropes, whereas at Persepolis envoys walk tall! Class Discussion: Why did Darius switch from carving defeated enemies at Bisitun to carving smiling gift-bearers at Persepolis?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_1_sB.mp3",
+          "studio_voice_label": "Persepolis Apadana Tribute Relie…"
         },
         {
           "id": "src_persia_3_1_c",
@@ -6637,7 +6697,9 @@
           ],
           "question": "Why did Persian aristocrats call Darius a \"shopkeeper\" in Source C—and why do modern historians view those exact policies as his greatest strength?",
           "model_answer": "Proud Persian nobles looked down on Darius fixing exact silver tariffs across \"twenty governorships\" (\"satrapies\") instead of Cyrus’ informal \"gifts\", yet predictable taxation, 98%-pure gold Darics, and \"royal staging-posts\" along the Royal Road funded stable imperial rule for nearly two centuries.",
-          "source_context": "In 8.98 Herodotus marvelled at Darius’ mounted couriers: \"Neither snow, nor rain, nor heat, nor gloom of night stays these couriers from the swift completion of their appointed rounds!\" Class Discussion: Why was a seven-day courier road just as important for stopping rebellions as an army of spears?"
+          "source_context": "In 8.98 Herodotus marvelled at Darius’ mounted couriers: \"Neither snow, nor rain, nor heat, nor gloom of night stays these couriers from the swift completion of their appointed rounds!\" Class Discussion: Why was a seven-day courier road just as important for stopping rebellions as an army of spears?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_1_sC.mp3",
+          "studio_voice_label": "Gold Daric of Darius I & Herodot…"
         }
       ],
       "visual_story_sheet": {
@@ -6806,7 +6868,9 @@
                 "letter": "A",
                 "title": "Passage A: Darius I’s Susa Foundation Charter (DSf, Hub Classroom Classics™ translation)",
                 "provenance": "Baked-clay royal foundation inscription from Darius I’s palace at Susa (c. 510 BC).",
-                "content": "King Darius proclaims: Ahuramazda, the greatest of the gods—he created me, he made me King, he bestowed upon me this kingdom, great, possessed of good horses and good men... This palace which I built at Susa, from afar its ornamentation was brought... The cedar timber was brought from a mountain named Lebanon; the Assyrian people brought it to Babylon, and from Babylon the Carians and the Ionians brought it to Susa. The gold was brought from Sardis and from Bactria... the ivory was brought from Kush and from India. The stone-cutters who wrought the stone were Ionians and Sardians; the men who wrought the baked brick, those were Babylonians; the men who adorned the wall, those were Medes and Egyptians."
+                "content": "King Darius proclaims: Ahuramazda, the greatest of the gods—he created me, he made me King, he bestowed upon me this kingdom, great, possessed of good horses and good men... This palace which I built at Susa, from afar its ornamentation was brought... The cedar timber was brought from a mountain named Lebanon; the Assyrian people brought it to Babylon, and from Babylon the Carians and the Ionians brought it to Susa. The gold was brought from Sardis and from Bactria... the ivory was brought from Kush and from India. The stone-cutters who wrought the stone were Ionians and Sardians; the men who wrought the baked brick, those were Babylonians; the men who adorned the wall, those were Medes and Egyptians.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_1_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate an impression this inscription gives of how Darius ruled the Persian Empire. [10 marks]",
@@ -6823,7 +6887,9 @@
                 "letter": "A",
                 "title": "Passage A: Darius I’s Susa Foundation Charter (DSf — Same Passage A as Question 3)",
                 "provenance": "Baked-clay royal foundation inscription from Darius I’s palace at Susa (c. 510 BC).",
-                "content": "King Darius proclaims: Ahuramazda, the greatest of the gods—he created me, he made me King, he bestowed upon me this kingdom, great, possessed of good horses and good men... This palace which I built at Susa, from afar its ornamentation was brought... The cedar timber was brought from a mountain named Lebanon; the Assyrian people brought it to Babylon, and from Babylon the Carians and the Ionians brought it to Susa. The gold was brought from Sardis and from Bactria... the ivory was brought from Kush and from India. The stone-cutters who wrought the stone were Ionians and Sardians; the men who wrought the baked brick, those were Babylonians; the men who adorned the wall, those were Medes and Egyptians."
+                "content": "King Darius proclaims: Ahuramazda, the greatest of the gods—he created me, he made me King, he bestowed upon me this kingdom, great, possessed of good horses and good men... This palace which I built at Susa, from afar its ornamentation was brought... The cedar timber was brought from a mountain named Lebanon; the Assyrian people brought it to Babylon, and from Babylon the Carians and the Ionians brought it to Susa. The gold was brought from Sardis and from Bactria... the ivory was brought from Kush and from India. The stone-cutters who wrought the stone were Ionians and Sardians; the men who wrought the baked brick, those were Babylonians; the men who adorned the wall, those were Medes and Egyptians.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_1_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain how Darius used architecture and religion to strengthen his authority across the Persian Empire. [15 marks]",
@@ -7555,7 +7621,9 @@
           ],
           "question": "What two crucial truths about Darius’ empire in c. 518–513 BC stand out in Source A?",
           "model_answer": "Source A shows Darius combined ambitious Greek engineering and exploration (\"Skylax of Caryanda\", \"Mandrokles of Samos\") with real military limits against mobile Scythian nomads, while Histiaeus’ warning exposes how Persian rule in Ionia propped up unpopular Greek tyrants.",
-          "source_context": "Look closely at Histiaeus’ blunt speech at the Danube bridge: if Darius fell, every Ionian city would instantly choose democracy over its Persian-backed tyrant! Class Discussion: Was Darius’ European campaign a humiliating failure in Scythia—or a strategic success because Megabazus kept Thrace and Macedon?"
+          "source_context": "Look closely at Histiaeus’ blunt speech at the Danube bridge: if Darius fell, every Ionian city would instantly choose democracy over its Persian-backed tyrant! Class Discussion: Was Darius’ European campaign a humiliating failure in Scythia—or a strategic success because Megabazus kept Thrace and Macedon?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_2_sA.mp3",
+          "studio_voice_label": "Herodotus"
         },
         {
           "id": "src_persia_3_2_b",
@@ -7571,7 +7639,9 @@
           ],
           "question": "Why did Herodotus famously call Athens’ twenty ships \"the beginning of evils for both Greeks and barbarians\" in Source B?",
           "model_answer": "Sending twenty Athenian and five Eretrian ships turned a provincial Ionian rebellion into a cross-Aegean conflict: burning Sardis and \"the sanctuary of the native goddess Cybele\" outraged Darius into vowing retribution against mainland Greece.",
-          "source_context": "Remember 507 BC too! Darius probably already knew perfectly well \"who the Athenians were\" because Athenian envoys had given earth and water at Sardis nine years earlier—breaking that sacred oath made torching Sardis doubly unforgivable! Class Discussion: Why did Persians take the burning of Cybele’s temple so seriously when we look ahead to Athens in 480 BC?"
+          "source_context": "Remember 507 BC too! Darius probably already knew perfectly well \"who the Athenians were\" because Athenian envoys had given earth and water at Sardis nine years earlier—breaking that sacred oath made torching Sardis doubly unforgivable! Class Discussion: Why did Persians take the burning of Cybele’s temple so seriously when we look ahead to Athens in 480 BC?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_2_sB.mp3",
+          "studio_voice_label": "Herodotus"
         },
         {
           "id": "src_persia_3_2_c",
@@ -7615,7 +7685,9 @@
           ],
           "question": "How does Source C prove that Persian policy at the end of the Ionian Revolt combined ruthless punishment with shrewd statesmanship?",
           "model_answer": "Persia made a terrifying example of ringleader Miletus—where \"most of the men were slain\" and Didyma burned—yet in 493 BC Artaphernes banned inter-city raiding and \"assessed tribute at nearly the same rate they had paid before\", removing grievances so Ionia stayed calm.",
-          "source_context": "Notice Athens fining the playwright Phrynichus 1,000 drachmas because audiences sobbed at *The Capture of Miletus*—Athenians knew they had abandoned Miletus after 498 BC and feared Athens was next! Class Discussion: Why was Artaphernes’ decision NOT to raise Ionian taxes in 493 BC far smarter than punishing every city equally?"
+          "source_context": "Notice Athens fining the playwright Phrynichus 1,000 drachmas because audiences sobbed at *The Capture of Miletus*—Athenians knew they had abandoned Miletus after 498 BC and feared Athens was next! Class Discussion: Why was Artaphernes’ decision NOT to raise Ionian taxes in 493 BC far smarter than punishing every city equally?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_2_sC.mp3",
+          "studio_voice_label": "Attic Red-Figure Kylix of a Gree…"
         }
       ],
       "visual_story_sheet": {
@@ -7770,7 +7842,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, Histories 5.35–38 (The Outbreak of the Ionian Revolt, 499 BC)",
                 "provenance": "Herodotus Book 5 on Aristagoras of Miletus after the failed siege of Naxos.",
-                "content": "Aristagoras had no way of fulfilling his promise to Artaphernes, while at the same time he was hard pressed to pay the expenses of the army at Naxos, and feared what might happen because of his quarrel with Megabates—supposing he was about to be stripped of his rule over Miletus. Driven by all these fears, he began planning revolt; and just then there arrived from Susa the man with the tattooed head sent by Histiaeus, signalling him to rebel against the king. Aristagoras therefore first laid down his own tyranny in speech, creating equality before the law in Miletus so the Milesians would willingly join his revolt, and then drove out the tyrants across the rest of Ionia."
+                "content": "Aristagoras had no way of fulfilling his promise to Artaphernes, while at the same time he was hard pressed to pay the expenses of the army at Naxos, and feared what might happen because of his quarrel with Megabates—supposing he was about to be stripped of his rule over Miletus. Driven by all these fears, he began planning revolt; and just then there arrived from Susa the man with the tattooed head sent by Histiaeus, signalling him to rebel against the king. Aristagoras therefore first laid down his own tyranny in speech, creating equality before the law in Miletus so the Milesians would willingly join his revolt, and then drove out the tyrants across the rest of Ionia.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how convincing an explanation Herodotus gives for why the Ionian Revolt broke out in 499 BC. [10 marks]",
@@ -7787,7 +7861,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, Histories 5.35–38 (Same Passage A as Question 3)",
                 "provenance": "Herodotus Book 5 on Aristagoras of Miletus after the failed siege of Naxos.",
-                "content": "Aristagoras had no way of fulfilling his promise to Artaphernes, while at the same time he was hard pressed to pay the expenses of the army at Naxos, and feared what might happen because of his quarrel with Megabates—supposing he was about to be stripped of his rule over Miletus. Driven by all these fears, he began planning revolt; and just then there arrived from Susa the man with the tattooed head sent by Histiaeus, signalling him to rebel against the king. Aristagoras therefore first laid down his own tyranny in speech, creating equality before the law in Miletus so the Milesians would willingly join his revolt, and then drove out the tyrants across the rest of Ionia."
+                "content": "Aristagoras had no way of fulfilling his promise to Artaphernes, while at the same time he was hard pressed to pay the expenses of the army at Naxos, and feared what might happen because of his quarrel with Megabates—supposing he was about to be stripped of his rule over Miletus. Driven by all these fears, he began planning revolt; and just then there arrived from Susa the man with the tattooed head sent by Histiaeus, signalling him to rebel against the king. Aristagoras therefore first laid down his own tyranny in speech, creating equality before the law in Miletus so the Milesians would willingly join his revolt, and then drove out the tyrants across the rest of Ionia.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain why the Ionian Revolt ultimately failed despite initial Greek successes, and what consequences followed by 493 BC. [15 marks]",
@@ -8537,7 +8613,9 @@
           ],
           "question": "Why is it a classic exam mistake to describe Mardonius’ 492 BC expedition in Source A as a total disaster?",
           "model_answer": "Although a gale off Mount Athos wrecked \"three hundred vessels\", Mardonius stabilised Ionia by replacing hated tyrants with \"democracies\" and secured Thasos, Thrace, and Macedonia—locking down the exact European land bridge Xerxes later marched across in 480 BC.",
-          "source_context": "Spot how Mardonius learned directly from the 499 BC Ionian Revolt: instead of forcing Greek cities back under tyrants, Persia happily allowed local democracies so long as silver tribute arrived on time! Class Discussion: Why did Datis in 490 BC choose an island-hopping sea route across Naxos and Eretria instead of following Mardonius’ northern coastal road?"
+          "source_context": "Spot how Mardonius learned directly from the 499 BC Ionian Revolt: instead of forcing Greek cities back under tyrants, Persia happily allowed local democracies so long as silver tribute arrived on time! Class Discussion: Why did Datis in 490 BC choose an island-hopping sea route across Naxos and Eretria instead of following Mardonius’ northern coastal road?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_3_sA.mp3",
+          "studio_voice_label": "Herodotus"
         },
         {
           "id": "src_persia_3_3_b",
@@ -8581,7 +8659,9 @@
           ],
           "question": "According to Source B, what two strategic calculations shaped the standoff on the plain of Marathon before fighting began?",
           "model_answer": "Aged ex-tyrant Hippias guided Datis to Marathon because it lay close to Eretria and was \"best suited for cavalry\", while Sparta’s religious rule refusing to march \"until the moon’s circle was full\" left Athens and Plataea to decide their own fate.",
-          "source_context": "Historians still ask a famous Marathon mystery: if Hippias chose Marathon specifically for Persian cavalry, why are Persian horsemen barely mentioned during the battle itself? Class Discussion: Could Miltiades have launched his surprise dawn run at the exact moment Datis began loading his horses back onto ships to sail round to Athens?"
+          "source_context": "Historians still ask a famous Marathon mystery: if Hippias chose Marathon specifically for Persian cavalry, why are Persian horsemen barely mentioned during the battle itself? Class Discussion: Could Miltiades have launched his surprise dawn run at the exact moment Datis began loading his horses back onto ships to sail round to Athens?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_3_sB.mp3",
+          "studio_voice_label": "Greek Bronze Corinthian Helmet (…"
         },
         {
           "id": "src_persia_3_3_c",
@@ -8598,7 +8678,9 @@
           ],
           "question": "How does Source C explain BOTH why Athens won on the day at Marathon AND why Marathon failed to end the Persian threat?",
           "model_answer": "Tactically, charging \"at a run\" in bronze armour and wheeling two \"packed strong\" wings inward crushed the Persian centre (killing 6,400 for 192 Athenians); strategically, however, Darius’ vast empire remained intact so \"Asia shook for three full years\" preparing an even larger invasion paused only by Egypt’s 486 BC revolt and Darius’ death.",
-          "source_context": "Notice how Herodotus balances both sides fairly here: Persian and Sacae infantry in the centre actually *broke* the Greek centre before Miltiades’ wings closed the trap! Class Discussion: Why was a revolt in wealthy, grain-producing Egypt in 486 BC a far bigger emergency for Persia than losing 6,400 men on a Greek beach?"
+          "source_context": "Notice how Herodotus balances both sides fairly here: Persian and Sacae infantry in the centre actually *broke* the Greek centre before Miltiades’ wings closed the trap! Class Discussion: Why was a revolt in wealthy, grain-producing Egypt in 486 BC a far bigger emergency for Persia than losing 6,400 men on a Greek beach?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_3_sC.mp3",
+          "studio_voice_label": "Herodotus"
         }
       ],
       "visual_story_sheet": {
@@ -8753,7 +8835,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, Histories 6.111–113 (The Battle of Marathon, 490 BC)",
                 "provenance": "Herodotus Book 6 describing the Athenian deployment and charge on the plain of Marathon.",
-                "content": "As the Athenian battle-line was drawn up at Marathon, its frontage turned out equal to the Median line—its centre only a few ranks deep, where the army was weakest, while each wing was packed strong in numbers. Once the sacrifices proved favourable and the Athenians were let loose, they charged at a run against the barbarians across no less than eight furlongs. Seeing them coming on at a run without either cavalry or archers, the Persians prepared to receive them and imputed sheer suicidal madness to the Athenians... In the centre of the line the barbarians prevailed—where the Persians themselves and the Sacae were stationed—breaking the Greeks and pursuing them inland; on both wings, however, the Athenians and Plataeans prevailed, and letting the routed barbarian wings flee, they drew both wings together to fight those who had broken their centre, until the Athenians won."
+                "content": "As the Athenian battle-line was drawn up at Marathon, its frontage turned out equal to the Median line—its centre only a few ranks deep, where the army was weakest, while each wing was packed strong in numbers. Once the sacrifices proved favourable and the Athenians were let loose, they charged at a run against the barbarians across no less than eight furlongs. Seeing them coming on at a run without either cavalry or archers, the Persians prepared to receive them and imputed sheer suicidal madness to the Athenians... In the centre of the line the barbarians prevailed—where the Persians themselves and the Sacae were stationed—breaking the Greeks and pursuing them inland; on both wings, however, the Athenians and Plataeans prevailed, and letting the routed barbarian wings flee, they drew both wings together to fight those who had broken their centre, until the Athenians won.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_3_sC.mp3",
+                "studio_voice_label": "Herodotus"
               }
             ],
             "question": "Using details from Passage A, evaluate how fully Herodotus explains why the Greeks defeated the Persians at Marathon in 490 BC. [10 marks]",
@@ -8770,7 +8854,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, Histories 6.111–113 (Same Passage A as Question 3)",
                 "provenance": "Herodotus Book 6 describing the Athenian deployment and charge on the plain of Marathon.",
-                "content": "As the Athenian battle-line was drawn up at Marathon, its frontage turned out equal to the Median line—its centre only a few ranks deep, where the army was weakest, while each wing was packed strong in numbers. Once the sacrifices proved favourable and the Athenians were let loose, they charged at a run against the barbarians across no less than eight furlongs. Seeing them coming on at a run without either cavalry or archers, the Persians prepared to receive them and imputed sheer suicidal madness to the Athenians... In the centre of the line the barbarians prevailed—where the Persians themselves and the Sacae were stationed—breaking the Greeks and pursuing them inland; on both wings, however, the Athenians and Plataeans prevailed, and letting the routed barbarian wings flee, they drew both wings together to fight those who had broken their centre, until the Athenians won."
+                "content": "As the Athenian battle-line was drawn up at Marathon, its frontage turned out equal to the Median line—its centre only a few ranks deep, where the army was weakest, while each wing was packed strong in numbers. Once the sacrifices proved favourable and the Athenians were let loose, they charged at a run against the barbarians across no less than eight furlongs. Seeing them coming on at a run without either cavalry or archers, the Persians prepared to receive them and imputed sheer suicidal madness to the Athenians... In the centre of the line the barbarians prevailed—where the Persians themselves and the Sacae were stationed—breaking the Greeks and pursuing them inland; on both wings, however, the Athenians and Plataeans prevailed, and letting the routed barbarian wings flee, they drew both wings together to fight those who had broken their centre, until the Athenians won.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_3_sC.mp3",
+                "studio_voice_label": "Herodotus"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain the significance of the 490 BC expedition and its aftermath for both Greece and the Persian Empire up to 486 BC. [15 marks]",
@@ -9535,7 +9621,9 @@
           ],
           "question": "How do Xerxes’ own inscription (XPf) and Herodotus in Source A corroborate each other on why Xerxes became king in 486 BC?",
           "model_answer": "Unusually, XPf openly admits \"Darius had other sons also\" before naming Xerxes heir—confirming Herodotus’ account that elder half-brother Artobazanes was passed over because Xerxes was \"born while Darius was already reigning\" and carried Cyrus’ bloodline through Atossa.",
-          "source_context": "Notice there was ZERO bloodshed between Artobazanes and Xerxes—in fact, Artobazanes’ family served Xerxes loyally! Class Discussion: Why was being Cyrus the Great’s grandson through Atossa far more valuable politically than Demaratus’ clever Spartan legal tip?"
+          "source_context": "Notice there was ZERO bloodshed between Artobazanes and Xerxes—in fact, Artobazanes’ family served Xerxes loyally! Class Discussion: Why was being Cyrus the Great’s grandson through Atossa far more valuable politically than Demaratus’ clever Spartan legal tip?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_1_sA.mp3",
+          "studio_voice_label": "Xerxes’ Harem Inscription (XPf)…"
         },
         {
           "id": "src_persia_4_1_b",
@@ -9551,7 +9639,9 @@
           ],
           "question": "What do Xerxes’ Daiva Inscription and Herodotus 7.7 in Source B reveal about Xerxes’ priorities in 486–484 BC?",
           "model_answer": "Both show a decisive ruler who refused to rush blindly into Greece before securing his imperial core: Xerxes \"smote\" revolts in Egypt (installing Achaemenes under tighter control) and Babylonia, framing rebel cults as \"daivas\" crushed under Ahuramazda’s Truth.",
-          "source_context": "Older historians once assumed XPh meant Xerxes smashed Marduk’s Esagila temple in Babylon, yet modern cuneiform scholars proved Esagila kept operating and XPh uses timeless royal religious language against any rebellious shrine! Class Discussion: Why must GCSE historians test hostile Greek rumours against Babylonian clay tablets?"
+          "source_context": "Older historians once assumed XPh meant Xerxes smashed Marduk’s Esagila temple in Babylon, yet modern cuneiform scholars proved Esagila kept operating and XPh uses timeless royal religious language against any rebellious shrine! Class Discussion: Why must GCSE historians test hostile Greek rumours against Babylonian clay tablets?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_1_sB.mp3",
+          "studio_voice_label": "Xerxes’ Daiva Inscription (XPh §…"
         },
         {
           "id": "src_persia_4_1_c",
@@ -9567,7 +9657,9 @@
           ],
           "question": "Using Source C, explain why the 10,000 Immortals were formidable soldiers—yet faced a crucial disadvantage against Greek hoplites in close quarters.",
           "model_answer": "Herodotus praises the Immortals as \"the bravest\" troops, kept permanently at 10,000 men and armed with iron-scale tunics and \"large bows\"; however, carrying light \"wicker shields\" and \"short spears\" put them at a serious reach and protection disadvantage against bronze-shielded Greek phalanxes in narrow passes.",
-          "source_context": "Notice that Herodotus himself calls the Persians \"the bravest\" troops—never say Herodotus called Persian soldiers cowards! Class Discussion: Why were \"large bows\", wicker shields, and trousers brilliant for conquering Media, Babylon, and Egypt, yet awkward inside a rocky fifty-foot pass in Greece?"
+          "source_context": "Notice that Herodotus himself calls the Persians \"the bravest\" troops—never say Herodotus called Persian soldiers cowards! Class Discussion: Why were \"large bows\", wicker shields, and trousers brilliant for conquering Media, Babylon, and Egypt, yet awkward inside a rocky fifty-foot pass in Greece?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_1_sC.mp3",
+          "studio_voice_label": "Herodotus"
         }
       ],
       "visual_story_sheet": {
@@ -9708,7 +9800,9 @@
                 "letter": "A",
                 "title": "Passage A: Xerxes I’s Daiva Inscription (XPh §4–5, Hub Classroom Classics™ translation)",
                 "provenance": "Trilingual stone inscription commissioned by Xerxes I at Persepolis.",
-                "content": "King Xerxes proclaims: When first I became King, there is among these countries which are inscribed above one that was in commotion. Afterwards Ahuramazda bore me aid; by the favour of Ahuramazda I smote that country and put it down in its place. And among these countries there was a place where previously false gods [daivas] were worshipped. Afterwards, by the favour of Ahuramazda, I destroyed that sanctuary of the daivas, and I made proclamation: \"The daivas shall not be worshipped!\" Where previously the daivas were worshipped, there I worshipped Ahuramazda properly in accordance with Truth."
+                "content": "King Xerxes proclaims: When first I became King, there is among these countries which are inscribed above one that was in commotion. Afterwards Ahuramazda bore me aid; by the favour of Ahuramazda I smote that country and put it down in its place. And among these countries there was a place where previously false gods [daivas] were worshipped. Afterwards, by the favour of Ahuramazda, I destroyed that sanctuary of the daivas, and I made proclamation: \"The daivas shall not be worshipped!\" Where previously the daivas were worshipped, there I worshipped Ahuramazda properly in accordance with Truth.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_1_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate an impression this inscription gives of Xerxes’ actions and religious attitude early in his reign (486–484 BC). [10 marks]",
@@ -9725,7 +9819,9 @@
                 "letter": "A",
                 "title": "Passage A: Xerxes I’s Daiva Inscription (XPh §4–5 — Same Passage A as Question 3)",
                 "provenance": "Trilingual stone inscription commissioned by Xerxes I at Persepolis.",
-                "content": "King Xerxes proclaims: When first I became King, there is among these countries which are inscribed above one that was in commotion. Afterwards Ahuramazda bore me aid; by the favour of Ahuramazda I smote that country and put it down in its place. And among these countries there was a place where previously false gods [daivas] were worshipped. Afterwards, by the favour of Ahuramazda, I destroyed that sanctuary of the daivas, and I made proclamation: \"The daivas shall not be worshipped!\" Where previously the daivas were worshipped, there I worshipped Ahuramazda properly in accordance with Truth."
+                "content": "King Xerxes proclaims: When first I became King, there is among these countries which are inscribed above one that was in commotion. Afterwards Ahuramazda bore me aid; by the favour of Ahuramazda I smote that country and put it down in its place. And among these countries there was a place where previously false gods [daivas] were worshipped. Afterwards, by the favour of Ahuramazda, I destroyed that sanctuary of the daivas, and I made proclamation: \"The daivas shall not be worshipped!\" Where previously the daivas were worshipped, there I worshipped Ahuramazda properly in accordance with Truth.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_1_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain how Xerxes consolidated his power between 486 and 481 BC and why he then decided to invade Greece. [15 marks]",
@@ -10456,7 +10552,9 @@
           ],
           "question": "Look closely at Source A: why do modern historians admire Xerxes’ engineering at Athos and the Hellespont while questioning Herodotus’ interpretation of his motives?",
           "model_answer": "Herodotus calls the Athos canal \"boastful pride\" and mocks Xerxes whipping the sea, yet his own technical details—cutting a two-trireme canal to avoid Mardonius’ 492 BC wreck and anchoring 674 warships with flax cables and earth roadways—prove brilliant, rational Persian logistics.",
-          "source_context": "In the 1990s British and Greek geophysicists mapped Xerxes’ buried canal across the Athos peninsula—proving Roman writers who doubted it were wrong and Xerxes’ engineers succeeded! Class Discussion: Could whipping and fettering the turbulent Hellespont have been a symbolic Persian religious ritual against chaotic waters (\"the Lie\") misunderstood by Greeks as madness?"
+          "source_context": "In the 1990s British and Greek geophysicists mapped Xerxes’ buried canal across the Athos peninsula—proving Roman writers who doubted it were wrong and Xerxes’ engineers succeeded! Class Discussion: Could whipping and fettering the turbulent Hellespont have been a symbolic Persian religious ritual against chaotic waters (\"the Lie\") misunderstood by Greeks as madness?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_2_sA.mp3",
+          "studio_voice_label": "Herodotus"
         },
         {
           "id": "src_persia_4_2_b",
@@ -10500,7 +10598,9 @@
           ],
           "question": "How do the excavated weapons on Kolonos Hill and Herodotus’ text in Source B work together to explain all three days of Thermopylae?",
           "model_answer": "Heavy leaf-shaped hoplite spearheads confirm why Persians \"fighting in a narrow space using shorter spears\" failed for two days against Spartan feigned retreats, while the dense shower of Persian bronze arrowheads excavated on Kolonos Hill physically proves how Hydarnes’ surrounding troops finally \"buried them under missiles\" on Day 3.",
-          "source_context": "In 1939 Greek archaeologist Spyridon Marinatos dug the exact hillock Herodotus described for the last stand—and unearthed this literal hailstorm of 5th-century BC Persian bronze arrowheads! Class Discussion: Why did Xerxes finish off the last 300 Spartans and 700 Thespians from a distance with arrows on Day 3 rather than sending his Immortals in hand-to-hand again?"
+          "source_context": "In 1939 Greek archaeologist Spyridon Marinatos dug the exact hillock Herodotus described for the last stand—and unearthed this literal hailstorm of 5th-century BC Persian bronze arrowheads! Class Discussion: Why did Xerxes finish off the last 300 Spartans and 700 Thespians from a distance with arrows on Day 3 rather than sending his Immortals in hand-to-hand again?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_2_sB.mp3",
+          "studio_voice_label": "Excavated Arrowheads & Spearhead…"
         },
         {
           "id": "src_persia_4_2_c",
@@ -10517,7 +10617,9 @@
           ],
           "question": "Why is Xerxes’ mounted courier to Susa—and his order the very next day—so revealing about Persian aims in September 480 BC?",
           "model_answer": "Sending a Royal Road rider straight to Artabanus at Susa proves that capturing Athens and burning its Acropolis fulfilled Darius’ central punitive goal for Sardis (498 BC), while ordering Athenian exiles next day to \"offer sacrifices in their own Athenian manner\" shows Xerxes now planned to govern Athens through loyal local elites.",
-          "source_context": "Look at the sacred olive tree detail Herodotus adds right after this: the exiles reported Athena’s burned olive tree sprouted a fresh green cubit-long shoot overnight! Class Discussion: If Xerxes had already avenged Sardis and captured Athens in September 480 BC, why didn’t he stop right there instead of risking his fleet at Salamis?"
+          "source_context": "Look at the sacred olive tree detail Herodotus adds right after this: the exiles reported Athena’s burned olive tree sprouted a fresh green cubit-long shoot overnight! Class Discussion: If Xerxes had already avenged Sardis and captured Athens in September 480 BC, why didn’t he stop right there instead of risking his fleet at Salamis?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_2_sC.mp3",
+          "studio_voice_label": "Herodotus"
         }
       ],
       "visual_story_sheet": {
@@ -10686,7 +10788,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, Histories 7.211–213 (Fighting in the Pass of Thermopylae, August 480 BC)",
                 "provenance": "Herodotus Book 7 on the Immortals’ attack and Ephialtes’ betrayal at Thermopylae.",
-                "content": "When the Medes had been roughly handled and drawn back, the Persians whom the king called \"Immortals\" and whom Hydarnes commanded stepped forward to attack, supposing they would easily finish the business. Yet when they too joined battle with the Greeks, they fared no better than the Median troops, because they were fighting in a narrow space using shorter spears than the Greeks and could make no use of their superior numbers! The Lacedaemonians fought memorably... whenever they turned their backs, they pretended to flee in a single body; the barbarians seeing them flee rushed after them with shouts and clatter, whereupon the Spartans spun round as they were overtaken and struck down countless Persians... While the king was at a loss what to do in this crisis, Ephialtes son of Eurydemus, a man of Malis expecting a great reward from the king, came to tell him of the path leading over the mountain to Thermopylae."
+                "content": "When the Medes had been roughly handled and drawn back, the Persians whom the king called \"Immortals\" and whom Hydarnes commanded stepped forward to attack, supposing they would easily finish the business. Yet when they too joined battle with the Greeks, they fared no better than the Median troops, because they were fighting in a narrow space using shorter spears than the Greeks and could make no use of their superior numbers! The Lacedaemonians fought memorably... whenever they turned their backs, they pretended to flee in a single body; the barbarians seeing them flee rushed after them with shouts and clatter, whereupon the Spartans spun round as they were overtaken and struck down countless Persians... While the king was at a loss what to do in this crisis, Ephialtes son of Eurydemus, a man of Malis expecting a great reward from the king, came to tell him of the path leading over the mountain to Thermopylae.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how fully this extract explains the course and outcome of the Battle of Thermopylae. [10 marks]",
@@ -10703,7 +10807,9 @@
                 "letter": "A",
                 "title": "Passage A: Herodotus, Histories 7.211–213 (Same Passage A as Question 3)",
                 "provenance": "Herodotus Book 7 on the Immortals’ attack and Ephialtes’ betrayal at Thermopylae.",
-                "content": "When the Medes had been roughly handled and drawn back, the Persians whom the king called \"Immortals\" and whom Hydarnes commanded stepped forward to attack, supposing they would easily finish the business. Yet when they too joined battle with the Greeks, they fared no better than the Median troops, because they were fighting in a narrow space using shorter spears than the Greeks and could make no use of their superior numbers! The Lacedaemonians fought memorably... whenever they turned their backs, they pretended to flee in a single body; the barbarians seeing them flee rushed after them with shouts and clatter, whereupon the Spartans spun round as they were overtaken and struck down countless Persians... While the king was at a loss what to do in this crisis, Ephialtes son of Eurydemus, a man of Malis expecting a great reward from the king, came to tell him of the path leading over the mountain to Thermopylae."
+                "content": "When the Medes had been roughly handled and drawn back, the Persians whom the king called \"Immortals\" and whom Hydarnes commanded stepped forward to attack, supposing they would easily finish the business. Yet when they too joined battle with the Greeks, they fared no better than the Median troops, because they were fighting in a narrow space using shorter spears than the Greeks and could make no use of their superior numbers! The Lacedaemonians fought memorably... whenever they turned their backs, they pretended to flee in a single body; the barbarians seeing them flee rushed after them with shouts and clatter, whereupon the Spartans spun round as they were overtaken and struck down countless Persians... While the king was at a loss what to do in this crisis, Ephialtes son of Eurydemus, a man of Malis expecting a great reward from the king, came to tell him of the path leading over the mountain to Thermopylae.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_2_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain how far the Persian campaign up to the sack of Athens (September 480 BC) was a major success for Xerxes. [15 marks]",
@@ -11486,7 +11592,9 @@
           ],
           "question": "Why is Aeschylus’ account in Source A uniquely valuable for understanding why Persia lost the Battle of Salamis?",
           "model_answer": "Performed in Athens just eight years after 480 BC before thousands of Salamis veterans, Aeschylus confirms first-hand that Persia’s numerical advantage backfired when ships \"became jammed inside the narrow strait\" and sheared off \"whole banks of oars\" while encircled by Greek bronze rams.",
-          "source_context": "Think about that: if Aeschylus had invented fake battle details in 472 BC, thousands of Athenians sitting in the Theatre of Dionysus who had literally rowed at Salamis eight years earlier would have jeered him off the stage! Class Discussion: Which parts of Aeschylus’ play can we trust completely (battlefield chaos in the straits), and which parts (Persian queens weeping in Susa) are Athenian poetic imagination?"
+          "source_context": "Think about that: if Aeschylus had invented fake battle details in 472 BC, thousands of Athenians sitting in the Theatre of Dionysus who had literally rowed at Salamis eight years earlier would have jeered him off the stage! Class Discussion: Which parts of Aeschylus’ play can we trust completely (battlefield chaos in the straits), and which parts (Persian queens weeping in Susa) are Athenian poetic imagination?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_3_sA.mp3",
+          "studio_voice_label": "Athenian Lenormant Trireme Relie…"
         },
         {
           "id": "src_persia_4_3_b",
@@ -11530,7 +11638,9 @@
           ],
           "question": "How do Persepolis’ monuments and XPa in Source B overturn the Greek stereotype that Xerxes’ reign collapsed into ruin after Salamis?",
           "model_answer": "Completing Darius’ Apadana and constructing the \"Gate of All Lands\", Hadish palace, and Hall of a Hundred Columns (\"which I built and which my father built\") required vast silver tribute and skilled artisans—proving Salamis and Plataea were distant frontier losses that left Persia’s imperial heartland rich and secure.",
-          "source_context": "Look at the scale of Xerxes’ Persepolis building boom between 479 and 465 BC: he built MORE stone palaces at Persepolis than Darius himself had finished! Class Discussion: Why did Greek authors know almost nothing about Persepolis until Alexander the Great marched into Iran 150 years later?"
+          "source_context": "Look at the scale of Xerxes’ Persepolis building boom between 479 and 465 BC: he built MORE stone palaces at Persepolis than Darius himself had finished! Class Discussion: Why did Greek authors know almost nothing about Persepolis until Alexander the Great marched into Iran 150 years later?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_3_sB.mp3",
+          "studio_voice_label": "Persepolis Hall of a Hundred Col…"
         },
         {
           "id": "src_persia_4_3_c",
@@ -11546,7 +11656,9 @@
           ],
           "question": "What disagreement among ancient writers does Plutarch preserve in Source C regarding \"that famous peace\" after Eurymedon?",
           "model_answer": "While Athenian patriotic tradition claimed Cimon’s double victory at Eurymedon forced Xerxes to sign \"that famous peace\" barring Persian warships west of the Chelidonian islands, Plutarch notes that 4th-century historian Callisthenes denied any formal treaty was signed then—arguing Persia simply stayed clear in practice (or negotiated later around 449 BC).",
-          "source_context": "Top AO2/AO3 nuance for OCR examiners: notice Plutarch lived 550+ years after Eurymedon, yet honestly quotes Callisthenes’ scepticism right inside the same paragraph! Class Discussion: Whether a formal treaty was carved on stone in the 460s BC or not, what practical reality in the Aegean Sea had Cimon’s victory at Eurymedon clearly established by Xerxes’ death in 465 BC?"
+          "source_context": "Top AO2/AO3 nuance for OCR examiners: notice Plutarch lived 550+ years after Eurymedon, yet honestly quotes Callisthenes’ scepticism right inside the same paragraph! Class Discussion: Whether a formal treaty was carved on stone in the 460s BC or not, what practical reality in the Aegean Sea had Cimon’s victory at Eurymedon clearly established by Xerxes’ death in 465 BC?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_3_sC.mp3",
+          "studio_voice_label": "Plutarch"
         }
       ],
       "visual_story_sheet": {
@@ -11699,7 +11811,9 @@
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Cimon 13 (Aftermath of the Battle of Eurymedon, c. 469/466 BC)",
                 "provenance": "Greek biographer Plutarch (c. AD 100) discussing Cimon’s double victory at the River Eurymedon.",
-                "content": "Winning two victories in a single day that surpassed Salamis at sea and Plataea on land, Cimon’s exploit at the Eurymedon so humbled the Great King’s pride that he concluded that famous peace, under which he agreed always to stay a full horse’s day-ride away from the Greek sea-coast and never to sail a bronze-rammed warship west past the Cyanean and Chelidonian islands. Yet Callisthenes states that the barbarian made no formal treaty of these terms, acting instead in reality out of the fear produced by that defeat, and stayed so far aloof from Greece that Pericles later sailed with fifty ships beyond the Chelidonian islands without meeting a single royal fleet."
+                "content": "Winning two victories in a single day that surpassed Salamis at sea and Plataea on land, Cimon’s exploit at the Eurymedon so humbled the Great King’s pride that he concluded that famous peace, under which he agreed always to stay a full horse’s day-ride away from the Greek sea-coast and never to sail a bronze-rammed warship west past the Cyanean and Chelidonian islands. Yet Callisthenes states that the barbarian made no formal treaty of these terms, acting instead in reality out of the fear produced by that defeat, and stayed so far aloof from Greece that Pericles later sailed with fifty ships beyond the Chelidonian islands without meeting a single royal fleet.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_3_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A, evaluate how convincing an account Plutarch gives of the impact of the Battle of Eurymedon on Xerxes and the Persian Empire. [10 marks]",
@@ -11716,7 +11830,9 @@
                 "letter": "A",
                 "title": "Passage A: Plutarch, Life of Cimon 13 (Same Passage A as Question 3)",
                 "provenance": "Greek biographer Plutarch (c. AD 100) discussing Cimon’s double victory at the River Eurymedon.",
-                "content": "Winning two victories in a single day that surpassed Salamis at sea and Plataea on land, Cimon’s exploit at the Eurymedon so humbled the Great King’s pride that he concluded that famous peace, under which he agreed always to stay a full horse’s day-ride away from the Greek sea-coast and never to sail a bronze-rammed warship west past the Cyanean and Chelidonian islands. Yet Callisthenes states that the barbarian made no formal treaty of these terms, acting instead in reality out of the fear produced by that defeat, and stayed so far aloof from Greece that Pericles later sailed with fifty ships beyond the Chelidonian islands without meeting a single royal fleet."
+                "content": "Winning two victories in a single day that surpassed Salamis at sea and Plataea on land, Cimon’s exploit at the Eurymedon so humbled the Great King’s pride that he concluded that famous peace, under which he agreed always to stay a full horse’s day-ride away from the Greek sea-coast and never to sail a bronze-rammed warship west past the Cyanean and Chelidonian islands. Yet Callisthenes states that the barbarian made no formal treaty of these terms, acting instead in reality out of the fear produced by that defeat, and stayed so far aloof from Greece that Pericles later sailed with fifty ships beyond the Chelidonian islands without meeting a single royal fleet.",
+                "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_3_ep3_sA.mp3",
+                "studio_voice_label": "Passage A"
               }
             ],
             "question": "Using details from Passage A and your own knowledge, explain how far defeats against the Greeks between 480 and 465 BC weakened Xerxes I’s rule over the Persian Empire. [15 marks]",

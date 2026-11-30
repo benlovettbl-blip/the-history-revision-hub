@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_6_sB": {
+      "hash": "0eeeded7f0bdb10c",
+      "bytes": 100364,
+      "voiceKey": "male_historian",
+      "badge": "Simeon of Durham on the Slaughte…",
+      "updatedAt": "2026-11-29T23:54:29.657Z"
+    },
+    "lesson_6_sD": {
+      "hash": "5a79c17cf0f586dc",
+      "bytes": 97004,
+      "voiceKey": "male_historian",
+      "badge": "Liber Eliensis on William’s Sieg…",
+      "updatedAt": "2026-11-29T23:54:30.018Z"
+    },
+    "lesson_7_sA": {
+      "hash": "d7343b57254f3b31",
+      "bytes": 133388,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis Condemning the H…",
+      "updatedAt": "2026-11-29T23:54:30.430Z"
+    },
+    "lesson_7_sB": {
+      "hash": "d05fe87f4e16f260",
+      "bytes": 96332,
+      "voiceKey": "male_historian",
+      "badge": "Abbot Aethelwig & Starving North…",
+      "updatedAt": "2026-11-29T23:54:30.784Z"
+    },
+    "lesson_7_sD": {
+      "hash": "3722044ef9431802",
+      "bytes": 105068,
+      "voiceKey": "male_historian",
+      "badge": "Anglo-Saxon Chronicle (E-Text) o…",
+      "updatedAt": "2026-11-29T23:54:31.154Z"
+    },
+    "lesson_8_sB": {
+      "hash": "4125a1df681d9230",
+      "bytes": 110828,
+      "voiceKey": "male_historian",
+      "badge": "Archbishop Lanfranc’s Letter to…",
+      "updatedAt": "2026-11-29T23:54:31.546Z"
+    },
+    "lesson_8_sC": {
+      "hash": "ed91294ae573034c",
+      "bytes": 91340,
+      "voiceKey": "male_historian",
+      "badge": "Archbishop Lanfranc’s Warning Le…",
+      "updatedAt": "2026-11-29T23:54:31.891Z"
+    },
+    "lesson_8_sD": {
+      "hash": "07845a7230af3014",
+      "bytes": 125324,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis on the Execution…",
+      "updatedAt": "2026-11-29T23:54:32.331Z"
+    },
+    "lesson_2_sE": {
+      "hash": "6802c7d5cd99acd6",
+      "bytes": 84620,
+      "voiceKey": "male_historian",
+      "badge": "William of Poitiers on Harold’s…",
+      "updatedAt": "2026-11-29T23:55:15.478Z"
+    },
+    "lesson_3_sC": {
+      "hash": "1ef343f40ce0cff9",
+      "bytes": 70316,
+      "voiceKey": "male_historian",
+      "badge": "Evaluating Later Saga Memory",
+      "updatedAt": "2026-11-29T23:55:15.839Z"
+    },
+    "lesson_3_sD": {
+      "hash": "2dc65eabd789b1ae",
+      "bytes": 77996,
+      "voiceKey": "male_historian",
+      "badge": "John of Worcester on the Marsh T…",
+      "updatedAt": "2026-11-29T23:55:16.260Z"
+    },
+    "lesson_4_sB": {
+      "hash": "d22c700d0f8c2c30",
+      "bytes": 106988,
+      "voiceKey": "male_historian",
+      "badge": "William of Poitiers on the Feign…",
+      "updatedAt": "2026-11-29T23:55:16.695Z"
+    },
+    "lesson_4_sC": {
+      "hash": "dc3bc2c74ca100b5",
+      "bytes": 122348,
+      "voiceKey": "male_historian",
+      "badge": "Anglo-Saxon Chronicle (D-Text) o…",
+      "updatedAt": "2026-11-29T23:55:17.098Z"
+    },
+    "lesson_4_sE": {
+      "hash": "cbf38d4383d6dee8",
+      "bytes": 98156,
+      "voiceKey": "male_historian",
+      "badge": "Gytha’s Grief",
+      "updatedAt": "2026-11-29T23:55:17.483Z"
+    },
+    "lesson_5_sA": {
+      "hash": "31669872e7c92894",
+      "bytes": 63788,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis on Why England L…",
+      "updatedAt": "2026-11-29T23:55:17.804Z"
+    },
+    "lesson_6_sA": {
+      "hash": "ae17b3ae8a238a6a",
+      "bytes": 103820,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis on Exeter’s Defi…",
+      "updatedAt": "2026-11-29T23:55:18.180Z"
+    },
+    "lesson_12_sC": {
+      "hash": "f6f7bce4a7b3260b",
+      "bytes": 170060,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis on the Quarrel B…",
+      "updatedAt": "2026-11-29T23:55:25.705Z"
+    },
+    "lesson_12_sE": {
+      "hash": "0b235a692fc9ee7a",
+      "bytes": 117932,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis on English Fyrd…",
+      "updatedAt": "2026-11-29T23:55:26.156Z"
+    },
+    "lesson_1_sB": {
+      "hash": "b415177cf597030b",
+      "bytes": 106892,
+      "voiceKey": "male_historian",
+      "badge": "Secular Law Code of King Cnut Up…",
+      "updatedAt": "2026-11-29T23:55:30.731Z"
+    },
+    "lesson_1_sD": {
+      "hash": "499e8c56b58f81ae",
+      "bytes": 98636,
+      "voiceKey": "male_historian",
+      "badge": "Voices from the Soil",
+      "updatedAt": "2026-11-29T23:55:31.103Z"
+    },
+    "lesson_2_sC": {
+      "hash": "0da9f620afedd33a",
+      "bytes": 84716,
+      "voiceKey": "male_historian",
+      "badge": "Vita Ædwardi Regis on Edward’s D…",
+      "updatedAt": "2026-11-29T23:55:31.462Z"
+    },
+    "lesson_2_sD": {
+      "hash": "63fc19564fe7f3f7",
+      "bytes": 90956,
+      "voiceKey": "male_historian",
+      "badge": "Anglo-Saxon Chronicle on the 106…",
+      "updatedAt": "2026-11-29T23:55:31.903Z"
+    },
+    "lesson_8_sE": {
+      "hash": "d63faa55a359c451",
+      "bytes": 95276,
+      "voiceKey": "male_historian",
+      "badge": "Female Agency Under Siege (1075)",
+      "updatedAt": "2026-11-29T23:55:32.851Z"
+    },
+    "lesson_9_sB": {
+      "hash": "128f99dac3a70cfd",
+      "bytes": 100748,
+      "voiceKey": "male_historian",
+      "badge": "Dialogus de Scaccario / Leges He…",
+      "updatedAt": "2026-11-29T23:55:33.255Z"
+    },
+    "lesson_9_sD": {
+      "hash": "037de4522ae1f3f1",
+      "bytes": 94508,
+      "voiceKey": "male_historian",
+      "badge": "Worcester Cathedral Cartulary on…",
+      "updatedAt": "2026-11-29T23:55:33.689Z"
+    },
+    "lesson_10_sE": {
+      "hash": "795bdf0e78de337a",
+      "bytes": 116588,
+      "voiceKey": "male_historian",
+      "badge": "King William’s Letter Refusing F…",
+      "updatedAt": "2026-11-29T23:55:34.172Z"
+    },
+    "lesson_11_sA": {
+      "hash": "1e0278abc40a3bb6",
+      "bytes": 107660,
+      "voiceKey": "male_historian",
+      "badge": "Anglo-Saxon Chronicle Poem on Wi…",
+      "updatedAt": "2026-11-29T23:55:34.610Z"
+    },
+    "lesson_11_sB": {
+      "hash": "0f361352c02afe8b",
+      "bytes": 158540,
+      "voiceKey": "male_historian",
+      "badge": "Anglo-Saxon Chronicle on the Glo…",
+      "updatedAt": "2026-11-29T23:55:35.325Z"
+    },
+    "lesson_11_sD": {
+      "hash": "ca204a23d6fd8503",
+      "bytes": 133292,
+      "voiceKey": "male_historian",
+      "badge": "Ely Inquest Questionnaire Preser…",
+      "updatedAt": "2026-11-29T23:55:35.915Z"
+    },
+    "lesson_12_sA": {
+      "hash": "8b806e4c89f716d5",
+      "bytes": 240236,
+      "voiceKey": "male_historian",
+      "badge": "Anglo-Saxon Chronicle (E-Text) O…",
+      "updatedAt": "2026-11-29T23:55:36.599Z"
+    },
+    "lesson_1_sE": {
+      "hash": "0eb0b0aa4bf46786",
+      "bytes": 111980,
+      "voiceKey": "female_historian",
+      "badge": "Priests’ Prayer Before Trial by…",
+      "updatedAt": "2026-11-30T00:06:31.826Z"
+    },
+    "lesson_3_sA": {
+      "hash": "359d86508384d069",
+      "bytes": 121004,
+      "voiceKey": "female_historian",
+      "badge": "Anglo-Saxon Chronicle (C-Text) o…",
+      "updatedAt": "2026-11-30T00:06:32.269Z"
+    },
+    "lesson_5_sC": {
+      "hash": "268fb0ee717b09b3",
+      "bytes": 103724,
+      "voiceKey": "female_historian",
+      "badge": "Anglo-Saxon Chronicle (D-Text) o…",
+      "updatedAt": "2026-11-30T00:06:32.664Z"
+    },
+    "lesson_5_sE": {
+      "hash": "445571d52e7a67af",
+      "bytes": 71948,
+      "voiceKey": "female_historian",
+      "badge": "Domesday Customs of the Marcher…",
+      "updatedAt": "2026-11-30T00:06:33.001Z"
+    },
+    "lesson_7_sC": {
+      "hash": "0ffce45c98a2b6f2",
+      "bytes": 80492,
+      "voiceKey": "female_historian",
+      "badge": "Yorkshire Domesday Entry for Pre…",
+      "updatedAt": "2026-11-30T00:06:37.122Z"
+    },
+    "lesson_7_sE": {
+      "hash": "2d04b46dcc430ace",
+      "bytes": 89324,
+      "voiceKey": "female_historian",
+      "badge": "Petition of English Monks & Peas…",
+      "updatedAt": "2026-11-30T00:06:37.488Z"
+    },
+    "lesson_8_sA": {
+      "hash": "3e2817a567770743",
+      "bytes": 85868,
+      "voiceKey": "female_historian",
+      "badge": "Anglo-Saxon Chronicle (E-Text) o…",
+      "updatedAt": "2026-11-30T00:06:37.848Z"
+    },
+    "lesson_9_sA": {
+      "hash": "c77666cca3f639a8",
+      "bytes": 91436,
+      "voiceKey": "female_historian",
+      "badge": "Royal Writ of William I Summonin…",
+      "updatedAt": "2026-11-30T00:06:38.225Z"
+    },
+    "lesson_9_sE": {
+      "hash": "6e47a9de95b918b3",
+      "bytes": 101708,
+      "voiceKey": "female_historian",
+      "badge": "Domesday Evidence of Falling Fre…",
+      "updatedAt": "2026-11-30T00:06:38.618Z"
+    },
+    "lesson_10_sC": {
+      "hash": "f700e37ac7dd2d8f",
+      "bytes": 118700,
+      "voiceKey": "female_historian",
+      "badge": "William I’s Royal Ordinance Crea…",
+      "updatedAt": "2026-11-30T00:06:39.011Z"
+    }
+  }
+}

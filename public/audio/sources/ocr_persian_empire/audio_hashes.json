@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_1_sA": {
+      "hash": "43eed02acd9ec11e",
+      "bytes": 201260,
+      "voiceKey": "male_historian",
+      "badge": "Nabonidus Chronicle II.1",
+      "updatedAt": "2026-11-29T23:58:12.354Z"
+    },
+    "lesson_1_1_sC": {
+      "hash": "d7cf481d97f3a581",
+      "bytes": 112748,
+      "voiceKey": "male_historian",
+      "badge": "Attic Red-Figure Amphora by Myso…",
+      "updatedAt": "2026-11-29T23:58:12.849Z"
+    },
+    "lesson_1_1_ep3_sA": {
+      "hash": "2ed811a834802af9",
+      "bytes": 215468,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-29T23:58:13.590Z"
+    },
+    "lesson_1_2_sA": {
+      "hash": "ec7a84d91a8649f5",
+      "bytes": 233612,
+      "voiceKey": "male_historian",
+      "badge": "Nabonidus Chronicle III.12",
+      "updatedAt": "2026-11-29T23:58:14.287Z"
+    },
+    "lesson_1_2_sB": {
+      "hash": "b60a85a298e1b026",
+      "bytes": 231404,
+      "voiceKey": "male_historian",
+      "badge": "The Cyrus Cylinder",
+      "updatedAt": "2026-11-29T23:58:14.982Z"
+    },
+    "lesson_1_2_sC": {
+      "hash": "6b3eee87f90835d2",
+      "bytes": 181676,
+      "voiceKey": "male_historian",
+      "badge": "Book of Ezra 1",
+      "updatedAt": "2026-11-29T23:58:15.634Z"
+    },
+    "lesson_1_2_ep3_sA": {
+      "hash": "702f134e65021145",
+      "bytes": 180524,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-29T23:58:16.365Z"
+    },
+    "lesson_1_3_sC": {
+      "hash": "51cde342223bcd24",
+      "bytes": 264620,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:58:17.177Z"
+    },
+    "lesson_2_1_sC": {
+      "hash": "9899b3bde10f01d4",
+      "bytes": 253676,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:58:32.431Z"
+    },
+    "lesson_2_2_sA": {
+      "hash": "de713df1d37e4863",
+      "bytes": 264716,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:58:33.196Z"
+    },
+    "lesson_2_2_sC": {
+      "hash": "f789b7686244cc81",
+      "bytes": 284876,
+      "voiceKey": "male_historian",
+      "badge": "Green Basalt shrine-holding Stat…",
+      "updatedAt": "2026-11-29T23:58:33.971Z"
+    },
+    "lesson_2_2_ep3_sA": {
+      "hash": "5b62537a5ef0ea21",
+      "bytes": 229868,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-29T23:58:34.579Z"
+    },
+    "lesson_2_3_sA": {
+      "hash": "6cf055d4879f59ca",
+      "bytes": 387884,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:58:35.607Z"
+    },
+    "lesson_2_3_sC": {
+      "hash": "51271882ec9ad6f4",
+      "bytes": 294380,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:58:36.321Z"
+    },
+    "lesson_2_3_ep3_sA": {
+      "hash": "2931762df24c1c62",
+      "bytes": 238028,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-29T23:58:37.014Z"
+    },
+    "lesson_3_1_sA": {
+      "hash": "f69ae6825b50ccdd",
+      "bytes": 365132,
+      "voiceKey": "male_historian",
+      "badge": "Bisitun Inscription §18",
+      "updatedAt": "2026-11-29T23:58:37.950Z"
+    },
+    "lesson_3_1_sC": {
+      "hash": "d7828a42840333e7",
+      "bytes": 272204,
+      "voiceKey": "male_historian",
+      "badge": "Gold Daric of Darius I & Herodot…",
+      "updatedAt": "2026-11-29T23:59:09.761Z"
+    },
+    "lesson_3_1_ep3_sA": {
+      "hash": "90f2bd8aeba7537e",
+      "bytes": 207116,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-29T23:59:10.298Z"
+    },
+    "lesson_3_2_sA": {
+      "hash": "a35512b0eb3a5a54",
+      "bytes": 317132,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:59:11.014Z"
+    },
+    "lesson_3_2_sC": {
+      "hash": "4c048303e37ebbd6",
+      "bytes": 278636,
+      "voiceKey": "male_historian",
+      "badge": "Attic Red-Figure Kylix of a Gree…",
+      "updatedAt": "2026-11-29T23:59:11.724Z"
+    },
+    "lesson_3_2_ep3_sA": {
+      "hash": "8792484105ec9335",
+      "bytes": 193292,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-29T23:59:12.236Z"
+    },
+    "lesson_3_3_sA": {
+      "hash": "aa606fe254cc873d",
+      "bytes": 313868,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:59:12.982Z"
+    },
+    "lesson_3_3_sC": {
+      "hash": "501bbc62fb64fc45",
+      "bytes": 424652,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:59:13.885Z"
+    },
+    "lesson_4_1_sA": {
+      "hash": "6fe84ff9ea6bbce3",
+      "bytes": 334988,
+      "voiceKey": "male_historian",
+      "badge": "Xerxes’ Harem Inscription (XPf)…",
+      "updatedAt": "2026-11-29T23:59:14.567Z"
+    },
+    "lesson_4_1_sC": {
+      "hash": "1958c372d202668e",
+      "bytes": 311276,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-30T00:00:28.091Z"
+    },
+    "lesson_4_1_ep3_sA": {
+      "hash": "d3cf363b566fb2c6",
+      "bytes": 180332,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:00:28.594Z"
+    },
+    "lesson_4_2_sA": {
+      "hash": "6dd7b96b8e696697",
+      "bytes": 335180,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-30T00:00:29.319Z"
+    },
+    "lesson_4_2_sC": {
+      "hash": "89c1ea743619cc8b",
+      "bytes": 325580,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-30T00:00:30.043Z"
+    },
+    "lesson_4_2_ep3_sA": {
+      "hash": "48c6c357e8fe1c99",
+      "bytes": 242924,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:00:30.638Z"
+    },
+    "lesson_4_3_sA": {
+      "hash": "935aae75e061ce2c",
+      "bytes": 288236,
+      "voiceKey": "male_historian",
+      "badge": "Athenian Lenormant Trireme Relie…",
+      "updatedAt": "2026-11-30T00:00:31.353Z"
+    },
+    "lesson_4_3_sC": {
+      "hash": "53ef8df93d749ce0",
+      "bytes": 294092,
+      "voiceKey": "male_historian",
+      "badge": "Plutarch",
+      "updatedAt": "2026-11-30T00:00:32.050Z"
+    },
+    "lesson_4_3_ep3_sA": {
+      "hash": "b228306e3a5ae008",
+      "bytes": 197612,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:00:32.586Z"
+    },
+    "lesson_1_3_sB": {
+      "hash": "cacc99619fda8d79",
+      "bytes": 233708,
+      "voiceKey": "female_historian",
+      "badge": "The Tomb of Cyrus at Pasargadae…",
+      "updatedAt": "2026-11-30T00:11:32.135Z"
+    },
+    "lesson_1_3_ep3_sA": {
+      "hash": "90a784ddebab1cf8",
+      "bytes": 186668,
+      "voiceKey": "female_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:11:32.634Z"
+    },
+    "lesson_2_1_sA": {
+      "hash": "f5c04c44c81bcd5d",
+      "bytes": 256748,
+      "voiceKey": "female_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-30T00:11:33.250Z"
+    },
+    "lesson_2_1_sB": {
+      "hash": "b32d882c8ec5e4cc",
+      "bytes": 207980,
+      "voiceKey": "female_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-30T00:11:33.795Z"
+    },
+    "lesson_2_2_sB": {
+      "hash": "cc81c7d11fee1867",
+      "bytes": 223916,
+      "voiceKey": "female_historian",
+      "badge": "Sacred Apis Bull & Cambyses’ Yea…",
+      "updatedAt": "2026-11-30T00:12:35.658Z"
+    },
+    "lesson_2_3_sB": {
+      "hash": "985435b29ff1ea43",
+      "bytes": 305996,
+      "voiceKey": "female_historian",
+      "badge": "Darius I’s Bisitun (Behistun) Ro…",
+      "updatedAt": "2026-11-30T00:12:36.375Z"
+    },
+    "lesson_3_1_sB": {
+      "hash": "0982f0941ed727c1",
+      "bytes": 326156,
+      "voiceKey": "female_historian",
+      "badge": "Persepolis Apadana Tribute Relie…",
+      "updatedAt": "2026-11-30T00:12:37.132Z"
+    },
+    "lesson_3_2_sB": {
+      "hash": "ff28703d97501f8d",
+      "bytes": 385100,
+      "voiceKey": "female_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-30T00:12:38.095Z"
+    },
+    "lesson_3_3_sB": {
+      "hash": "25055740bb1ade74",
+      "bytes": 325292,
+      "voiceKey": "female_historian",
+      "badge": "Greek Bronze Corinthian Helmet (…",
+      "updatedAt": "2026-11-30T00:12:38.942Z"
+    },
+    "lesson_4_1_sB": {
+      "hash": "1db035c1f672cd1b",
+      "bytes": 295532,
+      "voiceKey": "female_historian",
+      "badge": "Xerxes’ Daiva Inscription (XPh §…",
+      "updatedAt": "2026-11-30T00:12:39.674Z"
+    },
+    "lesson_4_2_sB": {
+      "hash": "d7e3d725c74b157b",
+      "bytes": 348332,
+      "voiceKey": "female_historian",
+      "badge": "Excavated Arrowheads & Spearhead…",
+      "updatedAt": "2026-11-30T00:12:40.480Z"
+    },
+    "lesson_4_3_sB": {
+      "hash": "a50270eb97c398f9",
+      "bytes": 269708,
+      "voiceKey": "female_historian",
+      "badge": "Persepolis Hall of a Hundred Col…",
+      "updatedAt": "2026-11-30T00:12:41.148Z"
+    }
+  }
+}

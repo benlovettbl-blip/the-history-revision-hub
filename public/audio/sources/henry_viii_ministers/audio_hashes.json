@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_3_sC": {
+      "hash": "71b13dafc204ae80",
+      "bytes": 84332,
+      "voiceKey": "male_historian",
+      "badge": "Venetian Ambassador Sebastian Gi…",
+      "updatedAt": "2026-11-29T23:55:18.643Z"
+    },
+    "lesson_3_sD": {
+      "hash": "3dfd6edf588ea7c8",
+      "bytes": 75404,
+      "voiceKey": "male_historian",
+      "badge": "Freezing English Foot-Soldiers R…",
+      "updatedAt": "2026-11-29T23:55:18.976Z"
+    },
+    "lesson_3_sE": {
+      "hash": "62520484c061f8d7",
+      "bytes": 64940,
+      "voiceKey": "male_historian",
+      "badge": "Cloth-Spinners’ Distress During…",
+      "updatedAt": "2026-11-29T23:55:19.303Z"
+    },
+    "lesson_4_sE": {
+      "hash": "0688534b82c7b08a",
+      "bytes": 108524,
+      "voiceKey": "male_historian",
+      "badge": "Dying Cardinal Wolsey’s Final Wo…",
+      "updatedAt": "2026-11-29T23:55:19.729Z"
+    },
+    "lesson_5_sA": {
+      "hash": "82993e80625cbe08",
+      "bytes": 135404,
+      "voiceKey": "male_historian",
+      "badge": "Preamble to Cromwell’s Act in Re…",
+      "updatedAt": "2026-11-29T23:55:20.181Z"
+    },
+    "lesson_5_sE": {
+      "hash": "b67d3651073a39ee",
+      "bytes": 93644,
+      "voiceKey": "male_historian",
+      "badge": "Imperial Ambassador Eustace Chap…",
+      "updatedAt": "2026-11-29T23:55:20.564Z"
+    },
+    "lesson_6_sD": {
+      "hash": "53f2860b48ef6e21",
+      "bytes": 104204,
+      "voiceKey": "male_historian",
+      "badge": "Lady Mary’s Forced Submission Le…",
+      "updatedAt": "2026-11-29T23:55:20.961Z"
+    },
+    "lesson_6_sE": {
+      "hash": "f64c53b39aac037f",
+      "bytes": 84140,
+      "voiceKey": "male_historian",
+      "badge": "Royal Physicians’ Bulletin on Qu…",
+      "updatedAt": "2026-11-29T23:55:21.293Z"
+    },
+    "lesson_1_sB": {
+      "hash": "4c8a3238fd2fbf29",
+      "bytes": 98828,
+      "voiceKey": "male_historian",
+      "badge": "Signed Wage Petition of Black Ro…",
+      "updatedAt": "2026-11-29T23:55:26.558Z"
+    },
+    "lesson_1_sD": {
+      "hash": "724df55b0cd3b781",
+      "bytes": 90668,
+      "voiceKey": "male_historian",
+      "badge": "Venetian Ambassador Piero Pasqua…",
+      "updatedAt": "2026-11-29T23:55:26.922Z"
+    },
+    "lesson_1_sE": {
+      "hash": "6fe2c2f6e9292fa6",
+      "bytes": 60716,
+      "voiceKey": "male_historian",
+      "badge": "Shire Quarter Sessions Complaint…",
+      "updatedAt": "2026-11-29T23:55:27.249Z"
+    },
+    "lesson_2_sB": {
+      "hash": "8cea3006cdc10873",
+      "bytes": 94508,
+      "voiceKey": "male_historian",
+      "badge": "Poet John Skelton’s Satire Why C…",
+      "updatedAt": "2026-11-29T23:55:27.618Z"
+    },
+    "lesson_2_sC": {
+      "hash": "43aaf73ba609ea6c",
+      "bytes": 107180,
+      "voiceKey": "male_historian",
+      "badge": "Voices of Lavenham Clothworkers…",
+      "updatedAt": "2026-11-29T23:55:28.006Z"
+    },
+    "lesson_2_sD": {
+      "hash": "d447a571a15dfd24",
+      "bytes": 87308,
+      "voiceKey": "male_historian",
+      "badge": "Village Widow’s Star Chamber Pet…",
+      "updatedAt": "2026-11-29T23:55:28.381Z"
+    },
+    "lesson_7_sA": {
+      "hash": "38d4dd7c874a575b",
+      "bytes": 113996,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Cromwell’s Private ‘Remem…",
+      "updatedAt": "2026-11-29T23:56:47.641Z"
+    },
+    "lesson_7_sC": {
+      "hash": "1a7adcd27d3da0fb",
+      "bytes": 115820,
+      "voiceKey": "male_historian",
+      "badge": "Opening Clauses of the Laws in W…",
+      "updatedAt": "2026-11-29T23:56:48.053Z"
+    },
+    "lesson_7_sD": {
+      "hash": "b8ab2d7f50a4a89b",
+      "bytes": 86540,
+      "voiceKey": "male_historian",
+      "badge": "Border Tenants Welcome Royal Cou…",
+      "updatedAt": "2026-11-29T23:56:48.419Z"
+    },
+    "lesson_7_sE": {
+      "hash": "07f6fba1fb88d9a0",
+      "bytes": 119372,
+      "voiceKey": "male_historian",
+      "badge": "Statute Establishing the Court o…",
+      "updatedAt": "2026-11-29T23:56:48.825Z"
+    },
+    "lesson_8_sB": {
+      "hash": "79a8a35ae712dd35",
+      "bytes": 85772,
+      "voiceKey": "male_historian",
+      "badge": "Imprisoned Thomas Cromwell’s Des…",
+      "updatedAt": "2026-11-29T23:56:49.208Z"
+    },
+    "lesson_8_sC": {
+      "hash": "3f2c8ac601e913ab",
+      "bytes": 112268,
+      "voiceKey": "male_historian",
+      "badge": "Anne of Cleves’s Letter to Her B…",
+      "updatedAt": "2026-11-29T23:56:49.605Z"
+    },
+    "lesson_8_sE": {
+      "hash": "e77c8fe33903f6db",
+      "bytes": 71372,
+      "voiceKey": "male_historian",
+      "badge": "French Ambassador Charles de Mar…",
+      "updatedAt": "2026-11-29T23:56:49.915Z"
+    },
+    "lesson_9_sB": {
+      "hash": "ff279c9672f9ea2f",
+      "bytes": 146156,
+      "voiceKey": "male_historian",
+      "badge": "Verbatim Text of the Act of Supr…",
+      "updatedAt": "2026-11-29T23:56:50.386Z"
+    },
+    "lesson_9_sD": {
+      "hash": "6304ea16898082f4",
+      "bytes": 183404,
+      "voiceKey": "male_historian",
+      "badge": "Verbatim Text of Cromwell’s Trea…",
+      "updatedAt": "2026-11-29T23:56:53.176Z"
+    },
+    "lesson_9_sE": {
+      "hash": "3342da38bb5113a3",
+      "bytes": 100268,
+      "voiceKey": "male_historian",
+      "badge": "Tavern Informer’s Deposition Aga…",
+      "updatedAt": "2026-11-29T23:56:53.572Z"
+    },
+    "lesson_10_sA": {
+      "hash": "5abb305ed938c50b",
+      "bytes": 113228,
+      "voiceKey": "male_historian",
+      "badge": "Prophecy of Elizabeth Barton (1534)",
+      "updatedAt": "2026-11-29T23:56:53.976Z"
+    },
+    "lesson_10_sC": {
+      "hash": "3dcb3dca20387bf1",
+      "bytes": 115628,
+      "voiceKey": "male_historian",
+      "badge": "Sir Thomas More’s Final Charcoal…",
+      "updatedAt": "2026-11-29T23:56:54.360Z"
+    },
+    "lesson_10_sE": {
+      "hash": "e1b73e9292dc9401",
+      "bytes": 134060,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Cromwell’s Second Royal I…",
+      "updatedAt": "2026-11-29T23:56:54.814Z"
+    },
+    "lesson_11_sA": {
+      "hash": "b1d830cbebec9f05",
+      "bytes": 88076,
+      "voiceKey": "male_historian",
+      "badge": "Royal Visitor Dr Richard Layton’…",
+      "updatedAt": "2026-11-29T23:56:55.161Z"
+    },
+    "lesson_11_sE": {
+      "hash": "4282df5a224bf3e3",
+      "bytes": 101516,
+      "voiceKey": "male_historian",
+      "badge": "Mayor and Citizens of London Pet…",
+      "updatedAt": "2026-11-29T23:56:55.533Z"
+    },
+    "lesson_12_sB": {
+      "hash": "0e56bdaaa0651263",
+      "bytes": 139052,
+      "voiceKey": "male_historian",
+      "badge": "The Pilgrims’ Oath Drafted by Ro…",
+      "updatedAt": "2026-11-29T23:56:55.969Z"
+    },
+    "lesson_12_sC": {
+      "hash": "72b01bd3a73308e0",
+      "bytes": 201356,
+      "voiceKey": "male_historian",
+      "badge": "Extracts from the Twenty-Four Po…",
+      "updatedAt": "2026-11-29T23:57:00.973Z"
+    },
+    "lesson_12_sD": {
+      "hash": "2412c364089e9487",
+      "bytes": 110828,
+      "voiceKey": "male_historian",
+      "badge": "King Henry VIII’s Furious Printe…",
+      "updatedAt": "2026-11-29T23:57:01.351Z"
+    },
+    "lesson_12_sE": {
+      "hash": "fe5ffe04a97e6dfe",
+      "bytes": 117068,
+      "voiceKey": "male_historian",
+      "badge": "Northern Women Lead Nighttime Re…",
+      "updatedAt": "2026-11-29T23:57:01.747Z"
+    },
+    "lesson_5_sD": {
+      "hash": "849c2489c9aecc51",
+      "bytes": 94604,
+      "voiceKey": "female_historian",
+      "badge": "Londoners’ Frosty Silence at Que…",
+      "updatedAt": "2026-11-30T00:06:21.665Z"
+    },
+    "lesson_6_sA": {
+      "hash": "b2bea1b0094e188f",
+      "bytes": 94220,
+      "voiceKey": "female_historian",
+      "badge": "Tower Constable Sir William King…",
+      "updatedAt": "2026-11-30T00:06:22.108Z"
+    },
+    "lesson_6_sC": {
+      "hash": "3180fed7b116b1b2",
+      "bytes": 93068,
+      "voiceKey": "female_historian",
+      "badge": "Queen Jane Seymour’s Official Le…",
+      "updatedAt": "2026-11-30T00:06:22.594Z"
+    },
+    "lesson_11_sB": {
+      "hash": "f2d4adca9e853379",
+      "bytes": 98828,
+      "voiceKey": "female_historian",
+      "badge": "County Gentry Commissioners Plea…",
+      "updatedAt": "2026-11-30T00:06:23.013Z"
+    },
+    "lesson_11_sD": {
+      "hash": "2550ca68c1f2c96f",
+      "bytes": 115052,
+      "voiceKey": "female_historian",
+      "badge": "Eyewitness Account of the Stripp…",
+      "updatedAt": "2026-11-30T00:06:23.473Z"
+    },
+    "lesson_4_sA": {
+      "hash": "1805b98d29134081",
+      "bytes": 121292,
+      "voiceKey": "female_historian",
+      "badge": "Queen Catherine of Aragon’s Spee…",
+      "updatedAt": "2026-11-30T00:06:39.435Z"
+    },
+    "lesson_4_sC": {
+      "hash": "84d9215c0223c85d",
+      "bytes": 80684,
+      "voiceKey": "female_historian",
+      "badge": "Ordinary London Women Cheer Quee…",
+      "updatedAt": "2026-11-30T00:06:39.819Z"
+    }
+  }
+}

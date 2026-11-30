@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_sB": {
+      "hash": "808c4b466f2a2410",
+      "bytes": 40844,
+      "voiceKey": "male_historian",
+      "badge": "The Anglo-Saxon Chronicle Record…",
+      "updatedAt": "2026-11-29T23:51:15.612Z"
+    },
+    "lesson_1_sC": {
+      "hash": "a37393def2e43cbd",
+      "bytes": 67820,
+      "voiceKey": "male_historian",
+      "badge": "Conquered English Voices in the…",
+      "updatedAt": "2026-11-29T23:51:15.951Z"
+    },
+    "lesson_1_sE": {
+      "hash": "da84b8f85fee51f4",
+      "bytes": 74828,
+      "voiceKey": "male_historian",
+      "badge": "King William I’s Charter to the…",
+      "updatedAt": "2026-11-29T23:51:16.324Z"
+    },
+    "lesson_2_sA": {
+      "hash": "9e258525315844b0",
+      "bytes": 122636,
+      "voiceKey": "male_historian",
+      "badge": "King Edward III’s Letter of Prot…",
+      "updatedAt": "2026-11-29T23:53:12.995Z"
+    },
+    "lesson_2_sC": {
+      "hash": "c8b7d3f5e3192d43",
+      "bytes": 108332,
+      "voiceKey": "male_historian",
+      "badge": "Royal Grant Rewarding Licoricia…",
+      "updatedAt": "2026-11-29T23:53:13.400Z"
+    },
+    "lesson_2_sE": {
+      "hash": "faaef939f177e1e0",
+      "bytes": 103916,
+      "voiceKey": "male_historian",
+      "badge": "King Edward I’s Carta Mercatoria…",
+      "updatedAt": "2026-11-29T23:53:13.815Z"
+    },
+    "lesson_3_sB": {
+      "hash": "69262ca3621d25bd",
+      "bytes": 75404,
+      "voiceKey": "male_historian",
+      "badge": "Chronicler Thomas Walsingham on…",
+      "updatedAt": "2026-11-29T23:53:14.151Z"
+    },
+    "lesson_3_sD": {
+      "hash": "ec78b07780650a02",
+      "bytes": 92108,
+      "voiceKey": "male_historian",
+      "badge": "Petition of Widow Katherine Duch…",
+      "updatedAt": "2026-11-29T23:53:14.501Z"
+    },
+    "lesson_3_sE": {
+      "hash": "7f8b307b33573a05",
+      "bytes": 104876,
+      "voiceKey": "male_historian",
+      "badge": "King Edward I’s Writ to Sheriffs…",
+      "updatedAt": "2026-11-29T23:53:14.877Z"
+    },
+    "lesson_4_sB": {
+      "hash": "6c3492be4efde2e0",
+      "bytes": 93260,
+      "voiceKey": "male_historian",
+      "badge": "Byrhtferth of Ramsey Describes T…",
+      "updatedAt": "2026-11-29T23:53:15.237Z"
+    },
+    "lesson_4_sC": {
+      "hash": "5f95d17518761daf",
+      "bytes": 106604,
+      "voiceKey": "male_historian",
+      "badge": "Simeon of Durham on the 866 Viki…",
+      "updatedAt": "2026-11-29T23:53:15.619Z"
+    },
+    "lesson_9_sB": {
+      "hash": "5727a2c7f61ffafa",
+      "bytes": 106604,
+      "voiceKey": "male_historian",
+      "badge": "Olaudah Equiano Recalls Reaching…",
+      "updatedAt": "2026-11-29T23:53:16.425Z"
+    },
+    "lesson_9_sD": {
+      "hash": "53d5007101a054d4",
+      "bytes": 106796,
+      "voiceKey": "male_historian",
+      "badge": "Lord Chief Justice Mansfield’s R…",
+      "updatedAt": "2026-11-29T23:53:17.183Z"
+    },
+    "lesson_10_sD": {
+      "hash": "42fa606c0c0653bb",
+      "bytes": 101804,
+      "voiceKey": "male_historian",
+      "badge": "Friedrich Engels Describes ‘Litt…",
+      "updatedAt": "2026-11-29T23:53:17.929Z"
+    },
+    "lesson_11_sB": {
+      "hash": "cda5f2db8023550d",
+      "bytes": 104780,
+      "voiceKey": "male_historian",
+      "badge": "Dr William Henry Duncan Reports…",
+      "updatedAt": "2026-11-29T23:53:18.354Z"
+    },
+    "lesson_11_sC": {
+      "hash": "75a9a0467ca45ee2",
+      "bytes": 79916,
+      "voiceKey": "male_historian",
+      "badge": "Liverpool Stipendiary Magistrate…",
+      "updatedAt": "2026-11-29T23:53:18.735Z"
+    },
+    "lesson_13_sB": {
+      "hash": "68a72e0fb08c70db",
+      "bytes": 103340,
+      "voiceKey": "male_historian",
+      "badge": "Definition of an ‘Undesirable Im…",
+      "updatedAt": "2026-11-29T23:53:19.156Z"
+    },
+    "lesson_13_sD": {
+      "hash": "122fc94119cfb4c2",
+      "bytes": 105836,
+      "voiceKey": "male_historian",
+      "badge": "Polish RAF Veteran Recalls Settl…",
+      "updatedAt": "2026-11-29T23:53:19.641Z"
+    },
+    "lesson_17_sB": {
+      "hash": "095ca50dd7f84412",
+      "bytes": 105452,
+      "voiceKey": "male_historian",
+      "badge": "Social Researcher Pearl Jephcott…",
+      "updatedAt": "2026-11-29T23:53:20.155Z"
+    },
+    "lesson_5_sB": {
+      "hash": "809414ef97d0f4d3",
+      "bytes": 114188,
+      "voiceKey": "male_historian",
+      "badge": "Baptismal Entry for Mary Fillis…",
+      "updatedAt": "2026-11-29T23:53:25.145Z"
+    },
+    "lesson_5_sD": {
+      "hash": "5b38c48ac0b98c13",
+      "bytes": 90188,
+      "voiceKey": "male_historian",
+      "badge": "Rabbi Menasseh ben Israel’s Humb…",
+      "updatedAt": "2026-11-29T23:53:25.497Z"
+    },
+    "lesson_5_sE": {
+      "hash": "b11a8ef85b98b3f3",
+      "bytes": 116300,
+      "voiceKey": "male_historian",
+      "badge": "Preamble to Henry VIII’s Egyptia…",
+      "updatedAt": "2026-11-29T23:53:25.921Z"
+    },
+    "lesson_6_sB": {
+      "hash": "3082b85794e7b588",
+      "bytes": 121100,
+      "voiceKey": "male_historian",
+      "badge": "Edward Hall’s Chronicle on Londo…",
+      "updatedAt": "2026-11-29T23:53:26.332Z"
+    },
+    "lesson_6_sC": {
+      "hash": "047cb49e7af825dc",
+      "bytes": 157772,
+      "voiceKey": "male_historian",
+      "badge": "Protest Ballad of the ‘Powte’s C…",
+      "updatedAt": "2026-11-29T23:53:26.740Z"
+    },
+    "lesson_6_sE": {
+      "hash": "11d9a119c44c8ae3",
+      "bytes": 128108,
+      "voiceKey": "male_historian",
+      "badge": "Samuel Pepys Visits the Synagogu…",
+      "updatedAt": "2026-11-29T23:53:27.175Z"
+    },
+    "lesson_7_sD": {
+      "hash": "bf9e60eef9affe98",
+      "bytes": 102092,
+      "voiceKey": "male_historian",
+      "badge": "Letter from Flemish Refugee Jan…",
+      "updatedAt": "2026-11-29T23:53:27.651Z"
+    },
+    "lesson_8_sB": {
+      "hash": "9a5d2b54a079e30e",
+      "bytes": 113228,
+      "voiceKey": "male_historian",
+      "badge": "Diarist John Evelyn Responds to…",
+      "updatedAt": "2026-11-29T23:53:28.057Z"
+    },
+    "lesson_17_sD": {
+      "hash": "1a5b74f019e10d1e",
+      "bytes": 95084,
+      "voiceKey": "male_historian",
+      "badge": "Trinidadian Tenant Recalls Renti…",
+      "updatedAt": "2026-11-29T23:53:28.651Z"
+    },
+    "lesson_19_sD": {
+      "hash": "3d682aaf141240e6",
+      "bytes": 109292,
+      "voiceKey": "male_historian",
+      "badge": "Local Newspaper Report on Kelso…",
+      "updatedAt": "2026-11-29T23:53:29.078Z"
+    },
+    "lesson_20_sD": {
+      "hash": "d29f75cfc8c41d67",
+      "bytes": 98348,
+      "voiceKey": "male_historian",
+      "badge": "Confidential Home Office / Metro…",
+      "updatedAt": "2026-11-29T23:53:29.558Z"
+    },
+    "lesson_20_ep2_sA": {
+      "hash": "76e44e4e8c287d66",
+      "bytes": 85196,
+      "voiceKey": "male_historian",
+      "badge": "Evidentiary street photograph fr…",
+      "updatedAt": "2026-11-29T23:53:29.964Z"
+    },
+    "lesson_14_sB": {
+      "hash": "e6722ec5648e3f8e",
+      "bytes": 92300,
+      "voiceKey": "female_historian",
+      "badge": "Barbadian Nurse Recalls Arriving…",
+      "updatedAt": "2026-11-30T00:04:11.726Z"
+    },
+    "lesson_14_sC": {
+      "hash": "6112a8de0481dc0c",
+      "bytes": 137420,
+      "voiceKey": "female_historian",
+      "badge": "Scope & Exemptions of the First…",
+      "updatedAt": "2026-11-30T00:04:12.185Z"
+    },
+    "lesson_14_sE": {
+      "hash": "1965e8044afce83f",
+      "bytes": 77228,
+      "voiceKey": "female_historian",
+      "badge": "Jayaben Desai’s Famous Rebuke to…",
+      "updatedAt": "2026-11-30T00:04:12.541Z"
+    },
+    "lesson_15_sA": {
+      "hash": "035411a1a6cb3572",
+      "bytes": 88076,
+      "voiceKey": "female_historian",
+      "badge": "Bristol Omnibus General Manager…",
+      "updatedAt": "2026-11-30T00:04:12.921Z"
+    },
+    "lesson_15_sC": {
+      "hash": "b147cfe74deb4ae1",
+      "bytes": 46892,
+      "voiceKey": "female_historian",
+      "badge": "Bristol South East MP Tony Benn…",
+      "updatedAt": "2026-11-30T00:04:13.258Z"
+    },
+    "lesson_15_sE": {
+      "hash": "ef70c05e300a8617",
+      "bytes": 82796,
+      "voiceKey": "female_historian",
+      "badge": "Guy Bailey Recalls the Moment Hi…",
+      "updatedAt": "2026-11-30T00:04:13.673Z"
+    },
+    "lesson_16_sA": {
+      "hash": "a672785ab639c259",
+      "bytes": 130604,
+      "voiceKey": "female_historian",
+      "badge": "Leicester City Council’s Warning…",
+      "updatedAt": "2026-11-30T00:04:14.213Z"
+    },
+    "lesson_16_sC": {
+      "hash": "2d8a8f9aa6e79946",
+      "bytes": 111788,
+      "voiceKey": "female_historian",
+      "badge": "Bulletin of the Imperial Typewri…",
+      "updatedAt": "2026-11-30T00:04:14.833Z"
+    },
+    "lesson_8_sE": {
+      "hash": "c621e7765dd00e26",
+      "bytes": 106028,
+      "voiceKey": "female_historian",
+      "badge": "Daniel Defoe Praises Migrant Con…",
+      "updatedAt": "2026-11-30T00:04:15.787Z"
+    },
+    "lesson_9_sE": {
+      "hash": "c5255d37930337e6",
+      "bytes": 100364,
+      "voiceKey": "female_historian",
+      "badge": "Newspaper Report on Destitute Ir…",
+      "updatedAt": "2026-11-30T00:04:16.181Z"
+    },
+    "lesson_10_sA": {
+      "hash": "8ca1af0d4544b4de",
+      "bytes": 93932,
+      "voiceKey": "female_historian",
+      "badge": "Mary Seacole Recalls War Office…",
+      "updatedAt": "2026-11-30T00:04:16.625Z"
+    },
+    "lesson_10_sC": {
+      "hash": "0236ca8cb8c87344",
+      "bytes": 103436,
+      "voiceKey": "female_historian",
+      "badge": "William Cuffay’s Speech Before S…",
+      "updatedAt": "2026-11-30T00:04:17.046Z"
+    },
+    "lesson_11_sE": {
+      "hash": "ca32b6b26723a0e7",
+      "bytes": 96908,
+      "voiceKey": "female_historian",
+      "badge": "Evidence to a Parliamentary Sele…",
+      "updatedAt": "2026-11-30T00:04:17.439Z"
+    },
+    "lesson_12_sA": {
+      "hash": "f84ac24bf4e1263e",
+      "bytes": 127244,
+      "voiceKey": "female_historian",
+      "badge": "Social Investigator Beatrice Pot…",
+      "updatedAt": "2026-11-30T00:04:17.980Z"
+    },
+    "lesson_12_sC": {
+      "hash": "ac2468b4c6b42e8f",
+      "bytes": 104300,
+      "voiceKey": "female_historian",
+      "badge": "Inspectors’ Report on the Jews’…",
+      "updatedAt": "2026-11-30T00:04:18.430Z"
+    },
+    "lesson_12_sE": {
+      "hash": "837d55bdae34527b",
+      "bytes": 90956,
+      "voiceKey": "female_historian",
+      "badge": "British Brothers’ League Rally S…",
+      "updatedAt": "2026-11-30T00:04:18.819Z"
+    },
+    "lesson_16_sE": {
+      "hash": "3e7051c590b75588",
+      "bytes": 119084,
+      "voiceKey": "female_historian",
+      "badge": "Ugandan Asian Entrepreneur Recal…",
+      "updatedAt": "2026-11-30T00:04:22.506Z"
+    },
+    "lesson_17_sE": {
+      "hash": "bf4e74e3c34374d1",
+      "bytes": 118412,
+      "voiceKey": "female_historian",
+      "badge": "Reverend Bruce Kenrick’s Foundin…",
+      "updatedAt": "2026-11-30T00:04:22.986Z"
+    },
+    "lesson_17_ep2_sB": {
+      "hash": "7b9ef275e65bebe3",
+      "bytes": 110060,
+      "voiceKey": "female_historian",
+      "badge": "From an oral history interview w…",
+      "updatedAt": "2026-11-30T00:04:23.441Z"
+    },
+    "lesson_18_sA": {
+      "hash": "230c0b54e4178f74",
+      "bytes": 113612,
+      "voiceKey": "female_historian",
+      "badge": "Jamaican London Transport Conduc…",
+      "updatedAt": "2026-11-30T00:04:23.939Z"
+    },
+    "lesson_18_sC": {
+      "hash": "943fd35ca4acfb15",
+      "bytes": 107756,
+      "voiceKey": "female_historian",
+      "badge": "Notting Hill Police Officer’s Re…",
+      "updatedAt": "2026-11-30T00:04:24.398Z"
+    },
+    "lesson_18_sE": {
+      "hash": "ba6a0d58a5918acf",
+      "bytes": 99500,
+      "voiceKey": "female_historian",
+      "badge": "Musician Russ Henderson Recalls…",
+      "updatedAt": "2026-11-30T00:04:24.904Z"
+    },
+    "lesson_18_ep2_sB": {
+      "hash": "6ef046720577de4e",
+      "bytes": 100172,
+      "voiceKey": "female_historian",
+      "badge": "From an oral history interview w…",
+      "updatedAt": "2026-11-30T00:04:25.305Z"
+    },
+    "lesson_19_sA": {
+      "hash": "61d626bda0f2041f",
+      "bytes": 145580,
+      "voiceKey": "female_historian",
+      "badge": "Mr Justice Cyril Salmon’s Senten…",
+      "updatedAt": "2026-11-30T00:04:25.780Z"
+    },
+    "lesson_4_sE": {
+      "hash": "774d32cdab8b07f8",
+      "bytes": 100364,
+      "voiceKey": "female_historian",
+      "badge": "Coppergate Coin-Die & Moneyers’…",
+      "updatedAt": "2026-11-30T00:04:28.025Z"
+    },
+    "lesson_7_sA": {
+      "hash": "b1d8105bfeb5b231",
+      "bytes": 147980,
+      "voiceKey": "female_historian",
+      "badge": "Queen Elizabeth I’s Letters Pate…",
+      "updatedAt": "2026-11-30T00:04:28.485Z"
+    },
+    "lesson_7_sC": {
+      "hash": "a5ae9009614f09c0",
+      "bytes": 127916,
+      "voiceKey": "female_historian",
+      "badge": "Canterbury’s 1575 Articles Grant…",
+      "updatedAt": "2026-11-30T00:04:28.894Z"
+    },
+    "lesson_8_sC": {
+      "hash": "e4bce47e05e963b9",
+      "bytes": 97100,
+      "voiceKey": "female_historian",
+      "badge": "Memoir of Huguenot Refugee Jacqu…",
+      "updatedAt": "2026-11-30T00:04:29.272Z"
+    },
+    "lesson_19_sC": {
+      "hash": "dc6b217c4d360381",
+      "bytes": 146924,
+      "voiceKey": "female_historian",
+      "badge": "Internal Police Report vs West I…",
+      "updatedAt": "2026-11-30T00:05:00.503Z"
+    },
+    "lesson_19_ep2_sA": {
+      "hash": "367c47d2580655aa",
+      "bytes": 130796,
+      "voiceKey": "female_historian",
+      "badge": "From an editorial in the West In…",
+      "updatedAt": "2026-11-30T00:05:01.102Z"
+    },
+    "lesson_19_ep2_sB": {
+      "hash": "de594200ccbdf0ea",
+      "bytes": 111596,
+      "voiceKey": "female_historian",
+      "badge": "From a report in the local newsp…",
+      "updatedAt": "2026-11-30T00:05:01.567Z"
+    },
+    "lesson_20_sC": {
+      "hash": "46dbbae14a3baf18",
+      "bytes": 115820,
+      "voiceKey": "female_historian",
+      "badge": "Claudia Jones Explains Why She O…",
+      "updatedAt": "2026-11-30T00:05:01.983Z"
+    },
+    "lesson_20_sE": {
+      "hash": "5d46f1273059a5d6",
+      "bytes": 122636,
+      "voiceKey": "female_historian",
+      "badge": "Comparing 1961 Census Data With…",
+      "updatedAt": "2026-11-30T00:05:02.460Z"
+    },
+    "lesson_20_ep2_sB": {
+      "hash": "ad09a1d1ae1cbae8",
+      "bytes": 137420,
+      "voiceKey": "female_historian",
+      "badge": "From a confidential Home Office…",
+      "updatedAt": "2026-11-30T00:05:02.954Z"
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_6_sD": {
+      "hash": "0cd6db70305404e8",
+      "bytes": 66380,
+      "voiceKey": "male_historian",
+      "badge": "A Communist Worker’s Leaflet Att…",
+      "updatedAt": "2026-11-29T23:56:43.014Z"
+    },
+    "lesson_8_sB": {
+      "hash": "7163c7286a4dac54",
+      "bytes": 90764,
+      "voiceKey": "male_historian",
+      "badge": "SPD Leader Otto Wels Defies the…",
+      "updatedAt": "2026-11-29T23:56:43.371Z"
+    },
+    "lesson_8_sD": {
+      "hash": "e74e3e770d3571c4",
+      "bytes": 74924,
+      "voiceKey": "male_historian",
+      "badge": "Hitler Justifies the Night of th…",
+      "updatedAt": "2026-11-29T23:56:43.668Z"
+    },
+    "lesson_9_sA": {
+      "hash": "024c58f7b05155ba",
+      "bytes": 90860,
+      "voiceKey": "male_historian",
+      "badge": "Hermann Göring’s \"Guns Before Bu…",
+      "updatedAt": "2026-11-29T23:56:44.012Z"
+    },
+    "lesson_10_sB": {
+      "hash": "d8117d55678c1fdf",
+      "bytes": 111212,
+      "voiceKey": "male_historian",
+      "badge": "A Nazi School Maths Problem (c. 1936)",
+      "updatedAt": "2026-11-29T23:56:44.424Z"
+    },
+    "lesson_11_sD": {
+      "hash": "d5e8b5e95fad3231",
+      "bytes": 96044,
+      "voiceKey": "male_historian",
+      "badge": "Victor Klemperer’s Dresden Diary…",
+      "updatedAt": "2026-11-29T23:56:44.899Z"
+    },
+    "lesson_2_sD": {
+      "hash": "ece991df6660e008",
+      "bytes": 65996,
+      "voiceKey": "male_historian",
+      "badge": "Marie Juchacz’s Historic Speech…",
+      "updatedAt": "2026-11-29T23:57:02.056Z"
+    },
+    "lesson_3_sB": {
+      "hash": "4371a3f428bbb01c",
+      "bytes": 74156,
+      "voiceKey": "male_historian",
+      "badge": "Article 48 of the Weimar Constit…",
+      "updatedAt": "2026-11-29T23:57:02.387Z"
+    },
+    "lesson_3_sE": {
+      "hash": "43b91024c660b7c0",
+      "bytes": 68012,
+      "voiceKey": "male_historian",
+      "badge": "Hitler Addresses the Munich Trea…",
+      "updatedAt": "2026-11-29T23:57:02.764Z"
+    },
+    "lesson_4_sA": {
+      "hash": "6ec28cad038ebbd5",
+      "bytes": 58124,
+      "voiceKey": "male_historian",
+      "badge": "Gustav Stresemann Warns of \"Danc…",
+      "updatedAt": "2026-11-29T23:57:03.066Z"
+    },
+    "lesson_6_sB": {
+      "hash": "e5ffbf2f09d39de2",
+      "bytes": 82508,
+      "voiceKey": "male_historian",
+      "badge": "A North German Farmer Explains H…",
+      "updatedAt": "2026-11-29T23:57:03.424Z"
+    },
+    "lesson_7_sE": {
+      "hash": "6ac33e8077a88ce1",
+      "bytes": 96908,
+      "voiceKey": "female_historian",
+      "badge": "Industrialists’ Petition Urging…",
+      "updatedAt": "2026-11-30T00:06:13.284Z"
+    },
+    "lesson_8_sE": {
+      "hash": "c95a485d8a9ccef0",
+      "bytes": 93548,
+      "voiceKey": "female_historian",
+      "badge": "The German Armed Forces Personal…",
+      "updatedAt": "2026-11-30T00:06:13.695Z"
+    },
+    "lesson_9_sC": {
+      "hash": "705c97265fd2531e",
+      "bytes": 87308,
+      "voiceKey": "female_historian",
+      "badge": "Sopade Exiled SPD Report on Fact…",
+      "updatedAt": "2026-11-30T00:06:14.108Z"
+    },
+    "lesson_9_sE": {
+      "hash": "fd9eb9ab47fd8763",
+      "bytes": 84044,
+      "voiceKey": "female_historian",
+      "badge": "A Hamburg Survivor Recalls the J…",
+      "updatedAt": "2026-11-30T00:06:14.551Z"
+    },
+    "lesson_10_sD": {
+      "hash": "474272650e4f79c5",
+      "bytes": 83276,
+      "voiceKey": "female_historian",
+      "badge": "A Former BDM Girl Recalls Her Mi…",
+      "updatedAt": "2026-11-30T00:06:14.967Z"
+    },
+    "lesson_12_sE": {
+      "hash": "eb3ac8c35a452ad4",
+      "bytes": 90188,
+      "voiceKey": "female_historian",
+      "badge": "Colonel Claus von Stauffenberg’s…",
+      "updatedAt": "2026-11-30T00:06:15.379Z"
+    },
+    "lesson_1_sA": {
+      "hash": "18dbc7c1ebfbfada",
+      "bytes": 66764,
+      "voiceKey": "female_historian",
+      "badge": "Kaiser Wilhelm II on His \"Place…",
+      "updatedAt": "2026-11-30T00:06:23.843Z"
+    },
+    "lesson_1_sC": {
+      "hash": "14480c3f39a6e91c",
+      "bytes": 74540,
+      "voiceKey": "female_historian",
+      "badge": "August Bebel Addresses the Reich…",
+      "updatedAt": "2026-11-30T00:06:24.275Z"
+    },
+    "lesson_1_sE": {
+      "hash": "c59ebee765d743fe",
+      "bytes": 71660,
+      "voiceKey": "female_historian",
+      "badge": "A Berliner Recalls the 1913 Zabe…",
+      "updatedAt": "2026-11-30T00:06:24.727Z"
+    },
+    "lesson_2_sB": {
+      "hash": "f0791a915d0674ca",
+      "bytes": 66860,
+      "voiceKey": "female_historian",
+      "badge": "A Berlin Mother’s Diary During t…",
+      "updatedAt": "2026-11-30T00:06:26.188Z"
+    },
+    "lesson_4_sC": {
+      "hash": "6dc3feb119637dae",
+      "bytes": 79340,
+      "voiceKey": "female_historian",
+      "badge": "A Conservative Critic Attacks Be…",
+      "updatedAt": "2026-11-30T00:06:26.516Z"
+    },
+    "lesson_5_sA": {
+      "hash": "8a982e3d5404fd28",
+      "bytes": 79244,
+      "voiceKey": "female_historian",
+      "badge": "A British Journalist Describes B…",
+      "updatedAt": "2026-11-30T00:06:26.969Z"
+    },
+    "lesson_5_sC": {
+      "hash": "25d93704870b0a6c",
+      "bytes": 120428,
+      "voiceKey": "female_historian",
+      "badge": "Reichstag Laws vs Article 48 Pre…",
+      "updatedAt": "2026-11-30T00:06:27.469Z"
+    },
+    "lesson_5_sE": {
+      "hash": "b7161f347e193753",
+      "bytes": 83468,
+      "voiceKey": "female_historian",
+      "badge": "An Unemployed Ruhr Miner Critici…",
+      "updatedAt": "2026-11-30T00:06:27.808Z"
+    },
+    "lesson_6_sE": {
+      "hash": "bd936d65f586ba90",
+      "bytes": 81548,
+      "voiceKey": "female_historian",
+      "badge": "A Berlin Shopkeeper Recalls Seei…",
+      "updatedAt": "2026-11-30T00:06:28.231Z"
+    },
+    "lesson_7_sA": {
+      "hash": "4b442686057b5fe2",
+      "bytes": 167756,
+      "voiceKey": "female_historian",
+      "badge": "Reichstag Election Results",
+      "updatedAt": "2026-11-30T00:06:28.802Z"
+    },
+    "lesson_7_sC": {
+      "hash": "27aa9b8e9e835109",
+      "bytes": 47084,
+      "voiceKey": "female_historian",
+      "badge": "Franz von Papen’s Infamous Boast…",
+      "updatedAt": "2026-11-30T00:06:29.120Z"
+    }
+  }
+}

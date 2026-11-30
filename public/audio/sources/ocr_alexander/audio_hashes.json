@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_2_2_ep2_sA": {
+      "hash": "6ee597fbc67a9b37",
+      "bytes": 154508,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-29T23:59:40.524Z"
+    },
+    "lesson_2_3_sB": {
+      "hash": "9620c9ff0160b576",
+      "bytes": 218060,
+      "voiceKey": "male_historian",
+      "badge": "Set Source B",
+      "updatedAt": "2026-11-29T23:59:41.114Z"
+    },
+    "lesson_2_3_ep2_sB": {
+      "hash": "6445d527863cb9b8",
+      "bytes": 163340,
+      "voiceKey": "male_historian",
+      "badge": "Babylonian Astronomical Diary Ta…",
+      "updatedAt": "2026-11-29T23:59:41.580Z"
+    },
+    "lesson_3_1_sB": {
+      "hash": "aba91147b0d85db9",
+      "bytes": 353900,
+      "voiceKey": "male_historian",
+      "badge": "Set Source B",
+      "updatedAt": "2026-11-29T23:59:42.293Z"
+    },
+    "lesson_3_1_ep2_sA": {
+      "hash": "b68118f2d22b1015",
+      "bytes": 126956,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-29T23:59:42.744Z"
+    },
+    "lesson_3_2_sB": {
+      "hash": "7af71c8d8d17c989",
+      "bytes": 351404,
+      "voiceKey": "male_historian",
+      "badge": "Set Source B",
+      "updatedAt": "2026-11-29T23:59:43.504Z"
+    },
+    "lesson_3_2_ep2_sB": {
+      "hash": "3a0ecffbe7052f87",
+      "bytes": 129356,
+      "voiceKey": "male_historian",
+      "badge": "Passage B",
+      "updatedAt": "2026-11-29T23:59:43.926Z"
+    },
+    "lesson_3_3_ep2_sA": {
+      "hash": "0a1b3681667b2f14",
+      "bytes": 135884,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-29T23:59:44.346Z"
+    },
+    "lesson_1_1_sB": {
+      "hash": "b12233151b20a6ca",
+      "bytes": 322316,
+      "voiceKey": "male_historian",
+      "badge": "Set Source B",
+      "updatedAt": "2026-11-30T00:00:37.347Z"
+    },
+    "lesson_1_1_ep2_sB": {
+      "hash": "14ff0cd0bd06265c",
+      "bytes": 100076,
+      "voiceKey": "male_historian",
+      "badge": "Passage B",
+      "updatedAt": "2026-11-30T00:00:37.862Z"
+    },
+    "lesson_1_2_sB": {
+      "hash": "24133aafde458e05",
+      "bytes": 260588,
+      "voiceKey": "male_historian",
+      "badge": "Set Source B",
+      "updatedAt": "2026-11-30T00:00:38.453Z"
+    },
+    "lesson_1_2_ep2_sA": {
+      "hash": "937442d9205139f8",
+      "bytes": 134156,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:00:38.866Z"
+    },
+    "lesson_1_3_sB": {
+      "hash": "ce351a31a6dbe7bd",
+      "bytes": 283148,
+      "voiceKey": "male_historian",
+      "badge": "Set Source B",
+      "updatedAt": "2026-11-30T00:00:39.522Z"
+    },
+    "lesson_1_3_ep2_sA": {
+      "hash": "2e45cca73eed2e46",
+      "bytes": 127340,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:00:39.937Z"
+    },
+    "lesson_2_1_sB": {
+      "hash": "856796a3ae26678a",
+      "bytes": 297452,
+      "voiceKey": "male_historian",
+      "badge": "Set Source B",
+      "updatedAt": "2026-11-30T00:00:40.686Z"
+    },
+    "lesson_2_1_ep2_sB": {
+      "hash": "48a49388ae7bb20c",
+      "bytes": 127820,
+      "voiceKey": "male_historian",
+      "badge": "Passage B",
+      "updatedAt": "2026-11-30T00:00:41.081Z"
+    },
+    "lesson_4_1_sB": {
+      "hash": "5e830eadb6efca15",
+      "bytes": 288716,
+      "voiceKey": "male_historian",
+      "badge": "Arrian",
+      "updatedAt": "2026-11-30T00:00:46.223Z"
+    },
+    "lesson_4_1_ep2_sA": {
+      "hash": "8b9cd571a155aa21",
+      "bytes": 169196,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:00:46.737Z"
+    },
+    "lesson_4_2_sB": {
+      "hash": "45f932815e18adb8",
+      "bytes": 312332,
+      "voiceKey": "male_historian",
+      "badge": "Plutarch",
+      "updatedAt": "2026-11-30T00:00:47.541Z"
+    },
+    "lesson_4_2_ep2_sA": {
+      "hash": "2f02ba4d261760f3",
+      "bytes": 137132,
+      "voiceKey": "male_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:00:47.962Z"
+    },
+    "lesson_4_3_sA": {
+      "hash": "f13015510f10eacc",
+      "bytes": 461228,
+      "voiceKey": "male_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:00:48.984Z"
+    },
+    "lesson_4_3_sB": {
+      "hash": "e52e7369fbcbc6cf",
+      "bytes": 411980,
+      "voiceKey": "male_historian",
+      "badge": "Set Source B",
+      "updatedAt": "2026-11-30T00:00:49.928Z"
+    },
+    "lesson_4_3_ep2_sB": {
+      "hash": "311d4804f422b472",
+      "bytes": 140876,
+      "voiceKey": "male_historian",
+      "badge": "Passage B",
+      "updatedAt": "2026-11-30T00:00:50.433Z"
+    },
+    "lesson_4_1_sA": {
+      "hash": "33b75ea7cfab2e82",
+      "bytes": 488588,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:05.725Z"
+    },
+    "lesson_4_1_ep3_sA": {
+      "hash": "850130eb690c6046",
+      "bytes": 162860,
+      "voiceKey": "female_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:12:06.308Z"
+    },
+    "lesson_4_2_sA": {
+      "hash": "989792662f8856c6",
+      "bytes": 380396,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:07.391Z"
+    },
+    "lesson_4_2_ep3_sA": {
+      "hash": "c349ca0cf4c30fa4",
+      "bytes": 156332,
+      "voiceKey": "female_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:12:07.945Z"
+    },
+    "lesson_4_3_sC": {
+      "hash": "ad5a57a334989404",
+      "bytes": 298028,
+      "voiceKey": "female_historian",
+      "badge": "Set Source C",
+      "updatedAt": "2026-11-30T00:12:08.766Z"
+    },
+    "lesson_4_3_ep3_sA": {
+      "hash": "f1905e986ab24982",
+      "bytes": 158348,
+      "voiceKey": "female_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:12:09.387Z"
+    },
+    "lesson_1_1_sA": {
+      "hash": "772c3d12668b2c25",
+      "bytes": 367916,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:13.553Z"
+    },
+    "lesson_1_2_sA": {
+      "hash": "7d9e7918fc90aa83",
+      "bytes": 317996,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:14.521Z"
+    },
+    "lesson_1_2_sC": {
+      "hash": "941eace862d6d021",
+      "bytes": 189164,
+      "voiceKey": "female_historian",
+      "badge": "Arrian 1.11 & Diodorus 17.17",
+      "updatedAt": "2026-11-30T00:12:15.164Z"
+    },
+    "lesson_1_3_sA": {
+      "hash": "aec89911bada37e8",
+      "bytes": 335468,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:15.997Z"
+    },
+    "lesson_1_3_ep3_sB": {
+      "hash": "152b750a5bbf9c73",
+      "bytes": 136652,
+      "voiceKey": "female_historian",
+      "badge": "Passage B",
+      "updatedAt": "2026-11-30T00:12:16.564Z"
+    },
+    "lesson_2_1_sA": {
+      "hash": "a55d9cadf2fb8b93",
+      "bytes": 359276,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:17.498Z"
+    },
+    "lesson_2_1_ep3_sA": {
+      "hash": "042cf9b921625e98",
+      "bytes": 142700,
+      "voiceKey": "female_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:12:18.001Z"
+    },
+    "lesson_2_2_sA": {
+      "hash": "7ad6b8c6a039e195",
+      "bytes": 370220,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:18.860Z"
+    },
+    "lesson_2_3_sA": {
+      "hash": "083789d093cf3917",
+      "bytes": 337196,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:29.832Z"
+    },
+    "lesson_2_3_sC": {
+      "hash": "10c24953475c0148",
+      "bytes": 342188,
+      "voiceKey": "female_historian",
+      "badge": "Set Source C",
+      "updatedAt": "2026-11-30T00:12:30.663Z"
+    },
+    "lesson_2_3_ep3_sC": {
+      "hash": "eedc4247b12a4854",
+      "bytes": 118508,
+      "voiceKey": "female_historian",
+      "badge": "Passage C",
+      "updatedAt": "2026-11-30T00:12:31.090Z"
+    },
+    "lesson_3_1_sA": {
+      "hash": "7c292c1965edf0d2",
+      "bytes": 418028,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:32.263Z"
+    },
+    "lesson_3_1_ep3_sB": {
+      "hash": "d1187c0ff60c3fed",
+      "bytes": 161132,
+      "voiceKey": "female_historian",
+      "badge": "Passage B",
+      "updatedAt": "2026-11-30T00:12:32.898Z"
+    },
+    "lesson_3_2_sA": {
+      "hash": "8e1e33204a2b300e",
+      "bytes": 293516,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:33.603Z"
+    },
+    "lesson_3_2_ep3_sA": {
+      "hash": "38cb248812e09948",
+      "bytes": 147404,
+      "voiceKey": "female_historian",
+      "badge": "Passage A",
+      "updatedAt": "2026-11-30T00:12:34.059Z"
+    },
+    "lesson_3_3_sA": {
+      "hash": "be27776413cdcad9",
+      "bytes": 335372,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:34.804Z"
+    }
+  }
+}

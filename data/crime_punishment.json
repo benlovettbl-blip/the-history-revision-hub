@@ -234,12 +234,16 @@
                 "provenance": "A cartoon by John Tenniel titled \"Blind-Man’s Buff (As played by the Police)\", published in the satirical magazine Punch on 22 September 1888, two weeks after the murder of Annie Chapman in Hanbury Street.",
                 "image": "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
                 "caption": "Source A: \"Blind-Man’s Buff (As played by the Police)\", Punch magazine, 22 September 1888.",
-                "content": "[Satirical Cartoon: A uniformed Metropolitan Police constable wearing a blindfold over his eyes gropes helplessly with outstretched arms in a dark Whitechapel alley beneath a \"MURDER\" wall poster while East End roughs laugh and dodge around him.]"
+                "content": "[Satirical Cartoon: A uniformed Metropolitan Police constable wearing a blindfold over his eyes gropes helplessly with outstretched arms in a dark Whitechapel alley beneath a \"MURDER\" wall poster while East End roughs laugh and dodge around him.]",
+                "studio_audio": "/audio/sources/crime_punishment/root_xams_1_section_a_questions_3_s1.mp3",
+                "studio_voice_label": "Living Archive · Primary Record"
               },
               {
                 "id": "Source B",
                 "provenance": "From an official report by Acting Superintendent Thomas Arnold of H Division (Leman Street Station) to the Home Office, November 1888, requesting continued plain-clothes detective manpower.",
-                "content": "The labyrinth of narrow courts between Commercial Street and Brick Lane, filled nightly with upwards of eight thousand transient lodgers who give no true surname, renders ordinary beat observation exceedingly difficult. Since September my officers have conducted house-to-house inquiries and distributed eighty thousand handbills, yet false confessions and sensational newspaper rumours waste hundreds of detective hours every week."
+                "content": "The labyrinth of narrow courts between Commercial Street and Brick Lane, filled nightly with upwards of eight thousand transient lodgers who give no true surname, renders ordinary beat observation exceedingly difficult. Since September my officers have conducted house-to-house inquiries and distributed eighty thousand handbills, yet false confessions and sensational newspaper rumours waste hundreds of detective hours every week.",
+                "studio_audio": "/audio/sources/crime_punishment/root_xams_1_section_a_questions_3_s2.mp3",
+                "studio_voice_label": "Living Archive · Primary Record"
               }
             ],
             "model_answer": "Source A is highly useful for revealing hostile middle-class press attitudes and perceived weaknesses in beat detection during the autumn of 1888. Published in Punch on 22 September 1888—just fourteen days after Annie Chapman’s murder at 29 Hanbury Street—John Tenniel depicts a uniformed constable blindfolded in a dark court beneath a \"MURDER\" bill while criminal roughs mock him effortlessly. This aligns with contextual reality: H Division had only around 575 officers for roughly 176,000 East End inhabitants (1 constable per ~300 people), lacked fingerprinting or DNA forensics, and relied on predictable timed beats that allowed attackers to vanish into gas-lit fog. Regarding provenance, although Punch exaggerated police incompetence to satirise Commissioner Sir Charles Warren for wealthy West End readers, that very mockery is valuable evidence of how media ridicule eroded public confidence in the Metropolitan Police.\n\nSource B is equally useful because it provides an insider operational perspective from H Division’s own commander at Leman Street in November 1888. Superintendent Thomas Arnold highlights two genuine investigative barriers missed by Source A’s cartoon: the transient anonymity of roughly 8,000 nightly common-lodging-house occupants who used nicknames, and the flood of hoax letters—such as the Central News Agency’s \"Dear Boss\" letter—stoked by sensational penny newspapers like The Illustrated Police News. Contextually, Arnold’s reference to house-to-house searches and 80,000 \"Police Notice to the Occupier\" handbills confirms that Inspector Frederick Abberline and H Division worked exhaustively rather than standing idle. Evaluating provenance, Arnold was writing defensively to the Home Office after Mary Jane Kelly’s murder to justify extra CID expenditure, so he naturally blames Whitechapel’s geography and the press rather than admitting internal errors like Warren erasing the Goulston Street chalk graffito.\n\nTaken together, both sources are strongly complementary: Source A captures public frustration with reactive beat policing, while Source B exposes the demographic, forensic, and media obstacles facing H Division."
@@ -1075,7 +1079,9 @@
           },
           "type": "written",
           "text": "If a man strike out another’s eye, let him pay him sixty shillings, and six shillings and sixpence and the third part of a penny as compensation. If a man knock out another’s front teeth, let him pay eight shillings; if it be an eye-tooth, four shillings. If a man’s thumb be struck off, thirty shillings shall be paid to him. And let no man fight against his lord, nor plot against his lord’s life; for that crime no Wergild may ever buy his life.",
-          "content": "If a man strike out another’s eye, let him pay him sixty shillings, and six shillings and sixpence and the third part of a penny as compensation. If a man knock out another’s front teeth, let him pay eight shillings; if it be an eye-tooth, four shillings. If a man’s thumb be struck off, thirty shillings shall be paid to him. And let no man fight against his lord, nor plot against his lord’s life; for that crime no Wergild may ever buy his life."
+          "content": "If a man strike out another’s eye, let him pay him sixty shillings, and six shillings and sixpence and the third part of a penny as compensation. If a man knock out another’s front teeth, let him pay eight shillings; if it be an eye-tooth, four shillings. If a man’s thumb be struck off, thirty shillings shall be paid to him. And let no man fight against his lord, nor plot against his lord’s life; for that crime no Wergild may ever buy his life.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_1_sB.mp3",
+          "studio_voice_label": "King Alfred’s Law Code on Wergil…"
         },
         {
           "id": "cp_lesson_1_1_source_c",
@@ -1095,7 +1101,9 @@
           },
           "type": "written",
           "text": "And it is our will that every free man who is over twelve years of age shall be brought into a hundred and into a tithing, if he wishes to be worthy of the law... And if a man be found guilty of theft a first time, let him make twofold compensation to the owner and pay his fine; if he steal a second time and fail the ordeal, let there be no mercy save that his hand or his foot be struck off.",
-          "content": "And it is our will that every free man who is over twelve years of age shall be brought into a hundred and into a tithing, if he wishes to be worthy of the law... And if a man be found guilty of theft a first time, let him make twofold compensation to the owner and pay his fine; if he steal a second time and fail the ordeal, let there be no mercy save that his hand or his foot be struck off."
+          "content": "And it is our will that every free man who is over twelve years of age shall be brought into a hundred and into a tithing, if he wishes to be worthy of the law... And if a man be found guilty of theft a first time, let him make twofold compensation to the owner and pay his fine; if he steal a second time and fail the ordeal, let there be no mercy save that his hand or his foot be struck off.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_1_sC.mp3",
+          "studio_voice_label": "Laws of King Cnut on Tithings &…"
         },
         {
           "id": "cp_lesson_1_1_source_d",
@@ -1138,7 +1146,9 @@
           },
           "type": "written",
           "text": "Master: What do you say, ploughman? How do you carry out your work?\nPloughman: Oh, my lord, I labour exceedingly hard. I go out at daybreak driving the oxen to the field, and yoke them to the plough; there is no winter so bitter that I dare linger at home for fear of my lord... Truly it is heavy toil, because I am not free.",
-          "content": "Master: What do you say, ploughman? How do you carry out your work?\nPloughman: Oh, my lord, I labour exceedingly hard. I go out at daybreak driving the oxen to the field, and yoke them to the plough; there is no winter so bitter that I dare linger at home for fear of my lord... Truly it is heavy toil, because I am not free."
+          "content": "Master: What do you say, ploughman? How do you carry out your work?\nPloughman: Oh, my lord, I labour exceedingly hard. I go out at daybreak driving the oxen to the field, and yoke them to the plough; there is no winter so bitter that I dare linger at home for fear of my lord... Truly it is heavy toil, because I am not free.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_1_sE.mp3",
+          "studio_voice_label": "Village Ploughman’s Voice in Ælf…"
         }
       ],
       "vocab": [
@@ -2407,7 +2417,9 @@
           },
           "type": "written",
           "text": "He set up great royal forests and laid down laws that whosoever killed a hart or a hind should be blinded. He forbade the killing of boars even as he forbade the killing of harts. For he loved the tall stags as if he were their father. He also decreed concerning hares that they should go free. Rich men lamented it, and poor men murmured against it; yet he was so stern that he cared nothing for the hatred of them all.",
-          "content": "He set up great royal forests and laid down laws that whosoever killed a hart or a hind should be blinded. He forbade the killing of boars even as he forbade the killing of harts. For he loved the tall stags as if he were their father. He also decreed concerning hares that they should go free. Rich men lamented it, and poor men murmured against it; yet he was so stern that he cared nothing for the hatred of them all."
+          "content": "He set up great royal forests and laid down laws that whosoever killed a hart or a hind should be blinded. He forbade the killing of boars even as he forbade the killing of harts. For he loved the tall stags as if he were their father. He also decreed concerning hares that they should go free. Rich men lamented it, and poor men murmured against it; yet he was so stern that he cared nothing for the hatred of them all.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_2_sB.mp3",
+          "studio_voice_label": "The Peterborough (Anglo-Saxon) C…"
         },
         {
           "id": "cp_lesson_1_2_source_c",
@@ -2427,7 +2439,9 @@
           },
           "type": "written",
           "text": "I desire that all the men whom I brought with me, or who have come after me, shall be under my peace and protection. And if any one of them shall be slain, let the lord of the killer seize him within five days; and if he fail, let him begin to pay to me forty-six marks of silver... I also forbid that anyone be killed or hanged for any fault, but let his eyes be plucked out and his testicles cut off.",
-          "content": "I desire that all the men whom I brought with me, or who have come after me, shall be under my peace and protection. And if any one of them shall be slain, let the lord of the killer seize him within five days; and if he fail, let him begin to pay to me forty-six marks of silver... I also forbid that anyone be killed or hanged for any fault, but let his eyes be plucked out and his testicles cut off."
+          "content": "I desire that all the men whom I brought with me, or who have come after me, shall be under my peace and protection. And if any one of them shall be slain, let the lord of the killer seize him within five days; and if he fail, let him begin to pay to me forty-six marks of silver... I also forbid that anyone be killed or hanged for any fault, but let his eyes be plucked out and his testicles cut off.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_2_sC.mp3",
+          "studio_voice_label": "Laws of William the Conqueror on…"
         },
         {
           "id": "cp_lesson_1_2_source_d",
@@ -2470,7 +2484,9 @@
           },
           "type": "written",
           "text": "The King stopped at nothing to hunt his enemies. He cut down many people and destroyed homes and land. Nowhere else had he shown such cruelty... In his anger he commanded that all crops and herds, chattels and food of every kind should be burned to ashes, so that more than a hundred thousand Christian folk perished of hunger across the north.",
-          "content": "The King stopped at nothing to hunt his enemies. He cut down many people and destroyed homes and land. Nowhere else had he shown such cruelty... In his anger he commanded that all crops and herds, chattels and food of every kind should be burned to ashes, so that more than a hundred thousand Christian folk perished of hunger across the north."
+          "content": "The King stopped at nothing to hunt his enemies. He cut down many people and destroyed homes and land. Nowhere else had he shown such cruelty... In his anger he commanded that all crops and herds, chattels and food of every kind should be burned to ashes, so that more than a hundred thousand Christian folk perished of hunger across the north.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_2_sE.mp3",
+          "studio_voice_label": "Orderic Vitalis on the Harrying…"
         }
       ],
       "vocab": [
@@ -3750,7 +3766,9 @@
           },
           "type": "written",
           "text": "And further it is commanded that in great walled towns the gates shall be closed from sunset until sunrise; and no man shall lodge in the suburbs unless his host will answer for him. Watch shall be kept nightly from Ascension Day until Michaelmas by six men at every gate... And if any stranger pass by them, the watchmen shall arrest him until morning; and if he resist, they shall levy the hue and cry with all the town.",
-          "content": "And further it is commanded that in great walled towns the gates shall be closed from sunset until sunrise; and no man shall lodge in the suburbs unless his host will answer for him. Watch shall be kept nightly from Ascension Day until Michaelmas by six men at every gate... And if any stranger pass by them, the watchmen shall arrest him until morning; and if he resist, they shall levy the hue and cry with all the town."
+          "content": "And further it is commanded that in great walled towns the gates shall be closed from sunset until sunrise; and no man shall lodge in the suburbs unless his host will answer for him. Watch shall be kept nightly from Ascension Day until Michaelmas by six men at every gate... And if any stranger pass by them, the watchmen shall arrest him until morning; and if he resist, they shall levy the hue and cry with all the town.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_3_sB.mp3",
+          "studio_voice_label": "Statute of Winchester (1285) on…"
         },
         {
           "id": "cp_lesson_1_3_source_c",
@@ -3770,7 +3788,9 @@
           },
           "type": "written",
           "text": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters and great scarcity of servants, will not serve unless they may receive excessive wages... Every man and woman of our realm, able in body and under the age of sixty years, shall be bound to serve him who requires them at the wages accustomed before the pestilence; and if any refuse, they shall be committed to gaol.",
-          "content": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters and great scarcity of servants, will not serve unless they may receive excessive wages... Every man and woman of our realm, able in body and under the age of sixty years, shall be bound to serve him who requires them at the wages accustomed before the pestilence; and if any refuse, they shall be committed to gaol."
+          "content": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters and great scarcity of servants, will not serve unless they may receive excessive wages... Every man and woman of our realm, able in body and under the age of sixty years, shall be bound to serve him who requires them at the wages accustomed before the pestilence; and if any refuse, they shall be committed to gaol.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_3_sC.mp3",
+          "studio_voice_label": "The Statute of Labourers (1351)…"
         },
         {
           "id": "cp_lesson_1_3_source_d",
@@ -3813,7 +3833,9 @@
           },
           "type": "written",
           "text": "When Adam delved and Eve span, who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, He would have appointed who should be bond and who free... Matters go not well to pass in England, nor shall do till everything be common.",
-          "content": "When Adam delved and Eve span, who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, He would have appointed who should be bond and who free... Matters go not well to pass in England, nor shall do till everything be common."
+          "content": "When Adam delved and Eve span, who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, He would have appointed who should be bond and who free... Matters go not well to pass in England, nor shall do till everything be common.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_3_sE.mp3",
+          "studio_voice_label": "Rebel Priest John Ball’s Speech…"
         }
       ],
       "vocab": [
@@ -5091,7 +5113,9 @@
           },
           "type": "written",
           "text": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by boiling or cold water or by glowing hot iron.",
-          "content": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by boiling or cold water or by glowing hot iron."
+          "content": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by boiling or cold water or by glowing hot iron.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_4_sB.mp3",
+          "studio_voice_label": "Canon 18 of the Fourth Lateran C…"
         },
         {
           "id": "cp_lesson_1_4_source_c",
@@ -5111,7 +5135,9 @@
           },
           "type": "written",
           "text": "Be it remembered that on the sixth day of October came Christopher Brown of York to the Cathedral Church of Durham, and rang the bell outside the north door, praying the immunity of the Church and Saint Cuthbert because in a fray at York he struck one William Askwith upon the head with a dagger, whereof he died. And within forty days came the coroner, before whom he abjured the realm to take ship at Newcastle.",
-          "content": "Be it remembered that on the sixth day of October came Christopher Brown of York to the Cathedral Church of Durham, and rang the bell outside the north door, praying the immunity of the Church and Saint Cuthbert because in a fray at York he struck one William Askwith upon the head with a dagger, whereof he died. And within forty days came the coroner, before whom he abjured the realm to take ship at Newcastle."
+          "content": "Be it remembered that on the sixth day of October came Christopher Brown of York to the Cathedral Church of Durham, and rang the bell outside the north door, praying the immunity of the Church and Saint Cuthbert because in a fray at York he struck one William Askwith upon the head with a dagger, whereof he died. And within forty days came the coroner, before whom he abjured the realm to take ship at Newcastle.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_4_sC.mp3",
+          "studio_voice_label": "Durham Cathedral Sanctuary Regis…"
         },
         {
           "id": "cp_lesson_1_4_source_d",
@@ -5154,7 +5180,9 @@
           },
           "type": "written",
           "text": "Robert son of Walter and Matilda his sister were taken for stealing two oxen at Luton. And Robert says he is a clerk and cannot answer here without his bishop; whereupon the bishop’s official hands him the book, and he reads as a clerk, and is delivered to the bishop’s prison. And Matilda puts herself upon the country; and the twelve jurors say upon oath that she is guilty, wherefore let her be hanged.",
-          "content": "Robert son of Walter and Matilda his sister were taken for stealing two oxen at Luton. And Robert says he is a clerk and cannot answer here without his bishop; whereupon the bishop’s official hands him the book, and he reads as a clerk, and is delivered to the bishop’s prison. And Matilda puts herself upon the country; and the twelve jurors say upon oath that she is guilty, wherefore let her be hanged."
+          "content": "Robert son of Walter and Matilda his sister were taken for stealing two oxen at Luton. And Robert says he is a clerk and cannot answer here without his bishop; whereupon the bishop’s official hands him the book, and he reads as a clerk, and is delivered to the bishop’s prison. And Matilda puts herself upon the country; and the twelve jurors say upon oath that she is guilty, wherefore let her be hanged.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_1_4_sE.mp3",
+          "studio_voice_label": "Bedfordshire Assize Roll on Bene…"
         }
       ],
       "vocab": [
@@ -6409,7 +6437,9 @@
           },
           "type": "written",
           "text": "Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead... Yet God gave me strength to endure their tyranny rather than betray innocent souls or deny His word.",
-          "content": "Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead... Yet God gave me strength to endure their tyranny rather than betray innocent souls or deny His word."
+          "content": "Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead... Yet God gave me strength to endure their tyranny rather than betray innocent souls or deny His word.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_1_sA.mp3",
+          "studio_voice_label": "Anne Askew’s Smuggled Account of…"
         },
         {
           "id": "cp_lesson_2_1_source_b",
@@ -6429,7 +6459,9 @@
           },
           "type": "written",
           "text": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose, and forfeit as in cases of high treason. And whosoever shall wittingly receive, comfort, or maintain any such priest shall be adjudged a felon without Benefit of Clergy.",
-          "content": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose, and forfeit as in cases of high treason. And whosoever shall wittingly receive, comfort, or maintain any such priest shall be adjudged a felon without Benefit of Clergy."
+          "content": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose, and forfeit as in cases of high treason. And whosoever shall wittingly receive, comfort, or maintain any such priest shall be adjudged a felon without Benefit of Clergy.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_1_sB.mp3",
+          "studio_voice_label": "Elizabethan Act Against Jesuits…"
         },
         {
           "id": "cp_lesson_2_1_source_c",
@@ -6449,7 +6481,9 @@
           },
           "type": "written",
           "text": "The people of London murmur greatly at the cruelty practised almost daily against the heretics, seeing men and women go to the fire cheerfully rather than renounce their faith. Instead of terrifying the multitude back to obedience, the sight of such constancy inflames the onlookers’ hearts and makes many hate the bishops.",
-          "content": "The people of London murmur greatly at the cruelty practised almost daily against the heretics, seeing men and women go to the fire cheerfully rather than renounce their faith. Instead of terrifying the multitude back to obedience, the sight of such constancy inflames the onlookers’ hearts and makes many hate the bishops."
+          "content": "The people of London murmur greatly at the cruelty practised almost daily against the heretics, seeing men and women go to the fire cheerfully rather than renounce their faith. Instead of terrifying the multitude back to obedience, the sight of such constancy inflames the onlookers’ hearts and makes many hate the bishops.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_1_sC.mp3",
+          "studio_voice_label": "Venetian Ambassador’s Report on…"
         },
         {
           "id": "cp_lesson_2_1_source_d",
@@ -6492,7 +6526,9 @@
           },
           "type": "written",
           "text": "All and every person and persons, not having lands and tenements of the clear yearly value of one hundred pounds per annum... are hereby declared to be persons by the laws of this realm not allowed to have or keep for themselves any guns, bows, greyhounds, setting dogs, ferrets, nets, or snares for the taking of deer, hares, pheasants, or partridges.",
-          "content": "All and every person and persons, not having lands and tenements of the clear yearly value of one hundred pounds per annum... are hereby declared to be persons by the laws of this realm not allowed to have or keep for themselves any guns, bows, greyhounds, setting dogs, ferrets, nets, or snares for the taking of deer, hares, pheasants, or partridges."
+          "content": "All and every person and persons, not having lands and tenements of the clear yearly value of one hundred pounds per annum... are hereby declared to be persons by the laws of this realm not allowed to have or keep for themselves any guns, bows, greyhounds, setting dogs, ferrets, nets, or snares for the taking of deer, hares, pheasants, or partridges.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_1_sE.mp3",
+          "studio_voice_label": "Game Act (1671) Restricting Hunt…"
         }
       ],
       "vocab": [
@@ -7747,7 +7783,9 @@
           },
           "type": "written",
           "text": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly before church doors to wring alms from gentlewomen, yet at night feast merrily with stolen poultry in barns.",
-          "content": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly before church doors to wring alms from gentlewomen, yet at night feast merrily with stolen poultry in barns."
+          "content": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly before church doors to wring alms from gentlewomen, yet at night feast merrily with stolen poultry in barns.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sA.mp3",
+          "studio_voice_label": "Thomas Harman on the \"Counterfei…"
         },
         {
           "id": "cp_lesson_2_2_source_b",
@@ -7767,7 +7805,9 @@
           },
           "type": "written",
           "text": "Johnjenny, aged fifty-six, weaver, out of work since Advent; Elizabeth his wife spins wool for threepence the week; three small children under eight years, having pawned their brass pot and coat for bread... Widow Margaret Baxter, aged seventy-four, blind in one eye and lame, living in one damp cellar without fuel.",
-          "content": "Johnjenny, aged fifty-six, weaver, out of work since Advent; Elizabeth his wife spins wool for threepence the week; three small children under eight years, having pawned their brass pot and coat for bread... Widow Margaret Baxter, aged seventy-four, blind in one eye and lame, living in one damp cellar without fuel."
+          "content": "Johnjenny, aged fifty-six, weaver, out of work since Advent; Elizabeth his wife spins wool for threepence the week; three small children under eight years, having pawned their brass pot and coat for bread... Widow Margaret Baxter, aged seventy-four, blind in one eye and lame, living in one damp cellar without fuel.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sB.mp3",
+          "studio_voice_label": "Norwich Census of the Poor (1570)"
         },
         {
           "id": "cp_lesson_2_2_source_c",
@@ -7787,7 +7827,9 @@
           },
           "type": "written",
           "text": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm featherbed, snoring upon a church bench whilst nimble cutpurses slip quietly down the dark lane.",
-          "content": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm featherbed, snoring upon a church bench whilst nimble cutpurses slip quietly down the dark lane."
+          "content": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm featherbed, snoring upon a church bench whilst nimble cutpurses slip quietly down the dark lane.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sC.mp3",
+          "studio_voice_label": "Thomas Dekker’s The Bellman of L…"
         },
         {
           "id": "cp_lesson_2_2_source_d",
@@ -7830,7 +7872,9 @@
           },
           "type": "written",
           "text": "The churchwardens and four substantial householders of every parish shall be nominated yearly as Overseers of the Poor... to raise weekly by taxation of every inhabitant competent sums of money: first, for setting to work all such persons having no means to maintain themselves; second, for the necessary relief of the lame, impotent, old, and blind; and third, to send to the House of Correction such as shall refuse to work.",
-          "content": "The churchwardens and four substantial householders of every parish shall be nominated yearly as Overseers of the Poor... to raise weekly by taxation of every inhabitant competent sums of money: first, for setting to work all such persons having no means to maintain themselves; second, for the necessary relief of the lame, impotent, old, and blind; and third, to send to the House of Correction such as shall refuse to work."
+          "content": "The churchwardens and four substantial householders of every parish shall be nominated yearly as Overseers of the Poor... to raise weekly by taxation of every inhabitant competent sums of money: first, for setting to work all such persons having no means to maintain themselves; second, for the necessary relief of the lame, impotent, old, and blind; and third, to send to the House of Correction such as shall refuse to work.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_2_sE.mp3",
+          "studio_voice_label": "Elizabethan Act for the Relief o…"
         }
       ],
       "vocab": [
@@ -9108,7 +9152,9 @@
           },
           "type": "written",
           "text": "If he will not otherwise confess, the gentler tortures are to be first used unto him, et sic per gradus ad ima tenditur [and so by degrees proceeding to the worst], and so God speed your good work. — James R.",
-          "content": "If he will not otherwise confess, the gentler tortures are to be first used unto him, et sic per gradus ad ima tenditur [and so by degrees proceeding to the worst], and so God speed your good work. — James R."
+          "content": "If he will not otherwise confess, the gentler tortures are to be first used unto him, et sic per gradus ad ima tenditur [and so by degrees proceeding to the worst], and so God speed your good work. — James R.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_3_sB.mp3",
+          "studio_voice_label": "King James I’s Torture Warrant A…"
         },
         {
           "id": "cp_lesson_2_3_source_c",
@@ -9151,7 +9197,9 @@
           },
           "type": "written",
           "text": "Whereas many of our subjects by the severity of our laws are adjudged to die for sundry offences not of the highest nature, yet of able bodies fit to be employed in foreign discoveries and plantations... We do give power unto six of our Privy Council to reprieve and stay from execution such felons, and to commit them to the Governors of Virginia, to remain and not return under pain of death.",
-          "content": "Whereas many of our subjects by the severity of our laws are adjudged to die for sundry offences not of the highest nature, yet of able bodies fit to be employed in foreign discoveries and plantations... We do give power unto six of our Privy Council to reprieve and stay from execution such felons, and to commit them to the Governors of Virginia, to remain and not return under pain of death."
+          "content": "Whereas many of our subjects by the severity of our laws are adjudged to die for sundry offences not of the highest nature, yet of able bodies fit to be employed in foreign discoveries and plantations... We do give power unto six of our Privy Council to reprieve and stay from execution such felons, and to commit them to the Governors of Virginia, to remain and not return under pain of death.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_3_sD.mp3",
+          "studio_voice_label": "King James I’s Commission Introd…"
         },
         {
           "id": "cp_lesson_2_3_source_e",
@@ -9171,7 +9219,9 @@
           },
           "type": "written",
           "text": "Loving father, since I came ashore in Virginia we work from daybreak under cruel overseers with scarce a handful of meal and water; half our ship’s company are already dead of the bloody flux, and men here are bought and sold at the wharf for seven years like oxen in Smithfield.",
-          "content": "Loving father, since I came ashore in Virginia we work from daybreak under cruel overseers with scarce a handful of meal and water; half our ship’s company are already dead of the bloody flux, and men here are bought and sold at the wharf for seven years like oxen in Smithfield."
+          "content": "Loving father, since I came ashore in Virginia we work from daybreak under cruel overseers with scarce a handful of meal and water; half our ship’s company are already dead of the bloody flux, and men here are bought and sold at the wharf for seven years like oxen in Smithfield.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_3_sE.mp3",
+          "studio_voice_label": "Transported Servant’s Letter fro…"
         }
       ],
       "vocab": [
@@ -10426,7 +10476,9 @@
           },
           "type": "written",
           "text": "So it appears that God hath appointed, for a supernatural sign of the monstrous impiety of witches, that the water shall refuse to receive them in her bosom that have shaken off them the sacred water of Baptism and wilfully refused the benefit thereof.",
-          "content": "So it appears that God hath appointed, for a supernatural sign of the monstrous impiety of witches, that the water shall refuse to receive them in her bosom that have shaken off them the sacred water of Baptism and wilfully refused the benefit thereof."
+          "content": "So it appears that God hath appointed, for a supernatural sign of the monstrous impiety of witches, that the water shall refuse to receive them in her bosom that have shaken off them the sacred water of Baptism and wilfully refused the benefit thereof.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sA.mp3",
+          "studio_voice_label": "King James I’s Daemonologie Defe…"
         },
         {
           "id": "cp_lesson_2_4_source_b",
@@ -10446,7 +10498,9 @@
           },
           "type": "written",
           "text": "In the month of March 1644 [1645], he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn sacrifices to the Devil... Upon Elizabeth Clarke’s fourth night of watching, she called up her imps: Holt like a white kitling, Jarmara like a fat spaniel without legs, and Vinegar Tom.",
-          "content": "In the month of March 1644 [1645], he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn sacrifices to the Devil... Upon Elizabeth Clarke’s fourth night of watching, she called up her imps: Holt like a white kitling, Jarmara like a fat spaniel without legs, and Vinegar Tom."
+          "content": "In the month of March 1644 [1645], he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn sacrifices to the Devil... Upon Elizabeth Clarke’s fourth night of watching, she called up her imps: Holt like a white kitling, Jarmara like a fat spaniel without legs, and Vinegar Tom.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sB.mp3",
+          "studio_voice_label": "Matthew Hopkins’s The Discovery…"
         },
         {
           "id": "cp_lesson_2_4_source_c",
@@ -10466,7 +10520,9 @@
           },
           "type": "written",
           "text": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not only suspected, but pronounced for a witch... after being kept waking days and nights till they scarce know what they say.",
-          "content": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not only suspected, but pronounced for a witch... after being kept waking days and nights till they scarce know what they say."
+          "content": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not only suspected, but pronounced for a witch... after being kept waking days and nights till they scarce know what they say.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sC.mp3",
+          "studio_voice_label": "Vicar John Gaule Condemns Witchf…"
         },
         {
           "id": "cp_lesson_2_4_source_d",
@@ -10509,7 +10565,9 @@
           },
           "type": "written",
           "text": "At the Special Gaol Delivery held at Bury St Edmunds on the twenty-seventh day of August 1645 before Serjeant John Godbold: eighteen persons—sixteen women and two men, including John Lowes, clerk of Brandeston—having been indicted of felonious witchcraft and the keeping of evil spirits, were found guilty by the jurors and hanged by the neck upon the gallows until dead.",
-          "content": "At the Special Gaol Delivery held at Bury St Edmunds on the twenty-seventh day of August 1645 before Serjeant John Godbold: eighteen persons—sixteen women and two men, including John Lowes, clerk of Brandeston—having been indicted of felonious witchcraft and the keeping of evil spirits, were found guilty by the jurors and hanged by the neck upon the gallows until dead."
+          "content": "At the Special Gaol Delivery held at Bury St Edmunds on the twenty-seventh day of August 1645 before Serjeant John Godbold: eighteen persons—sixteen women and two men, including John Lowes, clerk of Brandeston—having been indicted of felonious witchcraft and the keeping of evil spirits, were found guilty by the jurors and hanged by the neck upon the gallows until dead.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_2_4_sE.mp3",
+          "studio_voice_label": "Suffolk Assize Record"
         }
       ],
       "vocab": [
@@ -11790,7 +11848,9 @@
           },
           "type": "written",
           "text": "March 29, 1777. Andrews the smuggler brought me this night about eleven o’clock a bag of Hyson tea six pound weight. He frightened us a little by whistling under the parlour window just as we were going to bed. I paid him for the tea at ten shillings and sixpence per pound, and gave him some Geneva [gin] and paid him also for a tub of gin.",
-          "content": "March 29, 1777. Andrews the smuggler brought me this night about eleven o’clock a bag of Hyson tea six pound weight. He frightened us a little by whistling under the parlour window just as we were going to bed. I paid him for the tea at ten shillings and sixpence per pound, and gave him some Geneva [gin] and paid him also for a tub of gin."
+          "content": "March 29, 1777. Andrews the smuggler brought me this night about eleven o’clock a bag of Hyson tea six pound weight. He frightened us a little by whistling under the parlour window just as we were going to bed. I paid him for the tea at ten shillings and sixpence per pound, and gave him some Geneva [gin] and paid him also for a tub of gin.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_1_sB.mp3",
+          "studio_voice_label": "Parson James Woodforde’s Diary o…"
         },
         {
           "id": "cp_lesson_3_1_source_c",
@@ -11810,7 +11870,9 @@
           },
           "type": "written",
           "text": "If any person or persons, being armed with swords, fire-arms, or other offensive weapons, and having his or their faces blacked, or being otherwise disguised, shall appear in any forest, chase, park, or warren, or in any high road, open heath, or common, or shall unlawfully hunt, wound, kill, or steal any red or fallow deer, or rob any warren or fish-pond... every person so offending shall be adjudged guilty of felony, and shall suffer death without Benefit of Clergy.",
-          "content": "If any person or persons, being armed with swords, fire-arms, or other offensive weapons, and having his or their faces blacked, or being otherwise disguised, shall appear in any forest, chase, park, or warren, or in any high road, open heath, or common, or shall unlawfully hunt, wound, kill, or steal any red or fallow deer, or rob any warren or fish-pond... every person so offending shall be adjudged guilty of felony, and shall suffer death without Benefit of Clergy."
+          "content": "If any person or persons, being armed with swords, fire-arms, or other offensive weapons, and having his or their faces blacked, or being otherwise disguised, shall appear in any forest, chase, park, or warren, or in any high road, open heath, or common, or shall unlawfully hunt, wound, kill, or steal any red or fallow deer, or rob any warren or fish-pond... every person so offending shall be adjudged guilty of felony, and shall suffer death without Benefit of Clergy.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_1_sC.mp3",
+          "studio_voice_label": "The Waltham Black Act (1723) Aga…"
         },
         {
           "id": "cp_lesson_3_1_source_d",
@@ -11853,7 +11915,9 @@
           },
           "type": "written",
           "text": "One is forced to travel, even at noon, as if one were going to battle! Sitting in my chariot in Hyde Park on a moonlit November night, two horsemen rode up; James Maclean’s pistol went off accidentally through the roof, Missing my cheek by half an inch and stunning me with powder, before he politely took my gold watch and eight guineas.",
-          "content": "One is forced to travel, even at noon, as if one were going to battle! Sitting in my chariot in Hyde Park on a moonlit November night, two horsemen rode up; James Maclean’s pistol went off accidentally through the roof, Missing my cheek by half an inch and stunning me with powder, before he politely took my gold watch and eight guineas."
+          "content": "One is forced to travel, even at noon, as if one were going to battle! Sitting in my chariot in Hyde Park on a moonlit November night, two horsemen rode up; James Maclean’s pistol went off accidentally through the roof, Missing my cheek by half an inch and stunning me with powder, before he politely took my gold watch and eight guineas.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_1_sE.mp3",
+          "studio_voice_label": "Horace Walpole on Being Shot at…"
         }
       ],
       "vocab": [
@@ -13108,7 +13172,9 @@
           },
           "type": "written",
           "text": "No prosecution, suit, or proceeding shall be commenced or carried on against any person or persons for witchcraft, sorcery, enchantment, or conjuration... And for the more effectual preventing and punishing of any pretences to such arts or powers: if any person shall pretend to exercise or use any kind of witchcraft, sorcery, or tell fortunes, every person so offending shall suffer imprisonment by the space of one whole year.",
-          "content": "No prosecution, suit, or proceeding shall be commenced or carried on against any person or persons for witchcraft, sorcery, enchantment, or conjuration... And for the more effectual preventing and punishing of any pretences to such arts or powers: if any person shall pretend to exercise or use any kind of witchcraft, sorcery, or tell fortunes, every person so offending shall suffer imprisonment by the space of one whole year."
+          "content": "No prosecution, suit, or proceeding shall be commenced or carried on against any person or persons for witchcraft, sorcery, enchantment, or conjuration... And for the more effectual preventing and punishing of any pretences to such arts or powers: if any person shall pretend to exercise or use any kind of witchcraft, sorcery, or tell fortunes, every person so offending shall suffer imprisonment by the space of one whole year.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sA.mp3",
+          "studio_voice_label": "The Witchcraft Act (1736) Repeal…"
         },
         {
           "id": "cp_lesson_3_2_source_b",
@@ -13128,7 +13194,9 @@
           },
           "type": "written",
           "text": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by unlawful and secret Oaths: Notice is hereby given that any person who shall become a member of such a Society shall become guilty of FELONY, and be liable to be Transported for Seven Years.",
-          "content": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by unlawful and secret Oaths: Notice is hereby given that any person who shall become a member of such a Society shall become guilty of FELONY, and be liable to be Transported for Seven Years."
+          "content": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by unlawful and secret Oaths: Notice is hereby given that any person who shall become a member of such a Society shall become guilty of FELONY, and be liable to be Transported for Seven Years.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sB.mp3",
+          "studio_voice_label": "Squire James Frampton’s Warning…"
         },
         {
           "id": "cp_lesson_3_2_source_c",
@@ -13148,7 +13216,9 @@
           },
           "type": "written",
           "text": "My Lord, if we have violated any law, it was not done intentionally; we have injured no man’s reputation, character, person, or property; we were uniting together to preserve ourselves, our wives and our children from utter degradation and starvation.\n\n[Written on a scrap of paper tossed from the dock:]\nGod is our guide! from field, from wave,\nFrom plough, from anvil, and from loom;\nWe come, our country’s rights to save,\nAnd speak a tyrant faction’s doom:\nWe raise the watch-word liberty;\nWe will, we will, we will be free!",
-          "content": "My Lord, if we have violated any law, it was not done intentionally; we have injured no man’s reputation, character, person, or property; we were uniting together to preserve ourselves, our wives and our children from utter degradation and starvation.\n\n[Written on a scrap of paper tossed from the dock:]\nGod is our guide! from field, from wave,\nFrom plough, from anvil, and from loom;\nWe come, our country’s rights to save,\nAnd speak a tyrant faction’s doom:\nWe raise the watch-word liberty;\nWe will, we will, we will be free!"
+          "content": "My Lord, if we have violated any law, it was not done intentionally; we have injured no man’s reputation, character, person, or property; we were uniting together to preserve ourselves, our wives and our children from utter degradation and starvation.\n\n[Written on a scrap of paper tossed from the dock:]\nGod is our guide! from field, from wave,\nFrom plough, from anvil, and from loom;\nWe come, our country’s rights to save,\nAnd speak a tyrant faction’s doom:\nWe raise the watch-word liberty;\nWe will, we will, we will be free!",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sC.mp3",
+          "studio_voice_label": "George Loveless’s Courtroom Stat…"
         },
         {
           "id": "cp_lesson_3_2_source_d",
@@ -13191,7 +13261,9 @@
           },
           "type": "written",
           "text": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the great petition praying His Majesty to remit the sentence passed at Dorchester.",
-          "content": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the great petition praying His Majesty to remit the sentence passed at Dorchester."
+          "content": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the great petition praying His Majesty to remit the sentence passed at Dorchester.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_2_sE.mp3",
+          "studio_voice_label": "The Times Reports on the Copenha…"
         }
       ],
       "vocab": [
@@ -14469,7 +14541,9 @@
           },
           "type": "written",
           "text": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and all the other objects of a Police Establishment, will thus be better effected than by the detection and punishment of the offender after he has succeeded in committing the crime... Every constable must be civil and attentive to all persons, of every rank and class.",
-          "content": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and all the other objects of a Police Establishment, will thus be better effected than by the detection and punishment of the offender after he has succeeded in committing the crime... Every constable must be civil and attentive to all persons, of every rank and class."
+          "content": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and all the other objects of a Police Establishment, will thus be better effected than by the detection and punishment of the offender after he has succeeded in committing the crime... Every constable must be civil and attentive to all persons, of every rank and class.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_3_sB.mp3",
+          "studio_voice_label": "Metropolitan Police General Inst…"
         },
         {
           "id": "cp_lesson_3_3_source_c",
@@ -14512,7 +14586,9 @@
           },
           "type": "written",
           "text": "We find that the unpaid parish constables across the counties are wholly inadequate to the prevention or pursuit of crime; for thieves driven out of the Metropolis and large policed boroughs by the new Constabulary now migrate along the turnpikes and railways to plunder unpoliced rural parishes with impunity.",
-          "content": "We find that the unpaid parish constables across the counties are wholly inadequate to the prevention or pursuit of crime; for thieves driven out of the Metropolis and large policed boroughs by the new Constabulary now migrate along the turnpikes and railways to plunder unpoliced rural parishes with impunity."
+          "content": "We find that the unpaid parish constables across the counties are wholly inadequate to the prevention or pursuit of crime; for thieves driven out of the Metropolis and large policed boroughs by the new Constabulary now migrate along the turnpikes and railways to plunder unpoliced rural parishes with impunity.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_3_sD.mp3",
+          "studio_voice_label": "Royal Commission Report Recommen…"
         },
         {
           "id": "cp_lesson_3_3_source_e",
@@ -14532,7 +14608,9 @@
           },
           "type": "written",
           "text": "Sitting quietly in the parlour with Inspector Field and Sergeant Witchem of the Detective Force, one sees neither red coats nor clanking sabres, but keen, patient men of business who read a burglar’s jemmy mark upon a window-latch or trace a forged banknote across three counties by electric telegraph.",
-          "content": "Sitting quietly in the parlour with Inspector Field and Sergeant Witchem of the Detective Force, one sees neither red coats nor clanking sabres, but keen, patient men of business who read a burglar’s jemmy mark upon a window-latch or trace a forged banknote across three counties by electric telegraph."
+          "content": "Sitting quietly in the parlour with Inspector Field and Sergeant Witchem of the Detective Force, one sees neither red coats nor clanking sabres, but keen, patient men of business who read a burglar’s jemmy mark upon a window-latch or trace a forged banknote across three counties by electric telegraph.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_3_sE.mp3",
+          "studio_voice_label": "Charles Dickens Praises Scotland…"
         }
       ],
       "vocab": [
@@ -15813,7 +15891,9 @@
           },
           "type": "written",
           "text": "Some who by the verdict of the jury are declared not guilty—some on whom the grand jury did not find such an appearance of guilt as to subject them to a trial—after having been confined for months, are dragged back to gaol, and locked up again till they should pay sundry fees to the gaoler! And from the want of fresh air, water, and sewers, the gaol-distemper [typhus] destroys more lives than all the public executions in the kingdom.",
-          "content": "Some who by the verdict of the jury are declared not guilty—some on whom the grand jury did not find such an appearance of guilt as to subject them to a trial—after having been confined for months, are dragged back to gaol, and locked up again till they should pay sundry fees to the gaoler! And from the want of fresh air, water, and sewers, the gaol-distemper [typhus] destroys more lives than all the public executions in the kingdom."
+          "content": "Some who by the verdict of the jury are declared not guilty—some on whom the grand jury did not find such an appearance of guilt as to subject them to a trial—after having been confined for months, are dragged back to gaol, and locked up again till they should pay sundry fees to the gaoler! And from the want of fresh air, water, and sewers, the gaol-distemper [typhus] destroys more lives than all the public executions in the kingdom.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_4_sB.mp3",
+          "studio_voice_label": "John Howard’s The State of the P…"
         },
         {
           "id": "cp_lesson_3_4_source_c",
@@ -15856,7 +15936,9 @@
           },
           "type": "written",
           "text": "Each convict wears upon his head a brown cloth cap, the peak of which hangs down over the whole face as low as the chin, having two holes pierced in it for the eyes—presenting a ghostly, ghastly sight! Inside the chapel every prisoner is shut singly inside a narrow wooden box... Yet the medical officer admits that in the early years the sudden passage from noisy streets into utter, unbroken silence unsettled weak minds into madness.",
-          "content": "Each convict wears upon his head a brown cloth cap, the peak of which hangs down over the whole face as low as the chin, having two holes pierced in it for the eyes—presenting a ghostly, ghastly sight! Inside the chapel every prisoner is shut singly inside a narrow wooden box... Yet the medical officer admits that in the early years the sudden passage from noisy streets into utter, unbroken silence unsettled weak minds into madness."
+          "content": "Each convict wears upon his head a brown cloth cap, the peak of which hangs down over the whole face as low as the chin, having two holes pierced in it for the eyes—presenting a ghostly, ghastly sight! Inside the chapel every prisoner is shut singly inside a narrow wooden box... Yet the medical officer admits that in the early years the sudden passage from noisy streets into utter, unbroken silence unsettled weak minds into madness.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_4_sD.mp3",
+          "studio_voice_label": "Henry Mayhew Visiting Masked Pri…"
         },
         {
           "id": "cp_lesson_3_4_source_e",
@@ -15876,7 +15958,9 @@
           },
           "type": "written",
           "text": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes, ruffians, and vagabonds screeched comic songs, fought, fainted, and jested beneath the very gallows; no human soul was solemnised or improved.",
-          "content": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes, ruffians, and vagabonds screeched comic songs, fought, fainted, and jested beneath the very gallows; no human soul was solemnised or improved."
+          "content": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes, ruffians, and vagabonds screeched comic songs, fought, fainted, and jested beneath the very gallows; no human soul was solemnised or improved.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_3_4_sE.mp3",
+          "studio_voice_label": "Charles Dickens’s Letter to The…"
         }
       ],
       "vocab": [
@@ -17157,7 +17241,9 @@
           },
           "type": "written",
           "text": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take a roadside breath test. Conviction carries an automatic twelve-month disqualification from driving, a £100 fine, or imprisonment.",
-          "content": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take a roadside breath test. Conviction carries an automatic twelve-month disqualification from driving, a £100 fine, or imprisonment."
+          "content": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take a roadside breath test. Conviction carries an automatic twelve-month disqualification from driving, a £100 fine, or imprisonment.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_1_sB.mp3",
+          "studio_voice_label": "Ministry of Transport Public Cam…"
         },
         {
           "id": "cp_lesson_4_1_source_c",
@@ -17177,7 +17263,9 @@
           },
           "type": "written",
           "text": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national origins. // 2005 Sentence Rule: Where a court is considering the seriousness of an offence racially or religiously aggravated, or motivated by hostility towards sexual orientation or disability, the court must treat that hostility as an aggravating factor requiring a more severe sentence.",
-          "content": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national origins. // 2005 Sentence Rule: Where a court is considering the seriousness of an offence racially or religiously aggravated, or motivated by hostility towards sexual orientation or disability, the court must treat that hostility as an aggravating factor requiring a more severe sentence."
+          "content": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national origins. // 2005 Sentence Rule: Where a court is considering the seriousness of an offence racially or religiously aggravated, or motivated by hostility towards sexual orientation or disability, the court must treat that hostility as an aggravating factor requiring a more severe sentence.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_1_sC.mp3",
+          "studio_voice_label": "Race Relations Act (1968) and Cr…"
         },
         {
           "id": "cp_lesson_4_1_source_d",
@@ -17220,7 +17308,9 @@
           },
           "type": "written",
           "text": "Sexual Offences Act (July 1967): Notwithstanding any statutory or common law provision, a homosexual act in private shall not be an offence provided that the parties consent thereto and have attained the age of twenty-one years. // Misuse of Drugs Act (May 1971): Subject to the provisions of this Act, it shall not be lawful for a person to produce, supply, or have in his possession a controlled drug of Class A (including heroin, morphine, and LSD), Class B (including cannabis and amphetamines), or Class C.",
-          "content": "Sexual Offences Act (July 1967): Notwithstanding any statutory or common law provision, a homosexual act in private shall not be an offence provided that the parties consent thereto and have attained the age of twenty-one years. // Misuse of Drugs Act (May 1971): Subject to the provisions of this Act, it shall not be lawful for a person to produce, supply, or have in his possession a controlled drug of Class A (including heroin, morphine, and LSD), Class B (including cannabis and amphetamines), or Class C."
+          "content": "Sexual Offences Act (July 1967): Notwithstanding any statutory or common law provision, a homosexual act in private shall not be an offence provided that the parties consent thereto and have attained the age of twenty-one years. // Misuse of Drugs Act (May 1971): Subject to the provisions of this Act, it shall not be lawful for a person to produce, supply, or have in his possession a controlled drug of Class A (including heroin, morphine, and LSD), Class B (including cannabis and amphetamines), or Class C.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_1_sE.mp3",
+          "studio_voice_label": "Contrasting Statutory Shifts"
         }
       ],
       "vocab": [
@@ -18497,7 +18587,9 @@
           },
           "type": "written",
           "text": "At first many senior officers doubted whether a woman had any place in a police station. Yet day after day young girls and assaulted women came forward to tell a woman constable truths they had been too ashamed or terrified to speak before a roomful of male sergeants. Our presence on evening streets prevented trouble quietly before any arrest was needed.",
-          "content": "At first many senior officers doubted whether a woman had any place in a police station. Yet day after day young girls and assaulted women came forward to tell a woman constable truths they had been too ashamed or terrified to speak before a roomful of male sergeants. Our presence on evening streets prevented trouble quietly before any arrest was needed."
+          "content": "At first many senior officers doubted whether a woman had any place in a police station. Yet day after day young girls and assaulted women came forward to tell a woman constable truths they had been too ashamed or terrified to speak before a roomful of male sergeants. Our presence on evening streets prevented trouble quietly before any arrest was needed.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_2_sB.mp3",
+          "studio_voice_label": "Pioneer Policewoman Edith Smith’…"
         },
         {
           "id": "cp_lesson_4_2_source_c",
@@ -18540,7 +18632,9 @@
           },
           "type": "written",
           "text": "The police had a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. My X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent! Had it not been for DNA, he would have spent his life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
-          "content": "The police had a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. My X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent! Had it not been for DNA, he would have spent his life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test."
+          "content": "The police had a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. My X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent! Had it not been for DNA, he would have spent his life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_2_sD.mp3",
+          "studio_voice_label": "Sir Alec Jeffreys Recalls the 19…"
         },
         {
           "id": "cp_lesson_4_2_source_e",
@@ -18560,7 +18654,9 @@
           },
           "type": "written",
           "text": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and telephoning the police immediately when suspicious vehicles cruise your street, Neighbourhood Watch turns passive residents into active partners against crime.",
-          "content": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and telephoning the police immediately when suspicious vehicles cruise your street, Neighbourhood Watch turns passive residents into active partners against crime."
+          "content": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and telephoning the police immediately when suspicious vehicles cruise your street, Neighbourhood Watch turns passive residents into active partners against crime.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_2_sE.mp3",
+          "studio_voice_label": "Home Office Neighbourhood Watch…"
         }
       ],
       "vocab": [
@@ -19871,7 +19967,9 @@
           },
           "type": "written",
           "text": "Locked alone for twenty-three hours a day, forbidden to speak a single word to the prisoner beside me as we stitched mailbags, I felt my mind dulling week by week. Because my conscience forbade me to aid the slaughter of fellow men even in an ambulance uniform, the court-martial returned me again and again to bread-and-water punishment cells.",
-          "content": "Locked alone for twenty-three hours a day, forbidden to speak a single word to the prisoner beside me as we stitched mailbags, I felt my mind dulling week by week. Because my conscience forbade me to aid the slaughter of fellow men even in an ambulance uniform, the court-martial returned me again and again to bread-and-water punishment cells."
+          "content": "Locked alone for twenty-three hours a day, forbidden to speak a single word to the prisoner beside me as we stitched mailbags, I felt my mind dulling week by week. Because my conscience forbade me to aid the slaughter of fellow men even in an ambulance uniform, the court-martial returned me again and again to bread-and-water punishment cells.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_3_sB.mp3",
+          "studio_voice_label": "Quaker Absolutist Stephen Hobhou…"
         },
         {
           "id": "cp_lesson_4_3_source_c",
@@ -19891,7 +19989,9 @@
           },
           "type": "written",
           "text": "The Bristol civilian tribunal listened courteously for twenty minutes and registered me conditionally for full-time ambulance and bomb-rescue duty. Night after night in East London we dug families out of collapsed streets while incendiaries fell—yet my old Borough Council employer still wrote that no \"conchie\" would ever get his clerk’s desk back.",
-          "content": "The Bristol civilian tribunal listened courteously for twenty minutes and registered me conditionally for full-time ambulance and bomb-rescue duty. Night after night in East London we dug families out of collapsed streets while incendiaries fell—yet my old Borough Council employer still wrote that no \"conchie\" would ever get his clerk’s desk back."
+          "content": "The Bristol civilian tribunal listened courteously for twenty minutes and registered me conditionally for full-time ambulance and bomb-rescue duty. Night after night in East London we dug families out of collapsed streets while incendiaries fell—yet my old Borough Council employer still wrote that no \"conchie\" would ever get his clerk’s desk back.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_3_sC.mp3",
+          "studio_voice_label": "Second World War Conscientious O…"
         },
         {
           "id": "cp_lesson_4_3_source_d",
@@ -19911,7 +20011,9 @@
           },
           "type": "written",
           "text": "Men are sent to prison as a punishment, not for punishment. The loss of liberty itself is the penalty fixed by the court. You cannot train men for freedom in a condition of captivity where every decision, every word, and every shred of self-respect is crushed out of them; if we wish youths in Borstals and men in camps to live honestly outside, we must trust them with work and responsibility inside.",
-          "content": "Men are sent to prison as a punishment, not for punishment. The loss of liberty itself is the penalty fixed by the court. You cannot train men for freedom in a condition of captivity where every decision, every word, and every shred of self-respect is crushed out of them; if we wish youths in Borstals and men in camps to live honestly outside, we must trust them with work and responsibility inside."
+          "content": "Men are sent to prison as a punishment, not for punishment. The loss of liberty itself is the penalty fixed by the court. You cannot train men for freedom in a condition of captivity where every decision, every word, and every shred of self-respect is crushed out of them; if we wish youths in Borstals and men in camps to live honestly outside, we must trust them with work and responsibility inside.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_3_sD.mp3",
+          "studio_voice_label": "Prison Commissioner Sir Alexande…"
         },
         {
           "id": "cp_lesson_4_3_source_e",
@@ -21211,7 +21313,9 @@
           },
           "type": "written",
           "text": "1952 Police Testimony (DC Fairfax): Craig had a revolver in his hand. Bentley broke away from me for a moment and shouted, \"Let him have it, Chris!\" Immediately afterwards Craig fired and PC Miles fell dead. // 1998 Court of Appeal Judgment (Lord Chief Justice Bingham): Both Bentley and Craig denied those words were ever spoken. Moreover, the trial judge’s summing-up placed unfair weight on police evidence while failing to direct the jury adequately on Bentley’s severe mental impairment or the fact he had been under arrest for fifteen minutes.",
-          "content": "1952 Police Testimony (DC Fairfax): Craig had a revolver in his hand. Bentley broke away from me for a moment and shouted, \"Let him have it, Chris!\" Immediately afterwards Craig fired and PC Miles fell dead. // 1998 Court of Appeal Judgment (Lord Chief Justice Bingham): Both Bentley and Craig denied those words were ever spoken. Moreover, the trial judge’s summing-up placed unfair weight on police evidence while failing to direct the jury adequately on Bentley’s severe mental impairment or the fact he had been under arrest for fifteen minutes."
+          "content": "1952 Police Testimony (DC Fairfax): Craig had a revolver in his hand. Bentley broke away from me for a moment and shouted, \"Let him have it, Chris!\" Immediately afterwards Craig fired and PC Miles fell dead. // 1998 Court of Appeal Judgment (Lord Chief Justice Bingham): Both Bentley and Craig denied those words were ever spoken. Moreover, the trial judge’s summing-up placed unfair weight on police evidence while failing to direct the jury adequately on Bentley’s severe mental impairment or the fact he had been under arrest for fifteen minutes.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_4_sB.mp3",
+          "studio_voice_label": "Old Bailey Evidence and Lord Bin…"
         },
         {
           "id": "cp_lesson_4_4_source_c",
@@ -21231,7 +21335,9 @@
           },
           "type": "written",
           "text": "Here we are hanging a three-quarter-witted boy of nineteen for a murder committed while he stood unarmed in the custody of a police detective—whilst the sixteen-year-old youth who held the pistol, aimed it, and pulled the trigger lives! If the Home Secretary refuses mercy where the twelve trial jurors themselves pleaded for mercy, the prerogative of reprieve becomes an indefensible lottery.",
-          "content": "Here we are hanging a three-quarter-witted boy of nineteen for a murder committed while he stood unarmed in the custody of a police detective—whilst the sixteen-year-old youth who held the pistol, aimed it, and pulled the trigger lives! If the Home Secretary refuses mercy where the twelve trial jurors themselves pleaded for mercy, the prerogative of reprieve becomes an indefensible lottery."
+          "content": "Here we are hanging a three-quarter-witted boy of nineteen for a murder committed while he stood unarmed in the custody of a police detective—whilst the sixteen-year-old youth who held the pistol, aimed it, and pulled the trigger lives! If the Home Secretary refuses mercy where the twelve trial jurors themselves pleaded for mercy, the prerogative of reprieve becomes an indefensible lottery.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_4_sC.mp3",
+          "studio_voice_label": "Labour MPs Reginald Paget and Sy…"
         },
         {
           "id": "cp_lesson_4_4_source_d",
@@ -21251,7 +21357,9 @@
           },
           "type": "written",
           "text": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass frame down. That morning I promised Derek I would never rest until British law admitted it had murdered an innocent boy.",
-          "content": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass frame down. That morning I promised Derek I would never rest until British law admitted it had murdered an innocent boy."
+          "content": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass frame down. That morning I promised Derek I would never rest until British law admitted it had murdered an innocent boy.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_4_sD.mp3",
+          "studio_voice_label": "Iris Bentley on Standing Outside…"
         },
         {
           "id": "cp_lesson_4_4_source_e",
@@ -22587,7 +22695,9 @@
           "provenance_clue": "Nature/Origin: Official 1881 local council sanitary inspection report by Whitechapel’s Medical Officer of Health Dr John Liddle. Purpose/Limitation: Written to persuade the Board of Works to condemn rookeries under the 1875 Artisans’ Dwellings Act—giving expert eyewitness measurements, though emphasising the worst courts to justify demolition.",
           "type": "written",
           "text": "In many courts off Flower and Dean Street and Dorset Street, the houses are dark, damp, and dilapidated beyond repair. Families of seven or eight persons eat, work, and sleep in a single room measuring ten feet square, the walls streaming with moisture. A solitary stand-pipe supplies water for twenty minutes daily to an entire court, whilst overflowing privies poison the air; respectable artisans will not dwell here, leaving the tenements to casual hawkers, tramps, and thieves.",
-          "content": "In many courts off Flower and Dean Street and Dorset Street, the houses are dark, damp, and dilapidated beyond repair. Families of seven or eight persons eat, work, and sleep in a single room measuring ten feet square, the walls streaming with moisture. A solitary stand-pipe supplies water for twenty minutes daily to an entire court, whilst overflowing privies poison the air; respectable artisans will not dwell here, leaving the tenements to casual hawkers, tramps, and thieves."
+          "content": "In many courts off Flower and Dean Street and Dorset Street, the houses are dark, damp, and dilapidated beyond repair. Families of seven or eight persons eat, work, and sleep in a single room measuring ten feet square, the walls streaming with moisture. A solitary stand-pipe supplies water for twenty minutes daily to an entire court, whilst overflowing privies poison the air; respectable artisans will not dwell here, leaving the tenements to casual hawkers, tramps, and thieves.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_1_sB.mp3",
+          "studio_voice_label": "Medical Officer of Health Dr Joh…"
         },
         {
           "id": "cp_lesson_5_1_source_c",
@@ -22630,7 +22740,9 @@
           },
           "type": "written",
           "text": "Eleven lads lay huddled together for warmth upon the flat iron roof of a shed near Petticoat Lane, exposed to the biting frost without rags enough to cover their bones, nor a farthing for a fourpenny lodging bed. When I asked why they did not apply at the casual ward, the eldest boy shuddered and answered that they would sooner freeze upon the slates than face the workhouse master and the oakum shed.",
-          "content": "Eleven lads lay huddled together for warmth upon the flat iron roof of a shed near Petticoat Lane, exposed to the biting frost without rags enough to cover their bones, nor a farthing for a fourpenny lodging bed. When I asked why they did not apply at the casual ward, the eldest boy shuddered and answered that they would sooner freeze upon the slates than face the workhouse master and the oakum shed."
+          "content": "Eleven lads lay huddled together for warmth upon the flat iron roof of a shed near Petticoat Lane, exposed to the biting frost without rags enough to cover their bones, nor a farthing for a fourpenny lodging bed. When I asked why they did not apply at the casual ward, the eldest boy shuddered and answered that they would sooner freeze upon the slates than face the workhouse master and the oakum shed.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_1_sD.mp3",
+          "studio_voice_label": "Dr Thomas Barnardo Recalls Findi…"
         },
         {
           "id": "cp_lesson_5_1_source_e",
@@ -22650,7 +22762,9 @@
           },
           "type": "written",
           "text": "My children and I paste fourteen gross of matchboxes—over two thousand boxes—between five in the morning and ten at night for twopence-farthing a gross, buying our own flour paste and string. When slack weeks come at the factory and the landlord turns us into the street, Baker’s Row casual ward parts me from my little ones at the gate and sets me picking tarred rope till my thumbs split.",
-          "content": "My children and I paste fourteen gross of matchboxes—over two thousand boxes—between five in the morning and ten at night for twopence-farthing a gross, buying our own flour paste and string. When slack weeks come at the factory and the landlord turns us into the street, Baker’s Row casual ward parts me from my little ones at the gate and sets me picking tarred rope till my thumbs split."
+          "content": "My children and I paste fourteen gross of matchboxes—over two thousand boxes—between five in the morning and ten at night for twopence-farthing a gross, buying our own flour paste and string. When slack weeks come at the factory and the landlord turns us into the street, Baker’s Row casual ward parts me from my little ones at the gate and sets me picking tarred rope till my thumbs split.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_1_sE.mp3",
+          "studio_voice_label": "Matchbox Maker & Casual-Ward Inm…"
         }
       ],
       "vocab": [
@@ -24009,7 +24123,9 @@
           "provenance_clue": "Nature/Origin: Firsthand September 1888 magazine article by wealthy philanthropist Hugh Edward Hoare, who managed a model Whitechapel lodging house from 1886. Purpose/Limitation: Written during the autumn 1888 murders to inform educated readers about doss-house layouts (4d deputy hatch, communal kitchen, transient anonymity), though Hoare’s better-run house was cleaner than the worst rookery dens.",
           "type": "written",
           "text": "Passing the outer door, we found ourselves opposite a little window in a recess, where the \"deputy\", or manager, sits to collect the fourpence for the night’s lodging. Passing through the second door, we enter a low \"kitchen\", where about twenty men and women were sitting on long wooden benches round the fire... On the first floor were the beds for couples at eightpence, and above that a large dormitory for single men. Few stay above two nights together, nor does any man ask his neighbour’s true name.",
-          "content": "Passing the outer door, we found ourselves opposite a little window in a recess, where the \"deputy\", or manager, sits to collect the fourpence for the night’s lodging. Passing through the second door, we enter a low \"kitchen\", where about twenty men and women were sitting on long wooden benches round the fire... On the first floor were the beds for couples at eightpence, and above that a large dormitory for single men. Few stay above two nights together, nor does any man ask his neighbour’s true name."
+          "content": "Passing the outer door, we found ourselves opposite a little window in a recess, where the \"deputy\", or manager, sits to collect the fourpence for the night’s lodging. Passing through the second door, we enter a low \"kitchen\", where about twenty men and women were sitting on long wooden benches round the fire... On the first floor were the beds for couples at eightpence, and above that a large dormitory for single men. Few stay above two nights together, nor does any man ask his neighbour’s true name.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_2_sB.mp3",
+          "studio_voice_label": "Hugh Edward Hoare’s Eyewitness A…"
         },
         {
           "id": "cp_lesson_5_2_source_c",
@@ -24029,7 +24145,9 @@
           },
           "type": "written",
           "text": "When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats eighteen hours a day in a room twelve feet wide, breathing gas fumes and damp cloth, glad of twelve shillings a week so we need never beg at the parish workhouse.",
-          "content": "When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats eighteen hours a day in a room twelve feet wide, breathing gas fumes and damp cloth, glad of twelve shillings a week so we need never beg at the parish workhouse."
+          "content": "When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats eighteen hours a day in a room twelve feet wide, breathing gas fumes and damp cloth, glad of twelve shillings a week so we need never beg at the parish workhouse.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_2_sC.mp3",
+          "studio_voice_label": "Polish-Jewish Refugee Tailor Abr…"
         },
         {
           "id": "cp_lesson_5_2_source_d",
@@ -24072,7 +24190,9 @@
           },
           "type": "written",
           "text": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew pedlars in long coats were jostled, cursed, and struck with stones until extra detachments of H Division constables cleared the kerbs.",
-          "content": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew pedlars in long coats were jostled, cursed, and struck with stones until extra detachments of H Division constables cleared the kerbs."
+          "content": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew pedlars in long coats were jostled, cursed, and struck with stones until extra detachments of H Division constables cleared the kerbs.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_2_sE.mp3",
+          "studio_voice_label": "East London Observer Report on A…"
         }
       ],
       "vocab": [
@@ -25431,7 +25551,9 @@
           "provenance_clue": "Nature/Origin: Operational frontline account from H Division officers based at Leman Street station in 1888. Purpose/Limitation: Recorded to explain to senior commanders why double-patrols were needed in rookery courts—providing candid ground-level detail on lookouts, echoing boots, and assaults on police, though emphasising street danger to defend H Division’s record.",
           "type": "written",
           "text": "No single constable dare venture down the dark courts off Flower and Dean Street or Thrawl Street after midnight when the gin houses turn out their custom. At the first echo of regulation boots upon the flags, lookouts whistle from the upper windows, thieves slip through back passages into the next street, and a hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler.",
-          "content": "No single constable dare venture down the dark courts off Flower and Dean Street or Thrawl Street after midnight when the gin houses turn out their custom. At the first echo of regulation boots upon the flags, lookouts whistle from the upper windows, thieves slip through back passages into the next street, and a hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler."
+          "content": "No single constable dare venture down the dark courts off Flower and Dean Street or Thrawl Street after midnight when the gin houses turn out their custom. At the first echo of regulation boots upon the flags, lookouts whistle from the upper windows, thieves slip through back passages into the next street, and a hail of brickbats or empty bottles greets the officer who attempts to secure a drunken brawler.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_3_sB.mp3",
+          "studio_voice_label": "H Division Night Sergeant’s Beat…"
         },
         {
           "id": "cp_lesson_5_3_source_c",
@@ -25451,7 +25573,9 @@
           },
           "type": "written",
           "text": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his temper under gross provocation from rough crowds, and use his truncheon only as a last extremity in self-defence.",
-          "content": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his temper under gross provocation from rough crowds, and use his truncheon only as a last extremity in self-defence."
+          "content": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his temper under gross provocation from rough crowds, and use his truncheon only as a last extremity in self-defence.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_3_sC.mp3",
+          "studio_voice_label": "Metropolitan Police Instruction…"
         },
         {
           "id": "cp_lesson_5_3_source_d",
@@ -25494,7 +25618,9 @@
           },
           "type": "written",
           "text": "The prosecutor, Solomon Kosminski, a tailor speaking through the court’s Yiddish interpreter, stated that four men known as the \"Bessarabian Tigers\" entered his shop on Friday evening demanding five shillings weekly \"protection\", and upon his refusal smashed his sewing machine and struck his cheek. Three neighbours who witnessed the assault refused to attend court out of terror their windows would be fired.",
-          "content": "The prosecutor, Solomon Kosminski, a tailor speaking through the court’s Yiddish interpreter, stated that four men known as the \"Bessarabian Tigers\" entered his shop on Friday evening demanding five shillings weekly \"protection\", and upon his refusal smashed his sewing machine and struck his cheek. Three neighbours who witnessed the assault refused to attend court out of terror their windows would be fired."
+          "content": "The prosecutor, Solomon Kosminski, a tailor speaking through the court’s Yiddish interpreter, stated that four men known as the \"Bessarabian Tigers\" entered his shop on Friday evening demanding five shillings weekly \"protection\", and upon his refusal smashed his sewing machine and struck his cheek. Three neighbours who witnessed the assault refused to attend court out of terror their windows would be fired.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_3_sE.mp3",
+          "studio_voice_label": "Thames Police Court Testimony on…"
         }
       ],
       "vocab": [
@@ -26876,7 +27002,9 @@
           },
           "type": "written",
           "text": "Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: \"The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife, such as a post-mortem or surgical instrument, performing the mutilations in darkness within fifteen minutes.\"",
-          "content": "Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: \"The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife, such as a post-mortem or surgical instrument, performing the mutilations in darkness within fifteen minutes.\""
+          "content": "Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: \"The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge and skill in the use of a long, thin-bladed knife, such as a post-mortem or surgical instrument, performing the mutilations in darkness within fifteen minutes.\"",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_4_sC.mp3",
+          "studio_voice_label": "Coroner Wynne Baxter & Surgeon D…"
         },
         {
           "id": "cp_lesson_5_4_source_d",
@@ -26896,7 +27024,9 @@
           },
           "type": "written",
           "text": "We, the undersigned tradesmen and inhabitants of Whitechapel, view with alarm the utter failure of the police authorities to bring the perpetrator of these atrocities to justice. Seeing that the Home Secretary declines to offer a Government reward, our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night to guard our wives and daughters.",
-          "content": "We, the undersigned tradesmen and inhabitants of Whitechapel, view with alarm the utter failure of the police authorities to bring the perpetrator of these atrocities to justice. Seeing that the Home Secretary declines to offer a Government reward, our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night to guard our wives and daughters."
+          "content": "We, the undersigned tradesmen and inhabitants of Whitechapel, view with alarm the utter failure of the police authorities to bring the perpetrator of these atrocities to justice. Seeing that the Home Secretary declines to offer a Government reward, our Vigilance Committee has subscribed funds to reward informants and placed private watchmen upon the streets by night to guard our wives and daughters.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_5_4_sD.mp3",
+          "studio_voice_label": "George Lusk’s Whitechapel Vigila…"
         },
         {
           "id": "cp_lesson_5_4_source_e",

@@ -176,9 +176,25 @@ const MALE_AUTHOR_RE =
 export function resolvePrologueCast(unitId) {
   const persona = getUnitVoicePersona(unitId);
   const isKs2 = unitId.startsWith('ks2_');
-  const isGcse = ['cme_new', 'eee', 'weimar_nazi_germany', 'edexcel_medicine', 'gcse_cold_war', 'usa'].includes(
-    unitId,
-  );
+  const isGcse = [
+    'cme_new',
+    'eee',
+    'weimar_nazi_germany',
+    'edexcel_medicine',
+    'gcse_cold_war',
+    'usa',
+    'crime_punishment',
+    'migrants_britain',
+    'american_west',
+    'anglo_saxon_norman',
+    'henry_viii_ministers',
+    'aqa_germany',
+    'aqa_conflict_interwar',
+    'ocr_persian_empire',
+    'ocr_alexander',
+    'ocr_foundations_of_rome',
+    'ocr_cleopatra',
+  ].includes(unitId);
 
   let style =
     'warm, authoritative, unhurried British documentary historian setting the historical scene with crisp diction';

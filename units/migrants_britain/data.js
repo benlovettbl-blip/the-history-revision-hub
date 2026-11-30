@@ -827,7 +827,9 @@ export default {
           },
           "quote": "And that year [876] Halfdan shared out the land of the Northumbrians, and from that time they proceeded to plough and to support themselves.",
           "text": "And that year [876] Halfdan shared out the land of the Northumbrians, and from that time they proceeded to plough and to support themselves.",
-          "content": "And that year [876] Halfdan shared out the land of the Northumbrians, and from that time they proceeded to plough and to support themselves."
+          "content": "And that year [876] Halfdan shared out the land of the Northumbrians, and from that time they proceeded to plough and to support themselves.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_1_sB.mp3",
+          "studio_voice_label": "The Anglo-Saxon Chronicle Record…"
         },
         {
           "id": "mb_l1_source_c",
@@ -848,7 +850,9 @@ export default {
           },
           "quote": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows.",
           "text": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows.",
-          "content": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows."
+          "content": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_1_sC.mp3",
+          "studio_voice_label": "Conquered English Voices in the…"
         },
         {
           "id": "mb_l1_source_d",
@@ -891,7 +895,9 @@ export default {
           },
           "quote": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day.",
           "text": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day.",
-          "content": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day."
+          "content": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_1_sE.mp3",
+          "studio_voice_label": "King William I’s Charter to the…"
         }
       ],
       "vocab": [
@@ -1601,29 +1607,67 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Fertile Soil, Silver & the Great H",
+            "heading": "Soil, Silver & Great Heathen Army",
             "date": "c793–865",
             "img": "/images/migrants_britain/l01_b1_cnut_silver_penny_obv.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "865 Great Heathen Army Lands in East Anglia",
             "html": "Economic <strong>causes of migration</strong> drew <strong>Vikings</strong> to England’s mild climate, silver mints, and rich soil, shifting from coastal raids after 793 to full settlement under the 865 Great Heathen Army.",
             "spoken": "Fertile Soil, Silver & the Great Heathen Army. Economic causes of migration drew Vikings to England’s mild climate, silver mints, and rich soil, shifting from coastal raids after 793 to full settlement under the 865 Great Heathen Army.",
-            "question": "Why did Vikings move from coastal raids to settling in England after 865?"
+            "question": "Why did Vikings move from coastal raids to settling in England after 865?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "C793–865 • FROM RAIDERS TO SETTLERS",
+              "steps": [
+                {
+                  "label": "Rich Pulls",
+                  "sub1": "Mild soil &",
+                  "sub2": "silver mints",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "793 Raids",
+                  "sub1": "Coastal abbey",
+                  "sub2": "plunder trips",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "865 Army",
+                  "sub1": "Winter camps",
+                  "sub2": "to farm land",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Patterns of Settlement Across the",
+            "heading": "Settlement Across the Danelaw",
             "date": "878–1042",
             "img": "/images/migrants_britain/l01_b2_bayeux_montfaucon_plate.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1,500+ Scandinavian ‘-by’ & ‘-thorpe’ Place-Names",
             "html": "Distinctive <strong>patterns of settlement</strong> across the <strong>Danelaw</strong> after 878 mixed Danish peasant farmers and traders into eastern villages and the <strong>growth of towns</strong> such as Lincoln, Stamford, and York.",
             "spoken": "Patterns of Settlement Across the Danelaw. Distinctive patterns of settlement across the Danelaw after 878 mixed Danish peasant farmers and traders into eastern villages and the growth of towns such as Lincoln, Stamford, and York.",
-            "question": "What patterns of settlement shaped the Danelaw after the 878 peace?"
+            "question": "What patterns of settlement shaped the Danelaw after the 878 peace?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 75,
+              "statText": "1,500+",
+              "gaugeLabel": "BY TOWNS",
+              "ringColor": "#0284c7",
+              "fromTitle": "ANGLO-SAXON EAST",
+              "fromSub": "Divided kingdoms before 878",
+              "toTitle": "DANELAW SETTLEMENT",
+              "toSub": "-by/-thorpe villages & York"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Duke William’s Invasion & Elite Co",
+            "heading": "William’s Invasion & Elite Rule",
             "date": "1066",
             "img": "/images/migrants_britain/l01_b3_bayeux_norman_knights_hastings.jpg",
             "mode": "contain",
@@ -1634,7 +1678,7 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Feudal Landownership, Castles & Ur",
+            "heading": "Feudal Land, Castles & Towns",
             "date": "1066–1086",
             "img": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
             "mode": "contain",
@@ -1645,25 +1689,63 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Two Contrasting Blueprints of Medi",
+            "heading": "Two Medieval Migration Blueprints",
             "date": "c1070–c1150",
             "img": "/images/migrants_britain/atlas/mb_atlas_era_1_2_medieval_early_modern.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Regional Peasant Danelaw vs Nationwide Feudal Elite",
             "html": "Comparing <strong>Vikings</strong> and <strong>Normans</strong> reveals sharp contrasts in <strong>patterns of settlement</strong>: regional peasant farming in the Danelaw versus nationwide elite control of castles, cathedrals, and trade.",
             "spoken": "Two Contrasting Blueprints of Medieval Migration. Comparing Vikings and Normans reveals sharp contrasts in patterns of settlement : regional peasant farming in the Danelaw versus nationwide elite control of castles, cathedrals, and trade.",
-            "question": "How did Norman rule across England differ from earlier Viking settlement?"
+            "question": "How did Norman rule across England differ from earlier Viking settlement?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "VIKING DANELAW",
+              "leftItems": [
+                {
+                  "title": "Regional Farming",
+                  "sub": "East & North villages"
+                },
+                {
+                  "title": "Mixed Towns",
+                  "sub": "Traders & Norse words"
+                }
+              ],
+              "rightHeader": "NORMAN CONQUEST",
+              "rightItems": [
+                {
+                  "title": "95% Elite Land",
+                  "sub": "190 French barons"
+                },
+                {
+                  "title": "500+ Castles",
+                  "sub": "Nationwide feudal rule"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.1 Exam Link",
             "date": "Exam Link • KT 1.1",
             "img": "/images/migrants_britain/l01_banner_gokstad_viking_ship.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q4 (12m)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Fertile Soil, Silver & the Great Heathen Army</strong> through to <strong>Two Contrasting Blueprints of Medieval Migration</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 1.1. Connect Fertile Soil, Silver & the Great Heathen Army through to Two Contrasting Blueprints of Medieval Migration using precise historical evidence."
+            "spoken": "Exam Link for KT 1.1. Connect Fertile Soil, Silver & the Great Heathen Army through to Two Contrasting Blueprints of Medieval Migration using precise historical evidence.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Q3 Similarity",
+              "leftRole": "4 Marks • 1 Point",
+              "leftNeed": "Compare two eras",
+              "leftGive": "Cite 2 clear facts",
+              "rightTitle": "Q4 Explain Why",
+              "rightRole": "12 Marks • 3 Paras",
+              "rightNeed": "Economy & religion",
+              "rightGive": "Crown & government",
+              "centerLabel": "EXAM",
+              "bottomNote": "KT 1.1 Link: Contrast peasant Danelaw vs elite Norman rule"
+            }
           }
         ],
         "takeaway": "Across c800–c1100, Vikings settled broadly across one regional zone—the northern and eastern Danelaw—as farmers and townsfolk who blended quickly, whereas Normans formed a tiny nationwide ruling class controlling castles, cathedrals, and feudal land.",
@@ -2084,7 +2166,9 @@ export default {
           },
           "quote": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause.",
           "text": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause.",
-          "content": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause."
+          "content": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants, and apprentices under our special protection... And we promise the same protection to all other weavers, fullers, and dyers from overseas who come for the same cause.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_2_sA.mp3",
+          "studio_voice_label": "King Edward III’s Letter of Prot…"
         },
         {
           "id": "mb_l2_source_b",
@@ -2127,7 +2211,9 @@ export default {
           },
           "quote": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay.",
           "text": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay.",
-          "content": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay."
+          "content": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster, wherefore we command you to receive the said gold without delay.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_2_sC.mp3",
+          "studio_voice_label": "Royal Grant Rewarding Licoricia…"
         },
         {
           "id": "mb_l2_source_d",
@@ -2170,7 +2256,9 @@ export default {
           },
           "quote": "The merchants of Germany, France, Spain, Portugal, Lombardy, Tuscany, Flanders, and Brabant may safely and securely come with their merchandise into our cities, boroughs, and market towns... And in all pleas touching such merchants, half of the inquest jury shall consist of foreign merchants if they be present in that town.",
           "text": "The merchants of Germany, France, Spain, Portugal, Lombardy, Tuscany, Flanders, and Brabant may safely and securely come with their merchandise into our cities, boroughs, and market towns... And in all pleas touching such merchants, half of the inquest jury shall consist of foreign merchants if they be present in that town.",
-          "content": "The merchants of Germany, France, Spain, Portugal, Lombardy, Tuscany, Flanders, and Brabant may safely and securely come with their merchandise into our cities, boroughs, and market towns... And in all pleas touching such merchants, half of the inquest jury shall consist of foreign merchants if they be present in that town."
+          "content": "The merchants of Germany, France, Spain, Portugal, Lombardy, Tuscany, Flanders, and Brabant may safely and securely come with their merchandise into our cities, boroughs, and market towns... And in all pleas touching such merchants, half of the inquest jury shall consist of foreign merchants if they be present in that town.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_2_sE.mp3",
+          "studio_voice_label": "King Edward I’s Carta Mercatoria…"
         }
       ],
       "vocab": [
@@ -2880,29 +2968,69 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Usury Bans & the Need for Royal Fi",
+            "heading": "Usury Bans & Royal Jewish Finance",
             "date": "c1070–1250",
             "img": "/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "c1070 Rouen Invitation & ~5,000 English Jews by 1200",
             "html": "Driven by the <strong>need for royal finance</strong> when Church law banned Christian interest loans, William I invited <strong>Jews</strong> from Rouen in c1070; financiers like Aaron of Lincoln and Licoricia of Winchester funded major royal projects.",
             "spoken": "Usury Bans & the Need for Royal Finance. Driven by the need for royal finance when Church law banned Christian interest loans, William I invited Jews from Rouen in c1070; financiers like Aaron of Lincoln and Licoricia of Winchester funded major royal projects.",
-            "question": "Why did William I invite Jewish families from Rouen after 1070?"
+            "question": "Why did William I invite Jewish families from Rouen after 1070?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Norman Crown",
+              "leftRole": "William I (c1070)",
+              "leftNeed": "Church bans usury",
+              "leftGive": "Needs castle loans",
+              "rightTitle": "Rouen Financiers",
+              "rightRole": "Jewish Community",
+              "rightNeed": "Royal protection",
+              "rightGive": "Fund state & abbey",
+              "centerLabel": "LOANS",
+              "bottomNote": "Aaron of Lincoln & Licoricia funded major royal projects"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "England’s Wool Industry & Flemish",
+            "heading": "Wool Trade & Flemish Weavers",
             "date": "c1100–1370",
             "img": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1331 Protection for Flemish Weaver John Kempe",
             "html": "England’s <strong>wool industry</strong> created rich <strong>opportunities for migrants</strong> as Edward III invited Flemish <strong>craftsmen</strong> and <strong>European traders</strong> in the 1330s to weave fine finished cloth in English towns.",
             "spoken": "England’s Wool Industry & Flemish Craftsmen. England’s wool industry created rich opportunities for migrants as Edward III invited Flemish craftsmen and European traders in the 1330s to weave fine finished cloth in English towns.",
-            "question": "How did the wool industry attract Flemish craftsmen under Edward III?"
+            "question": "How did the wool industry attract Flemish craftsmen under Edward III?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1330s • ROYAL CLOTH INDUSTRY DRIVE",
+              "steps": [
+                {
+                  "label": "Raw Wool",
+                  "sub1": "Exported abroad",
+                  "sub2": "low tax yield",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1331 Invite",
+                  "sub1": "Edward III backs",
+                  "sub2": "John Kempe",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Fine Cloth",
+                  "sub1": "Flemish looms",
+                  "sub2": "boom in towns",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Lombard Merchant-Bankers & Royal C",
+            "heading": "Lombard Bankers & Royal Credit",
             "date": "c1250–1400",
             "img": "/images/migrants_britain/l02_b3_holbein_steelyard_merchant.jpg",
             "mode": "contain",
@@ -2913,7 +3041,7 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "German Hanseatic Merchants at the",
+            "heading": "Hanseatic Merchants & Steelyard",
             "date": "1281–1474",
             "img": "/images/migrants_britain/l02_b4_london_steelyard_engraving.jpg",
             "mode": "contain",
@@ -2924,25 +3052,61 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "England Inside Catholic Christendom",
+            "heading": "England in Catholic Christendom",
             "date": "c1070–1500",
             "img": "/images/migrants_britain/l02_src_d_westminster_abbey.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "100+ Alien Priories & Continental Abbey Networks",
             "html": "Standing with <strong>England as a part of Christendom</strong> brought French Cistercian monks, Italian scholars, Dutch beer-brewers, and Roman mosaic artisans to cathedrals, universities, and growing market towns.",
             "spoken": "England Inside Catholic Christendom. Standing with England as a part of Christendom brought French Cistercian monks, Italian scholars, Dutch beer-brewers, and Roman mosaic artisans to cathedrals, universities, and growing market towns.",
-            "question": "How did England as a part of Christendom attract skilled artisans and monks?"
+            "question": "How did England as a part of Christendom attract skilled artisans and monks?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 78,
+              "statText": "100+",
+              "gaugeLabel": "PRIORIES",
+              "ringColor": "#7c3aed",
+              "fromTitle": "ISLAND ISOLATION",
+              "fromSub": "Local-only parish crafts",
+              "toTitle": "CATHOLIC CHRISTENDOM",
+              "toSub": "Monks, scholars & artisans"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.1 Exam Link",
             "date": "Exam Link • KT 1.1",
             "img": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q4 (12m)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Usury Bans & the Need for Royal Finance</strong> through to <strong>England Inside Catholic Christendom</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 1.1. Connect Usury Bans & the Need for Royal Finance through to England Inside Catholic Christendom using precise historical evidence."
+            "spoken": "Exam Link for KT 1.1. Connect Usury Bans & the Need for Royal Finance through to England Inside Catholic Christendom using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "CROWN FINANCE",
+              "leftItems": [
+                {
+                  "title": "Jewish Loans",
+                  "sub": "c1070 Rouen invite"
+                },
+                {
+                  "title": "Lombard Banks",
+                  "sub": "Bardi & Riccardi"
+                }
+              ],
+              "rightHeader": "EUROPEAN TRADE",
+              "rightItems": [
+                {
+                  "title": "Flemish Weavers",
+                  "sub": "1331 cloth charters"
+                },
+                {
+                  "title": "Hanseatic League",
+                  "sub": "Thames Steelyard"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across c1070–c1500, Because England belonged to Catholic Christendom, Latin-speaking Italian, French, and Flemish bishops, Cistercian monks, Oxford scholars, and Roman Cosmati mosaic craftsmen moved smoothly to enrich churches, universities, and sheep estates.",
@@ -3391,7 +3555,9 @@ export default {
           },
           "quote": "They dragged thirty-five Flemings out of the church of St Martin in the Vintry and beheaded them together in the street... Whoever could not pronounce ‘bread and cheese’ with a pure English sound, but spoke it like ‘brot and cawse’, lost his head on the spot.",
           "text": "They dragged thirty-five Flemings out of the church of St Martin in the Vintry and beheaded them together in the street... Whoever could not pronounce ‘bread and cheese’ with a pure English sound, but spoke it like ‘brot and cawse’, lost his head on the spot.",
-          "content": "They dragged thirty-five Flemings out of the church of St Martin in the Vintry and beheaded them together in the street... Whoever could not pronounce ‘bread and cheese’ with a pure English sound, but spoke it like ‘brot and cawse’, lost his head on the spot."
+          "content": "They dragged thirty-five Flemings out of the church of St Martin in the Vintry and beheaded them together in the street... Whoever could not pronounce ‘bread and cheese’ with a pure English sound, but spoke it like ‘brot and cawse’, lost his head on the spot.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_3_sB.mp3",
+          "studio_voice_label": "Chronicler Thomas Walsingham on…"
         },
         {
           "id": "mb_l3_source_c",
@@ -3434,7 +3600,9 @@ export default {
           },
           "quote": "Humbly shows your poor suppliant Katherine, widow of Godfrey Van der Mere, beer-brewer of Southwark, born in Holland, who has dwelt peaceably in this realm thirty-two years paying lot and scot with her neighbours, that collectors now distrain her brewing copper as an alien, though her children are born English subjects.",
           "text": "Humbly shows your poor suppliant Katherine, widow of Godfrey Van der Mere, beer-brewer of Southwark, born in Holland, who has dwelt peaceably in this realm thirty-two years paying lot and scot with her neighbours, that collectors now distrain her brewing copper as an alien, though her children are born English subjects.",
-          "content": "Humbly shows your poor suppliant Katherine, widow of Godfrey Van der Mere, beer-brewer of Southwark, born in Holland, who has dwelt peaceably in this realm thirty-two years paying lot and scot with her neighbours, that collectors now distrain her brewing copper as an alien, though her children are born English subjects."
+          "content": "Humbly shows your poor suppliant Katherine, widow of Godfrey Van der Mere, beer-brewer of Southwark, born in Holland, who has dwelt peaceably in this realm thirty-two years paying lot and scot with her neighbours, that collectors now distrain her brewing copper as an alien, though her children are born English subjects.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_3_sD.mp3",
+          "studio_voice_label": "Petition of Widow Katherine Duch…"
         },
         {
           "id": "mb_l3_source_e",
@@ -3455,7 +3623,9 @@ export default {
           },
           "quote": "Because we have fixed a certain term for all the Jews of our realm universally to depart out of our kingdom before the Feast of All Saints [1 November] next coming... we command you by public proclamation that no man within your shire do them injury, harm, or robbery in their bodies or permitted goods before that day, on pain of forfeiture.",
           "text": "Because we have fixed a certain term for all the Jews of our realm universally to depart out of our kingdom before the Feast of All Saints [1 November] next coming... we command you by public proclamation that no man within your shire do them injury, harm, or robbery in their bodies or permitted goods before that day, on pain of forfeiture.",
-          "content": "Because we have fixed a certain term for all the Jews of our realm universally to depart out of our kingdom before the Feast of All Saints [1 November] next coming... we command you by public proclamation that no man within your shire do them injury, harm, or robbery in their bodies or permitted goods before that day, on pain of forfeiture."
+          "content": "Because we have fixed a certain term for all the Jews of our realm universally to depart out of our kingdom before the Feast of All Saints [1 November] next coming... we command you by public proclamation that no man within your shire do them injury, harm, or robbery in their bodies or permitted goods before that day, on pain of forfeiture.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_3_sE.mp3",
+          "studio_voice_label": "King Edward I’s Writ to Sheriffs…"
         }
       ],
       "vocab": [
@@ -4167,18 +4337,45 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Blood Libels, Tallages & the 1290",
+            "heading": "Blood Libels & 1290 Expulsion",
             "date": "1144–1290",
             "img": "/images/migrants_britain/l03_b1_steep_hill_lincoln_stone.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "18 July 1290: ~3,000 Jews Banished by Edward I",
             "html": "The harsh <strong>experience of migrants</strong> peaked for England’s Jews: after 1190 York violence, badge laws, and 1275 lending bans, shifting <strong>relations with the authorities</strong> saw Edward I sign the 1290 Edict of Expulsion.",
             "spoken": "Blood Libels, Tallages & the 1290 Edict of Expulsion. The harsh experience of migrants peaked for England’s Jews: after 1190 York violence, badge laws, and 1275 lending bans, shifting relations with the authorities saw Edward I sign the 1290 Edict of Expulsion.",
-            "question": "Why did King Edward I expel England’s Jewish community in 1290?"
+            "question": "Why did King Edward I expel England’s Jewish community in 1290?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1144–1290 • ESCALATING PERSECUTION",
+              "steps": [
+                {
+                  "label": "Blood Libel",
+                  "sub1": "1144 Norwich &",
+                  "sub2": "1190 York riot",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1275 Statute",
+                  "sub1": "Bans interest &",
+                  "sub2": "enforces badges",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1290 Edict",
+                  "sub1": "Edward I expels",
+                  "sub2": "~3,000 Jews",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Impact of the Black Death & Urban",
+            "heading": "Black Death & Urban Guild Anger",
             "date": "1348–1381",
             "img": "/images/migrants_britain/l03_b2_black_death_tournai_burials_1349.jpg",
             "mode": "contain",
@@ -4189,18 +4386,29 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "Legal Status of ‘Alien’, Denizatio",
+            "heading": "‘Alien’ Status, Denizens & Taxes",
             "date": "c1350–1500",
             "img": "/images/migrants_britain/l03_b3_steelyard_passage_ec4.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1440 Alien Subsidy Records ~1% Foreign-Born (~16,000+)",
             "html": "Under the <strong>legal status of ‘alien’</strong>, foreign-born workers paid special poll taxes from 1440 unless granted costly royal Letters of Denization, while Steelyard and Lombard merchants faced periodic London riots.",
             "spoken": "Legal Status of ‘Alien’, Denization & the 1440 Subsidy. Under the legal status of ‘alien’ , foreign-born workers paid special poll taxes from 1440 unless granted costly royal Letters of Denization, while Steelyard and Lombard merchants faced periodic London riots.",
-            "question": "How did the legal status of ‘alien’ affect migrants in late medieval England?"
+            "question": "How did the legal status of ‘alien’ affect migrants in late medieval England?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 65,
+              "statText": "1440",
+              "gaugeLabel": "TAX ROLL",
+              "ringColor": "#d97706",
+              "fromTitle": "LEGAL ALIEN STATUS",
+              "fromSub": "Special poll taxes on foreigners",
+              "toTitle": "DENIZATION CHARTER",
+              "toSub": "Costly royal rights for few"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Everyday Integration Recorded in t",
+            "heading": "Everyday Life in the Alien Rolls",
             "date": "c1370–1500",
             "img": "/images/migrants_britain/l03_banner_durham_cathedral_nave.jpg",
             "mode": "contain",
@@ -4211,25 +4419,63 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Impact on Culture, Language, Trade",
+            "heading": "Culture, Language, Trade & Stone",
             "date": "c800–c1500",
             "img": "/images/migrants_britain/atlas/mb_atlas_era_1_2_medieval_early_modern.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Norse/French Middle English + 500 Castles & Cloth Boom",
             "html": "The lasting <strong>impact of migrants</strong> reshaped the <strong>Danelaw</strong>, English <strong>culture</strong> and language, finished-cloth <strong>trade</strong>, and the <strong>built environment</strong> of stone castles, cathedrals, and brick.",
             "spoken": "Impact on Culture, Language, Trade & Stone. The lasting impact of migrants reshaped the Danelaw , English culture and language, finished-cloth trade , and the built environment of stone castles, cathedrals, and brick.",
-            "question": "How did medieval migrants reshape England’s language, trade, and buildings?"
+            "question": "How did medieval migrants reshape England’s language, trade, and buildings?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "CULTURE & SPEECH",
+              "leftItems": [
+                {
+                  "title": "Middle English",
+                  "sub": "Norse & French words"
+                },
+                {
+                  "title": "Craft Skills",
+                  "sub": "Flemish brick & beer"
+                }
+              ],
+              "rightHeader": "TRADE & STONE",
+              "rightItems": [
+                {
+                  "title": "Cloth Exports",
+                  "sub": "Finished wool boom"
+                },
+                {
+                  "title": "500+ Castles",
+                  "sub": "Cathedrals & keeps"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.2 Exam Link",
             "date": "Exam Link • KT 1.2",
             "img": "/images/migrants_britain/l03_banner_durham_cathedral_nave.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q5 (16m+4 SPaG)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Blood Libels, Tallages & the 1290 Edict of Expulsion</strong> through to <strong>Impact on Culture, Language, Trade & Stone</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 1.2. Connect Blood Libels, Tallages & the 1290 Edict of Expulsion through to Impact on Culture, Language, Trade & Stone using precise historical evidence."
+            "spoken": "Exam Link for KT 1.2. Connect Blood Libels, Tallages & the 1290 Edict of Expulsion through to Impact on Culture, Language, Trade & Stone using precise historical evidence.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "State & Law",
+              "leftRole": "Crown & Parliament",
+              "leftNeed": "1290 Expulsion",
+              "leftGive": "1440 Alien Subsidy",
+              "rightTitle": "Local Neighbours",
+              "rightRole": "Towns & Villages",
+              "rightNeed": "1381 guild riots",
+              "rightGive": "Quiet rural work",
+              "centerLabel": "MIXED",
+              "bottomNote": "KT 1.2 Q5 (16m+4): Weigh state laws vs everyday life"
+            }
           }
         ],
         "takeaway": "Across c1190–c1500, Between c800 and c1500, migrants transformed England’s language with Old Norse and French words, established jury and common-law traditions, shifted trade to finished cloth and Lombard banking, and reshaped the built environment with castles, cathedrals, and brick.",
@@ -4701,7 +4947,9 @@ export default {
           },
           "quote": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all quarters, above all from the Danish people.",
           "text": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all quarters, above all from the Danish people.",
-          "content": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all quarters, above all from the Danish people."
+          "content": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all quarters, above all from the Danish people.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_4_sB.mp3",
+          "studio_voice_label": "Byrhtferth of Ramsey Describes T…"
         },
         {
           "id": "mb_l4_source_c",
@@ -4722,7 +4970,9 @@ export default {
           },
           "quote": "In the year 866 the army of the pagans sailed from East Anglia to the city of York, which stands at the foot of the hills beside the River Ouse; and because the Northumbrians had lately cast out their rightful King Osberht and set up Aella, discord prevented them from gathering an army until the Danes had fortified themselves inside the walls.",
           "text": "In the year 866 the army of the pagans sailed from East Anglia to the city of York, which stands at the foot of the hills beside the River Ouse; and because the Northumbrians had lately cast out their rightful King Osberht and set up Aella, discord prevented them from gathering an army until the Danes had fortified themselves inside the walls.",
-          "content": "In the year 866 the army of the pagans sailed from East Anglia to the city of York, which stands at the foot of the hills beside the River Ouse; and because the Northumbrians had lately cast out their rightful King Osberht and set up Aella, discord prevented them from gathering an army until the Danes had fortified themselves inside the walls."
+          "content": "In the year 866 the army of the pagans sailed from East Anglia to the city of York, which stands at the foot of the hills beside the River Ouse; and because the Northumbrians had lately cast out their rightful King Osberht and set up Aella, discord prevented them from gathering an army until the Danes had fortified themselves inside the walls.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_4_sC.mp3",
+          "studio_voice_label": "Simeon of Durham on the 866 Viki…"
         },
         {
           "id": "mb_l4_source_d",
@@ -4765,7 +5015,9 @@ export default {
           },
           "quote": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf.",
           "text": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf.",
-          "content": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf."
+          "content": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_4_sE.mp3",
+          "studio_voice_label": "Coppergate Coin-Die & Moneyers’…"
         }
       ],
       "vocab": [
@@ -5477,7 +5729,7 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Capture of Eoforwic & Strategic Ri",
+            "heading": "Capture of Eoforwic & River Hub",
             "date": "1 Nov 866",
             "img": "/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg",
             "mode": "contain",
@@ -5488,7 +5740,7 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Population Surge & Coppergate’s Pl",
+            "heading": "Population Boom & Coppergate Grid",
             "date": "c876–930",
             "img": "/images/migrants_britain/l04_b2_gokstad_longship_hull.jpg",
             "mode": "contain",
@@ -5499,47 +5751,123 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "Global Trade Links from Dublin to",
+            "heading": "Trade Links: Dublin to Samarkand",
             "date": "c880–1000",
             "img": "/images/migrants_britain/l04_src_a_yorkshire_museum_viking_72.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Silk Cap, Red Sea Cowrie & Samarkand Silver Dirham",
             "html": "Waterlogged Coppergate finds prove global trade: Norwegian whetstones, Rhineland wine pottery, Baltic amber, an Asian silk cap, a Red Sea cowrie shell, and a silver coin from <strong>Samarkand</strong>.",
             "spoken": "Global Trade Links from Dublin to Samarkand. Waterlogged Coppergate finds prove global trade: Norwegian whetstones, Rhineland wine pottery, Baltic amber, an Asian silk cap, a Red Sea cowrie shell, and a silver coin from Samarkand .",
-            "question": "What Coppergate finds prove Jorvik traded from Norway to Samarkand?"
+            "question": "What Coppergate finds prove Jorvik traded from Norway to Samarkand?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "C880–1000 • JORVIK GLOBAL TRADE HUB",
+              "steps": [
+                {
+                  "label": "North Sea",
+                  "sub1": "Norwegian stone",
+                  "sub2": "& Baltic amber",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Coppergate",
+                  "sub1": "River Ouse-Foss",
+                  "sub2": "craft workshops",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Silk Road",
+                  "sub1": "Red Sea shell &",
+                  "sub2": "Samarkand coin",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Christian Conversion, Coinage & Hy",
+            "heading": "Conversion, Coins & Anglo-Norse",
             "date": "c883–954",
             "img": "/images/migrants_britain/l04_b4_yorkshire_museum_viking_80.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "St Peter’s Silver Pennies + Thor’s Hammer & Hogback Stones",
             "html": "Viking rulers like Christian convert <strong>King Guthfrith</strong> worked alongside the Archbishop of York, minting silver pennies with both St Peter’s name and Thor’s hammer and inspiring hybrid stone crosses.",
             "spoken": "Christian Conversion, Coinage & Hybrid Culture. Viking rulers like Christian convert King Guthfrith worked alongside the Archbishop of York, minting silver pennies with both St Peter’s name and Thor’s hammer and inspiring hybrid stone crosses.",
-            "question": "How did religion and coinage blend Norse and English culture in Jorvik?"
+            "question": "How did religion and coinage blend Norse and English culture in Jorvik?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "King Guthfrith",
+              "leftRole": "Converted Viking",
+              "leftNeed": "Christian burial",
+              "leftGive": "Backs Church rule",
+              "rightTitle": "York Archbishop",
+              "rightRole": "Saxon Clergy",
+              "rightNeed": "Crowns Norse king",
+              "rightGive": "Hybrid St Peter coin",
+              "centerLabel": "FUSE",
+              "bottomNote": "Coins & hogback stones blended Norse and Christian forms"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Eric Bloodaxe’s Fall & Jorvik’s En",
+            "heading": "Eric Bloodaxe & Jorvik’s Legacy",
             "date": "954–1066",
             "img": "/images/migrants_britain/l04_banner_york_city_walls_monk_bar.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "954 English Union + >70% Norse Moneyer Names",
             "html": "After expelling <strong>Eric Bloodaxe</strong> in 954, York thrived inside England under Anglo-Danish earls until 1066, leaving enduring Old Norse street names like Micklegate, Goodramgate, and Coppergate.",
             "spoken": "Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy. After expelling Eric Bloodaxe in 954, York thrived inside England under Anglo-Danish earls until 1066, leaving enduring Old Norse street names like Micklegate, Goodramgate, and Coppergate.",
-            "question": "What happened to Jorvik’s Viking identity after Eric Bloodaxe fell in 954?"
+            "question": "What happened to Jorvik’s Viking identity after Eric Bloodaxe fell in 954?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 72,
+              "statText": "70%+",
+              "gaugeLabel": "MONEYERS",
+              "ringColor": "#059669",
+              "fromTitle": "954 ERIC BLOODAXE",
+              "fromSub": "Last Viking king expelled",
+              "toTitle": "ANGLO-DANISH YORK",
+              "toSub": "Norse -gate streets endure"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 1.3 Exam Link",
             "date": "Exam Link • KT 1.3",
             "img": "/images/migrants_britain/l04_banner_york_city_walls_monk_bar.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q5 (16m+4 SPaG)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Capture of Eoforwic & Strategic River Crossroads</strong> through to <strong>Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 1.3. Connect Capture of Eoforwic & Strategic River Crossroads through to Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy using precise historical evidence."
+            "spoken": "Exam Link for KT 1.3. Connect Capture of Eoforwic & Strategic River Crossroads through to Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ECONOMIC BOOM",
+              "leftItems": [
+                {
+                  "title": "15,000 Residents",
+                  "sub": "2nd largest in land"
+                },
+                {
+                  "title": "Coppergate Craft",
+                  "sub": "Metal, bone & glass"
+                }
+              ],
+              "rightHeader": "CULTURAL FUSION",
+              "rightItems": [
+                {
+                  "title": "Norse Place-Names",
+                  "sub": "Coppergate & -gate"
+                },
+                {
+                  "title": "Hybrid Faith",
+                  "sub": "Thor & St Peter coin"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across c866–1066, Even after York’s citizens expelled last Viking King Eric Bloodaxe in 954 to join united England, West Saxon kings let Anglo-Danish earls, Scandinavian law, Old Norse speech, and thriving North Sea trade flourish right down to 1066.",
@@ -6011,7 +6339,9 @@ export default {
           },
           "quote": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597.",
           "text": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597.",
-          "content": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597."
+          "content": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about twenty years, became of her own desire a Christian and was baptised on Friday 3 June 1597.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_5_sB.mp3",
+          "studio_voice_label": "Baptismal Entry for Mary Fillis…"
         },
         {
           "id": "mb_l5_source_c",
@@ -6054,7 +6384,9 @@ export default {
           },
           "quote": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth, merchandise, and shipping unto that Commonwealth.",
           "text": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth, merchandise, and shipping unto that Commonwealth.",
-          "content": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth, merchandise, and shipping unto that Commonwealth."
+          "content": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth, merchandise, and shipping unto that Commonwealth.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_5_sD.mp3",
+          "studio_voice_label": "Rabbi Menasseh ben Israel’s Humb…"
         },
         {
           "id": "mb_l5_source_e",
@@ -6075,7 +6407,9 @@ export default {
           },
           "quote": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm.",
           "text": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm.",
-          "content": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm."
+          "content": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty means to deceive the people by palmistry... from henceforth no such person shall be suffered to come within this the King’s realm.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_5_sE.mp3",
+          "studio_voice_label": "Preamble to Henry VIII’s Egyptia…"
         }
       ],
       "vocab": [
@@ -6785,18 +7119,45 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Protestant England & Continental R",
+            "heading": "Reformation & Protestant Refugees",
             "date": "1534–1685",
             "img": "/images/migrants_britain/l05_b1_st_bartholomew_massacre_dubois.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1572 St Bartholomew’s & 1685 Edict Revocation",
             "html": "Showing <strong>change and continuity</strong> in <strong>reasons for migration</strong>, the <strong>emergence of England as a predominantly Protestant nation</strong> turned ports into sanctuaries for Dutch, Walloon, and French refugees.",
             "spoken": "Protestant England & Continental Religious Refugees. Showing change and continuity in reasons for migration , the emergence of England as a predominantly Protestant nation turned ports into sanctuaries for Dutch, Walloon, and French refugees.",
-            "question": "How did Protestant England become a haven for persecuted refugees after 1559?"
+            "question": "How did Protestant England become a haven for persecuted refugees after 1559?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1534–1685 • PROTESTANT REFUGEE HAVEN",
+              "steps": [
+                {
+                  "label": "Reformation",
+                  "sub1": "England breaks",
+                  "sub2": "from papal Rome",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Religious Wars",
+                  "sub1": "1572 Paris &",
+                  "sub2": "Spanish Fury",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Safe Ports",
+                  "sub1": "Dutch, Walloon",
+                  "sub2": "& Huguenot haven",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Changing Social Structures & Free",
+            "heading": "Tudor Society & Free Black Tudors",
             "date": "c1500–1603",
             "img": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
             "mode": "contain",
@@ -6807,7 +7168,7 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "Privateering, Global Trading Compa",
+            "heading": "Trading Companies & Lascar Sailors",
             "date": "1560s–1690s",
             "img": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
             "mode": "contain",
@@ -6818,36 +7179,85 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Romani Gypsies & Cromwell’s 1656 R",
+            "heading": "Romani Gypsies & 1656 Readmission",
             "date": "1530–1656",
             "img": "/images/migrants_britain/l05_b4_drake_ship_1588_woodcut.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1530/1554 Egyptians Acts vs 1656 Creechurch Lane Synagogue",
             "html": "Contrast harsh Tudor <strong>Egyptians Acts</strong> (1530, 1554) targeting nomadic Romani Gypsies with Oliver Cromwell’s 1655–56 readmission of Jewish merchants after <strong>Menasseh ben Israel’s</strong> petition.",
             "spoken": "Romani Gypsies & Cromwell’s 1656 Readmission of Jews. Contrast harsh Tudor Egyptians Acts (1530, 1554) targeting nomadic Romani Gypsies with Oliver Cromwell’s 1655–56 readmission of Jewish merchants after Menasseh ben Israel’s petition.",
-            "question": "Why did authorities punish Romani Gypsies yet readmit Jews in 1656?"
+            "question": "Why did authorities punish Romani Gypsies yet readmit Jews in 1656?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Romani Gypsies",
+              "leftRole": "Tudor Target (1530)",
+              "leftNeed": "Egyptians Acts",
+              "leftGive": "Fines & banishment",
+              "rightTitle": "Jewish Community",
+              "rightRole": "1656 Readmission",
+              "rightNeed": "Menasseh petition",
+              "rightGive": "Creechurch synagogue",
+              "centerLabel": "LAWS",
+              "bottomNote": "Harsh anti-Romani laws contrasted with 1656 readmission"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Settlement Patterns Across Ports &",
+            "heading": "Settlement in Ports & Cloth Towns",
             "date": "c1500–c1700",
             "img": "/images/migrants_britain/atlas/mb_atlas_era_1_2_medieval_early_modern.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1/3 of Norwich Strangers by 1580 + Global Port Hubs",
             "html": "Early modern <strong>patterns of settlement</strong> clustered Protestant clothworkers in Norwich, Colchester, Sandwich, Canterbury, and Spitalfields, while London, Plymouth, and Bristol hosted African, Asian, and Jewish communities.",
             "spoken": "Settlement Patterns Across Ports & Textile Towns. Early modern patterns of settlement clustered Protestant clothworkers in Norwich, Colchester, Sandwich, Canterbury, and Spitalfields, while London, Plymouth, and Bristol hosted African, Asian, and Jewish communities.",
-            "question": "Where did early modern migrants settle across England by 1700?"
+            "question": "Where did early modern migrants settle across England by 1700?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 33,
+              "statText": "1/3",
+              "gaugeLabel": "NORWICH",
+              "ringColor": "#0284c7",
+              "fromTitle": "EASTERN CLOTH TOWNS",
+              "fromSub": "Norwich, Sandwich & Canterbury",
+              "toTitle": "MARITIME PORT CITIES",
+              "toSub": "London, Bristol & Plymouth"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.1 Exam Link",
             "date": "Exam Link • KT 2.1",
             "img": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q4 (12m)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Protestant England & Continental Religious Refugees</strong> through to <strong>Settlement Patterns Across Ports & Textile Towns</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 2.1. Connect Protestant England & Continental Religious Refugees through to Settlement Patterns Across Ports & Textile Towns using precise historical evidence."
+            "spoken": "Exam Link for KT 2.1. Connect Protestant England & Continental Religious Refugees through to Settlement Patterns Across Ports & Textile Towns using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "CONTINUITY",
+              "leftItems": [
+                {
+                  "title": "European Trade",
+                  "sub": "Cloth & port links"
+                },
+                {
+                  "title": "Religious Refuge",
+                  "sub": "Fleeing persecution"
+                }
+              ],
+              "rightHeader": "EARLY MODERN SHIFT",
+              "rightItems": [
+                {
+                  "title": "Protestant Haven",
+                  "sub": "Post-1534 sanctuary"
+                },
+                {
+                  "title": "Global Voyages",
+                  "sub": "EIC 1600 & Africa"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across c1500–c1700, European Protestant refugees settled heavily in south-eastern textile towns invited by royal charter—such as Norwich, Colchester, Sandwich, Canterbury, and Spitalfields—while African, Asian, and readmitted Jewish migrants clustered in London and western ports like Plymouth and Bristol.",
@@ -7319,7 +7729,9 @@ export default {
           },
           "quote": "There was a broker called John Lincoln who moved Doctor Bell, preaching at St Mary Spital on Easter Tuesday, to read out a bill declaring how all strangers took the living away from artificers and bought up all wool and tin... And on May Eve apprentices cried ‘Prentices and clubs!’ and broke open the strangers’ houses in St Martin’s, spoiling shoes and wares until the Earls came with spear and cannon.",
           "text": "There was a broker called John Lincoln who moved Doctor Bell, preaching at St Mary Spital on Easter Tuesday, to read out a bill declaring how all strangers took the living away from artificers and bought up all wool and tin... And on May Eve apprentices cried ‘Prentices and clubs!’ and broke open the strangers’ houses in St Martin’s, spoiling shoes and wares until the Earls came with spear and cannon.",
-          "content": "There was a broker called John Lincoln who moved Doctor Bell, preaching at St Mary Spital on Easter Tuesday, to read out a bill declaring how all strangers took the living away from artificers and bought up all wool and tin... And on May Eve apprentices cried ‘Prentices and clubs!’ and broke open the strangers’ houses in St Martin’s, spoiling shoes and wares until the Earls came with spear and cannon."
+          "content": "There was a broker called John Lincoln who moved Doctor Bell, preaching at St Mary Spital on Easter Tuesday, to read out a bill declaring how all strangers took the living away from artificers and bought up all wool and tin... And on May Eve apprentices cried ‘Prentices and clubs!’ and broke open the strangers’ houses in St Martin’s, spoiling shoes and wares until the Earls came with spear and cannon.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_6_sB.mp3",
+          "studio_voice_label": "Edward Hall’s Chronicle on Londo…"
         },
         {
           "id": "mb_l6_source_c",
@@ -7340,7 +7752,9 @@ export default {
           },
           "quote": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture.",
           "text": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture.",
-          "content": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture."
+          "content": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the great design, which they do now determine, / Will make our bodies pine, a prey to crows and vermin: / For they do mean all Fens to drain, and waters overmaster, / All will be dry, and we must die, ’cause Essex calves want pasture.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_6_sC.mp3",
+          "studio_voice_label": "Protest Ballad of the ‘Powte’s C…"
         },
         {
           "id": "mb_l6_source_d",
@@ -7383,7 +7797,9 @@ export default {
           },
           "quote": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all bow... And anon their Laws that they take out of the press are carried by several men, four or five several burthens in all, and they do relieve one another.",
           "text": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all bow... And anon their Laws that they take out of the press are carried by several men, four or five several burthens in all, and they do relieve one another.",
-          "content": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all bow... And anon their Laws that they take out of the press are carried by several men, four or five several burthens in all, and they do relieve one another."
+          "content": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all bow... And anon their Laws that they take out of the press are carried by several men, four or five several burthens in all, and they do relieve one another.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_6_sE.mp3",
+          "studio_voice_label": "Samuel Pepys Visits the Synagogu…"
         }
       ],
       "vocab": [
@@ -8095,29 +8511,69 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Evil May Day, Guild Jealousy & Clo",
+            "heading": "Evil May Day & Closing Steelyard",
             "date": "1517–1598",
             "img": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1 May 1517 Evil May Day Riot & 1598 Steelyard Closure",
             "html": "Studying the <strong>experience of migrants in England</strong> reveals flashpoints with the <strong>existing population</strong>: 1,000 apprentices looted foreign homes on <strong>Evil May Day (1517)</strong>, and Elizabeth I closed the Hanseatic Steelyard in 1598.",
             "spoken": "Evil May Day, Guild Jealousy & Closing the Steelyard. Studying the experience of migrants in England reveals flashpoints with the existing population : 1,000 apprentices looted foreign homes on Evil May Day (1517) , and Elizabeth I closed the Hanseatic Steelyard in 1598.",
-            "question": "Why did London apprentices riot on Evil May Day in 1517?"
+            "question": "Why did London apprentices riot on Evil May Day in 1517?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1517–1598 • URBAN GUILD FLASHPOINTS",
+              "steps": [
+                {
+                  "label": "Guild Fear",
+                  "sub1": "Locals resent",
+                  "sub2": "foreign rivals",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Evil May Day",
+                  "sub1": "1517 London mob",
+                  "sub2": "loots workshops",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1598 Closure",
+                  "sub1": "Crown shuts down",
+                  "sub2": "Hanse Steelyard",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Stranger Churches & Protective Aut",
+            "heading": "Stranger Churches & Royal Backing",
             "date": "1550–1709",
             "img": "/images/migrants_britain/l06_src_a_dutch_church_austin_friars.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1550 Stranger Churches Charter & Self-Funded Poor Relief",
             "html": "Constructive <strong>relations with the authorities</strong> rested on 1550 <strong>Stranger Churches</strong> such as London’s Dutch Church at Austin Friars, where elders funded their own poor relief and trained English apprentices.",
             "spoken": "Stranger Churches & Protective Authorities. Constructive relations with the authorities rested on 1550 Stranger Churches such as London’s Dutch Church at Austin Friars, where elders funded their own poor relief and trained English apprentices.",
-            "question": "How did Stranger Churches smooth relations with English authorities?"
+            "question": "How did Stranger Churches smooth relations with English authorities?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Royal Government",
+              "leftRole": "1550 Royal Charter",
+              "leftNeed": "Wants cloth skill",
+              "leftGive": "Grants church rights",
+              "rightTitle": "Stranger Churches",
+              "rightRole": "Austin Friars Eld.",
+              "rightNeed": "Self-fund poor care",
+              "rightGive": "Train local youths",
+              "centerLabel": "DEAL",
+              "bottomNote": "Self-regulated Stranger Churches calmed parish tax fears"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Cornelius Vermuyden & Fenland Agri",
+            "heading": "Vermuyden & Fenland Drainage",
             "date": "1626–1650s",
             "img": "/images/migrants_britain/l06_b3_hatfield_chase_drainage_map_1662.jpg",
             "mode": "contain",
@@ -8128,18 +8584,43 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "New Draperies, German Miners, Iron",
+            "heading": "New Draperies, Mining & Ironwork",
             "date": "c1540–1700",
             "img": "/images/migrants_britain/l06_b4_vermuyden_fen_tract_1639.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "New Draperies, Keswick Copper, Wealden Iron & Portal Paper",
             "html": "Across <strong>industry</strong> and <strong>trade</strong>, Strangers wove lighter ‘new draperies’, 400 German miners extracted Keswick copper, French ironmasters cast Wealden cannon, and Huguenot Henri de Portal made banknote paper.",
             "spoken": "New Draperies, German Miners, Iron & Glass. Across industry and trade , Strangers wove lighter ‘new draperies’, 400 German miners extracted Keswick copper, French ironmasters cast Wealden cannon, and Huguenot Henri de Portal made banknote paper.",
-            "question": "Which English industries were transformed by skilled migrants after 1564?"
+            "question": "Which English industries were transformed by skilled migrants after 1564?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "CLOTH & PAPER",
+              "leftItems": [
+                {
+                  "title": "New Draperies",
+                  "sub": "Light bays & says"
+                },
+                {
+                  "title": "Henri de Portal",
+                  "sub": "Banknote watermark"
+                }
+              ],
+              "rightHeader": "MINING & IRON",
+              "rightItems": [
+                {
+                  "title": "Keswick Copper",
+                  "sub": "400 German miners"
+                },
+                {
+                  "title": "Wealden Cannon",
+                  "sub": "French blast furnaces"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Printing, Court Art, Science & the",
+            "heading": "Printing, Art & Bank of England",
             "date": "c1500–1700",
             "img": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
             "mode": "contain",
@@ -8153,11 +8634,22 @@ export default {
             "heading": "KT 2.2 Exam Link",
             "date": "Exam Link • KT 2.2",
             "img": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q5 (16m+4 SPaG)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Evil May Day, Guild Jealousy & Closing the Steelyard</strong> through to <strong>Printing, Court Art, Science & the Bank of England</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 2.2. Connect Evil May Day, Guild Jealousy & Closing the Steelyard through to Printing, Court Art, Science & the Bank of England using precise historical evidence."
+            "spoken": "Exam Link for KT 2.2. Connect Evil May Day, Guild Jealousy & Closing the Steelyard through to Printing, Court Art, Science & the Bank of England using precise historical evidence.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "800+",
+              "gaugeLabel": "BOOKS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "CRAFT & DRAINAGE",
+              "fromSub": "40,000+ Fenland acres drained",
+              "toTitle": "PRINT & FINANCE",
+              "toSub": "De Worde press & 1694 Bank"
+            }
           }
         ],
         "takeaway": "Across c1500–c1700, Alsatian printer Wynkyn de Worde popularised English books on Fleet Street, artists Hans Holbein, Anthony van Dyck, and Wenceslaus Hollar defined royal portraiture and engraving, and Huguenot and Sephardic investors helped launch the Bank of England in 1694.",
@@ -8584,7 +9076,9 @@ export default {
           },
           "quote": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas.",
           "text": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas.",
-          "content": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas."
+          "content": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and apprentices not exceeding twelve in each household, for the exercise of the faculty of making says, bays, and other cloth which has not heretofore been used to be made within this our realm of England, or for fishing in the seas.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_7_sA.mp3",
+          "studio_voice_label": "Queen Elizabeth I’s Letters Pate…"
         },
         {
           "id": "mb_l7_source_b",
@@ -8627,7 +9121,9 @@ export default {
           },
           "quote": "First, the Mayor and Aldermen grant that the said strangers may freely dwell in empty houses within Canterbury at reasonable rents... Secondly, they shall have a place assigned for the exercise of their religion in the French tongue and a schoolmaster to teach their youth... Provided always that they maintain all their own poor so none become chargeable to the parishes of this city, and sell no wares by retail in open shops.",
           "text": "First, the Mayor and Aldermen grant that the said strangers may freely dwell in empty houses within Canterbury at reasonable rents... Secondly, they shall have a place assigned for the exercise of their religion in the French tongue and a schoolmaster to teach their youth... Provided always that they maintain all their own poor so none become chargeable to the parishes of this city, and sell no wares by retail in open shops.",
-          "content": "First, the Mayor and Aldermen grant that the said strangers may freely dwell in empty houses within Canterbury at reasonable rents... Secondly, they shall have a place assigned for the exercise of their religion in the French tongue and a schoolmaster to teach their youth... Provided always that they maintain all their own poor so none become chargeable to the parishes of this city, and sell no wares by retail in open shops."
+          "content": "First, the Mayor and Aldermen grant that the said strangers may freely dwell in empty houses within Canterbury at reasonable rents... Secondly, they shall have a place assigned for the exercise of their religion in the French tongue and a schoolmaster to teach their youth... Provided always that they maintain all their own poor so none become chargeable to the parishes of this city, and sell no wares by retail in open shops.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_7_sC.mp3",
+          "studio_voice_label": "Canterbury’s 1575 Articles Grant…"
         },
         {
           "id": "mb_l7_source_d",
@@ -8648,7 +9144,9 @@ export default {
           },
           "quote": "Here in Sandwich we sing the Psalms openly in our own church without fear of inquisitors or faggots... A good weaver of bays earns steady silver every week, and the English townsfolk deal civilly with us in the market so long as we meddle not in their petty retail shops. Come over swiftly while ships sail from Ostend.",
           "text": "Here in Sandwich we sing the Psalms openly in our own church without fear of inquisitors or faggots... A good weaver of bays earns steady silver every week, and the English townsfolk deal civilly with us in the market so long as we meddle not in their petty retail shops. Come over swiftly while ships sail from Ostend.",
-          "content": "Here in Sandwich we sing the Psalms openly in our own church without fear of inquisitors or faggots... A good weaver of bays earns steady silver every week, and the English townsfolk deal civilly with us in the market so long as we meddle not in their petty retail shops. Come over swiftly while ships sail from Ostend."
+          "content": "Here in Sandwich we sing the Psalms openly in our own church without fear of inquisitors or faggots... A good weaver of bays earns steady silver every week, and the English townsfolk deal civilly with us in the market so long as we meddle not in their petty retail shops. Come over swiftly while ships sail from Ostend.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_7_sD.mp3",
+          "studio_voice_label": "Letter from Flemish Refugee Jan…"
         },
         {
           "id": "mb_l7_source_e",
@@ -9380,7 +9878,7 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Silted Harbour & the 1561 Sandwich",
+            "heading": "Silted Port & 1561 Sandwich Offer",
             "date": "July 1561",
             "img": "/images/migrants_britain/l07_b1_old_dutch_house_sandwich.jpg",
             "mode": "contain",
@@ -9391,40 +9889,91 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Bays, Says, Market Gardens & Sandw",
+            "heading": "Bays, Says & Market Gardening",
             "date": "1561–1582",
             "img": "/images/migrants_britain/l07_src_b_king_street_dutch_gables_sandwich.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Over 1/3 of Sandwich Population & Sealed ‘Sandwich Bays’",
             "html": "Their vital <strong>role in the local economy</strong> saw Flemish Strangers weave famous ‘Sandwich bays and says’, pioneer market-gardening (celery and carrots), and lift Sandwich from decay to boom.",
             "spoken": "Bays, Says, Market Gardens & Sandwich Prosperity. Their vital role in the local economy saw Flemish Strangers weave famous ‘Sandwich bays and says’, pioneer market-gardening (celery and carrots), and lift Sandwich from decay to boom.",
-            "question": "How did Flemish weavers and gardeners revive Sandwich’s local economy?"
+            "question": "How did Flemish weavers and gardeners revive Sandwich’s local economy?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 35,
+              "statText": "1/3+",
+              "gaugeLabel": "SANDWICH",
+              "ringColor": "#059669",
+              "fromTitle": "SILTED DECAYED PORT",
+              "fromSub": "Empty houses & falling trade",
+              "toTitle": "SANDWICH CLOTH BOOM",
+              "toSub": "Sealed bays, says & gardens"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Local Guild Friction & Retail Bans",
+            "heading": "Guild Friction & Sandwich Curbs",
             "date": "1569–1582",
             "img": "/images/migrants_britain/l07_b3_old_weavers_house_canterbury.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1581–82 Order: Restricts Strangers to Cloth & Fishing Only",
             "html": "Success bred friction: when Strangers opened bakeries, taverns, and shoe shops, Sandwich’s council (backed in 1582 by the Privy Council) restricted non-denizens strictly to weaving bays, says, and fishing.",
             "spoken": "Local Guild Friction & Retail Bans in Sandwich. Success bred friction: when Strangers opened bakeries, taverns, and shoe shops, Sandwich’s council (backed in 1582 by the Privy Council) restricted non-denizens strictly to weaving bays, says, and fishing.",
-            "question": "Why did Sandwich’s council restrict Stranger trades in the 1580s?"
+            "question": "Why did Sandwich’s council restrict Stranger trades in the 1580s?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Stranger Artisans",
+              "leftRole": "Sandwich Migrants",
+              "leftNeed": "Open retail shops",
+              "leftGive": "Tailors & bakers",
+              "rightTitle": "Town Corporation",
+              "rightRole": "1582 Privy Order",
+              "rightNeed": "Guards local guilds",
+              "rightGive": "Cloth & fishing only",
+              "centerLabel": "CURB",
+              "bottomNote": "1582 decree barred non-denizens from local retail trades"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Walloon Silk Weavers & Canterbury",
+            "heading": "Walloons & Canterbury’s Crypt",
             "date": "1575–1595",
             "img": "/images/migrants_britain/l07_b4_river_stour_kings_bridge_canterbury.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1575 Agreement • Cathedral Crypt Church • 800 Looms",
             "html": "In 1575 <strong>Canterbury</strong> welcomed French-speaking <strong>Walloons</strong> into empty homes, granting the <strong>Cathedral crypt</strong> for French services and schooling as 800 looms wove silk, taffeta, and bombazine.",
             "spoken": "Walloon Silk Weavers & Canterbury Cathedral’s Crypt. In 1575 Canterbury welcomed French-speaking Walloons into empty homes, granting the Cathedral crypt for French services and schooling as 800 looms wove silk, taffeta, and bombazine.",
-            "question": "How did Walloon migrants establish their community in Canterbury from 1575?"
+            "question": "How did Walloon migrants establish their community in Canterbury from 1575?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1575–1595 • CANTERBURY WALLOON BOOM",
+              "steps": [
+                {
+                  "label": "1575 Invite",
+                  "sub1": "Council leases",
+                  "sub2": "empty houses",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Crypt Church",
+                  "sub1": "Cathedral grants",
+                  "sub2": "French worship",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "800 Looms",
+                  "sub1": "Silk, taffeta &",
+                  "sub2": "bombazine thrive",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Mutual Benefit, Patriotism & Gradu",
+            "heading": "Mutual Benefit & Integration",
             "date": "1588–c1600+",
             "img": "/images/migrants_britain/l07_src_e_canterbury_stour_weavers.jpg",
             "mode": "contain",
@@ -9438,11 +9987,36 @@ export default {
             "heading": "KT 2.3 Exam Link",
             "date": "Exam Link • KT 2.3",
             "img": "/images/migrants_britain/l07_banner_fisher_gate_sandwich.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q4 (12m)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Silted Harbour & the 1561 Sandwich Invitation</strong> through to <strong>Mutual Benefit, Patriotism & Gradual Integration</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 2.3. Connect Silted Harbour & the 1561 Sandwich Invitation through to Mutual Benefit, Patriotism & Gradual Integration using precise historical evidence."
+            "spoken": "Exam Link for KT 2.3. Connect Silted Harbour & the 1561 Sandwich Invitation through to Mutual Benefit, Patriotism & Gradual Integration using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SANDWICH (1561)",
+              "leftItems": [
+                {
+                  "title": "Bays & Gardening",
+                  "sub": "Celery & carrots"
+                },
+                {
+                  "title": "1582 Trade Ban",
+                  "sub": "Guild retail limits"
+                }
+              ],
+              "rightHeader": "CANTERBURY (1575)",
+              "rightItems": [
+                {
+                  "title": "800 Silk Looms",
+                  "sub": "Cathedral crypt hub"
+                },
+                {
+                  "title": "English Spinners",
+                  "sub": "Jobs & Armada muster"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1561–c1600, By 1600 Canterbury’s Walloons and Sandwich’s Flemings employed hundreds of poor English women and children as wool-spinners, funded their own poor relief, mustered armed companies against the 1588 Spanish Armada, and gradually intermarried with Kentish neighbours.",
@@ -9914,7 +10488,9 @@ export default {
           },
           "quote": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully.",
           "text": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully.",
-          "content": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully."
+          "content": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland... Strange that our own Bishop and Gazette say so little of this cruelty, though all good Christians relieve them bountifully.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_8_sB.mp3",
+          "studio_voice_label": "Diarist John Evelyn Responds to…"
         },
         {
           "id": "mb_l8_source_c",
@@ -9935,7 +10511,9 @@ export default {
           },
           "quote": "When we landed famished at Appledore and came into Barnstaple in Devon, the townsfolk took us into their own parlours as though we had been their own brothers and sisters, feeding us gratis; and the magistrates helped set up a French congregation and lent me credit to trade in woollens and groceries until I could stand upon my own feet.",
           "text": "When we landed famished at Appledore and came into Barnstaple in Devon, the townsfolk took us into their own parlours as though we had been their own brothers and sisters, feeding us gratis; and the magistrates helped set up a French congregation and lent me credit to trade in woollens and groceries until I could stand upon my own feet.",
-          "content": "When we landed famished at Appledore and came into Barnstaple in Devon, the townsfolk took us into their own parlours as though we had been their own brothers and sisters, feeding us gratis; and the magistrates helped set up a French congregation and lent me credit to trade in woollens and groceries until I could stand upon my own feet."
+          "content": "When we landed famished at Appledore and came into Barnstaple in Devon, the townsfolk took us into their own parlours as though we had been their own brothers and sisters, feeding us gratis; and the magistrates helped set up a French congregation and lent me credit to trade in woollens and groceries until I could stand upon my own feet.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_8_sC.mp3",
+          "studio_voice_label": "Memoir of Huguenot Refugee Jacqu…"
         },
         {
           "id": "mb_l8_source_d",
@@ -9978,7 +10556,9 @@ export default {
           },
           "quote": "From this amphibious ill-born mob began / That vain ill-natured thing, an Englishman... / The great invading Norman let us know / What conquerors in after-times might do; / And here the suffering Protestant appears, / Who brings us arts, and industry, and hands, / Enriches towns, and cultivates our lands.",
           "text": "From this amphibious ill-born mob began / That vain ill-natured thing, an Englishman... / The great invading Norman let us know / What conquerors in after-times might do; / And here the suffering Protestant appears, / Who brings us arts, and industry, and hands, / Enriches towns, and cultivates our lands.",
-          "content": "From this amphibious ill-born mob began / That vain ill-natured thing, an Englishman... / The great invading Norman let us know / What conquerors in after-times might do; / And here the suffering Protestant appears, / Who brings us arts, and industry, and hands, / Enriches towns, and cultivates our lands."
+          "content": "From this amphibious ill-born mob began / That vain ill-natured thing, an Englishman... / The great invading Norman let us know / What conquerors in after-times might do; / And here the suffering Protestant appears, / Who brings us arts, and industry, and hands, / Enriches towns, and cultivates our lands.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_8_sE.mp3",
+          "studio_voice_label": "Daniel Defoe Praises Migrant Con…"
         }
       ],
       "vocab": [
@@ -10690,7 +11270,7 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Dragonnades & Revocation of the Ed",
+            "heading": "Dragonnades & Edict of Nantes",
             "date": "1681–Oct 1685",
             "img": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg",
             "mode": "contain",
@@ -10701,29 +11281,67 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Free Denization, Public Sympathy &",
+            "heading": "Denization & the Royal Bounty",
             "date": "1681–1690s",
             "img": "/images/migrants_britain/l08_b2_fournier_street_weavers_lofts.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£40,000–£64,000 Raised in Nationwide ‘Royal Bounty’ Briefs",
             "html": "Charles II granted 1681 free denization, parish collections raised £40,000–£64,000 via the <strong>Royal Bounty</strong> even under Catholic James II, and Protestant William III funded Huguenot regiments and workshops.",
             "spoken": "Free Denization, Public Sympathy & the Royal Bounty. Charles II granted 1681 free denization, parish collections raised £40,000–£64,000 via the Royal Bounty even under Catholic James II, and Protestant William III funded Huguenot regiments and workshops.",
-            "question": "How did English kings and the Royal Bounty assist arriving Huguenots?"
+            "question": "How did English kings and the Royal Bounty assist arriving Huguenots?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "£64k",
+              "gaugeLabel": "BOUNTY",
+              "ringColor": "#0284c7",
+              "fromTitle": "1681 DENIZATION",
+              "fromSub": "Charles II grants free status",
+              "toTitle": "ROYAL BOUNTY RELIEF",
+              "toSub": "Nationwide parish collections"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Spitalfields Silk, Soho Luxury & P",
+            "heading": "Spitalfields Silk & Soho Crafts",
             "date": "1685–1730s",
             "img": "/images/migrants_britain/l08_banner_christ_church_fournier_st.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "20,000+ in London (Spitalfields & Soho) + 30 French Churches",
             "html": "Half settled in London—weaving silk in <strong>Spitalfields</strong> and crafting silver and watches in <strong>Soho</strong> around 30+ French churches—while thousands joined Canterbury, Norwich, Wandsworth, Bristol, and Plymouth.",
             "spoken": "Spitalfields Silk, Soho Luxury & Provincial Hubs. Half settled in London—weaving silk in Spitalfields and crafting silver and watches in Soho around 30+ French churches—while thousands joined Canterbury, Norwich, Wandsworth, Bristol, and Plymouth.",
-            "question": "Where did Huguenots settle in London and across provincial England?"
+            "question": "Where did Huguenots settle in London and across provincial England?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1685–1730s • HUGUENOT SETTLEMENT ARC",
+              "steps": [
+                {
+                  "label": "40k–50k Flee",
+                  "sub1": "Escape Louis XIV",
+                  "sub2": "1685 Revocation",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "London Hubs",
+                  "sub1": "Spitalfields &",
+                  "sub2": "Soho workshops",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Port Towns",
+                  "sub1": "Norwich, Bristol",
+                  "sub2": "& Canterbury",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Transforming Silk, Silver, Science",
+            "heading": "Silk, Silver, Science & Finance",
             "date": "1685–1750",
             "img": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
             "mode": "contain",
@@ -10734,25 +11352,63 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Mild Friction & Rapid Protestant A",
+            "heading": "Rapid Protestant Assimilation",
             "date": "1690s–1750s",
             "img": "/images/migrants_britain/l08_src_d_princelet_street_spitalfields.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Le Blanc -> White + 1743 Brick Lane Huguenot Chapel",
             "html": "Shared Protestantism, war service against Louis XIV, and London Weavers’ Company admissions kept hostility low; families anglicised names (<em>Le Blanc</em> to White), leaving Spitalfields streets for future migrants.",
             "spoken": "Mild Friction & Rapid Protestant Assimilation. Shared Protestantism, war service against Louis XIV, and London Weavers’ Company admissions kept hostility low; families anglicised names ( Le Blanc to White), leaving Spitalfields streets for future migrants.",
-            "question": "Why did Huguenots assimilate so smoothly within three generations?"
+            "question": "Why did Huguenots assimilate so smoothly within three generations?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Huguenot Settlers",
+              "leftRole": "30+ French Churches",
+              "leftNeed": "Protestant allies",
+              "leftGive": "Join Weavers’ guild",
+              "rightTitle": "English Society",
+              "rightRole": "Shared Faith & War",
+              "rightNeed": "Fight Louis XIV",
+              "rightGive": "Le Blanc → White",
+              "centerLabel": "BOND",
+              "bottomNote": "Shared Protestantism sped marriage and name anglicisation"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 2.3 Exam Link",
             "date": "Exam Link • KT 2.3",
             "img": "/images/migrants_britain/l08_banner_christ_church_fournier_st.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q5 (16m+4 SPaG)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Dragonnades & Revocation of the Edict of Nantes</strong> through to <strong>Mild Friction & Rapid Protestant Assimilation</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 2.3. Connect Dragonnades & Revocation of the Edict of Nantes through to Mild Friction & Rapid Protestant Assimilation using precise historical evidence."
+            "spoken": "Exam Link for KT 2.3. Connect Dragonnades & Revocation of the Edict of Nantes through to Mild Friction & Rapid Protestant Assimilation using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ECONOMIC GAIN",
+              "leftItems": [
+                {
+                  "title": "20x Silk Exports",
+                  "sub": "Spitalfields looms"
+                },
+                {
+                  "title": "£104k Bank Stake",
+                  "sub": "Portal paper & silver"
+                }
+              ],
+              "rightHeader": "RAPID WELCOME",
+              "rightItems": [
+                {
+                  "title": "Royal Bounty Aid",
+                  "sub": "Free 1681 denization"
+                },
+                {
+                  "title": "Shared Faith",
+                  "sub": "Low hostility & bond"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across c1670–1709, Shared Protestant faith, fierce loyalty in Britain’s wars against Catholic Louis XIV, high-value skills, and self-help charities kept hostility minimal, leading Huguenots to anglicise names like Blanc to White and intermarry within two to three generations.",
@@ -11293,7 +11949,9 @@ export default {
           },
           "quote": "I had a strong desire to see England, and resolved to educate myself in reading and arithmetic. Having purchased my freedom in 1766 for forty pounds sterling, I settled in London and travelled throughout Britain addressing packed halls from Birmingham to Manchester and Dublin, laying before the British public the cruelties of the slave trade.",
           "text": "I had a strong desire to see England, and resolved to educate myself in reading and arithmetic. Having purchased my freedom in 1766 for forty pounds sterling, I settled in London and travelled throughout Britain addressing packed halls from Birmingham to Manchester and Dublin, laying before the British public the cruelties of the slave trade.",
-          "content": "I had a strong desire to see England, and resolved to educate myself in reading and arithmetic. Having purchased my freedom in 1766 for forty pounds sterling, I settled in London and travelled throughout Britain addressing packed halls from Birmingham to Manchester and Dublin, laying before the British public the cruelties of the slave trade."
+          "content": "I had a strong desire to see England, and resolved to educate myself in reading and arithmetic. Having purchased my freedom in 1766 for forty pounds sterling, I settled in London and travelled throughout Britain addressing packed halls from Birmingham to Manchester and Dublin, laying before the British public the cruelties of the slave trade.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_9_sB.mp3",
+          "studio_voice_label": "Olaudah Equiano Recalls Reaching…"
         },
         {
           "id": "mb_l9_source_c",
@@ -11336,7 +11994,9 @@ export default {
           },
           "quote": "The state of slavery is of such a nature that it is incapable of being introduced on any reasons, moral or political, but only by positive statute law. Whatever inconveniences, therefore, may follow from the decision, I cannot say this case is allowed or approved by the law of England; and therefore the black must be discharged.",
           "text": "The state of slavery is of such a nature that it is incapable of being introduced on any reasons, moral or political, but only by positive statute law. Whatever inconveniences, therefore, may follow from the decision, I cannot say this case is allowed or approved by the law of England; and therefore the black must be discharged.",
-          "content": "The state of slavery is of such a nature that it is incapable of being introduced on any reasons, moral or political, but only by positive statute law. Whatever inconveniences, therefore, may follow from the decision, I cannot say this case is allowed or approved by the law of England; and therefore the black must be discharged."
+          "content": "The state of slavery is of such a nature that it is incapable of being introduced on any reasons, moral or political, but only by positive statute law. Whatever inconveniences, therefore, may follow from the decision, I cannot say this case is allowed or approved by the law of England; and therefore the black must be discharged.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_9_sD.mp3",
+          "studio_voice_label": "Lord Chief Justice Mansfield’s R…"
         },
         {
           "id": "mb_l9_source_e",
@@ -11357,7 +12017,9 @@ export default {
           },
           "quote": "Every tide brings across from Dublin, Drogheda, and Cork steamers crowded to the rails with shivering men, women, and barefoot children fleeing the blighted potato fields. Many possess only the rags upon their backs, crowding straight into dark cellar rooms off Vauxhall Road in hope of casual dock work.",
           "text": "Every tide brings across from Dublin, Drogheda, and Cork steamers crowded to the rails with shivering men, women, and barefoot children fleeing the blighted potato fields. Many possess only the rags upon their backs, crowding straight into dark cellar rooms off Vauxhall Road in hope of casual dock work.",
-          "content": "Every tide brings across from Dublin, Drogheda, and Cork steamers crowded to the rails with shivering men, women, and barefoot children fleeing the blighted potato fields. Many possess only the rags upon their backs, crowding straight into dark cellar rooms off Vauxhall Road in hope of casual dock work."
+          "content": "Every tide brings across from Dublin, Drogheda, and Cork steamers crowded to the rails with shivering men, women, and barefoot children fleeing the blighted potato fields. Many possess only the rags upon their backs, crowding straight into dark cellar rooms off Vauxhall Road in hope of casual dock work.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_9_sE.mp3",
+          "studio_voice_label": "Newspaper Report on Destitute Ir…"
         }
       ],
       "vocab": [
@@ -12057,18 +12719,29 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "The Industrial Revolution, Urbanis",
+            "heading": "Industrialisation & Mass Labour",
             "date": "c1750–1860",
             "img": "/images/migrants_britain/atlas/mb_atlas_era_3_industrial_empire_1700_1900.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "805,000+ Irish-Born Residents in Britain by 1861",
             "html": "Clear <strong>change and continuity</strong> marked <strong>reasons for migration</strong>: jobs and refuge persisted, yet <strong>changing social structures</strong>, the <strong>Industrial Revolution</strong>, and rapid <strong>urbanisation</strong> drew <strong>migrants from Ireland, Europe and the Empire</strong>.",
             "spoken": "The Industrial Revolution, Urbanisation & Mass Labour. Clear change and continuity marked reasons for migration : jobs and refuge persisted, yet changing social structures , the Industrial Revolution , and rapid urbanisation drew migrants from Ireland, Europe and the Empire .",
-            "question": "How did the Industrial Revolution transform the scale of migration to Britain?"
+            "question": "How did the Industrial Revolution transform the scale of migration to Britain?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 82,
+              "statText": "805k+",
+              "gaugeLabel": "BY 1861",
+              "ringColor": "#d97706",
+              "fromTitle": "RURAL WORKSHOPS",
+              "fromSub": "Small early modern towns",
+              "toTitle": "INDUSTRIAL URBAN PULL",
+              "toSub": "Mills, docks, canals & mines"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Transatlantic Slavery, Somerset (1",
+            "heading": "Slavery, Somerset & Black Britons",
             "date": "c1700–1833",
             "img": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
             "mode": "contain",
@@ -12079,7 +12752,7 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "Growth of the British Empire — Las",
+            "heading": "Empire: Lascars, Ayahs & Pioneers",
             "date": "c1757–1900",
             "img": "/images/migrants_britain/l09_b3_ayahs_home_hackney.jpg",
             "mode": "contain",
@@ -12090,36 +12763,101 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Expanding Civil Liberties & Europe",
+            "heading": "Civil Liberties & Political Exiles",
             "date": "1826–1870",
             "img": "/images/migrants_britain/l09_b4_chartist_meeting_kennington_1848.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Zero Peacetime Border Refusals in Britain (1826–1905)",
             "html": "Expanding <strong>civil liberties</strong>—Catholic Emancipation (1829), Jewish parliamentary rights (1858), and open borders—drew European political refugees like Karl Marx and Giuseppe Mazzini after 1848.",
             "spoken": "Expanding Civil Liberties & European Political Asylum. Expanding civil liberties —Catholic Emancipation (1829), Jewish parliamentary rights (1858), and open borders—drew European political refugees like Karl Marx and Giuseppe Mazzini after 1848.",
-            "question": "How did expanding civil liberties draw political exiles to London after 1848?"
+            "question": "How did expanding civil liberties draw political exiles to London after 1848?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1826–1870 • LIBERTIES & OPEN BORDERS",
+              "steps": [
+                {
+                  "label": "Rights Laws",
+                  "sub1": "1829 Catholic &",
+                  "sub2": "1858 Jewish MPs",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Open Borders",
+                  "sub1": "Zero peacetime",
+                  "sub2": "refusals to 1905",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1848 Exiles",
+                  "sub1": "Marx & Mazzini",
+                  "sub2": "write in London",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Patterns of Settlement Across Port",
+            "heading": "Ports, Mill Towns & Urban Quarters",
             "date": "c1700–1900",
             "img": "/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Liverpool, Glasgow, Manchester, Cardiff & East London",
             "html": "New <strong>patterns of settlement</strong> spread far beyond London: Irish workers settled northern mills and Glasgow, lascars and Kru sailors anchored Cardiff and Limehouse, and Eastern European Jews clustered in Whitechapel, Leeds, and Manchester.",
             "spoken": "Patterns of Settlement Across Ports, Mills & Quarters. New patterns of settlement spread far beyond London: Irish workers settled northern mills and Glasgow, lascars and Kru sailors anchored Cardiff and Limehouse, and Eastern European Jews clustered in Whitechapel, Leeds, and Manchester.",
-            "question": "Where did different migrant communities settle across industrial Britain?"
+            "question": "Where did different migrant communities settle across industrial Britain?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "MILL & RAIL CITIES",
+              "leftItems": [
+                {
+                  "title": "Irish Labour",
+                  "sub": "Glasgow & Lancashire"
+                },
+                {
+                  "title": "East End & Leeds",
+                  "sub": "Jewish tailoring"
+                }
+              ],
+              "rightHeader": "EMPIRE DOCK PORTS",
+              "rightItems": [
+                {
+                  "title": "Cardiff & London",
+                  "sub": "Lascar & Kru seamen"
+                },
+                {
+                  "title": "Liverpool Hub",
+                  "sub": "Atlantic & Chinatown"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.1 Exam Link",
             "date": "Exam Link • KT 3.1",
             "img": "/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q4 (12m)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>The Industrial Revolution, Urbanisation & Mass Labour</strong> through to <strong>Patterns of Settlement Across Ports, Mills & Quarters</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 3.1. Connect The Industrial Revolution, Urbanisation & Mass Labour through to Patterns of Settlement Across Ports, Mills & Quarters using precise historical evidence."
+            "spoken": "Exam Link for KT 3.1. Connect The Industrial Revolution, Urbanisation & Mass Labour through to Patterns of Settlement Across Ports, Mills & Quarters using precise historical evidence.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Pull Drivers",
+              "leftRole": "Britain c1700–1900",
+              "leftNeed": "Factory & rail jobs",
+              "leftGive": "1826–1905 open door",
+              "rightTitle": "Global Push",
+              "rightRole": "Ireland & Empire",
+              "rightNeed": "Famine & pogroms",
+              "rightGive": "Suez & sea trade",
+              "centerLabel": "CAUSE",
+              "bottomNote": "KT 3.1 Q4 (12m): Link industry, Empire & civil liberties"
+            }
           }
         ],
         "takeaway": "Across c1700–c1900, Patterns of settlement followed jobs and transport: Irish families clustered in Liverpool, Glasgow, Manchester, and London; lascars, Kru, and Chinese sailors lived in docklands like Cardiff and Limehouse; while Germans, Italians, and Jews settled in Bradford, Clerkenwell, and Whitechapel.",
@@ -12638,7 +13376,9 @@ export default {
           },
           "quote": "Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs? Tears streamed down my cheeks in the London street; yet the next morning I resolved to travel to the Crimea upon my own resources, where grateful soldiers knew me simply as “Mother Seacole”.",
           "text": "Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs? Tears streamed down my cheeks in the London street; yet the next morning I resolved to travel to the Crimea upon my own resources, where grateful soldiers knew me simply as “Mother Seacole”.",
-          "content": "Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs? Tears streamed down my cheeks in the London street; yet the next morning I resolved to travel to the Crimea upon my own resources, where grateful soldiers knew me simply as “Mother Seacole”."
+          "content": "Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs? Tears streamed down my cheeks in the London street; yet the next morning I resolved to travel to the Crimea upon my own resources, where grateful soldiers knew me simply as “Mother Seacole”.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_10_sA.mp3",
+          "studio_voice_label": "Mary Seacole Recalls War Office…"
         },
         {
           "id": "mb_l10_source_b",
@@ -12681,7 +13421,9 @@ export default {
           },
           "quote": "The press of this country has done everything to ridicule me as “the Black man and his party” so as to prejudice a middle-class jury against me. Yet as an Englishman and an honest working tailor, I ask no pity: you may transport me to the far side of the earth, but the Charter’s cause will live.",
           "text": "The press of this country has done everything to ridicule me as “the Black man and his party” so as to prejudice a middle-class jury against me. Yet as an Englishman and an honest working tailor, I ask no pity: you may transport me to the far side of the earth, but the Charter’s cause will live.",
-          "content": "The press of this country has done everything to ridicule me as “the Black man and his party” so as to prejudice a middle-class jury against me. Yet as an Englishman and an honest working tailor, I ask no pity: you may transport me to the far side of the earth, but the Charter’s cause will live."
+          "content": "The press of this country has done everything to ridicule me as “the Black man and his party” so as to prejudice a middle-class jury against me. Yet as an Englishman and an honest working tailor, I ask no pity: you may transport me to the far side of the earth, but the Charter’s cause will live.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_10_sC.mp3",
+          "studio_voice_label": "William Cuffay’s Speech Before S…"
         },
         {
           "id": "mb_l10_source_d",
@@ -12702,7 +13444,9 @@ export default {
           },
           "quote": "In a deep hollow along the foul River Medlock lies “Little Ireland”, where four thousand mostly Irish cotton and building workers crowd into damp, unpaved courts and flooded cellars without drains. Employers gladly hire these newcomers for the roughest, lowest-paid work that keeps Manchester’s mills turning.",
           "text": "In a deep hollow along the foul River Medlock lies “Little Ireland”, where four thousand mostly Irish cotton and building workers crowd into damp, unpaved courts and flooded cellars without drains. Employers gladly hire these newcomers for the roughest, lowest-paid work that keeps Manchester’s mills turning.",
-          "content": "In a deep hollow along the foul River Medlock lies “Little Ireland”, where four thousand mostly Irish cotton and building workers crowd into damp, unpaved courts and flooded cellars without drains. Employers gladly hire these newcomers for the roughest, lowest-paid work that keeps Manchester’s mills turning."
+          "content": "In a deep hollow along the foul River Medlock lies “Little Ireland”, where four thousand mostly Irish cotton and building workers crowd into damp, unpaved courts and flooded cellars without drains. Employers gladly hire these newcomers for the roughest, lowest-paid work that keeps Manchester’s mills turning.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_10_sD.mp3",
+          "studio_voice_label": "Friedrich Engels Describes ‘Litt…"
         },
         {
           "id": "mb_l10_source_e",
@@ -13426,29 +14170,69 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Hostile Press, Anti-Irish Riots &",
+            "heading": "Hostile Press & Anti-Irish Riots",
             "date": "c1820–1890",
             "img": "/images/migrants_britain/l10_banner_st_peters_italian_church_clerkenwell.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1823 Merchant Shipping Act & 1852 Stockport Riots",
             "html": "The <strong>experience of migrants in Britain</strong> hinged on <strong>relations with the authorities</strong>, the <strong>existing population</strong>, and hostile <strong>media</strong> cartoons, alongside imperial <strong>Orientalism</strong> that exoticised Asian peoples.",
             "spoken": "Hostile Press, Anti-Irish Riots & Imperial Orientalism. The experience of migrants in Britain hinged on relations with the authorities , the existing population , and hostile media cartoons, alongside imperial Orientalism that exoticised Asian peoples.",
-            "question": "How did print media and Orientalism shape Victorian views of migrants?"
+            "question": "How did print media and Orientalism shape Victorian views of migrants?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Press & Laws",
+              "leftRole": "State & Newspapers",
+              "leftNeed": "1823 Lascar limits",
+              "leftGive": "Hostile cartoons",
+              "rightTitle": "Migrant Workers",
+              "rightRole": "Irish, Asian, Jews",
+              "rightNeed": "1852 Stockport riot",
+              "rightGive": "Imperial Orientalism",
+              "centerLabel": "CLASH",
+              "bottomNote": "Stereotypes and shipping laws restricted migrant rights"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Political Impact — Cuffay, O’Conno",
+            "heading": "Politics: Cuffay, Marx & Naoroji",
             "date": "1838–1895",
             "img": "/images/migrants_britain/l10_b2_karl_marx_plaque_dean_st_soho.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1848 Chartist Leader Cuffay & 1892 MP Dadabhai Naoroji",
             "html": "The <strong>impact of migrants in Britain</strong> transformed <strong>politics</strong> through Black Chartist leader <strong>William Cuffay</strong>, Irish MP Feargus O’Connor, Karl Marx in Soho, and first Asian MP <strong>Dadabhai Naoroji</strong> (1892).",
             "spoken": "Political Impact — Cuffay, O’Connor, Marx & Naoroji. The impact of migrants in Britain transformed politics through Black Chartist leader William Cuffay , Irish MP Feargus O’Connor, Karl Marx in Soho, and first Asian MP Dadabhai Naoroji (1892).",
-            "question": "How did migrants shape British politics from 1848 Chartism to 1892?"
+            "question": "How did migrants shape British politics from 1848 Chartism to 1892?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1838–1895 • MIGRANTS IN UK POLITICS",
+              "steps": [
+                {
+                  "label": "1848 Chartism",
+                  "sub1": "William Cuffay &",
+                  "sub2": "Feargus O’Connor",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Soho Ideas",
+                  "sub1": "Karl Marx drafts",
+                  "sub2": "socialist theory",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1892 Commons",
+                  "sub1": "Dadabhai Naoroji",
+                  "sub2": "first Asian MP",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Trade and Industry — Navvies, Chem",
+            "heading": "Navvies, Industry, Retail & Banks",
             "date": "c1790–1900",
             "img": "/images/migrants_britain/l10_b3_spirit_of_soho_mural.jpg",
             "mode": "contain",
@@ -13459,7 +14243,7 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Cultural Impact — Food, Nursing, M",
+            "heading": "Food, Nursing, Music & Literature",
             "date": "1810–1900",
             "img": "/images/migrants_britain/l10_b4_ayahs_home_blue_plaque_hackney.jpg",
             "mode": "contain",
@@ -13470,25 +14254,61 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Reshaping the Urban Environment Ac",
+            "heading": "Reshaping Britain’s Urban Streets",
             "date": "c1840–1900",
             "img": "/images/migrants_britain/l10_src_e_clerkenwell_italian_church_facade.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1863 St Peter’s Italian Church & 1889 First Mosques",
             "html": "Migrants visibly transformed the <strong>urban environment</strong>—building Bradford’s Little Germany warehouses, Clerkenwell’s St Peter’s Italian Church, Catholic parish schools, Celtic FC (1887), and Britain’s first mosques in 1889.",
             "spoken": "Reshaping the Urban Environment Across Britain. Migrants visibly transformed the urban environment —building Bradford’s Little Germany warehouses, Clerkenwell’s St Peter’s Italian Church, Catholic parish schools, Celtic FC (1887), and Britain’s first mosques in 1889.",
-            "question": "How did permanent migrant settlement reshape Britain’s urban environment?"
+            "question": "How did permanent migrant settlement reshape Britain’s urban environment?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 76,
+              "statText": "1889",
+              "gaugeLabel": "MOSQUES",
+              "ringColor": "#059669",
+              "fromTitle": "UNIFORM TOWNSCAPES",
+              "fromSub": "Pre-industrial parish streets",
+              "toTitle": "VISIBLE URBAN IMPACT",
+              "toSub": "Little Germany, churches, mosque"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.2 Exam Link",
             "date": "Exam Link • KT 3.2",
             "img": "/images/migrants_britain/l10_banner_st_peters_italian_church_clerkenwell.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q5 (16m+4 SPaG)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Hostile Press, Anti-Irish Riots & Imperial Orientalism</strong> through to <strong>Reshaping the Urban Environment Across Britain</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 3.2. Connect Hostile Press, Anti-Irish Riots & Imperial Orientalism through to Reshaping the Urban Environment Across Britain using precise historical evidence."
+            "spoken": "Exam Link for KT 3.2. Connect Hostile Press, Anti-Irish Riots & Imperial Orientalism through to Reshaping the Urban Environment Across Britain using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "INDUSTRY & TRADE",
+              "leftItems": [
+                {
+                  "title": "30%+ Irish Navvies",
+                  "sub": "Canals, docks & rail"
+                },
+                {
+                  "title": "Major Firms",
+                  "sub": "Reuters, M&S, Mond"
+                }
+              ],
+              "rightHeader": "CULTURE & POLITICS",
+              "rightItems": [
+                {
+                  "title": "Food & Nursing",
+                  "sub": "Mahomed & Seacole"
+                },
+                {
+                  "title": "Reform Voices",
+                  "sub": "Cuffay & Naoroji MP"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across c1700–c1900, Migrants visibly transformed the urban environment: building hundreds of Catholic churches and schools in northern cities, Italian baroque St Peter’s and the Italian Hospital in Clerkenwell, neoclassical warehouses in Bradford’s Little Germany, and synagogues and Yiddish signs in Whitechapel.",
@@ -14029,7 +14849,9 @@ export default {
           },
           "quote": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty.",
           "text": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty.",
-          "content": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty."
+          "content": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such conditions typhus spreads with terrifying certainty.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_11_sB.mp3",
+          "studio_voice_label": "Dr William Henry Duncan Reports…"
         },
         {
           "id": "mb_l11_source_c",
@@ -14050,7 +14872,9 @@ export default {
           },
           "quote": "Between the thirteenth of January and the twentieth of April, more than one hundred and thirty thousand poor persons have landed from Ireland at this port. Our workhouses, fever sheds, and parish ratepayers are exhausted, yet every tide brings thousands more fleeing starvation.",
           "text": "Between the thirteenth of January and the twentieth of April, more than one hundred and thirty thousand poor persons have landed from Ireland at this port. Our workhouses, fever sheds, and parish ratepayers are exhausted, yet every tide brings thousands more fleeing starvation.",
-          "content": "Between the thirteenth of January and the twentieth of April, more than one hundred and thirty thousand poor persons have landed from Ireland at this port. Our workhouses, fever sheds, and parish ratepayers are exhausted, yet every tide brings thousands more fleeing starvation."
+          "content": "Between the thirteenth of January and the twentieth of April, more than one hundred and thirty thousand poor persons have landed from Ireland at this port. Our workhouses, fever sheds, and parish ratepayers are exhausted, yet every tide brings thousands more fleeing starvation.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_11_sC.mp3",
+          "studio_voice_label": "Liverpool Stipendiary Magistrate…"
         },
         {
           "id": "mb_l11_source_d",
@@ -14093,7 +14917,9 @@ export default {
           },
           "quote": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships.",
           "text": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships.",
-          "content": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships."
+          "content": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking shore factory work, so their livelihood remains bound to the ships.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_11_sE.mp3",
+          "studio_voice_label": "Evidence to a Parliamentary Sele…"
         }
       ],
       "vocab": [
@@ -14793,29 +15619,67 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Liverpool’s Global Docks & Dual Ro",
+            "heading": "Liverpool’s Global Atlantic Docks",
             "date": "c1800–1900",
             "img": "/images/migrants_britain/l11_b1_pier_head_mersey_liverpool.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "9 Million Emigrants Transshipped • Population 78k → 685k",
             "html": "<strong>Liverpool in the nineteenth century</strong> fulfilled a vital dual <strong>role in migration</strong>: funnelling nine million European emigrants to America while growing from 78,000 (1801) to 685,000 (1901) through inbound workers.",
             "spoken": "Liverpool’s Global Docks & Dual Role in Migration. Liverpool in the nineteenth century fulfilled a vital dual role in migration : funnelling nine million European emigrants to America while growing from 78,000 (1801) to 685,000 (1901) through inbound workers.",
-            "question": "What dual role in migration did Liverpool play during the nineteenth century?"
+            "question": "What dual role in migration did Liverpool play during the nineteenth century?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1801–1901 • LIVERPOOL GLOBAL GATEWAY",
+              "steps": [
+                {
+                  "label": "Atlantic Hub",
+                  "sub1": "7+ miles of",
+                  "sub2": "Mersey wet docks",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "9m Outbound",
+                  "sub1": "Transshipped to",
+                  "sub2": "United States",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "685k City",
+                  "sub1": "Pop grows nearly",
+                  "sub2": "ninefold by 1901",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "An Gorta Mór & 300,000 Irish Arriv",
+            "heading": "Irish Famine & ‘Black ’47’ Surge",
             "date": "1845–1851",
             "img": "/images/migrants_britain/l11_b2_liverpool_granite_dock_walls.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "300,000 Landed in 1847 • 22.3% of Liverpool Irish-Born (1851)",
             "html": "During <em>An Gorta Mór</em> (the Irish Potato Famine), 300,000 <strong>Irish migrants</strong> landed at Liverpool in 1847; by the 1851 Census, 22.3 per cent of Liverpool’s entire population had been born in Ireland.",
             "spoken": "An Gorta Mór & 300,000 Irish Arrivals in ‘Black ’47’. During An Gorta Mór (the Irish Potato Famine), 300,000 Irish migrants landed at Liverpool in 1847; by the 1851 Census, 22.3 per cent of Liverpool’s entire population had been born in Ireland.",
-            "question": "How did An Gorta Mór transform Irish migration to Liverpool by 1851?"
+            "question": "How did An Gorta Mór transform Irish migration to Liverpool by 1851?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 22,
+              "statText": "22.3%",
+              "gaugeLabel": "IN 1851",
+              "ringColor": "#d97706",
+              "fromTitle": "AN GORTA MÓR (1847)",
+              "fromSub": "300,000 landed in one year",
+              "toTitle": "1851 LIVERPOOL CENSUS",
+              "toSub": "Over 1 in 5 born in Ireland"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Cellar Slums, Typhus, Casual Dock",
+            "heading": "Cellar Slums, Typhus & Dock Work",
             "date": "1847–1885",
             "img": "/images/migrants_britain/l11_banner_liverpool_dockside_mersey.jpg",
             "mode": "contain",
@@ -14826,7 +15690,7 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Kru Seamen, Pitt Street Chinatown,",
+            "heading": "Kru Sailors, Chinatown & the Welsh",
             "date": "c1830–1900",
             "img": "/images/migrants_britain/l11_b4_mersey_shipping_pier_head.jpg",
             "mode": "contain",
@@ -14837,25 +15701,63 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Evaluating Liverpool’s Transformat",
+            "heading": "Liverpool’s Transformation by 1900",
             "date": "1846–1900",
             "img": "/images/migrants_britain/atlas/mb_atlas_era_3_industrial_empire_1700_1900.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1842 Public Wash-House • 1869 First Council Flats • ‘Scouse’",
             "html": "Migration forged modern Liverpool: Derry-born <strong>Kitty Wilkinson</strong>’s 1842 wash-house, Europe’s first council flats (1869), Europe’s oldest Chinatown, and the Irish-Welsh-maritime blend known as <strong>Scouse</strong>.",
             "spoken": "Evaluating Liverpool’s Transformation by 1900. Migration forged modern Liverpool: Derry-born Kitty Wilkinson ’s 1842 wash-house, Europe’s first council flats (1869), Europe’s oldest Chinatown, and the Irish-Welsh-maritime blend known as Scouse .",
-            "question": "How had migration transformed Liverpool’s health, politics, and identity by 1900?"
+            "question": "How had migration transformed Liverpool’s health, politics, and identity by 1900?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "HARSH CONDITIONS",
+              "leftItems": [
+                {
+                  "title": "Vauxhall Cellars",
+                  "sub": "6,000+ typhus deaths"
+                },
+                {
+                  "title": "Casual Dock Work",
+                  "sub": "Sectarian job tension"
+                }
+              ],
+              "rightHeader": "CIVIC LEGACY",
+              "rightItems": [
+                {
+                  "title": "Public Health",
+                  "sub": "Wilkinson & Dr Duncan"
+                },
+                {
+                  "title": "Plural Port",
+                  "sub": "Pitt St, Welsh, Scouse"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.3 Exam Link",
             "date": "Exam Link • KT 3.3",
             "img": "/images/migrants_britain/l11_banner_liverpool_dockside_mersey.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q4 (12m)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Liverpool’s Global Docks & Dual Role in Migration</strong> through to <strong>Evaluating Liverpool’s Transformation by 1900</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 3.3. Connect Liverpool’s Global Docks & Dual Role in Migration through to Evaluating Liverpool’s Transformation by 1900 using precise historical evidence."
+            "spoken": "Exam Link for KT 3.3. Connect Liverpool’s Global Docks & Dual Role in Migration through to Evaluating Liverpool’s Transformation by 1900 using precise historical evidence.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Irish & Welsh",
+              "leftRole": "Mass Port Settlers",
+              "leftNeed": "Dock & building work",
+              "leftGive": "O’Connor MP in 1885",
+              "rightTitle": "Kru & Chinese",
+              "rightRole": "Seafaring Settlers",
+              "rightNeed": "South-end & Pitt St",
+              "rightGive": "Oldest UK Chinatown",
+              "centerLabel": "PORT",
+              "bottomNote": "KT 3.3 Q4 (12m): Link Empire shipping, Famine & dock jobs"
+            }
           }
         ],
         "takeaway": "Across c1800–1900, By 1900 migration had forged Liverpool’s entire modern identity: pioneering British public health (Dr Duncan, Kitty Wilkinson’s wash-houses, and 1869 council flats), blending Irish, Welsh, and Scandinavian speech into ‘Scouse’, and anchoring Europe’s oldest Chinatown and Black communities.",
@@ -15374,7 +16276,9 @@ export default {
           },
           "quote": "In a top-floor room twelve feet by ten off Commercial Street, the master coat-maker works side by side with two machinists, a presser at his glowing stove, and two young basting girls. During Thursday night before the Friday Sabbath rush, needles fly for fifteen hours without pause; yet drunkenness is unknown and every penny goes toward children’s schooling or starting a workshop of one’s own.",
           "text": "In a top-floor room twelve feet by ten off Commercial Street, the master coat-maker works side by side with two machinists, a presser at his glowing stove, and two young basting girls. During Thursday night before the Friday Sabbath rush, needles fly for fifteen hours without pause; yet drunkenness is unknown and every penny goes toward children’s schooling or starting a workshop of one’s own.",
-          "content": "In a top-floor room twelve feet by ten off Commercial Street, the master coat-maker works side by side with two machinists, a presser at his glowing stove, and two young basting girls. During Thursday night before the Friday Sabbath rush, needles fly for fifteen hours without pause; yet drunkenness is unknown and every penny goes toward children’s schooling or starting a workshop of one’s own."
+          "content": "In a top-floor room twelve feet by ten off Commercial Street, the master coat-maker works side by side with two machinists, a presser at his glowing stove, and two young basting girls. During Thursday night before the Friday Sabbath rush, needles fly for fifteen hours without pause; yet drunkenness is unknown and every penny goes toward children’s schooling or starting a workshop of one’s own.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_12_sA.mp3",
+          "studio_voice_label": "Social Investigator Beatrice Pot…"
         },
         {
           "id": "mb_l12_source_b",
@@ -15417,7 +16321,9 @@ export default {
           },
           "quote": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear precision, equipped with trades, cleanliness, and loyalty to the Crown.",
           "text": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear precision, equipped with trades, cleanliness, and loyalty to the Crown.",
-          "content": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear precision, equipped with trades, cleanliness, and loyalty to the Crown."
+          "content": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear precision, equipped with trades, cleanliness, and loyalty to the Crown.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_12_sC.mp3",
+          "studio_voice_label": "Inspectors’ Report on the Jews’…"
         },
         {
           "id": "mb_l12_source_d",
@@ -15460,7 +16366,9 @@ export default {
           },
           "quote": "Every week steamers discharge hundreds of destitute foreigners at London Docks who crowd three families into rooms where one English workman lived before, driving rents out of reach through key-money. Stepney is ceasing to be an English borough; Parliament must shut the door.",
           "text": "Every week steamers discharge hundreds of destitute foreigners at London Docks who crowd three families into rooms where one English workman lived before, driving rents out of reach through key-money. Stepney is ceasing to be an English borough; Parliament must shut the door.",
-          "content": "Every week steamers discharge hundreds of destitute foreigners at London Docks who crowd three families into rooms where one English workman lived before, driving rents out of reach through key-money. Stepney is ceasing to be an English borough; Parliament must shut the door."
+          "content": "Every week steamers discharge hundreds of destitute foreigners at London Docks who crowd three families into rooms where one English workman lived before, driving rents out of reach through key-money. Stepney is ceasing to be an English borough; Parliament must shut the door.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_12_sE.mp3",
+          "studio_voice_label": "British Brothers’ League Rally S…"
         }
       ],
       "vocab": [
@@ -16162,7 +17070,7 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Tsarist Pogroms, the May Laws & Wh",
+            "heading": "Tsarist Pogroms & East End Arrival",
             "date": "1881–1900",
             "img": "/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg",
             "mode": "contain",
@@ -16173,18 +17081,31 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Self-Help, Charity & Anglicisation",
+            "heading": "Charity & the Jews’ Free School",
             "date": "1881–1902",
             "img": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "4,000 Pupils at Jews’ Free School (Bell Lane, Spitalfields)",
             "html": "The <strong>Jewish Board of Guardians</strong> and <strong>Brune Street Soup Kitchen</strong> kept arrivals off parish poor relief, while the <strong>Jews’ Free School (JFS)</strong> educated 4,000 pupils in English language and British habits.",
             "spoken": "Self-Help, Charity & Anglicisation at the Jews’ Free School. The Jewish Board of Guardians and Brune Street Soup Kitchen kept arrivals off parish poor relief, while the Jews’ Free School (JFS) educated 4,000 pupils in English language and British habits.",
-            "question": "How did Jewish charities and the Jews’ Free School support newcomers?"
+            "question": "How did Jewish charities and the Jews’ Free School support newcomers?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Jewish Charities",
+              "leftRole": "Board & Soup Aid",
+              "leftNeed": "Fund poor relief",
+              "leftGive": "Avoid parish rates",
+              "rightTitle": "Jews’ Free School",
+              "rightRole": "4,000 Bell Ln Kids",
+              "rightNeed": "Teach English speech",
+              "rightGive": "Rapid anglicisation",
+              "centerLabel": "AID",
+              "bottomNote": "Self-help institutions supported 120k+ Ashkenazi arrivals"
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Garret ‘Sweating’ Workshops — Tail",
+            "heading": "Sweatshop Tailoring & Strikes",
             "date": "1880s–1890s",
             "img": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
             "mode": "contain",
@@ -16195,36 +17116,99 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Yiddish Theatre, Brick Lane Shtieb",
+            "heading": "Yiddish Theatre & Brick Lane Life",
             "date": "1885–1900",
             "img": "/images/migrants_britain/l12_b4_fournier_brick_lane_east_end.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "59 Brick Lane Synagogue & Zangwill’s 1892 Novel",
             "html": "Vibrant Yiddish culture flourished across small <em>shtiebel</em> prayer rooms, 59 Brick Lane’s <strong>Machzike Hadath</strong> synagogue, the <strong>Pavilion Theatre</strong>, and Spitalfields-born <strong>Israel Zangwill</strong>’s novels.",
             "spoken": "Yiddish Theatre, Brick Lane Shtiebels & Israel Zangwill. Vibrant Yiddish culture flourished across small shtiebel prayer rooms, 59 Brick Lane’s Machzike Hadath synagogue, the Pavilion Theatre , and Spitalfields-born Israel Zangwill ’s novels.",
-            "question": "How did Yiddish theatre, prayer rooms, and writers enrich East End culture?"
+            "question": "How did Yiddish theatre, prayer rooms, and writers enrich East End culture?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "RELIGIOUS LIFE",
+              "leftItems": [
+                {
+                  "title": "Brick Ln Shtiebels",
+                  "sub": "Machzike Hadath"
+                },
+                {
+                  "title": "Saturday Sabbath",
+                  "sub": "Kept in small garrets"
+                }
+              ],
+              "rightHeader": "YIDDISH CULTURE",
+              "rightItems": [
+                {
+                  "title": "Pavilion Theatre",
+                  "sub": "Whitechapel stage"
+                },
+                {
+                  "title": "Israel Zangwill",
+                  "sub": "1892 East End novels"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Rent Tensions, the British Brother",
+            "heading": "British Brothers’ League & 1905",
             "date": "1890–1903",
             "img": "/images/migrants_britain/l12_src_b_pavilion_theatre_whitechapel.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1901 British Brothers’ League (45k Petition) → 1902 Inquiry",
             "html": "Railway demolitions and ‘key-money’ rents fuelled <strong>Major Evans-Gordon</strong> and the 1901 <strong>British Brothers’ League</strong>, prompting the 1902–03 Royal Commission that led to the 1905 Aliens Act.",
             "spoken": "Rent Tensions, the British Brothers’ League & Royal Commission. Railway demolitions and ‘key-money’ rents fuelled Major Evans-Gordon and the 1901 British Brothers’ League , prompting the 1902–03 Royal Commission that led to the 1905 Aliens Act.",
-            "question": "Why did the British Brothers’ League campaign against aliens in 1901?"
+            "question": "Why did the British Brothers’ League campaign against aliens in 1901?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1890–1905 • RENTS TO BORDER LAW",
+              "steps": [
+                {
+                  "label": "Slum Squeeze",
+                  "sub1": "Rail clearances",
+                  "sub2": "& key-money rent",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1901 BBL",
+                  "sub1": "Evans-Gordon &",
+                  "sub2": "45,000 petition",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1905 Act",
+                  "sub1": "1902 Inquiry ->",
+                  "sub2": "Aliens Act curbs",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 3.3 Exam Link",
             "date": "Exam Link • KT 3.3",
             "img": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q5 (16m+4 SPaG)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Tsarist Pogroms, the May Laws & Whitechapel Arrival</strong> through to <strong>Rent Tensions, the British Brothers’ League & Royal Commission</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 3.3. Connect Tsarist Pogroms, the May Laws & Whitechapel Arrival through to Rent Tensions, the British Brothers’ League & Royal Commission using precise historical evidence."
+            "spoken": "Exam Link for KT 3.3. Connect Tsarist Pogroms, the May Laws & Whitechapel Arrival through to Rent Tensions, the British Brothers’ League & Royal Commission using precise historical evidence.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 75,
+              "statText": "10,000",
+              "gaugeLabel": "STRIKERS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "14–16 HR SWEATING",
+              "fromSub": "Cramped garret tailoring shifts",
+              "toTitle": "1889 TAILORS STRIKE",
+              "toSub": "Dockers back 12-hour victory"
+            }
           }
         ],
         "takeaway": "Across c1881–1900, Severe housing shortages, ‘key-money’ rent hikes, and misunderstandings over Sunday trading sparked anti-alien agitation led by Stepney Tory MP Major William Evans-Gordon and the British Brothers’ League (1901), prompting the 1902–03 Royal Commission on Alien Immigration.",
@@ -16667,7 +17651,9 @@ export default {
           },
           "quote": "An immigrant shall be considered an undesirable immigrant if he cannot show that he has in his possession the means of decently supporting himself and his dependants; yet leave to land shall NOT be withheld in the case of an immigrant who proves that he is seeking admission solely to avoid prosecution or punishment on religious or political grounds.",
           "text": "An immigrant shall be considered an undesirable immigrant if he cannot show that he has in his possession the means of decently supporting himself and his dependants; yet leave to land shall NOT be withheld in the case of an immigrant who proves that he is seeking admission solely to avoid prosecution or punishment on religious or political grounds.",
-          "content": "An immigrant shall be considered an undesirable immigrant if he cannot show that he has in his possession the means of decently supporting himself and his dependants; yet leave to land shall NOT be withheld in the case of an immigrant who proves that he is seeking admission solely to avoid prosecution or punishment on religious or political grounds."
+          "content": "An immigrant shall be considered an undesirable immigrant if he cannot show that he has in his possession the means of decently supporting himself and his dependants; yet leave to land shall NOT be withheld in the case of an immigrant who proves that he is seeking admission solely to avoid prosecution or punishment on religious or political grounds.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_13_sB.mp3",
+          "studio_voice_label": "Definition of an ‘Undesirable Im…"
         },
         {
           "id": "mb_l13_source_c",
@@ -16710,7 +17696,9 @@ export default {
           },
           "quote": "Having flown beside the RAF since 1940, returning to a Soviet-controlled Poland meant arrest. Under the 1947 Resettlement Act we lived at first in chilly former RAF Nissen huts while learning English and taking coal-mining and Bradford wool-mill shifts; slowly we saved to buy brick terraces and open Polish Saturday schools.",
           "text": "Having flown beside the RAF since 1940, returning to a Soviet-controlled Poland meant arrest. Under the 1947 Resettlement Act we lived at first in chilly former RAF Nissen huts while learning English and taking coal-mining and Bradford wool-mill shifts; slowly we saved to buy brick terraces and open Polish Saturday schools.",
-          "content": "Having flown beside the RAF since 1940, returning to a Soviet-controlled Poland meant arrest. Under the 1947 Resettlement Act we lived at first in chilly former RAF Nissen huts while learning English and taking coal-mining and Bradford wool-mill shifts; slowly we saved to buy brick terraces and open Polish Saturday schools."
+          "content": "Having flown beside the RAF since 1940, returning to a Soviet-controlled Poland meant arrest. Under the 1947 Resettlement Act we lived at first in chilly former RAF Nissen huts while learning English and taking coal-mining and Bradford wool-mill shifts; slowly we saved to buy brick terraces and open Polish Saturday schools.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_13_sD.mp3",
+          "studio_voice_label": "Polish RAF Veteran Recalls Settl…"
         },
         {
           "id": "mb_l13_source_e",
@@ -17432,18 +18420,31 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Ending the Open Door — The Aliens",
+            "heading": "Ending Open Doors: 1905 Aliens Act",
             "date": "1905–1919",
             "img": "/images/migrants_britain/l13_b1_arthur_balfour_1905.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1905 First Modern Peacetime Border Inspections",
             "html": "Clear <strong>change and continuity</strong> opened the century as <strong>legislation on immigration and nationality</strong> began with Balfour’s <strong>Aliens Act (1905)</strong>—barring ‘undesirable’ steerage paupers while keeping a refugee clause.",
             "spoken": "Ending the Open Door — The Aliens Act (1905). Clear change and continuity opened the century as legislation on immigration and nationality began with Balfour’s Aliens Act (1905) —barring ‘undesirable’ steerage paupers while keeping a refugee clause.",
-            "question": "How did the Aliens Act (1905) change British government control over migration?"
+            "question": "How did the Aliens Act (1905) change British government control over migration?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Border Control",
+              "leftRole": "1905 Aliens Act",
+              "leftNeed": "Inspects steerage",
+              "leftGive": "Bars poor arrivals",
+              "rightTitle": "Asylum Clause",
+              "rightRole": "Liberal Safeguard",
+              "rightNeed": "Protects refugees",
+              "rightGive": "Faith & plot asylum",
+              "centerLabel": "1905",
+              "bottomNote": "Balfour ended Britain’s open door while keeping asylum"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Two World Wars — Belgians, Kindert",
+            "heading": "World Wars, Refugees & Polish Act",
             "date": "1914–1948",
             "img": "/images/migrants_britain/l13_b2_indian_soldiers_brighton_pavilion_1915.jpg",
             "mode": "contain",
@@ -17454,18 +18455,45 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "From Open CUKC Citizenship (1948)",
+            "heading": "1948 BNA to Immigration Controls",
             "date": "1948–1981",
             "img": "/images/migrants_britain/atlas/mb_atlas_era_4_modern_commonwealth_1900_present.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1948 CUKC Right of Entry → 1962/1968/1971/1981 Curbs",
             "html": "Two landmark <strong>British Nationality Acts</strong> framed an arc of restriction: 1948 confirmed Commonwealth entry rights, before 1962 vouchers, 1968 ancestry tests, 1971 patriality, and the 1981 Act closed primary Commonwealth labour entry.",
             "spoken": "From Open CUKC Citizenship (1948) to Restrictive Gatekeeping. Two landmark British Nationality Acts framed an arc of restriction: 1948 confirmed Commonwealth entry rights, before 1962 vouchers, 1968 ancestry tests, 1971 patriality, and the 1981 Act closed primary Commonwealth labour entry.",
-            "question": "How did laws between 1948 and 1981 curb free Commonwealth entry?"
+            "question": "How did laws between 1948 and 1981 curb free Commonwealth entry?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1948–1981 • CLOSING COMMONWEALTH ENTRY",
+              "steps": [
+                {
+                  "label": "1948 BNA",
+                  "sub1": "Equal CUKC right",
+                  "sub2": "to enter & work",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1962 & 1968",
+                  "sub1": "Work vouchers &",
+                  "sub2": "ancestry curbs",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1971 & 1981",
+                  "sub1": "Patriality ends",
+                  "sub2": "open work entry",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Decolonisation, the Commonwealth &",
+            "heading": "Commonwealth & Labour Shortages",
             "date": "1947–1975",
             "img": "/images/migrants_britain/l13_b4_empire_windrush_arrival_june_1948.jpg",
             "mode": "contain",
@@ -17476,25 +18504,61 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "EU Membership, Brexit & Global Ref",
+            "heading": "EU Free Movement, Brexit & Asylum",
             "date": "1973–present",
             "img": "/images/migrants_britain/l13_b5_polish_sklep_boston_lincolnshire.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "2004 EU A8 Expansion (~800k+ Poles) & 2020 Points System",
             "html": "<strong>EU membership</strong> (1973–2020) and 2004 enlargement spread <strong>patterns of settlement</strong> to rural market towns, while global wars brought <strong>refugees and asylum seekers</strong> from Uganda, Vietnam, Bosnia, Syria, and Ukraine.",
             "spoken": "EU Membership, Brexit & Global Refugees and Asylum Seekers. EU membership (1973–2020) and 2004 enlargement spread patterns of settlement to rural market towns, while global wars brought refugees and asylum seekers from Uganda, Vietnam, Bosnia, Syria, and Ukraine.",
-            "question": "How did EU membership, Brexit, and refugees reshape settlement after 1973?"
+            "question": "How did EU membership, Brexit, and refugees reshape settlement after 1973?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "800k+",
+              "gaugeLabel": "EU A8",
+              "ringColor": "#0284c7",
+              "fromTitle": "1973–2004 EU ENTRY",
+              "fromSub": "Free movement to rural towns",
+              "toTitle": "BREXIT & REFUGEES",
+              "toSub": "2020 points & global asylum"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 4.1 Exam Link",
             "date": "Exam Link • KT 4.1",
             "img": "/images/migrants_britain/l13_banner_303_polish_squadron_raf_1940.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q4 (12m)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Ending the Open Door — The Aliens Act (1905)</strong> through to <strong>EU Membership, Brexit & Global Refugees and Asylum Seekers</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 4.1. Connect Ending the Open Door — The Aliens Act (1905) through to EU Membership, Brexit & Global Refugees and Asylum Seekers using precise historical evidence."
+            "spoken": "Exam Link for KT 4.1. Connect Ending the Open Door — The Aliens Act (1905) through to EU Membership, Brexit & Global Refugees and Asylum Seekers using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "WAR & EMPIRE",
+              "leftItems": [
+                {
+                  "title": "WWI & WWII Allies",
+                  "sub": "Belgians, Kinder, Poles"
+                },
+                {
+                  "title": "Post-War Rebuild",
+                  "sub": "Windrush & Irish labour"
+                }
+              ],
+              "rightHeader": "LAWS & EUROPE",
+              "rightItems": [
+                {
+                  "title": "1905–81 Acts",
+                  "sub": "Step-by-step curbs"
+                },
+                {
+                  "title": "EU & Asylum",
+                  "sub": "2004 A8 & UN refugees"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across c1900–present, Joining the EEC/EU (1973) and opening labour markets to eight Eastern European states in 2004 brought over a million Polish, Lithuanian, and Romanian workers—often to rural farming towns like Boston—before Brexit ended EU free movement in 2020 alongside ongoing arrivals of global refugees and asylum seekers.",
@@ -18035,7 +19099,9 @@ export default {
           },
           "quote": "Matron met us at the station in the November fog, proud that we spoke the Queen’s English. Yet some white patients pulled their arms back at first when we came to change dressings, and administrators steered Caribbean girls onto the two-year State Enrolled Nurse course rather than the three-year State Registered track that led to Ward Sister.",
           "text": "Matron met us at the station in the November fog, proud that we spoke the Queen’s English. Yet some white patients pulled their arms back at first when we came to change dressings, and administrators steered Caribbean girls onto the two-year State Enrolled Nurse course rather than the three-year State Registered track that led to Ward Sister.",
-          "content": "Matron met us at the station in the November fog, proud that we spoke the Queen’s English. Yet some white patients pulled their arms back at first when we came to change dressings, and administrators steered Caribbean girls onto the two-year State Enrolled Nurse course rather than the three-year State Registered track that led to Ward Sister."
+          "content": "Matron met us at the station in the November fog, proud that we spoke the Queen’s English. Yet some white patients pulled their arms back at first when we came to change dressings, and administrators steered Caribbean girls onto the two-year State Enrolled Nurse course rather than the three-year State Registered track that led to Ward Sister.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_14_sB.mp3",
+          "studio_voice_label": "Barbadian Nurse Recalls Arriving…"
         },
         {
           "id": "mb_l14_source_c",
@@ -18056,7 +19122,9 @@ export default {
           },
           "quote": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein.",
           "text": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein.",
-          "content": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein."
+          "content": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of the Race Relations Board shall seek settlement without criminal prosecution; private residential lettings and private employment are not included herein.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_14_sC.mp3",
+          "studio_voice_label": "Scope & Exemptions of the First…"
         },
         {
           "id": "mb_l14_source_d",
@@ -18099,7 +19167,9 @@ export default {
           },
           "quote": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!",
           "text": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!",
-          "content": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!"
+          "content": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_14_sE.mp3",
+          "studio_voice_label": "Jayaben Desai’s Famous Rebuke to…"
         }
       ],
       "vocab": [
@@ -18801,7 +19871,7 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Building the NHS, Public Services",
+            "heading": "Building the NHS & Post-War Growth",
             "date": "1948–present",
             "img": "/images/migrants_britain/l14_b1_london_transport_putney_garage_1966.jpg",
             "mode": "contain",
@@ -18812,29 +19882,67 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Anti-Immigration Hostility, Media,",
+            "heading": "Hostility, Media & Racist Policing",
             "date": "1919–2018",
             "img": "/images/migrants_britain/l14_banner_bevan_nhs_launch_july_1948.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1919 Port Riots • 1968 Powell Speech • 1999 Macpherson",
             "html": "The <strong>experience of migrants in Britain</strong> involved tense <strong>relations with the authorities</strong>, the <strong>existing population</strong>, and tabloid <strong>media</strong>—from 1919 port riots and <strong>anti-immigration</strong> marches to 1999 Macpherson findings.",
             "spoken": "Anti-Immigration Hostility, Media, Policing & Institutional Racism. The experience of migrants in Britain involved tense relations with the authorities , the existing population , and tabloid media —from 1919 port riots and anti-immigration marches to 1999 Macpherson findings.",
-            "question": "What anti-immigration hostility and policing failures hit migrants after 1919?"
+            "question": "What anti-immigration hostility and policing failures hit migrants after 1919?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1919–1999 • HOSTILITY TO INQUIRY",
+              "steps": [
+                {
+                  "label": "1919 Riots",
+                  "sub1": "Port attacks &",
+                  "sub2": "job colour bars",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1968 Speech",
+                  "sub1": "Powell & press",
+                  "sub2": "fuel NF marches",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "1999 Report",
+                  "sub1": "Macpherson cites",
+                  "sub2": "police racism",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Equal Rights Movements & the Race",
+            "heading": "Activism & Race Relations Acts",
             "date": "1965–1978",
             "img": "/images/migrants_britain/l14_b3_rock_against_racism_badge.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Race Relations Acts: 1965 (Public) • 1968 (Housing/Jobs) • 1976 (CRE)",
             "html": "Grassroots <strong>equal rights movements</strong> won the landmark <strong>Race Relations Act (1965)</strong>, strengthened in 1968 (housing and employment) and 1976 (Commission for Racial Equality), while <strong>Rock Against Racism</strong> defeated the National Front.",
             "spoken": "Equal Rights Movements & the Race Relations Acts (1965–1976). Grassroots equal rights movements won the landmark Race Relations Act (1965) , strengthened in 1968 (housing and employment) and 1976 (Commission for Racial Equality), while Rock Against Racism defeated the National Front.",
-            "question": "How did equal rights movements win Race Relations laws between 1965 and 1976?"
+            "question": "How did equal rights movements win Race Relations laws between 1965 and 1976?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 76,
+              "statText": "3 ACTS",
+              "gaugeLabel": "1965–76",
+              "ringColor": "#059669",
+              "fromTitle": "LEGAL COLOUR BARS",
+              "fromSub": "No ban on housing or job bias",
+              "toTitle": "RACE RELATIONS LAWS",
+              "toSub": "1965 public, 1968 jobs, 1976 CRE"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Political Impact — Jayaben Desai,",
+            "heading": "Jayaben Desai & Grunwick Strike",
             "date": "1976–present",
             "img": "/images/migrants_britain/l14_b4_jayaben_desai_grunwick_mural.jpg",
             "mode": "contain",
@@ -18845,25 +19953,63 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Reshaping Culture & the Urban Envi",
+            "heading": "Reshaping Modern British Culture",
             "date": "1948–present",
             "img": "/images/migrants_britain/l14_b3_rock_against_racism_badge.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1948 Paralympics (Guttmann) • 1995 Neasden Mandir • 2012 Farah",
             "html": "Migrants reshaped <strong>culture</strong> and the <strong>urban environment</strong>—from refugee doctor Ludwig Guttmann founding the Paralympics (1948) and Sir Mo Farah to Neasden Mandir, Brick Lane’s Banglatown, Two-Tone, and curry.",
             "spoken": "Reshaping Culture & the Urban Environment Across Modern Britain. Migrants reshaped culture and the urban environment —from refugee doctor Ludwig Guttmann founding the Paralympics (1948) and Sir Mo Farah to Neasden Mandir, Brick Lane’s Banglatown, Two-Tone, and curry.",
-            "question": "How have modern migrants reshaped British culture and urban high streets?"
+            "question": "How have modern migrants reshaped British culture and urban high streets?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "PUBLIC SERVICES",
+              "leftItems": [
+                {
+                  "title": "30%+ NHS Doctors",
+                  "sub": "Irish & Caribbean nurses"
+                },
+                {
+                  "title": "Transport & Mills",
+                  "sub": "Barbados bus crews"
+                }
+              ],
+              "rightHeader": "CULTURE & SPORT",
+              "rightItems": [
+                {
+                  "title": "1948 Paralympics",
+                  "sub": "Refugee Dr Guttmann"
+                },
+                {
+                  "title": "Plural Britain",
+                  "sub": "Mandir, music & Farah"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 4.2 Exam Link",
             "date": "Exam Link • KT 4.2",
             "img": "/images/migrants_britain/l14_banner_bevan_nhs_launch_july_1948.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q5 (16m+4 SPaG)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Building the NHS, Public Services & the Post-War Economy</strong> through to <strong>Reshaping Culture & the Urban Environment Across Modern Britain</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 4.2. Connect Building the NHS, Public Services & the Post-War Economy through to Reshaping Culture & the Urban Environment Across Modern Britain using precise historical evidence."
+            "spoken": "Exam Link for KT 4.2. Connect Building the NHS, Public Services & the Post-War Economy through to Reshaping Culture & the Urban Environment Across Modern Britain using precise historical evidence.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Grassroots Action",
+              "leftRole": "Migrants & Allies",
+              "leftNeed": "Grunwick 20k march",
+              "leftGive": "Rock Against Racism",
+              "rightTitle": "Parliament & Law",
+              "rightRole": "1965–1976 Reforms",
+              "rightNeed": "Bans job/home bias",
+              "rightGive": "1987 historic 4 MPs",
+              "centerLabel": "RIGHTS",
+              "bottomNote": "KT 4.2 Q5 (16m+4): Link activism, laws & NHS contribution"
+            }
           }
         ],
         "takeaway": "Across c1900–present, Modern migrants transformed British culture and the urban environment: turning Brick Lane (‘Banglatown’), Southall, Brixton, and Rusholme into vibrant commercial hubs, making curry and Caribbean dishes national favourites, pioneering ska, Two-Tone, bhangra, and grime, and excelling in literature and Olympic sport.",
@@ -19382,7 +20528,9 @@ export default {
           },
           "quote": "The advent of coloured crews would mean a gradual falling-off of white staff. It is true that London Transport employs a large coloured staff, and they even have recruiting offices in Jamaica, but as a result the amount of white labour dwindles steadily on the London Underground.",
           "text": "The advent of coloured crews would mean a gradual falling-off of white staff. It is true that London Transport employs a large coloured staff, and they even have recruiting offices in Jamaica, but as a result the amount of white labour dwindles steadily on the London Underground.",
-          "content": "The advent of coloured crews would mean a gradual falling-off of white staff. It is true that London Transport employs a large coloured staff, and they even have recruiting offices in Jamaica, but as a result the amount of white labour dwindles steadily on the London Underground."
+          "content": "The advent of coloured crews would mean a gradual falling-off of white staff. It is true that London Transport employs a large coloured staff, and they even have recruiting offices in Jamaica, but as a result the amount of white labour dwindles steadily on the London Underground.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_15_sA.mp3",
+          "studio_voice_label": "Bristol Omnibus General Manager…"
         },
         {
           "id": "mb_l15_source_b",
@@ -19425,7 +20573,9 @@ export default {
           },
           "quote": "I shall stay off the buses, even if I have to find a bike! There can be no compromise whatever with a colour bar inside a public service in our city.",
           "text": "I shall stay off the buses, even if I have to find a bike! There can be no compromise whatever with a colour bar inside a public service in our city.",
-          "content": "I shall stay off the buses, even if I have to find a bike! There can be no compromise whatever with a colour bar inside a public service in our city."
+          "content": "I shall stay off the buses, even if I have to find a bike! There can be no compromise whatever with a colour bar inside a public service in our city.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_15_sC.mp3",
+          "studio_voice_label": "Bristol South East MP Tony Benn…"
         },
         {
           "id": "mb_l15_source_d",
@@ -19468,7 +20618,9 @@ export default {
           },
           "quote": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon carried adverts begging for conductors.",
           "text": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon carried adverts begging for conductors.",
-          "content": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon carried adverts begging for conductors."
+          "content": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon carried adverts begging for conductors.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_15_sE.mp3",
+          "studio_voice_label": "Guy Bailey Recalls the Moment Hi…"
         }
       ],
       "vocab": [
@@ -20168,18 +21320,31 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Post-War Recruitment, Housing Bars",
+            "heading": "Recruitment & St Paul’s Housing",
             "date": "c1948–1962",
             "img": "/images/migrants_britain/l15_b1_grosvenor_road_st_pauls_bristol.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "~3,000 Caribbean Residents in St Paul’s by 1962",
             "html": "In <strong>Bristol in the mid-twentieth century</strong>, the <strong>experiences of migrants</strong> combined hospital and factory jobs with landlord ‘colour bars’ that concentrated 3,000 Jamaican and Caribbean Britons in <strong>St Paul’s</strong>.",
             "spoken": "Post-War Recruitment, Housing Bars & St Paul’s Community. In Bristol in the mid-twentieth century , the experiences of migrants combined hospital and factory jobs with landlord ‘colour bars’ that concentrated 3,000 Jamaican and Caribbean Britons in St Paul’s .",
-            "question": "Why did Caribbean migrants settle in St Paul’s in mid-twentieth-century Bristol?"
+            "question": "Why did Caribbean migrants settle in St Paul’s in mid-twentieth-century Bristol?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Post-War Pull",
+              "leftRole": "Bristol Employers",
+              "leftNeed": "Hire island staff",
+              "leftGive": "Vital labour need",
+              "rightTitle": "Housing Bar",
+              "rightRole": "Private Landlords",
+              "rightNeed": "\"No Coloureds\" signs",
+              "rightGive": "3,000 in St Paul’s",
+              "centerLabel": "BARS",
+              "bottomNote": "Job recruitment met housing exclusion around St Paul’s"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "The Bristol Omnibus Company & TGWU",
+            "heading": "Bristol Omnibus ‘Colour Bar’",
             "date": "1955–1963",
             "img": "/images/migrants_britain/l15_b2_bristol_omnibus_lodekka_mshed.jpg",
             "mode": "contain",
@@ -20190,18 +21355,45 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "WIDC, Paul Stephenson & Guy Bailey",
+            "heading": "Stephenson, WIDC & Bailey’s Test",
             "date": "April–May 1963",
             "img": "/images/migrants_britain/l15_banner_bristol_lodekka_1961_bus.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "29 April 1963 Press Conference → 4-Month Boycott",
             "html": "<strong>Roy Hackett</strong>, <strong>Owen Henry</strong>, and spokesman <strong>Paul Stephenson</strong> used <strong>Guy Bailey</strong>’s cancelled interview to expose the ban, launching a four-month boycott backed by students, <strong>Tony Benn</strong>, and <strong>Learie Constantine</strong>.",
             "spoken": "WIDC, Paul Stephenson & Guy Bailey’s Test Interview. Roy Hackett , Owen Henry , and spokesman Paul Stephenson used Guy Bailey ’s cancelled interview to expose the ban, launching a four-month boycott backed by students, Tony Benn , and Learie Constantine .",
-            "question": "How did Paul Stephenson and Guy Bailey expose the bus colour bar in 1963?"
+            "question": "How did Paul Stephenson and Guy Bailey expose the bus colour bar in 1963?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "APR–AUG 1963 • BRISTOL BUS BOYCOTT",
+              "steps": [
+                {
+                  "label": "Test Case",
+                  "sub1": "Guy Bailey bar",
+                  "sub2": "at bus interview",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "4-Mo Boycott",
+                  "sub1": "Stephenson, Benn",
+                  "sub2": "& students unite",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "28 Aug Win",
+                  "sub1": "Bus ban lifted",
+                  "sub2": "on MLK day 1963",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Victory on 28 August 1963 & Conduc",
+            "heading": "August 1963 Victory & Singh Hired",
             "date": "28 Aug – Sept 1963",
             "img": "/images/migrants_britain/l15_b4_bristol_bus_boycott_plaque.jpg",
             "mode": "contain",
@@ -20212,25 +21404,61 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Impact on Society — The 1965 Act,",
+            "heading": "1965 Race Act & St Paul’s Carnival",
             "date": "1965–present",
             "img": "/images/migrants_britain/l15_src_d_st_pauls_carnival_parade.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1965/68 Race Relations Acts • 1968 St Paul’s Carnival",
             "html": "Migrants’ <strong>impact on society</strong> in Bristol proved national: inspiring the <strong>1965 and 1968 Race Relations Acts</strong>, launching <strong>St Paul’s Carnival</strong> (1968) with Carmen Beckford, and shaping modern Bristol music and civic life.",
             "spoken": "Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy. Migrants’ impact on society in Bristol proved national: inspiring the 1965 and 1968 Race Relations Acts , launching St Paul’s Carnival (1968) with Carmen Beckford, and shaping modern Bristol music and civic life.",
-            "question": "What lasting impact did Bristol’s campaigners have on law and Carnival?"
+            "question": "What lasting impact did Bristol’s campaigners have on law and Carnival?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "1965",
+              "gaugeLabel": "LAW LINK",
+              "ringColor": "#0284c7",
+              "fromTitle": "1955 UNION BAN",
+              "fromSub": "Black crews barred on buses",
+              "toTitle": "NATIONAL REFORM",
+              "toSub": "Raghbir Singh & 1965–68 Acts"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 4.3 Exam Link",
             "date": "Exam Link • KT 4.3",
             "img": "/images/migrants_britain/l15_banner_bristol_lodekka_1961_bus.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q4 (12m)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Post-War Recruitment, Housing Bars & St Paul’s Community</strong> through to <strong>Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 4.3. Connect Post-War Recruitment, Housing Bars & St Paul’s Community through to Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy using precise historical evidence."
+            "spoken": "Exam Link for KT 4.3. Connect Post-War Recruitment, Housing Bars & St Paul’s Community through to Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "EXCLUSION FACED",
+              "leftItems": [
+                {
+                  "title": "St Paul’s HMOs",
+                  "sub": "Landlord colour bars"
+                },
+                {
+                  "title": "1955 Bus Ban",
+                  "sub": "Patey & TGWU vote"
+                }
+              ],
+              "rightHeader": "BOYCOTT IMPACT",
+              "rightItems": [
+                {
+                  "title": "28 Aug 1963 Win",
+                  "sub": "Raghbir Singh hired"
+                },
+                {
+                  "title": "National Legacy",
+                  "sub": "1965 Act & Carnival"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across c1948–1970, Bristol’s 1963 Bus Boycott directly propelled Harold Wilson’s Race Relations Acts of 1965 and 1968, while St Paul’s migrants enriched society through the annual St Paul’s Festival/Carnival (from 1968), the Bamboo Club, sound-system music, and civic leadership.",
@@ -20749,7 +21977,9 @@ export default {
           },
           "quote": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER.",
           "text": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER.",
-          "content": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER."
+          "content": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services are already stretched to the limit. IN YOUR OWN INTERESTS AND THOSE OF YOUR FAMILY YOU SHOULD ACCEPT THE ADVICE OF THE UGANDA RESETTLEMENT BOARD AND NOT COME TO LEICESTER.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_16_sA.mp3",
+          "studio_voice_label": "Leicester City Council’s Warning…"
         },
         {
           "id": "mb_l16_source_b",
@@ -20792,7 +22022,9 @@ export default {
           },
           "quote": "White workers on assembling 200 machines earn bonuses above basic pay, while Asian women and men are demanded 260 machines before a penny of bonus is counted. For years we have paid union dues, yet our local branch refuses to recognise our elected Asian stewards. We strike not against fellow workers, but for equal dignity.",
           "text": "White workers on assembling 200 machines earn bonuses above basic pay, while Asian women and men are demanded 260 machines before a penny of bonus is counted. For years we have paid union dues, yet our local branch refuses to recognise our elected Asian stewards. We strike not against fellow workers, but for equal dignity.",
-          "content": "White workers on assembling 200 machines earn bonuses above basic pay, while Asian women and men are demanded 260 machines before a penny of bonus is counted. For years we have paid union dues, yet our local branch refuses to recognise our elected Asian stewards. We strike not against fellow workers, but for equal dignity."
+          "content": "White workers on assembling 200 machines earn bonuses above basic pay, while Asian women and men are demanded 260 machines before a penny of bonus is counted. For years we have paid union dues, yet our local branch refuses to recognise our elected Asian stewards. We strike not against fellow workers, but for equal dignity.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_16_sC.mp3",
+          "studio_voice_label": "Bulletin of the Imperial Typewri…"
         },
         {
           "id": "mb_l16_source_d",
@@ -20835,7 +22067,9 @@ export default {
           },
           "quote": "We landed at Stansted in thin tropical coats with fifty pounds between six of us. Within two years three brothers worked factory night shifts, lived under one roof to save rent, and pooled deposits on a boarded-up butcher’s shop on Belgrave Road that the council had planned to knock down. Soon coaches were arriving from Birmingham and Bradford every Sunday for saris and sweets.",
           "text": "We landed at Stansted in thin tropical coats with fifty pounds between six of us. Within two years three brothers worked factory night shifts, lived under one roof to save rent, and pooled deposits on a boarded-up butcher’s shop on Belgrave Road that the council had planned to knock down. Soon coaches were arriving from Birmingham and Bradford every Sunday for saris and sweets.",
-          "content": "We landed at Stansted in thin tropical coats with fifty pounds between six of us. Within two years three brothers worked factory night shifts, lived under one roof to save rent, and pooled deposits on a boarded-up butcher’s shop on Belgrave Road that the council had planned to knock down. Soon coaches were arriving from Birmingham and Bradford every Sunday for saris and sweets."
+          "content": "We landed at Stansted in thin tropical coats with fifty pounds between six of us. Within two years three brothers worked factory night shifts, lived under one roof to save rent, and pooled deposits on a boarded-up butcher’s shop on Belgrave Road that the council had planned to knock down. Soon coaches were arriving from Birmingham and Bradford every Sunday for saris and sweets.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_16_sE.mp3",
+          "studio_voice_label": "Ugandan Asian Entrepreneur Recal…"
         }
       ],
       "vocab": [
@@ -21537,18 +22771,29 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Post-War Hosiery & Foundry Labour",
+            "heading": "Leicester Hosiery & Foundry Jobs",
             "date": "1945–1967",
             "img": "/images/migrants_britain/l16_b1_golden_mile_belgrave_leicester.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "~3,000–4,000 South Asian Residents in Highfields by Early 1960s",
             "html": "The <strong>experience of Asian migrants in Leicester from 1945</strong> began with Punjabi, Gujarati, and Kashmiri ex-servicemen and factory hands staffing hosiery and shoe works and settling around <strong>Highfields</strong>.",
             "spoken": "Post-War Hosiery & Foundry Labour in Highfields. The experience of Asian migrants in Leicester from 1945 began with Punjabi, Gujarati, and Kashmiri ex-servicemen and factory hands staffing hosiery and shoe works and settling around Highfields .",
-            "question": "Why did South Asian migrants first settle in Leicester between 1945 and 1967?"
+            "question": "Why did South Asian migrants first settle in Leicester between 1945 and 1967?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 40,
+              "statText": "4,000",
+              "gaugeLabel": "BY 1960s",
+              "ringColor": "#7c3aed",
+              "fromTitle": "POST-WAR SHORTAGES",
+              "fromSub": "Hosiery, boot & foundry jobs",
+              "toTitle": "HIGHFIELDS COMMUNITY",
+              "toSub": "Punjabi & Gujarati settlements"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "Idi Amin’s Expulsion & Leicester C",
+            "heading": "Ugandan Asians & Council Advert",
             "date": "1968–1972",
             "img": "/images/migrants_britain/l16_b2_belgrave_road_shops_leicester.jpg",
             "mode": "contain",
@@ -21562,26 +22807,66 @@ export default {
             "heading": "Imperial Typewriters Strike (1974)",
             "date": "1974–1979",
             "img": "/images/migrants_britain/l16_banner_belgrave_road_diwali_leicester.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1974 Imperial Typewriters Strike • 1979 NF Defeat",
             "html": "Workers challenged unequal pay in the 1974 <strong>Imperial Typewriters Strike</strong> and united with anti-fascist allies to defeat the <strong>National Front</strong> (1976–79), prompting Leicester City Council’s multicultural pivot.",
             "spoken": "Imperial Typewriters Strike (1974) & Defeating the National Front. Workers challenged unequal pay in the 1974 Imperial Typewriters Strike and united with anti-fascist allies to defeat the National Front (1976–79), prompting Leicester City Council’s multicultural pivot.",
-            "question": "How did Leicester’s workers fight factory quotas and the National Front?"
+            "question": "How did Leicester’s workers fight factory quotas and the National Front?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Asian Workers",
+              "leftRole": "1974–79 Campaigns",
+              "leftNeed": "Imperial Typewriters",
+              "leftGive": "Anti-NF unity march",
+              "rightTitle": "Leicester Council",
+              "rightRole": "Civic Policy Pivot",
+              "rightNeed": "Drops 1972 hostility",
+              "rightGive": "Backs plural city",
+              "centerLabel": "SHIFT",
+              "bottomNote": "Strikes and anti-fascist unity reshaped council policy"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Entrepreneurial Revival — Belgrave",
+            "heading": "Belgrave Road’s ‘Golden Mile’",
             "date": "1973–1995",
             "img": "/images/migrants_britain/l16_b4_golden_mile_belgrave_sign.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Slum-Clearance Zone → Thriving ‘Golden Mile’ & Knitwear Hub",
             "html": "Pooling family savings and East African commercial skill, Ugandan Asians rescued run-down <strong>Belgrave Road</strong> from demolition, creating the famous <strong>Golden Mile</strong> and hundreds of knitwear firms.",
             "spoken": "Entrepreneurial Revival — Belgrave Road’s ‘Golden Mile’. Pooling family savings and East African commercial skill, Ugandan Asians rescued run-down Belgrave Road from demolition, creating the famous Golden Mile and hundreds of knitwear firms.",
-            "question": "How did East African Asian businesses turn Belgrave Road into the ‘Golden Mile’?"
+            "question": "How did East African Asian businesses turn Belgrave Road into the ‘Golden Mile’?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1972–1995 • SAVING BELGRAVE ROAD",
+              "steps": [
+                {
+                  "label": "1972 Arrival",
+                  "sub1": "10k+ from Uganda",
+                  "sub2": "defy 1972 advert",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Family Pool",
+                  "sub1": "Business skills",
+                  "sub2": "& pooled savings",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Golden Mile",
+                  "sub1": "Slum zone turns",
+                  "sub2": "into retail hub",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Diwali, Keith Vaz MP & Britain’s P",
+            "heading": "Diwali, Representation & Pluralism",
             "date": "1983–present",
             "img": "/images/migrants_britain/l16_src_b_leicester_diwali_lights_2006.jpg",
             "mode": "contain",
@@ -21595,11 +22880,36 @@ export default {
             "heading": "KT 4.3 Exam Link",
             "date": "Exam Link • KT 4.3",
             "img": "/images/migrants_britain/l16_banner_belgrave_road_diwali_leicester.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section B • Q3 (4m) + Q5 (16m+4 SPaG)",
             "html": "For Paper 1 Section B (1HI0/13), connect <strong>Post-War Hosiery & Foundry Labour in Highfields</strong> through to <strong>Diwali, Keith Vaz MP & Britain’s Plural City</strong> using precise change-and-continuity comparisons and causal factors.",
-            "spoken": "Exam Link for KT 4.3. Connect Post-War Hosiery & Foundry Labour in Highfields through to Diwali, Keith Vaz MP & Britain’s Plural City using precise historical evidence."
+            "spoken": "Exam Link for KT 4.3. Connect Post-War Hosiery & Foundry Labour in Highfields through to Diwali, Keith Vaz MP & Britain’s Plural City using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "EARLY BARRIERS",
+              "leftItems": [
+                {
+                  "title": "1972 Argus Advert",
+                  "sub": "Council warned away"
+                },
+                {
+                  "title": "1974 Pay Gap",
+                  "sub": "Typewriters strike"
+                }
+              ],
+              "rightHeader": "PLURAL LEICESTER",
+              "rightItems": [
+                {
+                  "title": "Golden Mile Boom",
+                  "sub": "Sari & knitwear firms"
+                },
+                {
+                  "title": "Civic Representation",
+                  "sub": "1987 MP & 35k Diwali"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1945–present, By the twenty-first century, Leicester hosted the largest Diwali celebrations outside India (35,000+ visitors), elected Asian councillors, Lord Mayors, and MP Keith Vaz (1987), housed Britain’s first Jain Centre alongside major mandirs, gurdwaras, and mosques, and became one of Britain’s first plural ‘majority-minority’ cities.",
@@ -22142,7 +23452,9 @@ export default {
           "provenance_clue": "Detailed door-to-door fieldwork survey conducted in 1962–63 across twenty multi-occupied houses in Colville and Golborne by an independent London School of Economics researcher—offering objective quantitative data rather than sensational press headlines.",
           "quote": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt; weekly rents for single basement rooms average four pounds ten shillings.",
           "text": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt; weekly rents for single basement rooms average four pounds ten shillings.",
-          "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt; weekly rents for single basement rooms average four pounds ten shillings."
+          "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt; weekly rents for single basement rooms average four pounds ten shillings.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_17_sB.mp3",
+          "studio_voice_label": "Social Researcher Pearl Jephcott…"
         },
         {
           "id": "mb_l17_source_c",
@@ -22187,7 +23499,9 @@ export default {
           "provenance_clue": "First-hand retrospective memoir of a Caribbean tenant who dealt directly with Rachman’s rent collectors—valuable for capturing why excluded Black workers rented from him, though recalling events from memory.",
           "quote": "Every window in Bayswater and Hammersmith had a card saying “No Coloureds”. When you knocked at Rachman’s office on Westbourne Grove, he never cared what colour you were so long as Friday’s five pounds was in his hand; yet the ceiling leaked onto our baby’s cot and nobody dared go near the Rent Tribunal lest our suitcases were thrown on the pavement.",
           "text": "Every window in Bayswater and Hammersmith had a card saying “No Coloureds”. When you knocked at Rachman’s office on Westbourne Grove, he never cared what colour you were so long as Friday’s five pounds was in his hand; yet the ceiling leaked onto our baby’s cot and nobody dared go near the Rent Tribunal lest our suitcases were thrown on the pavement.",
-          "content": "Every window in Bayswater and Hammersmith had a card saying “No Coloureds”. When you knocked at Rachman’s office on Westbourne Grove, he never cared what colour you were so long as Friday’s five pounds was in his hand; yet the ceiling leaked onto our baby’s cot and nobody dared go near the Rent Tribunal lest our suitcases were thrown on the pavement."
+          "content": "Every window in Bayswater and Hammersmith had a card saying “No Coloureds”. When you knocked at Rachman’s office on Westbourne Grove, he never cared what colour you were so long as Friday’s five pounds was in his hand; yet the ceiling leaked onto our baby’s cot and nobody dared go near the Rent Tribunal lest our suitcases were thrown on the pavement.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_17_sD.mp3",
+          "studio_voice_label": "Trinidadian Tenant Recalls Renti…"
         },
         {
           "id": "mb_l17_source_e",
@@ -22209,7 +23523,9 @@ export default {
           "provenance_clue": "Public charitable appeal written in December 1963 by NHHT founder Bruce Kenrick right after the Rachman scandal broke—accurate on W11 slum realities, while purposefully emphasizing the most shocking cases to motivate donors.",
           "quote": "Within sight of Kensington’s richest squares, mothers nurse children in damp basements where rats gnaw through floorboards and a third of a bus conductor’s weekly wage vanishes on a single room. For five hundred pounds in gifts, boosted by council mortgage loans, our Trust can buy an entire house and give four families clean, self-contained homes at fair rents.",
           "text": "Within sight of Kensington’s richest squares, mothers nurse children in damp basements where rats gnaw through floorboards and a third of a bus conductor’s weekly wage vanishes on a single room. For five hundred pounds in gifts, boosted by council mortgage loans, our Trust can buy an entire house and give four families clean, self-contained homes at fair rents.",
-          "content": "Within sight of Kensington’s richest squares, mothers nurse children in damp basements where rats gnaw through floorboards and a third of a bus conductor’s weekly wage vanishes on a single room. For five hundred pounds in gifts, boosted by council mortgage loans, our Trust can buy an entire house and give four families clean, self-contained homes at fair rents."
+          "content": "Within sight of Kensington’s richest squares, mothers nurse children in damp basements where rats gnaw through floorboards and a third of a bus conductor’s weekly wage vanishes on a single room. For five hundred pounds in gifts, boosted by council mortgage loans, our Trust can buy an entire house and give four families clean, self-contained homes at fair rents.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_17_sE.mp3",
+          "studio_voice_label": "Reverend Bruce Kenrick’s Foundin…"
         }
       ],
       "vocab": [
@@ -22666,7 +23982,9 @@ export default {
                 "provenance": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
                 "citation": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
                 "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
-                "text": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal."
+                "text": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_17_sB.mp3",
+                "studio_voice_label": "Social Researcher Pearl Jephcott…"
               },
               {
                 "id": "mb_l17_ep_src_b",
@@ -22676,7 +23994,9 @@ export default {
                 "provenance": "Recorded for a North Kensington community history project in the 1990s.",
                 "citation": "Recorded for a North Kensington community history project in the 1990s.",
                 "content": "Every boarding-house card in Paddington and Hammersmith said “No Coloureds” or “Europeans Only”. When you went to Rachman’s office on Westbourne Grove, he never asked your colour so long as Friday’s five pounds was paid on the nail. Yet rain dripped onto our baby’s cot, Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.",
-                "text": "Every boarding-house card in Paddington and Hammersmith said “No Coloureds” or “Europeans Only”. When you went to Rachman’s office on Westbourne Grove, he never asked your colour so long as Friday’s five pounds was paid on the nail. Yet rain dripped onto our baby’s cot, Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed."
+                "text": "Every boarding-house card in Paddington and Hammersmith said “No Coloureds” or “Europeans Only”. When you went to Rachman’s office on Westbourne Grove, he never asked your colour so long as Friday’s five pounds was paid on the nail. Yet rain dripped onto our baby’s cot, Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_17_ep2_sB.mp3",
+                "studio_voice_label": "From an oral history interview w…"
               }
             ],
             "model": "<p><strong>Source A</strong> is highly useful for investigating Caribbean housing problems in Notting Hill because it supplies precise, quantitative room-by-room evidence of conditions inside Houses in Multiple Occupation (HMOs). Jephcott documents thirty residents crammed into eleven rooms of one Victorian Colville house with zero baths, one basement cold tap, and an unbolted yard toilet, while paying £4 10s weekly for nominally “furnished” rooms. From contextual knowledge, Kensington Borough Council’s five-year residency barrier excluded newcomers from council housing, while landlords deliberately added minimal furniture because furnished tenancies lacked statutory security at the Rent Tribunal. As a systematic 1962–63 door-to-door fieldwork survey by an independent LSE sociologist rather than sensational journalism, Source A provides objective, representative evidence of physical squalor—though as an outsider’s snapshot it captures less of the emotional fear of daily intimidation.</p><p><strong>Source B</strong> is equally valuable because it illuminates the human mechanics of racial exclusion and ‘Rachmanism’ around St Stephen’s Gardens in 1958. The Trinidadian railway worker reveals why hardworking migrants ended up in Rachman’s empire: widespread “No Coloureds” signs across West London gave Rachman a captive market paying £5 weekly for leaking rooms, while Alsatian dogs harassed rent-controlled white sitting tenants out under the 1957 Rent Act’s decontrol loophole and summary padlock changes deterred complaints. Although recorded decades later from personal memory of one street, cross-checking Source B’s testimony against Source A’s survey data gives a complete picture of both physical HMO overcrowding and ruthless landlord exploitation.</p>",
@@ -22995,7 +24315,7 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Post-War Reconstruction, Commonwea",
+            "heading": "Post-War Rebuild & Notting Hill",
             "date": "1948–1958",
             "img": "/images/migrants_britain/l17_b1_colville_terrace_notting_hill.jpg",
             "mode": "contain",
@@ -23006,7 +24326,7 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "Houses of Multiple Occupation (HMO",
+            "heading": "Overcrowded HMOs & Tenement Life",
             "date": "1950s–1960s",
             "img": "/images/migrants_britain/l17_b2_powis_square_terraces_w11.jpg",
             "mode": "contain",
@@ -23017,47 +24337,123 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "The 1957 Rent Act & Slum Landlord",
+            "heading": "1957 Rent Act & Peter Rachman",
             "date": "1954–1962",
             "img": "/images/migrants_britain/l17_b2_powis_square_terraces_w11.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "80+ W11 Houses • £4–£6/Week Single Furnished Rooms",
             "html": "Exploiting the 1957 Rent Act, <strong>slum landlords</strong> led by <strong>Peter Rachman</strong> harassed protected tenants with dogs and cut pipes, then charged excluded Caribbean families extortionate rents in St Stephen’s Gardens.",
             "spoken": "The 1957 Rent Act & Slum Landlord Peter Rachman. Exploiting the 1957 Rent Act, slum landlords led by Peter Rachman harassed protected tenants with dogs and cut pipes, then charged excluded Caribbean families extortionate rents in St Stephen’s Gardens.",
-            "question": "How did slum landlord Peter Rachman exploit the 1957 Rent Act?"
+            "question": "How did slum landlord Peter Rachman exploit the 1957 Rent Act?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1957–1962 • HOW RACHMANISM OPERATED",
+              "steps": [
+                {
+                  "label": "1957 Rent Act",
+                  "sub1": "Ends rent caps",
+                  "sub2": "on vacant rooms",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Harassment",
+                  "sub1": "Rachman drives",
+                  "sub2": "tenants out",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "HMO Extortion",
+                  "sub1": "£4–£6/wk rooms",
+                  "sub2": "in W11 terraces",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Bruce Kenrick, the Notting Hill Ho",
+            "heading": "Bruce Kenrick & Housing Trust",
             "date": "1962–1970",
             "img": "/images/migrants_britain/l17_b4_colville_gardens_w11.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1963 NHHT Founded • Nearly 1,000 Rehoused in 5 Years",
             "html": "Minister <strong>Bruce Kenrick</strong> founded the <strong>Notting Hill Housing Trust</strong> in 1963, buying slum houses to convert into affordable flats, rehoused nearly 1,000 residents in five years, and co-founded <strong>Shelter</strong> (1966).",
             "spoken": "Bruce Kenrick, the Notting Hill Housing Trust & 1967 Summer Project. Minister Bruce Kenrick founded the Notting Hill Housing Trust in 1963, buying slum houses to convert into affordable flats, rehoused nearly 1,000 residents in five years, and co-founded Shelter (1966).",
-            "question": "How did Bruce Kenrick’s Notting Hill Housing Trust reform slum homes?"
+            "question": "How did Bruce Kenrick’s Notting Hill Housing Trust reform slum homes?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "1,000",
+              "gaugeLabel": "REHOUSED",
+              "ringColor": "#059669",
+              "fromTitle": "OVERCROWDED W11 HMOs",
+              "fromSub": "15–25 sharing 1 tap & toilet",
+              "toTitle": "1963 HOUSING TRUST",
+              "toSub": "Kenrick flats & 1966 Shelter"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Development of Portobello Road Mar",
+            "heading": "Portobello Road Market & W11 Life",
             "date": "1948–1970",
             "img": "/images/migrants_britain/l17_banner_portobello_road_market_notting_hill.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Yams, Plantain & Saltfish Alongside ‘Swinging Sixties’ Antiques",
             "html": "The <strong>development of Portobello Road market</strong> saw stalls stock Caribbean yams, plantain, and saltfish beside antique arcades—setting W11 overcrowding right alongside London’s <strong>Swinging Sixties</strong>.",
             "spoken": "Development of Portobello Road Market & Everyday W11. The development of Portobello Road market saw stalls stock Caribbean yams, plantain, and saltfish beside antique arcades—setting W11 overcrowding right alongside London’s Swinging Sixties .",
-            "question": "How did Caribbean migration and the 1960s transform Portobello Road market?"
+            "question": "How did Caribbean migration and the 1960s transform Portobello Road market?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Island Stalls",
+              "leftRole": "Portobello Market",
+              "leftNeed": "Yams & saltfish",
+              "leftGive": "Caribbean grocers",
+              "rightTitle": "Swinging Sixties",
+              "rightRole": "Antique Arcades",
+              "rightNeed": "Wealthy shoppers",
+              "rightGive": "Beside W11 slums",
+              "centerLabel": "W11",
+              "bottomNote": "Portobello Road blended island food with 1960s fashion"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 5.1 Exam Link",
             "date": "Exam Link • KT 5.1",
             "img": "/images/migrants_britain/l17_banner_portobello_road_market_notting_hill.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section A • Q1 (4m) + Q2a (8m) + Q2b (4m)",
             "html": "For Paper 1 Section A (Notting Hill), connect <strong>Post-War Reconstruction, Commonwealth Links & Notting Hill Context</strong> to <strong>Development of Portobello Road Market & Everyday W11</strong> using Content, W11 Context, Provenance, and Specific Archival Follow-Ups.",
-            "spoken": "Exam Link for KT 5.1. Connect Post-War Reconstruction, Commonwealth Links & Notting Hill Context through to Development of Portobello Road Market & Everyday W11 using precise historical evidence."
+            "spoken": "Exam Link for KT 5.1. Connect Post-War Reconstruction, Commonwealth Links & Notting Hill Context through to Development of Portobello Road Market & Everyday W11 using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "HOUSING CRISIS",
+              "leftItems": [
+                {
+                  "title": "Subdivided HMOs",
+                  "sub": "Shared landing stoves"
+                },
+                {
+                  "title": "Peter Rachman",
+                  "sub": "80+ W11 slum houses"
+                }
+              ],
+              "rightHeader": "COMMUNITY & REFORM",
+              "rightItems": [
+                {
+                  "title": "Bruce Kenrick",
+                  "sub": "1963 Housing Trust"
+                },
+                {
+                  "title": "Portobello Stalls",
+                  "sub": "Vibrant W11 market"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across c1948–c1970, Running a mile through Notting Hill, the development of Portobello Road market saw traditional fruit-and-veg stalls around Colville and Golborne stock yams, green bananas, sweet potatoes, dasheen, and saltfish for Caribbean cooks, while its southern end drew ‘Swinging Sixties’ antique hunters and boutiques.",
@@ -23577,7 +24973,9 @@ export default {
           "provenance_clue": "First-hand participant testimony from a Westbourne Park bus worker directly involved in a garage pardner pool—offering authentic insider detail on sums, trust, and bank refusals unavailable in formal bank ledgers.",
           "quote": "When I walked into Barclays on Ladbroke Grove in 1960 wearing my smart London Transport uniform to ask for a three-hundred-pound house deposit loan, the manager shook his head before I even sat down. So twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker; when my twentieth week came, that hundred-pound draw plus my wife’s nursing draw bought the lease on our house.",
           "text": "When I walked into Barclays on Ladbroke Grove in 1960 wearing my smart London Transport uniform to ask for a three-hundred-pound house deposit loan, the manager shook his head before I even sat down. So twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker; when my twentieth week came, that hundred-pound draw plus my wife’s nursing draw bought the lease on our house.",
-          "content": "When I walked into Barclays on Ladbroke Grove in 1960 wearing my smart London Transport uniform to ask for a three-hundred-pound house deposit loan, the manager shook his head before I even sat down. So twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker; when my twentieth week came, that hundred-pound draw plus my wife’s nursing draw bought the lease on our house."
+          "content": "When I walked into Barclays on Ladbroke Grove in 1960 wearing my smart London Transport uniform to ask for a three-hundred-pound house deposit loan, the manager shook his head before I even sat down. So twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker; when my twentieth week came, that hundred-pound draw plus my wife’s nursing draw bought the lease on our house.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_18_sA.mp3",
+          "studio_voice_label": "Jamaican London Transport Conduc…"
         },
         {
           "id": "mb_l18_source_b",
@@ -23622,7 +25020,9 @@ export default {
           "provenance_clue": "Contemporaneous internal police file from Notting Hill / F Division (MEPO 2)—highly revealing of official police suspicion toward Black nightlife and interracial mixing, though hostile and one-sided in tone.",
           "quote": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where amplified gramophones play until four in the morning and bottled beer is sold at half-a-crown without a justices’ licence. Frequent visits are paid by uniform patrols to disperse these gatherings.",
           "text": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where amplified gramophones play until four in the morning and bottled beer is sold at half-a-crown without a justices’ licence. Frequent visits are paid by uniform patrols to disperse these gatherings.",
-          "content": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where amplified gramophones play until four in the morning and bottled beer is sold at half-a-crown without a justices’ licence. Frequent visits are paid by uniform patrols to disperse these gatherings."
+          "content": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where amplified gramophones play until four in the morning and bottled beer is sold at half-a-crown without a justices’ licence. Frequent visits are paid by uniform patrols to disperse these gatherings.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_18_sC.mp3",
+          "studio_voice_label": "Notting Hill Police Officer’s Re…"
         },
         {
           "id": "mb_l18_source_d",
@@ -23667,7 +25067,9 @@ export default {
           "provenance_clue": "Direct eyewitness recollection by the Trinidadian bandleader who physically led the 1966 street procession—essential first-hand testimony on how indoor music stepped outdoors onto W11 streets.",
           "quote": "Sterling Betancourt, Ralph Cherrie, and I hung our steel pans round our necks outside Tavistock Square and struck up a Trinidad road-march rhythm down Portobello Road. Windows flew open on every tenement floor—West Indians, Irish mothers, English kids all poured behind us dancing right down to Ladbroke Grove!",
           "text": "Sterling Betancourt, Ralph Cherrie, and I hung our steel pans round our necks outside Tavistock Square and struck up a Trinidad road-march rhythm down Portobello Road. Windows flew open on every tenement floor—West Indians, Irish mothers, English kids all poured behind us dancing right down to Ladbroke Grove!",
-          "content": "Sterling Betancourt, Ralph Cherrie, and I hung our steel pans round our necks outside Tavistock Square and struck up a Trinidad road-march rhythm down Portobello Road. Windows flew open on every tenement floor—West Indians, Irish mothers, English kids all poured behind us dancing right down to Ladbroke Grove!"
+          "content": "Sterling Betancourt, Ralph Cherrie, and I hung our steel pans round our necks outside Tavistock Square and struck up a Trinidad road-march rhythm down Portobello Road. Windows flew open on every tenement floor—West Indians, Irish mothers, English kids all poured behind us dancing right down to Ladbroke Grove!",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_18_sE.mp3",
+          "studio_voice_label": "Musician Russ Henderson Recalls…"
         }
       ],
       "vocab": [
@@ -24124,7 +25526,9 @@ export default {
                 "provenance": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
                 "citation": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
                 "content": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
-                "text": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings."
+                "text": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_18_sC.mp3",
+                "studio_voice_label": "Notting Hill Police Officer’s Re…"
               },
               {
                 "id": "mb_l18_ep_src_b",
@@ -24134,7 +25538,9 @@ export default {
                 "provenance": "Recorded for a West London community archive in 1998.",
                 "citation": "Recorded for a West London community archive in 1998.",
                 "content": "Barclays on Ladbroke Grove wouldn’t lend a Black conductor a penny for a mortgage, and half the local pubs looked through you at the bar. So twenty of us at the garage threw a five-pound pardner hand every Friday to buy our own houses, bought yams on Portobello on Saturday morning, ate Frank Crichlow’s rice and peas on Westbourne Park Road, and danced to Count Suckle’s sound system at night.",
-                "text": "Barclays on Ladbroke Grove wouldn’t lend a Black conductor a penny for a mortgage, and half the local pubs looked through you at the bar. So twenty of us at the garage threw a five-pound pardner hand every Friday to buy our own houses, bought yams on Portobello on Saturday morning, ate Frank Crichlow’s rice and peas on Westbourne Park Road, and danced to Count Suckle’s sound system at night."
+                "text": "Barclays on Ladbroke Grove wouldn’t lend a Black conductor a penny for a mortgage, and half the local pubs looked through you at the bar. So twenty of us at the garage threw a five-pound pardner hand every Friday to buy our own houses, bought yams on Portobello on Saturday morning, ate Frank Crichlow’s rice and peas on Westbourne Park Road, and danced to Count Suckle’s sound system at night.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_18_ep2_sB.mp3",
+                "studio_voice_label": "From an oral history interview w…"
               }
             ],
             "model": "<p><strong>Source A</strong> is valuable for an enquiry into Caribbean cultural influence in Notting Hill because it documents the vibrancy and cross-cultural pull of unlicensed basement ‘shebeens’ and blues parties around Powis Terrace and Talbot Road in 1961. It confirms custom-built amplified sound systems—pioneered locally by Duke Vin and Count Suckle—playing imported Jamaican ska/bluebeat until 4 a.m., serving curried goat, and drawing young white Londoners during the ‘Swinging Sixties’. From contextual knowledge, these basement venues emerged because West End clubs enforced colour bars and 11 p.m. pub closing ignored shift workers. Evaluating provenance, as an internal F Division police report (MEPO 2) compiled to justify licensing raids, Source A reliably records street locations and crowd sizes, yet frames creative Caribbean entertainment purely as a policing nuisance and omits daytime self-help.</p><p><strong>Source B</strong> strongly complements Source A by supplying an insider’s view of holistic economic and cultural self-reliance around Westbourne Park and All Saints Road. The Jamaican conductor explains how exclusion by Barclays Bank and local pubs prompted twenty garage colleagues to pool £5 Friday ‘pardner’ hands into interest-free lump ‘draws’ for house deposits, alongside buying yams at Portobello Road market and dining at Frank Crichlow’s El Rio cafe. Although recalled in 1998 from memory, its detail aligns precisely with W11 historical context—proving together with Source A that Caribbean residents transformed Notting Hill’s food, music, nightlife, and homeownership despite institutional barriers.</p>",
@@ -24453,18 +25859,43 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Caribbean Food, Shops, Markets & E",
+            "heading": "Caribbean Markets, Shops & Cafes",
             "date": "1950s–1960s",
             "img": "/images/migrants_britain/l18_b1_westbourne_park_road_w11.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1959 El Rio Coffee Bar (127 Westbourne Park Rd) & Island Grocers",
             "html": "The <strong>influence of Caribbean cultures</strong> blossomed—in particular the development of <strong>shops, markets, cafes and restaurants</strong> serving <strong>Caribbean food</strong>—away from cramped HMOs and hostile pubs.",
             "spoken": "Caribbean Food, Shops, Markets & Early Cafes. The influence of Caribbean cultures blossomed—in particular the development of shops, markets, cafes and restaurants serving Caribbean food —away from cramped HMOs and hostile pubs.",
-            "question": "Why did Caribbean shops, grocers, and cafes flourish across W11?"
+            "question": "Why did Caribbean shops, grocers, and cafes flourish across W11?",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "PUB & CAFE BARS",
+              "leftItems": [
+                {
+                  "title": "Hostile Venues",
+                  "sub": "Informal colour bars"
+                },
+                {
+                  "title": "Cramped HMOs",
+                  "sub": "Shared landing stoves"
+                }
+              ],
+              "rightHeader": "CARIBBEAN SPACES",
+              "rightItems": [
+                {
+                  "title": "1959 El Rio Cafe",
+                  "sub": "127 Westbourne Pk Rd"
+                },
+                {
+                  "title": "Island Grocers",
+                  "sub": "Green bananas & spices"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "The Development of All Saints Road",
+            "heading": "All Saints Road: W11’s Frontline",
             "date": "1960–1970",
             "img": "/images/migrants_britain/l18_b2_18_all_saints_road_w11.jpg",
             "mode": "contain",
@@ -24475,18 +25906,31 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "Basement Shebeens, Blues Parties,",
+            "heading": "Shebeens, Blues Parties & Raids",
             "date": "1950s–1960s",
             "img": "/images/migrants_britain/l18_banner_all_saints_road_48_50_w11.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1955 Duke Vin’s First UK Sound System • Count Suckle",
             "html": "Shut out of West End venues, hosts ran basement <strong>shebeens, nightclubs and entertainment</strong> which featured <strong>Caribbean food and music</strong>—energising the <strong>Swinging Sixties</strong> despite police raids.",
             "spoken": "Basement Shebeens, Blues Parties, Nightclubs & Police Friction. Shut out of West End venues, hosts ran basement shebeens, nightclubs and entertainment which featured Caribbean food and music —energising the Swinging Sixties despite police raids.",
-            "question": "Why did basement shebeens and clubs emerge, and why did police raid them?"
+            "question": "Why did basement shebeens and clubs emerge, and why did police raid them?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "West End Bars",
+              "leftRole": "Club Colour Bars",
+              "leftNeed": "Refuse Black entry",
+              "leftGive": "Police raid cellars",
+              "rightTitle": "W11 Shebeens",
+              "rightRole": "Duke Vin & Suckle",
+              "rightNeed": "Blues party sound",
+              "rightGive": "Shape 1960s music",
+              "centerLabel": "SOUND",
+              "bottomNote": "Basement shebeens pioneered UK sound-system culture"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "Calypso, Steel Pan, Ska & Island R",
+            "heading": "Calypso, Steel Pan & Ska Music",
             "date": "1948–1970",
             "img": "/images/migrants_britain/l18_b4_steel_pan_band_notting_hill.jpg",
             "mode": "contain",
@@ -24497,25 +25941,63 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Mutual Self-Help Organisations & ‘",
+            "heading": "Self-Help & ‘Pardner’ Savings",
             "date": "1948–1970",
             "img": "/images/migrants_britain/l18_b2_18_all_saints_road_w11.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Zero-Interest Rotating ‘Hands’ Funded W11 House Deposits",
             "html": "Excluded by high-street banks, residents formed <strong>mutual self-help organisations</strong> and rotating <strong>pardner schemes</strong> (<em>sou-sou</em>), pooling weekly ‘hands’ to fund house deposits and All Saints Road shops.",
             "spoken": "Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes. Excluded by high-street banks, residents formed mutual self-help organisations and rotating pardner schemes ( sou-sou ), pooling weekly ‘hands’ to fund house deposits and All Saints Road shops.",
-            "question": "How did mutual ‘pardner’ schemes help Black workers buy W11 houses?"
+            "question": "How did mutual ‘pardner’ schemes help Black workers buy W11 houses?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1948–1970 • PARDNER SAVINGS SYSTEM",
+              "steps": [
+                {
+                  "label": "Bank Refusal",
+                  "sub1": "High-st banks",
+                  "sub2": "deny W11 loans",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Weekly Hands",
+                  "sub1": "Trusted banker",
+                  "sub2": "pools cash hands",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "W11 Ownership",
+                  "sub1": "Lump sums fund",
+                  "sub2": "homes & shops",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 5.1 Exam Link",
             "date": "Exam Link • KT 5.1",
             "img": "/images/migrants_britain/l18_banner_all_saints_road_48_50_w11.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section A • Q1 (4m) + Q2a (8m) + Q2b (4m)",
             "html": "For Paper 1 Section A (Notting Hill), connect <strong>Caribbean Food, Shops, Markets & Early Cafes</strong> to <strong>Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes</strong> using Content, W11 Context, Provenance, and Specific Archival Follow-Ups.",
-            "spoken": "Exam Link for KT 5.1. Connect Caribbean Food, Shops, Markets & Early Cafes through to Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes using precise historical evidence."
+            "spoken": "Exam Link for KT 5.1. Connect Caribbean Food, Shops, Markets & Early Cafes through to Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes using precise historical evidence.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "NO. 8",
+              "gaugeLabel": "MANGROVE",
+              "ringColor": "#0284c7",
+              "fromTitle": "EXCLUDED TENANTS",
+              "fromSub": "Shut out of banks & clubs",
+              "toTitle": "ALL SAINTS ROAD HUB",
+              "toSub": "Mangrove, music & pardner homes"
+            }
           }
         ],
         "takeaway": "Across c1948–c1970, Because British high-street banks and building societies routinely refused loans and mortgages to Black workers, Caribbean residents organised mutual self-help ‘pardner’ (partner/sou-sou) schemes: ten to twenty trusted earners paid fixed weekly ‘hands’ to an honest ‘banker’, taking turns to receive the lump-sum ‘draw’ for house deposits.",
@@ -25035,7 +26517,9 @@ export default {
           "provenance_clue": "Verbatim judicial sentencing remarks delivered in Britain’s highest criminal court immediately after the August 1958 violence—authoritative on how the senior judiciary sought to deter racist mob attacks.",
           "quote": "You are a minute and insignificant section of the population who have brought shame upon the district in which you live and have filled the whole nation with horror, indignation, and disgust. Everyone, irrespective of the colour of their skin, is entitled to walk through our streets in peace, with their heads held erect, and free from fear. As far as the law is concerned, you are entitled to think what you like, however foul your thoughts; you are not entitled to put those thoughts into brutal violence.",
           "text": "You are a minute and insignificant section of the population who have brought shame upon the district in which you live and have filled the whole nation with horror, indignation, and disgust. Everyone, irrespective of the colour of their skin, is entitled to walk through our streets in peace, with their heads held erect, and free from fear. As far as the law is concerned, you are entitled to think what you like, however foul your thoughts; you are not entitled to put those thoughts into brutal violence.",
-          "content": "You are a minute and insignificant section of the population who have brought shame upon the district in which you live and have filled the whole nation with horror, indignation, and disgust. Everyone, irrespective of the colour of their skin, is entitled to walk through our streets in peace, with their heads held erect, and free from fear. As far as the law is concerned, you are entitled to think what you like, however foul your thoughts; you are not entitled to put those thoughts into brutal violence."
+          "content": "You are a minute and insignificant section of the population who have brought shame upon the district in which you live and have filled the whole nation with horror, indignation, and disgust. Everyone, irrespective of the colour of their skin, is entitled to walk through our streets in peace, with their heads held erect, and free from fear. As far as the law is concerned, you are entitled to think what you like, however foul your thoughts; you are not entitled to put those thoughts into brutal violence.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_19_sA.mp3",
+          "studio_voice_label": "Mr Justice Cyril Salmon’s Senten…"
         },
         {
           "id": "mb_l19_source_b",
@@ -25080,7 +26564,9 @@ export default {
           "provenance_clue": "Direct comparison between official police framing (anxious to deny a second race crisis) and a publication written for the Caribbean community voicing eyewitness truth.",
           "quote": "Police Statement (18 May 1959): “We are satisfied this was an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity.” | West Indian Gazette (June 1959): “Kelso Cochrane had empty pockets, his wallet and clothes were untouched, and White Defence League slogans cover Golborne walls. Calling a racist lynching ‘robbery’ shields fascist thugs.”",
           "text": "Police Statement (18 May 1959): “We are satisfied this was an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity.” | West Indian Gazette (June 1959): “Kelso Cochrane had empty pockets, his wallet and clothes were untouched, and White Defence League slogans cover Golborne walls. Calling a racist lynching ‘robbery’ shields fascist thugs.”",
-          "content": "Police Statement (18 May 1959): “We are satisfied this was an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity.” | West Indian Gazette (June 1959): “Kelso Cochrane had empty pockets, his wallet and clothes were untouched, and White Defence League slogans cover Golborne walls. Calling a racist lynching ‘robbery’ shields fascist thugs.”"
+          "content": "Police Statement (18 May 1959): “We are satisfied this was an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity.” | West Indian Gazette (June 1959): “Kelso Cochrane had empty pockets, his wallet and clothes were untouched, and White Defence League slogans cover Golborne walls. Calling a racist lynching ‘robbery’ shields fascist thugs.”",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_19_sC.mp3",
+          "studio_voice_label": "Internal Police Report vs West I…"
         },
         {
           "id": "mb_l19_source_d",
@@ -25102,7 +26588,9 @@ export default {
           "provenance_clue": "Contemporaneous local Kensington newspaper eyewitness report observing street turnout and community mood along Ladbroke Grove on the day of the funeral.",
           "quote": "Five abreast behind the flower-banked hearse walked over twelve hundred men and women—West Indians in dark Sunday suits alongside white English and Irish neighbours from Portobello and Kensal New Town. As the cortege passed Notting Hill Police Station up Ladbroke Grove toward Kensal Green Cemetery, shuttered shopkeepers bowed their heads in quiet respect.",
           "text": "Five abreast behind the flower-banked hearse walked over twelve hundred men and women—West Indians in dark Sunday suits alongside white English and Irish neighbours from Portobello and Kensal New Town. As the cortege passed Notting Hill Police Station up Ladbroke Grove toward Kensal Green Cemetery, shuttered shopkeepers bowed their heads in quiet respect.",
-          "content": "Five abreast behind the flower-banked hearse walked over twelve hundred men and women—West Indians in dark Sunday suits alongside white English and Irish neighbours from Portobello and Kensal New Town. As the cortege passed Notting Hill Police Station up Ladbroke Grove toward Kensal Green Cemetery, shuttered shopkeepers bowed their heads in quiet respect."
+          "content": "Five abreast behind the flower-banked hearse walked over twelve hundred men and women—West Indians in dark Sunday suits alongside white English and Irish neighbours from Portobello and Kensal New Town. As the cortege passed Notting Hill Police Station up Ladbroke Grove toward Kensal Green Cemetery, shuttered shopkeepers bowed their heads in quiet respect.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_19_sD.mp3",
+          "studio_voice_label": "Local Newspaper Report on Kelso…"
         },
         {
           "id": "mb_l19_source_e",
@@ -25582,7 +27070,9 @@ export default {
                 "provenance": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
                 "citation": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
                 "content": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
-                "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers."
+                "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sA.mp3",
+                "studio_voice_label": "From an editorial in the West In…"
               },
               {
                 "id": "mb_l19_ep_src_b",
@@ -25592,7 +27082,9 @@ export default {
                 "provenance": "Eyewitness report by a local Kensington journalist watching the funeral cortege along Ladbroke Grove.",
                 "citation": "Eyewitness report by a local Kensington journalist watching the funeral cortege along Ladbroke Grove.",
                 "content": "Over twelve hundred mourners walked five abreast up Ladbroke Grove behind the flower-laden hearse toward Kensal Green Cemetery—West Indian busmen and nurses in dark suits side by side with white Irish and English mothers from Golborne and Portobello Road. As the silent column passed Notting Hill Police Station, shopkeepers stood bareheaded on the pavement in quiet solidarity.",
-                "text": "Over twelve hundred mourners walked five abreast up Ladbroke Grove behind the flower-laden hearse toward Kensal Green Cemetery—West Indian busmen and nurses in dark suits side by side with white Irish and English mothers from Golborne and Portobello Road. As the silent column passed Notting Hill Police Station, shopkeepers stood bareheaded on the pavement in quiet solidarity."
+                "text": "Over twelve hundred mourners walked five abreast up Ladbroke Grove behind the flower-laden hearse toward Kensal Green Cemetery—West Indian busmen and nurses in dark suits side by side with white Irish and English mothers from Golborne and Portobello Road. As the silent column passed Notting Hill Police Station, shopkeepers stood bareheaded on the pavement in quiet solidarity.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sB.mp3",
+                "studio_voice_label": "From a report in the local newsp…"
               }
             ],
             "model": "<p><strong>Source A</strong> is highly useful for an enquiry into racism and policing in 1959 Notting Hill because it pinpoints the gulf between street reality and official Metropolitan Police claims after Antiguan carpenter Kelso Cochrane was fatally stabbed at Southam Street and Golborne Road on 17 May 1959. It highlights hard physical details—Cochrane’s untouched wallet and clothes alongside “Keep Britain White” graffiti from Colin Jordan’s nearby Princedale Road White Defence League—that contradicted senior detectives’ hasty claim of “attempted robbery”. From contextual knowledge, police had similarly downplayed racism as mere “hooliganism” after the August 1958 riots, and zero suspects were ever convicted of Cochrane’s murder. As an editorial in Claudia Jones’s <em>West Indian Gazette</em>—the leading publication written for Britain’s Caribbean community—Source A is passionately campaigning in purpose, yet invaluable as direct evidence of Black anger and distrust toward F Division policing.</p><p><strong>Source B</strong> strongly complements Source A by capturing the remarkable cross-racial reaction of the wider local community on 6 June 1959. The <em>Kensington News</em> eyewitness records over 1,200 Caribbean busworkers and nurses walking five abreast alongside white English and Irish neighbours past Ladbroke Road’s Notting Hill Police Station to Kensal Green Cemetery while shopkeepers bowed their heads. Contextual knowledge confirms that the Interracial Committee channelled grief into peaceful solidarity that helped humiliate Oswald Mosley’s Union Movement with just 8.1% of the vote four months later. As a contemporaneous local newspaper report written for all North Kensington readers, Source B provides credible independent verification that most ordinary W11 residents rejected racist violence.</p>",
@@ -25911,7 +27403,7 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Racism, ‘Sus’ Policing & Far-Right",
+            "heading": "‘Sus’ Laws & Far-Right Agitation",
             "date": "1950s",
             "img": "/images/migrants_britain/l19_b1_notting_hill_police_station_ladbroke_rd.jpg",
             "mode": "contain",
@@ -25922,29 +27414,69 @@ export default {
           },
           {
             "badge": "Stage 2",
-            "heading": "The Notting Hill Riots (August–Sep",
+            "heading": "Notting Hill Riots (Aug–Sep 1958)",
             "date": "29 Aug – 5 Sept 1958",
             "img": "/images/migrants_britain/l19_b2_elgin_crescent_notting_hill_w11.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "29 Aug–5 Sept 1958 • 300–400-Strong Mobs & Over 140 Arrests",
             "html": "The <strong>Notting Hill Riots (1958)</strong> erupted after white youths attacked Swedish-Jamaican couple Majbritt and Raymond Morrison; crowds of 300–400 threw iron bars and milk-bottle petrol bombs across Bramley Road and Blenheim Crescent.",
             "spoken": "The Notting Hill Riots (August–September 1958). The Notting Hill Riots (1958) erupted after white youths attacked Swedish-Jamaican couple Majbritt and Raymond Morrison; crowds of 300–400 threw iron bars and milk-bottle petrol bombs across Bramley Road and Blenheim Crescent.",
-            "question": "What sparked the August 1958 Notting Hill Riots, and how did events unfold?"
+            "question": "What sparked the August 1958 Notting Hill Riots, and how did events unfold?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "AUG–SEPT 1958 • NOTTING HILL RIOTS",
+              "steps": [
+                {
+                  "label": "29 Aug Attack",
+                  "sub1": "Morrison couple",
+                  "sub2": "targeted by gang",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Mob Violence",
+                  "sub1": "300+ youths hurl",
+                  "sub2": "iron & firebombs",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "140+ Arrests",
+                  "sub1": "W11 self-defence",
+                  "sub2": "& 4-yr sentences",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "Justice Salmon’s Sentences & Offic",
+            "heading": "Salmon’s Sentences & Police Bias",
             "date": "Sept 1958",
             "img": "/images/migrants_britain/l19_b1_notting_hill_police_station_ladbroke_rd.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "15 Sept 1958 Justice Salmon Jails 9 Youths for 4 Years",
             "html": "At the Old Bailey, <strong>Mr Justice Salmon</strong> jailed nine white attackers for four years each, declaring everyone entitled to walk in peace—yet police reports still downplayed racism and MPs pushed toward the 1962 Act.",
             "spoken": "Justice Salmon’s Sentences & Official Denial vs Reality. At the Old Bailey, Mr Justice Salmon jailed nine white attackers for four years each, declaring everyone entitled to walk in peace—yet police reports still downplayed racism and MPs pushed toward the 1962 Act.",
-            "question": "How did the courts and politicians react to the 1958 Notting Hill Riots?"
+            "question": "How did the courts and politicians react to the 1958 Notting Hill Riots?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Justice Salmon",
+              "leftRole": "Old Bailey Judge",
+              "leftNeed": "4-year jail terms",
+              "leftGive": "Right to walk safe",
+              "rightTitle": "Met Police & MPs",
+              "rightRole": "Official Response",
+              "rightNeed": "Downplay race motive",
+              "rightGive": "Push 1962 curbs",
+              "centerLabel": "GAP",
+              "bottomNote": "Stern court sentences contrasted with official denial"
+            }
           },
           {
             "badge": "Stage 4",
-            "heading": "The Murder of Kelso Cochrane & Rea",
+            "heading": "Murder of Kelso Cochrane (1959)",
             "date": "17 May – 6 June 1959",
             "img": "/images/migrants_britain/l19_b4_kensal_green_memorials.jpg",
             "mode": "contain",
@@ -25955,25 +27487,61 @@ export default {
           },
           {
             "badge": "Stage 5",
-            "heading": "Oswald Mosley’s Union Movement & t",
+            "heading": "Mosley’s 1959 Election Defeat",
             "date": "October 1959",
             "img": "/images/migrants_britain/atlas/mb_atlas_era_5_notting_hill_1948_70.svg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Oct 1959: Mosley Last Place (8.1% / 2,821 Votes) — Lost Deposit",
             "html": "Hoping to exploit racial tension, <strong>Oswald Mosley’s Union Movement</strong> fought the North Kensington <strong>1959 election campaign</strong> on forced repatriation—finishing dead last with 8.1% and losing his deposit.",
             "spoken": "Oswald Mosley’s Union Movement & the 1959 Election Defeat. Hoping to exploit racial tension, Oswald Mosley’s Union Movement fought the North Kensington 1959 election campaign on forced repatriation—finishing dead last with 8.1% and losing his deposit.",
-            "question": "Why did North Kensington voters reject Oswald Mosley in October 1959?"
+            "question": "Why did North Kensington voters reject Oswald Mosley in October 1959?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 8,
+              "statText": "8.1%",
+              "gaugeLabel": "MOSLEY",
+              "ringColor": "#dc2626",
+              "fromTitle": "1959 REPATRIATION BID",
+              "fromSub": "Mosley exploits W11 tensions",
+              "toTitle": "LOST DEPOSIT DEFEAT",
+              "toSub": "Last place (2,821 votes) in W11"
+            }
           },
           {
             "badge": "Stage 6",
             "heading": "KT 5.1 Exam Link",
             "date": "Exam Link • KT 5.1",
             "img": "/images/migrants_britain/l19_banner_kensal_green_cemetery_avenue.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section A • Q1 (4m) + Q2a (8m) + Q2b (4m)",
             "html": "For Paper 1 Section A (Notting Hill), connect <strong>Racism, ‘Sus’ Policing & Far-Right Agitation in W11</strong> to <strong>Oswald Mosley’s Union Movement & the 1959 Election Defeat</strong> using Content, W11 Context, Provenance, and Specific Archival Follow-Ups.",
-            "spoken": "Exam Link for KT 5.1. Connect Racism, ‘Sus’ Policing & Far-Right Agitation in W11 through to Oswald Mosley’s Union Movement & the 1959 Election Defeat using precise historical evidence."
+            "spoken": "Exam Link for KT 5.1. Connect Racism, ‘Sus’ Policing & Far-Right Agitation in W11 through to Oswald Mosley’s Union Movement & the 1959 Election Defeat using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "VIOLENCE & BIAS",
+              "leftItems": [
+                {
+                  "title": "Sus Law & Mobs",
+                  "sub": "1958 W11 riots"
+                },
+                {
+                  "title": "17 May 1959",
+                  "sub": "Kelso Cochrane murder"
+                }
+              ],
+              "rightHeader": "W11 RESILIENCE",
+              "rightItems": [
+                {
+                  "title": "1,200 Mourners",
+                  "sub": "United funeral march"
+                },
+                {
+                  "title": "Oct 1959 Vote",
+                  "sub": "Voters reject Mosley"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1958–1959, Convinced the 1958 riots and Kelso Cochrane’s murder would let him ride anti-immigrant anger back into Parliament, fascist leader Sir Oswald Mosley stood for his Union Movement in North Kensington in the October 1959 General Election on compulsory repatriation—finishing bottom with just 2,821 votes (8.1%) and losing his election deposit.",
@@ -26543,7 +28111,9 @@ export default {
           "provenance_clue": "Written in January 1959 by Carnival founder Claudia Jones herself inside the official souvenir brochure—giving direct insight into the political and psychological purpose of cultural activism right after the 1958 riots.",
           "quote": "If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat against the hideous monster of racialism. A people’s art is the genesis of their freedom.",
           "text": "If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat against the hideous monster of racialism. A people’s art is the genesis of their freedom.",
-          "content": "If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat against the hideous monster of racialism. A people’s art is the genesis of their freedom."
+          "content": "If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat against the hideous monster of racialism. A people’s art is the genesis of their freedom.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_20_sC.mp3",
+          "studio_voice_label": "Claudia Jones Explains Why She O…"
         },
         {
           "id": "mb_l20_source_d",
@@ -26565,7 +28135,9 @@ export default {
           "provenance_clue": "Private internal Whitehall/Scotland Yard correspondence never meant for public eyes—proving how deeply Judge Clarke’s admission of police racial hatred rattled senior officials.",
           "quote": "The learned Judge’s observation in summing up that the evidence had “regrettably shown evidence of racial hatred on both sides” has caused grave concern at New Scotland Yard, since militant groups will inevitably cite this judicial remark as official confirmation that officers of F Division acted out of racial prejudice toward the Mangrove café.",
           "text": "The learned Judge’s observation in summing up that the evidence had “regrettably shown evidence of racial hatred on both sides” has caused grave concern at New Scotland Yard, since militant groups will inevitably cite this judicial remark as official confirmation that officers of F Division acted out of racial prejudice toward the Mangrove café.",
-          "content": "The learned Judge’s observation in summing up that the evidence had “regrettably shown evidence of racial hatred on both sides” has caused grave concern at New Scotland Yard, since militant groups will inevitably cite this judicial remark as official confirmation that officers of F Division acted out of racial prejudice toward the Mangrove café."
+          "content": "The learned Judge’s observation in summing up that the evidence had “regrettably shown evidence of racial hatred on both sides” has caused grave concern at New Scotland Yard, since militant groups will inevitably cite this judicial remark as official confirmation that officers of F Division acted out of racial prejudice toward the Mangrove café.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_20_sD.mp3",
+          "studio_voice_label": "Confidential Home Office / Metro…"
         },
         {
           "id": "mb_l20_source_e",
@@ -26587,7 +28159,9 @@ export default {
           "provenance_clue": "Illustrates strengths and limitations of national quantitative sources: Census tables accurately count ward room-density (>1.5 persons/room), yet undercount transient tenants afraid of landlords and miss lived racism.",
           "quote": "1961 Census (Kensington): Colville and Golborne wards record 26.4 per cent of households living at over 1.5 persons per room and 58 per cent sharing or lacking a fixed bath, compared with under 4 per cent in Brompton and Queen’s Gate (South Kensington). However, enumerators note difficulty recording unregistered sub-tenants in furnished basements.",
           "text": "1961 Census (Kensington): Colville and Golborne wards record 26.4 per cent of households living at over 1.5 persons per room and 58 per cent sharing or lacking a fixed bath, compared with under 4 per cent in Brompton and Queen’s Gate (South Kensington). However, enumerators note difficulty recording unregistered sub-tenants in furnished basements.",
-          "content": "1961 Census (Kensington): Colville and Golborne wards record 26.4 per cent of households living at over 1.5 persons per room and 58 per cent sharing or lacking a fixed bath, compared with under 4 per cent in Brompton and Queen’s Gate (South Kensington). However, enumerators note difficulty recording unregistered sub-tenants in furnished basements."
+          "content": "1961 Census (Kensington): Colville and Golborne wards record 26.4 per cent of households living at over 1.5 persons per room and 58 per cent sharing or lacking a fixed bath, compared with under 4 per cent in Brompton and Queen’s Gate (South Kensington). However, enumerators note difficulty recording unregistered sub-tenants in furnished basements.",
+          "studio_audio": "/audio/sources/migrants_britain/lesson_20_sE.mp3",
+          "studio_voice_label": "Comparing 1961 Census Data With…"
         }
       ],
       "vocab": [
@@ -27047,7 +28621,9 @@ export default {
                 "text": "[Visual Photograph: Black-and-white photograph taken on 9 August 1970 showing peaceful community demonstrators holding British Black Panther Movement placards closely flanked by lines of uniformed Metropolitan Police officers along Notting Hill terraced streets.]",
                 "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
                 "image_url": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
-                "src": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg"
+                "src": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sA.mp3",
+                "studio_voice_label": "Evidentiary street photograph fr…"
               },
               {
                 "id": "mb_l20_ep_src_b",
@@ -27057,7 +28633,9 @@ export default {
                 "provenance": "Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).",
                 "citation": "Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).",
                 "content": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
-                "text": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division."
+                "text": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sB.mp3",
+                "studio_voice_label": "From a confidential Home Office…"
               }
             ],
             "model": "<p><strong>Source A</strong> is highly useful for investigating Black activism and police harassment in Notting Hill because it provides direct, contemporaneous visual evidence of the 9 August 1970 ‘Hands Off the Mangrove’ demonstration. The photograph shows disciplined community marchers carrying British Black Panther Movement banners while closely hemmed in by uniformed officers. From contextual knowledge, Trinidadian activists Altheia Jones-LeCointe and Darcus Howe helped organise 150 residents to march past Notting Hill, Notting Dale, and Harrow Road police stations after PC Frank Pulley’s squad repeatedly targeted 8 All Saints Road, only to be met by over 500 uniformed and Special Branch officers. Preserved as an evidentiary exhibit in Old Bailey file CRIM 1/5261, Source A reliably captures street-level over-policing at one moment, though a still frame cannot show the subsequent courtroom battle or earlier raids.</p><p><strong>Source B</strong> powerfully completes the enquiry by revealing the private Whitehall and Scotland Yard fallout after the 55-day Old Bailey trial in December 1970. It confirms three decisive facts: twelve police raids on Frank Crichlow’s Mangrove Restaurant had found zero illegal drugs; self-represented defendants helped win acquittal for all nine on incitement to riot; and Judge Edward Clarke’s summing-up acknowledged “evidence of racial hatred on both sides”. Evaluating provenance, because Source B is a confidential internal government/MEPO memorandum never intended for publication, its candid admission of “grave concern” at New Scotland Yard proves how decisively the Mangrove Nine shattered decades of official police denial.</p>",
@@ -27376,29 +28954,69 @@ export default {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Claudia Jones, the West Indian Gaz",
+            "heading": "Claudia Jones & Her 1958 Gazette",
             "date": "1958–1964",
             "img": "/images/migrants_britain/l20_b1_claudia_jones_plaque_w11.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "March 1958 West Indian Gazette Launched (15,000 Circulation)",
             "html": "<strong>Black activism in the Notting Hill area</strong> surged through Trinidadian journalist <strong>Claudia Jones</strong> and her <strong>West Indian Gazette</strong> (founded March 1958), uniting islanders against racism and the 1962 Act.",
             "spoken": "Claudia Jones, the West Indian Gazette & ‘A People’s Art’. Black activism in the Notting Hill area surged through Trinidadian journalist Claudia Jones and her West Indian Gazette (founded March 1958), uniting islanders against racism and the 1962 Act.",
-            "question": "How did Claudia Jones and the West Indian Gazette lead Black activism after 1958?"
+            "question": "How did Claudia Jones and the West Indian Gazette lead Black activism after 1958?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "West Indian Gaz.",
+              "leftRole": "March 1958 (15k)",
+              "leftNeed": "Pan-Caribbean news",
+              "leftGive": "Fights 1962 curbs",
+              "rightTitle": "Claudia Jones",
+              "rightRole": "Activist & Editor",
+              "rightNeed": "1959 TV Carnival",
+              "rightGive": "\"A people’s art\"",
+              "centerLabel": "VOICE",
+              "bottomNote": "Claudia Jones united islanders through press and culture"
+            }
           },
           {
             "badge": "Stage 2",
-            "heading": "From the 1959 Caribbean Carnival t",
+            "heading": "Birth of Notting Hill Carnival",
             "date": "1959–1970+",
             "img": "/images/migrants_britain/l20_b2_notting_hill_carnival_costumes_1989.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "30 Jan 1959 St Pancras Hall → Sept 1966 W11 Streets",
             "html": "Claudia Jones staged the indoor BBC-televised <strong>1959 Caribbean Carnival</strong> to wash away the ‘taste of Notting Hill’—merging in 1966 with Rhaune Laslett and Russ Henderson’s street fayre into the <strong>Notting Hill Carnival</strong>.",
             "spoken": "From the 1959 Caribbean Carnival to the Notting Hill Carnival. Claudia Jones staged the indoor BBC-televised 1959 Caribbean Carnival to wash away the ‘taste of Notting Hill’—merging in 1966 with Rhaune Laslett and Russ Henderson’s street fayre into the Notting Hill Carnival .",
-            "question": "How did the 1959 Carnival and 1966 street fayre create Notting Hill Carnival?"
+            "question": "How did the 1959 Carnival and 1966 street fayre create Notting Hill Carnival?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1959–1966 • BIRTH OF W11 CARNIVAL",
+              "steps": [
+                {
+                  "label": "Jan 1959",
+                  "sub1": "Claudia Jones TV",
+                  "sub2": "indoor Carnival",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Sept 1966",
+                  "sub1": "Laslett & steel",
+                  "sub2": "street fayre",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "W11 Tradition",
+                  "sub1": "Steelband parade",
+                  "sub2": "claims W11 roads",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
-            "heading": "The British Black Panthers & Polic",
+            "heading": "Black Panthers & Mangrove Raids",
             "date": "1968–1970",
             "img": "/images/migrants_britain/l20_b3_frank_crichlow_mangrove_plaque.jpg",
             "mode": "contain",
@@ -27409,18 +29027,29 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "The Trial of the ‘Mangrove Nine’ a",
+            "heading": "Trial of the Mangrove Nine (1970)",
             "date": "Oct–Dec 1970",
             "img": "/images/migrants_britain/l20_b3_frank_crichlow_mangrove_plaque.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "16 Dec 1970: All 9 Cleared of Riot • First Judicial Racism Finding",
             "html": "During the 55-day Old Bailey trial of the <strong>Mangrove Nine</strong>, Darcus Howe and Altheia Jones-LeCointe cross-examined officers directly, winning riot acquittals for all nine and Judge Clarke’s historic admission of police racial hatred.",
             "spoken": "The Trial of the ‘Mangrove Nine’ at the Old Bailey (1970). During the 55-day Old Bailey trial of the Mangrove Nine , Darcus Howe and Altheia Jones-LeCointe cross-examined officers directly, winning riot acquittals for all nine and Judge Clarke’s historic admission of police racial hatred.",
-            "question": "Why was the 1970 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?"
+            "question": "Why was the 1970 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "9 / 9",
+              "gaugeLabel": "CLEARED",
+              "ringColor": "#059669",
+              "fromTitle": "12 MANGROVE RAIDS",
+              "fromSub": "0 drugs found; riot charges laid",
+              "toTitle": "DEC 1970 OLD BAILEY",
+              "toSub": "All 9 cleared & racism admitted"
+            }
           },
           {
             "badge": "Stage 5",
-            "heading": "Investigating Notting Hill Using L",
+            "heading": "Local & National W11 Archives",
             "date": "KT 5.2 Method",
             "img": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
             "mode": "contain",
@@ -27434,11 +29063,36 @@ export default {
             "heading": "KT 5.1 & 5.2 Exam Link",
             "date": "Exam Link • KT 5.1 & 5.2",
             "img": "/images/migrants_britain/l20_banner_notting_hill_carnival_1989.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "Paper 1 Section A • Q1 (4m) + Q2a (8m) + Q2b (4m)",
             "html": "For Paper 1 Section A (Notting Hill), connect <strong>Claudia Jones, the West Indian Gazette & ‘A People’s Art’</strong> to <strong>Investigating Notting Hill Using Local & National Archival Sources</strong> using Content, W11 Context, Provenance, and Specific Archival Follow-Ups.",
-            "spoken": "Exam Link for KT 5.1 & 5.2. Connect Claudia Jones, the West Indian Gazette & ‘A People’s Art’ through to Investigating Notting Hill Using Local & National Archival Sources using precise historical evidence."
+            "spoken": "Exam Link for KT 5.1 & 5.2. Connect Claudia Jones, the West Indian Gazette & ‘A People’s Art’ through to Investigating Notting Hill Using Local & National Archival Sources using precise historical evidence.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "LOCAL W11 SOURCES",
+              "leftItems": [
+                {
+                  "title": "Community Voices",
+                  "sub": "Gazette, memoirs, photos"
+                },
+                {
+                  "title": "Local Records",
+                  "sub": "Council, housing, police"
+                }
+              ],
+              "rightHeader": "NATIONAL SOURCES",
+              "rightItems": [
+                {
+                  "title": "State Archives",
+                  "sub": "TNA HO/MEPO & Census"
+                },
+                {
+                  "title": "National Media",
+                  "sub": "Press, polls & BBC TV"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Across 1958–1971, Historians investigate Notting Hill by cross-checking local source types (local newspapers, Caribbean community publications, council/police/housing records, resident memoirs, and photographs) against national source types (national newspapers, government records, census data, opinion polls, and television reports), evaluating strengths and limitations and selecting targeted archives for follow-up.",

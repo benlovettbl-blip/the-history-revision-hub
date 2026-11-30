@@ -232,6 +232,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   anglo_saxon_norman: 'female_historian',
   henry_viii_ministers: 'male_historian',
   aqa_germany: 'female_historian',
+  aqa_conflict_interwar: 'male_historian',
   ocr_persian_empire: 'male_historian',
   ocr_alexander: 'female_historian',
   ocr_foundations_of_rome: 'male_historian',
