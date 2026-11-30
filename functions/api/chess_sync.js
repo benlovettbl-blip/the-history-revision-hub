@@ -343,27 +343,43 @@ export async function handleChessSyncRequest(request, env) {
       }
     }
 
-    const [listed, rosterObj] = await Promise.all([
-      kv && typeof kv.list === 'function'
-        ? kv.list({ prefix: pPrefix, limit: 65 }).catch(() => ({ keys: [] }))
-        : Promise.resolve({ keys: [] }),
-      readStoreOrMemory(kv, rosterKey, { ids: [] }),
-    ]);
-
-    for (const entry of listed?.keys || []) {
-      const meta = entry.metadata;
-      if (meta && meta.id) {
-        const prev = pupilMap.get(meta.id);
-        if (!prev || (meta.ts || 0) >= (prev.ts || 0)) {
-          pupilMap.set(meta.id, meta);
+    // Use roster index + direct kv.get() reads (100k/day free quota) instead of kv.list() (1k/day cap)
+    const rosterObj = await readStoreOrMemory(kv, rosterKey, { ids: [] });
+    const rosterIds = Array.isArray(rosterObj?.ids) ? rosterObj.ids.slice(0, 60) : [];
+    if (kv && rosterIds.length > 0) {
+      const directReads = await Promise.all(
+        rosterIds.map((pid) => readStoreOrMemory(kv, scopedKey(`tlab_p_${tlCode}_${pid}`, roomParam), null)),
+      );
+      for (const pObj of directReads) {
+        if (pObj && pObj.id) {
+          const prev = pupilMap.get(pObj.id);
+          if (!prev || (pObj.ts || 0) >= (prev.ts || 0)) {
+            pupilMap.set(pObj.id, pObj);
+          }
         }
       }
     }
 
-    const rosterIds = Array.isArray(rosterObj?.ids) ? rosterObj.ids.slice(0, 50) : [];
+    return [...pupilMap.values()].sort((a, b) => (a.joinedAt || 0) - (b.joinedAt || 0));
+  }
+
+  async function collectWarroomPupils(wrCode) {
+    const pPrefix = scopedKey(`warroom_p_${wrCode}_`, roomParam);
+    const rosterKey = scopedKey(`warroom_roster_${wrCode}`, roomParam);
+    const pupilMap = new Map();
+
+    for (const [mKey, mVal] of memoryFallbackMap.entries()) {
+      if (mKey.startsWith(pPrefix) && mVal && mVal.id) {
+        pupilMap.set(mVal.id, mVal);
+      }
+    }
+
+    // Use roster index + direct kv.get() reads (100k/day free quota) instead of kv.list() (1k/day cap)
+    const rosterObj = await readStoreOrMemory(kv, rosterKey, { ids: [] });
+    const rosterIds = Array.isArray(rosterObj?.ids) ? rosterObj.ids.slice(0, 60) : [];
     if (kv && rosterIds.length > 0) {
       const directReads = await Promise.all(
-        rosterIds.map((pid) => readStoreOrMemory(kv, scopedKey(`tlab_p_${tlCode}_${pid}`, roomParam), null)),
+        rosterIds.map((pid) => readStoreOrMemory(kv, scopedKey(`warroom_p_${wrCode}_${pid}`, roomParam), null)),
       );
       for (const pObj of directReads) {
         if (pObj && pObj.id) {
@@ -423,33 +439,8 @@ export async function handleChessSyncRequest(request, env) {
           headers: secHeaders,
         });
       }
-      const pPrefix = scopedKey(`warroom_p_${wrCode}_`, roomParam);
-      const pupilMap = new Map();
-
-      for (const [mKey, mVal] of memoryFallbackMap.entries()) {
-        if (mKey.startsWith(pPrefix) && mVal && mVal.id) {
-          pupilMap.set(mVal.id, mVal);
-        }
-      }
-      if (kv && typeof kv.list === 'function') {
-        try {
-          const listed = await kv.list({ prefix: pPrefix, limit: 65 });
-          for (const entry of listed.keys || []) {
-            const meta = entry.metadata;
-            if (meta && meta.id) {
-              const prev = pupilMap.get(meta.id);
-              if (!prev || (meta.ts || 0) >= (prev.ts || 0)) {
-                pupilMap.set(meta.id, meta);
-              }
-            }
-          }
-        } catch {
-          // Fallback to memory entries
-        }
-      }
-
       const { hostToken: _secret, ...publicCtrl } = ctrl;
-      const pupils = [...pupilMap.values()].sort((a, b) => (a.joinedAt || 0) - (b.joinedAt || 0));
+      const pupils = await collectWarroomPupils(wrCode);
       return new Response(JSON.stringify({ ok: true, ctrl: publicCtrl, pupils }), {
         status: 200,
         headers: secHeaders,
@@ -871,19 +862,7 @@ export async function handleChessSyncRequest(request, env) {
         : existing?.callsign || 'The Royal Castellan';
       let callsign = existing?.callsign || preferredWrCallsign;
       if (!existing?.callsign) {
-        const wrPrefix = scopedKey(`warroom_p_${wrCode}_`, roomParam);
-        const curWrPupils = [];
-        for (const [mKey, mVal] of memoryFallbackMap.entries()) {
-          if (mKey.startsWith(wrPrefix) && mVal && mVal.id) curWrPupils.push(mVal);
-        }
-        if (kv && typeof kv.list === 'function') {
-          try {
-            const listed = await kv.list({ prefix: wrPrefix, limit: 65 });
-            for (const entry of listed.keys || []) {
-              if (entry.metadata?.id) curWrPupils.push(entry.metadata);
-            }
-          } catch {}
-        }
+        const curWrPupils = await collectWarroomPupils(wrCode);
         callsign = pickUniqueRoomCallsign(preferredWrCallsign, curWrPupils, rawId);
       }
       const defaultFaction = ctrl.teamMode === 'houses' ? 'warrior' : 'wessex';
@@ -945,6 +924,12 @@ export async function handleChessSyncRequest(request, env) {
         } catch {
           // Preserved in memory
         }
+      }
+      const wrRosterKey = scopedKey(`warroom_roster_${wrCode}`, roomParam);
+      const curWrRoster = await readStoreOrMemory(kv, wrRosterKey, { ids: [] });
+      const prevWrIds = Array.isArray(curWrRoster?.ids) ? curWrRoster.ids : [];
+      if (!prevWrIds.includes(rawId)) {
+        await writeStoreAndMemory(kv, wrRosterKey, { ids: [...prevWrIds, rawId].slice(-60) }, 21600);
       }
 
       const { hostToken: _s, ...publicCtrl } = ctrl;
