@@ -31,8 +31,10 @@ import {
 } from '../ocr_prescribed_sources_vault.js';
 import { openOcrAncientAtlasModal } from '../ocr_ancient_atlas.js';
 import { initLaptopModeForLesson } from './laptop_mode.js';
+import { getIconicLessonVisuals } from '../data/iconic_lesson_visuals.js';
 import {
   getSourceTourForAsset,
+  isSolemnTour,
   isUnitSourceToursLoaded,
   preloadUnitSourceTours,
   openSourceTour,
@@ -150,6 +152,31 @@ function ensureAncientLessonStyles() {
       margin-bottom: 14px;
       position: relative;
       overflow: hidden;
+    }
+    .ocr-hero-card.has-ocr-cameo .ocr-hero-body {
+      padding-right: 172px;
+    }
+    .ocr-hero-card .lesson-hero-cameo {
+      z-index: 8;
+    }
+    .ocr-hero-card .lesson-hero-cameo img {
+      max-height: 152px;
+      max-width: 136px;
+      object-fit: cover;
+    }
+    .ocr-hero-card .hrh-mobile-cameo-pill {
+      display: none !important;
+    }
+    @media (max-width: 768px) {
+      .ocr-hero-card .lesson-hero-cameo {
+        display: none !important;
+      }
+      .ocr-hero-card.has-ocr-cameo .ocr-hero-body {
+        padding-right: 0 !important;
+      }
+      .ocr-hero-card .hrh-mobile-cameo-pill {
+        display: inline-flex !important;
+      }
     }
     .ocr-sticky-dock {
       position: sticky;
@@ -1039,59 +1066,129 @@ export function renderAncientLesson(lesson, unitData, unitId) {
     .filter((v) => v && v.term)
     .slice(0, 6);
 
+  const lid = lesson.id || `lesson_${(window.currentLessonIndex || 0) + 1}`;
+  const iconicVisuals = getIconicLessonVisuals(unitId, lesson) || {};
+  const rawBannerPath =
+    iconicVisuals.banner ||
+    (typeof lesson.banner === 'object' ? lesson.banner?.image || lesson.banner?.url : lesson.banner) ||
+    iconicVisuals.cardImage ||
+    unitData?.homepage_background ||
+    unitData?.cover_image ||
+    '';
+  const resolvedHeroImage = rawBannerPath ? getAssetUrl(rawBannerPath, unitId) : '';
+  const bannerPosition =
+    iconicVisuals.bannerPosition ||
+    (typeof lesson.banner === 'object' ? lesson.banner?.position : '') ||
+    'center 35%';
+  const safeBannerCap = esc(
+    iconicVisuals.bannerAlt ||
+      (typeof lesson.banner === 'object' ? lesson.banner?.caption : '') ||
+      lesson.banner_caption ||
+      lesson.title ||
+      ''
+  );
+  const cameoImageUrl = iconicVisuals.heroCameo ? getAssetUrl(iconicVisuals.heroCameo, unitId) : '';
+  const firstStageImageUrl =
+    blocks[0] && blocks[0].image ? getAssetUrl(blocks[0].image, unitId) : '';
+  const hasHeroCameo = Boolean(
+    cameoImageUrl && cameoImageUrl !== resolvedHeroImage && cameoImageUrl !== firstStageImageUrl
+  );
+  const safeCameoAlt = esc(iconicVisuals.cameoAlt || lesson.title || '');
+
+  const bannerTour = getSourceTourForAsset(resolvedHeroImage, `${unitId}_${lid}_banner`);
+  const cameoTour = hasHeroCameo
+    ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${lid}_cameo`)
+    : null;
+  const flagshipFallbackTour =
+    !bannerTour
+      ? sources
+          .map((s) => getSourceTourForAsset(s?.obverse_image || s?.image || '', s?.id || ''))
+          .find(Boolean) ||
+        blocks
+          .map(
+            (b, bi) =>
+              getSourceTourForAsset(b?.image || '', `${unitId}_${lid}_plate_${bi + 1}`) ||
+              getSourceTourForAsset(getAssetUrl(b?.image || '', unitId), `${unitId}_${lid}_plate_${bi + 1}`)
+          )
+          .find(Boolean)
+      : null;
+  const primaryHeroTour = bannerTour || flagshipFallbackTour;
+  const bannerSolemn = primaryHeroTour ? isSolemnTour(primaryHeroTour, unitId) : false;
+  const cameoSolemn = cameoTour ? isSolemnTour(cameoTour, unitId) : false;
+
+  const ocrHeroBgStyle = resolvedHeroImage
+    ? `background: linear-gradient(90deg, rgba(28, 12, 6, 0.92) 0%, rgba(28, 12, 6, 0.74) 55%, rgba(15, 23, 42, 0.34) 100%), linear-gradient(to top, rgba(15, 23, 42, 0.90) 0%, rgba(28, 12, 6, 0.32) 60%, rgba(15, 23, 42, 0.18) 100%), #1c0c06 url('${resolvedHeroImage}') ${bannerPosition}/cover no-repeat;`
+    : '';
+
+  const ocrHeroCameoHtml = hasHeroCameo
+    ? cameoTour
+      ? `
+        <div class="lesson-hero-cameo" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} — Click for Guided Audio Tour" role="button" tabindex="0" style="cursor:pointer;">
+          <img src="${esc(cameoImageUrl)}" alt="${safeCameoAlt}" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" decoding="async" />
+          <span style="position:absolute;bottom:5px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,0.92);color:#fef3c7;border:1px solid #fbbf24;border-radius:999px;padding:2px 8px;font-family:'Inter',sans-serif;font-size:0.65rem;font-weight:800;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;box-shadow:0 2px 8px rgba(0,0,0,0.55);pointer-events:none;"><i class="fa-solid fa-headphones" style="color:#fbbf24;font-size:0.6rem;"></i> Audio Tour</span>
+        </div>`
+      : `
+        <div class="lesson-hero-cameo" data-action="open-modal" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} (Click to zoom)" role="button" tabindex="0">
+          <img src="${esc(cameoImageUrl)}" alt="${safeCameoAlt}" data-action="open-modal" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" decoding="async" />
+        </div>`
+    : '';
+
   const html = `
     <div class="ocr-ancient-shell" id="ocr-lesson-root">
       <!-- Classical Hero Header -->
-      <header class="ocr-hero-card">
-        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
-          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <span style="background:rgba(255,255,255,0.16);border:1px solid rgba(254,215,170,0.45);color:#ffedd5;font-size:0.68rem;font-weight:800;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:0.06em;">
-              ${esc(unitData?.paper_code || 'Cambridge OCR J198')} • ${isDepth ? 'Depth Study (Prescribed Set Sources)' : 'Compulsory Period Study'}
-            </span>
+      <header class="ocr-hero-card${hasHeroCameo ? ' has-ocr-cameo' : ''}" style="${ocrHeroBgStyle}" data-banner-clue="${safeBannerCap}">
+        <div class="ocr-hero-body" style="position:relative;z-index:4;">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span style="background:rgba(15,23,42,0.58);border:1px solid rgba(254,215,170,0.52);color:#ffedd5;font-size:0.68rem;font-weight:800;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:0.06em;backdrop-filter:blur(4px);">
+                ${esc(unitData?.paper_code || 'Cambridge OCR J198')} • ${isDepth ? 'Depth Study (Prescribed Set Sources)' : 'Compulsory Period Study'}
+              </span>
+              ${
+                isThematic
+                  ? `<span style="background:#0f766e;border:1px solid #5eead4;color:#f0fdfa;font-size:0.68rem;font-weight:800;padding:3px 9px;border-radius:999px;display:inline-flex;align-items:center;gap:4px;"><i class="fa-solid fa-layer-group" style="font-size:0.62rem;"></i> ${stages.length || blocks.length || 5}-Stage Enquiry Roadmap</span>`
+                  : lesson.dates_badge
+                    ? `<span style="background:#ea580c;color:#ffffff;font-size:0.7rem;font-weight:800;padding:3px 9px;border-radius:999px;">${esc(lesson.dates_badge)}</span>`
+                    : ''
+              }
+            </div>
+            <span style="font-size:0.7rem;color:#fed7aa;opacity:0.95;text-shadow:0 1px 3px rgba(0,0,0,0.75);">Independent Hub Resource • Aligned to OCR J198</span>
+          </div>
+
+          <div style="font-size:0.86rem;font-weight:700;color:#fed7aa;margin-bottom:4px;text-shadow:0 1px 4px rgba(0,0,0,0.8);">${esc(lesson.title || '')}</div>
+          <h1 style="margin:0;font-family:'Playfair Display',serif;font-size:clamp(1.38rem,3.2vw,1.95rem);line-height:1.24;color:#ffffff;font-weight:800;text-shadow:0 2px 8px rgba(0,0,0,0.8);">
+            ${esc(lesson.enquiry || lesson.enquiry_question || lesson.title || '')}
+          </h1>
+          ${
+            primaryHeroTour || cameoTour
+              ? `<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+                  ${
+                    primaryHeroTour
+                      ? `<button type="button" data-action="open-source-tour" data-tour-id="${esc(primaryHeroTour.id)}" style="background:rgba(15,23,42,0.9);color:${bannerSolemn ? '#f1f5f9' : '#fef3c7'};border:1.5px solid ${bannerSolemn ? '#cbd5e1' : '#fbbf24'};border-radius:999px;padding:7px 15px;font-family:'Inter',sans-serif;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,0.45);backdrop-filter:blur(4px);">
+                          <i class="fa-solid fa-headphones" style="color:${bannerSolemn ? '#cbd5e1' : '#fbbf24'};"></i>
+                          <span>${esc(bannerSolemn ? 'Archival Context' : primaryHeroTour.ctaLabel || 'Enter the Scene')}</span>
+                        </button>`
+                      : ''
+                  }
+                  ${
+                    cameoTour
+                      ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" style="background:rgba(15,23,42,0.9);color:${cameoSolemn ? '#f1f5f9' : '#fef3c7'};border:1.5px solid ${cameoSolemn ? '#cbd5e1' : '#fbbf24'};border-radius:999px;padding:7px 13px;font-family:'Inter',sans-serif;font-size:0.79rem;font-weight:800;cursor:pointer;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(0,0,0,0.45);backdrop-filter:blur(4px);">
+                          <i class="fa-solid fa-user-circle" style="color:${cameoSolemn ? '#cbd5e1' : '#fbbf24'};"></i>
+                          <span>Portrait Clue</span>
+                        </button>`
+                      : ''
+                  }
+                </div>`
+              : ''
+          }
+          <div style="margin-top:10px;padding-top:9px;border-top:1px solid rgba(254,215,170,0.28);font-size:0.82rem;color:#ffedd5;line-height:1.45;text-shadow:0 1px 3px rgba(0,0,0,0.75);">
             ${
-              isThematic
-                ? `<span style="background:#0f766e;border:1px solid #5eead4;color:#f0fdfa;font-size:0.68rem;font-weight:800;padding:3px 9px;border-radius:999px;display:inline-flex;align-items:center;gap:4px;"><i class="fa-solid fa-layer-group" style="font-size:0.62rem;"></i> ${stages.length || blocks.length || 5}-Stage Enquiry Roadmap</span>`
-                : lesson.dates_badge
-                  ? `<span style="background:#ea580c;color:#ffffff;font-size:0.7rem;font-weight:800;padding:3px 9px;border-radius:999px;">${esc(lesson.dates_badge)}</span>`
-                  : ''
+              isDepth
+                ? '<strong>Exam Source Guide:</strong> <span style="background:#ea580c;color:#fff;padding:1px 6px;border-radius:4px;font-weight:800;">★ Prescribed Exam Sources</span> are official OCR set texts &amp; coins that can appear on your paper &amp; 20m essay &bull; <strong>Context Images</strong> support your reading.'
+                : '<strong>Exam Source Guide:</strong> Section A Period Studies test an <strong>unseen ancient passage</strong> on exam day &bull; Use the <span style="background:#0f766e;color:#fff;padding:1px 6px;border-radius:4px;font-weight:800;">Ancient Evidence</span> below to build subject knowledge &amp; practise quoting.'
             }
           </div>
-          <span style="font-size:0.7rem;color:#fed7aa;opacity:0.92;">Independent Hub Resource • Aligned to OCR J198</span>
         </div>
-
-        <div style="font-size:0.86rem;font-weight:700;color:#fed7aa;margin-bottom:4px;">${esc(lesson.title || '')}</div>
-        <h1 style="margin:0;font-family:'Playfair Display',serif;font-size:clamp(1.38rem,3.2vw,1.95rem);line-height:1.24;color:#ffffff;font-weight:800;">
-          ${esc(lesson.enquiry || lesson.enquiry_question || lesson.title || '')}
-        </h1>
-        ${(() => {
-          const lid = lesson.id || `lesson_${(window.currentLessonIndex || 0) + 1}`;
-          const heroMatchedTour =
-            sources
-              .map((s) => getSourceTourForAsset(s?.obverse_image || s?.image || '', s?.id || ''))
-              .find(Boolean) ||
-            blocks
-              .map(
-                (b, bi) =>
-                  getSourceTourForAsset(b?.image || '', `${unitId}_${lid}_plate_${bi + 1}`) ||
-                  getSourceTourForAsset(getAssetUrl(b?.image || '', unitId), `${unitId}_${lid}_plate_${bi + 1}`)
-              )
-              .find(Boolean);
-          return heroMatchedTour
-            ? `<div style="margin-top:10px;">
-                <button type="button" data-action="open-source-tour" data-tour-id="${esc(heroMatchedTour.id)}" onclick="window.openSourceTour && window.openSourceTour('${esc(heroMatchedTour.id)}')" style="background:rgba(15,23,42,0.9);color:#fef3c7;border:1.5px solid #fbbf24;border-radius:999px;padding:7px 15px;font-family:'Inter',sans-serif;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,0.35);">
-                  <i class="fa-solid fa-headphones" style="color:#fbbf24;"></i>
-                  <span>${esc(heroMatchedTour.ctaLabel || `Guided Source Tour: ${heroMatchedTour.title}`)}</span>
-                </button>
-              </div>`
-            : '';
-        })()}
-        <div style="margin-top:10px;padding-top:9px;border-top:1px solid rgba(254,215,170,0.28);font-size:0.82rem;color:#ffedd5;line-height:1.45;">
-          ${
-            isDepth
-              ? '<strong>Exam Source Guide:</strong> <span style="background:#ea580c;color:#fff;padding:1px 6px;border-radius:4px;font-weight:800;">★ Prescribed Exam Sources</span> are official OCR set texts &amp; coins that can appear on your paper &amp; 20m essay &bull; <strong>Context Images</strong> support your reading.'
-              : '<strong>Exam Source Guide:</strong> Section A Period Studies test an <strong>unseen ancient passage</strong> on exam day &bull; Use the <span style="background:#0f766e;color:#fff;padding:1px 6px;border-radius:4px;font-weight:800;">Ancient Evidence</span> below to build subject knowledge &amp; practise quoting.'
-          }
-        </div>
+        ${ocrHeroCameoHtml}
       </header>
 
       <!-- Sticky 1-Row Classroom Dock -->

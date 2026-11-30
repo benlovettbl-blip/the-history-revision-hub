@@ -18,7 +18,7 @@
         {
           "id": "b1",
           "label": "1. The Glass Parliamentary Dome",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 32,
           "text": "Berlin, July 1898. Rising above the Tiergarten trees gleams the steel-and-glass dome of the new Reichstag parliament, where every adult German man could vote."
@@ -142,7 +142,7 @@
         {
           "id": "b1",
           "label": "1. Allied Commanders Dictate Terms",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 35,
           "text": "Inside this timber railway carriage in Compiègne Forest stands French Marshal Ferdinand Foch in horizon-blue uniform, flanked by seated British naval officers refusing negotiation."
@@ -150,7 +150,7 @@
         {
           "id": "b2",
           "label": "2. A Civilian Left Exposed",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 16,
           "originY": 44,
           "text": "Look left at Matthias Erzberger in a plain grey civilian coat clutching his felt hat, while a Prussian general in a spiked helmet stands back."
@@ -190,7 +190,7 @@
         {
           "id": "b2",
           "label": "2. Officers on the Tramlines",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 29,
           "originY": 66,
           "text": "Down the left pavement stride three French officers in flat caps after Germany missed reparations deliveries of coal and timber under the Versailles treaty."
@@ -198,7 +198,7 @@
         {
           "id": "b3",
           "label": "3. Silent Passive Resistance",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 72,
           "originY": 58,
           "text": "Watch local German workers in flat caps walk past without a glance. Within months of this standoff, Weimar’s currency and democracy nearly collapsed together."
@@ -240,7 +240,7 @@
         {
           "id": "b3",
           "label": "3. Savings Wiped Out Overnight",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 58,
           "originY": 73,
           "text": "Stamped again across the reverse below, a millionfold jump in value turned middle-class pensions and life savings into worthless paper within weeks."
@@ -272,7 +272,7 @@
         {
           "id": "b2",
           "label": "2. Suits Instead of Uniforms",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 50,
           "text": "Notice the relaxed lounge suits and cigars along the gravel path: seven years after Compiègne, Allied and German statesmen posed together as diplomatic equals."
@@ -428,7 +428,7 @@
         {
           "id": "b1",
           "label": "1. The Brownshirt Corridor",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 41,
           "originY": 42,
           "text": "Potsdam, October 1932. Wearing a brown stormtrooper tunic and high boots, Adolf Hitler strides down a narrow lane cut through tens of thousands of followers."
@@ -510,7 +510,7 @@
         {
           "id": "b1",
           "label": "1. Searchlights on the Gate",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 41,
           "originY": 24,
           "text": "Night of 30 January 1933. Glaring searchlights pick out the stone chariot atop Berlin’s Brandenburg Gate hours after Adolf Hitler was sworn in as Chancellor."
@@ -592,7 +592,7 @@
         {
           "id": "b1",
           "label": "1. Flooded Floor and Charred Desks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 80,
           "text": "Morning of 28 February 1933. Blackened firefighting water swirls between rows of scorched parliamentary desks inside Berlin’s gutted Reichstag debating chamber."
@@ -690,7 +690,7 @@
         {
           "id": "b3",
           "label": "3. Prosperity or Rearmament?",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 84,
           "originY": 56,
           "text": "Propaganda promised workers better lives — yet behind these holiday snapshots, were wages really rising, or was Germany’s economy being wired for total war?"
@@ -756,7 +756,7 @@
         {
           "id": "b1",
           "label": "1. Youth Leader at Hitler’s Side",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 18,
           "originY": 48,
           "text": "Nuremberg, September 1935. Holding his peaked cap against his tunic, Adolf Hitler inspects the turf alongside Reich Youth Leader Baldur von Schirach."
@@ -764,7 +764,7 @@
         {
           "id": "b2",
           "label": "2. Uniforms, Shorts and Daggers",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 52,
           "text": "Facing them stands a rigid line of teenage Hitler Youth boys in brown shirts, white knee-socks, and belt daggers, drilled like soldiers in waiting."
@@ -798,7 +798,7 @@
         {
           "id": "b1",
           "label": "1. The Idealised Rural Mother",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 54,
           "text": "Look at the kneeling woman in Werner Beucke’s 1934 poster: braided hair, plain country dress, no makeup — erasing Weimar’s independent urban professional woman."
@@ -814,7 +814,7 @@
         {
           "id": "b3",
           "label": "3. Welfare Tied to Racial Birthrates",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 90,
           "text": "Red script across the grass urges donations for Mother and Child, showing how Nazi family grants rewarded large Aryan families to breed future soldiers."
@@ -839,7 +839,7 @@
         {
           "id": "b1",
           "label": "1. Charred Roof Timbers",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 74,
           "text": "Aachen, 10 November 1938. Blackened, splintered roof beams lie heaped across the floor of the city’s Old Synagogue the morning after the Kristallnacht pogrom."
@@ -855,7 +855,7 @@
         {
           "id": "b3",
           "label": "3. State-Ordered Destruction",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 72,
           "text": "Through that smoke-stained brick doorway, firefighters had been ordered only to protect neighbouring non-Jewish property — marking a terrifying escalation toward mass murder."
@@ -985,6 +985,487 @@
           "originX": 38,
           "originY": 83,
           "text": "Even its model code, VE 301, honoured 30 January 1933 — and during the war, secretly turning these knobs to the BBC risked execution."
+        }
+      ]
+    },
+    {
+      "id": "aqag_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_1_cameo"
+      ],
+      "title": "Grand Admiral Alfred von Tirpitz — Architect of the Navy Laws",
+      "eyebrow": "KAISERREICH WELTPOLITIK CLUE • IMPERIAL GERMANY, 1898–1914",
+      "image": "/images/aqa_germany/ki_alfred_von_tirpitz.jpg",
+      "credit": "Grand Admiral Alfred von Tirpitz • Bundesarchiv / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with crisp Wilhelmine political insight and naval precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Forked Beard and Naval Gold",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2,
+          "text": "Buttoned into Imperial Navy dress uniform with orders gleaming above his trademark forked beard, State Secretary Alfred von Tirpitz turned Kaiser Wilhelm II’s dream of global Weltpolitik into steel battleships."
+        },
+        {
+          "id": "b2",
+          "label": "2. Winning Over Industrialists",
+          "originX": 50,
+          "originY": 66,
+          "scale": 1.9,
+          "text": "His 1898 and 1900 Navy Laws ordered huge fleet expansions that delighted Ruhr steel barons and patriotic middle-class Navy League rallies across Germany."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Paid the Bill?",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Yet inside the Reichstag, the Social Democratic Party grew into Germany’s largest bloc while indirect taxes pushed up food prices for workers. Could foreign naval pride paper over class conflict at home?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_2_cameo"
+      ],
+      "title": "Friedrich Ebert — First President of the Weimar Republic (1919–25)",
+      "eyebrow": "NOVEMBER REVOLUTION CLUE • BIRTH OF WEIMAR, 1918–19",
+      "image": "/images/aqa_germany/ki_friedrich_ebert.jpg",
+      "credit": "Reich President Friedrich Ebert • Bundesarchiv Bild 102-00015 / Wikimedia Commons (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with measured democratic gravity and historical empathy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Saddler in the Chancellery",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "A former harness-maker’s apprentice who led the moderate Social Democrats, Friedrich Ebert inherited power on 9 November 1918 as mutinying sailors, starvation, and Kaiser Wilhelm’s abdication toppled the Empire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Caught Between Two Fires",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.9,
+          "text": "Behind that bourgeois suit, Ebert feared Bolshevik revolution on the left and military coup on the right. On his second night in office, he secretly phoned General Groener."
+        },
+        {
+          "id": "b3",
+          "label": "3. Article 48 and “November Criminals”",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Signing the Armistice and drafting Europe’s most democratic constitution at Weimar gave Germany proportional voting and emergency Article 48 powers. Had Ebert saved democracy—or handed nationalists a “stab-in-the-back” myth?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_3_cameo"
+      ],
+      "title": "Rosa Luxemburg — Revolutionary Co-Founder of the Spartacist League",
+      "eyebrow": "CRISIS YEARS CLUE • UPRISINGS & HYPERINFLATION, 1919–23",
+      "image": "/images/aqa_germany/ki_rosa_luxemburg.jpg",
+      "credit": "Portrait of Rosa Luxemburg • Bundesarchiv / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with taut street-level urgency and balanced historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Theorist of Workers’ Councils",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Polish-born Marxist intellectual Rosa Luxemburg warned that parliamentary elections alongside the old Kaiser’s army and judges would betray Germany’s November Revolution."
+        },
+        {
+          "id": "b2",
+          "label": "2. Murdered by Freikorps",
+          "originX": 50,
+          "originY": 60,
+          "scale": 1.95,
+          "text": "When armed Spartacists occupied Berlin newspaper offices in January 1919, SPD Defence Minister Gustav Noske unleashed right-wing Freikorps ex-soldiers who beat Luxemburg and Karl Liebknecht to death."
+        },
+        {
+          "id": "b3",
+          "label": "3. Four Years of Chaos",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Soon Freikorps brigades staged the 1920 Kapp Putsch, France occupied the Ruhr in 1923, and hyperinflation wiped out savings. How could the young Weimar Republic possibly survive?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_4_cameo"
+      ],
+      "title": "Marlene Dietrich in Menswear Top Hat and Tailcoat (Weimar Berlin, c. 1930)",
+      "eyebrow": "GOLDEN AGE CULTURE CLUE • STRESEMANN RECOVERY, 1924–29",
+      "image": "/images/aqa_germany/ki_marlene_dietrich.jpg",
+      "credit": "Marlene Dietrich Studio Portrait (c. 1930) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with metropolitan Weimar flair and sharp analytical balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Top Hat and Defiant Gaze",
+          "originX": 50,
+          "originY": 28,
+          "scale": 2.05,
+          "text": "Tilting a silk top hat above cool, direct eyes in tailored white tie, Berlin cabaret and cinema star Marlene Dietrich embodied the daring cultural liberation of late-1920s Weimar Germany."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bauhaus, Cinema, and Votes",
+          "originX": 48,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Stabilised by Gustav Stresemann’s Rentenmark, American Dawes Plan loans, and the 1925 Locarno Treaties, Berlin blossomed with Bauhaus design, expressionist theatre, and newfound rights for women."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dancing on a Volcano",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Yet outside big cities, traditionalists condemned cabaret modernity as moral decay—and Stresemann himself warned Germany was “dancing on a volcano” of short-term US debt. What happened if Wall Street crashed?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_5_cameo"
+      ],
+      "title": "Chancellor Heinrich Brüning (1930–32) — Ruling by Presidential Decree",
+      "eyebrow": "GREAT DEPRESSION CLUE • ECONOMIC COLLAPSE, 1929–32",
+      "image": "/images/aqa_germany/ki_heinrich_bruning.jpg",
+      "credit": "Reich Chancellor Heinrich Brüning (1930) • Bundesarchiv Bild 183-R24322 / Wikimedia Commons (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with forensic economic clarity and political gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rimless Glasses and Iron Discipline",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Appointed Chancellor in March 1930 after coalition ministers deadlocked over unemployment benefit, Centre Party financier Heinrich Brüning slashed state wages, welfare, and spending as American loans vanished."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bypassing the Reichstag",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "When deputies voted down his harsh cuts, Brüning persuaded eighty-two-year-old President Hindenburg to sign Article 48 emergency decrees—then called snap elections in September 1930."
+        },
+        {
+          "id": "b3",
+          "label": "3. Six Million Unemployed",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Dubbed the “Hunger Chancellor” as unemployment climbed toward six million, Brüning watched Communist and Nazi seats surge overnight. Had Article 48 killed parliamentary democracy before Hitler even took office?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_6_cameo"
+      ],
+      "title": "Reich President Field Marshal Paul von Hindenburg",
+      "eyebrow": "BACKSTAIRS INTRIGUE CLUE • JANUARY 1933",
+      "image": "/images/aqa_germany/ki_paul_von_hindenburg.jpg",
+      "credit": "Reich President Paul von Hindenburg • Bundesarchiv / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with taut political suspense and constitutional precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Aged War Hero",
+          "originX": 50,
+          "originY": 36,
+          "scale": 2,
+          "text": "Elected President in 1925 and re-elected in 1932 by moderates desperate to stop Hitler, eighty-five-year-old Field Marshal Paul von Hindenburg privately scorned the Austrian ex-corporal."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nazis Losing Votes in Late 1932",
+          "originX": 50,
+          "originY": 64,
+          "scale": 1.95,
+          "text": "Even at their July 1932 peak, the Nazis won thirty-seven percent—never an outright majority—and by November 1932 they had lost two million votes and ran short of campaign cash."
+        },
+        {
+          "id": "b3",
+          "label": "3. Papen’s Fatal Boast",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Yet in January 1933 ousted ex-Chancellor Franz von Papen assured Hindenburg that conservative ministers could hire Hitler and “push him into a corner until he squeaks.” Why did Germany’s elite miscalculate so fatally?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l7_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_7_cameo"
+      ],
+      "title": "SPD Chairman Otto Wels — Defying the Enabling Act (23 March 1933)",
+      "eyebrow": "GLEICHSCHALTUNG CLUE • DISMANTLING DEMOCRACY, 1933–34",
+      "image": "/images/aqa_germany/q09_otto_wels_spd.jpg",
+      "credit": "SPD Chairman Otto Wels • Bundesarchiv Bild 183-R15068 / Wikimedia Commons (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with quiet moral courage and parliamentary drama",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pocket Cyanide in His Coat",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "On 23 March 1933 inside Berlin’s Kroll Opera House, armed SA and SS men ringed the chamber. SPD leader Otto Wels mounted the podium carrying a suicide capsule."
+        },
+        {
+          "id": "b2",
+          "label": "2. “Freedom and Life Can Be Taken”",
+          "originX": 50,
+          "originY": 60,
+          "scale": 1.95,
+          "text": "With Communist deputies already jailed, Wels looked straight at Hitler in the Reichstag’s last free speech: “You can take our lives and freedom, but never our honour.”"
+        },
+        {
+          "id": "b3",
+          "label": "3. Eighteen Months to Total Power",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Ninety-four SPD deputies voted No, yet Centre Party support passed the Enabling Act. How did Hitler turn legal emergency decrees into total dictatorship by August 1934?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l8_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_8_cameo"
+      ],
+      "title": "Joseph Goebbels — Reich Minister of Public Enlightenment and Propaganda",
+      "eyebrow": "TERROR OR CONSENT CLUE • POLICE STATE & PROPAGANDA",
+      "image": "/images/aqa_germany/ki_joseph_goebbels.jpg",
+      "credit": "Joseph Goebbels • Bundesarchiv Bild 146-1968-101-20A / Wikimedia Commons (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with forensic analytical precision and chilling clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Master of Cheap Radios",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "Appointed Reich Propaganda Minister in March 1933, Dr Joseph Goebbels flooded seventy percent of German homes with cheap Volksempfänger radios tuned only to Nazi broadcasts—never foreign stations."
+        },
+        {
+          "id": "b2",
+          "label": "2. Censorship and Spectacle",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "From cathedral-of-light Nuremberg rallies and Leni Riefenstahl’s films to book burnings and Reich Chamber of Culture licences, Goebbels scripted what Germans read, watched, and celebrated."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gestapo Behind the Posters",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Yet behind Goebbels stood Himmler’s SS, People’s Courts, concentration camps, and neighbourly denunciations to a surprisingly small Gestapo force. Did Nazi control rest more on fear—or genuine consent?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l9_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_9_cameo"
+      ],
+      "title": "Hjalmar Schacht — Reichsbank President and Creator of Mefo Bills",
+      "eyebrow": "NAZI ECONOMY CLUE • WORK, REARMAMENT & AUTARKY, 1933–39",
+      "image": "/images/aqa_germany/ki_hjalmar_schacht.jpg",
+      "credit": "Reichsbank President Hjalmar Schacht • Bundesarchiv Bild 183-1983-0117-504 / Wikimedia Commons (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with sharp economic detective work and critical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. High Stiff Collar of Banking",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "Orthodox central banker Hjalmar Schacht wore towering stiff collars and impeccable financial credibility as he steered Hitler’s New Plan between 1933 and 1937."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hidden Rearmament Promissory Notes",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "To fund secret tanks, U-boats, and Luftwaffe squadrons without triggering inflation or alerting Allied inspectors, Schacht invented off-budget Mefo bills guaranteed by a dummy metal company."
+        },
+        {
+          "id": "b3",
+          "label": "3. Economic Miracle or Illusion?",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Official unemployment fell to near zero via Autobahn shovels, conscription, and removing women and Jews from statistics—before Göring’s Four-Year Plan demanded guns over butter. Did ordinary workers actually live better?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l10_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_10_cameo"
+      ],
+      "title": "Pastor Martin Niemöller — Co-Founder of the Confessing Church",
+      "eyebrow": "SOCIAL CONTROL CLUE • WOMEN, YOUTH & CHURCHES",
+      "image": "/images/aqa_germany/ki_martin_niemoller.jpg",
+      "credit": "Pastor Martin Niemöller (1937) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet moral complexity and biographical nuance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Former U-Boat Commander",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Decorated First World War submarine captain turned Berlin Lutheran pastor, Martin Niemöller had initially welcomed Hitler in 1933 as a nationalist bulwark against godless communism."
+        },
+        {
+          "id": "b2",
+          "label": "2. Drawing the Line on Faith",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Yet when Reich Bishop Ludwig Müller tried to Nazify Protestant congregations and ban baptised converts of Jewish heritage from pulpits, Niemöller co-founded the Confessing Church in 1934."
+        },
+        {
+          "id": "b3",
+          "label": "3. “Hitler’s Personal Prisoner”",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Arrested in 1937 while Nazis reshaped family roles, school textbooks, and compulsory Hitler Youth, Niemöller spent eight years in Sachsenhausen and Dachau. Why did churches resist intrusion into doctrine—yet hesitate so long elsewhere?"
+        }
+      ]
+    },
+    {
+      "id": "aqag_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aqa_germany_lesson_11_cameo"
+      ],
+      "title": "Professor Victor Klemperer — Secret Diarist of Persecution in Dresden",
+      "eyebrow": "ARCHIVAL WITNESS • RACIAL PERSECUTION & THE SHOAH, 1933–45",
+      "image": "/images/aqa_germany/ki_victor_klemperer.jpg",
+      "credit": "Professor Victor Klemperer • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with solemn historical dignity, quiet restraint, and human respect",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bearing Witness in Secret",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "A decorated German war veteran and Dresden literature professor, Victor Klemperer was stripped of his university post, home, and civil rights under Nazi racial laws."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smuggled Pages of Daily Life",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "His non-Jewish wife Eva hid his handwritten diary pages at friends’ homes at mortal risk. Night after night, Klemperer recorded every petty ban, yellow star, and deportation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Step-by-Step Escalation",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "“I shall bear witness, precise witness, to the very end,” he wrote. How did 1933 boycotts and Nuremberg Laws escalate through Kristallnacht into ghettos and death camps?"
+        }
+      ],
+      "tone": "solemn"
+    },
+    {
+      "id": "aqag_l12_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_germany_lesson_12_cameo"
+      ],
+      "title": "Sophie Scholl (1921–43) — Munich Student of the White Rose Resistance",
+      "eyebrow": "WARTIME RESISTANCE CLUE • HOME FRONT & OPPOSITION, 1939–45",
+      "image": "/images/aqa_germany/ki_sophie_scholl.jpg",
+      "credit": "Sophie Scholl • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet human respect and wartime gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Former BDM Leader Turned Dissident",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "At twenty-one, Munich biology and philosophy student Sophie Scholl had once worn a League of German Girls uniform before wartime atrocities on the Eastern Front awakened her Christian conscience."
+        },
+        {
+          "id": "b2",
+          "label": "2. Leaflets in the Atrium",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "On 18 February 1943, three weeks after Stalingrad shattered Nazi invincibility, she and her brother Hans carried a suitcase of duplicated White Rose anti-Nazi leaflets into Munich University’s courtyard."
+        },
+        {
+          "id": "b3",
+          "label": "3. Courage Across Ranks",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Spotted by a caretaker, tried by Roland Freisler’s People’s Court, and executed four days later, the Scholls stood alongside Edelweiss Pirates, Bishop Galen, and Colonel Stauffenberg’s July Bomb Plot. Why was German resistance so fragmented—yet never extinguished?"
         }
       ]
     }

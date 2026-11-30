@@ -18,7 +18,7 @@
         {
           "id": "b1",
           "label": "1. Pressing Allied Demands",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 26,
           "originY": 42,
           "text": "Paris, 27 May 1919. Outside Woodrow Wilson’s residence, Britain’s David Lloyd George listens as Italy’s Vittorio Orlando stabs a finger into the air to press Italian border claims."
@@ -60,7 +60,7 @@
         {
           "id": "b1",
           "label": "1. The Confident Idealist",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 22,
           "text": "Look at President Woodrow Wilson leaning forward in pince-nez spectacles and morning coat, beaming with confidence during the Paris Peace Conference in March 1919."
@@ -346,7 +346,7 @@
         {
           "id": "b1",
           "label": "1. Headquarters on Lake Geneva",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 76,
           "originY": 20,
           "text": "Geneva, 1920. From the air, look at the grand lakeside hotel upper right—renamed the Palais Wilson to house the new League of Nations Secretariat."
@@ -354,7 +354,7 @@
         {
           "id": "b2",
           "label": "2. Nine Arched Windows",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 58,
           "text": "Stretching left along the waterfront sits the newly built conference annex, lit by nine tall arched windows for forty-two founding member states."
@@ -396,7 +396,7 @@
         {
           "id": "b2",
           "label": "2. An Arch Without Its Centre",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 46,
           "text": "Yet across the chasm, stone blocks marked Belgium, France, England, and Italy hang precariously around a gaping hole where the central arch stone belongs."
@@ -592,7 +592,7 @@
         {
           "id": "b1",
           "label": "1. Kwantung Cavalry Ride In",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 66,
           "text": "September 1931, inside the Manchurian city of Mukden. Mounted Japanese Kwantung Army troopers ride forward in steel helmets with bayoneted rifles slung across their backs."
@@ -608,7 +608,7 @@
         {
           "id": "b3",
           "label": "3. Testing Collective Security",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 42,
           "text": "Past shuttered wooden shopfronts, Japan occupied an entire Chinese province—handing the League of Nations its first test against a permanent Council power."
@@ -674,7 +674,7 @@
         {
           "id": "b1",
           "label": "1. Selling Treaty Defiance",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 38,
           "text": "At a sunlit Nuremberg rally, Nazi Propaganda Minister Joseph Goebbels gestures intently on the left—masterminding the slogans that sold treaty-breaking as national pride."
@@ -682,7 +682,7 @@
         {
           "id": "b2",
           "label": "2. Chief of a Forbidden Air Force",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 66,
           "originY": 30,
           "text": "Listening on the right is Hermann Göring, former First World War fighter ace, dressed openly as Commander-in-Chief of Germany’s new air force."
@@ -838,7 +838,7 @@
         {
           "id": "b1",
           "label": "1. Britain and France Yield",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 21,
           "originY": 42,
           "text": "Munich, 29 September 1938. On the left, British Prime Minister Neville Chamberlain clutches folded notes beside grim-faced French Premier Édouard Daladier."
@@ -846,7 +846,7 @@
         {
           "id": "b2",
           "label": "2. Mussolini’s Staged Mediation",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 60,
           "originY": 40,
           "text": "Beside the fireplace stand Adolf Hitler and Benito Mussolini, who posed as a neutral mediator while presenting terms drafted in Berlin."
@@ -896,7 +896,7 @@
         {
           "id": "b3",
           "label": "3. Buying Time or Feeding Ambition?",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 24,
           "originY": 56,
           "text": "Past the teacups on the left, German officials lean in. Did Appeasement buy Britain vital rearmament time, or convince Hitler the democracies would never fight?"
@@ -928,7 +928,7 @@
         {
           "id": "b2",
           "label": "2. Stalin Buys Breathing Space",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 24,
           "originY": 38,
           "text": "On the left, Soviet leader Joseph Stalin smiles in a plain tunic, cigarette still pinched between his fingers, buying time after Munich shut him out."
@@ -982,6 +982,486 @@
           "originX": 52,
           "originY": 94,
           "text": "Read Berryman’s prophetic question below: Wonder how long the honeymoon will last? Twenty-two months later, Hitler tore up the pact and invaded Russia."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l01_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_1_cameo"
+      ],
+      "title": "US President Woodrow Wilson — Author of the Fourteen Points (1918–19)",
+      "eyebrow": "PEACEMAKERS’ AIMS CLUE • PARIS, JANUARY 1919",
+      "image": "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
+      "credit": "President Woodrow Wilson (Harris & Ewing, 1919) • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with diplomatic poise and sharp three-way contrast",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Professor in the White House",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "Former Princeton University president Woodrow Wilson sailed to Europe in December 1918 hailed by cheering crowds as the idealist who could stop another industrial bloodbath."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fourteen Points of Hope",
+          "originX": 50,
+          "originY": 60,
+          "scale": 1.95,
+          "text": "Behind those pince-nez spectacles lay a vision of national self-determination, free seas, disarmament, and a collective League of Nations—built for a country whose mainland had suffered zero bombed cities."
+        },
+        {
+          "id": "b3",
+          "label": "3. Clashing With Clemenceau and Lloyd George",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Across the Paris table sat France’s Georges Clemenceau demanding permanent security on the Rhine, and Britain’s David Lloyd George torn between voters shouting “Make Germany Pay” and reviving European trade. Whose vision would prevail?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l02_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_2_cameo"
+      ],
+      "title": "Count Ulrich von Brockdorff-Rantzau — Head of the German Delegation (May 1919)",
+      "eyebrow": "DIKTAT CLUE • TERMS OF VERSAILLES, MAY–JUNE 1919",
+      "image": "/images/aqa_conflict_interwar/q09_brockdorff_rantzau_1919.jpg",
+      "credit": "Foreign Minister Count Ulrich von Brockdorff-Rantzau (1919) • Bundesarchiv Bild 183-R13136 / Wikimedia Commons (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with icy diplomatic tension and forensic precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Barred From Negotiations",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Summoned to Versailles in April 1919 and kept behind barbed-wire fences at the Hôtel des Réservoirs, German Foreign Minister Count Brockdorff-Rantzau discovered Germany would not negotiate a single line."
+        },
+        {
+          "id": "b2",
+          "label": "2. Remaining Seated in Protest",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Handed the four-hundred-and-forty-article treaty on 7 May, he stayed deliberately seated while rejecting sole War Guilt under Article 231—infuriating Allied premiers across the room."
+        },
+        {
+          "id": "b3",
+          "label": "3. Land, Arms, and Pride",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Stripped of thirteen percent of territory, all overseas colonies, conscription, tanks, submarines, and the Polish Corridor—with reparations still unnumbered—Germany received a five-day ultimatum. Sign, or face Allied invasion?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l03_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_3_cameo"
+      ],
+      "title": "Weimar Chancellor Philipp Scheidemann — Resigning Over Versailles (June 1919)",
+      "eyebrow": "GERMAN & ALLIED REACTIONS CLUE • JUNE 1919",
+      "image": "/images/aqa_conflict_interwar/q09_philipp_scheidemann_1919.jpg",
+      "credit": "Chancellor Philipp Scheidemann • Bundesarchiv / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with passionate parliamentary drama and balanced judgement",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Man Who Proclaimed the Republic",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Social Democrat Chancellor Philipp Scheidemann had leaned from a Reichstag window in November 1918 to proclaim democratic Germany, expecting a fair peace grounded on Wilson’s Fourteen Points."
+        },
+        {
+          "id": "b2",
+          "label": "2. “May the Hand Wither”",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Confronted with Versailles’s final text, Scheidemann thundered before the National Assembly—“What hand would not wither that binds itself and us in these fetters?”—and resigned on 20 June rather than sign."
+        },
+        {
+          "id": "b3",
+          "label": "3. Too Harsh or Too Soft?",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "German newspapers framed their front pages in black mourning, Economist John Maynard Keynes warned reparations would ruin Europe, yet French voters voted Clemenceau out for leaving Germany united! Could any treaty have satisfied 1919?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l04_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_4_cameo"
+      ],
+      "title": "Allied Supreme Commander Marshal Ferdinand Foch (1919)",
+      "eyebrow": "WIDER PEACE SETTLEMENT CLUE • 1919–23 TREATIES",
+      "image": "/images/aqa_conflict_interwar/q09_ferdinand_foch_1919.jpg",
+      "credit": "Marshal Ferdinand Foch • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with prophetic military gravity and geopolitical sweep",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Kepi of the Victorious Marshal",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "Allied Supreme Commander Marshal Ferdinand Foch had begged Paris peacemakers in 1919 to detach the Rhineland permanently from Germany along the Rhine barrier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Prophetic Twenty-Year Warning",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Denied that frontier, Foch boycotted the Versailles signing ceremony and delivered a chilling verdict: “This is not peace. It is an armistice for twenty years.”"
+        },
+        {
+          "id": "b3",
+          "label": "3. Redrawing Four Fallen Empires",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Sister treaties carved Austria-Hungary, Bulgaria, and Ottoman lands into fragile states—until Turkish nationalists overturned Sèvres by force at Lausanne. What precedent had been set?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l05_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_5_cameo"
+      ],
+      "title": "Fridtjof Nansen — League of Nations High Commissioner for Refugees",
+      "eyebrow": "LEAGUE HUMANITARIAN CLUE • GENEVA STRUCTURE & AGENCIES",
+      "image": "/images/aqa_conflict_interwar/ki_fridtjof_nansen.jpg",
+      "credit": "Fridtjof Nansen • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm humanitarian admiration and structural clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Polar Explorer Turned Diplomat",
+          "originX": 50,
+          "originY": 30,
+          "scale": 2.05,
+          "text": "Famous for skiing across Greenland, Norwegian scientist Fridtjof Nansen took charge of the League of Nations Refugee Commission in 1920 on a shoestring budget."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inventing the Nansen Passport",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "He repatriated over four hundred thousand prisoners of war and created the Nansen Passport so stateless Russian and Armenian refugees could cross borders legally."
+        },
+        {
+          "id": "b3",
+          "label": "3. Giant Aims, Missing Muscle",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Yet the US Senate rejected League membership, Russia and Germany stood excluded, Council votes required unanimity, and Geneva possessed no army of its own."
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l06_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_6_cameo"
+      ],
+      "title": "Dame Rachel Crowdy — Head of the League Social Questions Section (1919–31)",
+      "eyebrow": "1920s LEAGUE RECORD CLUE • COMMISSIONS & BORDER DISPUTES",
+      "image": "/images/aqa_conflict_interwar/ki_rachel_crowdy.jpg",
+      "credit": "Dame Rachel Crowdy • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with crisp administrative respect and comparative balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Only Woman Heading a League Department",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "Former commander of Western Front nurses, Dame Rachel Crowdy became the sole woman to lead a major League secretariat department throughout the 1920s."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fighting Opium and Trafficking",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Her teams blacklisted illegal opium factories and fought human trafficking, while League diplomats settled border disputes in the Aaland Islands, Upper Silesia, and Bulgaria."
+        },
+        {
+          "id": "b3",
+          "label": "3. When Great Powers Defied Geneva",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Yet when Poland seized Vilna in 1920 and Mussolini bombarded Corfu in 1923, Britain and France sidelined Geneva. Could the League restrain great powers?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l07_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_7_cameo"
+      ],
+      "title": "French Foreign Minister Aristide Briand — Co-Architect of Locarno (1925)",
+      "eyebrow": "1920s DIPLOMACY CLUE • LOCARNO & KELLOGG–BRIAND",
+      "image": "/images/aqa_conflict_interwar/ki_aristide_briand.jpg",
+      "credit": "Aristide Briand • Bibliothèque nationale de France / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with suave diplomatic nuance and critical foresight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Voice of Reconciliation",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "With drooping moustache and cello-toned voice, French Foreign Minister Aristide Briand met Germany’s Gustav Stresemann at Swiss lakeside Locarno in October 1925."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guaranteeing Western Borders Only",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Germany freely accepted its western border with France and Belgium, joined the League in 1926, and later co-signed the sixty-five-nation Kellogg–Briand Pact renouncing war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silence in the East",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Notice what Locarno omitted: Germany gave zero guarantee over Poland’s or Czechoslovakia’s borders—and both pacts were negotiated completely outside the League!"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l08_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_8_cameo"
+      ],
+      "title": "Emperor Haile Selassie I of Ethiopia — Appeal to Geneva (June 1936)",
+      "eyebrow": "COLLECTIVE SECURITY COLLAPSE CLUE • MANCHURIA & ABYSSINIA",
+      "image": "/images/aqa_conflict_interwar/ki_haile_selassie.jpg",
+      "credit": "Emperor Haile Selassie I of Ethiopia • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with dignified moral weight and diplomatic clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Standing Alone at the Rostrum",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "On 30 June 1936, while fascist Italian journalists jeered from the gallery, exiled Ethiopian Emperor Haile Selassie addressed the League Assembly in Geneva."
+        },
+        {
+          "id": "b2",
+          "label": "2. Poison Gas and Open Suez",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Japan had already defied Geneva over Manchuria. Now Mussolini’s bombers sprayed poison gas in Abyssinia while Britain and France left Suez open and withheld oil sanctions."
+        },
+        {
+          "id": "b3",
+          "label": "3. “It Will Be You Tomorrow”",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Looking straight at delegates hoping to keep Mussolini against Hitler, Selassie issued a stark prophecy: “It is us today. It will be you tomorrow.”"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l09_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Stamp Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_9_cameo"
+      ],
+      "title": "Official January 1935 Saar Plebiscite Stamp — VOLKSABSTIMMUNG 1935",
+      "eyebrow": "HITLER’S EARLY MOVES CLUE • FOREIGN POLICY AIMS, 1933–35",
+      "image": "/images/aqa_conflict_interwar/q09_saar_plebiscite_stamp_1935.jpg",
+      "credit": "Saar Basin Plebiscite Postage Stamp (VOLKSABSTIMMUNG 1935) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with forensic political clarity and rising tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Overprinted for Vote Day",
+          "originX": 50,
+          "originY": 38,
+          "scale": 2,
+          "text": "Across this Saar postage stamp runs the bold diagonal overprint VOLKSABSTIMMUNG 1935—marking the fifteen-year plebiscite promised under the Treaty of Versailles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ninety Percent Legal Triumph",
+          "originX": 50,
+          "originY": 68,
+          "scale": 2.05,
+          "text": "On 13 January 1935, under neutral League supervision, ninety percent of Saarlanders voted to rejoin Germany—handing Hitler a completely legal propaganda triumph."
+        },
+        {
+          "id": "b3",
+          "label": "3. Testing Allied Nerve Step by Step",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Two months later Hitler unveiled open conscription and won the Anglo-German Naval Agreement. Why did Britain help revise Versailles behind France’s back?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l10_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_10_cameo"
+      ],
+      "title": "Benito Mussolini — Forging the Rome–Berlin Axis (1936–38)",
+      "eyebrow": "ESCALATION CLUE • RHINELAND, AXIS & ANSCHLUSS, 1936–38",
+      "image": "/images/aqa_conflict_interwar/ki_benito_mussolini.jpg",
+      "credit": "Benito Mussolini • Bundesarchiv / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp geopolitical precision and strategic momentum",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arms Folded in Fascist Uniform",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "In July 1934 Benito Mussolini had rushed Italian divisions to the Brenner Pass to stop Hitler seizing Austria. Two years later, Abyssinia flipped Europe’s alignments."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rehearsal in Spain and Axis Pacts",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "After Hitler remilitarised the Rhineland unopposed in March 1936, German bombers and Italian troops fought together in Spain and forged the Rome–Berlin Axis."
+        },
+        {
+          "id": "b3",
+          "label": "3. Green Light Over Vienna",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "With Mussolini now his partner rather than rival, Hitler bullied Austrian leaders and marched into Vienna in March 1938. Who could stop him next?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_11_cameo"
+      ],
+      "title": "Czechoslovak President Edvard Beneš — Excluded at Munich (September 1938)",
+      "eyebrow": "SUDETEN CRISIS CLUE • APPEASEMENT & MUNICH, 1938",
+      "image": "/images/aqa_conflict_interwar/ki_edvard_benes.jpg",
+      "credit": "President Edvard Beneš of Czechoslovakia • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with poignant diplomatic gravity and balanced historical debate",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Last Democracy in Central Europe",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Czechoslovak President Edvard Beneš commanded modern Skoda arms factories, thirty-five divisions, and concrete mountain forts built along the German-speaking Sudeten border."
+        },
+        {
+          "id": "b2",
+          "label": "2. Locked Outside the Door",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Yet when Chamberlain, Daladier, Hitler, and Mussolini met in Munich on 29 September 1938, neither Beneš nor his Soviet ally was allowed inside."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buying Time or Betrayal?",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Forced to surrender the Sudeten forts or fight alone while Chamberlain hailed “Peace for our time,” Beneš resigned. Was Appeasement betrayal—or buying vital rearmament time?"
+        }
+      ]
+    },
+    {
+      "id": "aqaci_l12_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_12_cameo"
+      ],
+      "title": "Soviet Foreign Commissar Vyacheslav Molotov — Signatory of the August 1939 Pact",
+      "eyebrow": "OUTBREAK OF WAR CLUE • PRAGUE TO POLAND, MARCH–SEPTEMBER 1939",
+      "image": "/images/aqa_conflict_interwar/q09_vyacheslav_molotov_1939.jpg",
+      "credit": "Vyacheslav Molotov • Bundesarchiv / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with cold Kremlin calculation and dramatic countdown tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Replacing Litvinov in May 1939",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "After Hitler occupied non-German Prague in March 1939 and Britain guaranteed Poland, Stalin replaced pro-Western diplomat Maxim Litvinov with hard-headed Vyacheslav Molotov."
+        },
+        {
+          "id": "b2",
+          "label": "2. Distrusting Slow Allied Talks",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Suspecting after Munich that Britain and France wanted to deflect Hitler eastward—and frustrated by slow Allied envoys—Molotov opened secret talks with Ribbentrop."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secret Protocol Carves Poland",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "On 23 August 1939 arch-enemies signed the Nazi–Soviet Non-Aggression Pact with a secret protocol carving up Poland. Nine days later, German tanks crossed the border."
         }
       ]
     }

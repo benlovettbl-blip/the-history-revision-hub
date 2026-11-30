@@ -75,6 +75,9 @@ export function isUnitSourceToursLoaded(unitId) {
  * Returns true if new tours were loaded, false otherwise.
  */
 export function preloadUnitSourceTours(unitId) {
+  if (typeof document !== 'undefined') {
+    ensureTourStyles();
+  }
   const key = String(unitId || '').trim();
   if (!key || !UNITS_WITH_SOURCE_TOURS.has(key) || loadedUnits.has(key)) {
     return Promise.resolve(false);

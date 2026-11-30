@@ -454,7 +454,7 @@
       "image": "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
       "audio": "/audio/source_tours/h8_l6_banner.mp3",
       "credit": "Tower of London • Exterior of the Norman White Tower (SkyRose18 / Wikimedia Commons, CC0)",
-      "durationSec": 40.1,
+      "durationSec": 40,
       "beats": [
         {
           "id": "b1",
@@ -477,7 +477,7 @@
         {
           "id": "b3",
           "label": "3. Waiting in the Wings",
-          "startSec": 26.6,
+          "startSec": 26.5,
           "scale": 2,
           "originX": 38,
           "originY": 86,
@@ -675,7 +675,7 @@
       "image": "/images/henry_viii_ministers/l08_src_a_tower_hill_execution_engraving.jpg",
       "audio": "/audio/source_tours/h8_l8_src.mp3",
       "credit": "Cleveland Museum of Art (1950.196) • Wenceslaus Hollar, Castrum Royale Londinense vulgo the Tower, 17th-Century Etching (CC0)",
-      "durationSec": 35,
+      "durationSec": 36.6,
       "beats": [
         {
           "id": "b1",
@@ -689,7 +689,7 @@
         {
           "id": "b2",
           "label": "2. Traitors’ Gate Wharf",
-          "startSec": 11.6,
+          "startSec": 12.1,
           "scale": 2.15,
           "originX": 36,
           "originY": 72,
@@ -698,7 +698,7 @@
         {
           "id": "b3",
           "label": "3. Henry’s Late Regret",
-          "startSec": 22.7,
+          "startSec": 23.8,
           "scale": 1.95,
           "originX": 76,
           "originY": 65,
@@ -939,7 +939,7 @@
       "image": "/images/henry_viii_ministers/l11_src_c_roche_abbey_yorkshire.jpg",
       "audio": "/audio/source_tours/h8_l11_src.mp3",
       "credit": "Roche Abbey, South Yorkshire • Limestone Transept Ruins Surrendered in June 1538 (Colin Park / Geograph, CC BY-SA 2.0)",
-      "durationSec": 42.4,
+      "durationSec": 38.1,
       "beats": [
         {
           "id": "b1",
@@ -953,7 +953,7 @@
         {
           "id": "b2",
           "label": "2. Vanished Nave",
-          "startSec": 12.5,
+          "startSec": 11.2,
           "scale": 2.05,
           "originX": 22,
           "originY": 68,
@@ -962,7 +962,7 @@
         {
           "id": "b3",
           "label": "3. Neighbours Join the Plunder",
-          "startSec": 27.1,
+          "startSec": 24.3,
           "scale": 2.05,
           "originX": 60,
           "originY": 52,
@@ -1055,6 +1055,522 @@
           "originX": 64,
           "originY": 54,
           "subtitle": "Follow the dashed blue line up to Pin 3 at Doncaster: there the outnumbered Duke of Norfolk stalled Aske with false promises, saving Henry’s throne without a battle."
+        }
+      ]
+    },
+    "h8_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Bust Clue (0:43)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_1_cameo"
+      ],
+      "title": "Pietro Torrigiano’s Painted Terracotta Bust of King Henry VII (1509–11)",
+      "eyebrow": "TUDOR INHERITANCE CLUE • ACCESSION OF HENRY VIII, 1509",
+      "image": "/images/henry_viii_ministers/q09_henry_vii_torrigiano_bust.jpg",
+      "audio": "/audio/source_tours/h8_l1_cameo.mp3",
+      "credit": "Pietro Torrigiano, Painted Terracotta Bust of Henry VII (V&A A.49-1935) • Victoria and Albert Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 42.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lined Watchful Eyes",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 34,
+          "subtitle": "Modelled directly from Henry VII’s death mask by Florentine sculptor Pietro Torrigiano, sunken cheeks and shrewd, suspicious eyes capture the cautious miser-king who died in April 1509."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gilded Tudor Gown",
+          "startSec": 14,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 70,
+          "subtitle": "Beneath his black cap, gilded damask robes represent a full royal treasury built through unpopular feudal bonds, recognisances, and avoidance of costly continental wars."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Seventeen-Year-Old Heir",
+          "startSec": 26.4,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Eighteen-year-old Henry VIII immediately arrested his father’s hated tax collectors, married Catherine of Aragon, and dreamed of Agincourt glory. Who would do the grinding paperwork while the young king jousted?"
+        }
+      ]
+    },
+    "h8_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Exchequer Clue (0:43)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_2_cameo"
+      ],
+      "title": "Notched Medieval Wooden Exchequer Tally Sticks",
+      "eyebrow": "WOLSEY’S REFORMS CLUE • TAXATION & JUSTICE, 1515–25",
+      "image": "/images/henry_viii_ministers/q09_exchequer_tally_sticks.jpg",
+      "audio": "/audio/source_tours/h8_l2_cameo.mp3",
+      "credit": "Medieval Wooden Exchequer Tally Sticks (The National Archives) • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 42.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved Notches of Debt",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Split lengthwise from seasoned hazelwood and notched across the grain to show pounds, shillings, and pence, medieval tally sticks recorded traditional fixed taxes paid into the royal Exchequer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Outdated Wealth Assessments",
+          "startSec": 14.8,
+          "scale": 2,
+          "originX": 30,
+          "originY": 50,
+          "subtitle": "Because old “Fifteenths and Tenths” relied on frozen fourteenth-century valuations, rich Tudor landowners escaped lightly—until butcher’s son Thomas Wolsey invented the income-assessed Tudor Subsidy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Star Chamber and Resentment",
+          "startSec": 27.4,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 50,
+          "subtitle": "As Lord Chancellor and Cardinal Legate, Wolsey hauled arrogant nobles before Star Chamber and investigated enclosures. Yet what happened in 1525 when his Amicable Grant demanded unparliamentary cash?"
+        }
+      ]
+    },
+    "h8_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Manuscript Clue (0:45)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_3_cameo"
+      ],
+      "title": "The 1546 Anthony Roll Illumination of Henry VIII’s Flagship Mary Rose",
+      "eyebrow": "FOREIGN POLICY CLUE • WAR & DIPLOMACY, 1511–29",
+      "image": "/images/henry_viii_ministers/q09_anthony_roll_mary_rose.jpg",
+      "audio": "/audio/source_tours/h8_l3_cameo.mp3",
+      "credit": "Anthony Roll Illumination of the Mary Rose (1546, Pepys Library MS 2991) • Wikimedia Commons (Public Domain)",
+      "durationSec": 45.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gunports Above the Waves",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 66,
+          "subtitle": "Painted on vellum with billowing red-cross St George streamers, heavy bronze cannon poke through lidded gunports cut low along the hull of Henry’s prized warship Mary Rose."
+        },
+        {
+          "id": "b2",
+          "label": "2. Towering Castles Fore and Aft",
+          "startSec": 13.5,
+          "scale": 2,
+          "originX": 28,
+          "originY": 48,
+          "subtitle": "Launched in 1511 as young Henry prepared to fight France, warships and mercenary armies devoured royal treasure faster than England’s four-million population could replenish it."
+        },
+        {
+          "id": "b3",
+          "label": "3. Playing Peacemaker Between Giants",
+          "startSec": 26,
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 42,
+          "subtitle": "Dwarfed by Francis I’s Valois France and Charles V’s Habsburg Empire, Wolsey staged glittering treaties at London in 1518 and the Field of Cloth of Gold. Could England stay kingmaker once Charles V crushed France at Pavia?"
+        }
+      ]
+    },
+    "h8_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Seal Clue (0:46)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_4_cameo"
+      ],
+      "title": "Lead Papal Bulla Seal of Medici Pope Clement VII",
+      "eyebrow": "GREAT MATTER CLUE • ANNULMENT CRISIS, 1527–29",
+      "image": "/images/henry_viii_ministers/q09_papal_bulla_clement_vii.jpg",
+      "audio": "/audio/source_tours/h8_l4_cameo.mp3",
+      "credit": "Lead Papal Bulla of Pope Clement VII (Portable Antiquities Scheme) • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 45.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Saints Peter and Paul",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "Stamped in heavy grey lead to authenticate papal bulls from Rome, curly-bearded Saint Peter and long-bearded Saint Paul face inward beneath the letters SPA SPE."
+        },
+        {
+          "id": "b2",
+          "label": "2. CLEMENS PAPA VII",
+          "startSec": 13.1,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Flip to the right side to read CLEMENS PAPA VII—Giulio de’ Medici, the cautious pope whom Wolsey begged in 1527 to annul Henry’s eighteen-year marriage to Catherine of Aragon."
+        },
+        {
+          "id": "b3",
+          "label": "3. Prisoner of Catherine’s Nephew",
+          "startSec": 28.4,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Look at Wolsey’s fatal bad timing: in May 1527 mutinous troops of Emperor Charles V—Catherine’s devoted nephew—sacked Rome and trapped Clement VII inside Castel Sant’Angelo. How could Clement possibly grant Henry’s wish?"
+        }
+      ]
+    },
+    "h8_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:46)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_5_cameo"
+      ],
+      "title": "Papal Legate Cardinal Lorenzo Campeggio — Co-Judge at Blackfriars (1529)",
+      "eyebrow": "BLACKFRIARS FAILURE CLUE • FALL OF WOLSEY, 1529–30",
+      "image": "/images/henry_viii_ministers/q09_cardinal_lorenzo_campeggio.jpg",
+      "audio": "/audio/source_tours/h8_l5_cameo.mp3",
+      "credit": "Renaissance Portrait of Cardinal Lorenzo Campeggio • Wikimedia Commons (Public Domain)",
+      "durationSec": 45.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scarlet Mozzetta and Biretta",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 34,
+          "subtitle": "Dressed in crimson cardinal’s cape and cap, gout-ridden Italian canon lawyer Lorenzo Campeggio travelled slowly to London in 1528 under secret papal orders: delay, reconcile, and never pass sentence."
+        },
+        {
+          "id": "b2",
+          "label": "2. Catherine Kneels in Court",
+          "startSec": 15.3,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 56,
+          "subtitle": "Inside Blackfriars Hall in June 1529, Queen Catherine bypassed both cardinals, knelt directly before Henry to defend her marriage’s honour, and walked out appealing straight to Rome."
+        },
+        {
+          "id": "b3",
+          "label": "3. Adjourned for Summer",
+          "startSec": 29.5,
+          "scale": 1.75,
+          "originX": 54,
+          "originY": 68,
+          "subtitle": "When Campeggio suddenly adjourned Blackfriars in July for the Roman summer recess, Anne Boleyn and aristocratic rivals blamed Wolsey. How fast would praemunire charges strip the Cardinal of York?"
+        }
+      ]
+    },
+    "h8_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:49)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_6_cameo"
+      ],
+      "title": "Gerlach Flicke’s 1545 Portrait of Archbishop Thomas Cranmer",
+      "eyebrow": "ROYAL SUPREMACY CLUE • CROMWELL’S RISE, 1529–34",
+      "image": "/images/henry_viii_ministers/ki_thomas_cranmer_flicke.jpg",
+      "audio": "/audio/source_tours/h8_l6_cameo.mp3",
+      "credit": "Gerlach Flicke, Archbishop Thomas Cranmer (1545, NPG 535) • National Portrait Gallery / Wikimedia Commons (Public Domain)",
+      "durationSec": 49.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scholar From Cambridge",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 28,
+          "subtitle": "Seated in white episcopal rochet and black stole, mild-mannered Cambridge scholar Thomas Cranmer first caught Henry’s ear in 1529 by suggesting European universities—not Rome—judge the marriage."
+        },
+        {
+          "id": "b2",
+          "label": "2. Epistles of Saint Paul",
+          "startSec": 14.7,
+          "scale": 2.1,
+          "originX": 62,
+          "originY": 62,
+          "subtitle": "Look in his hands at Saint Paul’s Epistles, core text of evangelical reformers, beside a letter addressed directly to the Archbishop of Canterbury—the post Henry gave him in 1533."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cromwell’s Statute Engine",
+          "startSec": 31.1,
+          "scale": 1.9,
+          "originX": 32,
+          "originY": 68,
+          "subtitle": "While Cranmer declared Catherine’s marriage void and crowned pregnant Anne Boleyn, lawyer Thomas Cromwell drafted the Act in Restraint of Appeals declaring England an “Empire.” How did Parliament replace the Pope?"
+        }
+      ]
+    },
+    "h8_l7_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Emblem Clue (0:48)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_7_cameo"
+      ],
+      "title": "Gilded Tudor Ceiling Badge of Queen Anne Boleyn’s Crowned White Falcon",
+      "eyebrow": "COURT FACTION CLUE • FALL OF ANNE BOLEYN, MAY 1536",
+      "image": "/images/henry_viii_ministers/q09_anne_boleyn_falcon_badge.jpg",
+      "audio": "/audio/source_tours/h8_l7_cameo.mp3",
+      "credit": "Crowned White Falcon Badge of Anne Boleyn, Hampton Court Palace • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 47.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowned Falcon and Sceptre",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Carved and gilded high in Hampton Court’s Great Hall, Anne Boleyn’s personal heraldic white falcon wears a royal crown and grips a golden sceptre above blossoming Tudor roses."
+        },
+        {
+          "id": "b2",
+          "label": "2. Waiting for a Prince",
+          "startSec": 15,
+          "scale": 2,
+          "originX": 50,
+          "originY": 72,
+          "subtitle": "Anne had borne Princess Elizabeth in 1533, but later pregnancies ended in miscarriage. In January 1536 she lost a son just as Henry noticed Jane Seymour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Quarrel With Cromwell",
+          "startSec": 29,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 26,
+          "subtitle": "In April 1536 Anne clashed openly with Thomas Cromwell over foreign alliances and monastery revenues. Within weeks, musician Mark Smeaton and four courtiers stood accused of treasonous adultery. Was Cromwell orchestrating a judicial coup?"
+        }
+      ]
+    },
+    "h8_l8_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Miniature Clue (0:46)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_8_cameo"
+      ],
+      "title": "Hans Holbein’s c. 1540 Circular Portrait Miniature Identified as Catherine Howard",
+      "eyebrow": "CLEVES FIASCO CLUE • FALL OF CROMWELL, 1539–40",
+      "image": "/images/henry_viii_ministers/q09_catherine_howard_holbein_miniature.jpg",
+      "audio": "/audio/source_tours/h8_l8_cameo.mp3",
+      "credit": "Hans Holbein the Younger, Portrait Miniature of a Lady, Probably Catherine Howard (c. 1540, Royal Collection RCIN 422293) • Wikimedia Commons (Public Domain)",
+      "durationSec": 46.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. French Hood and Royal Jewels",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Painted on a vellum playing-card backing barely five centimetres wide against ultramarine blue, young Catherine Howard wears a gold-trimmed French hood and ruby-and-pearl necklace from the Queen’s jewel coffers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hands Folded in Velvet",
+          "startSec": 14.2,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 74,
+          "subtitle": "Teenage niece of conservative faction leader Thomas Howard, Duke of Norfolk, she caught forty-nine-year-old Henry’s infatuation right as his unconsummated German marriage to Anne of Cleves collapsed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trap Closing on Cromwell",
+          "startSec": 27.4,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Just weeks after being created Earl of Essex in April 1540, Cromwell had the Captain of the Guard rip the George medal from his neck in Council. How did Norfolk exploit Cleves and religion to destroy him?"
+        }
+      ]
+    },
+    "h8_l9_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:45)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_9_cameo"
+      ],
+      "title": "Hans Holbein’s 1539 Portrait of Thomas Howard, 3rd Duke of Norfolk",
+      "eyebrow": "RELIGIOUS TUG-OF-WAR CLUE • REFORMATION & SIX ARTICLES",
+      "image": "/images/henry_viii_ministers/ki_duke_of_norfolk_holbein.jpg",
+      "audio": "/audio/source_tours/h8_l9_cameo.mp3",
+      "credit": "Hans Holbein the Younger, Thomas Howard, 3rd Duke of Norfolk (1539, Royal Collection RCIN 404439) • Wikimedia Commons (Public Domain)",
+      "durationSec": 44.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gold Batons of Office",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 48,
+          "originY": 66,
+          "subtitle": "Wearing the Garter collar over lynx-furred satin, Thomas Howard grips two staffs of state: gold for Earl Marshal and white for Lord Treasurer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unforgiving Conservative Gaze",
+          "startSec": 12.1,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 24,
+          "subtitle": "Look at the thin lips and hawk-like stare: though Norfolk loyally enforced Henry’s Royal Supremacy and crushed northern rebels, he despised evangelical attacks on traditional Catholic Mass doctrine."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pendulum Swings of Faith",
+          "startSec": 26.8,
+          "scale": 1.85,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "Cromwell and Cranmer placed English Great Bibles in every parish church in 1538—yet in 1539 Norfolk championed the Act of Six Articles defending transubstantiation by fire. What did Henry VIII himself actually believe?"
+        }
+      ]
+    },
+    "h8_l10_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:44)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_10_cameo"
+      ],
+      "title": "Hans Holbein’s 1527 Portrait of Lord Chancellor Sir Thomas More",
+      "eyebrow": "CONSCIENCE & TREASON CLUE • OPPOSITION TO SUPREMACY, 1534–35",
+      "image": "/images/henry_viii_ministers/ki_sir_thomas_more_holbein_1527.jpg",
+      "audio": "/audio/source_tours/h8_l10_cameo.mp3",
+      "credit": "Hans Holbein the Younger, Sir Thomas More (1527, Frick Collection 1912.1.77) • Wikimedia Commons (Public Domain)",
+      "durationSec": 44,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Collar of Esses and Tudor Rose",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Draped across sable fur and crimson velvet sleeves gleams the heavy gold SS collar of royal service, fastened above a Tudor Rose pendant."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unshaven Stubble of Resolve",
+          "startSec": 11.6,
+          "scale": 2.2,
+          "originX": 56,
+          "originY": 26,
+          "subtitle": "Zoom into the grey-flecked jaw and searching eyes looking past court luxury: beneath his robes, the humanist author of Utopia wore a rough penitential hair shirt next to his skin."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silence on the Oath",
+          "startSec": 26.7,
+          "scale": 2,
+          "originX": 68,
+          "originY": 84,
+          "subtitle": "In 1534 More refused to swear the Oath of Succession repudiating papal authority, trusting legal silence would save his life. How did Cromwell’s 1534 Treason Act turn even unspoken refusal into high treason?"
+        }
+      ]
+    },
+    "h8_l11_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Reliquary Clue (0:46)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_11_cameo"
+      ],
+      "title": "Limoges Enamel Reliquary Casket of Saint Thomas Becket’s Martyrdom",
+      "eyebrow": "DISSOLUTION CLUE • MONASTERIES & RELICS, 1535–40",
+      "image": "/images/henry_viii_ministers/q09_medieval_reliquary_casket.jpg",
+      "audio": "/audio/source_tours/h8_l11_cameo.mp3",
+      "credit": "Limoges Champlevé Enamel Reliquary Chasse of Thomas Becket (c. 1200) • Wikimedia Commons (CC0 / Public Domain)",
+      "durationSec": 46.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gilded Copper and Lapis Enamel",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Shaped like a miniature church in cobalt-blue champlevé enamel and gilt copper, medieval caskets like this housed saintly bones kissed by pilgrims seeking healing and prayers for souls in Purgatory."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sword-Blows at the Altar",
+          "startSec": 16.9,
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 62,
+          "subtitle": "Along the lower panel armoured knights strike down Archbishop Thomas Becket—whose jewelled shrine at Canterbury Henry VIII ordered smashed in 1538 as “treasonous superstition.”"
+        },
+        {
+          "id": "b3",
+          "label": "3. Piety or Plunder?",
+          "startSec": 30.4,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Between 1536 and 1540 Cromwell’s Valor Ecclesiasticus surveyors and commissioners closed over eight hundred monasteries, doubling Crown income overnight. Were abbeys dissolved for godly reform—or royal cash?"
+        }
+      ]
+    },
+    "h8_l12_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Banner Clue (0:43)",
+      "matchSourceIds": [
+        "henry_viii_ministers_lesson_12_cameo"
+      ],
+      "title": "Embroidered Banner of the Five Wounds of Christ (Pilgrimage of Grace, 1536)",
+      "eyebrow": "NORTHERN REBELLION CLUE • OCTOBER–DECEMBER 1536",
+      "image": "/images/henry_viii_ministers/q09_five_wounds_pilgrimage_badge.jpg",
+      "audio": "/audio/source_tours/h8_l12_cameo.mp3",
+      "credit": "Embroidered Banner of the Five Wounds of Christ (16th Century) • Wikimedia Commons (Public Domain)",
+      "durationSec": 43.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Chalice, Host, and Bleeding Heart",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Stitched onto crimson silk at the centre gleams a golden chalice and consecrated communion wafer above Christ’s pierced heart, proclaiming loyalty to traditional Catholic worship."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pierced Hands and Feet",
+          "startSec": 12.6,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 26,
+          "subtitle": "In the four corners bleed the wounds of the Crucifixion above a crown of thorns—worn on the sleeves of forty thousand northern marchers led by one-eyed Yorkshire lawyer Robert Aske."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peaceful Oath, Fatal Trust",
+          "startSec": 27.7,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 74,
+          "subtitle": "Outnumbering Norfolk’s royal army five to one at Doncaster in December 1536, Aske accepted Henry’s pardon and promise of a northern Parliament. Why did disbanding peacefully seal the Pilgrims’ doom?"
         }
       ]
     }

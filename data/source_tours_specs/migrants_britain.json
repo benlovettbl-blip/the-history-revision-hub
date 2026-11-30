@@ -18,7 +18,7 @@
         {
           "id": "b1",
           "label": "1. Coiled Oak Serpent",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 41,
           "originY": 46,
           "text": "Imagine this dark oak spiral slicing through North Sea mist in the ninth century, rising high above a fast clinker-built Scandinavian longship."
@@ -200,7 +200,7 @@
         {
           "id": "b3",
           "label": "3. Welcome Versus Hostility",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 58,
           "originY": 28,
           "text": "Yet while migrant masons, weavers, and bankers enriched the realm, later medieval crises brought alien taxes, guild riots, and the 1290 expulsion."
@@ -348,7 +348,7 @@
         {
           "id": "b1",
           "label": "1. Houses Across the Arches",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 58,
           "originY": 56,
           "text": "Engraved in 1616 by Dutch artist Claes Visscher, multi-storey timber houses crowd right across the stone arches of Old London Bridge."
@@ -570,7 +570,7 @@
         {
           "id": "b3",
           "label": "3. Flowing Dyeing Water",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 76,
           "text": "Down at the brick foundations, the clear River Stour washed and dyed lightweight new draperies that employed English spinners across Kent."
@@ -982,7 +982,7 @@
         {
           "id": "b3",
           "label": "3. Shared Cultural Belonging",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 82,
           "text": "Alongside Yiddish newspapers, soup kitchens, and trade unions, this crowded auditorium shows how East End migrants sustained proud cultural life."
@@ -1098,7 +1098,7 @@
         {
           "id": "b2",
           "label": "2. Aneurin Bevan’s Promise",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 33,
           "originY": 46,
           "text": "Health Minister Aneurin Bevan leans forward just two weeks after the Empire Windrush docked, facing an urgent shortage of thirty thousand nurses."
@@ -1132,7 +1132,7 @@
         {
           "id": "b1",
           "label": "1. Crutches from the Western Front",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 58,
           "text": "Look along the front bench in 1915: wounded Indian soldiers in hospital coats rest wooden crutches across their knees after fighting in Flanders trenches."
@@ -1336,7 +1336,7 @@
         {
           "id": "b1",
           "label": "1. Divided Victorian Houses",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 26,
           "text": "Look up above Portobello Road’s shops to the tall Victorian stucco terraces: after 1948, landlords carved these grand townhouses into cramped single-room lets."
@@ -1344,7 +1344,7 @@
         {
           "id": "b2",
           "label": "2. Caribbean Market Barrows",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 64,
           "text": "Down along the kerbside stalls, Windrush-generation shoppers prompted grocers and barrows to stock yams, green bananas, saltfish, and Scotch bonnet peppers."
@@ -1468,7 +1468,7 @@
         {
           "id": "b2",
           "label": "2. Four-Storey Tenement Rows",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 16,
           "originY": 42,
           "text": "Along these four-storey brick terraces lived Trinidadian steel-pan pioneers like Russ Henderson and Jamaican ska musicians who rehearsed in basement rooms."
@@ -1509,7 +1509,7 @@
         {
           "id": "b2",
           "label": "2. Generations of London Migrants",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 46,
           "text": "Stone family mausoleums lining the avenue reflect generations of migrant Londoners near Southam Street, where thirty-two-year-old Cochrane had been stabbed on 17 May."
@@ -1625,7 +1625,7 @@
         {
           "id": "b1",
           "label": "1. The Black Panther Banner",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 62,
           "text": "9 August 1970, in Notting Hill. A young demonstrator carries the Black Panther Movement flag protesting twelve raids on Frank Crichlow’s Mangrove Restaurant."
@@ -1633,7 +1633,7 @@
         {
           "id": "b2",
           "label": "2. Five Hundred Police",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 27,
           "originY": 56,
           "text": "Notice the wall of uniformed officers and senior inspectors flanking just one hundred and fifty marchers past Lansdowne Lodge."
@@ -1645,6 +1645,808 @@
           "originX": 46,
           "originY": 48,
           "text": "Filed as prosecution evidence against the Mangrove Nine, this photograph witnessed the protest whose 1971 trial forced the first judicial admission of police racial hatred."
+        }
+      ]
+    },
+    {
+      "id": "mb_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Jewel Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_1_cameo"
+      ],
+      "title": "The Gold and Cloisonné Enamel Alfred Jewel (c. 871–899)",
+      "eyebrow": "WESSEX & DANELAW CLUE • VIKING & NORMAN SETTLEMENT",
+      "image": "/images/migrants_britain/q09_alfred_jewel_gold_crystal.jpg",
+      "credit": "The Alfred Jewel, Ashmolean Museum, Oxford • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with warm archaeological wonder and crisp clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sight Under Rock Crystal",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Framed in filigree gold beneath thick polished rock crystal, a green-enamelled figure holds two flowering stems symbolising sacred wisdom and sight."
+        },
+        {
+          "id": "b2",
+          "label": "2. “Alfred Ordered Me Made”",
+          "originX": 26,
+          "originY": 42,
+          "scale": 2.15,
+          "text": "Around the bevelled gold rim runs Old English lettering—AELFRED MEC HEHT GEWYRCAN—forged while King Alfred negotiated the Danelaw border with Viking settlers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Raiders Turning Neighbours",
+          "originX": 50,
+          "originY": 74,
+          "scale": 1.95,
+          "text": "Scandinavian farmers settled Yorkshire and East Anglia in thousands, whereas 1066 Normans arrived as a tiny ruling elite. Why did those two migrations reshape England so differently?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Stone House Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_2_cameo"
+      ],
+      "title": "Moyse’s Hall (c. 1180) — Norman Stone Merchant House in Bury St Edmunds",
+      "eyebrow": "MEDIEVAL MIGRANTS CLUE • INVITED FINANCIERS & WEAVERS",
+      "image": "/images/migrants_britain/q09_bodleian_hebrew_bronze_bowl.jpg",
+      "credit": "Moyse’s Hall (c. 1180), Bury St Edmunds, Suffolk • Wikimedia Commons (CC BY-SA 2.0)",
+      "styleSuffix": "speaking with grounded urban-history focus and economic clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fireproof Norman Stone",
+          "originX": 68,
+          "originY": 56,
+          "scale": 2,
+          "text": "Look at the twin round-headed Romanesque arches cut into thick flint-and-freestone walls around 1180, when almost every neighbouring town house was timber and thatch."
+        },
+        {
+          "id": "b2",
+          "label": "2. Protecting Coin and Bonds",
+          "originX": 38,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Invited from Rouen by William I because Christian canon law forbade charging interest, Jewish moneylenders and Flemish weavers needed strong stone vaults for security."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crown Property With Limits",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Flemish weavers boosted England’s wool boom while Lombard bankers served kings, yet medieval status depended strictly on royal charters. What happened when royal favour turned sour?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "migrants_britain_lesson_3_cameo"
+      ],
+      "title": "The Great Seal of King Edward I — Author of the 1290 Edict of Expulsion",
+      "eyebrow": "ARCHIVAL CONTEXT • ANTISEMITISM & EXPULSION, 1290",
+      "image": "/images/migrants_britain/q09_edward_i_great_seal.jpg",
+      "credit": "Wax Impression of the Great Seal of King Edward I • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with solemn historical dignity and clear legal precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Enthroned Royal Authority",
+          "originX": 50,
+          "originY": 44,
+          "scale": 2,
+          "text": "Pressed into heavy seal wax, King Edward I sits crowned between carved lions holding the orb and dove-sceptre of absolute royal jurisdiction."
+        },
+        {
+          "id": "b2",
+          "label": "2. Taxed Until Impoverished",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "For two centuries English kings treated Jewish communities as direct royal chattels, squeezing them with arbitrary tallages while blood-libel slanders inflamed violence at York and Lincoln."
+        },
+        {
+          "id": "b3",
+          "label": "3. Banished on All Saints’ Day",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Having turned to Italian Ricciardi bankers and banned Jewish lending in 1275, Edward signed Europe’s first state-wide Edict of Expulsion in July 1290 in return for parliamentary taxes."
+        }
+      ],
+      "tone": "solemn"
+    },
+    {
+      "id": "mb_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Coin Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_4_cameo"
+      ],
+      "title": "Silver Sword-Penny of Viking King Eric Bloodaxe Minted in Jorvik (York)",
+      "eyebrow": "CASE STUDY CLUE • SCANDINAVIAN YORK, c. 866–1066",
+      "image": "/images/migrants_britain/q09_eric_bloodaxe_jorvik_penny.jpg",
+      "credit": "Silver Sword-Penny of Eric Bloodaxe (Jorvik, c. 952–54, BM) • British Museum / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with brisk archaeological excitement and numismatic focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Viking Sword Across the Coin",
+          "originX": 26,
+          "originY": 48,
+          "scale": 2.05,
+          "text": "Stamped across the obverse lies an unmistakable double-edged Viking sword flanked by the Latin royal title ERIC REX—struck right inside tenth-century York."
+        },
+        {
+          "id": "b2",
+          "label": "2. Christian Cross Reverse",
+          "originX": 74,
+          "originY": 48,
+          "scale": 2.05,
+          "text": "Yet flip to the right reverse and a small Christian cross sits neatly inside the moneyer’s ring, showing Norse rulers rapidly blending into Anglo-Saxon coinage and faith."
+        },
+        {
+          "id": "b3",
+          "label": "3. Coppergate’s Global Streets",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "From Jorvik’s packed workshops came Baltic amber, Red Sea cowrie shells, and Old Norse street-names ending in “-gate.” How thoroughly had raiders become Yorkshire townsfolk?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Etching Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_5_cameo"
+      ],
+      "title": "Self-Portrait Etching of Bohemian Protestant Migrant Engraver Wenceslaus Hollar (1647)",
+      "eyebrow": "EARLY MODERN REASONS CLUE • REFORMATION & REFUGE, 1500–1700",
+      "image": "/images/migrants_britain/q09_wenceslaus_hollar_portrait.jpg",
+      "credit": "Wenceslaus Hollar Self-Portrait Etching (1647) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm artistic appreciation and historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Copperplate in His Hands",
+          "originX": 36,
+          "originY": 72,
+          "scale": 2.05,
+          "text": "Holding up an etched copper plate with his burin tools beside him, Prague-born Protestant refugee Wenceslaus Hollar recorded seventeenth-century London before the Great Fire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fleeing Religious Wars",
+          "originX": 52,
+          "originY": 34,
+          "scale": 2,
+          "text": "Across early modern Europe, Habsburg counter-reformation campaigns, the Duke of Alba’s Council of Troubles, and Louis XIV’s dragonnades drove tens of thousands of skilled Protestants overseas."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sanctuary Plus Skill",
+          "originX": 72,
+          "originY": 66,
+          "scale": 1.9,
+          "text": "Tudor and Stuart governments welcomed Protestant “Strangers” not out of charity alone, but for silk-weaving, printing, drainage, and ironworking skills England lacked."
+        }
+      ]
+    },
+    {
+      "id": "mb_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_6_cameo"
+      ],
+      "title": "Abd el-Ouahed ben Messaoud — Moroccan Ambassador to Queen Elizabeth I (1600)",
+      "eyebrow": "DIVERSE TUDOR ENGLAND CLUE • AFRICANS, GYPSIES & READMISSION",
+      "image": "/images/migrants_britain/q09_moroccan_ambassador_1600.jpg",
+      "credit": "Portrait of Abd el-Ouahed ben Messaoud (1600, University of Birmingham Research and Cultural Collections) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with vivid global Tudor perspective and archival precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Diplomat at Whitehall",
+          "originX": 48,
+          "originY": 30,
+          "scale": 2.05,
+          "text": "Painted in London in 1600 wearing a crisp white turban and gold-hilted scimitar, Moroccan envoy Abd el-Ouahed ben Messaoud spent six months negotiating an anti-Spanish alliance with Elizabeth I."
+        },
+        {
+          "id": "b2",
+          "label": "2. Free Tudor Black Residents",
+          "originX": 48,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Beyond visiting diplomats, parish registers from London to Plymouth record free Black Tudors—royal trumpeter John Blanke, silk-weaver Reasonable Blackman, and salvage diver Jacques Francis."
+        },
+        {
+          "id": "b3",
+          "label": "3. Uneven Welcome",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "While African artisans were baptised in parish churches and Cromwell allowed Jewish resettlement in 1656, Tudor statutes harshly persecuted Romani Gypsies. Why did early modern experiences diverge so sharply?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l7_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Crypt Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_7_cameo"
+      ],
+      "title": "The Norman Undercroft of Canterbury Cathedral — Granted to Walloon Weavers (1575)",
+      "eyebrow": "CASE STUDY CLUE • SANDWICH & CANTERBURY STRANGERS",
+      "image": "/images/migrants_britain/q09_canterbury_walloon_undercroft.jpg",
+      "credit": "Western Crypt (Walloon Church), Canterbury Cathedral • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with resonant architectural warmth and economic detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Worship Beneath the Nave",
+          "originX": 50,
+          "originY": 46,
+          "scale": 1.5,
+          "text": "Beneath the stone vaults of Canterbury Cathedral’s Western Crypt, Queen Elizabeth I granted French-speaking Protestant Walloons their own worship and school space in 1575."
+        },
+        {
+          "id": "b2",
+          "label": "2. Looms Revitalising Kent",
+          "originX": 34,
+          "originY": 58,
+          "scale": 2,
+          "text": "First invited into silted-up Sandwich in 1561 and soon outnumbering locals in parts of town, Flemish and Walloon families introduced light “new draperies” like bays and says alongside market gardening."
+        },
+        {
+          "id": "b3",
+          "label": "3. Success Breeding Jealousy",
+          "originX": 70,
+          "originY": 56,
+          "scale": 1.9,
+          "text": "Booming textile exports enriched Kentish ports, yet English apprentices and guilds soon complained Strangers undercut local trades. How did Sandwich and Canterbury authorities balance boom with backlash?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l8_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Silver Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_8_cameo"
+      ],
+      "title": "Rococo Chased Silver Kettle by Huguenot Master Paul de Lamerie (1736–37)",
+      "eyebrow": "CASE STUDY CLUE • HUGUENOTS IN SPITALFIELDS & SOHO",
+      "image": "/images/migrants_britain/q09_huguenot_silver_paul_de_lamerie.jpg",
+      "credit": "Paul de Lamerie Silver Kettle and Stand (1736–37) • Wikimedia Commons (CC0 / Public Domain)",
+      "styleSuffix": "speaking with tactile craftsmanship wonder and economic clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inventing the Word “Refugee”",
+          "originX": 50,
+          "originY": 38,
+          "scale": 2,
+          "text": "Brought to London as an infant after Louis XIV revoked the Edict of Nantes in 1685, Huguenot silversmith Paul de Lamerie became George II’s most celebrated luxury craftsman."
+        },
+        {
+          "id": "b2",
+          "label": "2. Swirling Rococo Shells",
+          "originX": 50,
+          "originY": 62,
+          "scale": 2.1,
+          "text": "Inspect the exuberantly chased silver shells, masks, and scroll legs: forty to fifty thousand French Huguenots transformed English watchmaking, papermaking, Spitalfields silk, and the Bank of England."
+        },
+        {
+          "id": "b3",
+          "label": "3. Public Sympathy Subscription",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "King James II reluctantly authorised a national church-brief charity collection raising huge sums for Protestant refugees. Why did Huguenots integrate faster than almost any earlier migrant group?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l9_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_9_cameo"
+      ],
+      "title": "Olaudah Equiano (1789) — Abolitionist Author Holding Acts 4:12",
+      "eyebrow": "INDUSTRIAL & IMPERIAL REASONS CLUE • 1700–1900 MIGRATION",
+      "image": "/images/migrants_britain/ki_olaudah_equiano_1789.jpg",
+      "credit": "Frontispiece of The Interesting Narrative of the Life of Olaudah Equiano (London, 1789) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with dignified literary authority and clear historical sweep",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dressed as an English Gentleman",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Engraved for his bestselling 1789 autobiography, formerly enslaved writer Olaudah Equiano gazes straight out in tailored coat and cravat as a free Black Londoner and Sons of Africa campaigner."
+        },
+        {
+          "id": "b2",
+          "label": "2. Open Bible in Hand",
+          "originX": 48,
+          "originY": 66,
+          "scale": 2.2,
+          "text": "Look down at the open Scripture page reading “Acts Chap. IV v. 12,” asserting spiritual equality across every race in Georgian Britain."
+        },
+        {
+          "id": "b3",
+          "label": "3. Empire, Famine, and Steamships",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Between 1700 and 1900, transatlantic Empire, the 1845 Irish Great Famine, Russian pogroms, and cheap steamships transformed migration’s scale. What pulled—and pushed—millions toward industrial Britain?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l10_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_10_cameo"
+      ],
+      "title": "Albert Charles Challen’s 1869 Portrait of Nurse and Author Mary Seacole",
+      "eyebrow": "EXPERIENCE & IMPACT CLUE • VICTORIAN BRITAIN, 1700–1900",
+      "image": "/images/migrants_britain/ki_mary_seacole_challen.jpg",
+      "credit": "Albert Charles Challen, Mary Seacole (1869, NPG 6666) • National Portrait Gallery / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm biographical admiration and social insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crimson Scarf and Dignified Gaze",
+          "originX": 44,
+          "originY": 42,
+          "scale": 2,
+          "text": "Rediscovered behind another framed picture over a century later, Challen’s 1869 oil portrait shows Jamaican-Scottish healer Mary Seacole in London after writing her bestselling memoirs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crimean Medals on Her Coat",
+          "originX": 70,
+          "originY": 80,
+          "scale": 2.2,
+          "text": "Zoom to her dark blue jacket: pinned proudly on her chest gleam medals honouring her front-line British Hotel nursing beside Balaclava after the War Office rejected her official application."
+        },
+        {
+          "id": "b3",
+          "label": "3. Building Victorian Britain",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Alongside Seacole, Irish navvies dug Britain’s canals and railways, Lascars crewed East India steamships, German scholars enriched science, and Italian street musicians animated Clerkenwell."
+        }
+      ]
+    },
+    {
+      "id": "mb_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Engraving Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_11_cameo"
+      ],
+      "title": "Nineteenth-Century Quayside Engraving of Departing Irish Emigrant Families",
+      "eyebrow": "CASE STUDY CLUE • IRISH & LASCAR LIVERPOOL",
+      "image": "/images/migrants_britain/q09_irish_emigrants_liverpool_iln.jpg",
+      "credit": "Illustrated London News Quayside Engraving of Irish Emigrants • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with deep human empathy and urban realism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bundled Lives on the Dockside",
+          "originX": 68,
+          "originY": 66,
+          "scale": 2.05,
+          "text": "Barefoot children crouch on wooden trunks beside wicker baskets and cloth bundles as families crowd a steamship quay fleeing potato blight, eviction, and rural poverty."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flooding Into Liverpool Cellars",
+          "originX": 28,
+          "originY": 56,
+          "scale": 2,
+          "text": "Over three hundred thousand Irish migrants landed at Liverpool in 1847 alone—crowding damp Vauxhall cellars where typhus raged and Punch cartoons stereotyped Irish Catholics."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gateway Port of Empire",
+          "originX": 48,
+          "originY": 30,
+          "scale": 1.9,
+          "text": "Down by Liverpool’s docks Irish dockers worked alongside Kru sailors from West Africa, Chinese seamen on Pitt Street, and Indian Lascars—forging Britain’s most global port city."
+        }
+      ]
+    },
+    {
+      "id": "mb_l12_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_12_cameo"
+      ],
+      "title": "Studio Portrait of Anglo-Jewish Writer Israel Zangwill (1905)",
+      "eyebrow": "CASE STUDY CLUE • JEWISH EAST END OF LONDON, 1880–1905",
+      "image": "/images/migrants_britain/ki_israel_zangwill_1905.jpg",
+      "credit": "Israel Zangwill Studio Portrait (1905) • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with literary warmth and sharp political insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Voice of Whitechapel",
+          "originX": 62,
+          "originY": 28,
+          "scale": 2.05,
+          "text": "Born in London to parents from the Russian Empire and educated at the Jews’ Free School in Spitalfields, novelist Israel Zangwill brought East End tenement life onto Britain’s stage."
+        },
+        {
+          "id": "b2",
+          "label": "2. Escaping Tsarist Pogroms",
+          "originX": 46,
+          "originY": 66,
+          "scale": 1.95,
+          "text": "After Tsar Alexander II’s 1881 assassination unleashed violent pogroms and May Laws across Eastern Europe, over one hundred and twenty thousand Yiddish-speaking refugees settled around Brick Lane."
+        },
+        {
+          "id": "b3",
+          "label": "3. Road to the 1905 Aliens Act",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Though Jewish Board of Guardians charities and tailoring workshops kept newcomers off parish poor relief, anti-immigrant British Brothers’ League rallies pressured Parliament into passing peacetime immigration controls in 1905."
+        }
+      ]
+    },
+    {
+      "id": "mb_l13_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Ship Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_13_cameo"
+      ],
+      "title": "Broadside Photograph of the Troopship HMT Empire Windrush (1948)",
+      "eyebrow": "MODERN REASONS CLUE • WARS, COMMONWEALTH & LAWS, 1900–PRESENT",
+      "image": "/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg",
+      "credit": "HMT Empire Windrush (Imperial War Museum FL 9448) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with documentary immediacy and constitutional clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Former German Liner Turned Troopship",
+          "originX": 62,
+          "originY": 48,
+          "scale": 1.95,
+          "text": "Captured from Germany in 1945 and painted white with twin funnels, HMT Empire Windrush steamed into Tilbury Docks in June 1948 carrying hundreds of Caribbean passengers—many ex-RAF servicemen."
+        },
+        {
+          "id": "b2",
+          "label": "2. Citizens Under the 1948 Act",
+          "originX": 76,
+          "originY": 84,
+          "scale": 2.15,
+          "text": "Look at her hand-lettered hull name: passengers aboard travelled not as foreigners, but as British subjects holding equal citizenship across Empire and Commonwealth under Clement Attlee’s 1948 Nationality Act."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Open Door to Tightening Gates",
+          "originX": 30,
+          "originY": 50,
+          "scale": 1.85,
+          "text": "Alongside Belgian and Kindertransport war refugees, Polish airmen, South Asian workers, and post-2004 EU citizens, why did Parliament swing after 1962 toward strict voucher and points laws?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l14_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_14_cameo"
+      ],
+      "title": "Shapurji Saklatvala — Elected MP for Battersea North (1922 & 1924)",
+      "eyebrow": "PUBLIC LIFE & RIGHTS CLUE • ANTI-RACISM & RACE RELATIONS ACTS",
+      "image": "/images/migrants_britain/q09_shapurji_saklatvala_mp.jpg",
+      "credit": "Shapurji Saklatvala MP Portrait • National Portrait Gallery / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with parliamentary clarity and social energy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Working-Class Battersea’s Choice",
+          "originX": 48,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "Born in Bombay to the Tata industrial family before championing working-class Londoners, Shapurji Saklatvala won Battersea North for Westminster in 1922—decades before mass post-war Commonwealth migration."
+        },
+        {
+          "id": "b2",
+          "label": "2. Confronting the “Colour Bar”",
+          "originX": 32,
+          "originY": 52,
+          "scale": 2,
+          "text": "Post-1948 nurses and bus crews kept the young NHS and London Transport running. Yet newcomers faced racist housing bans and Enoch Powell’s 1968 “Rivers of Blood” speech."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning Legal Protection",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "From Race Relations Acts in 1965, 1968, and 1976 to Jayaben Desai’s Grunwick strikers and Rock Against Racism, how did migrant activism reshape British law and culture?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l15_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Tribute Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_15_cameo"
+      ],
+      "title": "Intercity Express Locomotive Named for Dr Paul Stephenson OBE",
+      "eyebrow": "CASE STUDY CLUE • 1963 BRISTOL BUS BOYCOTT",
+      "image": "/images/migrants_britain/q09_paul_stephenson_bristol.jpg",
+      "credit": "GWR Class 800 036 Named for Dr Paul Stephenson OBE • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with civil-rights momentum and crisp precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bus Emblem Above His Name",
+          "originX": 38,
+          "originY": 60,
+          "scale": 2.1,
+          "text": "Painted onto this Great Western train sits a vintage double-decker bus above Dr Paul Stephenson OBE—youth worker and strategist of the 1963 Bristol Bus Boycott."
+        },
+        {
+          "id": "b2",
+          "label": "2. Testing the Colour Bar",
+          "originX": 38,
+          "originY": 54,
+          "scale": 2.2,
+          "text": "When Bristol Omnibus refused to interview qualified teenager Guy Bailey solely because he was Black, Stephenson, Roy Hackett, and Owen Henry launched a city-wide boycott."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sixty Days to Victory",
+          "originX": 68,
+          "originY": 52,
+          "scale": 1.85,
+          "text": "After sixty days the company scrapped its colour bar on 28 August 1963, directly inspiring Harold Wilson’s 1965 Race Relations Act."
+        }
+      ]
+    },
+    {
+      "id": "mb_l16_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Street Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_16_cameo"
+      ],
+      "title": "Diwali Lights and Illuminated Om Symbols Along Belgrave Road, Leicester",
+      "eyebrow": "CASE STUDY CLUE • ASIAN COMMUNITY IN LEICESTER AFTER 1945",
+      "image": "/images/migrants_britain/q09_leicester_sari_textiles.jpg",
+      "credit": "Diwali Illuminations on Belgrave Road, Leicester • Wikimedia Commons (CC BY-SA 2.0)",
+      "styleSuffix": "speaking with warm civic pride and sharp historical honesty",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lights Over the Golden Mile",
+          "originX": 58,
+          "originY": 38,
+          "scale": 2.05,
+          "text": "Glowing golden Om emblems and Diwali lamp arches light up Belgrave Road in Leicester—reviving an inner-city street once lined with empty hosiery factories."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ninety Days Out of Uganda",
+          "originX": 88,
+          "originY": 46,
+          "scale": 2.05,
+          "text": "In August 1972 dictator Idi Amin gave Ugandan Asians holding British passports ninety days to leave. Leicester Council even placed a Uganda Argus advert urging refugees not to come!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Rebuilding Against Far-Right Marches",
+          "originX": 22,
+          "originY": 34,
+          "scale": 1.95,
+          "text": "Arriving anyway with business skills and family networks, Ugandan Asian families overcame National Front marches and turned Belgrave Road into a thriving cultural hub."
+        }
+      ]
+    },
+    {
+      "id": "mb_l17_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Passport Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_17_cameo"
+      ],
+      "title": "Hardbound Dark-Blue Old-Style British Passport (CUKC Era)",
+      "eyebrow": "HISTORIC ENVIRONMENT CLUE • NOTTING HILL ARRIVAL & HOUSING, c1948–60",
+      "image": "/images/migrants_britain/q09_british_colonial_passport.jpg",
+      "credit": "Old-Style Dark-Blue Hardbound British Passport • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with tangible archival intimacy and social clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gold Royal Coat of Arms",
+          "originX": 50,
+          "originY": 46,
+          "scale": 1.95,
+          "text": "Embossed in gold on navy cloth, passports like this affirmed that post-war Caribbean travellers arrived in London as full Citizens of the UK and Colonies."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shut Out of Decent Flats",
+          "originX": 50,
+          "originY": 22,
+          "scale": 2.05,
+          "text": "Recruited directly in Barbados and Trinidad by London Transport and hospitals, newcomers found West London landlords slamming doors and banks refusing mortgages."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rachmanism and Pardner Pools",
+          "originX": 50,
+          "originY": 74,
+          "scale": 1.95,
+          "text": "Exploited in Notting Dale slums by landlord Peter Rachman, how did Caribbean families pool weekly “pardner” savings to buy houses of their own?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l18_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Steelpan Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_18_cameo"
+      ],
+      "title": "Trinidadian Steelpan Craftsman Tuning Hammered Note Facets",
+      "eyebrow": "HISTORIC ENVIRONMENT CLUE • CARIBBEAN CULTURE IN NOTTING HILL",
+      "image": "/images/migrants_britain/q09_trinidad_steelpan_close.jpg",
+      "credit": "Steelpan Tuner Hammering Note Facets • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with rhythmic cultural warmth and documentary precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Music Hammered From Oil Drums",
+          "originX": 42,
+          "originY": 56,
+          "scale": 2,
+          "text": "Forged in Trinidad from fifty-five-gallon oil barrels, this chrome steelpan rings with melodic notes hammered and tuned individually by hand."
+        },
+        {
+          "id": "b2",
+          "label": "2. Russ Henderson on Portobello Road",
+          "originX": 82,
+          "originY": 28,
+          "scale": 2,
+          "text": "Shut out of many West London pubs in the 1950s, Caribbean musicians gathered in basement shebeens, calypso clubs, and Russ Henderson’s steelband rehearsals."
+        },
+        {
+          "id": "b3",
+          "label": "3. Community Anchors on W11 Streets",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "From Trinidadian cafés, barbershops, and churches to Frank Crichlow’s El Rio and Mangrove restaurants on All Saints Road, how did culture sustain Notting Hill?"
+        }
+      ]
+    },
+    {
+      "id": "mb_l19_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "migrants_britain_lesson_19_cameo"
+      ],
+      "title": "Memorial Plaque for Antiguan Carpenter Kelso Cochrane (1927–59)",
+      "eyebrow": "ARCHIVAL CONTEXT • 1958 RIOTS & MURDER OF KELSO COCHRANE, 1959",
+      "image": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
+      "credit": "Nubian Jak Blue Plaque to Kelso Cochrane, Golborne Road, North Kensington • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with solemn respect, historical precision, and quiet gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Remembering Kelso Cochrane",
+          "originX": 52,
+          "originY": 36,
+          "scale": 2.15,
+          "text": "On Golborne Road in North Kensington, this blue plaque honours thirty-two-year-old Antiguan carpenter Kelso Cochrane—fatally stabbed walking home from hospital in May 1959."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nine Months After the 1958 Riots",
+          "originX": 52,
+          "originY": 42,
+          "scale": 1.95,
+          "text": "Nine months earlier, Oswald Mosley’s supporters and white “Teddy Boy” mobs had attacked Black homes across Notting Hill while police downplayed racial motives."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twelve Hundred Mourners Unite",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "No killer was ever convicted, yet twelve hundred Black and white mourners walked behind his coffin—galvanising Claudia Jones’s West Indian Gazette and community defence."
+        }
+      ],
+      "tone": "solemn"
+    },
+    {
+      "id": "mb_l20_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Archive Clue",
+      "matchSourceIds": [
+        "migrants_britain_lesson_20_cameo"
+      ],
+      "title": "Declassified Home Office Summary of the Mangrove Nine Trial (TNA)",
+      "eyebrow": "HISTORIC ENVIRONMENT CLUE • CARNIVAL, ACTIVISM & MANGROVE NINE, 1959–70",
+      "image": "/images/migrants_britain/l20_src_c_mangrove_affair_tna_summary.jpg",
+      "credit": "Home Office Briefing on “The Mangrove Restaurant Affair” (The National Archives HO) • Open Government Licence v3.0",
+      "styleSuffix": "speaking with forensic archival excitement and legal clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Declassified Whitehall Briefing",
+          "originX": 46,
+          "originY": 16,
+          "scale": 2.05,
+          "text": "Typed under the heading THE MANGROVE RESTAURANT AFFAIR, this Home Office memo tracks the aftermath of the 9 August 1970 protest march in Notting Hill."
+        },
+        {
+          "id": "b2",
+          "label": "2. Acquitted of Riot at the Old Bailey",
+          "originX": 46,
+          "originY": 28,
+          "scale": 2.1,
+          "text": "Repeated police raids on Frank Crichlow’s Mangrove restaurant sparked that march. At the Old Bailey, Darcus Howe, Altheia Jones-LeCointe, and seven co-defendants won acquittal on riot charges."
+        },
+        {
+          "id": "b3",
+          "label": "3. First Judicial Admission of Racism",
+          "originX": 48,
+          "originY": 56,
+          "scale": 1.95,
+          "text": "For the first time in British history, the judge acknowledged “racial hatred” inside the Metropolitan Police—alongside Notting Hill Carnival, transforming West London forever."
         }
       ]
     }

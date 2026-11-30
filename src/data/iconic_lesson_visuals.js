@@ -1254,350 +1254,895 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Jubilant Berliners helping one another climb atop the graffiti-covered Berlin Wall following the opening of the East German border (10 November 1989)",
     },
   },
-  migrants_britain: {
-    0: {
-      cardImage: '/images/migrants_britain/l01_banner_gokstad_viking_ship.jpg',
-      heroCameo: '/images/migrants_britain/l01_b1_cnut_silver_penny_obv.jpg',
+  // =========================================================================
+  // Queue #09: ocr_persian_empire
+  // =========================================================================
+  ocr_persian_empire: {
+    lesson_1_1: {
+      banner: "/images/ocr_ancient/q09_persia_sardis_artemis_acropolis.jpg",
+      bannerAlt: "Marble Ionic columns of the Sanctuary of Artemis rising beneath the steep acropolis citadel of Sardis in Lydia",
+      cardImage: "/images/ocr_ancient/q09_persia_sardis_artemis_acropolis.jpg",
+      heroCameo: "/images/ocr_ancient/q09_persia_achaemenid_gold_rhyton.jpg",
+      cameoAlt: "Fluted Achaemenid gold royal rhyton terminating in a snarling winged-lion protome (5th century BC)",
     },
-    1: {
-      cardImage: '/images/migrants_britain/l02_banner_jews_house_lincoln.jpg',
-      heroCameo: '/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg',
+    lesson_1_2: {
+      banner: "/images/ocr_ancient/q09_persia_babylon_processional_lion.jpg",
+      bannerAlt: "Glazed blue-and-gold brick striding lion of Ishtar from Nebuchadnezzar’s Processional Way in Babylon",
+      cardImage: "/images/ocr_ancient/q09_persia_babylon_processional_lion.jpg",
+      heroCameo: "/images/ocr_ancient/q09_persia_nabonidus_sin_stele_bm.jpg",
+      cameoAlt: "Basalt Harran relief stele of King Nabonidus praying before the crescent moon of Sin, winged solar disc, and star of Ishtar (British Museum)",
     },
-    2: {
-      cardImage: '/images/migrants_britain/l03_banner_durham_cathedral_nave.jpg',
-      heroCameo: '/images/migrants_britain/l03_b1_steep_hill_lincoln_stone.jpg',
+    lesson_1_3: {
+      banner: "/images/ocr_ancient/q09_persia_pasargadae_citadel_plain.jpg",
+      bannerAlt: "Stepped white limestone tomb of Cyrus the Great standing across the royal garden plain of Pasargadae in Fars",
+      cardImage: "/images/ocr_ancient/q09_persia_pasargadae_citadel_plain.jpg",
+      heroCameo: "/images/ocr_ancient/persia_scythian_gold_warriors.jpg",
+      cameoAlt: "Fourth-century BC Scythian royal gold comb from the Solokha kurgan depicting steppe warriors in scale armour with gorytos bow-cases",
     },
-    3: {
-      cardImage: '/images/migrants_britain/l04_banner_york_city_walls_monk_bar.jpg',
-      heroCameo: '/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg',
+    lesson_2_1: {
+      banner: "/images/ocr_ancient/q09_persia_sinai_desert_pass.jpg",
+      bannerAlt: "Arid sandstone mountains and desert wadis of the Sinai Peninsula crossed by Cambyses II’s invasion army in 525 BC",
+      cardImage: "/images/ocr_ancient/q09_persia_sinai_desert_pass.jpg",
+      heroCameo: "/images/ocr_ancient/q09_persia_samos_silver_coin.jpg",
+      cameoAlt: "Archaic silver coin of Samos stamped with a facing lion scalp on the obverse and bull forepart on the reverse",
     },
-    4: {
-      cardImage: '/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg',
-      heroCameo: '/images/migrants_britain/l05_b1_st_bartholomew_massacre_dubois.jpg',
+    lesson_2_2: {
+      banner: "/images/ocr_ancient/persia_susa_lion_frieze_louvre.jpg",
+      bannerAlt: "Polychrome glazed-brick frieze of striding royal lions from the Achaemenid palace precinct",
+      cardImage: "/images/ocr_ancient/persia_susa_lion_frieze_louvre.jpg",
+      heroCameo: "/images/ocr_ancient/q09_persia_apis_bull_bronze_met.jpg",
+      cameoAlt: "Late Period Egyptian bronze statuette of the sacred Apis Bull crowned with a solar disc and royal uraeus cobra between its horns",
     },
-    5: {
-      cardImage: '/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg',
-      heroCameo: '/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg',
+    lesson_2_3: {
+      banner: "/images/ocr_ancient/q09_persia_mount_bisitun_cliff_panorama.jpg",
+      bannerAlt: "Sheer limestone cliff face of Mount Behistun soaring into storm clouds above the Zagros Royal Road in western Iran",
+      cardImage: "/images/ocr_ancient/q09_persia_mount_bisitun_cliff_panorama.jpg",
+      heroCameo: "/images/ocr_ancient/persia_gold_daric_coin.jpg",
+      cameoAlt: "Achaemenid gold Daric coin depicting the crowned Great King kneeling in the royal archer pose with bow and spear",
     },
-    6: {
-      cardImage: '/images/migrants_britain/l07_banner_fisher_gate_sandwich.jpg',
-      heroCameo: '/images/migrants_britain/l07_b1_old_dutch_house_sandwich.jpg',
+    lesson_3_1: {
+      banner: "/images/ocr_ancient/q09_persia_persepolis_grand_terrace_panorama.jpg",
+      bannerAlt: "Panoramic view across the monumental stone terrace, Apadana columns, and Zagros foothills of Persepolis",
+      cardImage: "/images/ocr_ancient/q09_persia_persepolis_grand_terrace_panorama.jpg",
+      heroCameo: "/images/ocr_ancient/q09_persia_persepolis_fortification_tablet.jpg",
+      cameoAlt: "Baked clay Persepolis Fortification administrative tablet impressed with wedge-shaped Elamite cuneiform ration accounts",
     },
-    7: {
-      cardImage: '/images/migrants_britain/l08_banner_christ_church_fournier_st.jpg',
-      heroCameo: '/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg',
+    lesson_3_2: {
+      banner: "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+      bannerAlt: "Towering stone doorways and column bases of the Throne Hall (Hall of a Hundred Columns) at Persepolis",
+      cardImage: "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+      heroCameo: "/images/ocr_ancient/q09_persia_darius_audience_relief.jpg",
+      cameoAlt: "Carved limestone Treasury relief from Persepolis showing Darius I enthroned beneath a baldachin holding the royal lotus and sceptre before Crown Prince Xerxes",
     },
-    8: {
-      cardImage: '/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg',
-      heroCameo: '/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg',
+    lesson_3_3: {
+      banner: "/images/ocr_ancient/q09_persia_didyma_apollo_ionia.jpg",
+      bannerAlt: "Monumental marble columns of the Oracle Temple of Apollo at Didyma near Miletus on the Ionian coast",
+      cardImage: "/images/ocr_ancient/q09_persia_didyma_apollo_ionia.jpg",
+      heroCameo: "/images/ocr_ancient/q09_persia_miltiades_helmet_olympia.jpg",
+      cameoAlt: "Authentic bronze Corinthian helmet of the Athenian general Miltiades inscribed as a votive offering to Zeus at Olympia",
     },
-    9: {
-      cardImage: '/images/migrants_britain/l10_banner_st_peters_italian_church_clerkenwell.jpg',
-      heroCameo: '/images/migrants_britain/l10_banner_st_peters_italian_church_clerkenwell.jpg',
+    lesson_4_1: {
+      banner: "/images/ocr_ancient/q09_persia_bay_of_marathon_plain.jpg",
+      bannerAlt: "Curving shoreline and coastal plain of the Bay of Marathon framed by Pentelic hills in Attica",
+      cardImage: "/images/ocr_ancient/q09_persia_bay_of_marathon_plain.jpg",
+      heroCameo: "/images/ocr_ancient/q09_persia_naqsh_e_rustam_tombs.jpg",
+      cameoAlt: "Rock-cut cruciform royal cliff tomb of Darius I and his Achaemenid successors carved high into Naqsh-e Rustam",
     },
-    10: {
-      cardImage: '/images/migrants_britain/l11_banner_liverpool_dockside_mersey.jpg',
-      heroCameo: '/images/migrants_britain/l11_b1_pier_head_mersey_liverpool.jpg',
+    lesson_4_2: {
+      banner: "/images/ocr_ancient/q09_persia_thermopylae_pass_kallidromon.jpg",
+      bannerAlt: "Steep wooded cliffs of Mount Kallidromon towering directly above the ancient coastal pass of Thermopylae",
+      cardImage: "/images/ocr_ancient/q09_persia_thermopylae_pass_kallidromon.jpg",
+      heroCameo: "/images/ocr_ancient/persia_xerxes_relief_persepolis.jpg",
+      cameoAlt: "Carved limestone doorway relief at Persepolis showing King Xerxes I striding beneath the royal parasol held by two attendants",
     },
-    11: {
-      cardImage: '/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg',
-      heroCameo: '/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg',
-    },
-    12: {
-      cardImage: '/images/migrants_britain/l13_banner_303_polish_squadron_raf_1940.jpg',
-      heroCameo: '/images/migrants_britain/l13_b1_arthur_balfour_1905.jpg',
-    },
-    13: {
-      cardImage: '/images/migrants_britain/l14_banner_bevan_nhs_launch_july_1948.jpg',
-      heroCameo: '/images/migrants_britain/l14_b1_london_transport_putney_garage_1966.jpg',
-    },
-    14: {
-      cardImage: '/images/migrants_britain/l15_banner_bristol_lodekka_1961_bus.jpg',
-      heroCameo: '/images/migrants_britain/l15_b1_grosvenor_road_st_pauls_bristol.jpg',
-    },
-    15: {
-      cardImage: '/images/migrants_britain/l16_banner_belgrave_road_diwali_leicester.jpg',
-      heroCameo: '/images/migrants_britain/l16_b1_golden_mile_belgrave_leicester.jpg',
-    },
-    16: {
-      cardImage: '/images/migrants_britain/l17_banner_portobello_road_market_notting_hill.jpg',
-      heroCameo: '/images/migrants_britain/l17_b1_colville_terrace_notting_hill.jpg',
-    },
-    17: {
-      cardImage: '/images/migrants_britain/l18_banner_all_saints_road_48_50_w11.jpg',
-      heroCameo: '/images/migrants_britain/l18_b1_westbourne_park_road_w11.jpg',
-    },
-    18: {
-      cardImage: '/images/migrants_britain/l19_banner_kensal_green_cemetery_avenue.jpg',
-      heroCameo: '/images/migrants_britain/l19_b1_notting_hill_police_station_ladbroke_rd.jpg',
-    },
-    19: {
-      cardImage: '/images/migrants_britain/l20_banner_notting_hill_carnival_1989.jpg',
-      heroCameo: '/images/migrants_britain/l20_b1_claudia_jones_plaque_w11.jpg',
-    },
-  },
-  henry_viii_ministers: {
-    0: {
-      cardImage: '/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg',
-      heroCameo: '/images/henry_viii_ministers/l01_b2_westminster_tournament_roll_1511.jpg',
-    },
-    1: {
-      cardImage: '/images/henry_viii_ministers/l02_banner_hampton_court_tudor_gatehouse.jpg',
-      heroCameo: '/images/henry_viii_ministers/l02_b1_christ_church_tom_quad_oxford.jpg',
-    },
-    2: {
-      cardImage: '/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg',
-      heroCameo: '/images/henry_viii_ministers/l03_b1_battle_of_spurs_1513.jpg',
-    },
-    3: {
-      cardImage: '/images/henry_viii_ministers/l04_banner_castel_sant_angelo_rome.jpg',
-      heroCameo: '/images/henry_viii_ministers/l04_b1_arthur_prince_of_wales_portrait.jpg',
-    },
-    4: {
-      cardImage: '/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg',
-      heroCameo: '/images/henry_viii_ministers/l05_b1_ipswich_wolsey_gate_tudor.jpg',
-    },
-    5: {
-      cardImage: '/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg',
-      heroCameo: '/images/henry_viii_ministers/l06_b1_anne_boleyn_gateway_hampton_court.jpg',
-    },
-    6: {
-      cardImage: '/images/henry_viii_ministers/l07_banner_westminster_hall_roof.jpg',
-      heroCameo: '/images/henry_viii_ministers/l07_b1_valor_ecclesiasticus_manuscript.jpg',
-    },
-    7: {
-      cardImage: '/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg',
-      heroCameo: '/images/henry_viii_ministers/ki_anne_of_cleves_holbein_1539.jpg',
-    },
-    8: {
-      cardImage: '/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg',
-      heroCameo: '/images/henry_viii_ministers/l09_b1_assertio_septem_sacramentorum_1521.jpg',
-    },
-    9: {
-      cardImage: '/images/henry_viii_ministers/l10_banner_canterbury_cathedral_nave.jpg',
-      heroCameo: '/images/henry_viii_ministers/ki_john_fisher_holbein.jpg',
-    },
-    10: {
-      cardImage: '/images/henry_viii_ministers/l11_banner_rievaulx_abbey_ruins.jpg',
-      heroCameo: '/images/henry_viii_ministers/l11_b1_glastonbury_abbey_ruins.jpg',
-    },
-    11: {
-      cardImage: '/images/henry_viii_ministers/l12_banner_york_micklegate_bar_walls.jpg',
-      heroCameo: '/images/henry_viii_ministers/l12_b1_st_james_church_louth_lincolnshire.jpg',
+    lesson_4_3: {
+      banner: "/images/ocr_ancient/persia_athens_acropolis_rock.jpg",
+      bannerAlt: "Steep limestone citadel of the Athenian Acropolis rising above the city where Xerxes’ forces torched the archaic temples in 480 BC",
+      cardImage: "/images/ocr_ancient/persia_athens_acropolis_rock.jpg",
+      heroCameo: "/images/ocr_ancient/q09_persia_delphi_pythia_kylix.jpg",
+      cameoAlt: "Attic red-figure kylix tondo (c. 440 BC) showing the veiled Pythia priestess seated on Apollo’s tripod at Delphi with laurel branch and phiale",
     },
   },
-  anglo_saxon_norman: {
-    0: {
-      cardImage: '/images/anglo_saxon_norman/l01_banner_west_stow_village.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l01_b1_saxon_ploughmen_ms.jpg',
+  // =========================================================================
+  // Queue #09: ocr_alexander
+  // =========================================================================
+  ocr_alexander: {
+    lesson_1_1: {
+      banner: "/images/ocr_ancient/q09_alex_pella_palace_agora_ruins.jpg",
+      bannerAlt: "Restored stone peristyle columns and courtyard foundations of the Macedonian royal capital at Pella",
+      cardImage: "/images/ocr_ancient/q09_alex_pella_palace_agora_ruins.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_olympias_gold_medallion.jpg",
+      cameoAlt: "Third-century AD gold Aboukir medallion obverse depicting Queen Olympias veiled in profile (Walters Art Museum 59.2)",
     },
-    1: {
-      cardImage: '/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l02_b1_west_stow_hall.jpg',
+    lesson_1_2: {
+      banner: "/images/ocr_ancient/q09_alex_vergina_tomb_philip_facade.jpg",
+      bannerAlt: "Painted Doric marble facade androyal hunt frieze of Tomb II at Vergina (ancient Aegae) in Macedonia",
+      cardImage: "/images/ocr_ancient/q09_alex_vergina_tomb_philip_facade.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_philip_ii_gold_stater.jpg",
+      cameoAlt: "Macedonian gold stater of Philip II showing laureate Apollo on the obverse and a victorious two-horse biga chariot inscribed PHILIPPOU on the reverse",
     },
-    2: {
-      cardImage: '/images/anglo_saxon_norman/l03_banner_bayeux_norman_fleet.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l03_banner_bayeux_norman_fleet.jpg',
+    lesson_1_3: {
+      banner: "/images/ocr_ancient/q09_alex_dion_zeus_sanctuary_olympus.jpg",
+      bannerAlt: "Sacred Macedonian sanctuary ruins at Dion beneath the forested foothills of Mount Olympus",
+      cardImage: "/images/ocr_ancient/q09_alex_dion_zeus_sanctuary_olympus.jpg",
+      heroCameo: "/units/ks2_ancient_greece/assets/alexander_heracles_silver_coin.jpg",
+      cameoAlt: "Silver tetradrachm of Alexander the Great wearing the knotted Nemean lion-scalp headdress of his mythical ancestor Heracles",
     },
-    3: {
-      cardImage: '/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l04_b1_pevensey_castle_keep.jpg',
+    lesson_2_1: {
+      banner: "/images/ocr_ancient/q09_alex_priene_temple_athena.jpg",
+      bannerAlt: "Five re-erected Ionic marble columns of the Temple of Athena Polias dedicated by Alexander the Great at Priene in Asia Minor",
+      cardImage: "/images/ocr_ancient/q09_alex_priene_temple_athena.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_priene_inscription_bm.jpg",
+      cameoAlt: "Carved marble anta block from Priene inscribed in Greek: “King Alexander dedicated the Temple to Athena Polias” (British Museum)",
     },
-    4: {
-      cardImage: '/images/anglo_saxon_norman/l05_banner_bayeux_hastings_motte.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l05_b1_berkhamsted_castle_plan.jpg',
+    lesson_2_2: {
+      banner: "/images/ocr_ancient/q09_alex_tyre_island_causeway_ruins.jpg",
+      bannerAlt: "Colonnaded ruins of ancient Tyre beside the Mediterranean waters bridged by Alexander’s 332 BC siege mole",
+      cardImage: "/images/ocr_ancient/q09_alex_tyre_island_causeway_ruins.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_equestrian_bronze_mann.jpg",
+      cameoAlt: "First-century BC bronze equestrian statuette from Herculaneum showing Alexander bareheaded in Macedonian cuirass rearing on Bucephalus (Naples MANN)",
     },
-    5: {
-      cardImage: '/images/anglo_saxon_norman/l06_banner_ely_cathedral_fens.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l06_b1_rougemont_gatehouse_exeter.jpg',
+    lesson_2_3: {
+      banner: "/images/ocr_ancient/q09_alex_susa_palace_ruins_shush.jpg",
+      bannerAlt: "Excavated stone column bases and royal palace terrace of Achaemenid Susa captured after Gaugamela in 331 BC",
+      cardImage: "/images/ocr_ancient/q09_alex_susa_palace_ruins_shush.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_pergamon_marble_head.jpg",
+      cameoAlt: "Hellenistic marble portrait head of Alexander the Great from Pergamon with parted anastole hair and upward gaze (Istanbul Archaeological Museums)",
     },
-    6: {
-      cardImage: '/images/anglo_saxon_norman/l07_b1_domesday_sneculfcros_yorkshire.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l07_b1_domesday_sneculfcros_yorkshire.jpg',
+    lesson_3_1: {
+      banner: "/images/ocr_ancient/q09_alex_herat_citadel_aria.jpg",
+      bannerAlt: "Massive mud-brick and fired-brick bastions of the Citadel of Herat (Alexandria in Aria) in western Afghanistan",
+      cardImage: "/images/ocr_ancient/q09_alex_herat_citadel_aria.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_oxus_gold_armlet_bm.jpg",
+      cameoAlt: "Solid gold Achaemenid winged-griffin armlet from the Oxus Treasure found near the Amu Darya frontier (British Museum)",
     },
-    7: {
-      cardImage: '/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg',
+    lesson_3_2: {
+      banner: "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
+      bannerAlt: "Excavated Hellenistic ramparts and river plain of Ai Khanoum on the Oxus frontier in Bactria",
+      cardImage: "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_acropolis_portrait_head.jpg",
+      cameoAlt: "Marble portrait bust detail of the youthful Alexander Rondanini displaying the heroic anastole mane (Glyptothek Munich)",
     },
-    8: {
-      cardImage: '/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg',
+    lesson_3_3: {
+      banner: "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
+      bannerAlt: "Eroded loess mounds and ramparts of ancient Maracanda (Afrasiab, Samarkand) in Sogdiana",
+      cardImage: "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_bactria_helmeted_coin.jpg",
+      cameoAlt: "Silver tetradrachm of Greco-Bactrian King Eucratides I wearing a crested Macedonian cavalry helmet",
     },
-    9: {
-      cardImage: '/images/anglo_saxon_norman/l10_banner_durham_cathedral_nave.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l10_b1_canterbury_cathedral_towers.jpg',
+    lesson_4_1: {
+      banner: "/images/ocr_ancient/q09_alex_taxila_sirkap_indus.jpg",
+      bannerAlt: "Stone stupa base and excavated street grid of Taxila in the Punjab plain entered by Alexander in 326 BC",
+      cardImage: "/images/ocr_ancient/q09_alex_taxila_sirkap_indus.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_war_elephant_figurine_louvre.jpg",
+      cameoAlt: "Hellenistic terracotta figurine from Myrina of an armoured war elephant trampling a fallen warrior bearing a Celtic oval shield (Louvre)",
     },
-    10: {
-      cardImage: '/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l11_b1_new_forest_ancient_oak.jpg',
+    lesson_4_2: {
+      banner: "/images/ocr_ancient/q09_alex_ecbatana_stone_lion_hamadan.jpg",
+      bannerAlt: "Weather-worn monumental stone lion sculpture at Ecbatana (modern Hamadan) associated with Alexander’s memorial to Hephaestion",
+      cardImage: "/images/ocr_ancient/q09_alex_ecbatana_stone_lion_hamadan.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_hephaestion_portrait_head.jpg",
+      cameoAlt: "Fourth-century BC marble portrait head from the Getty Villa widely identified as Alexander’s closest companion and chiliarch Hephaestion",
     },
-    11: {
-      cardImage: '/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg',
-      heroCameo: '/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg',
+    lesson_4_3: {
+      banner: "/images/ocr_ancient/q09_alex_babylon_palace_ruins_iraq.jpg",
+      bannerAlt: "Monumental brick walls and palm-lined ruins of royal Babylon where Alexander died in June 323 BC",
+      cardImage: "/images/ocr_ancient/q09_alex_babylon_palace_ruins_iraq.jpg",
+      heroCameo: "/images/ocr_ancient/q09_alex_proskynesis_treasury_relief.jpg",
+      cameoAlt: "Persepolis Treasury relief detail of a Median courtier raising his right hand to his lips in the Persian gesture of proskynesis",
     },
   },
-  american_west: {
+  // =========================================================================
+  // Queue #09: ocr_foundations_of_rome
+  // =========================================================================
+  ocr_foundations_of_rome: {
+    lesson_1_1: {
+      banner: "/images/ocr_ancient/q09_rome_palatine_forum_panorama.jpg",
+      bannerAlt: "Panoramic view from the Palatine Hill across the archaic Forum valley and Capitoline skyline of Rome",
+      cardImage: "/images/ocr_ancient/q09_rome_palatine_forum_panorama.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_ostia_romulus_altar.jpg",
+      cameoAlt: "Carved marble Altar of Mars and Venus from Ostia depicting the Capitoline she-wolf suckling Romulus and Remus beside Father Tiber and Palatine shepherds",
+    },
+    lesson_1_2: {
+      banner: "/images/ocr_ancient/q09_rome_capitoline_forum_overlook.jpg",
+      bannerAlt: "View over the Temple of Saturn and western Forum Romanum from the slopes of the Capitoline Asylum",
+      cardImage: "/images/ocr_ancient/q09_rome_capitoline_forum_overlook.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_hersilia_sabine_women_david.jpg",
+      cameoAlt: "Jacques-Louis David’s 1799 painting The Intervention of the Sabine Women showing Hersilia stepping between Romulus and Titus Tatius (Louvre)",
+    },
+    lesson_1_3: {
+      banner: "/images/ocr_ancient/q09_rome_ostia_antica_tiber_port.jpg",
+      bannerAlt: "Brick horrea and riverine ruins of Ostia near the mouth of the Tiber attributed by Roman tradition to King Ancus Marcius",
+      cardImage: "/images/ocr_ancient/q09_rome_ostia_antica_tiber_port.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_numa_ancus_denarius.jpg",
+      cameoAlt: "Roman Republican silver denarius of C. Marcius Censorinus (88 BC) pairing the jugate diademed portraits of Kings Numa Pompilius and Ancus Marcius",
+    },
+    lesson_2_1: {
+      banner: "/images/ocr_ancient/q09_rome_circus_maximus_palatine.jpg",
+      bannerAlt: "Long racing valley of the Circus Maximus laid out beneath the Palatine Hill during the Tarquin monarchy",
+      cardImage: "/images/ocr_ancient/q09_rome_circus_maximus_palatine.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_tarquinia_banquet_fresco.jpg",
+      cameoAlt: "Archaic Etruscan Tomb of the Leopards fresco at Tarquinia (c. 480 BC) showing aristocratic couples dining with kylix cups and double-pipe music",
+    },
+    lesson_2_2: {
+      banner: "/images/ocr_ancient/q09_rome_sant_omobono_archaic_temples.jpg",
+      bannerAlt: "Excavated tufa podiums of the archaic twin temples of Fortuna and Mater Matuta at Sant’Omobono linked to King Servius Tullius",
+      cardImage: "/images/ocr_ancient/q09_rome_sant_omobono_archaic_temples.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_census_altar_louvre.jpg",
+      cameoAlt: "Marble relief frieze from the Altar of Domitius Ahenobarbus (late 2nd century BC, Louvre) showing Roman citizens registering property and armour at the census",
+    },
+    lesson_2_3: {
+      banner: "/images/ocr_ancient/q09_rome_apollo_of_veii_terracotta.jpg",
+      bannerAlt: "Archaic painted terracotta temple statue of the striding Apollo of Veii (c. 510 BC, Villa Giulia, Rome)",
+      cardImage: "/images/ocr_ancient/q09_rome_apollo_of_veii_terracotta.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_etruscan_bucchero_vessel_met.jpg",
+      cameoAlt: "Glossy black-fired Etruscan bucchero terracotta vessel sculpted as a crested cockerel (Metropolitan Museum of Art)",
+    },
+    lesson_3_1: {
+      banner: "/images/ocr_ancient/q09_rome_lapis_niger_cippus.jpg",
+      bannerAlt: "Archaic tufa cippus of the Lapis Niger in the Comitium inscribed in sixth-century BC boustrophedon Latin mentioning a rex",
+      cardImage: "/images/ocr_ancient/q09_rome_lapis_niger_cippus.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_brutus_lictors_fasces_denarius.jpg",
+      cameoAlt: "Silver denarius of Marcus Junius Brutus (54 BC) showing Rome’s first consul L. Junius Brutus walking between two lictors carrying fasces",
+    },
+    lesson_3_2: {
+      banner: "/images/ocr_ancient/q09_rome_tiber_aventine_sublicius.jpg",
+      bannerAlt: "River Tiber flowing past the Aventine embankment near the traditional crossing of the wooden Pons Sublicius defended against Lars Porsenna",
+      cardImage: "/images/ocr_ancient/q09_rome_tiber_aventine_sublicius.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_lake_regillus_dioscuri_denarius.jpg",
+      cameoAlt: "Roman Republican silver denarius depicting the twin horsemen Castor and Pollux watering their steeds at the Fountain of Juturna after Lake Regillus",
+    },
+    lesson_3_3: {
+      banner: "/images/ocr_ancient/q09_rome_anio_valley_monte_sacro.jpg",
+      bannerAlt: "Tufa bridge and wooded banks of the River Anio at Monte Sacro where Rome’s indebted plebeians staged the First Secession of 494 BC",
+      cardImage: "/images/ocr_ancient/q09_rome_anio_valley_monte_sacro.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_aes_grave_bronze_coin.jpg",
+      cameoAlt: "Heavy cast Roman Republican bronze aes grave libral coin bearing the double-headed god Janus and a warship prow",
+    },
+    lesson_4_1: {
+      banner: "/images/ocr_ancient/q09_rome_aventine_plebeian_hill.jpg",
+      bannerAlt: "Stone pine trees crowning the Aventine Hill, sacred stronghold of the plebeian assembly and Temple of Ceres",
+      cardImage: "/images/ocr_ancient/q09_rome_aventine_plebeian_hill.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_italic_negau_bronze_helmet.jpg",
+      cameoAlt: "Fifth-century BC Italic-Etruscan bronze carinated helmet of the Negau type worn in central Italian warfare",
+    },
+    lesson_4_2: {
+      banner: "/images/ocr_ancient/q09_rome_comitium_assembly_precinct.jpg",
+      bannerAlt: "Curia Julia Senate House, Comitium assembly precinct, and Arch of Septimius Severus in the northwest Roman Forum",
+      cardImage: "/images/ocr_ancient/q09_rome_comitium_assembly_precinct.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_bronze_law_tablet_naples.jpg",
+      cameoAlt: "Engraved Roman bronze legal tablet inscribed in monumental Latin capitals from the National Archaeological Museum of Naples",
+    },
+    lesson_4_3: {
+      banner: "/images/ocr_ancient/q09_rome_tabularium_laws_forum.jpg",
+      bannerAlt: "Arched tufa gallery of the Tabularium state archive towering over the Forum Romanum at the foot of the Capitol",
+      cardImage: "/images/ocr_ancient/q09_rome_tabularium_laws_forum.jpg",
+      heroCameo: "/images/ocr_ancient/q09_rome_provocatio_denarius.jpg",
+      cameoAlt: "Silver denarius of Publius Porcius Laeca (110 BC) inscribed PROVOCO, showing a Roman citizen appealing against a magistrate’s lictor",
+    },
+  },
+  // =========================================================================
+  // Queue #09: ocr_cleopatra
+  // =========================================================================
+  ocr_cleopatra: {
+    lesson_1_1: {
+      banner: "/images/ocr_ancient/q09_cleo_alexandria_kom_el_dikka.jpg",
+      bannerAlt: "Marble Greco-Roman auditoria and colonnaded civic ruins at Kom el-Dikka in central Alexandria",
+      cardImage: "/images/ocr_ancient/q09_cleo_alexandria_kom_el_dikka.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_arsinoe_gold_octodrachm.jpg",
+      cameoAlt: "Ptolemaic gold mnaieion (octodrachm) showing deified Queen Arsinoe II veiled and diademed with lotus sceptre",
+    },
+    lesson_1_2: {
+      banner: "/images/ocr_ancient/q09_cleo_nile_floodplain_aswan.jpg",
+      bannerAlt: "Fertile green palm banks and deep blue waters of the River Nile near Aswan in Upper Egypt",
+      cardImage: "/images/ocr_ancient/q09_cleo_nile_floodplain_aswan.jpg",
+      heroCameo: "/images/ocr_ancient/cleo_ptolemy_xii_coin.jpg",
+      cameoAlt: "Silver tetradrachm of King Ptolemy XII Auletes wearing the royal Hellenistic diadem",
+    },
+    lesson_1_3: {
+      banner: "/images/ocr_ancient/q09_cleo_ptolemaic_queen_isis_statue.jpg",
+      bannerAlt: "Carved black basalt Egyptian statue of a Ptolemaic queen wearing the tripartite wig and knotted Isis-mantle (Metropolitan Museum of Art)",
+      cardImage: "/images/ocr_ancient/q09_cleo_ptolemaic_queen_isis_statue.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_herculaneum_portrait_mann.jpg",
+      cameoAlt: "Preserved first-century AD Roman fresco medallion from Herculaneum depicting a red-haired royal woman wearing the white Hellenistic diadem and pearl hairpin (Naples MANN)",
+    },
+    lesson_2_1: {
+      banner: "/images/ocr_ancient/q09_cleo_alexandria_royal_harbour.jpg",
+      bannerAlt: "Fortified headland of Qaitbay marking the ancient Pharos lighthouse island at the entrance to Alexandria’s Great Harbour",
+      cardImage: "/images/ocr_ancient/q09_cleo_alexandria_royal_harbour.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_pompey_great_glyptotek.jpg",
+      cameoAlt: "First-century AD marble portrait head of Roman general Gnaeus Pompeius Magnus (Pompey the Great) with lifted forelock (Ny Carlsberg Glyptotek)",
+    },
+    lesson_2_2: {
+      banner: "/images/ocr_ancient/cleo_venus_genetrix.jpg",
+      bannerAlt: "Panoramic view over Julius Caesar’s Forum Julium precinct and Imperial Fora in Rome where Caesar dedicated the Temple of Venus Genetrix in 46 BC",
+      cardImage: "/images/ocr_ancient/cleo_venus_genetrix.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_green_caesar_berlin.jpg",
+      cameoAlt: "Carved Egyptian green greywacke portrait bust of Julius Caesar (“Green Caesar”, Antikensammlung Berlin)",
+    },
+    lesson_2_3: {
+      banner: "/images/ocr_ancient/q09_cleo_torre_argentina_pompey_curia.jpg",
+      bannerAlt: "Excavated tufa podium at Largo di Torre Argentina in Rome marking the Curia of Pompey where Julius Caesar was assassinated on the Ides of March 44 BC",
+      cardImage: "/images/ocr_ancient/q09_cleo_torre_argentina_pompey_curia.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_caesar_dict_perpetuo_denarius.jpg",
+      cameoAlt: "Silver denarius of 44 BC showing wreathed Julius Caesar inscribed CAESAR DICT PERPETVO (Dictator in Perpetuity)",
+    },
+    lesson_3_1: {
+      banner: "/images/ocr_ancient/q09_cleo_tarsus_cydnus_river.jpg",
+      bannerAlt: "Cascading waters of the River Cydnus at Tarsus in Cilicia where Cleopatra sailed in purple sails to meet Mark Antony in 41 BC",
+      cardImage: "/images/ocr_ancient/q09_cleo_tarsus_cydnus_river.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_antony_dionysus_cistophorus.jpg",
+      cameoAlt: "Silver cistophoric tetradrachm minted at Ephesus (39 BC) showing Mark Antony crowned with Dionysus’s ivy wreath above the mystic cista basket",
+    },
+    lesson_3_2: {
+      banner: "/images/ocr_ancient/q09_cleo_porticus_octaviae_rome.jpg",
+      bannerAlt: "Corinthian marble pediment of the Porticus Octaviae in Rome named for Octavian’s sister Octavia Minor",
+      cardImage: "/images/ocr_ancient/q09_cleo_porticus_octaviae_rome.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_octavia_minor_bust.jpg",
+      cameoAlt: "Early Imperial marble portrait bust of Octavia Minor wearing the austere Roman nodus hairstyle",
+    },
+    lesson_3_3: {
+      banner: "/images/ocr_ancient/q09_cleo_mausoleum_of_augustus_rome.jpg",
+      bannerAlt: "Concentric Roman brick drum of the Mausoleum of Augustus begun by Octavian on the Campus Martius in 28 BC",
+      cardImage: "/images/ocr_ancient/q09_cleo_mausoleum_of_augustus_rome.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_royal_papyrus_ginesthoi.jpg",
+      cameoAlt: "Alexandrian tax-exemption papyrus of 33 BC (BGU XIV 2376, Berlin) subscripted at the foot with the single Greek royal command ginesthoi (“Make it happen”)",
+    },
+    lesson_4_1: {
+      banner: "/images/ocr_ancient/q09_cleo_ambracian_gulf_actium.jpg",
+      bannerAlt: "Blue waters of the strait at the mouth of the Ambracian Gulf off Preveza where the fleets clashed at Actium on 2 September 31 BC",
+      cardImage: "/images/ocr_ancient/q09_cleo_ambracian_gulf_actium.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_antony_legionary_denarius.jpg",
+      cameoAlt: "Silver legionary denarius minted by Mark Antony (32–31 BC) showing a banked war galley on the obverse and legionary aquila between standards on the reverse",
+    },
+    lesson_4_2: {
+      banner: "/images/ocr_ancient/q09_cleo_nicopolis_actium_monument.jpg",
+      bannerAlt: "Ashlar stone podium of Octavian’s Actium Victory Monument overlooking Nicopolis in Epirus with socket holes where captured warship rams were mounted",
+      cardImage: "/images/ocr_ancient/q09_cleo_nicopolis_actium_monument.jpg",
+      heroCameo: "/images/ocr_ancient/q09_cleo_octavian_actium_denarius.jpg",
+      cameoAlt: "Silver denarius of Octavian celebrating victory over Antony and Cleopatra with winged Victory standing on the prow of a warship",
+    },
+    lesson_4_3: {
+      banner: "/images/ocr_ancient/q09_cleo_augustus_egypt_obelisk_rome.jpg",
+      bannerAlt: "Red Aswan granite Obelisk of Montecitorio brought from Heliopolis to Rome by Augustus in 10 BC and inscribed with Egypt’s subjugation",
+      cardImage: "/images/ocr_ancient/q09_cleo_augustus_egypt_obelisk_rome.jpg",
+      heroCameo: "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
+      cameoAlt: "First-century AD marble Augustus of Prima Porta statue wearing the reliefs-carved imperial cuirass with Cupid astride a dolphin (Vatican Museums)",
+    },
+  },
+  // =========================================================================
+  // Queue #09: aqa_germany
+  // =========================================================================
+  aqa_germany: {
     lesson_1: {
-      cardImage: '/images/american_west/l01_banner_lakota_camp.jpg',
-      heroCameo: '/images/american_west/l01_p1_catlin_buffalo_chase.jpg',
-      cameoAlt: "George Catlin painting of a mounted Hidatsa buffalo chase on the Great Plains, 1832–33",
+      cardImage: "/images/aqa_germany/l01_banner_imperial_reichstag_1900.jpg",
+      heroCameo: "/images/aqa_germany/ki_alfred_von_tirpitz.jpg",
+      cameoAlt: "Grand Admiral Alfred von Tirpitz in Imperial German Navy dress uniform, architect of the 1898 and 1900 Navy Laws",
     },
     lesson_2: {
-      cardImage: '/images/american_west/l02_banner_american_progress.jpg',
-      heroCameo: '/images/american_west/l02_p1_oregon_trail_relief_route.jpg',
-      cameoAlt: "Topographic relief map showing the 3,200-kilometre Oregon Trail route from Independence, Missouri across the Plains and Rockies",
+      cardImage: "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
+      heroCameo: "/images/aqa_germany/ki_friedrich_ebert.jpg",
+      cameoAlt: "Social Democratic leader Friedrich Ebert, first President of the Weimar Republic (1919–25)",
     },
     lesson_3: {
-      cardImage: '/images/american_west/l03_banner_mining_camp.jpg',
-      heroCameo: '/images/american_west/l03_p3_stagecoach_wells_fargo.jpg',
+      cardImage: "/images/aqa_germany/l03_banner_ruhr_occupation_dortmund_1923.jpg",
+      heroCameo: "/images/aqa_germany/ki_rosa_luxemburg.jpg",
+      cameoAlt: "Portrait photograph of revolutionary socialist theorist Rosa Luxemburg, co-founder of the Spartacist League murdered in Berlin in January 1919",
+    },
+    lesson_4: {
+      cardImage: "/images/aqa_germany/l04_banner_locarno_treaties_1925.jpg",
+      heroCameo: "/images/aqa_germany/ki_marlene_dietrich.jpg",
+      cameoAlt: "Weimar Berlin stage and cinema star Marlene Dietrich in menswear top hat and tailcoat (c. 1930)",
+    },
+    lesson_5: {
+      cardImage: "/images/aqa_germany/l05_banner_berlin_bank_run_1931.jpg",
+      heroCameo: "/images/aqa_germany/ki_heinrich_bruning.jpg",
+      cameoAlt: "Centre Party Chancellor Heinrich Brüning (1930–32), known as the “Hunger Chancellor” for ruling by Article 48 austerity decrees during the Depression",
+    },
+    lesson_6: {
+      cardImage: "/images/aqa_germany/l06_banner_potsdam_hitler_rally_1932.jpg",
+      heroCameo: "/images/aqa_germany/ki_paul_von_hindenburg.jpg",
+      cameoAlt: "Reich President Field Marshal Paul von Hindenburg, who reluctantly appointed Adolf Hitler Chancellor on 30 January 1933",
+    },
+    lesson_7: {
+      cardImage: "/images/aqa_germany/l07_banner_brandenburg_gate_30jan1933.jpg",
+      heroCameo: "/images/aqa_germany/q09_otto_wels_spd.jpg",
+      cameoAlt: "SPD Chairman Otto Wels, who defied Hitler face-to-face at the Kroll Opera House on 23 March 1933 to vote against the Enabling Act",
+    },
+    lesson_8: {
+      cardImage: "/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg",
+      heroCameo: "/images/aqa_germany/ki_joseph_goebbels.jpg",
+      cameoAlt: "Reich Minister of Public Enlightenment and Propaganda Joseph Goebbels",
+    },
+    lesson_9: {
+      cardImage: "/images/aqa_germany/l09_banner_kdf_ship_passengers_1934.jpg",
+      heroCameo: "/images/aqa_germany/ki_hjalmar_schacht.jpg",
+      cameoAlt: "Reichsbank President and Economics Minister Hjalmar Schacht, creator of Mefo bills and the New Plan (1933–37)",
+    },
+    lesson_10: {
+      cardImage: "/images/aqa_germany/l10_banner_hitler_youth_nuremberg_1935.jpg",
+      heroCameo: "/images/aqa_germany/ki_martin_niemoller.jpg",
+      cameoAlt: "Confessing Church pastor Martin Niemöller, former U-boat commander imprisoned in Sachsenhausen and Dachau for opposing Nazi control of Protestant churches",
+    },
+    lesson_11: {
+      cardImage: "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
+      heroCameo: "/images/aqa_germany/ki_victor_klemperer.jpg",
+      cameoAlt: "Dresden philologist Professor Victor Klemperer, whose secret diaries chronicled daily anti-Jewish persecution under the Nazi dictatorship",
+    },
+    lesson_12: {
+      cardImage: "/images/aqa_germany/l12_banner_august_landmesser_1936.jpg",
+      heroCameo: "/images/aqa_germany/ki_sophie_scholl.jpg",
+      cameoAlt: "Munich university student Sophie Scholl (1921–43) of the anti-Nazi White Rose resistance group",
+    },
+  },
+  // =========================================================================
+  // Queue #09: aqa_conflict_interwar
+  // =========================================================================
+  aqa_conflict_interwar: {
+    lesson_1: {
+      cardImage: "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
+      cameoAlt: "US President Woodrow Wilson, author of the Fourteen Points at the 1919 Paris Peace Conference",
+    },
+    lesson_2: {
+      cardImage: "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/q09_brockdorff_rantzau_1919.jpg",
+      cameoAlt: "German Foreign Minister Count Ulrich von Brockdorff-Rantzau, leader of the German delegation presented with the Treaty of Versailles in May 1919",
+    },
+    lesson_3: {
+      cardImage: "/images/aqa_conflict_interwar/l03_banner_paris_treaties_1919.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/q09_philipp_scheidemann_1919.jpg",
+      cameoAlt: "Weimar Chancellor Philipp Scheidemann, who resigned in June 1919 declaring “May the hand wither that signs this treaty!”",
+    },
+    lesson_4: {
+      cardImage: "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/q09_ferdinand_foch_1919.jpg",
+      cameoAlt: "Allied Supreme Commander Marshal Ferdinand Foch, who warned in 1919: “This is not peace. It is an armistice for twenty years.”",
+    },
+    lesson_5: {
+      cardImage: "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/ki_fridtjof_nansen.jpg",
+      cameoAlt: "Norwegian explorer and League of Nations High Commissioner for Refugees Fridtjof Nansen, creator of the stateless Nansen Passport",
+    },
+    lesson_6: {
+      cardImage: "/images/aqa_conflict_interwar/l06_banner_upper_silesia_plebiscite_1921.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/ki_rachel_crowdy.jpg",
+      cameoAlt: "Dame Rachel Crowdy, head of the League of Nations Opium Traffic and Social Questions Section (1919–31)",
+    },
+    lesson_7: {
+      cardImage: "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/ki_aristide_briand.jpg",
+      cameoAlt: "French Foreign Minister Aristide Briand, co-architect of the 1925 Locarno Treaties and 1928 Kellogg–Briand Pact",
+    },
+    lesson_8: {
+      cardImage: "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/ki_haile_selassie.jpg",
+      cameoAlt: "Emperor Haile Selassie I of Ethiopia, who warned the League Assembly in Geneva in June 1936: “It is us today. It will be you tomorrow.”",
+    },
+    lesson_9: {
+      cardImage: "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/q09_saar_plebiscite_stamp_1935.jpg",
+      cameoAlt: "Official January 1935 Saar Plebiscite postage stamp overprinted VOLKSABSTIMMUNG 1935 for the League-supervised return vote",
+    },
+    lesson_10: {
+      cardImage: "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/ki_benito_mussolini.jpg",
+      cameoAlt: "Italian Fascist dictator Benito Mussolini, whose 1936–37 Rome–Berlin Axis alliance removed Italian opposition to Hitler’s March 1938 Anschluss with Austria",
+    },
+    lesson_11: {
+      cardImage: "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/ki_edvard_benes.jpg",
+      cameoAlt: "Czechoslovak President Edvard Beneš, excluded from the September 1938 Munich Conference as Britain and France ceded the Sudetenland",
+    },
+    lesson_12: {
+      cardImage: "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+      heroCameo: "/images/aqa_conflict_interwar/q09_vyacheslav_molotov_1939.jpg",
+      cameoAlt: "Soviet Foreign Commissar Vyacheslav Molotov, co-signatory of the 23 August 1939 Nazi–Soviet Pact in Moscow",
+    },
+  },
+  // =========================================================================
+  // Queue #09: migrants_britain
+  // =========================================================================
+  migrants_britain: {
+    lesson_1: {
+      cardImage: "/images/migrants_britain/l01_banner_gokstad_viking_ship.jpg",
+      heroCameo: "/images/migrants_britain/q09_alfred_jewel_gold_crystal.jpg",
+      cameoAlt: "Late ninth-century gold, rock-crystal, and cloisonné enamel Alfred Jewel inscribed AELFRED MEC HEHT GEWYRCAN (“Alfred ordered me to be made”, Ashmolean Museum)",
+    },
+    lesson_2: {
+      cardImage: "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+      heroCameo: "/images/migrants_britain/q09_bodleian_hebrew_bronze_bowl.jpg",
+      cameoAlt: "Twin-arched Norman stone facade of Moyse’s Hall in Bury St Edmunds (c. 1180), associated with twelfth-century Anglo-Jewish merchant settlement",
+    },
+    lesson_3: {
+      cardImage: "/images/migrants_britain/l03_banner_durham_cathedral_nave.jpg",
+      heroCameo: "/images/migrants_britain/q09_edward_i_great_seal.jpg",
+      cameoAlt: "Wax impression of the Great Seal of King Edward I enthroned with orb and dove-tipped sceptre, under whose royal authority the 1290 Edict of Expulsion was issued",
+    },
+    lesson_4: {
+      cardImage: "/images/migrants_britain/l04_banner_york_city_walls_monk_bar.jpg",
+      heroCameo: "/images/migrants_britain/q09_eric_bloodaxe_jorvik_penny.jpg",
+      cameoAlt: "Silver sword-penny minted in Scandinavian Jorvik (York) bearing the name ERIC REX for Viking King Eric Bloodaxe (c. 952–54)",
+    },
+    lesson_5: {
+      cardImage: "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+      heroCameo: "/images/migrants_britain/q09_wenceslaus_hollar_portrait.jpg",
+      cameoAlt: "Self-portrait etching of Bohemian-born Protestant migrant engraver Wenceslaus Hollar (1647) holding a copperplate view of Prague and St Paul’s",
+    },
+    lesson_6: {
+      cardImage: "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
+      heroCameo: "/images/migrants_britain/q09_moroccan_ambassador_1600.jpg",
+      cameoAlt: "1600 Whitehall oil portrait of Abd el-Ouahed ben Messaoud, Moroccan Ambassador to the court of Queen Elizabeth I",
+    },
+    lesson_7: {
+      cardImage: "/images/migrants_britain/l07_banner_fisher_gate_sandwich.jpg",
+      heroCameo: "/images/migrants_britain/q09_canterbury_walloon_undercroft.jpg",
+      cameoAlt: "Norman vaulted Western Crypt undercroft of Canterbury Cathedral granted by Elizabeth I in 1575 to Walloon and Huguenot silk weavers",
+    },
+    lesson_8: {
+      cardImage: "/images/migrants_britain/l08_banner_christ_church_fournier_st.jpg",
+      heroCameo: "/images/migrants_britain/q09_huguenot_silver_paul_de_lamerie.jpg",
+      cameoAlt: "Rococo chased silver kettle and stand hallmarked in London (1736–37) by Dutch-born Huguenot master silversmith Paul de Lamerie",
+    },
+    lesson_9: {
+      cardImage: "/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg",
+      heroCameo: "/images/migrants_britain/ki_olaudah_equiano_1789.jpg",
+      cameoAlt: "1789 engraved frontispiece portrait of abolitionist writer Olaudah Equiano holding a Bible open to Acts 4:12",
+    },
+    lesson_10: {
+      cardImage: "/images/migrants_britain/l10_banner_st_peters_italian_church_clerkenwell.jpg",
+      heroCameo: "/images/migrants_britain/ki_mary_seacole_challen.jpg",
+      cameoAlt: "Albert Charles Challen’s 1869 oil portrait of Jamaican-Scottish nurse and businesswoman Mary Seacole wearing her Crimean medals (National Portrait Gallery)",
+    },
+    lesson_11: {
+      cardImage: "/images/migrants_britain/l11_banner_liverpool_dockside_mersey.jpg",
+      heroCameo: "/images/migrants_britain/q09_irish_emigrants_liverpool_iln.jpg",
+      cameoAlt: "Nineteenth-century Illustrated London News wood-engraving of Irish families with bundled possessions crowded onto a steamship quayside",
+    },
+    lesson_12: {
+      cardImage: "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+      heroCameo: "/images/migrants_britain/ki_israel_zangwill_1905.jpg",
+      cameoAlt: "1905 studio portrait of Anglo-Jewish novelist and playwright Israel Zangwill, chronicler of Spitalfields in Children of the Ghetto",
+    },
+    lesson_13: {
+      cardImage: "/images/migrants_britain/l13_banner_303_polish_squadron_raf_1940.jpg",
+      heroCameo: "/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg",
+      cameoAlt: "Archival broadside photograph of the twin-funnelled troopship HMT Empire Windrush that docked at Tilbury in June 1948",
+    },
+    lesson_14: {
+      cardImage: "/images/migrants_britain/l14_banner_bevan_nhs_launch_july_1948.jpg",
+      heroCameo: "/images/migrants_britain/q09_shapurji_saklatvala_mp.jpg",
+      cameoAlt: "Studio portrait of Bombay-born Shapurji Saklatvala, elected MP for Battersea North in 1922 and 1924",
+    },
+    lesson_15: {
+      cardImage: "/images/migrants_britain/l15_banner_bristol_lodekka_1961_bus.jpg",
+      heroCameo: "/images/migrants_britain/q09_paul_stephenson_bristol.jpg",
+      cameoAlt: "Great Western Railway Intercity Express locomotive 800 036 named in honour of 1963 Bristol Bus Boycott organiser Dr Paul Stephenson OBE",
+    },
+    lesson_16: {
+      cardImage: "/images/migrants_britain/l16_banner_belgrave_road_diwali_leicester.jpg",
+      heroCameo: "/images/migrants_britain/q09_leicester_sari_textiles.jpg",
+      cameoAlt: "Illuminated Om symbols and Diwali light arches along Belgrave Road (“the Golden Mile”) in Leicester, transformed by Ugandan Asian families after 1972",
+    },
+    lesson_17: {
+      cardImage: "/images/migrants_britain/l17_banner_portobello_road_market_notting_hill.jpg",
+      heroCameo: "/images/migrants_britain/q09_british_colonial_passport.jpg",
+      cameoAlt: "Hardbound dark-blue Old-Style British Passport embossed in gold with the Royal Coat of Arms under which Citizens of the UK and Colonies travelled to post-war Britain",
+    },
+    lesson_18: {
+      cardImage: "/images/migrants_britain/l18_banner_all_saints_road_48_50_w11.jpg",
+      heroCameo: "/images/migrants_britain/q09_trinidad_steelpan_close.jpg",
+      cameoAlt: "Trinidadian steelpan tuner hammering musical note facets into a chrome oil-drum pan, emblem of Caribbean community music in Notting Hill",
+    },
+    lesson_19: {
+      cardImage: "/images/migrants_britain/l19_banner_kensal_green_cemetery_avenue.jpg",
+      heroCameo: "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
+      cameoAlt: "Blue Nubian Jak memorial plaque on Golborne Road, North Kensington marking where Antiguan carpenter Kelso Cochrane (1927–59) was fatally attacked",
+    },
+    lesson_20: {
+      cardImage: "/images/migrants_britain/l20_banner_notting_hill_carnival_1989.jpg",
+      heroCameo: "/images/migrants_britain/l20_src_c_mangrove_affair_tna_summary.jpg",
+      cameoAlt: "Declassified 1972 Home Office briefing sheet (The National Archives) recording the Old Bailey acquittal of the Mangrove Nine on riot charges",
+    },
+  },
+  // =========================================================================
+  // Queue #09: henry_viii_ministers
+  // =========================================================================
+  henry_viii_ministers: {
+    lesson_1: {
+      cardImage: "/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg",
+      heroCameo: "/images/henry_viii_ministers/q09_henry_vii_torrigiano_bust.jpg",
+      cameoAlt: "Pietro Torrigiano’s painted and gilded terracotta portrait bust of King Henry VII (1509–11, Victoria and Albert Museum)",
+    },
+    lesson_2: {
+      cardImage: "/images/henry_viii_ministers/l02_banner_hampton_court_tudor_gatehouse.jpg",
+      heroCameo: "/images/henry_viii_ministers/q09_exchequer_tally_sticks.jpg",
+      cameoAlt: "Notched medieval wooden Exchequer tally sticks inscribed in Latin ink to record royal taxes and household debts (The National Archives)",
+    },
+    lesson_3: {
+      cardImage: "/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg",
+      heroCameo: "/images/henry_viii_ministers/q09_anthony_roll_mary_rose.jpg",
+      cameoAlt: "1546 Anthony Roll vellum illumination of Henry VIII’s flagship carrack the Mary Rose flying St George streamers (Pepys Library, Cambridge)",
+    },
+    lesson_4: {
+      cardImage: "/images/henry_viii_ministers/l04_banner_castel_sant_angelo_rome.jpg",
+      heroCameo: "/images/henry_viii_ministers/q09_papal_bulla_clement_vii.jpg",
+      cameoAlt: "Lead papal bulla seal of Pope Clement VII bearing the facing apostolic heads of Saints Peter and Paul",
+    },
+    lesson_5: {
+      cardImage: "/images/henry_viii_ministers/l05_banner_whitehall_westminster_hollar.jpg",
+      heroCameo: "/images/henry_viii_ministers/q09_cardinal_lorenzo_campeggio.jpg",
+      cameoAlt: "Renaissance portrait of Papal Legate Cardinal Lorenzo Campeggio, sent by Clement VII to preside with Wolsey over the 1529 Blackfriars legatine court",
+    },
+    lesson_6: {
+      cardImage: "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
+      heroCameo: "/images/henry_viii_ministers/ki_thomas_cranmer_flicke.jpg",
+      cameoAlt: "Gerlach Flicke’s 1545 oil portrait of Archbishop of Canterbury Thomas Cranmer holding Saint Paul’s Epistles (National Portrait Gallery)",
+    },
+    lesson_7: {
+      cardImage: "/images/henry_viii_ministers/l07_banner_westminster_hall_roof.jpg",
+      heroCameo: "/images/henry_viii_ministers/q09_anne_boleyn_falcon_badge.jpg",
+      cameoAlt: "Carved and gilded Tudor ceiling boss at Hampton Court Palace displaying Queen Anne Boleyn’s crowned white falcon perched on roses",
+    },
+    lesson_8: {
+      cardImage: "/images/henry_viii_ministers/l08_banner_hampton_court_great_hall.jpg",
+      heroCameo: "/images/henry_viii_ministers/q09_catherine_howard_holbein_miniature.jpg",
+      cameoAlt: "Hans Holbein the Younger’s c. 1540 circular portrait miniature widely identified as Queen Catherine Howard wearing jewels given by Henry VIII (Royal Collection)",
+    },
+    lesson_9: {
+      cardImage: "/images/henry_viii_ministers/l09_banner_old_st_pauls_cathedral_hollar.jpg",
+      heroCameo: "/images/henry_viii_ministers/ki_duke_of_norfolk_holbein.jpg",
+      cameoAlt: "Hans Holbein’s 1539 portrait of conservative rival Thomas Howard, 3rd Duke of Norfolk holding the gold batons of Earl Marshal and Lord Treasurer",
+    },
+    lesson_10: {
+      cardImage: "/images/henry_viii_ministers/l10_banner_canterbury_cathedral_nave.jpg",
+      heroCameo: "/images/henry_viii_ministers/ki_sir_thomas_more_holbein_1527.jpg",
+      cameoAlt: "Hans Holbein the Younger’s 1527 oil portrait of Lord Chancellor Sir Thomas More wearing the gold Tudor Rose and Lancastrian SS collar (Frick Collection)",
+    },
+    lesson_11: {
+      cardImage: "/images/henry_viii_ministers/l11_banner_rievaulx_abbey_ruins.jpg",
+      heroCameo: "/images/henry_viii_ministers/q09_medieval_reliquary_casket.jpg",
+      cameoAlt: "Thirteenth-century Limoges champlevé enamel and gilt-copper reliquary chasse depicting the martyrdom of Saint Thomas Becket",
+    },
+    lesson_12: {
+      cardImage: "/images/henry_viii_ministers/l12_banner_york_micklegate_bar_walls.jpg",
+      heroCameo: "/images/henry_viii_ministers/q09_five_wounds_pilgrimage_badge.jpg",
+      cameoAlt: "Embroidered crimson silk banner of the Five Wounds of Christ carried by northern rebels during the 1536 Pilgrimage of Grace",
+    },
+  },
+  // =========================================================================
+  // Queue #09: anglo_saxon_norman
+  // =========================================================================
+  anglo_saxon_norman: {
+    lesson_1: {
+      cardImage: "/images/anglo_saxon_norman/l01_banner_west_stow_village.jpg",
+      heroCameo: "/images/anglo_saxon_norman/q09_fuller_brooch_bm.jpg",
+      cameoAlt: "Late ninth-century Anglo-Saxon hammered silver and black niello Fuller Brooch personifying Sight and the Five Senses (British Museum)",
+    },
+    lesson_2: {
+      cardImage: "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
+      heroCameo: "/images/anglo_saxon_norman/q09_seax_of_beagnoth_bm.jpg",
+      cameoAlt: "Tenth-century iron Anglo-Saxon Seax of Beagnoth inlaid in copper, brass, and silver wire with the twenty-eight-letter futhorc runic alphabet (British Museum)",
+    },
+    lesson_3: {
+      cardImage: "/images/anglo_saxon_norman/l03_banner_bayeux_norman_fleet.jpg",
+      heroCameo: "/images/anglo_saxon_norman/ki_harald_hardrada_arbo.jpg",
+      cameoAlt: "Peter Nicolai Arbo’s 1870 painting of Norwegian King Harald Hardrada falling pierced in the throat at Stamford Bridge in September 1066",
+    },
+    lesson_4: {
+      cardImage: "/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg",
+      heroCameo: "/images/anglo_saxon_norman/q09_norman_nasal_helmet_vienna.jpg",
+      cameoAlt: "Forged single-piece conical steel nasal helmet (“St Wenceslas type”, Kunsthistorisches Museum Vienna) typical of eleventh-century Norman heavy cavalry",
+    },
+    lesson_5: {
+      cardImage: "/images/anglo_saxon_norman/l05_banner_bayeux_hastings_motte.jpg",
+      heroCameo: "/images/anglo_saxon_norman/ki_robert_de_mortain_bayeux.jpg",
+      cameoAlt: "Bayeux Tapestry detail of William’s half-brother Robert, Count of Mortain seated sword-in-hand beside Duke William and Bishop Odo at Pevensey",
+    },
+    lesson_6: {
+      cardImage: "/images/anglo_saxon_norman/l06_banner_ely_cathedral_fens.jpg",
+      heroCameo: "/images/anglo_saxon_norman/q09_lewis_chessmen_knight_bm.jpg",
+      cameoAlt: "Twelfth-century carved walrus-ivory mounted knight from the Lewis Chessmen armed with conical helmet, kite shield, and spear (British Museum)",
+    },
+    lesson_7: {
+      cardImage: "/images/anglo_saxon_norman/l07_b1_domesday_sneculfcros_yorkshire.jpg",
+      heroCameo: "/images/anglo_saxon_norman/q09_richmond_castle_keep_yorkshire.jpg",
+      cameoAlt: "Norman stone curtain walls and square keep of Richmond Castle above the River Swale, built after the 1069–70 Harrying of the North",
+    },
+    lesson_8: {
+      cardImage: "/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg",
+      heroCameo: "/images/anglo_saxon_norman/ki_archbishop_stigand_bayeux.jpg",
+      cameoAlt: "Bayeux Tapestry detail inscribed STIGANT ARCHIEPS showing pluralist Anglo-Saxon Archbishop Stigand in liturgical vestments",
+    },
+    lesson_9: {
+      cardImage: "/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg",
+      heroCameo: "/images/anglo_saxon_norman/q09_archbishop_lanfranc_ms.jpg",
+      cameoAlt: "Twelfth-century Bodleian manuscript illumination (MS Bodl. 569) showing Archbishop Lanfranc enthroned with crozier receiving monks",
+    },
+    lesson_10: {
+      cardImage: "/images/anglo_saxon_norman/l10_banner_durham_cathedral_nave.jpg",
+      heroCameo: "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+      cameoAlt: "Twelfth-century Romanesque bronze lion-head Sanctuary Knocker on the north door of Norman Durham Cathedral",
+    },
+    lesson_11: {
+      cardImage: "/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg",
+      heroCameo: "/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg",
+      cameoAlt: "Antlered fallow buck standing beneath ancient New Forest oaks protected by William I’s harsh royal Forest Laws",
+    },
+    lesson_12: {
+      cardImage: "/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg",
+      heroCameo: "/images/anglo_saxon_norman/q09_william_rufus_matthew_paris.jpg",
+      cameoAlt: "Matthew Paris’s c. 1250 Historia Anglorum illumination (BL Royal MS 14 C VII) of crowned King William II Rufus holding a miniature church and arrow",
+    },
+  },
+  // =========================================================================
+  // Queue #09: american_west
+  // =========================================================================
+  american_west: {
+    lesson_1: {
+      cardImage: "/images/american_west/l01_banner_lakota_camp.jpg",
+      heroCameo: "/images/american_west/portrait_sitting_bull.jpg",
+      cameoAlt: "D. F. Barry’s 1885 Bismarck studio cabinet photograph of Hunkpapa Lakota holy man and war leader Sitting Bull (Tatanka Iyotake) holding a ceremonial pipe",
+    },
+    lesson_2: {
+      cardImage: "/images/american_west/l02_banner_american_progress.jpg",
+      heroCameo: "/images/american_west/portrait_brigham_young.jpg",
+      cameoAlt: "Archival Salt Lake City cabinet portrait of Mormon leader Brigham Young, organiser of the 1846–47 Great Salt Lake migration",
+    },
+    lesson_3: {
+      cardImage: "/images/american_west/l03_banner_mining_camp.jpg",
+      heroCameo: "/images/american_west/l03_p3_stagecoach_wells_fargo.jpg",
       cameoAlt: "Original red and gold Concord stagecoach No. 251 operated by Wells Fargo & Company on western mail and gold routes",
     },
     lesson_4: {
-      cardImage: '/images/american_west/l04_banner_fort_laramie_miller.jpg',
-      heroCameo: '/images/american_west/l04_p1_catlin_plains_council.jpg',
-      cameoAlt: "George Catlin painting of a Lakota Sioux council of elders and warriors seated in a circle",
+      cardImage: "/images/american_west/l04_banner_fort_laramie_miller.jpg",
+      heroCameo: "/images/american_west/portrait_red_cloud.jpg",
+      cameoAlt: "Mathew Brady studio glass-plate photograph of Oglala Lakota chief Red Cloud (Mahpiya Luta, seated front left) and Lakota delegates in Washington, D.C.",
     },
     lesson_5: {
-      cardImage: '/images/american_west/l05_banner_sod_house_nebraska.jpg',
-      heroCameo: '/images/american_west/l05_p1_chinese_railroad_workers.jpg',
-      cameoAlt: "1870 engraving of Chinese railroad workers cheering a Central Pacific train beside wooden snow sheds in the Sierra Nevada",
+      cardImage: "/images/american_west/l05_banner_sod_house_nebraska.jpg",
+      heroCameo: "/images/american_west/unit_cover_promontory_1869.jpg",
+      cameoAlt: "Andrew J. Russell’s 10 May 1869 photograph East and West Shaking Hands at Laying of Last Rail at Promontory Summit, Utah",
     },
     lesson_6: {
-      cardImage: '/images/american_west/l06_banner_cowboys_roundup.jpg',
-      heroCameo: '/images/american_west/l06_p1_texas_longhorn.jpg',
-      cameoAlt: "Wide-horned Texas Longhorn steer grazing on open pastureland",
+      cardImage: "/images/american_west/l06_banner_cowboys_roundup.jpg",
+      heroCameo: "/images/american_west/portrait_nat_love.jpg",
+      cameoAlt: "1907 studio portrait of formerly enslaved Texas trail cowboy Nat Love (“Deadwood Dick”) wearing saddle holsters and lariat",
     },
     lesson_7: {
-      cardImage: '/images/american_west/l07_p2_dodge_city_peace_commission.jpg',
-      heroCameo: '/images/american_west/l07_p1_wild_bill_hickok.png',
+      cardImage: "/images/american_west/l07_p2_dodge_city_peace_commission.jpg",
+      heroCameo: "/images/american_west/l07_p1_wild_bill_hickok.png",
       cameoAlt: "19th-century sepia portrait photograph of frontier scout and Abilene marshal James Butler Wild Bill Hickok with shoulder-length hair",
     },
     lesson_8: {
-      cardImage: '/images/american_west/l08_banner_fort_laramie_1868.jpg',
-      heroCameo: '/images/american_west/l08_p1_dakota_war_1862_camp.jpg',
+      cardImage: "/images/american_west/l08_banner_fort_laramie_1868.jpg",
+      heroCameo: "/images/american_west/l08_p1_dakota_war_1862_camp.jpg",
       cameoAlt: "1864 carte-de-visite photograph of members of Chief Little Crow’s family held inside the Fort Snelling military internment compound in Minnesota",
     },
     lesson_9: {
-      cardImage: '/images/american_west/l09_banner_oklahoma_land_rush.jpg',
-      heroCameo: '/images/american_west/l09_p1_mechanical_reaper_harvest.jpg',
-      cameoAlt: "Archival photograph of a multi-horse team pulling a mechanical reaper grain binder harvesting wheat across western plains",
+      cardImage: "/images/american_west/l09_banner_oklahoma_land_rush.jpg",
+      heroCameo: "/images/american_west/portrait_pap_singleton.jpg",
+      cameoAlt: "Sepia studio portrait of formerly enslaved abolitionist Benjamin “Pap” Singleton, organiser of the 1879 Exoduster migration to Kansas",
     },
     lesson_10: {
-      cardImage: '/images/american_west/l10_banner_tombstone_arizona.jpg',
-      heroCameo: '/images/american_west/l10_p1_billy_the_kid_tintype.jpg',
-      cameoAlt: "Authenticated c.1880 ferrotype tintype portrait of teenage New Mexico outlaw Billy the Kid holding a Winchester carbine",
+      cardImage: "/images/american_west/l10_banner_tombstone_arizona.jpg",
+      heroCameo: "/images/american_west/portrait_wyatt_earp.png",
+      cameoAlt: "Oval 1880s studio portrait of deputy marshal Wyatt Earp around the time of the Tombstone O.K. Corral gunfight",
     },
     lesson_11: {
-      cardImage: '/images/american_west/l11_banner_amos_bad_heart_bull_warriors.jpg',
-      heroCameo: '/images/american_west/l11_p1_comanche_7th_cavalry_horse.jpg',
+      cardImage: "/images/american_west/l11_banner_amos_bad_heart_bull_warriors.jpg",
+      heroCameo: "/images/american_west/l11_p1_comanche_7th_cavalry_horse.jpg",
       cameoAlt: "John Grabill archival photograph of cavalry horse Comanche tended by a soldier as the 7th Cavalry equine survivor of the 1876 Battle of the Little Bighorn",
     },
     lesson_12: {
-      cardImage: '/images/american_west/l12_banner_buffalo_skulls_pile.jpg',
-      heroCameo: '/images/american_west/l12_p1_buffalo_hides_dodge_city.jpg',
-      cameoAlt: "1878 National Archives photograph of Rath & Wright’s buffalo hide yard in Dodge City, Kansas stacked high with 40,000 dried buffalo hides",
+      cardImage: "/images/american_west/l12_banner_buffalo_skulls_pile.jpg",
+      heroCameo: "/images/american_west/portrait_sarah_winnemucca.jpg",
+      cameoAlt: "1883 Boston studio portrait of Northern Paiute educator, interpreter, and Indigenous rights advocate Sarah Winnemucca (Thocmetony)",
     },
   },
+  // =========================================================================
+  // Queue #09: crime_punishment
+  // =========================================================================
   crime_punishment: {
     lesson_1_1: {
-      cardImage: '/units/ks2_crime_and_punishment/assets/west_stow_anglo_saxon_village.jpg',
-      heroCameo: '/images/crime_punishment/kt1_bayeux_william_normans.jpg',
-      cameoAlt: 'Eleventh-century Bayeux Tapestry embroidery showing Duke William seated beneath an arch flanked by Bishop Odo and Robert',
+      cardImage: "/units/ks2_crime_and_punishment/assets/west_stow_anglo_saxon_village.jpg",
+      heroCameo: "/images/crime_punishment/kt1_bayeux_william_normans.jpg",
+      cameoAlt: "Eleventh-century Bayeux Tapestry embroidery showing Duke William seated beneath an arch flanked by Bishop Odo and Robert",
     },
     lesson_1_2: {
-      cardImage: '/images/crime_punishment/kt1_bayeux_william_normans.jpg',
-      heroCameo: '/images/crime_punishment/kt1_domesday_book_page.jpg',
-      cameoAlt: '1086 Great Domesday Book parchment folio recording Devonshire landholdings in red and black Latin script',
+      cardImage: "/images/crime_punishment/kt1_bayeux_william_normans.jpg",
+      heroCameo: "/images/crime_punishment/kt1_domesday_book_page.jpg",
+      cameoAlt: "1086 Great Domesday Book parchment folio recording Devonshire landholdings in red and black Latin script",
     },
     lesson_1_3: {
-      cardImage: '/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg',
-      heroCameo: '/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg',
-      cameoAlt: 'Mid-fifteenth-century Whaddon Folio illuminated miniature of the Court of King’s Bench at Westminster with five scarlet-robed royal judges and fettered prisoners',
+      cardImage: "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
+      heroCameo: "/images/crime_punishment/q09_cp_henry_ii_effigy_fontevraud.jpg",
+      cameoAlt: "Polychrome thirteenth-century stone tomb effigies of King Henry II (founder of the Assize of Clarendon and royal common law courts) and Eleanor of Aquitaine at Fontevraud Abbey",
     },
     lesson_1_4: {
-      cardImage: '/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg',
-      heroCameo: '/images/crime_punishment/kt1_innocent_iii_lateran_1215.jpg',
-      cameoAlt: 'Thirteenth-century Subiaco monastery fresco portrait of Pope Innocent III wearing the papal tiara and pallium',
+      cardImage: "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+      heroCameo: "/images/crime_punishment/kt1_innocent_iii_lateran_1215.jpg",
+      cameoAlt: "Thirteenth-century Subiaco monastery fresco portrait of Pope Innocent III wearing the papal tiara and pallium",
     },
     lesson_2_1: {
-      cardImage: '/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg',
-      heroCameo: '/images/crime_punishment/kt2_daemonologie_james_i.jpg',
-      cameoAlt: '1603 London printed title page of King James I’s witchcraft treatise Daemonologie, in Forme of a Dialogue',
+      cardImage: "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
+      heroCameo: "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
+      cameoAlt: "1603 London printed title page of King James I’s witchcraft treatise Daemonologie, in Forme of a Dialogue",
     },
     lesson_2_2: {
-      cardImage: '/images/crime_punishment/kt2_bridewell_house_of_correction.jpg',
-      heroCameo: '/units/ks2_crime_and_punishment/assets/tudor_vagrant_whipped_woodcut.jpg',
-      cameoAlt: '1567 woodcut title page of Thomas Harman’s A Caveat or Warening for Commen Cursetors Vulgarely Called Vagabones',
+      cardImage: "/images/crime_punishment/kt2_bridewell_house_of_correction.jpg",
+      heroCameo: "/images/crime_punishment/q09_cp_edward_vi_bridewell_charter.jpg",
+      cameoAlt: "Tudor group portrait showing young King Edward VI enthroned in 1553 presenting the royal charter transforming Bridewell Palace into London’s first House of Correction for vagabonds",
     },
     lesson_2_3: {
-      cardImage: '/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg',
-      heroCameo: '/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg',
-      cameoAlt: 'Claes Jansz Visscher engraving of the January 1606 public execution of the Gunpowder Plotters in London',
+      cardImage: "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
+      heroCameo: "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
+      cameoAlt: "Claes Jansz Visscher engraving of the January 1606 public execution of the Gunpowder Plotters in London",
     },
     lesson_2_4: {
-      cardImage: '/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg',
-      heroCameo: '/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg',
-      cameoAlt: '1647 woodcut frontispiece showing Matthew Hopkins Witch Finder Generall standing above two seated accused women naming imp familiars',
+      cardImage: "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
+      heroCameo: "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
+      cameoAlt: "1647 woodcut frontispiece showing Matthew Hopkins Witch Finder Generall standing above two seated accused women naming imp familiars",
     },
     lesson_3_1: {
-      cardImage: '/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg',
-      heroCameo: '/images/crime_punishment/kt3_smugglers_brandy_casks_18c.jpg',
-      cameoAlt: 'George Morland oil painting Smugglers on a Beach showing men rolling contraband brandy casks ashore beside a horse and cart',
+      cardImage: "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
+      heroCameo: "/images/crime_punishment/kt3_smugglers_brandy_casks_18c.jpg",
+      cameoAlt: "George Morland oil painting Smugglers on a Beach showing men rolling contraband brandy casks ashore beside a horse and cart",
     },
     lesson_3_2: {
-      cardImage: '/images/crime_punishment/kt3_tolpuddle_martyrs_plaque.jpg',
-      heroCameo: '/images/crime_punishment/kt3_tolpuddle_martyrs_memorial_portrait.jpg',
-      cameoAlt: 'Carved stone memorial headstone of Tolpuddle trade unionist George Loveless and Elizabeth Loveless',
+      cardImage: "/images/crime_punishment/kt3_tolpuddle_martyrs_plaque.jpg",
+      heroCameo: "/images/crime_punishment/q09_cp_tolpuddle_sycamore_tree.jpg",
+      cameoAlt: "Ancient sycamore tree on the village green at Tolpuddle, Dorset beneath which George Loveless and five farm labourers met in 1834",
     },
     lesson_3_3: {
-      cardImage: '/images/crime_punishment/kt3_bow_street_public_office.jpg',
-      heroCameo: '/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg',
-      cameoAlt: 'Engraved portrait of Home Secretary Sir Robert Peel after Sir Thomas Lawrence',
+      cardImage: "/images/crime_punishment/kt3_bow_street_public_office.jpg",
+      heroCameo: "/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg",
+      cameoAlt: "Engraved portrait of Home Secretary Sir Robert Peel after Sir Thomas Lawrence",
     },
     lesson_3_4: {
-      cardImage: '/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg',
-      heroCameo: '/images/crime_punishment/kt3_pentonville_chapel_1862.jpg',
-      cameoAlt: '1844 Joshua Jebb isometric plan of Pentonville Prison showing radiating cell wings and circular exercise yards',
+      cardImage: "/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg",
+      heroCameo: "/images/crime_punishment/kt3_pentonville_chapel_1862.jpg",
+      cameoAlt: "1844 Joshua Jebb isometric plan of Pentonville Prison showing radiating cell wings and circular exercise yards",
     },
     lesson_4_1: {
-      cardImage: '/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg',
-      heroCameo: '/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg',
-      cameoAlt: 'Row of silver Metropolitan Police patrol vehicles parked in London',
+      cardImage: "/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg",
+      heroCameo: "/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg",
+      cameoAlt: "Row of silver Metropolitan Police patrol vehicles parked in London",
     },
     lesson_4_2: {
-      cardImage: '/images/crime_punishment/kt4_galton_fingerprints.jpg',
-      heroCameo: '/images/crime_punishment/kt4_galton_fingerprints.jpg',
-      cameoAlt: '1892 plate from Sir Francis Galton’s Finger Prints illustrating eight rolled fingerprint ridge patterns',
+      cardImage: "/images/crime_punishment/kt4_galton_fingerprints.jpg",
+      heroCameo: "/images/crime_punishment/kt4_galton_fingerprints.jpg",
+      cameoAlt: "1892 plate from Sir Francis Galton’s Finger Prints illustrating eight rolled fingerprint ridge patterns",
     },
     lesson_4_3: {
-      cardImage: '/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg',
-      heroCameo: '/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg',
-      cameoAlt: '1916 British government Military Service Act poster announcing Local Tribunal deadlines for certificates of exemption',
+      cardImage: "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
+      heroCameo: "/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg",
+      cameoAlt: "1916 British government Military Service Act poster announcing Local Tribunal deadlines for certificates of exemption",
     },
     lesson_4_4: {
-      cardImage: '/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg',
-      heroCameo: '/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg',
-      cameoAlt: 'Historical aquatint interior of the Old Bailey Central Criminal Court in London',
+      cardImage: "/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg",
+      heroCameo: "/images/crime_punishment/q09_cp_maxwell_fyfe_portrait.jpg",
+      cameoAlt: "Dame Laura Knight’s 1946 charcoal-and-chalk portrait of Sir David Maxwell Fyfe (IWM ART LD 5863), Conservative Home Secretary who refused Derek Bentley a reprieve in January 1953",
     },
     lesson_5_1: {
-      cardImage: '/images/crime_punishment/kt5_peabody_buildings_whitechapel.jpg',
-      heroCameo: '/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg',
-      cameoAlt: '1889 Charles Booth colour-coded street poverty map of Whitechapel showing black-shaded rookeries off Commercial Street',
+      cardImage: "/images/crime_punishment/kt5_peabody_buildings_whitechapel.jpg",
+      heroCameo: "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
+      cameoAlt: "1889 Charles Booth colour-coded street poverty map of Whitechapel showing black-shaded rookeries off Commercial Street",
     },
     lesson_5_2: {
-      cardImage: '/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg',
-      heroCameo: '/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg',
-      cameoAlt: '1902 archival street photograph of Dorset Street in Spitalfields published in Jack London’s The People of the Abyss',
+      cardImage: "/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg",
+      heroCameo: "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
+      cameoAlt: "1902 archival street photograph of Dorset Street in Spitalfields published in Jack London’s The People of the Abyss",
     },
     lesson_5_3: {
-      cardImage: '/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg',
-      heroCameo: '/images/crime_punishment/kt5_sir_charles_warren_portrait.jpg',
-      cameoAlt: '1887 engraved portrait of Metropolitan Police Commissioner General Sir Charles Warren in uniform',
+      cardImage: "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
+      heroCameo: "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
+      cameoAlt: "Victorian wooden police alarm rattle and painted royal cipher truncheons carried on night beat patrol before police whistles replaced rattles",
     },
     lesson_5_4: {
-      cardImage: '/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg',
-      heroCameo: '/images/crime_punishment/kt5_frederick_abberline_portrait.jpg',
-      cameoAlt: 'January 1888 engraved portrait of Detective Inspector Frederick Abberline wearing a bowler hat',
+      cardImage: "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
+      heroCameo: "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
+      cameoAlt: "John Tenniel’s 22 September 1888 Punch cartoon “Blind-Man’s Buff (As played by the Police)” mocking blindfolded Whitechapel detectives",
     },
   },
 };

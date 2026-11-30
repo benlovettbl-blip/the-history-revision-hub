@@ -2,6 +2,1038 @@
   "unitId": "ocr_foundations_of_rome",
   "version": 1,
   "tours": {
+    "ocr_rome_l1_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_1_1_banner"
+      ],
+      "title": "The Palatine Hill Overlooking the Archaic Forum Valley",
+      "eyebrow": "LESSON SCENE SETTER • PALATINE HILL, c. 753 BC",
+      "image": "/images/ocr_ancient/q09_rome_palatine_forum_panorama.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l1_1_banner.mp3",
+      "credit": "View of the Roman Forum Valley from the Palatine Hill • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 42.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Seven Hills Above the Marsh",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Central Italy, eighth century BC. Long before marble temples stood here, wooded tufa hills looked down over a marshy valley flooded each winter by the River Tiber."
+        },
+        {
+          "id": "b2",
+          "label": "2. Huts on the Palatine Brow",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 56,
+          "subtitle": "Atop the steep Palatine ridge behind us, archaeologists cut down to post-holes from Iron Age wattle-and-daub huts dating right around Rome’s traditional foundation year of 753 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Myth Meets Spade",
+          "startSec": 26.8,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 42,
+          "subtitle": "Livy and Dionysius traced Rome to Trojan Aeneas and twin brothers Romulus and Remus. Why did Romans weld Greek Trojan legend onto local Italian shepherd myths—and what does archaeology confirm?"
+        }
+      ]
+    },
+    "ocr_rome_l1_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Altar Clue (0:39)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_1_1_cameo"
+      ],
+      "title": "Marble Altar from Ostia — The She-Wolf, Twins, and Father Tiber",
+      "eyebrow": "FOUNDATION MYTH CLUE • OSTIA ALTAR RELIEF",
+      "image": "/images/ocr_ancient/q09_rome_ostia_romulus_altar.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l1_1_cameo.mp3",
+      "credit": "Marble Altar of Mars and Venus from Ostia (Palazzo Massimo alle Terme, Rome) • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 38.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Capitoline She-Wolf",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 54,
+          "subtitle": "In the lower left hollow of this carved marble altar, Mars’s fierce she-wolf turns her head protectively back toward infant Romulus and Remus nursing beneath her belly."
+        },
+        {
+          "id": "b2",
+          "label": "2. Reclining Father Tiber",
+          "startSec": 13,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 68,
+          "subtitle": "Below right reclines bearded Father Tiber beside rippling reed waters that carried the twins’ abandoned basket safely ashore beneath the Palatine fig tree."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shepherds and Eagle Above",
+          "startSec": 24.1,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 28,
+          "subtitle": "High on the rocky crag stand amazed herdsmen beneath Jupiter’s eagle. If Rome began in fratricide when Romulus killed Remus, what dark warning haunted Roman politics from day one?"
+        }
+      ]
+    },
+    "ocr_rome_l1_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_1_2_banner"
+      ],
+      "title": "The Western Forum Below the Capitoline Asylum Slope",
+      "eyebrow": "LESSON SCENE SETTER • CAPITOL & FORUM, REGAL ROME",
+      "image": "/images/ocr_ancient/q09_rome_capitoline_forum_overlook.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l1_2_banner.mp3",
+      "credit": "Western Forum Romanum from the Capitoline Slope • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 38.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Between Two Summits",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Standing on the slope of the Capitoline Hill, look down into the meeting ground between Palatine and Sabine ridges where Rome’s earliest civic life took shape."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sanctuary for Outcasts",
+          "startSec": 12,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 44,
+          "subtitle": "According to Livy, Romulus opened a sacred Asylum up on the wooded saddle of the Capitol, welcoming landless runaways, exiles, and debtors from neighbouring towns to swell Rome’s manpower."
+        },
+        {
+          "id": "b3",
+          "label": "3. A City Without Wives",
+          "startSec": 25.4,
+          "scale": 1.85,
+          "originX": 70,
+          "originY": 56,
+          "subtitle": "Surrounding communities scorned marriage alliances with Romulus’s rough newcomers. How did a festival kidnap of Sabine daughters end not in ruin, but a shared dual state?"
+        }
+      ]
+    },
+    "ocr_rome_l1_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Painting Clue (0:38)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_1_2_cameo"
+      ],
+      "title": "Hersilia Halting Battle — The Intervention of the Sabine Women (David, 1799)",
+      "eyebrow": "LITERARY TRADITION CLUE • HERSILIA & CONCORDIA",
+      "image": "/images/ocr_ancient/q09_rome_hersilia_sabine_women_david.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l1_2_cameo.mp3",
+      "credit": "Jacques-Louis David, The Intervention of the Sabine Women (1799), Musée du Louvre • Wikimedia Commons (Public Domain)",
+      "durationSec": 38.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arms Flung Wide",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Clad in white at the centre of the clash, Hersilia flings both arms wide between two poised spears, begging Sabine fathers and Roman husbands not to shed kindred blood."
+        },
+        {
+          "id": "b2",
+          "label": "2. She-Wolf Shield of Romulus",
+          "startSec": 14.1,
+          "scale": 2,
+          "originX": 72,
+          "originY": 46,
+          "subtitle": "On the right, plumed Romulus checks his javelin mid-throw behind a round shield emblazoned with the nursing she-wolf and inscription ROMA."
+        },
+        {
+          "id": "b3",
+          "label": "3. Babies on the Ground",
+          "startSec": 24.3,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 76,
+          "subtitle": "At Hersilia’s feet mothers hold up newborn grandchildren beneath the battlements of the Capitol. Why did Roman historians place female peacemaking at the heart of citizenship myths?"
+        }
+      ]
+    },
+    "ocr_rome_l1_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_1_3_banner"
+      ],
+      "title": "Riverine Brick Ruins of Ostia Near the Mouth of the Tiber",
+      "eyebrow": "LESSON SCENE SETTER • LATIUM & OSTIA, 7TH CENTURY BC",
+      "image": "/images/ocr_ancient/q09_rome_ostia_antica_tiber_port.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l1_3_banner.mp3",
+      "credit": "Archaeological Ruins of Ostia Antica near the Tiber Mouth • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 40.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Reaching the Sea",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Twenty-five kilometres downstream from Rome, the winding Tiber meets the Tyrrhenian coast at Ostia, where coastal salt-pans controlled central Italy’s vital trade routes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Salt, Timber, and Shipping",
+          "startSec": 11.6,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 62,
+          "subtitle": "Roman tradition credited fourth king Ancus Marcius with extending Roman power to the sea here, bridging the Tiber on oak piles, and fortifying the Janiculum hill."
+        },
+        {
+          "id": "b3",
+          "label": "3. Suspiciously Neat Contrasts",
+          "startSec": 24.8,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 42,
+          "subtitle": "Notice the pattern across Rome’s early kings: pious Numa builds priesthoods, warlike Tullus razes Alba Longa, and Ancus blends both. Are we reading real seventh-century history, or schematic folklore?"
+        }
+      ]
+    },
+    "ocr_rome_l1_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Coin Clue (0:41)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_1_3_cameo"
+      ],
+      "title": "Republican Denarius of C. Marcius Censorinus — Numa and Ancus Marcius (88 BC)",
+      "eyebrow": "NUMISMATIC MEMORY CLUE • SABINE KINGS",
+      "image": "/images/ocr_ancient/q09_rome_numa_ancus_denarius.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l1_3_cameo.mp3",
+      "credit": "Silver Denarius of C. Marcius Censorinus (88 BC), Portable Antiquities Scheme / British Museum • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 40.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Jugate Royal Heads",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "On the left obverse of this worn silver denarius overlap two profiles side by side: bearded King Numa Pompilius paired with his grandson, King Ancus Marcius."
+        },
+        {
+          "id": "b2",
+          "label": "2. Galloping Desultor Horses",
+          "startSec": 13.4,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Flip to the right reverse, where a rider leaps between two racing horses above the moneyer’s family name CENSORI, advertising ancient royal ancestry in 88 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Inventing Family Pedigrees",
+          "startSec": 26.8,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Minted six centuries after Numa and Ancus supposedly reigned, coins like this flatter aristocratic Marcian politicians. How much did late Republican families reshape early regal memory?"
+        }
+      ]
+    },
+    "ocr_rome_l2_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_2_1_banner"
+      ],
+      "title": "The Valley of the Circus Maximus Beneath the Palatine Hill",
+      "eyebrow": "LESSON SCENE SETTER • MURCIAN VALLEY, ROME, c. 616 BC",
+      "image": "/images/ocr_ancient/q09_rome_circus_maximus_palatine.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l2_1_banner.mp3",
+      "credit": "Circus Maximus Valley and Palatine Ruins, Rome • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 42.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Track Between Two Hills",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Rome, late seventh century BC. Stretching six hundred metres through the narrow valley between Palatine and Aventine hills lies the long racing bowl of the Circus Maximus."
+        },
+        {
+          "id": "b2",
+          "label": "2. Draining Marsh Into City",
+          "startSec": 14,
+          "scale": 1.95,
+          "originX": 32,
+          "originY": 64,
+          "subtitle": "Tradition credits Rome’s fifth king, Lucius Tarquinius Priscus from Etruscan Tarquinia, with marking out tiered wooden seating here while stone channels drained the swampy Forum."
+        },
+        {
+          "id": "b3",
+          "label": "3. Etruscan Takeover or Open City?",
+          "startSec": 27,
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 34,
+          "subtitle": "Son of Corinthian exile Demaratus and ambitious Etruscan noblewoman Tanaquil, Tarquin won Rome’s elective throne as an outsider. Did Etruscans conquer Rome—or migrate into a booming Latin city?"
+        }
+      ]
+    },
+    "ocr_rome_l2_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Fresco Clue (0:40)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_2_1_cameo"
+      ],
+      "title": "Etruscan Tomb of the Leopards Banquet Fresco at Tarquinia (c. 480 BC)",
+      "eyebrow": "ETRUSCAN ELITE CLUE • TARQUINIA NECROPOLIS",
+      "image": "/images/ocr_ancient/q09_rome_tarquinia_banquet_fresco.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l2_1_cameo.mp3",
+      "credit": "Tomb of the Leopards Banquet Fresco, Tarquinia (c. 480 BC) • Wikimedia Commons (Public Domain)",
+      "durationSec": 39.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Equal Partners at Feast",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 46,
+          "originY": 54,
+          "subtitle": "Painted in bright terracotta red and ochre inside a rock-cut tomb at Tarquinia, aristocratic men and fair-skinned women recline together on embroidered banquet couches."
+        },
+        {
+          "id": "b2",
+          "label": "2. Leopards and Wine Cups",
+          "startSec": 12.7,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Above a chequered ceiling frieze crouch two spotted leopards, while below a diner holds up an egg of rebirth alongside shallow Greek-style kylix wine bowls."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tanaquil’s World",
+          "startSec": 25.9,
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 56,
+          "subtitle": "Unlike Athens, Etruscan society gave elite women prominent public status at banquets and games. Does Tarquinia’s culture explain why Roman writers remembered Tanaquil as kingmaker?"
+        }
+      ]
+    },
+    "ocr_rome_l2_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:41)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_2_2_banner"
+      ],
+      "title": "Archaic Twin Temple Podiums at Sant’Omobono by the Cattle Market",
+      "eyebrow": "LESSON SCENE SETTER • SANT’OMOBONO, ROME, 6TH CENTURY BC",
+      "image": "/images/ocr_ancient/q09_rome_sant_omobono_archaic_temples.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l2_2_banner.mp3",
+      "credit": "Archaic Sanctuary of Fortuna and Mater Matuta at Sant’Omobono, Rome • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 40.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Beneath the Modern Street",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Down by Rome’s ancient river harbour and cattle market, deep excavations exposed massive sixth-century BC volcanic tufa podiums belonging to twin archaic temples."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sacred to Fortuna",
+          "startSec": 11.9,
+          "scale": 2,
+          "originX": 40,
+          "originY": 62,
+          "subtitle": "Archaeologists link these sanctuaries of Fortuna and Mater Matuta directly to sixth king Servius Tullius, remembered as fortune’s favourite who rose from humble origins to the throne."
+        },
+        {
+          "id": "b3",
+          "label": "3. Counting Wealth and Spears",
+          "startSec": 25.9,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 46,
+          "subtitle": "Roman tradition credited Servius with dividing citizens into property classes, hoplite centuries, and urban tribes—while Etruscan tomb paintings call him Mastarna. Who was the real Servius Tullius?"
+        }
+      ]
+    },
+    "ocr_rome_l2_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Relief Clue (0:38)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_2_2_cameo"
+      ],
+      "title": "Roman Citizens Registering Property and Armour at the Census (Louvre)",
+      "eyebrow": "SERVIAN REFORM CLUE • CENSUS & CENTURIES",
+      "image": "/images/ocr_ancient/q09_rome_census_altar_louvre.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l2_2_cameo.mp3",
+      "credit": "Census Relief, Altar of Domitius Ahenobarbus (late 2nd Century BC), Musée du Louvre • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wax Tablets of the Censor",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 48,
+          "subtitle": "Seated on the far left of this marble frieze, a Roman magistrate records citizen names and land assessments onto wooden tablets while an assessed landowner stands before him."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ranked by Heavy Armour",
+          "startSec": 13.4,
+          "scale": 2,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "On the right stand helmeted legionaries gripping tall oval shields: under the Servian system, a citizen’s wealth fixed both the armour he bought and his voting century."
+        },
+        {
+          "id": "b3",
+          "label": "3. Power to the Rich",
+          "startSec": 26.3,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Wealthier citizens shouldered front-line battle duty, yet their voting centuries outnumbered everyone else combined. Was Servius Tullius a popular reformer—or architect of timocracy?"
+        }
+      ]
+    },
+    "ocr_rome_l2_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:48)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_2_3_banner"
+      ],
+      "title": "The Archaic Painted Terracotta Statue of Apollo of Veii (c. 510 BC)",
+      "eyebrow": "LESSON SCENE SETTER • ROME & VEII, c. 510–509 BC",
+      "image": "/images/ocr_ancient/q09_rome_apollo_of_veii_terracotta.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l2_3_banner.mp3",
+      "credit": "Terracotta Statue of Apollo of Veii (c. 510 BC), Museo Nazionale Etrusco di Villa Giulia, Rome • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 47.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Masterpiece from Veii",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Moulded in life-sized painted terracotta around 510 BC, this striding god once crowned a temple roof Ridge at Etruscan Veii—crafted in the workshop of sculptor Vulca."
+        },
+        {
+          "id": "b2",
+          "label": "2. Archaic Smile and Pleats",
+          "startSec": 14.4,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 26,
+          "subtitle": "Look closely at the braided hair, almond eyes, and crisp pleated robe: Roman sources record that King Tarquinius Superbus summoned Vulca from Veii to sculpt Jupiter on Rome’s Capitol."
+        },
+        {
+          "id": "b3",
+          "label": "3. Grandeur Built on Fear",
+          "startSec": 30.5,
+          "scale": 1.85,
+          "originX": 56,
+          "originY": 68,
+          "subtitle": "Grand temples, Latin hegemony, and forced labour marked Tarquin the Proud’s reign until outrage over Lucretia sparked palace coup in 509 BC. Was Rome expelling tyranny—or staging an aristocratic revolt?"
+        }
+      ]
+    },
+    "ocr_rome_l2_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Vessel Clue (0:42)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_2_3_cameo"
+      ],
+      "title": "Archaic Etruscan Black-Fired Bucchero Cockerel Vessel",
+      "eyebrow": "ETRUSCAN TRADE CLUE • REGAL MATERIAL CULTURE",
+      "image": "/images/ocr_ancient/q09_rome_etruscan_bucchero_vessel_met.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l2_3_cameo.mp3",
+      "credit": "Etruscan Bucchero Cockerel Askos (c. 6th Century BC), Metropolitan Museum of Art • Open Access (CC0)",
+      "durationSec": 42.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Metallic Black Lustre",
+          "startSec": 0,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Fired in a smoky oxygen-starved kiln until its clay turned jet black from core to surface, glossy Etruscan bucchero pottery imitated precious tarnished silver."
+        },
+        {
+          "id": "b2",
+          "label": "2. Comb and Incised Plumes",
+          "startSec": 12.8,
+          "scale": 2.15,
+          "originX": 32,
+          "originY": 34,
+          "subtitle": "Zoom into the notched cockerel comb, circular eye, and finely incised wing lines: vessels like this filled aristocratic tombs and sanctuaries across sixth-century Latium and Rome."
+        },
+        {
+          "id": "b3",
+          "label": "3. Prosperity Under Kings",
+          "startSec": 26.7,
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 58,
+          "subtitle": "Archaeology reveals sixth-century Rome as a thriving, monumental city connected across central Italy. Why, then, did later Republican writers paint its final king in pure Greek tyrant colours?"
+        }
+      ]
+    },
+    "ocr_rome_l3_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:47)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_3_1_banner"
+      ],
+      "title": "The Archaic Inscribed Tufa Cippus of the Lapis Niger in the Forum",
+      "eyebrow": "LESSON SCENE SETTER • COMITIUM, ROME, c. 509 BC",
+      "image": "/images/ocr_ancient/q09_rome_lapis_niger_cippus.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l3_1_banner.mp3",
+      "credit": "Inscribed Cippus of the Lapis Niger, Forum Romanum • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 46.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Beneath the Black Stone",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Deep beneath black marble slabs in the Roman Comitium stands Rome’s oldest surviving public Latin monument, cut into porous volcanic tufa in the sixth century BC."
+        },
+        {
+          "id": "b2",
+          "label": "2. Boustrophedon Letters",
+          "startSec": 14.8,
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 42,
+          "subtitle": "Follow the vertical lines ploughing up and down the stone: right across the rock face appear archaic letters spelling RECEI—“to the king”—inside a sacred ritual law."
+        },
+        {
+          "id": "b3",
+          "label": "3. Swearing Never Again",
+          "startSec": 29.7,
+          "scale": 1.85,
+          "originX": 36,
+          "originY": 66,
+          "subtitle": "In 509 BC Lucius Junius Brutus made citizens swear never again to tolerate a rex in Rome, splitting royal imperium between two annual consuls. How sudden—or messy—was that transition?"
+        }
+      ]
+    },
+    "ocr_rome_l3_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Coin Clue (0:42)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_3_1_cameo"
+      ],
+      "title": "Denarius of M. Junius Brutus (54 BC) — Consul Brutus Between Lictors",
+      "eyebrow": "CONSULAR IMPERIUM CLUE • BRUTUS & THE FASCES",
+      "image": "/images/ocr_ancient/q09_rome_brutus_lictors_fasces_denarius.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l3_1_cameo.mp3",
+      "credit": "Silver Denarius of M. Junius Brutus (54 BC), Portable Antiquities Scheme • Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 42.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Goddess Libertas",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "On the left obverse appears the diademed profile of Libertas—Goddess of Freedom—celebrating the overthrow of Tarquin’s monarchy in 509 BC."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lictors With Fasces",
+          "startSec": 11.4,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "On the right reverse, Rome’s first consul Brutus marches above his name BRVTVS flanked by attendants carrying bundled rods and axes of life-and-death imperium."
+        },
+        {
+          "id": "b3",
+          "label": "3. Executing His Own Sons",
+          "startSec": 25.1,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Tradition held that Brutus watched those very axes execute his own sons for plotting Tarquin’s return. Caesar’s future assassin minted this coin ten years before the Ides of March."
+        }
+      ]
+    },
+    "ocr_rome_l3_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:45)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_3_2_banner"
+      ],
+      "title": "The River Tiber Below the Aventine Near the Ancient Pons Sublicius",
+      "eyebrow": "LESSON SCENE SETTER • RIVER TIBER, c. 508–496 BC",
+      "image": "/images/ocr_ancient/q09_rome_tiber_aventine_sublicius.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l3_2_banner.mp3",
+      "credit": "River Tiber and Aventine Embankment, Rome • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 44.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rome’s River Lifeline",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Rome, around 508 BC. Just below Tiber Island flowed the swift current crossed by the wooden Pons Sublicius—built without iron nails so defenders could chop its beams down in an emergency."
+        },
+        {
+          "id": "b2",
+          "label": "2. Holding the Bridgehead",
+          "startSec": 15.4,
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 58,
+          "subtitle": "Here Horatius Cocles famously stood alone against Lars Porsenna’s Etruscan army of Clusium while Roman axes hacked the bridge behind him, before plunging fully armed into the river."
+        },
+        {
+          "id": "b3",
+          "label": "3. Heroic Cover-Up?",
+          "startSec": 29.4,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 42,
+          "subtitle": "Livy’s tales of Horatius, Mucius Scaevola, and Cloelia turn defeat into moral triumph—yet Pliny and Tacitus admit Porsenna actually captured Rome. What really happened between 508 and Lake Regillus?"
+        }
+      ]
+    },
+    "ocr_rome_l3_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Coin Clue (0:39)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_3_2_cameo"
+      ],
+      "title": "Republican Silver Denarius — Castor and Pollux After Lake Regillus",
+      "eyebrow": "LATIN WAR CLUE • BATTLE OF LAKE REGILLUS",
+      "image": "/images/ocr_ancient/q09_rome_lake_regillus_dioscuri_denarius.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l3_2_cameo.mp3",
+      "credit": "Roman Republican Silver Denarius (Dioscuri Reverse) • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 39.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Helmeted Roma",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "On the left obverse wears winged-helmeted Roma behind the X mark of ten bronze asses, emblem of the young Republic fighting for survival in Latium."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twin Horsemen Charging",
+          "startSec": 12,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Across the reverse gallop Castor and Pollux with levelled lances and stars above their caps, credited with turning the battle at Lake Regillus around 496 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. From War to Foedus Cassianum",
+          "startSec": 24.5,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Beating Tarquin’s Latin allies did not make Rome unchallenged master; instead, Consul Spurius Cassius signed a mutual defence treaty in 493 BC. Why did Rome desperately need Latin partners?"
+        }
+      ]
+    },
+    "ocr_rome_l3_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_3_3_banner"
+      ],
+      "title": "The River Anio Crossing at Monte Sacro (Mons Sacer)",
+      "eyebrow": "LESSON SCENE SETTER • MONS SACER, 494 BC",
+      "image": "/images/ocr_ancient/q09_rome_anio_valley_monte_sacro.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l3_3_banner.mp3",
+      "credit": "Ponte Nomentano over the River Anio at Monte Sacro, Rome • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 42,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Five Kilometres Out of Rome",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "494 BC. Five kilometres northeast of the Forum across the green River Anio rises Mons Sacer—the Sacred Mount—where Rome’s citizen-soldiers staged an unprecedented military strike."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crossing Into Secession",
+          "startSec": 13.3,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Instead of rioting inside the streets, indebted plebeian legionaries marched quietly out across the Anio, planted camp on the hill, and left patrician senators without an army."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scars of Debt Bondage",
+          "startSec": 27.6,
+          "scale": 1.85,
+          "originX": 26,
+          "originY": 58,
+          "subtitle": "Returning from frontier wars to find farms ruined and creditors chaining veterans in nexum debt-bondage, plebeians demanded protection. What revolutionary new office forced patricians to compromise?"
+        }
+      ]
+    },
+    "ocr_rome_l3_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Coin Clue (0:41)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_3_3_cameo"
+      ],
+      "title": "Heavy Cast Bronze Aes Grave Coin — Double-Faced Janus",
+      "eyebrow": "DEBT CRISIS CLUE • ARCHAIC BRONZE WEALTH",
+      "image": "/images/ocr_ancient/q09_rome_aes_grave_bronze_coin.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l3_3_cameo.mp3",
+      "credit": "Roman Republican Cast Bronze Aes Grave (Janus / Prow) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 41.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Heavy Cast Bronze",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "Before Rome minted silver, wealth was weighed out in heavy lumps and cast bronze discs like this libral as stamped with two-faced Janus looking backward and forward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Warship Prow Reverse",
+          "startSec": 13.7,
+          "scale": 2,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "On the right reverse juts the heavy ramming prow of a warship above the vertical bar I marking one full Roman pound of bronze."
+        },
+        {
+          "id": "b3",
+          "label": "3. Chained For Unpaid Loans",
+          "startSec": 25.9,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When Volscian or Sabine raids burned a smallholder’s crop, borrowing bronze from a patrician landlord meant pledging his own body under nexum. How could sacrosanct tribunes shield ordinary citizens?"
+        }
+      ]
+    },
+    "ocr_rome_l4_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:45)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_4_1_banner"
+      ],
+      "title": "Stone Pines Crowning the Plebeian Stronghold of the Aventine Hill",
+      "eyebrow": "LESSON SCENE SETTER • AVENTINE HILL & LATIUM, 493–451 BC",
+      "image": "/images/ocr_ancient/q09_rome_aventine_plebeian_hill.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l4_1_banner.mp3",
+      "credit": "Aventine Hill Overlook, Rome • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 44.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Plebeians’ Own Hill",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Rising south of the Circus Maximus outside Rome’s sacred pomerium boundary, the Aventine Hill became the headquarters, archive, and sanctuary of the plebeian movement."
+        },
+        {
+          "id": "b2",
+          "label": "2. Temple of Ceres Archive",
+          "startSec": 13.3,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 42,
+          "subtitle": "Beneath these pine-crowned slopes stood the Temple of Ceres, Liber, and Libera—dedicated in 493 BC—where plebeian aediles guarded decrees passed by the Concilium Plebis."
+        },
+        {
+          "id": "b3",
+          "label": "3. Raids From the Hills",
+          "startSec": 26.7,
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 54,
+          "subtitle": "Almost every summer, Volscian and Aequian hill fighters swooped down onto Latin farms while Etruscan Veii threatened the Tiber. How did external danger sharpen internal battles over land and written law?"
+        }
+      ]
+    },
+    "ocr_rome_l4_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Helmet Clue (0:38)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_4_1_cameo"
+      ],
+      "title": "Fifth-Century BC Italic-Etruscan Bronze Helmet of the Negau Type",
+      "eyebrow": "FRONTIER WARFARE CLUE • AEQUIANS, VOLSCIANS & VEII",
+      "image": "/images/ocr_ancient/q09_rome_italic_negau_bronze_helmet.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l4_1_cameo.mp3",
+      "credit": "Italic-Etruscan Bronze Negau-Type Helmet (5th Century BC) • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carinated Bronze Bowl",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Hammered with a sharp central ridge and outward-flaring brim to deflect downward sword blows, green-patinated bronze helmets of this Italic type equipped warriors across fifth-century Italy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Constricted Neck Guard",
+          "startSec": 12.8,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 68,
+          "subtitle": "Trace the deep concave groove above the rim that protected neck and cheekbones without blinding the fighter’s hearing like closed Greek helmets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Leverage at Every Levy",
+          "startSec": 23.6,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Whenever consuls set up tribunal chairs to enrol men wearing helmets like these against Volscian raiders or Cincinnatus’s Aequian foes, tribunes blocked the levy until patricians listened."
+        }
+      ]
+    },
+    "ocr_rome_l4_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:45)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_4_2_banner"
+      ],
+      "title": "The Curia Senate House and Comitium Precinct in the Roman Forum",
+      "eyebrow": "LESSON SCENE SETTER • FORUM ROMANUM, 451–449 BC",
+      "image": "/images/ocr_ancient/q09_rome_comitium_assembly_precinct.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l4_2_banner.mp3",
+      "credit": "Curia Julia, Comitium Precinct, and Arch of Septimius Severus, Forum Romanum • Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 45.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Heart of Public Law",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 54,
+          "originY": 52,
+          "subtitle": "Forum Romanum, 451 BC. Here in the open Comitium assembly space before the Senate House, consuls and tribunes suspended regular offices so ten commissioners—the Decemvirs—could write down Rome’s laws."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twelve Tables Displayed",
+          "startSec": 15,
+          "scale": 1.95,
+          "originX": 86,
+          "originY": 56,
+          "subtitle": "Posted outside where every literate citizen could read them aloud, ten bronze or oak tablets soon grew to twelve—ending patrician monopoly over unwritten legal custom."
+        },
+        {
+          "id": "b3",
+          "label": "3. When Lawmakers Turn Tyrants",
+          "startSec": 27.9,
+          "scale": 1.85,
+          "originX": 28,
+          "originY": 60,
+          "subtitle": "Yet in 450 BC a second board led by Appius Claudius refused to step down, paraded twelve axes apiece, and seized young Verginia in the Forum. Would Rome face a Second Secession?"
+        }
+      ]
+    },
+    "ocr_rome_l4_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Tablet Clue (0:46)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_4_2_cameo"
+      ],
+      "title": "Inscribed Roman Bronze Legal Tablet in Monumental Capitals",
+      "eyebrow": "CODIFIED LAW CLUE • LEGACY OF THE TWELVE TABLES",
+      "image": "/images/ocr_ancient/q09_rome_bronze_law_tablet_naples.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l4_2_cameo.mp3",
+      "credit": "Roman Inscribed Bronze Law Tablet, Museo Archeologico Nazionale di Napoli • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 46.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Engraved in Public Bronze",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Incised across flat sheet bronze designed to be nailed onto a public wall, tightly spaced Latin statutes turned secret priestly memory into fixed, inspectable rules."
+        },
+        {
+          "id": "b2",
+          "label": "2. Harsh Archaic Clauses",
+          "startSec": 14.6,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 36,
+          "subtitle": "Zoom into the dense columns of Latin text: the Twelve Tables regulated court summonses, property boundaries, inheritance, and debt—while notoriously banning patrician-plebeian intermarriage on Table XI."
+        },
+        {
+          "id": "b3",
+          "label": "3. Liberation or Class Fence?",
+          "startSec": 29.8,
+          "scale": 1.9,
+          "originX": 56,
+          "originY": 66,
+          "subtitle": "Roman schoolchildren still memorised the Twelve Tables in Cicero’s youth as the fountainhead of public law. Did written statutes empower ordinary plebeians—or lock harsh inequalities in stone?"
+        }
+      ]
+    },
+    "ocr_rome_l4_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:44)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_4_3_banner"
+      ],
+      "title": "The Arched Tufa Gallery of the Tabularium Above the Roman Forum",
+      "eyebrow": "LESSON SCENE SETTER • CAPITOL & FORUM, 449–440 BC",
+      "image": "/images/ocr_ancient/q09_rome_tabularium_laws_forum.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l4_3_banner.mp3",
+      "credit": "Tabularium State Archive Overlooking the Forum Romanum • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 43.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. State Archive on the Capitol",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "449 BC. Towering across the western end of the Forum stands the tufa substructure of Rome’s state archive slope, looking down over temples and assembly Rostra."
+        },
+        {
+          "id": "b2",
+          "label": "2. Restoring Appeal and Tribunes",
+          "startSec": 14.6,
+          "scale": 2,
+          "originX": 48,
+          "originY": 38,
+          "subtitle": "After the Second Secession toppled the Decemvirs, new consuls Valerius and Horatius passed landmark laws restoring citizen appeal, tribunes’ sacrosanctity, and binding plebiscites."
+        },
+        {
+          "id": "b3",
+          "label": "3. Marriage and Command Next",
+          "startSec": 27.5,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 62,
+          "subtitle": "Within four years Tribune Canuleius challenged the marriage ban itself, while wealthy plebeians demanded access to supreme command. Had Rome solved class strife—or forged a new patrician-plebeian elite?"
+        }
+      ]
+    },
+    "ocr_rome_l4_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Coin Clue (0:40)",
+      "matchSourceIds": [
+        "ocr_foundations_of_rome_lesson_4_3_cameo"
+      ],
+      "title": "Silver Denarius of P. Porcius Laeca (110 BC) — PROVOCO Appeal Scene",
+      "eyebrow": "CITIZEN RIGHTS CLUE • PROVOCATIO AD POPULUM",
+      "image": "/images/ocr_ancient/q09_rome_provocatio_denarius.jpg",
+      "audio": "/audio/source_tours/ocr_rome_l4_3_cameo.mp3",
+      "credit": "Silver Denarius of P. Porcius Laeca (110 BC, PROVOCO Reverse) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 40.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Armoured Magistrate",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "At the centre of this silver reverse stands an imperium-holding Roman magistrate in military cuirass, stretching his hand over the head of a toga-clad civilian on the left."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lictor With Rods Behind",
+          "startSec": 13.2,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 46,
+          "subtitle": "On the right waits a lictor gripping ceremonial rods, held in check while beneath the scene runs the single legal cry PROVOCO—“I appeal to the people!”"
+        },
+        {
+          "id": "b3",
+          "label": "3. Shield of Roman Liberty",
+          "startSec": 25.4,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "Reaffirmed by the Valerio-Horatian Laws of 449 BC, provocatio forbade any magistrate from scourging or executing a citizen without popular appeal. How durable had Rome’s republic become by 440 BC?"
+        }
+      ]
+    },
     "ocr_rome_l1_1_she_wolf": {
       "mode": "source_tour",
       "voice": "British Male Historian",

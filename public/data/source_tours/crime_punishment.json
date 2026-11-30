@@ -796,7 +796,7 @@
       "image": "/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg",
       "audio": "/audio/source_tours/cp_l2_3_src.mp3",
       "credit": "Sheet-Iron Dark Lantern Seized from Guy Fawkes on 4–5 November 1605 (Donated 1641) • Ashmolean Museum, Oxford / Philip Sidney 1904 Plate (Public Domain)",
-      "durationSec": 36.6,
+      "durationSec": 37.7,
       "beats": [
         {
           "id": "b1",
@@ -810,7 +810,7 @@
         {
           "id": "b2",
           "label": "2. The 1641 Brass Inscription",
-          "startSec": 12.1,
+          "startSec": 12.5,
           "scale": 2.25,
           "originX": 52,
           "originY": 44,
@@ -819,7 +819,7 @@
         {
           "id": "b3",
           "label": "3. Safe Near Gunpowder",
-          "startSec": 23.3,
+          "startSec": 24,
           "scale": 2.1,
           "originX": 17,
           "originY": 78,
@@ -1741,7 +1741,7 @@
     "cp_l4_3_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Tribunal Clue (0:39)",
+      "ctaLabel": "Tribunal Clue (0:35)",
       "matchSourceIds": [
         "crime_punishment_lesson_4_3_cameo"
       ],
@@ -1750,7 +1750,7 @@
       "image": "/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg",
       "audio": "/audio/source_tours/cp_l4_3_cameo.mp3",
       "credit": "Parliamentary and Joint Labour Recruiting Committees Poster No. 159 (February 1916) • Imperial War Museums, Art.IWM PST 5042 (Public Domain)",
-      "durationSec": 38.5,
+      "durationSec": 35.1,
       "beats": [
         {
           "id": "b1",
@@ -1764,7 +1764,7 @@
         {
           "id": "b2",
           "label": "2. Applying for Exemption",
-          "startSec": 12.1,
+          "startSec": 11,
           "scale": 2.05,
           "originX": 48,
           "originY": 43,
@@ -1773,7 +1773,7 @@
         {
           "id": "b3",
           "label": "3. Stacked Toward Enlistment",
-          "startSec": 24.1,
+          "startSec": 21.9,
           "scale": 2.05,
           "originX": 48,
           "originY": 88,
@@ -2258,7 +2258,7 @@
     "cp_l5_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:34)",
+      "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "crime_punishment_lesson_5_4_banner"
       ],
@@ -2267,7 +2267,7 @@
       "image": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
       "audio": "/audio/source_tours/cp_l5_4_banner.mp3",
       "credit": "Metropolitan Police House-to-House Handbill, “Police Notice. To the Occupier.” (30 September 1888) • The National Archives, Kew, MEPO 3/140 (Public Domain)",
-      "durationSec": 34.1,
+      "durationSec": 34.8,
       "beats": [
         {
           "id": "b1",
@@ -2281,7 +2281,7 @@
         {
           "id": "b2",
           "label": "2. Profiling a Local Resident",
-          "startSec": 11.5,
+          "startSec": 11.7,
           "scale": 2.05,
           "originX": 48,
           "originY": 52,
@@ -2290,7 +2290,7 @@
         {
           "id": "b3",
           "label": "3. Detective Limits in 1888",
-          "startSec": 22,
+          "startSec": 22.4,
           "scale": 2.15,
           "originX": 26,
           "originY": 88,
@@ -2340,6 +2340,264 @@
           "originX": 26,
           "originY": 72,
           "subtitle": "Along the left margin runs a vertical postscript mocking rumours of a doctor: reproducing this facsimile buried Scotland Yard beneath hundreds of journalist and crank hoaxes."
+        }
+      ]
+    },
+    "cp_l1_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Effigy Clue (0:45)",
+      "matchSourceIds": [
+        "crime_punishment_lesson_1_3_cameo"
+      ],
+      "title": "Tomb Effigies of King Henry II and Queen Eleanor at Fontevraud Abbey",
+      "eyebrow": "LATER MEDIEVAL LAW CLUE • ROYAL COURTS, ASSIZES & CORONERS",
+      "image": "/images/crime_punishment/q09_cp_henry_ii_effigy_fontevraud.jpg",
+      "audio": "/audio/source_tours/cp_l1_3_cameo.mp3",
+      "credit": "Thirteenth-Century Polychrome Tomb Effigies of Henry II and Eleanor of Aquitaine, Fontevraud Abbey • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 45.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowned Founder of Common Law",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 64,
+          "originY": 28,
+          "subtitle": "Carved on the right in red-and-blue royal robes lies King Henry II, who in 1166 issued the Assize of Clarendon sending travelling royal circuit judges across England."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eleanor Beside the Lawgiver",
+          "startSec": 14.2,
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 34,
+          "subtitle": "Beside him rests Eleanor of Aquitaine holding an open prayer book: under Henry and his sons, royal Courts of King’s Bench and newly created county coroners standardised justice nationwide."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pushing Back Feudal Barons",
+          "startSec": 29.5,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Later medieval monarchs added Justices of the Peace in 1361 and the 1351 Statute of Labourers after the Black Death. How rapidly was royal authority replacing local community custom?"
+        }
+      ]
+    },
+    "cp_l2_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Charter Clue (0:45)",
+      "matchSourceIds": [
+        "crime_punishment_lesson_2_2_cameo"
+      ],
+      "title": "King Edward VI Presenting the Royal Charter of Bridewell (1553)",
+      "eyebrow": "VAGABONDAGE & ENFORCEMENT CLUE • EARLY MODERN PUNISHMENT, 1500–1700",
+      "image": "/images/crime_punishment/q09_cp_edward_vi_bridewell_charter.jpg",
+      "audio": "/audio/source_tours/cp_l2_2_cameo.mp3",
+      "credit": "King Edward VI Granting the Royal Charter of Bridewell Hospital (after Hans Eworth) • Wikimedia Commons (Public Domain)",
+      "durationSec": 45.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Boy-King Handing Over a Palace",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Enthroned in ermine beneath the Tudor coat of arms, dying fifteen-year-old King Edward VI hands London’s scarlet-robed Lord Mayor the 1553 charter turning Bridewell Palace into a House of Correction."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hard Labour for “Sturdy Beggars”",
+          "startSec": 16.5,
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 58,
+          "subtitle": "Instead of merely holding prisoners awaiting trial, Bridewell pioneered punitive indoor labour—beating hemp and spinning thread—while repeat vagabonds faced whipping, ear-boring, or branding across Tudor England."
+        },
+        {
+          "id": "b3",
+          "label": "3. Distinguishing Deserving From Idle",
+          "startSec": 30.7,
+          "scale": 2,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Population growth, bad harvests, and closed monasteries flooded roads with jobless poor until Elizabeth’s 1601 Poor Law split “deserving” local elderly from whipped “idle” wanderers."
+        }
+      ]
+    },
+    "cp_l3_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Tree Clue (0:40)",
+      "matchSourceIds": [
+        "crime_punishment_lesson_3_2_cameo"
+      ],
+      "title": "The Ancient Martyrs’ Sycamore Tree on Tolpuddle Village Green, Dorset",
+      "eyebrow": "CASE STUDY CLUE • TOLPUDDLE MARTYRS & TRANSPORTATION, 1834",
+      "image": "/images/crime_punishment/q09_cp_tolpuddle_sycamore_tree.jpg",
+      "audio": "/audio/source_tours/cp_l3_2_cameo.mp3",
+      "credit": "The Tolpuddle Martyrs’ Sycamore Tree, Dorset • Wikimedia Commons (CC BY-SA 2.0)",
+      "durationSec": 40.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Meeting Beneath the Sycamore",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 56,
+          "subtitle": "Under this Dorset village sycamore in 1833, Methodist farm labourer George Loveless met neighbours after weekly wages were slashed from nine shillings down to six."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twisting an Old Naval Mutiny Law",
+          "startSec": 13.8,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 60,
+          "subtitle": "Trade unions had been legal since 1824, yet landowner James Frampton and Lord Melbourne used the 1797 Unlawful Oaths Act to prosecute their secret oath!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Seven Years in Australia—Then Backlash",
+          "startSec": 27.5,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Sentenced to seven years’ transportation in Australia, the six Tolpuddle Martyrs sparked eight-hundred-thousand-signature petitions and huge London marches demanding a royal pardon."
+        }
+      ]
+    },
+    "cp_l4_4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:41)",
+      "matchSourceIds": [
+        "crime_punishment_lesson_4_4_cameo"
+      ],
+      "title": "Dame Laura Knight’s Portrait of Home Secretary Sir David Maxwell Fyfe (IWM)",
+      "eyebrow": "ABOLITION CASE STUDY CLUE • DEREK BENTLEY CASE, 1952–53",
+      "image": "/images/crime_punishment/q09_cp_maxwell_fyfe_portrait.jpg",
+      "audio": "/audio/source_tours/cp_l4_4_cameo.mp3",
+      "credit": "Dame Laura Knight, Sir David Maxwell Fyfe, Nuremberg, 1946 (IWM ART LD 5863) • Imperial War Museum / Wikimedia Commons (Public Domain)",
+      "durationSec": 40.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Man With the Final Signature",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Sketched in charcoal by Dame Laura Knight, Conservative Home Secretary Sir David Maxwell Fyfe decided nineteen-year-old Derek Bentley’s fate at Wandsworth in January 1953."
+        },
+        {
+          "id": "b2",
+          "label": "2. Already Under Police Arrest",
+          "startSec": 12.4,
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 52,
+          "subtitle": "Bentley was unarmed and held by police on a Croydon roof when sixteen-year-old Christopher Craig shot PC Sidney Miles after the ambiguous cry “Let him have it, Chris.”"
+        },
+        {
+          "id": "b3",
+          "label": "3. Ignoring Jury Mercy and MPs",
+          "startSec": 26.9,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Craig was too young to hang, so joint-enterprise law condemned Bentley. Despite the jury’s mercy plea and two hundred MPs, Maxwell Fyfe refused a reprieve."
+        }
+      ]
+    },
+    "cp_l5_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Artefact Clue (0:37)",
+      "matchSourceIds": [
+        "crime_punishment_lesson_5_3_cameo"
+      ],
+      "title": "Victorian Wooden Police Alarm Rattle and Painted Beat Truncheons",
+      "eyebrow": "WHITECHAPEL BEAT CLUE • H DIVISION POLICING, 1870–1900",
+      "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
+      "audio": "/audio/source_tours/cp_l5_3_cameo.mp3",
+      "credit": "Victorian Wooden Police Rattle and Painted Truncheons • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hardwood Beat Truncheons",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 46,
+          "subtitle": "Painted with gilded Victorian royal ciphers, heavy wooden truncheons were the sole defensive weapon carried by H Division constables down dark Whitechapel alleys."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wooden Rattle on the Left",
+          "startSec": 11.4,
+          "scale": 2.15,
+          "originX": 10,
+          "originY": 56,
+          "subtitle": "Look far left at the wooden ratchet rattle, only replaced by brass Metropolitan whistles in the mid-1880s so lone constables could call help through thick fog."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Constable Per Three Hundred Residents",
+          "startSec": 24.3,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "With under six hundred officers covering violent rookeries, hostility after 1887 Bloody Sunday, and predictable beat routes, why was H Division stretched so thin?"
+        }
+      ]
+    },
+    "cp_l5_4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Cartoon Clue (0:33)",
+      "matchSourceIds": [
+        "crime_punishment_lesson_5_4_cameo"
+      ],
+      "title": "John Tenniel’s Punch Cartoon — “Blind-Man’s Buff (As Played by the Police)” (22 Sept 1888)",
+      "eyebrow": "INVESTIGATION & MEDIA CLUE • AUTUMN OF TERROR, 1888",
+      "image": "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
+      "audio": "/audio/source_tours/cp_l5_4_cameo.mp3",
+      "credit": "John Tenniel, “Blind-Man’s Buff”, Punch, 22 September 1888 • Wikimedia Commons (Public Domain)",
+      "durationSec": 33.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blindfolded Constable in the Slum",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 36,
+          "subtitle": "Published in Punch two weeks after Annie Chapman’s murder, a Metropolitan constable gropes helplessly with arms outstretched, his eyes bound tight in white cloth."
+        },
+        {
+          "id": "b2",
+          "label": "2. Jeering Thieves and “MURDER” Poster",
+          "startSec": 11.4,
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 34,
+          "subtitle": "Behind his shoulder a flat-capped criminal posts a fresh MURDER bill on the fence while grinning Whitechapel ruffians duck easily beneath his reach."
+        },
+        {
+          "id": "b3",
+          "label": "3. Missing Forensics and Rival Forces",
+          "startSec": 22.3,
+          "scale": 2,
+          "originX": 50,
+          "originY": 84,
+          "subtitle": "Lacking fingerprinting or blood-typing—and hindered by press hoax letters and rivalry between Met and City Police—how fairly does Punch judge 1888 detectives?"
         }
       ]
     }

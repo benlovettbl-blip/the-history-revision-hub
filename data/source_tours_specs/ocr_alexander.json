@@ -2,6 +2,966 @@
   "unitId": "ocr_alexander",
   "tours": [
     {
+      "id": "ocr_alex_l1_1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_1_1_banner"
+      ],
+      "title": "Peristyle Courtyard Columns of the Macedonian Royal Capital at Pella",
+      "eyebrow": "LESSON SCENE SETTER • PELLA, MACEDON, c. 356–340 BC",
+      "image": "/images/ocr_ancient/q09_alex_pella_palace_agora_ruins.jpg",
+      "credit": "Restored Peristyle Courtyard at Pella, Central Macedonia • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with vivid Macedonian court atmosphere and narrative drive",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Capital on the Plain",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.4,
+          "text": "Pella, heart of lowland Macedon, fourth century BC. Behind wide colonnaded courtyards and pebble-mosaic dining halls, King Philip II forged a fractious border kingdom into a superpower."
+        },
+        {
+          "id": "b2",
+          "label": "2. Doric Stone Porticoes",
+          "originX": 42,
+          "originY": 46,
+          "scale": 2,
+          "text": "Look along the pale limestone columns: Greek poets, doctors, and generals mingled here with hard-drinking Macedonian Companions scarred from Balkan campaigns."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rivalry in the Palace",
+          "originX": 74,
+          "originY": 54,
+          "scale": 1.85,
+          "text": "Born here in 356 BC, young Alexander grew up caught between a brilliant, domineering father and a fiercely ambitious Epirote mother. Which parent truly shaped his destiny?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l1_1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Medallion Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_1_1_cameo"
+      ],
+      "title": "Gold Aboukir Medallion Portrait of Queen Olympias of Epirus",
+      "eyebrow": "DYNASTIC BLOODLINE CLUE • QUEEN OLYMPIAS",
+      "image": "/images/ocr_ancient/q09_alex_olympias_gold_medallion.jpg",
+      "credit": "Gold Medallion with Portrait of Olympias (Aboukir Hoard, Walters Art Museum 59.2) • Open Access (CC0)",
+      "styleSuffix": "speaking with perceptive biographical insight and classical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Veiled Royal Profile",
+          "originX": 52,
+          "originY": 46,
+          "scale": 2.05,
+          "text": "Hammered in high relief on gleaming gold, Queen Olympias turns in crisp profile wearing a royal diadem beneath heavy vertical folds of her veil."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gesture of Rank",
+          "originX": 66,
+          "originY": 66,
+          "scale": 2.15,
+          "text": "Notice her raised left hand drawing the edge of her mantle gracefully toward her chin, a classical Greek sign of noble dignity and sacred status."
+        },
+        {
+          "id": "b3",
+          "label": "3. Blood of Achilles",
+          "originX": 40,
+          "originY": 52,
+          "scale": 1.65,
+          "text": "As a princess of Molossian Epirus, Olympias taught Alexander that Achilles’ heroic blood ran in his veins—and whispered divine omens around his birth. How deeply did her myths drive him?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l1_2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_1_2_banner"
+      ],
+      "title": "The Painted Doric Facade of Royal Tomb II at Vergina (Aegae)",
+      "eyebrow": "LESSON SCENE SETTER • AEGAE, AUTUMN 336 BC",
+      "image": "/images/ocr_ancient/q09_alex_vergina_tomb_philip_facade.jpg",
+      "credit": "Facade of Royal Tomb II at Vergina (Ancient Aegae) • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with hushed subterranean drama and forensic intrigue",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Buried Beneath the Tumulus",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.4,
+          "text": "Aegae, ceremonial cradle of Macedonian kings, October 336 BC. Deep beneath a great earthen mound stands this marble-plastered Doric tomb facade."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Royal Hunt Frieze",
+          "originX": 50,
+          "originY": 26,
+          "scale": 2.1,
+          "text": "Above the triglyphs runs a painted frieze where horsemen and youths spear lions and boars—aristocratic trials of courage expected of every Argead prince."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dagger in the Theatre",
+          "originX": 50,
+          "originY": 66,
+          "scale": 1.95,
+          "text": "Behind those sealed double stone doors lay cremated royal bones placed there after bodyguard Pausanias stabbed Philip II at a wedding festival. Who stood to gain from Philip’s murder?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l1_2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Coin Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_1_2_cameo"
+      ],
+      "title": "Macedonian Gold Stater of King Philip II — Apollo and Victorious Chariot",
+      "eyebrow": "MACEDONIAN POWER CLUE • REIGN OF PHILIP II",
+      "image": "/images/ocr_ancient/q09_alex_philip_ii_gold_stater.jpg",
+      "credit": "Gold Stater of Philip II of Macedon, Classical Numismatic Group • Wikimedia Commons (CC BY-SA 2.5)",
+      "styleSuffix": "speaking with crisp military-economic authority and narrative momentum",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Laureate Apollo",
+          "originX": 26,
+          "originY": 48,
+          "scale": 2,
+          "text": "Struck from the rich gold mines of Mount Pangaeum, the obverse displays youthful Apollo crowned with laurel leaves—champion of sacred Delphi."
+        },
+        {
+          "id": "b2",
+          "label": "2. Olympic Chariot Pride",
+          "originX": 74,
+          "originY": 48,
+          "scale": 2,
+          "text": "On the reverse, a charioteer urges two galloping horses above the Greek name PHILIPPOU, celebrating Philip’s Olympic chariot victory across the Greek world."
+        },
+        {
+          "id": "b3",
+          "label": "3. Inheriting a War Machine",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Gold coinage, sarissa phalanxes, and the League of Corinth were all Philip’s creations. Without Philip’s groundwork, could twenty-year-old Alexander ever have invaded Asia?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l1_3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_1_3_banner"
+      ],
+      "title": "Sacred Macedonian Sanctuary Ruins Beneath Mount Olympus at Dion",
+      "eyebrow": "LESSON SCENE SETTER • DION & THEBES, 336–335 BC",
+      "image": "/images/ocr_ancient/q09_alex_dion_zeus_sanctuary_olympus.jpg",
+      "credit": "Archaeological Sanctuary of Dion beneath Mount Olympus • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with decisive campaign energy and classical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Under Zeus’s Mountain",
+          "originX": 52,
+          "originY": 34,
+          "scale": 1.5,
+          "text": "Dion, northern Greece, 335 BC. Beneath the cloud-wrapped ridges of Mount Olympus lay Macedon’s sacred sanctuary city, where kings sacrificed to Olympian Zeus before marching to war."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stone Foundations in the Marsh",
+          "originX": 48,
+          "originY": 70,
+          "scale": 1.95,
+          "text": "Across these lush spring-fed lawns, Alexander gathered veteran commanders who doubted whether a twenty-year-old youth could hold Philip’s restless Balkan and Greek empire together."
+        },
+        {
+          "id": "b3",
+          "label": "3. Revolt in Greece",
+          "originX": 76,
+          "originY": 54,
+          "scale": 1.8,
+          "text": "Rumours of Alexander’s death in Illyria soon tempted Thebes into open rebellion. How ruthlessly would the young king act to terrify Greece into obedience?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l1_3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Coin Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_1_3_cameo"
+      ],
+      "title": "Silver Tetradrachm — Heracles Wearing the Nemean Lion Scalp",
+      "eyebrow": "HEROIC LINEAGE CLUE • ARGEAD KINGSHIP",
+      "image": "/units/ks2_ancient_greece/assets/alexander_heracles_silver_coin.jpg",
+      "credit": "Silver Tetradrachm of Alexander the Great (Heracles Obverse) • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with sharp iconographic insight and classical storytelling warmth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Jaws Over the Brow",
+          "originX": 48,
+          "originY": 26,
+          "scale": 2.1,
+          "text": "Framed inside a beaded silver border, the fierce upper jaw and ear of the Nemean lion fit like a war helmet over the brow of young Heracles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Knotted Lion Paws",
+          "originX": 48,
+          "originY": 78,
+          "scale": 2.1,
+          "text": "Follow the bristling mane down to the throat, where two heavy lion paws knot tightly beneath a clean-shaven, determined profile."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hero and Conqueror",
+          "originX": 64,
+          "originY": 50,
+          "scale": 1.85,
+          "text": "Macedon’s Argead kings claimed direct descent from Heracles, son of Zeus. By minting this fearless face across millions of silver coins, what message was Alexander sending?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l2_1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_2_1_banner"
+      ],
+      "title": "Ionic Columns of the Temple of Athena Polias at Priene",
+      "eyebrow": "LESSON SCENE SETTER • ASIA MINOR, 334 BC",
+      "image": "/images/ocr_ancient/q09_alex_priene_temple_athena.jpg",
+      "credit": "Temple of Athena Polias at Priene, Ionia • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with sunlit Ionian clarity and strategic curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crag Over the Maeander",
+          "originX": 48,
+          "originY": 44,
+          "scale": 1.45,
+          "text": "Priene, western Asia Minor, 334 BC. High above the winding Maeander plain stand five honey-coloured Ionic columns beneath the sheer cliff of Mount Mycale."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pure Classical Proportion",
+          "originX": 38,
+          "originY": 52,
+          "scale": 2.05,
+          "text": "Designed by master architect Pytheos, these fluted marble drums and volute capitals embodied the civic pride of Ionian Greek cities newly wrested from Persian satraps."
+        },
+        {
+          "id": "b3",
+          "label": "3. Liberator or New Master?",
+          "originX": 74,
+          "originY": 58,
+          "scale": 1.85,
+          "text": "After smashing satrapal cavalry at the River Granicus, Alexander proclaimed freedom and democracy across Greek Asia Minor. Yet what strings came attached to Macedonian liberation?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l2_1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Inscription Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_2_1_cameo"
+      ],
+      "title": "The Priene Temple Dedication Inscription of King Alexander (c. 334 BC)",
+      "eyebrow": "EPIGRAPHIC WITNESS CLUE • PRIENE, IONIA",
+      "image": "/images/ocr_ancient/q09_alex_priene_inscription_bm.jpg",
+      "credit": "Marble Anta Block from Priene Inscribed by Alexander the Great (BM 1870,0320.88) • British Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with crisp epigraphic excitement and historical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Chiselled in Lifetime",
+          "originX": 50,
+          "originY": 32,
+          "scale": 2.05,
+          "text": "Cut deeply into white marble pilaster stone, four lines of monumental Greek capitals preserve words carved while Alexander himself marched through Asia Minor."
+        },
+        {
+          "id": "b2",
+          "label": "2. “King Alexander Dedicated”",
+          "originX": 48,
+          "originY": 24,
+          "scale": 2.2,
+          "text": "Read the opening top line—BASILEUS ALEXANDROS ANETHEKE TON NAON—proclaiming: “King Alexander dedicated the Temple to Athena Polias.”"
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Refuse Ephesus?",
+          "originX": 52,
+          "originY": 68,
+          "scale": 1.75,
+          "text": "Ephesus had politely refused Alexander’s offer to pay for Artemis’s temple, yet Priene gladly accepted his cash and title. How did temple patronage cement political control?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l2_2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_2_2_banner"
+      ],
+      "title": "Colonnaded Coastal Ruins of Island Tyre on the Levant",
+      "eyebrow": "LESSON SCENE SETTER • TYRE, PHOENICIA, 332 BC",
+      "image": "/images/ocr_ancient/q09_alex_tyre_island_causeway_ruins.jpg",
+      "credit": "Coastal Archaeological Ruins at Tyre, Lebanon • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with relentless siege intensity and maritime focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fortress in the Sea",
+          "originX": 54,
+          "originY": 46,
+          "scale": 1.45,
+          "text": "Tyre, Phoenician coast, January 332 BC. Eight hundred metres offshore stood an island fortress ringed by forty-five-metre stone walls and guarded by veteran warships."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bridging the Channel",
+          "originX": 72,
+          "originY": 54,
+          "scale": 1.95,
+          "text": "Look out past the marble columns into the blue Mediterranean: to reach Tyre’s battlements, Alexander ordered his engineers to dump timber and stone straight across the open sea."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seven Months of Fury",
+          "originX": 30,
+          "originY": 58,
+          "scale": 1.85,
+          "text": "Darius III had already fled at Issus, yet Tyre refused Alexander entry to sacrifice to Melqart-Heracles. Why couldn’t Alexander march on to Egypt leaving Tyre unsubdued?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l2_2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Bronze Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_2_2_cameo"
+      ],
+      "title": "Bronze Equestrian Statuette of Alexander on Bucephalus from Herculaneum",
+      "eyebrow": "CAVALRY COMMAND CLUE • FRONT-LINE KINGSHIP",
+      "image": "/images/ocr_ancient/q09_alex_equestrian_bronze_mann.jpg",
+      "credit": "Bronze Equestrian Statuette of Alexander from Herculaneum • Museo Archeologico Nazionale di Napoli / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with dynamic sculptural energy and battlefield immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bareheaded in Battle",
+          "originX": 52,
+          "originY": 24,
+          "scale": 2.1,
+          "text": "Cast in dark patinated bronze with silver-inlaid eyes, Alexander twists sharply in the saddle wearing a royal diadem rather than a closed helmet so every soldier can spot him."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sword Arm Raised",
+          "originX": 62,
+          "originY": 30,
+          "scale": 2.05,
+          "text": "His right arm swings high for a downward cavalry slash while leather pteruges flaps fly above his muscled Macedonian cuirass."
+        },
+        {
+          "id": "b3",
+          "label": "3. Charging the Great King",
+          "originX": 44,
+          "originY": 58,
+          "scale": 1.75,
+          "text": "At Issus in 333 BC, Alexander led his Companion cavalry straight toward Darius III’s royal chariot. Was leading every assault heroic genius—or reckless gamble?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l2_3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_2_3_banner"
+      ],
+      "title": "Excavated Achaemenid Palace Terrace and Column Bases at Susa",
+      "eyebrow": "LESSON SCENE SETTER • GAUGAMELA TO PERSEPOLIS, 331–330 BC",
+      "image": "/images/ocr_ancient/q09_alex_susa_palace_ruins_shush.jpg",
+      "credit": "Ruins of Darius’s Apadana Palace at Susa (Shush), Iran • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with sweeping imperial scale and moral complexity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Heartlands Thrown Open",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.4,
+          "text": "Autumn, 331 BC. Once Darius III’s grand army shattered on the plain of Gaugamela, the richest capitals of the Persian Empire fell into Alexander’s hands one after another."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bell-Shaped Stone Bases",
+          "originX": 42,
+          "originY": 68,
+          "scale": 2,
+          "text": "Across this sun-bleached palace terrace at Susa lie carved limestone column bases where Macedonian soldiers stared at fifty thousand talents of stored silver and gold."
+        },
+        {
+          "id": "b3",
+          "label": "3. Torches in Persepolis",
+          "originX": 72,
+          "originY": 38,
+          "scale": 1.85,
+          "text": "At Babylon and Susa, Alexander spared palaces and kept Persian governors in post—yet months later Persepolis went up in flames. Was it drunken impulse or cold policy?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l2_3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_2_3_cameo"
+      ],
+      "title": "Hellenistic Marble Portrait Head of Alexander from Pergamon",
+      "eyebrow": "KING OF ASIA CLUE • ROYAL IMAGE",
+      "image": "/images/ocr_ancient/q09_alex_pergamon_marble_head.jpg",
+      "credit": "Marble Head of Alexander the Great from Pergamon • Istanbul Archaeological Museums / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with sculptural sensitivity and psychological depth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Lion-Like Anastole",
+          "originX": 48,
+          "originY": 22,
+          "scale": 2.1,
+          "text": "Thick marble locks rise and part above the centre of Alexander’s forehead in the famous anastole, echoing a lion’s mane of untamed royal energy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Upward Yearning Gaze",
+          "originX": 50,
+          "originY": 48,
+          "scale": 2.05,
+          "text": "With head tilted slightly left and lips parted, his deep-set eyes look past earthly rivals in what ancient writers called pothos—restless longing for the unattained."
+        },
+        {
+          "id": "b3",
+          "label": "3. Avenger or Heir?",
+          "originX": 50,
+          "originY": 68,
+          "scale": 1.65,
+          "text": "By 330 BC Alexander called himself King of Asia, yet Greek allies expected vengeance for Xerxes’ 480 BC invasion. Could one ruler embody both roles at once?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l3_1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_3_1_banner"
+      ],
+      "title": "Towering Brick Ramparts of the Citadel of Herat (Alexandria in Aria)",
+      "eyebrow": "LESSON SCENE SETTER • EASTERN SATRAPIES, 330–328 BC",
+      "image": "/images/ocr_ancient/q09_alex_herat_citadel_aria.jpg",
+      "credit": "Citadel of Herat (Qala Ikhtiyaruddin / Alexandria in Aria), Afghanistan • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with taut frontier suspense and psychological gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fortress on the Hari Rud",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.4,
+          "text": "Aria, eastern Iran-Afghan frontier, 330 BC. High above the oasis plain rise massive mud-and-brick towers marking the strategic crossroads refounded as Alexandria in Aria."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guerrilla Strongholds",
+          "originX": 32,
+          "originY": 46,
+          "scale": 2,
+          "text": "Unlike set-piece battles in the west, campaigning past these eastern ramparts meant snowbound Hindu Kush passes, sudden satrapal treacheries, and elusive rebel horsemen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Poison Inside the Camp",
+          "originX": 74,
+          "originY": 48,
+          "scale": 1.85,
+          "text": "As Alexander adopted upright Persian diadems and robes to win local nobles, anger simmered inside his own Macedonian tent. Who would strike first—conspirators, or the king?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l3_1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Artefact Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_3_1_cameo"
+      ],
+      "title": "Solid Gold Winged-Griffin Armlet from the Oxus Treasure",
+      "eyebrow": "PERSIAN COURT CLUE • OXUS FRONTIER",
+      "image": "/images/ocr_ancient/q09_alex_oxus_gold_armlet_bm.jpg",
+      "credit": "Gold Griffin-Headed Armlet from the Oxus Treasure (BM 1897,1231.116) • British Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with forensic courtly insight and dramatic tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Horned Eagle-Griffins",
+          "originX": 50,
+          "originY": 26,
+          "scale": 2.15,
+          "text": "Curving into an open hoop of heavy cast gold, two horned eagle-griffins face each other with hooked beaks and hollows once inlaid with bright turquoise and lazurite."
+        },
+        {
+          "id": "b2",
+          "label": "2. Feathered Wing Sockets",
+          "originX": 26,
+          "originY": 48,
+          "scale": 2,
+          "text": "Trace the ribbed wings sweeping along the upper curve: Achaemenid nobles wore paired gold armlets like this as unmistakable badges of royal favour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Offending Old Veterans",
+          "originX": 50,
+          "originY": 66,
+          "scale": 1.65,
+          "text": "Found near the River Oxus where Alexander hunted down Bessus, court splendour like this infuriated Philip’s scarred Macedonian veterans. What pushed Parmenion, Philotas, and Cleitus over the brink?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l3_2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_3_2_banner"
+      ],
+      "title": "Hellenistic Ramparts and Oxus River Plain at Ai Khanoum, Bactria",
+      "eyebrow": "LESSON SCENE SETTER • BACTRIA & SOGDIANA, 328–327 BC",
+      "image": "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
+      "credit": "Archaeological Site of Ai Khanoum at the Oxus Confluence, Bactria • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with crisp frontier atmosphere and political acuity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Edge of the Known World",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.4,
+          "text": "Bactria, along the fast-flowing River Oxus, 328 BC. Four thousand kilometres from Pella, snow-fed rivers and sheer mountain crags sheltered fierce Sogdian and Bactrian warlords."
+        },
+        {
+          "id": "b2",
+          "label": "2. Garrisoned River Bluffs",
+          "originX": 36,
+          "originY": 56,
+          "scale": 1.95,
+          "text": "Across these earthen ramparts, Alexander planted military colonies packed with Greek mercenaries and invalided veterans reluctant to spend their lives on Asia’s far border."
+        },
+        {
+          "id": "b3",
+          "label": "3. Marriage and Bowing",
+          "originX": 72,
+          "originY": 44,
+          "scale": 1.85,
+          "text": "To pacify these highlands, Alexander married the Bactrian noblewoman Roxane—and tested Persian court bowing at dinner. Why did Greek philosopher Callisthenes draw the line?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l3_2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Bust Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_3_2_cameo"
+      ],
+      "title": "Marble Portrait Bust Detail of the Youthful Alexander Rondanini",
+      "eyebrow": "DIVINE KINGSHIP CLUE • COURT CONTROVERSY",
+      "image": "/images/ocr_ancient/q09_alex_acropolis_portrait_head.jpg",
+      "credit": "Alexander Rondanini Marble Statue (Upper Bust Detail), Glyptothek Munich • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with measured philosophical tension and sculptural clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Godlike Curls",
+          "originX": 38,
+          "originY": 24,
+          "scale": 2.1,
+          "text": "Carved in luminous white marble, thick cascading curls frame a smooth, unlined face modelled less like a mortal Macedonian general than youthful Apollo himself."
+        },
+        {
+          "id": "b2",
+          "label": "2. Heroic Turn of the Neck",
+          "originX": 42,
+          "originY": 46,
+          "scale": 1.95,
+          "text": "Look at the muscular turn of the throat and distant, elevated stare: court sculptors like Lysippus shaped an image hovering on the threshold between man and god."
+        },
+        {
+          "id": "b3",
+          "label": "3. Equal Firsts or Subjects?",
+          "originX": 52,
+          "originY": 68,
+          "scale": 1.65,
+          "text": "For Persians, bowing before the king was polite social protocol; for free Macedonians and Greeks, proskynesis belonged to gods alone. How dangerously had court trust eroded by 327 BC?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l3_3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_3_3_banner"
+      ],
+      "title": "Ancient Loess Ramparts of Maracanda (Afrasiab, Samarkand)",
+      "eyebrow": "LESSON SCENE SETTER • SOGDIANA, 328–327 BC",
+      "image": "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
+      "credit": "Archaeological Mounds of Afrasiab (Ancient Maracanda), Samarkand • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with rugged campaign realism and tactical insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Citadel of Maracanda",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.4,
+          "text": "Maracanda in Sogdiana, modern Samarkand, 328 BC. These wind-carved ochre ramparts formed Alexander’s forward base against Spitamenes’ swift-striking steppe horsemen."
+        },
+        {
+          "id": "b2",
+          "label": "2. Broken Ravines and Gullies",
+          "originX": 36,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Trace the dry gullies cutting across the plateau: heavy sarissa blocks designed for flat Greek battlefields proved too slow alone against mounted archers who vanished into desert scrub."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reinventing the Army",
+          "originX": 74,
+          "originY": 48,
+          "scale": 1.85,
+          "text": "To win here and push toward India, Alexander reorganised hipparchies, trained Iranian youths, and sent rock-climbers up icy cliffs. How profoundly was his Macedonian army changing?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l3_3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Coin Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_3_3_cameo"
+      ],
+      "title": "Greco-Bactrian Silver Tetradrachm — Crested Cavalry Helmet",
+      "eyebrow": "FRONTIER LEGACY CLUE • HELLENISTIC BACTRIA",
+      "image": "/images/ocr_ancient/q09_alex_bactria_helmeted_coin.jpg",
+      "credit": "Silver Tetradrachm of Greco-Bactrian King Eucratides I • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with crisp numismatic clarity and wide historical horizon",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Plumed Cavalry Helmet",
+          "originX": 48,
+          "originY": 36,
+          "scale": 2.05,
+          "text": "Struck in gleaming silver on the Central Asian frontier, the ruler wears a wide-brimmed Macedonian cavalry helmet adorned with a sweeping crest and bull’s horn."
+        },
+        {
+          "id": "b2",
+          "label": "2. Diadem Ribbons Behind",
+          "originX": 28,
+          "originY": 64,
+          "scale": 2.1,
+          "text": "Beneath the helmet rim flutter the knotted white ribbons of Hellenistic kingship above draped military shoulder armour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Recruiting Thirty Thousand",
+          "originX": 54,
+          "originY": 54,
+          "scale": 1.55,
+          "text": "Before leaving Bactria in 327 BC, Alexander ordered thirty thousand local Iranian boys trained in Greek speech and Macedonian weapons—his Epigonoi, or “Successors.” How would his own veterans react?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l4_1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_4_1_banner"
+      ],
+      "title": "Excavated Stone Precincts of Ancient Taxila in the Punjab",
+      "eyebrow": "LESSON SCENE SETTER • PUNJAB, MONSOON 326 BC",
+      "image": "/images/ocr_ancient/q09_alex_taxila_sirkap_indus.jpg",
+      "credit": "Excavated Ruins of Sirkap at Taxila, Punjab, Pakistan • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with monsoon intensity and human empathy for exhausted soldiers",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gateway Beyond the Indus",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.4,
+          "text": "Taxila, between the Indus and Hydaspes rivers, spring 326 BC. Welcomed here by local ruler Taxiles, Macedonians entered a wealthy land of ascetics, monsoons, and rival kings."
+        },
+        {
+          "id": "b2",
+          "label": "2. Courtyards Under Rain",
+          "originX": 42,
+          "originY": 64,
+          "scale": 1.95,
+          "text": "Soon seventy days of torrential monsoon rain rotted leather straps and rusted iron, while east of the swollen Hydaspes waited King Porus with two hundred war elephants."
+        },
+        {
+          "id": "b3",
+          "label": "3. Where Does Conquest Stop?",
+          "originX": 74,
+          "originY": 40,
+          "scale": 1.85,
+          "text": "Even victory over Porus brought word of still vaster empires along the Ganges. At the River Hyphasis, would Alexander’s drenched veterans finally refuse to march one step further?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l4_1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Terracotta Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_4_1_cameo"
+      ],
+      "title": "Hellenistic Terracotta Figurine of an Armoured War Elephant",
+      "eyebrow": "INDIAN CAMPAIGN CLUE • BATTLE OF THE HYDASPES",
+      "image": "/images/ocr_ancient/q09_alex_war_elephant_figurine_louvre.jpg",
+      "credit": "Terracotta War Elephant Figurine from Myrina (2nd Century BC), Musée du Louvre • Wikimedia Commons (CC BY-SA 2.0)",
+      "styleSuffix": "speaking with vivid battlefield immediacy and close material detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Turret on the Back",
+          "originX": 54,
+          "originY": 30,
+          "scale": 2.05,
+          "text": "Modelled in baked clay with traces of red pigment, a crenellated wooden fighting tower sits strapped squarely onto the elephant’s broad back behind its mahout."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crushed Beneath Trunk and Foot",
+          "originX": 34,
+          "originY": 68,
+          "scale": 2.1,
+          "text": "Look down at the curving trunk and foreleg pinning a fallen shield-bearer to the ground—capturing the sheer terror elephants inflicted on horses unaccustomed to their scent and trumpeting."
+        },
+        {
+          "id": "b3",
+          "label": "3. Costliest Victory Yet",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.5,
+          "text": "Fighting Porus on the muddy banks of the Hydaspes pushed Alexander’s tactical ingenuity to its limit—and broke his beloved horse Bucephalus. What price did his army pay on the march home?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l4_2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_4_2_banner"
+      ],
+      "title": "The Weathered Monumental Stone Lion of Ecbatana (Hamadan)",
+      "eyebrow": "LESSON SCENE SETTER • SUSA, OPIS & ECBATANA, 324 BC",
+      "image": "/images/ocr_ancient/q09_alex_ecbatana_stone_lion_hamadan.jpg",
+      "credit": "Ancient Stone Lion Monument at Hamadan (Ecbatana), Iran • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with sombre emotional weight and imperial perspective",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Guardian of Median Ecbatana",
+          "originX": 48,
+          "originY": 52,
+          "scale": 1.5,
+          "text": "Ecbatana, autumn 324 BC. Eroded by centuries of mountain frost, this massive carved stone lion crouches in the ancient summer capital where triumph suddenly turned to grief."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eroded Mane and Jaws",
+          "originX": 34,
+          "originY": 48,
+          "scale": 2.1,
+          "text": "Plutarch and local tradition link this crouching lion to Alexander’s extravagant mourning when his dearest lifelong companion, Hephaestion, died of fever after days of festival banqueting."
+        },
+        {
+          "id": "b3",
+          "label": "3. Year of High Tension",
+          "originX": 68,
+          "originY": 52,
+          "scale": 1.8,
+          "text": "Already in 324 BC Alexander had staged mass Persian weddings at Susa, faced open mutiny at Opis, and ordered Greek cities to recall exiles. Was his rule stabilising—or unravelling?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l4_2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_4_2_cameo"
+      ],
+      "title": "Fourth-Century BC Marble Portrait Head Identified as Hephaestion",
+      "eyebrow": "ROYAL COMPANION CLUE • COURT OF ALEXANDER",
+      "image": "/images/ocr_ancient/q09_alex_hephaestion_portrait_head.jpg",
+      "credit": "Marble Portrait Head of Hephaestion (c. 320 BC), Getty Villa (93.AA.23) • Open Content / Wikimedia Commons (CC0)",
+      "styleSuffix": "speaking with quiet biographical empathy and classical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cropped Aristocratic Curls",
+          "originX": 48,
+          "originY": 24,
+          "scale": 2.05,
+          "text": "Carved in fine-grained Greek marble, short tousled curls frame the brow of a young Macedonian nobleman sculpted in the expressive late fourth-century style of Lysippus’s circle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Composed Courtly Gaze",
+          "originX": 52,
+          "originY": 50,
+          "scale": 2.05,
+          "text": "Notice the calm, slightly parted lips and steady eyes: where Craterus reportedly loved the king, Alexander said Hephaestion loved Alexander himself."
+        },
+        {
+          "id": "b3",
+          "label": "3. Second in the Empire",
+          "originX": 48,
+          "originY": 66,
+          "scale": 1.65,
+          "text": "Elevated to Grand Vizier—chiliarch—and married alongside Alexander at Susa, Hephaestion stood second only to the throne. How deeply did losing him destabilise Alexander’s final months?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l4_3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_4_3_banner"
+      ],
+      "title": "Monumental Brick Palace Walls and Palm Groves of Royal Babylon",
+      "eyebrow": "LESSON SCENE SETTER • BABYLON, JUNE 323 BC",
+      "image": "/images/ocr_ancient/q09_alex_babylon_palace_ruins_iraq.jpg",
+      "credit": "Brick Ruins of Nebuchadnezzar’s Palace at Babylon, Iraq • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with hushed final-act gravity and investigative balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Return to Babylon",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.4,
+          "text": "Babylon, May and June 323 BC. Ignoring Chaldean priests who warned him not to enter the city facing west, Alexander made Nebuchadnezzar’s riverside palace his imperial headquarters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sun-Baked Palace Walls",
+          "originX": 36,
+          "originY": 46,
+          "scale": 2,
+          "text": "Inside vast brick halls beside these palm groves, envoys arrived from Greece and Libya while dockyards readied a new fleet to sail around Arabia."
+        },
+        {
+          "id": "b3",
+          "label": "3. Eleven Days of Fever",
+          "originX": 72,
+          "originY": 52,
+          "scale": 1.85,
+          "text": "Then, after heavy banqueting, fierce fever struck the thirty-two-year-old king speechless. Did malaria or typhoid kill him, did conspirators poison his cup—and who would inherit “to the strongest”?"
+        }
+      ]
+    },
+    {
+      "id": "ocr_alex_l4_3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Relief Clue",
+      "matchSourceIds": [
+        "ocr_alexander_lesson_4_3_cameo"
+      ],
+      "title": "Persepolis Relief Detail — Median Courtier Performing Proskynesis",
+      "eyebrow": "IMPERIAL LEGACY CLUE • GREEK OR PERSIAN KING?",
+      "image": "/images/ocr_ancient/q09_alex_proskynesis_treasury_relief.jpg",
+      "credit": "Persepolis Treasury Relief Detail (Courtier Gesture), National Museum of Iran • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with reflective historiographical synthesis and visual precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rounded Median Cap",
+          "originX": 46,
+          "originY": 24,
+          "scale": 2.1,
+          "text": "Carved in polished grey limestone, a bearded Median official bends forward slightly wearing the rounded felt cap and smooth tunic of highland Iranian nobility."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hand Raised to the Lips",
+          "originX": 64,
+          "originY": 42,
+          "scale": 2.15,
+          "text": "Watch his right hand lifted respectfully before his mouth—kissing his own fingertips toward the enthroned monarch while holding his left wrist in court deference."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fusion or Autocracy?",
+          "originX": 48,
+          "originY": 66,
+          "scale": 1.65,
+          "text": "By 323 BC Greek cities were debating divine honours for Alexander while Persian nobles guarded his tent. Had conquest created a shared world, or merely swapped one autocrat for another?"
+        }
+      ]
+    },
+    {
       "id": "ocr_alex_l1_1_lysimachus_coin",
       "mode": "source_tour",
       "voiceKey": "male_historian",
@@ -150,7 +1110,7 @@
         {
           "id": "b1",
           "label": "1. Phrygian Palace Walls",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 68,
           "text": "Across the foreground run excavated stone wall foundations on the citadel mound of Gordium in central Anatolia, where Alexander regrouped his army in 333 BC."
@@ -295,7 +1255,7 @@
         {
           "id": "b3",
           "label": "3. Frontier Exhaustion",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 72,
           "text": "These fractured stones reveal why planting permanent military colonies across harsh Bactria and Sogdiana bred deep veteran resentment that exploded in Cleitus’ murder."
@@ -510,7 +1470,7 @@
         {
           "id": "b3",
           "label": "3. Speechless Final Farewell",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 46,
           "text": "Twisted neck tendons tilt his head sideways: speechless at thirty-two in June 323 BC, Alexander could only raise his eyes as veterans filed silently past."

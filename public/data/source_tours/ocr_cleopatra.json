@@ -2,6 +2,1038 @@
   "unitId": "ocr_cleopatra",
   "version": 1,
   "tours": {
+    "ocr_cleo_l1_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:46)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_1_1_banner"
+      ],
+      "title": "Marble Civic Ruins of Greco-Roman Alexandria at Kom el-Dikka",
+      "eyebrow": "LESSON SCENE SETTER • ALEXANDRIA, c. 69–51 BC",
+      "image": "/images/ocr_ancient/q09_cleo_alexandria_kom_el_dikka.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l1_1_banner.mp3",
+      "credit": "Greco-Roman Civic Ruins at Kom el-Dikka, Alexandria • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 46.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crossroads of the Mediterranean",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Alexandria, Egypt, first century BC. Founded by Alexander the Great between sea and Lake Mareotis, the Ptolemaic capital dazzled visitors with marble colonnades, libraries, and royal palaces."
+        },
+        {
+          "id": "b2",
+          "label": "2. Greek Stone on Egyptian Soil",
+          "startSec": 15,
+          "scale": 2,
+          "originX": 44,
+          "originY": 58,
+          "subtitle": "Look down the curved marble seating and paved avenues of Kom el-Dikka: for over two centuries Macedonian Ptolemies ruled here in Greek while styling themselves living pharaohs upstream."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shadow of Roman Debt",
+          "startSec": 30.5,
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 42,
+          "subtitle": "Yet by Cleopatra VII’s childhood, sibling murders, urban riots, and crushing debts to Roman moneylenders threatened Alexandria’s independence. Could any Ptolemaic monarch survive without Rome—or with it?"
+        }
+      ]
+    },
+    "ocr_cleo_l1_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Coin Clue (0:45)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_1_1_cameo"
+      ],
+      "title": "Ptolemaic Gold Mnaieion (Octodrachm) of Deified Queen Arsinoe II",
+      "eyebrow": "ROYAL WOMEN CLUE • PTOLEMAIC QUEENS",
+      "image": "/images/ocr_ancient/q09_cleo_arsinoe_gold_octodrachm.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l1_1_cameo.mp3",
+      "credit": "Gold Octodrachm of Arsinoe II Philadelphos • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 44.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Diadem, Veil, and Sceptre",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "Struck in heavy Egyptian gold, Ptolemaic ancestor Queen Arsinoe II wears both the Macedonian royal diadem and stephane crown, with the tip of a lotus sceptre rising above her veil."
+        },
+        {
+          "id": "b2",
+          "label": "2. Double Cornucopia Reverse",
+          "startSec": 17,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "On the reverse overflow twin horns of plenty bound with royal fillets and inscribed ARSINOES PHILADELPHOU—advertising Nile abundance and divine dynastic cult."
+        },
+        {
+          "id": "b3",
+          "label": "3. Precedent for Female Rule",
+          "startSec": 29.4,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Unlike Roman matrons barred from office, Ptolemaic queens minted gold, commanded fleets, and co-ruled Egypt—often violently. What survival lessons did Cleopatra inherit from her royal foremothers?"
+        }
+      ]
+    },
+    "ocr_cleo_l1_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:45)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_1_2_banner"
+      ],
+      "title": "Lush Palm Banks and Floodwaters of the Upper Nile at Aswan",
+      "eyebrow": "LESSON SCENE SETTER • THE NILE VALLEY, 58–51 BC",
+      "image": "/images/ocr_ancient/q09_cleo_nile_floodplain_aswan.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l1_2_banner.mp3",
+      "credit": "River Nile and Palm Floodplain at Aswan, Upper Egypt • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 44.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gift of the Annual Flood",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Every summer, monsoon waters from Ethiopia swelled the Nile across Upper Egypt, laying down rich black silt that made the Ptolemies the wealthiest grain landlords in the Mediterranean."
+        },
+        {
+          "id": "b2",
+          "label": "2. Taxes Along the Riverbank",
+          "startSec": 14.3,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 46,
+          "subtitle": "Yet behind these palm-lined banks, heavy silver taxes squeezed Egyptian farmers to pay six thousand talents promised by Cleopatra’s father, Ptolemy XII, to Julius Caesar and Pompey in Rome."
+        },
+        {
+          "id": "b3",
+          "label": "3. Driven Out by Alexandria",
+          "startSec": 29.1,
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 56,
+          "subtitle": "When Rome annexed Ptolemaic Cyprus in 58 BC, furious Alexandrians chased Ptolemy XII into exile and crowned his daughter Berenice IV. What happened when Roman legions marched him back?"
+        }
+      ]
+    },
+    "ocr_cleo_l1_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Coin Clue (0:44)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_1_2_cameo"
+      ],
+      "title": "Silver Tetradrachm of King Ptolemy XII Auletes (“The Flute-Player”)",
+      "eyebrow": "FATHER’S GAMBLE CLUE • PTOLEMY XII AULETES",
+      "image": "/images/ocr_ancient/cleo_ptolemy_xii_coin.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l1_2_cameo.mp3",
+      "credit": "Silver Tetradrachm of Ptolemy XII Neos Dionysos (Auletes) • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 43.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Diadem of Neos Dionysos",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Wearing the knotted white Hellenistic diadem and curly locks of his founder Ptolemy I, Cleopatra’s father ruled officially as New Dionysus—though Alexandrians mocked him as “the Flute-Player.”"
+        },
+        {
+          "id": "b2",
+          "label": "2. Hooked Nose and Chin",
+          "startSec": 13.8,
+          "scale": 2.1,
+          "originX": 62,
+          "originY": 48,
+          "subtitle": "Look closely at the prominent aquiline profile that Cleopatra herself would later echo on coins to stress unmistakable legitimate blood after years of dynastic turmoil."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weak Puppet or Survivor?",
+          "startSec": 26.5,
+          "scale": 1.6,
+          "originX": 48,
+          "originY": 66,
+          "subtitle": "Roman orators sneered at Auletes bribing senators on loan from banker Rabirius Postumus, yet he kept Egypt un-annexed and named Rome executor of his will in 51 BC. Was bribery smart statecraft?"
+        }
+      ]
+    },
+    "ocr_cleo_l1_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:45)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_1_3_banner"
+      ],
+      "title": "Black Basalt Statue of a Ptolemaic Queen in Knotted Isis Robes",
+      "eyebrow": "LESSON SCENE SETTER • HERMONTHIS & ALEXANDRIA, 51–48 BC",
+      "image": "/images/ocr_ancient/q09_cleo_ptolemaic_queen_isis_statue.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l1_3_banner.mp3",
+      "credit": "Black Basalt Statue of a Ptolemaic Queen as Isis, Metropolitan Museum of Art (2019.139) • Open Access (CC0)",
+      "durationSec": 45.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pharaoh in Black Basalt",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Spring, 51 BC. Carved in polished Egyptian dark stone, this Ptolemaic queen wears corkscrew locks and the sacred Isis knot tied squarely over her breast."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cornucopia of Abundance",
+          "startSec": 12.3,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 56,
+          "subtitle": "Crooked in her left arm rests the horn of plenty promising fertile harvests—precisely what failed when low Nile floods brought severe famine across Egypt in 50 and 49 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. First to Speak Egyptian",
+          "startSec": 26.6,
+          "scale": 2,
+          "originX": 46,
+          "originY": 24,
+          "subtitle": "At eighteen, Cleopatra rode south to install the sacred Buchis bull and became the first ruler of her line to learn native Egyptian. Why, then, did court regents drive her into desert exile by 48 BC?"
+        }
+      ]
+    },
+    "ocr_cleo_l1_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Fresco Clue (0:42)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_1_3_cameo"
+      ],
+      "title": "Roman Fresco Medallion of a Diademed Royal Woman from Herculaneum",
+      "eyebrow": "HELLENISTIC PORTRAIT CLUE • ROYAL IMAGE",
+      "image": "/images/ocr_ancient/q09_cleo_herculaneum_portrait_mann.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l1_3_cameo.mp3",
+      "credit": "Roman Painted Portrait Medallion from Herculaneum, Museo Archeologico Nazionale di Napoli • Wikimedia Commons (Public Domain)",
+      "durationSec": 41.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. White Royal Diadem",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 26,
+          "subtitle": "Preserved beneath volcanic ash at Herculaneum, auburn curls bound in a broad white Hellenistic royal ribbon and pearl-studded hairpin frame large, watchful hazel eyes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pearl Ear-Drop and Lips",
+          "startSec": 13,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 52,
+          "subtitle": "Notice the luminous skin tones and pendant pearl earring: many scholars link this posthumous Roman painting to Cleopatra VII or her royal Ptolemaic household."
+        },
+        {
+          "id": "b3",
+          "label": "3. Voice Over Beauty",
+          "startSec": 26,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "Plutarch insists Cleopatra’s power lay not in matchless beauty, but in irresistible wit, multi-lingual charm, and political nerve. How would she turn exile into comeback in 48 BC?"
+        }
+      ]
+    },
+    "ocr_cleo_l2_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_2_1_banner"
+      ],
+      "title": "The Fortified Pharos Island Headland Guarding Alexandria’s Harbour",
+      "eyebrow": "LESSON SCENE SETTER • ALEXANDRIA HARBOUR, AUTUMN 48 BC",
+      "image": "/images/ocr_ancient/q09_cleo_alexandria_royal_harbour.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l2_1_banner.mp3",
+      "credit": "Qaitbay Promontory (Site of the Pharos Lighthouse), Eastern Harbour of Alexandria • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 42.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Entrance to the Great Harbour",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Alexandria, autumn 48 BC. Out on this limestone headland stood the towering Pharos lighthouse, guiding Roman warships straight into Egypt’s dynastic civil war."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Severed Head Ashore",
+          "startSec": 11.9,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 54,
+          "subtitle": "Defeated by Julius Caesar at Pharsalus, Roman general Pompey the Great anchored offshore hoping for refuge—only for Ptolemy XIII’s advisers to murder him in a rowboat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Smuggled Past the Guards",
+          "startSec": 25.4,
+          "scale": 1.85,
+          "originX": 28,
+          "originY": 56,
+          "subtitle": "Days later Caesar landed with just four thousand troops, disgusted by Pompey’s killing and besieged inside the palace quarter. How did twenty-one-year-old Cleopatra slip past her brother’s sentries to reach him?"
+        }
+      ]
+    },
+    "ocr_cleo_l2_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:38)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_2_1_cameo"
+      ],
+      "title": "Marble Portrait Head of Roman General Gnaeus Pompeius Magnus",
+      "eyebrow": "ROMAN PATRON CLUE • POMPEY THE GREAT",
+      "image": "/images/ocr_ancient/q09_cleo_pompey_great_glyptotek.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l2_1_cameo.mp3",
+      "credit": "Marble Portrait Head of Pompey the Great, Ny Carlsberg Glyptotek, Copenhagen (IN 733) • Wikimedia Commons (Public Domain)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Alexander’s Lifted Forelock",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Look at the tuft of marble curls brushed deliberately upward above the forehead—Pompey’s famous imitation of Alexander the Great’s royal hairstyle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lined Republican Realism",
+          "startSec": 10.9,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Below that heroic hair, however, Roman veristic sculpture hides nothing: furrowed brow, fleshy cheeks, and shrewd small eyes mark a veteran politician of sixty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fatal Miscalculation",
+          "startSec": 23.3,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "As former patron of Cleopatra’s father, Pompey expected gratitude from Egypt’s boy-king. Why did Pothinus and Theodotus gamble that killing Pompey would win Julius Caesar’s favour?"
+        }
+      ]
+    },
+    "ocr_cleo_l2_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:48)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_2_2_banner"
+      ],
+      "title": "Julius Caesar’s Forum Julium Precinct in the Heart of Rome",
+      "eyebrow": "LESSON SCENE SETTER • ROME, 46–44 BC",
+      "image": "/images/ocr_ancient/cleo_venus_genetrix.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l2_2_banner.mp3",
+      "credit": "Imperial Fora and Forum Julium Precinct, Rome • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 47.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Caesar’s New Forum",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "Rome, September 46 BC. Just north of the cramped Republican Forum, Julius Caesar dedicated his gleaming marble Forum Julium during four lavish triumphs—including an Egyptian parade."
+        },
+        {
+          "id": "b2",
+          "label": "2. Golden Cleopatra Inside",
+          "startSec": 15.4,
+          "scale": 2,
+          "originX": 32,
+          "originY": 64,
+          "subtitle": "Inside the precinct’s Temple of Venus Genetrix—divine ancestress of the Julian clan—Caesar shocked conservative senators by placing a gilded statue of Queen Cleopatra beside the goddess herself."
+        },
+        {
+          "id": "b3",
+          "label": "3. Across the Tiber",
+          "startSec": 31.4,
+          "scale": 1.85,
+          "originX": 70,
+          "originY": 48,
+          "subtitle": "Lodged openly in Caesar’s Transtiberim villa with her infant son Caesarion, Cleopatra received humbled Roman senators like Cicero. What formal recognition was she seeking in Rome?"
+        }
+      ]
+    },
+    "ocr_cleo_l2_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Bust Clue (0:43)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_2_2_cameo"
+      ],
+      "title": "The “Green Caesar” — Egyptian Greywacke Bust of Julius Caesar (Berlin)",
+      "eyebrow": "DUAL PARTNERSHIP CLUE • CAESAR & EGYPT",
+      "image": "/images/ocr_ancient/q09_cleo_green_caesar_berlin.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l2_2_cameo.mp3",
+      "credit": "Green Basanite (Greywacke) Bust of Julius Caesar, Antikensammlung Berlin (Sk 342) • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 42.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved in Egyptian Stone",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Polished from hard dark-green Egyptian greywacke quarried in the Wadi Hammamat, this striking portrait blends pharaonic stonecraft with piercing Roman realism."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gaunt Cheeks and Crow’s-Feet",
+          "startSec": 11.9,
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Zoom into the receding hairline, sharp cheekbones, creases around inlaid eyes, and thin compressed lips of a fifty-year-old commander worn by incessant civil war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ally, Lover, or Monarch?",
+          "startSec": 25.6,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "Caesar restored Cyprus to Ptolemaic rule, recognised Cleopatra as Friend and Ally of Rome, and stationed three legions in Egypt. Who needed whom more between 47 and 44 BC?"
+        }
+      ]
+    },
+    "ocr_cleo_l2_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:41)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_2_3_banner"
+      ],
+      "title": "Tufa Foundations of Pompey’s Curia at Largo di Torre Argentina, Rome",
+      "eyebrow": "LESSON SCENE SETTER • ROME & ALEXANDRIA, MARCH–APRIL 44 BC",
+      "image": "/images/ocr_ancient/q09_cleo_torre_argentina_pompey_curia.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l2_3_banner.mp3",
+      "credit": "Site of the Curia of Pompey at Largo di Torre Argentina, Rome • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 40.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Ides of March",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "15 March 44 BC. While Senate House repairs continued in the Forum, Roman senators convened here in Pompey’s rectangular stone Curia at the Campus Martius."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tufa Blocks of the Hall",
+          "startSec": 12.5,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 60,
+          "subtitle": "Right beside those grey volcanic tufa blocks, Brutus, Cassius, and sixty conspirators stabbed Julius Caesar twenty-three times at the foot of Pompey’s own statue."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stranded in Hostile Rome",
+          "startSec": 24.5,
+          "scale": 1.85,
+          "originX": 28,
+          "originY": 46,
+          "subtitle": "Across the river sat Cleopatra—suddenly stripped of her protector, omitted from Caesar’s Roman will, and surrounded by hostile Republicans. How fast could she escape back to Alexandria and secure Caesarion’s throne?"
+        }
+      ]
+    },
+    "ocr_cleo_l2_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Coin Clue (0:42)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_2_3_cameo"
+      ],
+      "title": "Silver Denarius of Julius Caesar — CAESAR DICT PERPETVO (Early 44 BC)",
+      "eyebrow": "FATAL TITLE CLUE • FEBRUARY–MARCH 44 BC",
+      "image": "/images/ocr_ancient/q09_cleo_caesar_dict_perpetuo_denarius.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l2_3_cameo.mp3",
+      "credit": "Silver Denarius of Julius Caesar (44 BC, Moneyer P. Sepullius Macer) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 2.5)",
+      "durationSec": 41.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Veiled Pontifex and Laurel",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "Minted in the final weeks of Caesar’s life, the obverse shows him veiled as Pontifex Maximus and crowned with gold laurel—the first living Roman ever placed on Rome’s own coinage."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dictator in Perpetuity",
+          "startSec": 15.1,
+          "scale": 2.2,
+          "originX": 12,
+          "originY": 48,
+          "subtitle": "Curve around the left border to read DICT PERPETVO—“Dictator for Life”—shattering the annual term limits that had defined the Republic since 509 BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Venus Victrix Reverse",
+          "startSec": 26.7,
+          "scale": 2,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Rumours swirled that Caesar planned to wear a royal diadem abroad—or move power east toward Alexandria. How did his murder plunge Cleopatra straight into Rome’s next civil war?"
+        }
+      ]
+    },
+    "ocr_cleo_l3_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:48)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_3_1_banner"
+      ],
+      "title": "Waters of the River Cydnus at Tarsus in Cilicia",
+      "eyebrow": "LESSON SCENE SETTER • TARSUS, CILICIA, 41 BC",
+      "image": "/images/ocr_ancient/q09_cleo_tarsus_cydnus_river.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l3_1_banner.mp3",
+      "credit": "River Cydnus Waterfalls at Tarsus, Cilicia (Mersin, Turkey) • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 48.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Summoned to Cilicia",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Tarsus, southern Asia Minor, late summer 41 BC. After defeating Caesar’s assassins at Philippi, triumvir Mark Antony summoned Egypt’s queen up the River Cydnus to explain her wartime neutrality."
+        },
+        {
+          "id": "b2",
+          "label": "2. Silver Oars and Purple Sails",
+          "startSec": 16.7,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Deliberately delaying until expectation peaked, Cleopatra glided upstream on a gilded barge with purple sails, silver oars timed to flutes, and exotic incense drifting across both riverbanks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Staging Divine Partnership",
+          "startSec": 32.2,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 38,
+          "subtitle": "Reclining beneath gold-spangled cloth dressed as Aphrodite-Isis, she invited Antony aboard as Dionysus-Osiris. Was Tarsus romantic seduction—or calculated diplomatic theatre between two rulers who needed each other?"
+        }
+      ]
+    },
+    "ocr_cleo_l3_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Coin Clue (0:42)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_3_1_cameo"
+      ],
+      "title": "Silver Cistophorus of Mark Antony Crowned with Dionysus’s Ivy (Ephesus, 39 BC)",
+      "eyebrow": "EASTERN IDEOLOGY CLUE • ANTONY AS NEW DIONYSUS",
+      "image": "/images/ocr_ancient/q09_cleo_antony_dionysus_cistophorus.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l3_1_cameo.mp3",
+      "credit": "Silver Cistophoric Tetradrachm of Mark Antony (Ephesus, 39 BC) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 41.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ivy Wreath of Dionysus",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 46,
+          "subtitle": "Minted at Ephesus in 39 BC, thick-necked Mark Antony wears the berry-studded ivy wreath of Dionysus—divine conqueror of the East—encircled by twisting Dionysiac serpents."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twin Coiled Snakes",
+          "startSec": 13.3,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "On the right reverse, two knotted snakes rear above a sacred mystic basket, speaking directly to Greek cities accustomed to worshipping Hellenistic kings as living gods."
+        },
+        {
+          "id": "b3",
+          "label": "3. Playing to Two Audiences",
+          "startSec": 27.7,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "What delighted Ephesus and Alexandria handed Octavian potent ammunition back in Italy. Could Antony rule the Hellenistic East effectively without alienating traditional Roman opinion?"
+        }
+      ]
+    },
+    "ocr_cleo_l3_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:44)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_3_2_banner"
+      ],
+      "title": "Marble Pediment of the Porticus Octaviae in Rome",
+      "eyebrow": "LESSON SCENE SETTER • ROME & ANTIOCH, 40–36 BC",
+      "image": "/images/ocr_ancient/q09_cleo_porticus_octaviae_rome.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l3_2_banner.mp3",
+      "credit": "Propylaeum of the Porticus Octaviae, Campus Martius, Rome • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 44.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Monument to Roman Virtue",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Rome, 40 BC. Rising in Corinthian marble near the Theatre of Marcellus stands the portico honouring Octavia Minor—sister of Octavian and political linchpin of the fragile Triumvirate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Years Without Cleopatra",
+          "startSec": 13.6,
+          "scale": 2,
+          "originX": 48,
+          "originY": 30,
+          "subtitle": "To heal civil war at Brundisium in autumn 40 BC, widowed Mark Antony married Octavia, lived in Athens with her, and stayed away from Cleopatra for more than three years."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Return to Antioch?",
+          "startSec": 28.6,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 62,
+          "subtitle": "Yet by late 37 BC Antony sent pregnant Octavia back to Italy, summoned Cleopatra to Antioch, and granted her cedar-rich coasts for ship-timber. Did passion lure him back—or Parthian logistics?"
+        }
+      ]
+    },
+    "ocr_cleo_l3_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Bust Clue (0:45)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_3_2_cameo"
+      ],
+      "title": "Early Imperial Marble Portrait Bust of Octavia Minor",
+      "eyebrow": "PROPAGANDA FOIL CLUE • OCTAVIA MINOR",
+      "image": "/images/ocr_ancient/q09_cleo_octavia_minor_bust.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l3_2_cameo.mp3",
+      "credit": "Marble Portrait Bust of Octavia Minor • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 44.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Modest Nodus Roll",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Notice the neat roll of hair braided tightly back from Octavia’s brow into a low bun—the sober nodus hairstyle advertising traditional Roman matronly pudicitia, or modesty."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unadorned Composure",
+          "startSec": 14.3,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Sculpted without royal diadems, pearl drops, or divine attributes, her calm, understated expression embodied every Republican virtue Octavian praised against foreign queens."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weaponised Loyalty",
+          "startSec": 26.5,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "When Octavia sailed east in 35 BC with troops and supplies only for Antony to order her home from Athens, Octavian gained a priceless moral grievance. Had Octavian set a political trap?"
+        }
+      ]
+    },
+    "ocr_cleo_l3_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:49)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_3_3_banner"
+      ],
+      "title": "The Brick Drum of the Mausoleum of Augustus on the Campus Martius",
+      "eyebrow": "LESSON SCENE SETTER • ALEXANDRIA & ROME, 34–32 BC",
+      "image": "/images/ocr_ancient/q09_cleo_mausoleum_of_augustus_rome.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l3_3_banner.mp3",
+      "credit": "Mausoleum of Augustus, Campus Martius, Rome • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 48.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Contest of Two Tombs",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "Rome, 32 BC. On the grassy Campus Martius beside the Tiber, Octavian began raising this vast circular dynastic tomb to prove his lifelong devotion lay exclusively in Italian soil."
+        },
+        {
+          "id": "b2",
+          "label": "2. Concentric Roman Brick",
+          "startSec": 15.4,
+          "scale": 2,
+          "originX": 55,
+          "originY": 34,
+          "subtitle": "Why build so ostentatiously right before war? Because Octavian had just seized Antony’s private will from the Vestal Virgins and read out its explosive clause asking for burial beside Cleopatra in Alexandria."
+        },
+        {
+          "id": "b3",
+          "label": "3. Donations and Slander",
+          "startSec": 32.3,
+          "scale": 1.85,
+          "originX": 32,
+          "originY": 58,
+          "subtitle": "In Alexandria’s Gymnasium, Antony had already hailed Cleopatra “Queen of Kings” and Caesarion “King of Kings.” How shrewdly did Octavian declare war on Cleopatra alone—avoiding the stigma of civil war?"
+        }
+      ]
+    },
+    "ocr_cleo_l3_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Papyrus Clue (0:45)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_3_3_cameo"
+      ],
+      "title": "The Royal Tax Papyrus of 33 BC Subscripted “Ginesthoi” (“Make It Happen”)",
+      "eyebrow": "AUTOGRAPH CLUE • ALEXANDRIA, FEBRUARY 33 BC",
+      "image": "/images/ocr_ancient/q09_cleo_royal_papyrus_ginesthoi.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l3_3_cameo.mp3",
+      "credit": "Cleopatra Tax-Exemption Papyrus (BGU XIV 2376, 23 February 33 BC), Ägyptisches Museum Berlin • Wikimedia Commons (Public Domain)",
+      "durationSec": 45.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tax Privileges for Canidius",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 36,
+          "subtitle": "Written on recycled Egyptian papyrus in February 33 BC, nineteen lines of official Greek grant sweeping wheat-export and wine-import tax exemptions to Antony’s top general, Publius Canidius Crassus."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Single Royal Word",
+          "startSec": 15.6,
+          "scale": 2.25,
+          "originX": 68,
+          "originY": 76,
+          "subtitle": "Zoom down to the bottom right margin: in a bold, distinct hand stands the single Greek word GINESTHOI—“Let it be done!”—widely identified as Cleopatra’s own royal signature."
+        },
+        {
+          "id": "b3",
+          "label": "3. Financing the War Fleet",
+          "startSec": 30.7,
+          "scale": 1.75,
+          "originX": 44,
+          "originY": 62,
+          "subtitle": "While Roman poets painted a drunken sorceress, this working decree shows an acute administrator binding Roman generals to Egypt’s treasury on the eve of Actium."
+        }
+      ]
+    },
+    "ocr_cleo_l4_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:47)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_4_1_banner"
+      ],
+      "title": "The Narrow Mouth of the Ambracian Gulf at Actium",
+      "eyebrow": "LESSON SCENE SETTER • ACTIUM, GREECE, 2 SEPTEMBER 31 BC",
+      "image": "/images/ocr_ancient/q09_cleo_ambracian_gulf_actium.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l4_1_banner.mp3",
+      "credit": "Entrance Strait of the Ambracian Gulf at Actium (Preveza), Greece • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 46.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bottled Inside the Gulf",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Actium, northwestern Greece, 2 September 31 BC. Inside this narrow mouth of the Ambracian Gulf lay Antony and Cleopatra’s combined fleet—slowly starving under Marcus Agrippa’s relentless naval blockade."
+        },
+        {
+          "id": "b2",
+          "label": "2. Malaria on the Marshy Spit",
+          "startSec": 14.5,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 56,
+          "subtitle": "Look along the low spit of land where stagnant summer marshes bred dysentery and malaria, triggering high-ranking Roman senators and client kings to defect weekly to Octavian’s camp."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cowardice or Planned Breakout?",
+          "startSec": 29,
+          "scale": 1.85,
+          "originX": 30,
+          "originY": 48,
+          "subtitle": "When Cleopatra’s sixty Egyptian ships hoisted full sails and sliced south through a gap with the war chest aboard, Augustan poets cried female treachery. Why were war galleys carrying heavy sails at all?"
+        }
+      ]
+    },
+    "ocr_cleo_l4_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Coin Clue (0:40)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_4_1_cameo"
+      ],
+      "title": "Silver Legionary Denarius of Mark Antony (32–31 BC) — Galley and Aquila",
+      "eyebrow": "WAR PAYROLL CLUE • ACTIUM CAMPAIGN COINAGE",
+      "image": "/images/ocr_ancient/q09_cleo_antony_legionary_denarius.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l4_1_cameo.mp3",
+      "credit": "Silver Legionary Denarius of Mark Antony (LEG VI, 32–31 BC) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Oared War Galley",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "Struck in slightly debased silver from Cleopatra’s royal treasury to pay soldiers before Actium, the obverse shows a banked war galley driving over waves beneath ANTONY AUGUR IIIVIR."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eagle Between Standards",
+          "startSec": 13.8,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "On the right reverse stands a legionary eagle flanked by two cohort standards, honouring individual veteran legions whose loyalty grew shaky whenever Cleopatra stayed in camp."
+        },
+        {
+          "id": "b3",
+          "label": "3. Caught Between Two Armies",
+          "startSec": 26.5,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Roman officers demanded Cleopatra leave Greece; yet without Egyptian ships, grain, and silver coins like this, Antony’s campaign collapsed immediately. Could he satisfy both camps?"
+        }
+      ]
+    },
+    "ocr_cleo_l4_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_4_2_banner"
+      ],
+      "title": "Octavian’s Ram-Studded Actium Victory Monument at Nicopolis",
+      "eyebrow": "LESSON SCENE SETTER • NICOPOLIS & ALEXANDRIA, 31–30 BC",
+      "image": "/images/ocr_ancient/q09_cleo_nicopolis_actium_monument.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l4_2_banner.mp3",
+      "credit": "Podium of Octavian’s Actium Victory Monument at Nicopolis, Epirus • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 42.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sockets of Captured Rams",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "High above Actium stands Octavian’s stone victory podium, pierced with deep sockets that once held thirty-six bronze warship rams torn from Antony’s defeated fleet."
+        },
+        {
+          "id": "b2",
+          "label": "2. Closing In on Egypt",
+          "startSec": 13,
+          "scale": 2,
+          "originX": 34,
+          "originY": 58,
+          "subtitle": "Within eleven months of Actium, client kings switched sides, Pelusium fell, and on 1 August 30 BC Antony’s forces deserted outside Alexandria—driving Antony onto his own sword."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outwitting the Triumph",
+          "startSec": 27.5,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 46,
+          "subtitle": "Locked inside her stone mausoleum beside royal treasure, Cleopatra faced being paraded in chains down Rome’s Sacred Way. How would she deny Octavian his living prize?"
+        }
+      ]
+    },
+    "ocr_cleo_l4_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Coin Clue (0:40)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_4_2_cameo"
+      ],
+      "title": "Silver Denarius of Octavian — Winged Victory on a Warship Prow",
+      "eyebrow": "VICTOR’S NARRATIVE CLUE • AUGUST 30 BC",
+      "image": "/images/ocr_ancient/q09_cleo_octavian_actium_denarius.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l4_2_cameo.mp3",
+      "credit": "Silver Denarius of Octavian (Victory on Prow / Quadriga, c. 29–27 BC) • Classical Numismatic Group / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 39.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Victory With Wreath and Palm",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 46,
+          "subtitle": "Balanced on the curving prow of a captured warship on the left obverse, winged Victory holds out a triumphal wreath and palm over the Eastern sea."
+        },
+        {
+          "id": "b2",
+          "label": "2. Triumphator’s Chariot",
+          "startSec": 12.5,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "On the reverse rides Octavian in a triumphal four-horse chariot: when Rome celebrated his 29 BC triumph, only an effigy of Cleopatra with an asp could be paraded."
+        },
+        {
+          "id": "b3",
+          "label": "3. Asp or Poison Pin?",
+          "startSec": 25.9,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Ancient writers admit nobody knew whether a cobra or hairpin poison killed Cleopatra, while young Caesarion was swiftly hunted down. Why couldn’t Octavian spare Julius Caesar’s son?"
+        }
+      ]
+    },
+    "ocr_cleo_l4_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_4_3_banner"
+      ],
+      "title": "Augustus’s Egyptian Obelisk of Montecitorio in Rome (10 BC)",
+      "eyebrow": "LESSON SCENE SETTER • ALEXANDRIA TO AUGUSTAN ROME, 30–10 BC",
+      "image": "/images/ocr_ancient/q09_cleo_augustus_egypt_obelisk_rome.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l4_3_banner.mp3",
+      "credit": "Obelisk of Montecitorio (Psammetichus II / Augustus, 10 BC), Rome • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 42.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pharaohs’ Granite in Rome",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Rome, 10 BC. Quarried in Aswan for Pharaoh Psammetichus II, this red granite needle was shipped across the sea by Augustus for his giant Campus Martius sundial."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hieroglyphs Above Latin",
+          "startSec": 13.2,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "At its base Augustus carved a proud Latin boast: “Egypt having been brought under the power of the Roman People, Imperator Caesar Augustus gave this gift to the Sun.”"
+        },
+        {
+          "id": "b3",
+          "label": "3. Monster or Noble Queen?",
+          "startSec": 27.3,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "Augustus kept Egypt as his personal province to feed Rome, while Horace, Propertius, and Virgil reshaped Cleopatra’s memory. Why did even hostile Roman poets grant her grandeur in death?"
+        }
+      ]
+    },
+    "ocr_cleo_l4_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Statue Clue (0:44)",
+      "matchSourceIds": [
+        "ocr_cleopatra_lesson_4_3_cameo"
+      ],
+      "title": "The Marble Augustus of Prima Porta Wearing the Imperial Cuirass",
+      "eyebrow": "AUGUSTAN SETTLEMENT CLUE • PRINCEPS OF ROME",
+      "image": "/images/ocr_ancient/cleo_augustus_prima_porta.jpg",
+      "audio": "/audio/source_tours/ocr_cleo_l4_3_cameo.mp3",
+      "credit": "Augustus of Prima Porta (1st Century AD), Vatican Museums • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 43.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raised Arm of Peace",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 24,
+          "subtitle": "Barefoot like a hero and raising his right arm in calm command, Rome’s first emperor Augustus presents himself as restorer of Republican order and universal peace."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cosmic Cuirass Reliefs",
+          "startSec": 13.3,
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 42,
+          "subtitle": "Zoom into the carved breastplate where sky-god Caelus spreads his canopy above recovered Roman legionary standards and personified provinces brought into harmonious submission."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cupid on a Dolphin",
+          "startSec": 25.1,
+          "scale": 2.1,
+          "originX": 44,
+          "originY": 78,
+          "subtitle": "Down by his right ankle rides tiny Cupid on a sea-dolphin, reminding viewers of Venus’s divine blood—and naval victory at Actium. By destroying Egypt’s last monarch, had Rome inadvertently crowned an emperor of its own?"
+        }
+      ]
+    },
     "ocr_cleo_l1_1_auletes_coin": {
       "mode": "source_tour",
       "voice": "British Female Historian",

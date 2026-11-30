@@ -26,7 +26,7 @@
         {
           "id": "b2",
           "label": "2. Sunken Craft Huts",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 79,
           "originY": 56,
           "text": "Look right at that low roof sweeping almost to the turf: underneath lay a dug-out pit that kept wool damp on peasant weaving looms."
@@ -108,7 +108,7 @@
         {
           "id": "b2",
           "label": "2. Enthroned in Majesty",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 53,
           "originY": 47,
           "text": "In the centre, Harold sits enthroned with orb and sceptre beneath stitched Latin calling him King of the English, chosen urgently by the Witan."
@@ -150,7 +150,7 @@
         {
           "id": "b2",
           "label": "2. William’s Pointing Finger",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 24,
           "originY": 48,
           "text": "Across on a cushioned throne, Duke William shoulders an unsheathed sword and points straight at Harold, turning a diplomatic guest into a sworn subordinate."
@@ -158,7 +158,7 @@
         {
           "id": "b3",
           "label": "3. Odo’s Propaganda Stitch",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 24,
           "text": "Commissioned by William’s half-brother Odo, the Latin heading proclaims Harold swore an oath, giving William papal backing to brand King Harold a perjurer."
@@ -182,7 +182,7 @@
         {
           "id": "b1",
           "label": "1. Stallions in Longships",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 39,
           "originY": 56,
           "text": "Peer over the striped wooden gunwales in the centre: anxious Norman warhorses crane their necks above the waves during a risky night crossing."
@@ -190,7 +190,7 @@
         {
           "id": "b2",
           "label": "2. Unopposed Channel Waters",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 84,
           "originY": 46,
           "text": "Overlapping kite shields guard the oarsmen while the stitched Latin tracks their landfall at Pevensey on twenty-eight September, without a single English ship in sight."
@@ -224,7 +224,7 @@
         {
           "id": "b1",
           "label": "1. William’s Building Order",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 20,
           "originY": 49,
           "text": "Under the gabled arch on the left, Duke William sits beside his half-brother Odo, ordering a master carpenter to build an invasion fleet from scratch."
@@ -232,7 +232,7 @@
         {
           "id": "b2",
           "label": "2. Felling and Splitting Oak",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 52,
           "text": "Move right into the Normandy woods: axe-men fell tall oaks while a joiner straddles stacked planks, trimming green timber with a broad iron axe."
@@ -314,7 +314,7 @@
         {
           "id": "b2",
           "label": "2. Hacked Down Beside Him",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 54,
           "text": "Yet look right under the words ‘is slain’: a Norman horseman hacks the thigh of a falling warrior dropping a royal two-handed Danish battle-axe."
@@ -354,7 +354,7 @@
         {
           "id": "b2",
           "label": "2. Supervised by Pennons",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 48,
           "text": "In the centre, a cloaked Norman officer grips a war pennon while forced English villagers bend double with iron-tipped wooden spades and picks."
@@ -396,7 +396,7 @@
         {
           "id": "b2",
           "label": "2. Burh Versus Private Fort",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 84,
           "originY": 44,
           "text": "Notice the difference: the wide outer earth ring was an Anglo-Saxon burh built to shelter whole townsfolk, whereas that narrow-bridged inner motte locked locals out."
@@ -470,7 +470,7 @@
         {
           "id": "b1",
           "label": "1. Fortress-Like West Front",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 24,
           "originY": 46,
           "text": "Focus on the colossal square stone tower on the left: after crushing Hereward’s revolt, William installed eighty-seven-year-old Norman Abbot Simeon to rebuild Ely completely."
@@ -558,7 +558,7 @@
         {
           "id": "b2",
           "label": "2. Sword Across His Knees",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 44,
           "originY": 57,
           "text": "Drop down to his hands: resting one elbow against a carved pillar, Robert slides a broadsword from its scabbard, ready to enforce family rule."
@@ -598,7 +598,7 @@
         {
           "id": "b2",
           "label": "2. Three Months Under Siege",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 62,
           "originY": 46,
           "text": "Countess Emma withstood royal siege engines for three months before negotiating safe passage to Brittany, later inspiring this pale limestone royal keep above her earthworks."
@@ -606,7 +606,7 @@
         {
           "id": "b3",
           "label": "3. Defeated Without the King",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 60,
           "originY": 25,
           "text": "Even while William stayed across the Channel in Normandy, Archbishop Lanfranc and English shire levies crushed two Norman earls before Danish ships arrived."
@@ -630,7 +630,7 @@
         {
           "id": "b1",
           "label": "1. Lawful English King",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 25,
           "originY": 48,
           "text": "Examine the left side of William’s double wax seal: copying Edward the Confessor, he sits enthroned with sword and orb as lawful King of the English."
@@ -638,7 +638,7 @@
         {
           "id": "b2",
           "label": "2. Mounted Norman Warlord",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 75,
           "originY": 48,
           "text": "Flip to the right face and the message transforms: wearing chainmail and conical helmet, Duke William charges on horseback beneath a three-tailed war banner."
@@ -712,7 +712,7 @@
         {
           "id": "b1",
           "label": "1. Crowned Facing Portrait",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 25,
           "originY": 50,
           "text": "On the left side of this soil-cracked silver penny, King William stares straight forward in his crown, gripping a royal sceptre to project majesty."
@@ -760,7 +760,7 @@
         {
           "id": "b2",
           "label": "2. Round Romanesque Arches",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 34,
           "text": "Under Archbishop Lanfranc, every major Anglo-Saxon church save Westminster was torn down and rebuilt in towering continental Romanesque stone like these round arches."
@@ -802,7 +802,7 @@
         {
           "id": "b2",
           "label": "2. Odo’s Blessing and Shaved Napes",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 39,
           "text": "At the curved high table, Bishop Odo blesses fish and bread while French-speaking lords display the distinctive shaved-nape hairstyles that set conquerors apart."
@@ -834,7 +834,7 @@
         {
           "id": "b1",
           "label": "1. Before and After 1066",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 13,
           "text": "Read the second line for Croydon in Surrey: those initials T.R.E. mean in King Edward’s time, comparing taxes before 1066 with Archbishop Lanfranc’s manor in 1086."
@@ -842,7 +842,7 @@
         {
           "id": "b2",
           "label": "2. Ploughs, Villagers and Pigs",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 31,
           "text": "Lines four and five count four lord’s ploughs, forty-eight villeins, twenty-five bordars, a five-shilling watermill, and even oak woodland fattening two hundred pigs."
@@ -958,7 +958,7 @@
         {
           "id": "b1",
           "label": "1. Pearl-Crowned Stare",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 44,
           "text": "Staring out from darkened silver with raised pellet eyes and a pearl-studded crown is William Rufus, struck at York right after he crushed the 1088 rebellion."
@@ -978,6 +978,486 @@
           "originX": 76,
           "originY": 54,
           "text": "By promising lower taxes, fairer forest rules, and Bishop Odo’s exile, Rufus turned conquered English churchmen and soldiers into defenders of the Norman throne."
+        }
+      ]
+    },
+    {
+      "id": "asn_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Brooch Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_1_cameo"
+      ],
+      "title": "The Late Ninth-Century Anglo-Saxon Silver Fuller Brooch",
+      "eyebrow": "ANGLO-SAXON CRAFT CLUE • PRE-1066 SOCIETY",
+      "image": "/images/anglo_saxon_norman/q09_fuller_brooch_bm.jpg",
+      "credit": "Hammered Silver and Niello Fuller Brooch (BM 1952,0404.1) • British Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with warm material-culture wonder and crisp precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wide-Eyed Sight",
+          "originX": 50,
+          "originY": 48,
+          "scale": 2.05,
+          "text": "Hammered from gleaming silver inlaid with jet-black niello, the central figure stares wide-eyed while holding two flowering horns of abundance—personifying the human sense of Sight."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Senses Around",
+          "originX": 28,
+          "originY": 30,
+          "scale": 2.05,
+          "text": "Around that central panel crouch Taste, Smell, Touch, and Hearing, bordered by sixteen roundels of humans, birds, beasts, and plants across creation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Barbarians or Rich Kingdom?",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Norman chroniclers dismissed pre-1066 England as rustic and backward. Yet what kind of society forged silverwork, shire courts, and royal mints coveted across eleventh-century Europe?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Weapon Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_2_cameo"
+      ],
+      "title": "The Runic Iron Seax of Beagnoth from the River Thames",
+      "eyebrow": "WARRIOR ELITE CLUE • EARLS & HOUSECARLS",
+      "image": "/images/anglo_saxon_norman/q09_seax_of_beagnoth_bm.jpg",
+      "credit": "Anglo-Saxon Iron Seax of Beagnoth (BM 1857,0623.1) • British Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with tactile weapon-history detail and political tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Single-Edged War Knife",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Dredged from the River Thames at Battersea, this long single-edged iron fighting knife—or seax—gave the Anglo-Saxons their very name."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inlaid Runic Alphabet",
+          "originX": 38,
+          "originY": 48,
+          "scale": 2.2,
+          "text": "Zoom along the upper blade: inlaid in twisted copper, brass, and silver wire runs the complete twenty-eight-letter Anglo-Saxon futhorc runic alphabet beside the name Beagnoth."
+        },
+        {
+          "id": "b3",
+          "label": "3. Overmighty Earls",
+          "originX": 70,
+          "originY": 50,
+          "scale": 1.95,
+          "text": "Weapons of this status belonged to wealthy thegns and earls sworn to pious King Edward the Confessor. When childless Edward died in January 1066, whose sword would claim the crown?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_3_cameo"
+      ],
+      "title": "King Harald Hardrada Falling at Stamford Bridge (25 September 1066)",
+      "eyebrow": "NORTHERN INVASION CLUE • STAMFORD BRIDGE",
+      "image": "/images/anglo_saxon_norman/ki_harald_hardrada_arbo.jpg",
+      "credit": "Peter Nicolai Arbo, King Harald Hardrada at Stamford Bridge (1870) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with brisk battlefield momentum and strategic suspense",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arrow in the Throat",
+          "originX": 52,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Towering above the Viking shield-wall in gilded helmet, Norwegian warrior-king Harald Hardrada clutches his throat as an English arrow strikes him down beside his Raven banner."
+        },
+        {
+          "id": "b2",
+          "label": "2. Caught Without Mailcoats",
+          "originX": 28,
+          "originY": 56,
+          "scale": 1.95,
+          "text": "Many of Hardrada’s three hundred ship-crews had left their heavy mail shirts back at Riccall, never dreaming King Harold Godwinson could march north from London in five days."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wind Shifting South",
+          "originX": 74,
+          "originY": 58,
+          "scale": 1.9,
+          "text": "Stamford Bridge shattered the last great Viking invasion of England—yet just three days later, the Channel wind turned south. Could Harold’s battered housecarls race back in time?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Helmet Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_4_cameo"
+      ],
+      "title": "Eleventh-Century Conical Steel Nasal Helmet of Norman Cavalry Type",
+      "eyebrow": "HASTINGS TACTICS CLUE • 14 OCTOBER 1066",
+      "image": "/images/anglo_saxon_norman/q09_norman_nasal_helmet_vienna.jpg",
+      "credit": "Tenth/Eleventh-Century Conical Iron Nasal Helmet, Kunsthistorisches Museum, Vienna • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with sharp tactical clarity and battlefield immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Forged Conical Bowl",
+          "originX": 50,
+          "originY": 34,
+          "scale": 1.95,
+          "text": "Hammered into a steep steel cone so two-handed English battle-axes glanced off its sloped sides, helmets like this crowned Duke William’s mounted knights on Senlac Hill."
+        },
+        {
+          "id": "b2",
+          "label": "2. Iron Nasal Bar",
+          "originX": 44,
+          "originY": 66,
+          "scale": 2.15,
+          "text": "Look at the heavy nose-guard riveted over the brow. At Hastings, panic spread that William had fallen until he pushed his helmet back to show his face."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cracking the Shield-Wall",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "All morning English housecarls held the high ridge against uphill cavalry charges. How did feigned retreats finally lure defenders out of their unbreakable wall?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Tapestry Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_5_cameo"
+      ],
+      "title": "Count Robert of Mortain Seated Beside Duke William and Bishop Odo",
+      "eyebrow": "NORMAN INNER CIRCLE CLUE • MARCH TO SUBMISSION, 1066",
+      "image": "/images/anglo_saxon_norman/ki_robert_de_mortain_bayeux.jpg",
+      "credit": "Bayeux Tapestry Detail (Scene 44: William, Odo, and Robert of Mortain) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with forensic political realism and visual precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sword Across His Knees",
+          "originX": 76,
+          "originY": 52,
+          "scale": 2.05,
+          "text": "Embroidered on the right beneath the Latin label ROTBERT, William’s loyal half-brother Robert of Mortain grips an unsheathed sword in its scabbard, ready to enforce conquest."
+        },
+        {
+          "id": "b2",
+          "label": "2. Norman Family Circle",
+          "originX": 48,
+          "originY": 46,
+          "scale": 1.95,
+          "text": "At the centre sits Duke William gesturing toward his half-brother Bishop Odo of Bayeux. Soon this tiny circle of trusted Norman kinsmen would hold vast English earldoms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning London Without Siege",
+          "originX": 24,
+          "originY": 54,
+          "scale": 1.95,
+          "text": "Even after Hastings, the Witan proclaimed young Edgar Aetheling king in London. Why did English earls and bishops submit at Berkhamsted instead of defending the Thames?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Ivory Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_6_cameo"
+      ],
+      "title": "Carved Walrus-Ivory Mounted Knight from the Lewis Chessmen",
+      "eyebrow": "GARRISON POWER CLUE • CASTLES & REVOLTS, 1067–71",
+      "image": "/images/anglo_saxon_norman/q09_lewis_chessmen_knight_bm.jpg",
+      "credit": "Walrus-Ivory Knight, Lewis Chessmen (BM 1831,1101.90) • British Museum / Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with tactile museum focus and strategic clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Conical Helm and Kite Shield",
+          "originX": 46,
+          "originY": 36,
+          "scale": 2.05,
+          "text": "Carved from pale Arctic walrus ivory, this grim-faced horseman wears a conical helmet and long tear-drop kite shield guarding him from shoulder to stirrup."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lance Ready From the Saddle",
+          "originX": 68,
+          "originY": 44,
+          "scale": 2.05,
+          "text": "In his right fist he grips a heavy spear above high-pommelled saddle flaps built to keep an armoured rider locked in place on impact."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outnumbered Ten to One",
+          "originX": 48,
+          "originY": 66,
+          "scale": 1.65,
+          "text": "Barely eight thousand Normans occupied a kingdom of two million Anglo-Saxons, sparking revolts from Exeter and Mercia to Hereward’s Ely marshes. How did motte-and-bailey castles tip the balance?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l7_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Fortress Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_7_cameo"
+      ],
+      "title": "Norman Curtain Walls and Keep of Richmond Castle in North Yorkshire",
+      "eyebrow": "NORTHERN SUBJUGATION CLUE • HARRYING OF THE NORTH, 1069–70",
+      "image": "/images/anglo_saxon_norman/q09_richmond_castle_keep_yorkshire.jpg",
+      "credit": "Norman Keep and Curtain Walls of Richmond Castle, Yorkshire • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with sombre historical gravity and landscape focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stone Over the Swale",
+          "originX": 42,
+          "originY": 42,
+          "scale": 1.85,
+          "text": "Planted on a rocky cliff above the River Swale in 1071 by Breton lord Alan Rufus, Richmond Castle’s stone walls locked down confiscated lands once held by Earl Edwin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Scorched Earth Beyond",
+          "originX": 72,
+          "originY": 54,
+          "scale": 1.9,
+          "text": "Across the surrounding Yorkshire dales, William’s troops had just burned winter seed-corn, slaughtered plough-oxen, and smashed barns after the great northern uprising of 1069."
+        },
+        {
+          "id": "b3",
+          "label": "3. Recorded as “Waste”",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Sixteen years later Domesday Book still listed hundreds of Yorkshire manors as “waste.” Why did William unleash scorched-earth terror in the North—and why did Anglo-Norman chronicler Orderic Vitalis condemn it?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l8_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Tapestry Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_8_cameo"
+      ],
+      "title": "Archbishop Stigand in Liturgical Vestments on the Bayeux Tapestry",
+      "eyebrow": "LAND & ELITE TRANSFER CLUE • REPLACING ANGLO-SAXON LORDS",
+      "image": "/images/anglo_saxon_norman/ki_archbishop_stigand_bayeux.jpg",
+      "credit": "Bayeux Tapestry Detail (Scene 30: STIGANT ARCHIEPS) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp forensic eye for Norman propaganda",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Labelled “Archbishop Stigand”",
+          "originX": 50,
+          "originY": 22,
+          "scale": 2.15,
+          "text": "Stitched in dark wool capitals above his tonsured head runs STIGANT ARCHIEPS—identifying England’s wealthiest pre-Conquest churchman standing beside newly crowned King Harold."
+        },
+        {
+          "id": "b2",
+          "label": "2. Papal Pallium Disputed",
+          "originX": 50,
+          "originY": 52,
+          "scale": 2,
+          "text": "Notice the narrow white Y-shaped band hanging down his vestments: Stigand held Winchester and Canterbury simultaneously and wore a pallium sent by an unrecognised antipope, earning papal condemnation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sweeping Dispossession",
+          "originX": 50,
+          "originY": 74,
+          "scale": 1.75,
+          "text": "By 1070 Stigand was deposed and imprisoned while four thousand Anglo-Saxon thegns lost their estates to fewer than two hundred Norman barons. How did feudal land tenure remake England from top to bottom?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l9_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Manuscript Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_9_cameo"
+      ],
+      "title": "Twelfth-Century Illumination of Archbishop Lanfranc Enthroned (Bodleian)",
+      "eyebrow": "FEUDAL & ROYAL POWER CLUE • 1075 REVOLT OF THE EARLS",
+      "image": "/images/anglo_saxon_norman/q09_archbishop_lanfranc_ms.jpg",
+      "credit": "Archbishop Lanfranc Enthroned (Bodleian Library MS Bodl. 569) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with poised institutional authority and dramatic intrigue",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mitre and Crozier",
+          "originX": 36,
+          "originY": 36,
+          "scale": 2.05,
+          "text": "Painted inside a richly gilded initial, Italian-born Archbishop Lanfranc of Canterbury sits enthroned holding his pastoral staff while raising two fingers in authoritative command."
+        },
+        {
+          "id": "b2",
+          "label": "2. Regent While William Was Away",
+          "originX": 68,
+          "originY": 56,
+          "scale": 2,
+          "text": "When William crossed back to Normandy in 1075, three young earls—Roger de Breteuil, Ralph de Gael, and English Earl Waltheof—hatched an armed plot at a Norfolk wedding feast."
+        },
+        {
+          "id": "b3",
+          "label": "3. Excommunication and Loyalty",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Without waiting for the king’s return, Lanfranc coordinated royal garrisons, excommunicated rebel earls, and saw Anglo-Saxon fyrdmen fight alongside Normans. Why had rebellion’s character changed completely by 1075?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l10_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Bronze Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_10_cameo"
+      ],
+      "title": "Romanesque Bronze Lion-Head Sanctuary Knocker of Durham Cathedral",
+      "eyebrow": "CHURCH REFORM CLUE • LANFRANC’S NORMANISATION",
+      "image": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+      "credit": "Twelfth-Century Sanctuary Knocker Replica on North Door of Durham Cathedral • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with resonant architectural atmosphere and ecclesiastical insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hollow-Eyed Bronze Beast",
+          "originX": 48,
+          "originY": 42,
+          "scale": 2.05,
+          "text": "Cast in fierce Romanesque bronze against ancient oak planks, flames of mane radiate round hollow eye-sockets once inset with glinting rock crystal or enamel."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ring of Church Sanctuary",
+          "originX": 46,
+          "originY": 74,
+          "scale": 2.05,
+          "text": "Any fugitive who grasped that heavy iron-cored ring in the beast’s jaws won thirty-seven days of sacred church protection under cathedral bells before choosing trial or exile."
+        },
+        {
+          "id": "b3",
+          "label": "3. Separate Church Courts",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Under Archbishop Lanfranc, wooden Saxon minsters gave way to towering Romanesque cathedrals, married village priests faced celibacy rules, and church courts split from hundred courts. Who gained most—Pope, or King?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Forest Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_11_cameo"
+      ],
+      "title": "Antlered Fallow Stag Beneath Ancient Oaks of the New Forest",
+      "eyebrow": "ROYAL EXTRACTION CLUE • FOREST LAWS & DOMESDAY, 1086",
+      "image": "/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg",
+      "credit": "Fallow Buck in the New Forest, Hampshire • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with sharp social empathy and administrative precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Protected Royal Venison",
+          "originX": 46,
+          "originY": 36,
+          "scale": 2.05,
+          "text": "Introduced and fiercely protected by the Normans, palm-antlered fallow deer grazed freely across royal hunting reserves carved straight out of English farmland and woodland."
+        },
+        {
+          "id": "b2",
+          "label": "2. Blinding for Poaching",
+          "originX": 48,
+          "originY": 56,
+          "scale": 1.85,
+          "text": "The Anglo-Saxon Chronicle lamented that King William “loved the tall deer as if he were their father,” blinding or mutilating peasants caught hunting deer or felling protected greenwood."
+        },
+        {
+          "id": "b3",
+          "label": "3. Counting Every Ox and Pig",
+          "originX": 66,
+          "originY": 48,
+          "scale": 1.65,
+          "text": "By Christmas 1085, fear of Danish invasion drove William to survey every hide, mill, sheriff’s fee, and plough-team across England. Was Domesday Book a tax squeeze—or legal title deed?"
+        }
+      ]
+    },
+    {
+      "id": "asn_l12_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Manuscript Clue",
+      "matchSourceIds": [
+        "anglo_saxon_norman_lesson_12_cameo"
+      ],
+      "title": "Matthew Paris’s Illumination of Crowned King William II Rufus",
+      "eyebrow": "SUCCESSION CRISIS CLUE • 1087–88 REBELLION",
+      "image": "/images/anglo_saxon_norman/q09_william_rufus_matthew_paris.jpg",
+      "credit": "Matthew Paris, Historia Anglorum (c. 1250, BL Royal MS 14 C VII, William II Rufus) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with vivid dynastic drama and keen eye for medieval symbolism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowned Second Son",
+          "originX": 50,
+          "originY": 26,
+          "scale": 2.1,
+          "text": "Seated beneath a trefoil arch in royal mantle and golden crown, William’s favourite younger son—nicknamed Rufus for his ruddy face—grasps the English throne in September 1087."
+        },
+        {
+          "id": "b2",
+          "label": "2. Arrow of the New Forest",
+          "originX": 34,
+          "originY": 48,
+          "scale": 2.15,
+          "text": "Look in his right hand: monk-chronicler Matthew Paris painted the fatal hunting arrow that would later pierce Rufus’s chest in the New Forest as symbol of his turbulent reign."
+        },
+        {
+          "id": "b3",
+          "label": "3. Split Cross-Channel Barons",
+          "originX": 64,
+          "originY": 52,
+          "scale": 2,
+          "text": "Dying in Rouen, William I left Normandy to eldest son Robert Curthose and England to Rufus. How would barons holding cross-Channel lands react in Bishop Odo’s 1088 revolt?"
         }
       ]
     }

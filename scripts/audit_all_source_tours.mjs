@@ -14,7 +14,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadUnitData } from './inspect_unit_tour_candidates.mjs';
+import { loadUnitData, resolveHeroImage } from './inspect_unit_tour_candidates.mjs';
 import { getIconicLessonVisuals } from '../src/data/iconic_lesson_visuals.js';
 import { UNITS_WITH_SOURCE_TOURS } from '../src/engine/source_tour_engine.js';
 
@@ -127,17 +127,32 @@ async function main() {
       totalErrors++;
     }
 
-    // Check lesson coverage
+    // Check lesson coverage (Banner, Cameo where present, and >= 1 In-Lesson Source across all 41 courses)
     const unitData = await loadUnitData(u);
-    const isOcr = u.startsWith('ocr_');
     for (let idx = 0; idx < (unitData.lessons || []).length; idx++) {
       const lesson = unitData.lessons[idx];
       const lid = lesson.id || `lesson_${idx + 1}`;
-      if (!isOcr) {
-        const bImg = typeof lesson.banner === 'object' ? lesson.banner?.image : lesson.banner || '';
-        const bMatch = matchesTour(tours, bImg, `${u}_${lid}_banner`);
-        if (!bMatch) {
-          console.error(`❌ [${u}:${lid}] Missing Banner tour`);
+      const iconic = getIconicLessonVisuals(u, lesson) || {};
+      const bImg = resolveHeroImage(u, unitData, lesson, iconic);
+      const bMatch = matchesTour(tours, bImg, `${u}_${lid}_banner`);
+      if (!bMatch) {
+        console.error(`❌ [${u}:${lid}] Missing Banner tour`);
+        totalErrors++;
+      }
+
+      const cameoRaw = iconic.heroCameo || '';
+      const block1Img = lesson.narrative_blocks?.[0]?.image || '';
+      const hasHeroCameo = Boolean(cameoRaw && cameoRaw !== bImg && cameoRaw !== block1Img);
+      if (iconic.heroCameo && !hasHeroCameo) {
+        console.error(
+          `❌ [${u}:${lid}] Cameo duplicates Banner or Block 1 plate (${iconic.heroCameo})`
+        );
+        totalErrors++;
+      }
+      if (hasHeroCameo) {
+        const cMatch = matchesTour(tours, cameoRaw, `${u}_${lid}_cameo`);
+        if (!cMatch) {
+          console.error(`❌ [${u}:${lid}] Missing Cameo tour (${cameoRaw})`);
           totalErrors++;
         }
       }

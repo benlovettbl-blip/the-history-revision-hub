@@ -5,7 +5,7 @@
     "aqaci_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:39)",
+      "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_1_banner"
       ],
@@ -14,7 +14,7 @@
       "image": "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
       "audio": "/audio/source_tours/aqaci_l01_banner.mp3",
       "credit": "Edward N. Jackson (U.S. Army Signal Corps), Council of Four: David Lloyd George, Vittorio Orlando, Georges Clemenceau, and Woodrow Wilson in Paris (27 May 1919) • U.S. National Archives (Public Domain)",
-      "durationSec": 38.5,
+      "durationSec": 38.4,
       "beats": [
         {
           "id": "b1",
@@ -37,7 +37,7 @@
         {
           "id": "b3",
           "label": "3. Three Allies, Three Visions",
-          "startSec": 25.7,
+          "startSec": 25.6,
           "scale": 1.95,
           "originX": 77,
           "originY": 38,
@@ -93,7 +93,7 @@
     "aqaci_l02_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:40)",
+      "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_2_banner"
       ],
@@ -102,7 +102,7 @@
       "image": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
       "audio": "/audio/source_tours/aqaci_l02_banner.mp3",
       "credit": "Helen Johns Kirtland and Lucian Swift Kirtland, Delegations Signing the Treaty of Versailles in the Hall of Mirrors (28 June 1919) • Library of Congress / Wikimedia Commons (Public Domain)",
-      "durationSec": 39.7,
+      "durationSec": 39.1,
       "beats": [
         {
           "id": "b1",
@@ -116,7 +116,7 @@
         {
           "id": "b2",
           "label": "2. Standing on Chairs to Watch",
-          "startSec": 14.8,
+          "startSec": 14.5,
           "scale": 2.15,
           "originX": 18,
           "originY": 56,
@@ -125,7 +125,7 @@
         {
           "id": "b3",
           "label": "3. Four Hundred and Forty Clauses",
-          "startSec": 27.4,
+          "startSec": 27,
           "scale": 2.1,
           "originX": 54,
           "originY": 56,
@@ -323,7 +323,7 @@
       "image": "/images/aqa_conflict_interwar/l04_src_b_dyson_cannon_fodder_1919.jpg",
       "audio": "/audio/source_tours/aqaci_l04_src.mp3",
       "credit": "Will Dyson, 'Peace and Future Cannon Fodder', The Daily Herald, London (17 May 1919) • Wikimedia Commons (Public Domain)",
-      "durationSec": 33.7,
+      "durationSec": 38.2,
       "beats": [
         {
           "id": "b1",
@@ -337,7 +337,7 @@
         {
           "id": "b2",
           "label": "2. The Weeping 1940 Class",
-          "startSec": 11.5,
+          "startSec": 13,
           "scale": 2.2,
           "originX": 15,
           "originY": 58,
@@ -346,7 +346,7 @@
         {
           "id": "b3",
           "label": "3. Prophecy at the Pillar’s Foot",
-          "startSec": 21.1,
+          "startSec": 24,
           "scale": 2.2,
           "originX": 24,
           "originY": 91,
@@ -675,7 +675,7 @@
       "image": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
       "audio": "/audio/source_tours/aqaci_l08_src.mp3",
       "credit": "Emperor Haile Selassie I of Ethiopia Addressing the League of Nations Assembly in Geneva (30 June 1936) • League of Nations Archive / Wikimedia Commons (Public Domain)",
-      "durationSec": 38.9,
+      "durationSec": 39.7,
       "beats": [
         {
           "id": "b1",
@@ -689,7 +689,7 @@
         {
           "id": "b2",
           "label": "2. Microphones Against Jeers",
-          "startSec": 12.9,
+          "startSec": 13.2,
           "scale": 2.2,
           "originX": 26,
           "originY": 46,
@@ -698,7 +698,7 @@
         {
           "id": "b3",
           "label": "3. “It Will Be You Tomorrow”",
-          "startSec": 24.3,
+          "startSec": 24.8,
           "scale": 2.05,
           "originX": 70,
           "originY": 46,
@@ -797,7 +797,7 @@
     "aqaci_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:38)",
+      "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_10_banner"
       ],
@@ -806,7 +806,7 @@
       "image": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
       "audio": "/audio/source_tours/aqaci_l10_banner.mp3",
       "credit": "Voters Queuing Outside a Vienna Polling Station During the Anschluss Plebiscite (10 April 1938) • Bundesarchiv, Bild 183-2006-1411-500 (CC BY-SA 3.0 DE)",
-      "durationSec": 37.7,
+      "durationSec": 39.8,
       "beats": [
         {
           "id": "b1",
@@ -820,7 +820,7 @@
         {
           "id": "b2",
           "label": "2. Armed Guards on the Steps",
-          "startSec": 12.7,
+          "startSec": 13.4,
           "scale": 2.1,
           "originX": 40,
           "originY": 66,
@@ -829,7 +829,7 @@
         {
           "id": "b3",
           "label": "3. Versailles’s Ban Overturned",
-          "startSec": 23.8,
+          "startSec": 25.1,
           "scale": 1.95,
           "originX": 68,
           "originY": 64,
@@ -851,7 +851,7 @@
       "image": "/images/aqa_conflict_interwar/l10_src_c_anschluss_ballot_1938.jpg",
       "audio": "/audio/source_tours/aqaci_l10_src.mp3",
       "credit": "Official Stimmzettel (Ballot Paper) for the 10 April 1938 Plebiscite on the Reunification of Austria with the German Reich • Wikimedia Commons (Public Domain)",
-      "durationSec": 36.7,
+      "durationSec": 38.6,
       "beats": [
         {
           "id": "b1",
@@ -865,7 +865,7 @@
         {
           "id": "b2",
           "label": "2. The Giant Central “Ja”",
-          "startSec": 13.9,
+          "startSec": 14.6,
           "scale": 2.15,
           "originX": 51,
           "originY": 76,
@@ -874,7 +874,7 @@
         {
           "id": "b3",
           "label": "3. The Shrunken Corner “Nein”",
-          "startSec": 24.7,
+          "startSec": 26,
           "scale": 2.35,
           "originX": 80,
           "originY": 80,
@@ -885,7 +885,7 @@
     "aqaci_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:35)",
+      "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_11_banner"
       ],
@@ -894,7 +894,7 @@
       "image": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
       "audio": "/audio/source_tours/aqaci_l11_banner.mp3",
       "credit": "Neville Chamberlain, Édouard Daladier, Adolf Hitler, Benito Mussolini, and Galeazzo Ciano at the Munich Conference (29 September 1938) • Bundesarchiv, Bild 183-R69173 (CC BY-SA 3.0 DE)",
-      "durationSec": 34.6,
+      "durationSec": 36.8,
       "beats": [
         {
           "id": "b1",
@@ -908,7 +908,7 @@
         {
           "id": "b2",
           "label": "2. Mussolini’s Staged Mediation",
-          "startSec": 11.1,
+          "startSec": 11.8,
           "scale": 2,
           "originX": 60,
           "originY": 40,
@@ -917,7 +917,7 @@
         {
           "id": "b3",
           "label": "3. Two Nations Shut Outside",
-          "startSec": 22.3,
+          "startSec": 23.7,
           "scale": 2.05,
           "originX": 78,
           "originY": 42,
@@ -973,7 +973,7 @@
     "aqaci_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:36)",
+      "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_12_banner"
       ],
@@ -982,7 +982,7 @@
       "image": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
       "audio": "/audio/source_tours/aqaci_l12_banner.mp3",
       "credit": "Helmut Laux, Joseph Stalin and German Foreign Minister Joachim von Ribbentrop in the Moscow Kremlin (23 August 1939) • Bundesarchiv, Bild 183-H27337 (CC BY-SA 3.0 DE)",
-      "durationSec": 36.5,
+      "durationSec": 37.5,
       "beats": [
         {
           "id": "b1",
@@ -996,7 +996,7 @@
         {
           "id": "b2",
           "label": "2. Stalin Buys Breathing Space",
-          "startSec": 10,
+          "startSec": 10.3,
           "scale": 2,
           "originX": 24,
           "originY": 38,
@@ -1005,7 +1005,7 @@
         {
           "id": "b3",
           "label": "3. Secretly Partitioning Poland",
-          "startSec": 23.2,
+          "startSec": 23.8,
           "scale": 2.05,
           "originX": 76,
           "originY": 28,
@@ -1055,6 +1055,522 @@
           "originX": 52,
           "originY": 94,
           "subtitle": "Read Berryman’s prophetic question below: Wonder how long the honeymoon will last? Twenty-two months later, Hitler tore up the pact and invaded Russia."
+        }
+      ]
+    },
+    "aqaci_l01_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:51)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_1_cameo"
+      ],
+      "title": "US President Woodrow Wilson — Author of the Fourteen Points (1918–19)",
+      "eyebrow": "PEACEMAKERS’ AIMS CLUE • PARIS, JANUARY 1919",
+      "image": "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
+      "audio": "/audio/source_tours/aqaci_l01_cameo.mp3",
+      "credit": "President Woodrow Wilson (Harris & Ewing, 1919) • Library of Congress / Wikimedia Commons (Public Domain)",
+      "durationSec": 50.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Professor in the White House",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Former Princeton University president Woodrow Wilson sailed to Europe in December 1918 hailed by cheering crowds as the idealist who could stop another industrial bloodbath."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fourteen Points of Hope",
+          "startSec": 14.2,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 60,
+          "subtitle": "Behind those pince-nez spectacles lay a vision of national self-determination, free seas, disarmament, and a collective League of Nations—built for a country whose mainland had suffered zero bombed cities."
+        },
+        {
+          "id": "b3",
+          "label": "3. Clashing With Clemenceau and Lloyd George",
+          "startSec": 30.6,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Across the Paris table sat France’s Georges Clemenceau demanding permanent security on the Rhine, and Britain’s David Lloyd George torn between voters shouting “Make Germany Pay” and reviving European trade. Whose vision would prevail?"
+        }
+      ]
+    },
+    "aqaci_l02_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:48)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_2_cameo"
+      ],
+      "title": "Count Ulrich von Brockdorff-Rantzau — Head of the German Delegation (May 1919)",
+      "eyebrow": "DIKTAT CLUE • TERMS OF VERSAILLES, MAY–JUNE 1919",
+      "image": "/images/aqa_conflict_interwar/q09_brockdorff_rantzau_1919.jpg",
+      "audio": "/audio/source_tours/aqaci_l02_cameo.mp3",
+      "credit": "Foreign Minister Count Ulrich von Brockdorff-Rantzau (1919) • Bundesarchiv Bild 183-R13136 / Wikimedia Commons (CC BY-SA 3.0 DE)",
+      "durationSec": 47.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Barred From Negotiations",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 34,
+          "subtitle": "Summoned to Versailles in April 1919 and kept behind barbed-wire fences at the Hôtel des Réservoirs, German Foreign Minister Count Brockdorff-Rantzau discovered Germany would not negotiate a single line."
+        },
+        {
+          "id": "b2",
+          "label": "2. Remaining Seated in Protest",
+          "startSec": 16.8,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Handed the four-hundred-and-forty-article treaty on 7 May, he stayed deliberately seated while rejecting sole War Guilt under Article 231—infuriating Allied premiers across the room."
+        },
+        {
+          "id": "b3",
+          "label": "3. Land, Arms, and Pride",
+          "startSec": 30.8,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Stripped of thirteen percent of territory, all overseas colonies, conscription, tanks, submarines, and the Polish Corridor—with reparations still unnumbered—Germany received a five-day ultimatum. Sign, or face Allied invasion?"
+        }
+      ]
+    },
+    "aqaci_l03_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:46)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_3_cameo"
+      ],
+      "title": "Weimar Chancellor Philipp Scheidemann — Resigning Over Versailles (June 1919)",
+      "eyebrow": "GERMAN & ALLIED REACTIONS CLUE • JUNE 1919",
+      "image": "/images/aqa_conflict_interwar/q09_philipp_scheidemann_1919.jpg",
+      "audio": "/audio/source_tours/aqaci_l03_cameo.mp3",
+      "credit": "Chancellor Philipp Scheidemann • Bundesarchiv / Wikimedia Commons (Public Domain)",
+      "durationSec": 45.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Man Who Proclaimed the Republic",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 34,
+          "subtitle": "Social Democrat Chancellor Philipp Scheidemann had leaned from a Reichstag window in November 1918 to proclaim democratic Germany, expecting a fair peace grounded on Wilson’s Fourteen Points."
+        },
+        {
+          "id": "b2",
+          "label": "2. “May the Hand Wither”",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Confronted with Versailles’s final text, Scheidemann thundered before the National Assembly—“What hand would not wither that binds itself and us in these fetters?”—and resigned on 20 June rather than sign."
+        },
+        {
+          "id": "b3",
+          "label": "3. Too Harsh or Too Soft?",
+          "startSec": 28.3,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "German newspapers framed their front pages in black mourning, Economist John Maynard Keynes warned reparations would ruin Europe, yet French voters voted Clemenceau out for leaving Germany united! Could any treaty have satisfied 1919?"
+        }
+      ]
+    },
+    "aqaci_l04_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:39)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_4_cameo"
+      ],
+      "title": "Allied Supreme Commander Marshal Ferdinand Foch (1919)",
+      "eyebrow": "WIDER PEACE SETTLEMENT CLUE • 1919–23 TREATIES",
+      "image": "/images/aqa_conflict_interwar/q09_ferdinand_foch_1919.jpg",
+      "audio": "/audio/source_tours/aqaci_l04_cameo.mp3",
+      "credit": "Marshal Ferdinand Foch • Library of Congress / Wikimedia Commons (Public Domain)",
+      "durationSec": 38.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Kepi of the Victorious Marshal",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Allied Supreme Commander Marshal Ferdinand Foch had begged Paris peacemakers in 1919 to detach the Rhineland permanently from Germany along the Rhine barrier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Prophetic Twenty-Year Warning",
+          "startSec": 12.1,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Denied that frontier, Foch boycotted the Versailles signing ceremony and delivered a chilling verdict: “This is not peace. It is an armistice for twenty years.”"
+        },
+        {
+          "id": "b3",
+          "label": "3. Redrawing Four Fallen Empires",
+          "startSec": 25.3,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Sister treaties carved Austria-Hungary, Bulgaria, and Ottoman lands into fragile states—until Turkish nationalists overturned Sèvres by force at Lausanne. What precedent had been set?"
+        }
+      ]
+    },
+    "aqaci_l05_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:36)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_5_cameo"
+      ],
+      "title": "Fridtjof Nansen — League of Nations High Commissioner for Refugees",
+      "eyebrow": "LEAGUE HUMANITARIAN CLUE • GENEVA STRUCTURE & AGENCIES",
+      "image": "/images/aqa_conflict_interwar/ki_fridtjof_nansen.jpg",
+      "audio": "/audio/source_tours/aqaci_l05_cameo.mp3",
+      "credit": "Fridtjof Nansen • Library of Congress / Wikimedia Commons (Public Domain)",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Polar Explorer Turned Diplomat",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 30,
+          "subtitle": "Famous for skiing across Greenland, Norwegian scientist Fridtjof Nansen took charge of the League of Nations Refugee Commission in 1920 on a shoestring budget."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inventing the Nansen Passport",
+          "startSec": 11.8,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "He repatriated over four hundred thousand prisoners of war and created the Nansen Passport so stateless Russian and Armenian refugees could cross borders legally."
+        },
+        {
+          "id": "b3",
+          "label": "3. Giant Aims, Missing Muscle",
+          "startSec": 23.7,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Yet the US Senate rejected League membership, Russia and Germany stood excluded, Council votes required unanimity, and Geneva possessed no army of its own."
+        }
+      ]
+    },
+    "aqaci_l06_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:35)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_6_cameo"
+      ],
+      "title": "Dame Rachel Crowdy — Head of the League Social Questions Section (1919–31)",
+      "eyebrow": "1920s LEAGUE RECORD CLUE • COMMISSIONS & BORDER DISPUTES",
+      "image": "/images/aqa_conflict_interwar/ki_rachel_crowdy.jpg",
+      "audio": "/audio/source_tours/aqaci_l06_cameo.mp3",
+      "credit": "Dame Rachel Crowdy • Library of Congress / Wikimedia Commons (Public Domain)",
+      "durationSec": 34.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Only Woman Heading a League Department",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Former commander of Western Front nurses, Dame Rachel Crowdy became the sole woman to lead a major League secretariat department throughout the 1920s."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fighting Opium and Trafficking",
+          "startSec": 11.1,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Her teams blacklisted illegal opium factories and fought human trafficking, while League diplomats settled border disputes in the Aaland Islands, Upper Silesia, and Bulgaria."
+        },
+        {
+          "id": "b3",
+          "label": "3. When Great Powers Defied Geneva",
+          "startSec": 22.6,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Yet when Poland seized Vilna in 1920 and Mussolini bombarded Corfu in 1923, Britain and France sidelined Geneva. Could the League restrain great powers?"
+        }
+      ]
+    },
+    "aqaci_l07_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:39)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_7_cameo"
+      ],
+      "title": "French Foreign Minister Aristide Briand — Co-Architect of Locarno (1925)",
+      "eyebrow": "1920s DIPLOMACY CLUE • LOCARNO & KELLOGG–BRIAND",
+      "image": "/images/aqa_conflict_interwar/ki_aristide_briand.jpg",
+      "audio": "/audio/source_tours/aqaci_l07_cameo.mp3",
+      "credit": "Aristide Briand • Bibliothèque nationale de France / Wikimedia Commons (Public Domain)",
+      "durationSec": 39.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Voice of Reconciliation",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 34,
+          "subtitle": "With drooping moustache and cello-toned voice, French Foreign Minister Aristide Briand met Germany’s Gustav Stresemann at Swiss lakeside Locarno in October 1925."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guaranteeing Western Borders Only",
+          "startSec": 12.6,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Germany freely accepted its western border with France and Belgium, joined the League in 1926, and later co-signed the sixty-five-nation Kellogg–Briand Pact renouncing war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silence in the East",
+          "startSec": 26.4,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Notice what Locarno omitted: Germany gave zero guarantee over Poland’s or Czechoslovakia’s borders—and both pacts were negotiated completely outside the League!"
+        }
+      ]
+    },
+    "aqaci_l08_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:40)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_8_cameo"
+      ],
+      "title": "Emperor Haile Selassie I of Ethiopia — Appeal to Geneva (June 1936)",
+      "eyebrow": "COLLECTIVE SECURITY COLLAPSE CLUE • MANCHURIA & ABYSSINIA",
+      "image": "/images/aqa_conflict_interwar/ki_haile_selassie.jpg",
+      "audio": "/audio/source_tours/aqaci_l08_cameo.mp3",
+      "credit": "Emperor Haile Selassie I of Ethiopia • Library of Congress / Wikimedia Commons (Public Domain)",
+      "durationSec": 39.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Standing Alone at the Rostrum",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "On 30 June 1936, while fascist Italian journalists jeered from the gallery, exiled Ethiopian Emperor Haile Selassie addressed the League Assembly in Geneva."
+        },
+        {
+          "id": "b2",
+          "label": "2. Poison Gas and Open Suez",
+          "startSec": 12.3,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Japan had already defied Geneva over Manchuria. Now Mussolini’s bombers sprayed poison gas in Abyssinia while Britain and France left Suez open and withheld oil sanctions."
+        },
+        {
+          "id": "b3",
+          "label": "3. “It Will Be You Tomorrow”",
+          "startSec": 26.2,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Looking straight at delegates hoping to keep Mussolini against Hitler, Selassie issued a stark prophecy: “It is us today. It will be you tomorrow.”"
+        }
+      ]
+    },
+    "aqaci_l09_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Stamp Clue (0:41)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_9_cameo"
+      ],
+      "title": "Official January 1935 Saar Plebiscite Stamp — VOLKSABSTIMMUNG 1935",
+      "eyebrow": "HITLER’S EARLY MOVES CLUE • FOREIGN POLICY AIMS, 1933–35",
+      "image": "/images/aqa_conflict_interwar/q09_saar_plebiscite_stamp_1935.jpg",
+      "audio": "/audio/source_tours/aqaci_l09_cameo.mp3",
+      "credit": "Saar Basin Plebiscite Postage Stamp (VOLKSABSTIMMUNG 1935) • Wikimedia Commons (Public Domain)",
+      "durationSec": 41.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Overprinted for Vote Day",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Across this Saar postage stamp runs the bold diagonal overprint VOLKSABSTIMMUNG 1935—marking the fifteen-year plebiscite promised under the Treaty of Versailles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ninety Percent Legal Triumph",
+          "startSec": 13.1,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "On 13 January 1935, under neutral League supervision, ninety percent of Saarlanders voted to rejoin Germany—handing Hitler a completely legal propaganda triumph."
+        },
+        {
+          "id": "b3",
+          "label": "3. Testing Allied Nerve Step by Step",
+          "startSec": 26.7,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Two months later Hitler unveiled open conscription and won the Anglo-German Naval Agreement. Why did Britain help revise Versailles behind France’s back?"
+        }
+      ]
+    },
+    "aqaci_l10_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:37)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_10_cameo"
+      ],
+      "title": "Benito Mussolini — Forging the Rome–Berlin Axis (1936–38)",
+      "eyebrow": "ESCALATION CLUE • RHINELAND, AXIS & ANSCHLUSS, 1936–38",
+      "image": "/images/aqa_conflict_interwar/ki_benito_mussolini.jpg",
+      "audio": "/audio/source_tours/aqaci_l10_cameo.mp3",
+      "credit": "Benito Mussolini • Bundesarchiv / Wikimedia Commons (Public Domain)",
+      "durationSec": 36.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arms Folded in Fascist Uniform",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "In July 1934 Benito Mussolini had rushed Italian divisions to the Brenner Pass to stop Hitler seizing Austria. Two years later, Abyssinia flipped Europe’s alignments."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rehearsal in Spain and Axis Pacts",
+          "startSec": 12.5,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "After Hitler remilitarised the Rhineland unopposed in March 1936, German bombers and Italian troops fought together in Spain and forged the Rome–Berlin Axis."
+        },
+        {
+          "id": "b3",
+          "label": "3. Green Light Over Vienna",
+          "startSec": 24,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "With Mussolini now his partner rather than rival, Hitler bullied Austrian leaders and marched into Vienna in March 1938. Who could stop him next?"
+        }
+      ]
+    },
+    "aqaci_l11_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:41)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_11_cameo"
+      ],
+      "title": "Czechoslovak President Edvard Beneš — Excluded at Munich (September 1938)",
+      "eyebrow": "SUDETEN CRISIS CLUE • APPEASEMENT & MUNICH, 1938",
+      "image": "/images/aqa_conflict_interwar/ki_edvard_benes.jpg",
+      "audio": "/audio/source_tours/aqaci_l11_cameo.mp3",
+      "credit": "President Edvard Beneš of Czechoslovakia • Library of Congress / Wikimedia Commons (Public Domain)",
+      "durationSec": 41.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Last Democracy in Central Europe",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 34,
+          "subtitle": "Czechoslovak President Edvard Beneš commanded modern Skoda arms factories, thirty-five divisions, and concrete mountain forts built along the German-speaking Sudeten border."
+        },
+        {
+          "id": "b2",
+          "label": "2. Locked Outside the Door",
+          "startSec": 12.3,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Yet when Chamberlain, Daladier, Hitler, and Mussolini met in Munich on 29 September 1938, neither Beneš nor his Soviet ally was allowed inside."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buying Time or Betrayal?",
+          "startSec": 25.9,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Forced to surrender the Sudeten forts or fight alone while Chamberlain hailed “Peace for our time,” Beneš resigned. Was Appeasement betrayal—or buying vital rearmament time?"
+        }
+      ]
+    },
+    "aqaci_l12_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:44)",
+      "matchSourceIds": [
+        "aqa_conflict_interwar_lesson_12_cameo"
+      ],
+      "title": "Soviet Foreign Commissar Vyacheslav Molotov — Signatory of the August 1939 Pact",
+      "eyebrow": "OUTBREAK OF WAR CLUE • PRAGUE TO POLAND, MARCH–SEPTEMBER 1939",
+      "image": "/images/aqa_conflict_interwar/q09_vyacheslav_molotov_1939.jpg",
+      "audio": "/audio/source_tours/aqaci_l12_cameo.mp3",
+      "credit": "Vyacheslav Molotov • Bundesarchiv / Wikimedia Commons (Public Domain)",
+      "durationSec": 43.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Replacing Litvinov in May 1939",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 34,
+          "subtitle": "After Hitler occupied non-German Prague in March 1939 and Britain guaranteed Poland, Stalin replaced pro-Western diplomat Maxim Litvinov with hard-headed Vyacheslav Molotov."
+        },
+        {
+          "id": "b2",
+          "label": "2. Distrusting Slow Allied Talks",
+          "startSec": 13.8,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Suspecting after Munich that Britain and France wanted to deflect Hitler eastward—and frustrated by slow Allied envoys—Molotov opened secret talks with Ribbentrop."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secret Protocol Carves Poland",
+          "startSec": 27.5,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "On 23 August 1939 arch-enemies signed the Nazi–Soviet Non-Aggression Pact with a secret protocol carving up Poland. Nine days later, German tanks crossed the border."
         }
       ]
     }

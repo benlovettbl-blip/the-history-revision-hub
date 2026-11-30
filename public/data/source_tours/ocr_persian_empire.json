@@ -554,6 +554,1038 @@
           "subtitle": "Above on the deck reclines an officer timing their stroke, explaining how nimble Greek squadrons outmanoeuvred Xerxes’ crowded ships inside Salamis’ narrow straits."
         }
       ]
+    },
+    "ocr_persia_l1_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_1_1_banner"
+      ],
+      "title": "The Acropolis and Sanctuary of Artemis at Sardis, Lydia",
+      "eyebrow": "LESSON SCENE SETTER • SARDIS, c. 546 BC",
+      "image": "/images/ocr_ancient/q09_persia_sardis_artemis_acropolis.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l1_1_banner.mp3",
+      "credit": "Temple of Artemis beneath the Acropolis of Sardis, Lydia • Photo: Simon Jenkins, Wikimedia Commons (CC BY-SA 2.0)",
+      "durationSec": 39.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Crag of Croesus",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 52,
+          "originY": 24,
+          "subtitle": "Sardis, western Anatolia, around 546 BC. High above the Pactolus valley rises the sheer, crumbling crag that King Croesus trusted no foreign army could ever scale."
+        },
+        {
+          "id": "b2",
+          "label": "2. Marble Wealth Below",
+          "startSec": 12.8,
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 66,
+          "subtitle": "At the foot of that cliff stand fluted marble columns in the sacred precinct of Artemis, paid for by alluvial gold washed down from Mount Tmolus."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Sudden Winter Gamble",
+          "startSec": 25.7,
+          "scale": 1.75,
+          "originX": 74,
+          "originY": 38,
+          "subtitle": "Yet an obscure Persian ruler named Cyrus was marching straight towards these walls in winter. How could mountain horsemen topple the richest monarchy in Asia Minor?"
+        }
+      ]
+    },
+    "ocr_persia_l1_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Artefact Clue (0:37)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_1_1_cameo"
+      ],
+      "title": "Achaemenid Royal Gold Winged-Lion Rhyton (5th Century BC)",
+      "eyebrow": "IMPERIAL TREASURY CLUE • ACHAEMENID PERSIA",
+      "image": "/images/ocr_ancient/q09_persia_achaemenid_gold_rhyton.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l1_1_cameo.mp3",
+      "credit": "Achaemenid Gold Winged-Lion Rhyton, National Museum of Iran • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 37.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fluted Gold Horn",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 34,
+          "originY": 32,
+          "subtitle": "Beaten from heavy sheet gold and ringed with horizontal ribs, this ceremonial drinking horn poured wine at the banquets of Persia’s Great Kings."
+        },
+        {
+          "id": "b2",
+          "label": "2. Snarling Winged Lion",
+          "startSec": 11.7,
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 62,
+          "subtitle": "Follow the vessel down to its forequarters: a snarling lion bares hammered fangs, its feathered wings curling back in crisp court metalwork."
+        },
+        {
+          "id": "b3",
+          "label": "3. Spoils of Conquest",
+          "startSec": 22.8,
+          "scale": 1.5,
+          "originX": 55,
+          "originY": 48,
+          "subtitle": "Before Cyrus rode out of Anshan, Persia was a modest highland kingdom. Where did the early Achaemenids acquire the gold, artisans, and ambition behind luxury like this?"
+        }
+      ]
+    },
+    "ocr_persia_l1_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:45)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_1_2_banner"
+      ],
+      "title": "Glazed-Brick Striding Lion of Babylon’s Processional Way",
+      "eyebrow": "LESSON SCENE SETTER • BABYLON, OCTOBER 539 BC",
+      "image": "/images/ocr_ancient/q09_persia_babylon_processional_lion.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l1_2_banner.mp3",
+      "credit": "Babylonian Glazed-Brick Striding Lion (604–562 BC), Processional Way • Royal Ontario Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 44.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lapis-Blue Brick Walls",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Babylon, October 539 BC. Along the sacred Processional Way, cobalt-blue glazed bricks gleamed in the autumn sun as festival crowds honoured the city’s gods."
+        },
+        {
+          "id": "b2",
+          "label": "2. Roaring Lion of Ishtar",
+          "startSec": 14.3,
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 52,
+          "subtitle": "Zoom in on the moulded relief: a white-and-ochre lion strides forward with jaws parted, emblem of the war goddess Ishtar guarding the inner gates."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gates Opened Without Siege",
+          "startSec": 28.5,
+          "scale": 1.8,
+          "originX": 72,
+          "originY": 54,
+          "subtitle": "Babylon’s baked-brick ramparts seemed impregnable, yet Cyrus’s troops entered the capital almost without fighting inside the walls. Why did Babylon’s own priesthood turn against King Nabonidus?"
+        }
+      ]
+    },
+    "ocr_persia_l1_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Stele Clue (0:38)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_1_2_cameo"
+      ],
+      "title": "Basalt Relief Stele of King Nabonidus of Babylon (555–539 BC)",
+      "eyebrow": "PRIESTLY RIVALRY CLUE • BABYLONIAN MONARCHY",
+      "image": "/images/ocr_ancient/q09_persia_nabonidus_sin_stele_bm.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l1_2_cameo.mp3",
+      "credit": "Basalt Stele of King Nabonidus (BM 90837) • British Museum, London / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Conical Mitre",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 42,
+          "subtitle": "Carved in dark basalt, Babylon’s last native king Nabonidus raises his right hand in prayer while gripping a long ringed staff of kingship."
+        },
+        {
+          "id": "b2",
+          "label": "2. Moon God First",
+          "startSec": 11.7,
+          "scale": 2.15,
+          "originX": 67,
+          "originY": 26,
+          "subtitle": "Look beside his face at the three astral emblems: first comes the crescent moon of Sin, placed ahead of the winged sun and Ishtar’s star."
+        },
+        {
+          "id": "b3",
+          "label": "3. Offending Marduk’s Priests",
+          "startSec": 24.4,
+          "scale": 1.65,
+          "originX": 52,
+          "originY": 68,
+          "subtitle": "By exalting the moon god Sin and spending ten years at desert Tayma, Nabonidus alienated Marduk’s powerful temple elite. Could Cyrus exploit that religious rift?"
+        }
+      ]
+    },
+    "ocr_persia_l1_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_1_3_banner"
+      ],
+      "title": "The Stepped Limestone Tomb of Cyrus II on the Plain of Pasargadae",
+      "eyebrow": "LESSON SCENE SETTER • PASARGADAE, c. 530 BC",
+      "image": "/images/ocr_ancient/q09_persia_pasargadae_citadel_plain.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l1_3_banner.mp3",
+      "credit": "Tomb of Cyrus the Great across the Plain of Pasargadae, Fars • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 38.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. High Plain of Fars",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "High in the Zagros mountains of Fars, wind sweeps across the open plain of Pasargadae where Cyrus laid out lush irrigated royal gardens."
+        },
+        {
+          "id": "b2",
+          "label": "2. Six Stone Tiers",
+          "startSec": 12,
+          "scale": 2.15,
+          "originX": 51,
+          "originY": 46,
+          "subtitle": "At the heart of the plain rises a stark white limestone chamber atop six stepped tiers, blending Lydian masonry with Mesopotamian ziggurat geometry."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Final Frontier",
+          "startSec": 23.9,
+          "scale": 1.7,
+          "originX": 78,
+          "originY": 56,
+          "subtitle": "Though master of Sardis and Babylon, Cyrus refused to rest here in peace. What drove the aging conqueror north across the Jaxartes into nomadic steppe territory?"
+        }
+      ]
+    },
+    "ocr_persia_l1_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Artefact Clue (0:35)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_1_3_cameo"
+      ],
+      "title": "Scythian Royal Gold Battle Comb from the Solokha Kurgan",
+      "eyebrow": "STEPPE WARFARE CLUE • CENTRAL ASIAN FRONTIER",
+      "image": "/images/ocr_ancient/persia_scythian_gold_warriors.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l1_3_cameo.mp3",
+      "credit": "Scythian Gold Comb from Solokha Kurgan (c. 400 BC) • State Hermitage Museum, St Petersburg / Wikimedia Commons (Public Domain)",
+      "durationSec": 35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Armoured Horseman",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 22,
+          "subtitle": "Cast in solid gold above nineteen long comb teeth, a bearded steppe rider in scale armour thrusts his spear downward from a rearing mount."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bow-Cases and Shields",
+          "startSec": 10.8,
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 28,
+          "subtitle": "On the right, a trousered warrior advances behind a crescent wicker shield, wearing a combined bow-and-arrow case strapped to his hip and drawing a short dagger."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tomyris’s Warning",
+          "startSec": 22.6,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 28,
+          "subtitle": "Herodotus writes that Queen Tomyris of the Massagetae warned Cyrus never to cross into nomadic grazing lands. How reliable is that famous tale of royal hubris?"
+        }
+      ]
+    },
+    "ocr_persia_l2_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_2_1_banner"
+      ],
+      "title": "Arid Sandstone Passes of the Sinai Desert Crossing",
+      "eyebrow": "LESSON SCENE SETTER • SINAI CROSSING, 525 BC",
+      "image": "/images/ocr_ancient/q09_persia_sinai_desert_pass.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l2_1_banner.mp3",
+      "credit": "Sandstone Mountains and Wadis of the Sinai Peninsula • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 39.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Egypt’s Waterless Shield",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Spring, 525 BC. Between Persian-held Palestine and the Nile Delta stretched the sun-baked Sinai desert, a waterless barrier guarding pharaonic Egypt."
+        },
+        {
+          "id": "b2",
+          "label": "2. Baked Gravel Wadis",
+          "startSec": 11.7,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 72,
+          "subtitle": "Look across the bleached gravel floor: marching tens of thousands of infantry through these parched wadis meant certain death without fresh water supplies."
+        },
+        {
+          "id": "b3",
+          "label": "3. Camels and Defectors",
+          "startSec": 24.4,
+          "scale": 1.8,
+          "originX": 70,
+          "originY": 36,
+          "subtitle": "Cyrus’s son Cambyses II needed both desert guides and a Mediterranean battle fleet. How did Arabian camel caravans and Greek defectors crack Egypt’s defences wide open?"
+        }
+      ]
+    },
+    "ocr_persia_l2_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Coin Clue (0:36)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_2_1_cameo"
+      ],
+      "title": "Archaic Silver Coin of Samos — Lion Scalp and Bull Forepart",
+      "eyebrow": "AEGEAN NAVAL CLUE • POLYCRATES OF SAMOS",
+      "image": "/images/ocr_ancient/q09_persia_samos_silver_coin.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l2_1_cameo.mp3",
+      "credit": "Silver Drachm of Samos, Classical Numismatic Group • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 36.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lion Scalp of Samos",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "On the left obverse of this archaic silver coin stares a flattened lion’s scalp, civic badge of the wealthy Aegean island state of Samos."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sacred Bull Reverse",
+          "startSec": 11.5,
+          "scale": 2,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Inside the square punch on the right emerges the muscular forepart of a bull, struck when the tyrant Polycrates commanded Greece’s most feared war fleet."
+        },
+        {
+          "id": "b3",
+          "label": "3. Switching Alliances",
+          "startSec": 23.6,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Polycrates had long been allied to Pharaoh Amasis, yet in 525 BC he abruptly offered forty triremes to Cambyses. Why did Aegean sea-lords abandon Egypt?"
+        }
+      ]
+    },
+    "ocr_persia_l2_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_2_2_banner"
+      ],
+      "title": "Polychrome Glazed-Brick Royal Lion Frieze from Susa",
+      "eyebrow": "LESSON SCENE SETTER • MEMPHIS & SUSA, 525–522 BC",
+      "image": "/images/ocr_ancient/persia_susa_lion_frieze_louvre.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l2_2_banner.mp3",
+      "credit": "Achaemenid Glazed-Brick Lion Frieze from Susa, Musée du Louvre • Wikimedia Commons (Public Domain)",
+      "durationSec": 39.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Imperial Majesty",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Moulded in turquoise, gold, and white siliceous brick, this striding royal lion proclaimed calm, divinely ordered Achaemenid kingship across the empire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stylized Muscle and Mane",
+          "startSec": 12,
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 46,
+          "subtitle": "Examine the braided gold mane and taut shoulder rosettes: in Persian court art, the Great King guarded cosmic order against chaos and falsehood."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Rival Portraits",
+          "startSec": 25.2,
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 52,
+          "subtitle": "Yet Greek stories portray Cambyses in Egypt as a sacrilegious madman stabbing sacred bulls. Does Egyptian temple evidence confirm Herodotus, or expose hostile slander?"
+        }
+      ]
+    },
+    "ocr_persia_l2_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Artefact Clue (0:40)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_2_2_cameo"
+      ],
+      "title": "Egyptian Bronze Statuette of the Sacred Apis Bull of Memphis",
+      "eyebrow": "SACRED CULT CLUE • MEMPHIS, EGYPT",
+      "image": "/images/ocr_ancient/q09_persia_apis_bull_bronze_met.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l2_2_cameo.mp3",
+      "credit": "Bronze Statuette of the Apis Bull (Late Period, 664–332 BC) • Metropolitan Museum of Art, Open Access (CC0)",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Solar Disc and Uraeus",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 24,
+          "subtitle": "Crowned between curved horns with a bronze solar disc and rearing cobra, this statuette honours the Apis bull worshipped at Memphis as living herald of Ptah."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ceremonial Saddlecloth",
+          "startSec": 14.5,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 44,
+          "subtitle": "Look across the bull’s back: incised geometric bands represent a sacred linen saddlecloth flanked by protective winged scarab markings."
+        },
+        {
+          "id": "b3",
+          "label": "3. Murder or Royal Burial?",
+          "startSec": 25.1,
+          "scale": 1.45,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "Herodotus claims Cambyses stabbed the living Apis bull in fury and mocked its priests. What did archaeologists actually find carved inside the underground Serapeum vaults?"
+        }
+      ]
+    },
+    "ocr_persia_l2_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_2_3_banner"
+      ],
+      "title": "The Towering Limestone Cliff of Mount Behistun in Media",
+      "eyebrow": "LESSON SCENE SETTER • MOUNT BEHISTUN, 522 BC",
+      "image": "/images/ocr_ancient/q09_persia_mount_bisitun_cliff_panorama.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l2_3_banner.mp3",
+      "credit": "Mount Behistun Cliff Face, Kermanshah Province, Iran • Photo: Mehdi Hosseini, Wikimedia Commons (CC BY 3.0)",
+      "durationSec": 39.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Place of the Gods",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 68,
+          "originY": 36,
+          "subtitle": "Autumn, 522 BC. Rising almost vertically above the caravan highway linking Babylon and Ecbatana stands Mount Behistun, whose ancient name meant “Place of the Gods.”"
+        },
+        {
+          "id": "b2",
+          "label": "2. Carved Above the Road",
+          "startSec": 12.8,
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 88,
+          "subtitle": "Down near the foot of the pale limestone precipice, stonemasons chiselled a massive royal proclamation high enough that no passer-by could tamper with its words."
+        },
+        {
+          "id": "b3",
+          "label": "3. Impostor or True Brother?",
+          "startSec": 25.5,
+          "scale": 1.75,
+          "originX": 36,
+          "originY": 62,
+          "subtitle": "Cambyses was dead, and Darius had just killed the reigning monarch inside a Median fortress. Did Darius unmask a Magian lookalike, or murder Cyrus’s real son?"
+        }
+      ]
+    },
+    "ocr_persia_l2_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Coin Clue (0:39)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_2_3_cameo"
+      ],
+      "title": "Achaemenid Gold Daric — The Crowned Royal Archer",
+      "eyebrow": "DYNASTIC LEGITIMACY CLUE • REIGN OF DARIUS I",
+      "image": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l2_3_cameo.mp3",
+      "credit": "Achaemenid Gold Daric Coin (c. 490 BC) • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 39.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Crenellated Crown",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 16,
+          "subtitle": "Stamped into pure Anatolian gold, the Great King wears a jagged five-pointed royal crown and flowing beard as supreme ruler of the empire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bow and Spear Ready",
+          "startSec": 12,
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 48,
+          "subtitle": "Dropping into the running-kneeling archer stance, he grips a recurved bow in his left hand and thrusts a knob-butted spear diagonally across his chest."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buying Loyalty Fast",
+          "startSec": 24.5,
+          "scale": 1.45,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Rebellions erupted across nine provinces the moment Darius seized power in 522 BC. How did a distant cousin of Cyrus turn crisis into a brand-new imperial dynasty?"
+        }
+      ]
+    },
+    "ocr_persia_l3_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_3_1_banner"
+      ],
+      "title": "The Monumental Terrace and Apadana Columns of Persepolis",
+      "eyebrow": "LESSON SCENE SETTER • PERSEPOLIS, c. 515 BC",
+      "image": "/images/ocr_ancient/q09_persia_persepolis_grand_terrace_panorama.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l3_1_banner.mp3",
+      "credit": "Panoramic View of the Terrace of Persepolis (Takht-e Jamshid), Iran • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 40.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Terrace Against Kuh-e Rahmat",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Persepolis, heartland of Fars, around 515 BC. Against the bare flank of the Mountain of Mercy, Darius’s engineers levelled a vast limestone platform overlooking the plain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Towering Apadana Pillars",
+          "startSec": 13.7,
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "On the left rise slender fluted stone columns of the Apadana audience hall, where envoys from twenty-three subject lands climbed carved staircases bearing tribute."
+        },
+        {
+          "id": "b3",
+          "label": "3. Governing Millions",
+          "startSec": 26.3,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 54,
+          "subtitle": "Stretching from the Indus to the Aegean, Darius’s realm dwarfed every earlier empire. What administrative machinery kept satraps, taxes, and royal couriers under tight control?"
+        }
+      ]
+    },
+    "ocr_persia_l3_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Archive Clue (0:43)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_3_1_cameo"
+      ],
+      "title": "Elamite Clay Ration Tablet from the Persepolis Fortification Archive",
+      "eyebrow": "BUREAUCRATIC CLUE • PERSEPOLIS ARCHIVE",
+      "image": "/images/ocr_ancient/q09_persia_persepolis_fortification_tablet.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l3_1_cameo.mp3",
+      "credit": "Persepolis Fortification Clay Tablet in Elamite Cuneiform • Institute for the Study of Ancient Cultures, Chicago / Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 42.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tongue-Shaped Clay",
+          "startSec": 0,
+          "scale": 1.5,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Small enough to fit inside a clerk’s palm, this baked clay tablet survived only because fire hardened thousands of administrative records inside Persepolis’s northern wall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wedge-Shaped Accounts",
+          "startSec": 13.8,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "Look closely at the neat horizontal rows of Elamite cuneiform wedges recording precise measures of barley, wine, and flour issued to travelling workers and mothers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beyond Greek Stereotypes",
+          "startSec": 27.6,
+          "scale": 1.85,
+          "originX": 36,
+          "originY": 62,
+          "subtitle": "Greek writers imagined Persian subjects as voiceless slaves of the King. What do Persia’s own ration tablets reveal about paid labour, women supervisors, and state organisation?"
+        }
+      ]
+    },
+    "ocr_persia_l3_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_3_2_banner"
+      ],
+      "title": "Stone Gateways of the Throne Hall at Persepolis",
+      "eyebrow": "LESSON SCENE SETTER • PERSEPOLIS & THRACE, c. 513 BC",
+      "image": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l3_2_banner.mp3",
+      "credit": "Hall of a Hundred Columns (Throne Hall), Persepolis • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Hall of a Hundred Columns",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Across the eastern terrace of Persepolis stand monumental stone doorframes and bell-shaped column bases from the imperial Throne Hall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carved Doorway Reliefs",
+          "startSec": 10.4,
+          "scale": 2.05,
+          "originX": 72,
+          "originY": 46,
+          "subtitle": "Inside those tall limestone jambs, sculptors carved rows of subject soldiers hoisting up the Great King’s throne platform with effortless harmony."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crossing Into Europe",
+          "startSec": 21.9,
+          "scale": 1.8,
+          "originX": 26,
+          "originY": 56,
+          "subtitle": "Darius proclaimed that Ahura Mazda granted him dominion over “this wide earth.” Yet what happened when he bridged the Bosphorus in 513 BC to hunt Scythian nomads?"
+        }
+      ]
+    },
+    "ocr_persia_l3_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Relief Clue (0:37)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_3_2_cameo"
+      ],
+      "title": "Persepolis Treasury Relief — Darius I Enthroned with Crown Prince Xerxes",
+      "eyebrow": "ROYAL IDEOLOGY CLUE • PERSEPOLIS TREASURY",
+      "image": "/images/ocr_ancient/q09_persia_darius_audience_relief.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l3_2_cameo.mp3",
+      "credit": "Audience Relief of Darius I, Persepolis Treasury, National Museum of Iran • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sceptre and Lotus Blossom",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 44,
+          "originY": 48,
+          "subtitle": "Seated on a high-backed throne with feet resting on a royal footstool, Darius I holds his long golden staff and a Sacred lotus flower of peace."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Heir Behind the Throne",
+          "startSec": 13.2,
+          "scale": 2,
+          "originX": 28,
+          "originY": 46,
+          "subtitle": "Directly behind him stands tall Crown Prince Xerxes in matching pleated court robes, extending a lotus blossom to advertise smooth dynastic succession."
+        },
+        {
+          "id": "b3",
+          "label": "3. Incense Burners Between",
+          "startSec": 24.3,
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 56,
+          "subtitle": "Two tapered incense burners separate the sacred monarch from a bowing official’s breath. How did ceremony, truth, and divine favour justify endless frontier expansion?"
+        }
+      ]
+    },
+    "ocr_persia_l3_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_3_3_banner"
+      ],
+      "title": "The Oracle Sanctuary of Apollo at Didyma Near Miletus",
+      "eyebrow": "LESSON SCENE SETTER • IONIA, 499 BC",
+      "image": "/images/ocr_ancient/q09_persia_didyma_apollo_ionia.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l3_3_banner.mp3",
+      "credit": "Temple of Apollo at Didyma near Miletus, Ionia • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pride of Ionian Miletus",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Ionia, Aegean coast of Asia Minor, 499 BC. Just south of prosperous Miletus stood the sacred oracle sanctuary of Apollo at Didyma, jewel of Greek Anatolia."
+        },
+        {
+          "id": "b2",
+          "label": "2. Soaring Marble Columns",
+          "startSec": 12.8,
+          "scale": 2,
+          "originX": 44,
+          "originY": 38,
+          "subtitle": "Look up along the towering Ionic shafts and carved stone bases that advertised the commercial wealth of Greek harbour cities under Persian overlordship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Aristagoras’s Gamble",
+          "startSec": 24,
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 62,
+          "subtitle": "After a botched expedition to Naxos left him facing Persian disgrace, Miletus’s deputy ruler Aristagoras sparked open rebellion. Why did Athens risk sending twenty ships to help?"
+        }
+      ]
+    },
+    "ocr_persia_l3_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Helmet Clue (0:39)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_3_3_cameo"
+      ],
+      "title": "Inscribed Bronze Corinthian Helmet of Miltiades from Olympia",
+      "eyebrow": "VOTIVE ARTEFACT CLUE • SANCTUARY OF OLYMPIA",
+      "image": "/images/ocr_ancient/q09_persia_miltiades_helmet_olympia.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l3_3_cameo.mp3",
+      "credit": "Bronze Helmet of Miltiades, Archaeological Museum of Olympia • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 39,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hammered Cheek-Guards",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 56,
+          "originY": 56,
+          "subtitle": "Beaten from a single sheet of bronze, narrow almond eye-slits and long cheek-pieces once enclosed the head of Athenian commander Miltiades in close hoplite combat."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dedicated to Zeus",
+          "startSec": 12.9,
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 48,
+          "subtitle": "Along the lower rim runs a punched Greek inscription: “Miltiades dedicated me to Zeus,” nailed up as a personal war offering at Olympia."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Persian Vassal to Foe",
+          "startSec": 24.8,
+          "scale": 1.6,
+          "originX": 48,
+          "originY": 30,
+          "subtitle": "Before leading Athens against Persia, Miltiades had ruled the Thracian Chersonese under Darius’s own authority. How did the Ionian Revolt turn frontier insiders into mortal enemies?"
+        }
+      ]
+    },
+    "ocr_persia_l4_1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_4_1_banner"
+      ],
+      "title": "The Coastal Plain and Curving Bay of Marathon in Attica",
+      "eyebrow": "LESSON SCENE SETTER • MARATHON, LATE SUMMER 490 BC",
+      "image": "/images/ocr_ancient/q09_persia_bay_of_marathon_plain.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l4_1_banner.mp3",
+      "credit": "Bay and Coastal Plain of Marathon, Attica • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 39.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sheltered Landing Beach",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 58,
+          "originY": 44,
+          "subtitle": "Late summer, 490 BC. Six hundred Persian ships guided by Athens’s exiled ex-tyrant Hippias glided into this sheltered crescent bay at Marathon, forty kilometres from Athens."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cavalry Country",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "Follow the flat alluvial strip between sea and marsh: Datis and Artaphernes picked open ground suited to Persian horsemen and massed bowmen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Holding the Foothills",
+          "startSec": 24.7,
+          "scale": 1.85,
+          "originX": 22,
+          "originY": 42,
+          "subtitle": "Outnumbered Athenian hoplites camped on the rocky Pentelic slopes above, split over whether to fight or wait for Sparta. Why did they suddenly charge at a run?"
+        }
+      ]
+    },
+    "ocr_persia_l4_1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Tomb Clue (0:39)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_4_1_cameo"
+      ],
+      "title": "Rock-Cut Cruciform Royal Cliff Tombs at Naqsh-e Rustam",
+      "eyebrow": "DYNASTIC SUCCESSION CLUE • NAQSH-E RUSTAM, FARS",
+      "image": "/images/ocr_ancient/q09_persia_naqsh_e_rustam_tombs.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l4_1_cameo.mp3",
+      "credit": "Achaemenid Royal Cliff Tombs at Naqsh-e Rustam near Persepolis • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 38.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crosses in Living Rock",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Chiselled high into the tawny cliff face of Naqsh-e Rustam near Persepolis, giant sunken crosses house the burial chambers of Darius I and his successors."
+        },
+        {
+          "id": "b2",
+          "label": "2. Palace Facade & Fire Altar",
+          "startSec": 12.7,
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 42,
+          "subtitle": "Zoom into the central tomb: four engaged columns frame a carved palace doorway, topped by the Great King worshipping before a blazing fire altar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Unfinished Business",
+          "startSec": 25,
+          "scale": 1.8,
+          "originX": 72,
+          "originY": 48,
+          "subtitle": "Darius died in 486 BC while Egypt was in revolt and Athens remained unpunished. Would his son Xerxes abandon western expansion, or muster the whole empire?"
+        }
+      ]
+    },
+    "ocr_persia_l4_2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_4_2_banner"
+      ],
+      "title": "Mount Kallidromon Above the Narrow Pass of Thermopylae",
+      "eyebrow": "LESSON SCENE SETTER • THERMOPYLAE, AUGUST 480 BC",
+      "image": "/images/ocr_ancient/q09_persia_thermopylae_pass_kallidromon.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l4_2_banner.mp3",
+      "credit": "Cliffs of Mount Kallidromon at Thermopylae, Central Greece • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 36.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Hot Gates",
+          "startSec": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "August 480 BC. In antiquity the sea washed right up to the foot of Mount Kallidromon here, squeezing the road south into central Greece down to a wagon-track."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wooded Mountain Tracks",
+          "startSec": 12.9,
+          "scale": 2,
+          "originX": 56,
+          "originY": 28,
+          "subtitle": "Look up at the steep limestone crags and pine ridges above the pass: hidden high among those ravines wound the mountain trail known as the Anopaia path."
+        },
+        {
+          "id": "b3",
+          "label": "3. Land and Sea Linked",
+          "startSec": 25.3,
+          "scale": 1.85,
+          "originX": 28,
+          "originY": 66,
+          "subtitle": "King Leonidas held this bottleneck while Greek triremes guarded nearby Artemisium. Could geography blunt Xerxes’ vast numerical advantage, or only buy precious days?"
+        }
+      ]
+    },
+    "ocr_persia_l4_2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Relief Clue (0:41)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_4_2_cameo"
+      ],
+      "title": "Limestone Relief of King Xerxes I Beneath the Royal Parasol",
+      "eyebrow": "GREAT KING CLUE • PERSEPOLIS DOORWAY RELIEF",
+      "image": "/images/ocr_ancient/persia_xerxes_relief_persepolis.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l4_2_cameo.mp3",
+      "credit": "Limestone Relief of Xerxes I with Parasol Bearers, Persepolis • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 41,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Towering Royal Scale",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 48,
+          "subtitle": "Carved taller than every attendant in accordance with Achaemenid hierarchy, King Xerxes strides forward in long pleated court robes and flat-topped cylindrical crown."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Sun-Shade of Sovereignty",
+          "startSec": 13.2,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 24,
+          "subtitle": "Above his head two bearded courtiers raise a fringed ceremonial parasol and fly-whisk, emblems reserved strictly for the Great King in person."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hubris or Strategic Method?",
+          "startSec": 25.9,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 58,
+          "subtitle": "Greek tragedy remembered Xerxes as an arrogant despot whipping the Hellespont waters. Yet how carefully had Persian engineers dug canals, bridged straits, and stockpiled grain?"
+        }
+      ]
+    },
+    "ocr_persia_l4_3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_4_3_banner"
+      ],
+      "title": "The Limestone Citadel of the Athenian Acropolis",
+      "eyebrow": "LESSON SCENE SETTER • ATHENS & SALAMIS, SEPTEMBER 480 BC",
+      "image": "/images/ocr_ancient/persia_athens_acropolis_rock.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l4_3_banner.mp3",
+      "credit": "The Acropolis Rock of Athens from the Southwest • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 40.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Athens Evacuated",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "September 480 BC. With Boeotia lost after Thermopylae, Athenian families abandoned their homes to island refuges while Persian troops stormed this sheer limestone citadel."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smoke Over the Sanctuaries",
+          "startSec": 12.8,
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 32,
+          "subtitle": "Atop the Acropolis rock, Xerxes’ soldiers torched the archaic temples in revenge for the burning of Sardis nineteen years earlier—fulfilling his father’s vow."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wooden Walls at Sea",
+          "startSec": 25,
+          "scale": 1.85,
+          "originX": 26,
+          "originY": 56,
+          "subtitle": "From Salamis across the water, Greek sailors watched their city burn and argued fiercely over retreating to Corinth. How did Themistocles lure Persia’s fleet into narrow straits?"
+        }
+      ]
+    },
+    "ocr_persia_l4_3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Vase Clue (0:37)",
+      "matchSourceIds": [
+        "ocr_persian_empire_lesson_4_3_cameo"
+      ],
+      "title": "The Pythia Priestess Seated on Apollo’s Tripod at Delphi (c. 440 BC)",
+      "eyebrow": "ORACULAR DILEMMA CLUE • DELPHIC PROPHECY",
+      "image": "/images/ocr_ancient/q09_persia_delphi_pythia_kylix.jpg",
+      "audio": "/audio/source_tours/ocr_persia_l4_3_cameo.mp3",
+      "credit": "Attic Red-Figure Kylix by the Kodros Painter (c. 440 BC), Antikensammlung Berlin (F 2538) • Wikimedia Commons (Public Domain)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Seated on the Tripod",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 36,
+          "originY": 46,
+          "subtitle": "Painted inside an Attic wine cup, the veiled priestess at Delphi perches high upon Apollo’s three-legged bronze cauldron, gazing downward in solemn concentration."
+        },
+        {
+          "id": "b2",
+          "label": "2. Laurel Branch and Bowl",
+          "startSec": 12.1,
+          "scale": 2.2,
+          "originX": 44,
+          "originY": 38,
+          "subtitle": "In her left hand she tilts a shallow libation bowl, while her right fingers a sprig of sacred laurel associated with prophetic inspiration."
+        },
+        {
+          "id": "b3",
+          "label": "3. Decoding “Wooden Walls”",
+          "startSec": 24.1,
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 44,
+          "subtitle": "When terrified Athenian envoys consulted Delphi in 480 BC, the oracle promised safety only inside a “wooden wall.” Did Apollo mean a thorn-palisade—or warships?"
+        }
+      ]
     }
   }
 }

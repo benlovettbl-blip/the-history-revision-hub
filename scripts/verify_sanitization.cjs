@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 
-const allFiles = execSync('git ls-files -z').toString('utf8').split('\0').filter(Boolean);
+const allFiles = execSync('git ls-files -z', { maxBuffer: 50 * 1024 * 1024 }).toString('utf8').split('\0').filter(Boolean);
 
 const TEXT_EXTS = new Set([
   '.js',

@@ -19,7 +19,7 @@
         {
           "id": "b1",
           "label": "1. Water and Horses",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 35,
           "originY": 73,
           "text": "Step onto the cold banks of White Clay Creek, where hardy Plains horses wade shoulder-deep into an ice-rimmed bend to drink fresh prairie water."
@@ -111,7 +111,7 @@
         {
           "id": "b2",
           "label": "2. Ploughs and Rails",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 84,
           "originY": 62,
           "text": "Behind her in golden eastern sunlight, farmers guide ox-ploughs inside wooden fences while steam trains and an Overland Mail stagecoach race across the prairie."
@@ -154,7 +154,7 @@
         {
           "id": "b2",
           "label": "2. Racing Cape Horn",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 62,
           "originY": 42,
           "text": "A red-shirted Forty-Niner waves toward the three-masted clipper ship California, built for speed so eager prospectors could rival gruelling six-month wagon trails."
@@ -195,7 +195,7 @@
         {
           "id": "b2",
           "label": "2. Sieving Every Stone",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 18,
           "originY": 44,
           "text": "To his left, a partner in a wide woven hat tips coarse riverbed stones from a hand-built wooden sieve after hours of back-breaking labour."
@@ -412,7 +412,7 @@
         {
           "id": "b3",
           "label": "3. Mule Power on the Plains",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 80,
           "originY": 63,
           "text": "Beside the boys stand two harnessed work mules needed to break tangled prairie roots, raising the question of how technology made dry homesteads viable."
@@ -746,7 +746,7 @@
         {
           "id": "b3",
           "label": "3. Civilian Winter Toll",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 24,
           "text": "Behind them crowd tipis where over sixteen hundred Dakota women, elders, and children suffered disease and cold before forced expulsion from Minnesota."
@@ -814,7 +814,7 @@
         {
           "id": "b1",
           "label": "1. The Noon Bugle",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 62,
           "text": "High noon, 22 April 1889. At the army signal, riders whip galloping horses through prairie dust to stake free one-hundred-and-sixty-acre farms."
@@ -857,7 +857,7 @@
         {
           "id": "b1",
           "label": "1. Calling Fellow Citizens",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 13,
           "text": "Bold woodblock type proclaims Ho for Kansas, addressing formerly enslaved Southerners as fellow citizens seeking freedom from racist terror and sharecropping debt."
@@ -1152,7 +1152,7 @@
         {
           "id": "b1",
           "label": "1. Arrival From Navajo Country",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 25,
           "originY": 52,
           "text": "On the left, Navajo student Tom Torlino arrives at Pennsylvania’s Carlisle boarding school in 1882 wearing silver hoop earrings, shell beads, and a headscarf."
@@ -1160,7 +1160,7 @@
         {
           "id": "b2",
           "label": "2. Stripped of Heritage",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 52,
           "text": "On the right in 1885, officials have cropped his hair, confiscated every Navajo ornament, and buttoned him into a dark woollen suit."
@@ -1172,6 +1172,326 @@
           "originX": 74,
           "originY": 40,
           "text": "Notice how photographer John Choate flooded the second portrait with harsh lamp light so Torlino’s skin looked paler, staging assimilation propaganda for Congress."
+        }
+      ]
+    },
+    {
+      "id": "aw_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "american_west_lesson_1_cameo"
+      ],
+      "title": "Sitting Bull (Tatanka Iyotake) — Hunkpapa Lakota Holy Man and Leader (1885)",
+      "eyebrow": "PLAINS NATIONS CLUE • INDIGENOUS WAY OF LIFE, c. 1835",
+      "image": "/images/american_west/portrait_sitting_bull.jpg",
+      "credit": "D. F. Barry Studio Photograph of Sitting Bull (Bismarck, Dakota, 1885) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with respectful Indigenous focus and crisp visual precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Single Eagle Feather of Courage",
+          "originX": 50,
+          "originY": 26,
+          "scale": 2.05,
+          "text": "Photographed in Bismarck with braided hair and a single upright eagle feather marking battle bravery, Hunkpapa Lakota leader Tatanka Iyotake—Sitting Bull—gazes steadily into the lens."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ceremonial Pipe Across His Lap",
+          "originX": 52,
+          "originY": 80,
+          "scale": 2.05,
+          "text": "Resting across both hands lies a long wooden-stemmed catlinite pipe, sacred link between human beings and Wakan Tanka—the Great Spirit animating every rock, river, and buffalo herd."
+        },
+        {
+          "id": "b3",
+          "label": "3. Misread by White Outsiders",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Because Lakota bands moved tipis seasonally behind the buffalo, ruled by consensus councils, and refused private land sales, white Americans dismissed the Plains as “unused wilderness.” Why was collision inevitable?"
+        }
+      ]
+    },
+    {
+      "id": "aw_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "american_west_lesson_2_cameo"
+      ],
+      "title": "Brigham Young — Organiser of the 1846–47 Mormon Migration to Salt Lake",
+      "eyebrow": "WESTWARD MIGRATION CLUE • TRAILS, DONNER PARTY & MORMONS",
+      "image": "/images/american_west/portrait_brigham_young.jpg",
+      "credit": "Brigham Young Studio Portrait (BYU Lee Library MSS P 24) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with rugged trail realism and comparative clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Successor to Joseph Smith",
+          "originX": 48,
+          "originY": 42,
+          "scale": 2.05,
+          "text": "After anti-Mormon mobs murdered Joseph Smith in Illinois in 1844, carpenter Brigham Young took command of sixteen thousand persecuted Latter-day Saints."
+        },
+        {
+          "id": "b2",
+          "label": "2. Discipline Over Chaos",
+          "originX": 48,
+          "originY": 66,
+          "scale": 1.95,
+          "text": "Unlike the ill-prepared Donner Party trapped in Sierra blizzards, Young organised winter quarters, trail-breakers, and strict wagon captains all the way to Utah."
+        },
+        {
+          "id": "b3",
+          "label": "3. Turning Salt Desert Green",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "With church-controlled water irrigation and the Perpetual Emigrating Fund, Young built a desert Zion—just as the 1848 Mexican War made Utah US territory!"
+        }
+      ]
+    },
+    {
+      "id": "aw_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "american_west_lesson_4_cameo"
+      ],
+      "title": "Oglala Lakota Chief Red Cloud (Mahpiya Luta) and Delegates in Washington",
+      "eyebrow": "EARLY TENSIONS CLUE • FORT LARAMIE TREATY, 1851",
+      "image": "/images/american_west/portrait_red_cloud.jpg",
+      "credit": "Mathew Brady Studio Photograph of Red Cloud and Lakota Delegation • U.S. National Archives / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with diplomatic gravity and sharp treaty analysis",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red Cloud Seated Front Left",
+          "originX": 28,
+          "originY": 54,
+          "scale": 2.1,
+          "text": "Seated front left in bone breastplate holding his pipe sits Oglala Lakota strategist Mahpiya Luta—Red Cloud—flanked by fellow Lakota delegates in Washington."
+        },
+        {
+          "id": "b2",
+          "label": "2. Promises at Horse Creek, 1851",
+          "originX": 56,
+          "originY": 48,
+          "scale": 1.95,
+          "text": "As wagon trains scattered buffalo herds along the Oregon Trail, US officials gathered ten thousand Plains people at Fort Laramie in 1851 to draw paper boundaries."
+        },
+        {
+          "id": "b3",
+          "label": "3. Lost in Translation",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Washington promised annuities for safe trail passage and forts, yet no single chief could bind warrior societies, and English clauses hid fatal contradictions."
+        }
+      ]
+    },
+    {
+      "id": "aw_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Photo Clue",
+      "matchSourceIds": [
+        "american_west_lesson_5_cameo"
+      ],
+      "title": "East and West Shaking Hands at Promontory Summit, Utah (10 May 1869)",
+      "eyebrow": "CIVIL WAR & RAILROADS CLUE • HOMESTEAD ACT & PACIFIC RAILROAD, 1862–69",
+      "image": "/images/american_west/unit_cover_promontory_1869.jpg",
+      "credit": "Andrew J. Russell, East and West Shaking Hands at Laying of Last Rail (10 May 1869) • Yale / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with locomotive energy and sharp historical eye for who is missing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Locomotives Nose to Nose",
+          "originX": 50,
+          "originY": 32,
+          "scale": 1.95,
+          "text": "Promontory Summit, Utah, 10 May 1869. Central Pacific’s Jupiter meets Union Pacific’s Engine 119 as workers raise champagne bottles above the Golden Spike."
+        },
+        {
+          "id": "b2",
+          "label": "2. Handshake Across the Continent",
+          "originX": 48,
+          "originY": 56,
+          "scale": 2.15,
+          "text": "At the centre chief engineers Samuel Montague and Grenville Dodge shake hands, shrinking a perilous five-month wagon trek into a seven-day rail journey."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Was Left Out of Frame?",
+          "originX": 24,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Twelve thousand Chinese workers who blasted Sierra tunnels were pushed out of this photo—while iron rails sliced Plains buffalo hunting grounds in two."
+        }
+      ]
+    },
+    {
+      "id": "aw_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "american_west_lesson_6_cameo"
+      ],
+      "title": "Nat Love (“Deadwood Dick”) — Formerly Enslaved Trail Cowboy (1854–1921)",
+      "eyebrow": "CATTLE INDUSTRY CLUE • LONG DRIVES, RANCHING & COWBOYS",
+      "image": "/images/american_west/portrait_nat_love.jpg",
+      "credit": "Portrait from The Life and Adventures of Nat Love (1907) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with vivid trail-drive grit and myth-busting clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Broad-Brimmed Stetson and Bandana",
+          "originX": 52,
+          "originY": 28,
+          "scale": 2.05,
+          "text": "Born enslaved in Tennessee in 1854, Nat Love rode west to Texas and Dodge City—part of the quarter of frontier cowboys who were Black or Mexican vaqueros."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cartridge Belt and Lariat",
+          "originX": 52,
+          "originY": 76,
+          "scale": 2.05,
+          "text": "Check his hemp lariat and Colt cartridge belt: driving three thousand Longhorns up the Chisholm Trail meant stampedes, river crossings, and eighteen-hour days."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Open Range to Barbed Wire",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "Cattle barons soon stocked open northern Plains ranches—until overstocking and the freezing “Great Die-Up” winter of 1886–87 ended the open-range era."
+        }
+      ]
+    },
+    {
+      "id": "aw_l9_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "american_west_lesson_9_cameo"
+      ],
+      "title": "Benjamin “Pap” Singleton — Leader of the 1879 Exoduster Migration to Kansas",
+      "eyebrow": "FARMING & SETTLEMENT CLUE • TECHNOLOGY, EXODUSTERS & OKLAHOMA",
+      "image": "/images/american_west/portrait_pap_singleton.jpg",
+      "credit": "Benjamin “Pap” Singleton Studio Portrait • Kansas Historical Society / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm resilience and practical frontier detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Escaping Slavery Twice Over",
+          "originX": 50,
+          "originY": 34,
+          "scale": 2.05,
+          "text": "Formerly enslaved cabinetmaker Benjamin “Pap” Singleton watched Klan terror and sharecropping debt trap Black families across the post-Reconstruction South in the 1870s."
+        },
+        {
+          "id": "b2",
+          "label": "2. Promising “Sunny Kansas”",
+          "originX": 50,
+          "originY": 62,
+          "scale": 1.95,
+          "text": "Printing handbills and founding settlements like Dunlap Colony, Singleton urged forty thousand Black “Exodusters” in 1879 to claim free Kansas homesteads."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tough Sod and Barbed Wire",
+          "originX": 50,
+          "originY": 48,
+          "scale": 1.45,
+          "text": "Left with dry upland plots picked over by railroads, how did wind pumps, barbed wire, Turkey Red wheat, and mutual aid keep Plains farms alive?"
+        }
+      ]
+    },
+    {
+      "id": "aw_l10_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "american_west_lesson_10_cameo"
+      ],
+      "title": "Wyatt Earp — Lawman and Faction Fighter in Boomtown Tombstone (1881)",
+      "eyebrow": "LATE LAW & ORDER CLUE • TOMBSTONE, BILLY THE KID & JOHNSON COUNTY",
+      "image": "/images/american_west/portrait_wyatt_earp.png",
+      "credit": "Studio Portrait of Wyatt Earp (c. 1881–87) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp forensic realism behind Wild West legend",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Saloon-Keeper Badge-Holder",
+          "originX": 46,
+          "originY": 40,
+          "scale": 2.05,
+          "text": "With handlebar moustache and tailored suit, Wyatt Earp rode into silver-boom Tombstone in 1879 alongside brothers Virgil and Morgan seeking mining claims and marshals’ pay."
+        },
+        {
+          "id": "b2",
+          "label": "2. Thirty Seconds Behind the O.K. Corral",
+          "originX": 48,
+          "originY": 66,
+          "scale": 1.95,
+          "text": "On 26 October 1881, town businessmen backing the Earps and Doc Holliday clashed with cowboy ranchers the Clantons and McLaurys—sparking revenge killings across Arizona."
+        },
+        {
+          "id": "b3",
+          "label": "3. When Law Served Power",
+          "originX": 50,
+          "originY": 50,
+          "scale": 1.45,
+          "text": "From Billy the Kid in Lincoln County to rich Wyoming cattle barons hiring Texas gunmen in Johnson County, what happened when lawmen served rival factions?"
+        }
+      ]
+    },
+    {
+      "id": "aw_l12_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "american_west_lesson_12_cameo"
+      ],
+      "title": "Sarah Winnemucca (Thocmetony) — Northern Paiute Educator and Rights Campaigner (1883)",
+      "eyebrow": "RESERVATIONS & ASSIMILATION CLUE • BUFFALO EXTERMINATION TO DAWES ACT, 1876–90",
+      "image": "/images/american_west/portrait_sarah_winnemucca.jpg",
+      "credit": "Sarah Winnemucca Studio Portrait (Boston, 1883) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with dignified Indigenous agency and sombre clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Paiute Regalia in Boston Lecture Halls",
+          "originX": 50,
+          "originY": 24,
+          "scale": 2.05,
+          "text": "Photographed in 1883 while delivering eastern lectures exposing corrupt Indian agents, Northern Paiute author Sarah Winnemucca published the first English book by a Native American woman."
+        },
+        {
+          "id": "b2",
+          "label": "2. Beaded Pouch and Bilingual School",
+          "originX": 54,
+          "originY": 54,
+          "scale": 2.1,
+          "text": "While federal boarding schools cut Indigenous children’s hair and punished native speech, Winnemucca opened her own Paiute-language school in Nevada teaching both cultures."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buffalo Gone, Reservations Carved Up",
+          "originX": 48,
+          "originY": 76,
+          "scale": 1.9,
+          "text": "With buffalo herds exterminated by 1885, the 1887 Dawes Act broke tribal reservations into small individual plots—pushing Plains despair toward Wounded Knee in 1890."
         }
       ]
     }

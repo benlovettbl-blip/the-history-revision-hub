@@ -51,9 +51,13 @@ export async function loadUnitData(unitId) {
   throw new Error(`Cannot locate unit data for ${unitId}`);
 }
 
-function resolveHeroImage(unitId, unitData, lesson) {
+export function resolveHeroImage(unitId, unitData, lesson, iconicOverride = null) {
   let heroImage = '';
-  if (lesson.banner) {
+  const iconic = iconicOverride || getIconicLessonVisuals(unitId, lesson);
+  if (iconic && iconic.banner) {
+    heroImage = iconic.banner;
+  }
+  if (!heroImage && lesson.banner) {
     if (typeof lesson.banner === 'string') heroImage = lesson.banner;
     else if (typeof lesson.banner === 'object') heroImage = lesson.banner.image || lesson.banner.url || lesson.banner.src || '';
   }
@@ -191,27 +195,25 @@ async function main() {
         lessonId,
         title: lesson.title,
         enquiry: lesson.enquiry || lesson.enquiry_question || '',
-        bannerSlot: isOcrAncient
+        bannerSlot: {
+          slotId: `${unitId}_${lessonId}_banner`,
+          heroWeb: heroResolved?.web || null,
+          modalImageWeb: bannerModalVisual?.web || null,
+          modalImageDisk: bannerModalVisual?.disk || null,
+          bannerCaption:
+            iconic.bannerAlt ||
+            (typeof lesson.banner === 'object' ? lesson.banner?.caption : '') ||
+            lesson.banner_caption ||
+            '',
+        },
+        cameoSlot: !hasHeroCameo
           ? null
           : {
-              slotId: `${unitId}_${lessonId}_banner`,
-              heroWeb: heroResolved?.web || null,
-              modalImageWeb: bannerModalVisual?.web || null,
-              modalImageDisk: bannerModalVisual?.disk || null,
-              bannerCaption:
-                (typeof lesson.banner === 'object' ? lesson.banner?.caption : '') ||
-                lesson.banner_caption ||
-                '',
+              slotId: `${unitId}_${lessonId}_cameo`,
+              web: cameoResolved.web,
+              disk: cameoResolved.disk,
+              cameoAlt: iconic.cameoAlt || '',
             },
-        cameoSlot:
-          isOcrAncient || !hasHeroCameo
-            ? null
-            : {
-                slotId: `${unitId}_${lessonId}_cameo`,
-                web: cameoResolved.web,
-                disk: cameoResolved.disk,
-                cameoAlt: iconic.cameoAlt || '',
-              },
         visualSources,
         ...(layer2Plates.length > 0 ? { layer2PlatesFallback: layer2Plates } : {}),
       };
