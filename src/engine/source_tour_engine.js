@@ -272,6 +272,10 @@ function ensureTourStyles() {
     .hrh-tour-dialog.is-solemn .hrh-tour-eyebrow {
       color: #cbd5e1;
     }
+    .hrh-tour-dialog.is-preview .hrh-tour-subtitle-bar,
+    .hrh-tour-dialog.is-preview .hrh-tour-chapters {
+      display: none;
+    }
     .hrh-tour-title {
       font-size: 1.05rem;
       font-weight: 700;
@@ -478,7 +482,7 @@ export function openSourceTour(tourId) {
   const audioUrl = getAssetUrl(tour.audio);
 
   backdrop.innerHTML = `
-    <div class="hrh-tour-dialog ${solemn ? 'is-solemn' : ''}">
+    <div class="hrh-tour-dialog is-preview ${solemn ? 'is-solemn' : ''}">
       <div class="hrh-tour-header">
         <div>
           <div class="hrh-tour-eyebrow">${tour.eyebrow}${tour.voice ? ` • ${tour.voice}` : ''}</div>
@@ -490,7 +494,7 @@ export function openSourceTour(tourId) {
         <img class="hrh-tour-img" src="${imgUrl}" alt="${tour.title}" />
         <div class="hrh-tour-vignette"></div>
       </div>
-      <div class="hrh-tour-subtitle-bar" aria-live="polite">${tour.beats[0].subtitle}</div>
+      <div class="hrh-tour-subtitle-bar" aria-live="polite"></div>
       <div class="hrh-tour-controls">
         <div class="hrh-tour-chapters">
           ${tour.beats
@@ -517,6 +521,7 @@ export function openSourceTour(tourId) {
 
   document.body.appendChild(backdrop);
 
+  const dialogEl = backdrop.querySelector('.hrh-tour-dialog');
   const stageEl = backdrop.querySelector('.hrh-tour-stage');
   const imgEl = backdrop.querySelector('.hrh-tour-img');
   const subtitleEl = backdrop.querySelector('.hrh-tour-subtitle-bar');
@@ -534,6 +539,13 @@ export function openSourceTour(tourId) {
 
   let currentBeatIdx = -1;
   let hasStartedPlayback = false;
+
+  const revealTourNarration = () => {
+    if (!hasStartedPlayback) {
+      hasStartedPlayback = true;
+      if (dialogEl) dialogEl.classList.remove('is-preview');
+    }
+  };
 
   const computeCameraTransform = (beat) => {
     const scale = Math.max(1, Number(beat.scale) || 1.85);
@@ -591,7 +603,7 @@ export function openSourceTour(tourId) {
     if (!beat0) return;
     cancelIntroHold();
     currentBeatIdx = 0;
-    subtitleEl.textContent = beat0.subtitle;
+    subtitleEl.textContent = hasStartedPlayback ? beat0.subtitle : '';
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === 0));
     imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
     const b0Scale = Number(beat0.scale) || 1;
@@ -637,7 +649,7 @@ export function openSourceTour(tourId) {
       pauseAllOtherPageAudio(audio);
       const startingFromBeginning = !hasStartedPlayback || audio.ended || audio.currentTime === 0;
       if (audio.ended) audio.currentTime = 0;
-      hasStartedPlayback = true;
+      revealTourNarration();
       if (startingFromBeginning) {
         startWithEstablishingShot(true);
       }
@@ -652,7 +664,7 @@ export function openSourceTour(tourId) {
     const clamped = Math.max(0, Math.min(tour.beats.length - 1, idx));
     const beat = tour.beats[clamped];
     if (!beat) return;
-    hasStartedPlayback = true;
+    revealTourNarration();
     audio.currentTime = beat.startSec;
     applyBeat(clamped);
     if (audio.paused) {
@@ -687,7 +699,7 @@ export function openSourceTour(tourId) {
 
   replayBtn.addEventListener('click', () => {
     pauseAllOtherPageAudio(audio);
-    hasStartedPlayback = true;
+    revealTourNarration();
     audio.currentTime = 0;
     startWithEstablishingShot(true);
     audio.play().catch(() => {});
@@ -696,7 +708,7 @@ export function openSourceTour(tourId) {
   progressEl.addEventListener('input', () => {
     const t = Number(progressEl.value);
     audio.currentTime = t;
-    if (t > 0) hasStartedPlayback = true;
+    if (t > 0) revealTourNarration();
     syncBeatToTime(t);
   });
 
