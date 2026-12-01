@@ -120,7 +120,7 @@ export const CHARACTER_DEBATES = {
         rebuttal: 'Eli scoffs: “Bevin rejected Truman’s 100,000 request and kept the 1939 cap locked tight, Miriam—get your facts straight!”',
       },
       {
-        text: '“That’s false, Eli—91 Britons, Arabs, and Jews died in that blast, and Ben-Gurion’s mainstream Haganah condemned the slaughter and broke off its alliance with Irgun!”',
+        text: '“That’s false, Eli—91 Britons, Arabs, and Jews died in that blast, and mainstream Haganah condemned it and broke off its pact with Irgun!”',
         isCorrect: true,
       },
       {

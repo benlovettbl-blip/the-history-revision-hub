@@ -929,8 +929,8 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
           <div class="awf-step-label">🪶 TRAIL EVENT AT FORT LARAMIE (LEG 2 OF 3)</div>
           <p class="awf-help">Your wagons have rolled onto Lakota and Cheyenne buffalo hunting grounds and tensions are rising! How did the US government try to keep the emigrant trail safe in <strong>1851</strong>?</p>
           <div class="awf-choice-group">
-            <button type="button" class="awf-choice" data-a1-treaty="laramie">📜 <strong>1851 Fort Laramie Treaty</strong> — promise Plains nations annual payments in return for safe wagon passage</button>
-            <button type="button" class="awf-choice" data-a1-treaty="dawes">📄 <strong>1887 Dawes Act</strong> — divide tribal reservations into private 160-acre plots</button>
+            <button type="button" class="awf-choice" data-a1-treaty="laramie">📜 <strong>1851 Fort Laramie Treaty</strong> — pay Plains nations annuities for safe wagon passage</button>
+            <button type="button" class="awf-choice" data-a1-treaty="dawes">📄 <strong>1887 Dawes Act</strong> — divide tribal reservation land into private 160-acre family farms</button>
           </div>
         </div>
       `;

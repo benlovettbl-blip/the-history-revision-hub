@@ -292,8 +292,8 @@ const CARTOUCHE_PUZZLES = [
     ringTitle: 'Cartouche 1 • Throne Name: Neb-kheperu-re',
     glyphs: '☀️ (Ra Sun Disc) + 🪲 (Kheperu Scarab) + 🧺 (Neb Lord Basket)',
     options: [
-      { id: 'lord_ra', label: '“Lord of the Forms of Ra” (enclosed in a protective royal rope loop)', correct: true },
-      { id: 'tax_grain', label: '“Collector of Five Hundred Sacks of Barley”', correct: false },
+      { id: 'lord_ra', label: '“Lord of the Forms of Ra” in a royal rope ring', correct: true },
+      { id: 'tax_grain', label: '“Collector of Five Hundred Sacks of Barley and Wheat”', correct: false },
     ],
     explain:
       'Decoded! The oval rope ring (cartouche) protected the king’s sacred throne name Nebkheperure—stamped onto KV62’s doorway seals!',
@@ -303,8 +303,8 @@ const CARTOUCHE_PUZZLES = [
     ringTitle: 'Cartouche 2 • Birth Name: Tut-ankh-amun',
     glyphs: '🥖🐦 (Tut Image) + ☥ (Ankh Life) + 🪶 (God Amun)',
     options: [
-      { id: 'cleopatra', label: '“Ruler of the Lighthouse of Alexandria”', correct: false },
-      { id: 'living_amun', label: '“Living Image of Amun” (honouring Egypt’s restored chief god Amun)', correct: true },
+      { id: 'cleopatra', label: '“Ruler of the Great Lighthouse of Alexandria Harbour”', correct: false },
+      { id: 'living_amun', label: '“Living Image of Amun” (chief Egyptian god)', correct: true },
     ],
     explain:
       'Decoded! Born Tutankhaten, the boy-pharaoh changed his name to Tutankhamun—“Living Image of Amun”—when he restored Egypt’s traditional temples.',
@@ -318,12 +318,12 @@ const JOURNAL_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'Ancient limestone rubble and workmen’s huts from later tombs buried KV62’s sixteen steps out of sight.',
+        label: 'Rubble and later workmen’s stone huts buried KV62’s sixteen steps out of sight.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'KV62 was built on top of the tallest pyramid at Giza surrounded by a moat.',
+        label: 'KV62 was built inside a hidden room near the top of the Great Pyramid at Giza with a moat.',
         correct: false,
       },
     ],
@@ -336,12 +336,12 @@ const JOURNAL_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'A printed modern map pinned to the ceiling.',
+        label: 'A rolled papyrus treasure map nailed above the Antechamber doorway by priests.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'Intact royal jackal-and-captives seals and two life-sized guardian statues flanking a sealed plastered wall.',
+        label: 'Intact royal jackal seals and twin guardian statues flanking a sealed wall.',
         correct: true,
       },
     ],
@@ -354,12 +354,12 @@ const JOURNAL_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'Fragile 3,300-year-old wood, linen, and beadwork would have crumbled to dust without photography, numbering, and wax stabilisation.',
+        label: 'Fragile wood, linen, and beads needed photos, numbers, and wax so nothing crumbled.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'They only visited Egypt for one afternoon every leap year.',
+        label: 'Howard Carter’s expedition only unlocked the desert valley gate for one afternoon each year.',
         correct: false,
       },
     ],
@@ -372,12 +372,12 @@ const JOURNAL_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'A single plain reed mat placed directly on the limestone floor.',
+        label: 'A single woven reed mat laid straight onto the bare white limestone chamber floor.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'Four gilded wooden shrines, a stone sarcophagus, two gilded wood coffins, a 110 kg solid gold coffin, and an 11 kg gold mask.',
+        label: 'Four gold shrines, a stone sarcophagus, three coffins, and a solid gold mask.',
         correct: true,
       },
     ],

@@ -1380,10 +1380,10 @@ export default {
           "question": "Which Royal Navy dockyard received standardised structural iron and bolts from Cort’s Hampshire mill?",
           "q": "Which Royal Navy dockyard received standardised structural iron and bolts from Cort’s Hampshire mill?",
           "options": [
-            "Bristol Harbour",
-            "Tilbury Docks",
+            "Bristol Floating Yard",
+            "Tilbury River Docks",
             "Portsmouth Dockyard",
-            "Liverpool Pier"
+            "Liverpool Ocean Pier"
           ],
           "answer": "Portsmouth Dockyard",
           "a": "Portsmouth Dockyard",
@@ -1409,9 +1409,9 @@ export default {
           "q": "Who twisted, bent, and hammered Cort’s iron bars during the 1787 Portsmouth Dockyard trials?",
           "options": [
             "Master naval blacksmiths",
-            "Soho steam engineers",
+            "Soho Foundry engineers",
             "Yorkshire wool weavers",
-            "Dorset farm hands"
+            "Dorset naval shipwrights"
           ],
           "answer": "Master naval blacksmiths",
           "a": "Master naval blacksmiths",
@@ -1422,9 +1422,9 @@ export default {
           "question": "How did Cort’s Funtley iron compare with imported Swedish iron during the 1787 Admiralty tests?",
           "q": "How did Cort’s Funtley iron compare with imported Swedish iron during the 1787 Admiralty tests?",
           "options": [
-            "More brittle than Swedish imports",
-            "Half as strong as charcoal iron",
-            "Suitable only for decorative railings",
+            "Far more brittle than costly Swedish charcoal imports",
+            "Roughly half as strong as traditional charcoal-smelted iron",
+            "Suitable only for lightweight decorative park railings",
             "Tougher and more resilient than expensive Swedish imports"
           ],
           "answer": "Tougher and more resilient than expensive Swedish imports",
@@ -1436,10 +1436,10 @@ export default {
           "question": "What shatter-resistant warship components did naval blacksmiths forge from Cort’s iron to survive ocean gales?",
           "q": "What shatter-resistant warship components did naval blacksmiths forge from Cort’s iron to survive ocean gales?",
           "options": [
-            "Silk sails and rigging",
-            "Wooden pulley blocks",
+            "Canvas sails and rigging",
+            "Wooden ship pulley blocks",
             "Anchors and hull fittings",
-            "Glass skylight domes"
+            "Glass cabin skylight domes"
           ],
           "answer": "Anchors and hull fittings",
           "a": "Anchors and hull fittings",
@@ -2652,10 +2652,10 @@ export default {
           "question": "What customary workplace freedom did weavers lose when forced into centralised steam factories?",
           "q": "What customary workplace freedom did weavers lose when forced into centralised steam factories?",
           "options": [
-            "Guaranteed paid holidays",
-            "Universal parliamentary votes",
+            "Guaranteed paid summer holidays and rest days",
+            "Universal parliamentary voting rights in boroughs",
             "Controlling their own daily hours and working rhythms",
-            "State retirement pensions"
+            "Government-funded retirement pensions at sixty-five"
           ],
           "answer": "Controlling their own daily hours and working rhythms",
           "a": "Controlling their own daily hours and working rhythms",
@@ -2778,10 +2778,10 @@ export default {
           "question": "What severe injuries routinely struck children working beside unguarded iron gears and drive belts?",
           "q": "What severe injuries routinely struck children working beside unguarded iron gears and drive belts?",
           "options": [
-            "Musket ball wounds",
+            "Musket ball wounds from riots",
             "Crushed fingers and hair scalpings",
-            "Frostbitten toes",
-            "Nitrogen bends"
+            "Severe frostbite in winter rooms",
+            "Nitrogen bends from mine shafts"
           ],
           "answer": "Crushed fingers and hair scalpings",
           "a": "Crushed fingers and hair scalpings",
@@ -2849,9 +2849,9 @@ export default {
           "q": "Which humanitarian nobleman led the parliamentary campaign for the 1833 Factory Act?",
           "options": [
             "Lord Ashley, Earl of Shaftesbury",
-            "Viceroy Lytton",
-            "Lord Dalhousie",
-            "Lord Cornwallis"
+            "Viceroy Lytton of India",
+            "Governor-General Dalhousie",
+            "General Charles, Lord Cornwallis"
           ],
           "answer": "Lord Ashley, Earl of Shaftesbury",
           "a": "Lord Ashley, Earl of Shaftesbury",
@@ -2890,10 +2890,10 @@ export default {
           "question": "How many statutory factory inspectors did Parliament appoint in 1833 to enforce the new law?",
           "q": "How many statutory factory inspectors did Parliament appoint in 1833 to enforce the new law?",
           "options": [
-            "Fifty local constables",
+            "Fifty armed parish constables",
             "Four statutory factory inspectors",
-            "One hundred magistrates",
-            "Twenty parish beadles"
+            "One hundred local county magistrates",
+            "Twenty-four paid parish beadles"
           ],
           "answer": "Four statutory factory inspectors",
           "a": "Four statutory factory inspectors",
@@ -4314,9 +4314,9 @@ export default {
           "q": "Across what shared spaces where children played did overflowing privies spill raw waste?",
           "options": [
             "Communal alleyways and public courtyards",
-            "Suburban bowling greens",
-            "Parliamentary lobbies",
-            "Crystal Palace gardens"
+            "Leafy suburban lawn bowling greens",
+            "Westminster parliamentary lobbies",
+            "Ornamental Crystal Palace botanical gardens"
           ],
           "answer": "Communal alleyways and public courtyards",
           "a": "Communal alleyways and public courtyards",
@@ -4370,9 +4370,9 @@ export default {
           "q": "Why did wealthy urban elites finally demand sweeping government sanitary intervention after 1831?",
           "options": [
             "The infection struck affluent districts as well as slums",
-            "Factory owners wanted shorter working hours",
-            "Rural landlords demanded higher grain tariffs",
-            "Sweden halted exports of bar iron"
+            "Factory owners urgently wanted shorter working hours",
+            "Rural landowners demanded much higher imported grain tariffs",
+            "Sweden unexpectedly halted exports of high-grade iron"
           ],
           "answer": "The infection struck affluent districts as well as slums",
           "a": "The infection struck affluent districts as well as slums",
@@ -4397,10 +4397,10 @@ export default {
           "question": "What horrifying average life expectancy did Chadwick reveal for working-class labourers in Manchester?",
           "q": "What horrifying average life expectancy did Chadwick reveal for working-class labourers in Manchester?",
           "options": [
-            "Thirty-eight years",
-            "Fifty-five years",
+            "Thirty-eight years across Manchester slums",
+            "Fifty-five years for adult factory weavers",
             "Nineteen-year Manchester average life expectancy",
-            "Sixty-five years"
+            "Sixty-five years across northern industrial towns"
           ],
           "answer": "Nineteen-year Manchester average life expectancy",
           "a": "Nineteen-year Manchester average life expectancy",
@@ -4426,9 +4426,9 @@ export default {
           "q": "What economic argument did Edwin Chadwick make to convince ratepayers to fund clean municipal water?",
           "options": [
             "Clean municipal water would save national wealth and prevent poverty",
-            "Water companies would pay triple dividends",
-            "Sewers would power cotton spinning mules",
-            "Clean rivers would boost salmon exports"
+            "Private water companies would pay triple annual dividends to landowners",
+            "Underground brick sewers would power cotton spinning mule engines",
+            "Cleaner urban rivers would boost British Atlantic salmon exports"
           ],
           "answer": "Clean municipal water would save national wealth and prevent poverty",
           "a": "Clean municipal water would save national wealth and prevent poverty",
@@ -4453,10 +4453,10 @@ export default {
           "question": "How did MPs try to block the suffocating stench of the Thames inside Parliament in July 1858?",
           "q": "How did MPs try to block the suffocating stench of the Thames inside Parliament in July 1858?",
           "options": [
-            "Moved Parliament to Manchester",
-            "Sealed windows with liquorice wax",
+            "Moved Parliament permanently to Manchester",
+            "Sealed every window frame with liquorice wax",
             "Soaked Commons curtains in chloride of lime",
-            "Burned pit coal in the courtyard"
+            "Burned scented coal inside the inner courtyard"
           ],
           "answer": "Soaked Commons curtains in chloride of lime",
           "a": "Soaked Commons curtains in chloride of lime",
@@ -6050,9 +6050,9 @@ export default {
           "q": "How many Hampshire agricultural workers were prosecuted during the December 1830 Winchester trials?",
           "options": [
             "Three hundred Hampshire agricultural workers",
-            "Six agricultural workers",
-            "Fifty-six workers",
-            "Eighty-five workers"
+            "Six convicted Tolpuddle farm labourers",
+            "Fifty-six northern textile machine breakers",
+            "Eighty-five Manchester Reform marchers"
           ],
           "answer": "Three hundred Hampshire agricultural workers",
           "a": "Three hundred Hampshire agricultural workers",
@@ -6063,9 +6063,9 @@ export default {
           "question": "How many convicted Swing rioters were sentenced to penal transportation to Australia?",
           "q": "How many convicted Swing rioters were sentenced to penal transportation to Australia?",
           "options": [
-            "Twelve farm hands",
-            "Fifty farm hands",
-            "Two thousand farm hands",
+            "Twelve convicted Tolpuddle labourers",
+            "Fifty arrested Yorkshire frame breakers",
+            "Two thousand rural village magistrates",
             "Over four hundred convicted farm hands"
           ],
           "answer": "Over four hundred convicted farm hands",
@@ -7639,9 +7639,9 @@ export default {
           "q": "How many core democratic reforms did the Chartists demand in the 1838 People’s Charter?",
           "options": [
             "Six radical democratic demands",
-            "Two demands",
-            "Ten demands",
-            "Fourteen demands"
+            "Two narrow property demands",
+            "Ten republican welfare measures",
+            "Fourteen parish tax demands"
           ],
           "answer": "Six radical democratic demands",
           "a": "Six radical democratic demands",
@@ -7652,9 +7652,9 @@ export default {
           "question": "Why did Chartists campaign for salaries for MPs and the abolition of MP property requirements?",
           "q": "Why did Chartists campaign for salaries for MPs and the abolition of MP property requirements?",
           "options": [
-            "To enrich aristocratic peers in the Lords",
-            "To fund colonial governors overseas",
-            "To replace Parliament with royal rule",
+            "To enrich wealthy aristocratic peers in the Lords",
+            "To fund appointed colonial governors serving overseas",
+            "To replace the House of Commons with royal decrees",
             "So ordinary working men could stand for election"
           ],
           "answer": "So ordinary working men could stand for election",
@@ -7666,10 +7666,10 @@ export default {
           "question": "How many mammoth petitions bearing millions of signatures did Chartists present to Westminster between 1839 and 1848?",
           "q": "How many mammoth petitions bearing millions of signatures did Chartists present to Westminster between 1839 and 1848?",
           "options": [
-            "One single petition",
-            "Twelve annual petitions",
+            "One single local Lancashire petition",
+            "Twelve annual parliamentary petitions",
             "Three mammoth rejected petitions",
-            "Fifty local petitions"
+            "Fifty separate parish guild petitions"
           ],
           "answer": "Three mammoth rejected petitions",
           "a": "Three mammoth rejected petitions",
@@ -7708,9 +7708,9 @@ export default {
           "question": "What physical safeguards did the 1872 Ballot Act introduce to guarantee complete voter secrecy?",
           "q": "What physical safeguards did the 1872 Ballot Act introduce to guarantee complete voter secrecy?",
           "options": [
-            "Open voice roll-calls",
-            "Signed landlord ledger books",
-            "Coloured party armbands",
+            "Open public voice roll-calls at hustings",
+            "Signed tenant landlord ledger books",
+            "Coloured political party silk armbands",
             "Private booths and liquorice wax seals"
           ],
           "answer": "Private booths and liquorice wax seals",

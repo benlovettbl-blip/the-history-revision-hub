@@ -46,18 +46,18 @@ const MAP_CARGO_OPTIONS = [
 const MYTH_KILLER_PROOFS = [
   [
     '1807 only banned slave ships — 700,000 remained enslaved until Sam Sharpe’s 60,000-strong 1831 Baptist War forced Westminster’s hand',
-    'King George III personally abolished plantations in 1776',
-    'Sugar prices rose slightly in London coffee houses',
+    'King George III personally signed a binding royal proclamation abolishing every British Caribbean sugar plantation back in July 1776',
+    'Rising wholesale sugar prices in London coffee houses convinced West Indian planters to free all enslaved people voluntarily in 1808',
   ],
   [
     '1834 forced formerly enslaved people into unpaid 40+ hour "Apprenticeship" & brutal treadmills exposed by James Williams until 1838',
-    'Every plantation closed immediately on 2 August 1834',
-    'Apprenticeship only lasted for two weeks in Jamaica',
+    'Every Caribbean sugar plantation immediately closed its gates and began paying full equal daily wages to freed families on 2 August 1834',
+    'The British Apprenticeship system only lasted for two brief weeks in Jamaica before ending peacefully across every West Indian colony',
   ],
   [
     'Zero £ went to enslaved families — Britain borrowed £20 million to compensate 46,000 slaveholders instead (paid off by taxpayers in 2015)',
-    'Every freed family was granted 40 acres and £500 in 1834',
-    'No compensation money was paid to anyone in 1833',
+    'Every emancipated family across the British Empire received forty acres of fertile crown farmland plus a £500 cash grant in August 1834',
+    'Parliament refused to pay a single pound of taxpayer compensation to anyone involved in Caribbean slavery under the 1833 Abolition Act',
   ],
 ];
 

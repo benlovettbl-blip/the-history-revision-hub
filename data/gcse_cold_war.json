@@ -1170,9 +1170,9 @@
           "q": "Why did Stalin distrust Britain and the USA between 1941 and 1943 despite receiving Lend-Lease aid?",
           "options": [
             "He suspected they delayed opening a Second Front in France to weaken the USSR",
-            "They refused to declare war on Nazi Germany",
-            "They demanded the Soviet Union surrender Moscow",
-            "They invited Japan into the Grand Alliance"
+            "They refused to break diplomatic ties with Nazi Germany until after Stalingrad",
+            "They demanded that the Soviet Union hand over Moscow and Ukraine to Poland",
+            "They secretly negotiated a separate armistice with Hitler to weaken Soviet armies"
           ],
           "answer": "He suspected they delayed opening a Second Front in France to weaken the USSR",
           "a": "He suspected they delayed opening a Second Front in France to weaken the USSR",
@@ -1184,9 +1184,9 @@
           "q": "Which pre-war event in 1918–20 had already poisoned Soviet trust toward Britain and the USA?",
           "options": [
             "Western military intervention on the White side in the Russian Civil War",
-            "The signing of the Treaty of Locarno",
-            "The Wall Street Crash of 1929",
-            "The creation of the United Nations"
+            "The exclusion of Bolshevik Russia from the signing of the Treaty of Locarno",
+            "The British and American economic blockade during the Wall Street Crash",
+            "The Anglo-French refusal to invite Moscow into the early League of Nations"
           ],
           "answer": "Western military intervention on the White side in the Russian Civil War",
           "a": "Western military intervention on the White side in the Russian Civil War",
@@ -1212,9 +1212,9 @@
           "q": "What key military promise did Britain and the USA make to Stalin at the Tehran Conference (1943)?",
           "options": [
             "To open a Second Front in Nazi-occupied France by May 1944",
-            "To invade Eastern Europe through the Balkans first",
-            "To share the blueprint of the atomic bomb with Moscow",
-            "To withdraw all Allied troops from Italy immediately"
+            "To launch an Allied invasion through the Balkans by late 1944",
+            "To share American atomic bomb blueprints with Moscow in 1944",
+            "To withdraw all Anglo-American forces from Italy by May 1944"
           ],
           "answer": "To open a Second Front in Nazi-occupied France by May 1944",
           "a": "To open a Second Front in Nazi-occupied France by May 1944",
@@ -1240,9 +1240,9 @@
           "q": "What territorial shift concerning Poland was agreed in principle at Tehran in November 1943?",
           "options": [
             "The USSR would keep eastern Poland while Poland gained German territory to the west",
-            "Poland would annex East Prussia and Ukraine from the USSR",
-            "Poland would be divided into four Allied occupation zones",
-            "Poland’s 1919 eastern border would remain completely unchanged"
+            "Poland would annex East Prussia and Soviet Ukraine while losing western Silesia",
+            "Poland would be divided into four Allied occupation zones overseen by Moscow and London",
+            "Poland’s interwar 1919 eastern border with the Soviet Union would remain intact"
           ],
           "answer": "The USSR would keep eastern Poland while Poland gained German territory to the west",
           "a": "The USSR would keep eastern Poland while Poland gained German territory to the west",
@@ -1254,9 +1254,9 @@
           "q": "How did the Big Three agree to administer defeated Germany and Berlin at the Yalta Conference (February 1945)?",
           "options": [
             "Divide both Germany and Berlin into four Allied occupation zones",
-            "Place all of Berlin solely under Soviet administration",
-            "Merge Germany with Austria as a single neutral state",
-            "Hand all German industry permanently to France"
+            "Place the entire city of Berlin under sole Soviet military administration",
+            "Merge post-war Germany with liberated Austria as one single neutral state",
+            "Transfer all German heavy industry in the Ruhr permanently to France"
           ],
           "answer": "Divide both Germany and Berlin into four Allied occupation zones",
           "a": "Divide both Germany and Berlin into four Allied occupation zones",
@@ -1296,9 +1296,9 @@
           "q": "Which two rival Polish groups did Stalin and Churchill clash over at Yalta?",
           "options": [
             "The pro-Soviet Lublin Poles and the democratic London Poles",
-            "Solidarity and the Prague reformers",
-            "Cominform and Comecon",
-            "Spartacists and Freikorps"
+            "The Gdańsk Solidarity union and the Prague Spring reformers",
+            "The Soviet Cominform bureau and the Eastern Bloc Comecon council",
+            "The German Spartacist League and the nationalist Freikorps units"
           ],
           "answer": "The pro-Soviet Lublin Poles and the democratic London Poles",
           "a": "The pro-Soviet Lublin Poles and the democratic London Poles",
@@ -1338,9 +1338,9 @@
           "q": "Why did President Truman oppose Stalin’s demand for crippling reparations from all of Germany at Potsdam?",
           "options": [
             "He feared an impoverished Germany would collapse economically and turn to communism",
-            "He wanted Nazi leaders kept in government",
-            "He planned to annex Western Germany into the United States",
-            "He opposed holding war-crimes trials at Nuremberg"
+            "He planned to leave former Nazi industrialists in permanent control of Germany",
+            "He intended to incorporate western Germany as an overseas American territory",
+            "He hoped to preserve German heavy industry to rebuild Western European trade networks"
           ],
           "answer": "He feared an impoverished Germany would collapse economically and turn to communism",
           "a": "He feared an impoverished Germany would collapse economically and turn to communism",
@@ -1380,9 +1380,9 @@
           "q": "Why was Stalin seemingly unfazed when Truman mentioned a weapon of \"unusual destructive force\" on 24 July 1945?",
           "options": [
             "Soviet spies inside the Manhattan Project had already kept Stalin informed",
-            "Stalin had already tested a Soviet hydrogen bomb in 1944",
-            "Stalin misunderstood the English translation",
-            "Churchill had given Stalin an atomic bomb at Tehran"
+            "Soviet scientists had already detonated their own atomic weapon in Siberia",
+            "Stalin misunderstood Truman's remarks because of a faulty Russian translation",
+            "Winston Churchill had secretly briefed Stalin on the weapon at Yalta earlier"
           ],
           "answer": "Soviet spies inside the Manhattan Project had already kept Stalin informed",
           "a": "Soviet spies inside the Manhattan Project had already kept Stalin informed",
@@ -2706,9 +2706,9 @@
           "q": "What key reassuring conclusion did Kennan’s Long Telegram offer US leaders alongside its warning about Soviet hostility?",
           "options": [
             "The USSR was cautious and would back down when faced with firm resistance",
-            "Stalin planned to launch a nuclear war in 1947",
-            "Soviet communism would collapse within six months",
-            "Moscow wanted to join Western free-trade markets"
+            "Stalin intended to launch an immediate nuclear strike on Western Europe",
+            "The Soviet Union's command economy would collapse entirely within months",
+            "Moscow wished to join American-led capitalist free-trade markets in Europe"
           ],
           "answer": "The USSR was cautious and would back down when faced with firm resistance",
           "a": "The USSR was cautious and would back down when faced with firm resistance",
@@ -2720,9 +2720,9 @@
           "q": "What did Soviet Ambassador Nikolai Novikov accuse the United States of pursuing in his September 1946 telegram?",
           "options": [
             "\"World supremacy\" backed by overseas bases and new weapons",
-            "Immediate peacetime disarmament and isolationism",
-            "Handing Western Germany over to Soviet control",
-            "Abolishing private capitalism in North America"
+            "Immediate peacetime naval disarmament and isolationist withdrawal",
+            "A joint plan to hand Western Germany over to Soviet occupation",
+            "A secret alliance with Britain to restore the pre-war monarchy"
           ],
           "answer": "\"World supremacy\" backed by overseas bases and new weapons",
           "a": "\"World supremacy\" backed by overseas bases and new weapons",
@@ -2734,9 +2734,9 @@
           "q": "Which speech by Stalin on 9 February 1946 prompted Washington to ask its Moscow embassy for an urgent assessment?",
           "options": [
             "His February 1946 Moscow speech declaring capitalism made wars inevitable",
-            "His 1956 Secret Speech denouncing the Terror",
-            "His Fulton Missouri address",
-            "His Potsdam opening statement"
+            "His February 1946 Secret Speech to the Party Congress denouncing past purges",
+            "His March 1946 Fulton, Missouri speech warning of an Iron Curtain in Europe",
+            "His July 1946 Potsdam opening statement demanding German war reparations"
           ],
           "answer": "His February 1946 Moscow speech declaring capitalism made wars inevitable",
           "a": "His February 1946 Moscow speech declaring capitalism made wars inevitable",
@@ -2832,9 +2832,9 @@
           "q": "Which Eastern European country suffered a Communist coup in February 1948, shocking the US Congress into passing Marshall Aid?",
           "options": [
             "Czechoslovakia",
-            "Yugoslavia",
-            "Greece",
-            "Austria"
+            "Tito's Yugoslavia",
+            "Kingdom of Greece",
+            "Allied Austria"
           ],
           "answer": "Czechoslovakia",
           "a": "Czechoslovakia",
@@ -2860,9 +2860,9 @@
           "q": "Roughly how much economic assistance did the Marshall Plan channel to 16 Western European nations between 1948 and 1952?",
           "options": [
             "Over $13 billion (up to $17 billion including prior grants)",
-            "$400 million",
-            "$500,000",
-            "$100 billion"
+            "Around $400 million (restricted strictly to Greece and Turkey)",
+            "Roughly $500 million (offered solely as short-term military loans)",
+            "Nearly $100 billion (shared equally with Soviet satellite states)"
           ],
           "answer": "Over $13 billion (up to $17 billion including prior grants)",
           "a": "Over $13 billion (up to $17 billion including prior grants)",
@@ -2902,9 +2902,9 @@
           "q": "What economic condition attached to Marshall Aid made it wholly unacceptable to Stalin?",
           "options": [
             "Recipient states had to open their economic records and trade freely with the USA",
-            "Recipients had to hand their armies over to Britain",
-            "Recipients had to pay war reparations to Germany",
-            "Recipients had to abolish income taxes"
+            "Recipient nations had to place their national armies under direct US command",
+            "Recipient countries had to pay full war reparations directly to West Germany",
+            "Recipient governments had to dismantle all state-owned factories and central banks"
           ],
           "answer": "Recipient states had to open their economic records and trade freely with the USA",
           "a": "Recipient states had to open their economic records and trade freely with the USA",
@@ -2958,9 +2958,9 @@
           "q": "How did Comecon differ economically from the American Marshall Plan?",
           "options": [
             "It integrated Eastern Bloc economies around Soviet priorities rather than injecting billions",
-            "It gave $20 billion in free gold reserves to Western Europe",
-            "It encouraged Eastern European states to trade freely with Wall Street",
-            "It privatised heavy industry across Poland and Hungary"
+            "It distributed $20 billion in free American gold reserves across Eastern European banks",
+            "It encouraged Eastern European states to trade freely with Western capitalist economies",
+            "It privatised state heavy industry and commercial banking across Poland, Hungary, and Czechoslovakia"
           ],
           "answer": "It integrated Eastern Bloc economies around Soviet priorities rather than injecting billions",
           "a": "It integrated Eastern Bloc economies around Soviet priorities rather than injecting billions",
@@ -4244,9 +4244,9 @@
           "q": "What immediate Western economic action in June 1948 triggered Stalin’s Berlin Blockade?",
           "options": [
             "Introducing a new currency, the Deutschmark, into Trizonia and West Berlin",
-            "Admitting West Germany into NATO",
-            "Building the Berlin Wall across Brandenburg Gate",
-            "Signing the Limited Test Ban Treaty"
+            "Admitting a rearmed West Germany into the newly formed NATO alliance",
+            "Constructing a fortified concrete wall around the three Western sectors",
+            "Signing a mutual Western military defence treaty excluding the Soviet Union"
           ],
           "answer": "Introducing a new currency, the Deutschmark, into Trizonia and West Berlin",
           "a": "Introducing a new currency, the Deutschmark, into Trizonia and West Berlin",
@@ -4300,9 +4300,9 @@
           "q": "Why could Stalin not block the Berlin Airlift without risking a full-scale war with the United States?",
           "options": [
             "Stopping unarmed Allied aircraft in the three agreed air corridors would require shooting them down",
-            "Soviet fighter aircraft could not reach the altitude of cargo planes",
-            "The United Nations army guarded East German railways",
-            "Stalin had already signed SALT 1"
+            "Soviet fighter aircraft lacked the fuel range and altitude to intercept Western cargo planes",
+            "United Nations peacekeeping forces patrolled all three West Berlin air corridors under treaty law",
+            "Soviet anti-aircraft batteries in East Germany had been completely dismantled under the Potsdam Treaty"
           ],
           "answer": "Stopping unarmed Allied aircraft in the three agreed air corridors would require shooting them down",
           "a": "Stopping unarmed Allied aircraft in the three agreed air corridors would require shooting them down",
@@ -4327,10 +4327,10 @@
           "question": "Why did Stalin finally abandon the Berlin Blockade and reopen land routes into West Berlin in May 1949?",
           "q": "Why did Stalin finally abandon the Berlin Blockade and reopen land routes into West Berlin in May 1949?",
           "options": [
-            "The Western Allies agreed to withdraw the Deutschmark from Trizonia",
-            "US armoured convoys broke through Soviet checkpoints on the Autobahn",
+            "The Western Allies agreed to withdraw the new Deutschmark currency from Trizonia",
+            "US armoured columns smashed through Red Army checkpoints along the Berlin Autobahn",
             "The Berlin Airlift proved the blockade had failed and turned world opinion against Moscow",
-            "NATO threatened an immediate nuclear strike on East Berlin"
+            "Western NATO commanders issued an ultimatum threatening an immediate nuclear strike on Moscow"
           ],
           "answer": "The Berlin Airlift proved the blockade had failed and turned world opinion against Moscow",
           "a": "The Berlin Airlift proved the blockade had failed and turned world opinion against Moscow",
@@ -4356,9 +4356,9 @@
           "q": "What principle is enshrined in Article 5 of the 1949 NATO treaty?",
           "options": [
             "Collective security: an armed attack on one member equals an attack on all",
-            "Economic state planning across Eastern Europe",
-            "Mandatory unilateral nuclear disarmament",
-            "Free movement across the Berlin border"
+            "Mandatory disarmament: requiring every member to halve its standing army",
+            "Mutual nuclear sharing: placing American atomic bombs in every capital city",
+            "Border neutrality: guaranteeing free movement between East and West Berlin"
           ],
           "answer": "Collective security: an armed attack on one member equals an attack on all",
           "a": "Collective security: an armed attack on one member equals an attack on all",
@@ -4468,9 +4468,9 @@
           "q": "How many Eastern European satellite states joined the Soviet Union in signing the Warsaw Pact on 14 May 1955?",
           "options": [
             "Seven (Poland, GDR, Czechoslovakia, Hungary, Romania, Bulgaria, Albania)",
-            "Three",
-            "Sixteen",
-            "Fifteen"
+            "Three (Poland, East Germany, and Hungary as founding military allies)",
+            "Nine (all Eastern European satellites plus Yugoslavia and neutral Finland)",
+            "Five (Czechoslovakia, Hungary, Romania, Bulgaria, and independent Austria)"
           ],
           "answer": "Seven (Poland, GDR, Czechoslovakia, Hungary, Romania, Bulgaria, Albania)",
           "a": "Seven (Poland, GDR, Czechoslovakia, Hungary, Romania, Bulgaria, Albania)",
@@ -4496,9 +4496,9 @@
           "q": "What long-range weapon system developed by 1957 meant both superpowers could strike each other’s homelands directly?",
           "options": [
             "Intercontinental Ballistic Missiles (ICBMs)",
-            "V-1 flying bombs",
-            "Short-range artillery",
-            "Diesel torpedo boats"
+            "Long-range V-1 flying bombs (Cruise Drones)",
+            "Short-range tactical field artillery cannons",
+            "Nuclear-powered coastal torpedo submarines"
           ],
           "answer": "Intercontinental Ballistic Missiles (ICBMs)",
           "a": "Intercontinental Ballistic Missiles (ICBMs)",
@@ -5644,9 +5644,9 @@
           "q": "How did membership of Comecon fuel economic resentment across Hungary in the early 1950s?",
           "options": [
             "Comecon forced Hungary to ship cheap coal and machinery while living standards fell",
-            "Comecon forced Hungary to accept $13 billion in American loans",
-            "Comecon banned heavy industry in Hungary completely",
-            "Comecon required Hungary to trade exclusively with West Germany"
+            "Comecon forced Hungary to accept high-interest American Marshall Plan trade loans",
+            "Comecon banned all heavy industry and coal mining across Hungarian cities entirely",
+            "Comecon ordered Hungarian farmers to export all agricultural produce to West Germany"
           ],
           "answer": "Comecon forced Hungary to ship cheap coal and machinery while living standards fell",
           "a": "Comecon forced Hungary to ship cheap coal and machinery while living standards fell",
@@ -5658,9 +5658,9 @@
           "q": "Which speech by Nikita Khrushchev in February 1956 raised hopes of reform across Eastern Europe?",
           "options": [
             "His \"Secret Speech\" denouncing Stalin’s purges and cult of personality",
-            "His Berlin Ultimatum speech",
-            "His Fulton Missouri speech",
-            "His Bolshoi Theatre election speech"
+            "His Berlin Ultimatum speech demanding Western troops leave the city",
+            "His televised summit address pledging to abolish the Warsaw Pact alliance",
+            "His Bolshoi Theatre election speech declaring capitalism doomed to fall"
           ],
           "answer": "His \"Secret Speech\" denouncing Stalin’s purges and cult of personality",
           "a": "His \"Secret Speech\" denouncing Stalin’s purges and cult of personality",
@@ -5700,9 +5700,9 @@
           "q": "Which domestic political reform announced by Imre Nagy ended Communist monopoly inside Hungary?",
           "options": [
             "Ending one-party rule and inviting non-communist parties into a coalition for free elections",
-            "Expanding the powers of the ÁVH secret police",
-            "Collectivising all remaining private farms",
-            "Making Russian compulsory in Hungarian schools"
+            "Expanding the arrest powers of the ÁVH secret police across provincial Hungarian towns",
+            "Collectivising all remaining private peasant farms into Soviet-style state collectives",
+            "Making Russian language instruction compulsory inside every Hungarian primary and secondary school"
           ],
           "answer": "Ending one-party rule and inviting non-communist parties into a coalition for free elections",
           "a": "Ending one-party rule and inviting non-communist parties into a coalition for free elections",
@@ -5714,9 +5714,9 @@
           "q": "What decisive announcement by Imre Nagy on 1 November 1956 crossed Khrushchev’s absolute red line?",
           "options": [
             "Hungary would withdraw from the Warsaw Pact and become a neutral state",
-            "Hungary would join Comecon",
-            "Hungary would declare war on Austria",
-            "Hungary would invite Mao Zedong to Budapest"
+            "Hungary would leave Comecon and adopt the West German Deutschmark currency",
+            "Hungary would declare war on neighbouring Austria to seize border land",
+            "Hungary would invite Chinese advisers to replace Soviet officers in Budapest"
           ],
           "answer": "Hungary would withdraw from the Warsaw Pact and become a neutral state",
           "a": "Hungary would withdraw from the Warsaw Pact and become a neutral state",
@@ -5742,9 +5742,9 @@
           "q": "Why did Khrushchev fear a \"domino effect\" if he permitted Hungary to leave the Warsaw Pact?",
           "options": [
             "It threatened to shatter the Soviet buffer zone across Poland, East Germany, and Czechoslovakia",
-            "West Germany might leave NATO",
-            "The United States might abandon the Marshall Plan",
-            "Yugoslavia might rejoin Cominform"
+            "It would encourage Yugoslavia to reclaim Hungarian territory and collapse Comecon trade routes",
+            "It would force West Germany to withdraw from NATO and demand immediate German reunification",
+            "It could prompt the United Nations Security Council to deploy Western armed peacekeepers across Europe"
           ],
           "answer": "It threatened to shatter the Soviet buffer zone across Poland, East Germany, and Czechoslovakia",
           "a": "It threatened to shatter the Soviet buffer zone across Poland, East Germany, and Czechoslovakia",
@@ -5798,9 +5798,9 @@
           "q": "Which simultaneous international crisis in October–November 1956 split NATO and distracted the UN from Hungary?",
           "options": [
             "The Suez Crisis (invasion of Egypt by Britain, France, and Israel)",
-            "The Korean War",
-            "The Cuban Missile Crisis",
-            "The Soviet invasion of Afghanistan"
+            "The Korean War (North Korean invasion across the 38th Parallel line)",
+            "The Cuban Missile Crisis (deployment of Soviet R-12 nuclear missiles)",
+            "The Berlin Blockade (Soviet closure of Allied road and rail routes)"
           ],
           "answer": "The Suez Crisis (invasion of Egypt by Britain, France, and Israel)",
           "a": "The Suez Crisis (invasion of Egypt by Britain, France, and Israel)",
@@ -5812,9 +5812,9 @@
           "q": "What practical support DID Western nations provide during and after the 1956 Hungarian crisis?",
           "options": [
             "$20 million in US medical/food aid, UN condemnation, and resettling 200,000 Hungarian refugees",
-            "A 275,000-flight airlift of weapons into Budapest",
-            "Expelling the USSR from the UN Security Council",
-            "Deploying NATO tanks to the Austrian-Hungarian border to attack"
+            "A massive 275,000-flight allied airlift delivering anti-tank weapons directly into Budapest",
+            "Immediate expulsion of the Soviet Union from its permanent seat on the UN Security Council",
+            "Deploying heavy NATO armoured divisions along the Austrian border to threaten direct military force"
           ],
           "answer": "$20 million in US medical/food aid, UN condemnation, and resettling 200,000 Hungarian refugees",
           "a": "$20 million in US medical/food aid, UN condemnation, and resettling 200,000 Hungarian refugees",
@@ -5826,9 +5826,9 @@
           "q": "How did the crushing of Hungary in 1956 affect Western European Communist parties?",
           "options": [
             "Thousands of Western Communists resigned in disgust at Soviet brutality against Hungarian workers",
-            "Membership of Western Communist parties doubled overnight",
-            "French and Italian Communists joined NATO",
-            "Cominform moved its headquarters to London"
+            "Membership of French and Italian Communist parties doubled overnight after the Red Army victory",
+            "Western European Communist parties formally endorsed NATO defence spending against Moscow",
+            "Western European Communist parties expelled all trade unionists who criticised the Budapest assault"
           ],
           "answer": "Thousands of Western Communists resigned in disgust at Soviet brutality against Hungarian workers",
           "a": "Thousands of Western Communists resigned in disgust at Soviet brutality against Hungarian workers",
@@ -5882,9 +5882,9 @@
           "q": "What happened to Imre Nagy in June 1958, and how did Khrushchev describe its purpose?",
           "options": [
             "Secretly tried and hanged as \"a lesson to all socialist leaders\"",
-            "He was exiled peacefully to Switzerland",
-            "He was appointed head of Comecon",
-            "He was exchanged for US pilot Gary Powers"
+            "Exiled peacefully to neutral Austria after signing a confession",
+            "Appointed as Hungarian representative to the Comecon trade board",
+            "Exchanged at Checkpoint Charlie for captured US intelligence spies"
           ],
           "answer": "Secretly tried and hanged as \"a lesson to all socialist leaders\"",
           "a": "Secretly tried and hanged as \"a lesson to all socialist leaders\"",
@@ -7387,10 +7387,10 @@
           "question": "Why did East German leader Walter Ulbricht persuade Khrushchev to seal the border around West Berlin in August 1961?",
           "q": "Why did East German leader Walter Ulbricht persuade Khrushchev to seal the border around West Berlin in August 1961?",
           "options": [
-            "To prepare for a joint Soviet-East German invasion of West Germany",
+            "To prepare for a joint Soviet-East German invasion of West Berlin in 1961",
             "To stop 40,000 August 1961 refugees without prompting Kennedy to fight",
-            "To retaliate for the US shooting down a Soviet reconnaissance aircraft",
-            "To enforce the terms of the 1959 Camp David Summit"
+            "To retaliate after the US shot down a Soviet reconnaissance plane in 1960",
+            "To enforce the Berlin border terms agreed at the 1959 Camp David Summit"
           ],
           "answer": "To stop 40,000 August 1961 refugees without prompting Kennedy to fight",
           "a": "To stop 40,000 August 1961 refugees without prompting Kennedy to fight",
@@ -7486,9 +7486,9 @@
           "q": "What major benefit did building the Berlin Wall achieve for Walter Ulbricht’s East German regime?",
           "options": [
             "It stopped the crippling refugee \"brain drain\" and stabilised East Germany",
-            "It forced Western troops out of West Berlin",
-            "It unified all of Berlin under GDR control",
-            "It ended NATO membership for West Germany"
+            "It forced Western Allied garrisons to evacuate their sectors of West Berlin",
+            "It unified all four occupation sectors of Berlin under East German rule",
+            "It compelled West Germany to withdraw from NATO and halt rearmament"
           ],
           "answer": "It stopped the crippling refugee \"brain drain\" and stabilised East Germany",
           "a": "It stopped the crippling refugee \"brain drain\" and stabilised East Germany",
@@ -9008,9 +9008,9 @@
           "q": "What extra demand did Khrushchev add in his tougher second letter on 27 October 1962?",
           "options": [
             "Removal of US Jupiter missiles from Turkey",
-            "Allied withdrawal from West Berlin",
-            "Surrender of South Korea",
-            "Cancellation of the Marshall Plan"
+            "Immediate Allied withdrawal from West Berlin",
+            "Full American diplomatic recognition of China",
+            "Cancellation of all Marshall Plan trade loans"
           ],
           "answer": "Removal of US Jupiter missiles from Turkey",
           "a": "Removal of US Jupiter missiles from Turkey",
@@ -9050,9 +9050,9 @@
           "q": "What direct crisis communication link was set up between Moscow and Washington in June 1963?",
           "options": [
             "The Moscow–Washington \"hotline\"",
-            "Radio Free Europe",
-            "The Berlin Air Corridor",
-            "Cominform Telegraph"
+            "The Radio Free Europe broadcast link",
+            "The Berlin Air Corridor radio network",
+            "The Cominform diplomatic cipher cable"
           ],
           "answer": "The Moscow–Washington \"hotline\"",
           "a": "The Moscow–Washington \"hotline\"",
@@ -9092,9 +9092,9 @@
           "q": "What happened to Nikita Khrushchev in October 1964 partly because Kremlin rivals felt he had backed down over Cuba?",
           "options": [
             "Kremlin rivals accused him of humiliation and removed him from power",
-            "Re-elected President for life",
-            "Defected to West Berlin",
-            "Appointed Secretary-General of the UN"
+            "He was re-elected Soviet Premier unopposed by the Supreme Soviet",
+            "He defected to the West during an official state visit to Vienna",
+            "He was transferred to lead the United Nations Disarmament Commission"
           ],
           "answer": "Kremlin rivals accused him of humiliation and removed him from power",
           "a": "Kremlin rivals accused him of humiliation and removed him from power",
@@ -10401,9 +10401,9 @@
           "q": "How did Comecon policies damage ordinary Czechoslovak living standards during the 1960s?",
           "options": [
             "Prioritising heavy industry for Moscow over consumer goods",
-            "Forcing Prague to repay Marshall Plan loans",
-            "Banning all coal and steel mining",
-            "Merging Czech banks with West Germany"
+            "Forcing Prague to repay American Marshall Plan recovery loans",
+            "Closing all Czechoslovak coal mines and heavy steel factories",
+            "Integrating Czechoslovak state banks into the West German system"
           ],
           "answer": "Prioritising heavy industry for Moscow over consumer goods",
           "a": "Prioritising heavy industry for Moscow over consumer goods",
@@ -10527,9 +10527,9 @@
           "q": "What non-communist political club emerged during the Prague Spring once censorship was lifted?",
           "options": [
             "KAN (Club of Committed Non-Party Members)",
-            "The Lublin Committee",
-            "The Freikorps",
-            "ExComm"
+            "The Lublin Committee of National Liberation",
+            "The Polish Solidarity Independent Trade Union",
+            "ExComm (Executive Committee of the Council)"
           ],
           "answer": "KAN (Club of Committed Non-Party Members)",
           "a": "KAN (Club of Committed Non-Party Members)",
@@ -10555,9 +10555,9 @@
           "q": "Which two hardline Eastern Bloc neighbours pressed Brezhnev hardest to crush Dubček’s reforms?",
           "options": [
             "Walter Ulbricht (GDR) and Władysław Gomułka (Poland)",
-            "Josip Broz Tito and Nicolae Ceaușescu",
-            "Imre Nagy and Fidel Castro",
-            "Clement Attlee and Ernest Bevin"
+            "Josip Broz Tito (Yugoslavia) and Nicolae Ceaușescu",
+            "Imre Nagy (Hungary) and Fidel Castro (Communist Cuba)",
+            "Gustáv Husák (Slovakia) and Konrad Adenauer (Bonn)"
           ],
           "answer": "Walter Ulbricht (GDR) and Władysław Gomułka (Poland)",
           "a": "Walter Ulbricht (GDR) and Władysław Gomułka (Poland)",
@@ -10569,9 +10569,9 @@
           "q": "Which NATO country shared a direct western border with Czechoslovakia, heightening Soviet military fears?",
           "options": [
             "West Germany (FRG)",
-            "Britain",
-            "Turkey",
-            "Norway"
+            "Republic of France (NATO)",
+            "Republic of Turkey (NATO)",
+            "Kingdom of Belgium (NATO)"
           ],
           "answer": "West Germany (FRG)",
           "a": "West Germany (FRG)",
@@ -10583,9 +10583,9 @@
           "q": "Why did Brezhnev distrust Dubček’s economic interest in possible West German trade and loans?",
           "options": [
             "He feared NATO influence and West German trade loans would split the Warsaw Pact",
-            "West Germany used the Soviet rouble",
-            "Bonn belonged to Comecon",
-            "Czechoslovakia had no factories"
+            "West Germany refused to settle its trade debts in Soviet roubles or gold reserves",
+            "Bonn had already applied to join Comecon as an associate trading member state",
+            "Czechoslovakia possessed no heavy engineering factories capable of Western export"
           ],
           "answer": "He feared NATO influence and West German trade loans would split the Warsaw Pact",
           "a": "He feared NATO influence and West German trade loans would split the Warsaw Pact",
@@ -10597,9 +10597,9 @@
           "q": "How did Moscow use Warsaw Pact troops in June 1968 to intimidate Dubček’s government?",
           "options": [
             "Staging military exercises inside Czechoslovakia and delaying withdrawal",
-            "Blockading West Berlin railways",
-            "Deploying nuclear missiles in Cuba",
-            "Invading Yugoslavia"
+            "Blockading all Allied road, rail, and canal traffic into West Berlin again",
+            "Constructing reinforced concrete watchtowers along the Czechoslovak border",
+            "Deploying armoured divisions into Yugoslavia to encircle Prague from the south"
           ],
           "answer": "Staging military exercises inside Czechoslovakia and delaying withdrawal",
           "a": "Staging military exercises inside Czechoslovakia and delaying withdrawal",
@@ -10639,9 +10639,9 @@
           "q": "Which two independent Communist leaders visited Prague in August 1968 to cheering crowds, infuriating Moscow?",
           "options": [
             "Josip Broz Tito (Yugoslavia) and Nicolae Ceaușescu (Romania)",
-            "Mao Zedong and Ho Chi Minh",
-            "Walter Ulbricht and János Kádár",
-            "Fidel Castro and Che Guevara"
+            "Mao Zedong (People's Republic of China) and Ho Chi Minh",
+            "Walter Ulbricht (East Germany) and János Kádár (Hungary)",
+            "Fidel Castro (Cuba) and Władysław Gomułka (Communist Poland)"
           ],
           "answer": "Josip Broz Tito (Yugoslavia) and Nicolae Ceaușescu (Romania)",
           "a": "Josip Broz Tito (Yugoslavia) and Nicolae Ceaușescu (Romania)",
@@ -11961,10 +11961,10 @@
           "question": "Why did the Soviet Politburo vote for armed intervention in Czechoslovakia after the Čierna nad Tisou and Bratislava summits in August 1968?",
           "q": "Why did the Soviet Politburo vote for armed intervention in Czechoslovakia after the Čierna nad Tisou and Bratislava summits in August 1968?",
           "options": [
-            "Czechoslovakia had announced its immediate withdrawal from the Warsaw Pact",
+            "Czechoslovakia had formally announced its immediate withdrawal from the Warsaw Pact alliance",
             "They concluded Dubček would never reimpose censorship or silence anti-Soviet newspapers",
-            "West German troops had crossed into northern Bohemia to support reformers",
-            "President Ludvík Svoboda invited the Red Army to arrest Alexander Dubček"
+            "West German armoured units had crossed into northern Bohemia to defend the reformers",
+            "President Ludvík Svoboda secretly invited Red Army divisions to arrest Alexander Dubček"
           ],
           "answer": "They concluded Dubček would never reimpose censorship or silence anti-Soviet newspapers",
           "a": "They concluded Dubček would never reimpose censorship or silence anti-Soviet newspapers",
@@ -12046,9 +12046,9 @@
           "q": "What had many young Soviet tank crewmen falsely been told before entering Prague in August 1968?",
           "options": [
             "They were defending Czechoslovakia against West German invaders",
-            "Czechoslovakia had joined NATO",
-            "American troops occupied Prague Castle",
-            "World War Three had started"
+            "Czechoslovakia had formally signed a treaty joining NATO forces",
+            "American airborne troops had already occupied central Prague Castle",
+            "Nuclear war had broken out between Washington and Eastern Europe"
           ],
           "answer": "They were defending Czechoslovakia against West German invaders",
           "a": "They were defending Czechoslovakia against West German invaders",
@@ -12074,9 +12074,9 @@
           "q": "What core rule did the 1968 Brezhnev Doctrine impose on every Warsaw Pact satellite state?",
           "options": [
             "Maintain one-party Communist rule and Warsaw Pact membership",
-            "Hold multi-party elections every five years",
-            "Trade freely with West Germany",
-            "Abolish state secret-police agencies"
+            "Hold contested multi-party parliamentary elections every five years",
+            "Conduct unrestricted free trade directly with West German industry",
+            "Dissolve all domestic state security and secret-police departments"
           ],
           "answer": "Maintain one-party Communist rule and Warsaw Pact membership",
           "a": "Maintain one-party Communist rule and Warsaw Pact membership",
@@ -12158,9 +12158,9 @@
           "q": "What happened to Alexander Dubček personally after his removal as Party leader in 1969?",
           "options": [
             "Demoted to Ambassador to Turkey, then forestry clerk",
-            "Executed after a secret Moscow trial",
-            "Appointed General Secretary of Comecon",
-            "Exiled permanently to Washington"
+            "Sentenced and executed following a secret Prague trial",
+            "Appointed deputy director of the Comecon planning board",
+            "Expelled permanently into political exile in Switzerland"
           ],
           "answer": "Demoted to Ambassador to Turkey, then forestry clerk",
           "a": "Demoted to Ambassador to Turkey, then forestry clerk",
@@ -13764,9 +13764,9 @@
           "q": "What area did Basket 2 of the Helsinki Accords promote between East and West?",
           "options": [
             "Trade, industrial links, and scientific cooperation",
-            "Joint nuclear missile deployment",
-            "Abolition of national currencies",
-            "Military alliances in Africa"
+            "Joint nuclear missile deployments across Europe",
+            "Abolition of separate national currencies in trade",
+            "Mutual military intervention agreements across Africa"
           ],
           "answer": "Trade, industrial links, and scientific cooperation",
           "a": "Trade, industrial links, and scientific cooperation",
@@ -13778,9 +13778,9 @@
           "q": "Why did Basket 3 of the Helsinki Accords unexpectedly embarrass the Soviet government?",
           "options": [
             "Dissidents formed Helsinki Watch and Charter 77, embarrassing Moscow over political arrests",
-            "It forced Moscow to pay WWII reparations",
-            "It banned Soviet grain purchases from America",
-            "It handed East Berlin to West Germany"
+            "It compelled Moscow to pay full Second World War reparations to West German citizens",
+            "It prohibited Soviet authorities from purchasing emergency grain supplies from America",
+            "It ordered Soviet authorities to hand eastern European archives to United Nations inspectors"
           ],
           "answer": "Dissidents formed Helsinki Watch and Charter 77, embarrassing Moscow over political arrests",
           "a": "Dissidents formed Helsinki Watch and Charter 77, embarrassing Moscow over political arrests",
@@ -13834,9 +13834,9 @@
           "q": "Why did President Carter withdraw SALT 2 from the US Senate in January 1980?",
           "options": [
             "Soviet troops invaded Afghanistan in December 1979",
-            "Brezhnev tested an atmospheric bomb over Cuba",
-            "East Germany blockaded West Berlin again",
-            "China declared war on the USSR"
+            "Brezhnev deployed nuclear submarines to Cuba in late 1979",
+            "East Germany blockaded rail links to West Berlin in 1979",
+            "Soviet forces suppressed Polish protests in December 1979"
           ],
           "answer": "Soviet troops invaded Afghanistan in December 1979",
           "a": "Soviet troops invaded Afghanistan in December 1979",
@@ -15335,9 +15335,9 @@
           "q": "What official excuse did Moscow give in May 1984 for refusing to send athletes to Los Angeles?",
           "options": [
             "Anti-Soviet hysteria and inadequate athlete security",
-            "Outbreak of war in Korea",
-            "A volcanic eruption in California",
-            "Disputes over amateur tennis rules"
+            "Active military clashes along the South Korean border",
+            "Severe winter storms disrupting Californian airfields",
+            "A dispute over East German Olympic qualifying records"
           ],
           "answer": "Anti-Soviet hysteria and inadequate athlete security",
           "a": "Anti-Soviet hysteria and inadequate athlete security",
@@ -18574,9 +18574,9 @@
           "q": "What loose organisation replaced the Soviet Union across eleven former republics in December 1991?",
           "options": [
             "Commonwealth of Independent States (CIS)",
-            "Comecon",
-            "Cominform",
-            "Warsaw Pact"
+            "Council for Mutual Economic Aid (Comecon)",
+            "Communist Information Bureau (Cominform)",
+            "Warsaw Treaty Military Alliance (Pact)"
           ],
           "answer": "Commonwealth of Independent States (CIS)",
           "a": "Commonwealth of Independent States (CIS)",
@@ -18588,9 +18588,9 @@
           "q": "Which decisive referendum in December 1991 triggered the Belavezha Accords and sealed the dissolution of the USSR?",
           "options": [
             "Ukraine’s 90% independence vote on 1 December 1991",
-            "East Germany's vote to join the European Economic Community",
-            "Russia's vote to restore the pre-1917 Tsarist monarchy",
-            "Poland's referendum to join NATO and leave the CIS"
+            "East Germany's referendum to join West Germany in 1991",
+            "Russia's 1991 ballot to restore the pre-1917 monarchy",
+            "Poland's December 1991 referendum to join NATO forces"
           ],
           "answer": "Ukraine’s 90% independence vote on 1 December 1991",
           "a": "Ukraine’s 90% independence vote on 1 December 1991",

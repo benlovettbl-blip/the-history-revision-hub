@@ -1045,9 +1045,9 @@ export default {
           "q": "Why did Roman historians insert the kings of Alba Longa (founded by Ascanius) into the myth?",
           "options": [
             "To bridge the 400-year gap between Troy's fall and 753 BC",
-            "To explain Rome's naval wars with Persia",
-            "To replace the Palatine Hill",
-            "To honour Greek Athens"
+            "To explain Rome's 264 BC naval wars against Carthage's fleet",
+            "To connect 509 BC consuls back to Athens' Bronze Age kings",
+            "To justify 390 BC Gallic treaty claims along the River Tiber"
           ],
           "correct": 0,
           "answer": "To bridge the 400-year gap between Troy's fall and 753 BC",
@@ -1105,9 +1105,9 @@ export default {
           "q": "According to Livy's commoner story, what provoked Romulus to strike Remus dead?",
           "options": [
             "Remus mockingly leaped over Romulus' low new city wall",
-            "Remus stole Anchises' shield",
-            "Remus allied with Carthage",
-            "Remus burned Lavinium"
+            "Remus secretly allied with Etruscan Veii against Rome",
+            "Remus refused to share Sabine cattle from the Asylum",
+            "Remus tore down the altar of Mars on the Palatine Hill"
           ],
           "correct": 0,
           "answer": "Remus mockingly leaped over Romulus' low new city wall",
@@ -1165,9 +1165,9 @@ export default {
           "q": "What main thesis did Dionysius of Halicarnassus try to prove to Greek readers?",
           "options": [
             "That Rome's founders were actually descended from noble Greeks",
-            "That Rome was founded by Persians",
-            "That Etruscans conquered Athens",
-            "That Romulus never built walls"
+            "That Etruscan sea-pirates built Rome before the Trojan War",
+            "That Carthaginian traders founded Ostia ahead of Romulus",
+            "That native Italian shepherds built Rome without foreign ancestors"
           ],
           "correct": 0,
           "answer": "That Rome's founders were actually descended from noble Greeks",
@@ -1195,9 +1195,9 @@ export default {
           "q": "What distinctive funerary objects did Iron Age Villanovan communities use for cremated ashes?",
           "options": [
             "Bronze or clay urns shaped like oval thatched huts",
-            "Marble pyramids",
-            "Glass sarcophagi",
-            "Gold death masks"
+            "Carved stone sarcophagi painted with Greek myths",
+            "Tall marble obelisks imported from Phoenician Tyre",
+            "Flat terracotta tiles stamped with royal consuls"
           ],
           "correct": 0,
           "answer": "Bronze or clay urns shaped like oval thatched huts",
@@ -1210,9 +1210,9 @@ export default {
           "q": "What eighth-century BC archaeological traces were excavated in tufa bedrock on the Palatine Hill?",
           "options": [
             "Rock-cut foundation channels and timber hut post-holes",
-            "Marble amphitheatres",
-            "Brick apartment blocks",
-            "Concrete aqueduct arches"
+            "Massive squared marble walls and triumphal arches",
+            "Concrete apartment blocks lining paved Forum streets",
+            "Deep brick aqueducts bringing water from Alba Longa"
           ],
           "correct": 0,
           "answer": "Rock-cut foundation channels and timber hut post-holes",
@@ -1240,9 +1240,9 @@ export default {
           "q": "What natural feature at Tiber Island made Rome's site strategically vital?",
           "options": [
             "It formed the lowest natural shallow ford across the River Tiber",
-            "It contained gold mines",
-            "It blocked the Alps",
-            "It was an active volcano"
+            "It supplied deep volcanic iron mines for Villanovan smiths",
+            "It sheltered massive naval trireme docks from winter storms",
+            "It offered a fortified rock plateau rising above coastal swamps"
           ],
           "correct": 0,
           "answer": "It formed the lowest natural shallow ford across the River Tiber",
@@ -1255,9 +1255,9 @@ export default {
           "q": "Which two neighbouring regions' north-south overland trade had to cross the Tiber at Rome?",
           "options": [
             "Wealthy Etruscan cities and southern Latin towns",
-            "Spain and Gaul",
-            "Sicily and Crete",
-            "Macedonia and Thrace"
+            "Greek colonies in Sicily and Gallic hill-forts",
+            "Phoenician ports in Africa and Alpine villages",
+            "Macedonian cities and coastal Dalmatian tribes"
           ],
           "correct": 0,
           "answer": "Wealthy Etruscan cities and southern Latin towns",
@@ -1285,9 +1285,9 @@ export default {
           "q": "Why did Cicero praise Rome's location fifteen miles inland up the River Tiber?",
           "options": [
             "It kept river trade access while protecting Rome from sudden sea pirate raids",
-            "Romans feared seeing water",
-            "Ships could never sail up the Tiber",
-            "Ostia had no salt"
+            "It placed Rome close enough to Ostia's harbour to tax every Greek trireme",
+            "It allowed Roman armies to flood the surrounding marshlands during sieges",
+            "It kept Roman fleets hidden behind steep cliffs away from Carthaginian scouts"
           ],
           "correct": 0,
           "answer": "It kept river trade access while protecting Rome from sudden sea pirate raids",
@@ -1994,9 +1994,9 @@ export default {
           "q": "Where did Romulus open his sacred Asylum to attract new male settlers to Rome?",
           "options": [
             "Between the two groves on the Capitoline Hill",
-            "Inside Alba Longa's citadel",
-            "At the mouth of Ostia",
-            "On the island of Sicily"
+            "Beside the salt marshes near Ostia’s harbour",
+            "Inside the ancient walls of Alba Longa’s forum",
+            "Along the wooded ridge of the Janiculum Hill"
           ],
           "correct": 0,
           "answer": "Between the two groves on the Capitoline Hill",
@@ -2039,9 +2039,9 @@ export default {
           "q": "Which historian idealised Romulus' patron-client system as centuries of peaceful class harmony?",
           "options": [
             "Dionysius of Halicarnassus",
-            "Fabius Pictor",
-            "Thucydides",
-            "Tacitus"
+            "Quintus Fabius Pictor",
+            "Polybius of Megalopolis",
+            "Cato the Elder (Origines)"
           ],
           "correct": 0,
           "answer": "Dionysius of Halicarnassus",
@@ -2144,9 +2144,9 @@ export default {
           "q": "What was the name of Romulus' personal mounted bodyguard of three hundred horsemen?",
           "options": [
             "The Celeres ('Swift Ones')",
-            "The Vestals",
-            "The Lictors",
-            "The Salii"
+            "The Salii ('Leaping Priests')",
+            "The Fetiales ('Treaty Priests')",
+            "The Lictors ('Rod-Bearers')"
           ],
           "correct": 0,
           "answer": "The Celeres ('Swift Ones')",
@@ -2159,9 +2159,9 @@ export default {
           "q": "How does archaeology qualify literary claims that Romulus commanded neat 3,000-man legions?",
           "options": [
             "Eighth-century warbands were far smaller clan raids",
-            "Eighth-century Romans used war elephants",
-            "Rome fought exclusively at sea",
-            "Bronze weapons had not been invented"
+            "Eighth-century Romans fought only from war chariots",
+            "Romulus’ troops used iron-tipped Macedonian pikes",
+            "Early Latin villages relied entirely on Greek ships"
           ],
           "correct": 0,
           "answer": "Eighth-century warbands were far smaller clan raids",
@@ -2189,9 +2189,9 @@ export default {
           "q": "Which temple did Romulus vow during the Forum battle to halt panicked Romans fleeing the Sabines?",
           "options": [
             "Jupiter Stator ('the Stayer')",
-            "Temple of Janus",
-            "Temple of Diana",
-            "Temple of Vesta"
+            "Janus Quirinus ('of the Gate')",
+            "Vesta Mater ('of the Hearth')",
+            "Mars Gradivus ('of the March')"
           ],
           "correct": 0,
           "answer": "Jupiter Stator ('the Stayer')",
@@ -2219,9 +2219,9 @@ export default {
           "q": "What terms ended Romulus' war against the powerful Etruscan city of Veii?",
           "options": [
             "Veii ceded frontier land (Septem Pagi) and salt-works for a 100-year truce",
-            "Veii razed the Palatine Hill",
-            "Romulus moved Rome's capital to Veii",
-            "Both armies drowned in the Tiber"
+            "Veii surrendered thirty Latin towns and paid 500 talents for a 30-year peace",
+            "Veii tore down its eastern walls and handed 300 hostages for a 50-year truce",
+            "Veii ceded the Janiculum Hill and 100 war-horses for a 20-year grain treaty"
           ],
           "correct": 0,
           "answer": "Veii ceded frontier land (Septem Pagi) and salt-works for a 100-year truce",
@@ -2234,9 +2234,9 @@ export default {
           "q": "Where was Romulus reviewing his troops around 716 BC when a sudden storm hid him from sight?",
           "options": [
             "Beside the Goat's Marsh on the Campus Martius",
-            "Atop Mount Vesuvius",
-            "Inside Alba Longa",
-            "On Tiber Island"
+            "Inside the temple grove on the Aventine Hill",
+            "Along the wooden bridge over the Tiber ford",
+            "Upon the sacred citadel of Alba Longa's mount"
           ],
           "correct": 0,
           "answer": "Beside the Goat's Marsh on the Campus Martius",
@@ -2279,9 +2279,9 @@ export default {
           "q": "How did the hundred senators govern Rome during the one-year interregnum after Romulus' death?",
           "options": [
             "Rotating in groups of ten with one interrex holding royal insignia every five days",
-            "Appointing Hersilia sole queen",
-            "Inviting Veii's king to rule",
-            "Abolishing the Senate"
+            "Electing two annual consuls from the patrician houses to serve in six-month shifts",
+            "Inviting neighbouring Sabine elders to govern Rome while choosing a foreign prince",
+            "Choosing one patrician Dictator to wield unchecked lictor axes for five full years"
           ],
           "correct": 0,
           "answer": "Rotating in groups of ten with one interrex holding royal insignia every five days",
@@ -3045,9 +3045,9 @@ export default {
           "q": "How did Tullus Hostilius and Alban dictator Mettius Fufetius agree to settle the war with Alba Longa?",
           "options": [
             "Through combat between triplet brothers, the Horatii and Curiatii",
-            "Through a chariot race in the Circus Maximus",
-            "By consulting Delphi",
-            "By paying gold to Veii"
+            "Through an open siege of Alba Longa’s steep volcanic ridge walls",
+            "Through a chariot contest held inside the valley of the Circus",
+            "Through single combat between Tullus Hostilius and Mettius alone"
           ],
           "correct": 0,
           "answer": "Through combat between triplet brothers, the Horatii and Curiatii",
@@ -3060,9 +3060,9 @@ export default {
           "q": "How did surviving Roman triplet Publius Horatius defeat all three Curiatii alone?",
           "options": [
             "Unhurt Publius Horatius fled to separate the wounded Albans",
-            "He used mounted Celeres cavalry",
-            "Lightning struck the Albans",
-            "Mettius surrendered before blows"
+            "He called up mounted Celeres horsemen to surround the ridge",
+            "He switched shields with his fallen brothers during the duel",
+            "He struck all three Albans simultaneously with bronze darts"
           ],
           "correct": 0,
           "answer": "Unhurt Publius Horatius fled to separate the wounded Albans",
@@ -3075,9 +3075,9 @@ export default {
           "q": "Why did Tullus Hostilius have Alban dictator Mettius Fufetius torn apart between four chariots?",
           "options": [
             "Mettius secretly incited Fidenae and Veii to attack and held Alban troops back mid-battle",
-            "Mettius leaped the Palatine wall",
-            "Mettius stole Vesta's sacred fire",
-            "Mettius murdered Numa"
+            "Mettius bribed Vestal Virgins to extinguish Rome’s sacred fire before the Latin campaign",
+            "Mettius seized Rome’s Capitoline citadel while Tullus Hostilius marched against Veii alone",
+            "Mettius refused to send Alban grain fleets up the Tiber during a severe winter famine"
           ],
           "correct": 0,
           "answer": "Mettius secretly incited Fidenae and Veii to attack and held Alban troops back mid-battle",
@@ -3105,9 +3105,9 @@ export default {
           "q": "Why did Publius Horatius stab his sister Horatia outside Rome's Capena Gate?",
           "options": [
             "She wept aloud upon recognising the cloak she had woven for her slain Alban fiancé",
-            "She opened the Capitol gate to Sabines",
-            "She refused to become a Vestal Virgin",
-            "She mocked Numa's calendar"
+            "She refused to surrender the keys of Alba Longa’s citadel to Roman heralds",
+            "She accused her brother before the assembly of murdering the wounded Curiatii",
+            "She threatened to betray the Curia Hostilia’s gates to advancing Etruscan raiders"
           ],
           "correct": 0,
           "answer": "She wept aloud upon recognising the cloak she had woven for her slain Alban fiancé",
@@ -3150,9 +3150,9 @@ export default {
           "q": "Why did the Roman citizen assembly ultimately acquit Publius Horatius?",
           "options": [
             "Out of admiration for his fresh battlefield valour and pity for his aged father's tears",
-            "Because Horatia survived unharmed",
-            "Because Mettius pardoned him",
-            "Because duumviri declared him innocent"
+            "Because the Fetial priests ruled that mourning an enemy fiancé broke Roman treaty law",
+            "Because Tullus Hostilius pardoned him unilaterally before the citizen assembly voted",
+            "Because witnesses swore Horatia had accidentally fallen onto her brother’s drawn sword"
           ],
           "correct": 0,
           "answer": "Out of admiration for his fresh battlefield valour and pity for his aged father's tears",
@@ -3993,9 +3993,9 @@ export default {
           "q": "Why did Tanaquil urge her husband Lucumo to leave Tarquinii and migrate to Rome?",
           "options": [
             "He was barred from office in Tarquinii as a foreigner’s son",
-            "Tarquinii had been destroyed by flood",
-            "Ancus Marcius conquered Tarquinii",
-            "Delphi banished them"
+            "His father Demaratus had been banished by Etruscan augurs",
+            "Ancus Marcius invited him personally to command Rome’s fleet",
+            "Tarquinii lost its coastal salt trade after a flood at Ostia"
           ],
           "correct": 0,
           "answer": "He was barred from office in Tarquinii as a foreigner’s son",
@@ -4008,9 +4008,9 @@ export default {
           "q": "What omen at the Janiculum Hill convinced Tanaquil that Jupiter promised Lucumo Rome's crown?",
           "options": [
             "An eagle lifted Lucumo’s cap and set it back on his head",
-            "Twelve vultures landed on the Aventine",
-            "Flames circled his sleeping cradle",
-            "A white wolf crossed the Pons Sublicius"
+            "Twelve white vultures landed simultaneously on his chariot",
+            "A bolt of lightning split his oak staff without burning it",
+            "A wild wolf carried an olive branch across his wagon path"
           ],
           "correct": 0,
           "answer": "An eagle lifted Lucumo’s cap and set it back on his head",
@@ -4038,9 +4038,9 @@ export default {
           "q": "How many loyal new senators called patres minores did Priscus enrol to secure control of the Senate?",
           "options": [
             "One hundred (doubling the Senate to 200)",
-            "Twelve",
-            "Thirty",
-            "Three hundred"
+            "Three hundred (raising the Senate to 400)",
+            "Fifty (expanding the Senate from 100 to 150)",
+            "Two hundred (tripling the Senate to 300)"
           ],
           "correct": 0,
           "answer": "One hundred (doubling the Senate to 200)",
@@ -4068,9 +4068,9 @@ export default {
           "q": "Which Greek-writing historian praised Priscus' generous public spending as noble virtue rather than bribery?",
           "options": [
             "Dionysius of Halicarnassus",
-            "Herodotus",
-            "Arrian",
-            "Polybius"
+            "Diodorus Siculus of Sicily",
+            "Quintus Fabius Pictor",
+            "Gaius Sallustius Crispus"
           ],
           "correct": 0,
           "answer": "Dionysius of Halicarnassus",
@@ -4083,9 +4083,9 @@ export default {
           "q": "Which royal Etruscan symbols of authority did Priscus display in Rome?",
           "options": [
             "Gold crown, eagle sceptre, ivory curule throne, embroidered purple robe, and twelve fasces",
-            "A bronze sarissa pike and elephant cloak",
-            "A wooden shepherd's crook",
-            "Closed bronze Janus doors"
+            "Bronze hoplite shield, Macedonian sarissa pike, linen tunic, and scarlet battle cloak",
+            "Iron lictor spears, Sabine oxhide buckler, white woollen toga, and six laurel wreaths",
+            "Silver priest’s diadem, oak-leaf garland, marble altar-stone, and twin bronze war horns"
           ],
           "correct": 0,
           "answer": "Gold crown, eagle sceptre, ivory curule throne, embroidered purple robe, and twelve fasces",
@@ -4098,9 +4098,9 @@ export default {
           "q": "What monumental drainage canal did Priscus begin to turn the swampy valley into the Roman Forum?",
           "options": [
             "The Cloaca Maxima ('Greatest Sewer')",
-            "The Via Salaria",
-            "The Quirites' Ditch",
-            "Lake Albano's tunnel"
+            "The Aqua Appia ('First Aqueduct')",
+            "The Via Latina ('Southern Roadway')",
+            "The Fossa Quirites ('Border Trench')"
           ],
           "correct": 0,
           "answer": "The Cloaca Maxima ('Greatest Sewer')",
@@ -4113,9 +4113,9 @@ export default {
           "q": "Where in Rome did Priscus lay out the Circus Maximus for the annual Roman Games?",
           "options": [
             "In the long valley between the Palatine and Aventine hills",
-            "On top of Tiber Island",
-            "Inside Alba Longa",
-            "North of Veii"
+            "Across the marshy plain outside the Servian earth rampart",
+            "On the flat volcanic summit beside Jupiter’s Capitol shrine",
+            "Along the western riverbank beneath the fortified Janiculum"
           ],
           "correct": 0,
           "answer": "In the long valley between the Palatine and Aventine hills",
@@ -4173,9 +4173,9 @@ export default {
           "q": "What river tactic did Priscus use to rout the Sabine army at the River Anio?",
           "options": [
             "Floating burning timber rafts downstream to destroy the Sabines' wooden escape bridge",
-            "Building a stone causeway mole",
-            "Freezing the river in winter",
-            "Diverting the Tiber to Ostia"
+            "Leading mounted Celeres horsemen across a hidden upstream ford behind the Sabine camp",
+            "Using captured Etruscan catapults to bombard the wooden bridge piers from the Forum bank",
+            "Damming the Anio with stone barges until infantry could cross the dry riverbed on foot"
           ],
           "correct": 0,
           "answer": "Floating burning timber rafts downstream to destroy the Sabines' wooden escape bridge",
@@ -4218,9 +4218,9 @@ export default {
           "q": "Why did augur Attus Navius oppose Priscus' plan to create three new cavalry centuries named after himself?",
           "options": [
             "Romulus’ bird-blessed tribes could not change without fresh auspices",
-            "Rome had run out of horses",
-            "Plebeians banned cavalry service",
-            "Veii owned all pastures"
+            "Only the Senate’s patres minores held authority to rename royal troops",
+            "Rome lacked enough silver coinage to pay three new cavalry centuries",
+            "Etruscan cities banned Roman kings from expanding mounted warbands"
           ],
           "correct": 0,
           "answer": "Romulus’ bird-blessed tribes could not change without fresh auspices",
@@ -4233,9 +4233,9 @@ export default {
           "q": "What miracle was Attus Navius said to have performed when mocked by Tarquinius Priscus?",
           "options": [
             "Slicing a stone whetstone clean in half with a razor",
-            "Calling down twelve eagles",
-            "Turning Tiber water into wine",
-            "Stopping an eclipse"
+            "Calling down twelve eagles from a cloudless noon sky",
+            "Stopping a Tiber flood by dipping his augur’s lituus",
+            "Splitting a bronze shield in two with a wooden staff"
           ],
           "correct": 0,
           "answer": "Slicing a stone whetstone clean in half with a razor",
@@ -4248,9 +4248,9 @@ export default {
           "q": "How did Priscus expand Rome's cavalry to 1,800 equites without breaking Attus Navius' religious rule?",
           "options": [
             "He doubled the number of horsemen inside the existing Ramnes, Tities, and Luceres centuries",
-            "He hired Carthaginian mercenaries",
-            "He abolished the Senate",
-            "He replaced horses with chariots"
+            "He dissolved the old Romulan centuries and hired six hundred Etruscan riders from Tarquinii",
+            "He replaced mounted equites with armoured hoplite phalanxes drawn from the new Latin towns",
+            "He enrolled landless capite censi citizens into three extra centuries named after Tanaquil"
           ],
           "correct": 0,
           "answer": "He doubled the number of horsemen inside the existing Ramnes, Tities, and Luceres centuries",
@@ -4990,9 +4990,9 @@ export default {
           "q": "What miraculous childhood prodigy occurred while young Servius Tullius slept in the royal palace?",
           "options": [
             "Harmless flames blazed round his head and vanished when he woke",
-            "An eagle stole his bronze helmet",
-            "Twelve vultures perched on his bed",
-            "A river flooded his room"
+            "An eagle lifted his woollen cloak and dropped it upon his cot",
+            "A spring of fresh water bubbled out beneath his bedroom floor",
+            "A sacred swan landed beside his cradle holding a laurel wreath"
           ],
           "correct": 0,
           "answer": "Harmless flames blazed round his head and vanished when he woke",
@@ -5005,9 +5005,9 @@ export default {
           "q": "How did Queen Tanaquil calm the street crowd immediately after Tarquinius Priscus was struck with an axe?",
           "options": [
             "Speaking from an upper window to order citizens to obey Servius",
-            "She surrendered Rome to Veii",
-            "She executed the entire Senate",
-            "She fled back to Tarquinii"
+            "Marching armed Celeres cavalry straight into the packed Forum",
+            "Closing the Temple of Janus and summoning the Latin League army",
+            "Distributing royal treasury grain from the Palatine courtyard"
           ],
           "correct": 0,
           "answer": "Speaking from an upper window to order citizens to obey Servius",
@@ -5020,9 +5020,9 @@ export default {
           "q": "How did Servius' initial accession in 578 BC break with earlier Roman royal tradition since Romulus?",
           "options": [
             "He became Rome’s first king to rule without a popular vote",
-            "He abolished lictors",
-            "He ruled jointly with Ancus' sons",
-            "He moved the capital to Vulci"
+            "He became the first king to share power with a co-consul",
+            "He abolished the Senate and ruled solely through tribunes",
+            "He moved Rome’s royal palace onto the west-bank Janiculum"
           ],
           "correct": 0,
           "answer": "He became Rome’s first king to rule without a popular vote",
@@ -5050,9 +5050,9 @@ export default {
           "q": "Into what new heavy infantry formation did Servius reorganise Rome's citizen army?",
           "options": [
             "A Greek-style bronze-armoured hoplite phalanx",
-            "Scythed horse chariots",
-            "Light mounted archers",
-            "Macedonian sarissa pikemen"
+            "A Macedonian-style eighteen-foot pike line",
+            "A Carthaginian heavy war-elephant squadron",
+            "A scattered Celtiberian javelin skirmish"
           ],
           "correct": 0,
           "answer": "A Greek-style bronze-armoured hoplite phalanx",
@@ -5080,9 +5080,9 @@ export default {
           "q": "What full defensive equipment did First Class citizens (rated at 100,000 asses) have to provide?",
           "options": [
             "Bronze helmet, round shield (clipeus), greaves, and breastplate (plus spear and sword)",
-            "Only a leather sling and stones",
-            "An ivory throne and purple robe",
-            "Nothing—the state paid all costs"
+            "Leather cap, oval wooden buckler, bronze javelin, and short dagger (with no body armour)",
+            "Iron chainmail shirt, horned Etruscan helmet, twin throwing-spears, and a heavy wicker shield",
+            "Only a braided leather sling, linen tunic, and wooden staff supplied from the royal armoury"
           ],
           "correct": 0,
           "answer": "Bronze helmet, round shield (clipeus), greaves, and breastplate (plus spear and sword)",
@@ -5110,9 +5110,9 @@ export default {
           "q": "Why did the 18 equites cavalry centuries plus 80 First Class centuries control the Comitia Centuriata?",
           "options": [
             "Voting first, their 98 block votes already exceeded the 97-vote majority out of 193",
-            "Only cavalrymen were allowed inside Rome",
-            "Poor citizens refused to attend",
-            "Senators counted their votes twice"
+            "Only equites and First Class citizens with 100,000 asses could enter the 193 voting pens",
+            "Each of their 98 centuries cast 2 ballots apiece, doubling their 196-vote share over 95",
+            "Lower classes rated under 50,000 asses were barred by law from speaking in the 5 classes"
           ],
           "correct": 0,
           "answer": "Voting first, their 98 block votes already exceeded the 97-vote majority out of 193",
@@ -5125,9 +5125,9 @@ export default {
           "q": "What Latin name described Rome's poorest propertyless citizens grouped into one single last-place century?",
           "options": [
             "Capite censi (or proletarii)",
-            "Patres minores",
-            "Celeres",
-            "Duumviri"
+            "Patres minores (lesser houses)",
+            "Conscripti (enrolled men)",
+            "Equites (mounted horsemen)"
           ],
           "correct": 0,
           "answer": "Capite censi (or proletarii)",
@@ -5140,9 +5140,9 @@ export default {
           "q": "How did Dionysius of Halicarnassus (4.21) criticise the Comitia Centuriata?",
           "options": [
             "It shifted power onto the rich and outwitted the poor without their noticing",
-            "It gave slaves control of the Senate",
-            "It abolished the cavalry",
-            "It bankrupted wealthy patricians"
+            "It excluded all Roman infantry soldiers from casting any ballot in assemblies",
+            "It allowed Etruscan settlers from Tarquinii to outvote native Latin citizens",
+            "It stripped the Senate of any voice over foreign wars and royal succession"
           ],
           "correct": 0,
           "answer": "It shifted power onto the rich and outwitted the poor without their noticing",
@@ -5170,9 +5170,9 @@ export default {
           "q": "Which defensive earthwork rampart did Servius build across Rome's exposed eastern plateau?",
           "options": [
             "The agger (earth bank and ditch of the 'Servian Wall')",
-            "Hadrian's Wall",
-            "The Pons Sublicius",
-            "The Cloaca Maxima"
+            "The Pons Sublicius (first timber bridge over the Tiber)",
+            "The Cloaca Maxima (vaulted stone drain under the Forum)",
+            "The Fossa Quirites (wooden palisade around the Palatine)"
           ],
           "correct": 0,
           "answer": "The agger (earth bank and ditch of the 'Servian Wall')",
@@ -5185,9 +5185,9 @@ export default {
           "q": "To what century do archaeologists actually date the surviving squared Grotta Oscura tufa stone blocks of the 'Servian Wall'?",
           "options": [
             "The fourth century BC (after the Gallic Sack of c. 390 BC)",
-            "The twelfth century BC",
-            "Exactly 753 BC",
-            "The second century AD"
+            "The eighth century BC (during Romulus’ reign around 753 BC)",
+            "The second century BC (shortly after the Gracchan land bills)",
+            "The first century AD (under Emperor Claudius’ rebuilding plan)"
           ],
           "correct": 0,
           "answer": "The fourth century BC (after the Gallic Sack of c. 390 BC)",
@@ -5230,9 +5230,9 @@ export default {
           "q": "How did Servius win unanimous retrospective election from the citizens when young Tarquin questioned his title?",
           "options": [
             "Confiscating fertile Veientine land for landless new Roman citizens",
-            "By threatening citizens with lictor axes",
-            "By bribing Veii's priests",
-            "By shutting the Temple of Janus"
+            "Paying every soldier ten silver asses straight from the royal treasury",
+            "Abolishing all patrician Senate seats and opening consulships to plebs",
+            "Ordering armed lictors to surround the voting pens on the Campus Martius"
           ],
           "correct": 0,
           "answer": "Confiscating fertile Veientine land for landless new Roman citizens",
@@ -5245,9 +5245,9 @@ export default {
           "q": "According to Emperor Claudius' Lyon speech (AD 48), by what Etruscan name was Servius Tullius known?",
           "options": [
             "Mastarna (Macstrna), comrade of Caelius Vibenna",
-            "Lucumo of Corinth",
-            "Lars Porsena",
-            "Acron"
+            "Lucumo of Tarquinii, grandson of Demaratus",
+            "Lars Porsena, warlord of northern Clusium",
+            "Thefarie Velianas, Etruscan magistrate of Caere"
           ],
           "correct": 0,
           "answer": "Mastarna (Macstrna), comrade of Caelius Vibenna",
@@ -6017,9 +6017,9 @@ export default {
           "q": "What horrified name was given to the Roman street where Tullia drove over her dead father?",
           "options": [
             "Vicus Sceleratus ('Street of Crime')",
-            "Via Salaria",
-            "Argiletum",
-            "Sacred Way"
+            "Via Salaria ('Ancient Salt Roadway')",
+            "Clivus Capitolinus ('Temple Ascent')",
+            "Argiletum ('Shoemakers Quarter Road')"
           ],
           "correct": 0,
           "answer": "Vicus Sceleratus ('Street of Crime')",
@@ -6032,9 +6032,9 @@ export default {
           "q": "Which sacrilegious act immediately earned Lucius Tarquinius the nickname Superbus ('the Proud')?",
           "options": [
             "Forbidding his murdered father-in-law Servius Tullius burial",
-            "Burning the Temple of Vesta",
-            "Mocking Hercules",
-            "Drowning twelve vultures"
+            "Burning the ancient wooden Hut of Romulus on the Palatine",
+            "Melting down the bronze shields inside Numa’s royal shrine",
+            "Refusing to attend the sacred Latin Festival on Mount Alban"
           ],
           "correct": 0,
           "answer": "Forbidding his murdered father-in-law Servius Tullius burial",
@@ -6047,9 +6047,9 @@ export default {
           "q": "How did Tarquinius Superbus weaken the Senate and eliminate wealthy rivals?",
           "options": [
             "Armed bodyguards, judging capital trials alone, and shrinking the Senate",
-            "Adding 300 plebeians to the Curia",
-            "Handing trials to duumviri and provocatio",
-            "Moving the Senate to Gabii"
+            "Replacing patrician elders with plebeian soldiers and banning Forum votes",
+            "Sending all senators into permanent exile across Etruscan Tarquinii and Veii",
+            "Abolishing lictors and handing capital judgment over to the Comitia Curiata"
           ],
           "correct": 0,
           "answer": "Armed bodyguards, judging capital trials alone, and shrinking the Senate",
@@ -6062,9 +6062,9 @@ export default {
           "q": "How did Superbus destroy outspoken Latin critic Turnus Herdonius of Aricia at the Grove of Ferentina?",
           "options": [
             "Bribing slaves to hide swords in Turnus’ lodging and drowning him",
-            "Challenging him to a triplet duel",
-            "Sending him away hunting",
-            "Cutting a whetstone with a razor"
+            "Challenging him to a triplet duel outside Alba Longa’s sacred grove",
+            "Dragging him before the Forum assembly on charges of stealing tribute",
+            "Having him trampled by four chariots for betraying Rome’s Latin oath"
           ],
           "correct": 0,
           "answer": "Bribing slaves to hide swords in Turnus’ lodging and drowning him",
@@ -6077,9 +6077,9 @@ export default {
           "q": "How did Superbus reorganise allied Latin troops after intimidating their leaders at Ferentina?",
           "options": [
             "Merging Latin troops into mixed Roman-Latin maniples",
-            "Disarming all Latins completely",
-            "Sending them to Corinth",
-            "Putting Mettius Fufetius in command"
+            "Disarming all Latin towns and hiring Etruscan shields",
+            "Assigning Latin contingents strictly to coastal garrison duty",
+            "Placing Turnus’ relatives in command of Rome’s heavy cavalry"
           ],
           "correct": 0,
           "answer": "Merging Latin troops into mixed Roman-Latin maniples",
@@ -6092,9 +6092,9 @@ export default {
           "q": "According to Dionysius (4.43–44), how did Superbus prevent poor Roman plebeians from plotting rebellion?",
           "options": [
             "Imposing flat head-taxes, banning rural gatherings, and exhausting them in quarry and sewer labour",
-            "Exempting them from all work",
-            "Giving every poor man 100,000 asses",
-            "Creating Tribunes of the Plebs"
+            "Enrolling every landless worker into unpaid overseas legions stationed permanently outside Latium",
+            "Abolishing the Servian census classes and forcing poor citizens to surrender bronze arms at dawn",
+            "Confiscating every citizen farm and forcing poor families to dig harbour canals along the Volscian coast"
           ],
           "correct": 0,
           "answer": "Imposing flat head-taxes, banning rural gatherings, and exhausting them in quarry and sewer labour",
@@ -6107,9 +6107,9 @@ export default {
           "q": "How many sacred prophetic Sibylline Books survived to be bought by Superbus after the old woman burned the rest?",
           "options": [
             "Three (out of an original nine)",
-            "Six",
-            "Nine",
-            "Twelve"
+            "Six (half of an original twelve)",
+            "Two (saved from an original ten)",
+            "Nine (bought intact from the start)"
           ],
           "correct": 0,
           "answer": "Three (out of an original nine)",
@@ -6167,9 +6167,9 @@ export default {
           "q": "What foundation omen dug up on the Capitoline Hill foretold Rome would become head of empire?",
           "options": [
             "An intact human head (Caput Oli)",
-            "A giant Sabine heifer",
-            "Six bronze shields",
-            "A golden eagle cap"
+            "Twelve bronze shields (ancilia)",
+            "An untouched marble lion statue",
+            "A buried Etruscan iron helmet"
           ],
           "correct": 0,
           "answer": "An intact human head (Caput Oli)",
@@ -6197,9 +6197,9 @@ export default {
           "q": "How did Superbus silently instruct Sextus' messenger on how to secure Gabii?",
           "options": [
             "Silently striking off his garden’s tallest poppy-heads",
-            "He drew a sword across a map",
-            "He shut the Temple of Janus",
-            "He burned three scrolls"
+            "Drawing a bronze dagger across a map of Gabii’s Forum",
+            "Handing the envoy a sealed wax tablet listing twelve names",
+            "Breaking three wooden lictor rods across his curule chair"
           ],
           "correct": 0,
           "answer": "Silently striking off his garden’s tallest poppy-heads",
@@ -6242,9 +6242,9 @@ export default {
           "q": "From which earlier Greek historian was Livy's silent 'tallest poppies' story at Gabii clearly adapted?",
           "options": [
             "Herodotus (Thrasybulus and Periander's corn-ears, Histories 5.92)",
-            "Thucydides",
-            "Homer",
-            "Xenophon"
+            "Thucydides (Pericles’ funeral warning to Athens, History 2.40)",
+            "Polybius (Philip V’s silent warning to Aratus, Histories 5.102)",
+            "Xenophon (Critias purging rival Athenian nobles, Hellenica 2.3)"
           ],
           "correct": 0,
           "answer": "Herodotus (Thrasybulus and Periander's corn-ears, Histories 5.92)",
@@ -6257,9 +6257,9 @@ export default {
           "q": "What genuine archaic artefact inside Rome's Temple of Sancus proved Superbus really made a treaty with Gabii?",
           "options": [
             "An oxhide-covered wooden shield in Sancus’ temple",
-            "A marble statue of Sextus",
-            "Three gold poppy-heads",
-            "A bronze coin of 89 BC"
+            "A gilded bronze tablet hung inside Jupiter’s temple",
+            "A carved limestone pillar beside the Forum spring",
+            "A silver treaty chalice kept by the Vestal Virgins"
           ],
           "correct": 0,
           "answer": "An oxhide-covered wooden shield in Sancus’ temple",
@@ -6272,9 +6272,9 @@ export default {
           "q": "What sixth-century BC archaic Latin word carved on the Forum's Lapis Niger stele proves Rome really had kings?",
           "options": [
             "RECEI ('to the king', archaic dative of rex)",
-            "CONSUL",
-            "SENATUS",
-            "SPQR"
+            "CONSUL ('chief magistrate', early plural noun)",
+            "SENATUS ('council of elders', Forum dedication)",
+            "POPULUS ('citizen assembly', archaic nominative)"
           ],
           "correct": 0,
           "answer": "RECEI ('to the king', archaic dative of rex)",
@@ -6287,9 +6287,9 @@ export default {
           "q": "What c. 500 BC find from Caere's port confirms contemporary Etruscan rulers (Thefarie Velianas) and Phoenician/Carthaginian links?",
           "options": [
             "The bilingual Pyrgi Gold Tablets",
-            "The Rosetta Stone",
-            "The Cyrus Cylinder",
-            "The Twelve Tables"
+            "The bronze Iguvine Ritual Tables",
+            "The inscribed Praeneste Fibula",
+            "The terracotta Capitoline Plaques"
           ],
           "correct": 0,
           "answer": "The bilingual Pyrgi Gold Tablets",
@@ -6994,9 +6994,9 @@ export default {
           "q": "How did Sextus Tarquinius coerce Lucretia when mere threats of death failed to move her?",
           "options": [
             "Threatening to place a murdered slave naked beside her corpse",
-            "Threatening to burn Rome’s temples",
-            "Promising to make Collatinus king",
-            "Stealing her father’s estates"
+            "Threatening to execute her father Spurius Lucretius at dawn",
+            "Promising to strip Collatinus of citizenship and burn his house",
+            "Warning that Etruscan soldiers would loot the entire town of Ardea"
           ],
           "correct": 0,
           "answer": "Threatening to place a murdered slave naked beside her corpse",
@@ -7024,9 +7024,9 @@ export default {
           "q": "Which royal cavalry office gave Brutus legal authority to summon citizens to the Forum in 509 BC?",
           "options": [
             "Tribune of the Celeres",
-            "Rex Sacrorum",
-            "Plebeian Aedile",
-            "Censor"
+            "Pontifex Maximus of Rome",
+            "Praetor of the First Cohort",
+            "Chief Herald of the Fetials"
           ],
           "correct": 0,
           "answer": "Tribune of the Celeres",
@@ -7039,9 +7039,9 @@ export default {
           "q": "Which hardships under Superbus did Brutus highlight alongside Sextus’ crime when addressing the Forum?",
           "options": [
             "Executions of senators and forced labour in the sewer trenches",
-            "Defeat at Lake Regillus",
-            "Loss of the Twelve Tables",
-            "Abolition of the Vestal Virgins"
+            "Surrender of Roman iron weapons to Lars Porsena’s Clusium army",
+            "Taxing patrician estates to pay Greek actors for the Roman Games",
+            "Sending Roman legions across the sea to fight Carthage in Sicily"
           ],
           "correct": 0,
           "answer": "Executions of senators and forced labour in the sewer trenches",
@@ -7114,9 +7114,9 @@ export default {
           "q": "Who served alongside Lucius Junius Brutus as one of Rome’s very first two consuls in 509 BC?",
           "options": [
             "Tarquinius Collatinus",
-            "Appius Claudius",
-            "Menenius Agrippa",
-            "Volero Publilius"
+            "Appius Claudius Sabinus",
+            "Menenius Agrippa Lanatus",
+            "Volero Publilius Philo"
           ],
           "correct": 0,
           "answer": "Tarquinius Collatinus",
@@ -7144,9 +7144,9 @@ export default {
           "q": "Why did consul Tarquinius Collatinus resign peacefully and retire to Lavinium in 509 BC?",
           "options": [
             "Citizens feared his hated Tarquin royal surname",
-            "He plotted with Lars Porsena",
-            "He opposed Lucretia’s family",
-            "He stole state gold"
+            "Senators proved he had secretly written to Ardea",
+            "He refused to lower his consular fasces in public",
+            "He supported restoring the exiled royal bodyguard"
           ],
           "correct": 0,
           "answer": "Citizens feared his hated Tarquin royal surname",
@@ -7204,9 +7204,9 @@ export default {
           "q": "Why did surviving consul Publius Valerius demolish his new stone house on the Velian ridge overnight?",
           "options": [
             "Building a stone house high on the Velian ridge sparked kingly rumours",
-            "Lightning struck its roof",
-            "Etruscan raiders burned it",
-            "Senators claimed the land"
+            "The Vestal Virgins warned his foundations trespassed on sacred ground",
+            "An earthquake cracked the freshly quarried tufa walls above the Forum",
+            "Angry plebeians mistook his fortified hillside villa for a new royal citadel"
           ],
           "correct": 0,
           "answer": "Building a stone house high on the Velian ridge sparked kingly rumours",
@@ -7234,9 +7234,9 @@ export default {
           "q": "What right did Publicola’s provocatio law guarantee to Roman citizens inside the city walls?",
           "options": [
             "Appeal to the popular assembly against a magistrate’s death sentence",
-            "Free grain during every siege",
-            "Automatic seats in the Senate",
-            "Exemption from military service"
+            "Right to carry bronze swords inside the sacred pomerium boundary",
+            "Exemption from annual military service during grain harvest months",
+            "Permanent immunity from debt-bondage contracts made with patricians"
           ],
           "correct": 0,
           "answer": "Appeal to the popular assembly against a magistrate’s death sentence",
@@ -8031,9 +8031,9 @@ export default {
           "q": "What public honour did Romans award young hostage Cloelia after she swam the Tiber with hostage girls?",
           "options": [
             "A bronze equestrian statue on the Sacred Way",
-            "Life membership of the Senate",
-            "Command of the Celeres",
-            "Priesthood of Jupiter"
+            "Permanent exemption from property taxes in Rome",
+            "An annual public festival on the Capitoline Hill",
+            "A marble victory column beside the Pons Sublicius"
           ],
           "correct": 0,
           "answer": "A bronze equestrian statue on the Sacred Way",
@@ -8046,9 +8046,9 @@ export default {
           "q": "How does earlier Greek historian Polybius differ from Livy on what happened to Horatius Cocles?",
           "options": [
             "Polybius says Horatius drowned in the Tiber in full armour",
-            "Polybius says Horatius betrayed Rome",
-            "Polybius says Horatius rode a chariot",
-            "Polybius says Horatius killed Porsena"
+            "Polybius says Horatius surrendered to Lars Porsena on the bridge",
+            "Polybius claims Horatius fled to Cumae alongside exiled Tarquin",
+            "Polybius credits Spurius Lartius alone with holding the gate"
           ],
           "correct": 0,
           "answer": "Polybius says Horatius drowned in the Tiber in full armour",
@@ -8196,9 +8196,9 @@ export default {
           "q": "What were the core terms of the 493 BC Foedus Cassianum engraved on a Forum bronze column?",
           "options": [
             "Perpetual peace, mutual military aid, and equal shares of war spoils",
-            "Total enslavement of all Latin towns",
-            "Restoration of Tarquin’s grandsons",
-            "Surrender of Rome’s iron weapons"
+            "Unconditional Latin disarmament and Roman garrison rule over thirty towns",
+            "A hundred-year truce granting Etruscan Veii control over Tiber salt pans",
+            "Annual silver tribute paid by Rome to Tusculum and Lake Regillus shrines"
           ],
           "correct": 0,
           "answer": "Perpetual peace, mutual military aid, and equal shares of war spoils",
@@ -8211,9 +8211,9 @@ export default {
           "q": "Why did news of Tarquinius Superbus’ death in 495 BC worsen patrician treatment of plebeians?",
           "options": [
             "Patrician creditors stopped courting plebeian soldiers once Superbus died",
-            "Cumae demanded heavy Roman taxes",
-            "The Latin League invaded the Forum",
-            "Consular elections were abolished"
+            "Aristodemus of Cumae immediately seized Roman grain ships bound for Ostia",
+            "Returning veterans lost their citizenship unless they repurchased armour",
+            "Tarquin’s sons launched fresh Volscian raids that doubled Rome’s war taxes"
           ],
           "correct": 0,
           "answer": "Patrician creditors stopped courting plebeian soldiers once Superbus died",
@@ -8888,9 +8888,9 @@ export default {
           "q": "From whom did Rome’s hereditary patrician families claim descent?",
           "options": [
             "Romulus’ original senatorial fathers (patres)",
-            "Greek painters from Corinth",
-            "Carthaginian merchants",
-            "Gallic chieftains"
+            "Etruscan noble horsemen brought by Tarquinius",
+            "Sabine priests appointed under Numa Pompilius",
+            "Trojan royal companions who landed with Aeneas"
           ],
           "correct": 0,
           "answer": "Romulus’ original senatorial fathers (patres)",
@@ -8903,9 +8903,9 @@ export default {
           "q": "Which wealthy Sabine leader migrated to Rome around 504 BC and joined the patrician order?",
           "options": [
             "Appius Claudius Sabinus (Attius Clausus)",
-            "Lars Porsena",
-            "Octavius Mamilius",
-            "Aristodemus"
+            "Lars Porsena of Clusium (Etruscan king)",
+            "Octavius Mamilius of Tusculum (Latin)",
+            "Titus Larcius Flavus (first Roman Dictator)"
           ],
           "correct": 0,
           "answer": "Appius Claudius Sabinus (Attius Clausus)",
@@ -8933,9 +8933,9 @@ export default {
           "q": "Why were early Republican law courts heavily stacked in favour of wealthy patrician creditors?",
           "options": [
             "Plebeians stood barred from high office and unwritten law",
-            "Plebeians were barred from speaking Latin",
-            "Foreign Etruscan judges ran the Forum",
-            "All trials were decided by dice"
+            "Only Etruscan augurs could witness debt contracts in Rome",
+            "All loan disputes were settled inside private Sabine forts",
+            "Plebeian witnesses were forbidden to testify in the Forum"
           ],
           "correct": 0,
           "answer": "Plebeians stood barred from high office and unwritten law",
@@ -8963,9 +8963,9 @@ export default {
           "q": "How were ordinary Roman hoplite soldiers paid and equipped during early Republican wars?",
           "options": [
             "Unpaid citizen-farmers buying their own bronze armour",
-            "They received golden salaries from Carthage",
-            "The state gave every soldier a free estate",
-            "Foreign mercenaries did all fighting"
+            "Paid from silver tribute collected out of Latin towns",
+            "Issued standard helmets free from Saturn’s treasury",
+            "Supported by wealthy generals paying fixed daily wages"
           ],
           "correct": 0,
           "answer": "Unpaid citizen-farmers buying their own bronze armour",
@@ -8993,9 +8993,9 @@ export default {
           "q": "What happened to a defaulting Roman borrower under a harsh nexum contract?",
           "options": [
             "Labouring in chains inside private creditor dungeons",
-            "He was exiled to Athens",
-            "He automatically joined the Senate",
-            "His debts were paid by the Rex Sacrorum"
+            "Serving as temple attendants on the Capitoline Hill",
+            "Exiled permanently across the Tiber into Veii’s lands",
+            "Enrolled automatically into the unarmed capite censi"
           ],
           "correct": 0,
           "answer": "Labouring in chains inside private creditor dungeons",
@@ -9053,9 +9053,9 @@ export default {
           "q": "How did hardline co-consul Appius Claudius Sabinus treat Servilius’ victorious veterans once they returned?",
           "options": [
             "He ordered debtors clapped straight back into creditors’ chains",
-            "He cancelled all debts permanently",
-            "He shared Volscian land equally",
-            "He resigned his consulship"
+            "He proposed cancelling half of every Volscian campaign veteran’s debt",
+            "He distributed conquered Latin farmland among wounded Forum veterans",
+            "He resigned his consulship to avoid enforcing Servilius’ popular edict"
           ],
           "correct": 0,
           "answer": "He ordered debtors clapped straight back into creditors’ chains",
@@ -9113,9 +9113,9 @@ export default {
           "q": "Which second-century BC reform brothers’ land struggles did late annalists project backward onto fifth-century Rome?",
           "options": [
             "Tiberius and Gaius Gracchus (133–121 BC)",
-            "Romulus and Remus",
-            "Castor and Pollux",
-            "Titus and Tiberius Brutus"
+            "Gaius Marius and Lucius Sulla (107–79 BC)",
+            "Marcus Licinius Crassus and Pompey (70–48 BC)",
+            "Lucius Junius Brutus and Collatinus (509 BC)"
           ],
           "correct": 0,
           "answer": "Tiberius and Gaius Gracchus (133–121 BC)",
@@ -9143,9 +9143,9 @@ export default {
           "q": "Which 493 BC temple at the foot of the Aventine Hill became the headquarters of the plebeian movement?",
           "options": [
             "Aventine Ceres (493 BC)",
-            "Temple of Jupiter Optimus Maximus",
-            "Temple of Vesta",
-            "Temple of Mars Ultor"
+            "Saturn’s Forum (497 BC)",
+            "Castor’s Forum (484 BC)",
+            "Capitol Jupiter (509 BC)"
           ],
           "correct": 0,
           "answer": "Aventine Ceres (493 BC)",
@@ -9173,9 +9173,9 @@ export default {
           "q": "Who dedicated the Lapis Satricanus to Mamars (Mars) alongside Publius Valerius’ name?",
           "options": [
             "His suodales (sworn armed companions)",
-            "The ten Decemvirs",
-            "Carthaginian admirals",
-            "The six Vestal Virgins"
+            "The ten Decemvirs of the Twelve Tables",
+            "All three hundred senators of 509 BC",
+            "His six consular lictors and heralds"
           ],
           "correct": 0,
           "answer": "His suodales (sworn armed companions)",
@@ -9874,9 +9874,9 @@ export default {
           "q": "Why did Dictator Manius Valerius resign his office upon returning victorious to Rome?",
           "options": [
             "Hardline senators led by Appius Claudius voted down his promised debt relief",
-            "He was wounded at Lake Regillus",
-            "The consuls exiled him to Cumae",
-            "His six-month term expired mid-battle"
+            "His six-month emergency term expired just as Volscian raids threatened Ostia",
+            "Consul Servilius accused him of plotting regnum after distributing Latin land",
+            "Plebeian troops refused to obey his trumpet summons outside the Forum gates"
           ],
           "correct": 0,
           "answer": "Hardline senators led by Appius Claudius voted down his promised debt relief",
@@ -9889,9 +9889,9 @@ export default {
           "q": "Why did the consuls order the legions kept outside Rome after Valerius stepped down?",
           "options": [
             "They used the soldiers’ sacred military oath to prevent Forum protests",
-            "Etruscan ships blocked the Tiber",
-            "Plague closed the city gates",
-            "The Campus Martius was flooded"
+            "They feared Lars Porsena’s Etruscan cavalry would ambush Rome overnight",
+            "They lacked enough bronze grain rations inside the city walls for camps",
+            "They wanted the legions to harvest farms along the conquered Anio bank"
           ],
           "correct": 0,
           "answer": "They used the soldiers’ sacred military oath to prevent Forum protests",
@@ -9949,9 +9949,9 @@ export default {
           "q": "How did Livy describe the behaviour of Sicinius’ seceding soldiers encamped on Mons Sacer?",
           "options": [
             "Disciplined soldiers fortified a ditch and rampart and took only daily bread",
-            "They burned every patrician villa",
-            "They crowned Sicinius king",
-            "They allied with Veii"
+            "Angry veterans looted neighbouring patrician estates and burned Sabine shrines",
+            "Exhausted soldiers abandoned their helmets and scattered toward Alba Longa",
+            "Rebel officers seized Saturn’s Forum treasury and marched on the Curia gates"
           ],
           "correct": 0,
           "answer": "Disciplined soldiers fortified a ditch and rampart and took only daily bread",
@@ -9994,9 +9994,9 @@ export default {
           "q": "In Menenius’ fable, what happened when hands, mouth, and teeth refused to feed the idle belly?",
           "options": [
             "Every limb wasted away without life-giving blood",
-            "The limbs grew twice as strong",
-            "The head replaced the stomach",
-            "The body turned to bronze"
+            "The hands learned to survive by eating dry grain",
+            "The head took command and grew twice as strong",
+            "The feet walked away to found a separate body"
           ],
           "correct": 0,
           "answer": "Every limb wasted away without life-giving blood",
@@ -10039,9 +10039,9 @@ export default {
           "q": "What was a Tribune’s power of auxilium?",
           "options": [
             "Rescuing threatened citizens from lictors",
-            "Commanding cavalry on the wings",
-            "Collecting wartime tributum tax",
-            "Reading public bird omens"
+            "Summoning legions to war outside Rome",
+            "Counting tribal ballots inside the Forum",
+            "Vetoing all consular auspices in temples"
           ],
           "correct": 0,
           "answer": "Rescuing threatened citizens from lictors",
@@ -10054,9 +10054,9 @@ export default {
           "q": "How did the sworn lex sacrata protect Tribunes of the Plebs from patrician violence?",
           "options": [
             "Anyone harming a sacrosanct tribune was cursed to Jupiter and could be killed with impunity",
-            "Twelve armed lictors guarded each tribune",
-            "Etruscan bodyguards patrolled the Aventine",
-            "Offenders paid a five-silver-coin fine"
+            "Twelve heavily armed bodyguards walked day and night ahead of every tribune inside Rome",
+            "Any patrician insulting a tribune was automatically fined ten thousand bronze asses by law",
+            "Offenders lost patrician rank and were handed directly into Carthaginian galley slavery"
           ],
           "correct": 0,
           "answer": "Anyone harming a sacrosanct tribune was cursed to Jupiter and could be killed with impunity",
@@ -10084,9 +10084,9 @@ export default {
           "q": "Why did severe famine strike Rome in 492–491 BC right after the First Secession?",
           "options": [
             "Unploughed fields during the secession triggered terrible famine",
-            "Volcanoes covered Latium in ash",
-            "Carthage burned Ostia’s granaries",
-            "The Tiber dried up completely"
+            "Volcanic ash from Mount Albanus ruined autumn wheat across Latium",
+            "Carthaginian warships blockaded all grain barges sailing into Ostia",
+            "Floods along the Anio swept away Rome’s wooden harvest storehouses"
           ],
           "correct": 0,
           "answer": "Unploughed fields during the secession triggered terrible famine",
@@ -10114,9 +10114,9 @@ export default {
           "q": "Who persuaded exiled Coriolanus to turn his Volscian army back from Rome’s gates in 491 BC?",
           "options": [
             "His mother Veturia and wife Volumnia",
-            "Consul Appius Claudius",
-            "Lars Porsena of Clusium",
-            "King Aristodemus of Cumae"
+            "Consul Appius Claudius and lictors",
+            "Tribune Sicinius and twelve envoys",
+            "Vestal Virgins and Pontifex Maximus"
           ],
           "correct": 0,
           "answer": "His mother Veturia and wife Volumnia",
@@ -10800,9 +10800,9 @@ export default {
           "q": "What fatal accusation did senators use to condemn and execute Spurius Cassius in 485 BC?",
           "options": [
             "Plotting regnum after proposing Rome’s first agrarian law",
-            "Surrendering iron weapons to Porsena",
-            "Stealing gold from Delphi",
-            "Fleeing the Battle of Silva Arsia"
+            "Accepting bribes from Lars Porsena during the grain famine",
+            "Betraying the sacred Forum boundary to advancing Volscians",
+            "Refusing to disband his legions after his consular term"
           ],
           "correct": 0,
           "answer": "Plotting regnum after proposing Rome’s first agrarian law",
@@ -10815,9 +10815,9 @@ export default {
           "q": "How did wealthy patricians manipulate tribune elections before 471 BC?",
           "options": [
             "Using dependent clientes inside the Comitia Curiata to elect compliant tribunes",
-            "Appointing tribunes directly by the Rex Sacrorum",
-            "Buying votes from Carthaginian merchants",
-            "Letting only lictors cast ballots"
+            "Allowing only patrician consuls to nominate and swear in every new tribune",
+            "Bribing the Rex Sacrorum to cancel unfavourable elections with bird omens",
+            "Ordering lictors to march client crowds into the Comitia Curiata to block rivals"
           ],
           "correct": 0,
           "answer": "Using dependent clientes inside the Comitia Curiata to elect compliant tribunes",
@@ -10830,9 +10830,9 @@ export default {
           "q": "What happened to Tribune Gnaeus Genucius on the morning he was due to prosecute two ex-consuls in 473 BC?",
           "options": [
             "He was found mysteriously dead in his bedroom with no outward wounds",
-            "He was elected Dictator",
-            "He fled into Volscian exile",
-            "He burned the Senate House"
+            "He fled disguised across the Tiber to seek asylum inside Etruscan Veii",
+            "He withdrew his prosecution after senators cancelled plebeian war debts",
+            "He was stripped of his tribunician sacrosanctity by a Dictator’s decree"
           ],
           "correct": 0,
           "answer": "He was found mysteriously dead in his bedroom with no outward wounds",
@@ -10845,9 +10845,9 @@ export default {
           "q": "Why did Volero Publilius refuse the consuls’ troop levy order in 473 BC?",
           "options": [
             "He had served as a centurion and refused unjust demotion to common ranker",
-            "He was a patrician priest exempt from war",
-            "He had lost his right hand in fire",
-            "He was over eighty years old"
+            "He was exempt from army service as a newly elected Plebeian Aedile",
+            "He had already fought thirty campaigns and passed Rome’s sixty-year age limit",
+            "He demanded the consuls pay soldiers silver wages before leaving the Forum"
           ],
           "correct": 0,
           "answer": "He had served as a centurion and refused unjust demotion to common ranker",
@@ -10860,9 +10860,9 @@ export default {
           "q": "To whom did Volero Publilius appeal when frightened tribunes failed to stop the lictor?",
           "options": [
             "To the people in the Forum crowd",
-            "To King Lars Porsena",
-            "To the Sibylline Books",
-            "To the Latin League"
+            "To the sacred altar of Ceres’ temple",
+            "To the patrician Senate inside the Curia",
+            "To allied Latin commanders at Ferentina"
           ],
           "correct": 0,
           "answer": "To the people in the Forum crowd",
@@ -10890,9 +10890,9 @@ export default {
           "q": "How did Volero surprise senators once he took office as Tribune in 472 BC?",
           "options": [
             "He pursued voting reform over revenge",
-            "He abolished the Tribunate",
-            "He declared war on Athens",
-            "He joined the Claudian clan"
+            "He prosecuted both consuls for treason",
+            "He marched soldiers back to Mons Sacer",
+            "He abolished the patrician Senate’s veto"
           ],
           "correct": 0,
           "answer": "He pursued voting reform over revenge",
@@ -10905,9 +10905,9 @@ export default {
           "q": "To which assembly did the 471 BC Lex Publilia transfer the election of Tribunes and Plebeian Aediles?",
           "options": [
             "The Concilium Plebis (Plebeian Tribal Assembly)",
-            "The Comitia Centuriata",
-            "The Roman Senate",
-            "The Council of Thirty Latin Cities"
+            "The Comitia Centuriata (Wealth-Weighted Assembly)",
+            "The Comitia Curiata (Thirty Ancient Clan Wards)",
+            "The Latin League Council (Grove of Ferentina)"
           ],
           "correct": 0,
           "answer": "The Concilium Plebis (Plebeian Tribal Assembly)",
@@ -10920,9 +10920,9 @@ export default {
           "q": "Why could patricians no longer control votes inside the Concilium Plebis?",
           "options": [
             "Voting was by geographic residential tribes of smallholders, with patricians excluded and no auspices needed",
-            "Voting took place secretly in Athens",
-            "Only soldiers over sixty could vote",
-            "The Dictator counted every ballot"
+            "Ballots were cast secretly on wax tablets by military centuries, with consuls barred from entering the Forum",
+            "Every citizen over fifty voted equally regardless of property while Vestal Virgins guarded the wooden urns",
+            "Tribunes nominated candidates solely from Mons Sacer while armed centurions checked every patrician client"
           ],
           "correct": 0,
           "answer": "Voting was by geographic residential tribes of smallholders, with patricians excluded and no auspices needed",
@@ -10965,9 +10965,9 @@ export default {
           "q": "Whom did hardline senators elect as consul for 471 BC specifically to block Volero’s law?",
           "options": [
             "Appius Claudius (the younger)",
-            "Publius Servilius",
-            "Manius Valerius",
-            "Spurius Cassius"
+            "Publius Servilius Priscus",
+            "Gaius Marcius Coriolanus",
+            "Manius Valerius (ex-Dictator)"
           ],
           "correct": 0,
           "answer": "Appius Claudius (the younger)",
@@ -10980,9 +10980,9 @@ export default {
           "q": "What nearly triggered open bloodshed in the Forum on voting day in 471 BC?",
           "options": [
             "Appius sent a lictor to arrest Tribune Laetorius, who sent attendants to arrest Appius",
-            "Sabine raiders burned the Temple of Vesta",
-            "Appius stabbed his co-consul",
-            "Volero marched troops into the Senate"
+            "Plebeian soldiers seized the Capitol citadel while Appius barricaded the Curia doors",
+            "Volero ordered armed tribesmen to throw Appius’ consular chair down the Forum steps",
+            "Appius summoned loyal cavalry into the Forum while Laetorius armed citizens with axes"
           ],
           "correct": 0,
           "answer": "Appius sent a lictor to arrest Tribune Laetorius, who sent attendants to arrest Appius",
@@ -11010,9 +11010,9 @@ export default {
           "q": "How did Titus Quinctius’ soldiers fight against the Aequi compared with Appius’ army against the Volsci?",
           "options": [
             "Titus Quinctius’ affectionate army beat the Aequi",
-            "Quinctius’ troops deserted to Cumae",
-            "Both armies refused to march",
-            "Quinctius used only foreign mercenaries"
+            "Quinctius’ troops deserted before battle began",
+            "Both Roman armies refused to cross the frontier",
+            "Quinctius hired Etruscan allies to fight for him"
           ],
           "correct": 0,
           "answer": "Titus Quinctius’ affectionate army beat the Aequi",
@@ -11025,9 +11025,9 @@ export default {
           "q": "How did Appius Claudius’ resentful soldiers protest during the 471 BC Volscian campaign?",
           "options": [
             "Passive mutiny: dropping standards, throwing away weapons, and retreating to camp",
-            "They marched to Mons Sacer",
-            "They crowned Laetorius king",
-            "They sailed to Sicily"
+            "Open rebellion: marching straight back to Mons Sacer and electing a new dictator",
+            "Refusing to leave Rome’s gates until senators cancelled every wartime nexum loan",
+            "Arresting Appius inside his command tent and handing him over to the Aequi camp"
           ],
           "correct": 0,
           "answer": "Passive mutiny: dropping standards, throwing away weapons, and retreating to camp",
@@ -11040,9 +11040,9 @@ export default {
           "q": "What brutal punishment did Appius Claudius inflict on his defeated rank-and-file soldiers?",
           "options": [
             "Decimation—executing every tenth soldier chosen by lot",
-            "Fining every man ten sheep",
-            "Sending them to build the Cloaca Maxima",
-            "Banishing them to Veii"
+            "Confiscating all smallholdings and selling men abroad",
+            "Exiling every defeated century beyond the River Tiber",
+            "Forcing soldiers to dig the Cloaca Maxima without rations"
           ],
           "correct": 0,
           "answer": "Decimation—executing every tenth soldier chosen by lot",
@@ -11070,9 +11070,9 @@ export default {
           "q": "How did Appius Claudius’ 470 BC prosecution end?",
           "options": [
             "Refusing mourning rags, Appius fell fatally ill before judgment day",
-            "He fled to lead Volscian armies",
-            "He was elected Dictator for life",
-            "He paid a gold fine to Ceres"
+            "Wearing torn mourning clothes, he begged the Forum crowd for mercy",
+            "He fled quietly into exile at Tusculum before the tribes voted",
+            "The Senate appointed him Dictator overnight to cancel the assembly’s vote"
           ],
           "correct": 0,
           "answer": "Refusing mourning rags, Appius fell fatally ill before judgment day",
@@ -11787,9 +11787,9 @@ export default {
           "q": "Which regular Roman offices were suspended in 451 BC when the First Decemvirate took supreme authority?",
           "options": [
             "Both the Consuls and the Tribunes of the Plebs",
-            "Only the Vestal Virgins",
-            "Only the Rex Sacrorum",
-            "The Latin League generals"
+            "Only the patrician Consuls and Dictators",
+            "The Vestal Virgins and the Pontifex Maximus",
+            "Both the Consuls and the Vestal priesthood"
           ],
           "correct": 0,
           "answer": "Both the Consuls and the Tribunes of the Plebs",
@@ -11802,9 +11802,9 @@ export default {
           "q": "How many axe-bearing lictors marched ahead of Appius Claudius Crassus’ tyrannical Second Decemvirate in 450 BC?",
           "options": [
             "120 lictors (twelve for each of the ten Decemvirs)",
-            "Twelve lictors shared by rotation",
-            "Twenty-four lictors without axes",
-            "Zero lictors"
+            "24 lictors (twelve shared by 2 leading Decemvirs)",
+            "60 lictors (6 bodyguards walking ahead of 10 magistrates)",
+            "12 lictors (rotating daily among all 10 Decemvirs)"
           ],
           "correct": 0,
           "answer": "120 lictors (twelve for each of the ten Decemvirs)",
@@ -11847,9 +11847,9 @@ export default {
           "q": "Why did centurion Lucius Verginius stab his own daughter Verginia with a butcher’s knife in the Forum in 449 BC?",
           "options": [
             "To save her freedom after Appius rigged a ruling handing her into slavery",
-            "Because she plotted with Tarquin envoys",
-            "Because she broke a Vestal vow",
-            "By accident during a Volscian raid"
+            "To shield her from a Decemviral treason charge for aiding Volscian scouts",
+            "To stop her violating a lifelong sacred vow inside the Temple of Vesta",
+            "Because Appius sentenced her family to decimation for fleeing Mount Algidus"
           ],
           "correct": 0,
           "answer": "To save her freedom after Appius rigged a ruling handing her into slavery",
@@ -11892,9 +11892,9 @@ export default {
           "q": "With which two outspoken patrician senators alone did the seceding soldiers agree to negotiate in 449 BC?",
           "options": [
             "Lucius Valerius Potitus and Marcus Horatius Barbatus",
-            "Appius Claudius and Sextus Tarquinius",
-            "Marcius Coriolanus and Proculus Verginius",
-            "Romulus and Titus Tatius"
+            "Appius Claudius Crassus and Spurius Oppius Cornicen",
+            "Titus Quinctius Capitolinus and Gaius Canuleius",
+            "Lucius Siccius Dentatus and Marcus Duillius Philo"
           ],
           "correct": 0,
           "answer": "Lucius Valerius Potitus and Marcus Horatius Barbatus",
@@ -11907,9 +11907,9 @@ export default {
           "q": "Where did both armies and civilian families march during the 449 BC Second Secession to turn Rome into a ghost town?",
           "options": [
             "First to the Aventine Hill, then across the Anio to Mons Sacer",
-            "To the Janiculum Hill and Veii",
-            "To Ostia harbour",
-            "To Alba Longa"
+            "First to the Janiculum Hill, then westward toward Etruscan Veii",
+            "First to the Capitoline citadel, then across the Tiber to Ostia",
+            "First to the Alban Mount, then south into friendly Latin Tusculum"
           ],
           "correct": 0,
           "answer": "First to the Aventine Hill, then across the Anio to Mons Sacer",
@@ -11922,9 +11922,9 @@ export default {
           "q": "What did the 449 BC Valerio-Horatian Laws decree regarding future magistracies and provocatio appeal?",
           "options": [
             "Outlawed creating any office exempt from provocatio appeal",
-            "Only patricians enjoyed appeal rights",
-            "Appeal applied only in Athens",
-            "Consuls could suspend appeal at will"
+            "Restricted provocatio appeals strictly to patrician senators",
+            "Made Decemviral rulings permanent unless vetoed by Censors",
+            "Granted consuls permanent power to execute mutinous soldiers"
           ],
           "correct": 0,
           "answer": "Outlawed creating any office exempt from provocatio appeal",
@@ -11952,9 +11952,9 @@ export default {
           "q": "What did Tribune Gaius Canuleius’ Lex Canuleia achieve in 445 BC?",
           "options": [
             "It repealed Table XI’s ban and legalised patrician-plebeian intermarriage",
-            "It abolished all farm debts",
-            "It executed every surviving Decemvir",
-            "It moved Rome’s capital to Veii"
+            "It abolished nexum debt-bondage contracts for all returning Roman soldiers",
+            "It granted plebeian tribunes the right to sit inside Senate debates daily",
+            "It divided conquered Sabine farmland equally among landless Forum families"
           ],
           "correct": 0,
           "answer": "It repealed Table XI’s ban and legalised patrician-plebeian intermarriage",
@@ -11967,9 +11967,9 @@ export default {
           "q": "Which two new offices were created in 444 and 443 BC during the constitutional compromise over the consulship?",
           "options": [
             "Military Tribunes with Consular Power (open to plebs) and patrician Censors",
-            "Rex Sacrorum and Celeres",
-            "Satraps and Chiliarchs",
-            "Ephors and Archons"
+            "Plebeian Aediles (managing grain supplies) and patrician Rex Sacrorum",
+            "Dictators with lifetime imperium and plebeian Masters of the Horse",
+            "Consular Dictators (elected yearly) and patrician Quaestors of the Treasury"
           ],
           "correct": 0,
           "answer": "Military Tribunes with Consular Power (open to plebs) and patrician Censors",
@@ -11982,9 +11982,9 @@ export default {
           "q": "What happened to wealthy equestrian Spurius Maelius after he handed out cheap grain during the 440–439 BC famine?",
           "options": [
             "Servilius Ahala slew grain-giver Spurius Maelius for alleged regnum",
-            "He was elected Rome’s first plebeian consul",
-            "He retired peacefully to Athens",
-            "He married Verginia’s sister"
+            "Grateful plebeians elected Spurius Maelius Rome’s first non-patrician consul",
+            "The Senate rewarded Spurius Maelius with a bronze statue beside Saturn’s temple",
+            "Decemvir Appius Claudius seized Spurius Maelius’ grain fleet at Ostia"
           ],
           "correct": 0,
           "answer": "Servilius Ahala slew grain-giver Spurius Maelius for alleged regnum",
@@ -11997,9 +11997,9 @@ export default {
           "q": "How did authentic clauses of the Twelve Tables survive even after the bronze tablets were lost?",
           "options": [
             "Roman schoolboys like Cicero memorised them and authors like Cicero and Gellius quoted them",
-            "They were carved intact on the Colosseum",
-            "Carthaginian ships carried them to Africa",
-            "Emperor Augustus excavated them at Troy"
+            "Stone copies carved on the Capitoline Hill survived intact until Emperor Augustus’ reign",
+            "Greek ambassadors from Athens carried back duplicate bronze tablets before the 390 BC sack",
+            "The Pontifex Maximus buried backup oak boards deep inside the Temple of Vesta’s sanctuary"
           ],
           "correct": 0,
           "answer": "Roman schoolboys like Cicero memorised them and authors like Cicero and Gellius quoted them",
@@ -12027,9 +12027,9 @@ export default {
           "q": "Which striking literary parallel makes historians cautious about Livy’s dramatic narrative of 449 BC?",
           "options": [
             "Verginia’s knife death and Valerius/Horatius closely mirror 509 BC Lucretia and Publicola/Horatius",
-            "Appius Claudius rides an Indian war elephant",
-            "Verginius quotes Julius Caesar word-for-word",
-            "Sicinius builds a stone mole across the Tiber"
+            "Livy claims 449 BC plebeians quoted Greek Solon’s 594 BC Athens laws word-for-word in the Forum",
+            "The 449 BC Second Secession repeats identical 494 BC speeches and Mons Sacer camps almost verbatim",
+            "Appius Claudius’ 450 BC tyranny mirrors 509 BC Superbus while 449 BC lacks contemporary stone evidence"
           ],
           "correct": 0,
           "answer": "Verginia’s knife death and Valerius/Horatius closely mirror 509 BC Lucretia and Publicola/Horatius",

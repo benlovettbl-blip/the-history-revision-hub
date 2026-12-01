@@ -1035,10 +1035,10 @@ export default {
           "question": "Why did Germany's newly elected National Assembly convene in Weimar rather than Berlin in February 1919?",
           "q": "Why did Germany's newly elected National Assembly convene in Weimar rather than Berlin in February 1919?",
           "options": [
-            "Allied armies had occupied central Berlin",
+            "British and French occupation armies had seized central Berlin buildings",
             "Continuing street warfare and communist strikes made Berlin too dangerous",
-            "Weimar was the largest industrial port in Germany",
-            "Kaiser Wilhelm II still controlled Berlin's palaces"
+            "Weimar held Germany's largest naval port and industrial railway hub",
+            "Monarchist Freikorps commanders still barred elected politicians from Berlin"
           ],
           "answer": "Continuing street warfare and communist strikes made Berlin too dangerous",
           "a": "Continuing street warfare and communist strikes made Berlin too dangerous",
@@ -1119,9 +1119,9 @@ export default {
           "question": "What was Article 48?",
           "q": "What was Article 48?",
           "options": [
-            "A clause forcing Germany to pay reparations",
-            "A law banning extremist political parties",
-            "A clause giving all men and women the right to vote",
+            "A clause obliging the German government to pay full war reparations to France and Belgium",
+            "A statute permanently banning all communist and nationalist extremist parties from politics",
+            "A constitutional rule allowing the Chancellor to dissolve the army and appoint royal state governors",
             "A constitutional clause allowing the President to bypass the Reichstag and rule by emergency decree"
           ],
           "answer": "A constitutional clause allowing the President to bypass the Reichstag and rule by emergency decree",
@@ -1133,10 +1133,10 @@ export default {
           "question": "How did proportional representation weaken the political stability of the Weimar Republic?",
           "q": "How did proportional representation weaken the political stability of the Weimar Republic?",
           "options": [
-            "It prevented women and working-class citizens from voting",
-            "It gave the Kaiser a permanent veto over all Reichstag laws",
+            "It prevented women and working-class industrial labourers from casting legal votes",
+            "It granted the exiled Kaiser a permanent veto over all Reichstag legislative bills",
             "It allowed small fringe parties to multiply, causing unstable coalition governments",
-            "It banned moderate parties like the SPD from entering parliament"
+            "It allowed small extremist parties to pass constitutional decrees without coalition allies"
           ],
           "answer": "It allowed small fringe parties to multiply, causing unstable coalition governments",
           "a": "It allowed small fringe parties to multiply, causing unstable coalition governments",
@@ -2897,9 +2897,9 @@ export default {
           "question": "What was Article 231 of the Treaty of Versailles?",
           "q": "What was Article 231 of the Treaty of Versailles?",
           "options": [
-            "The clause limiting the German army to 100,000 men",
-            "The clause removing all of Germany's overseas colonies",
-            "The clause forcing Germany to pay reparations",
+            "The disarmament clause limiting Germany's army to one hundred thousand men",
+            "The territorial clause stripping Germany of all overseas African colonies",
+            "The economic clause setting reparations at 6.6 billion pounds sterling",
             "The War Guilt Clause, forcing Germany to accept total blame for the war"
           ],
           "answer": "The War Guilt Clause, forcing Germany to accept total blame for the war",
@@ -3093,10 +3093,10 @@ export default {
           "question": "Which specific social class was hit the hardest by hyperinflation, and why?",
           "q": "Which specific social class was hit the hardest by hyperinflation, and why?",
           "options": [
-            "The upper classes, because their land was confiscated",
+            "The aristocratic landowners, because the Weimar government confiscated all noble country estates",
             "The middle classes, because their life savings and fixed pensions became completely worthless",
-            "The working classes, because they lost their jobs",
-            "Farmers, because nobody could afford to buy their food"
+            "Industrial factory workers, because daily wages remained frozen at pre-1914 gold mark rates",
+            "Rural Bavarian farmers, because city populations boycotted buying essential food supplies"
           ],
           "answer": "The middle classes, because their life savings and fixed pensions became completely worthless",
           "a": "The middle classes, because their life savings and fixed pensions became completely worthless",
@@ -5158,10 +5158,10 @@ export default {
           "question": "What was the Rentenmark tied to in order to restore public confidence in its value?",
           "q": "What was the Rentenmark tied to in order to restore public confidence in its value?",
           "options": [
-            "American gold reserves",
+            "Wall Street gold bullion reserves loaned by New York banks",
             "German property / agricultural and industrial land values",
-            "The French Franc",
-            "The value of German coal in the Ruhr"
+            "The exchange value of the British pound and French franc",
+            "State-owned coal production from the occupied Ruhr valley"
           ],
           "answer": "German property / agricultural and industrial land values",
           "a": "German property / agricultural and industrial land values",
@@ -5214,10 +5214,10 @@ export default {
           "question": "What pragmatic diplomatic policy did Gustav Stresemann pursue to restore Germany's standing through peaceful diplomacy?",
           "q": "What pragmatic diplomatic policy did Gustav Stresemann pursue to restore Germany's standing through peaceful diplomacy?",
           "options": [
-            "Gleichschaltung",
+            "Gleichschaltung (coordination)",
             "Erfüllungspolitik (fulfilment)",
-            "Kulturkampf",
-            "Dolchstoßlegende"
+            "Kulturkampf (cultural struggle)",
+            "Dolchstoßlegende (betrayal)"
           ],
           "answer": "Erfüllungspolitik (fulfilment)",
           "a": "Erfüllungspolitik (fulfilment)",
@@ -7141,10 +7141,10 @@ export default {
           "question": "What was the name of the new movement in art that painted the gritty reality of everyday German life?",
           "q": "What was the name of the new movement in art that painted the gritty reality of everyday German life?",
           "options": [
-            "Cubism",
-            "Expressionism",
+            "Classical Realism (Klassizismus)",
+            "Weimar Expressionism (Sturm und Drang)",
             "New Objectivity (Neue Sachlichkeit)",
-            "Romanticism"
+            "Imperial Romanticism (Romantik)"
           ],
           "answer": "New Objectivity (Neue Sachlichkeit)",
           "a": "New Objectivity (Neue Sachlichkeit)",
@@ -7239,9 +7239,9 @@ export default {
           "question": "How did right-wing nationalists and traditional rural conservatives react to Berlin's modernist Weimar cabaret and artistic culture?",
           "q": "How did right-wing nationalists and traditional rural conservatives react to Berlin's modernist Weimar cabaret and artistic culture?",
           "options": [
-            "Celebrated cabaret culture as a proud Prussian tradition",
-            "Subsidised modernist Bauhaus galleries in rural villages",
-            "Petitioned the Reichstag to abolish censorship of jazz",
+            "Celebrated Berlin cabaret culture as a proud continuation of Prussian art",
+            "Funded modernist Bauhaus art exhibitions across rural Bavarian towns",
+            "Campaigned inside the Reichstag to end all film and theatre censorship",
             "Denounced Weimar culture as un-German, decadent, and morally degenerate"
           ],
           "answer": "Denounced Weimar culture as un-German, decadent, and morally degenerate",
@@ -9419,10 +9419,10 @@ export default {
           "question": "What new name was adopted by the German Workers' Party in 1920 to broaden its mass appeal?",
           "q": "What new name was adopted by the German Workers' Party in 1920 to broaden its mass appeal?",
           "options": [
-            "The German Democratic Coalition",
+            "The German Democratic Nationalist Coalition (DDVP)",
             "The National Socialist German Workers' Party (NSDAP)",
-            "The Imperial Patriot League",
-            "The Bavarian Monarchist Party"
+            "The Imperial German Patriotic People's League (DVLP)",
+            "The Bavarian Conservative Monarchist Workers' Party"
           ],
           "answer": "The National Socialist German Workers' Party (NSDAP)",
           "a": "The National Socialist German Workers' Party (NSDAP)",
@@ -10774,9 +10774,9 @@ export default {
           "question": "Why did Hitler receive such a lenient sentence (5 years) at his trial?",
           "q": "Why did Hitler receive such a lenient sentence (5 years) at his trial?",
           "options": [
-            "He successfully convinced the jury he wasn't there",
-            "He bribed the judges with money stolen from the beer hall",
-            "The judges were terrified of the SA storming the courtroom",
+            "He convinced the Munich jury that Erich Ludendorff had forced him into the beer hall",
+            "Nazi sympathisers bribed senior Bavarian magistrates using funds seized during the putsch",
+            "The judges feared armed SA stormtroopers would storm the Munich courtroom during sentencing",
             "The Weimar judges were right-wing and sympathised with his nationalist, anti-Weimar views"
           ],
           "answer": "The Weimar judges were right-wing and sympathised with his nationalist, anti-Weimar views",
@@ -10858,10 +10858,10 @@ export default {
           "question": "What fundamental strategic lesson did Hitler adopt after the armed failure of the November 1923 Munich Putsch?",
           "q": "What fundamental strategic lesson did Hitler adopt after the armed failure of the November 1923 Munich Putsch?",
           "options": [
-            "Relying exclusively on trade union general strikes",
+            "Relying on coordinated trade union general strikes across German industrial cities",
             "Pursuing power through legal constitutional elections rather than armed rebellion",
-            "Forming an electoral coalition with the Social Democrats",
-            "Abandoning nationwide politics to focus only on Munich"
+            "Forming a permanent electoral alliance with the Social Democratic Party leadership",
+            "Abandoning national Reichstag campaigns to focus exclusively on Bavarian politics"
           ],
           "answer": "Pursuing power through legal constitutional elections rather than armed rebellion",
           "a": "Pursuing power through legal constitutional elections rather than armed rebellion",
@@ -15680,10 +15680,10 @@ export default {
           "question": "How did Franz von Papen persuade a reluctant President Hindenburg that conservatives could control Hitler as Chancellor?",
           "q": "How did Franz von Papen persuade a reluctant President Hindenburg that conservatives could control Hitler as Chancellor?",
           "options": [
-            "By promising that the Reichstag would vote to ban the SA",
+            "By promising that a new Reichstag coalition would vote immediately to disband the SA",
             "By arguing that eight conservative cabinet ministers would outnumber and box in three Nazis",
-            "By guaranteeing that General von Schleicher would command the Nazi Party",
-            "By pledging to abolish Article 48 as soon as Hitler took office"
+            "By guaranteeing that General von Schleicher would supervise Nazi Party street rallies",
+            "By claiming senior conservative army commanders would veto any radical Nazi cabinet legislation"
           ],
           "answer": "By arguing that eight conservative cabinet ministers would outnumber and box in three Nazis",
           "a": "By arguing that eight conservative cabinet ministers would outnumber and box in three Nazis",
@@ -15736,10 +15736,10 @@ export default {
           "question": "How did General Erich Ludendorff react to Hindenburg's appointment of Adolf Hitler as Chancellor in January 1933?",
           "q": "How did General Erich Ludendorff react to Hindenburg's appointment of Adolf Hitler as Chancellor in January 1933?",
           "options": [
-            "He led 25,000 stormtroopers through the Brandenburg Gate in celebration",
-            "He accepted the post of Vice-Chancellor alongside Franz von Papen",
+            "He led twenty-five thousand SA stormtroopers in a torchlit parade past the Chancellery",
+            "He accepted appointment as Vice-Chancellor alongside Franz von Papen in the new cabinet",
             "He sent Hindenburg a grim telegram warning that Hitler would cast Germany into national ruin",
-            "He ordered the German army to arrest Hitler at the Berlin Chancellery"
+            "He urged senior Reichswehr commanders in Berlin to stage a military coup against the new cabinet"
           ],
           "answer": "He sent Hindenburg a grim telegram warning that Hitler would cast Germany into national ruin",
           "a": "He sent Hindenburg a grim telegram warning that Hitler would cast Germany into national ruin",
@@ -17944,9 +17944,9 @@ export default {
           "question": "In July 1933, what did the 'Law Against the Formation of Parties' achieve?",
           "q": "In July 1933, what did the 'Law Against the Formation of Parties' achieve?",
           "options": [
-            "It banned the Communist Party only",
-            "It forced all parties to swear an oath to Hitler",
-            "It banned Jewish people from voting",
+            "It outlawed the Communist Party while sparing conservative parties",
+            "It required every Reichstag deputy to swear personal loyalty to Hitler",
+            "It required all rival democratic parties to merge into a coalition with Hitler",
             "It banned all other political parties, making Germany a one-party state"
           ],
           "answer": "It banned all other political parties, making Germany a one-party state",
@@ -18126,10 +18126,10 @@ export default {
           "question": "How was the German military oath altered on the afternoon of President Hindenburg's death in August 1934?",
           "q": "How was the German military oath altered on the afternoon of President Hindenburg's death in August 1934?",
           "options": [
-            "Officers swore allegiance to the League of Nations",
-            "Conscripts pledged obedience to the Reichstag cabinet",
+            "Army officers swore collective allegiance to the League of Nations disarmament treaty",
+            "Military conscripts pledged constitutional obedience solely to the Reichstag cabinet",
             "Soldiers swore unconditional personal loyalty to Adolf Hitler rather than the constitution",
-            "Generals swore loyalty to the Hohenzollern monarchy"
+            "Senior Reichswehr generals swore formal obedience to the conservative cabinet and Reichstag"
           ],
           "answer": "Soldiers swore unconditional personal loyalty to Adolf Hitler rather than the constitution",
           "a": "Soldiers swore unconditional personal loyalty to Adolf Hitler rather than the constitution",
@@ -20638,9 +20638,9 @@ export default {
           "question": "What was the name of the compulsory organisation that all German judges were forced to join?",
           "q": "What was the name of the compulsory organisation that all German judges were forced to join?",
           "options": [
-            "The Gestapo Legal Department",
-            "The Reich Judicial Chamber",
-            "The People's Court",
+            "The Gestapo Special Judicial Prosecution Department",
+            "The Reich Constitutional Chamber of Legal Advocates",
+            "The National Socialist Chamber for Constitutional Appeals and Law",
             "The National Socialist League for the Maintenance of the Law"
           ],
           "answer": "The National Socialist League for the Maintenance of the Law",
@@ -20666,10 +20666,10 @@ export default {
           "question": "Why did political trials inside the Nazi People's Court abolish any chance of an impartial verdict?",
           "q": "Why did political trials inside the Nazi People's Court abolish any chance of an impartial verdict?",
           "options": [
-            "Cases were decided by public telephone votes",
+            "Verdicts were decided through public radio polls organised by Goebbels",
             "Trials were held in secret without juries or independent defence counsel",
-            "Foreign ambassadors sat as prosecution judges",
-            "Defendants were tried by local trade union committees"
+            "SS officers served simultaneously as both witnesses and defence lawyers",
+            "Defendants were judged by hand-picked Nazi judges rather than ordinary juries"
           ],
           "answer": "Trials were held in secret without juries or independent defence counsel",
           "a": "Trials were held in secret without juries or independent defence counsel",
@@ -20722,10 +20722,10 @@ export default {
           "question": "How did Hitler almost immediately break the guarantees promised to the Vatican in the July 1933 Concordat?",
           "q": "How did Hitler almost immediately break the guarantees promised to the Vatican in the July 1933 Concordat?",
           "options": [
-            "Appointing Pope Pius XI as Reich Bishop of Berlin",
+            "Appointing the Protestant Reich Bishop Ludwig Müller to oversee Catholic parishes",
             "Forcibly disbanding Catholic youth leagues and removing crucifixes from classrooms",
-            "Forcing Catholic priests to join the Confessional Church",
-            "Restoring the Catholic Centre Party to the Reichstag"
+            "Forcing Catholic priests across Bavaria to join the rebel Confessional Church",
+            "Forcing all Catholic priests across Bavaria to swear allegiance to the German Faith"
           ],
           "answer": "Forcibly disbanding Catholic youth leagues and removing crucifixes from classrooms",
           "a": "Forcibly disbanding Catholic youth leagues and removing crucifixes from classrooms",
@@ -24739,9 +24739,9 @@ export default {
           "question": "Alongside fear of police terror, what positive economic factor led millions of working-class Germans to conform with the Nazi regime?",
           "q": "Alongside fear of police terror, what positive economic factor led millions of working-class Germans to conform with the Nazi regime?",
           "options": [
-            "Abolition of all income taxes and worker deductions",
-            "Restoration of independent socialist trade unions",
-            "Guaranteed forty-percent annual wage rises",
+            "The complete abolition of all income taxes and worker deductions",
+            "The restoration of independent socialist trade union committees",
+            "Guaranteed forty-percent annual pay rises for factory workers",
             "Economic recovery approval as unemployment fell dramatically"
           ],
           "answer": "Economic recovery approval as unemployment fell dramatically",
@@ -24795,9 +24795,9 @@ export default {
           "question": "Why was organised left-wing underground resistance inside Germany largely shattered by 1938?",
           "q": "Why was organised left-wing underground resistance inside Germany largely shattered by 1938?",
           "options": [
-            "Complete economic collapse of German armaments factories",
-            "Full amnesty granted to all KPD and SPD leaders",
-            "Voluntary merger of the KPD into the German Labour Front",
+            "Complete economic collapse across Germany's major industrial armaments towns",
+            "A full political amnesty offered to imprisoned socialist and communist leaders",
+            "The voluntary merger of communist factory cells into the German Labour Front",
             "Persistent socialist-communist divisions and systematic Gestapo infiltration"
           ],
           "answer": "Persistent socialist-communist divisions and systematic Gestapo infiltration",
@@ -24851,9 +24851,9 @@ export default {
           "question": "What flower badge did working-class youth rebels pin beneath their collars as a clandestine symbol?",
           "q": "What flower badge did working-class youth rebels pin beneath their collars as a clandestine symbol?",
           "options": [
-            "The red rose",
-            "The yellow daffodil",
-            "The blue cornflower",
+            "The scarlet Bavarian rose",
+            "The yellow spring daffodil",
+            "The blue Prussian cornflower",
             "The white edelweiss flower"
           ],
           "answer": "The white edelweiss flower",
@@ -24894,9 +24894,9 @@ export default {
           "q": "How did the social class of the Swing Youth differ from the Edelweiss Pirates?",
           "options": [
             "The Swing Youth were middle/upper class; the Pirates were working class",
-            "The Swing Youth were working class; the Pirates were middle class",
-            "The Swing Youth were farmers; the Pirates were city workers",
-            "Both groups were entirely made up of wealthy university students"
+            "The Swing Youth were working class; the Pirates were wealthy middle class",
+            "The Swing Youth were rural farmers; the Pirates were Munich factory clerks",
+            "Both groups drew exclusively from wealthy Prussian university graduates"
           ],
           "answer": "The Swing Youth were middle/upper class; the Pirates were working class",
           "a": "The Swing Youth were middle/upper class; the Pirates were working class",
@@ -27177,9 +27177,9 @@ export default {
           "question": "What medal was instituted in 1938 to reward German mothers who gave birth to large Aryan families?",
           "q": "What medal was instituted in 1938 to reward German mothers who gave birth to large Aryan families?",
           "options": [
-            "The Iron Cross First Class",
-            "The Order of the Red Eagle",
-            "The Blue Max",
+            "The Iron Cross First Class for Civilian Service (Eisernes)",
+            "The Order of the Prussian Red Eagle (Roter Adlerorden)",
+            "The National Honour Badge of the Reich Women's League",
             "The Cross of Honour of the German Mother (Mutterkreuz)"
           ],
           "answer": "The Cross of Honour of the German Mother (Mutterkreuz)",
@@ -27220,9 +27220,9 @@ export default {
           "q": "What did the July 1933 Law for the Prevention of Hereditarily Diseased Offspring mandate?",
           "options": [
             "Compulsory sterilisation of individuals diagnosed with hereditary illnesses or disabilities",
-            "Free university scholarships for disabled children",
-            "Mandatory military service for all married mothers",
-            "The immediate closure of all maternity hospitals"
+            "State-funded university scholarships exclusively for physically disabled German youths",
+            "Mandatory military reserve training for all married German mothers aged under thirty",
+            "Mandatory medical registration and hospital segregation for all married mothers under forty"
           ],
           "answer": "Compulsory sterilisation of individuals diagnosed with hereditary illnesses or disabilities",
           "a": "Compulsory sterilisation of individuals diagnosed with hereditary illnesses or disabilities",
@@ -27276,9 +27276,9 @@ export default {
           "q": "Why did Nazi policy reverse in the late 1930s to encourage women back into the industrial workforce?",
           "options": [
             "Because rapid military rearmament under the Four-Year Plan created acute labour shortages",
-            "Because Hitler embraced modern feminist equality",
-            "Because the League of Nations demanded female employment",
-            "Because men refused to work in weapons factories"
+            "Because Nazi women's leaders campaigned successfully for equal pay and workplace rights",
+            "Because the League of Nations threatened trade sanctions unless female employment rose",
+            "Because male industrial workers staged nationwide strikes against compulsory factory overtime"
           ],
           "answer": "Because rapid military rearmament under the Four-Year Plan created acute labour shortages",
           "a": "Because rapid military rearmament under the Four-Year Plan created acute labour shortages",
@@ -28917,10 +28917,10 @@ export default {
           "question": "What youth organisation was established for German girls aged fourteen to eighteen?",
           "q": "What youth organisation was established for German girls aged fourteen to eighteen?",
           "options": [
-            "The Jungmädel",
-            "The Faith and Beauty Society",
+            "The Jungmädelbund (JM or Young Girls' League for ages ten)",
+            "The Glaube und Schönheit (Faith and Beauty Society for women)",
             "The Bund Deutscher Mädel (BDM or League of German Maidens)",
-            "The NSF"
+            "The National Socialist Women's League (NS-Frauenschaft)"
           ],
           "answer": "The Bund Deutscher Mädel (BDM or League of German Maidens)",
           "a": "The Bund Deutscher Mädel (BDM or League of German Maidens)",
@@ -29002,9 +29002,9 @@ export default {
           "q": "What was the name of the compulsory union that 97% of teachers had joined by 1939?",
           "options": [
             "The National Socialist Teachers' League / NSLB",
-            "The Gestapo Education Wing",
-            "The German Labour Front / DAF",
-            "The Reich Teachers' Chamber"
+            "The Gestapo Reich Education Supervision Bureau",
+            "The German Labour Front Education Wing / DAF",
+            "The Reich Chamber of University Professors / RKP"
           ],
           "answer": "The National Socialist Teachers' League / NSLB",
           "a": "The National Socialist Teachers' League / NSLB",
@@ -29071,9 +29071,9 @@ export default {
           "question": "What elite residential boarding academies overseen by the SS trained ruthless future military and political commanders?",
           "q": "What elite residential boarding academies overseen by the SS trained ruthless future military and political commanders?",
           "options": [
-            "Bauhaus Design Academies",
-            "Confessional Seminaries",
-            "Weimar Gymnasiums",
+            "Bauhaus (Modernist Architectural Design Academies)",
+            "Confessional Seminaries (Underground Clergy Schools)",
+            "Weimar Gymnasiums (Traditional Classical High Schools)",
             "Napolas (National Political Educational Institutes)"
           ],
           "answer": "Napolas (National Political Educational Institutes)",
@@ -29085,10 +29085,10 @@ export default {
           "question": "How were school mathematics textbooks rewritten to embed Nazi military and eugenic ideology into everyday lessons?",
           "q": "How were school mathematics textbooks rewritten to embed Nazi military and eugenic ideology into everyday lessons?",
           "options": [
-            "Eliminating geometry and algebra from secondary schools",
-            "Teaching Wall Street stock-market speculation",
+            "Removing all geometry and algebra lessons from German secondary school timetables",
+            "Teaching students how to profit from Wall Street stock-market share speculation",
             "Calculating bombing trajectories and the financial cost of caring for the disabled",
-            "Calculating League of Nations disarmament budgets"
+            "Calculating annual League of Nations disarmament budgets and Versailles reparations bills"
           ],
           "answer": "Calculating bombing trajectories and the financial cost of caring for the disabled",
           "a": "Calculating bombing trajectories and the financial cost of caring for the disabled",
@@ -30830,9 +30830,9 @@ export default {
           "question": "How many registered unemployed workers were there in Germany when Hitler became Chancellor in January 1933?",
           "q": "How many registered unemployed workers were there in Germany when Hitler became Chancellor in January 1933?",
           "options": [
-            "Under 500,000 workers",
-            "Exactly 1 million workers",
-            "Over 15 million workers",
+            "Under five hundred thousand unemployed workers",
+            "Approximately one million unemployed workers",
+            "Over fifteen million registered unemployed adults",
             "Over six million registered unemployed workers"
           ],
           "answer": "Over six million registered unemployed workers",
@@ -30858,10 +30858,10 @@ export default {
           "question": "What compulsory six-month labour service was mandated for unmarried young men aged 18 to 25?",
           "q": "What compulsory six-month labour service was mandated for unmarried young men aged 18 to 25?",
           "options": [
-            "The German Labour Front",
+            "The German Labour Front (Deutsche Arbeitsfront or DAF)",
             "The Reich Labour Service (Reichsarbeitsdienst or RAD)",
-            "The Organisation Todt",
-            "The Hitler Youth"
+            "The Organisation Todt (Reich Autobahn Construction Corps)",
+            "The Strength Through Joy Programme (Kraft durch Freude)"
           ],
           "answer": "The Reich Labour Service (Reichsarbeitsdienst or RAD)",
           "a": "The Reich Labour Service (Reichsarbeitsdienst or RAD)",
@@ -33159,9 +33159,9 @@ export default {
           "q": "What did the 'Reich Citizenship Law' do?",
           "options": [
             "Stripped Jewish people of their German citizenship and the right to vote",
-            "Banned marriage between Jews and Aryans",
-            "Banned Jewish people from leaving Germany",
-            "Forced all Jewish people to wear the Star of David"
+            "Banned all marriages and personal relationships between Jews and Aryans",
+            "Prohibited Jewish citizens from emigrating to Britain or North America",
+            "Ordered all Jewish doctors and lawyers to retire from public work by 1934"
           ],
           "answer": "Stripped Jewish people of their German citizenship and the right to vote",
           "a": "Stripped Jewish people of their German citizenship and the right to vote",
@@ -33228,9 +33228,9 @@ export default {
           "question": "Under which July 1933 law did Nazi Hereditary Health Courts order the forced sterilisation of around 400,000 people with disabilities?",
           "q": "Under which July 1933 law did Nazi Hereditary Health Courts order the forced sterilisation of around 400,000 people with disabilities?",
           "options": [
-            "The Lebensborn Maternity Programme",
-            "The Strength Through Joy Scheme",
-            "The Law for the Encouragement of Marriage",
+            "The Lebensborn Aryan Maternity and Family Welfare Programme",
+            "The Law for the Protection of German Blood and Racial Honour",
+            "The Law for the Restoration of the Professional Civil Service",
             "The Law for the Prevention of Hereditarily Diseased Offspring"
           ],
           "answer": "The Law for the Prevention of Hereditarily Diseased Offspring",
@@ -33340,9 +33340,9 @@ export default {
           "question": "In January 1939, what organisation did Reinhard Heydrich set up?",
           "q": "In January 1939, what organisation did Reinhard Heydrich set up?",
           "options": [
-            "The Gestapo",
-            "The SD",
-            "The Einsatzgruppen",
+            "The Secret State Police (The Gestapo)",
+            "The SS Intelligence Security Service (SD)",
+            "The Reich Ministry of Public Propaganda",
             "The Reich Office for Jewish Emigration"
           ],
           "answer": "The Reich Office for Jewish Emigration",

@@ -972,10 +972,10 @@
           "question": "Who was John Blanke, depicted on the 1511 Westminster Tournament Roll?",
           "q": "Who was John Blanke, depicted on the 1511 Westminster Tournament Roll?",
           "options": [
-            "A Spanish ambassador from Madrid",
+            "A Venetian master armourer who designed jousting lances for Henry VIII at Greenwich",
             "A Black royal court trumpeter who successfully petitioned Henry VIII for double wages",
-            "The Archbishop of York",
-            "One of Henry VII’s arrested tax collectors"
+            "An exiled Scottish herald who recorded the nobles' coats of arms during royal pageants",
+            "A royal wardrobe master who supplied velvet banners and liveries for court tournaments"
           ],
           "answer": "A Black royal court trumpeter who successfully petitioned Henry VIII for double wages",
           "a": "A Black royal court trumpeter who successfully petitioned Henry VIII for double wages",
@@ -1001,9 +1001,9 @@
           "q": "Why was serving inside the Privy Chamber politically valuable under Henry VIII?",
           "options": [
             "It granted close daily personal access to the King and his patronage",
-            "It exempted nobles from ever fighting in France",
-            "It allowed members to mint their own gold coins",
-            "It gave automatic control of Antwerp wool markets"
+            "It gave members automatic seats on the King's legal bench in Star Chamber",
+            "It exempted all Privy Chamber gentlemen from paying royal war subsidies",
+            "It allowed courtiers to summon Parliament without obtaining royal assent"
           ],
           "answer": "It granted close daily personal access to the King and his patronage",
           "a": "It granted close daily personal access to the King and his patronage",
@@ -1015,9 +1015,9 @@
           "q": "What was the main role of Parliament in early Tudor government around 1509?",
           "options": [
             "Meeting occasionally to grant extraordinary war taxes and pass statutes",
-            "Choosing the Royal Council every January by secret ballot",
-            "Commanding county militias in place of the nobility",
-            "Appointing parish priests across every diocese"
+            "Assembling every month in permanent session to oversee the King's household",
+            "Selecting the Lord Chancellor and Royal Council members by Commons ballot",
+            "Judging criminal felonies and land disputes instead of county quarter sessions"
           ],
           "answer": "Meeting occasionally to grant extraordinary war taxes and pass statutes",
           "a": "Meeting occasionally to grant extraordinary war taxes and pass statutes",
@@ -1056,10 +1056,10 @@
           "question": "Which two unpopular financial ministers of Henry VII did young Henry arrest in April 1509?",
           "q": "Which two unpopular financial ministers of Henry VII did young Henry arrest in April 1509?",
           "options": [
-            "Wolsey and Cromwell",
+            "Thomas Howard and Charles Brandon",
             "Richard Empson and Edmund Dudley",
-            "Norfolk and Suffolk",
-            "Fisher and More"
+            "William Warham and Richard Foxe",
+            "Thomas More and Stephen Gardiner"
           ],
           "answer": "Richard Empson and Edmund Dudley",
           "a": "Richard Empson and Edmund Dudley",
@@ -1070,10 +1070,10 @@
           "question": "How many harsh financial bonds (recognisances) did Henry VIII cancel at the start of his reign?",
           "q": "How many harsh financial bonds (recognisances) did Henry VIII cancel at the start of his reign?",
           "options": [
-            "Five bonds",
+            "Thirty-four royal marriage patents",
             "One hundred and seventy-five bonds",
-            "Two thousand bonds",
-            "Zero bonds"
+            "More than two thousand guild leases",
+            "Every monastic charter in Yorkshire"
           ],
           "answer": "One hundred and seventy-five bonds",
           "a": "One hundred and seventy-five bonds",
@@ -1099,9 +1099,9 @@
           "q": "Why did contemporaries describe young Henry VIII as a Renaissance Prince?",
           "options": [
             "He combined Latin scholarship, music, and theology with jousting and athleticism",
-            "He abolished the Catholic Mass in 1509",
-            "He refused to spend money on palaces or tournaments",
-            "He lived permanently in Florence and Rome"
+            "He personally authored English translations of the Psalms and painted court murals",
+            "He rejected medieval tournaments in favour of frugal humanist university debates",
+            "He spent every summer touring Italian courts to study classical Roman architecture"
           ],
           "answer": "He combined Latin scholarship, music, and theology with jousting and athleticism",
           "a": "He combined Latin scholarship, music, and theology with jousting and athleticism",
@@ -1127,9 +1127,9 @@
           "q": "How did Henry VIII’s attitude to state paperwork differ from his father Henry VII?",
           "options": [
             "Henry VIII disliked routine paperwork and delegated administration to trusted ministers",
-            "Henry VIII audited every treasury page himself until midnight",
-            "Henry VIII banned written records in royal courts",
-            "Henry VIII handed all royal powers permanently to Parliament"
+            "Henry VIII personally audited every Exchequer tally roll late into the night each evening",
+            "Henry VIII required county sheriffs to deliver daily parchment reports directly to Greenwich",
+            "Henry VIII abolished the Royal Council seal so he could sign every routine warrant himself"
           ],
           "answer": "Henry VIII disliked routine paperwork and delegated administration to trusted ministers",
           "a": "Henry VIII disliked routine paperwork and delegated administration to trusted ministers",
@@ -1141,9 +1141,9 @@
           "q": "What did Henry VIII’s part-time personal style of kingship make possible in Tudor politics?",
           "options": [
             "The rise of powerful chief ministers who managed daily government while serving Henry’s wishes",
-            "Complete abolition of the monarchy",
-            "Immediate peace with France for forty years",
-            "Rule by elected peasant councils"
+            "A permanent shift of executive authority from the Royal Council to elected Commons committees",
+            "Frequent medieval-style baronial rebellions whenever the King hunted away from Westminster",
+            "Complete stagnation of royal finances until Parliament took over collecting daily Crown revenues"
           ],
           "answer": "The rise of powerful chief ministers who managed daily government while serving Henry’s wishes",
           "a": "The rise of powerful chief ministers who managed daily government while serving Henry’s wishes",
@@ -1168,10 +1168,10 @@
           "question": "Which medieval English warrior-king did young Henry VIII most want to imitate on the battlefield?",
           "q": "Which medieval English warrior-king did young Henry VIII most want to imitate on the battlefield?",
           "options": [
-            "Edward the Confessor",
+            "King Edward III (founder of Crecy)",
             "King Henry V (victor of Agincourt)",
-            "King John",
-            "Richard II"
+            "King Henry II (conqueror of Ireland)",
+            "King Richard I (leader of Crusades)"
           ],
           "answer": "King Henry V (victor of Agincourt)",
           "a": "King Henry V (victor of Agincourt)",
@@ -1183,9 +1183,9 @@
           "q": "Why did older councillors inherited from Henry VII clash with young Henry’s foreign ambitions?",
           "options": [
             "Cautious churchmen like Warham and Fox favoured peace and thrift over costly French wars",
-            "They demanded immediate war against Spain and Portugal",
-            "They wanted to sell Calais to Scotland",
-            "They opposed Henry’s marriage to Catherine of Aragon"
+            "Elderly Henry VII councillors demanded an immediate naval war against Ferdinand of Aragon",
+            "Old councillors urged Henry to dissolve England's wealthier monasteries to fund French sieges",
+            "Senior noblemen insisted that England surrender Calais rather than risk renewed French hostility"
           ],
           "answer": "Cautious churchmen like Warham and Fox favoured peace and thrift over costly French wars",
           "a": "Cautious churchmen like Warham and Fox favoured peace and thrift over costly French wars",
@@ -2270,9 +2270,9 @@
           "q": "Which 1513 achievement first proved Wolsey’s administrative brilliance to Henry VIII?",
           "options": [
             "Organising food, transport, and supplies for 30,000 English soldiers invading France",
-            "Defeating Martin Luther in a public debate at Rome",
-            "Discovering silver mines in Cornwall",
-            "Capturing Paris single-handedly"
+            "Commanding the English vanguard cavalry that broke French lines at the Battle of the Spurs",
+            "Negotiating an immediate Spanish alliance that financed Henry's entire Normandy campaign",
+            "Raising emergency parliamentary taxes across East Anglia without triggering local protests"
           ],
           "answer": "Organising food, transport, and supplies for 30,000 English soldiers invading France",
           "a": "Organising food, transport, and supplies for 30,000 English soldiers invading France",
@@ -2312,9 +2312,9 @@
           "q": "Why were medieval ‘fifteenths and tenths’ taxes inadequate for Henry VIII’s wars?",
           "options": [
             "They relied on outdated fixed quotas from 1334 that missed newly rich taxpayers",
-            "Only foreign merchants had to pay them",
-            "They could only be paid in sheep fleeces",
-            "The Pope kept ninety per cent of the money"
+            "They taxed only monastic wool exports established under Edward IV's statute of 1475",
+            "They required annual reassessment by county sheriffs appointed before 1485 under Henry VII",
+            "They yielded almost nothing after the 1513 Parliament capped parish contributions at one penny"
           ],
           "answer": "They relied on outdated fixed quotas from 1334 that missed newly rich taxpayers",
           "a": "They relied on outdated fixed quotas from 1334 that missed newly rich taxpayers",
@@ -2340,9 +2340,9 @@
           "q": "What was the real purpose behind Wolsey’s nationwide survey of England in 1522?",
           "options": [
             "To value lay and clerical wealth accurately so the Crown could extract £260,000 in forced loans",
-            "To abolish all county borders across England",
-            "To count parish Bibles for Thomas Cranmer",
-            "To prepare for Queen Jane Seymour’s coronation"
+            "To register every enclosed peasant common across southern England before prosecuting offending peers",
+            "To compile a complete national inventory of monastic plate and priory rents for future dissolution",
+            "To determine which impoverished northern parishes could be excused from paying Henry's royal subsidies"
           ],
           "answer": "To value lay and clerical wealth accurately so the Crown could extract £260,000 in forced loans",
           "a": "To value lay and clerical wealth accurately so the Crown could extract £260,000 in forced loans",
@@ -2353,10 +2353,10 @@
           "question": "How did MPs react in the 1523 Parliament when Wolsey demanded £800,000 for war?",
           "q": "How did MPs react in the 1523 Parliament when Wolsey demanded £800,000 for war?",
           "options": [
-            "They cheered and doubled the grant immediately",
+            "They agreed to the full sum immediately after Wolsey addressed the Commons chamber",
             "They debated fiercely for months and voted barely half what Wolsey demanded",
-            "They executed Wolsey on Tower Hill",
-            "They abolished the House of Commons"
+            "They walked out of Westminster in protest and refused to vote any subsidy whatsoever",
+            "They passed an alternative bill forcing bishops to pay the entire war bill alone"
           ],
           "answer": "They debated fiercely for months and voted barely half what Wolsey demanded",
           "a": "They debated fiercely for months and voted barely half what Wolsey demanded",
@@ -2367,10 +2367,10 @@
           "question": "How did the annual caseload of the Court of Star Chamber change under Wolsey?",
           "q": "How did the annual caseload of the Court of Star Chamber change under Wolsey?",
           "options": [
-            "It fell from 100 cases to zero",
+            "It dropped sharply once Wolsey transferred civil property suits to Chancery courts",
             "It rose tenfold from roughly 12 cases a year under Henry VII to 120 a year",
-            "It heard only treason trials of foreign ambassadors",
-            "It moved permanently from Westminster to York"
+            "It handled only royal treason trials involving peers accused of plotting rebellion",
+            "It sat exclusively during parliamentary terms to prosecute corrupt tax collectors"
           ],
           "answer": "It rose tenfold from roughly 12 cases a year under Henry VII to 120 a year",
           "a": "It rose tenfold from roughly 12 cases a year under Henry VII to 120 a year",
@@ -2381,10 +2381,10 @@
           "question": "What was rural ‘enclosure’ in early sixteenth-century England?",
           "q": "What was rural ‘enclosure’ in early sixteenth-century England?",
           "options": [
-            "Building coastal castles along the English Channel",
+            "Converting royal hunting forests into monastic estates to supply abbey kitchens",
             "Fencing off open village arable fields and common land, often to graze sheep",
-            "Locking monks inside Charterhouse cells",
-            "Walling market towns against Scottish raids"
+            "Building stone walls around market towns to enforce Wolsey's customs tariffs",
+            "Forcing evicted tenant farmers to settle inside newly created parish workhouses"
           ],
           "answer": "Fencing off open village arable fields and common land, often to graze sheep",
           "a": "Fencing off open village arable fields and common land, often to graze sheep",
@@ -2395,10 +2395,10 @@
           "question": "How many landowners did Wolsey prosecute after his 1517 national enclosure inquiry?",
           "q": "How many landowners did Wolsey prosecute after his 1517 national enclosure inquiry?",
           "options": [
-            "Two landowners",
+            "Nearly four thousand Norfolk clothiers accused of hoarding exported woollen cloth",
             "Two hundred and sixty-four landowners, including peers, bishops, and knights",
-            "Ten thousand landless vagrants",
-            "Zero landowners"
+            "Every peer in the House of Lords who sat on Henry's 1517 enclosure commission",
+            "Roughly twelve minor Suffolk yeomen too poor to bribe Star Chamber officials"
           ],
           "answer": "Two hundred and sixty-four landowners, including peers, bishops, and knights",
           "a": "Two hundred and sixty-four landowners, including peers, bishops, and knights",
@@ -2410,9 +2410,9 @@
           "q": "Why did Wolsey quietly retreat from enforcing enclosure bans in 1523?",
           "options": [
             "He needed wealthy gentry MPs in the 1523 Parliament to vote war subsidies",
-            "Sheep wool lost all commercial value in Europe",
-            "Henry VIII abolished all private landownership",
-            "Every hedge in England had already been pulled down"
+            "Flemish wool merchants boycotted English cloth across Antwerp markets in 1523",
+            "Henry VIII revoked all Star Chamber enclosure commissions by royal decree in 1523",
+            "County sheriffs reported that almost all fenced common land had reopened by 1523"
           ],
           "answer": "He needed wealthy gentry MPs in the 1523 Parliament to vote war subsidies",
           "a": "He needed wealthy gentry MPs in the 1523 Parliament to vote war subsidies",
@@ -2438,9 +2438,9 @@
           "q": "What was Wolsey’s hidden political motive behind the 1526 Eltham Ordinances?",
           "options": [
             "Halving the Gentlemen of the Privy Chamber from twelve to six to remove court rivals around Henry",
-            "Replacing Henry VIII with the Duke of Norfolk",
-            "Converting the Privy Chamber to Lutheran Protestantism",
-            "Moving the royal capital to Ipswich"
+            "Requiring every royal official in Westminster to swear personal obedience to Wolsey's legatine court",
+            "Slashing military garrisons at Calais and Berwick to pay off the unpaid 1522 forced-loan creditors",
+            "Replacing elderly churchmen on the Royal Council with common lawyers trained at the Inns of Court"
           ],
           "answer": "Halving the Gentlemen of the Privy Chamber from twelve to six to remove court rivals around Henry",
           "a": "Halving the Gentlemen of the Privy Chamber from twelve to six to remove court rivals around Henry",
@@ -2480,9 +2480,9 @@
           "q": "Why did Wolsey demand the unparliamentary Amicable Grant in spring 1525?",
           "options": [
             "To fund an immediate invasion of France after Emperor Charles V captured Francis I at Pavia",
-            "To build Glastonbury Abbey",
-            "To pay Anne of Cleves’s divorce settlement",
-            "To bribe Martin Luther"
+            "To repay Spanish war debts owed to Emperor Charles V under the secret 1521 Treaty of Bruges",
+            "To finance royal coastal fortifications across Kent against an expected Scottish sea invasion",
+            "To compensate English cloth merchants ruined by Wolsey's trade embargo with Antwerp weavers"
           ],
           "answer": "To fund an immediate invasion of France after Emperor Charles V captured Francis I at Pavia",
           "a": "To fund an immediate invasion of France after Emperor Charles V captured Francis I at Pavia",
@@ -2522,9 +2522,9 @@
           "q": "How did Henry VIII respond when the Amicable Grant collapsed in May 1525?",
           "options": [
             "He cancelled the Grant, denied knowing its harshness, and let Wolsey take the public blame",
-            "He executed all 4,000 Lavenham weavers",
-            "He promoted Wolsey to King of France",
-            "He abolished all taxes for the rest of his reign"
+            "He ordered the Duke of Norfolk to hang the Lavenham weavers and enforce collection by sword",
+            "He summoned an emergency Parliament in June 1525 to convert the Grant into a legal subsidy",
+            "He dismissed Wolsey from the Lord Chancellorship immediately and recalled Archbishop Warham"
           ],
           "answer": "He cancelled the Grant, denied knowing its harshness, and let Wolsey take the public blame",
           "a": "He cancelled the Grant, denied knowing its harshness, and let Wolsey take the public blame",
@@ -3595,9 +3595,9 @@
           "q": "Why couldn’t Tudor England simply conquer France or the Empire by brute military force?",
           "options": [
             "England had a far smaller population and tax revenue than either Valois France or Habsburg lands",
-            "England possessed no ships or cannon",
-            "English nobles refused on principle ever to fight abroad",
-            "Scotland controlled the English Channel"
+            "English Parliament had passed a binding statute forbidding any royal army from landing in France",
+            "Tudor England lacked both heavy siege artillery and experienced longbowmen to fight abroad",
+            "Treaties with Scotland obliged Henry VIII to keep four-fifths of his royal army stationed at York"
           ],
           "answer": "England had a far smaller population and tax revenue than either Valois France or Habsburg lands",
           "a": "England had a far smaller population and tax revenue than either Valois France or Habsburg lands",
@@ -3637,9 +3637,9 @@
           "q": "What did signatories of the 1518 Treaty of London promise if one member state was attacked?",
           "options": [
             "All other signatories would come collectively to the victim’s military aid",
-            "England alone would pay compensation",
-            "The Pope would abdicate immediately",
-            "Antwerp cloth trade would close forever"
+            "Pope Leo X would arbitrate any frontier quarrel before troops crossed borders",
+            "Neutral states would pay heavy gold compensation to whichever side lost territory",
+            "England would close Antwerp and Calais ports to any aggressor's wool ships"
           ],
           "answer": "All other signatories would come collectively to the victim’s military aid",
           "a": "All other signatories would come collectively to the victim’s military aid",
@@ -3651,9 +3651,9 @@
           "q": "What profitable deal with France accompanied the October 1518 Treaty of London?",
           "options": [
             "France bought back costly Tournai for 600,000 crowns and betrothed the Dauphin to Princess Mary",
-            "France surrendered Normandy and Gascony to Henry",
-            "France paid off all 1522 English forced loans",
-            "Francis I swore fealty to Cardinal Wolsey"
+            "France ceded Boulogne permanently to England and paid an annual life pension to Cardinal Wolsey",
+            "Francis I agreed to renounce French claims to Milan and endorse Henry VIII as Holy Roman Emperor",
+            "French customs officials granted English wool ships duty-free access across Normandy and Gascony"
           ],
           "answer": "France bought back costly Tournai for 600,000 crowns and betrothed the Dauphin to Princess Mary",
           "a": "France bought back costly Tournai for 600,000 crowns and betrothed the Dauphin to Princess Mary",
@@ -3665,9 +3665,9 @@
           "q": "Which 1519 political event transformed the European balance of power?",
           "options": [
             "King Charles I of Spain was elected Holy Roman Emperor Charles V, encircling France",
-            "Francis I abdicated the French throne",
-            "Pope Clement VII moved the Papacy to Avignon",
-            "Venice conquered Madrid"
+            "King Francis I of France defeated Imperial forces in northern Italy and seized Naples",
+            "Pope Leo X brokered a permanent Franco-Spanish partition of the Habsburg Netherlands",
+            "Archduke Ferdinand of Austria married Princess Mary to unite England with Burgundy"
           ],
           "answer": "King Charles I of Spain was elected Holy Roman Emperor Charles V, encircling France",
           "a": "King Charles I of Spain was elected Holy Roman Emperor Charles V, encircling France",
@@ -3679,9 +3679,9 @@
           "q": "Where and when did the eighteen-day ‘Field of the Cloth of Gold’ summit take place?",
           "options": [
             "June 1520 near Calais (between English Guînes and French Ardres)",
-            "October 1518 inside Westminster Hall",
-            "February 1525 outside Pavia",
-            "August 1529 at Cambrai"
+            "October 1518 inside Westminster Hall during the Treaty of London",
+            "August 1521 outside Bruges during secret Habsburg negotiations",
+            "February 1525 near Pavia during Francis I's northern Italian campaign"
           ],
           "answer": "June 1520 near Calais (between English Guînes and French Ardres)",
           "a": "June 1520 near Calais (between English Guînes and French Ardres)",
@@ -3707,9 +3707,9 @@
           "q": "Why did the Field of the Cloth of Gold produce zero lasting Anglo-French alliance?",
           "options": [
             "Henry VIII held private meetings with rival Emperor Charles V at Dover before and Gravelines right after",
-            "Wolsey boycotted the summit completely",
-            "War broke out inside the jousting arena on day two",
-            "Catherine of Aragon banned French diplomats"
+            "French royal heralds insulted Henry VIII's heraldic badges during the opening tournament feast near Calais",
+            "Cardinal Wolsey advised Henry to reject French peace terms because Parliament refused to ratify new taxes",
+            "A sudden outbreak of sweating sickness forced both royal courts to abandon the tournament camp after four days"
           ],
           "answer": "Henry VIII held private meetings with rival Emperor Charles V at Dover before and Gravelines right after",
           "a": "Henry VIII held private meetings with rival Emperor Charles V at Dover before and Gravelines right after",
@@ -3749,9 +3749,9 @@
           "q": "What happened at the Battle of Pavia in February 1525?",
           "options": [
             "Charles V’s Imperial army routed France and captured King Francis I alive without English help",
-            "Henry VIII captured Paris and Reims",
-            "Wolsey was captured by French cavalry",
-            "Francis I conquered Madrid"
+            "Henry VIII's expeditionary army joined Imperial troops to storm Paris and capture northern France",
+            "Francis I broke the Habsburg siege of Milan and forced Emperor Charles V to sue for an armistice",
+            "English and Scottish Border forces clashed indecisively while French ships seized Calais harbour"
           ],
           "answer": "Charles V’s Imperial army routed France and captured King Francis I alive without English help",
           "a": "Charles V’s Imperial army routed France and captured King Francis I alive without English help",
@@ -3763,9 +3763,9 @@
           "q": "How did Emperor Charles V treat Henry VIII immediately after winning at Pavia in 1525?",
           "options": [
             "He rejected Henry’s plan to partition France and cancelled his engagement to Princess Mary",
-            "He crowned Henry King of northern France",
-            "He gifted Antwerp to Cardinal Wolsey",
-            "He repaid England’s £430,000 war bill"
+            "He invited Henry to share joint sovereignty over Normandy and Brittany in return for loans",
+            "He immediately repaid every crown England had spent during the 1522–23 French campaigns",
+            "He ordered Pope Clement VII to appoint Cardinal Wolsey perpetual Papal Legate in France"
           ],
           "answer": "He rejected Henry’s plan to partition France and cancelled his engagement to Princess Mary",
           "a": "He rejected Henry’s plan to partition France and cancelled his engagement to Princess Mary",
@@ -3777,9 +3777,9 @@
           "q": "Which 1525 treaty reversed English foreign policy into peace and alliance with France?",
           "options": [
             "The Treaty of the More (August 1525)",
-            "The Treaty of Bruges",
-            "The Eltham Ordinances",
-            "The Act of Appeals"
+            "The Treaty of Bruges (August 1521)",
+            "The Treaty of Cambrai (August 1529)",
+            "The Anglo-French Treaty of Amiens (1527)"
           ],
           "answer": "The Treaty of the More (August 1525)",
           "a": "The Treaty of the More (August 1525)",
@@ -3791,9 +3791,9 @@
           "q": "Why was the May 1527 Sack of Rome disastrous for Wolsey and Henry VIII?",
           "options": [
             "Charles V’s troops imprisoned Pope Clement VII right when Henry needed the Pope to annul his marriage to Charles’s aunt Catherine",
-            "Wolsey’s palace at Hampton Court burned down",
-            "France conquered Calais",
-            "Martin Luther became Pope"
+            "Imperial commanders looted the English Hospice in Rome and burned every papal dispensation that validated Henry's 1509 marriage",
+            "Pope Clement VII fled into French exile at Avignon and formally excommunicated Cardinal Wolsey for failing to send English aid",
+            "Charles V forced the captured Pope to crown Princess Mary Queen of Scotland and strip Henry VIII of his royal Defender title"
           ],
           "answer": "Charles V’s troops imprisoned Pope Clement VII right when Henry needed the Pope to annul his marriage to Charles’s aunt Catherine",
           "a": "Charles V’s troops imprisoned Pope Clement VII right when Henry needed the Pope to annul his marriage to Charles’s aunt Catherine",
@@ -3805,9 +3805,9 @@
           "q": "Why did Wolsey have to abandon England’s 1528 trade embargo against the Habsburg Netherlands within months?",
           "options": [
             "Closing Antwerp cloth markets caused severe unemployment and unrest among English weavers and merchants",
-            "French pirates sank the entire Royal Navy",
-            "Parliament voted £1 million for peace",
-            "Antwerp moved its wool market permanently to Scotland"
+            "Imperial warships blockaded the Thames estuary and captured half of England's royal merchant fleet off Kent",
+            "Parliament passed an emergency statute forbidding Wolsey from interfering with foreign customs tariffs",
+            "Flemish weavers allied with Scottish privateers to raid East Anglian wool ports throughout summer 1528"
           ],
           "answer": "Closing Antwerp cloth markets caused severe unemployment and unrest among English weavers and merchants",
           "a": "Closing Antwerp cloth markets caused severe unemployment and unrest among English weavers and merchants",
@@ -3819,9 +3819,9 @@
           "q": "What happened at the August 1529 Treaty of Cambrai (‘the Ladies’ Peace’)?",
           "options": [
             "France and Charles V made peace directly behind England’s back, leaving Wolsey completely isolated",
-            "Pope Clement VII granted Henry VIII an immediate annulment",
-            "Wolsey was elected Pope in Rome",
-            "England annexed the Duchy of Cleves"
+            "Charles V agreed to release Pope Clement VII only if England surrendered Calais and Tournai to France",
+            "Francis I joined Charles V in a joint papal league pledged to restore Catherine of Aragon by force",
+            "Cardinal Wolsey secured a favourable five-year truce that reconciled Henry VIII with Emperor Charles V"
           ],
           "answer": "France and Charles V made peace directly behind England’s back, leaving Wolsey completely isolated",
           "a": "France and Charles V made peace directly behind England’s back, leaving Wolsey completely isolated",
@@ -4847,10 +4847,10 @@
           "question": "Who was the only child of Henry VIII and Catherine of Aragon to survive infancy?",
           "q": "Who was the only child of Henry VIII and Catherine of Aragon to survive infancy?",
           "options": [
-            "Prince Arthur",
+            "Prince Arthur (born 1486)",
             "Princess Mary (born 1516)",
-            "Prince Edward",
-            "Henry FitzRoy"
+            "Prince Edward (born 1537)",
+            "Henry FitzRoy (born 1519)"
           ],
           "answer": "Princess Mary (born 1516)",
           "a": "Princess Mary (born 1516)",
@@ -4862,9 +4862,9 @@
           "q": "Why did Tudor politicians fear leaving the English crown to a female ruler in the 1520s?",
           "options": [
             "Empress Matilda’s twelfth-century claim had sparked nineteen years of civil war, and a queen’s foreign husband might dominate England",
-            "English law automatically handed the crown to France if no son lived",
-            "Princess Mary lived permanently in Madrid",
-            "Parliament had abolished female inheritance in 1509"
+            "Salic Law introduced by King Henry VII expressly barred any English princess from inheriting Crown estates or noble loyalty oaths",
+            "English common law required the House of Lords to elect a male Tudor cousin whenever a monarch died leaving only surviving daughters",
+            "Pope Julius II had stipulated in his 1503 marriage dispensation that no daughter of Catherine of Aragon could inherit the English throne"
           ],
           "answer": "Empress Matilda’s twelfth-century claim had sparked nineteen years of civil war, and a queen’s foreign husband might dominate England",
           "a": "Empress Matilda’s twelfth-century claim had sparked nineteen years of civil war, and a queen’s foreign husband might dominate England",
@@ -4904,9 +4904,9 @@
           "q": "How did Anne Boleyn respond around 1526–27 when Henry VIII pursued her at court?",
           "options": [
             "She refused to become his un-crowned mistress like her sister Mary, holding out for lawful marriage",
-            "She fled immediately to a convent in Antwerp",
-            "She married Henry Norris secretly",
-            "She urged Henry to stay married to Catherine"
+            "She agreed to enter a secret marriage contract while Catherine remained publicly crowned Queen of England",
+            "She retired quietly to Hever Castle until Cardinal Wolsey could persuade Parliament to pass a divorce bill",
+            "She urged Henry to seek a special papal licence permitting him to marry a second wife alongside Catherine"
           ],
           "answer": "She refused to become his un-crowned mistress like her sister Mary, holding out for lawful marriage",
           "a": "She refused to become his un-crowned mistress like her sister Mary, holding out for lawful marriage",
@@ -4946,9 +4946,9 @@
           "q": "What is the precise legal difference between a divorce and an annulment?",
           "options": [
             "An annulment declares a marriage was never valid from the start, whereas a divorce ends a valid marriage",
-            "An annulment could be granted by any local JP",
-            "An annulment kept Catherine as joint Queen",
-            "There was zero legal difference"
+            "An annulment could be granted unilaterally by Parliament, whereas a divorce required two cardinal legates",
+            "An annulment allowed both spouses to keep royal titles, whereas a divorce stripped Catherine of all rank",
+            "An annulment dissolved only political treaties, whereas a divorce covered church ceremonies across Europe"
           ],
           "answer": "An annulment declares a marriage was never valid from the start, whereas a divorce ends a valid marriage",
           "a": "An annulment declares a marriage was never valid from the start, whereas a divorce ends a valid marriage",
@@ -4960,9 +4960,9 @@
           "q": "Which Bible verse did Catherine’s supporters cite to counter Henry’s Leviticus argument?",
           "options": [
             "Deuteronomy 25:5 (commanding a man to marry his childless dead brother’s widow)",
-            "Exodus 20:13",
-            "Matthew 16:18",
-            "Romans 13:1"
+            "Exodus 20:14 (forbidding adultery and upholding lifelong vows between husband and wife)",
+            "Matthew 19:6 (declaring that what God has joined together no earthly ruler may put asunder)",
+            "Numbers 30:2 (requiring a monarch to honour every solemn marital oath sworn before God)"
           ],
           "answer": "Deuteronomy 25:5 (commanding a man to marry his childless dead brother’s widow)",
           "a": "Deuteronomy 25:5 (commanding a man to marry his childless dead brother’s widow)",
@@ -4988,9 +4988,9 @@
           "q": "Why did Pope Clement VII dare not grant Henry VIII an annulment between 1527 and 1529?",
           "options": [
             "Catherine’s nephew Emperor Charles V controlled Rome and Italy after the May 1527 Sack of Rome",
-            "Clement VII was Anne Boleyn’s cousin",
-            "Wolsey bribed the Pope to refuse",
-            "England had already broken with Rome in 1525"
+            "Pope Clement VII feared Francis I would invade papal Bologna if England broke with Spain in 1528",
+            "English bishops had overwhelmingly testified in 1527 that Julius II's 1503 bull was unbreakable",
+            "Cardinal Wolsey secretly advised Rome in 1528 to stall the hearing until Henry's passion cooled"
           ],
           "answer": "Catherine’s nephew Emperor Charles V controlled Rome and Italy after the May 1527 Sack of Rome",
           "a": "Catherine’s nephew Emperor Charles V controlled Rome and Italy after the May 1527 Sack of Rome",
@@ -5030,9 +5030,9 @@
           "q": "What dramatic action did Queen Catherine take at Blackfriars on 21 June 1529?",
           "options": [
             "She knelt before Henry to plead for justice, appealed her case directly to Rome, and walked out permanently",
-            "She agreed immediately to retire to a nunnery",
-            "She physically attacked Cardinal Campeggio",
-            "She recognised Anne Boleyn as heir"
+            "She presented sealed letters from Pope Clement VII dismissing Wolsey and immediately dissolved the Blackfriars court",
+            "She offered to retire to a Spanish convent if Parliament guaranteed Princess Mary's position as heir to the throne",
+            "She produced written testimony from Bishop Fisher proving Cardinal Campeggio had forged the 1503 papal bull"
           ],
           "answer": "She knelt before Henry to plead for justice, appealed her case directly to Rome, and walked out permanently",
           "a": "She knelt before Henry to plead for justice, appealed her case directly to Rome, and walked out permanently",
@@ -5044,9 +5044,9 @@
           "q": "How did Cardinal Campeggio bring the Blackfriars court to a halt on 30 July 1529?",
           "options": [
             "He adjourned the court until October to match the Roman summer holiday recess",
-            "He declared Henry’s marriage valid for eternity",
-            "He excommunicated Cardinal Wolsey on the spot",
-            "He fled aboard a Spanish warship during lunch"
+            "He delivered a provisional ruling upholding Catherine's marriage until Easter",
+            "He suspended Wolsey's legatine powers and referred the witnesses back to London",
+            "He walked out alongside Queen Catherine and boarded a royal barge at Westminster"
           ],
           "answer": "He adjourned the court until October to match the Roman summer holiday recess",
           "a": "He adjourned the court until October to match the Roman summer holiday recess",
@@ -5072,9 +5072,9 @@
           "q": "Which aristocratic rivals worked alongside Anne Boleyn in 1529 to turn Henry VIII against Wolsey?",
           "options": [
             "The Dukes of Norfolk and Suffolk and Anne’s father Viscount Rochford",
-            "Robert Aske and Lord Darcy",
-            "Sir Thomas More and Bishop John Fisher",
-            "Empson and Dudley"
+            "Sir Thomas More, Bishop John Fisher, and Archbishop William Warham",
+            "Thomas Cromwell, Sir Richard Rich, and Archbishop Thomas Cranmer",
+            "Robert Aske, Lord Thomas Darcy, and northern monastic representatives"
           ],
           "answer": "The Dukes of Norfolk and Suffolk and Anne’s father Viscount Rochford",
           "a": "The Dukes of Norfolk and Suffolk and Anne’s father Viscount Rochford",
@@ -5086,9 +5086,9 @@
           "q": "With what medieval offence was Wolsey charged in the Court of King’s Bench in October 1529?",
           "options": [
             "Praemunire (upholding foreign papal authority above the King)",
-            "Witchcraft and heresy",
-            "Debasing the royal silver coinage",
-            "Murder in the Tower"
+            "High treason (conspiring with Francis I to surrender Calais)",
+            "Heresy (protecting smuggled Lutheran preachers inside Oxford)",
+            "Embezzlement (stealing £400,000 from the 1523 war subsidy)"
           ],
           "answer": "Praemunire (upholding foreign papal authority above the King)",
           "a": "Praemunire (upholding foreign papal authority above the King)",
@@ -5100,9 +5100,9 @@
           "q": "Which Westminster palace and great office was Wolsey forced to surrender in October 1529?",
           "options": [
             "York Place (renamed Whitehall) and the office of Lord Chancellor",
-            "Hever Castle and Speaker of the Commons",
-            "Windsor Castle and Earl Marshal",
-            "Pontefract Castle and Groom of the Stool"
+            "Hampton Court Palace and the bishopric of Winchester across Kent",
+            "Hever Castle and the leadership of Henry's Privy Chamber circle",
+            "Greenwich Palace and the stewardship of all northern royal lands"
           ],
           "answer": "York Place (renamed Whitehall) and the office of Lord Chancellor",
           "a": "York Place (renamed Whitehall) and the office of Lord Chancellor",
@@ -5114,9 +5114,9 @@
           "q": "Where and how did Cardinal Wolsey’s life end on 29 November 1530?",
           "options": [
             "He fell gravely ill and died naturally at Leicester Abbey while riding south under arrest for treason",
-            "He was beheaded by a French swordsman at Calais",
-            "He escaped into exile in Rome until 1545",
-            "He died fighting rebels at Doncaster"
+            "He was tried by an Act of Attainder in Westminster Hall and beheaded on Tower Hill beside his servants",
+            "He fled disguised as a parish priest to Calais and spent his final years advising Francis I in Paris",
+            "He was acquitted by King's Bench and retired quietly to administer the archdiocese of York until 1536"
           ],
           "answer": "He fell gravely ill and died naturally at Leicester Abbey while riding south under arrest for treason",
           "a": "He fell gravely ill and died naturally at Leicester Abbey while riding south under arrest for treason",
@@ -6159,9 +6159,9 @@
           "q": "How did young Thomas Cromwell spend his early years on the European continent?",
           "options": [
             "As a mercenary soldier in Italy, banking clerk in Florence, and cloth merchant in Antwerp",
-            "As a Carthusian monk in Rome",
-            "As ambassador to Scotland",
-            "As tutor to Emperor Charles V"
+            "As an Oxford canon lawyer, papal notary in Rome, and cathedral secretary under Cardinal Wolsey",
+            "As a royal herald in Paris, customs collector in Calais, and wool ship captain in Bristol",
+            "As a Benedictine novice in Bruges, Latin tutor in Padua, and diplomat for Charles V"
           ],
           "answer": "As a mercenary soldier in Italy, banking clerk in Florence, and cloth merchant in Antwerp",
           "a": "As a mercenary soldier in Italy, banking clerk in Florence, and cloth merchant in Antwerp",
@@ -6173,9 +6173,9 @@
           "q": "What legal task did Cromwell carry out during his 1520s service to Cardinal Wolsey?",
           "options": [
             "Dissolving twenty-nine small monasteries to endow Wolsey’s colleges at Oxford and Ipswich",
-            "Drafting the 1518 Treaty of London",
-            "Commanding cavalry at the Battle of the Spurs",
-            "Prosecuting Anne Boleyn"
+            "Drafting the 1518 Treaty of London and negotiating French ransom payments for Tournai",
+            "Proving in Rome that Catherine of Aragon's 1501 marriage to Prince Arthur was consummated",
+            "Leading Star Chamber prosecutions against noble peers who fenced common land across Suffolk"
           ],
           "answer": "Dissolving twenty-nine small monasteries to endow Wolsey’s colleges at Oxford and Ipswich",
           "a": "Dissolving twenty-nine small monasteries to endow Wolsey’s colleges at Oxford and Ipswich",
@@ -6187,9 +6187,9 @@
           "q": "How did contemporaries describe Thomas Cromwell’s everyday personality?",
           "options": [
             "Witty, charming, hospitable, hard-working, yet unsentimentally ruthless in royal service",
-            "Pompous, lazy, and obsessed with scarlet robes",
-            "Shy, silent, and unable to read Latin",
-            "Hot-tempered tiltyard jouster"
+            "Haughty, extravagant in scarlet robes, and obsessed with eclipsing dukes at court banquets",
+            "Quiet, indecisive in council debates, and terrified of offending senior bishops or peers",
+            "Fiery, rash in parliamentary speeches, and eager to challenge noble rivals on the tiltyard"
           ],
           "answer": "Witty, charming, hospitable, hard-working, yet unsentimentally ruthless in royal service",
           "a": "Witty, charming, hospitable, hard-working, yet unsentimentally ruthless in royal service",
@@ -6215,9 +6215,9 @@
           "q": "How did Cromwell first impress Henry VIII in the House of Commons in late 1529?",
           "options": [
             "By loyally speaking out to defeat a Bill of Attainder attacking his fallen patron Wolsey",
-            "By demanding Wolsey’s immediate execution",
-            "By proposing higher taxes on sheep wool",
-            "By challenging the Duke of Suffolk to a duel"
+            "By drafting a Praemunire indictment forcing Cardinal Wolsey to surrender York Place quickly",
+            "By volunteering to lead a royal commission auditing Wolsey's neglected Ipswich endowments",
+            "By delivering Pope Clement VII's secret correspondence from Blackfriars directly to Henry"
           ],
           "answer": "By loyally speaking out to defeat a Bill of Attainder attacking his fallen patron Wolsey",
           "a": "By loyally speaking out to defeat a Bill of Attainder attacking his fallen patron Wolsey",
@@ -6242,10 +6242,10 @@
           "question": "How much did the English clergy agree to pay in 1531 to win royal pardon from Praemunire charges?",
           "q": "How much did the English clergy agree to pay in 1531 to win royal pardon from Praemunire charges?",
           "options": [
-            "£5,000",
+            "£260,000 (drawn from forced loans on noblemen and city merchants)",
             "£118,840 (around £100,000 from Canterbury and £18,840 from York)",
-            "£1 million",
-            "Zero pounds"
+            "£430,000 (matching the full cost of Henry's 1522 French war)",
+            "£15,000 (roughly equal to the Field of the Cloth of Gold outlay)"
           ],
           "answer": "£118,840 (around £100,000 from Canterbury and £18,840 from York)",
           "a": "£118,840 (around £100,000 from Canterbury and £18,840 from York)",
@@ -6257,9 +6257,9 @@
           "q": "Why had Norfolk and Sir Thomas More failed to solve the annulment between 1529 and 1531?",
           "options": [
             "More opposed the annulment on conscience, while collecting university opinions failed to budge Pope Clement VII",
-            "Henry changed his mind about marrying Anne Boleyn in 1530",
-            "Catherine of Aragon died in 1530",
-            "Parliament refused to sit"
+            "Norfolk insisted on invading Rome immediately, while Parliament refused to meet until Henry dismissed Anne Boleyn",
+            "More resigned in late 1529 over royal taxation, leaving Norfolk without enough lawyers to draft parliamentary bills",
+            "European universities unanimously upheld Julius II's 1503 bull, forcing Henry to abandon legal arguments until 1532"
           ],
           "answer": "More opposed the annulment on conscience, while collecting university opinions failed to budge Pope Clement VII",
           "a": "More opposed the annulment on conscience, while collecting university opinions failed to budge Pope Clement VII",
@@ -6271,9 +6271,9 @@
           "q": "What happened on 15–16 May 1532 following the Submission of the Clergy?",
           "options": [
             "English bishops surrendered independent law-making to Henry, and Lord Chancellor Sir Thomas More resigned",
-            "Pope Clement VII travelled to London",
-            "Anne Boleyn was arrested",
-            "Charles V invaded Kent"
+            "Pope Clement VII issued an interdict over England, and Archbishop Cranmer immediately annulled Henry's marriage",
+            "Parliament abolished all church courts across England, and Bishop John Fisher swore the Oath of Royal Supremacy",
+            "English abbots handed monastic lands to the Crown, and Cardinal Campeggio returned to London for fresh hearings"
           ],
           "answer": "English bishops surrendered independent law-making to Henry, and Lord Chancellor Sir Thomas More resigned",
           "a": "English bishops surrendered independent law-making to Henry, and Lord Chancellor Sir Thomas More resigned",
@@ -6285,9 +6285,9 @@
           "q": "What event in late 1532 / January 1533 made an English annulment verdict urgently time-critical?",
           "options": [
             "Anne Boleyn became pregnant and married Henry secretly on 25 January 1533",
-            "Emperor Charles V died suddenly",
-            "Archbishop Warham excommunicated Cromwell",
-            "Scotland captured York"
+            "Emperor Charles V threatened an immediate naval invasion of Kent in January 1533",
+            "Archbishop William Warham excommunicated Thomas Cromwell at Lambeth in late 1532",
+            "Pope Clement VII summoned Henry VIII to stand trial in Rome in February 1533"
           ],
           "answer": "Anne Boleyn became pregnant and married Henry secretly on 25 January 1533",
           "a": "Anne Boleyn became pregnant and married Henry secretly on 25 January 1533",
@@ -6313,9 +6313,9 @@
           "q": "What famous constitutional claim opened the March 1533 Act in Restraint of Appeals?",
           "options": [
             "‘This realm of England is an empire’ governed by one Supreme Head and King",
-            "‘All men are created equal in Parliament’",
-            "‘The Bishop of Rome shares joint rule with Westminster’",
-            "‘No tax shall pass without Lavenham’s consent’"
+            "‘Parliament alone possesses supreme authority over all English bishops and courts’",
+            "‘The Bishop of Rome retains spiritual jurisdiction wherever English statutes allow’",
+            "‘All subjects owe obedience equally to Crown law and ancient papal canon decrees’"
           ],
           "answer": "‘This realm of England is an empire’ governed by one Supreme Head and King",
           "a": "‘This realm of England is an empire’ governed by one Supreme Head and King",
@@ -6341,9 +6341,9 @@
           "q": "How did Cromwell carefully avoid provoking Henry’s jealousy in the way Wolsey had?",
           "options": [
             "He dressed plainly in black, lived at modest Austin Friars, and credited bold ideas to Henry’s own wisdom",
-            "He built three palaces bigger than Hampton Court",
-            "He became Cardinal of York",
-            "He refused ever to speak in Parliament"
+            "He refused any seat on the Royal Council, working only as an unpaid lawyer outside Westminster Palace",
+            "He transferred Hampton Court and Whitehall to the Duke of Norfolk to appease jealous conservative peers",
+            "He declined noble honours throughout the 1530s and avoided sitting in Parliament during Reformation debates"
           ],
           "answer": "He dressed plainly in black, lived at modest Austin Friars, and credited bold ideas to Henry’s own wisdom",
           "a": "He dressed plainly in black, lived at modest Austin Friars, and credited bold ideas to Henry’s own wisdom",
@@ -6369,9 +6369,9 @@
           "q": "Unlike Cardinal Wolsey, what was Thomas Cromwell’s legal and religious status as Chief Minister?",
           "options": [
             "He remained a layman lawyer rather than a priest, bishop, or cardinal",
-            "He was Archbishop of Canterbury and Papal Legate",
-            "He was a hereditary duke related to the King",
-            "He was a professed Benedictine abbot"
+            "He held both the Archbishopric of York and the office of Papal Legate",
+            "He was a hereditary peer descended from royal Lancastrian ancestors",
+            "He served as Abbot of Westminster while managing the King's Exchequer"
           ],
           "answer": "He remained a layman lawyer rather than a priest, bishop, or cardinal",
           "a": "He remained a layman lawyer rather than a priest, bishop, or cardinal",
@@ -6397,9 +6397,9 @@
           "q": "What church title granted to Cromwell in January 1535 empowered him to inspect monasteries and outrank bishops?",
           "options": [
             "Vicegerent in Spirituals (Vicar-General)",
-            "Defender of the Faith",
-            "Cardinal Legate",
-            "Prior of Charterhouse"
+            "Archbishop of Canterbury and Papal Legate",
+            "Lord Chancellor and Keeper of the Great Seal",
+            "Chancellor of the Court of Augmentations"
           ],
           "answer": "Vicegerent in Spirituals (Vicar-General)",
           "a": "Vicegerent in Spirituals (Vicar-General)",
@@ -7441,9 +7441,9 @@
           "q": "Why did Catherine of Aragon’s natural death on 7 January 1536 put Queen Anne Boleyn in sudden political danger?",
           "options": [
             "Henry could now discard Anne and marry a third wife without anyone arguing he had to take Catherine back",
-            "Catherine left her Spanish army to Jane Seymour",
-            "Anne Boleyn inherited the throne of Spain",
-            "Pope Clement VII immediately lifted Henry’s excommunication"
+            "Catherine's Spanish kinsmen could now invade Kent without Pope Paul III fearing for Catherine's safety",
+            "Princess Mary immediately inherited Catherine's Spanish royal dowry and claimed the English throne by right",
+            "Emperor Charles V signed an anti-English alliance with Francis I to avenge his aunt's sudden death"
           ],
           "answer": "Henry could now discard Anne and marry a third wife without anyone arguing he had to take Catherine back",
           "a": "Henry could now discard Anne and marry a third wife without anyone arguing he had to take Catherine back",
@@ -7455,9 +7455,9 @@
           "q": "What happened to Henry VIII at Greenwich tiltyard on 24 January 1536, five days before Anne’s final miscarriage?",
           "options": [
             "An armoured horse fell on him in a joust, leaving forty-four-year-old Henry unconscious for two hours",
-            "He defeated King Francis I in wrestling",
-            "He signed the Treaty of Nice",
-            "He knighted Mark Smeaton"
+            "He broke his sword arm defeating the Duke of Suffolk and swore never to trust Anne's French allies again",
+            "A stray lance pierced his visor at Westminster, convincing councillors he must name Princess Mary his regent",
+            "He collapsed from sweating sickness during the feast, prompting Cromwell to arrest Anne's Privy Chamber circle"
           ],
           "answer": "An armoured horse fell on him in a joust, leaving forty-four-year-old Henry unconscious for two hours",
           "a": "An armoured horse fell on him in a joust, leaving forty-four-year-old Henry unconscious for two hours",
@@ -7497,9 +7497,9 @@
           "q": "Over which two major policy issues did Queen Anne Boleyn clash angrily with Thomas Cromwell in spring 1536?",
           "options": [
             "Whether dissolved monastery funds should go to charity/education or the Crown, and foreign alliance with France versus Charles V",
-            "Whether to abolish Parliament and move the capital to York",
-            "Whether to restore Pope Clement VII and recall Wolsey",
-            "Whether English wool should be sold in Venice"
+            "Whether Princess Mary should be legitimised immediately, and whether Cromwell should repeal the 1534 Act of Supremacy to placate Rome",
+            "Whether Parliament should summon convocation to revise the Great Bible, and whether Anne's brother George should become Lord Chancellor",
+            "Whether Henry should abolish the Privy Chamber entirely, and whether England should finance a Lutheran crusade inside Saxony"
           ],
           "answer": "Whether dissolved monastery funds should go to charity/education or the Crown, and foreign alliance with France versus Charles V",
           "a": "Whether dissolved monastery funds should go to charity/education or the Crown, and foreign alliance with France versus Charles V",
@@ -7525,9 +7525,9 @@
           "q": "Which four aristocratic courtiers were executed on Tower Hill alongside Mark Smeaton on 17 May 1536?",
           "options": [
             "Henry Norris, William Brereton, Francis Weston, and Anne’s brother George Boleyn (Lord Rochford)",
-            "Norfolk, Suffolk, Gardiner, and Rich",
-            "More, Fisher, Aske, and Darcy",
-            "Empson, Dudley, Compton, and Skelton"
+            "Thomas Cranmer, Hugh Latimer, Nicholas Shaxton, and Anne's cousin Sir Francis Bryan of Greenwich",
+            "The Duke of Norfolk, Bishop Stephen Gardiner, Sir Richard Rich, and Lord Chancellor Thomas Audley",
+            "Sir Thomas More, Bishop John Fisher, Abbot Richard Whiting, and northern lawyer Robert Aske"
           ],
           "answer": "Henry Norris, William Brereton, Francis Weston, and Anne’s brother George Boleyn (Lord Rochford)",
           "a": "Henry Norris, William Brereton, Francis Weston, and Anne’s brother George Boleyn (Lord Rochford)",
@@ -7539,9 +7539,9 @@
           "q": "How and when was Queen Anne Boleyn executed on Tower Green?",
           "options": [
             "Beheaded with a single stroke by an expert swordsman brought from Calais on 19 May 1536",
-            "Burned at the stake at Smithfield in 1534",
-            "Hanged in chains at York in 1537",
-            "Died of fever at Kimbolton"
+            "Burned alive as a convicted traitor and heretic outside Smithfield gates on 19 May 1536",
+            "Beheaded with an English axe on Tower Hill alongside George Boleyn on 17 May 1536",
+            "Imprisoned inside Kimbolton Castle under armed guard until dying of fever in late 1536"
           ],
           "answer": "Beheaded with a single stroke by an expert swordsman brought from Calais on 19 May 1536",
           "a": "Beheaded with a single stroke by an expert swordsman brought from Calais on 19 May 1536",
@@ -7553,9 +7553,9 @@
           "q": "How soon after Anne Boleyn’s execution on 19 May 1536 did Henry get betrothed to and marry Jane Seymour?",
           "options": [
             "Betrothed the very next day (20 May) and married eleven days later on 30 May 1536",
-            "After waiting two full years of mourning",
-            "In January 1540 at Rochester",
-            "Never; she remained a lady-in-waiting"
+            "Betrothed at Greenwich after six months of formal royal mourning in November 1536",
+            "Married quietly at Hampton Court in October 1537 shortly before Prince Edward's birth",
+            "Married privately in January 1536 immediately after Catherine died at Kimbolton"
           ],
           "answer": "Betrothed the very next day (20 May) and married eleven days later on 30 May 1536",
           "a": "Betrothed the very next day (20 May) and married eleven days later on 30 May 1536",
@@ -7595,9 +7595,9 @@
           "q": "What did the June 1536 Second Act of Succession lay down about Henry’s daughters and future crown?",
           "options": [
             "It declared both Mary and Elizabeth illegitimate and gave Henry unprecedented power to name his successor by will if childless",
-            "It named Lady Mary immediate Princess of Wales",
-            "It restored Catherine’s 1509 marriage",
-            "It handed choosing the next king to Parliament"
+            "It restored Princess Mary as rightful heir ahead of any future sons and barred Henry from altering the succession without Parliament",
+            "It made Henry FitzRoy legitimate Duke of Richmond and required the Privy Council to elect a Tudor cousin if Henry died without boys",
+            "It confirmed Princess Elizabeth as heir presumptive while placing Queen Jane Seymour's brothers permanently in charge of a royal regency"
           ],
           "answer": "It declared both Mary and Elizabeth illegitimate and gave Henry unprecedented power to name his successor by will if childless",
           "a": "It declared both Mary and Elizabeth illegitimate and gave Henry unprecedented power to name his successor by will if childless",
@@ -7623,9 +7623,9 @@
           "q": "Why could neither Catholic powers nor domestic critics challenge baby Prince Edward’s legitimacy?",
           "options": [
             "Both Catherine of Aragon and Anne Boleyn were already dead before Henry married Jane Seymour",
-            "Pope Paul III travelled to Hampton Court to baptise him",
-            "Emperor Charles V stood as godfather in person",
-            "Parliament abolished royal marriage laws"
+            "Pope Paul III lifted Henry's excommunication in time to bless the royal wedding in May 1536",
+            "Emperor Charles V stood publicly as godfather to validate Jane Seymour's marriage at canon law",
+            "Parliament repealed the 1534 Break with Rome so Catholic bishops could crown Queen Jane"
           ],
           "answer": "Both Catherine of Aragon and Anne Boleyn were already dead before Henry married Jane Seymour",
           "a": "Both Catherine of Aragon and Anne Boleyn were already dead before Henry married Jane Seymour",
@@ -7651,9 +7651,9 @@
           "q": "Who stood as godmother carrying the train or presenting gifts at Prince Edward’s Hampton Court christening?",
           "options": [
             "Reconciled twenty-one-year-old Lady Mary (alongside toddler Lady Elizabeth carried in arms)",
-            "Queen Catherine of Aragon",
-            "Elizabeth Barton",
-            "Anne of Cleves"
+            "Queen Jane's sister-in-law Anne Stanhope alongside Princess Mary's Spanish household ladies",
+            "Lady Margaret Douglas and Dowager Duchess Agnes Howard standing for the Duke of Norfolk",
+            "Anne of Cleves's diplomatic envoys representing the German Protestant princes at court"
           ],
           "answer": "Reconciled twenty-one-year-old Lady Mary (alongside toddler Lady Elizabeth carried in arms)",
           "a": "Reconciled twenty-one-year-old Lady Mary (alongside toddler Lady Elizabeth carried in arms)",
@@ -7665,9 +7665,9 @@
           "q": "When and why did Queen Jane Seymour die at Hampton Court Palace?",
           "options": [
             "24 October 1537—twelve days after childbirth—from postnatal infection",
-            "19 May 1536 on Tower Green",
-            "January 1536 at Kimbolton Castle",
-            "July 1540 during plague in London"
+            "19 May 1536—shortly after Anne Boleyn's trial—from a hunting accident",
+            "7 January 1536—after years of exile at Kimbolton—from heart failure",
+            "12 October 1537—during Prince Edward's prolonged labour—at Greenwich"
           ],
           "answer": "24 October 1537—twelve days after childbirth—from postnatal infection",
           "a": "24 October 1537—twelve days after childbirth—from postnatal infection",
@@ -7693,9 +7693,9 @@
           "q": "Why did the Privy Council urge grieving Henry VIII to seek a fourth marriage soon after October 1537?",
           "options": [
             "High Tudor infant mortality meant one baby boy was vulnerable—England needed a second ‘spare’ son and a foreign diplomatic alliance",
-            "Prince Edward had already died in November 1537",
-            "English law banned widowed kings from ruling alone",
-            "Jane Seymour’s will ordered Henry to marry Anne of Cleves"
+            "Jane Seymour's death had immediately voided the 1536 Second Act of Succession, leaving Prince Edward vulnerable unless Henry remarried",
+            "Emperor Charles V refused to recognise Prince Edward as legitimate unless Henry married Christina of Milan within six months of 1537",
+            "Thomas Cromwell feared his evangelical reforms would collapse unless Henry wed a German Protestant princess before Parliament met again"
           ],
           "answer": "High Tudor infant mortality meant one baby boy was vulnerable—England needed a second ‘spare’ son and a foreign diplomatic alliance",
           "a": "High Tudor infant mortality meant one baby boy was vulnerable—England needed a second ‘spare’ son and a foreign diplomatic alliance",
@@ -7707,9 +7707,9 @@
           "q": "How did Henry VIII commemorate Jane Seymour when he himself died years later?",
           "options": [
             "He chose to be buried beside Jane Seymour alone in St George’s Chapel, Windsor",
-            "He pulled down Hampton Court Palace",
-            "He erased her from the Whitehall mural",
-            "He buried her in Calais"
+            "He endowed a permanent chantry monastery at Hampton Court to pray for her soul",
+            "He ordered Hans Holbein to paint her alone beside him on every royal coin issue",
+            "He named her brother Edward Seymour sole Lord Chancellor of England in 1538"
           ],
           "answer": "He chose to be buried beside Jane Seymour alone in St George’s Chapel, Windsor",
           "a": "He chose to be buried beside Jane Seymour alone in St George’s Chapel, Windsor",
@@ -8775,9 +8775,9 @@
           "q": "What did the November 1534 Act of First Fruits and Tenths redirect from the Pope to Henry VIII?",
           "options": [
             "Every newly appointed cleric’s entire first year’s income (‘First Fruits’) plus 10% of annual Church income (‘Tenths’)",
-            "Half of all sheep wool exported to Antwerp",
-            "Ten per cent of peasant wages",
-            "French war pensions"
+            "Half of all parish wool tithes collected at harvest alongside every monastery's silver plate and liturgical chalices at law",
+            "A fixed annual poll tax paid by every layman attending Sunday Mass plus one-third of bishops' probate court fines",
+            "All Peter's Pence offerings previously sent to Rome alongside every chantry chapel's endowments across England"
           ],
           "answer": "Every newly appointed cleric’s entire first year’s income (‘First Fruits’) plus 10% of annual Church income (‘Tenths’)",
           "a": "Every newly appointed cleric’s entire first year’s income (‘First Fruits’) plus 10% of annual Church income (‘Tenths’)",
@@ -8789,9 +8789,9 @@
           "q": "What was the Valor Ecclesiasticus compiled across England and Wales in the first half of 1535?",
           "options": [
             "A comprehensive nationwide survey valuing the landed income of every bishopric, parish, and monastery",
-            "A new Latin prayer book written by Henry VIII",
-            "A list of rebel captains in Yorkshire",
-            "Holbein’s book of court portraits"
+            "A secret visitation dossier accusing English monks and nuns of sexual immorality and relic fraud",
+            "A royal census recording every male taxpayer's household goods and weapons for military muster",
+            "A parliamentary register listing every enclosed sheep pasture seized by noblemen since 1517"
           ],
           "answer": "A comprehensive nationwide survey valuing the landed income of every bishopric, parish, and monastery",
           "a": "A comprehensive nationwide survey valuing the landed income of every bishopric, parish, and monastery",
@@ -8803,9 +8803,9 @@
           "q": "How did the 1535 Valor Ecclesiasticus pave the way for the Dissolution of the Monasteries?",
           "options": [
             "It gave Cromwell an exact inventory of every religious house’s annual income, distinguishing houses under £200 from great abbeys",
-            "It ordered every abbot executed immediately",
-            "It abolished parish tithes",
-            "It handed monasteries over to Charles V"
+            "It forced every abbey to surrender its medieval royal charters directly to Sir Richard Rich's clerks before Parliament met in 1536",
+            "It proved that northern monasteries paid no taxes to the Crown while hiding vast hoards of foreign Spanish gold inside abbey vaults",
+            "It classified all 800 religious houses by theological loyalty, sparing every Benedictine house that swore the 1534 Oath of Supremacy"
           ],
           "answer": "It gave Cromwell an exact inventory of every religious house’s annual income, distinguishing houses under £200 from great abbeys",
           "a": "It gave Cromwell an exact inventory of every religious house’s annual income, distinguishing houses under £200 from great abbeys",
@@ -8817,9 +8817,9 @@
           "q": "Why couldn’t the traditional King’s Chamber treasury handle royal finances after 1536?",
           "options": [
             "Informal one-man household book-keeping was overwhelmed when dissolved monastic estates more than doubled Crown land revenue",
-            "The King’s Chamber burned down in 1535",
-            "Parliament banned the King from holding gold coins",
-            "Sir Richard Rich stole the entire Chamber chest"
+            "Parliament passed a 1536 statute abolishing the King's Chamber entirely after auditors uncovered massive fraud by Groom of the Stool Henry Norris",
+            "The King's Chamber could legally handle only medieval feudal aids and customs tariffs rather than parliamentary subsidies or Church first fruits",
+            "Sir Brian Tuke resigned as Treasurer of the Chamber in 1536, leaving Henry VIII without any royal official trained in double-entry arithmetic"
           ],
           "answer": "Informal one-man household book-keeping was overwhelmed when dissolved monastic estates more than doubled Crown land revenue",
           "a": "Informal one-man household book-keeping was overwhelmed when dissolved monastic estates more than doubled Crown land revenue",
@@ -8845,9 +8845,9 @@
           "q": "What income stream did the Court of Wards (established as a full court in 1540) manage for the Crown?",
           "options": [
             "Profitable feudal estates inherited by underage heirs of royal tenants-in-chief",
-            "Customs duties on French wine",
-            "Fines from heretics in Calais",
-            "Hospital beds in London"
+            "Customs duties and tonnage charges collected at London, Bristol, and Calais",
+            "Property rents seized from northern monasteries forfeited after the 1536 rising",
+            "Annual first-fruits payments owed by newly consecrated bishops and parish clergy"
           ],
           "answer": "Profitable feudal estates inherited by underage heirs of royal tenants-in-chief",
           "a": "Profitable feudal estates inherited by underage heirs of royal tenants-in-chief",
@@ -8859,9 +8859,9 @@
           "q": "What made Cromwell’s four new revenue courts ‘bureaucratic’ rather than ‘household’ government?",
           "options": [
             "Each court operated by statute with salaried officials, fixed rules, independent seals, and audited accounts regardless of who was Chief Minister",
-            "They met secretly inside Henry’s bedroom",
-            "Only hereditary dukes were allowed to work in them",
-            "They kept zero written records"
+            "Each court sat exclusively inside the House of Lords under elected Commons auditors rather than answering to royal Privy Councillors at Whitehall",
+            "Each court replaced Latin legal writs with English printed ledgers and required every county sheriff to submit weekly cash balances to Westminster",
+            "Each court operated directly inside Henry VIII's Privy Chamber so the King could personally inspect every land lease and pension warrant each night"
           ],
           "answer": "Each court operated by statute with salaried officials, fixed rules, independent seals, and audited accounts regardless of who was Chief Minister",
           "a": "Each court operated by statute with salaried officials, fixed rules, independent seals, and audited accounts regardless of who was Chief Minister",
@@ -8873,9 +8873,9 @@
           "q": "How did the new Privy Council of 1536–40 differ from the old early Tudor Royal Council?",
           "options": [
             "It shrank from 50+ honorary nobles/clergy to a fixed ~20-man executive board of professional administrators with a clerk and minute book",
-            "It expanded to 500 elected yeomen",
-            "It excluded all lawyers and laymen",
-            "It met only once every five years at York"
+            "It expanded to over eighty regional JPs and town mayors so every English county held direct voting representation at Westminster meetings",
+            "It barred all noblemen and bishops from attending sessions, restricting membership strictly to common lawyers trained at London's Inns of Court",
+            "It replaced the Westminster Parliament as England's sole tax-granting body whenever Henry VIII fought wars against France or Scotland"
           ],
           "answer": "It shrank from 50+ honorary nobles/clergy to a fixed ~20-man executive board of professional administrators with a clerk and minute book",
           "a": "It shrank from 50+ honorary nobles/clergy to a fixed ~20-man executive board of professional administrators with a clerk and minute book",
@@ -8887,9 +8887,9 @@
           "q": "What did Cromwell’s 1536 Act Resuming Liberties to the Crown abolish?",
           "options": [
             "Semi-independent medieval feudal ‘franchises’ and palatinates (like Durham and Ely) where royal sheriffs and writs had been excluded",
-            "The right of Londoners to trade cloth",
-            "Trial by jury in Westminster",
-            "All Justices of the Peace"
+            "Ancient guild monopolies in London and Norwich that blocked Flemish cloth merchants from trading wool inside provincial market fairs",
+            "Medieval parliamentary privileges allowing bishops and mitred abbots to veto secular statutes inside the House of Lords without royal consent",
+            "Traditional village common rights across Yorkshire and Lincolnshire that had prevented noble landlords from enclosing open arable pasture"
           ],
           "answer": "Semi-independent medieval feudal ‘franchises’ and palatinates (like Durham and Ely) where royal sheriffs and writs had been excluded",
           "a": "Semi-independent medieval feudal ‘franchises’ and palatinates (like Durham and Ely) where royal sheriffs and writs had been excluded",
@@ -8901,9 +8901,9 @@
           "q": "How did the 1536 Laws in Wales Act integrate Wales into the Tudor state?",
           "options": [
             "It abolished Marcher lordships, divided Wales into shires under English law and JPs, and gave Welsh shires/boroughs MPs at Westminster",
-            "It banned Welsh gentry from holding local office",
-            "It handed Wales to the Council of the North",
-            "It created a separate Welsh Parliament at Ludlow"
+            "It established an independent Welsh Privy Council at Ludlow while preserving separate Marcher courts and traditional Welsh inheritance customs",
+            "It banned the use of English statute law west of the Severn while transferring all Welsh monastic estates directly to the Duke of Norfolk",
+            "It required every Welsh county to elect representatives to the Council of the North at York rather than sending MPs to Westminster"
           ],
           "answer": "It abolished Marcher lordships, divided Wales into shires under English law and JPs, and gave Welsh shires/boroughs MPs at Westminster",
           "a": "It abolished Marcher lordships, divided Wales into shires under English law and JPs, and gave Welsh shires/boroughs MPs at Westminster",
@@ -8915,9 +8915,9 @@
           "q": "Why did Cromwell reorganise the Council of the North at York into a permanent body in 1537?",
           "options": [
             "To enforce royal law, police rebellion, and govern northern counties directly after the 1536 Pilgrimage of Grace",
-            "To prepare an invasion of Norway",
-            "To replace Westminster Parliament permanently",
-            "To collect wool duties from Calais"
+            "To replace the Westminster Parliament for northern shires after the 1537 execution of Robert Aske and Lord Darcy",
+            "To collect special wool export taxes along the Scottish border following the 1536 First Dissolution statute",
+            "To try accused Protestant heretics across Yorkshire without needing approval from the 1534 Treason Act judges"
           ],
           "answer": "To enforce royal law, police rebellion, and govern northern counties directly after the 1536 Pilgrimage of Grace",
           "a": "To enforce royal law, police rebellion, and govern northern counties directly after the 1536 Pilgrimage of Grace",
@@ -8929,9 +8929,9 @@
           "q": "How did Cromwell’s use of Parliament contrast with Cardinal Wolsey’s?",
           "options": [
             "Wolsey called Parliament only twice in 15 years, whereas Cromwell sat through seven sessions of the Reformation Parliament (1529–36) passing 137 Acts",
-            "Wolsey sat in the Commons daily whereas Cromwell abolished Parliament",
-            "Both ministers refused ever to pass statutes",
-            "Wolsey passed 500 Acts whereas Cromwell passed two"
+            "Wolsey governed smoothly alongside annual Parliaments between 1515 and 1529, whereas Cromwell suspended Commons debates after the 1534 Act of Supremacy",
+            "Wolsey relied on parliamentary statutes to reform the Church in 1518–26, whereas Cromwell ruled purely by royal proclamations from 1532 onward",
+            "Wolsey sat personally in the House of Commons from 1515 to 1529, whereas Cromwell managed legislation exclusively from the House of Lords after 1531"
           ],
           "answer": "Wolsey called Parliament only twice in 15 years, whereas Cromwell sat through seven sessions of the Reformation Parliament (1529–36) passing 137 Acts",
           "a": "Wolsey called Parliament only twice in 15 years, whereas Cromwell sat through seven sessions of the Reformation Parliament (1529–36) passing 137 Acts",
@@ -8943,9 +8943,9 @@
           "q": "Why did Henry and Cromwell enact the Reformation through Parliamentary statutes rather than royal proclamations alone?",
           "options": [
             "Statute law passed by King, Lords, and Commons bound every court in England and carried maximum national consent and permanence",
-            "Royal proclamations were illegal in Tudor England",
-            "Pope Clement VII ordered them to use Parliament",
-            "MPs bribed Henry to let them vote"
+            "Royal proclamations expired automatically whenever the King left Westminster Palace, whereas statutes stayed valid across Calais and Ireland",
+            "Pope Clement VII had ruled in 1529 that only an Act of Parliament could transfer Church First Fruits or monastic charters without heresy",
+            "Common law judges refused to enforce any royal order unless the House of Commons had first ratified it with a subsidy tax grant"
           ],
           "answer": "Statute law passed by King, Lords, and Commons bound every court in England and carried maximum national consent and permanence",
           "a": "Statute law passed by King, Lords, and Commons bound every court in England and carried maximum national consent and permanence",
@@ -8957,9 +8957,9 @@
           "q": "What practical techniques did Cromwell use to manage the House of Commons?",
           "options": [
             "Drafting persuasive bill preambles, sitting as an MP to guide debates, packing committees, printing propaganda, and monitoring by-elections",
-            "Surrounding Westminster Hall with 10,000 armed mercenaries every morning",
-            "Banning any MP from speaking against a bill",
-            "Holding secret ballots without the House of Lords"
+            "Paying regular yearly salaries to loyal MPs, arresting outspoken opposition speakers in the lobby, and abolishing the House of Lords' veto power",
+            "Restricting Commons elections strictly to salaried Privy Councillors and requiring every borough to submit draft speeches to Austin Friars",
+            "Stationing royal yeomen guards inside St Stephen's Chapel and passing controversial Reformation bills only during summer holiday recesses"
           ],
           "answer": "Drafting persuasive bill preambles, sitting as an MP to guide debates, packing committees, printing propaganda, and monitoring by-elections",
           "a": "Drafting persuasive bill preambles, sitting as an MP to guide debates, packing committees, printing propaganda, and monitoring by-elections",
@@ -8971,9 +8971,9 @@
           "q": "What happened to the 28-to-30 mitred abbots who had previously sat in the House of Lords once the great monasteries closed by 1540?",
           "options": [
             "They disappeared from the House of Lords, giving lay peers a permanent secular majority over bishops for the first time",
-            "They moved into the House of Commons",
-            "They formed a third House of Monks",
-            "They were replaced by French cardinals"
+            "They kept their personal seats for life as royal pensioners, preserving an automatic clerical majority inside the House of Lords",
+            "They were transferred into the House of Commons as parish representatives while Thomas Cromwell took twenty-eight proxy votes",
+            "They were replaced immediately by twenty-eight new Protestant cathedral deans appointed under the 1539 Act of Six Articles"
           ],
           "answer": "They disappeared from the House of Lords, giving lay peers a permanent secular majority over bishops for the first time",
           "a": "They disappeared from the House of Lords, giving lay peers a permanent secular majority over bishops for the first time",
@@ -8999,9 +8999,9 @@
           "q": "What key piece of evidence after July 1540 supports the view that Cromwell genuinely institutionalised Tudor government?",
           "options": [
             "After executing Cromwell, Henry VIII governed via the Privy Council and revenue courts without ever needing another single Chief Minister",
-            "Henry abolished all taxes in 1541",
-            "Parliament elected the next king",
-            "The Court of Augmentations closed in August 1540"
+            "Henry VIII handed full control of taxation and foreign treaties to the Reformation Parliament while retiring permanently to Hampton Court",
+            "The Court of Augmentations and Privy Council collapsed within six months of July 1540, forcing Henry to revive Wolsey's household Chamber",
+            "Bishop Stephen Gardiner took Cromwell's exact role as Principal Secretary and Vicegerent in Spirituals until Henry's death in 1547"
           ],
           "answer": "After executing Cromwell, Henry VIII governed via the Privy Council and revenue courts without ever needing another single Chief Minister",
           "a": "After executing Cromwell, Henry VIII governed via the Privy Council and revenue courts without ever needing another single Chief Minister",
@@ -9013,9 +9013,9 @@
           "q": "Why do modern historians qualify claims of a total bureaucratic revolution by 1540?",
           "options": [
             "Many reforms were ad-hoc responses to crises, overlapping courts bred rivalry, and court faction around Henry’s personal will still decided life and death",
-            "Cromwell never created any new courts at all",
-            "Wales remained completely outside English law until 1800",
-            "Parliament never met between 1529 and 1540"
+            "Cromwell left the King's Chamber and Court of Exchequer completely intact, meaning none of his four new revenue courts ever collected substantial monastic rents",
+            "Parliament passed an emergency statute in 1541 repealing the Laws in Wales Act and restoring palatine liberties to Durham, Chester, and Lancaster counties",
+            "The Privy Council met only twice between 1540 and 1547 because Henry VIII preferred governing solely through Cardinal Wolsey's old Eltham Palace rules"
           ],
           "answer": "Many reforms were ad-hoc responses to crises, overlapping courts bred rivalry, and court faction around Henry’s personal will still decided life and death",
           "a": "Many reforms were ad-hoc responses to crises, overlapping courts bred rivalry, and court faction around Henry’s personal will still decided life and death",
@@ -9027,9 +9027,9 @@
           "q": "What happened to much of the newly acquired monastic land wealth during the 1540s after Cromwell’s fall?",
           "options": [
             "Henry VIII sold off vast Crown estates quickly to fund expensive wars against France and Scotland",
-            "It funded free hospitals in every parish",
-            "It was returned to the Pope in 1540",
-            "It stayed untouched in the Tower until 1700"
+            "The Court of Augmentations preserved every abbey intact to fund free parish schools and hospitals",
+            "Henry returned nearly half of the confiscated priory estates to loyal Catholic nobles without charge",
+            "Cromwell's successors invested the monastic surplus into rebuilding Antwerp's English cloth mart"
           ],
           "answer": "Henry VIII sold off vast Crown estates quickly to fund expensive wars against France and Scotland",
           "a": "Henry VIII sold off vast Crown estates quickly to fund expensive wars against France and Scotland",
@@ -10056,9 +10056,9 @@
           "q": "Why did the June 1538 Truce of Nice alarm Henry VIII and Thomas Cromwell?",
           "options": [
             "Catholic superpowers Francis I and Charles V ended their war for ten years, raising fears of a joint papal crusade against isolated England",
-            "Scotland conquered Northumberland",
-            "Duke William of Cleves declared war on Calais",
-            "Antwerp burned to the ground"
+            "Emperor Charles V defeated France decisively at Nice and forced King Francis I to surrender Calais and Boulogne directly to Habsburg forces",
+            "Pope Paul III lifted Henry VIII's excommunication at Nice on condition that Thomas Cromwell abolish all new revenue courts in England",
+            "German Protestant princes signed a ten-year Catholic truce with Charles V, leaving England without any Lutheran military allies abroad"
           ],
           "answer": "Catholic superpowers Francis I and Charles V ended their war for ten years, raising fears of a joint papal crusade against isolated England",
           "a": "Catholic superpowers Francis I and Charles V ended their war for ten years, raising fears of a joint papal crusade against isolated England",
@@ -10070,9 +10070,9 @@
           "q": "Why did the Duchy of Cleves look strategically attractive to Cromwell in 1539?",
           "options": [
             "Duke William ruled Rhineland lands bordering Charles V’s Netherlands and had links to German Protestant princes without being an extreme Lutheran",
-            "Cleves possessed Europe’s largest navy in the Mediterranean",
-            "Anne of Cleves was Pope Paul III’s niece",
-            "Cleves offered to give Normandy to England"
+            "Duke William commanded Europe's largest Atlantic war fleet and offered to surrender Antwerp's rich wool mart directly to English customs officials",
+            "Cleves sat immediately south of Calais on the French frontier, giving Henry VIII a vital launching pad for invading Paris alongside Francis I",
+            "Anne of Cleves was Pope Paul III's wealthy niece, promising an immediate papal reconciliation alongside German financial subsidies for England"
           ],
           "answer": "Duke William ruled Rhineland lands bordering Charles V’s Netherlands and had links to German Protestant princes without being an extreme Lutheran",
           "a": "Duke William ruled Rhineland lands bordering Charles V’s Netherlands and had links to German Protestant princes without being an extreme Lutheran",
@@ -10098,9 +10098,9 @@
           "q": "Why had Henry VIII’s earlier courtship of Christina of Milan collapsed before Cromwell turned to Cleves?",
           "options": [
             "Christina was Emperor Charles V’s niece, and once Charles allied with France in 1538 she famously quipped that if she had two heads one would be at Henry’s disposal",
-            "Christina entered a nunnery in Kent",
-            "Holbein refused to paint her",
-            "Parliament banned Italian marriages"
+            "Christina converted to strict Anabaptist Protestantism in 1537, prompting Archbishop Cranmer to block any marriage negotiation before Parliament assembled in 1538",
+            "Duke William of Milan demanded in 1538 that Henry VIII first restore Princess Mary to the succession and repeal the 1534 Act of Supremacy before royal betrothal",
+            "Hans Holbein's 1538 portrait revealed Christina suffered from severe smallpox scars, causing Henry to break off talks before Charles V's truce at Nice"
           ],
           "answer": "Christina was Emperor Charles V’s niece, and once Charles allied with France in 1538 she famously quipped that if she had two heads one would be at Henry’s disposal",
           "a": "Christina was Emperor Charles V’s niece, and once Charles allied with France in 1538 she famously quipped that if she had two heads one would be at Henry’s disposal",
@@ -10126,9 +10126,9 @@
           "q": "What penalty did the June 1539 Act of Six Articles impose on anyone denying transubstantiation in the Mass?",
           "options": [
             "Execution by burning as a heretic (with no chance to recant)",
-            "A small five-shilling fine",
-            "Six weeks in the stocks",
-            "Exile to Wales"
+            "Confiscation of half their property and lifelong exile abroad",
+            "Trial by Star Chamber followed by a heavy royal silver fine",
+            "Automatic dismissal from parish office without pension pay"
           ],
           "answer": "Execution by burning as a heretic (with no chance to recant)",
           "a": "Execution by burning as a heretic (with no chance to recant)",
@@ -10140,9 +10140,9 @@
           "q": "Which two leading religious conservatives spearheaded opposition to Cromwell’s evangelical allies in 1539–40?",
           "options": [
             "Thomas Howard, 3rd Duke of Norfolk, and Bishop Stephen Gardiner of Winchester",
-            "Thomas Cranmer and Hugh Latimer",
-            "Robert Aske and John Grene",
-            "Sir Richard Rich and Edward Seymour"
+            "Archbishop Thomas Cranmer and Bishop Hugh Latimer of Worcester across England",
+            "Sir Richard Rich and Lord Chancellor Thomas Audley in the House of Commons",
+            "Edward Seymour, Earl of Hertford, and Sir Anthony Denny in the Privy Chamber"
           ],
           "answer": "Thomas Howard, 3rd Duke of Norfolk, and Bishop Stephen Gardiner of Winchester",
           "a": "Thomas Howard, 3rd Duke of Norfolk, and Bishop Stephen Gardiner of Winchester",
@@ -10154,9 +10154,9 @@
           "q": "Which two reform-minded English bishops resigned their sees in protest after the June 1539 Act of Six Articles?",
           "options": [
             "Hugh Latimer (Worcester) and Nicholas Shaxton (Salisbury)",
-            "John Fisher and Cuthbert Tunstall",
-            "William Warham and Cardinal Wolsey",
-            "Stephen Gardiner and Edmund Bonner"
+            "Stephen Gardiner (Winchester) and Edmund Bonner (London's see)",
+            "John Fisher (Rochester) and Cuthbert Tunstall (Durham)",
+            "Thomas Cranmer (Canterbury) and Edward Lee (York)"
           ],
           "answer": "Hugh Latimer (Worcester) and Nicholas Shaxton (Salisbury)",
           "a": "Hugh Latimer (Worcester) and Nicholas Shaxton (Salisbury)",
@@ -10168,9 +10168,9 @@
           "q": "What went disastrously wrong at Rochester on New Year’s Day 1540 when Henry first met Anne of Cleves?",
           "options": [
             "Henry burst in disguised for a courtly masque; startled Anne failed to recognise the obese stranger, wounding Henry’s vanity so badly he declared ‘I like her not!’",
-            "Anne refused to step off her ship at Calais",
-            "Norfolk arrested Anne at the city gate",
-            "Anne spoke fluent Latin mocking Henry’s book"
+            "Anne of Cleves refused to speak English or kneel before Henry VIII at Rochester Abbey, insisting instead on negotiating a £40,000 dowry before proceeding to London",
+            "The Duke of Norfolk deliberately presented a forged Holbein miniature at Rochester, convincing Henry that Cromwell had tricked him into marrying a deformed bride",
+            "Anne's German bodyguards drew swords when Henry entered her chamber unannounced, sparking a diplomatic brawl that left Thomas Cromwell injured before the banquet"
           ],
           "answer": "Henry burst in disguised for a courtly masque; startled Anne failed to recognise the obese stranger, wounding Henry’s vanity so badly he declared ‘I like her not!’",
           "a": "Henry burst in disguised for a courtly masque; startled Anne failed to recognise the obese stranger, wounding Henry’s vanity so badly he declared ‘I like her not!’",
@@ -10182,9 +10182,9 @@
           "q": "Why did Henry reluctantly go through with marrying Anne of Cleves at Greenwich on 6 January 1540 despite detesting the match?",
           "options": [
             "Emperor Charles V was currently travelling through Paris as Francis I’s guest, so insulting Cleves risked leaving England totally isolated",
-            "Parliament threatened to depose Henry if he cancelled",
-            "Anne was already pregnant",
-            "Norfolk begged Henry to love Anne"
+            "Parliament had already ratified the Cleves marriage treaty and threatened to withhold all 1540 war subsidies if Henry broke his royal word",
+            "Duke William of Cleves held forty English wool merchants hostage at Antwerp until Archbishop Cranmer solemnised the Greenwich wedding vows",
+            "Henry feared Thomas Cromwell would resign as Principal Secretary and join the German Schmalkaldic princes if the alliance collapsed at Rochester"
           ],
           "answer": "Emperor Charles V was currently travelling through Paris as Francis I’s guest, so insulting Cleves risked leaving England totally isolated",
           "a": "Emperor Charles V was currently travelling through Paris as Francis I’s guest, so insulting Cleves risked leaving England totally isolated",
@@ -10196,9 +10196,9 @@
           "q": "What diplomatic shift by spring 1540 removed the original strategic need for the Cleves marriage?",
           "options": [
             "Renewal of tension between Charles V and Francis I ended the immediate threat of a joint Franco-Imperial invasion of England",
-            "Duke William of Cleves conquered Madrid",
-            "Pope Paul III abolished the Papacy",
-            "Scotland joined the Schmalkaldic League"
+            "Duke William of Cleves converted back to Roman Catholicism and signed an offensive treaty with Pope Paul III against England",
+            "English coastal Device Forts collapsed in winter storms, forcing Henry to abandon foreign alliances and focus purely on Kent",
+            "King James V of Scotland married Anne of Cleves's sister, turning the Rhineland duchy into an active ally of England's enemies"
           ],
           "answer": "Renewal of tension between Charles V and Francis I ended the immediate threat of a joint Franco-Imperial invasion of England",
           "a": "Renewal of tension between Charles V and Francis I ended the immediate threat of a joint Franco-Imperial invasion of England",
@@ -10224,9 +10224,9 @@
           "q": "Whose lively teenage niece did Norfolk and Gardiner promote at court in spring 1540 to captivate forty-eight-year-old Henry?",
           "options": [
             "Catherine Howard (niece of the Duke of Norfolk)",
-            "Jane Seymour",
-            "Margaret Roper",
-            "Mary Boleyn"
+            "Jane Seymour (sister of the Earl of Hertford)",
+            "Margaret Roper (daughter of Sir Thomas More)",
+            "Mary Shelton (cousin of Queen Anne Boleyn)"
           ],
           "answer": "Catherine Howard (niece of the Duke of Norfolk)",
           "a": "Catherine Howard (niece of the Duke of Norfolk)",
@@ -10238,9 +10238,9 @@
           "q": "What religious accusation did Norfolk and Gardiner level to convince devout Henry that Cromwell was a traitor?",
           "options": [
             "That Vicegerent Cromwell secretly protected Sacramentarian heretics in Calais and plotted to impose Lutheranism against the Six Articles",
-            "That Cromwell was a secret papal cardinal paid by Rome",
-            "That Cromwell opposed dissolving any monasteries",
-            "That Cromwell wanted Lady Mary burned"
+            "That Cromwell had secretly accepted 100,000 crowns from Pope Paul III to delay dissolving England's wealthiest Benedictine abbeys at Glastonbury",
+            "That Cromwell had embezzled £400,000 from the Court of Augmentations and planned to flee with Anne of Cleves's jewels to the Rhineland",
+            "That Cromwell had forged Henry VIII's signature on royal warrants ordering the immediate execution of Princess Mary and Bishop Gardiner"
           ],
           "answer": "That Vicegerent Cromwell secretly protected Sacramentarian heretics in Calais and plotted to impose Lutheranism against the Six Articles",
           "a": "That Vicegerent Cromwell secretly protected Sacramentarian heretics in Calais and plotted to impose Lutheranism against the Six Articles",
@@ -10266,9 +10266,9 @@
           "q": "Why was Cromwell kept alive inside the Tower of London for seven weeks between 10 June and 28 July 1540?",
           "options": [
             "So he could provide detailed written testimony proving Henry never inwardly consented to or consummated the Cleves marriage",
-            "Because Henry planned to restore him as Chief Minister in August",
-            "Because Norfolk lacked votes in the House of Lords",
-            "Because French ships blockaded the Thames"
+            "Because Norfolk and Gardiner feared a public uprising in London's Protestant parishes if Cromwell were beheaded before July",
+            "Because Henry VIII hoped Cromwell would confess where he had hidden monastic gold before signing his final execution warrant",
+            "Because the House of Lords refused to pass the Bill of Attainder until Anne of Cleves sailed safely back to Germany"
           ],
           "answer": "So he could provide detailed written testimony proving Henry never inwardly consented to or consummated the Cleves marriage",
           "a": "So he could provide detailed written testimony proving Henry never inwardly consented to or consummated the Cleves marriage",
@@ -10280,9 +10280,9 @@
           "q": "Why did Cromwell’s enemies condemn him via a Parliamentary Act of Attainder rather than a public treason trial?",
           "options": [
             "An Act of Attainder declared him guilty by statute without a trial, denying brilliant lawyer Cromwell any chance to demolish weak evidence in court",
-            "English courts were closed for plague in June 1540",
-            "Cromwell demanded an Act of Attainder himself",
-            "Only clergymen received courtroom trials"
+            "Common law courts at Westminster were suspended throughout summer 1540 due to plague, leaving Parliament as the only legal body sitting in London",
+            "As an Earl of the realm, Cromwell claimed ancient peerage privilege barring ordinary juries from hearing evidence unless Convocation approved first",
+            "Sir Richard Rich and Lord Chancellor Audley feared Cromwell's written letters from the Tower would implicate Henry VIII in illegal heresy plots"
           ],
           "answer": "An Act of Attainder declared him guilty by statute without a trial, denying brilliant lawyer Cromwell any chance to demolish weak evidence in court",
           "a": "An Act of Attainder declared him guilty by statute without a trial, denying brilliant lawyer Cromwell any chance to demolish weak evidence in court",
@@ -10294,9 +10294,9 @@
           "q": "How did Anne of Cleves respond when Convocation and Parliament annulled her marriage on 9 July 1540?",
           "options": [
             "She sensibly agreed at once, receiving £4,000 a year, Hever Castle, Anne of Cleves House at Lewes, and precedence as ‘the King’s Beloved Sister’",
-            "She appealed to Pope Paul III and fled to Flanders",
-            "She raised a rebellion in Kent",
-            "She was imprisoned in the Tower for life"
+            "She appealed secretly to Emperor Charles V and Pope Paul III, triggering a diplomatic blockade that closed Antwerp's wool markets for two years",
+            "She fled disguised aboard a Dutch merchant ship from Dover and persuaded Duke William of Cleves to declare war on English Calais in August 1540",
+            "She refused to sign the annulment papers until Convocation executed Archbishop Cranmer, resulting in her lifelong confinement inside Rochester Castle"
           ],
           "answer": "She sensibly agreed at once, receiving £4,000 a year, Hever Castle, Anne of Cleves House at Lewes, and precedence as ‘the King’s Beloved Sister’",
           "a": "She sensibly agreed at once, receiving £4,000 a year, Hever Castle, Anne of Cleves House at Lewes, and precedence as ‘the King’s Beloved Sister’",
@@ -10308,9 +10308,9 @@
           "q": "What happened on 28 July 1540—the exact day Thomas Cromwell was beheaded on Tower Hill?",
           "options": [
             "Forty-nine-year-old Henry VIII privately married teenager Catherine Howard at Oatlands Palace",
-            "Prince Edward was born at Hampton Court",
-            "Wolsey died at Leicester Abbey",
-            "The Pilgrimage of Grace marched into York"
+            "Convocation declared Princess Mary legitimate heir ahead of young Prince Edward at Westminster",
+            "Archbishop Thomas Cranmer resigned his see in protest at the Six Articles and fled to Nuremberg",
+            "Duke William of Cleves landed troops near Dover to rescue his sister Anne from Hever Castle"
           ],
           "answer": "Forty-nine-year-old Henry VIII privately married teenager Catherine Howard at Oatlands Palace",
           "a": "Forty-nine-year-old Henry VIII privately married teenager Catherine Howard at Oatlands Palace",
@@ -10322,9 +10322,9 @@
           "q": "How did Henry VIII view Cromwell’s execution just months later in late 1540 / early 1541?",
           "options": [
             "He regretted it bitterly, scolding his councillors that on light pretexts and false accusations they had made him kill his most faithful servant",
-            "He celebrated every anniversary with jousting",
-            "He appointed the Duke of Norfolk sole Vicegerent in Spirituals",
-            "He repealed the Break with Rome"
+            "He ordered a three-day tournament at Greenwich to celebrate Norfolk and Gardiner's triumph over heresy and named Norfolk Principal Secretary",
+            "He dissolved the Privy Council and Court of Augmentations in late 1540, declaring that no commoner minister should ever manage Crown lands again",
+            "He rewarded Catherine Howard's uncles with Glastonbury Abbey and immediately repealed the 1538 Royal Injunctions placing English Bibles in churches"
           ],
           "answer": "He regretted it bitterly, scolding his councillors that on light pretexts and false accusations they had made him kill his most faithful servant",
           "a": "He regretted it bitterly, scolding his councillors that on light pretexts and false accusations they had made him kill his most faithful servant",
@@ -11383,9 +11383,9 @@
           "q": "Why did Pope Leo X award Henry VIII the title ‘Defender of the Faith’ (Fidei Defensor) in October 1521?",
           "options": [
             "For writing the Assertio Septem Sacramentorum defending the seven Catholic sacraments against Martin Luther",
-            "For capturing Tournai in 1513",
-            "For dissolving twenty-nine priories",
-            "For executing Anne Boleyn"
+            "For sending thirty thousand English troops to rescue Rome during Francis I's invasion of northern Italy",
+            "For burning Martin Luther's German New Testament publicly inside Westminster Abbey before both Houses of Parliament",
+            "For promising to increase English Peter's Pence payments and surrender royal annates directly to Rome"
           ],
           "answer": "For writing the Assertio Septem Sacramentorum defending the seven Catholic sacraments against Martin Luther",
           "a": "For writing the Assertio Septem Sacramentorum defending the seven Catholic sacraments against Martin Luther",
@@ -11397,9 +11397,9 @@
           "q": "How many sacraments did orthodox Catholics like Henry VIII defend in 1521 compared with Martin Luther?",
           "options": [
             "Seven Catholic sacraments (Luther reduced them chiefly to Baptism and the Eucharist)",
-            "Twelve sacraments",
-            "Only one sacrament",
-            "Zero sacraments"
+            "Nine medieval parish sacraments (Luther added confirmation, penance, and papal unction)",
+            "Five liturgical sacraments (Luther kept holy orders, extreme unction, and matrimony)",
+            "Twelve apostolic sacraments (Luther kept only silent personal prayer without baptism)"
           ],
           "answer": "Seven Catholic sacraments (Luther reduced them chiefly to Baptism and the Eucharist)",
           "a": "Seven Catholic sacraments (Luther reduced them chiefly to Baptism and the Eucharist)",
@@ -11411,9 +11411,9 @@
           "q": "Where in London did Cardinal Wolsey preside over public burnings of smuggled Lutheran books in May 1521?",
           "options": [
             "St Paul’s Cross / St Paul’s Cathedral churchyard",
-            "Lavenham Market Place",
-            "Pontefract Castle",
-            "Rochester Bridge"
+            "Westminster Abbey's Chapter House yard",
+            "York Minster's northern cloister green",
+            "Blackfriars Hall beside the River Thames"
           ],
           "answer": "St Paul’s Cross / St Paul’s Cathedral churchyard",
           "a": "St Paul’s Cross / St Paul’s Cathedral churchyard",
@@ -11425,9 +11425,9 @@
           "q": "What did Henry VIII do with the papal title ‘Defender of the Faith’ after breaking with Rome in 1534?",
           "options": [
             "He kept it proudly (re-confirmed by Parliament in 1544 as defending Christ’s true faith)",
-            "He sent the gold bull back to Rome in 1534",
-            "He transferred it to Thomas Cranmer",
-            "He banned anyone using the phrase"
+            "He returned the 1521 papal bull to Rome in 1534 and adopted ‘Protector of the True Gospel’",
+            "He transferred the title in 1535 to Thomas Cromwell alongside the Vicar-General seal",
+            "He banned all use of the 1521 phrase across royal proclamations after November 1534"
           ],
           "answer": "He kept it proudly (re-confirmed by Parliament in 1544 as defending Christ’s true faith)",
           "a": "He kept it proudly (re-confirmed by Parliament in 1544 as defending Christ’s true faith)",
@@ -11439,9 +11439,9 @@
           "q": "What does the historical term ‘anticlericalism’ mean in early Tudor England?",
           "options": [
             "Lay resentment of Church courts, high burial/probate fees, pluralism, and clerical immunity from royal justice",
-            "Opposition to clerks working in the Exchequer",
-            "Support for the Pope ruling Parliament",
-            "Hatred of sheep enclosures"
+            "Monastic protests against parish priests collecting royal wool subsidies and enforcing enclosure laws in Star Chamber",
+            "Parliamentary demands for Protestant ministers to marry and translate Latin Mass hymns into English verse",
+            "Merchant anger over foreign Italian cardinals holding major trading monopolies across London and Antwerp"
           ],
           "answer": "Lay resentment of Church courts, high burial/probate fees, pluralism, and clerical immunity from royal justice",
           "a": "Lay resentment of Church courts, high burial/probate fees, pluralism, and clerical immunity from royal justice",
@@ -11467,9 +11467,9 @@
           "q": "What was the Collectanea Satis Copiosa presented to Henry VIII in autumn 1530?",
           "options": [
             "A collection of historical and biblical extracts compiled by Cranmer and Foxe arguing English kings had anciently ruled the English Church",
-            "Cromwell’s 1535 survey of monastic wealth",
-            "Wolsey’s palace rules of 1526",
-            "The rebel manifesto at Pontefract"
+            "A confidential treasury survey compiled by Cromwell in 1535 recording the annual rents, tithes, and silver plate of every English abbey and priory",
+            "A set of seventy-nine household ordinances issued by Wolsey at Eltham to reduce Privy Chamber staff and streamline royal finances",
+            "A northern petition drafted by Robert Aske at Pontefract calling for papal spiritual restoration and the dismissal of heretical advisers"
           ],
           "answer": "A collection of historical and biblical extracts compiled by Cranmer and Foxe arguing English kings had anciently ruled the English Church",
           "a": "A collection of historical and biblical extracts compiled by Cranmer and Foxe arguing English kings had anciently ruled the English Church",
@@ -11481,9 +11481,9 @@
           "q": "Why was the early 1532 Act in Restraint of Annates passed ‘conditionally’ at first?",
           "options": [
             "Henry delayed enforcing it for a year hoping the financial threat of losing bishops’ first-year taxes would bully Clement VII into granting an annulment",
-            "Because the House of Lords rejected it completely",
-            "Because Cromwell had not yet entered Parliament",
-            "Because England had no bishops in 1532"
+            "The House of Lords refused to pass any anti-papal statute unless Parliament suspended collection for twelve full months while English bishops consulted Rome",
+            "Thomas Cromwell lacked sufficient treasury clerks in 1532 to collect bishops' first-year revenues before establishing the Court of Augmentations",
+            "Archbishop William Warham agreed to resign Canterbury peacefully only if Henry paused the financial penalties against clergy until late 1533"
           ],
           "answer": "Henry delayed enforcing it for a year hoping the financial threat of losing bishops’ first-year taxes would bully Clement VII into granting an annulment",
           "a": "Henry delayed enforcing it for a year hoping the financial threat of losing bishops’ first-year taxes would bully Clement VII into granting an annulment",
@@ -11495,9 +11495,9 @@
           "q": "What did the March 1534 First Act of Succession establish regarding Henry’s children?",
           "options": [
             "It declared Catherine’s marriage void, made Lady Mary illegitimate, and vested the crown in Anne Boleyn’s offspring (Princess Elizabeth)",
-            "It made Henry FitzRoy heir to the throne",
-            "It restored Lady Mary ahead of Elizabeth",
-            "It named Prince Edward heir"
+            "It legitimised Henry FitzRoy as Duke of Richmond and placed him ahead of both Princess Mary and Princess Elizabeth in the royal succession",
+            "It confirmed Catherine of Aragon's daughter Mary as rightful heir presumptive while granting Anne Boleyn's sons priority only after Mary",
+            "It abolished hereditary succession to the English throne entirely and empowered Parliament to elect Henry VIII's successor upon his death"
           ],
           "answer": "It declared Catherine’s marriage void, made Lady Mary illegitimate, and vested the crown in Anne Boleyn’s offspring (Princess Elizabeth)",
           "a": "It declared Catherine’s marriage void, made Lady Mary illegitimate, and vested the crown in Anne Boleyn’s offspring (Princess Elizabeth)",
@@ -11509,9 +11509,9 @@
           "q": "How did the November 1534 Act of Supremacy differ from the clergy’s 1531 pardon title?",
           "options": [
             "It dropped the 1531 loophole ‘so far as the law of Christ allows’, unconditionally declaring Henry ‘the only Supreme Head in earth of the Church of England’",
-            "It made Thomas Cromwell joint Supreme Head with Henry",
-            "It kept the Pope in charge of monasteries",
-            "It lasted for only five years"
+            "It retained the 1531 qualifying clause ‘so far as the law of Christ allows’ while sharing joint spiritual supremacy in 1534 between Henry VIII and Archbishop Cranmer",
+            "It reversed the 1531 clergy pardon by restoring papal oversight of abbeys while naming Thomas Cromwell Supreme Head of English bishoprics in 1534",
+            "It confined Henry's 1531 authority to monastic revenues only, leaving Rome final doctrinal judge over parish worship and heresy after November 1534"
           ],
           "answer": "It dropped the 1531 loophole ‘so far as the law of Christ allows’, unconditionally declaring Henry ‘the only Supreme Head in earth of the Church of England’",
           "a": "It dropped the 1531 loophole ‘so far as the law of Christ allows’, unconditionally declaring Henry ‘the only Supreme Head in earth of the Church of England’",
@@ -11523,9 +11523,9 @@
           "q": "Which March 1534 statute abolished ‘Peter’s Pence’ and shifted issuing marriage licences from Rome to the Archbishop of Canterbury?",
           "options": [
             "The Act Extinguishing the Authority of the Bishop of Rome / Dispensations Act (1534)",
-            "The Eltham Ordinances",
-            "The Laws in Wales Act",
-            "The Act of Six Articles"
+            "The Act for the Submission of the Clergy and Restraint of Roman Canon Appeals (1534)",
+            "The Conditional Act in Restraint of Annates and Papal First Fruits Revenues (1532)",
+            "The Act Abolishing Diversity in Religious Opinions / Act of Six Articles (1539)"
           ],
           "answer": "The Act Extinguishing the Authority of the Bishop of Rome / Dispensations Act (1534)",
           "a": "The Act Extinguishing the Authority of the Bishop of Rome / Dispensations Act (1534)",
@@ -11551,9 +11551,9 @@
           "q": "Who was required to swear the 1534 Oath of Succession?",
           "options": [
             "Clergy, monks, royal officials, peers, MPs, and adult male subjects when called before commissioners",
-            "Only foreign merchants in London",
-            "Only married women in Kent",
-            "Nobody outside Westminster Palace"
+            "Only senior bishops, mitred abbots, and Privy Councillors sitting inside the House of Lords at Westminster",
+            "Every married woman, village labourer, and foreign wool merchant residing in southern English ports",
+            "Only legal officers trained at the Inns of Court alongside Justices of the Peace in northern shires"
           ],
           "answer": "Clergy, monks, royal officials, peers, MPs, and adult male subjects when called before commissioners",
           "a": "Clergy, monks, royal officials, peers, MPs, and adult male subjects when called before commissioners",
@@ -11565,9 +11565,9 @@
           "q": "How did Cromwell’s November 1534 Treason Act expand English treason law dramatically?",
           "options": [
             "For the first time it made malicious spoken words—such as calling Henry a heretic, schismatic, tyrant, or usurper—punishable by death as high treason",
-            "It abolished execution for treason",
-            "It applied only to armed rebellions of over 1,000 men",
-            "It allowed suspects to appeal to Rome"
+            "It restricted high treason prosecutions exclusively to armed rebellions of over five hundred men and abolished death sentences for private spoken words",
+            "It transferred all treason trials from common law juries to Church bishops' courts while granting suspects the right to appeal verdicts to Rome",
+            "It declared any refusal to attend parish Mass or buy an English Bible an automatic act of high treason punishable by confiscation of lands"
           ],
           "answer": "For the first time it made malicious spoken words—such as calling Henry a heretic, schismatic, tyrant, or usurper—punishable by death as high treason",
           "a": "For the first time it made malicious spoken words—such as calling Henry a heretic, schismatic, tyrant, or usurper—punishable by death as high treason",
@@ -11593,9 +11593,9 @@
           "q": "What physical change did Cromwell order inside every parish prayer book and missal across England in 1534–35?",
           "options": [
             "Every mention of the Pope’s name and prayers for him had to be crossed out, scraped off, or pasted over",
-            "Every Latin word had to be translated into Welsh",
-            "Pictures of King Henry V had to be torn out",
-            "All gold leaf had to be sent to the Tower"
+            "Every Latin Mass prayer had to be replaced immediately with Thomas Cranmer's English Book of Common Prayer",
+            "Every reference to the Virgin Mary and the saints had to be burned outside parish churchyards by constables",
+            "Every priest had to translate the Gospel readings into Welsh or Cornish before Easter Sunday services"
           ],
           "answer": "Every mention of the Pope’s name and prayers for him had to be crossed out, scraped off, or pasted over",
           "a": "Every mention of the Pope’s name and prayers for him had to be crossed out, scraped off, or pasted over",
@@ -11607,9 +11607,9 @@
           "q": "What is the precise difference between religious ‘schism’ and ‘heresy/Protestantism’ in 1534?",
           "options": [
             "Schism breaks organisational authority from the Pope while keeping Catholic beliefs, whereas Protestantism changes core doctrines like Mass and salvation",
-            "Schism means translating the Bible into German",
-            "They mean the exact same thing",
-            "Schism applied only to monasteries"
+            "Schism abolishes parish churches and sacraments across the realm, whereas Protestantism keeps papal supremacy while reforming monastic finances and discipline",
+            "Schism refers strictly to secular royal taxes withheld from Rome, whereas Protestantism applies only to clergy who marry in defiance of traditional canon vows",
+            "Schism alters core teachings on purgatory and transubstantiation, whereas Protestantism merely transfers clerical appointments from Rome to English monarchs"
           ],
           "answer": "Schism breaks organisational authority from the Pope while keeping Catholic beliefs, whereas Protestantism changes core doctrines like Mass and salvation",
           "a": "Schism breaks organisational authority from the Pope while keeping Catholic beliefs, whereas Protestantism changes core doctrines like Mass and salvation",
@@ -11635,9 +11635,9 @@
           "q": "Without a salaried police force, on whom did Cromwell rely locally to investigate treasonous words and enforce prayer-book changes?",
           "options": [
             "County Justices of the Peace, bishops, parish constables, and neighbour informers",
-            "Spanish inquisitors",
-            "Templar knights",
-            "French ambassadors"
+            "Salaried royal sheriffs' regiments stationed inside every English market town hall",
+            "Mounted companies of Swiss mercenaries recruited by Cromwell from Antwerp ports",
+            "Travelling papal inquisitors appointed jointly by Archbishop Cranmer and Parliament"
           ],
           "answer": "County Justices of the Peace, bishops, parish constables, and neighbour informers",
           "a": "County Justices of the Peace, bishops, parish constables, and neighbour informers",
@@ -11649,9 +11649,9 @@
           "q": "Why did the 1534 Break with Rome trigger bitter religious conflict across the late 1530s even though Henry disliked Lutheranism?",
           "options": [
             "Evangelicals like Cromwell and Cranmer used Royal Supremacy to push English Bibles and attack shrines/monasteries, while traditionalists defended Catholic custom",
-            "Henry converted to Calvinism in 1535",
-            "Pope Paul III conquered Kent in 1535",
-            "Cranmer tried to restore Catherine of Aragon"
+            "Henry VIII secretly embraced Zwinglian theology in 1535 and ordered bishops to abolish the Latin Mass, triggering immediate nationwide parish resistance across Kent",
+            "Pope Paul III landed Spanish troops at Calais in 1536 and armed northern English peers to fight a civil war against Cromwell's parliamentary statutes",
+            "Parliament passed conflicting statutes in 1534 that left half of England under Lutheran dioceses while allowing York and Durham to obey Rome directly"
           ],
           "answer": "Evangelicals like Cromwell and Cranmer used Royal Supremacy to push English Bibles and attack shrines/monasteries, while traditionalists defended Catholic custom",
           "a": "Evangelicals like Cromwell and Cranmer used Royal Supremacy to push English Bibles and attack shrines/monasteries, while traditionalists defended Catholic custom",
@@ -12678,9 +12678,9 @@
           "q": "Who was Elizabeth Barton, executed at Tyburn in April 1534?",
           "options": [
             "A visionary former Kentish servant known as ‘the Nun of Kent’ who prophesied Henry would lose his throne within a month if he married Anne Boleyn",
-            "Anne Boleyn’s younger sister",
-            "Abbess of Lacock Abbey",
-            "Wife of Archbishop Thomas Cranmer"
+            "A wealthy London merchant's widow who smuggled Tyndale's English New Testaments from Antwerp and hid evangelical preachers in Austin Friars",
+            "The aristocratic Abbess of Syon Abbey who led sixty Benedictine nuns in refusing to swear the 1534 Oath of Succession before Cromwell's commissioners",
+            "A German Lutheran noblewoman brought to England by Archbishop Cranmer to instruct Queen Anne Boleyn's ladies in reformed continental theology"
           ],
           "answer": "A visionary former Kentish servant known as ‘the Nun of Kent’ who prophesied Henry would lose his throne within a month if he married Anne Boleyn",
           "a": "A visionary former Kentish servant known as ‘the Nun of Kent’ who prophesied Henry would lose his throne within a month if he married Anne Boleyn",
@@ -12692,9 +12692,9 @@
           "q": "How did Cromwell discredit Elizabeth Barton publicly before executing her and five priests in April 1534?",
           "options": [
             "He forced her to stand at St Paul’s Cross and confess her visions were faked, then condemned her by an Act of Attainder",
-            "He sent her to debate Martin Luther in Germany",
-            "He paid her £4,000 a year to retire to Lewes",
-            "He exiled her to Scotland"
+            "He had her tried before a jury in Canterbury Cathedral and exiled permanently to a French Benedictine convent near Calais",
+            "He bribed her Benedictine confessor Dr Bocking with a bishopric to retract his sermons and retire quietly to Flanders",
+            "He summoned Pope Clement VII's legate to examine her prophecies at Blackfriars before releasing her on heavy bail"
           ],
           "answer": "He forced her to stand at St Paul’s Cross and confess her visions were faked, then condemned her by an Act of Attainder",
           "a": "He forced her to stand at St Paul’s Cross and confess her visions were faked, then condemned her by an Act of Attainder",
@@ -12720,9 +12720,9 @@
           "q": "What well-meaning gesture by Pope Paul III in May 1535 sealed imprisoned John Fisher’s immediate execution?",
           "options": [
             "Creating Fisher a Cardinal—provoking furious Henry to vow Fisher would wear any red hat on his shoulders because he would have no head",
-            "Sending a Spanish fleet up the Medway",
-            "Excommunicating Thomas Cranmer alone",
-            "Appointing Fisher Archbishop of York"
+            "Issuing a papal bull ordering Emperor Charles V to launch an armed naval crusade up the Medway if Fisher remained inside the Tower",
+            "Appointing Fisher papal legate across England and Wales with authority to excommunicate Archbishop Cranmer and every conforming bishop",
+            "Sending sealed golden letters offering Fisher sanctuary in Rome in exchange for excommunicating Anne Boleyn and Princess Elizabeth"
           ],
           "answer": "Creating Fisher a Cardinal—provoking furious Henry to vow Fisher would wear any red hat on his shoulders because he would have no head",
           "a": "Creating Fisher a Cardinal—provoking furious Henry to vow Fisher would wear any red hat on his shoulders because he would have no head",
@@ -12748,9 +12748,9 @@
           "q": "What legal defence strategy did lawyer Sir Thomas More adopt in the Tower during 1534–35 to avoid conviction under the Treason Act?",
           "options": [
             "Complete legal silence on why he refused the oath—since under law silence normally implied consent rather than malicious spoken treason",
-            "Claiming diplomatic immunity as a Venetian citizen",
-            "Pretending to have lost his memory",
-            "Demanding trial by combat"
+            "Claiming personal diplomatic immunity as a former Speaker of the Commons and an honorary Doctor of Civil and Canon Law at Oxford University",
+            "Submitting a written petition to the House of Lords arguing that only Convocation could lawfully try a former Lord Chancellor",
+            "Denouncing Sir Richard Rich's court warrant as forged while demanding an open theological debate before English bishops"
           ],
           "answer": "Complete legal silence on why he refused the oath—since under law silence normally implied consent rather than malicious spoken treason",
           "a": "Complete legal silence on why he refused the oath—since under law silence normally implied consent rather than malicious spoken treason",
@@ -12804,9 +12804,9 @@
           "q": "Why did Queen Catherine of Aragon refuse Ambassador Chapuys’s hints to endorse armed Catholic rebellion in 1534–35?",
           "options": [
             "She feared rebellion would shed Christian blood across England and cost her beloved daughter Mary’s life",
-            "She had secretly converted to Lutheranism",
-            "She trusted Thomas Cromwell completely",
-            "She wanted Anne Boleyn to stay Queen"
+            "She had come to accept Henry's Supremacy after Archbishop Cranmer promised to restore her household servants",
+            "She believed Emperor Charles V was preparing a peaceful papal council in Rome that would validate her marriage",
+            "She trusted Thomas Cromwell's assurances that Princess Mary would inherit the throne after Anne's daughters"
           ],
           "answer": "She feared rebellion would shed Christian blood across England and cost her beloved daughter Mary’s life",
           "a": "She feared rebellion would shed Christian blood across England and cost her beloved daughter Mary’s life",
@@ -12818,9 +12818,9 @@
           "q": "Why did opposition to the Break with Rome stay fairly small and fragmented across England before October 1536?",
           "options": [
             "Swift execution of More, Fisher, Barton, and the Carthusians deterred elites, bishops conformed, and everyday Latin parish Masses had barely changed yet",
-            "Everyone in England became a devout Lutheran overnight in 1534",
-            "Cromwell abolished all taxes between 1534 and 1536",
-            "Pope Paul III urged Englishmen to swear the oath"
+            "Thomas Cromwell immediately abolished all parliamentary taxation between 1534 and 1536, winning overwhelming gratitude from northern peasants and gentry",
+            "Pope Paul III ordered English Catholics to swear the Oath of Succession temporarily to avoid civil war while he negotiated secretly with Cromwell",
+            "Every English parish already used Cranmer's English Prayer Book by 1534, convincing ordinary parishioners that the Break with Rome changed nothing"
           ],
           "answer": "Swift execution of More, Fisher, Barton, and the Carthusians deterred elites, bishops conformed, and everyday Latin parish Masses had barely changed yet",
           "a": "Swift execution of More, Fisher, Barton, and the Carthusians deterred elites, bishops conformed, and everyday Latin parish Masses had barely changed yet",
@@ -12832,9 +12832,9 @@
           "q": "Which friary order linked closely to Queen Catherine was suppressed entirely in 1534 for preaching against the Boleyn marriage?",
           "options": [
             "The Observant Franciscans (such as Friar John Forest and William Peto)",
-            "The Cistercian wool monks",
-            "The Benedictines of Westminster",
-            "The Teutonic Knights"
+            "The Cistercian wool-farming monks across Yorkshire and Lincolnshire abbeys",
+            "The Benedictine cathedral monks of Westminster, Winchester, and Ely",
+            "The Augustinian canons serving Wolsey's college foundations at Oxford"
           ],
           "answer": "The Observant Franciscans (such as Friar John Forest and William Peto)",
           "a": "The Observant Franciscans (such as Friar John Forest and William Peto)",
@@ -12846,9 +12846,9 @@
           "q": "How many sacraments did the July 1536 Act of Ten Articles explicitly defend as necessary for salvation (down from the Catholic seven)?",
           "options": [
             "Three sacraments: Baptism, Penance, and the Eucharist",
-            "All seven sacraments unchanged",
-            "Zero sacraments",
-            "Five sacraments"
+            "Five traditional sacraments excluding marriage and orders",
+            "All seven medieval sacraments unchanged from 1521",
+            "Two reformed sacraments: Baptism and the Eucharist"
           ],
           "answer": "Three sacraments: Baptism, Penance, and the Eucharist",
           "a": "Three sacraments: Baptism, Penance, and the Eucharist",
@@ -12860,9 +12860,9 @@
           "q": "Why did rural parishioners resent Cromwell and Cranmer abolishing dozens of traditional summer saint’s-day holidays in 1536?",
           "options": [
             "Saint’s days were cherished village rest days, feasts, and church-ales breaking back-breaking farm labour, and losing them insulted local patron saints",
-            "Villagers wanted to work seven days a week without rest",
-            "Landlords paid triple wages on saint’s days",
-            "Saint’s days were only celebrated in Calais"
+            "Royal commissioners fined villagers five shillings per lost festival and ordered parish wardens to plough ancient village churchyards for winter wheat",
+            "Cromwell's Injunctions shifted all harvest feast days exclusively to Westminster Palace so courtiers could celebrate royal military victories",
+            "Landlords legally paid double wages on every saint's day holiday, meaning fewer religious festivals sharply cut peasant farm incomes in autumn"
           ],
           "answer": "Saint’s days were cherished village rest days, feasts, and church-ales breaking back-breaking farm labour, and losing them insulted local patron saints",
           "a": "Saint’s days were cherished village rest days, feasts, and church-ales breaking back-breaking farm labour, and losing them insulted local patron saints",
@@ -12888,9 +12888,9 @@
           "q": "What lasting civil record system did Cromwell’s September 1538 Royal Injunctions introduce inside every English parish?",
           "options": [
             "Mandatory parish registers recording every baptism, marriage, and burial in a locked chest",
-            "Ten-yearly national population censuses",
-            "Compulsory passports for yeomen",
-            "Income-tax returns for priests"
+            "Compulsory ten-yearly household censuses listing every labourer's taxable land and stock",
+            "Local parish passports required before any yeoman or clothworker could cross county lines",
+            "Annual wealth declarations sworn by every vicar before regional Court of Augmentations clerks"
           ],
           "answer": "Mandatory parish registers recording every baptism, marriage, and burial in a locked chest",
           "a": "Mandatory parish registers recording every baptism, marriage, and burial in a locked chest",
@@ -12902,9 +12902,9 @@
           "q": "Which giant authorised English Bible was ordered placed in every parish church by 1538–39?",
           "options": [
             "The Great Bible (April 1539)",
-            "The King James Bible (1611)",
-            "The Latin Vulgate",
-            "Erasmus’s Greek Testament"
+            "The King James Authorised English Bible (1611)",
+            "St Jerome’s Latin Vulgate Bible (reissued 1536)",
+            "William Tyndale’s Antwerp New Testament (1526)"
           ],
           "answer": "The Great Bible (April 1539)",
           "a": "The Great Bible (April 1539)",
@@ -12916,9 +12916,9 @@
           "q": "What political message did Hans Holbein’s famous 1539 Great Bible frontispiece send?",
           "options": [
             "Giant enthroned Henry VIII received God’s Word directly from heaven and handed it down via Cranmer and Cromwell to loyal subjects crying ‘God save the King!’",
-            "Ordinary villagers had the right to vote out bishops",
-            "Pope Paul III shared equal authority with Henry",
-            "Monasteries were the guardians of Scripture"
+            "Archbishop Thomas Cranmer stood above Henry VIII and Pope Paul III, handing vernacular English Scriptures directly to elected MPs inside Westminster Abbey",
+            "Monks and friars knelt beside ordinary English villagers while Thomas Cromwell burned Latin missals and declared parliamentary consent above royal crowns",
+            "Queen Jane Seymour and Prince Edward held the scales of royal justice while English bishops debated German Lutheran reformers around an open altar"
           ],
           "answer": "Giant enthroned Henry VIII received God’s Word directly from heaven and handed it down via Cranmer and Cromwell to loyal subjects crying ‘God save the King!’",
           "a": "Giant enthroned Henry VIII received God’s Word directly from heaven and handed it down via Cranmer and Cromwell to loyal subjects crying ‘God save the King!’",
@@ -12930,9 +12930,9 @@
           "q": "Why did Archbishop Thomas Cranmer have to send his German wife Margarete quietly back to Germany in summer 1539?",
           "options": [
             "Because Henry’s conservative June 1539 Act of Six Articles made clerical marriage a felony punishable by death!",
-            "Because she wanted to visit Anne of Cleves",
-            "Because Cromwell banished Cranmer from court",
-            "Because Canterbury Cathedral burned down"
+            "Because Cromwell’s September 1538 Royal Injunctions ordered all English archbishops to divorce foreign-born wives",
+            "Because Duke William of Cleves demanded Margarete return as a hostage during the 1539 marriage negotiations",
+            "Because Pope Paul III issued a 1539 bull threatening English bishops’ families with arrest at Calais"
           ],
           "answer": "Because Henry’s conservative June 1539 Act of Six Articles made clerical marriage a felony punishable by death!",
           "a": "Because Henry’s conservative June 1539 Act of Six Articles made clerical marriage a felony punishable by death!",
@@ -12944,9 +12944,9 @@
           "q": "How is the overall religious state of the English Church by 1540 best summarised?",
           "options": [
             "A hybrid ‘Catholicism without the Pope’ mixed with evangelical gains: shrines gone and an English Bible in every parish, yet Latin Mass, transubstantiation, and celibacy strictly enforced",
-            "Fully Reformed Lutheran Protestantism identical to Saxony",
-            "Completely unchanged medieval Roman Catholicism",
-            "A secular state with all churches closed"
+            "A fully Reformed Protestant Church identical to Lutheran Saxony: Latin Mass abolished, clerical marriage legalised, purgatory rejected, and all monasteries converted into parish grammar schools",
+            "Unchanged medieval Roman Catholicism in every parish: shrines untouched, Latin Vulgate sole authorised scripture, papal annates still paid, and conservative bishops dominating Cromwell",
+            "A radical Calvinist settlement led by Hugh Latimer: bishops abolished across dioceses, stained glass smashed in every cathedral, and royal supremacy handed to Parliament in 1540"
           ],
           "answer": "A hybrid ‘Catholicism without the Pope’ mixed with evangelical gains: shrines gone and an English Bible in every parish, yet Latin Mass, transubstantiation, and celibacy strictly enforced",
           "a": "A hybrid ‘Catholicism without the Pope’ mixed with evangelical gains: shrines gone and an English Bible in every parish, yet Latin Mass, transubstantiation, and celibacy strictly enforced",
@@ -14006,9 +14006,9 @@
           "q": "Roughly how many monasteries, priories, nunneries, and friaries existed across England and Wales in 1535?",
           "options": [
             "Over 800 religious houses (home to ~10,000 monks, nuns, and friars)",
-            "Only twelve cathedrals",
-            "Around fifty small chapels",
-            "Five thousand castles"
+            "Around 120 great cathedral abbeys (home to roughly 1,500 senior monks)",
+            "More than 4,500 parish chantry chapels and cathedral priories combined",
+            "Fewer than fifty small rural hermitages scattered across northern shires"
           ],
           "answer": "Over 800 religious houses (home to ~10,000 monks, nuns, and friars)",
           "a": "Over 800 religious houses (home to ~10,000 monks, nuns, and friars)",
@@ -14020,9 +14020,9 @@
           "q": "What was the primary spiritual duty of medieval monks and nuns in Catholic belief?",
           "options": [
             "Singing daily Masses and prayers (intercession) to speed founders’ and benefactors’ souls through purgatory",
-            "Collecting royal subsidies for the Exchequer",
-            "Mustering shire militias for French wars",
-            "Translating Luther’s books into English"
+            "Collecting parish subsidies and royal forced loans for the King's Exchequer across every English shire",
+            "Translating Latin scripture into English sermons and training parish boys to sit in the House of Commons",
+            "Raising armed feudal levies and maintaining coastal artillery forts along the English Channel frontier"
           ],
           "answer": "Singing daily Masses and prayers (intercession) to speed founders’ and benefactors’ souls through purgatory",
           "a": "Singing daily Masses and prayers (intercession) to speed founders’ and benefactors’ souls through purgatory",
@@ -14034,9 +14034,9 @@
           "q": "Why were monasteries even more vital to everyday life in northern England than in the wealthier South?",
           "options": [
             "In sparsely populated northern dales with few towns or inns, abbeys provided the main traveller shelter, poor relief, medical care, and tenant stability",
-            "There were zero parish churches anywhere north of Nottingham",
-            "Northern monasteries paid zero taxes to anyone",
-            "Only northern monks spoke English"
+            "Northern monasteries alone maintained paved royal highways, operated local silver mints, and staffed every county Justice of the Peace bench in Yorkshire",
+            "Unlike southern houses, northern abbeys paid zero royal tenths to the Crown and exempted every Yorkshire farmer from paying manorial entry fines",
+            "Parish churches were almost completely absent north of the River Trent, leaving abbeys as the sole buildings where northern villagers could hear Mass"
           ],
           "answer": "In sparsely populated northern dales with few towns or inns, abbeys provided the main traveller shelter, poor relief, medical care, and tenant stability",
           "a": "In sparsely populated northern dales with few towns or inns, abbeys provided the main traveller shelter, poor relief, medical care, and tenant stability",
@@ -14048,9 +14048,9 @@
           "q": "What did the monastic right of ‘sanctuary’ give a debtor or fugitive felon?",
           "options": [
             "Temporary legal protection inside sacred abbey precincts (typically forty days) from arrest or lynching",
-            "Automatic promotion to Justice of the Peace",
-            "Lifetime ownership of five hides of land",
-            "Free passage to Rome"
+            "Permanent royal pardon for high treason or heresy once a fugitive swore lifelong monastic obedience vows",
+            "Automatic freehold ownership of five acres of abbey farmland plus exemption from all county taxes",
+            "Safe armed escort provided by monastery bailiffs directly to Antwerp or Calais merchant vessels"
           ],
           "answer": "Temporary legal protection inside sacred abbey precincts (typically forty days) from arrest or lynching",
           "a": "Temporary legal protection inside sacred abbey precincts (typically forty days) from arrest or lynching",
@@ -14062,9 +14062,9 @@
           "q": "Roughly how much total annual income did the 1535 Valor Ecclesiasticus reveal English monasteries enjoyed?",
           "options": [
             "Over £160,000 a year (more than Henry VIII’s ordinary pre-1534 Crown income!)",
-            "Around £2,000 a year",
-            "Around £5 million a year",
-            "Less than Hampton Court’s kitchen bill"
+            "Around £25,000 a year (roughly equal to Wolsey's 1525 Amicable Grant in Suffolk)",
+            "Nearly £1.5 million a year (more than all European taxes combined in 1535)",
+            "Under £12,000 a year (barely matching Hampton Court's kitchen bills in 1536)"
           ],
           "answer": "Over £160,000 a year (more than Henry VIII’s ordinary pre-1534 Crown income!)",
           "a": "Over £160,000 a year (more than Henry VIII’s ordinary pre-1534 Crown income!)",
@@ -14090,9 +14090,9 @@
           "q": "What was the Compendium Compertorum presented to support the March 1536 Dissolution Bill?",
           "options": [
             "A biased summary of the 1535 visitors’ findings alleging widespread sexual immorality, broken vows, and fake relics in monasteries",
-            "Cranmer’s new English prayer book",
-            "The peace treaty with Duke William of Cleves",
-            "Holbein’s inventory of royal jewels"
+            "A balanced 1535 financial ledger proving most smaller priories under £200 were hospitably run and free of serious moral scandal",
+            "A 1536 parliamentary petition from Lancashire abbots offering Henry VIII half their silver plate if great Benedictine houses survived",
+            "A 1535 theological treatise compiled by Archbishop Cranmer and Cromwell refuting monastic prayers for souls in purgatory"
           ],
           "answer": "A biased summary of the 1535 visitors’ findings alleging widespread sexual immorality, broken vows, and fake relics in monasteries",
           "a": "A biased summary of the 1535 visitors’ findings alleging widespread sexual immorality, broken vows, and fake relics in monasteries",
@@ -14104,9 +14104,9 @@
           "q": "For what urgent defensive building programme did Henry VIII use part of the newly seized monastic stone, lead, and cash after 1538?",
           "options": [
             "A chain of artillery coastal castles (Device Forts like Deal, Walmer, and Pendennis) along the English Channel",
-            "Rebuilding Tournai in northern France",
-            "Walling Lavenham in Suffolk",
-            "Building a bridge to Calais"
+            "Rebuilding the ruined medieval defensive walls of Tournai and Calais after French artillery raids in 1539",
+            "Constructing fifty stone grammar schools and public hospitals across Yorkshire and Lincolnshire towns",
+            "Erecting massive timber naval dockyards along the River Don to hold northern rebel garrisons"
           ],
           "answer": "A chain of artillery coastal castles (Device Forts like Deal, Walmer, and Pendennis) along the English Channel",
           "a": "A chain of artillery coastal castles (Device Forts like Deal, Walmer, and Pendennis) along the English Channel",
@@ -14118,9 +14118,9 @@
           "q": "Which religious houses were targeted by the March 1536 First Dissolution Act?",
           "options": [
             "Lesser monasteries and nunneries with an annual income under £200 a year",
-            "Only cathedrals worth over £2,000 a year",
-            "Only houses located in Wales",
-            "Every single abbey in England at once"
+            "Great mitred Benedictine abbeys enjoying annual rents over £1,000 a year",
+            "Every monastic house situated inside northern counties after the 1536 rising",
+            "Only urban mendicant friaries that owned no landed estates outside London"
           ],
           "answer": "Lesser monasteries and nunneries with an annual income under £200 a year",
           "a": "Lesser monasteries and nunneries with an annual income under £200 a year",
@@ -14132,9 +14132,9 @@
           "q": "How did the failure of the 1536–37 Pilgrimage of Grace accelerate the fate of England’s great abbeys?",
           "options": [
             "Several northern abbots were executed for treason, forfeiting their vast houses to the Crown and opening a campaign of pressured ‘voluntary’ surrenders across all remaining abbeys",
-            "Henry apologised and reopened 200 priories",
-            "All northern monasteries moved peacefully to Scotland",
-            "The Duke of Norfolk saved Fountains and Jervaulx"
+            "Henry VIII felt so shaken by northern armed resistance that he promised the Doncaster Parliament to spare all monasteries worth more than £200 as long as monks swore loyal obedience",
+            "Pope Paul III immediately excommunicated every English noble who bought monastic estates, forcing Cromwell to halt abbey closures across southern counties until 1542",
+            "The Duke of Norfolk persuaded Henry VIII to convert Fountains, Rievaulx, and Jervaulx into royal border fortresses rather than dissolving their monastic communities"
           ],
           "answer": "Several northern abbots were executed for treason, forfeiting their vast houses to the Crown and opening a campaign of pressured ‘voluntary’ surrenders across all remaining abbeys",
           "a": "Several northern abbots were executed for treason, forfeiting their vast houses to the Crown and opening a campaign of pressured ‘voluntary’ surrenders across all remaining abbeys",
@@ -14146,9 +14146,9 @@
           "q": "Which three wealthy Benedictine abbots were hanged, drawn, and quartered for treason in autumn 1539 when they refused to surrender their houses?",
           "options": [
             "The Abbots of Glastonbury (Richard Whiting), Reading, and Colchester",
-            "The Abbots of Westminster, York, and Durham",
-            "The Priors of Taunton, Ipswich, and Putney",
-            "Cranmer, Latimer, and Shaxton"
+            "The Abbots of Westminster, St Albans, and Canterbury Cathedral",
+            "The Priors of Louth, Beverley, and Pontefract across Yorkshire",
+            "Bishops John Fisher, Cuthbert Tunstall, and Stephen Gardiner"
           ],
           "answer": "The Abbots of Glastonbury (Richard Whiting), Reading, and Colchester",
           "a": "The Abbots of Glastonbury (Richard Whiting), Reading, and Colchester",
@@ -14188,9 +14188,9 @@
           "q": "Which social group gained the greatest long-term landed power and wealth by buying former monastic estates?",
           "options": [
             "English nobles, royal lawyers, and above all wealthy county gentry (such as Sir William Sharington at Lacock Abbey)",
-            "Landless farm labourers",
-            "Displaced nuns",
-            "Foreign Italian bankers"
+            "Impoverished northern tenant farmers and evicted copyholders who bought small abbey plots at reduced Crown rents",
+            "Foreign Florentine and Flemish wool bankers who financed Henry VIII's continental wars in the 1540s",
+            "Displaced parish priests and former Benedictine priors granted lifetime freehold over their old priory lands"
           ],
           "answer": "English nobles, royal lawyers, and above all wealthy county gentry (such as Sir William Sharington at Lacock Abbey)",
           "a": "English nobles, royal lawyers, and above all wealthy county gentry (such as Sir William Sharington at Lacock Abbey)",
@@ -14202,9 +14202,9 @@
           "q": "What constitutional impact did closing all great abbeys by 1540 have on the House of Lords?",
           "options": [
             "Nearly thirty mitred abbots vanished permanently, giving lay peers a permanent secular majority over bishops",
-            "Bishops were banned from sitting in the Lords too",
-            "Former nuns gained seats in the Commons",
-            "The House of Lords stopped meeting after 1540"
+            "All diocesan bishops were simultaneously removed from the Lords, leaving Parliament purely secular after 1540",
+            "Former abbots were awarded life seats inside the House of Commons to represent dissolved monastic boroughs",
+            "Wealthy county gentry replaced noble earls and dukes as the largest voting bloc inside the House of Lords"
           ],
           "answer": "Nearly thirty mitred abbots vanished permanently, giving lay peers a permanent secular majority over bishops",
           "a": "Nearly thirty mitred abbots vanished permanently, giving lay peers a permanent secular majority over bishops",
@@ -14216,9 +14216,9 @@
           "q": "Why did Henry VIII fail to stay permanently free of Parliamentary taxation despite seizing £1.3 million of monastic wealth?",
           "options": [
             "He sold off over two-thirds of the monastic land capital quickly during the 1540s to fund expensive wars against France and Scotland",
-            "Cromwell gave all £1.3 million away to poor widows",
-            "Pirates sank the Augmentations treasury in the Thames",
-            "Gentry buyers refused to pay anything at all"
+            "The Court of Augmentations transferred nearly all £1.3 million directly into building coastal castles and repaying Wolsey's 1522 loans",
+            "Gentry purchasers refused to pay agreed Crown instalments after Cromwell's 1540 execution, forcing Parliament to vote new subsidies",
+            "Inflation wiped out the value of silver monastic plate stored in the Tower before Sir Richard Rich could invest it in Crown lands"
           ],
           "answer": "He sold off over two-thirds of the monastic land capital quickly during the 1540s to fund expensive wars against France and Scotland",
           "a": "He sold off over two-thirds of the monastic land capital quickly during the 1540s to fund expensive wars against France and Scotland",
@@ -14230,9 +14230,9 @@
           "q": "Why did ~2,000 former nuns suffer far worse hardship after the Dissolutions than most male monks?",
           "options": [
             "Nuns received tiny £2–£3 pensions, could never take paid jobs as parish priests, and remained legally forbidden to marry under the 1539 Six Articles",
-            "Nuns were exiled automatically to Calais",
-            "All male monks received £500 a year each",
-            "Nuns were forced to serve in the Royal Navy"
+            "Nuns were excluded entirely from the 1536 and 1539 Dissolution pension lists unless noble patrons petitioned the Court of Augmentations personally in London",
+            "Male monks were automatically appointed cathedral canons at £40 a year in 1539, whereas nuns were shipped to Catholic convents across Flanders",
+            "The 1538 Royal Injunctions forced all displaced nuns to work unpaid inside parish infirmaries while barring them from receiving family charity"
           ],
           "answer": "Nuns received tiny £2–£3 pensions, could never take paid jobs as parish priests, and remained legally forbidden to marry under the 1539 Six Articles",
           "a": "Nuns received tiny £2–£3 pensions, could never take paid jobs as parish priests, and remained legally forbidden to marry under the 1539 Six Articles",
@@ -14244,9 +14244,9 @@
           "q": "Why did ~1,800 mendicant friars also lose out badly compared with wealthy Benedictine monks?",
           "options": [
             "Because urban friaries owned almost no landed estates, friars received virtually no annual pensions",
-            "Friars refused on principle to touch English coins",
-            "All friars were executed at Tyburn",
-            "Friars were banned from speaking English"
+            "Because friars were suspected of smuggling Lutheran pamphlets from Antwerp across London ports",
+            "Because Cromwell classified mendicant friars as foreign papal agents ineligible for Crown pensions",
+            "Because urban friars refused on principle to swear the 1534 Oath of Succession or touch money"
           ],
           "answer": "Because urban friaries owned almost no landed estates, friars received virtually no annual pensions",
           "a": "Because urban friaries owned almost no landed estates, friars received virtually no annual pensions",
@@ -14258,9 +14258,9 @@
           "q": "How did closing 800 religious houses affect destitute paupers, sick elders, and rural vagrancy?",
           "options": [
             "Ending monastic almsgiving, hospitals, and northern traveller hospitality worsened poverty and fuelled rising rural vagabondage",
-            "Poverty disappeared overnight across England",
-            "Every gentry buyer opened a free 100-bed hospital",
-            "Parliament created the modern welfare state in 1537"
+            "Gentry buyers expanded monastic infirmaries into free county hospitals, sharply reducing homelessness and begging across England",
+            "Poverty disappeared rapidly once Parliament redirected dissolved abbey rents into an early Tudor parish unemployment dole",
+            "Displaced monks and nuns settled peacefully as wealthy tenant farmers, leaving rural poverty rates unchanged after 1540"
           ],
           "answer": "Ending monastic almsgiving, hospitals, and northern traveller hospitality worsened poverty and fuelled rising rural vagabondage",
           "a": "Ending monastic almsgiving, hospitals, and northern traveller hospitality worsened poverty and fuelled rising rural vagabondage",
@@ -14272,9 +14272,9 @@
           "q": "What happened to most medieval monastic libraries, stained glass, and Gothic abbey churches between 1536 and 1540?",
           "options": [
             "Lead roofs were melted down, stone walls quarried, and thousands of illuminated manuscripts burned or sold as waste parchment",
-            "Every single book was carefully preserved in Westminster Hall",
-            "All 800 churches were converted intact into cathedrals",
-            "They were shipped brick by brick to Cleves"
+            "Almost every abbey church survived intact as a parish church while Cromwell preserved monastic libraries inside Whitehall Palace",
+            "Stone roofs and stained glass were dismantled carefully and shipped across the Channel to fortify Calais against French raids",
+            "Royal commissioners auctioned complete abbey buildings solely to Oxford and Cambridge colleges for theological study"
           ],
           "answer": "Lead roofs were melted down, stone walls quarried, and thousands of illuminated manuscripts burned or sold as waste parchment",
           "a": "Lead roofs were melted down, stone walls quarried, and thousands of illuminated manuscripts burned or sold as waste parchment",
@@ -15302,9 +15302,9 @@
           "q": "Where and when did the initial spark of the Lincolnshire Rising break out over fears parish silver would be seized?",
           "options": [
             "1 October 1536 at St James’s Church in Louth, Lincolnshire",
-            "6 July 1535 on Tower Hill",
-            "May 1525 at Lavenham in Suffolk",
-            "January 1540 at Rochester"
+            "16 October 1536 at York Minster in northern Yorkshire",
+            "14 May 1525 in Lavenham Market Place in rural Suffolk",
+            "16 January 1537 outside Beverley Abbey in East Riding"
           ],
           "answer": "1 October 1536 at St James’s Church in Louth, Lincolnshire",
           "a": "1 October 1536 at St James’s Church in Louth, Lincolnshire",
@@ -15316,9 +15316,9 @@
           "q": "Which three separate sets of royal commissioners collided across Lincolnshire in autumn 1536 to trigger panic?",
           "options": [
             "Commissioners dissolving lesser monasteries, inspecting clergy/parishes under Royal Injunctions, and collecting the 1534 peacetime subsidy tax",
-            "Spanish inquisitors, French taxmen, and Scottish border wardens",
-            "Star Chamber judges, Eltham cooks, and Calais captains",
-            "Holbein’s painters, Tyndale’s printers, and Cleves envoys"
+            "Commissioners enforcing the 1536 Laws in Wales, auditing Wolsey's 1522 forced loans, and arresting Carthusian monks across northern parishes",
+            "Commissioners seizing parish bells in 1535, imposing the 1536 Ten Articles in Latin, and recruiting Border troops against Scottish raiders",
+            "Commissioners surveying coastal Device Forts in 1536, enforcing the 1534 Treason Act across York, and dismantling St Thomas Becket's shrine"
           ],
           "answer": "Commissioners dissolving lesser monasteries, inspecting clergy/parishes under Royal Injunctions, and collecting the 1534 peacetime subsidy tax",
           "a": "Commissioners dissolving lesser monasteries, inspecting clergy/parishes under Royal Injunctions, and collecting the 1534 peacetime subsidy tax",
@@ -15330,9 +15330,9 @@
           "q": "What were ‘gressums’—a major economic grievance among northern peasant farmers in 1536?",
           "options": [
             "Heavy upfront entry fines demanded by northern landlords whenever a tenant inherited or renewed a farm tenancy",
-            "Gold coins minted at York",
-            "Candles burned before St Cuthbert",
-            "Papal marriage dispensations"
+            "Special papal indulgences sold by friars across Yorkshire monasteries before Cromwell's 1535 royal visitation team",
+            "Royal customs taxes levied on every cartload of sheep wool exported from Hull and Berwick toward Flanders",
+            "Compulsory church rates collected by parish wardens to fund stained glass and wax candles for local saints"
           ],
           "answer": "Heavy upfront entry fines demanded by northern landlords whenever a tenant inherited or renewed a farm tenancy",
           "a": "Heavy upfront entry fines demanded by northern landlords whenever a tenant inherited or renewed a farm tenancy",
@@ -15358,9 +15358,9 @@
           "q": "Roughly how quickly did the 10,000-strong Lincolnshire Rising collapse in October 1536, and why?",
           "options": [
             "Within two weeks (by 18 October), after Henry sent a furious threat of slaughter, Suffolk’s army advanced, and nervous gentry abandoned the commons",
-            "After three years of siege warfare",
-            "Only after Louth captured Westminster",
-            "Never; Lincolnshire stayed independent until 1540"
+            "After six months of winter siege warfare, when the Duke of Suffolk's royal artillery battered down the medieval gates of Lincoln Cathedral in March 1537",
+            "Within two days of Louth's outbreak, because local parish priests convinced the commons that Cromwell had already halted all monastic closures",
+            "Only after Robert Aske ordered the Lincolnshire rebels to disband peacefully in December 1536 once Norfolk promised a York Parliament"
           ],
           "answer": "Within two weeks (by 18 October), after Henry sent a furious threat of slaughter, Suffolk’s army advanced, and nervous gentry abandoned the commons",
           "a": "Within two weeks (by 18 October), after Henry sent a furious threat of slaughter, Suffolk’s army advanced, and nervous gentry abandoned the commons",
@@ -15386,9 +15386,9 @@
           "q": "What sacred Catholic banner and sleeve badge did Aske’s 30,000+ Yorkshire Pilgrims wear?",
           "options": [
             "The Banner of the Five Wounds of Christ (hands, feet, and pierced heart around a chalice)",
-            "The red dragon of Cadwaladr",
-            "The white boar of Richard III",
-            "The double-headed Habsburg eagle"
+            "The White Rose of York embroidered beside the royal Tudor portcullis on green velvet",
+            "The Papal Keys of St Peter stitched beneath a golden cross of St Cuthbert of Durham",
+            "The Red Dragon of Wales carried alongside the heraldic lion badge of Henry Percy"
           ],
           "answer": "The Banner of the Five Wounds of Christ (hands, feet, and pierced heart around a chalice)",
           "a": "The Banner of the Five Wounds of Christ (hands, feet, and pierced heart around a chalice)",
@@ -15400,9 +15400,9 @@
           "q": "How did Aske maintain discipline and win popular respect when 10,000+ Pilgrims entered York on 16 October 1536?",
           "options": [
             "He strictly forbade plunder or bloodshed, ordered fair cash paid for food/lodging, and restored evicted monks and nuns to dissolved houses",
-            "He burned York Minster to the ground",
-            "He executed the Mayor of York",
-            "He invited Scottish raiders to sack Yorkshire"
+            "He sacked royal tax collectors' manor houses across Yorkshire, seized York Minster's silver plate, and proclaimed Lady Mary Queen of the North",
+            "He immediately marched south down the Great North Road to besiege Newark while ordering local gentry to fortify Scarborough Castle",
+            "He executed the Archbishop of York for swearing the Supremacy oath and burned every copy of Cromwell's 1536 Royal Injunctions publicly"
           ],
           "answer": "He strictly forbade plunder or bloodshed, ordered fair cash paid for food/lodging, and restored evicted monks and nuns to dissolved houses",
           "a": "He strictly forbade plunder or bloodshed, ordered fair cash paid for food/lodging, and restored evicted monks and nuns to dissolved houses",
@@ -15428,9 +15428,9 @@
           "q": "What were the military odds when the Duke of Norfolk’s royal force faced Aske’s Pilgrims across the River Don at Doncaster?",
           "options": [
             "Aske commanded 30,000–40,000 armed Pilgrims against barely 8,000 royal troops under Norfolk (roughly four-to-one!)",
-            "Norfolk outnumbered Aske ten-to-one with 80,000 troops",
-            "Both armies had exactly 500 men",
-            "Norfolk commanded Spanish mercenaries"
+            "Norfolk led 25,000 seasoned royal mercenaries equipped with heavy siege cannon against barely 6,000 weary Pilgrims",
+            "Both armies numbered around 12,000 men each, making a pitched battle across the flooded River Don far too evenly balanced",
+            "Aske held 10,000 peasant bowmen while the Duke of Norfolk arrived with 40,000 loyal southern levies from Kent and Essex"
           ],
           "answer": "Aske commanded 30,000–40,000 armed Pilgrims against barely 8,000 royal troops under Norfolk (roughly four-to-one!)",
           "a": "Aske commanded 30,000–40,000 armed Pilgrims against barely 8,000 royal troops under Norfolk (roughly four-to-one!)",
@@ -15442,9 +15442,9 @@
           "q": "What were the Twenty-Four Pontefract Articles agreed by Aske’s assembly in early December 1536?",
           "options": [
             "A comprehensive rebel manifesto demanding papal spiritual restoration, Lady Mary’s legitimacy, restored abbeys, Cromwell’s punishment, a York Parliament, and curbs on enclosures/gressums",
-            "Cromwell’s rules for closing Glastonbury Abbey",
-            "Cranmer’s Protestant catechism",
-            "The marriage contract with Cleves"
+            "A narrow local tax petition limited strictly to cancelling the 1534 peacetime subsidy and lowering northern gressum entry fines while leaving all Crown religious statutes untouched",
+            "A radical peasant programme demanding the abolition of all northern nobility, free redistribution of monastic lands to cottagers, and an immediate march to depose Henry VIII",
+            "A joint diplomatic treaty signed by Robert Aske and King James V of Scotland promising Scottish military aid in exchange for ceding Berwick and Carlisle to Edinburgh"
           ],
           "answer": "A comprehensive rebel manifesto demanding papal spiritual restoration, Lady Mary’s legitimacy, restored abbeys, Cromwell’s punishment, a York Parliament, and curbs on enclosures/gressums",
           "a": "A comprehensive rebel manifesto demanding papal spiritual restoration, Lady Mary’s legitimacy, restored abbeys, Cromwell’s punishment, a York Parliament, and curbs on enclosures/gressums",
@@ -15456,9 +15456,9 @@
           "q": "What three key promises did the Duke of Norfolk make at Doncaster on 6 December 1536 to persuade Aske to disband his army?",
           "options": [
             "A full free royal pardon for all Pilgrims, a free Parliament to meet in the North (at York), and leaving northern abbeys standing until that Parliament met",
-            "Immediate execution of Cromwell, restoring Catherine of Aragon, and £100,000 in gold",
-            "Making Robert Aske Lord Chancellor",
-            "Abolishing all taxes forever"
+            "The immediate dismissal and imprisonment of Thomas Cromwell, repeal of the 1534 Act of Supremacy, and full restoration of Princess Mary as rightful royal heir",
+            "£100,000 in Crown compensation for northern parishes, permanent abolition of all gressum fines, and the appointment of Robert Aske to Henry's Privy Council",
+            "A six-month military truce while Pope Paul III sent cardinal legates to York Minster to mediate directly between Henry VIII and the Pilgrims"
           ],
           "answer": "A full free royal pardon for all Pilgrims, a free Parliament to meet in the North (at York), and leaving northern abbeys standing until that Parliament met",
           "a": "A full free royal pardon for all Pilgrims, a free Parliament to meet in the North (at York), and leaving northern abbeys standing until that Parliament met",
@@ -15470,9 +15470,9 @@
           "q": "How did Henry VIII treat Robert Aske when inviting him to Whitehall over Christmas 1536?",
           "options": [
             "He welcomed Aske graciously, gifted him a crimson satin jacket, and asked him to write a full account of the rising—lulling him while gathering intelligence!",
-            "He threw Aske straight into Newgate dungeon on Christmas Eve",
-            "He made Aske Bishop of Durham",
-            "He refused to speak to him"
+            "He immediately clapped Aske in irons inside the Tower of London on Christmas Eve and tortured him on the rack to force written confessions naming Lord Darcy",
+            "He publicly scolded Aske before the Privy Council in Westminster Hall and ordered him stripped of his Inns of Court rank before Parliament met",
+            "He appointed Aske permanent President of the Council of the North at York on condition that Aske personally arrest Sir Francis Bigod in January"
           ],
           "answer": "He welcomed Aske graciously, gifted him a crimson satin jacket, and asked him to write a full account of the rising—lulling him while gathering intelligence!",
           "a": "He welcomed Aske graciously, gifted him a crimson satin jacket, and asked him to write a full account of the rising—lulling him while gathering intelligence!",
@@ -15484,9 +15484,9 @@
           "q": "Whose premature 1,000-man rising at Beverley and Scarborough in January 1537 gave Henry the perfect legal excuse to tear up the Doncaster pardon?",
           "options": [
             "Sir Francis Bigod (alongside John Hallam)",
-            "Lord Darcy",
-            "Abbot Richard Whiting",
-            "John Skelton"
+            "Lord Thomas Darcy (alongside Robert Aske)",
+            "Abbot Richard Whiting (alongside John Cook)",
+            "Thomas Howard (alongside Nicholas Melton)"
           ],
           "answer": "Sir Francis Bigod (alongside John Hallam)",
           "a": "Sir Francis Bigod (alongside John Hallam)",
@@ -15498,9 +15498,9 @@
           "q": "How did the Duke of Norfolk crush the North under martial law during spring and summer 1537?",
           "options": [
             "He hanged, beheaded, or executed roughly 178–216 rebels across Yorkshire, Lincolnshire, Cumberland, and Westmorland—including Darcy, abbots, and Robert Aske",
-            "He pardoned everyone and convened the promised York Parliament",
-            "He fined each rebel one penny",
-            "He resigned in protest at Henry’s cruelty"
+            "He honoured the Doncaster royal pardon for all ordinary Pilgrims, executing only Sir Francis Bigod and two priests at Tyburn while summoning a York Parliament",
+            "He punished northern towns solely with heavy cash fines collected by Star Chamber while sparing every northern abbot and gentleman who had joined Aske's host",
+            "He burnt twelve Yorkshire villages to the ground and deported over two thousand northern clothworkers to garrison the Calais Pale"
           ],
           "answer": "He hanged, beheaded, or executed roughly 178–216 rebels across Yorkshire, Lincolnshire, Cumberland, and Westmorland—including Darcy, abbots, and Robert Aske",
           "a": "He hanged, beheaded, or executed roughly 178–216 rebels across Yorkshire, Lincolnshire, Cumberland, and Westmorland—including Darcy, abbots, and Robert Aske",
@@ -15512,9 +15512,9 @@
           "q": "How and where was Robert Aske executed in July 1537?",
           "options": [
             "Hanged alive in iron chains from a high tower at York Castle until he died of thirst and exposure as a warning to all Yorkshire",
-            "Beheaded privately inside Whitehall",
-            "Burned at Smithfield",
-            "Pardoned into exile in Flanders"
+            "Beheaded privately on Tower Green with a Calais sword after receiving a final royal pardon for his loyal service at Christmas",
+            "Hanged, drawn, and quartered at Tyburn alongside Elizabeth Barton's Benedictine confederates before a massive London crowd",
+            "Burned at the stake outside Pontefract Abbey as a convicted Sacramentarian heretic under Norfolk's martial law decrees"
           ],
           "answer": "Hanged alive in iron chains from a high tower at York Castle until he died of thirst and exposure as a warning to all Yorkshire",
           "a": "Hanged alive in iron chains from a high tower at York Castle until he died of thirst and exposure as a warning to all Yorkshire",
@@ -15526,9 +15526,9 @@
           "q": "Why did the Pilgrimage of Grace fail despite outnumbering Norfolk four-to-one at Doncaster?",
           "options": [
             "Aske refused on principle to march south or depose Henry, Lincolnshire collapsed before Yorkshire peaked, southern nobles stayed loyal, and trusting Dec 1536 promises disarmed their host before Bigod gave Henry an excuse",
-            "Norfolk defeated Aske in a pitched battle using cannon at Doncaster",
-            "Heavy snow killed 25,000 Pilgrims in October",
-            "Emperor Charles V sent troops to fight for Henry"
+            "Norfolk's royal artillery decisively shattered Aske's front line in a bloody pitched battle along the River Don in November 1536, while heavy blizzards starved 20,000 Yorkshire rebels and cut off northern supply wagons",
+            "Emperor Charles V broke his earlier promise to land Spanish troops at Hull in October 1536, while French warships blockaded the Tyne and forced Robert Aske to surrender Pontefract Castle before winter set in",
+            "Northern gentry leaders accepted secret bribes from Thomas Cromwell in late 1536 to hand over former abbey lands, while southern commoners marched north under the Duke of Suffolk to crush Yorkshire's parish levies"
           ],
           "answer": "Aske refused on principle to march south or depose Henry, Lincolnshire collapsed before Yorkshire peaked, southern nobles stayed loyal, and trusting Dec 1536 promises disarmed their host before Bigod gave Henry an excuse",
           "a": "Aske refused on principle to march south or depose Henry, Lincolnshire collapsed before Yorkshire peaked, southern nobles stayed loyal, and trusting Dec 1536 promises disarmed their host before Bigod gave Henry an excuse",
@@ -15540,9 +15540,9 @@
           "q": "What was the impact of the failed Pilgrimage of Grace on England’s remaining great monasteries?",
           "options": [
             "It accelerated their total destruction: executed rebel abbots forfeited northern houses immediately and remaining abbeys were dissolved by March 1540",
-            "It saved every monastery worth over £200",
-            "It persuaded Henry to reopen twenty priories in Yorkshire",
-            "It had zero impact on monasteries"
+            "It convinced Henry VIII in early 1537 to spare England's great Benedictine abbeys forever once monks swore a renewed oath of loyalty in 1538",
+            "It forced Thomas Cromwell to transfer all northern monastic estates directly to local parish churches by 1539 rather than selling them to London buyers",
+            "It delayed the Second Dissolution Act until 1545 because Norfolk feared another Yorkshire rebellion if Fountains or Jervaulx closed in 1539"
           ],
           "answer": "It accelerated their total destruction: executed rebel abbots forfeited northern houses immediately and remaining abbeys were dissolved by March 1540",
           "a": "It accelerated their total destruction: executed rebel abbots forfeited northern houses immediately and remaining abbeys were dissolved by March 1540",
@@ -15568,9 +15568,9 @@
           "q": "Why did southern peers and gentry stay loyal to Henry VIII during October–December 1536?",
           "options": [
             "Court patronage, fear of treason forfeiture, closer Protestant/humanist ties, and eagerness to buy newly dissolved monastic estates bound southern elites to the Crown",
-            "Southern England contained zero monasteries",
-            "All southern nobles were locked in the Tower",
-            "France occupied Kent in 1536"
+            "Southern counties held almost no monasteries or parish shrines by 1536, meaning Cromwell's Royal Injunctions and the First Dissolution Act had virtually zero impact south of the Trent",
+            "Southern shires were heavily garrisoned by 30,000 royal troops throughout autumn 1536, leaving Kentish and East Anglian gentry physically unable to assemble or correspond with York",
+            "Southern peers despised northern English dialect and believed Robert Aske intended to hand the English crown over to King James V of Scotland if the Pilgrimage reached London"
           ],
           "answer": "Court patronage, fear of treason forfeiture, closer Protestant/humanist ties, and eagerness to buy newly dissolved monastic estates bound southern elites to the Crown",
           "a": "Court patronage, fear of treason forfeiture, closer Protestant/humanist ties, and eagerness to buy newly dissolved monastic estates bound southern elites to the Crown",

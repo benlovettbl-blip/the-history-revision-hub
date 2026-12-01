@@ -1025,9 +1025,9 @@
           "q": "From which neighbouring northern kingdom did Alexander’s mother Olympias come?",
           "options": [
             "Epirus (the Molossians)",
-            "Persia",
-            "Egypt",
-            "Lydia"
+            "Illyria (Taulantian house)",
+            "Thessaly (Larissa nobles)",
+            "Thrace (Odrysian princes)"
           ],
           "correct": 0,
           "answer": "Epirus (the Molossians)",
@@ -1040,9 +1040,9 @@
           "q": "Which two legendary Greek figures did Alexander’s parents claim descent from in Plutarch 2?",
           "options": [
             "Heracles (via Philip II) and Achilles (via Olympias)",
-            "Romulus and Remus",
-            "Odysseus and Hector",
-            "Theseus and Perseus"
+            "Agamemnon (via Philip II) and Odysseus (via Olympias)",
+            "Theseus (via Philip II) and Helen (via Olympias)",
+            "Perseus (via Philip II) and Priam (via Olympias)"
           ],
           "correct": 0,
           "answer": "Heracles (via Philip II) and Achilles (via Olympias)",
@@ -1055,9 +1055,9 @@
           "q": "Where did Philip II and Olympias reportedly first meet during initiation into sacred mysteries?",
           "options": [
             "The island of Samothrace",
-            "Delphi",
-            "Babylon",
-            "Crete"
+            "The sanctuary at Dodona",
+            "The oracle seat at Delphi",
+            "The festival games at Olympia"
           ],
           "correct": 0,
           "answer": "The island of Samothrace",
@@ -1100,9 +1100,9 @@
           "q": "Which ecstatic Greek mystery cult involving tame snakes did Olympias famously practise?",
           "options": [
             "Wild Dionysian dances with tame serpents",
-            "Roman Vestal rites",
-            "Zoroastrian fire worship",
-            "Druidic rites"
+            "Secret Orphic chants with bronze cymbals",
+            "Athenian Panathenaic processions at dawn",
+            "Solemn Eleusinian rites with sacred torches"
           ],
           "correct": 0,
           "answer": "Wild Dionysian dances with tame serpents",
@@ -1190,9 +1190,9 @@
           "q": "Which annotated book edited by Aristotle did Alexander keep under his pillow alongside his dagger?",
           "options": [
             "Homer’s Iliad (\"casket edition\")",
-            "Herodotus’ Histories",
-            "Virgil’s Aeneid",
-            "Xenophon’s Anabasis"
+            "Herodotus’ Histories of Persia",
+            "Xenophon’s Anabasis (\"Persian March\")",
+            "Hesiod’s Works and Days (\"royal copy\")"
           ],
           "correct": 0,
           "answer": "Homer’s Iliad (\"casket edition\")",
@@ -1205,9 +1205,9 @@
           "q": "Which rebellious Thracian tribe did sixteen-year-old Alexander subdue while serving as regent in 340 BC?",
           "options": [
             "The Maedi (founding Alexandropolis)",
-            "The Spartans",
-            "The Egyptians",
-            "The Scythians"
+            "The Illyrians (capturing Pelion)",
+            "The Triballi (securing the Danube)",
+            "The Thebans (garrisoning the Cadmea)"
           ],
           "correct": 0,
           "answer": "The Maedi (founding Alexandropolis)",
@@ -1250,9 +1250,9 @@
           "q": "Where did Olympias and Alexander go into self-exile after the drunken 337 BC wedding quarrel?",
           "options": [
             "Olympias went to Epirus and Alexander went to Illyria",
-            "Both sailed to Egypt",
-            "Both fled to Babylon",
-            "Both moved to Sparta"
+            "Olympias stayed in Pella and Alexander sailed to Athens",
+            "Olympias fled to Thessaly and Alexander hid in Mieza",
+            "Olympias went to Dodona and Alexander retreated to Thrace"
           ],
           "correct": 0,
           "answer": "Olympias went to Epirus and Alexander went to Illyria",
@@ -2041,9 +2041,9 @@
           "q": "Why had Philip II refused to punish General Attalus despite Pausanias’ complaint?",
           "options": [
             "Philip shielded Attalus ahead of the Asian campaign",
-            "Attalus had fled to Egypt",
-            "Attalus was a Spartan king",
-            "Pausanias forgave Attalus"
+            "Attalus had already crossed into Asia with Parmenio",
+            "Attalus was Olympias’ brother and protected at court",
+            "Pausanias withdrew his charge before the royal trial"
           ],
           "correct": 0,
           "answer": "Philip shielded Attalus ahead of the Asian campaign",
@@ -2176,9 +2176,9 @@
           "q": "Why did Macedonia’s royal treasury urgently need Persian wealth in 334 BC?",
           "options": [
             "Philip’s constant wars left the royal treasury deeply in debt",
-            "Mount Pangaeum had sunk beneath the sea",
-            "Athens stole Pella’s gold",
-            "Alexander abolished coinage"
+            "Constant border rebellions forced Philip to hire Greek fleets",
+            "Macedonia had exhausted its silver mines at Mount Pangaeum",
+            "Athens and Thebes imposed crushing war tributes on Pella"
           ],
           "correct": 0,
           "answer": "Philip’s constant wars left the royal treasury deeply in debt",
@@ -2191,9 +2191,9 @@
           "q": "What personal ambition drove twenty-one-year-old Alexander into the Persian campaign?",
           "options": [
             "Outdoing his father’s victories and winning Homeric glory",
-            "Retiring peacefully to Mieza",
-            "Signing an alliance with Darius III",
-            "Restoring Thebes"
+            "Settling into Pella once Greece swore loyalty to Macedon",
+            "Signing a defensive frontier pact with Darius III at Sardis",
+            "Restoring independent oligarchies across Thessaly and Thebes"
           ],
           "correct": 0,
           "answer": "Outdoing his father’s victories and winning Homeric glory",
@@ -2221,9 +2221,9 @@
           "q": "How many soldiers did Alexander leave behind with Antipater in Europe?",
           "options": [
             "Twelve thousand foot soldiers and fifteen hundred cavalry",
-            "One hundred bodyguards",
-            "Fifty thousand war elephants",
-            "Zero soldiers"
+            "Thirty thousand Macedonian phalangites and four thousand horse",
+            "Eight thousand allied Greek hoplites and five hundred scouts",
+            "Five thousand royal hypaspists and three thousand Thracians"
           ],
           "correct": 0,
           "answer": "Twelve thousand foot soldiers and fifteen hundred cavalry",
@@ -2989,9 +2989,9 @@
           "q": "How did Alexander treat wounded soldiers and fallen men’s families after battles?",
           "options": [
             "He visited wounded men and granted families tax relief",
-            "He fined wounded soldiers",
-            "He abandoned wounded men",
-            "He stripped fallen soldiers of rank"
+            "He dismissed injured soldiers without pay after battles",
+            "He left war widows to seek support from home city councils",
+            "He fined retreating phalanx units and docked campaign rations"
           ],
           "correct": 0,
           "answer": "He visited wounded men and granted families tax relief",
@@ -3004,9 +3004,9 @@
           "q": "Which dangerous character flaws does Arrian 7.28–30 admit Alexander possessed?",
           "options": [
             "Fiery temper, heavy drinking, and hunger for flattery",
-            "Cowardice and laziness in battle",
-            "Refusal to sacrifice to the gods",
-            "Stinginess toward friends"
+            "Cowardice in front-line combat and fear of night attacks",
+            "Stinginess toward veterans and contempt for Greek poets",
+            "Indecisiveness in sieges and blind obedience to Parmenio"
           ],
           "correct": 0,
           "answer": "Fiery temper, heavy drinking, and hunger for flattery",
@@ -3019,9 +3019,9 @@
           "q": "What redeeming quality did Arrian claim Alexander possessed alone among ancient kings?",
           "options": [
             "Bitter remorse whenever anger drove him to wrong a friend",
-            "Never losing a single soldier",
-            "Refusing to wear royal purple",
-            "Writing his own epic poetry"
+            "Strict refusal to ever punish Macedonian nobles after feasts",
+            "Complete indifference to Greek opinion across the Aegean",
+            "Never risking his own person in front-line cavalry charges"
           ],
           "correct": 0,
           "answer": "Bitter remorse whenever anger drove him to wrong a friend",
@@ -3064,9 +3064,9 @@
           "q": "Why did rear ranks of the Macedonian phalanx slant their sarissas upward over their heads?",
           "options": [
             "To knock down incoming enemy arrows",
-            "To signal surrender",
-            "To shade Darius III",
-            "To carry baggage carts"
+            "To signal the Companion cavalry charge",
+            "To brace shields against Persian chariots",
+            "To shelter baggage mules from desert sun"
           ],
           "correct": 0,
           "answer": "To knock down incoming enemy arrows",
@@ -3079,9 +3079,9 @@
           "q": "What was the main tactical weakness of the tightly packed Macedonian phalanx?",
           "options": [
             "Rough ground or exposed flanks could split its ranks",
-            "Its pikes were shorter than daggers",
-            "Soldiers refused to march fast",
-            "It had zero iron points"
+            "Its eighteen-foot pikes snapped on the very first clash",
+            "Soldiers carried heavy tower shields that slowed marches",
+            "Its iron spear-butts rusted rapidly in coastal weather"
           ],
           "correct": 0,
           "answer": "Rough ground or exposed flanks could split its ranks",
@@ -3094,9 +3094,9 @@
           "q": "In what formation did Alexander’s 1,800 Companion cavalry charge on the right wing?",
           "options": [
             "A triangular wedge formation",
-            "A hollow square",
-            "A single file line",
-            "Dismounted trenches"
+            "A deep rectangular square",
+            "A crescent flanking screen",
+            "A tight defensive phalanx box"
           ],
           "correct": 0,
           "answer": "A triangular wedge formation",
@@ -3109,9 +3109,9 @@
           "q": "What weapon did Companion cavalrymen thrust at enemy faces without carrying a shield?",
           "options": [
             "A double-ended cornel-wood xyston lance",
-            "An eighteen-foot sarissa",
-            "A Roman pilum",
-            "A sling"
+            "An eighteen-foot infantry sarissa pike",
+            "A curved Thracian kopis cavalry sabre",
+            "A short Spartan bronze-tipped hoplite spear"
           ],
           "correct": 0,
           "answer": "A double-ended cornel-wood xyston lance",
@@ -3124,9 +3124,9 @@
           "q": "Why did Macedonian horsemen favour the flared bronze Boeotian helmet?",
           "options": [
             "For clear vision and hearing in battle",
-            "It covered the eyes completely",
-            "It weighed fifty pounds",
-            "It had elephant tusks"
+            "Its enclosed visor shielded the eyes fully",
+            "Its towering crest frightened Persian horses",
+            "It matched Corinthian hoplite infantry gear"
           ],
           "correct": 0,
           "answer": "For clear vision and hearing in battle",
@@ -3863,9 +3863,9 @@
           "q": "Where did the Persians mistakenly leave twenty thousand Greek mercenaries idle during the river clash?",
           "options": [
             "Idle behind their cavalry on higher ground",
-            "Aboard triremes in Athens",
-            "Inside Gordium’s citadel",
-            "Across the Hellespont"
+            "Guarding the wooden baggage wagons at Zelea",
+            "Holding the steep muddy ford beside the river",
+            "Anchored aboard Memnon’s coastal warships"
           ],
           "correct": 0,
           "answer": "Idle behind their cavalry on higher ground",
@@ -3923,9 +3923,9 @@
           "q": "Why did Alexander angle his Companion cavalry diagonally with the river current?",
           "options": [
             "To climb the bank in a solid front rather than single file",
-            "To swim downstream to the sea",
-            "To avoid getting their horses wet",
-            "To flee from Mithridates"
+            "To mask his infantry crossing upstream in flatboats",
+            "To lure Memnon’s mercenaries down from the high ridge",
+            "To draw Memnon’s cavalry downstream away from the main ford"
           ],
           "correct": 0,
           "answer": "To climb the bank in a solid front rather than single file",
@@ -3938,9 +3938,9 @@
           "q": "Why did Macedonian horsemen beat Persian riders once fighting started on the bank?",
           "options": [
             "Cornel-wood xyston lances out-reached short javelins alongside light infantry",
-            "Macedonians rode Indian war elephants",
-            "Persians carried eighteen-foot sarissas",
-            "Macedonians fought with bows only"
+            "Macedonian riders carried heavy bronze shields that deflected every Persian dart",
+            "Persian cavalry charged unarmed across the mud without helmets or metal cuirasses",
+            "Alexander deployed newly captured war elephants to scatter the satraps’ horses"
           ],
           "correct": 0,
           "answer": "Cornel-wood xyston lances out-reached short javelins alongside light infantry",
@@ -3953,9 +3953,9 @@
           "q": "What made Alexander an unmistakable target for Persian nobles in the Granicus melee?",
           "options": [
             "His gleaming shield and twin white helmet plumes",
-            "A Persian royal tiara",
-            "An elephant-scalp cloak",
-            "A golden chariot"
+            "A tall Persian royal tiara and embroidered cloak",
+            "A gilded war chariot pulled by four white steeds",
+            "A scarlet Spartan cape worn over bronze greaves"
           ],
           "correct": 0,
           "answer": "His gleaming shield and twin white helmet plumes",
@@ -3998,9 +3998,9 @@
           "q": "How did Cleitus the Black save Alexander from Spithridates?",
           "options": [
             "He hacked Spithridates’ raised sword-arm off at the shoulder",
-            "He lent Alexander Bucephalas",
-            "He shot Spithridates with a catapult",
-            "He negotiated a truce"
+            "He galloped between them and wrestled Spithridates from horseback",
+            "He pierced Spithridates’ throat with an Agrianian throwing spear",
+            "He shielded Alexander with a captured Persian bronze buckler"
           ],
           "correct": 0,
           "answer": "He hacked Spithridates’ raised sword-arm off at the shoulder",
@@ -4013,9 +4013,9 @@
           "q": "What punishment did Alexander inflict on the two thousand surviving Greek mercenaries?",
           "options": [
             "He chained them for slave labour in Macedonia",
-            "He appointed them Companion cavalry",
-            "He sent them home with gold",
-            "He settled them in Egypt"
+            "He enlisted them into the hypaspist royal guard",
+            "He released them home on oath never to fight",
+            "He ransomed them back to Athens for silver"
           ],
           "correct": 0,
           "answer": "He chained them for slave labour in Macedonia",
@@ -4118,9 +4118,9 @@
           "q": "How did eyewitness Aristobulus claim Alexander solved the Gordian Knot in Arrian 2.3?",
           "options": [
             "By pulling out the wooden pole-pin holding the yoke",
-            "By burning the wagon",
-            "By leaving it tied",
-            "By hiring Phrygian priests"
+            "By ordering Phrygian temple priests to untie the bark",
+            "By burning the ancient chariot axle in a sacrifice",
+            "By leaving the knot untouched after reading the omen"
           ],
           "correct": 0,
           "answer": "By pulling out the wooden pole-pin holding the yoke",
@@ -4822,9 +4822,9 @@
           "q": "Why did Darius’ huge numerical advantage count for little at the Battle of Issus?",
           "options": [
             "The battlefield was cramped between mountains and sea",
-            "Persians had no cavalry",
-            "Darius stayed in Babylon",
-            "It rained snow"
+            "Darius left his elite Persian cavalry behind in Babylon",
+            "Heavy winter storms flooded the Pinarus River banks",
+            "Greek mercenaries refused to deploy on the Persian wing"
           ],
           "correct": 0,
           "answer": "The battlefield was cramped between mountains and sea",
@@ -4867,9 +4867,9 @@
           "q": "Why did Tyre’s refusal to let Alexander enter its island city spark a siege in 332 BC?",
           "options": [
             "Tyre barred him from sacrificing inside Melqart’s Heracles temple",
-            "Tyre murdered Antipater",
-            "Tyre invaded Macedonia",
-            "Tyre stole Bucephalas"
+            "Tyre arrested Alexander’s envoys and handed them to Darius’ fleet",
+            "Tyre sent Phoenician triremes to blockade the Hellespont strait",
+            "Tyre offered shelter to Darius’ defeated army after Issus"
           ],
           "correct": 0,
           "answer": "Tyre barred him from sacrificing inside Melqart’s Heracles temple",
@@ -4912,9 +4912,9 @@
           "q": "Which defecting naval fleets gave Alexander sea control to breach Tyre’s southern wall?",
           "options": [
             "Phoenician and Cypriot fleets",
-            "Spartan and Roman fleets",
-            "Athenian and Theban fleets",
-            "Babylonian river barges"
+            "Rhodian and Athenian squadrons",
+            "Egyptian and Carthaginian fleets",
+            "Spartan and Corinthian warships"
           ],
           "correct": 0,
           "answer": "Phoenician and Cypriot fleets",
@@ -4942,9 +4942,9 @@
           "q": "What Tyrian act had furiously enraged the Macedonian army before the final assault?",
           "options": [
             "Butchering Macedonian prisoners atop the walls and throwing them in the sea",
-            "Stealing Aristotle’s books",
-            "Sinking Antipater’s ship",
-            "Flooding Memphis"
+            "Executing captured Macedonian sailors on the ramparts and hurling them out",
+            "Launching blazing fire-ships that destroyed the wooden siege towers in mid-sea",
+            "Sailing out at night to dismantle the stone mole and capture Macedonian engineers"
           ],
           "correct": 0,
           "answer": "Butchering Macedonian prisoners atop the walls and throwing them in the sea",
@@ -4957,9 +4957,9 @@
           "q": "Roughly how many Tyrians were killed and enslaved during the final capture of Tyre?",
           "options": [
             "Eight thousand killed and thirty thousand enslaved",
-            "One hundred killed and zero enslaved",
-            "Fifty killed and five hundred enslaved",
-            "One million enslaved"
+            "Two thousand killed and ten thousand ransomed home",
+            "Five thousand executed and fifty thousand enslaved",
+            "Twenty thousand killed in storming the royal palace"
           ],
           "correct": 0,
           "answer": "Eight thousand killed and thirty thousand enslaved",
@@ -4972,9 +4972,9 @@
           "q": "Whom did Alexander pardon after Tyre fell because they sheltered inside Heracles’ temple?",
           "options": [
             "King Azemilcus and Carthaginian envoys",
-            "General Attalus",
-            "Satrap Arsites",
-            "Greek mercenaries"
+            "Memnon’s surviving Greek mercenaries",
+            "Tyrian garrison commanders and priests",
+            "Persian satrap Arsites and royal guards"
           ],
           "correct": 0,
           "answer": "King Azemilcus and Carthaginian envoys",
@@ -4987,9 +4987,9 @@
           "q": "How did Egyptians react when Alexander entered Egypt in late 332 BC?",
           "options": [
             "They welcomed him as liberator and native Pharaoh",
-            "They rebelled for seven months",
-            "They burned Memphis",
-            "They allied with Sparta"
+            "They resisted behind Memphis’ walls for seven months",
+            "They sailed away to join Persia’s Phoenician fleet",
+            "They demanded Greek garrisons stay north of Pelusium"
           ],
           "correct": 0,
           "answer": "They welcomed him as liberator and native Pharaoh",
@@ -5032,9 +5032,9 @@
           "q": "How did the chief priest at Siwah Oasis greet Alexander?",
           "options": [
             "As divine son of Zeus Ammon",
-            "As servant of Darius III",
-            "As general of Sparta",
-            "As priest of Melqart"
+            "As rightful satrap of Egypt",
+            "As mortal heir to Cyrus II",
+            "As defender of Persian temples"
           ],
           "correct": 0,
           "answer": "As divine son of Zeus Ammon",
@@ -5077,9 +5077,9 @@
           "q": "Which commercial role did Egyptian Alexandria immediately take over on the Mediterranean?",
           "options": [
             "Replacing ruined Tyre as a Mediterranean trade hub",
-            "Mining Pangaeum silver",
-            "Building Spartan chariots",
-            "Guarding the Danube"
+            "Supplying silver bullion from Mount Pangaeum’s mines",
+            "Serving as winter dockyard for Spartan war fleets",
+            "Replacing Babylon as Persia’s inland tax capital"
           ],
           "correct": 0,
           "answer": "Replacing ruined Tyre as a Mediterranean trade hub",
@@ -5092,9 +5092,9 @@
           "q": "Whom did Alexander settle inside frontier foundation cities like Alexandria Eschate?",
           "options": [
             "Wounded veterans, Greek mercenaries, and local families",
-            "Spartan kings",
-            "Roman senators",
-            "Chaldean priests"
+            "Persian royal hostages, Magi priests, and charioteers",
+            "Athenian naval rowers, Spartan exiles, and diplomats",
+            "Egyptian temple scribes, builders, and Phoenician sailors"
           ],
           "correct": 0,
           "answer": "Wounded veterans, Greek mercenaries, and local families",
@@ -5795,9 +5795,9 @@
           "q": "Why did Darius III have the plain of Gaugamela flattened before the battle of October 331 BC?",
           "options": [
             "For two hundred scythed chariots, elephants, and vast horsemen",
-            "To build a Greek stadium",
-            "To flood the River Tigris",
-            "To plant barley"
+            "To deploy twenty thousand Greek hoplites across a broad flat front",
+            "To construct stone siege ramps opposite Parmenio’s camp",
+            "To drain marshy tributaries flowing from the River Tigris"
           ],
           "correct": 0,
           "answer": "For two hundred scythed chariots, elephants, and vast horsemen",
@@ -5825,9 +5825,9 @@
           "q": "Why were Darius’ Persian soldiers exhausted before fighting even began at Gaugamela?",
           "options": [
             "Darius kept them standing awake in armour until dawn",
-            "They had marched from Rome",
-            "They built a stone mole",
-            "They fasted for seven days"
+            "They had marched thirty miles without water from Arbela",
+            "Alexander’s javelinmen harassed their tents all evening",
+            "Persian engineers spent the night digging hidden ditches"
           ],
           "correct": 0,
           "answer": "Darius kept them standing awake in armour until dawn",
@@ -5840,9 +5840,9 @@
           "q": "How did Alexander prepare his outnumbered infantry against Persian encirclement at Gaugamela?",
           "options": [
             "He formed a second reserve line ready to wheel into a defensive box",
-            "He dug a moat around Arbela",
-            "He chained shields together",
-            "He hid inside Babylon"
+            "He stationed Greek mercenary phalanxes inside fortified camp walls",
+            "He anchored his left flank permanently against the Tigris riverbank",
+            "He dismounted half his Companion horsemen to fight as hoplites"
           ],
           "correct": 0,
           "answer": "He formed a second reserve line ready to wheel into a defensive box",
@@ -5855,9 +5855,9 @@
           "q": "How did Alexander’s troops defeat Darius’ two hundred scythed chariots at Gaugamela?",
           "options": [
             "Agrianes shot horses and drivers while phalanx ranks parted into lanes",
-            "With war elephants",
-            "By flooding the plain",
-            "With fire-ships"
+            "Macedonian archers set fire to wooden chariot wheels with flaming arrows",
+            "Hypaspists locked bronze shields into an unbroken wall to stop every team",
+            "Alexander’s war elephants stampeded straight into the advancing chariot line"
           ],
           "correct": 0,
           "answer": "Agrianes shot horses and drivers while phalanx ranks parted into lanes",
@@ -5870,9 +5870,9 @@
           "q": "How did Alexander open the decisive gap in the Persian left-centre at Gaugamela?",
           "options": [
             "He rode rightward to stretch Bessus’ cavalry sideways",
-            "By retreating toward Memphis",
-            "By tunnelling underground",
-            "By bribing Mazaeus"
+            "He feigned retreat to draw Persian immortals across marshes",
+            "He sent Parmenio’s Thessalians charging straight up the centre",
+            "He ordered hypaspists to burn Darius’ royal chariot line"
           ],
           "correct": 0,
           "answer": "He rode rightward to stretch Bessus’ cavalry sideways",
@@ -5885,9 +5885,9 @@
           "q": "How does the Babylonian Astronomical Diary differ from Arrian and Plutarch on Darius’ flight?",
           "options": [
             "It records that the king’s troops deserted him",
-            "It claims Darius killed Alexander",
-            "It says Gaugamela happened at sea",
-            "It blames Thais"
+            "It claims Darius led a final counter-attack",
+            "It states Alexander died in the cavalry clash",
+            "It dates the battle to early spring at Issus"
           ],
           "correct": 0,
           "answer": "It records that the king’s troops deserted him",
@@ -5900,9 +5900,9 @@
           "q": "Why did Alexander break off his pursuit of Darius III at Gaugamela?",
           "options": [
             "To rescue Parmenio’s hard-pressed left wing",
-            "Because Bucephalas ran away",
-            "Because darkness fell at noon",
-            "To crown Azemilcus"
+            "Because darkness fell suddenly over Arbela",
+            "Because Bucephalas was wounded by an arrow",
+            "To seize Darius’ abandoned royal treasure"
           ],
           "correct": 0,
           "answer": "To rescue Parmenio’s hard-pressed left wing",
@@ -5930,9 +5930,9 @@
           "q": "What happened to Alexander’s initial frontal assault on the wall at the Persian Gates?",
           "options": [
             "Defenders rolled boulders down, forcing rare Macedonian retreat",
-            "Ariobarzanes surrendered immediately",
-            "Ships breached the wall",
-            "Elephants trampled the gate"
+            "Persian archers burned Alexander’s wooden battering rams below",
+            "Heavy winter snow blocked the narrow gorge for three full weeks",
+            "Persian defenders flooded the gorge and cut off Parmenio’s column"
           ],
           "correct": 0,
           "answer": "Defenders rolled boulders down, forcing rare Macedonian retreat",
@@ -5960,9 +5960,9 @@
           "q": "How large was the royal treasury Alexander captured intact at Persepolis?",
           "options": [
             "One hundred and twenty thousand talents",
-            "Thirteen talents",
-            "Three hundred talents",
-            "Five talents"
+            "Fifty thousand Persian gold darics",
+            "Twenty thousand talents of silver coin",
+            "Two hundred and fifty thousand talents"
           ],
           "correct": 0,
           "answer": "One hundred and twenty thousand talents",
@@ -5975,9 +5975,9 @@
           "q": "What did Alexander permit his soldiers to plunder upon entering Persepolis?",
           "options": [
             "Private aristocratic mansions across the city",
-            "Marduk’s Esagila shrine",
-            "Athenian temples",
-            "Parmenio’s baggage"
+            "The sacred terrace reliefs of Xerxes’ hall",
+            "The royal stables and imperial baggage wagons",
+            "Babylonian merchant quarters near the gate"
           ],
           "correct": 0,
           "answer": "Private aristocratic mansions across the city",
@@ -5990,9 +5990,9 @@
           "q": "Why did Parmenio advise Alexander NOT to burn the royal palace at Persepolis in Arrian 3.18?",
           "options": [
             "It meant burning Alexander’s own property and looking like a passing raider",
-            "Because Xerxes was still inside",
-            "Because wood would not burn",
-            "To give the palace to Sparta"
+            "Asians would hate a conqueror who destroyed the ancient seat of Cyrus and Darius",
+            "Persian priests warned that burning the royal hall would anger Zeus Ammon",
+            "Demolishing the stone columns risked burying the remaining silver bullion"
           ],
           "correct": 0,
           "answer": "It meant burning Alexander’s own property and looking like a passing raider",
@@ -6005,9 +6005,9 @@
           "q": "What justification did Alexander give Parmenio in Arrian 3.18 for burning Persepolis?",
           "options": [
             "Punishing the Persians for Xerxes’ 480 BC destruction of Athens",
-            "Clearing space for Alexandria",
-            "Honouring Darius III",
-            "Testing Diades’ catapults"
+            "Avenging Darius I’s 490 BC Marathon landing as Parmenio urged",
+            "Marking his 330 BC triumph over Ariobarzanes at the Persian Gates",
+            "Destroying captured 331 BC Gaugamela war gear stored inside the hall"
           ],
           "correct": 0,
           "answer": "Punishing the Persians for Xerxes’ 480 BC destruction of Athens",
@@ -6020,9 +6020,9 @@
           "q": "How did animals transport Persepolis’ vast silver and gold before the palace burned?",
           "options": [
             "Thousands of mules and camels hauled the royal treasure away",
-            "Triremes sailed up the mountain",
-            "Elephants carried it to Athens",
-            "It was left inside the flames"
+            "River barges carried the silver bars down the Tigris toward Susa",
+            "Greek allied soldiers packed the bullion onto Macedonian baggage carts",
+            "Royal treasurers sealed the gold vaults untouched inside the fortress"
           ],
           "correct": 0,
           "answer": "Thousands of mules and camels hauled the royal treasure away",
@@ -6050,9 +6050,9 @@
           "q": "Which allied troops did Alexander send home soon after burning Persepolis’ palace?",
           "options": [
             "Allied Greek troops of the League of Corinth",
-            "The Companion cavalry",
-            "The Agrianes",
-            "The hypaspists"
+            "Parmenio’s veteran Thessalian horse squadrons",
+            "Antipater’s newly arrived Macedonian recruits",
+            "Persian mercenary archers from Asia Minor"
           ],
           "correct": 0,
           "answer": "Allied Greek troops of the League of Corinth",
@@ -6080,9 +6080,9 @@
           "q": "How did Plutarch claim Alexander reacted shortly after throwing the first torch at Persepolis?",
           "options": [
             "He quickly regretted it and ordered the flames doused",
-            "He executed Thais",
-            "He stayed at Persepolis for ten years",
-            "He rebuilt Athens"
+            "He stayed among the ruins for months feasting with Thais",
+            "He blamed Parmenio publicly for failing to guard the hall",
+            "He ordered every remaining Persian royal palace destroyed"
           ],
           "correct": 0,
           "answer": "He quickly regretted it and ordered the flames doused",
@@ -6761,9 +6761,9 @@
           "q": "What gesture did Alexander perform upon finding Darius III’s dead body in the wagon?",
           "options": [
             "He draped his own royal cloak over Darius’ corpse",
-            "He threw the body into a river",
-            "He left it unburied",
-            "He sent it to Athens"
+            "He ordered Darius burned on a Macedonian pyre",
+            "He displayed Darius’ head atop Ecbatana’s gates",
+            "He left Darius unburied beside the Hyrcanian road"
           ],
           "correct": 0,
           "answer": "He draped his own royal cloak over Darius’ corpse",
@@ -6791,9 +6791,9 @@
           "q": "How did Bessus’ regicide change Alexander’s public justification for continuing east?",
           "options": [
             "He turned into rightful ruler of Asia avenging regicide",
-            "He promised to restore Athens",
-            "He retired from campaigning",
-            "He handed Persia to Sparta"
+            "He offered peace terms allowing Bessus to rule Bactria",
+            "He declared the Asian crusade finished and freed Greece",
+            "He handed Persian provincial rule back to local satraps"
           ],
           "correct": 0,
           "answer": "He turned into rightful ruler of Asia avenging regicide",
@@ -6836,9 +6836,9 @@
           "q": "Why did Alexander order seventy-year-old Parmenio assassinated at Ecbatana without trial?",
           "options": [
             "Parmenio commanded troops and treasure across Alexander’s rear",
-            "Parmenio had stabbed Darius",
-            "Parmenio fled to Sparta",
-            "Parmenio burned Persepolis"
+            "Parmenio had openly marched his garrison toward Ecbatana’s gates",
+            "Parmenio refused to send fresh cavalry recruits from Macedonia",
+            "Parmenio had signed a secret truce with Bessus before Ecbatana"
           ],
           "correct": 0,
           "answer": "Parmenio commanded troops and treasure across Alexander’s rear",
@@ -6896,9 +6896,9 @@
           "q": "How did Alexander ferry his army across the wide River Oxus after Bessus burned the boats?",
           "options": [
             "Stuffing leather tent-covers with dry chaff as floats",
-            "Building a stone mole",
-            "Freezing the river",
-            "Using Phoenician triremes"
+            "Lashing felled Bactrian pine logs into a pontoon bridge",
+            "Towing Phoenician warships overland from the Persian Gulf",
+            "Fording a shallow gravel bar guided by Bessus’ deserters"
           ],
           "correct": 0,
           "answer": "Stuffing leather tent-covers with dry chaff as floats",
@@ -7735,9 +7735,9 @@
           "q": "Why could forty thousand Macedonians NOT hold the conquered Persian Empire by terror alone?",
           "options": [
             "Forty thousand Macedonians could never hold millions of Asian subjects by force",
-            "They lost their sarissas",
-            "Persia had zero roads",
-            "Antipater recalled them"
+            "Macedonian sarissa pikes had worn out during the long march across Bactria",
+            "Antipater’s European treasury could no longer pay Greek garrison mercenaries",
+            "Persian mountain cities possessed fortified walls no siege tower could ever breach"
           ],
           "correct": 0,
           "answer": "Forty thousand Macedonians could never hold millions of Asian subjects by force",
@@ -7780,9 +7780,9 @@
           "q": "Which Persian items of clothing did Alexander shrewdly AVOID wearing to limit Greek offence?",
           "options": [
             "Baggy trousers and the tall pointed tiara",
-            "Any purple cloth",
-            "Sandals",
-            "Linen tunics"
+            "The purple-and-white royal diadem and sash",
+            "Persian linen tunics and jewelled waist belts",
+            "Gold-trimmed cavalry cloaks and Persian robes"
           ],
           "correct": 0,
           "answer": "Baggy trousers and the tall pointed tiara",
@@ -7810,9 +7810,9 @@
           "q": "Whom did Alexander marry in 327 BC after climbers scaled the snowy Sogdian Rock?",
           "options": [
             "Roxane, daughter of Oxyartes",
-            "Cleopatra Eurydice",
-            "Thais of Athens",
-            "Olympias of Epirus"
+            "Stateira, daughter of Darius",
+            "Cleopatra Eurydice of Macedon",
+            "Barsine, widow of Memnon"
           ],
           "correct": 0,
           "answer": "Roxane, daughter of Oxyartes",
@@ -7825,9 +7825,9 @@
           "q": "How did grizzled Macedonian veterans view Alexander’s Persian court dress and marriage?",
           "options": [
             "They grumbled conquered Persians were conquering their king",
-            "They adopted Median trousers joyfully",
-            "They asked to stay in Bactria",
-            "They praised Anaxarchus"
+            "They gladly adopted Persian court customs and purple tunics",
+            "They praised Oxyartes as equal to Philip II’s commanders",
+            "They asked Alexander to stay permanently in Sogdiana"
           ],
           "correct": 0,
           "answer": "They grumbled conquered Persians were conquering their king",
@@ -7840,9 +7840,9 @@
           "q": "What did performing proskynesis mean inside traditional Persian society?",
           "options": [
             "Everyday polite respect to an earthly social superior",
-            "Worshipping the king as Zeus",
-            "Surrendering in battle",
-            "Taking a priestly vow"
+            "A religious prayer treating the Great King as a god",
+            "A wartime oath sworn strictly by Persian commanders",
+            "An emergency penance performed only after naval defeat"
           ],
           "correct": 0,
           "answer": "Everyday polite respect to an earthly social superior",
@@ -7855,9 +7855,9 @@
           "q": "Why did Greeks and Macedonians regard bowing flat in proskynesis as offensive?",
           "options": [
             "Bowing flat belonged solely to immortal Olympian gods",
-            "Only Spartans bowed",
-            "Aristander banned kneeling",
-            "Armour prevented bending"
+            "Only defeated Spartan prisoners knelt before kings",
+            "Macedonian phalanx soldiers banned kneeling in camp",
+            "Aristander warned bowing violated Homeric funeral law"
           ],
           "correct": 0,
           "answer": "Bowing flat belonged solely to immortal Olympian gods",
@@ -7870,9 +7870,9 @@
           "q": "Which divine parentage claim did Arrian 4.9 say made Macedonians doubly suspicious of proskynesis?",
           "options": [
             "Alexander’s claim that Zeus Ammon was his father",
-            "Descent from King Midas",
-            "Worship of Marduk",
-            "Sacrifice to Protesilaus"
+            "Alexander’s plan to rebuild Persepolis for Darius",
+            "Alexander’s decision to disband the Royal Pages",
+            "Alexander’s promise to crown Oxyartes in Bactria"
           ],
           "correct": 0,
           "answer": "Alexander’s claim that Zeus Ammon was his father",
@@ -7930,9 +7930,9 @@
           "q": "How did senior Macedonians react when Callisthenes argued proskynesis belonged only to gods?",
           "options": [
             "They applauded Callisthenes silently, forcing Alexander to back down",
-            "They arrested Callisthenes immediately",
-            "They bowed to Anaxarchus",
-            "They left for Greece"
+            "They jeered Callisthenes down and bowed immediately before Anaxarchus",
+            "They demanded Aristotle be summoned to settle the court debate",
+            "They drew daggers inside the tent to arrest Anaxarchus for treason"
           ],
           "correct": 0,
           "answer": "They applauded Callisthenes silently, forcing Alexander to back down",
@@ -7960,9 +7960,9 @@
           "q": "Who were the Royal Pages in the Macedonian army?",
           "options": [
             "Noble Macedonian teenagers who guarded the king’s tent",
-            "Persian camel drivers",
-            "Athenian rowers",
-            "Egyptian priests"
+            "Captured Persian princes held as hostages in Babylon",
+            "Retired Macedonian veterans serving as palace cooks",
+            "Veteran Thessalian cavalrymen guarding the camp baggage"
           ],
           "correct": 0,
           "answer": "Noble Macedonian teenagers who guarded the king’s tent",
@@ -7975,9 +7975,9 @@
           "q": "What hunting offence caused Alexander to have royal page Hermolaus whipped?",
           "options": [
             "Hermolaus speared a wild boar before Alexander could strike",
-            "Hermolaus lost Bucephalas",
-            "Hermolaus fled a lion",
-            "Hermolaus broke a catapult"
+            "Hermolaus refused to perform proskynesis during the banquet",
+            "Hermolaus accidentally dropped the royal shield in a river",
+            "Hermolaus mocked Alexander’s Persian tunic before the Pages"
           ],
           "correct": 0,
           "answer": "Hermolaus speared a wild boar before Alexander could strike",
@@ -7990,9 +7990,9 @@
           "q": "Why did Hermolaus’ night-watch plot to stab sleeping Alexander fail?",
           "options": [
             "Alexander stayed out drinking until dawn",
-            "Cleitus guarded the door",
-            "Parmenio warned the king",
-            "An earthquake struck"
+            "Ptolemy spotted armed Pages at the gate",
+            "Hephaestion doubled the tent bodyguards",
+            "Hermolaus confessed early to Craterus"
           ],
           "correct": 0,
           "answer": "Alexander stayed out drinking until dawn",
@@ -8005,9 +8005,9 @@
           "q": "How did Ptolemy and Aristobulus disagree over what happened to arrested Callisthenes?",
           "options": [
             "Ptolemy said he was tortured and hanged while Aristobulus said he died chained of illness",
-            "Both said he escaped to Athens",
-            "Ptolemy said he became satrap",
-            "Aristobulus said he fought in India"
+            "Ptolemy said he fled safely to Athens while Aristobulus said he drowned crossing the Oxus",
+            "Both eyewitnesses agreed he was stoned to death by the Macedonian assembly at Bactra",
+            "Ptolemy claimed he joined the Indian expedition while Aristobulus said he was pardoned"
           ],
           "correct": 0,
           "answer": "Ptolemy said he was tortured and hanged while Aristobulus said he died chained of illness",
@@ -8721,9 +8721,9 @@
           "q": "How does Arrian 4.28 personally judge the story that Heracles besieged Aornus?",
           "options": [
             "He sceptically suggests Heracles’ name was added to boast up its difficulty",
-            "He treats it as proven fact",
-            "He says Darius built it",
-            "He credits Aristotle"
+            "He accepts the myth literally as proof of Heracles’ ancient march across Asia",
+            "He argues Darius III invented the legend to frighten advancing Greek scouts",
+            "He credits Aristotle’s pupils with carving Heracles’ pillars into the cliff"
           ],
           "correct": 0,
           "answer": "He sceptically suggests Heracles’ name was added to boast up its difficulty",
@@ -8781,9 +8781,9 @@
           "q": "Why did terrified Indian defenders send envoys pretending to surrender on Day 4 at Aornus?",
           "options": [
             "They planned a night escape while pretending to surrender",
-            "They expected Darius III to rescue them",
-            "They wanted to join the Companion cavalry",
-            "They had no water"
+            "They hoped to lure Macedonian troops into a landslide trap",
+            "They expected neighbouring Assaceni horsemen to relieve them",
+            "They wished to buy three days to flood the siege ravine"
           ],
           "correct": 0,
           "answer": "They planned a night escape while pretending to surrender",
@@ -8886,9 +8886,9 @@
           "q": "What terrifying military reports from beyond the River Ganges broke Macedonian morale?",
           "options": [
             "Empires fielding thousands of bigger war elephants and vast armies",
-            "Spartan warships arriving",
-            "Volcanoes erupting",
-            "Bridges collapsing in Pella"
+            "Mountain passes sealed year-round by impassable Himalayan blizzards",
+            "Orders from Antipater recalling every Macedonian veteran back to Greece",
+            "Combined Persian and Spartan naval fleets blockading the Indus delta"
           ],
           "correct": 0,
           "answer": "Empires fielding thousands of bigger war elephants and vast armies",
@@ -8916,9 +8916,9 @@
           "q": "How did Alexander save face when three days sulking in his tent failed to budge the army?",
           "options": [
             "He cited unfavourable river sacrifices and built twelve giant stone altars",
-            "He arrested Coenus",
-            "He swam the river alone",
-            "He burned his ships"
+            "He arrested Coenus for treason and forced the phalanx across on rafts",
+            "He swore a personal oath never to return to Macedonia until Porus fell",
+            "He divided the army in half and sent Craterus westward down the Hydaspes"
           ],
           "correct": 0,
           "answer": "He cited unfavourable river sacrifices and built twelve giant stone altars",
@@ -8946,9 +8946,9 @@
           "q": "What grave wound nearly killed Alexander inside the Mallian citadel?",
           "options": [
             "A three-foot Indian arrow pierced his breastplate into his lung",
-            "A sword cut off his hand",
-            "An elephant crushed his leg",
-            "A boulder broke his jaw"
+            "A rolling sandstone boulder shattered his collarbone on the ladder",
+            "A Mallian war elephant trampled his shield arm in the courtyard",
+            "A poisoned bronze javelin severed tendons behind his left knee"
           ],
           "correct": 0,
           "answer": "A three-foot Indian arrow pierced his breastplate into his lung",
@@ -9643,9 +9643,9 @@
           "q": "What desperate act did starving soldiers commit behind Alexander’s back in the Gedrosian dunes?",
           "options": [
             "They slaughtered baggage horses and mules for meat",
-            "They burned Nearchus’ ships",
-            "They fled back to Porus",
-            "They mutinied under Coenus"
+            "They raided Nearchus’ moored supply galleys at night",
+            "They deserted eastward toward Porus’ garrison camp",
+            "They sold their bronze helmets to Gedrosian guides"
           ],
           "correct": 0,
           "answer": "They slaughtered baggage horses and mules for meat",
@@ -9658,9 +9658,9 @@
           "q": "What did Alexander do when scouts handed him a helmet of scarce water in Gedrosia?",
           "options": [
             "He poured it onto the sand in full view of the column",
-            "He drank it inside his tent",
-            "He gave it to Bucephalas",
-            "He poured it into the sea"
+            "He drank it quickly inside his tent away from the men",
+            "He shared it solely among wounded Companion officers",
+            "He poured it over Bucephalas’ grave memorial altar"
           ],
           "correct": 0,
           "answer": "He poured it onto the sand in full view of the column",
@@ -9673,9 +9673,9 @@
           "q": "What sudden natural disaster drowned scores of women and children in Gedrosia?",
           "options": [
             "An overnight flash flood down a dry riverbed",
-            "A volcanic eruption",
-            "A tidal wave at Tyre",
-            "An avalanche"
+            "A sudden coastal storm sinking Nearchus’ fleet",
+            "A rockslide crashing down a Makran mountain pass",
+            "A deadly outbreak of fever inside the camp wells"
           ],
           "correct": 0,
           "answer": "An overnight flash flood down a dry riverbed",
@@ -9688,9 +9688,9 @@
           "q": "Why had many provincial governors looted temples and oppressed subjects while Alexander was in India?",
           "options": [
             "Convinced he would die in India, they ruled like tyrants",
-            "Darius III ordered them to",
-            "Antipater invaded Susa",
-            "Sparta bribed them"
+            "Believing Antipater had seized Pella, they raised armies",
+            "Ordered by Harpalus in Babylon, they seized gold reserves",
+            "Expecting Spartan raids in Ionia, they fortified cities"
           ],
           "correct": 0,
           "answer": "Convinced he would die in India, they ruled like tyrants",
@@ -9733,9 +9733,9 @@
           "q": "Which two Persian royal princesses did Alexander marry simultaneously at Susa?",
           "options": [
             "Stateira (Barsine) and Parysatis",
-            "Roxane and Olympias",
-            "Drypetis and Thais",
-            "Cleopatra and Eurydice"
+            "Roxane of Sogdia and Drypetis",
+            "Barsine of Rhodes and Olympias",
+            "Cleopatra Eurydice and Sisygambis"
           ],
           "correct": 0,
           "answer": "Stateira (Barsine) and Parysatis",
@@ -9748,9 +9748,9 @@
           "q": "Why did Alexander give Darius’ younger daughter Drypetis in marriage to Hephaestion?",
           "options": [
             "So Hephaestion’s children would be cousins to Alexander’s own children",
-            "Because Hephaestion was satrap of Egypt",
-            "To punish Craterus",
-            "To send Hephaestion to Greece"
+            "So Hephaestion could claim hereditary Persian satrapal power in Babylon",
+            "So Craterus would lose rank among the royal Macedonian commanders",
+            "So Darius’ surviving brothers would support the Gedrosian march"
           ],
           "correct": 0,
           "answer": "So Hephaestion’s children would be cousins to Alexander’s own children",
@@ -9808,9 +9808,9 @@
           "q": "Whose arrival at Susa in Macedonian uniforms armed with sarissas outraged veteran Macedonians?",
           "options": [
             "Thirty thousand young Asian epigoni",
-            "Spartan mercenaries",
-            "Indian war elephants",
-            "Athenian sailors"
+            "Twenty thousand Spartan hoplites",
+            "Ten thousand Bactrian charioteers",
+            "Twenty-five thousand Persian archers"
           ],
           "correct": 0,
           "answer": "Thirty thousand young Asian epigoni",
@@ -9853,9 +9853,9 @@
           "q": "What mocking taunt did mutinous veterans shout at Alexander at Opis?",
           "options": [
             "Go campaign with your father Ammon",
-            "Return to Aristotle",
-            "Give Persia to Bessus",
-            "Rebuild Persepolis"
+            "Return to Macedonia and Aristotle",
+            "March back across the Gedrosia alone",
+            "Give the empire to your Persian boys"
           ],
           "correct": 0,
           "answer": "Go campaign with your father Ammon",
@@ -9883,9 +9883,9 @@
           "q": "How did Alexander persuade weeping Macedonians outside his palace at Opis before their 9,000-man feast?",
           "options": [
             "He began naming Persian Companion units, then came out calling Macedonians his kinsmen",
-            "He divorced Stateira",
-            "He disbanded the epigoni",
-            "He marched back to Pella"
+            "He ordered Parmenio’s old veterans arrested until Coenus’ friends begged for mercy",
+            "He dismantled the epigoni regiments and burned Persian royal robes outside Susa’s gate",
+            "He distributed twenty thousand gold talents to every weeping Macedonian phalangite"
           ],
           "correct": 0,
           "answer": "He began naming Persian Companion units, then came out calling Macedonians his kinsmen",
@@ -10583,9 +10583,9 @@
           "q": "Who mistakenly bowed to taller Hephaestion after Issus thinking he was King Alexander?",
           "options": [
             "Darius’ captured mother Sisygambis",
-            "Queen Olympias",
-            "Athenian courtesan Thais",
-            "Roxane of Bactria"
+            "Persian princess Stateira (Barsine)",
+            "Athenian courtesan Thais at dinner",
+            "Queen Ada of Caria after Halicarnassus"
           ],
           "correct": 0,
           "answer": "Darius’ captured mother Sisygambis",
@@ -10703,9 +10703,9 @@
           "q": "What meal did hungry Hephaestion eat while physician Glaucias was away at the theatre?",
           "options": [
             "A boiled fowl and a large cooler of wine",
-            "Barley meal and muddy water",
-            "Figs and goat milk",
-            "Raw horsemeat"
+            "Roasted mutton and sweet Babylonian beer",
+            "Barley porridge and chilled mountain water",
+            "Salted fish cakes and unmixed Thasian wine"
           ],
           "correct": 0,
           "answer": "A boiled fowl and a large cooler of wine",
@@ -10748,9 +10748,9 @@
           "q": "Which Persian royal death ritual did Alexander order across Asia for Hephaestion?",
           "options": [
             "Extinguishing the Persian sacred royal fire",
-            "Wearing Median trousers",
-            "Building a stone mole",
-            "Diverting the Tigris"
+            "Destroying the Hanging Gardens in Babylon",
+            "Shaving the manes of all Persian warhorses",
+            "Tearing down Cyrus’ limestone tomb at Pasargadae"
           ],
           "correct": 0,
           "answer": "Extinguishing the Persian sacred royal fire",
@@ -10778,9 +10778,9 @@
           "q": "Which hostile rumour at Ecbatana does Arrian 7.14 refuse to believe as more like Xerxes than Alexander?",
           "options": [
             "Razing Asclepius’ healing temple",
-            "Cutting his own hair",
-            "Fasting for three days",
-            "Weeping on the body"
+            "Refusing all royal food for days",
+            "Hanging physician Glaucias at dawn",
+            "Cutting his own hair over the bier"
           ],
           "correct": 0,
           "answer": "Razing Asclepius’ healing temple",
@@ -10808,9 +10808,9 @@
           "q": "Whom did Alexander appoint to replace Hephaestion as imperial Chiliarch?",
           "options": [
             "Nobody—he kept Hephaestion’s name and standard permanently",
-            "Craterus",
-            "Antipater",
-            "Anaxarchus"
+            "Craterus—appointed immediately before returning to Europe",
+            "Eumenes—promoted from royal secretary after the Susa weddings",
+            "Ptolemy—chosen ahead of Leonnatus and Seleucus at Ecbatana"
           ],
           "correct": 0,
           "answer": "Nobody—he kept Hephaestion’s name and standard permanently",
@@ -10823,9 +10823,9 @@
           "q": "What religious status did Zeus Ammon’s oracle at Siwah grant to deceased Hephaestion?",
           "options": [
             "Worship and sacrifices as a divine Hero",
-            "Pharaoh of Memphis",
-            "Priest of Marduk",
-            "Nothing at all"
+            "Full rank as equal Olympian sky-deity",
+            "Recognition as native Egyptian Pharaoh",
+            "No divine cult honours of any kind"
           ],
           "correct": 0,
           "answer": "Worship and sacrifices as a divine Hero",
@@ -11562,9 +11562,9 @@
           "q": "Why did Alexander initially suspect the Chaldean priests had an ulterior motive?",
           "options": [
             "He thought they wanted to keep rich temple revenues",
-            "He thought Darius III paid them",
-            "He thought Sparta sent them",
-            "He thought they hated Nearchus"
+            "He suspected they were plotting with Cassander’s agents",
+            "He feared they had secretly hid Darius’ surviving sons",
+            "He believed Aristander had bribed them to stop the march"
           ],
           "correct": 0,
           "answer": "He thought they wanted to keep rich temple revenues",
@@ -11577,9 +11577,9 @@
           "q": "Where did a sudden wind blow Alexander’s royal diadem while sailing near Babylon?",
           "options": [
             "Onto ancient kings’ tombs in the Euphrates marshes",
-            "Into the Persian Gulf",
-            "Atop the Ishtar Gate",
-            "Onto Bucephalas"
+            "Deep beneath the muddy waters of the River Tigris",
+            "Onto the glazed brick bulls of Babylon’s Ishtar Gate",
+            "Into the sacrificial flames burning at Esagila’s altar"
           ],
           "correct": 0,
           "answer": "Onto ancient kings’ tombs in the Euphrates marshes",
@@ -11592,9 +11592,9 @@
           "q": "What shocking omen occurred when Alexander stepped away from his golden throne in Babylon?",
           "options": [
             "An escaped prisoner silently sat on his throne wearing his robes and crown",
-            "A thunderbolt split the throne",
-            "An eagle stole his sceptre",
-            "Cassander burned the chair"
+            "A violent Babylonian thunderstorm cracked the golden throne down its centre",
+            "A sacred falcon snatched the royal sceptre from the arm of the empty chair",
+            "Cassander knocked over the golden footstool while mocking Persian court dress"
           ],
           "correct": 0,
           "answer": "An escaped prisoner silently sat on his throne wearing his robes and crown",
@@ -11622,9 +11622,9 @@
           "q": "Whom did Antipater send to Babylon instead of coming east in person?",
           "options": [
             "His eldest son Cassander",
-            "Aristotle",
-            "Demaratus",
-            "Attalus"
+            "His younger brother Iolaus",
+            "General Craterus of Macedon",
+            "Philosopher Aristotle’s son"
           ],
           "correct": 0,
           "answer": "His eldest son Cassander",
@@ -11637,9 +11637,9 @@
           "q": "Why did enraged Alexander slam Cassander’s head against the palace wall in Plutarch 74?",
           "options": [
             "Cassander burst out laughing watching Persians perform proskynesis",
-            "Cassander spilled royal wine",
-            "Cassander insulted Hephaestion",
-            "Cassander lost a trireme"
+            "Cassander spilled sacrificial wine during the Babylon welcome feast",
+            "Cassander publicly defended Parmenio’s memory before the bodyguards",
+            "Cassander brought false letters claiming Olympias had fled to Epirus"
           ],
           "correct": 0,
           "answer": "Cassander burst out laughing watching Persians perform proskynesis",
@@ -11697,9 +11697,9 @@
           "q": "Why did grieving Macedonian soldiers force open the palace doors during Alexander’s final days?",
           "options": [
             "They suspected bodyguards were hiding Alexander’s death",
-            "They wanted 20,000 talents",
-            "They mutinied for Antipater",
-            "They fled Chaldeans"
+            "They demanded twenty thousand talents before Arabia sailed",
+            "They feared Craterus had marched into Babylon with Antipater",
+            "They wanted Perdiccas to crown Philip Arrhidaeus at once"
           ],
           "correct": 0,
           "answer": "They suspected bodyguards were hiding Alexander’s death",
@@ -11712,9 +11712,9 @@
           "q": "How did speechless Alexander greet each Macedonian soldier filing past his bed?",
           "options": [
             "He raised his head painfully and greeted each man with his eyes",
-            "He wrote letters on clay",
-            "He handed out gold coins",
-            "He blew a trumpet"
+            "He dictated a brief farewell scroll to Perdiccas and Ptolemy",
+            "He handed his royal signet ring personally to each company leader",
+            "He whispered short battle passwords while resting upon his shield"
           ],
           "correct": 0,
           "answer": "He raised his head painfully and greeted each man with his eyes",
@@ -11757,9 +11757,9 @@
           "q": "Who served as Alexander’s chief royal cup-bearer and was later accused of pouring poison?",
           "options": [
             "Antipater’s younger son Iolaus",
-            "Medius of Larissa",
-            "Glaucias",
-            "Hermolaus"
+            "Alexander’s Greek doctor Philip",
+            "Hephaestion’s physician Glaucias",
+            "Thessalian host Medius of Larissa"
           ],
           "correct": 0,
           "answer": "Antipater’s younger son Iolaus",
@@ -11787,9 +11787,9 @@
           "q": "How old was Alexander when he died in Babylon in June 323 BC according to Arrian 7.28?",
           "options": [
             "Thirty-two years and eight months",
-            "Twenty years old",
-            "Fifty-five years old",
-            "Sixteen years old"
+            "Twenty-eight years and six months",
+            "Forty-one years and three months",
+            "Twenty-five years and ten months"
           ],
           "correct": 0,
           "answer": "Thirty-two years and eight months",
@@ -11802,9 +11802,9 @@
           "q": "Why did immediate succession crisis and Successor Wars erupt upon Alexander’s death?",
           "options": [
             "Roxane was still pregnant and Alexander left no adult heir",
-            "Sparta conquered Babylon",
-            "Persians restored Bessus",
-            "Antipater crowned Callisthenes"
+            "Craterus claimed the throne on behalf of Macedonian veterans",
+            "Persian nobles immediately crowned Bessus’ surviving brother",
+            "Antipater marched south to dissolve the League of Corinth"
           ],
           "correct": 0,
           "answer": "Roxane was still pregnant and Alexander left no adult heir",
@@ -11832,9 +11832,9 @@
           "q": "How does Arrian 7.28–30 argue historians must judge Alexander’s flaws such as anger and Persian dress?",
           "options": [
             "Marvel at what one mortal achieved across Europe and Asia",
-            "Condemn him as worse than Xerxes",
-            "Ignore all his battles",
-            "Blame Aristotle"
+            "Condemn him entirely as a tyrant worse than Xerxes I",
+            "Dismiss his Asian campaigns as reckless Persian luck",
+            "Judge him solely by his final drunken months at Babylon"
           ],
           "correct": 0,
           "answer": "Marvel at what one mortal achieved across Europe and Asia",

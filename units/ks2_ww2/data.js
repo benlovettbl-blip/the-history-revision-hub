@@ -495,8 +495,8 @@ window.UNIT_DATA = {
           "question": "How did adults and schoolchildren carry their gas masks around with them every day?",
           "q": "How did adults and schoolchildren carry their gas masks around with them every day?",
           "options": [
-            "Inside leather briefcases",
-            "Wrapped in newspaper parcels",
+            "Inside heavy leather briefcases locked with keys",
+            "Wrapped loosely inside damp daily newspaper parcels",
             "Inside square cardboard boxes on shoulder strings",
             "Inside tin lunchboxes"
           ],
@@ -510,9 +510,9 @@ window.UNIT_DATA = {
           "question": "What brightly coloured gas masks were given to toddlers to make them less frightening to wear?",
           "q": "What brightly coloured gas masks were given to toddlers to make them less frightening to wear?",
           "options": [
-            "Yellow \"Donald Duck\" gas masks",
+            "Bright yellow \"Donald Duck\" gas masks",
             "Red-and-blue \"Mickey Mouse\" gas masks",
-            "Green \"Peter Rabbit\" gas masks",
+            "Green painted \"Peter Rabbit\" gas masks",
             "Silver astronaut helmets"
           ],
           "correct": 1,
@@ -526,8 +526,8 @@ window.UNIT_DATA = {
           "q": "Why did the British government hand out 38 million free gas masks before war was even declared?",
           "options": [
             "They feared enemy aircraft might drop gas bombs on crowded towns",
-            "To keep faces warm during freezing winter nights",
-            "To protect workers from coal dust in mines",
+            "To keep people's faces warm while walking during freezing blackouts",
+            "To protect factory workers from thick coal dust inside deep mines",
             "To block thick smoke from steam trains"
           ],
           "correct": 0,
@@ -1289,8 +1289,8 @@ window.UNIT_DATA = {
           "q": "What was pinned to every evacuee child's coat before boarding the train?",
           "options": [
             "A silver medal",
-            "A ration coupon book",
-            "A railway timetable",
+            "A green food and sweet ration booklet",
+            "A pocket steam train timetable sheet",
             "An official cardboard luggage label"
           ],
           "correct": 3,
@@ -1304,9 +1304,9 @@ window.UNIT_DATA = {
           "q": "Why were parents kept back from railway station platforms during evacuation departures?",
           "options": [
             "Because tickets cost too much",
-            "Because trains only departed at midnight",
+            "Because all evacuation steam trains only departed after midnight",
             "To prevent dangerous overcrowding and panic on the platforms",
-            "Because photography was banned"
+            "Because taking farewell photographs was forbidden across stations"
           ],
           "correct": 2,
           "answer": "To prevent dangerous overcrowding and panic on the platforms",
@@ -1378,10 +1378,10 @@ window.UNIT_DATA = {
           "question": "Where were evacuees led after stepping off country trains to have drinks and biscuits and meet host families?",
           "q": "Where were evacuees led after stepping off country trains to have drinks and biscuits and meet host families?",
           "options": [
-            "The nearest army barracks",
+            "The nearest brick army barracks",
             "The local church or village hall",
             "A country railway hotel",
-            "The town police station"
+            "The small countryside police post"
           ],
           "correct": 1,
           "answer": "The local church or village hall",
@@ -1395,8 +1395,8 @@ window.UNIT_DATA = {
           "options": [
             "A small weekly government payment for food",
             "A brand-new tractor",
-            "Free coal for ten years",
-            "A gold medal from the King"
+            "Free sacks of winter coal for ten whole years",
+            "A shiny gold medal signed by King George VI"
           ],
           "correct": 0,
           "answer": "A small weekly government payment for food",
@@ -1423,10 +1423,10 @@ window.UNIT_DATA = {
           "question": "Why do historians say British evacuees had mixed experiences in the countryside?",
           "q": "Why do historians say British evacuees had mixed experiences in the countryside?",
           "options": [
-            "Every evacuee was sent back to the city after one week",
+            "Every single evacuee was sent straight back to crowded city streets after one week",
             "All evacuees were forced to work in coal mines",
             "Some were treated like family, while others felt lonely or lived in strict homes",
-            "Only older teenagers were allowed to stay with host families"
+            "Only older teenagers were allowed to stay overnight with country host families"
           ],
           "correct": 2,
           "answer": "Some were treated like family, while others felt lonely or lived in strict homes",
@@ -1454,9 +1454,9 @@ window.UNIT_DATA = {
           "q": "Why did thousands of evacuees return home to cities at the end of 1939, before having to be evacuated again in 1940?",
           "options": [
             "No bombs fell during the quiet \"Phoney War\"",
-            "All country schools closed down",
+            "Every small countryside school closed for good",
             "Rationing ended at Christmas 1939",
-            "Trains stopped running to the countryside"
+            "Steam trains stopped running to country towns"
           ],
           "correct": 0,
           "answer": "No bombs fell during the quiet \"Phoney War\"",
@@ -1468,8 +1468,8 @@ window.UNIT_DATA = {
           "question": "What everyday countryside sights surprised many inner-city evacuees who had only seen food in shop crates?",
           "q": "What everyday countryside sights surprised many inner-city evacuees who had only seen food in shop crates?",
           "options": [
-            "Double-decker trams and streetlights",
-            "Factory chimneys and dockyard cranes",
+            "Double-decker city trams and bright streetlamps",
+            "Tall smoking factory chimneys and dockyard cranes",
             "Underground Tube escalators",
             "Live cows being milked and apples growing on trees"
           ],
@@ -1484,9 +1484,9 @@ window.UNIT_DATA = {
           "q": "What shocked some country host families when poorer inner-city evacuees first arrived?",
           "options": [
             "How many suitcases they brought",
-            "How much farm work they already knew",
+            "How much heavy farm ploughing they already knew",
             "How thin poorer inner-city children looked",
-            "How tall city children had grown"
+            "How remarkably tall the city children had grown"
           ],
           "correct": 2,
           "answer": "How thin poorer inner-city children looked",
@@ -2194,8 +2194,8 @@ window.UNIT_DATA = {
           "question": "What was a Schultüte carried by six-year-olds in Germany on their first day of school?",
           "q": "What was a Schultüte carried by six-year-olds in Germany on their first day of school?",
           "options": [
-            "A leather satchel for gym shoes",
-            "A cardboard gas mask box",
+            "A heavy leather school satchel made only for outdoor gym shoes",
+            "A square cardboard gas mask box carried on a shoulder string",
             "A decorated cardboard cone filled with sweets and pencils",
             "A wooden ruler"
           ],
@@ -2225,8 +2225,8 @@ window.UNIT_DATA = {
           "q": "What everyday jobs did Jewish citizens across Germany work in before 1933?",
           "options": [
             "Shopkeepers, doctors, teachers, musicians, and factory workers",
-            "Only royal palace guards",
-            "Only deep-sea fishermen",
+            "Only uniformed royal palace guards stationed around city gates",
+            "Only deep-sea trawler fishermen working along northern coasts",
             "Only foreign diplomats"
           ],
           "correct": 0,
@@ -2239,9 +2239,9 @@ window.UNIT_DATA = {
           "question": "What everyday activities did Jewish children in Germany enjoy alongside their school classmates before 1933?",
           "q": "What everyday activities did Jewish children in Germany enjoy alongside their school classmates before 1933?",
           "options": [
-            "Training as fighter pilots at primary school",
+            "They trained as fighter plane pilots during afternoon primary school lessons",
             "Living on ocean liners all year",
-            "Working night shifts in coal mines",
+            "They worked long night shifts digging deep coal mines all year round",
             "They played in local football teams, rode bicycles, and joined scout groups"
           ],
           "correct": 3,
@@ -2329,10 +2329,10 @@ window.UNIT_DATA = {
           "question": "What happened to Jewish pupils across Germany on 15 November 1938?",
           "q": "What happened to Jewish pupils across Germany on 15 November 1938?",
           "options": [
-            "They were given longer summer holidays",
+            "They were granted six extra weeks of sunny summer school holidays",
             "They were completely banned from attending German state schools",
             "They were sent to country farms",
-            "They had to wear school uniforms"
+            "They were ordered to wear brand-new navy wool school uniforms"
           ],
           "correct": 1,
           "answer": "They were completely banned from attending German state schools",
@@ -3092,9 +3092,9 @@ window.UNIT_DATA = {
           "q": "What violent event in November 1938 prompted Britain to allow the Kindertransport rescue?",
           "options": [
             "The London Blitz",
-            "The Battle of the Atlantic",
+            "The long Battle of the Atlantic convoys",
             "The November Pogrom (Kristallnacht)",
-            "D-Day"
+            "The D-Day landings in northern France"
           ],
           "correct": 2,
           "answer": "The November Pogrom (Kristallnacht)",
@@ -3122,9 +3122,9 @@ window.UNIT_DATA = {
           "q": "What does the German word \"Kindertransport\" mean in English?",
           "options": [
             "\"Children's Transport\"",
-            "\"Secret Railway\"",
+            "\"Secret Night Railway\"",
             "\"Safe Harbour\"",
-            "\"Across the Sea\""
+            "\"Safe Sea Crossing\""
           ],
           "correct": 0,
           "answer": "\"Children's Transport\"",
@@ -3226,10 +3226,10 @@ window.UNIT_DATA = {
           "question": "Which two treasured items did nine-year-old Vera pack alongside her warm clothes in May 1939?",
           "q": "Which two treasured items did nine-year-old Vera pack alongside her warm clothes in May 1939?",
           "options": [
-            "A wireless radio and a silver watch",
+            "A bulky wireless radio set and a heavy silver watch",
             "Her autograph diary and her English porcelain doll",
             "A pair of ice skates and a violin",
-            "A family photo album and a pet kitten"
+            "A large leather family album and her striped kitten"
           ],
           "correct": 1,
           "answer": "Her autograph diary and her English porcelain doll",
@@ -3271,8 +3271,8 @@ window.UNIT_DATA = {
           "question": "From which Dutch port did the Kindertransport children sail overnight by ferry to England?",
           "q": "From which Dutch port did the Kindertransport children sail overnight by ferry to England?",
           "options": [
-            "Calais",
-            "Dunkirk",
+            "Calais harbour, France",
+            "Dunkirk beach, France",
             "The Hook of Holland",
             "Hamburg"
           ],
@@ -4053,9 +4053,9 @@ window.UNIT_DATA = {
           "question": "Where in Prague did Nicholas Winton set up his makeshift office to record endangered children's names and photos?",
           "q": "Where in Prague did Nicholas Winton set up his makeshift office to record endangered children's names and photos?",
           "options": [
-            "Inside Prague Castle",
+            "Inside the great hall of Prague Castle",
             "At his dining table in a Prague hotel",
-            "In an underground railway tunnel",
+            "Inside a dark underground railway tunnel",
             "Aboard a river barge"
           ],
           "correct": 1,
@@ -4070,8 +4070,8 @@ window.UNIT_DATA = {
           "options": [
             "The British Committee for Refugees from Czechoslovakia",
             "The Ministry of Food",
-            "The Air Transport Auxiliary",
-            "The Women's Voluntary Services"
+            "The Air Transport Auxiliary ferrying planes across Britain",
+            "The Women's Voluntary Services serving tea in bombed towns"
           ],
           "correct": 0,
           "answer": "The British Committee for Refugees from Czechoslovakia",
@@ -4158,10 +4158,10 @@ window.UNIT_DATA = {
           "question": "How did the world finally learn about the Prague rescue list in 1988?",
           "q": "How did the world finally learn about the Prague rescue list in 1988?",
           "options": [
-            "It was carved on a war memorial in 1945",
+            "The full list was carved onto a stone London war memorial in 1945",
             "It was found inside an Enigma machine",
             "Winton's wife Grete found his 1939 scrapbook in their attic",
-            "Winston Churchill read it on the radio"
+            "Winston Churchill read out all 669 names on BBC wireless radio"
           ],
           "correct": 2,
           "answer": "Winton's wife Grete found his 1939 scrapbook in their attic",
@@ -4189,8 +4189,8 @@ window.UNIT_DATA = {
           "q": "Why was the largest ninth rescue train with 250 children stopped from leaving Prague on 1 September 1939?",
           "options": [
             "Germany invaded Poland and borders slammed shut",
-            "Heavy snow blocked the railway tracks",
-            "The train engine broke down outside Prague",
+            "Heavy autumn snow blocked the mountain rail lines",
+            "The steam engine broke down just outside Prague",
             "British dockworkers went on strike"
           ],
           "correct": 0,
@@ -5039,9 +5039,9 @@ window.UNIT_DATA = {
           "question": "What was a Morrison shelter designed for?",
           "q": "What was a Morrison shelter designed for?",
           "options": [
-            "A floating lifeboat in London docks",
+            "A floating steel lifeboat moored in London docks for harbour families",
             "A strong steel-mesh indoor table cage for families without gardens",
-            "A rooftop lookout hut for ARP wardens",
+            "A wooden rooftop lookout hut built for ARP wardens during night raids",
             "A bunker at Bletchley Park"
           ],
           "correct": 1,
@@ -5129,9 +5129,9 @@ window.UNIT_DATA = {
           "question": "Which women's volunteer organisation drove mobile canteens into bombed streets to serve hot sweet tea and rehouse neighbours?",
           "q": "Which women's volunteer organisation drove mobile canteens into bombed streets to serve hot sweet tea and rehouse neighbours?",
           "options": [
-            "The Women's Timber Corps",
+            "The Women's Timber Corps (Lumberjills)",
             "The Suffragettes",
-            "The Nursing Yeomanry",
+            "The First Aid Nursing Yeomanry (FANY)",
             "The Women's Voluntary Services (WVS)"
           ],
           "correct": 3,
@@ -5144,8 +5144,8 @@ window.UNIT_DATA = {
           "question": "What facilities were installed on London Tube station platforms to turn them into underground dormitories?",
           "q": "What facilities were installed on London Tube station platforms to turn them into underground dormitories?",
           "options": [
-            "Cinema screens and swimming pools",
-            "Greenhouses and vegetable plots",
+            "Brightly lit cinema screens and heated swimming pools",
+            "Glass greenhouses and rows of indoor vegetable plots",
             "Triple bunk beds, first-aid posts, and lending libraries",
             "School laboratories and gyms"
           ],
@@ -5912,8 +5912,8 @@ window.UNIT_DATA = {
           "q": "Roughly what share of its food did island Britain import by ship before the war in 1939?",
           "options": [
             "About 10%",
-            "About 30%",
-            "100%",
+            "About 30% (less than one-third)",
+            "Almost 100% (every bite of food)",
             "Over 70% (more than two-thirds)"
           ],
           "correct": 3,
@@ -5971,8 +5971,8 @@ window.UNIT_DATA = {
           "question": "Why did the government introduce rationing instead of letting scarce food rise in price?",
           "q": "Why did the government introduce rationing instead of letting scarce food rise in price?",
           "options": [
-            "Because British shops had run out of coins and banknotes",
-            "To stop farmers growing wheat and potatoes in Britain",
+            "Because British high-street shops had completely run out of coins and banknotes",
+            "To stop countryside farmers growing any spare wheat and potatoes across Britain",
             "Because refrigerators had not been invented yet",
             "So wealthy shoppers could not buy everything while poorer families went hungry"
           ],
@@ -6001,10 +6001,10 @@ window.UNIT_DATA = {
           "question": "What extra free items were given to young children to keep them healthy during rationing?",
           "q": "What extra free items were given to young children to keep them healthy during rationing?",
           "options": [
-            "Free chocolate bars and fizzy drinks",
+            "Free sweet chocolate bars and bottles of fizzy lemonade",
             "Free milk, cod liver oil, and concentrated orange juice",
             "Free white bread and butter",
-            "Free tinned pineapple and bananas"
+            "Free tins of sweet pineapple chunks and yellow bananas"
           ],
           "correct": 1,
           "answer": "Free milk, cod liver oil, and concentrated orange juice",
@@ -6869,10 +6869,10 @@ window.UNIT_DATA = {
           "question": "Which three main choices of war work were offered to women conscripted under the National Service Act?",
           "q": "Which three main choices of war work were offered to women conscripted under the National Service Act?",
           "options": [
-            "Coal mining, submarine command, or front-line infantry",
+            "Deep coal mining, submarine commanding, or front-line rifle fighting",
             "Newspaper editing, banking, or Parliament",
             "Farming, factory engineering, or uniformed branches of the armed forces",
-            "Deep-sea trawling, firefighting abroad, or diplomacy"
+            "Deep-sea North Atlantic trawling, firefighting abroad, or diplomacy"
           ],
           "correct": 2,
           "answer": "Farming, factory engineering, or uniformed branches of the armed forces",
@@ -6914,8 +6914,8 @@ window.UNIT_DATA = {
           "question": "What working clothes did Women's Land Army (\"Land Girls\") wear on British farms?",
           "q": "What working clothes did Women's Land Army (\"Land Girls\") wear on British farms?",
           "options": [
-            "Blue silk dresses and white aprons",
-            "Silver fireproof suits and steel helmets",
+            "Light blue silk dresses, white cotton aprons, and shiny leather shoes",
+            "Heavy silver fireproof overalls and wide steel ARP warden helmets",
             "Khaki kilts and leather sandals",
             "Green jumpers, brown corduroy breeches, and heavy Wellington boots"
           ],
@@ -6960,9 +6960,9 @@ window.UNIT_DATA = {
           "q": "Why were female munitions workers packing TNT explosive shells nicknamed \"Canary Girls\"?",
           "options": [
             "Chemicals stained their skin and hair bright yellow",
-            "They kept pet canaries in the factory",
+            "They kept singing pet canaries inside wooden cages",
             "They wore yellow paper hats",
-            "They sang songs during air raids"
+            "They whistled cheerful tunes during night air raids"
           ],
           "correct": 0,
           "answer": "Chemicals stained their skin and hair bright yellow",
@@ -6974,8 +6974,8 @@ window.UNIT_DATA = {
           "question": "What vital job did the 168 female pilots of the Air Transport Auxiliary (ATA) perform?",
           "q": "What vital job did the 168 female pilots of the Air Transport Auxiliary (ATA) perform?",
           "options": [
-            "Dropping paratroopers over Germany",
-            "Operating radar masts on the coast",
+            "They dropped paratroopers behind enemy lines over mainland Germany during night invasions",
+            "They staffed tall coastal radar towers tracking incoming enemy bombers across the Channel",
             "Driving mobile tea vans in London",
             "They ferried new Spitfires, Hurricanes, and Lancaster bombers from factories to RAF airfields"
           ],
@@ -7785,9 +7785,9 @@ window.UNIT_DATA = {
           "question": "Why was the German Enigma cipher machine so difficult to crack by hand?",
           "q": "Why was the German Enigma cipher machine so difficult to crack by hand?",
           "options": [
-            "Messages were written in invisible ink",
+            "Secret German messages were written in invisible lemon-juice ink that vanished before touching paper",
             "Spinning rotors and a plugboard created over 158 million million million settings changed every midnight",
-            "Only three machines existed in Germany",
+            "Only three wooden Enigma machines existed in Berlin, and none were ever sent to submarine crews",
             "Messages were sent by carrier pigeon"
           ],
           "correct": 1,
@@ -7830,10 +7830,10 @@ window.UNIT_DATA = {
           "question": "Which internal parts of an Enigma machine scrambled every letter pressed on the keyboard?",
           "q": "Which internal parts of an Enigma machine scrambled every letter pressed on the keyboard?",
           "options": [
-            "Glass radio valves and paper punch-cards",
+            "Glowing glass radio valves and thick strips of punched paper",
             "Clockwork pendulums and brass bells",
             "Spinning wired wheels (rotors) and an electrical plugboard",
-            "Magnetic tape reels and magnifying lenses"
+            "Heavy magnetic tape reels and brass magnifying glass lenses"
           ],
           "correct": 2,
           "answer": "Spinning wired wheels (rotors) and an electrical plugboard",
@@ -8723,8 +8723,8 @@ window.UNIT_DATA = {
           "options": [
             "Going on skiing holidays across Europe",
             "With street parties, red, white, and blue bunting, cakes, and bonfires",
-            "Ending all food rationing that same evening",
-            "Taking steam trains back to wartime shelters"
+            "By ripping up all paper food ration books and ending rationing that night",
+            "By boarding crowded steam trains back to dusty Anderson garden shelters"
           ],
           "correct": 1,
           "answer": "With street parties, red, white, and blue bunting, cakes, and bonfires",
@@ -9687,8 +9687,8 @@ window.UNIT_DATA = {
           "q": "Why did many Windermere child survivors secretly hide slices of bread under their pillows at bedtime at first?",
           "options": [
             "They could not believe food would still be there tomorrow",
-            "To feed wild ducks on Lake Windermere at dawn",
-            "Because meals were only served once a week",
+            "To feed hungry wild ducks paddling on Lake Windermere",
+            "Because hot meals were only served once every single week",
             "To swap bread for English textbooks"
           ],
           "correct": 0,
@@ -9716,10 +9716,10 @@ window.UNIT_DATA = {
           "question": "Who had the wooden chalets on the Calgarth Estate originally been built to house during the war?",
           "q": "Who had the wooden chalets on the Calgarth Estate originally been built to house during the war?",
           "options": [
-            "Evacuated London zoo animals",
+            "Evacuated London Zoo animals and pets",
             "German prisoners of war",
             "Wartime flying-boat factory workers",
-            "Bletchley Park codebreakers"
+            "Secret Bletchley Park Enigma breakers"
           ],
           "correct": 2,
           "answer": "Wartime flying-boat factory workers",

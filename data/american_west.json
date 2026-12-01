@@ -1090,9 +1090,9 @@
           "q": "Why could one chief’s signature not automatically force an entire Plains nation to obey a treaty?",
           "options": [
             "Council elders ruled by consensus and warrior societies acted independently",
-            "Chiefs were forbidden from attending councils",
-            "Only children voted on tribal treaties",
-            "Written treaties lasted only twenty-four hours"
+            "Chiefs were legally barred from attending council meetings across Plains nations",
+            "Only young children could vote on peace treaties inside winter hunting camps",
+            "Written treaties signed with US officials expired automatically after one moon"
           ],
           "answer": "Council elders ruled by consensus and warrior societies acted independently",
           "a": "Council elders ruled by consensus and warrior societies acted independently",
@@ -1272,9 +1272,9 @@
           "q": "Why did Indigenous Plains nations reject ploughing soil or mining sacred hills?",
           "options": [
             "No person could buy, fence, or plough sacred Mother Earth as private property",
-            "They lacked horses to pull carts",
-            "Federal law banned Indigenous farming",
-            "The Black Hills contained no trees or water"
+            "Plains nations lacked sturdy horses or iron tools needed to clear prairie grass",
+            "Federal Indian agents had banned all Plains crop farming before the 1830s",
+            "The Sacred Black Hills contained neither timber nor fresh water for settlements"
           ],
           "answer": "No person could buy, fence, or plough sacred Mother Earth as private property",
           "a": "No person could buy, fence, or plough sacred Mother Earth as private property",
@@ -1314,9 +1314,9 @@
           "q": "Why did Plains raiding bands avoid high-casualty pitched battles?",
           "options": [
             "Losing a single hunter endangered a small band’s food supply",
-            "They possessed no bows, lances, or rifles",
-            "Tribal councils banned horse riding",
-            "Summers were too cold for travel"
+            "Plains bands possessed no bows, lances, or trade rifles yet",
+            "Tribal councils forbade mounted horse warfare on open plains",
+            "Prairie summers were too cold and wet for sustained travel"
           ],
           "answer": "Losing a single hunter endangered a small band’s food supply",
           "a": "Losing a single hunter endangered a small band’s food supply",
@@ -2606,9 +2606,9 @@
           "q": "How did Young’s 1847 Pioneer Band make the Mormon Trail safer for later families?",
           "options": [
             "Built river ferries, planted crops, and logged water sources",
-            "Laid iron railway tracks to Utah",
-            "Paid the US Cavalry as armed escorts",
-            "Dug a canal from Missouri"
+            "Laid iron railway tracks westward from Nauvoo to Salt Lake City",
+            "Hired armed US Cavalry patrols to escort every Mormon handcart",
+            "Dug an irrigated barge canal stretching across western Nebraska"
           ],
           "answer": "Built river ferries, planted crops, and logged water sources",
           "a": "Built river ferries, planted crops, and logged water sources",
@@ -2620,9 +2620,9 @@
           "q": "How did Brigham Young overcome low rainfall to make farming work in the Salt Lake Valley?",
           "options": [
             "Communal irrigation ditches from mountain streams",
-            "Deep steam-powered artesian oil rigs",
-            "Importing all food from California",
-            "Growing rice on coastal marshes"
+            "Deep steam-powered artesian wells drilled in sand",
+            "Importing winter grain wagons overland from Oregon",
+            "Planting rice paddies along shallow salt lake mud"
           ],
           "answer": "Communal irrigation ditches from mountain streams",
           "a": "Communal irrigation ditches from mountain streams",
@@ -2718,9 +2718,9 @@
           "q": "How did white wagon migrants treat the Great Plains before 1862?",
           "options": [
             "Merely as a corridor to cross rather than a homeland",
-            "As America’s richest cotton belt",
-            "As an urban factory zone",
-            "As fenced cattle ranches"
+            "As America’s richest black-soil cotton plantation belt",
+            "As a densely populated industrial mill and factory zone",
+            "As fenced pedigree cattle ranches supplying eastern ports"
           ],
           "answer": "Merely as a corridor to cross rather than a homeland",
           "a": "Merely as a corridor to cross rather than a homeland",
@@ -5236,9 +5236,9 @@
           "q": "Which 1834 law established the Permanent Indian Frontier west of Missouri and Arkansas?",
           "options": [
             "Indian Trade and Intercourse Act",
-            "Homestead Act",
-            "Pre-emption Act",
-            "Timber Culture Act"
+            "Federal Homestead Settlement Act",
+            "Western Pre-emption Land Statute",
+            "Congressional Timber Culture Act"
           ],
           "answer": "Indian Trade and Intercourse Act",
           "a": "Indian Trade and Intercourse Act",
@@ -5306,9 +5306,9 @@
           "q": "How did noisy overland wagon columns disrupt the buffalo on which Plains bands relied?",
           "options": [
             "Split the migrating buffalo into northern and southern herds",
-            "Domesticated buffalo as dairy cattle",
-            "Drove all buffalo east into Missouri",
-            "Locked herds inside stone corrals"
+            "Tamed the wild prairie buffalo into fenced dairy livestock",
+            "Drove every surviving buffalo herd east into Missouri farms",
+            "Trapped the migrating herds inside wooden stockade corrals"
           ],
           "answer": "Split the migrating buffalo into northern and southern herds",
           "a": "Split the migrating buffalo into northern and southern herds",
@@ -5362,9 +5362,9 @@
           "q": "In which two regions did the 1851 Indian Appropriations Act fund early reservations?",
           "options": [
             "Indian Territory (modern Oklahoma) and Minnesota",
-            "Oregon and California",
-            "Texas and Montana",
-            "Utah and Nevada"
+            "Coastal Oregon Territory and northern California",
+            "West Texas plains and eastern Montana Territory",
+            "Deseret Utah basin and the Nevada silver ridges"
           ],
           "answer": "Indian Territory (modern Oklahoma) and Minnesota",
           "a": "Indian Territory (modern Oklahoma) and Minnesota",
@@ -5446,9 +5446,9 @@
           "q": "How did the US Senate alter the 1851 Fort Laramie Treaty without Indigenous consent?",
           "options": [
             "Slashed annuity payments from fifty years down to just ten years",
-            "Doubled annuity payments to one hundred years",
-            "Banned all US Army forts west of Missouri",
-            "Returned California to Indigenous control"
+            "Doubled federal annuity payments from fifty to one hundred years",
+            "Ordered every US Army fort closed west of the Missouri River",
+            "Returned the California goldfields entirely to Indigenous control"
           ],
           "answer": "Slashed annuity payments from fifty years down to just ten years",
           "a": "Slashed annuity payments from fifty years down to just ten years",
@@ -5474,9 +5474,9 @@
           "q": "Why did insisting on one supreme \"head chief\" per nation undermine the 1851 treaty?",
           "options": [
             "Consensus bands and independent warrior societies never obeyed a single ruler",
-            "Plains nations elected a new president every month",
-            "Only medicine men signed treaties",
-            "Chiefs lived permanently in Washington"
+            "Plains nations elected a new supreme war president every winter solstice",
+            "Only hereditary medicine men held legal power to sign federal land treaties",
+            "Recognised tribal chiefs lived permanently near government offices in Washington"
           ],
           "answer": "Consensus bands and independent warrior societies never obeyed a single ruler",
           "a": "Consensus bands and independent warrior societies never obeyed a single ruler",
@@ -6639,9 +6639,9 @@
           "q": "Where and when did the rails meet to complete the First Transcontinental Railroad?",
           "options": [
             "Promontory Summit in Utah in 1869",
-            "Abilene, Kansas in 1867",
-            "Omaha, Nebraska in 1862",
-            "Denver, Colorado in 1874"
+            "Abilene cattle yards in Kansas in 1867",
+            "Omaha railroad depot in Nebraska in 1862",
+            "Denver rail junction in Colorado in 1874"
           ],
           "answer": "Promontory Summit in Utah in 1869",
           "a": "Promontory Summit in Utah in 1869",
@@ -6667,9 +6667,9 @@
           "q": "How much land and for what filing fee could a settler claim under the 1862 Homestead Act?",
           "options": [
             "160 acres for a $10 claim fee",
-            "640 acres for $500",
-            "40 acres for $100",
-            "1,000 acres for $1"
+            "640 acres for a $500 cash fee",
+            "40 acres for a $100 state fee",
+            "1,000 acres for a $1 rail fee"
           ],
           "answer": "160 acres for a $10 claim fee",
           "a": "160 acres for a $10 claim fee",
@@ -6681,9 +6681,9 @@
           "q": "Which diverse groups were eligible to claim land under the Homestead Act after 1865?",
           "options": [
             "Single women, European immigrants, and formerly enslaved African Americans",
-            "Only wealthy male eastern landowners",
-            "Only Union Army generals",
-            "Only railroad directors"
+            "Only wealthy male eastern landowners holding twenty years of bank savings",
+            "Only former Union Army officers who had served throughout the Civil War",
+            "Only native-born American railroad directors and western land speculators"
           ],
           "answer": "Single women, European immigrants, and formerly enslaved African Americans",
           "a": "Single women, European immigrants, and formerly enslaved African Americans",
@@ -6695,9 +6695,9 @@
           "q": "Why did 160 acres often fail to sustain a homestead family on the western Great Plains?",
           "options": [
             "On the dry western Plains, 160 acres was too small to support a family",
-            "160 acres was too large to walk across",
-            "Federal law banned growing wheat",
-            "160 acres flooded every summer"
+            "On the open grasslands, 160 acres was far too vast to plough by hand",
+            "Federal land commissioners banned farmers from sowing wheat on claims",
+            "Every 160-acre claim on the High Plains flooded deeply each midsummer"
           ],
           "answer": "On the dry western Plains, 160 acres was too small to support a family",
           "a": "On the dry western Plains, 160 acres was too small to support a family",
@@ -6709,9 +6709,9 @@
           "q": "How did wealthy land speculators abuse the 1862 Homestead Act?",
           "options": [
             "Paid dummy claimants to buy up prime riverfront plots cheaply",
-            "Burned down railroad stations",
-            "Banned European immigration",
-            "Refused to sell land for profit"
+            "Burned down rival Union Pacific freight depots across Nebraska",
+            "Lobbied Congress to block all Scandinavian migration westward",
+            "Refused to sell any railroad land grants to incoming families"
           ],
           "answer": "Paid dummy claimants to buy up prime riverfront plots cheaply",
           "a": "Paid dummy claimants to buy up prime riverfront plots cheaply",
@@ -6737,9 +6737,9 @@
           "q": "How much extra free land did the Timber Culture Act (1873) grant, and on what condition?",
           "options": [
             "An extra 160 acres free if they planted 40 acres of trees",
-            "An extra 640 acres for digging a canal",
-            "An extra 50 acres for fencing cattle",
-            "An extra 1,000 acres for mining coal"
+            "An extra 640 acres free if they dug a long irrigation canal",
+            "An extra 50 acres free if they fenced open-range cattle trails",
+            "An extra 1,000 acres free if they sank deep coal mine shafts"
           ],
           "answer": "An extra 160 acres free if they planted 40 acres of trees",
           "a": "An extra 160 acres free if they planted 40 acres of trees",
@@ -6821,9 +6821,9 @@
           "q": "How did \"dry farming\" conserve scarce moisture in Plains soil?",
           "options": [
             "Ploughing immediately after rain or snow to trap a protective dust blanket",
-            "Flooding fields from mountain aqueducts",
-            "Planting crops only inside greenhouses",
-            "Burning grass before summer droughts"
+            "Flooding wheat fields constantly using raised mountain stone aqueducts",
+            "Planting spring wheat seedlings exclusively inside glass greenhouses",
+            "Burning dried prairie grass across every field before summer droughts arrived"
           ],
           "answer": "Ploughing immediately after rain or snow to trap a protective dust blanket",
           "a": "Ploughing immediately after rain or snow to trap a protective dust blanket",
@@ -6835,9 +6835,9 @@
           "q": "How did railroad land bureaus attract settlers directly from Germany, Scandinavia, and Britain?",
           "options": [
             "Offered credit loans, seed corn, and swift rail passage",
-            "Promised free gold mines to every passenger",
-            "Gave away free cattle herds",
-            "Abolished all local taxes forever"
+            "Promised private gold mines to every immigrant passenger",
+            "Gave away free Longhorn herds to arriving prairie towns",
+            "Abolished all county property taxes across the Plains"
           ],
           "answer": "Offered credit loans, seed corn, and swift rail passage",
           "a": "Offered credit loans, seed corn, and swift rail passage",
@@ -6849,9 +6849,9 @@
           "q": "Did more Plains settlers acquire farms through free Homestead claims or buying railroad land?",
           "options": [
             "More settlers actually bought railroad land near stations",
-            "Every settler used only the Homestead Act",
-            "Settlers rented land from fur companies",
-            "Farms were auctioned only by sheriffs"
+            "Almost every settler claimed free Homestead Act plots only",
+            "Most settlers rented their farms from coastal fur companies",
+            "Western farms were auctioned exclusively by county sheriffs"
           ],
           "answer": "More settlers actually bought railroad land near stations",
           "a": "More settlers actually bought railroad land near stations",
@@ -8006,9 +8006,9 @@
           "q": "How did the price of a steer in Texas compare with its value in northern cities like Chicago?",
           "options": [
             "$4 a head in Texas vs $40 in northern cities",
-            "$40 in Texas vs $4 in Chicago",
-            "$100 in both regions",
-            "$1 in Texas vs $3 in Chicago"
+            "$40 a head in Texas vs $4 in northern cities",
+            "$100 a head in both Texas and northern towns",
+            "$1 a head in Texas vs $3 in Chicago markets"
           ],
           "answer": "$4 a head in Texas vs $40 in northern cities",
           "a": "$4 a head in Texas vs $40 in northern cities",
@@ -8132,9 +8132,9 @@
           "q": "Which three local groups bought beef directly from John Iliff in Colorado and Wyoming?",
           "options": [
             "Denver mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies",
-            "San Francisco clipper ships, Mormon temples, and Oregon farms",
-            "Chicago factories, New York hotels, and Boston ports",
-            "Mexican haciendas, Confederate armies, and fur forts"
+            "San Francisco coastal clipper ships, Salt Lake Mormon settlements, and distant Oregon valley farms",
+            "Chicago packing factories, New York luxury hotels, and Atlantic shipping ports",
+            "Mexican ranching haciendas, southern plantations, and Upper Missouri fur trading posts"
           ],
           "answer": "Denver mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies",
           "a": "Denver mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies",
@@ -8188,9 +8188,9 @@
           "q": "How did living rules change when cowboys became year-round open-range ranch hands?",
           "options": [
             "Lived in Spartan bunkhouses where gambling and drinking were banned",
-            "Received private brick mansions",
-            "Worked only two months in summer",
-            "Owned equal shares in the ranch"
+            "Received private brick townhouses beside each ranch’s main barn",
+            "Worked only two summer months before returning south to Texas",
+            "Owned equal legal shares in the cattle baron’s open-range land and herds"
           ],
           "answer": "Lived in Spartan bunkhouses where gambling and drinking were banned",
           "a": "Lived in Spartan bunkhouses where gambling and drinking were banned",
@@ -8202,9 +8202,9 @@
           "q": "What winter task replaced long trail drives for cowboys working on northern ranches?",
           "options": [
             "Rode lonely boundary line-camps freeing cattle from snowdrifts",
-            "Drove herds south to Mexico",
-            "Panned for gold in California",
-            "Operated steam locomotives"
+            "Drove every northern cattle herd back south to central Mexico",
+            "Panned for river gold across northern California mountain camps",
+            "Operated coal-fired steam locomotives along the Union Pacific"
           ],
           "answer": "Rode lonely boundary line-camps freeing cattle from snowdrifts",
           "a": "Rode lonely boundary line-camps freeing cattle from snowdrifts",
@@ -8216,9 +8216,9 @@
           "q": "How did wealthy cattle barons control vast areas of unfenced public open range?",
           "options": [
             "Bought narrow strips of land along streams to monopolise water",
-            "Built stone walls around entire counties",
-            "Paid every homesteader a yearly salary",
-            "Planted 40 acres of pine trees"
+            "Built thick stone walls completely around whole Wyoming counties",
+            "Paid every nearby homesteader a generous annual grazing salary",
+            "Planted forty-acre pine windbreaks under the Timber Culture Act"
           ],
           "answer": "Bought narrow strips of land along streams to monopolise water",
           "a": "Bought narrow strips of land along streams to monopolise water",
@@ -8244,9 +8244,9 @@
           "q": "How did homesteaders block open-range herds from trampling crops and spreading Texas fever?",
           "options": [
             "Stringing Glidden’s barbed wire and pushing the quarantine line westward",
-            "Digging deep defensive moats",
-            "Hiring Pinkerton guards",
-            "Moving back to Missouri"
+            "Digging deep defensive irrigation moats along every homestead boundary",
+            "Hiring armed Pinkerton detectives to patrol unfenced prairie trails",
+            "Abandoning dry Kansas claims and moving their wagons back east to Missouri"
           ],
           "answer": "Stringing Glidden’s barbed wire and pushing the quarantine line westward",
           "a": "Stringing Glidden’s barbed wire and pushing the quarantine line westward",
@@ -9481,9 +9481,9 @@
           "q": "Why did end-of-trail cowboys create intense seasonal disorder in Kansas cow towns?",
           "options": [
             "Arrived after three dry months with pockets full of wages and Colt revolvers",
-            "Demanded 160-acre wheat farms inside town",
-            "Refused to spend money in saloons",
-            "Tried to tear up railroad tracks"
+            "Demanded free 160-acre wheat homesteads directly inside Kansas town limits",
+            "Refused to spend their trail wages inside local dancehalls or saloons",
+            "Tried to tear up iron Kansas Pacific railroad tracks beside cattle stockyards"
           ],
           "answer": "Arrived after three dry months with pockets full of wages and Colt revolvers",
           "a": "Arrived after three dry months with pockets full of wages and Colt revolvers",
@@ -9495,9 +9495,9 @@
           "q": "What wartime resentment sharpened friction between Texas cowboys and Kansas townsfolk?",
           "options": [
             "Bitter Civil War resentments against Northern townsfolk",
-            "Disputes over the 1812 War with Britain",
-            "Rivalry over California clipper ships",
-            "Arguments over Mormon irrigation"
+            "Old border disputes from the 1812 War against Britain",
+            "Fierce commercial rivalries over Pacific clipper ships",
+            "Bitter legal arguments over Utah Mormon irrigation"
           ],
           "answer": "Bitter Civil War resentments against Northern townsfolk",
           "a": "Bitter Civil War resentments against Northern townsfolk",
@@ -9509,9 +9509,9 @@
           "q": "What municipal laws did Abilene pass in 1870 to curb cowboy shootings?",
           "options": [
             "Gun-control ordinances banning firearms inside town limits",
-            "Total prohibition of horses in Kansas",
-            "Mandatory pistol duels at noon",
-            "Abolition of town taxes"
+            "Total municipal bans forbidding horses inside Kansas towns",
+            "Mandatory town pistol duels at noon outside the drover hotel",
+            "Complete abolition of all local property and saloon taxes"
           ],
           "answer": "Gun-control ordinances banning firearms inside town limits",
           "a": "Gun-control ordinances banning firearms inside town limits",
@@ -9537,9 +9537,9 @@
           "q": "Who succeeded Thomas Smith as Marshal of Abilene in April 1871 at $150 a month?",
           "options": [
             "James Butler \"Wild Bill\" Hickok",
-            "Bass Reeves",
-            "Allan Pinkerton",
-            "Pat Garrett"
+            "Deputy US Marshal Bass Reeves",
+            "Detective chief Allan Pinkerton",
+            "Lincoln County’s Pat Garrett"
           ],
           "answer": "James Butler \"Wild Bill\" Hickok",
           "a": "James Butler \"Wild Bill\" Hickok",
@@ -9551,9 +9551,9 @@
           "q": "Why did Abilene sack Wild Bill Hickok and ban Texas cattle drives by 1872?",
           "options": [
             "Hickok accidentally shot dead his own deputy Mike Williams while killing Phil Coe",
-            "Hickok joined the Reno train-robbing gang",
-            "Hickok banned all gambling in Kansas",
-            "Cattle prices fell to zero in Chicago"
+            "Hickok resigned his marshal’s badge to join the James-Younger train-robbing gang",
+            "Hickok closed every saloon and outlawed card gambling across Dickinson County",
+            "Chicago beef prices collapsed completely and ended all Texas drives overnight"
           ],
           "answer": "Hickok accidentally shot dead his own deputy Mike Williams while killing Phil Coe",
           "a": "Hickok accidentally shot dead his own deputy Mike Williams while killing Phil Coe",
@@ -9579,9 +9579,9 @@
           "q": "Why could county sheriffs rarely catch mobile train-robbing gangs?",
           "options": [
             "Local sheriffs had zero legal jurisdiction across county or state borders",
-            "Sheriffs were forbidden to ride horses",
-            "Train robbers never left town limits",
-            "Railroads banned sheriffs from stations"
+            "County sheriffs were legally forbidden to ride horses beyond town limits",
+            "Mounted train robbers rarely ventured outside their own home settlements",
+            "Railroad executives banned local county sheriffs from entering station depots"
           ],
           "answer": "Local sheriffs had zero legal jurisdiction across county or state borders",
           "a": "Local sheriffs had zero legal jurisdiction across county or state borders",
@@ -9593,9 +9593,9 @@
           "q": "Which private organisation did railroad and express companies hire to hunt gangs nationwide?",
           "options": [
             "Allan Pinkerton’s National Detective Agency",
-            "San Francisco Vigilance Committee",
-            "Wyoming Stock Growers Association",
-            "Wells Fargo Stagecoach Union"
+            "The San Francisco Vigilance Committee Force",
+            "The Wyoming Stock Growers Cattle Association",
+            "The Wells Fargo Armed Stagecoach Guardsmen"
           ],
           "answer": "Allan Pinkerton’s National Detective Agency",
           "a": "Allan Pinkerton’s National Detective Agency",
@@ -9607,9 +9607,9 @@
           "q": "Why did a Pinkerton raid in Missouri in 1875 provoke public anger and sympathy for Jesse James?",
           "options": [
             "Agents threw an incendiary device into Jesse James’s mother’s farmhouse",
-            "Pinkertons closed the Kansas Pacific Railroad",
-            "Agents arrested the Governor of Missouri",
-            "Pinkertons burned Abilene’s stockyards"
+            "Pinkertons shut down the Kansas Pacific Railroad across eastern Missouri",
+            "Agents unlawfully arrested the elected Governor of Missouri in Clay County",
+            "Pinkertons burned down Joseph McCoy’s Abilene cattle shipping stockyards"
           ],
           "answer": "Agents threw an incendiary device into Jesse James’s mother’s farmhouse",
           "a": "Agents threw an incendiary device into Jesse James’s mother’s farmhouse",
@@ -9677,9 +9677,9 @@
           "q": "Which group ultimately did more than gunfighters to bring lasting order to Kansas cow towns?",
           "options": [
             "Homesteader families, shopkeepers, churches, and women’s temperance groups",
-            "Pinkerton undercover agents",
-            "Vigilance Committees",
-            "Texas cattle barons"
+            "Undercover Pinkerton agents stationed permanently at railroad freight yards",
+            "Armed vigilance committees staging overnight lynch trials outside saloons",
+            "Wealthy Texas cattle barons funding private drover policing companies"
           ],
           "answer": "Homesteader families, shopkeepers, churches, and women’s temperance groups",
           "a": "Homesteader families, shopkeepers, churches, and women’s temperance groups",
@@ -10854,9 +10854,9 @@
           "q": "How did transcontinental railroads directly harm the buffalo herds on which Plains nations depended?",
           "options": [
             "Sliced right through buffalo migration corridors and brought commercial hide hunters",
-            "Carried buffalo safely to Canada",
-            "Built fences protecting buffalo calves",
-            "Banned shooting from train windows"
+            "Loaded thousands of wild buffalo into cattle cars and shipped them north to Canada",
+            "Built tall timber fences alongside every mile of track to shelter buffalo calves",
+            "Strictly banned passengers and railway crews from shooting rifles out of train cars"
           ],
           "answer": "Sliced right through buffalo migration corridors and brought commercial hide hunters",
           "a": "Sliced right through buffalo migration corridors and brought commercial hide hunters",
@@ -10882,9 +10882,9 @@
           "q": "How did the expanding open-range cattle industry squeeze Indigenous Plains nations?",
           "options": [
             "Open-range cattle devoured prairie grass across Cheyenne, Comanche, and Arapaho hunting lands",
-            "Ranchers gave half their herds free to warrior societies",
-            "Cowboys dismantled US Army forts",
-            "Longhorns refused to cross rivers"
+            "Northern cattle ranchers gave half their branded Longhorn herds free to Lakota warrior societies",
+            "Texas trail cowboys dismantled US Army frontier forts along the Platte and Arkansas rivers",
+            "Wild southern Longhorn herds refused to cross deep rivers into central Plains grasslands"
           ],
           "answer": "Open-range cattle devoured prairie grass across Cheyenne, Comanche, and Arapaho hunting lands",
           "a": "Open-range cattle devoured prairie grass across Cheyenne, Comanche, and Arapaho hunting lands",
@@ -10980,9 +10980,9 @@
           "q": "What two flags did Cheyenne chief Black Kettle fly over his peaceful Sand Creek camp on 29 November 1864?",
           "options": [
             "A large US Stars and Stripes and a white truce flag",
-            "A British Union Jack and red flag",
-            "A Confederate flag and black flag",
-            "A railroad company banner"
+            "A red British Union Jack and a yellow signal flag",
+            "A Confederate battle flag and a black mourning flag",
+            "A Union Pacific railroad flag and a mail pouch"
           ],
           "answer": "A large US Stars and Stripes and a white truce flag",
           "a": "A large US Stars and Stripes and a white truce flag",
@@ -11022,9 +11022,9 @@
           "q": "Why did Oglala Lakota leader Red Cloud walk out of peace talks and launch war in 1866?",
           "options": [
             "The US Army began building forts along the Bozeman Trail even while negotiating",
-            "Congress passed the Timber Culture Act",
-            "Joseph McCoy built stockyards at Abilene",
-            "Gold was found in California"
+            "Congress passed the Homestead Act opening Montana’s Powder River valley to farms",
+            "Joseph McCoy erected fenced cattle stockyards directly across Lakota buffalo trails",
+            "Gold prospectors struck rich veins in Sutter’s Mill across northern California"
           ],
           "answer": "The US Army began building forts along the Bozeman Trail even while negotiating",
           "a": "The US Army began building forts along the Bozeman Trail even while negotiating",
@@ -11050,9 +11050,9 @@
           "q": "What happened to the Bozeman Trail forts under the second Fort Laramie Treaty (1868)?",
           "options": [
             "The US Army abandoned and burned the Bozeman Trail forts",
-            "They were doubled in garrison size",
-            "They were sold to John Iliff",
-            "They became railroad stations"
+            "Federal cavalry garrisons at all three forts doubled in size",
+            "The timber forts were sold privately to rancher John Iliff",
+            "The forts became busy Union Pacific passenger rail depots"
           ],
           "answer": "The US Army abandoned and burned the Bozeman Trail forts",
           "a": "The US Army abandoned and burned the Bozeman Trail forts",
@@ -11092,9 +11092,9 @@
           "q": "What major legal change to Indigenous sovereignty did Congress pass in 1871?",
           "options": [
             "Ended recognising Indigenous nations as independent treaty-making powers",
-            "Returned all of Colorado to the Cheyenne",
-            "Abolished all reservations nationwide",
-            "Granted every Indigenous adult US voting rights"
+            "Returned all disputed Pike’s Peak mining territory back to the Cheyenne",
+            "Abolished every existing federal reservation system across western states",
+            "Granted every Indigenous Plains adult immediate federal US voting rights"
           ],
           "answer": "Ended recognising Indigenous nations as independent treaty-making powers",
           "a": "Ended recognising Indigenous nations as independent treaty-making powers",
@@ -12233,9 +12233,9 @@
           "q": "What improvement made 1880s all-metal wind pumps far more reliable than earlier wooden windmills?",
           "options": [
             "Self-oiling steel blades pumped groundwater day and night without manual tending",
-            "Burned coal instead of wind",
-            "Floated on prairie rivers",
-            "Required ten men to crank"
+            "Heavy coal-fired boilers replaced unpredictable wind power inside wooden pump towers",
+            "Floating paddle wheels rested directly on fast-flowing prairie rivers",
+            "Hand-turned iron cranks required teams of four farmhands working daily"
           ],
           "answer": "Self-oiling steel blades pumped groundwater day and night without manual tending",
           "a": "Self-oiling steel blades pumped groundwater day and night without manual tending",
@@ -12247,9 +12247,9 @@
           "q": "Which Cyrus McCormick harvesting machine cut and tied wheat sheaves at five times hand speed?",
           "options": [
             "Twine-knotter mechanical reaper-binders",
-            "Cast-iron hand sickles",
-            "Cotton gins",
-            "Steam threshing boats"
+            "Long-handled cast-iron scythe blades",
+            "Horse-driven southern cotton gin presses",
+            "Steam-powered river threshing barges"
           ],
           "answer": "Twine-knotter mechanical reaper-binders",
           "a": "Twine-knotter mechanical reaper-binders",
@@ -12275,9 +12275,9 @@
           "q": "Why did barbed wire spread even faster across Plains farms in the 1880s?",
           "options": [
             "Factory mass production slashed the price of double-strand barbed wire",
-            "Congress gave free wire to cattle barons",
-            "Trees suddenly grew across Kansas",
-            "Railroads stopped charging freight"
+            "Congress distributed free rolls of wire to every Wyoming cattle baron",
+            "Fast-growing oak forests suddenly sprouted across central Kansas",
+            "Transcontinental railroads abolished all freight charges on fence posts"
           ],
           "answer": "Factory mass production slashed the price of double-strand barbed wire",
           "a": "Factory mass production slashed the price of double-strand barbed wire",
@@ -12303,9 +12303,9 @@
           "q": "What summer weather disaster in 1886 left cattle thin and weak before November blizzards hit?",
           "options": [
             "Scorching summer drought in 1886",
-            "Summer blizzards in July",
-            "River flooding across Montana",
-            "Volcanic ash clouds"
+            "Freak snow blizzards in July 1886",
+            "Severe river floods across Montana in 1886",
+            "Dense volcanic ash clouds in summer 1886"
           ],
           "answer": "Scorching summer drought in 1886",
           "a": "Scorching summer drought in 1886",
@@ -12331,9 +12331,9 @@
           "q": "Roughly what proportion of northern open-range cattle perished in the winter of 1886–87?",
           "options": [
             "At least 15% to 50% of northern herds",
-            "Under 1% of herds",
-            "Exactly 2% of herds",
-            "Every single steer in Texas"
+            "Fewer than 1% of cattle on the range",
+            "Almost 2% of calves in southern Texas",
+            "Every single steer across Texas ranges"
           ],
           "answer": "At least 15% to 50% of northern herds",
           "a": "At least 15% to 50% of northern herds",
@@ -12345,9 +12345,9 @@
           "q": "How did ranch sizes and boundaries change after the winter of 1886–87?",
           "options": [
             "Smaller, privately owned fenced ranches enclosed with barbed wire",
-            "Even bigger unfenced ranges stretching to Canada",
-            "Communal town pastures without fences",
-            "Underground heated barns for 50,000 Longhorns"
+            "Even larger unfenced public ranges stretching northward into Canada",
+            "Communal town pastures shared openly without any wire fences",
+            "Underground heated stone barns housing 50,000 Texas Longhorns"
           ],
           "answer": "Smaller, privately owned fenced ranches enclosed with barbed wire",
           "a": "Smaller, privately owned fenced ranches enclosed with barbed wire",
@@ -12373,9 +12373,9 @@
           "q": "How did fenced ranches keep pedigree cattle alive through freezing Plains winters after 1887?",
           "options": [
             "Winter shelter and harvested hay stored in barns",
-            "Driving herds to Florida every October",
-            "Feeding cattle dried buffalo pemmican",
-            "Letting cattle graze unfenced canyons"
+            "Driving herds south to warm Florida each October",
+            "Feeding cattle dried buffalo meat through winter",
+            "Turning cattle loose into unfenced snowy canyons"
           ],
           "answer": "Winter shelter and harvested hay stored in barns",
           "a": "Winter shelter and harvested hay stored in barns",
@@ -12387,9 +12387,9 @@
           "q": "What everyday tasks dominated cowboys’ lives after the end of the open range?",
           "options": [
             "Mowing summer hayfields, de-horning pedigree calves, and riding fence lines with pliers",
-            "Leading three-month Chisholm Trail drives",
-            "Guarding San Francisco clipper ships",
-            "Hunting wild buffalo herds"
+            "Leading three-month Texas Longhorn cattle drives north along the Chisholm Trail to Kansas",
+            "Guarding wooden San Francisco clipper ships docked along the Pacific coast",
+            "Hunting migrating wild buffalo herds across central Dakota Territory"
           ],
           "answer": "Mowing summer hayfields, de-horning pedigree calves, and riding fence lines with pliers",
           "a": "Mowing summer hayfields, de-horning pedigree calves, and riding fence lines with pliers",
@@ -12401,9 +12401,9 @@
           "q": "What two Southern hardships pushed formerly enslaved African Americans west after Reconstruction ended in 1877?",
           "options": [
             "Ku Klux Klan terror and rigged sharecropping debt",
-            "Gold claim jumping and Texas fever",
-            "High factory wages in Atlanta",
-            "Closure of Mississippi steamboats"
+            "Western gold claim jumping and cattle tick fever",
+            "Booming cotton mill wages across Georgia cities",
+            "Closure of all Mississippi passenger steamboats"
           ],
           "answer": "Ku Klux Klan terror and rigged sharecropping debt",
           "a": "Ku Klux Klan terror and rigged sharecropping debt",
@@ -12443,9 +12443,9 @@
           "q": "Which Kansas governor’s organisation provided emergency aid to penniless Exodusters during \"Kansas Fever\"?",
           "options": [
             "Governor John St. John’s Freedmen’s Relief Association",
-            "Allan Pinkerton’s Agency",
-            "Wyoming Stock Growers Association",
-            "Perpetual Emigrating Fund"
+            "The Wyoming Stock Growers’ Western Cattle Association",
+            "The Union Pacific Railroad Immigration Land Bureau",
+            "The Salt Lake City Perpetual Emigrating Relief Fund"
           ],
           "answer": "Governor John St. John’s Freedmen’s Relief Association",
           "a": "Governor John St. John’s Freedmen’s Relief Association",
@@ -12471,9 +12471,9 @@
           "q": "Who were the \"Sooners\" in the 1889 and 1893 Oklahoma Land Runs?",
           "options": [
             "Illegal claimants who sneaked across the starting line early",
-            "Federal marshals firing the noon cannon",
-            "Cherokee chiefs leasing cattle grass",
-            "Railroad engineers laying track"
+            "Federal deputy marshals firing the official noon starting gun",
+            "Cherokee council chiefs leasing surplus cattle grazing strips",
+            "Railroad track engineers surveying town plots before statehood"
           ],
           "answer": "Illegal claimants who sneaked across the starting line early",
           "a": "Illegal claimants who sneaked across the starting line early",
@@ -13678,9 +13678,9 @@
           "q": "Which two rival lawmen represented competing political and economic factions in Tombstone in 1881?",
           "options": [
             "Town Marshal Virgil Earp and County Sheriff Johnny Behan",
-            "Pat Garrett and Bass Reeves",
-            "Thomas Smith and Allan Pinkerton",
-            "Red Angus and Judge Parker"
+            "Lincoln County Sheriff Pat Garrett and Marshal Bass Reeves",
+            "Abilene Marshal Thomas Smith and Detective Allan Pinkerton",
+            "Sheriff Red Angus and Federal Judge Isaac Parker of Fort Smith"
           ],
           "answer": "Town Marshal Virgil Earp and County Sheriff Johnny Behan",
           "a": "Town Marshal Virgil Earp and County Sheriff Johnny Behan",
@@ -13734,9 +13734,9 @@
           "q": "Which two Sweetwater homesteaders were lynched without trial in July 1889 after blocking cattle-baron grazing?",
           "options": [
             "Ella \"Cattle Kate\" Watson and partner Jim Averell",
-            "Mattie Oblinger and Daniel Freeman",
-            "Virginia Reed and Amelia Knight",
-            "John Tunstall and Nick Ray"
+            "Homesteaders Mattie Oblinger and Daniel Freeman",
+            "Overland pioneers Virginia Reed and Amelia Knight",
+            "Ranchers John Tunstall and Johnson County Nick Ray"
           ],
           "answer": "Ella \"Cattle Kate\" Watson and partner Jim Averell",
           "a": "Ella \"Cattle Kate\" Watson and partner Jim Averell",
@@ -13748,9 +13748,9 @@
           "q": "What planned event by Buffalo small ranchers in spring 1892 triggered the WSGA armed invasion?",
           "options": [
             "Planned their own early spring 1892 roundup",
-            "Burned Cheyenne’s state capitol",
-            "Robbed a Union Pacific express safe",
-            "Blocked the Oregon Trail"
+            "Burned Cheyenne’s state capitol building in 1892",
+            "Robbed a Union Pacific express safe in March 1892",
+            "Blocked Oregon Trail wagon crossings in spring 1892"
           ],
           "answer": "Planned their own early spring 1892 roundup",
           "a": "Planned their own early spring 1892 roundup",
@@ -13762,9 +13762,9 @@
           "q": "Why had WSGA cattle barons lost faith in Johnson County’s local courts before 1892?",
           "options": [
             "Local juries refused to convict smallholders accused of cattle rustling",
-            "No courthouse existed in Buffalo",
-            "Judges banned barbed wire",
-            "Sheriffs spoke only Spanish"
+            "No county courthouse or territorial judge yet existed anywhere in Buffalo",
+            "Wyoming district judges outlawed all barbed wire fencing across ranches",
+            "Johnson County sheriffs allowed trials to be held only in Cheyenne"
           ],
           "answer": "Local juries refused to convict smallholders accused of cattle rustling",
           "a": "Local juries refused to convict smallholders accused of cattle rustling",
@@ -13776,9 +13776,9 @@
           "q": "How many hired Texas gunmen joined the WSGA \"Invaders\", and how many names were on their death list?",
           "options": [
             "Twenty-two Texas gunmen with a seventy-name death list",
-            "Five gunmen with a ten-name list",
-            "Two hundred gunmen with a thousand-name list",
-            "Zero hired gunmen"
+            "Five hired Laramie gunmen with a ten-name wanted list",
+            "Two hundred Texas gunmen with a thousand-name death list",
+            "Zero hired gunmen because ranch foremen rode out alone"
           ],
           "answer": "Twenty-two Texas gunmen with a seventy-name death list",
           "a": "Twenty-two Texas gunmen with a seventy-name death list",
@@ -13818,9 +13818,9 @@
           "q": "How were the trapped WSGA Invaders saved from Sheriff Red Angus’s 300-man posse?",
           "options": [
             "President Benjamin Harrison sent the US Cavalry to rescue the trapped cattle barons",
-            "Pinkerton detectives tunnelled them out",
-            "A blizzard scattered the posse",
-            "Wyatt Earp rode in from Arizona"
+            "Armed Pinkerton detectives dug a secret escape tunnel beneath the besieged TA Ranch",
+            "A late April blizzard scattered the Johnson County posse across the prairie",
+            "Former Deputy Marshal Wyatt Earp rode north from Arizona to broker a ceasefire"
           ],
           "answer": "President Benjamin Harrison sent the US Cavalry to rescue the trapped cattle barons",
           "a": "President Benjamin Harrison sent the US Cavalry to rescue the trapped cattle barons",
@@ -13846,9 +13846,9 @@
           "q": "How did WSGA lawyers force prosecutors to drop murder charges against the Invaders?",
           "options": [
             "Dragged out legal delays until small Johnson County ran out of tax money",
-            "Proved Nate Champion survived the fire",
-            "Won a Buffalo homesteaders’ jury vote",
-            "Paid a fine to Sheriff Red Angus"
+            "Produced sworn witnesses proving Nate Champion had survived the ranch fire",
+            "Won a sympathetic acquittal from a packed jury of Buffalo homesteaders",
+            "Paid a hefty compensation fine directly to County Sheriff Red Angus"
           ],
           "answer": "Dragged out legal delays until small Johnson County ran out of tax money",
           "a": "Dragged out legal delays until small Johnson County ran out of tax money",
@@ -13860,9 +13860,9 @@
           "q": "What long-term political defeat did the WSGA suffer despite escaping prison in 1892?",
           "options": [
             "Broke the cattle barons’ moral authority forever and opened roundups to small ranchers",
-            "Banned all cattle ranching in Wyoming",
-            "Handed Wyoming back to the Lakota",
-            "Abolished the Union Pacific Railroad"
+            "Persuaded the federal Congress to outlaw all open-range cattle ranching across Wyoming",
+            "Forced Washington to hand Wyoming’s Powder River basin back to Lakota bands",
+            "Triggered federal orders tearing up Union Pacific feeder tracks across Cheyenne"
           ],
           "answer": "Broke the cattle barons’ moral authority forever and opened roundups to small ranchers",
           "a": "Broke the cattle barons’ moral authority forever and opened roundups to small ranchers",
@@ -15029,9 +15029,9 @@
           "q": "Why had thousands of Lakota and Cheyenne families gathered off-reservation in early 1876?",
           "options": [
             "Refused to surrender sacred Pahá Sápa (the Black Hills) by 31 January 1876",
-            "Invited by the Northern Pacific Railroad",
-            "Fleeing the Oklahoma Land Rush",
-            "Attending the Horse Creek treaty council"
+            "Invited by Northern Pacific Railroad surveyors to sign right-of-way deeds in June 1876",
+            "Fleeing illegal Oklahoma Land Rush homesteaders entering Wyoming during spring 1876",
+            "Attending a new federal Horse Creek treaty council summoned by Sheridan in May 1876"
           ],
           "answer": "Refused to surrender sacred Pahá Sápa (the Black Hills) by 31 January 1876",
           "a": "Refused to surrender sacred Pahá Sápa (the Black Hills) by 31 January 1876",
@@ -15071,9 +15071,9 @@
           "q": "Into how many separated wings did Custer divide his 600 troopers on 25 June 1876, and how many died with him?",
           "options": [
             "Three separated wings; Custer and all 210 men under his direct command died",
-            "Two wings; 50 men died",
-            "Five wings; all 600 men died",
-            "One single column; 81 men died"
+            "Two cavalry wings; only 50 troopers under Major Reno died along the river",
+            "Five separated cavalry wings; all 600 troopers in the 7th Cavalry were killed",
+            "One tight cavalry column; 81 troopers died inside a narrow valley ambush"
           ],
           "answer": "Three separated wings; Custer and all 210 men under his direct command died",
           "a": "Three separated wings; Custer and all 210 men under his direct command died",
@@ -15085,9 +15085,9 @@
           "q": "What firearm advantage did many Lakota and Cheyenne warriors hold over 7th Cavalry single-shot carbines?",
           "options": [
             "Repeating Winchester rifles",
-            "Maxim machine guns",
-            "Flintlock muskets",
-            "Revolving artillery"
+            "Water-cooled Maxim machine guns",
+            "Smoothbore flintlock muskets",
+            "Revolving Hotchkiss field cannon"
           ],
           "answer": "Repeating Winchester rifles",
           "a": "Repeating Winchester rifles",
@@ -15099,9 +15099,9 @@
           "q": "Why did news of Custer’s defeat provoke especially fierce white outrage across the USA in July 1876?",
           "options": [
             "Arrived during America’s July 1876 centenary celebrations",
-            "Happened on Christmas Day",
-            "Interrupted a presidential election count",
-            "Coincided with the Gold Rush"
+            "Occurred on Christmas Day during church services in December 1876",
+            "Interrupted the disputed presidential election count in November 1876",
+            "Coincided with the start of the Colorado silver rush in summer 1876"
           ],
           "answer": "Arrived during America’s July 1876 centenary celebrations",
           "a": "Arrived during America’s July 1876 centenary celebrations",
@@ -15127,9 +15127,9 @@
           "q": "Under what brutal 1877 policy did Congress force Lakota agencies to surrender Pahá Sápa?",
           "options": [
             "Sell or starve ultimatum cutting off agency rations",
-            "75% democratic male vote",
-            "$50 million cash purchase",
-            "Supreme Court arbitration"
+            "A 75% adult male ballot required by the 1868 treaty",
+            "A $50 million cash gold purchase signed by Red Cloud",
+            "A binding US Supreme Court land arbitration ruling"
           ],
           "answer": "Sell or starve ultimatum cutting off agency rations",
           "a": "Sell or starve ultimatum cutting off agency rations",
@@ -15141,9 +15141,9 @@
           "q": "What happened to Crazy Horse in 1877 and Sitting Bull until 1881?",
           "options": [
             "Crazy Horse bayoneted in 1877; Sitting Bull fled into Canada",
-            "Both signed the 1877 Black Hills sale",
-            "Both became reservation judges in Utah",
-            "Both joined the 7th Cavalry scouts"
+            "Both chiefs signed the Black Hills cession treaty in May 1877",
+            "Both leaders served as salaried reservation judges until 1881",
+            "Both warriors enlisted as 7th Cavalry army scouts after 1877"
           ],
           "answer": "Crazy Horse bayoneted in 1877; Sitting Bull fled into Canada",
           "a": "Crazy Horse bayoneted in 1877; Sitting Bull fled into Canada",
@@ -15197,9 +15197,9 @@
           "q": "How and when did Sitting Bull die at Standing Rock Agency?",
           "options": [
             "Shot dead by Indian agency police during a dawn arrest on 15 December 1890",
-            "Killed by Custer at Little Bighorn in 1876",
-            "Died of old age in Canada in 1885",
-            "Killed by Hotchkiss shells at Wounded Knee"
+            "Killed by Custer’s 7th Cavalry regiment during the Little Bighorn fight in 1876",
+            "Died peacefully of old age while living in exile across southern Canada in 1885",
+            "Killed by rapid-fire Hotchkiss cannon shells at Wounded Knee Creek in late 1890"
           ],
           "answer": "Shot dead by Indian agency police during a dawn arrest on 15 December 1890",
           "a": "Shot dead by Indian agency police during a dawn arrest on 15 December 1890",
@@ -15211,9 +15211,9 @@
           "q": "Which sick Miniconjou chief was leading 350 followers toward Pine Ridge for protection in late December 1890?",
           "options": [
             "Spotted Elk (Big Foot)",
-            "Red Horse",
-            "American Horse",
-            "Spotted Tail"
+            "Oglala chief Red Horse",
+            "Chief American Horse",
+            "Brulé chief Spotted Tail"
           ],
           "answer": "Spotted Elk (Big Foot)",
           "a": "Spotted Elk (Big Foot)",
@@ -15225,9 +15225,9 @@
           "q": "Which rapid-fire artillery guns did the 7th Cavalry position around the camp at Čhaŋkpé Ópi / Wounded Knee?",
           "options": [
             "Four rapid-fire Hotchkiss cannon",
-            "Gatling hand cranks",
-            "Civil War mortars",
-            "Smoothbore brass cannon"
+            "Four hand-cranked Gatling guns",
+            "Heavy Civil War siege mortars",
+            "Smoothbore brass field howitzers"
           ],
           "answer": "Four rapid-fire Hotchkiss cannon",
           "a": "Four rapid-fire Hotchkiss cannon",
@@ -15253,9 +15253,9 @@
           "q": "Roughly how many Lakota men, women, and infants were killed in the Wounded Knee Massacre?",
           "options": [
             "Around 250 to 300 Lakota",
-            "Around 38 Lakota",
-            "Around 20 Lakota",
-            "Over 2,000 Lakota"
+            "Around 35 Lakota fighters",
+            "Around 20 unarmed elders",
+            "Over 2,000 Lakota people"
           ],
           "answer": "Around 250 to 300 Lakota",
           "a": "Around 250 to 300 Lakota",
@@ -16384,9 +16384,9 @@
           "q": "What 1871 industrial discovery in Pennsylvania created huge commercial demand for buffalo hides at $3 each?",
           "options": [
             "Turn cheap buffalo hides into strong industrial factory drive-belts",
-            "Weave buffalo wool into silk",
-            "Burn buffalo hides in locomotive boilers",
-            "Build waterproof clipper sails"
+            "Spin coarse winter buffalo wool into fine waterproof silk coats",
+            "Burn thick dried buffalo hides inside Union Pacific locomotive boilers",
+            "Stitch cured buffalo hides into heavy Pacific clipper ship sails"
           ],
           "answer": "Turn cheap buffalo hides into strong industrial factory drive-belts",
           "a": "Turn cheap buffalo hides into strong industrial factory drive-belts",
@@ -16426,9 +16426,9 @@
           "q": "Why did US Generals Sheridan and Sherman welcome commercial buffalo hunters?",
           "options": [
             "Cheered hide hunters for destroying the \"Indians’ commissary\"",
-            "Taxed hides to build reservation schools",
-            "Exported buffalo meat to Britain",
-            "Protected buffalo calves in national parks"
+            "Taxed raw buffalo hides to fund brick reservation day schools",
+            "Shipped frozen buffalo steaks by rail to British city markets",
+            "Protected young buffalo calves inside fenced national reserves"
           ],
           "answer": "Cheered hide hunters for destroying the \"Indians’ commissary\"",
           "a": "Cheered hide hunters for destroying the \"Indians’ commissary\"",
@@ -16440,9 +16440,9 @@
           "q": "How did Indian agents use ration distribution to weaken traditional band chiefs?",
           "options": [
             "Distributing rations directly to individual heads of families rather than through chiefs",
-            "Giving chiefs triple rations",
-            "Letting warrior societies run the storehouse",
-            "Paying annuities in gold coins"
+            "Awarding recognised band chiefs triple beef rations to divide up across their winter camps",
+            "Appointing warrior society leaders to run federal agency supply storehouses",
+            "Paying federal treaty annuities directly in stamped gold coins every autumn"
           ],
           "answer": "Distributing rations directly to individual heads of families rather than through chiefs",
           "a": "Distributing rations directly to individual heads of families rather than through chiefs",
@@ -16482,9 +16482,9 @@
           "q": "What health consequences followed poor reservation soil and maggot-ridden rations?",
           "options": [
             "Crop failures, measles, and tuberculosis caused severe malnutrition and population decline",
-            "Rapid population doubling",
-            "Complete immunity to disease",
-            "Exporting surplus beef"
+            "Steady reservation wheat harvests produced rapid population doubling across western agencies",
+            "Settled agency housing brought complete immunity from contagious European diseases",
+            "Irrigated reservation wheat farms began exporting surplus grain to eastern cities"
           ],
           "answer": "Crop failures, measles, and tuberculosis caused severe malnutrition and population decline",
           "a": "Crop failures, measles, and tuberculosis caused severe malnutrition and population decline",
@@ -16510,9 +16510,9 @@
           "q": "Who founded the Carlisle Indian Industrial School in Pennsylvania in 1879, and what was his slogan?",
           "options": [
             "Captain Richard Henry Pratt: \"Kill the Indian in him, and save the man\"",
-            "Senator Henry Dawes: \"160 acres for all\"",
-            "Colonel Chivington: \"No truce on the Plains\"",
-            "Joseph McCoy: \"Westward to market\""
+            "Senator Henry Dawes: \"Give every Indigenous family 160 acres to plough\"",
+            "Colonel John Chivington: \"No treaties and no mercy on the central Plains\"",
+            "Cattle dealer Joseph McCoy: \"Railheads will civilise the western territories\""
           ],
           "answer": "Captain Richard Henry Pratt: \"Kill the Indian in him, and save the man\"",
           "a": "Captain Richard Henry Pratt: \"Kill the Indian in him, and save the man\"",
@@ -16524,9 +16524,9 @@
           "q": "How did boarding schools strip Indigenous children of outward cultural identity upon arrival?",
           "options": [
             "Sheared off sacred long braids, dressed pupils in military uniforms, and gave English Christian names",
-            "Taught classes in Lakota and Navajo",
-            "Sent children home every weekend",
-            "Trained boys in mounted buffalo hunting"
+            "Taught daily reading, arithmetic, and US history lessons exclusively in Lakota, Cheyenne, or Navajo",
+            "Allowed boarding pupils to travel home freely to their families on reservations every weekend",
+            "Trained arriving boys in traditional mounted buffalo hunting and Plains horsemanship skills"
           ],
           "answer": "Sheared off sacred long braids, dressed pupils in military uniforms, and gave English Christian names",
           "a": "Sheared off sacred long braids, dressed pupils in military uniforms, and gave English Christian names",
@@ -16538,9 +16538,9 @@
           "q": "What happened to boarding-school pupils caught speaking Lakota, Cheyenne, or Navajo?",
           "options": [
             "Beat children caught speaking Lakota, Cheyenne, or Navajo",
-            "Awarded extra food rations",
-            "Appointed school prefects",
-            "Sent back to their parents"
+            "Awarded extra bread and sugar rations for cultural pride",
+            "Appointed older fluent speakers as respected dorm prefects",
+            "Sent disobedient pupils immediately back to their families"
           ],
           "answer": "Beat children caught speaking Lakota, Cheyenne, or Navajo",
           "a": "Beat children caught speaking Lakota, Cheyenne, or Navajo",
@@ -16552,9 +16552,9 @@
           "q": "How much land did the Dawes Act (8 February 1887) allot to each Indigenous head of a family?",
           "options": [
             "160 acres per family head (80 acres for single adults)",
-            "640 acres per family head",
-            "1,000 acres per band",
-            "20 acres per village"
+            "640 acres per family head (320 acres for unmarried men)",
+            "1,000 shared acres per band (500 acres per small camp)",
+            "20 irrigated acres per clan (10 acres per young child)"
           ],
           "answer": "160 acres per family head (80 acres for single adults)",
           "a": "160 acres per family head (80 acres for single adults)",
@@ -16580,9 +16580,9 @@
           "q": "What happened to unallotted communal reservation land under the 1887 Dawes Act?",
           "options": [
             "Declared \"surplus\" and sold to white settlers and railroads",
-            "Preserved as sacred buffalo sanctuaries",
-            "Given free to boarding-school graduates",
-            "Held forever for future Indigenous children"
+            "Protected permanently as sacred Indigenous buffalo preserves",
+            "Granted free to Carlisle boarding-school graduates upon leaving",
+            "Held safely in federal trust for future Indigenous children"
           ],
           "answer": "Declared \"surplus\" and sold to white settlers and railroads",
           "a": "Declared \"surplus\" and sold to white settlers and railroads",
@@ -16594,9 +16594,9 @@
           "q": "How much land did Indigenous nations hold in 1887, and how much was lost by 1900 under the Dawes Act?",
           "options": [
             "Plunged from 138 million acres in 1887 to under half that by 1900",
-            "Rose from 50 million to 200 million acres",
-            "Stayed unchanged at 138 million acres",
-            "Fell by only 2 million acres"
+            "Rose steadily from 50 million acres in 1887 to over 200 million acres by 1900",
+            "Stayed completely unchanged at 138 million tribal acres between 1887 and 1900",
+            "Fell by barely 2 million surplus acres between 1887 and the census of 1900"
           ],
           "answer": "Plunged from 138 million acres in 1887 to under half that by 1900",
           "a": "Plunged from 138 million acres in 1887 to under half that by 1900",
@@ -16622,9 +16622,9 @@
           "q": "How did elders keep spiritual traditions alive despite the 1883 ban on ceremonies?",
           "options": [
             "Passed down oral histories, songs, and sacred ceremonies in secret",
-            "Moved en masse to Europe",
-            "Published laws in Congress",
-            "Bought back Dodge City"
+            "Moved entire reservation bands across the Atlantic to European cities",
+            "Published traditional sacred ceremonies inside federal Congressional laws",
+            "Bought back Dodge City cattle yards to hold open Sun Dance gatherings"
           ],
           "answer": "Passed down oral histories, songs, and sacred ceremonies in secret",
           "a": "Passed down oral histories, songs, and sacred ceremonies in secret",

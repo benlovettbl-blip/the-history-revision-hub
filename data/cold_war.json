@@ -1018,10 +1018,10 @@
           "question": "Which two continental titans emerged supreme after the Second World War?",
           "q": "Which two continental titans emerged supreme after the Second World War?",
           "options": [
-            "Britain and France",
+            "Great Britain and the Fourth French Republic",
             "The United States of America and the USSR",
-            "Germany and Japan",
-            "China and India"
+            "Occupied Germany and the Empire of Japan",
+            "The Republic of China and British India"
           ],
           "answer": "The United States of America and the USSR",
           "a": "The United States of America and the USSR",
@@ -1046,10 +1046,10 @@
           "question": "What 1917 event established the communist state that Western powers attempted to strangle in its cradle?",
           "q": "What 1917 event established the communist state that Western powers attempted to strangle in its cradle?",
           "options": [
-            "The French Revolution",
+            "The French Revolutionary Republic",
             "The Bolshevik Revolution of 1917",
-            "The Boxer Rebellion",
-            "The 1905 Revolution"
+            "The Chinese Boxer Uprising",
+            "The Russian Duma Revolt of 1905"
           ],
           "answer": "The Bolshevik Revolution of 1917",
           "a": "The Bolshevik Revolution of 1917",
@@ -1074,10 +1074,10 @@
           "question": "What political system in the United States featured free multi-party elections, independent courts, and an uncensored press?",
           "q": "What political system in the United States featured free multi-party elections, independent courts, and an uncensored press?",
           "options": [
-            "A one-party dictatorship",
+            "A single-party communist dictatorship",
             "A constitutional liberal democracy",
-            "A military junta",
-            "An absolute monarchy"
+            "A wartime military officer junta",
+            "An absolute hereditary monarchy"
           ],
           "answer": "A constitutional liberal democracy",
           "a": "A constitutional liberal democracy",
@@ -1102,9 +1102,9 @@
           "question": "What phrase did Lenin use for Communist Party rule claiming to govern on behalf of the working class?",
           "q": "What phrase did Lenin use for Communist Party rule claiming to govern on behalf of the working class?",
           "options": [
-            "The divine right of kings",
-            "Universal direct democracy",
-            "Laissez-faire governance",
+            "The \"divine right of European kings\"",
+            "\"Universal multi-party parliamentary rule\"",
+            "\"Laissez-faire free-market governance\"",
             "The \"dictatorship of the proletariat\""
           ],
           "answer": "The \"dictatorship of the proletariat\"",
@@ -1228,10 +1228,10 @@
           "question": "How did Stalin interpret Truman’s possession of the atomic bomb?",
           "q": "How did Stalin interpret Truman’s possession of the atomic bomb?",
           "options": [
-            "As a purely defensive weapon for Pacific peace",
-            "As an invitation to share nuclear research",
+            "As a purely defensive weapon intended to preserve Pacific peace",
+            "As a friendly invitation to share allied nuclear research",
             "As deliberate atomic blackmail designed to intimidate Moscow",
-            "As an irrelevant scientific experiment"
+            "As an unimportant scientific trial with zero military use"
           ],
           "answer": "As deliberate atomic blackmail designed to intimidate Moscow",
           "a": "As deliberate atomic blackmail designed to intimidate Moscow",
@@ -2848,9 +2848,9 @@
           "question": "What document did Stalin sign at Yalta pledging free and unfettered elections across liberated Europe?",
           "q": "What document did Stalin sign at Yalta pledging free and unfettered elections across liberated Europe?",
           "options": [
-            "The Atlantic Charter",
-            "The Warsaw Pact",
-            "The Potsdam Declaration",
+            "The Anglo-American Atlantic Agreement",
+            "The Eastern European Warsaw Pact",
+            "The Allied Potsdam Ultimatum Text",
             "The Declaration on Liberated Europe"
           ],
           "answer": "The Declaration on Liberated Europe",
@@ -2988,10 +2988,10 @@
           "question": "What did Truman casually remark to Stalin on 24 July 1945 regarding American weaponry?",
           "q": "What did Truman casually remark to Stalin on 24 July 1945 regarding American weaponry?",
           "options": [
-            "That the US had completed ten atomic bombs",
+            "That American engineers had already assembled ten atomic bombs",
             "That the United States possessed \"a new weapon of unusual destructive force\"",
-            "That the US would bomb Moscow if elections were delayed",
-            "That the US had developed biological weapons"
+            "That American forces would bomb Moscow unless free Polish elections happened",
+            "That American laboratories had deployed chemical weapons in Europe"
           ],
           "answer": "That the United States possessed \"a new weapon of unusual destructive force\"",
           "a": "That the United States possessed \"a new weapon of unusual destructive force\"",
@@ -3016,9 +3016,9 @@
           "question": "How much in German reparations did Joseph Stalin demand at Potsdam?",
           "q": "How much in German reparations did Joseph Stalin demand at Potsdam?",
           "options": [
-            "$100 billion in gold bars",
-            "$5 billion in coal shipments",
-            "Zero reparations to rebuild German industry",
+            "$100 billion in gold bullion reserves from Berlin",
+            "$5 billion in Ruhr coal and steel shipments only",
+            "Zero German reparations so European heavy industries could recover rapidly",
             "$20 billion in German reparations (with $10 billion directly to the USSR)"
           ],
           "answer": "$20 billion in German reparations (with $10 billion directly to the USSR)",
@@ -4587,10 +4587,10 @@
           "question": "What famous phrase did Churchill utter in his Fulton speech to describe the division of Europe?",
           "q": "What famous phrase did Churchill utter in his Fulton speech to describe the division of Europe?",
           "options": [
-            "\"A wall of stone has risen\"",
+            "\"A concrete barrier of stone has split Europe\"",
             "\"An iron curtain has descended across the Continent\"",
-            "\"The red tide is unstoppable\"",
-            "\"A balance of terror now rules\""
+            "\"The red tide across Berlin is now unstoppable\"",
+            "\"A nuclear balance of terror now rules over Europe\""
           ],
           "answer": "\"An iron curtain has descended across the Continent\"",
           "a": "\"An iron curtain has descended across the Continent\"",
@@ -4602,9 +4602,9 @@
           "q": "How did Stalin furiously denounce Churchill in the Soviet press after the Fulton address?",
           "options": [
             "Branding him a warmonger comparable to Adolf Hitler",
-            "Praising him as a noble wartime ally",
-            "Inviting him to Moscow for peace talks",
-            "Ignoring the speech completely"
+            "Praising him warmly as a trusted wartime ally",
+            "Inviting him to Moscow for immediate disarmament talks",
+            "Ignoring the Fulton speech completely in Pravda"
           ],
           "answer": "Branding him a warmonger comparable to Adolf Hitler",
           "a": "Branding him a warmonger comparable to Adolf Hitler",
@@ -4658,9 +4658,9 @@
           "q": "Why did President Truman believe economic aid was vital in stopping the spread of communism?",
           "options": [
             "Poverty and social desperation were the breeding grounds of communism",
-            "He wanted European nations to adopt the US dollar",
-            "He wished to buy European colonies",
-            "He aimed to bankrupt the Soviet economy directly"
+            "He wanted European governments to adopt the American dollar",
+            "He wished to purchase European overseas colonies in Asia",
+            "He aimed to bankrupt the Soviet economy through strict Western trade bans"
           ],
           "answer": "Poverty and social desperation were the breeding grounds of communism",
           "a": "Poverty and social desperation were the breeding grounds of communism",
@@ -4699,10 +4699,10 @@
           "question": "What organisation did Stalin establish in September 1947 to coordinate European communist parties and enforce Moscow’s line?",
           "q": "What organisation did Stalin establish in September 1947 to coordinate European communist parties and enforce Moscow’s line?",
           "options": [
-            "The Warsaw Pact",
+            "The Eastern Bloc Warsaw Pact Military Council",
             "The Cominform (Communist Information Bureau)",
-            "The KGB",
-            "The United Nations"
+            "The Soviet KGB Foreign Directorate",
+            "The United Nations Security Council"
           ],
           "answer": "The Cominform (Communist Information Bureau)",
           "a": "The Cominform (Communist Information Bureau)",
@@ -4755,10 +4755,10 @@
           "question": "How did Stalin respond on 24 June 1948 to the introduction of the Deutsche Mark in Berlin?",
           "q": "How did Stalin respond on 24 June 1948 to the introduction of the Deutsche Mark in Berlin?",
           "options": [
-            "He invaded West Germany with 50 divisions",
+            "He ordered fifty Soviet Red Army divisions across the frontier into Western Germany",
             "He severed all road, rail, and canal routes connecting West Germany to West Berlin",
-            "He launched an atomic strike on Berlin",
-            "He built a concrete wall through the city"
+            "He launched an immediate Soviet atomic bomber strike on West Berlin",
+            "He constructed a heavily guarded concrete wall through central Berlin in 1948"
           ],
           "answer": "He severed all road, rail, and canal routes connecting West Germany to West Berlin",
           "a": "He severed all road, rail, and canal routes connecting West Germany to West Berlin",
@@ -6447,10 +6447,10 @@
           "question": "What American-owned assets did Castro nationalise that prompted US economic sanctions?",
           "q": "What American-owned assets did Castro nationalise that prompted US economic sanctions?",
           "options": [
-            "Naval ports and airfields",
+            "American naval harbours, shipyards, and military airfields",
             "Sugar plantations, oil refineries, and telephone monopolies",
-            "Automobile factories and coal mines",
-            "Gold mines and railway networks"
+            "Automobile assembly plants and deep coal mines",
+            "Gold bullion mines and transcontinental railways"
           ],
           "answer": "Sugar plantations, oil refineries, and telephone monopolies",
           "a": "Sugar plantations, oil refineries, and telephone monopolies",
@@ -6545,10 +6545,10 @@
           "question": "What was the name of the emergency twelve-member council of national security advisors convened by President Kennedy?",
           "q": "What was the name of the emergency twelve-member council of national security advisors convened by President Kennedy?",
           "options": [
-            "The Joint Chiefs of Staff",
-            "The War Cabinet",
+            "The Joint Chiefs of Staff Strategic Nuclear Advisory Council",
+            "The White House Emergency War Cabinet",
             "ExComm (Executive Committee of the National Security Council)",
-            "The National Security Agency"
+            "The National Security Intelligence Agency"
           ],
           "answer": "ExComm (Executive Committee of the National Security Council)",
           "a": "ExComm (Executive Committee of the National Security Council)",
@@ -6559,10 +6559,10 @@
           "question": "During the 1962 Cuban Missile Crisis, why did President Kennedy choose a naval blockade termed a \"quarantine\" rather than launching airstrikes?",
           "q": "During the 1962 Cuban Missile Crisis, why did President Kennedy choose a naval blockade termed a \"quarantine\" rather than launching airstrikes?",
           "options": [
-            "Because the US Navy lacked sufficient aircraft",
+            "Because the US Navy and Air Force lacked sufficient long-range aircraft to reach Cuban missile sites",
             "To avoid killing Soviet personnel, avert a counter-attack on West Berlin, and avoid declaring war",
-            "Because the UN had forbidden naval warfare",
-            "Because Castro had surrendered unconditionally"
+            "Because the United Nations Security Council had unanimously outlawed naval and air warfare",
+            "Because Fidel Castro had already promised to dismantle every missile base unconditionally"
           ],
           "answer": "To avoid killing Soviet personnel, avert a counter-attack on West Berlin, and avoid declaring war",
           "a": "To avoid killing Soviet personnel, avert a counter-attack on West Berlin, and avoid declaring war",
@@ -6615,10 +6615,10 @@
           "question": "What type of high-altitude reconnaissance aircraft photographed Soviet missile launch pads in Cuba on 14 October 1962?",
           "q": "What type of high-altitude reconnaissance aircraft photographed Soviet missile launch pads in Cuba on 14 October 1962?",
           "options": [
-            "A B-52 bomber",
+            "A long-range B-52 bomber",
             "A U-2 reconnaissance plane",
-            "An SR-71 Blackbird",
-            "A satellite drone"
+            "A supersonic SR-71 spy jet",
+            "An unmanned camera drone"
           ],
           "answer": "A U-2 reconnaissance plane",
           "a": "A U-2 reconnaissance plane",
@@ -6643,9 +6643,9 @@
           "question": "Between whom did secret negotiations take place that hammered out the compromise to end the missile crisis?",
           "q": "Between whom did secret negotiations take place that hammered out the compromise to end the missile crisis?",
           "options": [
-            "John F. Kennedy and Fidel Castro",
-            "Dean Rusk and Andrei Gromyko",
-            "Curtis LeMay and Nikita Khrushchev",
+            "President John F. Kennedy and Cuban leader Fidel Castro",
+            "Secretary Dean Rusk and Foreign Minister Andrei Gromyko",
+            "General Curtis LeMay and Soviet Premier Nikita Khrushchev",
             "Robert F. Kennedy and Soviet Ambassador Anatoly Dobrynin"
           ],
           "answer": "Robert F. Kennedy and Soviet Ambassador Anatoly Dobrynin",
@@ -8203,10 +8203,10 @@
           "question": "What two seismic shocks in late 1949 permanently globalised the Cold War?",
           "q": "What two seismic shocks in late 1949 permanently globalised the Cold War?",
           "options": [
-            "The fall of the Berlin Wall and the Cuban Revolution",
+            "The dramatic collapse of the Berlin Wall and Fidel Castro's communist revolution in Cuba",
             "The Soviet atomic bomb test (RDS-1) and the communist victory in China under Mao Zedong",
-            "The invasion of South Korea and the Suez Crisis",
-            "The Hungarian Uprising and the Prague Coup"
+            "The North Korean invasion of Seoul and the Anglo-French Suez Crisis",
+            "The Hungarian Uprising in Budapest and the Prague communist coup"
           ],
           "answer": "The Soviet atomic bomb test (RDS-1) and the communist victory in China under Mao Zedong",
           "a": "The Soviet atomic bomb test (RDS-1) and the communist victory in China under Mao Zedong",
@@ -8301,10 +8301,10 @@
           "question": "When did the Korean War ground to an armistice stalemate along the 38th Parallel?",
           "q": "When did the Korean War ground to an armistice stalemate along the 38th Parallel?",
           "options": [
-            "In December 1950",
-            "In August 1945",
+            "In December 1950 (before Chinese intervention)",
+            "In August 1945 (alongside Japan's surrender)",
             "In July 1953 (leaving over three million dead)",
-            "In April 1975"
+            "In April 1975 (following Saigon's capture)"
           ],
           "answer": "In July 1953 (leaving over three million dead)",
           "a": "In July 1953 (leaving over three million dead)",
@@ -8357,10 +8357,10 @@
           "question": "Which 1964 incident prompted President Lyndon B. Johnson to escalate American troop deployments to Vietnam?",
           "q": "Which 1964 incident prompted President Lyndon B. Johnson to escalate American troop deployments to Vietnam?",
           "options": [
-            "The Bay of Pigs",
-            "The Inchon Landing",
+            "The Bay of Pigs landing",
+            "The Inchon amphibious landing",
             "The Gulf of Tonkin incident",
-            "The Pueblo incident"
+            "The USS Pueblo seizure"
           ],
           "answer": "The Gulf of Tonkin incident",
           "a": "The Gulf of Tonkin incident",
@@ -8413,10 +8413,10 @@
           "question": "How long was the sprawling subterranean tunnel complex used by the Vietcong at Cu Chi?",
           "q": "How long was the sprawling subterranean tunnel complex used by the Vietcong at Cu Chi?",
           "options": [
-            "10km",
-            "50km",
+            "A 10km bunker",
+            "A 50km trench",
             "A 250km complex",
-            "1,000km"
+            "A 1,000km system"
           ],
           "answer": "A 250km complex",
           "a": "A 250km complex",
@@ -9912,9 +9912,9 @@
           "q": "Approximately how many East Germans fled to the West through Berlin between 1949 and 1961?",
           "options": [
             "Over 2.7 million East Germans",
-            "100,000 people",
-            "500,000 people",
-            "10 million people"
+            "Roughly 100,000 East Germans",
+            "Almost 500,000 Berlin residents",
+            "Nearly 10 million Soviet citizens"
           ],
           "answer": "Over 2.7 million East Germans",
           "a": "Over 2.7 million East Germans",
@@ -10121,10 +10121,10 @@
           "question": "What major political transformation in Germany followed directly from crowds tearing down the Berlin Wall in 1989?",
           "q": "What major political transformation in Germany followed directly from crowds tearing down the Berlin Wall in 1989?",
           "options": [
-            "The immediate expansion of the Warsaw Pact into Western Europe",
+            "The immediate expansion of the Warsaw Pact into Western Europe in 1990",
             "The peaceful reunification of East and West Germany in 1990",
-            "The permanent division of Berlin into four separate military zones",
-            "A Soviet Red Army invasion to restore Walter Ulbricht to power"
+            "The permanent 1990 division of Berlin into four separate military zones",
+            "A Soviet Red Army invasion in 1990 to restore hardline communist rule"
           ],
           "answer": "The peaceful reunification of East and West Germany in 1990",
           "a": "The peaceful reunification of East and West Germany in 1990",
@@ -10149,10 +10149,10 @@
           "question": "What was the decisive political consequence of the failed August 1991 hardline communist coup in Moscow?",
           "q": "What was the decisive political consequence of the failed August 1991 hardline communist coup in Moscow?",
           "options": [
-            "Mikhail Gorbachev banned all independent elections across the fifteen Soviet republics",
-            "The United States and the USSR signed a new military alliance against Western Europe",
+            "Mikhail Gorbachev permanently banned all multi-party elections across the fifteen constituent Soviet republics",
+            "The United States and the Soviet Union signed a joint military treaty against Western Europe",
             "Communist Party authority collapsed, republic after republic voted for independence, and the USSR dissolved",
-            "Hardline communists successfully restored the Brezhnev Doctrine across Eastern Europe"
+            "Hardline communist generals successfully restored the Brezhnev Doctrine across Eastern Europe"
           ],
           "answer": "Communist Party authority collapsed, republic after republic voted for independence, and the USSR dissolved",
           "a": "Communist Party authority collapsed, republic after republic voted for independence, and the USSR dissolved",
@@ -11691,9 +11691,9 @@
           "question": "Into which global regions was the destructive conventional fighting of the Cold War shifted?",
           "q": "Into which global regions was the destructive conventional fighting of the Cold War shifted?",
           "options": [
-            "Western Europe",
-            "North America",
-            "Scandinavia",
+            "Western Europe (France, West Germany, Italy, and Britain)",
+            "North America (Canada, the United States, and Greenland)",
+            "Northern Scandinavia (Norway, Sweden, Denmark, Finland, and Iceland)",
             "The Global South (Asia, Africa, the Middle East, and Latin America)"
           ],
           "answer": "The Global South (Asia, Africa, the Middle East, and Latin America)",
@@ -11761,10 +11761,10 @@
           "question": "Which two premier foreign intelligence agencies operated worldwide networks of spies, codebreakers, and covert operations?",
           "q": "Which two premier foreign intelligence agencies operated worldwide networks of spies, codebreakers, and covert operations?",
           "options": [
-            "MI6 and Mossad",
-            "Interpol and the FBI",
+            "British MI6 and the Israeli intelligence service Mossad",
+            "International Interpol and the American Federal Bureau of Investigation",
             "The American Central Intelligence Agency (CIA) and the Soviet KGB",
-            "The Stasi and the Gestapo"
+            "The East German Stasi and the Nazi Gestapo police"
           ],
           "answer": "The American Central Intelligence Agency (CIA) and the Soviet KGB",
           "a": "The American Central Intelligence Agency (CIA) and the Soviet KGB",
@@ -11887,10 +11887,10 @@
           "question": "What acronym described the psychological nuclear balance where any attack would result in total mutual destruction?",
           "q": "What acronym described the psychological nuclear balance where any attack would result in total mutual destruction?",
           "options": [
-            "SALT",
+            "SALT (Strategic Arms Limitation)",
             "MAD (Mutually Assured Destruction)",
-            "START",
-            "NATO"
+            "START (Strategic Arms Reductions)",
+            "NATO (North Atlantic Treaty Org.)"
           ],
           "answer": "MAD (Mutually Assured Destruction)",
           "a": "MAD (Mutually Assured Destruction)",
@@ -11902,9 +11902,9 @@
           "q": "Why was direct conventional military conflict between the US and the USSR averted throughout the Cold War?",
           "options": [
             "Nuclear weapons transformed superpower war into collective suicide",
-            "They agreed to dismantle their military forces",
-            "The United Nations banned all warfare",
-            "They had signed a permanent non-aggression pact"
+            "Both superpowers agreed to dismantle their entire standing armed forces",
+            "The United Nations Security Council banned all armed conflicts",
+            "Washington and Moscow signed a permanent non-aggression treaty"
           ],
           "answer": "Nuclear weapons transformed superpower war into collective suicide",
           "a": "Nuclear weapons transformed superpower war into collective suicide",

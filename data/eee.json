@@ -2911,9 +2911,9 @@
           "question": "Under the 1559 Royal Injunctions, in which language was every parish church required to provide an English Bible?",
           "q": "Under the 1559 Royal Injunctions, in which language was every parish church required to provide an English Bible?",
           "options": [
-            "Latin only",
-            "French translation",
-            "Hebrew and Greek",
+            "A Latin Vulgate Bible in every cathedral",
+            "A French Geneva translation for clergy",
+            "A Greek and Hebrew edition for scholars",
             "An English Bible in every church"
           ],
           "answer": "An English Bible in every church",
@@ -2967,9 +2967,9 @@
           "question": "What deliberate title was granted to Elizabeth under the 1559 Act of Supremacy to appease Catholics and Puritans?",
           "q": "What deliberate title was granted to Elizabeth under the 1559 Act of Supremacy to appease Catholics and Puritans?",
           "options": [
-            "Supreme Head of the Church",
-            "Defender of the Holy Faith",
-            "Lord Protector of the Realm",
+            "Supreme Head of the Church of England and Wales",
+            "Defender of the Catholic Faith in England",
+            "Lord Protector of the English Commonwealth",
             "Supreme Governor of the Church of England"
           ],
           "answer": "Supreme Governor of the Church of England",
@@ -2981,10 +2981,10 @@
           "question": "How many Catholic bishops appointed by Queen Mary I refused to take the Oath of Supremacy and were stripped of office?",
           "q": "How many Catholic bishops appointed by Queen Mary I refused to take the Oath of Supremacy and were stripped of office?",
           "options": [
-            "Only three bishops",
-            "Zero bishops",
+            "Only three northern Catholic bishops resigned",
+            "None, as every Marian bishop swore the new oath",
             "All Catholic bishops except one (27 bishops)",
-            "Half the bishops"
+            "Roughly half of the bishops (14 resigned seats)"
           ],
           "answer": "All Catholic bishops except one (27 bishops)",
           "a": "All Catholic bishops except one (27 bishops)",
@@ -3037,10 +3037,10 @@
           "question": "How did the vast majority of ordinary parish priests react to the 1559 Oath of Supremacy?",
           "q": "How did the vast majority of ordinary parish priests react to the 1559 Oath of Supremacy?",
           "options": [
-            "Resigned immediately",
-            "Fled to France",
+            "Resigned their livings in protest",
+            "Fled abroad to seminaries in France",
             "Accepted the Oath of Supremacy",
-            "Launched a rebellion"
+            "Launched an armed clerical rebellion"
           ],
           "answer": "Accepted the Oath of Supremacy",
           "a": "Accepted the Oath of Supremacy",
@@ -4691,10 +4691,10 @@
           "question": "At which 1563 clerical assembly did Puritan reformers come within one vote of abolishing organ music and kneeling at communion?",
           "q": "At which 1563 clerical assembly did Puritan reformers come within one vote of abolishing organ music and kneeling at communion?",
           "options": [
-            "The Council of Trent",
+            "The 1563 Council of Trent",
             "The 1563 Convocation",
-            "The Hampton Court Conference",
-            "The Synod of Dort"
+            "The 1563 Hampton Court Assembly",
+            "The 1563 Synod of Dort"
           ],
           "answer": "The 1563 Convocation",
           "a": "The 1563 Convocation",
@@ -4733,10 +4733,10 @@
           "question": "Which Archbishop of Canterbury issued the 'Book of Advertisements' in 1566 enforcing standard clerical dress?",
           "q": "Which Archbishop of Canterbury issued the 'Book of Advertisements' in 1566 enforcing standard clerical dress?",
           "options": [
-            "Thomas Cranmer",
-            "Edmund Grindal",
+            "Archbishop Thomas Cranmer",
+            "Archbishop Edmund Grindal",
             "Archbishop Matthew Parker",
-            "John Whitgift"
+            "Archbishop Richard Bancroft"
           ],
           "answer": "Archbishop Matthew Parker",
           "a": "Archbishop Matthew Parker",
@@ -4747,10 +4747,10 @@
           "question": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their livings?",
           "q": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their livings?",
           "options": [
-            "500 clergymen",
+            "Around 500 parish clergymen resigned",
             "37 clergymen deprived of their livings",
-            "Zero clergymen",
-            "5 clergymen"
+            "Zero London clergymen lost their livings",
+            "Only five cathedral canons were suspended"
           ],
           "answer": "37 clergymen deprived of their livings",
           "a": "37 clergymen deprived of their livings",
@@ -4901,10 +4901,10 @@
           "question": "What retaliatory step did the Duke of Alba take in the Netherlands following Elizabeth's seizure of the Genoese gold?",
           "q": "What retaliatory step did the Duke of Alba take in the Netherlands following Elizabeth's seizure of the Genoese gold?",
           "options": [
-            "Declared war and invaded Dover",
-            "Assassinated Sir William Cecil",
+            "Declared immediate war and launched a cross-Channel invasion against Dover",
+            "Ordered Spanish agents in London to assassinate Sir William Cecil at court",
             "Seized English merchant property and imposed a total trade embargo in Antwerp",
-            "Captured London by naval bombardment"
+            "Sailed the Spanish Flanders fleet up the Thames to blockade London's river ports"
           ],
           "answer": "Seized English merchant property and imposed a total trade embargo in Antwerp",
           "a": "Seized English merchant property and imposed a total trade embargo in Antwerp",
@@ -6627,10 +6627,10 @@
           "question": "Through which grandmother did Mary, Queen of Scots, derive her strong genealogical claim to the English crown?",
           "q": "Through which grandmother did Mary, Queen of Scots, derive her strong genealogical claim to the English crown?",
           "options": [
-            "Catherine of Aragon",
-            "Anne Boleyn",
+            "Catherine of Aragon, first wife of Henry VIII",
+            "Anne Boleyn, mother of Queen Elizabeth I",
             "Margaret Tudor, sister of Henry VIII",
-            "Jane Seymour"
+            "Mary Tudor, Duchess of Suffolk and France"
           ],
           "answer": "Margaret Tudor, sister of Henry VIII",
           "a": "Margaret Tudor, sister of Henry VIII",
@@ -8851,10 +8851,10 @@
           "question": "Under which 1585 statute was Mary, Queen of Scots, tried and condemned for conspiracy in 1586?",
           "q": "Under which 1585 statute was Mary, Queen of Scots, tried and condemned for conspiracy in 1586?",
           "options": [
-            "Act of Supremacy",
+            "Act of Uniformity and Common Prayer Settlement",
             "Act for the Preservation of the Queen's Safety",
-            "Vagabonds Act",
-            "Statute of Artificers"
+            "Statute of Artificers and Apprenticeship Rules",
+            "Act Against Jesuits and Seminary Priests Abroad"
           ],
           "answer": "Act for the Preservation of the Queen's Safety",
           "a": "Act for the Preservation of the Queen's Safety",
@@ -10452,10 +10452,10 @@
           "question": "Which charismatic Dutch Protestant leader led the revolt against Spain until his assassination by a Catholic fanatic in July 1584?",
           "q": "Which charismatic Dutch Protestant leader led the revolt against Spain until his assassination by a Catholic fanatic in July 1584?",
           "options": [
-            "Count Egmont",
-            "Maurice of Nassau",
+            "Lamoral, Count of Egmont and Flanders",
+            "Maurice of Nassau, Stadtholder of Holland",
             "William the Silent (William of Orange)",
-            "John Calvin"
+            "Francis, Duke of Anjou and Alençon"
           ],
           "answer": "William the Silent (William of Orange)",
           "a": "William the Silent (William of Orange)",
@@ -12168,10 +12168,10 @@
           "question": "By approximately how long did Drake's 1587 raid on Cádiz delay the sailing of the Spanish Armada?",
           "q": "By approximately how long did Drake's 1587 raid on Cádiz delay the sailing of the Spanish Armada?",
           "options": [
-            "By one week",
-            "By ten years",
+            "By barely a single week of minor repairs",
+            "By nearly ten full years of reconstruction",
             "By roughly one full year (twelve months)",
-            "It did not delay it at all"
+            "It caused no delay to the Armada timetable"
           ],
           "answer": "By roughly one full year (twelve months)",
           "a": "By roughly one full year (twelve months)",
@@ -12182,10 +12182,10 @@
           "question": "Who commanded the English land army assembled at Tilbury to protect the Queen and capital in August 1588?",
           "q": "Who commanded the English land army assembled at Tilbury to protect the Queen and capital in August 1588?",
           "options": [
-            "The Duke of Norfolk",
+            "Thomas Howard, Duke of Norfolk",
             "Robert Dudley, Earl of Leicester",
-            "Sir Walter Raleigh",
-            "Sir Francis Walsingham"
+            "Sir Walter Raleigh, Captain of the Guard",
+            "Sir Francis Walsingham, Principal Secretary"
           ],
           "answer": "Robert Dudley, Earl of Leicester",
           "a": "Robert Dudley, Earl of Leicester",
@@ -12336,10 +12336,10 @@
           "question": "What critical naval supplies did Drake destroy along the Portuguese coast, causing Spanish food and water to rot during the Armada?",
           "q": "What critical naval supplies did Drake destroy along the Portuguese coast, causing Spanish food and water to rot during the Armada?",
           "options": [
-            "Gunpowder barrels only",
-            "Nautical compasses",
+            "Dry gunpowder kegs and matchlock fuses only",
+            "Magnetic navigation compasses and astrolabes",
             "Seasoned barrel staves and hoop iron for casks",
-            "Anchor chains"
+            "Heavy anchor chains and braided hemp mooring ropes"
           ],
           "answer": "Seasoned barrel staves and hoop iron for casks",
           "a": "Seasoned barrel staves and hoop iron for casks",
@@ -14117,10 +14117,10 @@
           "question": "What defensive naval formation did the Spanish Armada maintain as it sailed up the English Channel?",
           "q": "What defensive naval formation did the Spanish Armada maintain as it sailed up the English Channel?",
           "options": [
-            "A single battle line",
+            "A stretched single-file battle line along Kent",
             "A tight crescent formation spanning seven miles",
-            "A scattered wedge",
-            "A circular square"
+            "A loose scattered wedge of fast oared galleys",
+            "A stationary hollow square anchored off Calais"
           ],
           "answer": "A tight crescent formation spanning seven miles",
           "a": "A tight crescent formation spanning seven miles",
@@ -14188,9 +14188,9 @@
           "q": "How did Spanish captains react in panic to the approaching English fireships off Calais?",
           "options": [
             "Cut their anchor cables and scattered into the darkness",
-            "Extinguished the fires with sea water",
-            "Formed an impenetrable defensive ring",
-            "Surrendered their vessels to English boarders"
+            "Extinguished the burning hulls using shipboard sea pumps",
+            "Maintained an unbroken crescent ring right through dawn",
+            "Surrendered their flagship galleons to English boarders"
           ],
           "answer": "Cut their anchor cables and scattered into the darkness",
           "a": "Cut their anchor cables and scattered into the darkness",
@@ -14271,10 +14271,10 @@
           "question": "Where was Medina Sidonia instructed to rendezvous with the Duke of Parma's invasion army of 27,000 troops?",
           "q": "Where was Medina Sidonia instructed to rendezvous with the Duke of Parma's invasion army of 27,000 troops?",
           "options": [
-            "In Plymouth Sound",
-            "In the Isle of Wight",
+            "Inside the sheltered harbour of Plymouth Sound",
+            "Along the southern anchorages of the Isle of Wight",
             "Off the coast of Flanders (Calais/Dunkirk)",
-            "In Dublin Bay"
+            "Inside Dublin Bay to link up with Irish rebels"
           ],
           "answer": "Off the coast of Flanders (Calais/Dunkirk)",
           "a": "Off the coast of Flanders (Calais/Dunkirk)",
@@ -14300,9 +14300,9 @@
           "q": "What hazardous route was Medina Sidonia forced to take to guide the battered Armada back to Spain?",
           "options": [
             "North around the stormy coasts of Scotland and western Ireland",
-            "Straight through the English Channel",
-            "Across the Mediterranean Sea",
-            "Through the Baltic Sea and Russian rivers"
+            "Straight back westwards through the English Channel past Plymouth",
+            "South-east across the Mediterranean Sea via Spanish-held Naples",
+            "Eastward through the Baltic Sea and overland via Hanseatic ports"
           ],
           "answer": "North around the stormy coasts of Scotland and western Ireland",
           "a": "North around the stormy coasts of Scotland and western Ireland",
@@ -14327,10 +14327,10 @@
           "question": "Which south-westerly wind blew the scattered Spanish fleet into the treacherous North Sea, preventing a return to the Channel?",
           "q": "Which south-westerly wind blew the scattered Spanish fleet into the treacherous North Sea, preventing a return to the Channel?",
           "options": [
-            "The Mistral",
-            "The Sirocco",
+            "The Mediterranean Mistral",
+            "The North African Sirocco",
             "The 'Protestant Wind'",
-            "The Trade Wind"
+            "The Atlantic Trade Wind"
           ],
           "answer": "The 'Protestant Wind'",
           "a": "The 'Protestant Wind'",
@@ -14341,10 +14341,10 @@
           "question": "What slogan on commemorative medals celebrated the storm winds that destroyed the Spanish Armada?",
           "q": "What slogan on commemorative medals celebrated the storm winds that destroyed the Spanish Armada?",
           "options": [
-            "Veni, vidi, vici",
+            "I came, I saw, I conquered (Veni, vidi, vici)",
             "God blew, and they were scattered",
-            "Victoria Regina",
-            "In hoc signo vinces"
+            "Victoria Regina semper invicta est",
+            "In this sign you shall conquer all"
           ],
           "answer": "God blew, and they were scattered",
           "a": "God blew, and they were scattered",
@@ -17762,9 +17762,9 @@
           "q": "How did England's population change between 1558 and 1588, placing severe pressure on food supplies, rents, and jobs?",
           "options": [
             "It rose from roughly 3 million to nearly 4 million people",
-            "It doubled from 10 million to 20 million people",
-            "It dropped by half due to overseas emigration",
-            "It remained completely unchanged across the period"
+            "It more than doubled from 10 million to 22 million people",
+            "It fell by nearly half due to overseas migration and plague",
+            "It remained completely stagnant at around 3 million people"
           ],
           "answer": "It rose from roughly 3 million to nearly 4 million people",
           "a": "It rose from roughly 3 million to nearly 4 million people",
@@ -17901,10 +17901,10 @@
           "question": "What landmark compulsory tax on property owners was introduced by the 1572 Vagabonds Act to fund relief for the impotent poor?",
           "q": "What landmark compulsory tax on property owners was introduced by the 1572 Vagabonds Act to fund relief for the impotent poor?",
           "options": [
-            "The tithe",
-            "Ship money",
+            "A national parish church tithe",
+            "Royal coastal ship money",
             "A compulsory poor rate",
-            "The hearth tax"
+            "An annual chimney hearth tax"
           ],
           "answer": "A compulsory poor rate",
           "a": "A compulsory poor rate",
@@ -17930,9 +17930,9 @@
           "q": "What punishment was prescribed under the 1572 Vagabonds Act for a first offence of sturdy vagabondage?",
           "options": [
             "Whipped through the town until bloody and bored through the ear with a hot iron",
-            "Instant execution by hanging",
-            "Transportation to the Americas",
-            "A fine of 5 pounds"
+            "Sentenced to immediate public hanging at the county quarter sessions without appeal",
+            "Transported forcibly to North American colonies to serve seven-year indentures",
+            "Fined five pounds in silver coin or imprisoned in the Tower of London for life"
           ],
           "answer": "Whipped through the town until bloody and bored through the ear with a hot iron",
           "a": "Whipped through the town until bloody and bored through the ear with a hot iron",
@@ -17943,9 +17943,9 @@
           "question": "What severe bodily punishment was inflicted on convicted vagrants under the 1572 Vagabonds Act?",
           "q": "What severe bodily punishment was inflicted on convicted vagrants under the 1572 Vagabonds Act?",
           "options": [
-            "Fined one shilling",
-            "Imprisoned for one day",
-            "Sent to Oxford",
+            "Fined one shilling by parish wardens",
+            "Imprisoned overnight in the stocks only",
+            "Banished to Oxford or Cambridge towns",
             "Whipped and burned through the ear"
           ],
           "answer": "Whipped and burned through the ear",
@@ -17986,9 +17986,9 @@
           "q": "What institution was established under the 1576 Act for the Relief of the Poor to punish sturdy beggars and force them to labour?",
           "options": [
             "The House of Correction (Bridewell)",
-            "The Workhouse",
-            "The Penitentiary",
-            "The Debtor's Prison"
+            "The Victorian Union Parish Workhouse",
+            "The County Gaol and Debtors' Chancery",
+            "The Royal Almshouse and Orphan Asylum"
           ],
           "answer": "The House of Correction (Bridewell)",
           "a": "The House of Correction (Bridewell)",
@@ -18014,9 +18014,9 @@
           "q": "How did the 1576 Poor Relief Act mark a major shift in Elizabethan policy toward poverty and vagabondage compared with earlier laws?",
           "options": [
             "It recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells",
-            "It abolished all compulsory local poor rates and closed parish almshouses",
-            "It legalised unlicensed begging across London and northern market towns",
-            "It replaced unpaid Justices of the Peace with a salaried royal police force"
+            "It abolished all compulsory local poor rates and ordered parish almshouses across England to close",
+            "It legalised unlicensed begging across London and northern market towns during poor harvest seasons",
+            "It replaced unpaid county Justices of the Peace with a salaried royal police force paid by the Crown"
           ],
           "answer": "It recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells",
           "a": "It recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells",
@@ -21951,9 +21951,9 @@
           "question": "Why was Governor John White prevented from sailing relief ships back to Roanoke between 1588 and 1590?",
           "q": "Why was Governor John White prevented from sailing relief ships back to Roanoke between 1588 and 1590?",
           "options": [
-            "The Northern Earls’ Rebellion",
-            "An outbreak of French civil war",
-            "A mutiny by Sir Francis Drake",
+            "A 1588 Catholic rising in northern England",
+            "An outbreak of French civil war in 1588",
+            "A mutiny by Sir Francis Drake in 1589",
             "The 1588 Spanish Armada"
           ],
           "answer": "The 1588 Spanish Armada",

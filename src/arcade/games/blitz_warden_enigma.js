@@ -20,17 +20,17 @@ const SHELTER_CASES = [
     options: [
       {
         id: 'anderson',
-        label: '🏡 Bury a curved corrugated-steel Anderson Shelter 3ft deep in the garden (covered with earth & cabbages!)',
+        label: '🏡 Bury a curved steel Anderson Shelter 3ft deep in the garden under earth & cabbages!',
         feedback: '✅ SPOT-ON WARDEN! Free to lower-income families with gardens—3.6 million Anderson shelters absorbed bomb blast waves brilliantly (even if they were freezing and damp)!',
       },
       {
         id: 'roof',
-        label: '🔦 Stand on the attic roof with binoculars and a bright torch',
+        label: '🔦 Stand up on the steep attic roof with brass binoculars and a bright electric torch',
         feedback: '💥 PUT THAT LIGHT OUT! Standing on a roof with a torch breaks every ARP rule in Britain!',
       },
       {
         id: 'morrison',
-        label: '🚢 Board an Atlantic U-boat in Coventry',
+        label: '🚢 Board an Atlantic German U-boat docked down the street in landlocked Coventry',
         feedback: '❌ Coventry is 85 miles inland—get them into their Anderson garden shelter!',
       },
     ],
@@ -42,17 +42,17 @@ const SHELTER_CASES = [
     options: [
       {
         id: 'anderson',
-        label: '🏡 Dig a 3-foot pit through the 3rd-floor floorboards into the neighbour’s ceiling!',
+        label: '🏡 Dig a 3-foot trench right through the 3rd-floor floorboards into the flat below!',
         feedback: '😂 Downstairs Mr Higgins just had a sofa land on his teapot! Anderson shelters need a garden!',
       },
       {
         id: 'morrison',
-        label: '🪑 Assemble a heavy steel-topped indoor "Morrison Shelter" (doubles as the kitchen dining table by day, wire-mesh cage by night!)',
+        label: '🪑 Assemble an indoor steel Morrison Shelter—kitchen table by day, cage by night!',
         feedback: '✅ BRILLIANT! Named after Home Secretary Herbert Morrison in March 1941, its thick steel top protected families even if the house collapsed above them!',
       },
       {
         id: 'windows',
-        label: '🪟 Sit right beside untaped glass windows watching the searchlights',
+        label: '🪟 Sit beside untaped glass parlour windows watching the night searchlights overhead',
         feedback: '❌ Shattering window glass caused thousands of Blitz injuries—families taped crisscross paper strips on glass and sheltered inside steel cages!',
       },
     ],
@@ -64,17 +64,17 @@ const SHELTER_CASES = [
     options: [
       {
         id: 'kinder',
-        label: '🚂 Welcome her through the Kindertransport rescue programme (£50 guarantee sponsor & British foster family — organised by upstanders like Nicholas Winton, Doreen Warriner & Trevor Chadwick)!',
-        feedback: '💛 HISTORICALLY EXACT! Nearly 10,000 unaccompanied children were rescued on the Kindertransport (including 669 from Czechoslovakia on eight Prague trains) before war closed the borders!',
+        label: '🚂 Welcome her via the Kindertransport rescue (£50 sponsor & British foster family)!',
+        feedback: '💛 HISTORICALLY EXACT! Nearly 10,000 unaccompanied children were rescued on the Kindertransport (including 669 from Czechoslovakia on eight Prague trains organised by upstanders like Nicholas Winton, Doreen Warriner & Trevor Chadwick) before war closed the borders!',
       },
       {
         id: 'landarmy',
-        label: '🚜 Enlist nine-year-old Vera immediately into the adult Women’s Land Army',
+        label: '🚜 Enlist nine-year-old Vera immediately into the adult Women’s Land Army on a farm',
         feedback: '❌ The Women’s Land Army ("Land Girls") recruited adult women to plough farms—Vera was a nine-year-old schoolgirl!',
       },
       {
         id: 'warden',
-        label: '🪖 Issue her a tin helmet and put her in charge of Bletchley Park',
+        label: '🪖 Issue her a steel tin helmet and place her in command of Hut 8 at Bletchley Park',
         feedback: '❌ Keep nine-year-old Vera safe with her British foster family!',
       },
     ],
@@ -86,17 +86,17 @@ const SHELTER_CASES = [
     options: [
       {
         id: 'billeting',
-        label: '📋 Have the local Billeting Officer match them with a safe countryside host family!',
+        label: '📋 Have the Billeting Officer match them with a safe countryside host family!',
         feedback: '✅ SPOT-ON! Operation Pied Piper moved 1.5 million children and mothers out of target cities in three days, with Billeting Officers placing children in country homes!',
       },
       {
         id: 'ration',
-        label: '🥚 Give them 24 fresh eggs and 5lbs of chocolate from the Ration Book',
+        label: '🥚 Give them 24 fresh eggs and 5lbs of chocolate straight from the Ration Book',
         feedback: '😂 In wartime rationing (from Jan 1940), a typical adult ration allowed just ONE fresh egg a week and tiny ounces of butter/sugar!',
       },
       {
         id: 'back',
-        label: '🏙️ Put them straight back on the train to London Docks during the Blitz',
+        label: '🏙️ Put both children straight back on the next train to the East London Docks',
         feedback: '❌ London’s East End docks were prime Luftwaffe targets from 7 September 1940 ("Black Saturday")!',
       },
     ],
@@ -476,13 +476,13 @@ export function mountBlitzWardenEnigma(stageEl, pools, ctx = {}) {
               </h4>
               <div class="bsp-options">
                 <button type="button" class="bsp-opt-btn bw-q1-btn" data-ok="false" ${act1QuestionDone ? 'disabled' : ''}>
-                  <span class="bsp-key">A</span><span>Only 50,000 masks for MPs and generals in Westminster</span>
+                  <span class="bsp-key">A</span><span>Only 50,000 masks reserved strictly for MPs, cabinet ministers, and army generals in Westminster</span>
                 </button>
                 <button type="button" class="bsp-opt-btn bw-q1-btn ${act1QuestionDone ? 'right' : ''}" data-ok="true" ${act1QuestionDone ? 'disabled' : ''}>
-                  <span class="bsp-key">B</span><span>Around 38 million gas masks in cardboard shoulder-string boxes for every man, woman, and child!</span>
+                  <span class="bsp-key">B</span><span>Around 38 million gas masks in cardboard shoulder boxes for every man, woman, and child!</span>
                 </button>
                 <button type="button" class="bsp-opt-btn bw-q1-btn" data-ok="false" ${act1QuestionDone ? 'disabled' : ''}>
-                  <span class="bsp-key">C</span><span>None until 1944 because nobody feared poison gas</span>
+                  <span class="bsp-key">C</span><span>None at all until June 1944 because British civil defence leaders doubted poison gas existed</span>
                 </button>
               </div>
               ${act1Feedback}
@@ -715,10 +715,10 @@ export function mountBlitzWardenEnigma(stageEl, pools, ctx = {}) {
                 </h4>
                 <div class="bsp-options">
                   <button type="button" class="bsp-opt-btn bw-q3-btn ${act3QuestionDone ? 'right' : ''}" data-ok="true" ${act3QuestionDone ? 'disabled' : ''}>
-                    <span class="bsp-key">A</span><span>They needed Turing &amp; Welchman's electromechanical "Bombe" machine (and Tommy Flowers's electronic Colossus)!</span>
+                    <span class="bsp-key">A</span><span>They needed Turing &amp; Welchman's Bombe machine (and Tommy Flowers's Colossus)!</span>
                   </button>
                   <button type="button" class="bsp-opt-btn bw-q3-btn" data-ok="false" ${act3QuestionDone ? 'disabled' : ''}>
-                    <span class="bsp-key">B</span><span>Because German operators posted the daily settings to London by carrier pigeon</span>
+                    <span class="bsp-key">B</span><span>Because German U-boat operators posted every daily key to London by carrier pigeon</span>
                   </button>
                 </div>
                 ${act3Feedback}

@@ -19632,6 +19632,7 @@
             "OPEC"
           ],
           "answer": "Arab League leaders",
+          "a": "Arab League leaders",
           "explanation": "In October 1974 Arab League leaders recognised the PLO as the sole legitimate representative of Palestinians."
         },
         {
@@ -19644,6 +19645,7 @@
             "A wooden plough and a steel sword"
           ],
           "answer": "An olive branch and a gun",
+          "a": "An olive branch and a gun",
           "explanation": "Arafat declared that he carried both an olive branch and a freedom fighter’s gun."
         },
         {
@@ -19656,6 +19658,7 @@
             "Control of UNEF peacekeepers"
           ],
           "answer": "UN observer status",
+          "a": "UN observer status",
           "explanation": "Winning official UN observer status gave the PLO a permanent voice on the world stage."
         },
         {
@@ -19668,6 +19671,7 @@
             "The Security Council voted to repeal Resolution 242"
           ],
           "answer": "The PLO Charter still denied Israel’s right to exist",
+          "a": "The PLO Charter still denied Israel’s right to exist",
           "explanation": "Because the PLO Charter still denied Israel’s right to exist and cross-border guerrilla attacks carried on, Israelis refused talks."
         },
         {
@@ -19680,6 +19684,7 @@
             "The UN ordered them out of the West Bank"
           ],
           "answer": "They were expelled from Jordan",
+          "a": "They were expelled from Jordan",
           "explanation": "Expelled from Jordan by 1971 after Black September, PLO leaders and fighters relocated to Lebanon."
         },
         {
@@ -19692,6 +19697,7 @@
             "The Bar-Lev Zone"
           ],
           "answer": "Fatahland",
+          "a": "Fatahland",
           "explanation": "PLO training bases in southern Lebanon were nicknamed \"Fatahland\"."
         },
         {
@@ -19704,6 +19710,7 @@
             "They halted foreign weapon shipments to Beirut"
           ],
           "answer": "They upset Lebanon’s Christian–Muslim balance",
+          "a": "They upset Lebanon’s Christian–Muslim balance",
           "explanation": "PLO bases challenged Lebanon’s weak government and upset the fragile balance between Christians and Muslims."
         },
         {
@@ -19716,6 +19723,7 @@
             "Syrian armoured divisions crossed the Golan"
           ],
           "answer": "PLO militants hijacked a bus near Tel Aviv",
+          "a": "PLO militants hijacked a bus near Tel Aviv",
           "explanation": "Four days after the Coastal Road Massacre killed 38 Israelis, 26,000 Israeli troops invaded southern Lebanon."
         },
         {
@@ -19728,6 +19736,7 @@
             "UNEF"
           ],
           "answer": "UNIFIL",
+          "a": "UNIFIL",
           "explanation": "Operation Litani ended once UN peacekeepers (UNIFIL) deployed in southern Lebanon."
         },
         {
@@ -19740,6 +19749,7 @@
             "Egyptian warships imposed a blockade on Eilat"
           ],
           "answer": "Gunmen shot Israel’s ambassador in London",
+          "a": "Gunmen shot Israel’s ambassador in London",
           "explanation": "On 3 June 1982 Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London."
         },
         {
@@ -19752,6 +19762,7 @@
             "Abba Eban"
           ],
           "answer": "Ariel Sharon",
+          "a": "Ariel Sharon",
           "explanation": "Defence Minister Ariel Sharon pushed Israeli forces deep into Lebanon up to West Beirut."
         },
         {
@@ -19764,6 +19775,7 @@
             "Handed control of East Jerusalem to Jordan"
           ],
           "answer": "Shelled West Beirut and cut food and water",
+          "a": "Shelled West Beirut and cut food and water",
           "explanation": "Surrounded West Beirut endured two months of shelling with food, water, and electricity cut off."
         },
         {
@@ -19776,6 +19788,7 @@
             "Lord Caradon"
           ],
           "answer": "Philip Habib",
+          "a": "Philip Habib",
           "explanation": "US envoy Philip Habib arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation."
         },
         {
@@ -19788,6 +19801,7 @@
             "Oslo"
           ],
           "answer": "Tunis",
+          "a": "Tunis",
           "explanation": "American, French, and Italian troops oversaw the PLO’s sea evacuation to distant Tunis."
         },
         {
@@ -19800,6 +19814,7 @@
             "Jordan’s regular Arab Legion"
           ],
           "answer": "Christian Phalange militia",
+          "a": "Christian Phalange militia",
           "explanation": "Israeli commanders allowed allied Lebanese Christian Phalange militiamen inside the sealed camps."
         },
         {
@@ -19812,6 +19827,7 @@
             "Israel expelled US envoy Philip Habib during the ceasefire talks"
           ],
           "answer": "Israeli troops sealed the camps and failed to stop the Phalange",
+          "a": "Israeli troops sealed the camps and failed to stop the Phalange",
           "explanation": "Surrounding Israeli soldiers sealed off the camps and failed to intervene while Phalange militiamen killed civilians."
         },
         {
@@ -19824,6 +19840,7 @@
             "The Anglo-American Committee"
           ],
           "answer": "The Kahan Commission",
+          "a": "The Kahan Commission",
           "explanation": "Israel’s official Kahan Commission found Sharon bore indirect personal responsibility and forced him to resign."
         },
         {
@@ -19836,6 +19853,7 @@
             "Control of the Suez Canal"
           ],
           "answer": "A narrow security buffer zone",
+          "a": "A narrow security buffer zone",
           "explanation": "Israeli soldiers pulled back in January 1985 while keeping a narrow security buffer zone across southern Lebanon."
         },
         {
@@ -19848,6 +19866,7 @@
             "Black September"
           ],
           "answer": "Hezbollah",
+          "a": "Hezbollah",
           "explanation": "Occupying southern Lebanon gave rise to a dangerous new Islamist guerrilla enemy backed by Iran: Hezbollah."
         },
         {
@@ -19860,6 +19879,7 @@
             "Arab states immediately recognised Israel"
           ],
           "answer": "Damaged Israel’s moral standing among Western allies",
+          "a": "Damaged Israel’s moral standing among Western allies",
           "explanation": "Heavy civilian suffering in Beirut and Sabra and Shatila damaged Israel’s moral standing among Western allies and divided Israeli society."
         }
       ]
@@ -21127,6 +21147,7 @@
             "Ten years"
           ],
           "answer": "Twenty years",
+          "a": "Twenty years",
           "explanation": "By 1987 Palestinians in the Gaza Strip and West Bank had lived inside the Israeli occupied territories for twenty years under military rule."
         },
         {
@@ -21139,6 +21160,7 @@
             "Abolishing all Palestinian travel permits and IDs"
           ],
           "answer": "Checkpoints, curfews, house searches, and detention",
+          "a": "Checkpoints, curfews, house searches, and detention",
           "explanation": "Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and arrest without trial."
         },
         {
@@ -21151,6 +21173,7 @@
             "The United Nations paid direct subsidies to build them"
           ],
           "answer": "Arab land was seized for subsidised settler towns",
+          "a": "Arab land was seized for subsidised settler towns",
           "explanation": "Subsidised settler towns enjoyed superior housing, roads, and water supplies on confiscated Arab land."
         },
         {
@@ -21163,6 +21186,7 @@
             "Jordanian troops formally annexed East Jerusalem"
           ],
           "answer": "An army lorry hit Palestinian vans, killing four",
+          "a": "An army lorry hit Palestinian vans, killing four",
           "explanation": "Rumours swept the camps that the fatal Israeli army lorry crash was deliberate revenge."
         },
         {
@@ -21175,6 +21199,7 @@
             "Land for peace"
           ],
           "answer": "Shaking off",
+          "a": "Shaking off",
           "explanation": "Intifada is Arabic for \"shaking off\" Israeli control."
         },
         {
@@ -21187,6 +21212,7 @@
             "The uprising broke out in southern Lebanon"
           ],
           "answer": "PLO leaders were exiled far away in Tunis",
+          "a": "PLO leaders were exiled far away in Tunis",
           "explanation": "Because PLO leaders were exiled in Tunis, local spontaneous street rioting caught them by surprise."
         },
         {
@@ -21199,6 +21225,7 @@
             "UNRWA"
           ],
           "answer": "UNLU",
+          "a": "UNLU",
           "explanation": "Local community leaders formed the underground UNLU (Unified National Leadership of the Uprising) to organise civil resistance."
         },
         {
@@ -21211,6 +21238,7 @@
             "Moving the Arab League headquarters back to Cairo"
           ],
           "answer": "Boycotts of Israeli goods, strikes, and tax refusals",
+          "a": "Boycotts of Israeli goods, strikes, and tax refusals",
           "explanation": "Printed leaflets organised disciplined boycotts of Israeli goods, shop strikes, and refusals to pay Israeli taxes or carry identity cards."
         },
         {
@@ -21223,6 +21251,7 @@
             "Handing administrative control of Gaza back to Egypt"
           ],
           "answer": "An \"Iron Fist\" crackdown of curfews and detentions",
+          "a": "An \"Iron Fist\" crackdown of curfews and detentions",
           "explanation": "Rabin deployed thousands of extra troops enforcing curfews, school closures, home demolitions, and detention without trial."
         },
         {
@@ -21235,6 +21264,7 @@
             "UNIFIL"
           ],
           "answer": "Hamas",
+          "a": "Hamas",
           "explanation": "In Gaza, Palestinian Islamists founded Hamas in late 1987, rejecting any peace deal."
         },
         {
@@ -21247,6 +21277,7 @@
             "Western viewers demanded that Israel immediately annex Jordan"
           ],
           "answer": "Children throwing stones at tanks shifted global sympathy",
+          "a": "Children throwing stones at tanks shifted global sympathy",
           "explanation": "Television broadcasts showing unarmed children throwing stones at tanks shocked viewers in Europe and the USA and divided Israelis."
         },
         {
@@ -21259,6 +21290,7 @@
             "OPEC states quadrupled global oil prices in retaliation"
           ],
           "answer": "Both economies suffered from boycotts and costs",
+          "a": "Both economies suffered from boycotts and costs",
           "explanation": "Harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs."
         },
         {
@@ -21271,6 +21303,7 @@
             "Invited PLO leaders to move their base to Amman"
           ],
           "answer": "Gave up Jordan’s claim to the West Bank",
+          "a": "Gave up Jordan’s claim to the West Bank",
           "explanation": "In July 1988 Jordan’s King Hussein gave up Jordan’s claim to the West Bank, clearing the path for a Palestinian state there."
         },
         {
@@ -21283,6 +21316,7 @@
             "Rejecting UN observer status in New York"
           ],
           "answer": "A two-state solution alongside Israel",
+          "a": "A two-state solution alongside Israel",
           "explanation": "In November 1988 Arafat announced that the PLO backed a two-state solution alongside Israel."
         },
         {
@@ -21295,6 +21329,7 @@
             "Camp David"
           ],
           "answer": "Geneva",
+          "a": "Geneva",
           "explanation": "Arafat addressed a special United Nations session in Geneva in December 1988."
         },
         {
@@ -21307,6 +21342,7 @@
             "Handed Gaza back to Egyptian military administration"
           ],
           "answer": "Renounced terrorism and accepted Resolution 242",
+          "a": "Renounced terrorism and accepted Resolution 242",
           "explanation": "In Geneva in December 1988, Arafat delivered his renunciation of terrorism in a speech at the UN and accepted UN Resolution 242."
         },
         {
@@ -21319,6 +21355,7 @@
             "Imposed trade sanctions on Egypt"
           ],
           "answer": "Opened official talks with the PLO",
+          "a": "Opened official talks with the PLO",
           "explanation": "Having met Washington’s strict conditions, the USA immediately opened official talks with the PLO and pressed Israel to negotiate."
         },
         {
@@ -21331,6 +21368,7 @@
             "Fewer than 10 countries"
           ],
           "answer": "Over 80 countries",
+          "a": "Over 80 countries",
           "explanation": "By 1989 over 80 countries had promised to recognise the proclaimed State of Palestine."
         },
         {
@@ -21343,6 +21381,7 @@
             "Relocated their leadership to exiled bases in Tunis"
           ],
           "answer": "Rejected the deal and vowed to destroy Israel",
+          "a": "Rejected the deal and vowed to destroy Israel",
           "explanation": "Extremists inside Hamas and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel."
         },
         {
@@ -21355,6 +21394,7 @@
             "Israel invited Arafat directly into the Knesset instead"
           ],
           "answer": "Continuing attacks made Israel distrust PLO promises",
+          "a": "Continuing attacks made Israel distrust PLO promises",
           "explanation": "Continuing militant attacks made Israel’s government distrust PLO promises and reject talks until the peace talks of 1991–93."
         }
       ]

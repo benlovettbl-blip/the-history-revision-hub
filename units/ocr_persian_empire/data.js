@@ -1069,9 +1069,9 @@ export default {
           "q": "Which contemporary Babylonian clay tablet confirms that Astyages’ own army mutinied against him?",
           "options": [
             "The Nabonidus Chronicle",
-            "The Rosetta Stone",
-            "The Twelve Tables",
-            "The Parian Marble"
+            "The Behistun Rock Inscription",
+            "The Rosetta Stone Decree",
+            "The Royal Persepolis Tablet"
           ],
           "correct": 0,
           "answer": "The Nabonidus Chronicle",
@@ -1099,9 +1099,9 @@ export default {
           "q": "How did Cyrus treat Astyages after capturing Ecbatana in 550 BC?",
           "options": [
             "He spared Astyages’ life and kept him honourably at court",
-            "He executed him in Athens",
-            "He exiled him to Rome",
-            "He restored him as King of Babylon"
+            "He paraded Astyages in chains through Pasargadae and exiled him to Babylon",
+            "He executed Astyages publicly before the assembled Median nobles",
+            "He left Astyages on the Median throne as a tributary king in Ecbatana"
           ],
           "correct": 0,
           "answer": "He spared Astyages’ life and kept him honourably at court",
@@ -1159,9 +1159,9 @@ export default {
           "q": "Which famous Greek sanctuary gave Croesus the prophecy that he would \"destroy a great empire\"?",
           "options": [
             "The Oracle of Apollo at Delphi",
-            "The Parthenon at Athens",
-            "Olympia",
-            "Dodona"
+            "The Sanctuary of Zeus Ammon at Siwa Oasis",
+            "The Temple of Artemis at Ephesus",
+            "The Sanctuary of Zeus at Olympia"
           ],
           "correct": 0,
           "answer": "The Oracle of Apollo at Delphi",
@@ -1204,9 +1204,9 @@ export default {
           "q": "What fatal mistake did Croesus make upon returning to Sardis as winter approached?",
           "options": [
             "He disbanded his foreign mercenaries assuming Cyrus would not march in winter",
-            "He burned his own citadel walls",
-            "He sank his Aegean fleet",
-            "He abdicated in favour of Pactyes"
+            "He marched his entire army straight back across the Halys River to invade Persis",
+            "He handed command of Sardis to Pactyes and sailed to consult the Delphic Oracle",
+            "He burned the lower city of Sardis and retreated into the northern mountains"
           ],
           "correct": 0,
           "answer": "He disbanded his foreign mercenaries assuming Cyrus would not march in winter",
@@ -1234,9 +1234,9 @@ export default {
           "q": "How did Cyrus neutralise Lydia’s feared lance cavalry on the plain of Thymbra outside Sardis?",
           "options": [
             "Placing baggage camels in front whose smell terrified the Lydian horses",
-            "He flooded the plain using a canal",
-            "He deployed war elephants from India",
-            "He fought at sea in triremes"
+            "Digging deep ditches across the plain to break the charge of Lydian lancers",
+            "Importing trained war elephants from Bactria to scatter the Lydian flank",
+            "Ordering Ionian hoplites to lock bronze shields in front of his archers"
           ],
           "correct": 0,
           "answer": "Placing baggage camels in front whose smell terrified the Lydian horses",
@@ -2020,10 +2020,10 @@ export default {
           "question": "Which deity did King Nabonidus controversially promote alongside or above Marduk?",
           "q": "Which deity did King Nabonidus controversially promote alongside or above Marduk?",
           "options": [
-            "Athena of Athens",
+            "The storm-god Adad of Damascus",
             "The moon-god Sin of Harran",
-            "Osiris of Abydos",
-            "Mars of Rome"
+            "The Egyptian creator-god Ptah",
+            "The sun-god Shamash of Sippar"
           ],
           "correct": 1,
           "answer": "The moon-god Sin of Harran",
@@ -2110,10 +2110,10 @@ export default {
           "question": "How did Herodotus (Histories 1.191) claim Cyrus’ troops bypassed Babylon’s formidable walls?",
           "q": "How did Herodotus (Histories 1.191) claim Cyrus’ troops bypassed Babylon’s formidable walls?",
           "options": [
-            "By building a wooden horse",
+            "By bribing Marduk’s priests at Esagila to unbar the bronze Ishtar Gate after dark",
             "By diverting the River Euphrates so troops waded along the riverbed during a festival",
-            "By tunnelling under the Ishtar Gate with elephants",
-            "By starving the city for ten years"
+            "By building tall wooden siege towers along the outer moat to scale the brick walls",
+            "By starving the city over an eighteen-month blockade until Belshazzar surrendered"
           ],
           "correct": 1,
           "answer": "By diverting the River Euphrates so troops waded along the riverbed during a festival",
@@ -2155,10 +2155,10 @@ export default {
           "question": "In what script and language was the Cyrus Cylinder inscribed?",
           "q": "In what script and language was the Cyrus Cylinder inscribed?",
           "options": [
-            "Latin alphabet",
-            "Ionic Greek",
+            "Old Persian cuneiform script",
+            "Eastern Aramaic royal script",
             "Babylonian Akkadian cuneiform",
-            "Egyptian demotic"
+            "Lydian alphabetic inscriptions"
           ],
           "correct": 2,
           "answer": "Babylonian Akkadian cuneiform",
@@ -2170,10 +2170,10 @@ export default {
           "question": "Where was the Cyrus Cylinder originally placed in 539 BC?",
           "q": "Where was the Cyrus Cylinder originally placed in 539 BC?",
           "options": [
-            "Displayed in the Athenian Agora",
+            "Mounted on a stone plinth inside the Esagila courtyard for pilgrims to read",
             "Buried as a royal foundation deposit inside Babylon’s walls/precincts",
-            "Carved high on a cliff at Bisitun",
-            "Sunk into the Halys River"
+            "Carved onto the cliff face overlooking the Royal Road at Mount Bisitun",
+            "Carried back to Pasargadae and sealed inside Cyrus’ stepped limestone tomb"
           ],
           "correct": 1,
           "answer": "Buried as a royal foundation deposit inside Babylon’s walls/precincts",
@@ -2186,9 +2186,9 @@ export default {
           "q": "According to the Cyrus Cylinder, why had Marduk grown angry with King Nabonidus?",
           "options": [
             "An ungodly tyrant who exhausted ordinary people with unpaid labour",
-            "Nabonidus allied with Athens against Sparta",
-            "Nabonidus minted impure silver coins",
-            "Nabonidus converted to Christianity"
+            "Nabonidus had allied secretly with Croesus of Lydia and Pharaoh Amasis II",
+            "Nabonidus had melted down golden temple vessels to pay Bactrian mercenaries",
+            "Nabonidus had abandoned Babylon’s walls and surrendered Sippar without a fight"
           ],
           "correct": 0,
           "answer": "An ungodly tyrant who exhausted ordinary people with unpaid labour",
@@ -2200,10 +2200,10 @@ export default {
           "question": "What did Cyrus do with the provincial cult statues that Nabonidus had brought into Babylon?",
           "q": "What did Cyrus do with the provincial cult statues that Nabonidus had brought into Babylon?",
           "options": [
-            "Melted them down for Daric coins",
+            "Melted down the bronze statues to strike royal Daric coinage at Susa",
             "Rebuilt shrines and sent stolen god-statues and exiled families home",
-            "Sent them to Pasargadae as war trophies",
-            "Sold them to King Croesus"
+            "Moved the regional cult statues to Pasargadae to honour his own Persian ancestors",
+            "Sold the temple treasures to Phoenician merchants to fund his western campaigns"
           ],
           "correct": 1,
           "answer": "Rebuilt shrines and sent stolen god-statues and exiled families home",
@@ -2260,10 +2260,10 @@ export default {
           "question": "What confiscated treasures did Cyrus return to the Jewish community under Sheshbazzar?",
           "q": "What confiscated treasures did Cyrus return to the Jewish community under Sheshbazzar?",
           "options": [
-            "Lydian war chariots",
+            "Cedar beams from Mount Lebanon and bronze gates for the city walls",
             "Gold and silver temple vessels taken from Jerusalem by Nebuchadnezzar",
-            "The Trojan Palladium",
-            "Spartan bronze shields"
+            "Royal tax exemptions and grain rations granted directly from Babylon’s stores",
+            "Captured Lydian cavalry horses and silver bullion from Sardis’ treasury"
           ],
           "correct": 1,
           "answer": "Gold and silver temple vessels taken from Jerusalem by Nebuchadnezzar",
@@ -2276,9 +2276,9 @@ export default {
           "q": "How did restoring a loyal Judaean community in Palestine benefit Persia strategically after 538 BC?",
           "options": [
             "Restoring Judah placed loyal allies right beside rival Egypt",
-            "It gave Persia a fleet in the Baltic Sea",
-            "It conquered mainland Greece immediately",
-            "It blocked Alexander at the Indus"
+            "It guaranteed Phoenician warships would sail immediately against Egypt’s Delta",
+            "It gave Cyrus direct military access across the Euphrates into northern Media",
+            "It forced Sparta and Athens to send regular silver tribute to Persian satraps"
           ],
           "correct": 0,
           "answer": "Restoring Judah placed loyal allies right beside rival Egypt",
@@ -2964,9 +2964,9 @@ export default {
           "q": "In which Persian homeland region did Cyrus build his royal ceremonial capital of Pasargadae?",
           "options": [
             "Persis (southern Iran)",
-            "Lydia",
-            "Attica",
-            "Lower Egypt"
+            "The fertile valley of Babylonia",
+            "The coastal plains of Phoenicia",
+            "The highland kingdom of Media"
           ],
           "correct": 0,
           "answer": "Persis (southern Iran)",
@@ -2978,10 +2978,10 @@ export default {
           "question": "According to classical tradition, why did Cyrus choose that exact plain for the construction of Pasargadae?",
           "q": "According to classical tradition, why did Cyrus choose that exact plain for the construction of Pasargadae?",
           "options": [
-            "It was an island in the Aegean Sea",
+            "It lay directly beside the Tigris River linking Babylon to the Persian Gulf",
             "The Murghab plain in Persis where Persian riders defeated Astyages",
-            "It contained the pyramids of Giza",
-            "It was the birthplace of King Croesus"
+            "Its limestone quarries supplied stone for every palace from Sardis to Memphis",
+            "It had served as the sacred mountain burial ground of Median kings for centuries"
           ],
           "correct": 1,
           "answer": "The Murghab plain in Persis where Persian riders defeated Astyages",
@@ -3024,9 +3024,9 @@ export default {
           "q": "How was water distributed across the royal garden at Pasargadae?",
           "options": [
             "Through carved limestone water channels and basins dividing the garden into four quarters",
-            "By Roman brick viaducts from the Tiber",
-            "Only by monsoon rainfall",
-            "By flooding the Halys River"
+            "Through deep underground aqueducts cut beneath the Tigris to reach the palace floor",
+            "By building raised terracotta aqueduct arches copied from Babylonian city walls",
+            "By channelling spring snowmelt into a single central lake around Palace P"
           ],
           "correct": 0,
           "answer": "Through carved limestone water channels and basins dividing the garden into four quarters",
@@ -3038,10 +3038,10 @@ export default {
           "question": "Which three cultural traditions are combined on the Four-Winged Guardian relief at Gate R in Pasargadae?",
           "q": "Which three cultural traditions are combined on the Four-Winged Guardian relief at Gate R in Pasargadae?",
           "options": [
-            "Roman toga, Viking helmet, and Greek shield",
+            "A Median riding tunic, Lydian helmet, and Babylonian battle standard",
             "Elamite royal robe, four Assyrian-Babylonian wings, and an Egyptian-Syrian hemhem crown",
-            "Chinese silk, Indian elephant, and Spartan spear",
-            "Macedonian sarissa, Athenian owl, and Trojan horse"
+            "A Greek bronze cuirass, Ionian plumed crest, and a Phoenician cedar sceptre",
+            "An Egyptian linen kilt, Phrygian royal cap, and a Persian two-wheeled chariot"
           ],
           "correct": 1,
           "answer": "Elamite royal robe, four Assyrian-Babylonian wings, and an Egyptian-Syrian hemhem crown",
@@ -3053,10 +3053,10 @@ export default {
           "question": "What were Palace S and Palace P at Pasargadae?",
           "q": "What were Palace S and Palace P at Pasargadae?",
           "options": [
-            "Naval shipyards on the Red Sea",
+            "Fortified guard citadels built to repel Median and Scythian cavalry raids",
             "Halls looking out across the walled pairidaeza paradise garden",
-            "Underground grain silos in Babylon",
-            "Gladiator amphitheatres"
+            "Underground stone treasuries storing Lydian and Babylonian silver bullion",
+            "Covered royal barracks housing the ten thousand Persian spear-guards"
           ],
           "correct": 1,
           "answer": "Halls looking out across the walled pairidaeza paradise garden",
@@ -3084,9 +3084,9 @@ export default {
           "q": "Why did raising Cyrus’ burial chamber high on stone steps respect Persian religious beliefs?",
           "options": [
             "Persian religious rules against a dead body touching sacred earth",
-            "It copied the Parthenon in Athens",
-            "It floated during Nile floods",
-            "It hid the tomb underground"
+            "Raising the chamber above floodwater prevented seasonal spring rains reaching it",
+            "Copying the six-stepped limestone ziggurats he had captured in Babylonia",
+            "Keeping tomb robbers from tunnelling into the golden coffin from below ground"
           ],
           "correct": 0,
           "answer": "Persian religious rules against a dead body touching sacred earth",
@@ -3174,9 +3174,9 @@ export default {
           "q": "How did Cyrus capture Queen Tomyris’ son Spargapises in Herodotus’ narrative?",
           "options": [
             "Leaving strong wine in camp to trap Tomyris’ son Spargapises",
-            "By deploying baggage camels",
-            "By bribing the Delphic Oracle",
-            "By diverting the River Nile"
+            "Bribing Massagetae chieftains with captured Lydian gold and silver coins",
+            "Sending baggage camels across the Araxes River to stampede her mounted archers",
+            "Surprising the Massagetae camp during their spring harvest festival at night"
           ],
           "correct": 0,
           "answer": "Leaving strong wine in camp to trap Tomyris’ son Spargapises",
@@ -3188,10 +3188,10 @@ export default {
           "question": "What gruesome act did Queen Tomyris perform upon Cyrus’ corpse in Herodotus 1.214?",
           "q": "What gruesome act did Queen Tomyris perform upon Cyrus’ corpse in Herodotus 1.214?",
           "options": [
-            "Burned him on a pyre at Sardis",
+            "Left his corpse unburied on the steppe as food for wild birds and jackals",
             "Plunged his severed head into a wineskin of human blood to \"quench his thirst\"",
-            "Threw him from the Acropolis",
-            "Mummified him at Memphis"
+            "Paraded his severed head on a spear across the nomadic camps beyond the Jaxartes",
+            "Burned his body on a wooden pyre and cast the ashes into the River Araxes"
           ],
           "correct": 1,
           "answer": "Plunged his severed head into a wineskin of human blood to \"quench his thirst\"",
@@ -3204,9 +3204,9 @@ export default {
           "q": "Why does Herodotus’ own wording in Histories 1.214 encourage historians to treat the wineskin story cautiously?",
           "options": [
             "Herodotus’ Massagetae tale was only one of several stories he heard",
-            "He says he witnessed the battle personally in 530 BC",
-            "He quotes Queen Tomyris’ cuneiform diary",
-            "He says Cyrus never existed"
+            "He admits he personally visited the battlefield fifty years after Cyrus’ death",
+            "He quotes an official royal inscription carved at Pasargadae by Cambyses II",
+            "He says Greek merchants from Sardis fabricated the entire Massagetae campaign"
           ],
           "correct": 0,
           "answer": "Herodotus’ Massagetae tale was only one of several stories he heard",
@@ -3939,9 +3939,9 @@ export default {
           "q": "In Herodotus 3.1, whose daughter did Amasis II allegedly send to Persia disguised as his own child?",
           "options": [
             "Nitetis, daughter of deposed Pharaoh Apries",
-            "Queen Tomyris",
-            "Mandane of Media",
-            "Atossa"
+            "The granddaughter of Nabonidus, disguised as a Median royal princess",
+            "A Greek noblewoman from Halicarnassus who betrayed Egyptian naval secrets",
+            "His own younger sister, whom Amasis hoped would spy on the Persian court"
           ],
           "correct": 0,
           "answer": "Nitetis, daughter of deposed Pharaoh Apries",
@@ -3954,9 +3954,9 @@ export default {
           "q": "Why did Cambyses finally force spared pharaoh Psammetichus III to drink bull’s blood?",
           "options": [
             "He was caught stirring up an Egyptian revolt",
-            "He fled to Athens",
-            "He burned Pasargadae",
-            "He refused to speak Greek"
+            "Cambyses discovered he had tried to poison the Persian governors",
+            "Psammetichus refused to recognise Cambyses as Great King of Persia",
+            "Amasis’ loyal Greek mercenaries threatened to rescue him from Memphis"
           ],
           "correct": 0,
           "answer": "He was caught stirring up an Egyptian revolt",
@@ -3968,10 +3968,10 @@ export default {
           "question": "Which Greek mercenary officer defected from Amasis II to provide Cambyses with vital intelligence on Egypt?",
           "q": "Which Greek mercenary officer defected from Amasis II to provide Cambyses with vital intelligence on Egypt?",
           "options": [
-            "Miltiades",
+            "Aristagoras of Miletus",
             "Phanes of Halicarnassus",
-            "Xenophon",
-            "Leonidas"
+            "Syloson of Samos",
+            "Histiaeus of Miletus"
           ],
           "correct": 1,
           "answer": "Phanes of Halicarnassus",
@@ -3998,10 +3998,10 @@ export default {
           "question": "How did Cambyses supply drinking water for his army across the Sinai desert?",
           "q": "How did Cambyses supply drinking water for his army across the Sinai desert?",
           "options": [
-            "By digging a canal from Babylon",
+            "By loading leather water-skins aboard swift Egyptian river barges along the coast",
             "Blood-oaths of friendship with the King of the Arabs for water camels",
-            "By melting snow",
-            "By marching only at night without water"
+            "By marching slowly during winter rains when desert wells were full of water",
+            "By digging shallow wells every night along the Gaza caravan trail with Cypriot labour"
           ],
           "correct": 1,
           "answer": "Blood-oaths of friendship with the King of the Arabs for water camels",
@@ -4014,9 +4014,9 @@ export default {
           "q": "Which Levantine maritime cities formed the backbone of Cambyses’ new Mediterranean war-fleet?",
           "options": [
             "The Phoenician cities (such as Sidon and Tyre)",
-            "Corinth and Megara",
-            "Carthage and Rome",
-            "Massalia"
+            "The Ionian and Dorian Greek fleets of mainland Peloponnese",
+            "Carthaginian warships hired from the western Mediterranean coast",
+            "Egyptian triremes captured earlier by Cyrus along the Syrian shore"
           ],
           "correct": 0,
           "answer": "The Phoenician cities (such as Sidon and Tyre)",
@@ -4073,10 +4073,10 @@ export default {
           "question": "How did Egypt’s Greek and Carian mercenaries take revenge on Phanes right before the Battle of Pelusium?",
           "q": "How did Egypt’s Greek and Carian mercenaries take revenge on Phanes right before the Battle of Pelusium?",
           "options": [
-            "They burned Halicarnassus",
+            "Executed his brothers in Memphis and sent their heads back to his camp",
             "Dragged Phanes’ young sons between the lines and slit their throats over a wine-bowl",
-            "They bribed the Arabs",
-            "They surrendered without fighting"
+            "Stoned the Persian herald outside Pelusium before charging the Persian line",
+            "Refused to fight for Psammetichus unless paid double silver wages in advance"
           ],
           "correct": 1,
           "answer": "Dragged Phanes’ young sons between the lines and slit their throats over a wine-bowl",
@@ -4103,10 +4103,10 @@ export default {
           "question": "What happened to the Mytilenean ship and Persian herald Cambyses sent into Memphis to offer surrender terms?",
           "q": "What happened to the Mytilenean ship and Persian herald Cambyses sent into Memphis to offer surrender terms?",
           "options": [
-            "They were crowned with gold",
+            "They accepted Cambyses’ terms and opened the city gates within three days",
             "Panicked crowds in Memphis tore its two hundred crewmen apart",
-            "They sailed back to Samos",
-            "They defected to Psammetichus"
+            "They forced the ship back out to sea and sailed downstream to Pelusium",
+            "They arrested the Persian herald and sent him as a prisoner to Sparta"
           ],
           "correct": 1,
           "answer": "Panicked crowds in Memphis tore its two hundred crewmen apart",
@@ -4119,9 +4119,9 @@ export default {
           "q": "Which neighbouring North African peoples submitted voluntarily and sent gifts after Memphis fell?",
           "options": [
             "Libyans and the Greeks of Cyrene and Barca",
-            "Carthaginians and Romans",
-            "Numidians and Gauls",
-            "Scythians"
+            "Nubian chieftains and Greek cities across Sicily",
+            "The Phoenician port cities of Tyre and Byblos",
+            "Spartan colonists and the rulers of Carthage"
           ],
           "correct": 0,
           "answer": "Libyans and the Greeks of Cyrene and Barca",
@@ -4134,9 +4134,9 @@ export default {
           "q": "How did Cambyses initially treat captive Pharaoh Psammetichus III after taking Memphis?",
           "options": [
             "He spared his life and kept him honourably at court in traditional Persian style",
-            "He crucified him immediately at Pelusium",
-            "He sent him to Athens",
-            "He drowned him in the Nile"
+            "He immediately paraded him in chains through Memphis and executed him at the gate",
+            "He exiled him to a small estate in Lydia alongside his surviving Greek allies",
+            "He forced him to abdicate in favour of Udjahorresnet and serve as a temple scribe"
           ],
           "correct": 0,
           "answer": "He spared his life and kept him honourably at court in traditional Persian style",
@@ -4149,9 +4149,9 @@ export default {
           "q": "Why did Cambyses ultimately order the death of Psammetichus III (by drinking bull’s blood)?",
           "options": [
             "Psammetichus was caught stirring up an Egyptian rebellion against Persian rule",
-            "Psammetichus refused to speak Greek",
-            "Psammetichus insulted Polycrates",
-            "Psammetichus stole the Cyrus Cylinder"
+            "Psammetichus refused to reveal where Amasis had hidden the royal treasury",
+            "Psammetichus attacked Cambyses’ royal guards inside the palace at Memphis",
+            "Psammetichus tried to flee south into Kush to raise a Nubian mercenary army"
           ],
           "correct": 0,
           "answer": "Psammetichus was caught stirring up an Egyptian rebellion against Persian rule",
@@ -4179,9 +4179,9 @@ export default {
           "q": "In Passage A (Herodotus 3.4 & 3.9), what quality of Cambyses’ leadership stands out before he entered Egypt?",
           "options": [
             "Four patient years of preparation (530–526 BC) to finish his father’s map",
-            "Complete refusal to use ships",
-            "Blind reliance on Delphi’s oracle",
-            "Fighting without allies"
+            "Immediate reckless haste in 529 BC without securing naval or Arab support",
+            "Blindly trusting Delphic prophecies in 527 BC rather than local scout reports",
+            "Refusing all Phoenician and Cypriot fleets during his 528 BC Sinai advance"
           ],
           "correct": 0,
           "answer": "Four patient years of preparation (530–526 BC) to finish his father’s map",
@@ -4920,9 +4920,9 @@ export default {
           "q": "Which Egyptian creator-god of Memphis was the Apis bull believed to embody on earth?",
           "options": [
             "Ptah (linked also with Osiris)",
-            "Apollo",
-            "Marduk",
-            "Ares"
+            "Amun-Ra of Thebes and Karnak",
+            "Neith, war-goddess of Sais",
+            "Anubis, guardian of tombs"
           ],
           "correct": 0,
           "answer": "Ptah (linked also with Osiris)",
@@ -4934,10 +4934,10 @@ export default {
           "question": "What sacrilege did Herodotus claim Cambyses committed against the corpse of Pharaoh Amasis II at Sais?",
           "q": "What sacrilege did Herodotus claim Cambyses committed against the corpse of Pharaoh Amasis II at Sais?",
           "options": [
-            "Threw it into the Red Sea",
+            "Had the royal tomb sealed with stone and banned priests from offering sacrifices",
             "Dragged the embalmed mummy from its tomb, whipped it, and burned it",
-            "Sent it to Pasargadae",
-            "Sold it to Polycrates"
+            "Shipped the golden sarcophagus to Susa and scattered the treasures among troops",
+            "Ordered Egyptian masons to chisel Amasis’ royal cartouche off every temple wall"
           ],
           "correct": 1,
           "answer": "Dragged the embalmed mummy from its tomb, whipped it, and burned it",
@@ -4950,9 +4950,9 @@ export default {
           "q": "Why was Cambyses’ planned naval expedition west against Carthage cancelled?",
           "options": [
             "Phoenician crews refused to attack their own relatives in Carthage",
-            "Sparta sank the Persian fleet",
-            "Amasis defeated them at sea",
-            "The Nile froze over"
+            "Storms wrecked the Persian transport fleet off the coast of Cyrene",
+            "Carthage offered annual silver tribute to avoid a coastal siege",
+            "Egyptian priests warned Cambyses that the sea god forbade sailing west"
           ],
           "correct": 0,
           "answer": "Phoenician crews refused to attack their own relatives in Carthage",
@@ -4980,9 +4980,9 @@ export default {
           "q": "Which southern kingdom up the Nile did Cambyses march against before supply shortages forced his main column back?",
           "options": [
             "Kush (Ethiopia / Nubia)",
-            "Lydia",
-            "Media",
-            "Macedon"
+            "The island kingdom of Cyprus",
+            "The Ionian coast of Asia Minor",
+            "The Libyan cities of Cyrene"
           ],
           "correct": 0,
           "answer": "Kush (Ethiopia / Nubia)",
@@ -5009,10 +5009,10 @@ export default {
           "question": "What does Louvre Apis Epitaph Stele IM 4133 (dated Year 6 of Cambyses, 524 BC) show at its top?",
           "q": "What does Louvre Apis Epitaph Stele IM 4133 (dated Year 6 of Cambyses, 524 BC) show at its top?",
           "options": [
-            "Cambyses stabbing the bull",
+            "Pharaoh Cambyses sacrificing Greek prisoners to avenge his soldiers’ deaths",
             "Pharaoh Cambyses kneeling in native Egyptian royal dress honouring the sacred Apis bull",
-            "Darius trampling Gaumata",
-            "Greek triremes at Salamis"
+            "Cambyses’ Persian judges condemning rebellious priests of Memphis to exile",
+            "Pharaoh Amasis II kneeling before the Apis bull prior to the Persian invasion"
           ],
           "correct": 1,
           "answer": "Pharaoh Cambyses kneeling in native Egyptian royal dress honouring the sacred Apis bull",
@@ -5025,9 +5025,9 @@ export default {
           "q": "What physical funerary monument inside the Serapeum did Cambyses donate for the Apis bull in 524 BC?",
           "options": [
             "A giant granite sarcophagus and royal linen burial",
-            "A wooden pyre",
-            "A Greek amphora",
-            "A stepped ziggurat"
+            "A wooden chamber decorated with Median silver reliefs",
+            "A modest limestone slab inscribed only in Old Persian",
+            "A bronze shrine looted from the Temple of Neith at Sais"
           ],
           "correct": 0,
           "answer": "A giant granite sarcophagus and royal linen burial",
@@ -5070,9 +5070,9 @@ export default {
           "q": "What official Egyptian throne-name did Udjahorresnet compose for Cambyses II?",
           "options": [
             "Mesuti-Re (\"Offspring of Ra\")",
-            "shahanshah",
-            "Augustus",
-            "Ptolemy Soter"
+            "Shahanshah ('King of Kings')",
+            "Pharaoh of Memphis and Sais",
+            "Beloved Servant of Ahuramazda"
           ],
           "correct": 0,
           "answer": "Mesuti-Re (\"Offspring of Ra\")",
@@ -5085,9 +5085,9 @@ export default {
           "q": "Which famous Egyptian delta sanctuary did Udjahorresnet persuade Cambyses to clear of squatting foreign soldiers?",
           "options": [
             "The Temple of the goddess Neith at Sais",
-            "Esagila in Babylon",
-            "Temple of Artemis at Ephesus",
-            "Parthenon"
+            "The Temple of Ptah in central Memphis",
+            "The Sanctuary of Amun at Siwa Oasis",
+            "The Temple of Horus at Edfu in the south"
           ],
           "correct": 0,
           "answer": "The Temple of the goddess Neith at Sais",
@@ -5100,9 +5100,9 @@ export default {
           "q": "How did Cambyses behave when he visited the purified Temple of Neith at Sais in person?",
           "options": [
             "Evicted every soldier, purified the shrine, restored offerings, and bowed to Neith",
-            "He burned the temple down",
-            "He stole Neith’s statue for Susa",
-            "He banned Egyptian priests"
+            "He ordered the temple revenues cut in half to fund his expedition south into Kush",
+            "He left the foreign garrison inside the sanctuary while he marched to Memphis",
+            "He removed Neith’s sacred statues and replaced them with Persian fire altars"
           ],
           "correct": 0,
           "answer": "Evicted every soldier, purified the shrine, restored offerings, and bowed to Neith",
@@ -5130,9 +5130,9 @@ export default {
           "q": "What honest admission on Udjahorresnet’s statue makes his praise of Cambyses even more believable?",
           "options": [
             "Admitting foreign troops camped inside the Temple of Neith during the 525 BC invasion",
-            "He claims no Persian soldier ever entered Egypt",
-            "He says Cambyses was born in Sais",
-            "He says Psammetichus won Pelusium"
+            "Claiming Cambyses landed unopposed in 526 BC with zero wartime disruption at Sais",
+            "Boasting that Egyptian fleets crushed Cambyses’ Phoenician ships in 525 BC",
+            "Insisting Psammetichus III ruled peacefully alongside Persians until 522 BC"
           ],
           "correct": 0,
           "answer": "Admitting foreign troops camped inside the Temple of Neith during the 525 BC invasion",
@@ -5145,9 +5145,9 @@ export default {
           "q": "According to an Egyptian Demotic papyrus, what unpopular economic policy did Cambyses enforce across Egypt?",
           "options": [
             "He sharply reduced royal subsidies of grain, cattle, silver, and firewood to most Egyptian temples",
-            "He abolished all taxes for ten years",
-            "He gave every temple 1,000 talents of gold",
-            "He banned farming on the Nile"
+            "He doubled royal grain and cattle handouts to every small shrine along the Nile Delta",
+            "He abolished all land taxes on Egyptian farmers while forcing priests to pay silver",
+            "He seized every golden statue from Memphis and Heliopolis to pay his Arab allies"
           ],
           "correct": 0,
           "answer": "He sharply reduced royal subsidies of grain, cattle, silver, and firewood to most Egyptian temples",
@@ -5160,9 +5160,9 @@ export default {
           "q": "How does that Demotic tax-cutting decree help explain Herodotus’ hostile portrait of Cambyses seventy-five years later?",
           "options": [
             "Angry priests took revenge for slashed handouts by feeding monster stories to Greek visitors",
-            "Herodotus translated the Demotic papyrus word-for-word",
-            "Egyptian priests loved paying higher taxes",
-            "Cambyses outlawed writing"
+            "Greek merchants in Naucratis translated the Demotic decree word-for-word for Herodotus",
+            "Temple priests praised Cambyses’ tax reforms while blaming Darius I for temple poverty",
+            "Cambyses outlawed Egyptian hieroglyphs, forcing oral stories to survive underground"
           ],
           "correct": 0,
           "answer": "Angry priests took revenge for slashed handouts by feeding monster stories to Greek visitors",
@@ -5175,9 +5175,9 @@ export default {
           "q": "Why did later Persian court tradition under Darius I do little to defend Cambyses’ reputation?",
           "options": [
             "After 522 BC, Darius I gladly let his predecessor look bad",
-            "Darius was Cambyses’ grandson",
-            "Darius abandoned Egypt permanently",
-            "Darius hated Cyrus the Great"
+            "Because Darius I abandoned Egypt after 521 BC and never revisited Memphis",
+            "Because Darius I was Cambyses’ younger brother and opposed the 525 BC invasion",
+            "Because Darius I praised Bardiya after 522 BC as Cyrus’ rightful successor"
           ],
           "correct": 0,
           "answer": "After 522 BC, Darius I gladly let his predecessor look bad",
@@ -5190,9 +5190,9 @@ export default {
           "q": "Overall, how do modern historians best summarise Cambyses’ attitude towards Egyptian culture?",
           "options": [
             "Shrewd respect for local religion and Egyptian culture modelled on Cyrus",
-            "Total genocidal destruction of every temple on the Nile",
-            "Complete conversion of Persia to worship Ptah",
-            "Identical in every detail to Herodotus Book 3"
+            "Relentless destruction of every native sanctuary along the Nile valley",
+            "Complete adoption of Zoroastrian fire worship across all Egyptian towns",
+            "Faithful confirmation of every hostile detail in Herodotus Book 3"
           ],
           "correct": 0,
           "answer": "Shrewd respect for local religion and Egyptian culture modelled on Cyrus",
@@ -5915,9 +5915,9 @@ export default {
           "q": "What military post did young Darius hold in Cambyses II’s entourage in Egypt before 522 BC?",
           "options": [
             "Young spear-guard beside Cambyses",
-            "Phoenician admiral",
-            "High Priest of Ptah",
-            "Governor of Sparta"
+            "Commander of the Phoenician fleet",
+            "Satrap of conquered Babylonia",
+            "Royal judge at Sardis’ citadel"
           ],
           "correct": 0,
           "answer": "Young spear-guard beside Cambyses",
@@ -5930,9 +5930,9 @@ export default {
           "q": "According to Herodotus 3.64, how did Cambyses II suffer his fatal wound in Syria in summer 522 BC?",
           "options": [
             "The cap slipped off his scabbard and his bare dagger stabbed his thigh",
-            "He drowned crossing the Nile",
-            "Queen Tomyris killed him",
-            "He was struck by an Athenian arrow"
+            "He was assassinated in his tent by Median conspirators loyal to Bardiya",
+            "He fell from his chariot while crossing the Sinai desert toward Gaza",
+            "He died of fever inside the royal palace at Memphis before marching north"
           ],
           "correct": 0,
           "answer": "The cap slipped off his scabbard and his bare dagger stabbed his thigh",
@@ -5945,9 +5945,9 @@ export default {
           "q": "How had Cambyses misinterpreted the Egyptian oracle from Buto predicting he would die in \"Ecbatana\"?",
           "options": [
             "Dying at a Syrian town called Ecbatana",
-            "He thought Ecbatana was a ship",
-            "He thought it meant Memphis",
-            "He never heard the oracle"
+            "He assumed Ecbatana meant a harmless summer retreat",
+            "He believed the prophecy promised victory at Memphis",
+            "He thought the oracle warned him against Sais’ priests"
           ],
           "correct": 0,
           "answer": "Dying at a Syrian town called Ecbatana",
@@ -5990,9 +5990,9 @@ export default {
           "q": "Who did Darius claim at Bisitun had actually been sitting on the Persian throne between March and September 522 BC?",
           "options": [
             "Gaumata, a Median Magian impostor",
-            "Pharaoh Psammetichus III",
-            "King Nabonidus",
-            "Phanes"
+            "His younger brother Ariaramnes",
+            "Pharaoh Psammetichus III of Egypt",
+            "Satrap Oroetes of Sardis"
           ],
           "correct": 0,
           "answer": "Gaumata, a Median Magian impostor",
@@ -6005,9 +6005,9 @@ export default {
           "q": "According to Herodotus 3.67, why did every subject nation in Asia (outside Persia) mourn the ruler killed by Darius?",
           "options": [
             "A three-year break from taxes and military service",
-            "He had conquered mainland Greece",
-            "He built the Ishtar Gate",
-            "He minted gold Croeseids"
+            "He promised to invade Greece and distribute Ionian silver among his subjects",
+            "He restored all confiscated Babylonian cult statues to regional temples",
+            "He abolished Persian satrapies and restored local kings across Asia Minor"
           ],
           "correct": 0,
           "answer": "A three-year break from taxes and military service",
@@ -6020,9 +6020,9 @@ export default {
           "q": "In Herodotus 3.68–69, how did Otanes’ daughter Phaidyme allegedly unmask the \"Magian\" in the royal bedchamber?",
           "options": [
             "Feeling the sleeping king’s head, proving he had no ears",
-            "She found a Median letter in his cloak",
-            "He could not speak Old Persian",
-            "He wore Egyptian robes"
+            "She found a secret Median royal seal hidden inside his Egyptian linen belt",
+            "He could not recite the Old Persian royal genealogy of Cyrus’ ancestors",
+            "She noticed he wore Babylonian priest robes during the night watches"
           ],
           "correct": 0,
           "answer": "Feeling the sleeping king’s head, proving he had no ears",
@@ -6065,9 +6065,9 @@ export default {
           "q": "Where did Darius carve his monumental trilingual relief and inscription justifying the 522 BC coup?",
           "options": [
             "Three hundred feet up Mount Bisitun (Behistun) beside the Babylon–Ecbatana Royal Road",
-            "Inside the Serapeum of Saqqara",
-            "On the walls of Sardis",
-            "At Delphi in Greece"
+            "On the main limestone gateway of the Royal Palace at Susa in Elam",
+            "Inside the subterranean granite vaults of the Serapeum near Memphis",
+            "Beside the stepped stone tomb of Cyrus on the plain of Pasargadae"
           ],
           "correct": 0,
           "answer": "Three hundred feet up Mount Bisitun (Behistun) beside the Babylon–Ecbatana Royal Road",
@@ -6080,9 +6080,9 @@ export default {
           "q": "Which three cuneiform languages were carved side-by-side on the Bisitun cliff?",
           "options": [
             "Old Persian, Elamite, and Babylonian Akkadian",
-            "Greek, Latin, and Hebrew",
-            "Egyptian Hieroglyphs, Demotic, and Greek",
-            "Lydian, Phrygian, and Phoenician"
+            "Old Persian, Phoenician, and Classical Greek",
+            "Egyptian Hieroglyphs, Demotic, and Imperial Aramaic",
+            "Median, Lydian, and Akkadian cuneiform"
           ],
           "correct": 0,
           "answer": "Old Persian, Elamite, and Babylonian Akkadian",
@@ -6125,9 +6125,9 @@ export default {
           "q": "What cosmic force of rebellion and falsehood did Darius accuse Gaumata and the nine rebel kings of following?",
           "options": [
             "\"The Lie\" (drauga)",
-            "Hubris",
-            "Nemesis",
-            "Pairidaeza"
+            "Treasonous hubris",
+            "Egyptian impiety",
+            "Median cowardice"
           ],
           "correct": 0,
           "answer": "\"The Lie\" (drauga)",
@@ -6170,9 +6170,9 @@ export default {
           "q": "Which major event immediately after September 522 BC makes many historians suspect Darius actually killed the real Bardiya?",
           "options": [
             "Nine provinces—including Cyrus’ own homeland of Persis—exploded into fierce rebellion against Darius",
-            "Every province celebrated Darius peacefully without a single revolt",
-            "Darius abdicated in favour of Otanes",
-            "Egypt conquered Susa"
+            "Every Persian province celebrated Darius’ accession smoothly without a single uprising",
+            "Darius shared power equally with Otanes and Gobryas as joint kings of Persis",
+            "Egypt and Babylonia immediately sent extra gold tribute to congratulate Darius"
           ],
           "correct": 0,
           "answer": "Nine provinces—including Cyrus’ own homeland of Persis—exploded into fierce rebellion against Darius",
@@ -7050,9 +7050,9 @@ export default {
           "q": "What do the clay Persepolis Fortification Tablets prove about the thousands of people who built Persepolis?",
           "options": [
             "Men and women workers—not whipped slaves—received rations of barley, wine, and beer",
-            "Only Greek prisoners worked there in chains",
-            "Persepolis was built in seven days",
-            "No written records existed at Persepolis"
+            "Unpaid Greek prisoners of war laboured in iron chains under Persian whips",
+            "Only elite Median stonemasons were permitted to touch the sacred terrace",
+            "Royal treasurers burned the building accounts once the palaces were finished"
           ],
           "correct": 0,
           "answer": "Men and women workers—not whipped slaves—received rations of barley, wine, and beer",
@@ -7065,9 +7065,9 @@ export default {
           "q": "How are the twenty-three subject nations depicted on the Apadana staircases at Persepolis?",
           "options": [
             "Climbing side by side with gifts while Persian ushers gently held their hand",
-            "Bound in neck-chains and whipped by guards",
-            "Burned on pyres",
-            "Kneeling naked before Persian soldiers"
+            "Bound in heavy iron chains and driven forward by royal Persian spear-guards",
+            "Kneeling in submission while Darius placed his foot upon their conquered kings",
+            "Carrying captured enemy shields upside down in a victory parade"
           ],
           "correct": 0,
           "answer": "Climbing side by side with gifts while Persian ushers gently held their hand",
@@ -7110,9 +7110,9 @@ export default {
           "q": "In Darius’ inscriptions, what cosmic evil force stood opposed to Ahuramazda and royal Truth (arta)?",
           "options": [
             "\"The Lie\" (drauga)",
-            "Nemesis",
-            "Akitu",
-            "Pairidaeza"
+            "Median magic",
+            "Imperial pride",
+            "Greek hubris"
           ],
           "correct": 0,
           "answer": "\"The Lie\" (drauga)",
@@ -7125,9 +7125,9 @@ export default {
           "q": "How did Darius treat local non-Persian temples in Egypt (such as Hibis) and Judaea (Ezra 6)?",
           "options": [
             "Honouring Apis and Amun in Egypt and confirming Cyrus’ decree for Jerusalem’s Temple",
-            "He banned all gods except Ahuramazda",
-            "He burned every Egyptian temple",
-            "He converted Jerusalem to Apollo"
+            "He banned local temple cults across Egypt and ordered priests to worship Ahuramazda",
+            "He demolished Jerusalem’s unfinished walls and redirected temple taxes to Susa",
+            "He stripped Egyptian sanctuaries of their remaining cattle and firewood subsidies"
           ],
           "correct": 0,
           "answer": "Honouring Apis and Amun in Egypt and confirming Cyrus’ decree for Jerusalem’s Temple",
@@ -7155,9 +7155,9 @@ export default {
           "q": "Why did Persians call Darius a \"shopkeeper\" (merchant) compared with Cyrus as a \"father\" in Herodotus 3.89?",
           "options": [
             "Fixing an exact annual silver tribute across twenty satrapies instead of irregular gifts",
-            "Because Darius owned a market stall in Sardis",
-            "Because Darius refused to build palaces",
-            "Because Darius abolished money"
+            "He minted pure gold Darics stamped with his own portrait to pay Greek mercenaries",
+            "He forced Persian nobles in Persis to pay the same silver tribute as subject peoples",
+            "He spent more silver on royal banquets in Susa than on campaigns in Thrace"
           ],
           "correct": 0,
           "answer": "Fixing an exact annual silver tribute across twenty satrapies instead of irregular gifts",
@@ -7200,9 +7200,9 @@ export default {
           "q": "Roughly how quickly could mounted royal couriers ride the 1,677-mile Royal Road between Susa and Sardis using its 111 relay posts?",
           "options": [
             "About seven days (compared with ninety days on foot)",
-            "Six months",
-            "Two years",
-            "One afternoon"
+            "About thirty-five days on horseback along paved stone highways",
+            "Roughly six months travelling through Babylon and Ecbatana",
+            "Nearly ninety days matching the pace of an advancing army"
           ],
           "correct": 0,
           "answer": "About seven days (compared with ninety days on foot)",
@@ -7919,9 +7919,9 @@ export default {
           "q": "How much gold dust did Darius’ Indian satrapy (Hindush) pay every year according to Herodotus 3.94?",
           "options": [
             "360 talents of gold dust",
-            "10 talents of copper",
-            "Zero tribute",
-            "50 camels"
+            "120 talents of Lydian silver",
+            "450 talents of bronze tribute",
+            "240 camels laden with spices"
           ],
           "correct": 0,
           "answer": "360 talents of gold dust",
@@ -7949,9 +7949,9 @@ export default {
           "q": "How did the nomadic Scythians defeat Darius’ attempt to force a decisive pitched battle north of the Danube?",
           "options": [
             "Scorched-earth retreat—burning grass, filling wells, and harassing foraging parties",
-            "Defeating Persia in a giant naval battle",
-            "Hiding behind triple stone walls",
-            "Hiring Spartan hoplites"
+            "They trapped Darius’ baggage train inside a narrow mountain pass near Thrace",
+            "They hired Ionian mercenaries to burn Mandrokles’ boat-bridge across the Danube",
+            "They built triple earthen ramparts to halt the Persian cavalry advance"
           ],
           "correct": 0,
           "answer": "Scorched-earth retreat—burning grass, filling wells, and harassing foraging parties",
@@ -7994,9 +7994,9 @@ export default {
           "q": "Despite retreating from Scythia, which valuable European region did Darius’ general Megabazus subdue?",
           "options": [
             "Thrace (alongside earth-and-water submission from Macedon)",
-            "Italy",
-            "Spain",
-            "Gaul"
+            "Carthage (alongside a naval alliance with the coastal cities of Libya)",
+            "The Peloponnese (after forcing Sparta and Corinth to pay silver tribute)",
+            "Sicily (alongside trading treaties with Syracuse and Greek colonies)"
           ],
           "correct": 0,
           "answer": "Thrace (alongside earth-and-water submission from Macedon)",
@@ -8024,9 +8024,9 @@ export default {
           "q": "Why did Athenian envoys hand \"earth and water\" to satrap Artaphernes at Sardis in 507 BC?",
           "options": [
             "Fearing a Spartan attack in 507 BC, anxious Athenian envoys sought an alliance",
-            "Darius had already conquered Athens",
-            "Hippias ordered them to",
-            "They wanted to buy Egyptian grain"
+            "Darius had already stormed Athens in 508 BC and demanded immediate hostages",
+            "Exiled tyrant Hippias threatened to blockade Attica’s grain ships in 509 BC",
+            "Athenian merchants wanted Persian protection for Black Sea trade in 506 BC"
           ],
           "correct": 0,
           "answer": "Fearing a Spartan attack in 507 BC, anxious Athenian envoys sought an alliance",
@@ -8039,9 +8039,9 @@ export default {
           "q": "What demand from Artaphernes at Sardis around 501 BC caused Athens to view itself as openly hostile to Persia?",
           "options": [
             "Artaphernes’ order to restore exiled tyrant Hippias",
-            "Send ships to conquer India",
-            "Rebuild Babylon’s walls",
-            "Move to Susa"
+            "Artaphernes’ demand for 500 talents of silver tribute",
+            "Darius’ order to tear down Athens’ Acropolis walls",
+            "Persia’s seizure of Athenian grain ships in Thrace"
           ],
           "correct": 0,
           "answer": "Artaphernes’ order to restore exiled tyrant Hippias",
@@ -8069,9 +8069,9 @@ export default {
           "q": "How did Histiaeus allegedly send a secret message from Susa urging Aristagoras to revolt (Herodotus 5.35)?",
           "options": [
             "Histiaeus’ tattooed-slave message from Susa",
-            "By carrier pigeon",
-            "By carving it on a gold Daric",
-            "By sending an Egyptian papyrus"
+            "Hidden inside a hollow wooden staff carried by a Spartan merchant",
+            "Written in Aramaic on a Babylonian clay seal sent with tribute bearers",
+            "Carried in a sealed scroll sewn inside an Egyptian linen tunic"
           ],
           "correct": 0,
           "answer": "Histiaeus’ tattooed-slave message from Susa",
@@ -8084,9 +8084,9 @@ export default {
           "q": "How many warships did Athens and Eretria send to aid the Ionian Revolt in 498 BC?",
           "options": [
             "Twenty Athenian ships and five Eretrian ships",
-            "Three hundred Spartan ships",
-            "Six hundred Cypriot ships",
-            "One hundred Corinthian ships"
+            "Three hundred Peloponnesian warships from Sparta and Corinth",
+            "Six hundred Phoenician and Cypriot triremes raised in Syria",
+            "One hundred heavy triremes sent by Syracuse and the western Greeks"
           ],
           "correct": 0,
           "answer": "Twenty Athenian ships and five Eretrian ships",
@@ -8099,9 +8099,9 @@ export default {
           "q": "Which two mainland Greek states sent warships (20 and 5 respectively) to join the Ionian Revolt in 499–498 BC?",
           "options": [
             "Athens (20 ships) and Eretria (5 ships)",
-            "Sparta and Corinth",
-            "Thebes and Macedon",
-            "Argos and Syracuse"
+            "Sparta (30 ships) and Corinth (15 ships)",
+            "Thebes (20 ships) and Macedon (10 ships)",
+            "Argos (25 ships) and Aegina (12 ships)"
           ],
           "correct": 0,
           "answer": "Athens (20 ships) and Eretria (5 ships)",
@@ -8159,9 +8159,9 @@ export default {
           "q": "What happened to the city of Miletus and nearby shrine of Apollo at Didyma after Lade in 494 BC?",
           "options": [
             "Stormed Miletus, enslaved women and children, and burned Apollo’s shrine at Didyma",
-            "Darius made Miletus tax-free",
-            "Athens rescued Miletus",
-            "Aristagoras became king of Persia"
+            "Spared Miletus after its tyrants paid a double silver indemnity to Sardis",
+            "Deported Aristagoras in chains to Susa while leaving the city’s temples intact",
+            "Handed Miletus to Samian admirals as a reward for deserting the Ionian fleet"
           ],
           "correct": 0,
           "answer": "Stormed Miletus, enslaved women and children, and burned Apollo’s shrine at Didyma",
@@ -8174,9 +8174,9 @@ export default {
           "q": "How did satrap Artaphernes stabilise Ionia in 493 BC after crushing the revolt?",
           "options": [
             "Banned inter-city wars and measured Ionian land fairly without raising tribute",
-            "He tripled every city’s silver tax",
-            "He enslaved every Greek in Asia Minor",
-            "He handed Ionia to Sparta"
+            "He doubled every Ionian city’s annual tribute to pay for rebuilding Sardis",
+            "He deported the remaining Ionian citizens to settlements along the Persian Gulf",
+            "He abolished all Greek city councils and stationed Persian governors in each port"
           ],
           "correct": 0,
           "answer": "Banned inter-city wars and measured Ionian land fairly without raising tribute",
@@ -8882,9 +8882,9 @@ export default {
           "q": "How was Mardonius related to King Darius I when he led the 492 BC expedition?",
           "options": [
             "He was Darius’ son-in-law (married to Darius’ daughter Artozostre) and son of conspirator Gobryas",
-            "He was Darius’ grandfather",
-            "He was King of Sparta",
-            "He was brother of King Croesus"
+            "He was Darius’ younger brother and veteran commander of the 522 BC coup at Sikayauvati",
+            "He was a son of Cyrus the Great and brother-in-law to King Cambyses II in Egypt",
+            "He was a former Ionian tyrant rewarded by Darius for guarding the Danube bridge"
           ],
           "correct": 0,
           "answer": "He was Darius’ son-in-law (married to Darius’ daughter Artozostre) and son of conspirator Gobryas",
@@ -8897,9 +8897,9 @@ export default {
           "q": "What surprising political change did Mardonius introduce across the Ionian Greek cities in 492 BC (Herodotus 6.43)?",
           "options": [
             "He deposed the remaining Ionian tyrants and established democracies",
-            "He abolished all Greek assemblies",
-            "He crowned Hippias king of Miletus",
-            "He banned sea trade"
+            "He executed the Ionian city councils and restored hereditary military tyrants",
+            "He annexed every Ionian port directly to Sardis and banned civic assemblies",
+            "He doubled Ionian naval taxes to fund a permanent fleet in northern Thrace"
           ],
           "correct": 0,
           "answer": "He deposed the remaining Ionian tyrants and established democracies",
@@ -8927,9 +8927,9 @@ export default {
           "q": "What disaster struck Mardonius’ fleet as it rounded the rocky peninsula of Mount Athos in 492 BC?",
           "options": [
             "A fierce north gale smashed roughly 300 ships and drowned twenty thousand men",
-            "Athenian triremes sank the entire fleet",
-            "Volcanic lava burned the ships",
-            "Phoenician sailors mutinied"
+            "Athenian and Eretrian triremes ambushed and sank roughly 200 ships off Thasos",
+            "Thracian tribesmen burned nearly 150 beached ships during a night raid ashore",
+            "Phoenician crews mutinied near the Strymon River and sailed 400 ships home"
           ],
           "correct": 0,
           "answer": "A fierce north gale smashed roughly 300 ships and drowned twenty thousand men",
@@ -8942,9 +8942,9 @@ export default {
           "q": "How did Athens and Sparta treat the Persian heralds sent in 491 BC to demand \"earth and water\"?",
           "options": [
             "Athens threw them into a pit and Sparta threw them down a well",
-            "Both cities gave earth and water immediately",
-            "They crowned them at Olympia",
-            "They sent them to Egypt"
+            "Both cities paid token tribute while secretly plotting rebellion with Ionia",
+            "They imprisoned the heralds in chains until Darius promised not to invade",
+            "They expelled the heralds unharmed and sent envoys back to Sardis instead"
           ],
           "correct": 0,
           "answer": "Athens threw them into a pit and Sparta threw them down a well",
@@ -8957,9 +8957,9 @@ export default {
           "q": "Why did Datis and Artaphernes sail straight across the central Aegean islands in 490 BC instead of hugging the northern coast?",
           "options": [
             "Choosing a safer central Aegean route that skipped stormy Mount Athos",
-            "Because Macedonia had conquered Thrace",
-            "Because Persia had no ships",
-            "To attack Rome"
+            "Because Macedonia and Thrace had rebelled and cut off the northern coast road",
+            "Because Darius ordered Datis to capture Sparta before sailing to Attica",
+            "Because Phoenician ships were too heavy to sail north of the Hellespont"
           ],
           "correct": 0,
           "answer": "Choosing a safer central Aegean route that skipped stormy Mount Athos",
@@ -8972,9 +8972,9 @@ export default {
           "q": "How did Datis treat Apollo’s sacred island of Delos in 490 BC after burning Naxos?",
           "options": [
             "He forbade harming the island and burned 300 talents of frankincense on Apollo’s altar",
-            "He burned Apollo’s temple to the ground",
-            "He deported every priest to Susa",
-            "He built a bridge over it"
+            "He burned Apollo’s temple and deported 500 island priests back to Susa in chains",
+            "He stationed 2,000 Persian archers on Delos to turn it into a forward naval base",
+            "He seized 400 talents of temple silver to pay Hippias’ mercenary soldiers"
           ],
           "correct": 0,
           "answer": "He forbade harming the island and burned 300 talents of frankincense on Apollo’s altar",
@@ -8987,9 +8987,9 @@ export default {
           "q": "Why did Datis burn Eretria’s temples and deport its citizens in chains after a six-day siege in 490 BC?",
           "options": [
             "Datis burned Eretria’s temples in payback for Sardis and shipped citizens to Persia",
-            "Because Eretria conquered Samos",
-            "Because Hippias was born in Eretria",
-            "By accident during a storm"
+            "Datis punished Eretria because its exiled tyrant had sheltered Hippias in 510 BC",
+            "Eretria refused to supply 100 ships for Persia’s crossing to the Bay of Marathon",
+            "Datis needed Eretrian silver mines to pay his Phoenician crews before winter"
           ],
           "correct": 0,
           "answer": "Datis burned Eretria’s temples in payback for Sardis and shipped citizens to Persia",
@@ -9002,9 +9002,9 @@ export default {
           "q": "Who guided Datis’ Persian fleet to land at the Bay of Marathon in September 490 BC?",
           "options": [
             "The aged former Athenian tyrant Hippias",
-            "Aristagoras of Miletus",
-            "Phanes of Halicarnassus",
-            "Udjahorresnet"
+            "The exiled Ionian leader Aristagoras of Miletus",
+            "The Samian engineer Mandrokles",
+            "The former Spartan king Demaratus"
           ],
           "correct": 0,
           "answer": "The aged former Athenian tyrant Hippias",
@@ -9032,9 +9032,9 @@ export default {
           "q": "Why did the Spartans refuse to march immediately when Pheidippides arrived in September 490 BC?",
           "options": [
             "Sacred law during the Carneia festival forbade marching before the full moon",
-            "Sparta had allied with King Darius",
-            "Sparta was besieging Babylon",
-            "The Spartans had disbanded their army"
+            "Spartan kings feared an immediate Helot uprising if the army marched north",
+            "Sparta had already signed a ten-year truce with satrap Artaphernes at Sardis",
+            "Heavy autumn storms flooded the Isthmus road and blocked Spartan wagons"
           ],
           "correct": 0,
           "answer": "Sacred law during the Carneia festival forbade marching before the full moon",
@@ -9092,9 +9092,9 @@ export default {
           "q": "Why did Miltiades’ hoplites advance across the eight-stade gap at a fast run (Herodotus 6.112)?",
           "options": [
             "Closing eight stades at a run through arrows to smash lighter Persian flanks",
-            "Because they were fleeing back to Athens",
-            "To catch wild horses",
-            "Because Spartans were chasing them"
+            "To seize the Persian cavalry horses before Datis could load them onto ships",
+            "To prevent Spartan reinforcements arriving and claiming the glory of victory",
+            "To break through before Callimachus could order a retreat back toward Athens"
           ],
           "correct": 0,
           "answer": "Closing eight stades at a run through arrows to smash lighter Persian flanks",
@@ -9107,9 +9107,9 @@ export default {
           "q": "What happened in the centre of the battlefield at Marathon before the Greek wings turned the tide?",
           "options": [
             "Elite Persians and Sacae broke through the thin Greek centre and pursued it inland",
-            "The Persian centre surrendered without fighting",
-            "Spartan cavalry charged through",
-            "An eclipse stopped the battle"
+            "The Persian cavalry charged the Greek rear until Plataean hoplites drove them off",
+            "The Persian wings collapsed first while their archers held the coastal marshes",
+            "Both flanks gave way immediately as Persian soldiers fled back to their moored ships"
           ],
           "correct": 0,
           "answer": "Elite Persians and Sacae broke through the thin Greek centre and pursued it inland",
@@ -9122,9 +9122,9 @@ export default {
           "q": "What casualty figures does Herodotus 6.117 report for the Battle of Marathon?",
           "options": [
             "About 6,400 Persians killed and 192 Athenians killed",
-            "50,000 Athenians and 10 Persians",
-            "300 Spartans and 20,000 Persians",
-            "Equal losses of 1,000 on each side"
+            "Roughly 12,000 Persians slain alongside 1,500 Athenian dead",
+            "About 300 Spartans killed beside 20,000 Persian archers",
+            "Nearly 3,500 losses on both sides before nightfall"
           ],
           "correct": 0,
           "answer": "About 6,400 Persians killed and 192 Athenians killed",
@@ -9152,9 +9152,9 @@ export default {
           "q": "Why did Datis sail home to Asia after rounding Cape Sunium toward Athens right after Marathon?",
           "options": [
             "Exhausted hoplites force-marched twenty-six miles home in time to block Datis off Athens",
-            "A hurricane sank all 600 ships at Sunium",
-            "Darius ordered peace with Athens",
-            "Spartan triremes blocked Phalerum"
+            "A sudden autumn storm scattered Datis’ transports off Cape Sunium before landing",
+            "Two thousand Spartan hoplites arrived at Phalerum harbour ahead of the Persian fleet",
+            "Athenian triremes intercepted Datis’ squadron and sank forty ships at sea"
           ],
           "correct": 0,
           "answer": "Exhausted hoplites force-marched twenty-six miles home in time to block Datis off Athens",
@@ -9167,9 +9167,9 @@ export default {
           "q": "According to Herodotus 7.1–4, what interrupted Darius’ three years of giant new invasion preparations against Greece in 486 BC?",
           "options": [
             "A major revolt in Egypt followed later in 486 BC by Darius’ own death",
-            "A peace treaty signed with Miltiades",
-            "An invasion by Alexander the Great",
-            "The eruption of Vesuvius"
+            "A fresh Ionian uprising in 486 BC followed by Mardonius’ defeat in Thrace",
+            "A major Babylonian revolt in 486 BC led by Bel-shimanni against silver taxes",
+            "A devastating plague in Susa in 486 BC that crippled Darius’ western army"
           ],
           "correct": 0,
           "answer": "A major revolt in Egypt followed later in 486 BC by Darius’ own death",
@@ -9906,9 +9906,9 @@ export default {
           "question": "Which elite horsemen swept round open enemy flanks once Persian reed arrows opened gaps?",
           "options": [
             "Persian, Median, and Bactrian cavalry",
-            "Spartan hoplites",
-            "Athenian marines",
-            "Cypriot oarsmen"
+            "Lydian chariot archers and Ionian heavy infantry",
+            "Phoenician marine swordsmen and Cypriot slingers",
+            "Arabian camel riders and Egyptian light spearmen"
           ],
           "correct": 0,
           "explanation": "Once arrows opened gaps, elite Persian, Median, and Bactrian cavalry swept round open flanks.",
@@ -9937,9 +9937,9 @@ export default {
           "q": "Whom did Xerxes appoint as satrap of Egypt after crushing the Egyptian revolt in 485 BC?",
           "options": [
             "His full brother Achaemenes",
-            "Udjahorresnet",
-            "Hippias",
-            "Croesus"
+            "His half-brother Artobazanes",
+            "His cousin Mardonius",
+            "Egyptian admiral Udjahorresnet"
           ],
           "correct": 0,
           "answer": "His full brother Achaemenes",
@@ -9982,9 +9982,9 @@ export default {
           "q": "What are the \"daivas\" condemned in Xerxes’ Persepolis Daiva Inscription (XPh)?",
           "options": [
             "False gods (daivas) whose rebel shrines Xerxes sternly celebrated smashing",
-            "Greek trireme warships",
-            "Gold Persian coins",
-            "Royal Road inns"
+            "Rebel Greek city-states whose tribute Xerxes demanded across the Aegean",
+            "Royal silver ingots minted at Persepolis to pay the ten thousand Immortals",
+            "Sacred fire altars built by Darius along the Royal Road from Susa to Sardis"
           ],
           "correct": 0,
           "answer": "False gods (daivas) whose rebel shrines Xerxes sternly celebrated smashing",
@@ -9997,9 +9997,9 @@ export default {
           "q": "On what numerical system were Persian infantry and cavalry units organised?",
           "options": [
             "A decimal system of 10, 100, 1,000, and 10,000 men",
-            "Groups of 300 only",
-            "Random tribal mobs without officers",
-            "Units of 12 and 60"
+            "Twelve-man squads grouped into sixty-man companies",
+            "Irregular tribal levies led by local satraps only",
+            "Three-hundred-man phalanxes copied from Spartan hoplites"
           ],
           "correct": 0,
           "answer": "A decimal system of 10, 100, 1,000, and 10,000 men",
@@ -10012,9 +10012,9 @@ export default {
           "q": "Why did the Greeks call Xerxes’ elite 10,000 royal guardsmen \"the Immortals\" (Herodotus 7.83)?",
           "options": [
             "Whenever a soldier died or fell sick, a reserve man replaced him",
-            "They believed arrows bounced off their skin",
-            "They never fought in battle",
-            "They were Egyptian priests"
+            "Their thick bronze breastplates made them virtually invulnerable to arrows",
+            "They swore never to retreat from any battlefield even if outnumbered",
+            "They were mounted on swift Median horses that never tired on campaign"
           ],
           "correct": 0,
           "answer": "Whenever a soldier died or fell sick, a reserve man replaced him",
@@ -10042,9 +10042,9 @@ export default {
           "q": "What distinctive ornament decorated the butt-ends of the spears carried by the Immortals?",
           "options": [
             "Golden pomegranates for the select 1,000 and silver pomegranates for the other 9,000",
-            "Bronze owls",
-            "Iron rams’ heads",
-            "Ivory crocodiles"
+            "Bronze owl emblems for the front 2,000 and iron heads for the other 8,000",
+            "Carved ivory lotus buds for the 500 captains and wooden butts for 9,500",
+            "Solid silver crescents for the royal 3,000 and painted leather for 7,000"
           ],
           "correct": 0,
           "answer": "Golden pomegranates for the select 1,000 and silver pomegranates for the other 9,000",
@@ -10057,9 +10057,9 @@ export default {
           "q": "What was a Persian spara?",
           "options": [
             "Tall woven wicker shields planted edge-to-edge as a light wall for archers",
-            "A three-banked warship",
-            "A gold coin",
-            "A rock-cut tomb"
+            "A heavy three-banked Persian warship armed with a bronze ram",
+            "A curved Median cavalry sword forged for close combat on horseback",
+            "A royal gold coin stamped with the running figure of the Great King"
           ],
           "correct": 0,
           "answer": "Tall woven wicker shields planted edge-to-edge as a light wall for archers",
@@ -10072,9 +10072,9 @@ export default {
           "q": "Which conquered maritime peoples provided the main fighting squadrons of Xerxes’ imperial navy?",
           "options": [
             "Phoenicians, Egyptians, Cypriots, and Ionian Greeks",
-            "Scythians and Bactrians",
-            "Babylonians and Medes",
-            "Spartans and Plataeans"
+            "Medes, Bactrians, Sacae, and Parthian horsemen",
+            "Babylonians, Elamites, and mountain-dwelling Lydians",
+            "Spartan exiles, Thebans, and Argive citizen militias"
           ],
           "correct": 0,
           "answer": "Phoenicians, Egyptians, Cypriots, and Ionian Greeks",
@@ -10087,9 +10087,9 @@ export default {
           "q": "Why were Persian infantry at a tactical disadvantage when forced into narrow passes against Greek hoplites?",
           "options": [
             "Soft felt caps and quilted linen rather than bronze plates in narrow Greek valleys",
-            "Persians had no bows or arrows",
-            "Persians refused to use horses",
-            "Greek hoplites used gunpowder"
+            "Persian infantry carried no bows and refused to advance without royal cavalry",
+            "Heavy iron breastplates slowed Persian troops down on steep mountain slopes",
+            "Greek hoplites fought on horseback while Persians marched barefoot in ranks"
           ],
           "correct": 0,
           "answer": "Soft felt caps and quilted linen rather than bronze plates in narrow Greek valleys",
@@ -10117,9 +10117,9 @@ export default {
           "q": "Which cautious uncle warned Xerxes at Susa about the dangers of narrow seas, long supply lines, and hubris?",
           "options": [
             "Artabanus (brother of Darius)",
-            "Megabyzus",
-            "Datis",
-            "Syloson"
+            "General Megabyzus, son of Zopyrus",
+            "Admiral Datis, veteran of Marathon",
+            "Satrap Artaphernes of Sardis"
           ],
           "correct": 0,
           "answer": "Artabanus (brother of Darius)",
@@ -10132,9 +10132,9 @@ export default {
           "q": "How many full years did Xerxes spend preparing canals, bridges, and food depots after crushing Egypt before marching in 480 BC?",
           "options": [
             "Four full years (484–481 BC)",
-            "Two weeks",
-            "Twenty years",
-            "Zero preparation"
+            "Nearly two years (485–483 BC)",
+            "Almost ten years (490–480 BC)",
+            "Less than six months (481–480 BC)"
           ],
           "correct": 0,
           "answer": "Four full years (484–481 BC)",
@@ -10835,9 +10835,9 @@ export default {
           "q": "Why did Xerxes spend three years digging a 1.2-mile canal across the Mount Athos peninsula?",
           "options": [
             "Never to repeat Mardonius’ 492 BC shipwreck off stormy cliffs",
-            "To link the Nile to the Red Sea",
-            "To flood Sparta",
-            "To mine silver for Athens"
+            "To let his 483 BC grain barges bypass Macedonian tolls along the Strymon",
+            "To drain coastal marshes around Thrace so cavalry could cross in 482 BC",
+            "To shorten the sea crossing for Phoenician crews sailing from Samos in 481 BC"
           ],
           "correct": 0,
           "answer": "Never to repeat Mardonius’ 492 BC shipwreck off stormy cliffs",
@@ -10865,9 +10865,9 @@ export default {
           "q": "Across which narrow strait separating Asia from Europe did Xerxes build his twin boat-bridges?",
           "options": [
             "The Hellespont (between Abydos and Sestos)",
-            "The Straits of Salamis",
-            "The Strait of Gibraltar",
-            "The English Channel"
+            "The Gulf of Corinth (between central Greece and Sparta)",
+            "The narrow Euripus Strait beside Euboea",
+            "The Bosporus Strait beside Byzantium"
           ],
           "correct": 0,
           "answer": "The Hellespont (between Abydos and Sestos)",
@@ -10880,9 +10880,9 @@ export default {
           "q": "In Herodotus 7.35, how did Xerxes react when a storm smashed his first bridges across the Hellespont?",
           "options": [
             "Ordered 300 lashes given to the sea and rebuilt stronger bridges across 674 warships",
-            "He cancelled the invasion and went home",
-            "He swam across alone",
-            "He asked Athens for ships"
+            "Executed his Phoenician engineers and abandoned the crossing to sail across in 500 transports",
+            "Ordered 1,000 troops to swim across and built a single stone causeway with 300 barges",
+            "Marched his 100,000 infantry north around the Black Sea rather than rebuild any bridge"
           ],
           "correct": 0,
           "answer": "Ordered 300 lashes given to the sea and rebuilt stronger bridges across 674 warships",
@@ -10895,9 +10895,9 @@ export default {
           "q": "Where along the northern Aegean coast did Xerxes stockpile vast food depots of grain and salted meat beforehand?",
           "options": [
             "Across Thrace and Macedonia",
-            "In Sicily",
-            "In Sparta",
-            "At Siwa Oasis"
+            "Across the islands of Delos and Naxos",
+            "Inside the Peloponnese near Sparta",
+            "Along the Nile Delta near Memphis"
           ],
           "correct": 0,
           "answer": "Across Thrace and Macedonia",
@@ -10910,9 +10910,9 @@ export default {
           "q": "What did Greeks mean by saying a city or region \"medised\"?",
           "options": [
             "It submitted to Persia (giving earth and water) or fought on the Persian side",
-            "It built marble temples",
-            "It adopted Spartan laws",
-            "It minted owl coins"
+            "It fortified its stone acropolis walls and resisted Xerxes to the death",
+            "It joined the Hellenic League at Corinth and supplied triremes to Athens",
+            "It evacuated its population by sea to coastal colonies in southern Italy"
           ],
           "correct": 0,
           "answer": "It submitted to Persia (giving earth and water) or fought on the Persian side",
@@ -10970,9 +10970,9 @@ export default {
           "q": "What amazed Xerxes’ mounted Persian scout when he rode up to spy on the Spartans at Thermopylae (Herodotus 7.208)?",
           "options": [
             "Spartans were exercising naked and calmly combing their long hair in front of the wall",
-            "Spartans were crying and begging for peace",
-            "Spartans were building wooden horses",
-            "The pass was completely empty"
+            "Spartans were weeping openly inside the Phocian wall and preparing to retreat south",
+            "Spartan soldiers had felled forest trees to build a double palisade across the pass",
+            "The pass stood empty except for a few Thespian scouts watching the mountain path"
           ],
           "correct": 0,
           "answer": "Spartans were exercising naked and calmly combing their long hair in front of the wall",
@@ -10985,9 +10985,9 @@ export default {
           "q": "Why did Xerxes’ Medes and Hydarnes’ 10,000 Immortals fail to break the Greeks on Days 1 and 2 at Thermopylae?",
           "options": [
             "Wicker spara shields and shorter spears broke against locked bronze shields inside the fifty-foot pass",
-            "Persians refused to attack",
-            "Snow blocked the pass",
-            "Athenian cavalry charged them"
+            "Persian troops lacked bows and refused to charge until Xerxes threatened execution",
+            "Early autumn snowstorms froze the mountain track and blinded the attacking archers",
+            "Athenian triremes sailed up the narrow gulf and bombarded the Persian camp from sea"
           ],
           "correct": 0,
           "answer": "Wicker spara shields and shorter spears broke against locked bronze shields inside the fifty-foot pass",
@@ -11030,9 +11030,9 @@ export default {
           "q": "What did King Leonidas do with most of the Peloponnesian allied troops on Day 3 once scouts warned they were being outflanked?",
           "options": [
             "Sent most Peloponnesian allies south to fight another day",
-            "He executed them",
-            "He ordered them to medise",
-            "He put them on Persian ships"
+            "He ordered them to surrender their weapons to Xerxes and save their cities",
+            "He sent them north up the Anopaea path to ambush Hydarnes’ Immortals at dawn",
+            "He kept every single Greek soldier inside the pass to die alongside his 300"
           ],
           "correct": 0,
           "answer": "Sent most Peloponnesian allies south to fight another day",
@@ -11045,9 +11045,9 @@ export default {
           "q": "Which loyal Boeotian city’s 700 citizen soldiers voluntarily stayed beside Leonidas’ 300 Spartans to die to the last man on Day 3?",
           "options": [
             "700 loyal Thespians (alongside 400 Thebans)",
-            "Argos",
-            "Miletus",
-            "Eretria"
+            "1,000 faithful Phocians (alongside 500 Corinthians)",
+            "400 Argive volunteers (alongside 300 Athenians)",
+            "600 Eretrian exiles (alongside 200 Plataeans)"
           ],
           "correct": 0,
           "answer": "700 loyal Thespians (alongside 400 Thebans)",
@@ -11090,9 +11090,9 @@ export default {
           "q": "How did Themistocles persuade the Athenians to interpret the Delphic Oracle’s cryptic advice to trust the \"wooden wall\"?",
           "options": [
             "Athens’ 200 new trireme warships—not planks on the Acropolis",
-            "That they should build a wooden wall across Corinth",
-            "That they should hide in forests",
-            "That they should surrender to Xerxes"
+            "A sturdy palisade of 150 pine logs built around the sacred Acropolis",
+            "The 300 Spartan hoplites guarding the mountain pass at Thermopylae",
+            "The 100-foot timber defensive wall stretched across the Isthmus of Corinth"
           ],
           "correct": 0,
           "answer": "Athens’ 200 new trireme warships—not planks on the Acropolis",
@@ -11105,9 +11105,9 @@ export default {
           "q": "How did Persian soldiers finally storm the barricaded Athenian Acropolis in September 480 BC (Herodotus 8.53)?",
           "options": [
             "Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples",
-            "They starved the defenders for two years",
-            "Hippias opened the gate",
-            "Elephants battered the wall"
+            "They battered down the wooden barricades using iron rams hauled up from Phalerum",
+            "They starved the small garrison inside the citadel until it surrendered in November",
+            "They bribed exiled Athenian aristocrats to open the western gate before dawn"
           ],
           "correct": 0,
           "answer": "Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples",
@@ -11858,9 +11858,9 @@ export default {
           "q": "How did Themistocles stop Spartan admiral Eurybiades and Peloponnesian captains abandoning Salamis for the Isthmus of Corinth?",
           "options": [
             "Threatened that Athens’ 200 triremes would sail away to Italy forever",
-            "He paid them gold Darics",
-            "He burned the Isthmus wall",
-            "He arrested King Leonidas"
+            "He paid the Corinthian captains 30 talents of silver from the Laurium mines",
+            "He threatened to surrender Athens’ 100 ships directly to Mardonius’ army",
+            "He ordered 500 hoplites to dismantle the Peloponnesian wall across the Isthmus"
           ],
           "correct": 0,
           "answer": "Threatened that Athens’ 200 triremes would sail away to Italy forever",
@@ -11888,9 +11888,9 @@ export default {
           "q": "Whom did Themistocles secretly send by boat at night to trick Xerxes into believing the Greeks were fleeing Salamis?",
           "options": [
             "His children’s trusted tutor Sicinnus",
-            "Ephialtes of Malis",
-            "Pheidippides",
-            "Demaratus"
+            "Ephialtes of Malis, guide of the mountain path",
+            "Pheidippides, the fast Athenian courier",
+            "Aristides, his rival Athenian statesman"
           ],
           "correct": 0,
           "answer": "His children’s trusted tutor Sicinnus",
@@ -11948,9 +11948,9 @@ export default {
           "q": "Why did Persia’s larger fleet suffer chaos once inside the narrow Straits of Salamis?",
           "options": [
             "Persia’s larger fleet jammed hull-against-hull in narrow water, snapping oar-banks",
-            "A volcano erupted beneath Salamis",
-            "Phoenicians switched sides to Athens",
-            "Greek ships used cannons"
+            "Sudden autumn storms smashed half the fleet against the rocky reefs of Psyttaleia",
+            "Phoenician squadrons turned mid-battle and attacked Xerxes’ own Ionian allies",
+            "Greek warships carried superior bronze grappling artillery that sank ships from afar"
           ],
           "correct": 0,
           "answer": "Persia’s larger fleet jammed hull-against-hull in narrow water, snapping oar-banks",
@@ -12038,9 +12038,9 @@ export default {
           "q": "Which monumental portal guarded by colossal winged human-headed bulls did Xerxes build at Persepolis?",
           "options": [
             "The Gate of All Nations (\"Gate of All Lands\")",
-            "Gate R at Pasargadae",
-            "The Ishtar Gate at Babylon",
-            "The Lion Gate at Mycenae"
+            "The Hall of Columns at Pasargadae",
+            "The Apadana Palace at lowland Susa",
+            "The fortified citadel wall at Sardis"
           ],
           "correct": 0,
           "answer": "The Gate of All Nations (\"Gate of All Lands\")",
@@ -12053,9 +12053,9 @@ export default {
           "q": "Which two giant halls at Persepolis did Xerxes complete (for Darius) and begin (completed by Artaxerxes I)?",
           "options": [
             "Completed Darius’ Apadana and began the Hall of a Hundred Columns (plus his own Palace/Hadish)",
-            "The Parthenon and Erechtheion",
-            "The Serapeum and Hibis Temple",
-            "Esagila and Etemenanki"
+            "Completed Cyrus’ Palace P at Pasargadae and began the royal tombs at Naqsh-e Rustam",
+            "Restored the Temple of Marduk in Babylon and rebuilt the cedar palace at Susa",
+            "Finished the Egyptian Nile-to-Red Sea canal and dedicated the Hibis Temple"
           ],
           "correct": 0,
           "answer": "Completed Darius’ Apadana and began the Hall of a Hundred Columns (plus his own Palace/Hadish)",
@@ -12068,9 +12068,9 @@ export default {
           "q": "What do Xerxes’ extensive building projects at Persepolis after 479 BC prove to historians?",
           "options": [
             "Ruling nineteen of twenty provinces in peace, Persia remained the richest empire on earth",
-            "Persia went completely bankrupt after Salamis",
-            "Athenians conquered Persepolis in 478 BC",
-            "Xerxes abandoned Ahuramazda"
+            "Persia went bankrupt after Salamis and could no longer pay its satrapal garrisons",
+            "Athenian armies raided the Persian heartland in 478 BC and burned Susa’s treasury",
+            "Xerxes abandoned traditional tribute systems and relied solely on Greek architects"
           ],
           "correct": 0,
           "answer": "Ruling nineteen of twenty provinces in peace, Persia remained the richest empire on earth",
@@ -12098,9 +12098,9 @@ export default {
           "q": "How many Persian triremes does Plutarch (Cimon 12–13) say Cimon captured at the Battle of Eurymedon before storming the beach camp?",
           "options": [
             "200 Persian ships",
-            "Five triremes",
-            "Two thousand triremes",
-            "Zero triremes"
+            "50 Phoenician ships",
+            "600 imperial ships",
+            "35 Persian ships"
           ],
           "correct": 0,
           "answer": "200 Persian ships",
@@ -12113,9 +12113,9 @@ export default {
           "q": "According to Plutarch’s \"famous peace\" (Cimon 13), what limit was allegedly placed on Persian warships and armies?",
           "options": [
             "Barring Persian warships west of the Chelidonian islands",
-            "Surrender Egypt and Babylon to Athens",
-            "Pay 1,000 talents a year to Sparta",
-            "Move the capital to Sardis"
+            "Compelling Persia to surrender Babylon and Egypt to the Delian League",
+            "Forcing the Great King to pay 1,000 talents of silver annually to Athens",
+            "Moving the western capital of the Persian Empire from Sardis to Susa"
           ],
           "correct": 0,
           "answer": "Barring Persian warships west of the Chelidonian islands",
@@ -12143,9 +12143,9 @@ export default {
           "q": "How did Xerxes I’s twenty-one-year reign end in August 465 BC, and what happened to the Persian Empire?",
           "options": [
             "Artabanus assassinated Xerxes, yet Artaxerxes I inherited an intact empire",
-            "Xerxes died fighting at Salamis and the empire collapsed",
-            "Cimon captured Susa",
-            "Xerxes retired peacefully to Athens"
+            "Xerxes fell fighting Cimon’s hoplites at Eurymedon and his empire splintered at once",
+            "Mardonius’ surviving sons overthrew Xerxes and moved the capital back to Ecbatana",
+            "Xerxes abdicated peacefully to retire in Susa while Egypt broke away permanently"
           ],
           "correct": 0,
           "answer": "Artabanus assassinated Xerxes, yet Artaxerxes I inherited an intact empire",

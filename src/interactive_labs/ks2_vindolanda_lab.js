@@ -163,12 +163,12 @@ const TABLET_PASSAGES = [
     options: [
       {
         id: 'bday',
-        label: 'Claudia Severa warmly invites her friend Sulpicia Lepidina to travel over for her birthday party on 11 September.',
+        label: 'Claudia Severa warmly invites Sulpicia Lepidina to her birthday on 11 September.',
         correct: true,
       },
       {
         id: 'tax',
-        label: 'Emperor Hadrian orders every soldier to pay three silver coins in border tax by September.',
+        label: 'Emperor Hadrian orders every border soldier to pay three silver coins in September.',
         correct: false,
       },
     ],
@@ -182,12 +182,12 @@ const TABLET_PASSAGES = [
     options: [
       {
         id: 'war',
-        label: 'Send fifty catapults immediately because Caledonian chariots have surrounded the granary.',
+        label: 'Send fifty bronze catapults at once because northern warriors surround the granary.',
         correct: false,
       },
       {
         id: 'friend',
-        label: '“You will make the day much more delightful for me by your arrival. Give my greetings to your Cerialis!”',
+        label: '“Your arrival will make my day delightful. Send my greetings to your Cerialis!”',
         correct: true,
       },
     ],
@@ -201,12 +201,12 @@ const TABLET_PASSAGES = [
     options: [
       {
         id: 'handwriting',
-        label: '“I shall expect you, sister. Farewell, sister, my dearest soul!”—written in Claudia Severa’s own personal handwriting!',
+        label: '“I shall expect you, sister. Farewell, dearest soul!”—in Claudia’s own handwriting!',
         correct: true,
       },
       {
         id: 'stamp',
-        label: '“Stamped and approved by the Imperial Brickworks of Londinium.”',
+        label: '“Checked, stamped, and approved by the Imperial Brickworks office in Roman Londinium.”',
         correct: false,
       },
     ],
@@ -310,12 +310,12 @@ const DISPATCH_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'They were buried deep in wet, oxygen-free mud beneath rebuilt fort layers where rot-microbes could not live.',
+        label: 'Wet, oxygen-free mud beneath rebuilt forts stopped rot-microbes living.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'Roman scribes carved every birthday letter onto solid blocks of granite.',
+        label: 'Roman military clerks carved every birthday invite onto heavy blocks of granite.',
         correct: false,
       },
     ],
@@ -328,12 +328,12 @@ const DISPATCH_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'It gives the exact blueprint for building all 80 milecastles on Hadrian’s Wall.',
+        label: 'It sets out the full building plans for all eighty stone milecastles on Hadrian’s Wall.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'Its farewell greeting holds the oldest known surviving Latin handwriting by a woman and shows family life on the frontier.',
+        label: 'Its greeting holds the oldest Latin handwriting by a woman and shows family life.',
         correct: true,
       },
     ],
@@ -346,12 +346,12 @@ const DISPATCH_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'A parcel of woollen socks, sandals, and underpants proves soldiers dressed warmly against chilly Northumberland weather.',
+        label: 'A parcel of woollen socks, sandals, and underpants shows warm winter kit.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'It proves soldiers marched barefoot through snowdrifts without cloaks or socks.',
+        label: 'It proves frontier guards marched barefoot through winter snow without wool cloaks.',
         correct: false,
       },
     ],
@@ -364,12 +364,12 @@ const DISPATCH_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'Every single soldier and shopkeeper came only from the city of Rome in Italy.',
+        label: 'Every soldier and market trader came solely from the city of Rome in central Italy.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'Soldiers, wives, and traders from Europe, Syria, North Africa, and Britain lived side by side in forts and vici towns.',
+        label: 'People from Europe, Syria, North Africa, and Britain lived side by side in forts.',
         correct: true,
       },
     ],
@@ -1204,10 +1204,10 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
               <p class="ks2lab-quiz-q">Why did Roman engineers raise Vindolanda’s granary floor on short stone pillars AND build the bathhouse outside the walls?</p>
               <div class="ks2lab-opt-stack">
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'correct' ? 'is-correct' : ''}" data-s1-check="correct">
-                  Under-floor air kept grain dry and mouse-free, while keeping hot bath furnaces outside protected the fort from fire!
+                  Pillars kept wheat dry and mouse-free, while outside baths prevented fort fires!
                 </button>
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'wrong' ? 'is-wrong' : ''}" data-s1-check="wrong">
-                  Soldiers were banned from eating wheat or washing inside Roman Britain.
+                  Roman border laws banned soldiers from eating wheat bread or washing in Britain.
                 </button>
               </div>
             </div>

@@ -238,8 +238,8 @@ export const KT3_EPISODES = [
           q: 'Why did President Anwar Sadat launch a limited war in October 1973?',
           options: [
             'After Israel ignored his 1971 peace initiative, Sadat aimed to break the post-1967 freeze, restore Egyptian pride, and force US diplomacy',
-            'Leonid Brezhnev ordered Cairo to attack after Sadat invited 50,000 additional Soviet combat troops to take permanent control of Alexandria',
-            'Sadat sought to abolish United Nations Resolution 242 and merge Egypt, Libya, and Jordan into a single monarchy based in East Jerusalem',
+            'Soviet leader Leonid Brezhnev ordered Cairo to attack in 1973 after Sadat invited 50,000 additional Soviet combat troops to Alexandria',
+            'Sadat sought to scrap UN Resolution 242 in 1973 and merge Egypt, Libya, and Jordan into a single monarchy based in East Jerusalem',
           ],
           answer: 0,
           explanation:
@@ -438,9 +438,9 @@ export const KT3_EPISODES = [
         {
           q: 'Why did Egyptian President Anwar Sadat fly to Jerusalem in November 1977 and sign the 1978–79 Camp David agreements?',
           options: [
-            'Soviet Premier Brezhnev promised to cancel all Egyptian debts if Sadat signed a joint defence treaty with Menachem Begin in Jerusalem',
-            'Egypt’s crippled economy (1977 bread riots) urgently needed peace, reopened Suez revenues, Sinai oilfields, and billions in annual US aid',
-            'Syria and the PLO invited Sadat to speak on their behalf at the Knesset so Egypt could merge politically with Jordan and Saudi Arabia',
+            'Soviet Premier Brezhnev promised in 1977 to cancel all Egyptian debts if Sadat signed a joint defence pact with Begin in Jerusalem',
+            'Egypt’s crippled economy (January bread riots) urgently needed peace, Suez revenues, Sinai oil, and billions in US aid',
+            'Syria and the PLO invited Sadat in 1977 to speak on their behalf at the Knesset so Egypt could unite with Jordan and Arabia',
           ],
           answer: 1,
           explanation:
@@ -460,7 +460,7 @@ export const KT3_EPISODES = [
         {
           q: 'Why did the Arab League and PLO condemn Camp David, and what happened to Sadat in October 1981?',
           options: [
-            'Seen as a “separate peace” leaving Palestinians under stalled autonomy and Likud settlements, Egypt left the Arab League and Sadat was assassinated',
+            'Seen as a “separate peace” ignoring Palestinian statehood and Likud settlements, the Arab League expelled Egypt and Sadat was killed',
             'Sadat refused to accept the return of the Sinai Peninsula at Camp David, sparking a military coup by pro-Soviet officers in Alexandria in 1981',
             'Camp David transferred control of the Suez Canal back to London and Paris, leading the United Nations to impose economic sanctions on Cairo',
           ],
@@ -667,7 +667,7 @@ export const KT3_EPISODES = [
           q: 'What were two major consequences of Israel’s 1982 invasion of Lebanon (Operation Peace for Galilee)?',
           options: [
             'Syrian troops withdrew completely from Lebanon and the Golan Heights while all Shi’a militias in southern Lebanon disarmed peacefully',
-            'The PLO was evacuated by sea to Tunis, yet Sabra & Shatila sparked 400,000-strong Israeli protests, the Kahan Commission, and Hezbollah’s rise',
+            'The PLO sailed to Tunis, yet Sabra & Shatila sparked massive Israeli protests, the Kahan Inquiry, and Hezbollah’s rise',
             'President Bachir Gemayel signed a permanent tripartite peace treaty uniting Beirut, Damascus, and Jerusalem inside the Camp David framework',
           ],
           answer: 1,
@@ -690,7 +690,7 @@ export const KT3_EPISODES = [
           options: [
             'He dissolved the Palestine National Council in Tunis and merged Fatah’s diplomatic offices into Sheikh Ahmed Yassin’s newly founded Hamas movement',
             'He asked Egypt and Jordan to resume direct military rule over Gaza and Ramallah, prompting President Reagan to freeze all Middle East peace talks',
-            'He accepted UN Resolutions 242 & 338 (two states alongside Israel) and renounced terrorism, prompting the USA to end its 1975 boycott and open talks',
+            'He accepted UN Resolutions 242 & 338 (two states alongside Israel) and renounced terror, prompting the USA to open official talks',
           ],
           answer: 2,
           explanation:
@@ -991,7 +991,7 @@ export const KT3_EPISODES = [
         {
           q: 'How did the 1991 Gulf War and collapse of the USSR push the PLO and Israel toward Madrid (1991) and Oslo (1993)?',
           options: [
-            'Arafat’s support for Saddam cost the PLO Gulf funding, Soviet collapse ended Cold War patronage, and sole superpower USA backed talks with Rabin',
+            'Backing Saddam cost the PLO Gulf funding, Soviet collapse ended Moscow’s backing, and sole superpower USA pushed Rabin talks',
             'Moscow deployed twenty thousand Red Army peacekeepers to East Jerusalem in 1992 and ordered both Shamir and Arafat to sign a treaty in Oslo',
             'Saudi Arabia and Kuwait doubled financial subsidies to the PLO in 1991 on condition that Arafat rejected American invitations to Madrid',
           ],

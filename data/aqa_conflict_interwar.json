@@ -1055,9 +1055,9 @@
           "q": "Why did Woodrow Wilson view Germany less vengefully than European leaders?",
           "options": [
             "The USA entered late in 1917 and suffered no invasion",
-            "The USA had fought on Germany’s side",
-            "American towns had been bombed heavily",
-            "Wilson wanted to expand the US empire in Europe"
+            "The USA joined Britain in 1914 yet fought only at sea",
+            "American towns were bombed heavily by Zeppelins in 1916",
+            "Wilson wanted Germany intact as a US ally against Japan in 1919"
           ],
           "answer": "The USA entered late in 1917 and suffered no invasion",
           "a": "The USA entered late in 1917 and suffered no invasion",
@@ -1070,9 +1070,9 @@
           "q": "What did Woodrow Wilson mean by \"national self-determination\"?",
           "options": [
             "Peoples from collapsed empires forming independent states",
-            "Giving all colonies to France and Britain",
-            "Allowing kings to rule without parliaments",
-            "Uniting Europe into one empire"
+            "Handing every former Ottoman colony to Britain and France",
+            "Allowing European monarchs to govern without elected assemblies",
+            "Merging central European states into a single federal empire"
           ],
           "answer": "Peoples from collapsed empires forming independent states",
           "a": "Peoples from collapsed empires forming independent states",
@@ -1160,9 +1160,9 @@
           "q": "Why did David Lloyd George publicly promise tough terms against Germany in December 1918?",
           "options": [
             "British newspapers roared Make Germany Pay and Hang the Kaiser",
-            "He wanted to abolish British trade with Europe",
-            "He planned to invade Germany in 1919",
-            "Woodrow Wilson forced him to demand revenge"
+            "Lloyd George planned to cut off all British trade with Berlin",
+            "The British Cabinet voted to occupy Hamburg in December 1918",
+            "Woodrow Wilson threatened to withdraw US loans unless he got tough"
           ],
           "answer": "British newspapers roared Make Germany Pay and Hang the Kaiser",
           "a": "British newspapers roared Make Germany Pay and Hang the Kaiser",
@@ -1175,9 +1175,9 @@
           "q": "Why did Lloyd George privately oppose crippling the German economy?",
           "options": [
             "Germany had been Britain’s second-largest trading partner",
-            "Britain wanted Germany to rebuild its navy",
-            "Britain owed reparations to Germany",
-            "Lloyd George wanted France to annex Berlin"
+            "Britain hoped Germany would rebuild a rival North Sea fleet",
+            "Britain owed large pre-war reparations to the German Reichsbank",
+            "Lloyd George feared France would bankrupt itself occupying Berlin"
           ],
           "answer": "Germany had been Britain’s second-largest trading partner",
           "a": "Germany had been Britain’s second-largest trading partner",
@@ -1235,9 +1235,9 @@
           "q": "What compromise replaced Clemenceau’s demand for an independent Rhineland state?",
           "options": [
             "Allied occupation for fifteen years and permanent demilitarisation",
-            "Giving the Rhineland to Belgium permanently",
-            "Allowing 500,000 German troops in Cologne",
-            "Handing the Rhineland to the USA"
+            "Giving the entire Rhineland province permanently to Belgium and France",
+            "Permitting a standing German garrison of 500,000 troops in Cologne",
+            "Placing the Rhineland under direct American military administration"
           ],
           "answer": "Allied occupation for fifteen years and permanent demilitarisation",
           "a": "Allied occupation for fifteen years and permanent demilitarisation",
@@ -1250,9 +1250,9 @@
           "q": "What happened to Germany’s former overseas colonies under the Paris compromises?",
           "options": [
             "They became League mandates run mainly by Britain and France",
-            "They were returned to Germany in 1920",
-            "They became immediately independent republics",
-            "They were sold to Russia"
+            "They were handed back to the new Weimar Republic in 1920",
+            "They were immediately granted full independent republic status",
+            "They were divided between Soviet Russia and the United States"
           ],
           "answer": "They became League mandates run mainly by Britain and France",
           "a": "They became League mandates run mainly by Britain and France",
@@ -2345,9 +2345,9 @@
           "q": "What did Germans mean when they called the Treaty of Versailles a \"Diktat\"?",
           "options": [
             "A dictated peace imposed without negotiation",
-            "A fair alliance between equals",
-            "A democratic referendum",
-            "A secret trade deal"
+            "An equal treaty drafted alongside German diplomats",
+            "A nationwide referendum approved by Weimar voters",
+            "A provisional customs agreement signed at Versailles"
           ],
           "answer": "A dictated peace imposed without negotiation",
           "a": "A dictated peace imposed without negotiation",
@@ -2375,9 +2375,9 @@
           "q": "What immediate threat forced Germany’s government to sign Versailles in June 1919?",
           "options": [
             "The continued blockade and threat of renewed Allied invasion",
-            "A Japanese naval attack on Berlin",
-            "An American offer to cancel all debt",
-            "A Soviet invasion of Paris"
+            "A combined Japanese and British naval bombardment of Hamburg",
+            "An American pledge to cancel all European war loans if signed",
+            "A Soviet Red Army offensive advancing across eastern Prussia"
           ],
           "answer": "The continued blockade and threat of renewed Allied invasion",
           "a": "The continued blockade and threat of renewed Allied invasion",
@@ -2420,9 +2420,9 @@
           "q": "Why was Article 231 legally essential to Allied leaders in 1919?",
           "options": [
             "It was the legal mechanism for financial compensation",
-            "It created the Free City of Danzig",
-            "It established the 100,000 army cap",
-            "It banned German submarines"
+            "It established the League-administered Free City of Danzig",
+            "It capped the regular German army at 100,000 volunteers",
+            "It banned German submarines, tanks, and military aircraft"
           ],
           "answer": "It was the legal mechanism for financial compensation",
           "a": "It was the legal mechanism for financial compensation",
@@ -2495,9 +2495,9 @@
           "q": "What did the Versailles ban on \"Anschluss\" strictly forbid?",
           "options": [
             "Germany ever uniting with German-speaking Austria",
-            "German trade with Britain",
-            "French mining in the Saar",
-            "German membership of the ILO"
+            "German coal exports to British and Belgian ports",
+            "French control over the coal mines of the Saar basin",
+            "German admission to the International Labour Organisation"
           ],
           "answer": "Germany ever uniting with German-speaking Austria",
           "a": "Germany ever uniting with German-speaking Austria",
@@ -2540,9 +2540,9 @@
           "q": "What special restriction applied permanently to Germany’s western Rhineland border?",
           "options": [
             "It was permanently demilitarised with no German troops or forts",
-            "It was annexed directly into Britain",
-            "It became an independent kingdom under Austria",
-            "It was reserved for German tank exercises"
+            "It was permanently annexed into the British and Belgian empires",
+            "It became a neutral kingdom ruled by the former Austrian royal house",
+            "It was reserved solely for defensive German cavalry manoeuvres"
           ],
           "answer": "It was permanently demilitarised with no German troops or forts",
           "a": "It was permanently demilitarised with no German troops or forts",
@@ -2570,9 +2570,9 @@
           "q": "Where did Woodrow Wilson insist the Covenant of the League of Nations be placed?",
           "options": [
             "As the first twenty-six articles of the Treaty of Versailles",
-            "Inside a separate secret treaty with Russia",
-            "At the end of the 1925 Locarno Pact",
-            "Inside the German Weimar Constitution"
+            "Inside a separate secret security treaty ratified with Russia",
+            "As an optional appendix attached later to the 1925 Locarno Pact",
+            "Inside the opening preamble of Germany’s new Weimar Constitution"
           ],
           "answer": "As the first twenty-six articles of the Treaty of Versailles",
           "a": "As the first twenty-six articles of the Treaty of Versailles",
@@ -2600,9 +2600,9 @@
           "q": "Why did Germans accuse the peacemakers of double standards over self-determination?",
           "options": [
             "Millions of German speakers were placed under foreign rule while Anschluss was banned",
-            "Poland was abolished in 1919",
-            "France lost Alsace-Lorraine to Germany",
-            "All German colonies voted to stay German"
+            "Poland was completely erased from the map of eastern Europe by the 1919 settlement",
+            "France was forced to cede Alsace-Lorraine back to the new Weimar Republic in 1919",
+            "Every German colony in Africa voted in League plebiscites to remain under Berlin's rule"
           ],
           "answer": "Millions of German speakers were placed under foreign rule while Anschluss was banned",
           "a": "Millions of German speakers were placed under foreign rule while Anschluss was banned",
@@ -3693,9 +3693,9 @@
           "q": "What did German naval officers at Scapa Flow do in June 1919 to protest Versailles?",
           "options": [
             "They sank their own interned High Seas Fleet",
-            "They sailed back to Berlin",
-            "They joined the Royal Navy",
-            "They invaded Norway"
+            "They steamed the entire fleet back to Kiel harbour",
+            "They handed the warships intact to the Royal Navy",
+            "They bombarded coastal towns in southern Norway"
           ],
           "answer": "They sank their own interned High Seas Fleet",
           "a": "They sank their own interned High Seas Fleet",
@@ -3753,9 +3753,9 @@
           "q": "Which soldiers marched into Germany’s Ruhr valley in January 1923?",
           "options": [
             "Sixty thousand French and Belgian soldiers",
-            "British and American soldiers",
-            "Italian and Japanese soldiers",
-            "Polish and Austrian soldiers"
+            "Sixty thousand British and American soldiers",
+            "Forty thousand Italian and Japanese soldiers",
+            "Thirty thousand Polish and Austrian soldiers"
           ],
           "answer": "Sixty thousand French and Belgian soldiers",
           "a": "Sixty thousand French and Belgian soldiers",
@@ -3843,9 +3843,9 @@
           "q": "What pleased David Lloyd George most about the final Treaty of Versailles?",
           "options": [
             "Germany’s fleet was gone and Britain’s empire grew",
-            "France annexed the entire Rhineland",
-            "All German colonies became independent",
-            "Reparations were cancelled completely"
+            "France had permanently annexed the whole Rhineland",
+            "Every former German colony became a free republic",
+            "Allied reparation demands on Berlin were cancelled"
           ],
           "answer": "Germany’s fleet was gone and Britain’s empire grew",
           "a": "Germany’s fleet was gone and Britain’s empire grew",
@@ -3858,9 +3858,9 @@
           "q": "Why did Woodrow Wilson feel partly dissatisfied despite winning his League Covenant?",
           "options": [
             "He disliked Allied greed over colonies and harsh compromises",
-            "He wanted a bigger German navy",
-            "He opposed creating Poland",
-            "He wanted France to annex Berlin"
+            "He wanted Germany to retain a large battleships fleet at Kiel",
+            "He opposed granting Poland independent access to the Baltic",
+            "He demanded French forces permanently annex Berlin and Munich"
           ],
           "answer": "He disliked Allied greed over colonies and harsh compromises",
           "a": "He disliked Allied greed over colonies and harsh compromises",
@@ -3963,9 +3963,9 @@
           "q": "Which two ambitious multi-ethnic states were created out of the former Austro-Hungarian Empire?",
           "options": [
             "Czechoslovakia and Yugoslavia",
-            "Belgium and Holland",
-            "Norway and Denmark",
-            "Greece and Portugal"
+            "Belgium and the Netherlands",
+            "Norway, Sweden, and Denmark",
+            "Greece, Bulgaria, and Portugal"
           ],
           "answer": "Czechoslovakia and Yugoslavia",
           "a": "Czechoslovakia and Yugoslavia",
@@ -3978,9 +3978,9 @@
           "q": "What economic weakness troubled the newly created states of central Europe after 1919?",
           "options": [
             "Weak economies and tariff walls divided former imperial markets",
-            "They held too many overseas colonies",
-            "They refused to build railways",
-            "They abolished all farming"
+            "They struggled to govern vast overseas colonial empires in Asia",
+            "They refused to construct cross-border railways after the war",
+            "They abolished agricultural production in favour of heavy steel"
           ],
           "answer": "Weak economies and tariff walls divided former imperial markets",
           "a": "Weak economies and tariff walls divided former imperial markets",
@@ -5082,9 +5082,9 @@
           "q": "How did Keynes’s 1919 book influence British attitudes during the 1930s?",
           "options": [
             "It fuelled British guilt that later encouraged Appeasement",
-            "It persuaded Britain to annex the Ruhr",
-            "It convinced Britain to declare war in 1920",
-            "It ended British trade with the USA"
+            "It persuaded British ministers to occupy the Ruhr coalfields",
+            "It convinced Britain to declare immediate war in 1920",
+            "It ended commercial banking ties between London and New York"
           ],
           "answer": "It fuelled British guilt that later encouraged Appeasement",
           "a": "It fuelled British guilt that later encouraged Appeasement",
@@ -5097,9 +5097,9 @@
           "q": "Why did Keynes claim Versailles would harm all of Europe, not just Germany?",
           "options": [
             "Stripping coalmines and trade would starve central Europe",
-            "Germany controlled Britain’s Royal Navy",
-            "All Allied banks were based in Berlin",
-            "Keynes wanted Russia to pay reparations"
+            "Germany still commanded Britain’s Atlantic merchant fleet",
+            "All major Allied central banks were headquartered in Berlin",
+            "Keynes argued Soviet Russia should pay all war reparations"
           ],
           "answer": "Stripping coalmines and trade would starve central Europe",
           "a": "Stripping coalmines and trade would starve central Europe",
@@ -5157,9 +5157,9 @@
           "q": "What deliberate destruction by retreating German armies in 1918 made Allies demand compensation?",
           "options": [
             "Flooding French coalmines and smashing Belgian factories",
-            "Burning London shipyards",
-            "Bombing New York harbours",
-            "Destroying Swiss railways"
+            "Burning British naval dockyards along the River Thames",
+            "Shelling American supply harbours along the Atlantic",
+            "Sabotaging neutral Swiss mountain railways and canal locks"
           ],
           "answer": "Flooding French coalmines and smashing Belgian factories",
           "a": "Flooding French coalmines and smashing Belgian factories",
@@ -5187,9 +5187,9 @@
           "q": "Why could Wilson, Clemenceau, and Lloyd George not simply ignore public calls for punishment?",
           "options": [
             "They led mass democracies with grieving families and loud newspapers",
-            "They were absolute monarchs",
-            "The League of Nations forced harsh terms",
-            "Germany refused to hold elections"
+            "They ruled as absolute monarchs free from parliamentary elections",
+            "The League of Nations Assembly ordered them to enforce harsh terms",
+            "Germany had refused to hold democratic elections after the Armistice"
           ],
           "answer": "They led mass democracies with grieving families and loud newspapers",
           "a": "They led mass democracies with grieving families and loud newspapers",
@@ -5217,9 +5217,9 @@
           "q": "Why did peacemakers have limited control over many borders in central Europe in 1919?",
           "options": [
             "Poles, Czechs, and Yugoslavs were already seizing territory on the ground",
-            "Russia still controlled Vienna",
-            "The USA occupied all of Poland",
-            "Austria-Hungary refused to collapse"
+            "Soviet Red Army forces still held Vienna and Budapest throughout spring 1919",
+            "American expeditionary troops already controlled all of western Poland",
+            "The Habsburg monarchy had refused to collapse before the Paris summit"
           ],
           "answer": "Poles, Czechs, and Yugoslavs were already seizing territory on the ground",
           "a": "Poles, Czechs, and Yugoslavs were already seizing territory on the ground",
@@ -5292,9 +5292,9 @@
           "q": "What structural flaw in Versailles do many historians identify as sitting awkwardly in the middle?",
           "options": [
             "Too harsh to win German forgiveness, yet too mild to destroy German power",
-            "Too generous to France and too mild to Russia",
-            "It gave Germany an enormous army",
-            "It dissolved Germany into fifty kingdoms"
+            "Too generous to French security demands and too mild toward Soviet Russia",
+            "It granted Weimar Germany a huge conscript army along the western border",
+            "It broke Prussia and Bavaria apart into fifty tiny independent kingdoms"
           ],
           "answer": "Too harsh to win German forgiveness, yet too mild to destroy German power",
           "a": "Too harsh to win German forgiveness, yet too mild to destroy German power",
@@ -5322,9 +5322,9 @@
           "q": "According to modern historians like Margaret MacMillan, how should the 1919 peacemakers be judged?",
           "options": [
             "They made reasonable compromises under impossible 1919 pressures",
-            "They deliberately planned World War II",
-            "They had unlimited time and zero voter pressure",
-            "They gave Germany everything it demanded"
+            "They deliberately plotted in 1919 to spark a Second World War",
+            "They enjoyed unlimited time with zero electoral pressure during 1919",
+            "They granted defeated Germany every territorial demand in 1919"
           ],
           "answer": "They made reasonable compromises under impossible 1919 pressures",
           "a": "They made reasonable compromises under impossible 1919 pressures",
@@ -6453,9 +6453,9 @@
           "q": "What did the League aim of \"collective security\" mean?",
           "options": [
             "Members standing together so an attack on one meant an attack on all",
-            "Building a giant secret alliance against France",
-            "Allowing every nation to double its army",
-            "Closing all international borders"
+            "Forming a secret military alliance aimed solely at weakening France",
+            "Permitting every League member state to double its standing peacetime army",
+            "Closing all European borders to foreign diplomats during peacetime"
           ],
           "answer": "Members standing together so an attack on one meant an attack on all",
           "a": "Members standing together so an attack on one meant an attack on all",
@@ -6468,9 +6468,9 @@
           "q": "Besides stopping war and encouraging disarmament, what social aim was written into the Covenant?",
           "options": [
             "Improving living conditions by fighting disease, poverty, and slavery",
-            "Expanding European empires in Africa",
-            "Abolishing all trade unions",
-            "Banning foreign travel"
+            "Expanding British and French colonial rule across central Africa",
+            "Abolishing independent trade unions across all European factories",
+            "Expanding European colonial rule across West Africa and South-East Asia"
           ],
           "answer": "Improving living conditions by fighting disease, poverty, and slavery",
           "a": "Improving living conditions by fighting disease, poverty, and slavery",
@@ -6528,9 +6528,9 @@
           "q": "What was the role of the League’s Secretariat?",
           "options": [
             "Translating documents, keeping records, and coordinating commissions",
-            "Commanding the League’s standing army",
-            "Collecting German reparations by force",
-            "Casting tie-breaking votes in the Council"
+            "Commanding the League’s permanent multinational peacekeeping brigades",
+            "Collecting overdue German reparations payments by armed occupation",
+            "Casting tie-breaking veto votes inside the League Council chamber"
           ],
           "answer": "Translating documents, keeping records, and coordinating commissions",
           "a": "Translating documents, keeping records, and coordinating commissions",
@@ -6678,9 +6678,9 @@
           "q": "What special voting power did permanent Council members like Britain, France, Italy, and Japan hold?",
           "options": [
             "A veto that could block resolutions threatening their interests",
-            "Ten votes each in the Assembly",
-            "Control over the Peace Palace judges",
-            "The right to expel the Secretariat"
+            "Ten extra weighted votes each inside the annual League Assembly",
+            "Direct authority to appoint or dismiss Peace Palace Hague judges",
+            "The power to dissolve the League Secretariat without notice"
           ],
           "answer": "A veto that could block resolutions threatening their interests",
           "a": "A veto that could block resolutions threatening their interests",
@@ -6693,9 +6693,9 @@
           "q": "How did the Assembly’s schedule slow the League during sudden international crises?",
           "options": [
             "It met only once a year, letting aggressors seize land rapidly",
-            "It met secretly in New York",
-            "It required ten years to print minutes",
-            "It refused to discuss border disputes"
+            "It held secret closed sessions in New York far from Geneva",
+            "It required several months simply to translate and print notes",
+            "It was barred by Article 10 from discussing border disputes"
           ],
           "answer": "It met only once a year, letting aggressors seize land rapidly",
           "a": "It met only once a year, letting aggressors seize land rapidly",
@@ -6708,9 +6708,9 @@
           "q": "What constant temptation undermined Britain and France’s commitment to collective security?",
           "options": [
             "Prioritising their own empires and economies over League duties",
-            "Handing all colonies to Geneva",
-            "Uniting with Soviet Russia in 1920",
-            "Abolishing the Permanent Court"
+            "Handing all their overseas colonies directly to Geneva officials",
+            "Signing secret mutual defence pacts with Soviet Russia in 1920",
+            "Abolishing the Permanent Court of International Justice at The Hague"
           ],
           "answer": "Prioritising their own empires and economies over League duties",
           "a": "Prioritising their own empires and economies over League duties",
@@ -7797,9 +7797,9 @@
           "q": "How did the League decide how to divide industrial Upper Silesia in 1921?",
           "options": [
             "By holding a supervised plebiscite and splitting areas along voting lines",
-            "By handing the entire region to France",
-            "By giving it all to Italy",
-            "By banning coal mining permanently"
+            "By transferring the entire industrial coalfield directly to France",
+            "By awarding all Upper Silesian towns to Italy under Article 16",
+            "By banning coal mining and demilitarising the region under British control"
           ],
           "answer": "By holding a supervised plebiscite and splitting areas along voting lines",
           "a": "By holding a supervised plebiscite and splitting areas along voting lines",
@@ -7857,9 +7857,9 @@
           "q": "Why did France refuse to support League action against Poland over Vilna?",
           "options": [
             "France wanted a strong Poland as an eastern ally against Germany",
-            "France had no diplomats in Geneva",
-            "Poland controlled the Suez Canal",
-            "Lithuania was allied with Germany"
+            "France had withdrawn its permanent diplomats from Geneva in 1920",
+            "Poland controlled vital French shipping routes through the Suez Canal",
+            "Lithuania had just signed a secret military alliance with Berlin"
           ],
           "answer": "France wanted a strong Poland as an eastern ally against Germany",
           "a": "France wanted a strong Poland as an eastern ally against Germany",
@@ -7872,9 +7872,9 @@
           "q": "Why did Britain also refuse to enforce the League’s verdict in Vilna in 1920?",
           "options": [
             "London was unwilling to send British troops alone to eastern Europe",
-            "Britain backed Lithuania with tanks",
-            "The USA ordered Britain to invade Poland",
-            "Vilna was inside British territory"
+            "Britain supplied Lithuania with artillery and tanks to retake Vilna",
+            "The US Congress warned Britain not to interfere in Baltic borders",
+            "Vilna had already been placed under a British League mandate"
           ],
           "answer": "London was unwilling to send British troops alone to eastern Europe",
           "a": "London was unwilling to send British troops alone to eastern Europe",
@@ -7947,9 +7947,9 @@
           "q": "Why were Britain and France especially reluctant to confront Mussolini over Corfu in 1923?",
           "options": [
             "France was busy occupying the Ruhr and wanted Italian goodwill",
-            "Italy controlled the British Royal Navy",
-            "Corfu belonged to France",
-            "The USA threatened to defend Italy"
+            "Italy threatened to blockade British warships in the Mediterranean",
+            "Corfu had legally belonged to France under the Treaty of Sèvres",
+            "The US Senate promised to defend Italian claims in the Adriatic"
           ],
           "answer": "France was busy occupying the Ruhr and wanted Italian goodwill",
           "a": "France was busy occupying the Ruhr and wanted Italian goodwill",
@@ -7977,9 +7977,9 @@
           "q": "How did the League swiftly stop the October 1925 Bulgarian border conflict?",
           "options": [
             "Ordered a ceasefire, sent observers, and threatened economic sanctions",
-            "Bombed Athens with League planes",
-            "Invited the USA to annex Bulgaria",
-            "Gave Bulgarian territory to Greece"
+            "Dispatched a League bombing squadron to threaten the outskirts of Athens",
+            "Invited the United States to send troops to police the Bulgarian border",
+            "Awarded disputed Bulgarian border farmland permanently to the Greek state"
           ],
           "answer": "Ordered a ceasefire, sent observers, and threatened economic sanctions",
           "a": "Ordered a ceasefire, sent observers, and threatened economic sanctions",
@@ -7992,9 +7992,9 @@
           "q": "Why did Greece protest bitterly despite obeying the League over Bulgaria in 1925?",
           "options": [
             "The League appeared tough against small states yet timid toward great powers",
-            "Bulgaria had never joined the League",
-            "The League awarded Bulgaria to Italy",
-            "No observers visited the frontier"
+            "The League ordered Greece to cede its entire Macedonian borderlands to Bulgaria",
+            "The League awarded disputed Greek islands to Mussolini’s Italy in return",
+            "No neutral international observers ever visited the Macedonian frontier"
           ],
           "answer": "The League appeared tough against small states yet timid toward great powers",
           "a": "The League appeared tough against small states yet timid toward great powers",
@@ -8007,9 +8007,9 @@
           "q": "What clever tactical instruction did Bulgaria give its own soldiers in October 1925?",
           "options": [
             "Offer only token resistance so international peacekeepers could intervene",
-            "March straight into Athens",
-            "Destroy all railways into Geneva",
-            "Ask Mussolini to invade Greece"
+            "Launch an immediate counter-offensive straight toward the outskirts of Athens",
+            "Blow up cross-border railway lines to trap Greek supply columns inside hills",
+            "Appeal directly to Benito Mussolini to send Italian troops into northern Greece"
           ],
           "answer": "Offer only token resistance so international peacekeepers could intervene",
           "a": "Offer only token resistance so international peacekeepers could intervene",
@@ -9207,9 +9207,9 @@
           "q": "What dangerous omission did Gustav Stresemann deliberately leave out of the Locarno Treaties?",
           "options": [
             "Any guarantee of Germany’s eastern borders with Poland and Czechoslovakia",
-            "Any mention of France",
-            "Any agreement on the Rhineland",
-            "Any involvement by Britain"
+            "Any formal German recognition of its western border with France",
+            "Any commitment to maintain a demilitarised zone along the Rhineland",
+            "Any written commitment to keep German troops out of the western Rhineland"
           ],
           "answer": "Any guarantee of Germany’s eastern borders with Poland and Czechoslovakia",
           "a": "Any guarantee of Germany’s eastern borders with Poland and Czechoslovakia",
@@ -9237,9 +9237,9 @@
           "q": "What solemn promise did signatories make in the 1928 Kellogg-Briand Pact?",
           "options": [
             "To renounce war as an instrument of national policy",
-            "To scrap all armies by 1930",
-            "To join the British Empire",
-            "To share the Ruhr coalfields"
+            "To scrap all standing armies and battleships by 1930",
+            "To unite European trade tariffs under British oversight",
+            "To share Ruhr coal production equally with France"
           ],
           "answer": "To renounce war as an instrument of national policy",
           "a": "To renounce war as an instrument of national policy",
@@ -9252,9 +9252,9 @@
           "q": "What fatal flaw made the Kellogg-Briand Pact largely symbolic?",
           "options": [
             "It contained zero sanctions or enforcement penalties and allowed self-defence",
-            "Germany refused to sign it",
-            "The USA refused to sign it",
-            "It was written secretly in Russian"
+            "Weimar Germany flatly refused to sign the agreement alongside France and Britain",
+            "The United States Senate refused to ratify its own Secretary’s treaty",
+            "It contained a secret clause allowing naval rearmament in the Pacific"
           ],
           "answer": "It contained zero sanctions or enforcement penalties and allowed self-defence",
           "a": "It contained zero sanctions or enforcement penalties and allowed self-defence",
@@ -9267,9 +9267,9 @@
           "q": "How did both Locarno and Kellogg-Briand subtly weaken the League of Nations?",
           "options": [
             "They were negotiated outside Geneva, suggesting real diplomacy bypassed the League",
-            "They abolished the League Assembly",
-            "They expelled Britain from the Council",
-            "They ended humanitarian commissions"
+            "They legally dissolved the League Assembly and transferred power to Paris",
+            "They formally stripped Britain and France of their permanent League Council seats",
+            "They ended all League humanitarian work on refugees, slavery, and disease"
           ],
           "answer": "They were negotiated outside Geneva, suggesting real diplomacy bypassed the League",
           "a": "They were negotiated outside Geneva, suggesting real diplomacy bypassed the League",
@@ -9312,9 +9312,9 @@
           "q": "How did desperate governments respond to the Depression, shrinking world trade by over half?",
           "options": [
             "By raising high import tariffs to shield domestic jobs",
-            "By launching global free trade",
-            "By doubling League funding",
-            "By cancelling all armies"
+            "By launching global free-trade treaties to lift exports",
+            "By doubling annual contributions to Geneva funds",
+            "By disbanding national armies to cut state spending"
           ],
           "answer": "By raising high import tariffs to shield domestic jobs",
           "a": "By raising high import tariffs to shield domestic jobs",
@@ -9327,9 +9327,9 @@
           "q": "Why did the Depression make Britain and France even more reluctant to impose League sanctions?",
           "options": [
             "They feared trade bans would cost their own remaining export jobs",
-            "They had full employment in 1931",
-            "The USA paid all British debts",
-            "Sanctions were banned by Locarno"
+            "Both nations enjoyed record industrial full employment in 1931",
+            "American loans covered all British and French naval defence costs",
+            "Economic sanctions had already been outlawed by the Locarno Pact"
           ],
           "answer": "They feared trade bans would cost their own remaining export jobs",
           "a": "They feared trade bans would cost their own remaining export jobs",
@@ -9342,9 +9342,9 @@
           "q": "How did US tariffs during the Great Depression push Japanese army leaders toward aggression?",
           "options": [
             "American tariffs destroyed vital silk exports, pushing officers toward China",
-            "Japan lost its seat on the Council in 1929",
-            "China invaded Tokyo in 1930",
-            "Japan joined the Soviet Union"
+            "Japan was expelled from its permanent League of Nations Council seat in 1929",
+            "Chinese nationalist forces threatened to blockade Tokyo ports in 1930",
+            "Japan signed a joint economic union with the Soviet Union in Siberia"
           ],
           "answer": "American tariffs destroyed vital silk exports, pushing officers toward China",
           "a": "American tariffs destroyed vital silk exports, pushing officers toward China",
@@ -9372,9 +9372,9 @@
           "q": "How did the Great Depression influence Benito Mussolini’s foreign policy in Italy?",
           "options": [
             "Hardship encouraged him to boost arms and dream of African conquest",
-            "He resigned and restored democracy",
-            "He handed Italy’s fleet to Geneva",
-            "He cancelled all colonial ambitions"
+            "He resigned as Prime Minister and restored parliamentary democracy",
+            "He placed the Italian Mediterranean fleet under Geneva command",
+            "He abandoned all Italian colonial ambitions across North and East Africa"
           ],
           "answer": "Hardship encouraged him to boost arms and dream of African conquest",
           "a": "Hardship encouraged him to boost arms and dream of African conquest",
@@ -9387,9 +9387,9 @@
           "q": "How did the Great Depression simultaneously weaken the democratic powers defending peace?",
           "options": [
             "Depression-struck democracies grew weaker and more inward-looking",
-            "They doubled their armies in 1930",
-            "They invaded Germany immediately",
-            "They forced the USA into the League"
+            "European democracies immediately doubled military budgets in 1930",
+            "Britain and France prepared a joint pre-emptive invasion of Berlin",
+            "Voters forced the United States into full membership of the League"
           ],
           "answer": "Depression-struck democracies grew weaker and more inward-looking",
           "a": "Depression-struck democracies grew weaker and more inward-looking",
@@ -9417,9 +9417,9 @@
           "q": "What deadlock paralysed the World Disarmament Conference in 1932–1933?",
           "options": [
             "Germany demanded equal armaments while France refused to disarm without security",
-            "Britain demanded submarines for Austria",
-            "The USA ordered France to invade Italy",
-            "Sweden refused to attend Geneva"
+            "Britain demanded that Weimar Germany be allowed to build an unrestricted air force",
+            "The United States threatened sanctions unless France invaded northern Italy",
+            "Sweden and Switzerland boycotted the Geneva talks over Saar coal quotas"
           ],
           "answer": "Germany demanded equal armaments while France refused to disarm without security",
           "a": "Germany demanded equal armaments while France refused to disarm without security",
@@ -9432,9 +9432,9 @@
           "q": "What dramatic step did Adolf Hitler take in October 1933 regarding Geneva?",
           "options": [
             "He walked out of both the Disarmament Conference and the League of Nations",
-            "He signed a permanent disarmament pledge",
-            "He handed the Rhineland to France",
-            "He invited Stalin to Berlin"
+            "He signed an open-ended European arms limitation treaty proposed by France",
+            "He agreed to permanent League inspection of Rhineland coal factories",
+            "He invited Joseph Stalin to Berlin for a bilateral European arms treaty"
           ],
           "answer": "He walked out of both the Disarmament Conference and the League of Nations",
           "a": "He walked out of both the Disarmament Conference and the League of Nations",
@@ -10528,9 +10528,9 @@
           "q": "Why did Japanese army commanders target Chinese Manchuria in 1931?",
           "options": [
             "For its rich coal, iron, and farmland during the Great Depression",
-            "Because China had invaded Tokyo",
-            "Because the League asked Japan to occupy it",
-            "To block the Suez Canal"
+            "Because Chinese troops had shelled Japanese ports near Tokyo",
+            "Because the League Council invited Japan to police the frontier",
+            "To secure direct naval access toward the Suez Canal shipping lane"
           ],
           "answer": "For its rich coal, iron, and farmland during the Great Depression",
           "a": "For its rich coal, iron, and farmland during the Great Depression",
@@ -10543,9 +10543,9 @@
           "q": "Why were Britain and France reluctant to intervene militarily in Manchuria?",
           "options": [
             "It was thousands of miles away and they feared losing Asian trade or fighting Japan",
-            "Japan was not a member of the League",
-            "China refused to appeal to Geneva",
-            "Britain had no navy in 1931"
+            "Imperial Japan had never joined the League of Nations Covenant after Versailles",
+            "The Nationalist government in China refused to submit an appeal to Geneva",
+            "Britain possessed no modern capital warships stationed anywhere in Asia during 1931"
           ],
           "answer": "It was thousands of miles away and they feared losing Asian trade or fighting Japan",
           "a": "It was thousands of miles away and they feared losing Asian trade or fighting Japan",
@@ -10603,9 +10603,9 @@
           "q": "How did Japanese chief delegate Yosuke Matsuoka respond to the February 1933 vote?",
           "options": [
             "He walked out and announced Japan leaving the League in March 1933",
-            "He ordered Japanese troops out of Manchuria",
-            "He paid China £6.6 billion",
-            "He invited British troops to Tokyo"
+            "He ordered all Japanese troops to evacuate Mukden in March 1933",
+            "He agreed to pay China £6.6 billion in war compensation in 1933",
+            "He invited British League observers to inspect Tokyo bases in 1933"
           ],
           "answer": "He walked out and announced Japan leaving the League in March 1933",
           "a": "He walked out and announced Japan leaving the League in March 1933",
@@ -10633,9 +10633,9 @@
           "q": "What illegal weapons did Mussolini’s forces deploy against Ethiopian defenders in 1935–36?",
           "options": [
             "Mustard gas alongside modern bombers and tanks",
-            "Submarines in the Baltic Sea",
-            "Nuclear missiles",
-            "Trench mines in France"
+            "Submarine blockade fleets along the Baltic coast",
+            "Long-range ballistic rockets fired from Eritrea",
+            "Deep-trench artillery lines modelled on Flanders"
           ],
           "answer": "Mustard gas alongside modern bombers and tanks",
           "a": "Mustard gas alongside modern bombers and tanks",
@@ -10678,9 +10678,9 @@
           "q": "What did the leaked December 1935 Hoare-Laval Pact secretly offer Benito Mussolini?",
           "options": [
             "Two-thirds of Abyssinia’s richest land in return for stopping the war",
-            "British control of Rome",
-            "Full closure of the Suez Canal",
-            "Immediate war against Germany"
+            "Direct British diplomatic recognition of Italian expansion into Egypt",
+            "Permanent closure of the Suez Canal to Ethiopian supply ships only",
+            "An immediate Anglo-French military alliance against Nazi Germany"
           ],
           "answer": "Two-thirds of Abyssinia’s richest land in return for stopping the war",
           "a": "Two-thirds of Abyssinia’s richest land in return for stopping the war",
@@ -10693,9 +10693,9 @@
           "q": "Why did Britain and France want so badly to keep Mussolini as a partner in 1935?",
           "options": [
             "They dreaded losing Italy as an anti-Hitler partner from the Stresa Front",
-            "Italy owned the Suez Canal",
-            "Mussolini promised to join the British Empire",
-            "Italy was richer than the USA"
+            "Italian naval squadrons controlled British shipping through the Suez Canal",
+            "Mussolini had offered to bring Italy into an imperial customs union",
+            "Italy possessed a stronger industrial economy than the United States"
           ],
           "answer": "They dreaded losing Italy as an anti-Hitler partner from the Stresa Front",
           "a": "They dreaded losing Italy as an anti-Hitler partner from the Stresa Front",
@@ -10753,9 +10753,9 @@
           "q": "How did smaller European states like Belgium and Switzerland react after the League failed in 1936?",
           "options": [
             "They scrambled back into neutrality rather than trusting Article 16",
-            "They merged into a single League army",
-            "They declared war on Italy",
-            "They handed their borders to Geneva"
+            "They merged their national armies into a single League defence force",
+            "They jointly declared war on Fascist Italy to uphold the Covenant",
+            "They placed their frontier fortresses directly under Geneva officers"
           ],
           "answer": "They scrambled back into neutrality rather than trusting Article 16",
           "a": "They scrambled back into neutrality rather than trusting Article 16",
@@ -10783,9 +10783,9 @@
           "q": "What stark diplomatic reality faced Europe’s democracies after Geneva broke down in 1936?",
           "options": [
             "Europe’s democracies were left facing Hitler alone",
-            "Immediate invasion of Germany",
-            "Total disarmament",
-            "Joining the Soviet Union"
+            "An immediate Anglo-French invasion of western Germany",
+            "Total European disarmament led by Germany and Italy",
+            "A formal defensive alliance with the Soviet Union"
           ],
           "answer": "Europe’s democracies were left facing Hitler alone",
           "a": "Europe’s democracies were left facing Hitler alone",
@@ -11885,9 +11885,9 @@
           "q": "What did Hitler’s foreign policy aim of \"Grossdeutschland\" mean?",
           "options": [
             "Uniting all ethnic German speakers inside one Greater Germany",
-            "Handing the Rhineland to France",
-            "Joining the League of Nations",
-            "Disbanding the German army"
+            "Surrendering the demilitarised Rhineland permanently to France",
+            "Rejoining the League of Nations Council as a peaceful partner",
+            "Limiting the regular German army to 100,000 professional troops"
           ],
           "answer": "Uniting all ethnic German speakers inside one Greater Germany",
           "a": "Uniting all ethnic German speakers inside one Greater Germany",
@@ -11900,9 +11900,9 @@
           "q": "What did Hitler mean by conquering \"Lebensraum\" (\"living space\")?",
           "options": [
             "Seizing fertile land across Poland and the USSR for German settlement",
-            "Building new flats inside Berlin only",
-            "Buying colonies in South America",
-            "Expanding trade with Britain"
+            "Constructing modern working-class housing estates inside Berlin",
+            "Purchasing overseas agricultural colonies across South America and Africa",
+            "Expanding peaceful maritime commerce with Britain and the Empire"
           ],
           "answer": "Seizing fertile land across Poland and the USSR for German settlement",
           "a": "Seizing fertile land across Poland and the USSR for German settlement",
@@ -11930,9 +11930,9 @@
           "q": "What step did Hitler take in October 1933 to free Germany for secret rearmament?",
           "options": [
             "He walked out of the Disarmament Conference and the League of Nations",
-            "He invaded Poland",
-            "He signed the Locarno Treaties",
-            "He joined the Stresa Front"
+            "He ordered German troops to cross the Polish frontier immediately",
+            "He signed the Locarno Pact accepting Germany’s eastern boundaries",
+            "He joined Britain, France, and Italy inside the anti-war Stresa Front"
           ],
           "answer": "He walked out of the Disarmament Conference and the League of Nations",
           "a": "He walked out of the Disarmament Conference and the League of Nations",
@@ -12080,9 +12080,9 @@
           "q": "Why did British ministers believe the June 1935 Naval Agreement was sensible at the time?",
           "options": [
             "They hoped to cap German shipbuilding peacefully and avoid a naval race",
-            "They wanted Germany to invade France",
-            "They planned to sell the Royal Navy",
-            "They sought to end the League immediately"
+            "They secretly encouraged Germany to rival French naval power in Europe",
+            "They planned to sell surplus Royal Navy battleships to Weimar Berlin",
+            "They sought to dissolve the League of Nations naval commission"
           ],
           "answer": "They hoped to cap German shipbuilding peacefully and avoid a naval race",
           "a": "They hoped to cap German shipbuilding peacefully and avoid a naval race",
@@ -12155,9 +12155,9 @@
           "q": "What lasting strategic advantage did unopposed Remilitarisation of the Rhineland hand Hitler?",
           "options": [
             "He fortified the Rhine against future French attacks and silenced doubting generals",
-            "He gained control of the Suez Canal",
-            "He annexed Poland immediately",
-            "He persuaded the USA to join Germany"
+            "He secured immediate British recognition of German naval dominance in the Baltic Sea",
+            "He annexed Danzig and the Polish Corridor without facing any British protests",
+            "He persuaded the isolationist United States to sign a Berlin trade treaty"
           ],
           "answer": "He fortified the Rhine against future French attacks and silenced doubting generals",
           "a": "He fortified the Rhine against future French attacks and silenced doubting generals",
@@ -13305,9 +13305,9 @@
           "q": "What crucial change did the Rome-Berlin Axis cause regarding Austria?",
           "options": [
             "Mussolini abandoned his 1934 pledge to defend Austrian independence",
-            "Italy annexed Austria itself",
-            "Hitler promised never to unite with Austria",
-            "Austria joined the British Empire"
+            "Italy formally annexed Austria's Alpine provinces in November 1936",
+            "Hitler solemnly promised in 1936 never to unite Germany with Austria",
+            "Austria applied in 1936 to join a defensive alliance with Britain"
           ],
           "answer": "Mussolini abandoned his 1934 pledge to defend Austrian independence",
           "a": "Mussolini abandoned his 1934 pledge to defend Austrian independence",
@@ -13320,9 +13320,9 @@
           "q": "Why did the three-power Axis bloc alarm British military chiefs in 1937?",
           "options": [
             "Britain could not simultaneously fight Germany, Italy, and Japan across three theatres",
-            "Japan had invaded France",
-            "Italy owned the British Royal Navy",
-            "The USA had joined the Axis"
+            "Imperial Japan had already deployed expeditionary forces to the Mediterranean Sea",
+            "Fascist Italy possessed a stronger battleship fleet than the entire British Royal Navy",
+            "The United States Congress had voted to join the Anti-Comintern Pact with Tokyo"
           ],
           "answer": "Britain could not simultaneously fight Germany, Italy, and Japan across three theatres",
           "a": "Britain could not simultaneously fight Germany, Italy, and Japan across three theatres",
@@ -13350,9 +13350,9 @@
           "q": "What bold step did Chancellor Schuschnigg announce on 9 March 1938 to save Austrian independence?",
           "options": [
             "A sudden free national plebiscite on Austrian independence",
-            "An invasion of Bavaria",
-            "An alliance with Japan",
-            "A union with Switzerland"
+            "A surprise pre-emptive Austrian military strike into Bavaria",
+            "A mutual defence treaty signed between Vienna and Tokyo",
+            "A federal union merging Austria with neutral Switzerland"
           ],
           "answer": "A sudden free national plebiscite on Austrian independence",
           "a": "A sudden free national plebiscite on Austrian independence",
@@ -13365,9 +13365,9 @@
           "q": "How did Adolf Hitler react when Schuschnigg announced the March 1938 independence plebiscite?",
           "options": [
             "He massed troops on the border and forced Schuschnigg to resign",
-            "He welcomed the free vote calmly",
-            "He asked the League to supervise the vote",
-            "He withdrew German forces to Berlin"
+            "He welcomed the proposed Austrian ballot without interference",
+            "He asked the League of Nations Council to supervise the voting",
+            "He ordered German garrisons in Bavaria to pull back to Berlin"
           ],
           "answer": "He massed troops on the border and forced Schuschnigg to resign",
           "a": "He massed troops on the border and forced Schuschnigg to resign",
@@ -13380,9 +13380,9 @@
           "q": "Why did Schuschnigg resign on 11 March 1938 without ordering the Austrian army to fight?",
           "options": [
             "Britain, France, and Italy refused help and he wanted to avoid bloodshed",
-            "Austria had no border with Germany",
-            "The League ordered him to step down",
-            "He supported Nazi rule"
+            "Austria lacked any direct road or railway link to receive Allied supplies",
+            "The League of Nations Assembly ordered Vienna to accept German union",
+            "Schuschnigg secretly welcomed Nazi rule and dismissed his own cabinet"
           ],
           "answer": "Britain, France, and Italy refused help and he wanted to avoid bloodshed",
           "a": "Britain, France, and Italy refused help and he wanted to avoid bloodshed",
@@ -13440,9 +13440,9 @@
           "q": "What major economic and military assets did Anschluss hand Hitler overnight?",
           "options": [
             "Austria’s gold reserves, iron ore, and 100,000 soldiers",
-            "Britain’s Royal Navy",
-            "Poland’s Baltic ports",
-            "France’s Ruhr coalmines"
+            "Control of the British Royal Navy’s Atlantic dockyards",
+            "Direct sovereign access to Poland’s Baltic sea harbours",
+            "Ownership of France’s coalmines and steelworks in Lorraine"
           ],
           "answer": "Austria’s gold reserves, iron ore, and 100,000 soldiers",
           "a": "Austria’s gold reserves, iron ore, and 100,000 soldiers",
@@ -13500,9 +13500,9 @@
           "q": "Why did the Sudetenland Crisis pose a far greater risk of general European war than Austria?",
           "options": [
             "Czechoslovakia had mutual defence treaties with France and the USSR",
-            "Austria had already declared war on Britain",
-            "The USA stationed armies in Prague",
-            "Czechoslovakia had no army"
+            "Austria had already declared war on Britain after the March takeover",
+            "The United States stationed defensive garrison troops around Prague",
+            "Czechoslovakia possessed no regular army and relied on League aid"
           ],
           "answer": "Czechoslovakia had mutual defence treaties with France and the USSR",
           "a": "Czechoslovakia had mutual defence treaties with France and the USSR",
@@ -14580,9 +14580,9 @@
           "q": "What vital military hardware did Appeasement buy Britain twelve months to build after 1938?",
           "options": [
             "Radar stations and modern Spitfire and Hurricane fighters",
-            "Battleships in the Baltic Sea",
-            "Nuclear submarines",
-            "Trench forts in Austria"
+            "Heavy Dreadnought battleships stationed in the Baltic Sea",
+            "Long-range nuclear submarines built in Scottish shipyards",
+            "Concrete artillery forts dug along the Austrian border"
           ],
           "answer": "Radar stations and modern Spitfire and Hurricane fighters",
           "a": "Radar stations and modern Spitfire and Hurricane fighters",
@@ -14595,9 +14595,9 @@
           "q": "Why did many British conservatives view a strong Germany sympathetically as a barrier in the east?",
           "options": [
             "They saw Germany as a buffer against Stalin’s Communist USSR",
-            "They wanted Germany to invade Britain",
-            "They opposed all trade with Europe",
-            "They supported Soviet Communism"
+            "They wanted Nazi Germany to police French colonies in Africa",
+            "They opposed all commercial trade with continental Europe",
+            "They backed Stalin’s Soviet Communist expansion westward"
           ],
           "answer": "They saw Germany as a buffer against Stalin’s Communist USSR",
           "a": "They saw Germany as a buffer against Stalin’s Communist USSR",
@@ -14610,9 +14610,9 @@
           "q": "How did British Empire Dominions such as Canada and Australia influence Chamberlain in 1938?",
           "options": [
             "They warned London they were reluctant to fight over central European borders",
-            "They demanded immediate war against Germany in 1938",
-            "They left the British Empire immediately",
-            "They joined the Rome-Berlin Axis"
+            "They demanded immediate British military intervention against Germany in 1938",
+            "They threatened to withdraw from the British Commonwealth unless war began",
+            "They signed separate trade and security pacts with the Rome-Berlin Axis"
           ],
           "answer": "They warned London they were reluctant to fight over central European borders",
           "a": "They warned London they were reluctant to fight over central European borders",
@@ -14655,9 +14655,9 @@
           "q": "Why did anti-appeasers like Winston Churchill reject Chamberlain’s \"buy time\" defence?",
           "options": [
             "Germany was rearming even faster and absorbing neighbouring arms industries",
-            "Britain already had more planes than Germany in 1938",
-            "Hitler had disbanded the Wehrmacht",
-            "France had already invaded Berlin"
+            "Britain already outnumbered the Luftwaffe in modern fighters during 1938",
+            "Hitler had secretly disbanded half the Wehrmacht after the Austrian crisis",
+            "France had already mobilised two million troops along the Ruhr border"
           ],
           "answer": "Germany was rearming even faster and absorbing neighbouring arms industries",
           "a": "Germany was rearming even faster and absorbing neighbouring arms industries",
@@ -14670,9 +14670,9 @@
           "q": "What did critics warn Hitler’s track record from the Rhineland to Austria proved about concessions?",
           "options": [
             "Every concession convinced him Britain and France were too cowardly to resist",
-            "Each concession satisfied him permanently",
-            "Each concession restored the League of Nations",
-            "Each concession strengthened Austria"
+            "Every territorial concession permanently satisfied Hitler’s European ambitions",
+            "Each compromise strengthened the collective security of the League Council",
+            "Every concession guaranteed Austria’s independence against Berlin’s threats"
           ],
           "answer": "Every concession convinced him Britain and France were too cowardly to resist",
           "a": "Every concession convinced him Britain and France were too cowardly to resist",
@@ -14760,9 +14760,9 @@
           "q": "What crucial military strength did Czechoslovakia lose overnight because of the Munich deal?",
           "options": [
             "Its mountain fortifications, vital railways, and coalmines",
-            "Its Mediterranean naval fleet",
-            "Its African colonies",
-            "Its nuclear air force"
+            "Its Mediterranean battleship fleet anchored at Trieste port",
+            "Its overseas protectorates in northern and central Africa",
+            "Its heavy-water atomic laboratories located near Prague"
           ],
           "answer": "Its mountain fortifications, vital railways, and coalmines",
           "a": "Its mountain fortifications, vital railways, and coalmines",
@@ -14775,9 +14775,9 @@
           "q": "How did exclusion at Munich shape Joseph Stalin’s view of Britain and France?",
           "options": [
             "He suspected they hoped to steer Hitler eastward against Russia",
-            "He joined the British Empire immediately",
-            "He praised Chamberlain’s courage",
-            "He disbanded the Red Army"
+            "He applied to join the British Commonwealth defence pact at once",
+            "He publicly praised Chamberlain’s diplomacy as a triumph for peace",
+            "He reduced the Soviet Red Army’s western frontier garrisons"
           ],
           "answer": "He suspected they hoped to steer Hitler eastward against Russia",
           "a": "He suspected they hoped to steer Hitler eastward against Russia",
@@ -14820,9 +14820,9 @@
           "q": "Why did the March 1939 occupation of Prague shatter every remaining excuse for Appeasement?",
           "options": [
             "Hitler conquered non-German Czechs with zero Versailles justification",
-            "Hitler returned the Sudetenland to Prague",
-            "Czechoslovakia attacked Berlin first",
-            "The League approved the invasion"
+            "Hitler unexpectedly returned the Sudetenland to the Prague cabinet",
+            "Czechoslovak armies had launched an unprovoked attack on Bavaria",
+            "The League of Nations Assembly formally endorsed the German occupation"
           ],
           "answer": "Hitler conquered non-German Czechs with zero Versailles justification",
           "a": "Hitler conquered non-German Czechs with zero Versailles justification",
@@ -15908,9 +15908,9 @@
           "q": "What commitment did Britain and France issue on 31 March 1939 following the fall of Prague?",
           "options": [
             "A guarantee to fight immediately if Hitler attacked Poland",
-            "An alliance with Fascist Italy",
-            "A promise to hand Danzig to Germany",
-            "A treaty dissolving the League"
+            "A joint defensive alliance signed with Mussolini’s Italy",
+            "A promise to transfer Danzig and the Polish Corridor to Berlin",
+            "A formal Anglo-French declaration dissolving the League"
           ],
           "answer": "A guarantee to fight immediately if Hitler attacked Poland",
           "a": "A guarantee to fight immediately if Hitler attacked Poland",
@@ -15923,9 +15923,9 @@
           "q": "Why did Britain and France desperately need Soviet Russia to defend Poland militarily?",
           "options": [
             "Only the giant Soviet Red Army could reach Poland quickly",
-            "Britain had no ships in 1939",
-            "France had already disbanded its army",
-            "Poland bordered Spain"
+            "Britain possessed no modern Royal Navy cruisers in 1939",
+            "France had completely disbanded its conscript army in 1938",
+            "Poland shared a direct Atlantic coastline with Great Britain"
           ],
           "answer": "Only the giant Soviet Red Army could reach Poland quickly",
           "a": "Only the giant Soviet Red Army could reach Poland quickly",
@@ -15938,9 +15938,9 @@
           "q": "How did Chamberlain’s choice of envoys signal British distrust during the summer 1939 Moscow talks?",
           "options": [
             "He sent low-ranking officials slowly by boat with no power to sign a deal",
-            "He flew personally to Moscow every week",
-            "He invited Stalin to London immediately",
-            "He sent Winston Churchill as ambassador"
+            "He flew personally to Moscow every week to negotiate directly with Stalin",
+            "He invited Joseph Stalin to London for a royal state banquet in July 1939",
+            "He appointed Winston Churchill as special plenipotentiary envoy to Moscow"
           ],
           "answer": "He sent low-ranking officials slowly by boat with no power to sign a deal",
           "a": "He sent low-ranking officials slowly by boat with no power to sign a deal",
@@ -15953,9 +15953,9 @@
           "q": "Why did Poland itself help cause the breakdown of Anglo-French-Soviet talks in August 1939?",
           "options": [
             "Poland refused to let Soviet troops cross Polish soil, fearing Stalin would never leave",
-            "Poland asked to join Germany",
-            "Poland refused Britain’s guarantee",
-            "Poland invaded Moscow"
+            "The Polish government secretly asked Adolf Hitler for an anti-Soviet military alliance",
+            "Poland formally rejected Britain and France’s March 1939 military guarantee",
+            "Polish cavalry units launched cross-border raids into Soviet Belarus in August"
           ],
           "answer": "Poland refused to let Soviet troops cross Polish soil, fearing Stalin would never leave",
           "a": "Poland refused to let Soviet troops cross Polish soil, fearing Stalin would never leave",
@@ -15983,9 +15983,9 @@
           "q": "What hidden agreement was attached secretly to the ten-year Nazi-Soviet non-aggression pact?",
           "options": [
             "A secret protocol to partition Poland in half and give Stalin the Baltic states",
-            "A plan to restore the League of Nations",
-            "An agreement to return Alsace-Lorraine",
-            "A promise to invade the United States"
+            "A joint plan to restore the League of Nations peacekeeping mandate in Geneva",
+            "A mutual promise to return Alsace-Lorraine and the Saar region to Germany",
+            "A secret military clause committing German and Soviet fleets to blockade North America"
           ],
           "answer": "A secret protocol to partition Poland in half and give Stalin the Baltic states",
           "a": "A secret protocol to partition Poland in half and give Stalin the Baltic states",
@@ -15998,9 +15998,9 @@
           "q": "What major military nightmare did the Nazi-Soviet Pact allow Adolf Hitler to avoid in 1939?",
           "options": [
             "Fighting a two-front war simultaneously against East and West",
-            "Building submarines",
-            "Marching through the Rhineland",
-            "Invading Austria"
+            "Maintaining expensive submarine patrols in the Atlantic Ocean",
+            "Remilitarising the western Rhineland zone against French troops",
+            "Annexing German-speaking Austria without Italian interference"
           ],
           "answer": "Fighting a two-front war simultaneously against East and West",
           "a": "Fighting a two-front war simultaneously against East and West",
@@ -16013,9 +16013,9 @@
           "q": "Why did Joseph Stalin desperately need time in August 1939 rather than immediate war with Germany?",
           "options": [
             "His purges had gutted the Red Army officer corps and he wanted time to rearm",
-            "Russia had no borders in Europe",
-            "Stalin trusted Hitler completely",
-            "The USA paid Stalin to sign"
+            "The Soviet Union shared no land frontier with Germany or Poland in 1939",
+            "Stalin genuinely believed Hitler would honour a ten-year peace permanently",
+            "Britain offered Stalin huge gold loans in exchange for delaying mobilisation"
           ],
           "answer": "His purges had gutted the Red Army officer corps and he wanted time to rearm",
           "a": "His purges had gutted the Red Army officer corps and he wanted time to rearm",
@@ -16103,9 +16103,9 @@
           "q": "How did Adolf Hitler react inside Berlin’s Chancellery when Britain’s declaration of war arrived?",
           "options": [
             "He froze in stunned silence because he had expected another Munich retreat",
-            "He cheered wildly for a world war with Britain",
-            "He immediately withdrew from Poland",
-            "He resigned as Chancellor"
+            "He celebrated wildly because he had planned a global war with Britain first",
+            "He immediately ordered Wehrmacht armoured columns to withdraw from Danzig",
+            "He resigned as Reich Chancellor and handed command over to Hermann Göring"
           ],
           "answer": "He froze in stunned silence because he had expected another Munich retreat",
           "a": "He froze in stunned silence because he had expected another Munich retreat",
@@ -16133,9 +16133,9 @@
           "q": "What final demand had Britain’s 9:00 a.m. ultimatum on 3 September 1939 made to Berlin?",
           "options": [
             "Immediate German withdrawal from Poland by 11:00 a.m.",
-            "Returning Austria to Hungary",
-            "Paying £6.6 billion in gold",
-            "Rejoining the League of Nations"
+            "Immediate return of annexed Austria to Hungarian rule",
+            "Reparation payments of £6.6 billion in gold bullion",
+            "Germany rejoining the League of Nations Council at once"
           ],
           "answer": "Immediate German withdrawal from Poland by 11:00 a.m.",
           "a": "Immediate German withdrawal from Poland by 11:00 a.m.",
@@ -16148,9 +16148,9 @@
           "q": "Which single figure do most historians place primary responsibility on for causing WWII in 1939?",
           "options": [
             "Adolf Hitler and his relentless expansionist aims",
-            "Woodrow Wilson",
-            "Emperor Haile Selassie",
-            "Austrian Chancellor Schuschnigg"
+            "Woodrow Wilson and the American Fourteen Points",
+            "Emperor Haile Selassie of independent Abyssinia",
+            "Austrian Chancellor Kurt von Schuschnigg in Vienna"
           ],
           "answer": "Adolf Hitler and his relentless expansionist aims",
           "a": "Adolf Hitler and his relentless expansionist aims",
@@ -16193,9 +16193,9 @@
           "q": "How did Chamberlain’s Appeasement and Stalin’s Nazi-Soviet Pact interact to trigger war in 1939?",
           "options": [
             "Appeasement sacrificed Czechoslovakia and Stalin’s pact gave Berlin the green light",
-            "Chamberlain invited Stalin to invade Poland",
-            "Stalin supported Chamberlain at Munich",
-            "Neither event affected Poland at all"
+            "Chamberlain secretly encouraged Stalin to occupy eastern Poland during the Munich talks",
+            "Stalin publicly endorsed Chamberlain’s Munich concessions inside the League Assembly",
+            "Neither Appeasement nor the Nazi-Soviet Pact altered Hitler’s timetable for Poland"
           ],
           "answer": "Appeasement sacrificed Czechoslovakia and Stalin’s pact gave Berlin the green light",
           "a": "Appeasement sacrificed Czechoslovakia and Stalin’s pact gave Berlin the green light",

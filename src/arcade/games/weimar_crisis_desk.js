@@ -112,8 +112,7 @@ const CRISIS_DOSSIERS = [
     prompt: 'Your own army refuses to shoot the right-wing rebels! How do you save the Weimar Republic before lunchtime?',
     options: [
       {
-        label:
-          'Call on Berlin’s workers & trade unions to launch a total General Strike—shut off all water, gas, electricity, trains, and trams!',
+        label: 'Call a total Berlin General Strike—workers shut off water, gas, power, and trams!',
         correct: true,
         stabilityDelta: +15,
         verdict:
@@ -122,7 +121,7 @@ const CRISIS_DOSSIERS = [
           'The March 1920 Kapp Putsch exposed the Reichswehr’s right-wing sympathy, yet Berlin workers paralysed the city via a General Strike to rescue the Republic.',
       },
       {
-        label: 'Order the 100,000-man Reichswehr to charge anyway',
+        label: 'Order the 100,000-man Reichswehr to open fire on the Freikorps rebels immediately',
         correct: false,
         stabilityDelta: -20,
         verdict:
@@ -131,7 +130,7 @@ const CRISIS_DOSSIERS = [
           'Crucial Weimar asymmetry: The army and judiciary (judges) punished left-wing rebels harshly while treating right-wing putschists leniently.',
       },
       {
-        label: 'Surrender the Weimar Constitution and crown Wolfgang Kapp the new Kaiser',
+        label: 'Surrender the Weimar Constitution at once and crown Wolfgang Kapp the new Kaiser',
         correct: false,
         stabilityDelta: -30,
         verdict: '👑 Shortest Chancellorship in German history! Pack your briefcase!',
@@ -172,7 +171,7 @@ const CRISIS_DOSSIERS = [
     prompt: 'You are Gustav Stresemann (appointed August 1923). What decisive stabilisation package rescues Germany?',
     options: [
       {
-        label: 'Print EVEN FASTER 100-trillion-Mark notes so everyone becomes a billionaire!',
+        label: 'Print 100-trillion-Mark banknotes even faster so every German citizen feels rich!',
         correct: false,
         stabilityDelta: -25,
         verdict:
@@ -181,8 +180,7 @@ const CRISIS_DOSSIERS = [
           'Hyperinflation wiped out middle-class bank savings and fixed pensions (though borrowers/landowners paid off debts cheaply).',
       },
       {
-        label:
-          'Call off passive resistance in the Ruhr, burn worthless Papiermarks, & launch the strictly limited Rentenmark (later Reichsmark)!',
+        label: 'End Ruhr passive resistance, burn old Papiermarks, & launch the limited Rentenmark!',
         correct: true,
         stabilityDelta: +20,
         verdict:
@@ -191,7 +189,7 @@ const CRISIS_DOSSIERS = [
           'Stresemann ended passive resistance (Sept 1923), introduced the temporary Rentenmark (Nov 1923, backed by land/industrial mortgages), and established the Reichsbank Reichsmark (1924).',
       },
       {
-        label: 'Invade Paris with 100,000 soldiers and zero tanks or aircraft',
+        label: 'Order the 100,000-man Reichswehr to invade Paris with zero tanks or combat aircraft',
         correct: false,
         stabilityDelta: -30,
         verdict:
@@ -233,8 +231,7 @@ const CRISIS_DOSSIERS = [
     prompt: 'Why does Hitler’s armed putsch collapse in minutes—yet turn into a long-term propaganda gift for the NSDAP?',
     options: [
       {
-        label:
-          'Kahr alerts the Bavarian state police/army (killing 16 Nazis)—yet sympathetic right-wing judges give Hitler just 5 years in comfy Landsberg Prison (serving 9 months to write Mein Kampf & pivot to winning power LEGALLY)!',
+        label: 'Bavarian police crushed it—yet friendly judges gave Hitler 9 months to write Mein Kampf & pivot to legal elections!',
         correct: true,
         stabilityDelta: +10,
         verdict:
@@ -243,7 +240,7 @@ const CRISIS_DOSSIERS = [
           'Edexcel 12/16-Mark Key Insight: The Munich Putsch failed militarily due to lack of army/public support, yet gave Hitler nationwide trial headlines, Mein Kampf, and the legal strategy.',
       },
       {
-        label: 'Right-wing judges sentence Hitler to life imprisonment without visitors or paper',
+        label: 'Sympathetic right-wing judges sentenced Hitler to strict life imprisonment without visitors, books, or writing paper',
         correct: false,
         stabilityDelta: -15,
         verdict:
@@ -251,7 +248,7 @@ const CRISIS_DOSSIERS = [
         examNote: 'Under Weimar law treason carried a life sentence, yet right-wing judicial bias let Hitler out after just 9 months.',
       },
       {
-        label: 'The German army joins Hitler and marches straight to Berlin in 1923',
+        label: "General Lossow and the Bavarian army joined Hitler's brownshirts and marched straight to seize Berlin in November 1923",
         correct: false,
         stabilityDelta: -25,
         verdict: '❌ Unlike Mussolini’s March on Rome, Lossow and the Bavarian army stayed loyal to the state once released from gunpoint!',
@@ -292,8 +289,7 @@ const CRISIS_DOSSIERS = [
     prompt: 'Select Stresemann’s real 1924–29 diplomatic achievements AND his famous "volcano" warning:',
     options: [
       {
-        label:
-          'Secure 800m mark US loans (Dawes Plan 1924), sign Locarno (1925), join League of Nations (1926) & cut reparations to £2bn (Young Plan 1929)—while warning Germany is "dancing on a volcano" of short-term American Wall Street loans!',
+        label: 'Dawes (1924), Locarno (1925), League (1926) & Young Plan (1929)—warning Germany danced on a volcano of US loans!',
         correct: true,
         stabilityDelta: +15,
         verdict:
@@ -302,7 +298,7 @@ const CRISIS_DOSSIERS = [
           'Dawes (1924) & Young (1929) revived German industry, while Locarno (1925) & the League (1926) ended pariah status—yet fatal dependence on US Wall Street credit remained.',
       },
       {
-        label: 'Refuse all foreign loans, quit the League of Nations, and ban cinema & Bauhaus architecture',
+        label: 'Refused all foreign loans, quit the League of Nations, and banned Weimar cinema and Bauhaus architecture in 1925',
         correct: false,
         stabilityDelta: -20,
         verdict: '🎭 That’s Goebbels after 1933, not Stresemann in the Golden Twenties!',
@@ -310,7 +306,7 @@ const CRISIS_DOSSIERS = [
           'Weimar culture flourished in 1924–29 (Otto Dix, Fritz Lang’s Metropolis, Walter Gropius’s Bauhaus), though conservatives condemned it as decadent.',
       },
       {
-        label: 'Sign the Nazi-Soviet Pact in 1925',
+        label: "Signed the secret Nazi-Soviet Non-Aggression Pact in 1925 to partition Polish territory with Stalin's Red Army",
         correct: false,
         stabilityDelta: -20,
         verdict: '📅 Wrong decade! Stresemann signed the Locarno Treaties (western borders) and Berlin Treaty (1926), earning the Nobel Peace Prize!',
@@ -352,7 +348,7 @@ const CRISIS_DOSSIERS = [
       'Why did President Hindenburg finally appoint Adolf Hitler Chancellor on 30 January 1933 even though Hindenburg despised "the Bohemian corporal"?',
     options: [
       {
-        label: 'Hitler won 75% of the vote in a free presidential election',
+        label: 'Hitler won 75% of the popular vote in a free nationwide Reichstag and presidential election',
         correct: false,
         stabilityDelta: -25,
         verdict:
@@ -360,8 +356,7 @@ const CRISIS_DOSSIERS = [
         examNote: 'The Nazis NEVER won an overall majority (>50%) in a free Weimar election (peaking at 37.3% in July 1932).',
       },
       {
-        label:
-          'Backstairs Intrigue! Scheming ex-Chancellor Franz von Papen & industrialists persuaded Hindenburg to appoint Hitler with only 2 other Nazis in Cabinet—boasting "within two months we will have pushed Hitler so far into a corner that he’ll squeak!"',
+        label: "Von Papen & elites urged Hindenburg to appoint Hitler—boasting they'd push him in a corner!",
         correct: true,
         stabilityDelta: +15,
         verdict:
@@ -370,7 +365,7 @@ const CRISIS_DOSSIERS = [
           'Hitler became Chancellor through Depression mass support (propaganda, SA anti-communism) PLUS elite backstairs intrigue between Papen, Schleicher, and Hindenburg.',
       },
       {
-        label: 'The SA overthrew the Reichswehr in a second bloody armed battle in Berlin',
+        label: "The SA overthrew General von Schleicher's Reichswehr in a second armed coup across Berlin",
         correct: false,
         stabilityDelta: -20,
         verdict: '❌ No armed coup occurred in January 1933—Hitler walked into the Chancellery completely legally by presidential appointment!',

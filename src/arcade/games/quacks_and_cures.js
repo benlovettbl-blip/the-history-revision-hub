@@ -115,7 +115,7 @@ const SHIFTS = [
         prompt: 'The Parish Priest & Guild Examiner are watching! What do you diagnose as the PRIMARY CAUSE and Official Treatment?',
         options: [
           {
-            label: 'Blame microscopic bacteria carried by rat fleas & prescribe antibiotics',
+            label: 'Blame microscopic bacteria carried by rat fleas and prescribe strong antibiotics',
             isOrthodox: false,
             survived: false,
             inspectorQuip:
@@ -123,7 +123,7 @@ const SHIFTS = [
             examNote: 'In 1348, nobody knew about bacteria (Yersinia pestis). Doctors relied on supernatural, astrological, and humoral explanations.',
           },
           {
-            label: "Diagnose God's wrath & Mars-Jupiter alignment; strap a shaved live chicken to his buboes!",
+            label: "Diagnose God's wrath & planetary alignment; strap a live shaved chicken on buboes",
             isOrthodox: true,
             survived: false,
             inspectorQuip:
@@ -132,7 +132,7 @@ const SHIFTS = [
               'Medieval physicians blamed God’s punishment for sin, astrology (1345 alignment of Mars, Jupiter & Saturn), and miasma, using sympathetic magic like strapping a shaved chicken (or bleeding/lancing).',
           },
           {
-            label: 'Tell him to exercise vigorously for 3 hours to sweat out the black bile',
+            label: 'Order three hours of brisk daily exercise to sweat out his excess black bile',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '❌ Amateur! Vigorous exercise overheats choleric blood! He collapsed on the cobbles in four minutes.',
@@ -154,7 +154,7 @@ const SHIFTS = [
         prompt: 'Using Galen’s Theory of Opposites & the Four Humours, how do you balance Dame Margery?',
         options: [
           {
-            label: 'Check the Zodiac Man chart so the Moon isn’t in Aries, then bleed her arm vein into a pewter bowl!',
+            label: 'Check the Zodiac Man chart for the Moon, then bleed an arm vein into a bowl',
             isOrthodox: true,
             survived: false,
             inspectorQuip:
@@ -162,14 +162,14 @@ const SHIFTS = [
             examNote: 'University-trained physicians used uroscopy charts and the Zodiac Man (astrology) to time phlebotomy (bloodletting) and balance excess blood.',
           },
           {
-            label: 'Feed her spicy roast peppered boar and red wine to boost her blood',
+            label: 'Feed her spicy roast peppered boar and hot red wine to cool down her excess blood',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '❌ Backwards! Galen’s Theory of Opposites says hot/wet excess blood requires COOLING cucumber—not hot pepper!',
             examNote: 'Claudius Galen’s Theory of Opposites treated hot/wet conditions with cold/dry remedies (like cucumber) and excess blood with bleeding or leeches.',
           },
           {
-            label: 'Perform keyhole laparoscopic surgery under anaesthetic gas',
+            label: 'Perform keyhole laparoscopic surgery under modern anaesthetic gas on her arm',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🕰️ Time-traveller alert! Anaesthetics aren’t invented until the 1800s and keyhole surgery until the late 20th century!',
@@ -191,14 +191,14 @@ const SHIFTS = [
         prompt: 'King Edward III demands civic & religious PREVENTION advice. What is authentic 1348 prevention?',
         options: [
           {
-            label: 'Order compulsory smallpox cowpox vaccination across every parish',
+            label: 'Order compulsory cowpox vaccination in every London parish to stop the plague',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🐄 Cowpox?! Edward Jenner isn’t born for another 400 years! The Alderman thinks you’ve gone mad!',
             examNote: 'Vaccination was discovered by Edward Jenner in 1796 for smallpox—medieval prevention focused on prayer, fasting, and clearing miasma.',
           },
           {
-            label: 'Carry a sweet-smelling pomander posy, burn tar barrels against Miasma, and join barefoot prayer processions!',
+            label: 'Carry herbal pomanders, burn tar against Miasma, and join prayer processions',
             isOrthodox: true,
             survived: false,
             inspectorQuip:
@@ -207,7 +207,7 @@ const SHIFTS = [
               'Medieval prevention targeted Miasma (corrupt air) with pomanders, burning herbs, and King Edward III’s street-cleaning orders alongside fasting and confession.',
           },
           {
-            label: 'Dump carbolic acid spray into the River Thames',
+            label: "Pour Lister's carbolic acid antiseptic spray along every lane by the Thames",
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🧪 Joseph Lister won’t invent carbolic antiseptics until 1865! Stick to rosemary and Latin prayers!',
@@ -248,7 +248,7 @@ const SHIFTS = [
         prompt: 'What breakthrough does Vesalius prove in "On the Fabric of the Human Body" (1543)?',
         options: [
           {
-            label: 'Galen dissected animals, not humans! The human jaw has ONE bone (not two) and blood does NOT pass through invisible holes in the heart septum!',
+            label: 'Galen dissected animals: the human jaw has one bone and the septum has no holes',
             isOrthodox: true,
             survived: true,
             inspectorQuip:
@@ -256,14 +256,14 @@ const SHIFTS = [
             examNote: 'Vesalius (1543) proved over 300 of Galen’s anatomical errors (made on monkeys/pigs), encouraging doctors to dissect humans themselves.',
           },
           {
-            label: 'Galen was 100% infallible—ignore your own eyes and blame a deformed corpse!',
+            label: 'Galen was completely infallible—ignore your own eyes and blame a deformed body',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🦴 Old-school medieval dogmatism! Renaissance humanists test ancient texts through direct observation!',
             examNote: 'Declining Church censorship and the printing press allowed Vesalius and William Harvey (1628 circulation of blood) to overturn Galenic anatomy.',
           },
           {
-            label: 'Vesalius discovers DNA’s double helix inside the cadaver’s liver',
+            label: 'Vesalius maps DNA’s double helix inside the human cadaver’s liver and bloodstream',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🧬 Slow down! Watson, Crick, Franklin & Wilkins are 410 years away (1953)!',
@@ -285,14 +285,14 @@ const SHIFTS = [
         prompt: 'Despite Harvey proving blood circulates in 1628, how do Charles II’s 14 royal physicians ACTUALLY treat him?',
         options: [
           {
-            label: 'Put him on a kidney dialysis machine and administer intravenous saline',
+            label: 'Connect the King to a kidney dialysis machine and administer intravenous saline',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '👑 Impossible in 1685! Harvey knew blood circulated like a pump, not how to filter toxins or transfuse human blood safely!',
             examNote: 'Anatomical discoveries (Vesalius/Harvey) took centuries to produce practical life-saving treatments.',
           },
           {
-            label: 'Drain 24 ounces of royal blood, apply blister-beetle plasters, a hot frying pan to his head, and crushed human skull drops!',
+            label: 'Drain 24oz of blood, apply blister plasters, hot pans, and crushed skull drops',
             isOrthodox: true,
             survived: false,
             inspectorQuip:
@@ -300,7 +300,7 @@ const SHIFTS = [
             examNote: 'Key GCSE Continuity Point: Even at the very top of society in 1685, doctors still fell back on humoral bleeding, purging, and desperate alchemy.',
           },
           {
-            label: 'Leave him completely untouched in a darkened quiet room',
+            label: 'Leave the monarch completely untouched in a quiet, darkened Whitehall bedroom',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '❌ Fourteen ambitious court physicians would NEVER pass up billing the Crown for crushed pearls and hot irons!',
@@ -322,14 +322,14 @@ const SHIFTS = [
         prompt: '"English Hippocrates" Thomas Sydenham arrives! What genuinely effective New World remedy does he prescribe?',
         options: [
           {
-            label: 'Lock him in his house with a red cross painted on the door and burn tobacco',
+            label: 'Lock him inside with a red cross painted on the door and burn pipes of tobacco',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🚪 That’s the 1665 Great Plague Lord Mayor’s quarantine order—it won’t cure Samuel’s malaria!',
             examNote: 'Quarantine (28–40 days with watchmen) was strong 1665 government plague prevention, whereas Sydenham pioneered clinical observation for fevers.',
           },
           {
-            label: 'Observe his exact symptoms (not his star sign!) and prescribe Cinchona ("Jesuits’ Bark" containing quinine) imported from Peru!',
+            label: 'Observe bedside symptoms and prescribe Peruvian Cinchona bark (quinine)!',
             isOrthodox: true,
             survived: true,
             inspectorQuip:
@@ -337,7 +337,7 @@ const SHIFTS = [
             examNote: 'Thomas Sydenham (Observationes Medicae, 1676) rejected astrology/uroscopy in favour of bedside observation, popularising cinchona bark (quinine) for malaria.',
           },
           {
-            label: 'Inject Salvarsan 606 chemical magic bullet',
+            label: "Inject a synthetic dose of Paul Ehrlich's Salvarsan 606 chemical magic bullet",
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🧪 Paul Ehrlich doesn’t synthesise Salvarsan 606 until 1909!',
@@ -378,14 +378,14 @@ const SHIFTS = [
         prompt: 'Dr John Snow has mapped every death onto a street grid. How do you halt the outbreak?',
         options: [
           {
-            label: 'Flush all London sewers straight into the Thames to blow away Miasma',
+            label: 'Flush all London street sewers straight into the Thames to blow away Miasma',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🌊 DISASTER! Edwin Chadwick did that earlier—dumping sewage into drinking water intakes spread MORE cholera!',
             examNote: 'Chadwick believed Miasma caused disease, inadvertently washing sewage into London’s water supply before Bazalgette’s 1860s intercepting sewers.',
           },
           {
-            label: 'Remove the handle from the Broad Street water pump (contaminated by a leaking cesspit 3 feet away)!',
+            label: 'Remove the Broad Street pump handle—contaminated by a nearby leaking cesspit!',
             isOrthodox: true,
             survived: true,
             inspectorQuip:
@@ -393,7 +393,7 @@ const SHIFTS = [
             examNote: 'John Snow (1854) proved cholera was waterborne rather than airborne miasma, paving the way for Bazalgette’s sewers and the compulsory 1875 Public Health Act.',
           },
           {
-            label: 'Do nothing—strict Laissez-Faire says ratepayers shouldn’t fund clean water',
+            label: "Do nothing—strict laissez-faire says local ratepayers shouldn't fund clean water",
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🎩 Early 1800s MPs loved Laissez-Faire, and thousands died because of it! By 1875 Disraeli finally made public health compulsory!',
@@ -415,14 +415,14 @@ const SHIFTS = [
         prompt: 'Joseph Lister has just read Louis Pasteur’s 1861 Germ Theory! What do you do BEFORE & DURING surgery?',
         options: [
           {
-            label: 'Wear your proudest unwashed blood-stiffened frock coat and saw as fast as Robert Liston!',
+            label: 'Wear your proudest unwashed blood-stiffened frock coat and amputate as fast as Robert Liston!',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🩸 "The good old surgical stink!" The operation hurt zero percent thanks to Simpson’s chloroform—and then sepsis killed the patient 4 days later!',
             examNote: 'Between 1847 (Simpson’s chloroform) and 1865 (Lister’s antiseptics), longer invasive operations with dirty hands caused the "Black Period" spike in infection deaths.',
           },
           {
-            label: 'Soak instruments, bandages, and the wound in Carbolic Acid mist to kill airborne microbes on contact!',
+            label: 'Soak instruments, bandages, and the open wound in Carbolic Acid mist to kill microbes!',
             isOrthodox: true,
             survived: true,
             inspectorQuip:
@@ -430,7 +430,7 @@ const SHIFTS = [
             examNote: 'Joseph Lister (1865–67) applied Pasteur’s Germ Theory using carbolic acid (earlier used on Carlisle sewage), cutting ward sepsis from 46% to 15% and leading to aseptic surgery by 1900.',
           },
           {
-            label: 'Give the patient nitrous oxide laughing gas and hope that kills bacteria',
+            label: 'Administer nitrous oxide laughing gas so the patient feels no pain and microbes die safely',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '😂 Anaesthetics block PAIN, not INFECTION! Without Lister’s antiseptics, bacteria feast on deep incisions!',
@@ -509,21 +509,21 @@ const SHIFTS = [
         highlightNode: 1,
         options: [
           {
-            label: 'Attempt full 3-hour leg surgery right in the muddy dugout at the Regimental Aid Post (RAP, 200m from front line)',
+            label: 'Attempt full 3-hour leg surgery right inside the muddy Regimental Aid Post dugout (200m from the front)',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '💥 SHELLFIRE HIT THE DUGOUT! The RAP has ONE Regimental Medical Officer, bandages, and morphine—NEVER major surgery!',
             examNote: 'The Regimental Aid Post (RAP) was within 200m of the front trench to patch light wounds ("walking wounded") and move serious cases back immediately.',
           },
           {
-            label: 'Stabilise at RAP/ADS with the Thomas Splint (keeping the leg rigid in traction!) & evacuate via motor ambulance to the CCS!',
+            label: 'Stabilise at RAP/ADS with the Thomas Splint in traction & evacuate via motor ambulance to the CCS!',
             isOrthodox: true,
             survived: true,
             inspectorQuip: '🎖️ TEXTBOOK RAMC! Introduced across the front from Dec 1915 by Robert Jones, the Thomas Splint stopped bone ends severing arteries—survival soared from 20% to 82%!',
             examNote: 'In 1914–15, 80% of soldiers with compound femur fractures died from blood loss/gas gangrene; widespread training in the Thomas Splint raised survival to 82%.',
           },
           {
-            label: 'Leave the leg un-splinted on a jolting horse-drawn wagon all the way to London',
+            label: 'Leave the broken leg un-splinted on a jolting horse-drawn supply wagon all the way back to London',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '❌ Every bump ground the broken femur into his femoral artery—catastrophic blood loss before reaching the railhead!',
@@ -546,21 +546,21 @@ const SHIFTS = [
         highlightNode: 2,
         options: [
           {
-            label: 'Rush to Casualty Clearing Station (CCS): X-ray for metal, surgical debridement (cut away dead tissue), & flush via Carrel-Dakin sterilised salt tubes!',
+            label: 'Rush to CCS: X-ray shrapnel, debride dead tissue & flush via Carrel-Dakin tubes!',
             isOrthodox: true,
             survived: true,
             inspectorQuip: '🚑 LIFE SAVED AT THE CCS! Mobile X-rays spotted every shrapnel shard, debridement cleared infected mud, and Carrel-Dakin solution irrigated deep inside the wound!',
             examNote: 'Casualty Clearing Stations (CCS, 7–10 miles back near railheads) became the crucial hub for urgent life- and limb-saving anti-gangrene surgery.',
           },
           {
-            label: 'Wrap tight bandages over the mud at the ADS and wait 5 days before opening it',
+            label: 'Wrap tight dressings over the Flanders mud at the ADS and wait five days to inspect',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '☠️ Anaerobic Clostridium perfringens bacteria thrive without oxygen! Sealing Flanders mud inside killed him within 24 hours!',
             examNote: 'Manured Western Front soil teemed with gas gangrene spores; wounds had to be opened, debrided, and irrigated via the Carrel-Dakin method within hours.',
           },
           {
-            label: 'Inject mass-produced Florey & Chain Penicillin at the ADS',
+            label: 'Inject mass-produced Florey & Chain penicillin directly at the Advanced Dressing Station',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '⏳ Wrong World War! Mass penicillin saved WWII D-Day troops (1944)—in 1917 WWI, surgeons had ZERO antibiotics!',
@@ -583,21 +583,21 @@ const SHIFTS = [
         highlightNode: 2,
         options: [
           {
-            label: 'Require a live donor to lie side-by-side on the trench floor connected tube-to-vein',
+            label: 'Require a live donor to lie side-by-side on the dugout floor connected tube-to-vein',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🩸 Direct syringe/tube transfusion worked in quiet hospitals, not when 500 casualties hit a CCS at once—blood clots in minutes outside the body!',
             examNote: 'Early 1915 transfusions required donor and patient side-by-side because blood clotted immediately.',
           },
           {
-            label: 'Deploy the World’s First Blood Bank at the CCS: Type-O blood mixed with Sodium Citrate & Citrate-Glucose chilled on ice in glass bottles!',
+            label: 'Use the CCS Blood Bank: chilled bottled Type-O blood with sodium citrate-glucose!',
             isOrthodox: true,
             survived: true,
             inspectorQuip: '🧊 MIRACLE AT CAMBRAI! Sodium citrate stopped clotting and glucose kept red cells alive on ice for up to 26 days! Pte. Briggs’s pulse roars back—off to the Base Hospital for recovery!',
             examNote: 'Lewisohn (1915 sodium citrate), Rous & Turner (1916 citrate-glucose), and Oswald Robertson (1917 Cambrai Blood Depot) made stored blood transfusions possible.',
           },
           {
-            label: 'Bleed him with medieval leeches to equalize blood pressure',
+            label: 'Apply medieval medicinal leeches along his arms to equalise dangerously low pressure',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🤦 Court-martialled on the spot! Leave the leeches in 1348!',
@@ -638,21 +638,21 @@ const SHIFTS = [
         prompt: 'Aneurin Bevan has just launched the National Health Service AND WWII factories scaled a miracle drug. What happens today?',
         options: [
           {
-            label: 'Charge her 10 shillings at the door and hand her an herbal posy',
+            label: 'Charge her ten shillings at the hospital door and hand her an unverified herbal tonic',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🏥 Fired on Day 1 of the NHS! Bevan made hospitals, GPs, and prescriptions universal and free at the point of delivery funded by taxation!',
             examNote: 'The 1911 National Insurance Act excluded most women, children, and the elderly; the 1948 NHS guaranteed universal care from cradle to grave.',
           },
           {
-            label: 'Treat her FREE at the point of use under the NHS and administer mass-produced Penicillin (developed by Florey & Chain from Fleming’s 1928 mould)!',
+            label: 'Treat her FREE under the NHS and give mass-produced Penicillin purified by Florey & Chain!',
             isOrthodox: true,
             survived: true,
             inspectorQuip: '💚 FULL RECOVERY IN 48 HOURS! Fleming spotted the Penicillium mould (1928), Florey & Chain purified it in Oxford (1940), and US/UK wartime funding mass-produced the first true antibiotic!',
             examNote: 'Penicillin combined Individual Genius (Fleming, Florey, Chain), War & Government funding (US/UK WWII), and Science/Tech fermentation.',
           },
           {
-            label: 'Perform open exploratory chest surgery to look at her lungs because X-rays and CT scans don’t exist',
+            label: 'Perform open exploratory chest surgery immediately because X-rays and CT scans don’t exist',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🩻 Stethoscopes, X-rays, blood tests, and later CT/MRI scans diagnose chest disease non-invasively!',
@@ -674,21 +674,21 @@ const SHIFTS = [
         prompt: 'How do modern NHS high-tech DIAGNOSIS, TREATMENT, and Government PREVENTION combine here?',
         options: [
           {
-            label: 'Confirm via CT/PET scan + bronchoscopy biopsy, treat with targeted radiotherapy/keyhole lobectomy, & back government smoking bans/plain packaging!',
+            label: 'Confirm via CT/PET biopsy, use keyhole/radiotherapy, & enforce smoking bans!',
             isOrthodox: true,
             survived: true,
             inspectorQuip: '🔬 GOLD-STANDARD MODERN MEDICINE! Early CT detection + keyhole robotics + government anti-smoking legislation (2007 indoor ban, plain packs, tax) attack cancer from both ends!',
             examNote: 'Edexcel Case Study (Lung Cancer): High-tech diagnosis (CT/PET/bronchoscopy), combined treatment (keyhole surgery, radiotherapy, chemo, immunotherapy), and active state prevention.',
           },
           {
-            label: 'Prescribe a course of Penicillin to dissolve the tumour',
+            label: 'Prescribe a standard two-week course of oral penicillin to dissolve the tumour',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🧬 Cancer is mutated human cells (DNA damage), NOT a bacterial infection—antibiotics do nothing against cancer!',
             examNote: 'Understanding DNA (Crick, Watson, Franklin & Wilkins, 1953) unlocked genetic screening and targeted cancer immunotherapies, whereas antibiotics only target bacteria.',
           },
           {
-            label: 'Run TV adverts claiming cigarettes "soothe the throat" like in the 1940s',
+            label: 'Run television cigarette adverts claiming smoking soothes the lungs like the 1940s',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🚭 TV cigarette adverts were banned in 1965 (and all tobacco ads in 2002) once Richard Doll proved the smoking-lung cancer link!',
@@ -710,21 +710,21 @@ const SHIFTS = [
         prompt: 'Final Career Exam! How do you defeat the 21st-century Antibiotic Resistance crisis?',
         options: [
           {
-            label: 'Hand out double-strength antibiotics for every viral cold and skip handwashing between beds',
+            label: 'Prescribe double-strength antibiotics for every viral cold and skip ward handwashing',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🦠 SUPERBUG APOCALYPSE! Over-prescribing antibiotics breeds resistant bacteria through natural selection!',
             examNote: 'Fleming himself warned in 1945 that misusing penicillin would select for resistant strains like MRSA.',
           },
           {
-            label: 'Refuse antibiotics for viral flu, enforce strict aseptic isolation/hand-hygiene for MRSA, & use DNA-targeted lab sensitivity testing!',
+            label: 'Refuse antibiotics for flu, isolate MRSA with strict hygiene & DNA sensitivity tests!',
             isOrthodox: true,
             survived: true,
             inspectorQuip: '🏆 IMMORTAL SURGEON-GENERAL! Zero unnecessary prescriptions, MRSA contained, and 800 years of medical history mastered!',
             examNote: 'Modern hospitals combat superbugs (MRSA, C. diff) via antibiotic stewardship, strict hygiene/screening, and research into new classes of drugs.',
           },
           {
-            label: 'Bring back the 1348 shaved chicken just in case',
+            label: 'Send down to the apothecary for a 1348 shaved live chicken just to cover every angle',
             isOrthodox: false,
             survived: false,
             inspectorQuip: '🐔 Respectfully, the NHS Infection Control Matron just escorted both you and the chicken out of the building!',

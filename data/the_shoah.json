@@ -1405,9 +1405,9 @@
           "question": "How did modern racial antisemitism falsely define Jewish identity?",
           "q": "How did modern racial antisemitism falsely define Jewish identity?",
           "options": [
-            "A voluntary philosophical club",
-            "A temporary tax category",
-            "A regional dialect group",
+            "A voluntary philosophical society open to any convert",
+            "A temporary medieval tax classification set by local guilds",
+            "A regional European language group rather than a faith",
             "Pseudo-scientific biological racism carried in the blood"
           ],
           "answer": "Pseudo-scientific biological racism carried in the blood",
@@ -2788,10 +2788,10 @@
           "question": "What was the main purpose of the Nazis' first nationwide boycott in April 1933?",
           "q": "What was the main purpose of the Nazis' first nationwide boycott in April 1933?",
           "options": [
-            "To raise a one-billion-mark fine to rebuild burned synagogues",
-            "To force Jewish families to move into rural farming villages",
+            "To collect a one-billion-mark levy from businesses to fund military rearmament",
+            "To compel German Jewish families in major cities to relocate immediately to rural settlements",
             "To intimidate ordinary Germans into stopping trade with Jewish shops, doctors, and lawyers",
-            "To protest against foreign tariffs placed on German steel exports"
+            "To retaliate against foreign trade tariffs placed on German steel and coal exports"
           ],
           "answer": "To intimidate ordinary Germans into stopping trade with Jewish shops, doctors, and lawyers",
           "a": "To intimidate ordinary Germans into stopping trade with Jewish shops, doctors, and lawyers",
@@ -2816,10 +2816,10 @@
           "question": "Which law enacted on 7 April 1933 dismissed Jewish judges, civil servants, and teachers from state jobs?",
           "q": "Which law enacted on 7 April 1933 dismissed Jewish judges, civil servants, and teachers from state jobs?",
           "options": [
-            "Reich Citizenship Law",
+            "Reich Citizenship and Political Rights Statute of 1935",
             "Law for the Restoration of the Professional Civil Service",
-            "Enabling Act",
-            "Schnellbrief Directive"
+            "Enabling Act for the Relief of Distress in Germany",
+            "Schnellbrief Directive for the Concentration of Communities"
           ],
           "answer": "Law for the Restoration of the Professional Civil Service",
           "a": "Law for the Restoration of the Professional Civil Service",
@@ -2858,10 +2858,10 @@
           "question": "Which September 1935 law banned marriage and sexual relations between Jews and non-Jewish German citizens?",
           "q": "Which September 1935 law banned marriage and sexual relations between Jews and non-Jewish German citizens?",
           "options": [
-            "Professional Civil Service Law",
-            "Commissar Order",
+            "Law for the Restoration of the Professional Civil Service",
+            "Decree on the Registration of Jewish-Owned Property",
             "Law for the Protection of German Blood and German Honour",
-            "Genocide Convention"
+            "Supplementary Decree to the Reich Citizenship Statute"
           ],
           "answer": "Law for the Protection of German Blood and German Honour",
           "a": "Law for the Protection of German Blood and German Honour",
@@ -2942,10 +2942,10 @@
           "question": "What harsh financial punishment did the Nazi state impose on the Jewish community after Kristallnacht?",
           "q": "What harsh financial punishment did the Nazi state impose on the Jewish community after Kristallnacht?",
           "options": [
-            "A temporary freeze on foreign travel passports for six months",
-            "A requirement to rebuild damaged SA headquarters across Germany",
+            "A temporary six-month suspension of foreign travel passports and exit visas",
+            "An order requiring community elders to finance repairs to damaged SA offices nationwide",
             "A one-billion-mark fine forcing Jews to pay for the destruction of their own property",
-            "A small local tax collected only from synagogue leaders in Berlin"
+            "A targeted property levy collected solely from synagogue trustees in major cities"
           ],
           "answer": "A one-billion-mark fine forcing Jews to pay for the destruction of their own property",
           "a": "A one-billion-mark fine forcing Jews to pay for the destruction of their own property",
@@ -3040,10 +3040,10 @@
           "question": "Nearly how many unaccompanied refugee children were rescued and brought to Britain via the Kindertransport?",
           "q": "Nearly how many unaccompanied refugee children were rescued and brought to Britain via the Kindertransport?",
           "options": [
-            "300 children",
+            "Fewer than 300 refugee children",
             "10,000 unaccompanied refugee children",
-            "1,000 children",
-            "100,000 children"
+            "Around 1,000 unaccompanied children",
+            "Approximately 100,000 refugee children"
           ],
           "answer": "10,000 unaccompanied refugee children",
           "a": "10,000 unaccompanied refugee children",
@@ -4488,9 +4488,9 @@
           "q": "What economic theft did Nazi occupation authorities inflict on Polish Jewish families in 1939?",
           "options": [
             "Bank accounts were frozen and businesses confiscated without compensation",
-            "Thirty-shilling monthly mining licences",
-            "Seventy percent cotton import duties",
-            "Compulsory war bond dividends"
+            "Households were charged a thirty-percent wartime property registration fee",
+            "Factories were placed under temporary Polish municipal trust boards",
+            "Shopkeepers were required to purchase German state war savings bonds"
           ],
           "answer": "Bank accounts were frozen and businesses confiscated without compensation",
           "a": "Bank accounts were frozen and businesses confiscated without compensation",
@@ -4656,9 +4656,9 @@
           "q": "What secret institutions did Warsaw Ghetto residents organise to preserve human dignity and spiritual resistance?",
           "options": [
             "Soup kitchens, secret schools, religious services, and cultural concerts",
-            "Stock exchanges and private banks",
-            "Naval cadet academies",
-            "Open municipal elections"
+            "Licensed municipal stock exchanges and private commercial merchant banks",
+            "Official German-sponsored trade colleges and technical training workshops",
+            "Openly elected town councils recognised by the occupation administration"
           ],
           "answer": "Soup kitchens, secret schools, religious services, and cultural concerts",
           "a": "Soup kitchens, secret schools, religious services, and cultural concerts",
@@ -6052,10 +6052,10 @@
           "question": "Why was Operation Barbarossa fundamentally different from a conventional military invasion?",
           "q": "Why was Operation Barbarossa fundamentally different from a conventional military invasion?",
           "options": [
-            "It was fought exclusively by naval forces in the Baltic Sea",
+            "It was planned purely as a naval blockade in the Baltic Sea to starve Leningrad into surrender",
             "Hitler conceived it as a racial war of extermination targeting Jews and Soviet political officers",
-            "German generals refused to allow any SS units to cross the Soviet border",
-            "Its only goal was to secure a quick diplomatic peace treaty with Moscow"
+            "German army commanders refused to allow any SS or police units to cross the Soviet frontier",
+            "Its sole military objective was to force Moscow into signing a swift diplomatic border treaty in 1941"
           ],
           "answer": "Hitler conceived it as a racial war of extermination targeting Jews and Soviet political officers",
           "a": "Hitler conceived it as a racial war of extermination targeting Jews and Soviet political officers",
@@ -6305,9 +6305,9 @@
           "q": "Why did Heinrich Himmler order a shift from open-air shootings to industrialised gas killing?",
           "options": [
             "Shooter nervous breakdowns and heavy drinking among execution squads",
-            "Shortages of German railway locomotives",
-            "Protests from the League of Nations",
-            "Allied bombing of Minsk"
+            "Severe shortages of standard military ammunition across the Wehrmacht",
+            "Formal diplomatic protests delivered by neutral states in Geneva",
+            "Heavy Allied aerial bombing raids against German garrisons in Minsk"
           ],
           "answer": "Shooter nervous breakdowns and heavy drinking among execution squads",
           "a": "Shooter nervous breakdowns and heavy drinking among execution squads",
@@ -7784,10 +7784,10 @@
           "question": "What was the main purpose of the ninety-minute Wannsee Conference held by senior Nazi and ministry officials in 1942?",
           "q": "What was the main purpose of the ninety-minute Wannsee Conference held by senior Nazi and ministry officials in 1942?",
           "options": [
-            "To plan the evacuation of Berlin before Allied bombing raids",
-            "To negotiate a ceasefire with the Soviet Red Army on the Eastern Front",
+            "To plan the civilian evacuation of Berlin ahead of Allied night-time bombing raids",
+            "To negotiate armistice terms for a separate ceasefire with Soviet commanders on the Eastern Front",
             "To coordinate government logistics and railway cooperation to carry out the 'Final Solution'",
-            "To decide whether Jewish workers should be granted German citizenship"
+            "To decide whether forced labourers in Polish ghettos should receive ration cards and pay"
           ],
           "answer": "To coordinate government logistics and railway cooperation to carry out the 'Final Solution'",
           "a": "To coordinate government logistics and railway cooperation to carry out the 'Final Solution'",
@@ -9522,9 +9522,9 @@
           "question": "How did many local residents materially benefit after Jewish families were deported from their towns?",
           "q": "How did many local residents materially benefit after Jewish families were deported from their towns?",
           "options": [
-            "Receiving British war pensions",
-            "Winning Red Cross medals",
-            "Abolition of municipal taxes",
+            "Receiving special occupation pensions paid from Berlin treasuries",
+            "Receiving permanent exemptions from all wartime labour conscription",
+            "Receiving full remission of municipal property and income taxes",
             "Public auctions of stolen furniture and moving into apartments"
           ],
           "answer": "Public auctions of stolen furniture and moving into apartments",
@@ -11039,10 +11039,10 @@
           "question": "What thin clothing and footwear were camp prisoners forced to wear across freezing roads during the death marches?",
           "q": "What thin clothing and footwear were camp prisoners forced to wear across freezing roads during the death marches?",
           "options": [
-            "Heavy woollen greatcoats and leather boots",
+            "Heavy woollen military greatcoats and leather boots",
             "Thin cotton prisoner uniforms and wooden clogs",
-            "Rubberised survival suits",
-            "Fur-lined winter parkas"
+            "Insulated waterproof winter coats and felt boots",
+            "Surplus Wehrmacht snow capes and fur-lined parkas"
           ],
           "answer": "Thin cotton prisoner uniforms and wooden clogs",
           "a": "Thin cotton prisoner uniforms and wooden clogs",
@@ -11067,10 +11067,10 @@
           "question": "Why were Allied soldiers completely unprepared for what they discovered when liberating camps such as Auschwitz and Bergen-Belsen?",
           "q": "Why were Allied soldiers completely unprepared for what they discovered when liberating camps such as Auschwitz and Bergen-Belsen?",
           "options": [
-            "They thought the SS had left behind detailed peace treaties for the soldiers to sign",
-            "They expected to find all prisoners evacuated safely to neutral Switzerland",
+            "They believed the SS guards had already evacuated every prisoner safely into neutral Switzerland",
+            "They expected to find evacuated military barracks rather than overcrowded civilian internment huts",
             "They expected ordinary prisoner-of-war camps, not starving prisoners alongside unburied corpses",
-            "They believed the camps had already been rebuilt into modern civilian hospitals"
+            "They assumed the Nazi administration had converted the camps into Red Cross recovery hospitals"
           ],
           "answer": "They expected ordinary prisoner-of-war camps, not starving prisoners alongside unburied corpses",
           "a": "They expected ordinary prisoner-of-war camps, not starving prisoners alongside unburied corpses",
@@ -11123,9 +11123,9 @@
           "question": "Over how many homeless Jewish survivors waited for years in Displaced Persons (DP) camps in Germany and Austria?",
           "q": "Over how many homeless Jewish survivors waited for years in Displaced Persons (DP) camps in Germany and Austria?",
           "options": [
-            "Fewer than 5,000",
-            "Around 10,000",
-            "Exactly 30,000",
+            "Fewer than 5,000 survivors",
+            "Around 10,000 displaced people",
+            "Approximately 30,000 survivors",
             "Over 250,000 in DP camps"
           ],
           "answer": "Over 250,000 in DP camps",
@@ -11249,10 +11249,10 @@
           "question": "How many Jewish children were among the six million victims murdered in the Shoah?",
           "q": "How many Jewish children were among the six million victims murdered in the Shoah?",
           "options": [
-            "100,000 children",
-            "10,000 children",
+            "Around 100,000 children",
+            "Fewer than 50,000 children",
             "1.5 million children",
-            "300,000 children"
+            "Roughly 300,000 children"
           ],
           "answer": "1.5 million children",
           "a": "1.5 million children",

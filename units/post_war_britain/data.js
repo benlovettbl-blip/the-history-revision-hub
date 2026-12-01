@@ -1041,10 +1041,10 @@ export default {
           "question": "Who united seventeen regional suffrage groups in 1897 to form the National Union of Women’s Suffrage Societies (NUWSS)?",
           "q": "Who united seventeen regional suffrage groups in 1897 to form the National Union of Women’s Suffrage Societies (NUWSS)?",
           "options": [
-            "Emmeline Pankhurst",
+            "Mrs Emmeline Goulden Pankhurst",
             "Dame Millicent Garrett Fawcett",
-            "Edith Garrud",
-            "Emily Wilding Davison"
+            "Miss Edith Margaret Garrud",
+            "Miss Emily Wilding Davison"
           ],
           "answer": "Dame Millicent Garrett Fawcett",
           "a": "Dame Millicent Garrett Fawcett",
@@ -1069,9 +1069,9 @@ export default {
           "question": "To over how many peaceful members across Great Britain did the NUWSS grow?",
           "q": "To over how many peaceful members across Great Britain did the NUWSS grow?",
           "options": [
-            "Fewer than 500 members",
-            "Exactly 2,000 members",
-            "Around 5,000 members",
+            "Fewer than 500 peaceful members",
+            "Exactly 2,000 regional members",
+            "Around 5,000 London members",
             "Over 50,000 peaceful members"
           ],
           "answer": "Over 50,000 peaceful members",
@@ -1181,9 +1181,9 @@ export default {
           "question": "What notorious 1913 law allowed weakened hunger strikers to be released on licence and re-arrested once recovered?",
           "q": "What notorious 1913 law allowed weakened hunger strikers to be released on licence and re-arrested once recovered?",
           "options": [
-            "Ballot Act",
-            "Six Acts",
-            "Coercive Act",
+            "Secret Ballot Act",
+            "Six Coercive Acts",
+            "Licensing Detention",
             "Cat and Mouse Act"
           ],
           "answer": "Cat and Mouse Act",
@@ -1293,9 +1293,9 @@ export default {
           "question": "Which historic February 1918 statute granted the parliamentary vote to women over thirty?",
           "q": "Which historic February 1918 statute granted the parliamentary vote to women over thirty?",
           "options": [
-            "British Nationality Act 1948",
-            "Great Reform Act 1832",
-            "National Assistance Act 1948",
+            "British Nationality and Citizenship Act",
+            "Parliamentary Great Reform Act of 1832",
+            "National Assistance and Welfare Act 1948",
             "Representation of the People Act 1918"
           ],
           "answer": "Representation of the People Act 1918",
@@ -3012,10 +3012,10 @@ export default {
           "question": "What signs of urban child poverty shocked affluent rural host families during the 1939 evacuation?",
           "q": "What signs of urban child poverty shocked affluent rural host families during the 1939 evacuation?",
           "options": [
-            "Gout, obesity, and scurvy",
-            "Smallpox and cholera",
+            "Gout, mild obesity, and scurvy",
+            "Smallpox, plague, and cholera",
             "Rickets, lice, and malnutrition",
-            "Cotton byssinosis"
+            "Industrial cotton byssinosis"
           ],
           "answer": "Rickets, lice, and malnutrition",
           "a": "Rickets, lice, and malnutrition",
@@ -3041,9 +3041,9 @@ export default {
           "q": "Which civil servant published the landmark report Social Insurance and Allied Services in December 1942?",
           "options": [
             "Sir William Beveridge",
-            "Aneurin Bevan",
-            "Clement Attlee",
-            "Edwin Chadwick"
+            "Minister Aneurin Bevan",
+            "Prime Minister Attlee",
+            "Reformer Edwin Chadwick"
           ],
           "answer": "Sir William Beveridge",
           "a": "Sir William Beveridge",
@@ -3138,10 +3138,10 @@ export default {
           "question": "How large was the Labour Party’s parliamentary landslide majority in the July 1945 General Election?",
           "q": "How large was the Labour Party’s parliamentary landslide majority in the July 1945 General Election?",
           "options": [
-            "5-seat majority",
+            "Slim 5-seat coalition win",
             "146-seat Labour landslide",
-            "22-seat majority",
-            "300-seat majority"
+            "Narrow 22-seat majority",
+            "Massive 300-seat majority"
           ],
           "answer": "146-seat Labour landslide",
           "a": "146-seat Labour landslide",
@@ -5088,9 +5088,9 @@ export default {
           "question": "Why did Britain face severe domestic worker shortages across vital industries after 1945?",
           "q": "Why did Britain face severe domestic worker shortages across vital industries after 1945?",
           "options": [
-            "Millions had emigrated to California goldfields",
-            "Parliament banned women from working",
-            "Coal mines were shut down in 1945",
+            "Millions of British miners had emigrated to Californian goldfields",
+            "Parliament passed a strict law banning all women from paid labour",
+            "Every coal mine and railway line was closed permanently in 1945",
             "Hundreds of thousands of British workers had been killed in the war"
           ],
           "answer": "Hundreds of thousands of British workers had been killed in the war",
@@ -5131,9 +5131,9 @@ export default {
           "q": "What physical wartime destruction across British cities required millions of workers to clear and rebuild?",
           "options": [
             "Bomb-damaged infrastructure and Blitz rubble",
-            "Earthquake fault ruins",
-            "Hurricane flood levees",
-            "Volcanic ash deposits"
+            "Earthquake fault ruins in coastal counties",
+            "Hurricane flood levees along southern rivers",
+            "Volcanic ash deposits over northern cities"
           ],
           "answer": "Bomb-damaged infrastructure and Blitz rubble",
           "a": "Bomb-damaged infrastructure and Blitz rubble",
@@ -5158,10 +5158,10 @@ export default {
           "question": "What shared legal citizenship status did the British Nationality Act 1948 create?",
           "q": "What shared legal citizenship status did the British Nationality Act 1948 create?",
           "options": [
-            "Subjects of the state",
-            "Emancipist settlers",
+            "Temporary Subjects of the Dominions",
+            "Emancipist Overseas Settlers",
             "Citizens of UK and colonies (CUKC)",
-            "Protected persons"
+            "Non-Resident Protected Persons"
           ],
           "answer": "Citizens of UK and colonies (CUKC)",
           "a": "Citizens of UK and colonies (CUKC)",
@@ -5187,9 +5187,9 @@ export default {
           "q": "What democratic right did Commonwealth arrivals holding British passports immediately enjoy in Britain?",
           "options": [
             "Immediate right to vote in British general elections",
-            "Automatic seats in the House of Lords",
-            "Exemption from National Insurance",
-            "Guaranteed bank mortgages"
+            "Automatic hereditary seats inside the House of Lords",
+            "Lifetime exemption from paying National Insurance",
+            "Guaranteed interest-free government bank mortgages"
           ],
           "answer": "Immediate right to vote in British general elections",
           "a": "Immediate right to vote in British general elections",
@@ -5201,9 +5201,9 @@ export default {
           "q": "Why was the arrival of HMT Empire Windrush at Tilbury Docks in 1948 a landmark moment in modern British history?",
           "options": [
             "Its 492 Caribbean pioneers answered labour shortages and helped build multicultural Britain",
-            "It carried British soldiers returning home from the newly founded NHS",
-            "It forced Parliament to repeal the British Nationality Act 1948 immediately",
-            "It brought the first overseas shipment of coal to reopen nationalised railways"
+            "It carried wounded British soldiers returning home from service in the newly founded NHS",
+            "It forced Clement Attlee's Parliament to repeal the British Nationality Act 1948 immediately",
+            "It brought the first overseas shipment of coal to reopen nationalised British railways"
           ],
           "answer": "Its 492 Caribbean pioneers answered labour shortages and helped build multicultural Britain",
           "a": "Its 492 Caribbean pioneers answered labour shortages and helped build multicultural Britain",
@@ -5299,9 +5299,9 @@ export default {
           "q": "Into what housing conditions did landlord racism push many Caribbean families during the 1950s?",
           "options": [
             "Overcrowded, substandard rooms in cold, damp inner-city boroughs",
-            "Suburban detached villas",
-            "Newly built country estates",
-            "Luxury hotel suites"
+            "Spacious suburban detached villas with large private gardens",
+            "Newly constructed country cottages across rural southern shires",
+            "State-funded luxury hotel suites overlooking central London parks"
           ],
           "answer": "Overcrowded, substandard rooms in cold, damp inner-city boroughs",
           "a": "Overcrowded, substandard rooms in cold, damp inner-city boroughs",
@@ -7073,9 +7073,9 @@ export default {
           "question": "Which trade union passed a secret resolution refusing to work alongside non-white bus crews in Bristol?",
           "q": "Which trade union passed a secret resolution refusing to work alongside non-white bus crews in Bristol?",
           "options": [
-            "British Medical Association",
-            "National Union of Mineworkers",
-            "Friendly Society of Labourers",
+            "British Medical Association and Royal College",
+            "National Union of Mineworkers and Steelmen",
+            "Friendly Society of Agricultural Labourers",
             "Transport and General Workers’ Union (TGWU)"
           ],
           "answer": "Transport and General Workers’ Union (TGWU)",
@@ -7116,9 +7116,9 @@ export default {
           "q": "What happened when Paul Stephenson telephoned the depot manager and stated that Guy Bailey was a West Indian?",
           "options": [
             "The depot manager immediately cancelled the interview by phone",
-            "Bailey was promoted to inspector",
-            "Bailey was offered double wages",
-            "The union apologised immediately"
+            "Guy Bailey was immediately promoted to senior bus inspector",
+            "Guy Bailey was offered double wages as an apprentice driver",
+            "The local union committee apologised publicly and welcomed him"
           ],
           "answer": "The depot manager immediately cancelled the interview by phone",
           "a": "The depot manager immediately cancelled the interview by phone",
@@ -7143,10 +7143,10 @@ export default {
           "question": "How did the 1963 Bristol Bus Boycott put immediate pressure on the Bristol Omnibus Company?",
           "q": "How did the 1963 Bristol Bus Boycott put immediate pressure on the Bristol Omnibus Company?",
           "options": [
-            "The government shut down all public bus routes across southwest England",
+            "The Conservative government shut down all public bus routes across southwest England",
             "Thousands walked to work, cutting bus ticket revenue and drawing national media attention",
-            "Campaigners bought out the bus company and replaced all of its senior managers",
-            "The TGWU union immediately went on strike in support of Black bus drivers"
+            "Campaigners bought out the Bristol Omnibus Company and immediately replaced all of its managers",
+            "The TGWU union immediately called a nationwide strike in support of Black drivers"
           ],
           "answer": "Thousands walked to work, cutting bus ticket revenue and drawing national media attention",
           "a": "Thousands walked to work, cutting bus ticket revenue and drawing national media attention",
@@ -7255,10 +7255,10 @@ export default {
           "question": "What wider national change did the victory of the 1963 Bristol Bus Boycott help bring about in Britain?",
           "q": "What wider national change did the victory of the 1963 Bristol Bus Boycott help bring about in Britain?",
           "options": [
-            "It ended Commonwealth immigration to Britain from the Caribbean",
-            "It replaced the Bristol Omnibus Company with private American bus firms",
+            "It ended all Commonwealth immigration from the Caribbean under a 1964 ban",
+            "It replaced the Bristol Omnibus Company with private American bus firms in 1965",
             "It defeated institutional racism and prompted the 1965 and 1968 Race Relations Acts",
-            "It led Parliament to ban all trade unions from operating in public transport"
+            "It led Parliament to outlaw all public transport trade union strikes in 1964–1966"
           ],
           "answer": "It defeated institutional racism and prompted the 1965 and 1968 Race Relations Acts",
           "a": "It defeated institutional racism and prompted the 1965 and 1968 Race Relations Acts",
@@ -9080,9 +9080,9 @@ export default {
           "q": "Where did Britain detonate its first atomic bomb during Operation Hurricane in October 1952?",
           "options": [
             "Off the coast of Western Australia",
-            "In the Yorkshire Dales",
-            "In Chesapeake Bay",
-            "Off Nova Scotia"
+            "Deep inside the Yorkshire Dales",
+            "Off the shores of Chesapeake Bay",
+            "On an uninhabited island off Nova Scotia"
           ],
           "answer": "Off the coast of Western Australia",
           "a": "Off the coast of Western Australia",
@@ -9205,9 +9205,9 @@ export default {
           "question": "Which nuclear facility in Berkshire was the target of the 1958 Aldermaston March?",
           "q": "Which nuclear facility in Berkshire was the target of the 1958 Aldermaston March?",
           "options": [
-            "York Cold War Bunker",
-            "Portsmouth Royal Dockyard",
-            "Soho Manufactory",
+            "The underground York Cold War Bunker headquarters",
+            "The Royal Navy dockyard slipways at Portsmouth",
+            "The historic Soho Manufactory steam foundry site",
             "Atomic Weapons Research Establishment at Aldermaston"
           ],
           "answer": "Atomic Weapons Research Establishment at Aldermaston",

@@ -408,7 +408,7 @@ export const KT2_EPISODES = [
         {
           q: 'Which sequence of events in May 1967 triggered Israel’s pre-emptive strike on 5 June?',
           options: [
-            'A false Soviet troop report (13 May) led Nasser to expel UNEF from Sinai, close the Straits of Tiran (22 May), and sign a pact with Jordan (30 May)',
+            'A false Soviet report (13 May) led Nasser to expel UNEF, close the Straits of Tiran (22 May), and sign a pact with Jordan (30 May)',
             'Anglo-French paratroopers landed at Port Said for a second time on 18 May while the US Sixth Fleet imposed a naval blockade on Alexandria harbour',
             'King Hussein’s armoured brigades occupied Damascus on 15 May and ordered all Soviet military advisers to leave Syria and Egypt within 48 hours',
           ],
@@ -432,7 +432,7 @@ export const KT2_EPISODES = [
           options: [
             'Southern Lebanon up to Beirut, the East Bank of Jordan including Amman, northern Iraq, Cyprus, and the western bank of the Suez Canal',
             'Only the demilitarised zones along Lake Hula and Mount Scopus, while Egypt retained Gaza and Jordan kept full control of the West Bank',
-            'Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem, and the Golan Heights (placing ~1 million Palestinians under military occupation)',
+            'Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem, and the Golan Heights (~1m Palestinians under military rule)',
           ],
           answer: 2,
           explanation:
@@ -697,7 +697,7 @@ export const KT2_EPISODES = [
         {
           q: 'Why was the wording of UN Security Council Resolution 242 (November 1967) both a breakthrough and a source of dispute?',
           options: [
-            'It established “Land for Peace”, yet English said withdrawal “from territories” (not “the territories”) and called Palestinians only “refugees”',
+            'It set “Land for Peace”, yet English omitted “the” before territories and called Palestinians “refugees”',
             'Both the United States and the Soviet Union vetoed Resolution 242 in the Security Council because it demanded partitioning West Jerusalem',
             'It ordered immediate unconditional creation of a PLO-governed state in Gaza while transferring Sinai permanently to British naval control',
           ],
@@ -923,7 +923,7 @@ export const KT2_EPISODES = [
           q: 'Why was the March 1968 Battle of Karameh a major turning point for the PLO?',
           options: [
             'Yasser Arafat disbanded Fatah’s armed wing at Karameh and handed all refugee camp administration over to United Nations trusteeship',
-            'Stiff Fatah and Jordanian resistance inflicted losses on an IDF raid, winning thousands of volunteers and elevating Arafat to PLO Chairman',
+            'Fatah and Jordanian forces inflicted losses on an IDF raid, winning recruits and making Arafat PLO Chairman',
             'Egyptian and Syrian tank divisions recaptured the entire West Bank and East Jerusalem during a week-long offensive around Karameh village',
           ],
           answer: 1,
@@ -946,7 +946,7 @@ export const KT2_EPISODES = [
           options: [
             'Western European governments immediately broke off diplomatic ties with Israel and recognised Black September as an official UN delegation',
             'Leonid Brezhnev withdrew all Soviet weapons and advisers from Syria and Iraq to protest the disruption of the Munich Olympic Games',
-            'Global media coverage paired with fierce condemnation of terror, hardening Israeli opinion and prompting strikes in Lebanon plus Mossad reprisals',
+            'Global TV coverage paired with fierce condemnation of terror, hardening Israeli resolve and sparking Lebanon strikes',
           ],
           answer: 2,
           explanation:

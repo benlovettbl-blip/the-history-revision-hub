@@ -746,8 +746,8 @@ window.UNIT_DATA = {
           "q": "Around 10,000 BC, what spread across Britain as the Ice Age ended and the Mesolithic began?",
           "options": [
             "Green forests with red deer, wild boar, and hazelnuts",
-            "Giant sandy deserts",
-            "Paved stone highways",
+            "Giant sandy deserts covered with dry thorny scrub bushes",
+            "Paved Roman stone highways linking busy walled hillforts",
             "Solid sheets of thicker ice"
           ],
           "correct": 0,
@@ -760,8 +760,8 @@ window.UNIT_DATA = {
           "question": "Why did Mesolithic hunter-gatherer families move their camps as the seasons changed?",
           "q": "Why did Mesolithic hunter-gatherer families move their camps as the seasons changed?",
           "options": [
-            "To mine tin and copper underground",
-            "To build giant stone pyramids",
+            "To dig deep underground mine shafts for shiny Cornish tin and Welsh copper",
+            "To build towering stone burial chambers out of giant coastal cliff rocks",
             "To escape Roman tax collectors",
             "To follow wild animals, fish clear rivers, and pick ripe nuts and berries"
           ],
@@ -805,9 +805,9 @@ window.UNIT_DATA = {
           "question": "What special objects did Mesolithic craftworkers carve beside the lake at Star Carr in Yorkshire?",
           "q": "What special objects did Mesolithic craftworkers carve beside the lake at Star Carr in Yorkshire?",
           "options": [
-            "Gold neck torcs",
+            "Twisted gold and silver neck torcs with clasp rings",
             "Red-deer antler headdresses with strap holes",
-            "Iron plough blades",
+            "Heavy iron plough blades hammered on clay anvils",
             "Clay Beaker pots"
           ],
           "correct": 1,
@@ -821,8 +821,8 @@ window.UNIT_DATA = {
           "q": "What was Doggerland before around 6500 BC?",
           "options": [
             "A green land bridge of rivers and marshes linking Britain to Europe",
-            "A snowy mountain range in Wales",
-            "A Roman stone wall across Scotland",
+            "A frozen snow-covered mountain ridge stretching across northern Scotland",
+            "A guarded stone frontier wall built across northern Britain by soldiers",
             "A Bronze Age copper mine"
           ],
           "correct": 0,
@@ -850,9 +850,9 @@ window.UNIT_DATA = {
           "question": "Around 6500 BC, what caused rising sea waves and storms to flood low-lying Doggerland forever?",
           "q": "Around 6500 BC, what caused rising sea waves and storms to flood low-lying Doggerland forever?",
           "options": [
-            "Beavers building giant wooden dams",
+            "Giant colonies of river beavers building tall wooden dams across marshes",
             "Heavy rain during one weekend",
-            "Builders digging ditches with antler picks",
+            "Neolithic builders digging wide chalk ditches using only red-deer antler picks",
             "Melting northern ice sheets pouring huge amounts of water into the sea"
           ],
           "correct": 3,
@@ -880,9 +880,9 @@ window.UNIT_DATA = {
           "question": "How did the sinking of Doggerland change Britain forever after 6500 BC?",
           "q": "How did the sinking of Doggerland change Britain forever after 6500 BC?",
           "options": [
-            "It connected Britain to France by dry chalk hills",
+            "It joined Britain tightly to northern France with dry chalk downland",
             "It cut Britain off from mainland Europe and made Britain an island",
-            "It froze every river in southern Britain",
+            "It froze every river and coastal marsh across southern Britain solid",
             "It turned Yorkshire into a desert"
           ],
           "correct": 1,
@@ -1679,10 +1679,10 @@ window.UNIT_DATA = {
           "question": "Why did Neolithic craftworkers rub stone axeheads smooth on wet sandstone?",
           "q": "Why did Neolithic craftworkers rub stone axeheads smooth on wet sandstone?",
           "options": [
-            "To turn grey rock into shiny gold",
+            "To polish dull grey flint stones until they shone like pure yellow gold",
             "So the tough blade could chop down forest trees without cracking",
             "To use them as dinner plates",
-            "So they would float down rivers"
+            "So the heavy stone axeheads would float lightly along fast woodland rivers"
           ],
           "correct": 1,
           "answer": "So the tough blade could chop down forest trees without cracking",
@@ -1807,9 +1807,9 @@ window.UNIT_DATA = {
           "question": "How was the 5,000-year-old village of Skara Brae uncovered in winter 1850?",
           "q": "How was the 5,000-year-old village of Skara Brae uncovered in winter 1850?",
           "options": [
-            "Builders dug a tunnel for a railway",
+            "Railway builders dug a deep brick tunnel through the headland",
             "Divers spotted it under the North Sea",
-            "A farmer hit a gold torc with his plough",
+            "A local farmer struck a buried gold neck torc with his plough",
             "A fierce winter storm blew away the sand dunes hiding it"
           ],
           "correct": 3,
@@ -1840,9 +1840,9 @@ window.UNIT_DATA = {
           "q": "How could neighbours at Skara Brae visit each other's houses without getting soaked in winter gales?",
           "options": [
             "In sewn-plank oak boats",
-            "Across high rope bridges in the treetops",
+            "Across swinging rope bridges tied high in tall pine trees",
             "Through roofed stone passages linking the eight homes",
-            "Along underground brick sewers"
+            "Along underground brick sewers built beneath the frozen sea"
           ],
           "correct": 2,
           "answer": "Through roofed stone passages linking the eight homes",
@@ -1855,9 +1855,9 @@ window.UNIT_DATA = {
           "question": "Which cosy indoor features still survive inside each home at Skara Brae?",
           "q": "Which cosy indoor features still survive inside each home at Skara Brae?",
           "options": [
-            "Glass windows and iron radiators",
+            "Clear glass windowpanes, wooden shutters, and cast-iron steam radiators",
             "Stone box beds, a central hearth, a stone dresser, and indoor drains",
-            "Brick chimneys and velvet beds",
+            "Tall red brick chimneys, oak floorboards, and painted velvet armchairs",
             "Mosaic dolphin floors"
           ],
           "correct": 1,
@@ -2636,8 +2636,8 @@ window.UNIT_DATA = {
           "question": "Who did Neolithic families bury inside holes around Stonehenge's early chalk ring?",
           "q": "Who did Neolithic families bury inside holes around Stonehenge's early chalk ring?",
           "options": [
-            "Captured Roman generals",
-            "Woolly mammoth skeletons",
+            "Captured Roman commanders from coastal forts",
+            "Complete skeletons of hunted woolly mammoths",
             "The cremated ashes of respected ancestors",
             "Boxes of silver coins"
           ],
@@ -2682,9 +2682,9 @@ window.UNIT_DATA = {
           "q": "How heavy was each giant grey sarsen boulder dragged across Wiltshire to Stonehenge?",
           "options": [
             "Around 25 tonnes — as heavy as four elephants",
-            "About as light as a sack of flour",
+            "Roughly 25 kilograms — as light as a flour sack",
             "Half a tonne like a pony",
-            "Over 500 tonnes like a skyscraper"
+            "Over 500 tonnes — as heavy as a modern skyscraper"
           ],
           "correct": 0,
           "answer": "Around 25 tonnes — as heavy as four elephants",
@@ -2726,8 +2726,8 @@ window.UNIT_DATA = {
           "question": "How did Neolithic masons lock the top lintel stones tightly onto the upright sarsen pillars?",
           "q": "How did Neolithic masons lock the top lintel stones tightly onto the upright sarsen pillars?",
           "options": [
-            "With melted iron nails",
-            "With sticky mud and straw",
+            "By hammering long iron nails straight through the boulders",
+            "By spreading thick layers of wet river mud and chopped straw",
             "With carved stone mortise-and-tenon peg-and-hole joints",
             "With rope tied every winter"
           ],
@@ -2787,8 +2787,8 @@ window.UNIT_DATA = {
           "q": "What happens at Stonehenge on Midsummer solstice morning (the longest day of the year)?",
           "options": [
             "Snow buries the tallest trilithon",
-            "Total darkness lasts all afternoon",
-            "The River Thames floods the chalk ditch",
+            "Complete darkness covers Salisbury Plain for the entire warm afternoon",
+            "Water from the River Thames floods high across the circular chalk ditch",
             "The rising sun shines straight over the Heel Stone into the circle"
           ],
           "correct": 3,
@@ -2802,9 +2802,9 @@ window.UNIT_DATA = {
           "q": "What happens at Stonehenge on the shortest day of the year at Midwinter solstice?",
           "options": [
             "High tide fills Salisbury Plain",
-            "Builders take down all eighty bluestones",
+            "Teams of builders pull down all eighty spotted Welsh bluestones",
             "The setting sun glows right between the tallest trilithon arch",
-            "The Heel Stone points to the North Star"
+            "The tall Heel Stone casts a shadow straight toward the North Star"
           ],
           "correct": 2,
           "answer": "The setting sun glows right between the tallest trilithon arch",
@@ -2816,10 +2816,10 @@ window.UNIT_DATA = {
           "question": "Because Stonehenge tracked Midsummer and Midwinter so carefully, what do historians think it worked as?",
           "q": "Because Stonehenge tracked Midsummer and Midwinter so carefully, what do historians think it worked as?",
           "options": [
-            "A market for selling iron ploughs",
+            "A busy stone market square for selling heavy iron ploughshares and wool",
             "A giant solar calendar, ancestor shrine, and sacred gathering place",
             "A quarry for digging copper",
-            "A fort for blocking Viking ships"
+            "A hilltop stone watchtower built to spot raiding Viking longships"
           ],
           "correct": 1,
           "answer": "A giant solar calendar, ancestor shrine, and sacred gathering place",
@@ -3515,8 +3515,8 @@ window.UNIT_DATA = {
           "options": [
             "Steam-powered boat engines",
             "Early metalworking skills in copper and gold that ended the Stone Age",
-            "Writing Latin books on parchment scrolls",
-            "Building tall stone Roman aqueducts"
+            "Writing long Latin history books onto smooth calfskin parchment scrolls",
+            "Building tall stone aqueducts to pipe fresh spring water into every town"
           ],
           "answer": "Early metalworking skills in copper and gold that ended the Stone Age",
           "explanation": "The Beaker people brought early metalworking skills from mainland Europe around 2400 BC.",
@@ -3531,8 +3531,8 @@ window.UNIT_DATA = {
           "options": [
             "Just three broken flint scrapers",
             "Over a hundred items, including five beakers, copper knives, arrowheads, and gold hair rings",
-            "Only an empty wooden chest with iron locks",
-            "Fifty silver Roman coins and a bronze helmet"
+            "Only a single empty oak storage chest fastened with heavy iron padlocks and forged hinges",
+            "Fifty silver Roman coins, two glass medicine bottles, and a battered bronze legionary helmet"
           ],
           "answer": "Over a hundred items, including five beakers, copper knives, arrowheads, and gold hair rings",
           "explanation": "Buried around 2300 BC, the Amesbury Archer held Britain’s richest Early Bronze Age grave with over 100 items.",
@@ -3609,10 +3609,10 @@ window.UNIT_DATA = {
           "stage": 2,
           "q": "What does the word \"smelting\" mean in Bronze Age metalworking?",
           "options": [
-            "Polishing a stone axe blade on wet sandstone for days",
+            "Rubbing rough grey stone axe blades across wet sandstone blocks for many days",
             "Heating crushed metal rock over roaring fires until liquid metal runs free",
             "Carving antler picks out of shed red-deer horns",
-            "Weaving plant-fibre cloth on an upright wooden loom"
+            "Weaving soft plant-fibre cloth carefully on an upright wooden roundhouse loom"
           ],
           "answer": "Heating crushed metal rock over roaring fires until liquid metal runs free",
           "explanation": "Smelting uses fierce heat to melt liquid metal free from crushed copper or tin rock.",
@@ -3642,8 +3642,8 @@ window.UNIT_DATA = {
           "q": "How did smiths shape liquid bronze, and what big advantage did a broken bronze axe have over flint?",
           "options": [
             "They poured it into two-piece moulds, and broken bronze could be melted down and recast",
-            "They hammered it cold on sand, and snapped bronze was thrown away forever",
-            "They baked it in clay kilns, and bronze stayed softer than chipped flint",
+            "They hammered cold lumps on flat sand, and snapped bronze blades were thrown away forever",
+            "They baked wet bronze in clay kilns, and the finished blades stayed softer than chipped flint",
             "They carved it with bone knives like stone boulders"
           ],
           "answer": "They poured it into two-piece moulds, and broken bronze could be melted down and recast",
@@ -3658,9 +3658,9 @@ window.UNIT_DATA = {
           "q": "Why did families who guarded copper and tin trade routes grow wealthy and powerful?",
           "options": [
             "Because copper came from Wales and tin from Cornwall, so communities everywhere depended on trade for bronze",
-            "Because tin and copper grew like fruit trees inside every village garden",
+            "Because shiny grey tin pebbles and pure copper nuggets grew naturally inside every small village vegetable patch",
             "Because Roman legions paid them silver wages in 1800 BC",
-            "Because they banned everyone from planting wheat or barley"
+            "Because rich coastal chiefs forbade nearby farming families from planting any wheat or barley crops"
           ],
           "answer": "Because copper came from Wales and tin from Cornwall, so communities everywhere depended on trade for bronze",
           "explanation": "Controlling rare Welsh copper and Cornish tin trade routes brought huge wealth to Bronze Age leaders.",
@@ -3723,8 +3723,8 @@ window.UNIT_DATA = {
           "options": [
             "Bush Barrow honoured one powerful individual leader alone rather than dozens of community ancestors together",
             "Bronze Age people stopped burying anyone in earth mounds altogether",
-            "Stone Age long barrows were filled with gold capes and bronze daggers",
-            "Bronze Age burials used huge stone pyramids taller than London towers"
+            "Earlier Stone Age long barrows were packed with beaten gold shoulder capes, bronze daggers, and painted clay beakers",
+            "Rich Bronze Age burials used huge stepped stone pyramids taller than London towers instead of earth mounds"
           ],
           "answer": "Bush Barrow honoured one powerful individual leader alone rather than dozens of community ancestors together",
           "explanation": "Unlike shared Neolithic tombs like West Kennet, single round barrows celebrated wealthy individual Bronze Age chieftains.",
@@ -4497,9 +4497,9 @@ window.UNIT_DATA = {
           "question": "What did Bronze Age builders construct across the wet marshes nearby at Flag Fen?",
           "q": "What did Bronze Age builders construct across the wet marshes nearby at Flag Fen?",
           "options": [
-            "A 73-mile stone frontier wall",
+            "A 73-mile stone frontier wall guarded by Roman milecastles and forts",
             "A chalk white horse",
-            "A marble amphitheatre",
+            "A towering marble amphitheatre built for gladiator shows",
             "A long wooden timber causeway held up by thousands of posts"
           ],
           "correct": 3,
@@ -4512,10 +4512,10 @@ window.UNIT_DATA = {
           "question": "What sudden disaster struck Must Farm less than a year after the stilt houses were built?",
           "q": "What sudden disaster struck Must Farm less than a year after the stilt houses were built?",
           "options": [
-            "An earthquake split Cambridgeshire",
+            "A sudden underground earthquake split the damp Cambridgeshire fens apart in the night",
             "A tidal wave from the North Sea",
             "A roaring fire swept across the thatched roofs and dropped the homes into the river",
-            "An Ice Age glacier crushed the village"
+            "A massive Ice Age glacier slid south and crushed the wooden stilt village flat"
           ],
           "correct": 2,
           "answer": "A roaring fire swept across the thatched roofs and dropped the homes into the river",
@@ -4558,8 +4558,8 @@ window.UNIT_DATA = {
           "q": "What surprising meal clue was still sitting inside fire-scorched clay bowls at Must Farm?",
           "options": [
             "Charred porridge with a wooden spoon resting inside",
-            "Salted Roman fish sauce",
-            "Roasted potatoes and tomatoes",
+            "Salty Roman fish sauce imported in tall clay jars",
+            "Roasted sweetcorn, baked potatoes, and red tomatoes",
             "Frozen mammoth steaks"
           ],
           "correct": 0,
@@ -4587,8 +4587,8 @@ window.UNIT_DATA = {
           "question": "How were Must Farm's soft clothes woven before woollen looms took over everywhere?",
           "q": "How were Must Farm's soft clothes woven before woollen looms took over everywhere?",
           "options": [
-            "From knitted nylon yarn",
-            "From imported Chinese silk",
+            "From shiny modern nylon yarn spun in large factories",
+            "From bright painted silk cloth brought across snowy deserts",
             "From spun plant-fibre cloth made of flax and tree bark",
             "From stiff bronze wires"
           ],
@@ -4602,8 +4602,8 @@ window.UNIT_DATA = {
           "question": "Why were the bronze axes dug up at Must Farm rarer than almost all other Bronze Age axes found on dry land?",
           "q": "Why were the bronze axes dug up at Must Farm rarer than almost all other Bronze Age axes found on dry land?",
           "options": [
-            "They were painted bright blue",
-            "They were three metres long",
+            "Every bronze blade had been painted bright blue using crushed woad flower dye pots",
+            "Each ceremonial axe blade measured over three metres long from tip to handle",
             "Their carved wooden handles were still slotted tightly inside the bronze blades",
             "They were made of pure tin"
           ],
@@ -4617,9 +4617,9 @@ window.UNIT_DATA = {
           "question": "What record-breaking transport object made of ash planks around 900 BC was found at Must Farm?",
           "q": "What record-breaking transport object made of ash planks around 900 BC was found at Must Farm?",
           "options": [
-            "A two-deck Roman warship",
+            "A huge two-deck Roman warship fitted with heavy bronze battering rams on the bow",
             "A complete one-metre wooden wheel — the oldest complete wheel in Britain",
-            "A golden chariot from Egypt",
+            "A gilded war chariot dragged across the Channel from ancient Egypt",
             "A pair of wooden ice skates"
           ],
           "correct": 1,
@@ -4633,8 +4633,8 @@ window.UNIT_DATA = {
           "q": "Where had the tiny colourful glass beads discovered inside Must Farm's burnt houses been made?",
           "options": [
             "Inside workshops around the distant Mediterranean",
-            "In Gough's Cave in Somerset",
-            "On top of Orkney sand dunes",
+            "Inside limestone caves at Gough's Cave in Somerset",
+            "Inside stone houses beneath Skara Brae sand dunes",
             "In North American forests"
           ],
           "correct": 0,
@@ -4677,8 +4677,8 @@ window.UNIT_DATA = {
           "question": "Because iron nails had not been invented yet, how was the Dover Bronze Age Boat held together?",
           "q": "Because iron nails had not been invented yet, how was the Dover Bronze Age Boat held together?",
           "options": [
-            "Sticky clay daub glued willow twigs together",
-            "Copper bolts were screwed in with spanners",
+            "Sticky wet clay daub was pressed between woven hazel sticks to patch tiny reed leaks",
+            "Heavy copper bolts were screwed tightly into iron plates using bronze workshop spanners",
             "Thick oak planks were stitched together with twisted yew branches and sealed with moss",
             "Rope tied hollow reeds into a raft"
           ],
@@ -4692,9 +4692,9 @@ window.UNIT_DATA = {
           "question": "What cargo did brave Bronze Age boat crews paddle back and forth across the English Channel?",
           "q": "What cargo did brave Bronze Age boat crews paddle back and forth across the English Channel?",
           "options": [
-            "Potatoes and sweetcorn",
+            "Sacks of potatoes, sweetcorn, and red tomatoes grown on coastal farms",
             "British tin, copper, and bronze tools traded between Britain and France",
-            "Blocks of sarsen stone from Stonehenge",
+            "Giant 25-tonne blocks of grey sarsen stone dragged from Salisbury Plain",
             "Live woolly mammoths"
           ],
           "correct": 1,
@@ -5538,9 +5538,9 @@ window.UNIT_DATA = {
           "question": "How did Iron Age blacksmiths turn reddish iron ore into tough saws, swords, and ploughshares?",
           "q": "How did Iron Age blacksmiths turn reddish iron ore into tough saws, swords, and ploughshares?",
           "options": [
-            "They poured cold water over flint nodules",
+            "They poured freezing river water over chipped grey flint nodules inside chalk caves",
             "They baked wet mud in the sun",
-            "They carved soft rock with antler picks",
+            "They carved soft red sandstone blocks into sword shapes using deer antler picks",
             "They heated iron ore in clay furnaces and hammered the glowing metal on an anvil"
           ],
           "correct": 3,
@@ -5554,9 +5554,9 @@ window.UNIT_DATA = {
           "q": "How did iron-tipped ploughshares help Celtic farming families grow bigger wheat harvests?",
           "options": [
             "They watered crops automatically",
-            "They scared away crows with loud bells",
+            "They rattled loud bronze cowbells along the furrows to frighten hungry crows away from wheat",
             "They sliced easily through heavy clay soil that wooden or bronze ploughs struggled to turn",
-            "They harvested ripe stalks without farmers"
+            "They cut down ripe golden wheat stalks automatically without needing any farmers nearby"
           ],
           "correct": 2,
           "answer": "They sliced easily through heavy clay soil that wooden or bronze ploughs struggled to turn",
@@ -5583,9 +5583,9 @@ window.UNIT_DATA = {
           "question": "How were the circular walls and tall roofs of cosy Iron Age roundhouses built?",
           "q": "How were the circular walls and tall roofs of cosy Iron Age roundhouses built?",
           "options": [
-            "Baked red Roman bricks and slate tiles",
+            "Baked red Roman house bricks mortared under flat grey slate roof tiles",
             "Woven wattle-and-daub walls topped by a cone-shaped thatched roof",
-            "Flat Orkney flagstones with glass windows",
+            "Stacked flat Orkney stone flagstones fitted with clear glass windows",
             "Oak planks stitched with yew branches"
           ],
           "correct": 1,
@@ -5599,9 +5599,9 @@ window.UNIT_DATA = {
           "q": "Why did rival Celtic tribes build giant hillforts along high ridges across Britain?",
           "options": [
             "To protect villagers, grain pits, and cattle behind steep earth ramparts and ditches",
-            "To launch seagoing boats",
+            "To build dry harbours high on windy chalk hilltops for launching carved oak fishing boats",
             "To trap woolly mammoths in snow",
-            "To copy Egyptian stone pyramids"
+            "To copy tall Egyptian stone pyramids beside the River Thames in southern Britain"
           ],
           "correct": 0,
           "answer": "To protect villagers, grain pits, and cattle behind steep earth ramparts and ditches",
@@ -5628,8 +5628,8 @@ window.UNIT_DATA = {
           "question": "How did the winding, maze-like gateways at Maiden Castle trap enemy raiders?",
           "q": "How did the winding, maze-like gateways at Maiden Castle trap enemy raiders?",
           "options": [
-            "They flooded attackers with boiling bathwater",
-            "They dropped iron portcullis gates from stone towers",
+            "They trapped enemy war chariots inside deep flooded moats filled with boiling spring water",
+            "They dropped heavy iron castle portcullis gates from tall stone gatehouse towers",
             "They forced attackers slowly past defenders armed with smooth river slingshot stones",
             "They led raiders straight into the North Sea"
           ],
@@ -5688,9 +5688,9 @@ window.UNIT_DATA = {
           "question": "What was the Snettisham Great Torc found in Norfolk made from?",
           "q": "What was the Snettisham Great Torc found in Norfolk made from?",
           "options": [
-            "Carved red-deer antler",
+            "Polished red-deer antler beams carved with patterns at Star Carr",
             "Cast Cornish tin",
-            "Polished volcanic greenstone",
+            "Volcanic greenstone rock rubbed smooth on wet blocks of sandstone",
             "Twisted ropes of gold and silver wires weighing over a kilogram"
           ],
           "correct": 3,
@@ -5733,10 +5733,10 @@ window.UNIT_DATA = {
           "question": "What major event in AD 43 brought over 800,000 years of British prehistory to an end?",
           "q": "What major event in AD 43 brought over 800,000 years of British prehistory to an end?",
           "options": [
-            "Doggerland flooded beneath the North Sea",
+            "Melting ice flooded low-lying Doggerland completely beneath the cold North Sea",
             "Emperor Claudius sent four Roman legions to invade Britain, starting written history",
             "A winter storm uncovered Skara Brae",
-            "Fire destroyed the stilt village at Must Farm"
+            "A sudden fire swept through the wooden stilt roundhouses built over water at Must Farm"
           ],
           "correct": 1,
           "answer": "Emperor Claudius sent four Roman legions to invade Britain, starting written history",

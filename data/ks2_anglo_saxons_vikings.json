@@ -615,10 +615,10 @@
           "question": "What was the main \"push reason\" forcing families to leave their low North Sea coastlands?",
           "q": "What was the main \"push reason\" forcing families to leave their low North Sea coastlands?",
           "options": [
-            "Boiling lava from volcanoes",
+            "Boiling volcanic lava buried fields in Denmark",
             "Giant desert sandstorms",
             "Rising sea tides flooded marshes and ruined crops",
-            "Roman legions burned Jutland down"
+            "Roman legions marched north and burned Jutland down"
           ],
           "correct": 2,
           "answer": "Rising sea tides flooded marshes and ruined crops",
@@ -630,9 +630,9 @@
           "question": "What \"pull reasons\" attracted North Sea farming families across to island Britain?",
           "q": "What \"pull reasons\" attracted North Sea farming families across to island Britain?",
           "options": [
-            "Gold pyramids standing beside London",
+            "Tall stone Egyptian gold pyramids standing beside the River Thames",
             "Hot tropical rainforests",
-            "Free stone castles for everyone",
+            "Empty marble Roman villas waiting with free silver coins",
             "Mild weather, fertile farmland, and unguarded river valleys"
           ],
           "correct": 3,
@@ -660,10 +660,10 @@
           "question": "Why did early Anglo-Saxon settlers build riverside timber villages rather than living in ruined Roman towns?",
           "q": "Why did early Anglo-Saxon settlers build riverside timber villages rather than living in ruined Roman towns?",
           "options": [
-            "Roman laws banned wooden shoes on stone streets",
+            "Strict Roman frontier laws forbade wooden farm clogs on paved stone streets in towns like London",
             "They preferred farming by streams and called roofless Roman stone ruins the \"work of giants\"",
             "Every Roman town had sunk beneath the sea",
-            "Vikings already lived inside every bathhouse"
+            "Fierce Viking armies had already turned every crumbling stone bathhouse into a winter fort"
           ],
           "correct": 1,
           "answer": "They preferred farming by streams and called roofless Roman stone ruins the \"work of giants\"",
@@ -676,9 +676,9 @@
           "q": "In an Anglo-Saxon village like West Stow in Suffolk, who were the \"ceorls\"?",
           "options": [
             "Roman chariot drivers",
-            "Enslaved galley rowers",
+            "Enslaved oak-boat rowers forced to steer ships across the North Sea",
             "Ordinary free farmers who ploughed fields and worked village crafts",
-            "Visiting Christian bishops from Rome"
+            "Visiting Latin-speaking bishops sent straight from the Pope in Rome"
           ],
           "correct": 2,
           "answer": "Ordinary free farmers who ploughed fields and worked village crafts",
@@ -690,8 +690,8 @@
           "question": "How were Anglo-Saxon village craft workshops at West Stow built?",
           "q": "How were Anglo-Saxon village craft workshops at West Stow built?",
           "options": [
-            "From white Tura limestone blocks",
-            "From cast iron girders and glass",
+            "From white limestone blocks hauled by wooden sledge from quarries in Egypt",
+            "From bolted cast-iron frames fitted with tall clear glass windows",
             "Carved inside tall chalk cliffs",
             "As sunken wattle-and-daub workshops topped with steep thatched roofs"
           ],
@@ -720,10 +720,10 @@
           "question": "In Source B, how did Anglo-Saxon women fasten thick woven woollen dresses without buttons or zips?",
           "q": "In Source B, how did Anglo-Saxon women fasten thick woven woollen dresses without buttons or zips?",
           "options": [
-            "With plastic safety pins",
+            "With brightly coloured plastic safety pins clipped down the front",
             "With pairs of gold-coated bronze saucer brooches at the shoulders",
             "With iron ship rivets",
-            "With papyrus reed knots"
+            "With knotted river papyrus cords tied tightly around the waist"
           ],
           "correct": 1,
           "answer": "With pairs of gold-coated bronze saucer brooches at the shoulders",
@@ -796,9 +796,9 @@
           "q": "Why could drinkers not set down a full Anglo-Saxon glass claw beaker (Source C) on the mead-hall table?",
           "options": [
             "It was made of melting ice",
-            "It had wheels attached underneath",
+            "It rested on spinning wooden wheels so servants could roll it across the hall",
             "It had a tiny rounded base so warriors drank their honey mead toast in one go",
-            "It weighed twenty kilograms"
+            "It weighed over twenty kilograms of solid iron when filled to the brim"
           ],
           "correct": 2,
           "answer": "It had a tiny rounded base so warriors drank their honey mead toast in one go",
@@ -1560,8 +1560,8 @@
           "options": [
             "A glass dome covered the wooden deck",
             "Neat rows of rusted iron rivets still marked the exact shape of the hull",
-            "The woollen sail was still flying above the grass",
-            "Roman soldiers had painted a map on the floor"
+            "The ship's wide woollen sail was still flying intact above the grassy mound",
+            "Roman soldiers had painted a detailed ship blueprint on the burial chamber floor"
           ],
           "correct": 1,
           "answer": "Neat rows of rusted iron rivets still marked the exact shape of the hull",
@@ -1604,8 +1604,8 @@
           "q": "Alongside the famous iron-and-bronze helmet and garnets, what foreign silver and gold items lay inside Mound 1?",
           "options": [
             "Byzantine silver spoons and Frankish gold coins",
-            "Egyptian Canopic jars and shabtis",
-            "Roman paper banknotes",
+            "Ancient Egyptian Canopic jars and blue shabtis",
+            "Printed Roman paper banknotes stamped in London",
             "Printed Latin Bibles"
           ],
           "correct": 0,
@@ -1664,8 +1664,8 @@
           "q": "Which famous coastal monastery did Aidan found beside Christian King Oswald in AD 635?",
           "options": [
             "Lindisfarne (Holy Island)",
-            "Westminster Abbey",
-            "Battle Abbey",
+            "Westminster Abbey in London",
+            "Battle Abbey near Hastings",
             "Tamworth Castle"
           ],
           "correct": 0,
@@ -1678,9 +1678,9 @@
           "question": "What landmark building did King Ethelbert allow Augustine to establish in Canterbury after AD 597?",
           "q": "What landmark building did King Ethelbert allow Augustine to establish in Canterbury after AD 597?",
           "options": [
-            "A Roman chariot stadium",
+            "A stone Roman chariot racing stadium",
             "Britain’s first Anglo-Saxon cathedral",
-            "A Viking winter fortress",
+            "A timber winter camp for Viking fleets",
             "A stone pyramid"
           ],
           "correct": 1,
@@ -1709,8 +1709,8 @@
           "q": "What did church leaders agree at the AD 664 Synod of Whitby hosted by Abbess Hilda?",
           "options": [
             "To pay Danegeld silver to Norway",
-            "To stop writing books in monasteries",
-            "To divide England along Watling Street",
+            "To stop monks writing painted books in scriptoriums",
+            "To split England along the old Roman Watling Street",
             "To unite church rules across Anglo-Saxon kingdoms"
           ],
           "correct": 3,
@@ -2469,8 +2469,8 @@
           "options": [
             "Shockwaves of fear swept across Europe because such terror from the sea had never struck Britain before",
             "European kings celebrated the arrival of new silver traders",
-            "Most people ignored the attack because Lindisfarne had no treasure",
-            "Monks invited the raiders to stay inside the church for winter"
+            "Most villagers completely ignored the sudden raid because Holy Island abbey held no silver chalices or books",
+            "The unarmed monks kindly invited all the Viking raiders to stay inside the stone abbey for the winter"
           ],
           "correct": 0,
           "answer": "Shockwaves of fear swept across Europe because such terror from the sea had never struck Britain before",
@@ -2497,8 +2497,8 @@
           "question": "Why were coastal monasteries like Lindisfarne tempting \"soft targets\" for Viking raiders?",
           "q": "Why were coastal monasteries like Lindisfarne tempting \"soft targets\" for Viking raiders?",
           "options": [
-            "They had Roman legions guarding empty barns",
-            "They were built ten miles underground",
+            "They were guarded by large Roman legions who only defended empty wooden grain barns by the sea",
+            "They were built ten miles underground where stone walls could easily crumble in damp sand",
             "They stood isolated by the sea holding silver chalices and gold reliquaries with unarmed monks",
             "They gave away free oak longships"
           ],
@@ -2528,9 +2528,9 @@
           "q": "Why did the monks writing the Anglo-Saxon Chronicle describe Viking raiders as \"heathen men\"?",
           "options": [
             "They were non-Christian Viking raiders attacking Christian churches",
-            "Because Vikings came from warm southern deserts",
+            "Because Viking sailors originally travelled from hot southern deserts",
             "Because Vikings refused to sail wooden boats",
-            "Because \"heathen\" meant peaceful wool merchant"
+            "Because the Old English word heathen meant a peaceful wool merchant"
           ],
           "correct": 0,
           "answer": "They were non-Christian Viking raiders attacking Christian churches",
@@ -2542,9 +2542,9 @@
           "question": "How were the oak planks (\"strakes\") of a clinker-built Viking longship fastened and sealed watertight?",
           "q": "How were the oak planks (\"strakes\") of a clinker-built Viking longship fastened and sealed watertight?",
           "options": [
-            "Glued with honey and wrapped in papyrus",
+            "Flat wooden boards were glued together with warm honey and wrapped in dry papyrus",
             "The overlapping oak strakes were held by iron rivets and sealed with tarred wool",
-            "Bolted to heavy steel plates with rubber tyres",
+            "Heavy steel hull plates were bolted to timber frames with thick rubber sea seals",
             "Tied loosely with dry grass twine"
           ],
           "correct": 1,
@@ -2558,9 +2558,9 @@
           "q": "How did a Viking longship keep moving fast whether the wind blew strongly or dropped calm?",
           "options": [
             "Coal boilers powered paddle wheels",
-            "Horses towed every ship from riverbanks",
+            "Teams of strong horses towed every longship steadily along muddy coastal riverbanks",
             "Crews raised a wide woollen sail at sea and pulled wooden oars when winds dropped",
-            "Submarine propellers pushed it underwater"
+            "Spinning bronze submarine propellers pushed the oak hull silently beneath the waves"
           ],
           "correct": 2,
           "answer": "Crews raised a wide woollen sail at sea and pulled wooden oars when winds dropped",
@@ -2573,8 +2573,8 @@
           "q": "Why was a longship’s \"1-metre shallow draught\" such a deadly surprise weapon in Britain?",
           "options": [
             "It let ships fly over castle walls",
-            "It made hulls sink in deep ocean water",
-            "It stopped warriors carrying shields",
+            "It made broad oak hulls sink deep into dark ocean water so enemy lookouts could never see them",
+            "It stopped heavy Viking warriors from carrying round wooden shields or iron axes aboard ship",
             "Needing barely 1 metre of water let crews beach on sand and row far up shallow English rivers"
           ],
           "correct": 3,
@@ -2588,9 +2588,9 @@
           "q": "Why did having twin steering oars and matching pointed ends help Viking crews during beach raids?",
           "options": [
             "The twin steering oars and pointed ends let crews reverse quickly off narrow beaches",
-            "Two captains could steer in opposite directions at once",
+            "Two Viking captains could steer the ship in completely opposite directions at the same time",
             "It doubled the weight of iron anchors",
-            "It let horned helmets fit underneath the benches"
+            "It gave warriors extra space under the oak benches to store tall horned iron battle helmets"
           ],
           "correct": 0,
           "answer": "The twin steering oars and pointed ends let crews reverse quickly off narrow beaches",
@@ -2604,8 +2604,8 @@
           "options": [
             "Axes were made of soft gold",
             "Forging a strong iron sword took weeks of skilled smithing, making swords costly treasures",
-            "Ordinary crewmen were banned from touching iron",
-            "Swords could only be forged in Egypt"
+            "Ordinary Norse crewmen were forbidden by law from touching any iron weapons or boat rivets",
+            "Long iron broadswords could only be forged inside ancient Egyptian royal smithies by pharaohs"
           ],
           "correct": 1,
           "answer": "Forging a strong iron sword took weeks of skilled smithing, making swords costly treasures",
@@ -2632,8 +2632,8 @@
           "question": "How did Viking attacks change in AD 865 when the Great Heathen Army landed in eastern England?",
           "q": "How did Viking attacks change in AD 865 when the Great Heathen Army landed in eastern England?",
           "options": [
-            "They gave back all silver and sailed home forever",
-            "They only visited Canterbury to buy books",
+            "Raiders returned every silver chalice and sailed back home to Norway forever",
+            "Crews visited Canterbury Cathedral solely to buy painted Latin Gospel books",
             "They fought alongside Roman legions",
             "A huge Viking army built winter camps like Repton to conquer and settle"
           ],
@@ -2648,8 +2648,8 @@
           "q": "Which Viking leaders commanded the Great Heathen Army, and where did they build a famous winter camp?",
           "options": [
             "Ivar the Boneless, Halfdan, and Guthrum, wintering at camps like Repton",
-            "Hengist and Horsa at West Stow",
-            "Harold and William at Hastings",
+            "Hengist and Horsa, building sunken workshops beside streams at West Stow",
+            "Harold Godwinson and Duke William, camping beside the sea near Hastings",
             "Augustine and Aidan at Whitby"
           ],
           "correct": 0,
@@ -3570,8 +3570,8 @@
           "q": "Who were the \"fyrd\" who fought in King Alfred’s shield wall at Edington?",
           "options": [
             "Loyal Wessex farmer-warriors who rode to meet King Alfred",
-            "Paid Roman legionaries from Italy",
-            "Unarmed monks from Lindisfarne",
+            "Highly paid Roman legionary soldiers marching north from Italy",
+            "Unarmed Christian monks escaping from Holy Island abbey",
             "Mounted Norman knights"
           ],
           "correct": 0,
@@ -3659,10 +3659,10 @@
           "question": "What were the 33 fortified Wessex towns — like Wareham and Wallingford — that Alfred built for defence, and how close were they?",
           "q": "What were the 33 fortified Wessex towns — like Wareham and Wallingford — that Alfred built for defence, and how close were they?",
           "options": [
-            "Monasteries spaced 100 miles apart",
+            "Stone monasteries spaced over 100 miles apart on hills",
             "Pyramids built along the Thames",
             "Burhs spaced so no home lay over 20 miles from safety",
-            "Things built only on Scottish islands"
+            "Outdoor Thing law-hills built only on Scottish islands"
           ],
           "correct": 2,
           "answer": "Burhs spaced so no home lay over 20 miles from safety",
@@ -3704,9 +3704,9 @@
           "question": "What was the gold and rock-crystal \"Alfred Jewel\" (Source A) inscribed \"Alfred ordered me to be made\"?",
           "q": "What was the gold and rock-crystal \"Alfred Jewel\" (Source A) inscribed \"Alfred ordered me to be made\"?",
           "options": [
-            "A brooch worn on Guthrum’s cloak",
+            "A heavy silver shoulder brooch worn on Guthrum’s winter cloak at Chippenham",
             "The handle of a wooden reading pointer sent with Old English books to bishops",
-            "A crown worn at Westminster Abbey",
+            "A jewelled royal crown worn by King Alfred inside Westminster Abbey in London",
             "A sword pommel from Sutton Hoo"
           ],
           "correct": 1,
@@ -4559,8 +4559,8 @@
           "options": [
             "Coppergate (\"street of the cup-makers\")",
             "Watling Street",
-            "Downing Street",
-            "Ermine Street"
+            "Downing Street (\"home of Prime Ministers\")",
+            "Ermine Street (\"old Roman stone highway\")"
           ],
           "correct": 0,
           "answer": "Coppergate (\"street of the cup-makers\")",
@@ -4572,9 +4572,9 @@
           "question": "Why did buried wood, leather shoes, and cloth survive so well beneath Coppergate in York?",
           "q": "Why did buried wood, leather shoes, and cloth survive so well beneath Coppergate in York?",
           "options": [
-            "Dry desert sand baked them hard",
+            "Dry desert sand blew over York and baked every roof timber hard",
             "Wet, oxygen-free peat stopped bacteria from rotting them away",
-            "King Alfred sealed them in glass jars",
+            "King Alfred sealed all forty thousand finds inside glass jars",
             "Volcanic ash covered Yorkshire"
           ],
           "correct": 1,
@@ -4588,9 +4588,9 @@
           "q": "Which personal grooming items dug up in hundreds across Jorvik prove Vikings cared about neat hair and hygiene?",
           "options": [
             "Plastic toothbrushes",
-            "Glass mirrors from Venice",
+            "Shiny glass mirrors shipped from workshops in Venice",
             "Carved deer-antler combs, tweezers, and ear-spoons",
-            "Gold wigs and perfume sprays"
+            "Powdered horsehair wigs and glass perfume bottles"
           ],
           "correct": 2,
           "answer": "Carved deer-antler combs, tweezers, and ear-spoons",
@@ -4633,8 +4633,8 @@
           "q": "Which luxury fabric from Byzantium and warm sea-shell from the Red Sea were dug up in Jorvik’s mud?",
           "options": [
             "Shimmering silk from Byzantium and a tropical cowrie shell from the Red Sea",
-            "Cotton jeans and Atlantic lobster pots",
-            "Nile papyrus sandals and frankincense trees",
+            "Sturdy blue cotton trousers and heavy Atlantic lobster pots woven from willow",
+            "Pressed Nile river papyrus sandals and sweet-smelling frankincense trees",
             "Chinese paper fans and llamas"
           ],
           "correct": 0,
@@ -4677,8 +4677,8 @@
           "question": "Which three western lands across the North Atlantic did daring Norse sailors reach and settle?",
           "q": "Which three western lands across the North Atlantic did daring Norse sailors reach and settle?",
           "options": [
-            "India, Sri Lanka, and Punt",
-            "Spain, Italy, and Greece",
+            "India, Sri Lanka, and the Horn of Africa at Punt",
+            "Spain, southern Italy, and mountainous Greece",
             "Brazil, Peru, and Mexico",
             "Iceland, Greenland, and Vinland in North America"
           ],
@@ -4693,9 +4693,9 @@
           "q": "In Source B, how did two players compete in the Viking strategy game hnefatafl (\"King’s Table\")?",
           "options": [
             "One player guarded a central King piece while the other player tried to surround him",
-            "Players kicked wooden bowls down Coppergate",
+            "Both players kicked carved wooden drinking bowls down the muddy length of Coppergate",
             "Players raced horses around Tynwald Hill",
-            "Players guessed Arabic words on dirham coins"
+            "Players raced to translate Arabic words stamped across shiny silver dirham coins"
           ],
           "correct": 0,
           "answer": "One player guarded a central King piece while the other player tried to surround him",
@@ -4722,8 +4722,8 @@
           "question": "What did married Viking women wear on their belts to show authority, and what rights did they hold?",
           "q": "What did married Viking women wear on their belts to show authority, and what rights did they hold?",
           "options": [
-            "Gold crowns; they were banned from owning farms",
-            "Horned helmets; they fought in every shield wall",
+            "Gold crowns; they were strictly banned from owning Danelaw farms",
+            "Horned iron helmets; they fought side by side in every shield wall",
             "Iron household keys; they ran farms, owned land, and could divorce",
             "Vellum scrolls; they wrote Latin chronicles"
           ],
@@ -4737,9 +4737,9 @@
           "question": "What was an outdoor Viking \"Thing\", such as Tynwald Hill on the Isle of Man?",
           "q": "What was an outdoor Viking \"Thing\", such as Tynwald Hill on the Isle of Man?",
           "options": [
-            "A sunken weaving workshop",
+            "A sunken wattle-and-daub village craft workshop where wool was woven on upright looms",
             "A royal ship burial mound",
-            "A silver coin minted in Baghdad",
+            "A shiny silver coin minted in Baghdad and traded down Russian river routes",
             "An outdoor law-assembly where neighbours voted on laws and settled arguments fairly"
           ],
           "correct": 3,
@@ -5603,9 +5603,9 @@
           "question": "What was \"Danegeld\", paid in huge amounts by King Aethelred from AD 991?",
           "q": "What was \"Danegeld\", paid in huge amounts by King Aethelred from AD 991?",
           "options": [
-            "A tax to build Westminster Abbey",
+            "A special silver tax collected in Wessex to pay for building tall Westminster Abbey",
             "Silver bribes (\"Dane-gold\") paid to try to make raiding Danish fleets sail away",
-            "Gold rings given to poets in West Stow",
+            "Twisted gold rings given to poets inside royal timber mead halls at West Stow",
             "Arabic coins used only in Baghdad"
           ],
           "correct": 1,
@@ -5678,10 +5678,10 @@
           "question": "Why did a fierce three-way struggle break out for the English crown in January 1066, and who crowned Harold Godwinson?",
           "q": "Why did a fierce three-way struggle break out for the English crown in January 1066, and who crowned Harold Godwinson?",
           "options": [
-            "King Cnut split England in three; the Roman Senate crowned Harold",
+            "King Cnut divided England into three kingdoms; the Roman Senate then crowned Harold Godwinson",
             "Roman legions invaded Kent; the Pope crowned Harold",
             "Edward the Confessor died childless, and England’s Witan council crowned Harold Godwinson",
-            "Watling Street flooded; Norwegian jarls crowned Harold"
+            "Floods blocked Watling Street; visiting Norwegian jarls crowned Harold Godwinson at York"
           ],
           "correct": 2,
           "answer": "Edward the Confessor died childless, and England’s Witan council crowned Harold Godwinson",

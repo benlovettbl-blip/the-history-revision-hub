@@ -680,10 +680,10 @@
           "question": "What economic system governed British imperial trade by restricting colonial commerce to enrich the mother country?",
           "q": "What economic system governed British imperial trade by restricting colonial commerce to enrich the mother country?",
           "options": [
-            "Laissez-faire free trade",
+            "Laissez-faire free market",
             "Mercantilist economic system",
-            "Feudal manorialism",
-            "Collectivist socialism"
+            "Medieval feudal manorialism",
+            "Collectivist state socialism"
           ],
           "answer": "Mercantilist economic system",
           "a": "Mercantilist economic system",
@@ -834,10 +834,10 @@
           "question": "What protective metal material was forged alongside iron anchors and giant cannons at Portsmouth Dockyard to coat hulls?",
           "q": "What protective metal material was forged alongside iron anchors and giant cannons at Portsmouth Dockyard to coat hulls?",
           "options": [
-            "Lead plating",
-            "Zinc panelling",
+            "Heavy lead plates",
+            "Zinc hull panels",
             "Copper sheathing",
-            "Tin foil"
+            "Thin tin sheeting"
           ],
           "answer": "Copper sheathing",
           "a": "Copper sheathing",
@@ -2027,9 +2027,9 @@
           "q": "What share of global textile manufacturing output did Mughal India produce during the seventeenth century?",
           "options": [
             "Over a quarter of world output",
-            "Less than five percent",
-            "Roughly one tenth",
-            "Over three quarters"
+            "Fewer than five percent globally",
+            "Roughly one tenth of production",
+            "Over three quarters of global share"
           ],
           "answer": "Over a quarter of world output",
           "a": "Over a quarter of world output",
@@ -2180,10 +2180,10 @@
           "question": "How did the East India Company finance its purchases of Bengali silk after securing the Diwani in 1765?",
           "q": "How did the East India Company finance its purchases of Bengali silk after securing the Diwani in 1765?",
           "options": [
-            "Fresh shipments of Spanish silver treasure",
+            "Fresh shipments of Spanish silver treasure from Peru",
             "Local taxes wrung straight from Bengali cultivators",
-            "Loans from French merchant banks",
-            "Profits from American tobacco"
+            "Low-interest loans from French merchant banks",
+            "Annual profits from North American tobacco"
           ],
           "answer": "Local taxes wrung straight from Bengali cultivators",
           "a": "Local taxes wrung straight from Bengali cultivators",
@@ -2236,10 +2236,10 @@
           "question": "Which traditional Indian craft workers were devastated when cheap Lancashire cloth flooded Indian bazaars?",
           "q": "Which traditional Indian craft workers were devastated when cheap Lancashire cloth flooded Indian bazaars?",
           "options": [
-            "Iron smelter blacksmiths",
+            "Village iron smelters and blacksmiths",
             "Local spinners and handloom weavers",
-            "Shipyard carpenters",
-            "Tea plantation pickers"
+            "Coastal shipyard timber carpenters",
+            "Assam hill tea plantation workers"
           ],
           "answer": "Local spinners and handloom weavers",
           "a": "Local spinners and handloom weavers",
@@ -3584,9 +3584,9 @@
           "question": "Which newly issued firearm sparked widespread religious alarm among Indian soldiers in early 1857?",
           "q": "Which newly issued firearm sparked widespread religious alarm among Indian soldiers in early 1857?",
           "options": [
-            "Maxim machine gun",
-            "Brown Bess flintlock",
-            "Martini-Henry carbine",
+            "1884 Maxim machine gun",
+            "1722 Brown Bess flintlock",
+            "1871 Martini-Henry carbine",
             "Pattern 1853 Enfield rifle"
           ],
           "answer": "Pattern 1853 Enfield rifle",
@@ -3696,9 +3696,9 @@
           "question": "Which twenty-two-year-old warrior queen became the most celebrated military leader of the 1857 uprising in central India?",
           "q": "Which twenty-two-year-old warrior queen became the most celebrated military leader of the 1857 uprising in central India?",
           "options": [
-            "Queen Nanny",
-            "Robert Clive",
-            "Claudia Jones",
+            "Queen Nanny of the Maroons",
+            "General Robert Clive",
+            "Activist Claudia Jones",
             "Rani Lakshmibai of Jhansi"
           ],
           "answer": "Rani Lakshmibai of Jhansi",
@@ -3710,10 +3710,10 @@
           "question": "How did Rani Lakshmibai escape at midnight when British forces breached the fortress walls of Jhansi?",
           "q": "How did Rani Lakshmibai escape at midnight when British forces breached the fortress walls of Jhansi?",
           "options": [
-            "Sailing down the Ganges in a merchant barge",
-            "Disguised as a British telegraph clerk",
+            "Sailing down the River Ganges hidden inside a British supply barge",
+            "Slipping past British pickets disguised as a telegraph clerk",
             "Riding horseback with her young adopted child strapped to her back",
-            "Escaping aboard an armoured train"
+            "Escaping northward from Jhansi aboard a steam armoured train"
           ],
           "answer": "Riding horseback with her young adopted child strapped to her back",
           "a": "Riding horseback with her young adopted child strapped to her back",
@@ -3752,9 +3752,9 @@
           "question": "Which landmark 1858 parliamentary Act abolished East India Company rule and transferred India directly to the Crown?",
           "q": "Which landmark 1858 parliamentary Act abolished East India Company rule and transferred India directly to the Crown?",
           "options": [
-            "Naval Defence Act",
-            "Calico Act",
-            "Tea Act",
+            "Indian Trade Abolition Act 1858",
+            "Imperial Company Charter Act 1858",
+            "Bengal Crown Transfer Act 1858",
             "Government of India Act 1858"
           ],
           "answer": "Government of India Act 1858",
@@ -4974,10 +4974,10 @@
           "question": "What legal doctrine established at the Berlin Conference required European empires to prove physical control over African land?",
           "q": "What legal doctrine established at the Berlin Conference required European empires to prove physical control over African land?",
           "options": [
-            "Robert Clive",
-            "Doctrine of Lapse",
+            "Charter of Coastal Protectorates",
+            "East India Company Doctrine of Lapse",
             "Principle of Effective Occupation",
-            "Two-Power Standard"
+            "Royal Navy Two-Power Standard"
           ],
           "answer": "Principle of Effective Occupation",
           "a": "Principle of Effective Occupation",
@@ -4988,10 +4988,10 @@
           "question": "Under Effective Occupation, what could European powers no longer rely upon alone to claim vast African interiors?",
           "q": "Under Effective Occupation, what could European powers no longer rely upon alone to claim vast African interiors?",
           "options": [
-            "Signing treaties in Berlin",
+            "Signing broad partition treaties inside Berlin conference halls",
             "Building coastal forts or minor coastal trading settlements",
-            "Using steam-powered riverboats",
-            "Publishing geographical maps"
+            "Sailing unarmed steam riverboats past coastal river estuaries",
+            "Publishing colourful geographical atlases in London and Paris"
           ],
           "answer": "Building coastal forts or minor coastal trading settlements",
           "a": "Building coastal forts or minor coastal trading settlements",
@@ -5003,9 +5003,9 @@
           "q": "How did European powers have to prove Effective Occupation over claimed African territories after 1885?",
           "options": [
             "Marching troops into interior regions and establishing fortified administrative posts",
-            "Purchasing land with silver treasure",
-            "Holding democratic plebiscites",
-            "Securing papal bulls from Rome"
+            "Purchasing interior farmland directly from local African rulers using silver bullion",
+            "Holding supervised democratic plebiscites across every rural inland settlement",
+            "Securing formal diplomatic papal bulls from Rome granting entire river basins"
           ],
           "answer": "Marching troops into interior regions and establishing fortified administrative posts",
           "a": "Marching troops into interior regions and establishing fortified administrative posts",
@@ -5016,9 +5016,9 @@
           "question": "What consequence did the Principle of Effective Occupation unleash across the African continent between 1885 and 1914?",
           "q": "What consequence did the Principle of Effective Occupation unleash across the African continent between 1885 and 1914?",
           "options": [
-            "Immediate withdrawal of European armies",
-            "Peaceful free-trade confederations",
-            "Universal African parliamentary rule",
+            "An immediate peaceful withdrawal of European armies from coastal forts",
+            "A network of voluntary free-trade African confederations across the continent",
+            "Universal parliamentary self-rule granted to all colonised territories",
             "A ruthless armed race between European powers to conquer the African interior"
           ],
           "answer": "A ruthless armed race between European powers to conquer the African interior",
@@ -5115,9 +5115,9 @@
           "q": "Which two Western powers did Rudyard Kipling urge in 1899 to conquer and rule non-white populations overseas?",
           "options": [
             "The United States and Britain",
-            "Germany and Russia",
-            "Spain and Portugal",
-            "Belgium and Holland"
+            "Imperial Germany and Russia",
+            "The Kingdom of Spain and Portugal",
+            "Belgium and the Netherlands"
           ],
           "answer": "The United States and Britain",
           "a": "The United States and Britain",
@@ -6245,10 +6245,10 @@
           "question": "How many miles of railway track did British colonial engineers construct across India by 1900?",
           "q": "How many miles of railway track did British colonial engineers construct across India by 1900?",
           "options": [
-            "Fewer than five hundred miles",
+            "Fewer than five hundred rail miles",
             "Over twenty-five thousand rail miles",
-            "Exactly one thousand miles",
-            "One hundred thousand miles"
+            "Exactly one thousand railway miles",
+            "About one hundred thousand rail miles"
           ],
           "answer": "Over twenty-five thousand rail miles",
           "a": "Over twenty-five thousand rail miles",
@@ -6287,10 +6287,10 @@
           "question": "What strategic military function did India’s railway network serve for the British colonial state?",
           "q": "What strategic military function did India’s railway network serve for the British colonial state?",
           "options": [
-            "To evacuate civilians from monsoons",
-            "To train Indian naval admirals",
+            "To evacuate coastal civilians swiftly from severe monsoon floods",
+            "To train Indian naval admirals at inland railway engineering schools",
             "To deploy military regiments rapidly to suppress domestic unrest",
-            "To guard the Appalachian frontier"
+            "To transport British garrisons across the Appalachian mountain frontier"
           ],
           "answer": "To deploy military regiments rapidly to suppress domestic unrest",
           "a": "To deploy military regiments rapidly to suppress domestic unrest",
@@ -6316,9 +6316,9 @@
           "q": "What rigid economic doctrine did Viceroy Lytton enforce when monsoon rains failed across India in 1876–1878?",
           "options": [
             "Strict free-market economic theory",
-            "Mercantilist gold hoarding",
-            "State socialist rationing",
-            "Communal price controls"
+            "Mercantilist state bullion hoarding",
+            "Centralised socialist grain rationing",
+            "Traditional village price controls"
           ],
           "answer": "Strict free-market economic theory",
           "a": "Strict free-market economic theory",

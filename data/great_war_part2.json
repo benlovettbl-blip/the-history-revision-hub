@@ -860,10 +860,10 @@
           "question": "How did British newspapers portray the war against Germany in August 1914 to inspire voluntary recruitment?",
           "q": "How did British newspapers portray the war against Germany in August 1914 to inspire voluntary recruitment?",
           "options": [
-            "As an imperial Scramble for Belgian gold",
-            "As a short naval exercise in the Baltic",
+            "As a routine imperial Scramble to seize German colonies and Belgian gold",
+            "As a brief naval blockade in the Baltic Sea lasting only a few weeks",
             "As a righteous crusade for international law and small nations",
-            "As a dynastic feud for the French throne"
+            "As a dynastic feud between European kings over the French succession"
           ],
           "answer": "As a righteous crusade for international law and small nations",
           "a": "As a righteous crusade for international law and small nations",
@@ -902,9 +902,9 @@
           "question": "What devastating community risk came with grouping neighbours and workmates into the same Pals Battalion?",
           "q": "What devastating community risk came with grouping neighbours and workmates into the same Pals Battalion?",
           "options": [
-            "Recruits refused to obey officers from other towns",
-            "Pals Battalions were never issued rifles or boots",
-            "Town councils had to feed soldiers out of local taxes",
+            "New recruits often refused to follow orders from officers recruited in rival towns",
+            "Local Pals Battalions were sent overseas without standard rifles or winter boots",
+            "Home town councils had to pay and feed their own battalion solely from local parish taxes",
             "A single day's heavy fighting could wipe out an entire community's young generation"
           ],
           "answer": "A single day's heavy fighting could wipe out an entire community's young generation",
@@ -2404,10 +2404,10 @@
           "question": "Why were frontline trenches dug in zig-zag patterns with sandbagged traverses rather than straight lines?",
           "q": "Why were frontline trenches dug in zig-zag patterns with sandbagged traverses rather than straight lines?",
           "options": [
-            "To confuse enemy reconnaissance balloons",
-            "To follow medieval parish field boundaries",
+            "To confuse enemy observation balloons and slow down British patrols",
+            "To follow ancient medieval parish field boundaries across northern France",
             "To block straight enemy fire and contain explosive shell blasts",
-            "To collect rainwater in every corner"
+            "To drain and collect heavy winter rainwater inside every firing corner"
           ],
           "answer": "To block straight enemy fire and contain explosive shell blasts",
           "a": "To block straight enemy fire and contain explosive shell blasts",
@@ -2474,10 +2474,10 @@
           "question": "What physical symptoms afflicted many traumatised soldiers suffering from concussive shell shock?",
           "q": "What physical symptoms afflicted many traumatised soldiers suffering from concussive shell shock?",
           "options": [
-            "Yellow skin and bright green hair",
+            "High fevers and painful red skin rashes across the chest",
             "Trembling uncontrollably with shattered nerves",
-            "Blue skin from rapid dehydration",
-            "Swollen black buboes under the arms"
+            "Swollen black glands beneath the arms and in the groin",
+            "Blistered yellow skin caused by handling TNT powder"
           ],
           "answer": "Trembling uncontrollably with shattered nerves",
           "a": "Trembling uncontrollably with shattered nerves",
@@ -2559,9 +2559,9 @@
           "q": "Which scientific artillery methods helped British crews pinpoint and silence German batteries before assaults?",
           "options": [
             "Flash-spotting and sound-ranging",
-            "Random blind shelling",
-            "Medieval siege catapults",
-            "Submarine sonar sweeps"
+            "Random blind shelling across the sector",
+            "Cavalry scouts riding behind enemy lines",
+            "Submarine sonar sweeps from the Channel"
           ],
           "answer": "Flash-spotting and sound-ranging",
           "a": "Flash-spotting and sound-ranging",
@@ -3723,9 +3723,9 @@
           "question": "How many non-white combatants and auxiliary workers were mobilised across the British Empire during the First World War?",
           "q": "How many non-white combatants and auxiliary workers were mobilised across the British Empire during the First World War?",
           "options": [
-            "500,000",
-            "100,000",
-            "Ten million",
+            "Around 500,000 colonial troops",
+            "Fewer than 250,000 volunteers",
+            "Nearly ten million combatants",
             "More than four million"
           ],
           "answer": "More than four million",
@@ -3835,9 +3835,9 @@
           "question": "Which regiment was formed by over 15,600 Caribbean volunteers who enlisted to serve the British Empire?",
           "q": "Which regiment was formed by over 15,600 Caribbean volunteers who enlisted to serve the British Empire?",
           "options": [
-            "The King's African Rifles",
-            "The Royal Gurkha Rifles",
-            "The Jamaica Constabulary",
+            "The King's African Rifles Expeditionary Corps",
+            "The Royal Caribbean Mounted Infantry Brigade",
+            "The Colonial West Atlantic Volunteer Division",
             "The British West Indies Regiment (BWIR)"
           ],
           "answer": "The British West Indies Regiment (BWIR)",
@@ -3905,10 +3905,10 @@
           "question": "What vital logistics and engineering work did the 140,000 workers of the Chinese Labour Corps carry out behind Allied lines?",
           "q": "What vital logistics and engineering work did the 140,000 workers of the Chinese Labour Corps carry out behind Allied lines?",
           "options": [
-            "Flying fighter aircraft over Berlin",
-            "Commanding Royal Navy dreadnoughts",
+            "Flying reconnaissance biplanes over German industrial cities",
+            "Serving as naval stokers aboard Royal Navy dreadnought battleships",
             "Digging trenches, repairing railways, and unloading shells",
-            "Serving as Cabinet ministers in London"
+            "Guarding prisoner-of-war camps across southern Britain and Scotland"
           ],
           "answer": "Digging trenches, repairing railways, and unloading shells",
           "a": "Digging trenches, repairing railways, and unloading shells",
@@ -3975,10 +3975,10 @@
           "question": "From which major post-war celebration in London in 1919 were non-white colonial troops deliberately excluded?",
           "q": "From which major post-war celebration in London in 1919 were non-white colonial troops deliberately excluded?",
           "options": [
-            "The signing of the Treaty of Frankfurt",
+            "The 1919 Paris Peace Conference Banquet",
             "The 1919 London Victory Parade",
-            "The opening of Bletchley Park",
-            "The Great Exhibition"
+            "The Armistice Signing Ceremony of 1918",
+            "The Imperial Conference Reception of 1919"
           ],
           "answer": "The 1919 London Victory Parade",
           "a": "The 1919 London Victory Parade",
@@ -5233,9 +5233,9 @@
           "question": "Which private assets did the British state commandeer and requisition under DORA's sweeping emergency powers?",
           "q": "Which private assets did the British state commandeer and requisition under DORA's sweeping emergency powers?",
           "options": [
-            "Parish churches and cathedrals",
-            "Foreign embassies in London",
-            "Primary school playgrounds only",
+            "Parish churches and medieval cathedrals",
+            "Foreign embassies across central London",
+            "Private village primary school playgrounds",
             "Private factories and agricultural land"
           ],
           "answer": "Private factories and agricultural land",
@@ -5317,10 +5317,10 @@
           "question": "Approximately how many British men registered as Conscientious Objectors during the First World War?",
           "q": "Approximately how many British men registered as Conscientious Objectors during the First World War?",
           "options": [
-            "500",
+            "Fewer than 500 objectors",
             "Approximately 16,000",
-            "100,000",
-            "2,000"
+            "Over 100,000 applicants",
+            "Around 2,000 pacifists"
           ],
           "answer": "Approximately 16,000",
           "a": "Approximately 16,000",
@@ -5415,10 +5415,10 @@
           "question": "What ruthless naval campaign did Germany launch in early 1917 to sink merchant ships and starve Britain into surrender?",
           "q": "What ruthless naval campaign did Germany launch in early 1917 to sink merchant ships and starve Britain into surrender?",
           "options": [
-            "The Race to the Sea",
-            "Operation Pied Piper",
+            "The coastal Race to the Sea",
+            "Operation Sea Lion naval raids",
             "Unrestricted submarine warfare",
-            "The Haldane Mission"
+            "The Atlantic Dreadnought Blockade"
           ],
           "answer": "Unrestricted submarine warfare",
           "a": "Unrestricted submarine warfare",

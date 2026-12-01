@@ -662,9 +662,9 @@
           "question": "How did steep earth ramparts, deep ditches, and wooden fences help defend an Iron Age hillfort?",
           "q": "How did steep earth ramparts, deep ditches, and wooden fences help defend an Iron Age hillfort?",
           "options": [
-            "They flooded the hilltop to sail warships",
+            "Defenders flooded the high chalk hilltop so Roman warships could sail past",
             "Attackers tired out climbing steep banks while defenders watched from above",
-            "They hid secret underground railway tunnels",
+            "Secret underground railway tunnels carried Celtic warriors out to the coast",
             "They kept heat inside like a greenhouse"
           ],
           "correct": 1,
@@ -678,8 +678,8 @@
           "q": "What mixture was used to build the circular \"wattle-and-daub\" walls of an Iron Age roundhouse?",
           "options": [
             "Woven hazel branches plastered with clay, mud, and straw",
-            "Carved marble blocks and concrete cement",
-            "Fired red house bricks and glass windows",
+            "Carved white marble blocks joined with grey Roman cement",
+            "Kiln-fired red house bricks fitted with clear glass panes",
             "Solid iron plates bolted together"
           ],
           "correct": 0,
@@ -693,8 +693,8 @@
           "q": "Why did Iron Age builders deliberately make thatched roundhouse roofs WITHOUT a chimney hole?",
           "options": [
             "They forgot where smoke came from",
-            "To keep pet birds trapped inside the rafters",
-            "Romans banned chimneys across Europe",
+            "So warm air stayed trapped inside to keep tame farm birds roosting in the rafters",
+            "Because Emperor Claudius passed a strict Roman law banning chimneys in Britain",
             "So strong winds would not blow sparks into the dry thatch, and smoke cured meat"
           ],
           "correct": 3,
@@ -753,9 +753,9 @@
           "q": "What was a Celtic \"torc\"?",
           "options": [
             "A heavy neck ring twisted from ropes of gold, silver, or bronze",
-            "A round stone used for grinding barley",
+            "A heavy round grinding stone turned by hand to crush wheat grain",
             "A flat-bottomed Roman troop boat",
-            "An iron digging pick used on hillforts"
+            "An iron-tipped digging pick used to trench deep hillfort ditches"
           ],
           "correct": 0,
           "answer": "A heavy neck ring twisted from ropes of gold, silver, or bronze",
@@ -767,9 +767,9 @@
           "question": "Why did the Iron Age Celts leave behind no written history books of their own?",
           "q": "Why did the Iron Age Celts leave behind no written history books of their own?",
           "options": [
-            "They had no laws, poems, or stories to tell",
+            "Iron Age communities had no laws, sacred poems, or traditional stories to share",
             "Speaking aloud was forbidden inside hillforts",
-            "All their paper books washed across the Atlantic Ocean",
+            "All their handwritten paper scrolls were washed away across the Atlantic Ocean",
             "Druids memorised thousands of laws, poems, and prayers instead of writing books"
           ],
           "correct": 3,
@@ -1605,8 +1605,8 @@
           "options": [
             "He walked with a limp, spoke with a stutter, and had never led an army",
             "He lived in Britain instead of Italy",
-            "He refused to wear a toga in Rome",
-            "He could only speak the Celtic language"
+            "He refused to wear a purple Roman toga inside the Senate house in Rome",
+            "He could only speak the ancient Celtic language instead of formal Latin"
           ],
           "correct": 0,
           "answer": "He walked with a limp, spoke with a stutter, and had never led an army",
@@ -1665,8 +1665,8 @@
           "options": [
             "Romans had never tasted bread before AD 43",
             "Golden British wheat could feed thousands of Roman soldiers stationed across the Empire",
-            "Wheat stalks were melted down to make bronze shields",
-            "Claudius wanted straw to thatch Rome's marble temples"
+            "British wheat stalks were melted down inside clay furnaces to forge strong bronze shields",
+            "Claudius needed thick golden straw to thatch the marble roofs of temples in Rome"
           ],
           "correct": 1,
           "answer": "Golden British wheat could feed thousands of Roman soldiers stationed across the Empire",
@@ -1723,8 +1723,8 @@
           "question": "How were the Roman \"pilum\" and \"gladius\" used in sequence during battle?",
           "q": "How were the Roman \"pilum\" and \"gladius\" used in sequence during battle?",
           "options": [
-            "Swing the long pilum on horseback, then throw the gladius",
-            "Shoot arrows from the gladius, then dig ditches with the pilum",
+            "Swing the heavy pilum javelin like a club from horseback, then throw the short gladius sword",
+            "Fire wooden arrows from the gladius bow first, then dig deep earth ditches with the pilum",
             "Throw the bending pilum javelin first, then step close with the short stabbing gladius sword",
             "Bang both together solely to scare war elephants"
           ],
@@ -1738,9 +1738,9 @@
           "question": "Why was the soft iron neck of a Roman pilum javelin cleverly designed to bend when it hit an enemy shield?",
           "q": "Why was the soft iron neck of a Roman pilum javelin cleverly designed to bend when it hit an enemy shield?",
           "options": [
-            "Because Roman blacksmiths ran out of hard iron",
+            "Because Roman blacksmiths had run out of hard iron ore in Italy",
             "So enemy warriors could not pull it out or throw it back at the Romans",
-            "So soldiers could fold it neatly inside their sandals",
+            "So legionaries could fold their spears neatly inside hobnailed sandals",
             "To bounce harmlessly off wooden fences"
           ],
           "correct": 1,
@@ -2706,8 +2706,8 @@
           "question": "What did greedy Roman officials do instead of keeping King Prasutagus's peaceful agreement?",
           "q": "What did greedy Roman officials do instead of keeping King Prasutagus's peaceful agreement?",
           "options": [
-            "Built free roundhouses for every Iceni farmer",
-            "Sailed straight back to Italy forever",
+            "Built free thatched wooden roundhouses and stone granaries for every grateful Iceni farmer",
+            "Packed their iron armour onto galleys and sailed straight back to Italy forever",
             "Seized Iceni lands, demanded loans back, flogged Boudicca, and mistreated her daughters",
             "Crowned Boudicca Empress of Rome"
           ],
@@ -2781,8 +2781,8 @@
           "question": "After burning Camulodunum, which TWO other Roman towns did Boudicca's army torch?",
           "q": "After burning Camulodunum, which TWO other Roman towns did Boudicca's army torch?",
           "options": [
-            "York and Bath",
-            "Dover and Canterbury",
+            "Eboracum (York) and Aquae Sulis (Bath)",
+            "Dubris (Dover) and Durovernum (Canterbury)",
             "Londinium (London) and Verulamium (St Albans)",
             "Chester and Lincoln"
           ],
@@ -2796,8 +2796,8 @@
           "question": "What remarkable evidence from AD 60 do archaeologists still dig up deep beneath modern London streets today?",
           "q": "What remarkable evidence from AD 60 do archaeologists still dig up deep beneath modern London streets today?",
           "options": [
-            "Intact wooden Iceni war chariots with horses",
-            "Photographs taken by Roman reporters",
+            "Intact painted wooden Iceni war chariots parked neatly with bronze horse harnesses",
+            "Faded black-and-white photographs snapped by Roman newspaper reporters in streets",
             "A scorching red clay \"destruction layer\" with blackened coins and melted pottery",
             "Frozen snow from the Ice Age"
           ],
@@ -2841,8 +2841,8 @@
           "question": "Why did Suetonius Paulinus choose a narrow wooded valley for his 10,000 outnumbered legionaries?",
           "q": "Why did Suetonius Paulinus choose a narrow wooded valley for his 10,000 outnumbered legionaries?",
           "options": [
-            "So his soldiers could pick apples before battle",
-            "Because Roman soldiers refused to stand on flat grass",
+            "So his tired legionaries could rest in cool oak woodland shade and pick wild apples before trumpets sounded",
+            "Because strict Roman army rules forbade trained legionaries from ever standing on open grassy plains",
             "To hide war elephants up in the oak trees",
             "It protected his sides and squashed Boudicca's huge army together so they could barely swing long swords"
           ],
@@ -2856,8 +2856,8 @@
           "question": "What blocked Boudicca's warriors from escaping backwards when the tight Roman wedges pushed forward?",
           "q": "What blocked Boudicca's warriors from escaping backwards when the tight Roman wedges pushed forward?",
           "options": [
-            "The English Channel",
-            "Hadrian's stone wall",
+            "High ocean cliffs dropping straight into the English Channel",
+            "The towering stone ramparts and turrets of Hadrian's Wall",
             "A deep volcanic crater",
             "Their own half-circle ring of parked wooden family wagons"
           ],
@@ -3525,8 +3525,8 @@
           "options": [
             "Wet, oxygen-free mud stopped the buried wood from rotting",
             "They were frozen inside solid icebergs",
-            "They were baked into hard red bricks",
-            "They were sealed inside glass bottles"
+            "Roman potters fired the flat wood inside blazing brick ovens",
+            "Soldiers sealed every wooden ink tablet inside glass jars"
           ],
           "correct": 0,
           "answer": "Wet, oxygen-free mud stopped the buried wood from rotting",
@@ -3571,8 +3571,8 @@
           "question": "Which cosy items were sent in a parcel to a chilly soldier on another Vindolanda tablet?",
           "q": "Which cosy items were sent in a parcel to a chilly soldier on another Vindolanda tablet?",
           "options": [
-            "A fur hat, mittens, and snow boots",
-            "An iron helmet and a bronze shield",
+            "A fur-lined winter coat, thick woollen mittens, and tall snow boots",
+            "A polished iron legionary helmet, a bronze shield, and a spear tip",
             "Woollen socks, two pairs of sandals, and two pairs of underpants",
             "Silk robes and golden slippers"
           ],
@@ -3587,9 +3587,9 @@
           "question": "What do the wooden ink tablets found at Vindolanda reveal about everyday life near Hadrian's Wall?",
           "q": "What do the wooden ink tablets found at Vindolanda reveal about everyday life near Hadrian's Wall?",
           "options": [
-            "Only Roman emperors were allowed to write letters in Britain",
+            "Only Roman emperors and governors were allowed to write private letters in northern Britain",
             "People on the frontier shared friendships, birthday parties, and warm clothing parcels",
-            "Soldiers at Vindolanda never felt cold in northern Britain",
+            "Auxiliary soldiers stationed at Vindolanda never felt chilly winds in northern Britain",
             "Wooden tablets were only used to record battle plans"
           ],
           "correct": 1,
@@ -3635,10 +3635,10 @@
           "question": "What was built at every Roman mile along Hadrian's Wall to stop raids and collect taxes from traders?",
           "q": "What was built at every Roman mile along Hadrian's Wall to stop raids and collect taxes from traders?",
           "options": [
-            "A wooden roundhouse",
+            "A thatched Celtic tribal roundhouse farm",
             "A marble palace",
             "A guarded gatehouse called a milecastle",
-            "An underground tunnel"
+            "A deep stone tunnel dug beneath the turf"
           ],
           "correct": 2,
           "answer": "A guarded gatehouse called a milecastle",
@@ -3732,9 +3732,9 @@
           "q": "At Arbeia Fort (South Shields), where had the trader Barates and the young freedman Victor originally come from?",
           "options": [
             "Both came from Rome in Italy",
-            "Both came from the Iceni tribe in Norfolk",
+            "Both men came from the Celtic Iceni tribe living in East Anglia near Norfolk",
             "Barates came from Syria and Victor came from Mauretania in North Africa",
-            "Barates came from Caledonia and Victor came from Ireland"
+            "Barates travelled south from Caledonia and Victor sailed east from Ireland"
           ],
           "correct": 2,
           "answer": "Barates came from Syria and Victor came from Mauretania in North Africa",
@@ -4606,10 +4606,10 @@
           "question": "Why were Roman road surfaces cambered (gently curved) with deep ditches along both sides?",
           "q": "Why were Roman road surfaces cambered (gently curved) with deep ditches along both sides?",
           "options": [
-            "To trap enemy chariots in puddles",
+            "To trap speeding enemy war chariots in deep muddy rain puddles",
             "To stop horses galloping too quickly",
             "So rainwater drained off and carts could move in all weathers",
-            "To grow cabbages along the middle of the road"
+            "So country farmers could plant cabbages down the centre stones"
           ],
           "correct": 2,
           "answer": "So rainwater drained off and carts could move in all weathers",
@@ -4636,9 +4636,9 @@
           "question": "What crowds cheered inside oval stone amphitheatres like Caerleon in South Wales?",
           "q": "What crowds cheered inside oval stone amphitheatres like Caerleon in South Wales?",
           "options": [
-            "Steam train races",
+            "Noisy steam train races along tracks",
             "Gladiator shows and military parades",
-            "Jousting medieval knights",
+            "Medieval knights jousting on horses",
             "Olympic ski jumping"
           ],
           "correct": 1,
@@ -4681,8 +4681,8 @@
           "question": "How did a Roman hypocaust warm bathhouses and wealthy villa rooms?",
           "q": "How did a Roman hypocaust warm bathhouses and wealthy villa rooms?",
           "options": [
-            "Bonfires were lit right in the middle of mosaic carpets",
-            "Glass mirrors reflected sunshine onto stone walls",
+            "Roaring log bonfires were lit right on top of coloured mosaic carpets in every bedroom",
+            "Curved glass mirrors reflected afternoon sunshine down onto painted stone bathhouse walls",
             "Hot air from a wood furnace blew under floors raised on stacks of brick tiles (pilae)",
             "Boiling water was poured over woollen curtains"
           ],
@@ -4771,10 +4771,10 @@
           "question": "How did almost nine out of ten ordinary Britons continue to live during the Roman period?",
           "q": "How did almost nine out of ten ordinary Britons continue to live during the Roman period?",
           "options": [
-            "Inside marble palaces with swimming pools",
+            "Living inside luxury stone villas with heated marble swimming pools and mosaics",
             "Inside stone amphitheatres in Wales",
             "Farming in the countryside in thatched roundhouses while paying Roman taxes",
-            "Sailing cargo ships back and forth to Italy"
+            "Sailing wooden grain cargo ships back and forth across the sea to Rome every year"
           ],
           "correct": 2,
           "answer": "Farming in the countryside in thatched roundhouses while paying Roman taxes",
@@ -5569,8 +5569,8 @@
           "question": "Why were Roman legions called away from Britain in the early fifth century?",
           "q": "Why were Roman legions called away from Britain in the early fifth century?",
           "options": [
-            "To sail across the Atlantic Ocean",
-            "Because British winters had turned tropical",
+            "To sail west across the wide Atlantic Ocean to search for new wheat islands",
+            "Because chilly British winters had suddenly turned hot, dry, and tropical",
             "To build pyramids in Egypt",
             "To defend Italy and Rome itself against invading armies like the Visigoths"
           ],
@@ -5630,8 +5630,8 @@
           "q": "Why did fresh shipments of new Roman coins stop arriving in Britain after the legions left?",
           "options": [
             "There were no longer Roman soldiers in Britain receiving army wages",
-            "Gold mines on the Moon closed down",
-            "People preferred using seashells instead",
+            "All imperial gold mines across mainland Europe had completely collapsed",
+            "Ordinary British villagers suddenly preferred trading with painted seashells",
             "Emperor Claudius banned coins"
           ],
           "correct": 0,
@@ -5644,9 +5644,9 @@
           "question": "What happened to many Roman stone bathhouses, aqueducts, and hypocausts after AD 410?",
           "q": "What happened to many Roman stone bathhouses, aqueducts, and hypocausts after AD 410?",
           "options": [
-            "They were turned into railway stations",
+            "British towns converted every stone bathhouse into steam train stations",
             "They were covered in solid gold",
-            "They were shipped brick by brick back to Italy",
+            "Departing legions shipped every bath brick back to Italy on wooden barges",
             "Nobody repaired them, so they slowly crumbled into overgrown ruins"
           ],
           "correct": 3,
@@ -5659,8 +5659,8 @@
           "question": "Why did anxious wealthy families bury chests of silver plates, spoons, and coins underground as a hoard?",
           "q": "Why did anxious wealthy families bury chests of silver plates, spoons, and coins underground as a hoard?",
           "options": [
-            "To grow silver trees in their orchards",
-            "Because they disliked shiny metal",
+            "To plant silver coins like fruit seeds hoping bright treasure trees would grow indoors",
+            "Because British families suddenly disliked owning shiny silver spoons and heavy dishes",
             "To hide their valuables safely from raiders, hoping to dig them up when danger passed",
             "To pay taxes to Queen Boudicca"
           ],
@@ -5689,9 +5689,9 @@
           "question": "What happened to town markets and pottery workshops in Britain once Roman army wages stopped arriving?",
           "q": "What happened to town markets and pottery workshops in Britain once Roman army wages stopped arriving?",
           "options": [
-            "Every village opened ten new marble shopping forums",
+            "Every countryside village opened ten brand-new marble shopping forums",
             "Markets shrank rapidly and potters' workshops closed their doors",
-            "Potters began exporting millions of plates to China",
+            "British potters began shipping millions of red clay bowls across to China",
             "Emperor Honorius paid every potter in solid gold"
           ],
           "correct": 1,
@@ -5749,8 +5749,8 @@
           "question": "Along with the Latin ABC alphabet and Roman numerals (I, V, X), which foods and wildlife did the Romans introduce to Britain?",
           "q": "Along with the Latin ABC alphabet and Roman numerals (I, V, X), which foods and wildlife did the Romans introduce to Britain?",
           "options": [
-            "Potatoes, tomatoes, and kangaroos",
-            "Bananas, pineapples, and polar bears",
+            "Potatoes, red tomatoes, and hopping kangaroos",
+            "Yellow bananas, pineapples, and Arctic polar bears",
             "Apples, cabbages, rabbits, and stinging nettles",
             "Sweetcorn, chocolate, and llamas"
           ],
@@ -5764,9 +5764,9 @@
           "question": "What do modern British main roads (\"A-roads\") and clockface numbers like I, V, and X have in common?",
           "q": "What do modern British main roads (\"A-roads\") and clockface numbers like I, V, and X have in common?",
           "options": [
-            "Both were invented by Iron Age Druids before AD 43",
+            "Both were invented by Iron Age Celtic Druids long before the AD 43 invasion",
             "Both are lasting Roman legacies still used across Britain every day",
-            "Both arrived from North America in the 1900s",
+            "Both arrived in Britain from North America during the 1900s",
             "Both were banned by Emperor Hadrian"
           ],
           "correct": 1,

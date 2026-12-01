@@ -304,12 +304,12 @@ const REPORT_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'A sudden fire dropped everyday homes into waterlogged river mud, freezing a single moment in time.',
+        label: 'A sudden fire sank lived-in homes into wet river mud, freezing one day in time.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'Roman emperors built stone villas with volcanic ash walls across Cambridgeshire.',
+        label: 'Roman legions built stone villas with tiled floors and volcanic ash across the Fens.',
         correct: false,
       },
     ],
@@ -322,12 +322,12 @@ const REPORT_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'Dry sandy soil baked them hard in hot sunshine.',
+        label: 'Dry sandy hilltop soil baked the wooden bowls and linen cloth solid in hot sunshine.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'Cool river water quenched the flames and thick, oxygen-free waterlogged mud stopped microbes rotting them.',
+        label: 'Cold river water put out the flames, and airless mud stopped rot-microbes.',
         correct: true,
       },
     ],
@@ -340,12 +340,12 @@ const REPORT_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'Families cleverly used both the wet river (fishing) and dry farmland nearby (wheeled carts, wheat, and sheep).',
+        label: 'Families used both wet river fishing and nearby dryland farms with carts.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'Villagers never stepped onto dry land and ate only raw river weeds.',
+        label: 'Villagers never stepped onto dry land and lived only on river reeds and frogs.',
         correct: false,
       },
     ],
@@ -358,12 +358,12 @@ const REPORT_QUESTIONS = [
     options: [
       {
         id: 'a',
-        label: 'Bronze Age communities were completely cut off from the rest of the world.',
+        label: 'Bronze Age Fenland villages were completely cut off from traders in Britain and Europe.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'Skilled sailors and traders connected Britain to long-distance European and Mediterranean trade routes.',
+        label: 'Sailors and traders linked Britain to European and Mediterranean routes.',
         correct: true,
       },
     ],
@@ -1237,10 +1237,10 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
               <p class="ks2lab-quiz-q">Why was building on oak stilts above a slow Fenland river such a clever choice for Bronze Age families?</p>
               <div class="ks2lab-opt-stack">
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'correct' ? 'is-correct' : ''}" data-s1-check="correct">
-                  It gave families fresh fish and eels right below their floor, reeds for thatch, and a river highway for boats.
+                  It gave families eels under their floor, reeds for roofs, and river boats.
                 </button>
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'wrong' ? 'is-wrong' : ''}" data-s1-check="wrong">
-                  Bronze Age builders had not yet discovered how to cut down oak or ash trees on dry land.
+                  Bronze Age families had not yet learned how to fell oak trees with axes on dry land.
                 </button>
               </div>
             </div>
