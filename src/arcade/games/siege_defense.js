@@ -16,7 +16,8 @@ import {
   computeRunRewards,
   renderLeaderboardHTML,
 } from './siege_leaderboard.js';
-import { MASTER_HISTORICAL_CALLSIGNS, getCallsignsForUnit } from '../../data/historical_callsigns.js';
+import { MASTER_HISTORICAL_CALLSIGNS } from '../../data/historical_callsigns.js';
+import { renderCallsignSelectOptionsHTML, getSelectableCallsigns } from '../../engine/school_rankings.js';
 
 const WORLD_W = 960;
 const WORLD_H = 540;
@@ -1227,8 +1228,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
               Callsign:
               <input type="search" id="sd-callsign-filter" placeholder="🔍 Filter ${MASTER_HISTORICAL_CALLSIGNS.length}…" style="font-size:16px;padding:4px 8px;border-radius:7px;background:#0f172a;color:#fff;border:1px solid rgba(148,163,184,0.4);width:128px;" />
               <select id="sd-callsign-sel" style="font-size:16px;padding:5px 8px;border-radius:7px;background:#0f172a;color:#fff;border:1px solid rgba(148,163,184,0.4);max-width:230px;">
-                <option value="" ${!pickedCallsign ? 'selected' : ''}>— Choose Historical Callsign —</option>
-                ${getCallsignsForUnit(ctx.unitId).map((cs) => `<option value="${cs}" ${cs === pickedCallsign ? 'selected' : ''}>${cs}</option>`).join('')}
+                ${renderCallsignSelectOptionsHTML(pickedCallsign, '', ctx.unitId)}
               </select>
             </label>
           </div>
@@ -1309,14 +1309,10 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       if (csFilter && csSel) {
         csFilter.addEventListener('input', () => {
           const q = csFilter.value.trim().toLowerCase();
-          const pool = getCallsignsForUnit(ctx.unitId);
-          const matches = q ? pool.filter((cs) => cs.toLowerCase().includes(q) || cs === pickedCallsign) : pool;
-          csSel.innerHTML = [
-            `<option value="" ${!pickedCallsign ? 'selected' : ''}>— Choose Historical Callsign —</option>`,
-            ...matches.map((cs) => `<option value="${cs}" ${cs === pickedCallsign ? 'selected' : ''}>${cs}</option>`),
-          ].join('');
-          if (q && matches.length > 0) {
-            const first = pool.find((cs) => cs.toLowerCase().includes(q));
+          csSel.innerHTML = renderCallsignSelectOptionsHTML(pickedCallsign, q, ctx.unitId);
+          if (q) {
+            const { reserved, free } = getSelectableCallsigns(pickedCallsign, ctx.unitId);
+            const first = [...reserved, ...free].find((cs) => cs.toLowerCase().includes(q));
             if (first) {
               csSel.value = first;
               pickedCallsign = first;

@@ -596,6 +596,18 @@ export async function handleChessSyncRequest(request, env) {
     });
   }
 
+  async function getReservedChessCallsignsList() {
+    const reserved = new Set(RESERVED_FOUNDING_CHESS_LOWER);
+    const liveChess = await readStoreOrMemory(kv, blobKey, null);
+    if (liveChess && Array.isArray(liveChess.players)) {
+      for (const p of liveChess.players) {
+        const nm = String(p?.name || p?.callsign || '').trim().toLowerCase();
+        if (nm) reserved.add(nm);
+      }
+    }
+    return MASTER_CALLSIGN_POOL.filter((cs) => reserved.has(cs.toLowerCase()));
+  }
+
   async function isReservedChessClubHandle(callsign) {
     if (!callsign) return false;
     const lower = callsign.trim().toLowerCase();
@@ -1045,13 +1057,17 @@ export async function handleChessSyncRequest(request, env) {
     const botStats = botBox?.bots && typeof botBox.bots === 'object' ? botBox.bots : {};
 
     if (actionParam === 'school_rankings') {
-      const board = await readAndNormalizeSchoolBoard();
+      const [board, reservedChessCallsigns] = await Promise.all([
+        readAndNormalizeSchoolBoard(),
+        getReservedChessCallsignsList(),
+      ]);
       return new Response(
         JSON.stringify({
           ok: true,
           academicYear: board.academicYear,
           weekKey: board.weekKey,
           chessClaimWindowUntil: Number(board.chessClaimWindowUntil || 0),
+          reservedChessCallsigns,
           entries: sanitizeSchoolEntriesForPublic(board.entries),
           houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
           alumniHall: Array.isArray(board.alumniHall) ? board.alumniHall : [],
@@ -3002,7 +3018,10 @@ export async function handleChessSyncRequest(request, env) {
 
     if (effectiveAction === 'school_chess_window') {
       const minutes = Math.max(0, Math.min(60, Math.round(Number(parsedPayload.minutes) || 0)));
-      const board = await readAndNormalizeSchoolBoard();
+      const [board, reservedChessCallsigns] = await Promise.all([
+        readAndNormalizeSchoolBoard(),
+        getReservedChessCallsignsList(),
+      ]);
       const chessClaimWindowUntil = minutes > 0 ? Date.now() + minutes * 60 * 1000 : 0;
       const nextBoard = {
         ...board,
@@ -3015,6 +3034,7 @@ export async function handleChessSyncRequest(request, env) {
           ok: true,
           academicYear: nextBoard.academicYear,
           chessClaimWindowUntil,
+          reservedChessCallsigns,
           entries: sanitizeSchoolEntriesForPublic(nextBoard.entries),
           houseTotals: nextBoard.houseTotals,
         }),

@@ -22,6 +22,58 @@ export const WHOLE_SCHOOL_YEAR_GROUPS = ['Y11', 'Y10', 'Y9', 'Y8', 'Y7', 'Y6'];
 export const KS2_PRIMARY_YEAR_GROUPS = ['Y6', 'Y5', 'Y4', 'Y3'];
 export const ALL_VALID_YEAR_GROUPS = ['Y3', 'Y4', 'Y5', 'Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
 
+const FOUNDING_RESERVED_CHESS_LOWER = new Set([
+  'the ramc field medic',
+  'the golden stresemann',
+  'the shuttle diplomat',
+  'the tudor spymaster',
+  'andreas vesalius',
+  'sir francis drake',
+  'the thomas splint',
+  'william harvey',
+  'alexander fleming',
+  'joseph lister',
+  'the white rose',
+  'the armada fireship',
+  'the bar lev defender',
+]);
+
+export function getReservedChessLowerSet() {
+  const set = new Set(FOUNDING_RESERVED_CHESS_LOWER);
+  const board = modalState?.board || readLocalSchoolBoard();
+  if (Array.isArray(board?.reservedChessCallsigns)) {
+    for (const cs of board.reservedChessCallsigns) {
+      if (cs) set.add(String(cs).trim().toLowerCase());
+    }
+  }
+  return set;
+}
+
+export function isChessClaimWindowCurrentlyOpen() {
+  const board = modalState?.board || readLocalSchoolBoard();
+  return Number(board?.chessClaimWindowUntil || 0) > Date.now();
+}
+
+export function getSelectableCallsigns(selectedCallsign = '', unitId = '') {
+  const activeUnitId = unitId || (typeof window !== 'undefined' ? window.currentUnitId || '' : '');
+  const ordered = getCallsignsForUnit(activeUnitId);
+  const reservedSet = getReservedChessLowerSet();
+  const windowOpen = isChessClaimWindowCurrentlyOpen();
+  const selLower = String(selectedCallsign || '').trim().toLowerCase();
+  if (windowOpen) {
+    return {
+      windowOpen: true,
+      reserved: ordered.filter((cs) => reservedSet.has(cs.toLowerCase())),
+      free: ordered.filter((cs) => !reservedSet.has(cs.toLowerCase())),
+    };
+  }
+  return {
+    windowOpen: false,
+    reserved: [],
+    free: ordered.filter((cs) => !reservedSet.has(cs.toLowerCase()) || cs.toLowerCase() === selLower),
+  };
+}
+
 function escapeHtml(val) {
   return String(val ?? '')
     .replace(/&/g, '&amp;')
@@ -308,18 +360,26 @@ function isKs2Context() {
 }
 
 export function renderCallsignSelectOptionsHTML(selectedCallsign = '', filterQuery = '', unitId = '') {
-  const activeUnitId = unitId || (typeof window !== 'undefined' ? window.currentUnitId || '' : '');
-  const ordered = getCallsignsForUnit(activeUnitId);
+  const { windowOpen, reserved, free } = getSelectableCallsigns(selectedCallsign, unitId);
   const q = String(filterQuery || '').trim().toLowerCase();
-  const filtered = q
-    ? ordered.filter((cs) => cs.toLowerCase().includes(q) || cs === selectedCallsign)
-    : ordered;
+  const matchFn = (cs) => !q || cs.toLowerCase().includes(q) || cs === selectedCallsign;
+  const filteredReserved = reserved.filter(matchFn);
+  const filteredFree = free.filter(matchFn);
+
+  const optionHtml = (cs) =>
+    `<option value="${escapeHtml(cs)}" ${cs === selectedCallsign ? 'selected' : ''}>${escapeHtml(cs)}</option>`;
+
+  if (windowOpen && filteredReserved.length > 0) {
+    return [
+      `<option value="" ${!selectedCallsign ? 'selected' : ''}>— Choose Historical Callsign (${filteredReserved.length + filteredFree.length} available) —</option>`,
+      `<optgroup label="♟️ Chess Club Roster — Claim Your PIN Now!">${filteredReserved.map(optionHtml).join('')}</optgroup>`,
+      `<optgroup label="📜 Free Historical Callsigns">${filteredFree.map(optionHtml).join('')}</optgroup>`,
+    ].join('');
+  }
+
   return [
-    `<option value="" ${!selectedCallsign ? 'selected' : ''}>— Choose from ${ordered.length} Historical Callsigns —</option>`,
-    ...filtered.map(
-      (cs) =>
-        `<option value="${escapeHtml(cs)}" ${cs === selectedCallsign ? 'selected' : ''}>${escapeHtml(cs)}</option>`,
-    ),
+    `<option value="" ${!selectedCallsign ? 'selected' : ''}>— Choose from ${free.length} Free Historical Callsigns —</option>`,
+    ...filteredFree.map(optionHtml),
   ].join('');
 }
 
@@ -655,7 +715,9 @@ if (typeof window !== 'undefined') {
   window.wsrRollRandomCallsign = function (targetSelectId = 'wsr-inp-callsign') {
     const sel = document.getElementById(targetSelectId);
     if (!sel) return;
-    const pick = MASTER_HISTORICAL_CALLSIGNS[Math.floor(Math.random() * MASTER_HISTORICAL_CALLSIGNS.length)];
+    const { free } = getSelectableCallsigns('');
+    const pool = free.length > 0 ? free : MASTER_HISTORICAL_CALLSIGNS;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
     sel.innerHTML = renderCallsignSelectOptionsHTML(pick, '');
     sel.value = pick;
   };
@@ -667,7 +729,8 @@ if (typeof window !== 'undefined') {
     sel.innerHTML = renderCallsignSelectOptionsHTML(cur, query);
     const q = String(query || '').trim().toLowerCase();
     if (q) {
-      const firstMatch = MASTER_HISTORICAL_CALLSIGNS.find((cs) => cs.toLowerCase().includes(q));
+      const { reserved, free } = getSelectableCallsigns(cur);
+      const firstMatch = [...reserved, ...free].find((cs) => cs.toLowerCase().includes(q));
       if (firstMatch) sel.value = firstMatch;
     }
   };

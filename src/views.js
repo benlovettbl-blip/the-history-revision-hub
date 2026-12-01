@@ -71,9 +71,38 @@ export function renderDashboard() {
       ? 'hh-pinned-only-mode'
       : '';
 
+  let savedPassport = null;
+  try {
+    savedPassport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
+  } catch (_) {}
+  const hasPassportClaimed = Boolean(savedPassport && savedPassport.initials);
+  const passportLabel = hasPassportClaimed
+    ? `${savedPassport.callsign ? `${savedPassport.callsign} (${savedPassport.initials})` : savedPassport.initials} • ${savedPassport.yearGroup || ''}`
+    : '';
+
+  const termChallengeStripHtml = `
+      <div class="hh-term-challenge-strip no-print" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #f59e0b; border-radius: 12px; padding: 9px 14px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(245, 158, 11, 0.14);">
+        <div style="display: flex; align-items: center; gap: 10px; flex: 1 1 320px; min-width: 0;">
+          <span style="font-size: 1.35rem; flex-shrink: 0;">🍫</span>
+          <div style="font-size: 0.8rem; line-height: 1.35; color: #78350f;">
+            ${
+              hasPassportClaimed
+                ? `<strong style="color: #92400e;">Term Revision Challenge Active</strong> &bull; Playing as <strong>${passportLabel}</strong> &mdash; earn Academic points via <strong>Rapid Blitz</strong>, <strong>Reading Lessons</strong> &amp; <strong>Siege Defense</strong> to hold <strong>#1</strong> by the last day of term!`
+                : `<strong style="color: #92400e;">End-of-Term Challenge:</strong> <strong>1.</strong> Pick your Historical Callsign &amp; 4-digit PIN &nbsp;&bull;&nbsp; <strong>2.</strong> Earn points via <strong>Rapid Blitz</strong>, <strong>Reading</strong> &amp; <strong>Siege Defense</strong> &nbsp;&bull;&nbsp; <strong>3.</strong> Hold <strong>#1</strong> on the last day of term to win a <strong>Large Chocolate Bar</strong>!`
+            }
+          </div>
+        </div>
+        <button type="button" onclick="window.openSchoolRankingsModal && window.openSchoolRankingsModal();" style="background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%); color: #ffffff; border: none; border-radius: 999px; padding: 7px 14px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; box-shadow: 0 2px 6px rgba(234, 88, 12, 0.3);">
+          <i class="fa-solid fa-trophy"></i>
+          <span>${hasPassportClaimed ? 'View School Rankings' : 'Claim Handle &amp; Rankings'}</span>
+        </button>
+      </div>
+  `;
+
   let html = `
     <div class="homepage-dashboard-container ${pinnedFocusClass}" style="max-width: 1240px; margin: 0 auto; padding: 0 20px 60px 20px;">
       ${mobileHeroHtml}
+      ${termChallengeStripHtml}
       
       <!-- Single-Row Curriculum Filter Bar (Replaces competing stage + jump + sub-filter bars) -->
       <div class="homepage-nav-toolbar" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; background: var(--bg-card, #ffffff); border: 1.5px solid var(--border-glass, #e2e8f0); border-radius: 12px; padding: 8px 14px; margin-bottom: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
