@@ -602,7 +602,7 @@
           "type": "narrative",
           "title": "Accession of Elizabeth I",
           "theme_heading": "Hatfield Oak to the Tower: Inheriting Bankruptcy and Cecil's Partnership (1558)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on The **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on the **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>",
           "level_4": "Elizabeth became queen in 1558 facing a massive £300,000 debt left by Mary I. She had to borrow money at high interest from Antwerp and appointed William Cecil as her chief advisor to restore stability.",
           "source": {
             "id": "eee_l1_source_a",
@@ -653,10 +653,10 @@
               "question": "How useful is Source A for an inquiry into how Elizabeth I sought to legitimise her royal authority on her accession in 1558?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on The **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on the **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on The **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on the **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>"
           ],
           "act_title": "Stage 1: Accession of Elizabeth I — Why did inherited debt and foreign loans create a crisis in 1558?",
           "image": "/images/eee/kt1/antwerp_bourse_1531_borcht.jpg",
@@ -1527,7 +1527,7 @@
           ],
           "questionHeading": "Why did inherited debt and foreign loans create a crisis in 1558?",
           "heading": "Why did inherited debt and foreign loans create a crisis in 1558?",
-          "prose_hash": "c5d6ef49e0"
+          "prose_hash": "649ff2ee6b"
         },
         {
           "stage": 2,
@@ -1749,7 +1749,7 @@
             "desc": "£300,000 • Antwerp • William Cecil",
             "connective": "Inherited severe debt of £300,000, forcing heavy borrowing at 14% interest from Antwerp financiers.",
             "question": "Why did inherited debt and foreign loans create a crisis in 1558?",
-            "prose_hash": "c5d6ef49e0"
+            "prose_hash": "649ff2ee6b"
           },
           {
             "step": 2,
@@ -2577,7 +2577,7 @@
           "type": "narrative",
           "title": "The Act of Supremacy",
           "theme_heading": "The Crown Restored: The Act of Supremacy and the Title of Supreme Governor (1559)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed The **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed the **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>",
           "level_4": "The 1559 Act of Supremacy broke with Rome, naming Elizabeth Supreme Governor of the Church of England. All clergy and royal officials had to swear the Oath of Supremacy or lose their positions.",
           "source": {
             "id": "eee_l2_source_a",
@@ -2626,9 +2626,9 @@
               "question": "What can you infer from Source B regarding the Crown's strategy to secure widespread religious conformity in 1559?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed The **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed the **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed The **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed the **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>"
           ],
           "act_title": "Stage 2: The Act of Supremacy — Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?",
@@ -2652,7 +2652,7 @@
           "type": "narrative",
           "title": "The Act of Uniformity",
           "theme_heading": "The Altar of Compromise: The Act of Uniformity, Liturgy and One-Shilling Recusancy (1559)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed The **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, The **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed the **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, the **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>",
           "level_4": "The 1559 Act of Uniformity introduced an English Book of Common Prayer and made Sunday church attendance compulsory, fining absent recusants one shilling. It kept traditional vestments to placate Catholics.",
           "sources": [
             {
@@ -2679,10 +2679,10 @@
               "studio_voice_label": "Sir William Cecil's Confidential…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed The **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, The **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed the **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, the **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed The **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, The **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed the **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, the **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>"
           ],
           "act_title": "Stage 3: The Act of Uniformity — How did the Act of Uniformity balance Protestant and Catholic worship?",
           "concept_widget": {
@@ -2982,13 +2982,13 @@
           "q": "How many Catholic bishops appointed by Queen Mary I refused to take the Oath of Supremacy and were stripped of office?",
           "options": [
             "Only three northern Catholic bishops resigned",
-            "None, as every Marian bishop swore the new oath",
-            "All Catholic bishops except one (27 bishops)",
+            "None, as all of Queen Mary I's bishops swore the oath",
+            "All Catholic bishops except one (26 of 27 bishops)",
             "Roughly half of the bishops (14 resigned seats)"
           ],
-          "answer": "All Catholic bishops except one (27 bishops)",
-          "a": "All Catholic bishops except one (27 bishops)",
-          "explanation": "All of Mary I's bishops except the Bishop of Llandaff refused the oath and were deprived of their sees."
+          "answer": "All Catholic bishops except one (26 of 27 bishops)",
+          "a": "All Catholic bishops except one (26 of 27 bishops)",
+          "explanation": "Twenty-six of the twenty-seven Catholic bishops—all except the Bishop of Llandaff—refused the oath and were dismissed from office."
         },
         {
           "stage": 2,
@@ -3448,7 +3448,7 @@
           ],
           "questionHeading": "Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?",
           "heading": "Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?",
-          "prose_hash": "3d89ecc7ce"
+          "prose_hash": "b2ef8797f4"
         },
         {
           "stage": 3,
@@ -3499,7 +3499,7 @@
           ],
           "questionHeading": "How did the Act of Uniformity balance Protestant and Catholic worship?",
           "heading": "How did the Act of Uniformity balance Protestant and Catholic worship?",
-          "prose_hash": "304020d3b1"
+          "prose_hash": "baa91672df"
         },
         {
           "stage": 4,
@@ -3632,7 +3632,7 @@
             "desc": "Act of Supremacy • Supreme Governor • Oath of Supremacy",
             "connective": "Re-established royal spiritual independence from Rome under the compromise title of Supreme Governor.",
             "question": "Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?",
-            "prose_hash": "3d89ecc7ce"
+            "prose_hash": "b2ef8797f4"
           },
           {
             "step": 3,
@@ -3645,7 +3645,7 @@
             "desc": "Act of Uniformity • Book of Common Prayer • recusants",
             "connective": "Enforced the English Book of Common Prayer and fine of 12d per missed Sunday service for recusants.",
             "question": "How did the Act of Uniformity balance Protestant and Catholic worship?",
-            "prose_hash": "304020d3b1"
+            "prose_hash": "baa91672df"
           },
           {
             "step": 4,

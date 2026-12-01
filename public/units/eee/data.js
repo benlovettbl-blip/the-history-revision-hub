@@ -602,7 +602,7 @@ export default {
           "type": "narrative",
           "title": "Accession of Elizabeth I",
           "theme_heading": "Hatfield Oak to the Tower: Inheriting Bankruptcy and Cecil's Partnership (1558)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on The **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on the **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>",
           "level_4": "Elizabeth became queen in 1558 facing a massive £300,000 debt left by Mary I. She had to borrow money at high interest from Antwerp and appointed William Cecil as her chief advisor to restore stability.",
           "source": {
             "id": "eee_l1_source_a",
@@ -653,10 +653,10 @@ export default {
               "question": "How useful is Source A for an inquiry into how Elizabeth I sought to legitimise her royal authority on her accession in 1558?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on The **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on the **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on The **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on the **Antwerp Exchange** in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>"
           ],
           "act_title": "Stage 1: Accession of Elizabeth I — Why did inherited debt and foreign loans create a crisis in 1558?",
           "image": "/images/eee/kt1/antwerp_bourse_1531_borcht.jpg",
@@ -1527,7 +1527,7 @@ export default {
           ],
           "questionHeading": "Why did inherited debt and foreign loans create a crisis in 1558?",
           "heading": "Why did inherited debt and foreign loans create a crisis in 1558?",
-          "prose_hash": "c5d6ef49e0"
+          "prose_hash": "649ff2ee6b"
         },
         {
           "stage": 2,
@@ -1749,7 +1749,7 @@ export default {
             "desc": "£300,000 • Antwerp • William Cecil",
             "connective": "Inherited severe debt of £300,000, forcing heavy borrowing at 14% interest from Antwerp financiers.",
             "question": "Why did inherited debt and foreign loans create a crisis in 1558?",
-            "prose_hash": "c5d6ef49e0"
+            "prose_hash": "649ff2ee6b"
           },
           {
             "step": 2,
@@ -1919,49 +1919,125 @@ export default {
             "heading": "Court & Privy Council Rule",
             "date": "Nov–Dec 1558",
             "img": "/images/elizabeth_procession_1601.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "19-Man Privy Council Directed Daily Rule",
             "html": "Lacking a standing army or police force, Elizabeth governed through a 19-man <strong>Privy Council</strong>. She balanced rival nobles using royal <strong>patronage</strong>, offices, and trade <strong>monopolies</strong>.",
             "spoken": "With no standing army, she needed loyal nobles to govern. <short pause> Lacking a standing army or police force, Elizabeth governed through a 19-man Privy Council . She balanced rival nobles using royal patronage , offices, and trade monopolies .",
             "paired_prose_hash": "9d3b16903e",
-            "connective": "With no standing army, she needed loyal nobles to govern."
+            "connective": "With no standing army, she needed loyal nobles to govern.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "19",
+              "gaugeLabel": "ADVISERS",
+              "ringColor": "#d97706",
+              "fromTitle": "NO ARMY OR POLICE",
+              "fromSub": "Crown lacked force to compel",
+              "toTitle": "PRIVY COUNCIL & GIFTS",
+              "toSub": "Patronage kept nobles loyal"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "The Virgin Queen & Legitimacy",
             "date": "Dec 1558",
             "img": "/units/eee/assets/portraits/anne_boleyn.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Catholics Rejected Henry VIII’s 1533 Marriage",
             "html": "Critics doubted her <strong>gender</strong> and questioned <strong>the Virgin Queen’s legitimacy</strong> over Henry VIII’s marriage to <strong>Anne Boleyn</strong>. Despite Elizabeth’s strong <strong>character</strong>, MPs urged a <strong>Protestant heir</strong>.",
             "spoken": "Yet her gender and birth sparked immediate doubts over her crown. <short pause> Critics doubted her gender and questioned the Virgin Queen’s legitimacy over Henry VIII’s marriage to Anne Boleyn. Despite Elizabeth’s strong character, MPs urged a Protestant heir.",
             "paired_prose_hash": "90c8341a7d",
-            "connective": "Yet her gender and birth sparked immediate doubts over her crown."
+            "connective": "Yet her gender and birth sparked immediate doubts over her crown.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ROYAL AUTHORITY",
+              "leftItems": [
+                {
+                  "title": "Strong Character",
+                  "sub": "Charisma & sharp wit"
+                },
+                {
+                  "title": "MPs Urge Marriage",
+                  "sub": "Wanted Protestant heir"
+                }
+              ],
+              "rightHeader": "✗ CATHOLIC DOUBTS",
+              "rightItems": [
+                {
+                  "title": "Female Monarch",
+                  "sub": "Prejudice over gender"
+                },
+                {
+                  "title": "Anne Boleyn Birth",
+                  "sub": "1533 marriage rejected"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Parliament & Shire Elites",
             "date": "Jan–May 1559",
             "img": "/images/elizabeth_i_in_parliament_1559.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Extraordinary War Taxes Needed MPs’ Consent",
             "html": "Unpaid <strong>Lords Lieutenant</strong> led county militias while gentry <strong>Justices of the Peace</strong> enforced local laws. Elizabeth guarded royal powers, yet needed <strong>Parliament</strong> to vote emergency taxes.",
             "spoken": "Beyond Whitehall, royal power depended on county elites and Parliament. <short pause> Unpaid Lords Lieutenant led county militias while gentry Justices of the Peace enforced local laws. Elizabeth guarded royal powers, yet needed Parliament to vote emergency taxes.",
             "paired_prose_hash": "b3faa70265",
-            "connective": "Beyond Whitehall, royal power depended on county elites and Parliament."
+            "connective": "Beyond Whitehall, royal power depended on county elites and Parliament.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Queen Elizabeth",
+              "leftRole": "Royal Prerogative",
+              "leftNeed": "Needs emergency tax",
+              "leftGive": "Guards royal powers",
+              "rightTitle": "MPs & Gentry",
+              "rightRole": "Parliament & JPs",
+              "rightNeed": "Enforce local laws",
+              "rightGive": "Vote war subsidies",
+              "centerLabel": "TAXES",
+              "bottomNote": "Lords Lieutenant led militias; MPs voted extraordinary tax"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "France, Calais & Scotland",
             "date": "1559–1560",
             "img": "/units/eee/assets/portraits/francis_ii.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Calais Lost Jan 1558; French Troops in Scotland",
             "html": "After losing <strong>Calais</strong> in 1558, England faced hostile Catholic neighbours. Through the <strong>Auld Alliance</strong>, French troops garrisoned Scotland while <strong>Mary, Queen of Scots</strong> claimed England’s crown.",
             "spoken": "Abroad, hostile Catholic powers surrounded England on two fronts. <short pause> After losing Calais in 1558, England faced hostile Catholic neighbours. Through the Auld Alliance , French troops garrisoned Scotland while Mary, Queen of Scots claimed England’s crown.",
             "paired_prose_hash": "004c5bc19e",
-            "connective": "Abroad, hostile Catholic powers surrounded England on two fronts."
+            "connective": "Abroad, hostile Catholic powers surrounded England on two fronts.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1558–60 • CATHOLIC ENCIRCLEMENT ABROAD",
+              "steps": [
+                {
+                  "label": "Calais Lost",
+                  "sub1": "Fell to France",
+                  "sub2": "in Jan 1558",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Auld Alliance",
+                  "sub1": "French garrisons",
+                  "sub2": "inside Scotland",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Rival Claim",
+                  "sub1": "Mary Stuart",
+                  "sub2": "claims England",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -2501,7 +2577,7 @@ export default {
           "type": "narrative",
           "title": "The Act of Supremacy",
           "theme_heading": "The Crown Restored: The Act of Supremacy and the Title of Supreme Governor (1559)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed The **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed the **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>",
           "level_4": "The 1559 Act of Supremacy broke with Rome, naming Elizabeth Supreme Governor of the Church of England. All clergy and royal officials had to swear the Oath of Supremacy or lose their positions.",
           "source": {
             "id": "eee_l2_source_a",
@@ -2550,9 +2626,9 @@ export default {
               "question": "What can you infer from Source B regarding the Crown's strategy to secure widespread religious conformity in 1559?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed The **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed the **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed The **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In May 1559, Parliament passed the **Act of Supremacy**, breaking legal ties with the Pope in Rome and restoring royal control over the **Church of England**. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself **Supreme Governor of the Church of England** rather than ‘Supreme Head’.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Every bishop, parish priest, judge, and royal official had to swear the **Oath of Supremacy** recognising the Queen’s spiritual authority or lose office. **All Catholic bishops except one**—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, **roughly 8,000 ordinary parish priests** swore the oath, keeping familiar vicars in almost every village.</p>"
           ],
           "act_title": "Stage 2: The Act of Supremacy — Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?",
@@ -2576,7 +2652,7 @@ export default {
           "type": "narrative",
           "title": "The Act of Uniformity",
           "theme_heading": "The Altar of Compromise: The Act of Uniformity, Liturgy and One-Shilling Recusancy (1559)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed The **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, The **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed the **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, the **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>",
           "level_4": "The 1559 Act of Uniformity introduced an English Book of Common Prayer and made Sunday church attendance compulsory, fining absent recusants one shilling. It kept traditional vestments to placate Catholics.",
           "sources": [
             {
@@ -2603,10 +2679,10 @@ export default {
               "studio_voice_label": "Sir William Cecil's Confidential…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed The **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, The **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed the **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, the **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed The **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, The **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed the **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, the **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>"
           ],
           "act_title": "Stage 3: The Act of Uniformity — How did the Act of Uniformity balance Protestant and Catholic worship?",
           "concept_widget": {
@@ -2835,9 +2911,9 @@ export default {
           "question": "Under the 1559 Royal Injunctions, in which language was every parish church required to provide an English Bible?",
           "q": "Under the 1559 Royal Injunctions, in which language was every parish church required to provide an English Bible?",
           "options": [
-            "Latin only",
-            "French translation",
-            "Hebrew and Greek",
+            "A Latin Vulgate Bible in every cathedral",
+            "A French Geneva translation for clergy",
+            "A Greek and Hebrew edition for scholars",
             "An English Bible in every church"
           ],
           "answer": "An English Bible in every church",
@@ -2891,9 +2967,9 @@ export default {
           "question": "What deliberate title was granted to Elizabeth under the 1559 Act of Supremacy to appease Catholics and Puritans?",
           "q": "What deliberate title was granted to Elizabeth under the 1559 Act of Supremacy to appease Catholics and Puritans?",
           "options": [
-            "Supreme Head of the Church",
-            "Defender of the Holy Faith",
-            "Lord Protector of the Realm",
+            "Supreme Head of the Church of England and Wales",
+            "Defender of the Catholic Faith in England",
+            "Lord Protector of the English Commonwealth",
             "Supreme Governor of the Church of England"
           ],
           "answer": "Supreme Governor of the Church of England",
@@ -2905,14 +2981,14 @@ export default {
           "question": "How many Catholic bishops appointed by Queen Mary I refused to take the Oath of Supremacy and were stripped of office?",
           "q": "How many Catholic bishops appointed by Queen Mary I refused to take the Oath of Supremacy and were stripped of office?",
           "options": [
-            "Only three bishops",
-            "Zero bishops",
-            "All Catholic bishops except one (27 bishops)",
-            "Half the bishops"
+            "Only three northern Catholic bishops resigned",
+            "None, as all of Queen Mary I's bishops swore the oath",
+            "All Catholic bishops except one (26 of 27 bishops)",
+            "Roughly half of the bishops (14 resigned seats)"
           ],
-          "answer": "All Catholic bishops except one (27 bishops)",
-          "a": "All Catholic bishops except one (27 bishops)",
-          "explanation": "All of Mary I's bishops except the Bishop of Llandaff refused the oath and were deprived of their sees."
+          "answer": "All Catholic bishops except one (26 of 27 bishops)",
+          "a": "All Catholic bishops except one (26 of 27 bishops)",
+          "explanation": "Twenty-six of the twenty-seven Catholic bishops—all except the Bishop of Llandaff—refused the oath and were dismissed from office."
         },
         {
           "stage": 2,
@@ -2961,10 +3037,10 @@ export default {
           "question": "How did the vast majority of ordinary parish priests react to the 1559 Oath of Supremacy?",
           "q": "How did the vast majority of ordinary parish priests react to the 1559 Oath of Supremacy?",
           "options": [
-            "Resigned immediately",
-            "Fled to France",
+            "Resigned their livings in protest",
+            "Fled abroad to seminaries in France",
             "Accepted the Oath of Supremacy",
-            "Launched a rebellion"
+            "Launched an armed clerical rebellion"
           ],
           "answer": "Accepted the Oath of Supremacy",
           "a": "Accepted the Oath of Supremacy",
@@ -3372,7 +3448,7 @@ export default {
           ],
           "questionHeading": "Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?",
           "heading": "Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?",
-          "prose_hash": "3d89ecc7ce"
+          "prose_hash": "b2ef8797f4"
         },
         {
           "stage": 3,
@@ -3423,7 +3499,7 @@ export default {
           ],
           "questionHeading": "How did the Act of Uniformity balance Protestant and Catholic worship?",
           "heading": "How did the Act of Uniformity balance Protestant and Catholic worship?",
-          "prose_hash": "304020d3b1"
+          "prose_hash": "baa91672df"
         },
         {
           "stage": 4,
@@ -3556,7 +3632,7 @@ export default {
             "desc": "Act of Supremacy • Supreme Governor • Oath of Supremacy",
             "connective": "Re-established royal spiritual independence from Rome under the compromise title of Supreme Governor.",
             "question": "Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?",
-            "prose_hash": "3d89ecc7ce"
+            "prose_hash": "b2ef8797f4"
           },
           {
             "step": 3,
@@ -3569,7 +3645,7 @@ export default {
             "desc": "Act of Uniformity • Book of Common Prayer • recusants",
             "connective": "Enforced the English Book of Common Prayer and fine of 12d per missed Sunday service for recusants.",
             "question": "How did the Act of Uniformity balance Protestant and Catholic worship?",
-            "prose_hash": "304020d3b1"
+            "prose_hash": "baa91672df"
           },
           {
             "step": 4,
@@ -3703,48 +3779,124 @@ export default {
             "heading": "The Act of Supremacy",
             "date": "May 1559",
             "img": "/images/elizabeth_i_in_parliament_engraving.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "8,000 Parish Priests Took the Oath of Supremacy",
             "html": "The <strong>Act of Supremacy</strong> ended papal rule and named Elizabeth <strong>Supreme Governor</strong> to calm critics. Nearly all of Mary I’s bishops resigned, yet roughly <strong>8,000 parish priests</strong> swore the oath.",
             "spoken": "First, Parliament restored royal authority over the English Church. <short pause> The Act of Supremacy ended papal rule and named Elizabeth Supreme Governor to calm critics. Nearly all of Mary I’s bishops resigned, yet roughly 8,000 parish priests swore the oath.",
             "paired_prose_hash": "b534f20625",
-            "connective": "First, Parliament restored royal authority over the English Church."
+            "connective": "First, Parliament restored royal authority over the English Church.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "8,000",
+              "gaugeLabel": "PRIESTS",
+              "ringColor": "#0284c7",
+              "fromTitle": "MARIAN BISHOPS QUIT",
+              "fromSub": "Refused break from Papal Rome",
+              "toTitle": "SUPREME GOVERNOR",
+              "toSub": "~8,000 parish priests swore oath"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "The Act of Uniformity",
             "date": "May 1559",
             "img": "/images/book_of_common_prayer_1559_authentic.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "12-Pence Weekly Fine for Missing Sunday Church",
             "html": "The <strong>Act of Uniformity</strong> required one English <strong>Book of Common Prayer</strong> and fined <strong>recusants</strong> twelve pence for missing church. Blended communion words and priestly vestments reassured traditionalists.",
             "spoken": "Alongside royal supremacy came a single pattern of Sunday worship. <short pause> The Act of Uniformity required one English Book of Common Prayer and fined recusants twelve pence for missing church. Blended communion words and priestly vestments reassured traditionalists.",
             "paired_prose_hash": "d7beca36b3",
-            "connective": "Alongside royal supremacy came a single pattern of Sunday worship."
+            "connective": "Alongside royal supremacy came a single pattern of Sunday worship.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Protestant Core",
+              "leftRole": "Act of Uniformity",
+              "leftNeed": "English Prayer Book",
+              "leftGive": "12d recusant fine",
+              "rightTitle": "Traditionalists",
+              "rightRole": "Moderate Subjects",
+              "rightNeed": "Blended communion",
+              "rightGive": "Priestly vestments",
+              "centerLabel": "1559",
+              "bottomNote": "May 1559: One English Prayer Book + 12d Sunday fine"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "57 Royal Injunctions",
             "date": "Summer 1559",
             "img": "/images/great_bible_frontispiece.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Every Parish Had to Display an English Bible",
             "html": "William Cecil’s 57 <strong>Royal Injunctions</strong> ordered every parish to display an <strong>English Bible</strong> and denounce papal rule. They banned Catholic <strong>pilgrimages</strong> and fake miracles while keeping hymns.",
             "spoken": "Detailed royal instructions then showed local clergy how to obey. <short pause> William Cecil’s 57 Royal Injunctions ordered every parish to display an English Bible and denounce papal rule. They banned Catholic pilgrimages and fake miracles while keeping hymns.",
             "paired_prose_hash": "d036777363",
-            "connective": "Detailed royal instructions then showed local clergy how to obey."
+            "connective": "Detailed royal instructions then showed local clergy how to obey.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ORDERED & KEPT",
+              "leftItems": [
+                {
+                  "title": "English Bible",
+                  "sub": "Displayed in each parish"
+                },
+                {
+                  "title": "Church Hymns",
+                  "sub": "Traditional music kept"
+                }
+              ],
+              "rightHeader": "✗ BANNED PRACTICES",
+              "rightItems": [
+                {
+                  "title": "Papal Authority",
+                  "sub": "Denounced from pulpits"
+                },
+                {
+                  "title": "Pilgrimages",
+                  "sub": "Fake miracles outlawed"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Visitations & Church Courts",
             "date": "1559–1560s",
             "img": "/units/eee/assets/portraits/william_cecil.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Only ~400 Clergy Resigned or Were Dismissed",
             "html": "In autumn 1559, 125 royal commissioners held nationwide <strong>visitations</strong>; only around <strong>400 clergy</strong> left office. Local <strong>church courts</strong> policed morals while pulpits broadcast royal proclamations.",
             "spoken": "Nationwide inspections enforced the new rules across every diocese. <short pause> In autumn 1559, 125 royal commissioners held nationwide visitations ; only around 400 clergy left office. Local church courts policed morals while pulpits broadcast royal proclamations.",
             "paired_prose_hash": "6fc5319a3d",
-            "connective": "Nationwide inspections enforced the new rules across every diocese."
+            "connective": "Nationwide inspections enforced the new rules across every diocese.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "AUTUMN 1559 • ENFORCING THE SETTLEMENT",
+              "steps": [
+                {
+                  "label": "125 Visitors",
+                  "sub1": "Royal inspectors",
+                  "sub2": "toured dioceses",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "~400 Dismissed",
+                  "sub1": "Refusing clergy",
+                  "sub2": "left their posts",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Church Courts",
+                  "sub1": "Policed morals &",
+                  "sub2": "royal messages",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4539,10 +4691,10 @@ export default {
           "question": "At which 1563 clerical assembly did Puritan reformers come within one vote of abolishing organ music and kneeling at communion?",
           "q": "At which 1563 clerical assembly did Puritan reformers come within one vote of abolishing organ music and kneeling at communion?",
           "options": [
-            "The Council of Trent",
+            "The 1563 Council of Trent",
             "The 1563 Convocation",
-            "The Hampton Court Conference",
-            "The Synod of Dort"
+            "The 1563 Hampton Court Assembly",
+            "The 1563 Synod of Dort"
           ],
           "answer": "The 1563 Convocation",
           "a": "The 1563 Convocation",
@@ -4581,10 +4733,10 @@ export default {
           "question": "Which Archbishop of Canterbury issued the 'Book of Advertisements' in 1566 enforcing standard clerical dress?",
           "q": "Which Archbishop of Canterbury issued the 'Book of Advertisements' in 1566 enforcing standard clerical dress?",
           "options": [
-            "Thomas Cranmer",
-            "Edmund Grindal",
+            "Archbishop Thomas Cranmer",
+            "Archbishop Edmund Grindal",
             "Archbishop Matthew Parker",
-            "John Whitgift"
+            "Archbishop Richard Bancroft"
           ],
           "answer": "Archbishop Matthew Parker",
           "a": "Archbishop Matthew Parker",
@@ -4595,10 +4747,10 @@ export default {
           "question": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their livings?",
           "q": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their livings?",
           "options": [
-            "500 clergymen",
+            "Around 500 parish clergymen resigned",
             "37 clergymen deprived of their livings",
-            "Zero clergymen",
-            "5 clergymen"
+            "Zero London clergymen lost their livings",
+            "Only five cathedral canons were suspended"
           ],
           "answer": "37 clergymen deprived of their livings",
           "a": "37 clergymen deprived of their livings",
@@ -4749,10 +4901,10 @@ export default {
           "question": "What retaliatory step did the Duke of Alba take in the Netherlands following Elizabeth's seizure of the Genoese gold?",
           "q": "What retaliatory step did the Duke of Alba take in the Netherlands following Elizabeth's seizure of the Genoese gold?",
           "options": [
-            "Declared war and invaded Dover",
-            "Assassinated Sir William Cecil",
+            "Declared immediate war and launched a cross-Channel invasion against Dover",
+            "Ordered Spanish agents in London to assassinate Sir William Cecil at court",
             "Seized English merchant property and imposed a total trade embargo in Antwerp",
-            "Captured London by naval bombardment"
+            "Sailed the Spanish Flanders fleet up the Thames to blockade London's river ports"
           ],
           "answer": "Seized English merchant property and imposed a total trade embargo in Antwerp",
           "a": "Seized English merchant property and imposed a total trade embargo in Antwerp",
@@ -5392,36 +5544,87 @@ export default {
             "heading": "Puritans & Crucifix Dispute",
             "date": "1559–1563",
             "img": "/images/queen_elizabeth_i.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1563 Puritan Reforms Missed by Just One Vote",
             "html": "Zealous <strong>Puritans</strong> wanted plain Geneva-style worship without organs or silver <strong>crucifix</strong> ornaments. At the <strong>1563 Convocation</strong>, Puritan plans to scrap kneeling and feast days lost by one vote.",
             "spoken": "Why did Puritans and Catholics test Elizabeth’s middle way? <short pause> Zealous Puritans wanted plain Geneva-style worship without organs or silver crucifix ornaments. At the 1563 Convocation , Puritan plans to scrap kneeling and feast days lost by one vote.",
             "paired_prose_hash": "776036be91",
-            "connective": "Why did Puritans and Catholics test Elizabeth’s middle way?"
+            "connective": "Why did Puritans and Catholics test Elizabeth’s middle way?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 49,
+              "statText": "1 VOTE",
+              "gaugeLabel": "MARGIN",
+              "ringColor": "#7c3aed",
+              "fromTitle": "PURITAN DEMANDS",
+              "fromSub": "No organs, crucifix or kneeling",
+              "toTitle": "1563 CONVOCATION",
+              "toSub": "Puritan reforms lost by 1 vote"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "1566 Vestments Controversy",
             "date": "March 1566",
             "img": "/images/book_of_common_prayer_1559_authentic.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "37 London Puritan Priests Deprived of Posts",
             "html": "Puritans condemned the white linen <strong>surplice</strong> as ‘rags of Rome’. Ordered by Elizabeth, Archbishop <strong>Matthew Parker’s</strong> 1566 <em>Book of Advertisements</em> suspended <strong>37 Puritan priests</strong> who refused.",
             "spoken": "Conflict soon peaked over the robes priests had to wear. <short pause> Puritans condemned the white linen surplice as ‘rags of Rome’. Ordered by Elizabeth, Archbishop Matthew Parker’s 1566 Book of Advertisements suspended 37 Puritan priests who refused.",
             "paired_prose_hash": "62c22358c6",
-            "connective": "Conflict soon peaked over the robes priests had to wear."
+            "connective": "Conflict soon peaked over the robes priests had to wear.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "MARCH 1566 • VESTMENTS CONTROVERSY",
+              "steps": [
+                {
+                  "label": "Surplice Row",
+                  "sub1": "Puritans reject",
+                  "sub2": "“rags of Rome”",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Parker’s Rules",
+                  "sub1": "1566 Book of",
+                  "sub2": "Advertisements",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "37 Suspended",
+                  "sub1": "London priests",
+                  "sub2": "lost their posts",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Catholic Nobility & Papacy",
             "date": "1559–1568",
             "img": "/units/eee/assets/portraits/pius_v.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1568: Douai Seminary Founded to Train Priests",
             "html": "Many northern Catholics and conservative <strong>nobility</strong> acted as <strong>Church Papists</strong> before private Mass. By 1566–68, the <strong>Counter-Reformation</strong>, the <strong>Papacy</strong> under <strong>Pope Pius V</strong>, and Douai hardened resistance.",
             "spoken": "Meanwhile, quiet Catholic conformity began hardening under papal pressure. <short pause> Many northern Catholics and conservative nobility acted as Church Papists before private Mass. By 1566, 68, the Counter-Reformation, the Papacy under Pope Pius V, and Douai hardened resistance.",
             "paired_prose_hash": "8408c28e6a",
-            "connective": "Meanwhile, quiet Catholic conformity began hardening under papal pressure."
+            "connective": "Meanwhile, quiet Catholic conformity began hardening under papal pressure.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Church Papists",
+              "leftRole": "Northern Catholics",
+              "leftNeed": "Avoid 12d fines",
+              "leftGive": "Hear secret Mass",
+              "rightTitle": "Pope Pius V",
+              "rightRole": "Counter-Reformation",
+              "rightNeed": "Ban Anglican church",
+              "rightGive": "1568 Douai seminary",
+              "centerLabel": "CLASH",
+              "bottomNote": "1566–68: Pius V & Douai hardened Catholic resistance"
+            }
           },
           {
             "badge": "Stage 4",
@@ -5453,11 +5656,36 @@ export default {
             "heading": "Home Conformers, Foreign Threat",
             "date": "By 1569",
             "img": "/images/sir_william_cecil_lord_burghley.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Puritans Contained, But Anglo-Spanish Crisis Grew",
             "html": "Lacking noble support, most <strong>Puritans</strong> grudgingly wore the surplice. Yet <strong>Alba’s Spanish army</strong> in Flanders and Counter-Reformation zeal turned Catholic opposition into an urgent <strong>security threat</strong>.",
             "spoken": "Elizabeth held the line at home, but foreign Catholic danger was rising fast. <short pause> Lacking noble support, most Puritans grudgingly wore the surplice. Yet Alba’s Spanish army in Flanders and Counter-Reformation zeal turned Catholic opposition into an urgent security threat .",
-            "connective": "Elizabeth held the line at home, but foreign Catholic danger was rising fast."
+            "connective": "Elizabeth held the line at home, but foreign Catholic danger was rising fast.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "HOME CONFORMITY",
+              "leftItems": [
+                {
+                  "title": "Puritans Contained",
+                  "sub": "Lacked noble backing"
+                },
+                {
+                  "title": "Surplice Worn",
+                  "sub": "Most clergy conformed"
+                }
+              ],
+              "rightHeader": "✗ FOREIGN THREAT",
+              "rightItems": [
+                {
+                  "title": "Alba in Flanders",
+                  "sub": "10,000 Spanish veterans"
+                },
+                {
+                  "title": "Counter-Reform",
+                  "sub": "Urgent security danger"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "During the 1560s Elizabeth contained Puritan protests over crucifixes and vestments, while Alba’s army in Flanders and the Genoese Loan turned Spain into a grave threat.",
@@ -6399,10 +6627,10 @@ export default {
           "question": "Through which grandmother did Mary, Queen of Scots, derive her strong genealogical claim to the English crown?",
           "q": "Through which grandmother did Mary, Queen of Scots, derive her strong genealogical claim to the English crown?",
           "options": [
-            "Catherine of Aragon",
-            "Anne Boleyn",
+            "Catherine of Aragon, first wife of Henry VIII",
+            "Anne Boleyn, mother of Queen Elizabeth I",
             "Margaret Tudor, sister of Henry VIII",
-            "Jane Seymour"
+            "Mary Tudor, Duchess of Suffolk and France"
           ],
           "answer": "Margaret Tudor, sister of Henry VIII",
           "a": "Margaret Tudor, sister of Henry VIII",
@@ -7292,48 +7520,124 @@ export default {
             "heading": "Darnley’s Murder & Bothwell",
             "date": "Feb–June 1567",
             "img": "/units/eee/assets/portraits/darnley.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Feb 1567: Explosion at Kirk o’ Field Kills Darnley",
             "html": "In February 1567, a blast destroyed <strong>Kirk o’ Field</strong> and Mary’s husband <strong>Lord Darnley</strong> was found strangled. When Mary wed chief suspect <strong>Earl of Bothwell</strong>, Protestant Scots rebelled.",
             "spoken": "Scandal and murder in Edinburgh shattered Mary’s Scottish rule. <short pause> In February 1567, a blast destroyed Kirk o’ Field and Mary’s husband Lord Darnley was found strangled. When Mary wed chief suspect Earl of Bothwell , Protestant Scots rebelled.",
             "paired_prose_hash": "4a5a4149e1",
-            "connective": "Scandal and murder in Edinburgh shattered Mary’s Scottish rule."
+            "connective": "Scandal and murder in Edinburgh shattered Mary’s Scottish rule.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "FEB–JUNE 1567 • EDINBURGH SCANDAL",
+              "steps": [
+                {
+                  "label": "Kirk o’ Field",
+                  "sub1": "Blast & Darnley",
+                  "sub2": "found strangled",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Weds Bothwell",
+                  "sub1": "Mary marries",
+                  "sub2": "chief suspect",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Scots Rebel",
+                  "sub1": "Protestant lords",
+                  "sub2": "rise against her",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Lochleven Escape & Dilemma",
             "date": "July 1567–May 1568",
             "img": "/images/queen_elizabeth_i.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "May 1568: Mary Flees Across Solway Firth",
             "html": "Forced to abdicate at <strong>Lochleven</strong> for infant James VI under Regent <strong>Moray</strong>, Mary escaped, lost at Langside, and fled to England. Trapped in a dilemma, Elizabeth placed her under <strong>house arrest</strong>.",
             "spoken": "Her sudden flight across the border trapped Elizabeth in an impossible choice. <short pause> Forced to abdicate at Lochleven for infant James VI under Regent Moray , Mary escaped, lost at Langside, and fled to England. Trapped in a dilemma, Elizabeth placed her under house arrest .",
             "paired_prose_hash": "f0ea61e87d",
-            "connective": "Her sudden flight across the border trapped Elizabeth in an impossible choice."
+            "connective": "Her sudden flight across the border trapped Elizabeth in an impossible choice.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SCOTTISH OVERTHROW",
+              "leftItems": [
+                {
+                  "title": "Lochleven Castle",
+                  "sub": "Forced to abdicate"
+                },
+                {
+                  "title": "Langside Defeat",
+                  "sub": "Fled into England 1568"
+                }
+              ],
+              "rightHeader": "ENGLISH DILEMMA",
+              "rightItems": [
+                {
+                  "title": "Rival Tudor Claim",
+                  "sub": "Too dangerous to free"
+                },
+                {
+                  "title": "House Arrest",
+                  "sub": "Held captive in north"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "York Inquiry & Casket Letters",
             "date": "Oct 1568–Jan 1569",
             "img": "/images/sir_william_cecil_lord_burghley.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Jan 1569: Shrewd “Not Proven” Verdict Delivered",
             "html": "At the <strong>York Inquiry</strong>, Regent Moray presented eight French <strong>Casket Letters</strong> linking Mary to Darnley’s murder. William Cecil delivered a <strong>not proven verdict</strong>, keeping Mary captive without executing a queen.",
             "spoken": "An official inquiry gave Elizabeth an excuse to hold Mary indefinitely. <short pause> At the York Inquiry , Regent Moray presented eight French Casket Letters linking Mary to Darnley’s murder. William Cecil delivered a not proven verdict , keeping Mary captive without executing a queen.",
             "paired_prose_hash": "2a55afeed1",
-            "connective": "An official inquiry gave Elizabeth an excuse to hold Mary indefinitely."
+            "connective": "An official inquiry gave Elizabeth an excuse to hold Mary indefinitely.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "8",
+              "gaugeLabel": "LETTERS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "MORAY’S ACCUSATION",
+              "fromSub": "8 Casket Letters alleged murder",
+              "toTitle": "“NOT PROVEN” VERDICT",
+              "toSub": "Kept Mary captive without trial"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Secret Norfolk Marriage Plot",
             "date": "Spring–Sept 1569",
             "img": "/images/robert_dudley_earl_of_leicester.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Plot to Wed Captive Mary to the Duke of Norfolk",
             "html": "Even under guard at Tutbury, Mary inspired a secret <strong>court marriage plot</strong>. Courtiers including <strong>Robert Dudley</strong> backed marrying her to England’s richest noble, the <strong>Duke of Norfolk</strong>, while Catholic earls schemed.",
             "spoken": "Even behind castle walls, Mary immediately became a magnet for court intrigue. <short pause> Even under guard at Tutbury, Mary inspired a secret court marriage plot . Courtiers including Robert Dudley backed marrying her to England’s richest noble, the Duke of Norfolk , while Catholic earls schemed.",
             "paired_prose_hash": "3342dd6946",
-            "connective": "Even behind castle walls, Mary immediately became a magnet for court intrigue."
+            "connective": "Even behind castle walls, Mary immediately became a magnet for court intrigue.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Duke of Norfolk",
+              "leftRole": "Top English Noble",
+              "leftNeed": "Wants royal match",
+              "leftGive": "Backed by Dudley",
+              "rightTitle": "Mary Stuart",
+              "rightRole": "Captive Rival Heir",
+              "rightNeed": "Seeks English crown",
+              "rightGive": "Catholic earls plot",
+              "centerLabel": "PLOT",
+              "bottomNote": "1569 Plot: Secret scheme to wed Mary to Duke of Norfolk"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -8547,10 +8851,10 @@ export default {
           "question": "Under which 1585 statute was Mary, Queen of Scots, tried and condemned for conspiracy in 1586?",
           "q": "Under which 1585 statute was Mary, Queen of Scots, tried and condemned for conspiracy in 1586?",
           "options": [
-            "Act of Supremacy",
+            "Act of Uniformity and Common Prayer Settlement",
             "Act for the Preservation of the Queen's Safety",
-            "Vagabonds Act",
-            "Statute of Artificers"
+            "Statute of Artificers and Apprenticeship Rules",
+            "Act Against Jesuits and Seminary Priests Abroad"
           ],
           "answer": "Act for the Preservation of the Queen's Safety",
           "a": "Act for the Preservation of the Queen's Safety",
@@ -9228,48 +9532,124 @@ export default {
             "heading": "Revolt of the Northern Earls",
             "date": "Nov 1569–Jan 1570",
             "img": "/images/the_earl_of_northumberland_thomas_percy.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "4,600 Rebels Held Mass; 450 Executed Afterwards",
             "html": "The <strong>Northern Earls</strong> marched 4,600 men into <strong>Durham Cathedral</strong> to hold Latin Mass and free Mary. Without Spanish aid, the revolt collapsed and Elizabeth ordered <strong>450 rebels executed</strong>.",
             "spoken": "Why did Catholic plots lead to Mary Stuart’s execution? <short pause> The Northern Earls marched 4,600 men into Durham Cathedral to hold Latin Mass and free Mary. Without Spanish aid, the revolt collapsed and Elizabeth ordered 450 rebels executed .",
             "paired_prose_hash": "7fd5ed1979",
-            "connective": "Why did Catholic plots lead to Mary Stuart’s execution?"
+            "connective": "Why did Catholic plots lead to Mary Stuart’s execution?",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 75,
+              "statText": "450",
+              "gaugeLabel": "EXECUTED",
+              "ringColor": "#dc2626",
+              "fromTitle": "4,600 NORTHERN REBELS",
+              "fromSub": "Held Latin Mass in Durham (1569)",
+              "toTitle": "REVOLT CRUSHED",
+              "toSub": "No Spanish aid • 450 executed"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Papal Bull & Ridolfi Plot",
             "date": "1570–1572",
             "img": "/images/regnans_in_excelsis_1570.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1570 Bull Freed Catholics From Obeying Elizabeth",
             "html": "Pope Pius V’s 1570 bull <strong>Regnans in Excelsis</strong> excommunicated Elizabeth and urged rebellion. After spies exposed the <strong>1571 Ridolfi Plot</strong> for a Spanish invasion, the <strong>Duke of Norfolk</strong> was executed.",
             "spoken": "Days later, the Pope turned English Catholic loyalty into treason. <short pause> Pope Pius V’s 1570 bull Regnans in Excelsis excommunicated Elizabeth and urged rebellion. After spies exposed the 1571 Ridolfi Plot for a Spanish invasion, the Duke of Norfolk was executed.",
             "paired_prose_hash": "c17a16de2c",
-            "connective": "Days later, the Pope turned English Catholic loyalty into treason."
+            "connective": "Days later, the Pope turned English Catholic loyalty into treason.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1570–72 • PAPAL BULL TO RIDOLFI PLOT",
+              "steps": [
+                {
+                  "label": "Papal Bull",
+                  "sub1": "1570: Pius V",
+                  "sub2": "ended loyalty",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Ridolfi Plot",
+                  "sub1": "1571 plan for",
+                  "sub2": "Spanish invasion",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Norfolk’s Fall",
+                  "sub1": "Plot uncovered;",
+                  "sub2": "Norfolk executed",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Throckmorton & Bond of 1584",
             "date": "1583–1584",
             "img": "/units/eee/assets/portraits/duke_of_guise.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Spanish Envoy Mendoza Expelled From London",
             "html": "<strong>Francis Walsingham</strong> uncovered the <strong>1583 Throckmorton Plot</strong> for the French Duke of Guise to invade with Spanish gold. Mendoza was expelled and nobles signed the <strong>1584 Bond of Association</strong>.",
             "spoken": "As Jesuit priests entered England, foreign invasion plots grew deadlier. <short pause> Francis Walsingham uncovered the 1583 Throckmorton Plot for the French Duke of Guise to invade with Spanish gold. Mendoza was expelled and nobles signed the 1584 Bond of Association .",
             "paired_prose_hash": "4f44b0f090",
-            "connective": "As Jesuit priests entered England, foreign invasion plots grew deadlier."
+            "connective": "As Jesuit priests entered England, foreign invasion plots grew deadlier.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "1583 FOREIGN PLOT",
+              "leftItems": [
+                {
+                  "title": "Duke of Guise",
+                  "sub": "Planned French landing"
+                },
+                {
+                  "title": "Spanish Gold",
+                  "sub": "Envoy Mendoza funded it"
+                }
+              ],
+              "rightHeader": "CROWN COUNTER-MOVE",
+              "rightItems": [
+                {
+                  "title": "Mendoza Expelled",
+                  "sub": "Envoy ordered out 1584"
+                },
+                {
+                  "title": "Bond of Assoc.",
+                  "sub": "Vow to execute plotters"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Babington Beer-Barrel Trap",
             "date": "July 1586",
             "img": "/images/babington_cipher_postscript.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "17 July 1586: Mary Backed Assassinating Elizabeth",
             "html": "In the <strong>1586 Babington Plot</strong>, double agent Gifford passed coded letters hidden in <strong>beer barrels</strong> to Walsingham. Codebreaker <strong>Thomas Phelippes</strong> deciphered Mary’s letter backing Elizabeth’s murder.",
             "spoken": "Walsingham’s spy web finally caught Mary endorsing assassination in writing. <short pause> In the 1586 Babington Plot , double agent Gifford passed coded letters hidden in beer barrels to Walsingham. Codebreaker Thomas Phelippes deciphered Mary’s letter backing Elizabeth’s murder.",
             "paired_prose_hash": "b236be516c",
-            "connective": "Walsingham’s spy web finally caught Mary endorsing assassination in writing."
+            "connective": "Walsingham’s spy web finally caught Mary endorsing assassination in writing.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Mary & Babington",
+              "leftRole": "1586 Plotters",
+              "leftNeed": "Smuggle beer ciphers",
+              "leftGive": "Back Queen’s murder",
+              "rightTitle": "Walsingham’s Web",
+              "rightRole": "Gifford & Phelippes",
+              "rightNeed": "Intercept barrels",
+              "rightGive": "Decode treason proof",
+              "centerLabel": "TRAP",
+              "bottomNote": "17 July 1586: Decoded postscript proved Mary backed murder"
+            }
           },
           {
             "badge": "Stage 5",
@@ -10072,10 +10452,10 @@ export default {
           "question": "Which charismatic Dutch Protestant leader led the revolt against Spain until his assassination by a Catholic fanatic in July 1584?",
           "q": "Which charismatic Dutch Protestant leader led the revolt against Spain until his assassination by a Catholic fanatic in July 1584?",
           "options": [
-            "Count Egmont",
-            "Maurice of Nassau",
+            "Lamoral, Count of Egmont and Flanders",
+            "Maurice of Nassau, Stadtholder of Holland",
             "William the Silent (William of Orange)",
-            "John Calvin"
+            "Francis, Duke of Anjou and Alençon"
           ],
           "answer": "William the Silent (William of Orange)",
           "a": "William the Silent (William of Orange)",
@@ -10923,24 +11303,60 @@ export default {
             "heading": "Commercial Rivalry & Privateers",
             "date": "1570–1579",
             "img": "/images/sir_john_hawkins.JPG",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£100,000 English Loan After 1576 Sack of Antwerp",
             "html": "Fierce <strong>commercial rivalry</strong> saw English <strong>privateers</strong> like <strong>Francis Drake</strong> raid Panama silver. After mutinous Spanish troops sacked Antwerp in the <strong>1576 Spanish Fury</strong>, Elizabeth lent £100,000.",
             "spoken": "Across the Atlantic, English sea captains attacked Spain’s closed empire. <short pause> Fierce commercial rivalry saw English privateers like Francis Drake raid Panama silver. After mutinous Spanish troops sacked Antwerp in the 1576 Spanish Fury, Elizabeth lent 100,000 pounds.",
             "paired_prose_hash": "2b8e7ad1f1",
-            "connective": "Across the Atlantic, English sea captains attacked Spain’s closed empire."
+            "connective": "Across the Atlantic, English sea captains attacked Spain’s closed empire.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "ATLANTIC RAIDS",
+              "leftItems": [
+                {
+                  "title": "English Privateers",
+                  "sub": "Drake raided Panama"
+                },
+                {
+                  "title": "Trade Rivalry",
+                  "sub": "Challenged Spain’s rule"
+                }
+              ],
+              "rightHeader": "FLANDERS CRISIS",
+              "rightItems": [
+                {
+                  "title": "1576 Spanish Fury",
+                  "sub": "Mutineers sacked Antwerp"
+                },
+                {
+                  "title": "£100,000 Loan",
+                  "sub": "Sent by Elizabeth"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Drake’s Global Plunder",
             "date": "1577–1580",
             "img": "/images/hondius_drake_circumnavigation_map_1595.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "£400,000 Spanish Treasure Cleared Crown Debt",
             "html": "Secretly backed by Elizabeth, Drake sailed the <strong>Golden Hind</strong> into the Pacific and captured Spain’s treasure galleon <strong>Cacafuego</strong>. Returning in 1580 with <strong>£400,000</strong>, he cleared England’s debt.",
             "spoken": "Drake then raided unguarded Spanish treasure ports right across the Pacific. <short pause> Secretly backed by Elizabeth, Drake sailed the Golden Hind into the Pacific and captured Spain’s treasure galleon Cacafuego . Returning in 1580 with 400,000 pounds , he cleared England’s debt.",
             "paired_prose_hash": "6a14ab72ec",
-            "connective": "Drake then raided unguarded Spanish treasure ports right across the Pacific."
+            "connective": "Drake then raided unguarded Spanish treasure ports right across the Pacific.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 95,
+              "statText": "£400k",
+              "gaugeLabel": "PLUNDER",
+              "ringColor": "#d97706",
+              "fromTitle": "PACIFIC RAID (1577–80)",
+              "fromSub": "Golden Hind seized Cacafuego",
+              "toTitle": "CROWN DEBT CLEARED",
+              "toSub": "£400,000 Spanish treasure haul"
+            }
           },
           {
             "badge": "Stage 4",
@@ -10959,12 +11375,25 @@ export default {
             "heading": "Joinville & Nonsuch Treaties",
             "date": "1584–Aug 1585",
             "img": "/units/eee/assets/portraits/parma.png",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Aug 1585: 7,400 English Troops Pledged to Dutch",
             "html": "In 1584 the <strong>Duke of Parma</strong> advanced, William of Orange was murdered, and Spain allied with Catholic France at <strong>Joinville</strong>. Elizabeth signed the <strong>1585 Treaty of Nonsuch</strong>, sending 7,400 soldiers.",
             "spoken": "By 1584, indirect aid collapsed and forced direct military intervention. <short pause> In 1584 the Duke of Parma advanced, William of Orange was murdered, and Spain allied with Catholic France at Joinville . Elizabeth signed the 1585 Treaty of Nonsuch , sending 7,400 soldiers.",
             "paired_prose_hash": "c16163513b",
-            "connective": "By 1584, indirect aid collapsed and forced direct military intervention."
+            "connective": "By 1584, indirect aid collapsed and forced direct military intervention.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Elizabeth I",
+              "leftRole": "Treaty of Nonsuch",
+              "leftNeed": "Fears Joinville pact",
+              "leftGive": "Sends 7,400 troops",
+              "rightTitle": "Dutch Rebels",
+              "rightRole": "Dutch Protestants",
+              "rightNeed": "Orange slain (1584)",
+              "rightGive": "Fight Parma’s army",
+              "centerLabel": "1585",
+              "bottomNote": "Aug 1585: Nonsuch pledged 7,400 English troops to Flanders"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -10972,11 +11401,38 @@ export default {
             "heading": "Undeclared Cold War Turns Hot",
             "date": "Late 1585",
             "img": "/images/king_philip_ii_of_spain.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Philip II Ordered Plans for the Invasion Armada",
             "html": "Garrisoning Dutch ports under <strong>Robert Dudley</strong> crossed Spain’s final red line. Treating the <strong>Treaty of Nonsuch</strong> as open war, <strong>Philip II</strong> began building a Catholic Armada to invade England.",
             "spoken": "Sending an English army into Flanders meant open war with Spain. <short pause> Garrisoning Dutch ports under Robert Dudley crossed Spain’s final red line. Treating the Treaty of Nonsuch as open war, Philip II began building a Catholic Armada to invade England.",
-            "connective": "Sending an English army into Flanders meant open war with Spain."
+            "connective": "Sending an English army into Flanders meant open war with Spain.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "LATE 1585 • COLD WAR TURNS TO OPEN WAR",
+              "steps": [
+                {
+                  "label": "Dutch Ports",
+                  "sub1": "Dudley garrisons",
+                  "sub2": "rebel towns",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                },
+                {
+                  "label": "Final Red Line",
+                  "sub1": "Nonsuch seen as",
+                  "sub2": "act of war",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Armada Ordered",
+                  "sub1": "Philip II plans",
+                  "sub2": "Catholic fleet",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Years of Atlantic privateering, Drake’s £400,000 voyage, and Parma’s reconquest of Flanders forced Elizabeth into the 1585 Treaty of Nonsuch and war with Spain.",
@@ -11712,10 +12168,10 @@ export default {
           "question": "By approximately how long did Drake's 1587 raid on Cádiz delay the sailing of the Spanish Armada?",
           "q": "By approximately how long did Drake's 1587 raid on Cádiz delay the sailing of the Spanish Armada?",
           "options": [
-            "By one week",
-            "By ten years",
+            "By barely a single week of minor repairs",
+            "By nearly ten full years of reconstruction",
             "By roughly one full year (twelve months)",
-            "It did not delay it at all"
+            "It caused no delay to the Armada timetable"
           ],
           "answer": "By roughly one full year (twelve months)",
           "a": "By roughly one full year (twelve months)",
@@ -11726,10 +12182,10 @@ export default {
           "question": "Who commanded the English land army assembled at Tilbury to protect the Queen and capital in August 1588?",
           "q": "Who commanded the English land army assembled at Tilbury to protect the Queen and capital in August 1588?",
           "options": [
-            "The Duke of Norfolk",
+            "Thomas Howard, Duke of Norfolk",
             "Robert Dudley, Earl of Leicester",
-            "Sir Walter Raleigh",
-            "Sir Francis Walsingham"
+            "Sir Walter Raleigh, Captain of the Guard",
+            "Sir Francis Walsingham, Principal Secretary"
           ],
           "answer": "Robert Dudley, Earl of Leicester",
           "a": "Robert Dudley, Earl of Leicester",
@@ -11880,10 +12336,10 @@ export default {
           "question": "What critical naval supplies did Drake destroy along the Portuguese coast, causing Spanish food and water to rot during the Armada?",
           "q": "What critical naval supplies did Drake destroy along the Portuguese coast, causing Spanish food and water to rot during the Armada?",
           "options": [
-            "Gunpowder barrels only",
-            "Nautical compasses",
+            "Dry gunpowder kegs and matchlock fuses only",
+            "Magnetic navigation compasses and astrolabes",
             "Seasoned barrel staves and hoop iron for casks",
-            "Anchor chains"
+            "Heavy anchor chains and braided hemp mooring ropes"
           ],
           "answer": "Seasoned barrel staves and hoop iron for casks",
           "a": "Seasoned barrel staves and hoop iron for casks",
@@ -12616,24 +13072,62 @@ export default {
             "heading": "Betrayal at Deventer & Zutphen",
             "date": "1586–Jan 1587",
             "img": "/images/the_duke_of_parma.png",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Jan 1587: Stanley & Yorke Defected to Spain",
             "html": "In January 1587, Catholic English officers Sir William Stanley and <strong>Rowland Yorke</strong> betrayed <strong>Deventer</strong> and <strong>Zutphen</strong> fort to Parma, wrecking Dutch trust and forcing Dudley’s recall.",
             "spoken": "Treachery by two English Catholic officers soon wrecked Dutch trust. <short pause> In January 1587, Catholic English officers Sir William Stanley and Rowland Yorke betrayed Deventer and Zutphen fort to Parma, wrecking Dutch trust and forcing Dudley’s recall.",
             "paired_prose_hash": "2431417528",
-            "connective": "Treachery by two English Catholic officers soon wrecked Dutch trust."
+            "connective": "Treachery by two English Catholic officers soon wrecked Dutch trust.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "JAN 1587 • TREACHERY IN FLANDERS",
+              "steps": [
+                {
+                  "label": "Forts Betrayed",
+                  "sub1": "Stanley & Yorke",
+                  "sub2": "defect to Spain",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Trust Wrecked",
+                  "sub1": "Deventer fort &",
+                  "sub2": "Zutphen lost",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Recalled Home",
+                  "sub1": "Dutch fury ends",
+                  "sub2": "Dudley’s post",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Drake’s 1587 Raid on Cadiz",
             "date": "19 April 1587",
             "img": "/images/drake_cadiz_1587.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "30 Spanish Ships Burned; Armada Delayed 1 Year",
             "html": "Learning Spain was building an Armada, Francis Drake sailed straight into <strong>Cadiz</strong> harbour. Nicknamed <strong>‘Singeing the King of Spain’s Beard’</strong>, the raid destroyed <strong>30 ships</strong> and delayed invasion a year.",
             "spoken": "Learning of Spain’s invasion fleet, Elizabeth sent Drake to strike first. <short pause> Learning Spain was building an Armada, Francis Drake sailed straight into Cadiz harbour. Nicknamed ‘Singeing the King of Spain’s Beard’ , the raid destroyed 30 ships and delayed invasion a year.",
             "paired_prose_hash": "cffd19d808",
-            "connective": "Learning of Spain’s invasion fleet, Elizabeth sent Drake to strike first."
+            "connective": "Learning of Spain’s invasion fleet, Elizabeth sent Drake to strike first.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 85,
+              "statText": "30",
+              "gaugeLabel": "BURNED",
+              "ringColor": "#dc2626",
+              "fromTitle": "19 APRIL 1587 CADIZ",
+              "fromSub": "Drake raided Spain’s home port",
+              "toTitle": "DELAYED BY 1 YEAR",
+              "toSub": "30 ships burned (“King’s Beard”)"
+            }
           },
           {
             "badge": "Stage 4",
@@ -12652,12 +13146,37 @@ export default {
             "heading": "130 Ships & The Port Flaw",
             "date": "May–July 1588",
             "img": "/images/ark_royal.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "130 Ships & 30,000 Men; 0 Deep-Water Ports Held",
             "html": "Philip II sent <strong>130 ships</strong> up the Channel to escort Parma’s barges from Flanders to Kent. Crucially, Parma held <strong>no deep-water port</strong>, and nimble <strong>Dutch flyboats</strong> blockaded his shallow canals.",
             "spoken": "When the vast fleet finally sailed, Philip’s master plan had a fatal flaw. <short pause> Philip II sent 130 ships up the Channel to escort Parma’s barges from Flanders to Kent. Crucially, Parma held no deep-water port , and nimble Dutch flyboats blockaded his shallow canals.",
             "paired_prose_hash": "736b766a7a",
-            "connective": "When the vast fleet finally sailed, Philip’s master plan had a fatal flaw."
+            "connective": "When the vast fleet finally sailed, Philip’s master plan had a fatal flaw.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "SPANISH PLAN",
+              "leftItems": [
+                {
+                  "title": "130 Warships",
+                  "sub": "Sailed up the Channel"
+                },
+                {
+                  "title": "Parma’s Barges",
+                  "sub": "Escort army to Kent"
+                }
+              ],
+              "rightHeader": "✗ FATAL PORT FLAW",
+              "rightItems": [
+                {
+                  "title": "No Deep-Water Port",
+                  "sub": "Galleons could not dock"
+                },
+                {
+                  "title": "Dutch Flyboats",
+                  "sub": "Blockaded shallow canals"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -12665,11 +13184,24 @@ export default {
             "heading": "A Crippled Fleet Enters Trap",
             "date": "Late July 1588",
             "img": "/images/drake.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Slow Couriers Meant Fleets Could Not Coordinate",
             "html": "Delayed a year by <strong>Drake’s Cadiz raid</strong> and carrying foul supplies, Spain’s fleet could not time its link-up with <strong>Parma’s army</strong>—sailing straight toward fast <strong>English galleons</strong>.",
             "spoken": "Delayed and poorly supplied, the Armada sailed straight into danger. <short pause> Delayed a year by Drake’s Cadiz raid and carrying foul supplies, Spain’s fleet could not time its link-up with Parma’s army, sailing straight toward fast English galleons .",
-            "connective": "Delayed and poorly supplied, the Armada sailed straight into danger."
+            "connective": "Delayed and poorly supplied, the Armada sailed straight into danger.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Spanish Armada",
+              "leftRole": "Delayed 1 Year",
+              "leftNeed": "Foul barrel stores",
+              "leftGive": "Slow sea couriers",
+              "rightTitle": "Parma’s Army",
+              "rightRole": "Trapped in Flanders",
+              "rightNeed": "No deep-water port",
+              "rightGive": "Cannot time link-up",
+              "centerLabel": "FAIL",
+              "bottomNote": "July 1588: Uncoordinated Spanish forces sailed into danger"
+            }
           }
         ],
         "takeaway": "Dudley’s holding of Ostend and Drake’s 1587 Cadiz raid delayed Spain by a year, rotted Armada supplies, and left Medina Sidonia without a deep-water port in Flanders.",
@@ -13585,10 +14117,10 @@ export default {
           "question": "What defensive naval formation did the Spanish Armada maintain as it sailed up the English Channel?",
           "q": "What defensive naval formation did the Spanish Armada maintain as it sailed up the English Channel?",
           "options": [
-            "A single battle line",
+            "A stretched single-file battle line along Kent",
             "A tight crescent formation spanning seven miles",
-            "A scattered wedge",
-            "A circular square"
+            "A loose scattered wedge of fast oared galleys",
+            "A stationary hollow square anchored off Calais"
           ],
           "answer": "A tight crescent formation spanning seven miles",
           "a": "A tight crescent formation spanning seven miles",
@@ -13656,9 +14188,9 @@ export default {
           "q": "How did Spanish captains react in panic to the approaching English fireships off Calais?",
           "options": [
             "Cut their anchor cables and scattered into the darkness",
-            "Extinguished the fires with sea water",
-            "Formed an impenetrable defensive ring",
-            "Surrendered their vessels to English boarders"
+            "Extinguished the burning hulls using shipboard sea pumps",
+            "Maintained an unbroken crescent ring right through dawn",
+            "Surrendered their flagship galleons to English boarders"
           ],
           "answer": "Cut their anchor cables and scattered into the darkness",
           "a": "Cut their anchor cables and scattered into the darkness",
@@ -13739,10 +14271,10 @@ export default {
           "question": "Where was Medina Sidonia instructed to rendezvous with the Duke of Parma's invasion army of 27,000 troops?",
           "q": "Where was Medina Sidonia instructed to rendezvous with the Duke of Parma's invasion army of 27,000 troops?",
           "options": [
-            "In Plymouth Sound",
-            "In the Isle of Wight",
+            "Inside the sheltered harbour of Plymouth Sound",
+            "Along the southern anchorages of the Isle of Wight",
             "Off the coast of Flanders (Calais/Dunkirk)",
-            "In Dublin Bay"
+            "Inside Dublin Bay to link up with Irish rebels"
           ],
           "answer": "Off the coast of Flanders (Calais/Dunkirk)",
           "a": "Off the coast of Flanders (Calais/Dunkirk)",
@@ -13768,9 +14300,9 @@ export default {
           "q": "What hazardous route was Medina Sidonia forced to take to guide the battered Armada back to Spain?",
           "options": [
             "North around the stormy coasts of Scotland and western Ireland",
-            "Straight through the English Channel",
-            "Across the Mediterranean Sea",
-            "Through the Baltic Sea and Russian rivers"
+            "Straight back westwards through the English Channel past Plymouth",
+            "South-east across the Mediterranean Sea via Spanish-held Naples",
+            "Eastward through the Baltic Sea and overland via Hanseatic ports"
           ],
           "answer": "North around the stormy coasts of Scotland and western Ireland",
           "a": "North around the stormy coasts of Scotland and western Ireland",
@@ -13795,10 +14327,10 @@ export default {
           "question": "Which south-westerly wind blew the scattered Spanish fleet into the treacherous North Sea, preventing a return to the Channel?",
           "q": "Which south-westerly wind blew the scattered Spanish fleet into the treacherous North Sea, preventing a return to the Channel?",
           "options": [
-            "The Mistral",
-            "The Sirocco",
+            "The Mediterranean Mistral",
+            "The North African Sirocco",
             "The 'Protestant Wind'",
-            "The Trade Wind"
+            "The Atlantic Trade Wind"
           ],
           "answer": "The 'Protestant Wind'",
           "a": "The 'Protestant Wind'",
@@ -13809,10 +14341,10 @@ export default {
           "question": "What slogan on commemorative medals celebrated the storm winds that destroyed the Spanish Armada?",
           "q": "What slogan on commemorative medals celebrated the storm winds that destroyed the Spanish Armada?",
           "options": [
-            "Veni, vidi, vici",
+            "I came, I saw, I conquered (Veni, vidi, vici)",
             "God blew, and they were scattered",
-            "Victoria Regina",
-            "In hoc signo vinces"
+            "Victoria Regina semper invicta est",
+            "In this sign you shall conquer all"
           ],
           "answer": "God blew, and they were scattered",
           "a": "God blew, and they were scattered",
@@ -14474,24 +15006,64 @@ export default {
             "heading": "Running Fights Up the Channel",
             "date": "29 Jul–6 Aug 1588",
             "img": "/images/spanish_armada_1588_ryther_maritime_museum_auth.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "7-Mile Spanish Crescent Herded Past the Solent",
             "html": "Spain’s 130 ships sailed in a tight seven-mile <strong>crescent formation</strong>. Seizing the wind behind them, <strong>Lord Howard</strong>, Drake, and Hawkins blocked the <strong>Isle of Wight</strong> and forced Spain to Calais.",
             "spoken": "Why was the Spanish Armada defeated in 1588? <short pause> Spain’s 130 ships sailed in a tight seven-mile crescent formation . Seizing the wind behind them, Lord Howard , Drake, and Hawkins blocked the Isle of Wight and forced Spain to Calais.",
             "paired_prose_hash": "9995733643",
-            "connective": "Why was the Spanish Armada defeated in 1588?"
+            "connective": "Why was the Spanish Armada defeated in 1588?",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Spanish Armada",
+              "leftRole": "130 Ships Sailing",
+              "leftNeed": "7-mile crescent",
+              "leftGive": "Seeks Solent anchor",
+              "rightTitle": "English Fleet",
+              "rightRole": "Howard & Drake",
+              "rightNeed": "Holds wind gauge",
+              "rightGive": "Blocks Isle of Wight",
+              "centerLabel": "CHASE",
+              "bottomNote": "29 Jul–6 Aug 1588: Spain herded past Wight toward Calais"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Eight Fireships at Calais",
             "date": "7–8 Aug 1588",
             "img": "/images/armada_gravelines_chart_1590.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Midnight Panic Broke Spain’s Defensive Formation",
             "html": "Anchored at exposed <strong>Calais Roads</strong> with Parma unready, Spain faced eight blazing English <strong>fireships</strong> at midnight on 7 August. Panicked captains <strong>cut anchor cables</strong> and scattered.",
             "spoken": "At midnight off Calais, blazing fireships shattered Spain’s tight formation. <short pause> Anchored at exposed Calais Roads with Parma unready, Spain faced eight blazing English fireships at midnight on the seventh of August. Panicked captains cut anchor cables and scattered.",
             "paired_prose_hash": "7c228cde76",
-            "connective": "At midnight off Calais, blazing fireships shattered Spain’s tight formation."
+            "connective": "At midnight off Calais, blazing fireships shattered Spain’s tight formation.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "7–8 AUG 1588 • MIDNIGHT AT CALAIS",
+              "steps": [
+                {
+                  "label": "Calais Roads",
+                  "sub1": "Exposed fleet;",
+                  "sub2": "Parma unready",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "8 Fireships",
+                  "sub1": "Sent blazing in",
+                  "sub2": "at midnight",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Cables Cut",
+                  "sub1": "Captains panic",
+                  "sub2": "& scatter north",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -14511,24 +15083,60 @@ export default {
             "heading": "Gales & Irish Shipwrecks",
             "date": "Aug–Sept 1588",
             "img": "/images/spanish_armada_west_point_routes_map_auth.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "25+ Ships Wrecked; Barely 67 of 130 Returned",
             "html": "Blown north by the <strong>‘Protestant Wind’</strong> around Scotland and <strong>Ireland</strong> without main anchors, over twenty-five Spanish ships wrecked in fierce gales. Barely <strong>67 ships</strong> limped home.",
             "spoken": "Fierce Atlantic storms then turned Spain’s northern retreat into disaster. <short pause> Blown north by the ‘Protestant Wind’ around Scotland and Ireland without main anchors, over twenty-five Spanish ships wrecked in fierce gales. Barely 67 ships limped home.",
             "paired_prose_hash": "6d857449f5",
-            "connective": "Fierce Atlantic storms then turned Spain’s northern retreat into disaster."
+            "connective": "Fierce Atlantic storms then turned Spain’s northern retreat into disaster.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 52,
+              "statText": "67",
+              "gaugeLabel": "RETURNED",
+              "ringColor": "#0284c7",
+              "fromTitle": "PROTESTANT WIND",
+              "fromSub": "25+ anchorless ships wrecked",
+              "toTitle": "BARELY HALF SURVIVED",
+              "toSub": "Only 67 of 130 ships limped home"
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Tilbury Speech & Pride",
             "date": "18 Aug 1588",
             "img": "/images/elizabeth_tilbury_speech.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "“God Blew and They Were Scattered” Royal Medal",
             "html": "In silver breastplate before 4,000 troops at <strong>Tilbury</strong>, Elizabeth proclaimed ‘the heart and stomach of a king’. Victory medals declared <strong>‘God blew’</strong>, saving <strong>Dutch independence</strong>.",
             "spoken": "In England, Elizabeth turned naval victory into a Protestant triumph. <short pause> In silver breastplate before 4,000 troops at Tilbury , Elizabeth proclaimed ‘the heart and stomach of a king’. Victory medals declared ‘God blew’ , saving Dutch independence .",
             "paired_prose_hash": "ae699ca139",
-            "connective": "In England, Elizabeth turned naval victory into a Protestant triumph."
+            "connective": "In England, Elizabeth turned naval victory into a Protestant triumph.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "✓ PROTESTANT GAINS",
+              "leftItems": [
+                {
+                  "title": "Tilbury Speech",
+                  "sub": "“Heart & stomach” rally"
+                },
+                {
+                  "title": "Dutch Saved",
+                  "sub": "Independence protected"
+                }
+              ],
+              "rightHeader": "✗ SPAIN SCATTERED",
+              "rightItems": [
+                {
+                  "title": "“God Blew” Medal",
+                  "sub": "Storms mocked Philip II"
+                },
+                {
+                  "title": "Invasion Ended",
+                  "sub": "Armada driven away"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -16266,36 +16874,87 @@ export default {
             "heading": "72 New Grammar Schools",
             "date": "1560s–1570s",
             "img": "/images/renaissance_printing_house_stradanus.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "72 Town Grammar Schools Founded in Two Decades",
             "html": "Wealthy benefactors founded 72 town <strong>grammar schools</strong> in the 1560s–70s. Gentry and merchant boys studied strict <strong>Latin</strong> and Greek from 6 a.m., while craft boys entered trade <strong>apprenticeships</strong>.",
             "spoken": "Town grammar schools expanded fastest for gentry and merchant sons. <short pause> Wealthy benefactors founded 72 town grammar schools in the 1560s, 70s. Gentry and merchant boys studied strict Latin and Greek from 6 a.m., while craft boys entered trade apprenticeships .",
             "paired_prose_hash": "f731416497",
-            "connective": "Town grammar schools expanded fastest for gentry and merchant sons."
+            "connective": "Town grammar schools expanded fastest for gentry and merchant sons.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 72,
+              "statText": "72",
+              "gaugeLabel": "SCHOOLS",
+              "ringColor": "#0d9488",
+              "fromTitle": "CRAFT APPRENTICES",
+              "fromSub": "Town boys learned practical work",
+              "toTitle": "72 GRAMMAR SCHOOLS",
+              "toSub": "Latin & Greek from 6am (1560–79)"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Tutors, Oxford & Cambridge",
             "date": "1558–1580s",
             "img": "/units/eee/assets/portraits/harriot.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Women Barred From Oxford, Cambridge & Law Inns",
             "html": "Noble children studied languages and music under home <strong>private tutors</strong>, though women stayed barred from university. Gentlemen’s sons trained at <strong>Oxford and Cambridge</strong> or London’s <strong>Inns of Court</strong>.",
             "spoken": "At the top of society, nobles and gentlemen trained for royal service. <short pause> Noble children studied languages and music under home private tutors , though women stayed barred from university. Gentlemen’s sons trained at Oxford and Cambridge or London’s Inns of Court .",
             "paired_prose_hash": "cb438eb873",
-            "connective": "At the top of society, nobles and gentlemen trained for royal service."
+            "connective": "At the top of society, nobles and gentlemen trained for royal service.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "ELITE EDUCATION & GENDER BARRIERS",
+              "steps": [
+                {
+                  "label": "Home Tutors",
+                  "sub1": "Nobles studied",
+                  "sub2": "music & tongues",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Oxbridge & Law",
+                  "sub1": "Gentlemen’s sons",
+                  "sub2": "trained to rule",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                },
+                {
+                  "label": "Women Barred",
+                  "sub1": "Excluded from",
+                  "sub2": "all universities",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Divided Sports & Blood Arenas",
             "date": "1558–1580s",
             "img": "/images/elizabethan_bear_baiting_southwark.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Hunting for Nobles; Bear-Baiting for All Classes",
             "html": "Only landowners enjoyed walled deer parks for <strong>hunting, hawking</strong>, and indoor real tennis, while labourers played rough <strong>folk football</strong>. Yet Southwark <strong>bear-baiting</strong> drew spectators of every rank.",
             "spoken": "Sports and pastimes were just as sharply divided by wealth and rank. <short pause> Only landowners enjoyed walled deer parks for hunting, hawking , and indoor real tennis, while labourers played rough folk football . Yet Southwark bear-baiting drew spectators of every rank.",
             "paired_prose_hash": "dce007bb97",
-            "connective": "Sports and pastimes were just as sharply divided by wealth and rank."
+            "connective": "Sports and pastimes were just as sharply divided by wealth and rank.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Landed Nobility",
+              "leftRole": "Walled Deer Parks",
+              "leftNeed": "Hunting & hawking",
+              "leftGive": "Indoor real tennis",
+              "rightTitle": "Working Classes",
+              "rightRole": "Village & Streets",
+              "rightNeed": "Rough folk football",
+              "rightGive": "No private parks",
+              "centerLabel": "MIXED",
+              "bottomNote": "Southwark bear-baiting arenas drew crowds of every rank"
+            }
           },
           {
             "badge": "Stage 5",
@@ -16315,12 +16974,37 @@ export default {
             "heading": "Vibrant Culture, Fixed Ranks",
             "date": "By 1588",
             "img": "/images/elizabeth_procession_1601.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "Farm Labourers’ Children Still Worked From Age 6",
             "html": "Printing, <strong>grammar schools</strong>, and thriving <strong>London theatres</strong> widened cultural life, yet farm children still worked young and every classroom and gallery kept rich and poor in <strong>strict hierarchy</strong>.",
             "spoken": "Culture and literacy grew, yet Tudor social hierarchy stayed firmly intact. <short pause> Printing, grammar schools , and thriving London theatres widened cultural life, yet farm children still worked young and every classroom and gallery kept rich and poor in strict hierarchy .",
-            "connective": "Culture and literacy grew, yet Tudor social hierarchy stayed firmly intact."
+            "connective": "Culture and literacy grew, yet Tudor social hierarchy stayed firmly intact.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "✓ CULTURAL BOOM",
+              "leftItems": [
+                {
+                  "title": "Grammar Schools",
+                  "sub": "Boosted male literacy"
+                },
+                {
+                  "title": "London Theatres",
+                  "sub": "Popular public drama"
+                }
+              ],
+              "rightHeader": "✗ FIXED HIERARCHY",
+              "rightItems": [
+                {
+                  "title": "Child Farm Work",
+                  "sub": "Laboured from age six"
+                },
+                {
+                  "title": "Divided Seating",
+                  "sub": "Rich & poor kept apart"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Grammar schools and purpose-built theatres boosted male literacy and popular drama, yet Elizabethan schooling and leisure still kept rich, poor, and women in fixed ranks.",
@@ -17078,9 +17762,9 @@ export default {
           "q": "How did England's population change between 1558 and 1588, placing severe pressure on food supplies, rents, and jobs?",
           "options": [
             "It rose from roughly 3 million to nearly 4 million people",
-            "It doubled from 10 million to 20 million people",
-            "It dropped by half due to overseas emigration",
-            "It remained completely unchanged across the period"
+            "It more than doubled from 10 million to 22 million people",
+            "It fell by nearly half due to overseas migration and plague",
+            "It remained completely stagnant at around 3 million people"
           ],
           "answer": "It rose from roughly 3 million to nearly 4 million people",
           "a": "It rose from roughly 3 million to nearly 4 million people",
@@ -17217,10 +17901,10 @@ export default {
           "question": "What landmark compulsory tax on property owners was introduced by the 1572 Vagabonds Act to fund relief for the impotent poor?",
           "q": "What landmark compulsory tax on property owners was introduced by the 1572 Vagabonds Act to fund relief for the impotent poor?",
           "options": [
-            "The tithe",
-            "Ship money",
+            "A national parish church tithe",
+            "Royal coastal ship money",
             "A compulsory poor rate",
-            "The hearth tax"
+            "An annual chimney hearth tax"
           ],
           "answer": "A compulsory poor rate",
           "a": "A compulsory poor rate",
@@ -17246,9 +17930,9 @@ export default {
           "q": "What punishment was prescribed under the 1572 Vagabonds Act for a first offence of sturdy vagabondage?",
           "options": [
             "Whipped through the town until bloody and bored through the ear with a hot iron",
-            "Instant execution by hanging",
-            "Transportation to the Americas",
-            "A fine of 5 pounds"
+            "Sentenced to immediate public hanging at the county quarter sessions without appeal",
+            "Transported forcibly to North American colonies to serve seven-year indentures",
+            "Fined five pounds in silver coin or imprisoned in the Tower of London for life"
           ],
           "answer": "Whipped through the town until bloody and bored through the ear with a hot iron",
           "a": "Whipped through the town until bloody and bored through the ear with a hot iron",
@@ -17259,9 +17943,9 @@ export default {
           "question": "What severe bodily punishment was inflicted on convicted vagrants under the 1572 Vagabonds Act?",
           "q": "What severe bodily punishment was inflicted on convicted vagrants under the 1572 Vagabonds Act?",
           "options": [
-            "Fined one shilling",
-            "Imprisoned for one day",
-            "Sent to Oxford",
+            "Fined one shilling by parish wardens",
+            "Imprisoned overnight in the stocks only",
+            "Banished to Oxford or Cambridge towns",
             "Whipped and burned through the ear"
           ],
           "answer": "Whipped and burned through the ear",
@@ -17302,9 +17986,9 @@ export default {
           "q": "What institution was established under the 1576 Act for the Relief of the Poor to punish sturdy beggars and force them to labour?",
           "options": [
             "The House of Correction (Bridewell)",
-            "The Workhouse",
-            "The Penitentiary",
-            "The Debtor's Prison"
+            "The Victorian Union Parish Workhouse",
+            "The County Gaol and Debtors' Chancery",
+            "The Royal Almshouse and Orphan Asylum"
           ],
           "answer": "The House of Correction (Bridewell)",
           "a": "The House of Correction (Bridewell)",
@@ -17330,9 +18014,9 @@ export default {
           "q": "How did the 1576 Poor Relief Act mark a major shift in Elizabethan policy toward poverty and vagabondage compared with earlier laws?",
           "options": [
             "It recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells",
-            "It abolished all compulsory local poor rates and closed parish almshouses",
-            "It legalised unlicensed begging across London and northern market towns",
-            "It replaced unpaid Justices of the Peace with a salaried royal police force"
+            "It abolished all compulsory local poor rates and ordered parish almshouses across England to close",
+            "It legalised unlicensed begging across London and northern market towns during poor harvest seasons",
+            "It replaced unpaid county Justices of the Peace with a salaried royal police force paid by the Crown"
           ],
           "answer": "It recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells",
           "a": "It recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells",
@@ -18032,24 +18716,62 @@ export default {
             "heading": "Population & Vagabondage",
             "date": "1558–1588",
             "img": "/images/sir_william_cecil_lord_burghley.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Population Rose ~35% Toward Nearly 4 Million",
             "html": "England’s population climbed from <strong>3 million to nearly 4 million</strong>, outstripping grain output. Wet <strong>bad harvests</strong> (1573–77) and price inflation drove rising poverty and <strong>vagabondage</strong>.",
             "spoken": "Why did poverty surge and how did Tudor Poor Laws change? <short pause> England’s population climbed from 3 million to nearly 4 million, outstripping grain output. Wet bad harvests (1573, 77) and price inflation drove rising poverty and vagabondage.",
             "paired_prose_hash": "b425a0dcfd",
-            "connective": "Why did poverty surge and how did Tudor Poor Laws change?"
+            "connective": "Why did poverty surge and how did Tudor Poor Laws change?",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1558–88 • WHY TUDOR POVERTY SURGED",
+              "steps": [
+                {
+                  "label": "Pop. Hits ~4m",
+                  "sub1": "Rose from 3m;",
+                  "sub2": "outgrew grain",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Bad Harvests",
+                  "sub1": "1573–77 harvests",
+                  "sub2": "& high inflation",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Vagabondage",
+                  "sub1": "Hungry families",
+                  "sub2": "took to roads",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Enclosure & Sheep Farming",
             "date": "1558–1580s",
             "img": "/units/eee/assets/portraits/norfolk.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Wool & Cloth Made Up Over 80% of English Exports",
             "html": "Because wool and cloth formed <strong>80% of exports</strong>, gentry landlords hedged village fields through <strong>enclosure</strong> for <strong>sheep farming</strong>—needing one-tenth the workers—while raising rents sharply.",
             "spoken": "Countryside farming changes pushed thousands more families off the land. <short pause> Because wool and cloth formed 80% of exports , gentry landlords hedged village fields through enclosure for sheep farming, needing one-tenth the workers, while raising rents sharply.",
             "paired_prose_hash": "a0d6bc8a00",
-            "connective": "Countryside farming changes pushed thousands more families off the land."
+            "connective": "Countryside farming changes pushed thousands more families off the land.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 80,
+              "statText": "80%",
+              "gaugeLabel": "EXPORTS",
+              "ringColor": "#d97706",
+              "fromTitle": "WOOL & CLOTH BOOM",
+              "fromSub": "Formed 80% of English exports",
+              "toTitle": "SHEEP ENCLOSURE",
+              "toSub": "90% fewer farm jobs & high rents"
+            }
           },
           {
             "badge": "Stage 3",
@@ -18080,12 +18802,37 @@ export default {
             "heading": "1576 Poor Relief & Bridewells",
             "date": "1576",
             "img": "/images/edward_vi_bridewell_hospital_charter.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Parishes Supplied Wool & Hemp to Create Paid Work",
             "html": "Realising trade slumps caused genuine unemployment, the <strong>1576 Poor Relief Act</strong> gave parishes <strong>raw wool</strong> and hemp for jobless locals to spin, sending refusers to hard-labour <strong>Bridewells</strong>.",
             "spoken": "Four years later, MPs recognised that many jobless people genuinely wanted work. <short pause> Realising trade slumps caused genuine unemployment, the 1576 Poor Relief Act gave parishes raw wool and hemp for jobless locals to spin, sending refusers to hard-labour Bridewells .",
             "paired_prose_hash": "8c7fcf8e60",
-            "connective": "Four years later, MPs recognised that many jobless people genuinely wanted work."
+            "connective": "Four years later, MPs recognised that many jobless people genuinely wanted work.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "GENUINE JOBLESS",
+              "leftItems": [
+                {
+                  "title": "1576 Relief Act",
+                  "sub": "Recognised trade slumps"
+                },
+                {
+                  "title": "Wool & Hemp",
+                  "sub": "Supplied for paid work"
+                }
+              ],
+              "rightHeader": "WORK REFUSERS",
+              "rightItems": [
+                {
+                  "title": "Sturdy Beggars",
+                  "sub": "Refused parish spinning"
+                },
+                {
+                  "title": "Bridewell Prison",
+                  "sub": "Sent to hard labour"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -18093,11 +18840,24 @@ export default {
             "heading": "National Poor Relief System",
             "date": "1563–1588",
             "img": "/images/eee/kt3/l10_s1_spenser_shepherds_1579.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "State Accepted National Duty Toward Unemployment",
             "html": "By combining 1563 wage rules, local rates under the <strong>1572 Vagabonds Act</strong>, and work stocks under the <strong>1576 Poor Relief Act</strong>, England accepted national duty for poverty and <strong>vagabondage</strong>.",
             "spoken": "Together, these laws transformed how England treated poverty and unemployment. <short pause> By combining 1563 wage rules, local rates under the 1572 Vagabonds Act, and work stocks under the 1576 Poor Relief Act, England accepted national duty for poverty and vagabondage.",
-            "connective": "Together, these laws transformed how England treated poverty and unemployment."
+            "connective": "Together, these laws transformed how England treated poverty and unemployment.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Tudor Parliament",
+              "leftRole": "1563, 1572 & 1576",
+              "leftNeed": "Fear of vagrancy",
+              "leftGive": "National poor laws",
+              "rightTitle": "Local Parishes",
+              "rightRole": "Rich Householders",
+              "rightNeed": "Compulsory rates",
+              "rightGive": "Provide work stocks",
+              "centerLabel": "DUTY",
+              "bottomNote": "State accepted national duty for poverty and vagabondage"
+            }
           }
         ],
         "takeaway": "Rapid population growth, bad harvests, and sheep enclosure caused poverty and vagabondage to surge, pushing Parliament toward the 1572 Vagabonds Act and 1576 Poor Relief Act.",
@@ -19936,36 +20696,87 @@ export default {
             "heading": "New Companies & Trade Routes",
             "date": "1560s–1570s",
             "img": "/images/sir_john_hawkins.JPG",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Muscovy (1555) & Levant (1581) Trading Companies",
             "html": "Choked by Antwerp trade slumps, merchants formed the <strong>Muscovy</strong> and <strong>Levant Companies</strong> for Russian and Ottoman goods, while <strong>Martin Frobisher</strong> braved Arctic ice seeking a Northwest Passage.",
             "spoken": "Blocked from Antwerp cloth markets, English merchants hunted distant sea routes. <short pause> Choked by Antwerp trade slumps, merchants formed the Muscovy and Levant Companies for Russian and Ottoman goods, while Martin Frobisher braved Arctic ice seeking a Northwest Passage.",
             "paired_prose_hash": "a9c242c273",
-            "connective": "Blocked from Antwerp cloth markets, English merchants hunted distant sea routes."
+            "connective": "Blocked from Antwerp cloth markets, English merchants hunted distant sea routes.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Muscovy & Levant",
+              "leftRole": "Trading Companies",
+              "leftNeed": "Antwerp trade shut",
+              "leftGive": "Russia & East goods",
+              "rightTitle": "Martin Frobisher",
+              "rightRole": "Arctic Explorer",
+              "rightNeed": "Northwest Passage",
+              "rightGive": "Braved icy seas",
+              "centerLabel": "TRADE",
+              "bottomNote": "Blocked at Antwerp, English merchants sought global routes"
+            }
           },
           {
             "badge": "Stage 4",
             "heading": "Circumnavigation of the Globe",
             "date": "Dec 1577–Sept 1580",
             "img": "/images/hondius_drake_circumnavigation_map_1595.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "First English Captain to Lead a Global Voyage",
             "html": "Sailing the <em>Golden Hind</em> through the <strong>Strait of Magellan</strong> in his <strong>circumnavigation of the globe</strong>, <strong>Francis Drake</strong> seized the <em>Cacafuego</em>, claimed <strong>Nova Albion</strong>, and traded cloves.",
             "spoken": "These advances came together in Francis Drake’s three-year voyage round the globe. <short pause> Sailing the Golden Hind through the Strait of Magellan in his circumnavigation of the globe, Francis Drake seized the Cacafuego, claimed Nova Albion, and traded cloves.",
             "paired_prose_hash": "dacc667fd2",
-            "connective": "These advances came together in Francis Drake’s three-year voyage round the globe."
+            "connective": "These advances came together in Francis Drake’s three-year voyage round the globe.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1577–80 • DRAKE’S GLOBAL VOYAGE",
+              "steps": [
+                {
+                  "label": "Magellan Pass",
+                  "sub1": "Golden Hind",
+                  "sub2": "entered Pacific",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                },
+                {
+                  "label": "Cacafuego Raid",
+                  "sub1": "Treasure taken;",
+                  "sub2": "Nova Albion",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Clove Trade",
+                  "sub1": "Crossed oceans",
+                  "sub2": "home Sept 1580",
+                  "fill": "#f0fdf4",
+                  "stroke": "#16a34a"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 5",
             "heading": "Treasure, Pride & Knighthood",
             "date": "1580–1581",
             "img": "/images/sir_francis_drake_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "£400,000 Plunder Gave Investors a 4,700% Profit",
             "html": "Drake’s £400,000 haul gave investors a <strong>4,700% profit</strong> and cleared England’s national debt. His 1581 <strong>Deptford knighting</strong> shattered Spain’s Pacific monopoly and inspired <strong>Raleigh’s</strong> colonies.",
             "spoken": "Drake’s return brought dazzling wealth, national pride, and Spanish fury. <short pause> Drake’s 400,000 pounds haul gave investors a 4,700% profit and cleared England’s national debt. His 1581 Deptford knighting shattered Spain’s Pacific monopoly and inspired Raleigh’s colonies.",
             "paired_prose_hash": "4ed8b63f58",
-            "connective": "Drake’s return brought dazzling wealth, national pride, and Spanish fury."
+            "connective": "Drake’s return brought dazzling wealth, national pride, and Spanish fury.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "4,700%",
+              "gaugeLabel": "PROFIT",
+              "ringColor": "#0284c7",
+              "fromTitle": "£400,000 TREASURE HAUL",
+              "fromSub": "Cleared England’s national debt",
+              "toTitle": "1581 DEPTFORD HONOUR",
+              "toSub": "Knighted • Inspired colonies"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -19973,11 +20784,36 @@ export default {
             "heading": "An Oceanic Sea Power Emerges",
             "date": "By 1588",
             "img": "/images/armada_portrait.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Sea Charts, Global Trade & Colonial Ambition",
             "html": "Precision <strong>navigation</strong>, <strong>race-built galleons</strong>, and <strong>Drake’s circumnavigation</strong> turned England into an oceanic sea power ready to defeat the Armada and attempt American settlement.",
             "spoken": "Within thirty years, England had grown into a bold oceanic sea power. <short pause> Precision navigation , race-built galleons , and Drake’s circumnavigation turned England into an oceanic sea power ready to defeat the Armada and attempt American settlement.",
-            "connective": "Within thirty years, England had grown into a bold oceanic sea power."
+            "connective": "Within thirty years, England had grown into a bold oceanic sea power.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "✓ SEA POWER GAINS",
+              "leftItems": [
+                {
+                  "title": "Charts & Galleons",
+                  "sub": "Safer fast ocean ships"
+                },
+                {
+                  "title": "Global Ambition",
+                  "sub": "Ready for Virginia"
+                }
+              ],
+              "rightHeader": "✗ RIVAL CHALLENGED",
+              "rightItems": [
+                {
+                  "title": "Pacific Monopoly",
+                  "sub": "Spain’s grip shattered"
+                },
+                {
+                  "title": "Armada Showdown",
+                  "sub": "Ready to fight Spain"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Mercator charts, Hawkins’s race-built galleons, joint-stock companies, and Drake’s 1577–80 circumnavigation transformed England into an oceanic trading and naval power.",
@@ -21115,9 +21951,9 @@ export default {
           "question": "Why was Governor John White prevented from sailing relief ships back to Roanoke between 1588 and 1590?",
           "q": "Why was Governor John White prevented from sailing relief ships back to Roanoke between 1588 and 1590?",
           "options": [
-            "The Northern Earls’ Rebellion",
-            "An outbreak of French civil war",
-            "A mutiny by Sir Francis Drake",
+            "A 1588 Catholic rising in northern England",
+            "An outbreak of French civil war in 1588",
+            "A mutiny by Sir Francis Drake in 1589",
             "The 1588 Spanish Armada"
           ],
           "answer": "The 1588 Spanish Armada",
@@ -21795,24 +22631,64 @@ export default {
             "heading": "107 Men & Divided Leaders",
             "date": "April 1585",
             "img": "/images/sir_richard_grenville.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Too Many Soldiers & Gentlemen, Too Few Farmers",
             "html": "Raleigh sent <strong>107 male colonists</strong> under sea commander <strong>Sir Richard Grenville</strong> and governor Ralph Lane. Bitter clashes and a shortage of <strong>skilled farmers</strong> weakened the venture early.",
             "spoken": "From the start, poor recruitment and clashing leaders weakened the first voyage. <short pause> Raleigh sent 107 male colonists under sea commander Sir Richard Grenville and governor Ralph Lane. Bitter clashes and a shortage of skilled farmers weakened the venture early.",
             "paired_prose_hash": "786d88ac3b",
-            "connective": "From the start, poor recruitment and clashing leaders weakened the first voyage."
+            "connective": "From the start, poor recruitment and clashing leaders weakened the first voyage.",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Sir R. Grenville",
+              "leftRole": "Sea Commander",
+              "leftNeed": "Aggressive sailor",
+              "leftGive": "Clashed with Lane",
+              "rightTitle": "Ralph Lane",
+              "rightRole": "Colony Governor",
+              "rightNeed": "Military mindset",
+              "rightGive": "Too few farmers",
+              "centerLabel": "CLASH",
+              "bottomNote": "April 1585: 107 male colonists lacked skilled farmers"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Wreck of the Tiger’s Stores",
             "date": "June 1585–1586",
             "img": "/images/john_white_indians_fishing.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "29 June 1585: Seawater Ruined Seed Corn & Powder",
             "html": "Arriving too late for spring planting, flagship <strong>Tiger</strong> hit a sandbar and seawater ruined most <strong>seed corn</strong>. Hungry colonists depended on Algonquian maize and woven <strong>Secotan fish traps</strong>.",
             "spoken": "Disaster struck at the outer sandbars before the settlers even landed. <short pause> Arriving too late for spring planting, flagship Tiger hit a sandbar and seawater ruined most seed corn . Hungry colonists depended on Algonquian maize and woven Secotan fish traps .",
             "paired_prose_hash": "2034c93fa6",
-            "connective": "Disaster struck at the outer sandbars before the settlers even landed."
+            "connective": "Disaster struck at the outer sandbars before the settlers even landed.",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "JUNE 1585 • DISASTER AT THE SANDBAR",
+              "steps": [
+                {
+                  "label": "Late Arrival",
+                  "sub1": "Missed spring",
+                  "sub2": "planting season",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Tiger Grounded",
+                  "sub1": "Seawater ruined",
+                  "sub2": "most seed corn",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Food Reliance",
+                  "sub1": "Needed Secotan",
+                  "sub2": "maize & traps",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 4",
@@ -21831,12 +22707,23 @@ export default {
             "heading": "1587 “Lost Colony” Vanishes",
             "date": "1587–Aug 1590",
             "img": "/images/john_white_roanoke_map_1585_authentic.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1588 Armada Blocked Resupply Ships Until 1590",
             "html": "Governor <strong>John White</strong> returned in 1587 with 118 men, women, and children on Roanoke. Kept home by the <strong>1588 Spanish Armada</strong>, White returned in 1590 to find only <strong>‘CROATOAN’</strong> carved.",
             "spoken": "A second family settlement was cut off when Spain’s Armada attacked England. <short pause> Governor John White returned in 1587 with 118 men, women, and children on Roanoke. Kept home by the 1588 Spanish Armada , White returned in 1590 to find only ‘CROATOAN’ carved.",
             "paired_prose_hash": "76e4e5ffcc",
-            "connective": "A second family settlement was cut off when Spain’s Armada attacked England."
+            "connective": "A second family settlement was cut off when Spain’s Armada attacked England.",
+            "svgConfig": {
+              "type": "gauge",
+              "percent": 100,
+              "statText": "118",
+              "gaugeLabel": "SETTLERS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "1588 ARMADA DELAY",
+              "fromSub": "Kept White’s supply ships home",
+              "toTitle": "AUG 1590: “CROATOAN”",
+              "toSub": "All 118 colonists had vanished"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -21844,11 +22731,36 @@ export default {
             "heading": "Failed Colonies, Future Blueprint",
             "date": "By 1590",
             "img": "/images/john_white_village_secotan.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Harriot & White Mapped Virginia for Later Empire",
             "html": "Ruined <strong>Tiger supplies</strong>, war with Algonquians, and <strong>Armada delays</strong> doomed Roanoke. Yet Thomas Harriot’s notes and <strong>John White’s maps</strong> guided successful seventeenth-century colonies.",
             "spoken": "Though both Roanoke settlements failed, they left a vital blueprint for empire. <short pause> Ruined Tiger supplies , war with Algonquians, and Armada delays doomed Roanoke. Yet Thomas Harriot’s notes and John White’s maps guided successful seventeenth-century colonies.",
-            "connective": "Though both Roanoke settlements failed, they left a vital blueprint for empire."
+            "connective": "Though both Roanoke settlements failed, they left a vital blueprint for empire.",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "LASTING BLUEPRINT",
+              "leftItems": [
+                {
+                  "title": "Harriot’s Notes",
+                  "sub": "Recorded Virginia life"
+                },
+                {
+                  "title": "John White’s Maps",
+                  "sub": "Guided 1600s colonies"
+                }
+              ],
+              "rightHeader": "✗ ROANOKE FAILURES",
+              "rightItems": [
+                {
+                  "title": "Ruined Supplies",
+                  "sub": "Tiger wreck & conflict"
+                },
+                {
+                  "title": "Armada Blockade",
+                  "sub": "Cut off 1587 resupply"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Both 1585 and 1587 Roanoke settlements failed through ruined Tiger food stores, few farmers, violence against Chief Wingina, and 1588 Armada resupply delays.",
