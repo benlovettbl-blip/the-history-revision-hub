@@ -22,6 +22,13 @@
 
 import { updateLeitnerBox, generateQuestionId } from '../storage.js';
 import { state } from '../state.js';
+import {
+  HISTORICAL_RELICS,
+  getUnlockedRelicCount,
+  handleSoloBlitzKeydown,
+  initSoloBlitzSession,
+  isSoloBlitzActive,
+} from './rapid_fire_blitz.js';
 
 export const GCSE_RETRIEVAL_UNITS = [
   { id: 'cme_new', label: 'Middle East', title: 'Conflict in the Middle East, 1945–1995', bg: '#f0f9ff', border: '#bae6fd', text: '#0369a1' },
@@ -1865,17 +1872,35 @@ export function renderGcseDoNowPanelHTML({
           </button>
         </div>
 
-        <button type="button"
-          class="hh-solo-setup-pill"
-          id="hh-solo-setup-btn"
-          aria-expanded="false"
-          onclick="event.stopPropagation(); window.toggleSoloQuizSetup();"
-          style="${initialViewMode === 'solo' ? 'display: inline-flex;' : 'display: none;'}"
-          title="Configure quiz scope, topic &amp; number of questions">
-          <i class="fa-solid fa-gear"></i>
-          <span>Quiz Setup</span>
-          <span class="hh-solo-setup-summary" id="hh-solo-setup-summary">${setupSummaryText}</span>
-        </button>
+        <div style="display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+          <button type="button"
+            class="hh-donow-blitz-launch-btn"
+            onclick="event.stopPropagation(); window.startDoNowSpeedRun(false, 'blitz');"
+            title="Play Gizmo-style active recall with Hearts, Combos, Relics &amp; Term Prize Rankings">
+            <i class="fa-solid fa-fire-flame-curved" style="color: #ea580c;"></i>
+            <span>Rapid Blitz</span>
+          </button>
+
+          <button type="button"
+            class="hh-donow-blitz-launch-btn"
+            style="border-color: #cbd5e1; background: #f8fafc; color: #334155; box-shadow: none;"
+            onclick="event.stopPropagation(); window.openSchoolRankingsModal ? window.openSchoolRankingsModal() : window.startDoNowSpeedRun(false, 'blitz', 'leaderboard');"
+            title="View Whole-School Rankings &amp; House Cup (End-of-Term Chocolate Bar Prize!)">
+            <span>🍫 Rankings</span>
+          </button>
+
+          <button type="button"
+            class="hh-solo-setup-pill"
+            id="hh-solo-setup-btn"
+            aria-expanded="false"
+            onclick="event.stopPropagation(); window.toggleSoloQuizSetup();"
+            style="${initialViewMode === 'solo' ? 'display: inline-flex;' : 'display: none;'}"
+            title="Configure quiz scope, topic &amp; number of questions">
+            <i class="fa-solid fa-gear"></i>
+            <span>Quiz Setup</span>
+            <span class="hh-solo-setup-summary" id="hh-solo-setup-summary">${setupSummaryText}</span>
+          </button>
+        </div>
       </div>
 
       <!-- Fullscreen Whiteboard Presentation Top Bar (Active only in Whiteboard mode) -->
@@ -2955,17 +2980,9 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
     }).join('');
 
     overlay.innerHTML = `
-      <div class="speedrun-top-bar">
-        <div class="speedrun-brand">
-          <span class="speedrun-bolt-badge"><i class="fa-solid fa-bolt"></i> Rapid Fire</span>
-          <span class="speedrun-unit-title">Summary &amp; Green Pen Check</span>
-        </div>
-        <button type="button" class="btn-speedrun-close" onclick="window.stopDoNowSpeedRun();">
-          <i class="fa-solid fa-xmark"></i> Close (Esc)
-        </button>
-      </div>
+      ${renderSpeedRunTopBarHTML('whiteboard', 'Summary & Green Pen Check')}
 
-      <div class="speedrun-stage" style="justify-content: flex-start; padding-top: 10px;">
+      <div class="speedrun-stage" id="speedrun-stage" style="justify-content: flex-start; padding-top: 10px;">
         <div class="speedrun-results-card">
           <div class="speedrun-results-header">
             <div style="font-size: 2.5rem; margin-bottom: 6px;">⚡🏆</div>
@@ -2980,10 +2997,10 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
           </div>
 
           <div class="speedrun-results-footer">
-            <button type="button" class="btn-speedrun-action next" onclick="window.startDoNowSpeedRun(false);" style="background: #0284c7;">
+            <button type="button" class="btn-speedrun-action next" onclick="window.startDoNowSpeedRun(false, 'whiteboard');" style="background: #0284c7;">
               <i class="fa-solid fa-rotate-left"></i> Re-run Drill
             </button>
-            <button type="button" class="btn-speedrun-action next" onclick="window.startDoNowSpeedRun(true);" style="background: #eab308; color: #713f12;">
+            <button type="button" class="btn-speedrun-action next" onclick="window.startDoNowSpeedRun(true, 'whiteboard');" style="background: #eab308; color: #713f12;">
               <i class="fa-solid fa-shuffle"></i> Shuffle &amp; Re-run
             </button>
             <button type="button" class="btn-speedrun-action" onclick="window.stopDoNowSpeedRun();" style="background: #334155; color: #ffffff;">
@@ -2995,7 +3012,114 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
     `;
   }
 
-  window.startDoNowSpeedRun = function (forceShuffle = false) {
+  function resolveDefaultSpeedRunMode(requestedMode = null) {
+    if (requestedMode === 'blitz' || requestedMode === 'whiteboard') return requestedMode;
+    if (typeof document !== 'undefined') {
+      if (document.body?.classList.contains('staff-mode-active')) return 'whiteboard';
+      const panel = document.querySelector('.donow-panel-content');
+      if (panel?.classList.contains('donow-presentation-mode')) return 'whiteboard';
+    }
+    return 'blitz';
+  }
+
+  function renderSpeedRunTopBarHTML(mode, subtitle) {
+    const isBlitz = mode === 'blitz';
+    const unlockedRelics = getUnlockedRelicCount();
+    return `
+      <div class="speedrun-top-bar" style="flex-wrap: wrap; gap: 8px;">
+        <div class="speedrun-brand" style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+          <span class="speedrun-bolt-badge"><i class="fa-solid fa-bolt"></i> Rapid Fire</span>
+          <div class="rfb-mode-switch-group" role="tablist" aria-label="Rapid Fire mode">
+            <button type="button" class="rfb-mode-switch-btn blitz ${isBlitz ? 'active' : ''}" onclick="window.setSpeedRunMode('blitz');">
+              <i class="fa-solid fa-gamepad"></i> Solo Blitz
+            </button>
+            <button type="button" class="rfb-mode-switch-btn whiteboard ${!isBlitz ? 'active' : ''}" onclick="window.setSpeedRunMode('whiteboard');">
+              <i class="fa-solid fa-chalkboard-user"></i> Whiteboard Drill
+            </button>
+          </div>
+          <span class="speedrun-unit-title" id="speedrun-top-subtitle">${subtitle}</span>
+        </div>
+
+        ${
+          !isBlitz
+            ? `
+          <div class="speedrun-pace-group">
+            <button type="button" class="speedrun-pace-btn ${speedRunPace === 8 ? 'active' : ''}" onclick="window.setSpeedRunPace(8);">8s</button>
+            <button type="button" class="speedrun-pace-btn ${speedRunPace === 10 ? 'active' : ''}" onclick="window.setSpeedRunPace(10);">10s</button>
+            <button type="button" class="speedrun-pace-btn ${speedRunPace === 15 ? 'active' : ''}" onclick="window.setSpeedRunPace(15);">15s</button>
+            <button type="button" class="speedrun-pace-btn ${speedRunPace === 0 ? 'active' : ''}" onclick="window.setSpeedRunPace(0);">Manual</button>
+          </div>
+        `
+            : `
+          <div style="display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+            <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('relics');" title="View your unlocked Historical Relics">
+              🏛️ Relics (<span id="rfb-top-relic-count">${unlockedRelics}/${HISTORICAL_RELICS.length}</span>)
+            </button>
+            <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('leaderboard');" title="View Year-Group &amp; House Rankings">
+              🍫 Rankings
+            </button>
+          </div>
+        `
+        }
+
+        <div class="speedrun-top-actions">
+          <button type="button" class="btn-speedrun-sound" onclick="window.toggleSpeedRunMute();" id="btn-speedrun-sound-top">
+            ${window._speedRunMuted ? '<i class="fa-solid fa-volume-xmark" style="color: #ef4444;"></i> Muted' : '<i class="fa-solid fa-volume-high" style="color: #38bdf8;"></i> Sound On'}
+          </button>
+          ${
+            !isBlitz
+              ? `
+            <button type="button" class="btn-speedrun-pause-top" onclick="window.toggleSpeedRunPause();" id="btn-speedrun-pause-top">
+              <i class="fa-solid fa-pause"></i> Pause (P)
+            </button>
+          `
+              : ''
+          }
+          <button type="button" class="btn-speedrun-close" onclick="window.stopDoNowSpeedRun();" title="Exit Rapid Fire (Esc)">
+            <i class="fa-solid fa-xmark"></i> Exit (Esc)
+          </button>
+        </div>
+      </div>
+    `;
+  }
+
+  window.setSpeedRunMode = function (nextMode, initialBlitzTab = 'play') {
+    const overlay = document.getElementById('donow-speedrun-overlay');
+    if (!overlay || !window._speedRunIsActive) return;
+    clearInterval(speedRunTimerInterval);
+    clearTimeout(speedRunAutoAdvanceTimer);
+
+    const resolved = nextMode === 'whiteboard' ? 'whiteboard' : 'blitz';
+    window._speedRunMode = resolved;
+    const subtitle = window.currentDoNowSubtitle || 'Rapid-Fire Retrieval Drill';
+
+    overlay.innerHTML = `
+      ${renderSpeedRunTopBarHTML(resolved, subtitle)}
+      <div class="speedrun-stage" id="speedrun-stage"></div>
+      <div class="speedrun-bottom-bar" id="speedrun-bottom-bar" style="${resolved === 'blitz' ? 'display:none;' : ''}"></div>
+    `;
+
+    if (resolved === 'blitz') {
+      initSoloBlitzSession({
+        questions: speedRunQuestions,
+        activeUnit: window.currentGcseActiveUnit,
+        unitId: window.currentDoNowUnitMeta?.unitId || window.currentUnitId || '',
+        subtitle,
+        isKs2: isKs2Unit(window.currentGcseActiveUnit, window.currentDoNowUnitMeta?.unitId || window.currentUnitId || ''),
+        initialTab: initialBlitzTab,
+      });
+    } else {
+      speedRunCurrentIndex = 0;
+      speedRunIsRevealed = false;
+      speedRunIsPaused = false;
+      renderSpeedRunCurrentQuestionDOM();
+      if (speedRunPace > 0) {
+        startSpeedRunCountdown();
+      }
+    }
+  };
+
+  window.startDoNowSpeedRun = function (forceShuffle = false, requestedMode = null, initialBlitzTab = 'play') {
     if (typeof document === 'undefined') return;
 
     // Load active questions or generate from current scope or DOM
@@ -3062,44 +3186,8 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
       document.body.appendChild(overlay);
     }
 
-    const subtitle = window.currentDoNowSubtitle || 'Rapid-Fire Retrieval Drill';
-
-    overlay.innerHTML = `
-      <div class="speedrun-top-bar">
-        <div class="speedrun-brand">
-          <span class="speedrun-bolt-badge"><i class="fa-solid fa-bolt"></i> Rapid Fire</span>
-          <span class="speedrun-unit-title" id="speedrun-top-subtitle">${subtitle}</span>
-        </div>
-
-        <div class="speedrun-pace-group">
-          <button type="button" class="speedrun-pace-btn ${speedRunPace === 8 ? 'active' : ''}" onclick="window.setSpeedRunPace(8);">8s</button>
-          <button type="button" class="speedrun-pace-btn ${speedRunPace === 10 ? 'active' : ''}" onclick="window.setSpeedRunPace(10);">10s</button>
-          <button type="button" class="speedrun-pace-btn ${speedRunPace === 15 ? 'active' : ''}" onclick="window.setSpeedRunPace(15);">15s</button>
-          <button type="button" class="speedrun-pace-btn ${speedRunPace === 0 ? 'active' : ''}" onclick="window.setSpeedRunPace(0);">Manual</button>
-        </div>
-
-        <div class="speedrun-top-actions">
-          <button type="button" class="btn-speedrun-sound" onclick="window.toggleSpeedRunMute();" id="btn-speedrun-sound-top">
-            ${window._speedRunMuted ? '<i class="fa-solid fa-volume-xmark" style="color: #ef4444;"></i> Muted' : '<i class="fa-solid fa-volume-high" style="color: #38bdf8;"></i> Sound On'}
-          </button>
-          <button type="button" class="btn-speedrun-pause-top" onclick="window.toggleSpeedRunPause();" id="btn-speedrun-pause-top">
-            <i class="fa-solid fa-pause"></i> Pause (P)
-          </button>
-          <button type="button" class="btn-speedrun-close" onclick="window.stopDoNowSpeedRun();" title="Exit Rapid Fire (Esc)">
-            <i class="fa-solid fa-xmark"></i> Exit (Esc)
-          </button>
-        </div>
-      </div>
-
-      <div class="speedrun-stage" id="speedrun-stage"></div>
-
-      <div class="speedrun-bottom-bar" id="speedrun-bottom-bar"></div>
-    `;
-
-    renderSpeedRunCurrentQuestionDOM();
-    if (speedRunPace > 0) {
-      startSpeedRunCountdown();
-    }
+    const activeMode = resolveDefaultSpeedRunMode(requestedMode);
+    window.setSpeedRunMode(activeMode, initialBlitzTab);
   };
 
   window.speedRunRevealNow = function (fromTimer = false) {
@@ -3269,6 +3357,26 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
         const key = e.key;
         const code = e.code;
 
+        // Exit: Escape (works in both Solo Blitz and Whiteboard Drill)
+        if (key === 'Escape') {
+          e.preventDefault();
+          window.stopDoNowSpeedRun();
+          return;
+        }
+
+        // Mute toggle: 'm' or 'M'
+        if ((key === 'm' || key === 'M') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          e.preventDefault();
+          window.toggleSpeedRunMute();
+          return;
+        }
+
+        // Delegate Solo Blitz shortcuts (1-4 options, Enter/Space next)
+        if (isSoloBlitzActive()) {
+          handleSoloBlitzKeydown(e);
+          return;
+        }
+
         // Next/Advance: Space, Enter, PageDown, ArrowRight, ArrowDown
         if (code === 'Space' || key === 'Enter' || key === 'PageDown' || key === 'ArrowRight' || key === 'ArrowDown') {
           e.preventDefault();
@@ -3290,19 +3398,6 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
           return;
         }
 
-        // Mute toggle: 'm' or 'M'
-        if ((key === 'm' || key === 'M') && !e.ctrlKey && !e.metaKey && !e.altKey) {
-          e.preventDefault();
-          window.toggleSpeedRunMute();
-          return;
-        }
-
-        // Exit: Escape
-        if (key === 'Escape') {
-          e.preventDefault();
-          window.stopDoNowSpeedRun();
-          return;
-        }
         return;
       }
 

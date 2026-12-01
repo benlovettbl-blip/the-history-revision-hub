@@ -5,6 +5,7 @@
  */
 
 import { getScopedChessEndpoint } from '../../engine/staff_auth.js';
+import { MASTER_HISTORICAL_CALLSIGNS } from '../../data/historical_callsigns.js';
 
 export const SIEGE_HOUSES = {
   victory: {
@@ -75,6 +76,7 @@ export function checkSafeThreeInitials(raw) {
 
 const LOCAL_STORAGE_KEY = 'hh_siege_leaderboard_v2';
 const PROFILE_STORAGE_KEY = 'hh_siege_pupil_profile_v2';
+const UNIFIED_PASSPORT_KEY = 'hh_pupil_passport_v1';
 
 function generateClaimPin() {
   return String(1000 + Math.floor(Math.random() * 9000));
@@ -83,26 +85,35 @@ function generateClaimPin() {
 export function loadSavedPupilProfile(isKs2 = false) {
   const defaultYear = isKs2 ? 'Y5' : 'Y10';
   try {
-    const raw = JSON.parse(localStorage.getItem(PROFILE_STORAGE_KEY) || '{}');
+    const rawPassport = JSON.parse(localStorage.getItem(UNIFIED_PASSPORT_KEY) || 'null');
+    const rawLegacy = JSON.parse(localStorage.getItem(PROFILE_STORAGE_KEY) || 'null');
+    const raw = rawPassport || rawLegacy || {};
     const check = checkSafeThreeInitials(raw.initials || '');
+    const callsign = MASTER_HISTORICAL_CALLSIGNS.includes(raw.callsign) ? raw.callsign : '';
     const house = SIEGE_HOUSES[raw.house] ? raw.house : 'victory';
-    const validYears = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
+    const validYears = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
     const yearGroup = validYears.includes(raw.yearGroup) ? raw.yearGroup : defaultYear;
     const claimPin = /^\d{4}$/.test(String(raw.claimPin || '')) ? String(raw.claimPin) : generateClaimPin();
     return {
+      callsign,
       initials: check.valid ? check.clean : '',
       house,
       yearGroup,
       claimPin,
     };
   } catch (_) {
-    return { initials: '', house: 'victory', yearGroup: defaultYear, claimPin: generateClaimPin() };
+    return { callsign: '', initials: '', house: 'victory', yearGroup: defaultYear, claimPin: generateClaimPin() };
   }
 }
 
 export function savePupilProfile(profile) {
   try {
-    localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(profile));
+    const clean = {
+      ...profile,
+      callsign: MASTER_HISTORICAL_CALLSIGNS.includes(profile?.callsign) ? profile.callsign : '',
+    };
+    localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(clean));
+    localStorage.setItem(UNIFIED_PASSPORT_KEY, JSON.stringify(clean));
   } catch (_) {}
 }
 
@@ -196,7 +207,17 @@ export async function fetchSiegeLeaderboard() {
   return local;
 }
 
-export async function submitSiegeScore({ initials, house, yearGroup, claimPin, score, wave, accuracy, unitId }) {
+export async function submitSiegeScore({
+  callsign = '',
+  initials,
+  house,
+  yearGroup,
+  claimPin,
+  score,
+  wave,
+  accuracy,
+  unitId,
+}) {
   const check = checkSafeThreeInitials(initials);
   if (!check.valid) return { ok: false, error: check.reason };
   if (!SIEGE_HOUSES[house]) return { ok: false, error: 'Please pick your House.' };
@@ -204,6 +225,7 @@ export async function submitSiegeScore({ initials, house, yearGroup, claimPin, s
   if (!/^\d{4}$/.test(cleanPin)) {
     return { ok: false, error: 'Enter a 4-digit Claim PIN (e.g. 4829).' };
   }
+  const cleanCallsign = MASTER_HISTORICAL_CALLSIGNS.includes(callsign) ? callsign : '';
 
   const rewards = computeRunRewards(score, wave, accuracy);
   if (!rewards.eligible) {
@@ -211,7 +233,7 @@ export async function submitSiegeScore({ initials, house, yearGroup, claimPin, s
   }
 
   const cleanInitials = check.clean;
-  savePupilProfile({ initials: cleanInitials, house, yearGroup, claimPin: cleanPin });
+  savePupilProfile({ callsign: cleanCallsign, initials: cleanInitials, house, yearGroup, claimPin: cleanPin });
 
   const local = readLocalBoard();
   const localTag = `${cleanInitials}_${yearGroup}_${house}_${cleanPin}`;
@@ -222,6 +244,40 @@ export async function submitSiegeScore({ initials, house, yearGroup, claimPin, s
   const dailyCapped = runsToday >= 3;
   const grantedLadderPts = dailyCapped ? 0 : rewards.ladderPts;
   const grantedHousePts = dailyCapped ? 0 : rewards.housePts;
+
+  if (!isLocalDevWithoutFunctions()) {
+    try {
+      const res = await fetch(resolveApiUrl('action=siege_submit'), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'siege_submit',
+          callsign: cleanCallsign,
+          initials: cleanInitials,
+          house,
+          yearGroup,
+          claimPin: cleanPin,
+          score: Math.round(score),
+          wave,
+          accuracy,
+          unitId,
+        }),
+      });
+      const remote = await res.json().catch(() => null);
+      if (!res.ok || (remote && remote.ok === false)) {
+        return { ok: false, error: remote?.error || 'Could not bank points.' };
+      }
+      if (remote && remote.ok) {
+        return {
+          ok: true,
+          dailyCapped: Boolean(remote.dailyCapped),
+          grantedLadderPts: remote.grantedLadderPts ?? grantedLadderPts,
+          grantedHousePts: remote.grantedHousePts ?? grantedHousePts,
+          board: mergeBoards(local, remote),
+        };
+      }
+    } catch (_) {}
+  }
 
   if (!dailyCapped) {
     dailyRuns[runKey] = runsToday + 1;
@@ -235,6 +291,7 @@ export async function submitSiegeScore({ initials, house, yearGroup, claimPin, s
     const nextPts = (Number(prev.seasonPts) || 0) + grantedLadderPts;
     local.entries[existingIdx] = {
       ...prev,
+      callsign: cleanCallsign || prev.callsign || '',
       seasonPts: nextPts,
       score: nextPts,
       wave: Math.max(Number(prev.wave) || 1, wave),
@@ -246,6 +303,7 @@ export async function submitSiegeScore({ initials, house, yearGroup, claimPin, s
     local.entries.push({
       id: `sd_${Date.now()}`,
       pinTag: localTag,
+      callsign: cleanCallsign,
       initials: cleanInitials,
       house,
       yearGroup,
@@ -264,38 +322,6 @@ export async function submitSiegeScore({ initials, house, yearGroup, claimPin, s
   local.dailyRuns = dailyRuns;
   local.updatedAt = Date.now();
   writeLocalBoard(local);
-
-  if (!isLocalDevWithoutFunctions()) {
-    try {
-      const res = await fetch(resolveApiUrl('action=siege_submit'), {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          action: 'siege_submit',
-          initials: cleanInitials,
-          house,
-          yearGroup,
-          claimPin: cleanPin,
-          score: Math.round(score),
-          wave,
-          accuracy,
-          unitId,
-        }),
-      });
-      if (res.ok) {
-        const remote = await res.json();
-        if (remote && remote.ok) {
-          return {
-            ok: true,
-            dailyCapped: Boolean(remote.dailyCapped),
-            grantedLadderPts: remote.grantedLadderPts ?? grantedLadderPts,
-            grantedHousePts: remote.grantedHousePts ?? grantedHousePts,
-            board: mergeBoards(local, remote),
-          };
-        }
-      }
-    } catch (_) {}
-  }
 
   return {
     ok: true,
@@ -343,7 +369,7 @@ export function renderLeaderboardHTML(board, highlightKey = '') {
             return `
               <div class="sd-lb-row ${i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}">
                 <span class="sd-lb-rank">${rankBadge}</span>
-                <span class="sd-lb-init">${e.initials}</span>
+                <span class="sd-lb-init" title="${e.callsign || e.initials}">${e.callsign ? `${e.callsign} (${e.initials})` : e.initials}</span>
                 <span class="sd-lb-year">${e.yearGroup}</span>
                 <span class="sd-lb-house" style="background:${h.badgeBg};border-color:${h.border};color:${h.text};">
                   ${h.icon} ${h.name}

@@ -154,8 +154,11 @@ export function clearStaffSyncAuthDigest() {
   }
 }
 
-export function getScopedChessEndpoint(baseEndpoint = '/.netlify/functions/chess_sync') {
-  if (typeof window === 'undefined') return baseEndpoint;
+export function getScopedChessEndpoint(baseEndpoint = '/api/chess_sync', extraQuery = '') {
+  const cleanExtra = String(extraQuery || '').replace(/^[?&]+/, '');
+  if (typeof window === 'undefined') {
+    return cleanExtra ? `${baseEndpoint}?${cleanExtra}` : baseEndpoint;
+  }
   try {
     const params = new URLSearchParams(window.location.search);
     const rawRoom = params.get('room') || params.get('school') || localStorage.getItem('chess_room_slug') || '';
@@ -166,9 +169,10 @@ export function getScopedChessEndpoint(baseEndpoint = '/.netlify/functions/chess
       .replace(/^_+|_+$/g, '')
       .slice(0, 48);
     if (slug) {
-      return `${baseEndpoint}?room=${encodeURIComponent(slug)}`;
+      const roomPart = `room=${encodeURIComponent(slug)}`;
+      return `${baseEndpoint}?${roomPart}${cleanExtra ? `&${cleanExtra}` : ''}`;
     }
   } catch (e) {}
-  return baseEndpoint;
+  return cleanExtra ? `${baseEndpoint}?${cleanExtra}` : baseEndpoint;
 }
 

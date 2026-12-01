@@ -16,6 +16,7 @@ import {
   computeRunRewards,
   renderLeaderboardHTML,
 } from './siege_leaderboard.js';
+import { MASTER_HISTORICAL_CALLSIGNS, getCallsignsForUnit } from '../../data/historical_callsigns.js';
 
 const WORLD_W = 960;
 const WORLD_H = 540;
@@ -1186,10 +1187,11 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
     overlayEl.classList.remove('hidden');
     const saved = loadSavedPupilProfile(isKs2);
+    let pickedCallsign = saved.callsign || '';
     let pickedHouse = saved.house;
     let pickedYear = saved.yearGroup;
     let currentPin = saved.claimPin;
-    const yearOptions = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
+    const yearOptions = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
 
     cachedBoard = await fetchSiegeLeaderboard();
     if (destroyed) return;
@@ -1219,6 +1221,16 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         <div class="sd-submit-box">
           <div style="font-size:0.78rem;font-weight:900;color:#fde047;margin-bottom:7px;">
             🏅 Bank +${rewards.ladderPts} Season Ladder Pts &amp; +${rewards.housePts} House ${rewards.housePts === 1 ? 'Pt' : 'Pts'} ${rewards.scholarBonus ? '✨ (1.5× Scholar Bonus!)' : ''}
+          </div>
+          <div class="sd-submit-row" style="margin-bottom:6px;gap:6px;">
+            <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;flex:1 1 260px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+              Callsign:
+              <input type="search" id="sd-callsign-filter" placeholder="🔍 Filter ${MASTER_HISTORICAL_CALLSIGNS.length}…" style="font-size:16px;padding:4px 8px;border-radius:7px;background:#0f172a;color:#fff;border:1px solid rgba(148,163,184,0.4);width:128px;" />
+              <select id="sd-callsign-sel" style="font-size:16px;padding:5px 8px;border-radius:7px;background:#0f172a;color:#fff;border:1px solid rgba(148,163,184,0.4);max-width:230px;">
+                <option value="" ${!pickedCallsign ? 'selected' : ''}>— Choose Historical Callsign —</option>
+                ${getCallsignsForUnit(ctx.unitId).map((cs) => `<option value="${cs}" ${cs === pickedCallsign ? 'selected' : ''}>${cs}</option>`).join('')}
+              </select>
+            </label>
           </div>
           <div class="sd-submit-row">
             <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;">
@@ -1287,6 +1299,31 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         </div>
       `;
 
+      const csSel = modalEl.querySelector('#sd-callsign-sel');
+      const csFilter = modalEl.querySelector('#sd-callsign-filter');
+      if (csSel) {
+        csSel.addEventListener('change', () => {
+          pickedCallsign = csSel.value;
+        });
+      }
+      if (csFilter && csSel) {
+        csFilter.addEventListener('input', () => {
+          const q = csFilter.value.trim().toLowerCase();
+          const pool = getCallsignsForUnit(ctx.unitId);
+          const matches = q ? pool.filter((cs) => cs.toLowerCase().includes(q) || cs === pickedCallsign) : pool;
+          csSel.innerHTML = [
+            `<option value="" ${!pickedCallsign ? 'selected' : ''}>— Choose Historical Callsign —</option>`,
+            ...matches.map((cs) => `<option value="${cs}" ${cs === pickedCallsign ? 'selected' : ''}>${cs}</option>`),
+          ].join('');
+          if (q && matches.length > 0) {
+            const first = pool.find((cs) => cs.toLowerCase().includes(q));
+            if (first) {
+              csSel.value = first;
+              pickedCallsign = first;
+            }
+          }
+        });
+      }
       const inp = modalEl.querySelector('#sd-init-inp');
       if (inp) {
         inp.addEventListener('input', () => {
@@ -1335,6 +1372,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           postBtn.disabled = true;
           postBtn.textContent = 'Banking...';
           const res = await submitSiegeScore({
+            callsign: pickedCallsign,
             initials: check.clean,
             house: pickedHouse,
             yearGroup: pickedYear,

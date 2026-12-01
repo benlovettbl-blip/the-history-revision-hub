@@ -44,6 +44,11 @@ if (typeof window !== 'undefined') {
     window.openUnifiedTeacherGuidance = mod.openUnifiedTeacherGuidance;
     return mod.openUnifiedTeacherGuidance(...args);
   };
+  window.openSchoolRankingsModal = async (...args) => {
+    const mod = await import('./engine/school_rankings.js');
+    window.openSchoolRankingsModal = mod.openSchoolRankingsModal;
+    return mod.openSchoolRankingsModal(...args);
+  };
   window.openLiveWarRoomJoin = async (...args) => {
     const mod = await import('./live_war_room.js');
     mod.registerLiveWarRoomGlobals();
