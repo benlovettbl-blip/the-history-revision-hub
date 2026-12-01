@@ -343,7 +343,7 @@ function renderStandardFrontCover({
       </div>
 
       <!-- 4. Uncropped Split Archival Hero Plate + Curatorial Source Panel -->
-      <div style="border: 1.6px solid #0f172a; border-radius: 4px; overflow: hidden; background: #ffffff; display: grid; grid-template-columns: 1.12fr 0.88fr; height: ${heroHeightMm}mm; flex-shrink: 0;">
+      <div style="border: 1.6px solid #0f172a; border-radius: 4px; overflow: hidden; background: #ffffff; display: grid; grid-template-columns: ${Array.isArray(heroImage.overviewParagraphs) && heroImage.overviewParagraphs.length > 0 ? '1.02fr 0.98fr' : '1.12fr 0.88fr'}; height: ${heroHeightMm}mm; flex-shrink: 0;">
         <!-- Left: Uncropped Authentic Archival Frame -->
         <div style="background: #0b1120; display: flex; flex-direction: column; justify-content: space-between; height: 100%; overflow: hidden; border-right: 1.5px solid #0f172a;">
           <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 3px; overflow: hidden;">
@@ -355,8 +355,39 @@ function renderStandardFrontCover({
           </div>
         </div>
 
-        <!-- Right: Curatorial Investigation Panel -->
-        <div style="padding: 5px 8px; display: flex; flex-direction: column; justify-content: space-between; background: #f8fafc; height: 100%; box-sizing: border-box; overflow: hidden;">
+        <!-- Right: Unit Overview Blurb OR Curatorial Investigation Panel -->
+        <div style="padding: ${Array.isArray(heroImage.overviewParagraphs) && heroImage.overviewParagraphs.length > 0 ? '7px 10px' : '5px 8px'}; display: flex; flex-direction: column; justify-content: space-between; background: #f8fafc; height: 100%; box-sizing: border-box; overflow: hidden;">
+          ${
+            Array.isArray(heroImage.overviewParagraphs) && heroImage.overviewParagraphs.length > 0
+              ? `
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #1e3a8a;">
+                ${heroImage.overviewBadge || 'Unit Overview'}
+              </span>
+              <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; background: #e2e8f0; color: #0f172a; padding: 1px 5px; border-radius: 2px;">
+                ${heroImage.overviewPeriod || dateRange}
+              </span>
+            </div>
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.8pt; font-weight: 900; color: #0f172a; line-height: 1.16; margin-bottom: 5px;">
+              ${heroImage.overviewTitle || title}
+            </div>
+            ${heroImage.overviewParagraphs
+              .map(
+                (p) => `
+            <p style="font-family: 'Georgia', serif; font-size: 8.1pt; color: #1e293b; line-height: 1.36; margin: 0 0 6px 0;">
+              ${p}
+            </p>`,
+              )
+              .join('')}
+          </div>
+
+          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 3.5px solid #1e3a8a; border-radius: 2px; padding: 4.5px 7px; margin-top: 2px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.28; color: #0f172a;">
+              <strong style="text-transform: uppercase; color: #1e3a8a; font-size: 6.6pt;">Key Question:</strong> <em>${heroImage.overviewQuestion || hingeQuestion}</em>
+            </div>
+          </div>`
+              : `
           <div>
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
               <span style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #b91c1c;">
@@ -392,7 +423,8 @@ function renderStandardFrontCover({
             <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.18; color: #0f172a;">
               <strong style="text-transform: uppercase; color: #b91c1c; font-size: 5.8pt;">Class Discussion:</strong> <em>${hingeQuestion}</em>
             </div>
-          </div>
+          </div>`
+          }
         </div>
       </div>
 

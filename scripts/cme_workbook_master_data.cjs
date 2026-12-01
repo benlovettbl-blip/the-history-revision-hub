@@ -1106,6 +1106,14 @@ const CME_BOOKLETS = {
         "Wooden signing desk where Israel and the PLO sealed mutual recognition without resolving Jerusalem, refugees, or borders."
       ],
       "hingeQuestion": "Why did the 1993 Oslo Accords achieve historic mutual recognition yet still leave the hardest issues unresolved by 1995?",
+      "overviewBadge": "Unit Overview",
+      "overviewPeriod": "1974–1995",
+      "overviewTitle": "The Search for Peace, 1974–95",
+      "overviewParagraphs": [
+        "After the 1973 Yom Kippur War, US shuttle diplomacy, Anwar Sadat’s 1977 visit to Jerusalem, and Jimmy Carter’s Camp David Accords produced the 1979 Treaty of Washington—making Egypt the first Arab state to sign peace with Israel.",
+        "Elsewhere, peace proved far harder to reach: Israel’s 1982 invasion of Lebanon, the stone-throwing First Intifada (1987–93), and the secret 1993–95 Oslo Accords brought historic recognition—yet extremist violence and Rabin’s 1995 murder left final peace unresolved."
+      ],
+      "overviewQuestion": "Why did diplomacy succeed with Egypt in 1979 yet stall over Palestinian statehood by 1995?",
       "hubUrl": "https://historyrevisionhub.co.uk/?view=lessons&unit=cme_new&lesson=kt3.1-shuttle-camp-david"
     },
     "centrefold": {

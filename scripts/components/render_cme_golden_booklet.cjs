@@ -63,7 +63,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
       const pillText = isThematic ? st.theme || st.date || st.dates || '' : st.date || st.dates || '';
       return `
             <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.24; border-bottom: ${idx < cfg.stages.length - 1 ? '0.65px dotted #94a3b8' : 'none'}; padding-bottom: ${idx < cfg.stages.length - 1 ? '1.8px' : '0'};">
-              <span style="font-weight: 900; font-size: 7.7pt; min-width: 22px; color: #1e3a8a;">[${cfg.lessonNum}.${st.step}]</span>
+              <span style="font-weight: 900; font-size: 7.7pt; min-width: 18px; color: #1e3a8a;">Q${st.step}.</span>
               <span style="font-weight: 800; font-size: 7.4pt; min-width: 66px; color: #9a3412; white-space: nowrap;">${esc(pillText)}</span>
               <span style="font-weight: 700; color: #0f172a; flex: 1;">${st.questionHeading}</span>
             </div>`;
@@ -73,10 +73,10 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
   const kt3WorkedLine1Attr =
     isKt3FirstEmpireVerso && leftPageNum === 2
       ? booklet.keyTopicNum === 1
-        ? `data-worked-cue="[1.1] 1945–47" data-worked-note="[MODELLED STAGE 1 NOTE] Post-WWII exhaustion → King David Hotel bombing (1946) → Britain hands Mandate to UN (1947)"`
+        ? `data-worked-cue="Q1. 1945–47" data-worked-note="[MODELLED Q1 NOTE] Post-WWII exhaustion → King David Hotel bombing (1946) → Britain hands Mandate to UN (1947)"`
         : booklet.keyTopicNum === 2
-          ? `data-worked-cue="[1.1] 1964–66" data-worked-note="[MODELLED STAGE 1 NOTE] National Water Carrier (1964) → Arab Headwater Diversion &amp; Fatah raids → border clashes"`
-          : `data-worked-cue="[1.1] 1973–75" data-worked-note="[MODELLED STAGE 1 NOTE] Oct 1973 oil shock → Kissinger shuttle flights → Sinai I/II &amp; Suez reopened (June 1975)"`
+          ? `data-worked-cue="Q1. 1964–66" data-worked-note="[MODELLED Q1 NOTE] National Water Carrier (1964) → Arab Headwater Diversion &amp; Fatah raids → border clashes"`
+          : `data-worked-cue="Q1. 1973–75" data-worked-note="[MODELLED Q1 NOTE] Oct 1973 oil shock → Kissinger shuttle flights → Sinai I/II &amp; Suez reopened (June 1975)"`
       : '';
 
   const stagesHtml = cfg.stages
@@ -236,8 +236,8 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
       <!-- First-Empire-Style Top 5-Stage Narrative Questions Roadmap Box -->
       <div style="border: 1.4px solid #1e3a8a; border-radius: 3.5px; margin-bottom: 3.5px; background: #ffffff; overflow: hidden; flex-shrink: 0;">
         <div style="background: #1e3a8a; color: #ffffff; padding: 2.5px 7px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
-          <span>5-Stage Narrative Questions &bull; Paragraphs [${cfg.lessonNum}.1]–[${cfg.lessonNum}.5]</span>
-          <span style="color: #fde68a;">Jot Stage Numbers &amp; Dates in Margin &bull; Write Notes Below</span>
+          <span>Narrative Questions 1–5</span>
+          <span style="color: #fde68a;">Jot Q1–Q5 &amp; Dates in Margin &bull; Write Notes Below</span>
         </div>
         <div style="padding: 3.5px 7px; display: flex; flex-direction: column; gap: 2px;">
           ${kt3RoadmapRowsHtml}
@@ -864,6 +864,11 @@ function buildCmeGoldenBookletHtml(booklet) {
       caption: booklet.cover.caption,
       clues: booklet.cover.clues,
       hingeQuestion: booklet.cover.hingeQuestion,
+      overviewBadge: booklet.cover.overviewBadge,
+      overviewPeriod: booklet.cover.overviewPeriod,
+      overviewTitle: booklet.cover.overviewTitle,
+      overviewParagraphs: booklet.cover.overviewParagraphs,
+      overviewQuestion: booklet.cover.overviewQuestion,
       hubUrl: booklet.cover.hubUrl,
     },
     footerQuip: `${booklet.runningFooterLeft} • ${booklet.runningFooterRight}`,
