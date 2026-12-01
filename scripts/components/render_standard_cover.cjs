@@ -1408,8 +1408,8 @@ function renderStandardBackCover({
         </div>
       </div>
 
-      <!-- 2. Pupil Name, Class & Target Grade Bar (Open Unlined Strip) -->
-      <div style="border: 1.5px solid #000000; border-radius: 3px; padding: 4px 10px; background: #ffffff; display: grid; grid-template-columns: 2.2fr 1fr 1fr; gap: 12px; align-items: center; flex-shrink: 0;">
+      <!-- 2. Pupil Name, Class, Target & CWA Bar (Open Unlined Strip) -->
+      <div style="border: 1.5px solid #000000; border-radius: 3px; padding: 4px 10px; background: #ffffff; display: grid; grid-template-columns: 2fr 0.9fr 0.9fr 0.9fr; gap: 10px; align-items: center; flex-shrink: 0;">
         <div style="display: flex; align-items: baseline; gap: 5px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">Name:</span>
           <div style="flex: 1; height: 14px;"></div>
@@ -1420,6 +1420,10 @@ function renderStandardBackCover({
         </div>
         <div style="display: flex; align-items: baseline; gap: 5px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">Target:</span>
+          <div style="flex: 1; height: 14px;"></div>
+        </div>
+        <div style="display: flex; align-items: baseline; gap: 5px;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">CWA:</span>
           <div style="flex: 1; height: 14px;"></div>
         </div>
       </div>
