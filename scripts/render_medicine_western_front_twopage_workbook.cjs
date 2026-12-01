@@ -963,11 +963,11 @@ const WF_LESSON_EXAM_EXTRAS = {
     followUpC: {
       badge: 'SOURCE C',
       type: 'written',
-      subtitle: 'QAIMNS Surgical Sister’s Journal • No. 10 CCS, Remy Siding',
+      subtitle: 'Surgical Sister’s Journal • No. 10 CCS, Remy Siding',
       date: 'August 1917',
       extract:
         '“In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”',
-      provenance: 'Wartime nursing journal of a QAIMNS Sister at No. 10 Casualty Clearing Station, Third Ypres (August 1917).',
+      provenance: 'Wartime nursing journal of a Surgical Sister at No. 10 Casualty Clearing Station, Third Ypres (August 1917).',
       stem: 'Study Source C. How could you follow up Source C to find out more about how triage and surgery operated at Casualty Clearing Stations? [4 marks]',
     },
     followUpD: {
@@ -978,7 +978,7 @@ const WF_LESSON_EXAM_EXTRAS = {
       extract:
         '“In the winter of 1916, our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais. The British military authorities had initially refused to allow women drivers near the front, claiming the work was too harrowing and dangerous for females. We drive heavy motor ambulances through blizzards and pitch-black nights without headlights.”',
       provenance: 'Memoir of an Ambulance Driver in the First Aid Nursing Yeomanry (FANY), Calais Sector (1917), IWM Documents.',
-      stem: 'Study Source D. How could you follow up Source D to find out more about the contribution of women volunteers (FANY & QAIMNS) to medical transport and care? [4 marks]',
+      stem: 'Study Source D. How could you follow up Source D to find out more about the contribution of FANY women volunteers to medical transport and care? [4 marks]',
     },
   },
   5: {
@@ -2098,10 +2098,32 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
         </div>
       </div>
 
-      <!-- Master Wide Colour Painting Plate (Uncropped object-fit: contain) -->
-      <div style="margin: 2px 0 3px 0; border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff;">
-        <div style="height: 94mm; background: #0f172a; display: flex; justify-content: center; align-items: center; overflow: hidden; padding: 2px;">
-          <img src="${coverImgBase64}" alt="Stretcher Bearers of the Royal Army Medical Corps (RAMC) Lifting a Wounded Man out of a Trench by Gilbert Rogers (c1919)" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+      <!-- Master Colour Painting Plate + Historical Overview (Clean Split Layout — Zero Black Sidebars) -->
+      <div style="margin: 2px 0 4px 0; border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff;">
+        <div style="display: grid; grid-template-columns: 94mm 1fr; height: 96mm; background: #ffffff;">
+          <div style="background: #ffffff; border-right: 1.4px solid #0f284e; display: flex; justify-content: center; align-items: center; overflow: hidden;">
+            <img src="${coverImgBase64}" alt="Stretcher Bearers of the Royal Army Medical Corps (RAMC) Lifting a Wounded Man out of a Trench by Gilbert Rogers (c1919)" style="width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block;">
+          </div>
+          <div style="padding: 11px 14px; display: flex; flex-direction: column; justify-content: space-between; background: #ffffff;">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+                <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; color: #0f284e;">Historic Environment Overview</span>
+                <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #0f284e; background: #f1f5f9; padding: 1.5px 7px; border-radius: 2px;">1914&ndash;1918</span>
+              </div>
+              <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.4pt; font-weight: 900; color: #0f284e; margin: 0 0 8px 0; line-height: 1.15;">
+                Surgery &amp; Survival in the Mud of Flanders
+              </h2>
+              <p style="font-family: 'Georgia', serif; font-size: 9.5pt; line-height: 1.46; color: #1e293b; margin: 0 0 9px 0;">
+                Across the waterlogged clay of Ypres, the Somme, Arras, and Cambrai, industrialised artillery, shrapnel, poison gas, and manure-soaked soil confronted British doctors with wounds and infections on an unprecedented scale.
+              </p>
+              <p style="font-family: 'Georgia', serif; font-size: 9.5pt; line-height: 1.46; color: #1e293b; margin: 0;">
+                Between 1914 and 1918, the RAMC and FANY volunteers forged a six-stage chain of evacuation and pioneered the Thomas Splint, Carrel-Dakin irrigation, mobile X-rays, blood banks, brain surgery, and facial reconstruction.
+              </p>
+            </div>
+            <div style="border-left: 3.5px solid #b91c1c; background: #f8fafc; padding: 6.5px 10px; font-family: 'Inter', sans-serif; font-size: 8.3pt; line-height: 1.36; color: #0f172a;">
+              <strong style="color: #b91c1c; text-transform: uppercase;">Key Question:</strong> <em>How did the physical challenges of the Western Front force British military medicine to transform surgery and evacuation by 1918?</em>
+            </div>
+          </div>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.0pt; color: #0f284e; padding: 3px 8px; border-top: 1.5px solid #0f284e; background: #ffffff;">
           <span><strong>Primary Visual Evidence:</strong> <em>Stretcher Bearers of the RAMC Lifting a Wounded Man out of a Trench</em> &bull; Gilbert Rogers (c. 1919)</span>
