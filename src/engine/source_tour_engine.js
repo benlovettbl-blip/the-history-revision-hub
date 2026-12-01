@@ -502,7 +502,7 @@ export function openSourceTour(tourId) {
         </div>
         <div class="hrh-tour-transport">
           <button type="button" class="hrh-tour-btn" data-tour-play title="Play / Pause (Space)">
-            <i class="fas fa-pause"></i><span>Pause</span>
+            <i class="fas fa-play"></i><span>Play</span>
           </button>
           <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-replay title="Restart from beginning">
             <i class="fas fa-redo"></i>
@@ -533,6 +533,7 @@ export function openSourceTour(tourId) {
   window.__hrhActiveTourAudio = audio;
 
   let currentBeatIdx = -1;
+  let hasStartedPlayback = false;
 
   const computeCameraTransform = (beat) => {
     const scale = Math.max(1, Number(beat.scale) || 1.85);
@@ -585,7 +586,7 @@ export function openSourceTour(tourId) {
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === idx));
   };
 
-  const startWithEstablishingShot = () => {
+  const startWithEstablishingShot = (startZoomTimer = true) => {
     const beat0 = tour.beats[0];
     if (!beat0) return;
     cancelIntroHold();
@@ -594,12 +595,12 @@ export function openSourceTour(tourId) {
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === 0));
     imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
     const b0Scale = Number(beat0.scale) || 1;
-    if (b0Scale > 1.08) {
+    if (startZoomTimer && b0Scale > 1.08) {
       introHoldActive = true;
       introHoldTimer = setTimeout(() => {
         introHoldTimer = null;
         introHoldActive = false;
-        if (currentBeatIdx === 0) {
+        if (currentBeatIdx === 0 && !audio.paused) {
           imgEl.style.transform = computeCameraTransform(beat0);
         }
       }, 2200);
@@ -607,7 +608,7 @@ export function openSourceTour(tourId) {
   };
 
   imgEl.addEventListener('load', () => {
-    if (currentBeatIdx >= 0 && !introHoldActive) applyBeat(currentBeatIdx);
+    if (hasStartedPlayback && currentBeatIdx >= 0 && !introHoldActive) applyBeat(currentBeatIdx);
   });
 
   const syncBeatToTime = (t) => {
@@ -634,9 +635,15 @@ export function openSourceTour(tourId) {
   const togglePlayPause = () => {
     if (audio.paused) {
       pauseAllOtherPageAudio(audio);
+      const startingFromBeginning = !hasStartedPlayback || audio.ended || audio.currentTime === 0;
       if (audio.ended) audio.currentTime = 0;
+      hasStartedPlayback = true;
+      if (startingFromBeginning) {
+        startWithEstablishingShot(true);
+      }
       audio.play().catch(() => {});
     } else {
+      cancelIntroHold();
       audio.pause();
     }
   };
@@ -645,6 +652,7 @@ export function openSourceTour(tourId) {
     const clamped = Math.max(0, Math.min(tour.beats.length - 1, idx));
     const beat = tour.beats[clamped];
     if (!beat) return;
+    hasStartedPlayback = true;
     audio.currentTime = beat.startSec;
     applyBeat(clamped);
     if (audio.paused) {
@@ -679,14 +687,16 @@ export function openSourceTour(tourId) {
 
   replayBtn.addEventListener('click', () => {
     pauseAllOtherPageAudio(audio);
+    hasStartedPlayback = true;
     audio.currentTime = 0;
-    startWithEstablishingShot();
+    startWithEstablishingShot(true);
     audio.play().catch(() => {});
   });
 
   progressEl.addEventListener('input', () => {
     const t = Number(progressEl.value);
     audio.currentTime = t;
+    if (t > 0) hasStartedPlayback = true;
     syncBeatToTime(t);
   });
 
@@ -734,10 +744,8 @@ export function openSourceTour(tourId) {
     backdrop.remove();
   };
 
-  startWithEstablishingShot();
-  audio.play().catch(() => {
-    updatePlayButton();
-  });
+  startWithEstablishingShot(false);
+  updatePlayButton();
 }
 
 if (typeof window !== 'undefined') {
