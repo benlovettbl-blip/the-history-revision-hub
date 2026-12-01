@@ -73,8 +73,11 @@ Every lesson Verso page pairs 1-to-1 with the 5 `narrative_blocks` (`[X.1]`–`[
 2. **British Exercise Notes Spread (Pages `N-2` & `N-1`, e.g. P14–15):**
    - Left notes page: Clean header `"General Notes"` (or Key Topic Notes) + `26mm` vertical margin rule + `28–32` full-width ruled lines.
    - Right notes page: Uncluttered full-page blank ruled lines canvas with `26mm` margin and zero instructional clutter boxes.
-3. **Outside Back Cover (Page `N`, e.g. P16 / P20):**
-   - KS3/GCSE Assessment Pathways, **6-Row Marking Grid** (Enquiries + 1 `"Teacher-Designated Assessment Task"` — never include an `"Independent Study & Notes Portfolio"` row), and Dual Vector QR Hub.
+3. **Outside Back Cover (Page `N`, e.g. P12 / P16 / P20 — Editorial Progress & Home Revision Hub):**
+   - **Zero Skyscraper Spreadsheet Grids:** Never use tall empty vertical score columns or repetitive per-lesson teacher comment boxes.
+   - **Sleek Horizontal Lesson Progress Cards:** One compact card per lesson showing code pill, title, page ref, `Set:`/`Due:` blanks, italic enquiry question, a clean **un-underlined inline score strip** (`Do Now / 10`, exam/task marks, `10-Q Home Quiz / 10` — no per-lesson carer sign), and a right-docked `10-Q Quiz` QR code.
+   - **Single Whole-Topic Teacher Feedback & Green-Pen Action (DIRT) Panel:** `Effort`/`Mini-Mock` + `Topic Grade` in the navy header, side-by-side `What Went Well (WWW)` & `Priority Next Step (EBI)`, `Pupil Green-Pen Response`, and one clean `Teacher / Parent / Carer Sign / Date` line at the bottom.
+   - **Six Anchor Dates to Know Cold + Calm Parent Hub Footer:** 2-column chronological quick-test strip (*"Cover the events and test yourself from the dates"*) above a welcoming *"How Parents & Carers Can Help in 5 Minutes a Week"* banner with a Full Unit Hub QR, matching the Front Cover's navy (`#0f284e`) & crimson (`#b91c1c`) editorial palette.
 
 ---
 
