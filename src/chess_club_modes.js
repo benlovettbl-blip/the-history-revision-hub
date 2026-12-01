@@ -890,6 +890,7 @@ export function executeRelayMove(game, move, isPanicAutoMove = false) {
     ? [Math.floor((move.fromR + move.toR) / 2), move.fromC]
     : null;
   game.lastMove = { from: [move.fromR, move.fromC], to: [move.toR, move.toC] };
+  game.slideAnimAt = Date.now();
   game.selected = null;
   game.moveCount = (game.moveCount || 0) + 1;
   game.turn = game.turn === 'w' ? 'b' : 'w';
@@ -1297,6 +1298,12 @@ function renderChaosWheelMode(cms, chessState, getShortName) {
   const activeBoards = (chessState.activePairings || []).filter((p) => !p.isBye);
 
   return `
+    <style>
+      @keyframes relayPieceSlide {
+        from { transform: translate(var(--rl-dx, 0%), var(--rl-dy, 0%)); }
+        to { transform: translate(0%, 0%); }
+      }
+    </style>
     ${renderSimpleThreeRulesStrip(
       'How to Run Chaos Wheel',
       'Tap "SPIN THE CHAOS WHEEL" below on the TV.',
@@ -1451,6 +1458,12 @@ function renderBughouseMode(cms) {
   const singles = cms.bughouseExtraSingles || [];
 
   return `
+    <style>
+      @keyframes relayPieceSlide {
+        from { transform: translate(var(--rl-dx, 0%), var(--rl-dy, 0%)); }
+        to { transform: translate(0%, 0%); }
+      }
+    </style>
     ${renderSimpleThreeRulesStrip(
       'How to Play 2v2 Pass-the-Piece ("Bughouse")',
       'Put 2 boards next to each other! Teammates sit side-by-side (one plays White, partner plays Black).',
@@ -1566,6 +1579,12 @@ function renderHoldTheThroneMode(cms, chessState) {
   }
 
   return `
+    <style>
+      @keyframes relayPieceSlide {
+        from { transform: translate(var(--rl-dx, 0%), var(--rl-dy, 0%)); }
+        to { transform: translate(0%, 0%); }
+      }
+    </style>
     ${renderSimpleThreeRulesStrip(
       'How to Play Hold the Throne',
       'Board 1 is THE THRONE! Monarch sits at Board 1; Challengers play 5-min games to dethrone them!',
@@ -1681,6 +1700,12 @@ function renderCivilWarMode(cms, getShortName) {
   const boards = cms.civilWarBoards || [];
 
   return `
+    <style>
+      @keyframes relayPieceSlide {
+        from { transform: translate(var(--rl-dx, 0%), var(--rl-dy, 0%)); }
+        to { transform: translate(0%, 0%); }
+      }
+    </style>
     ${renderSimpleThreeRulesStrip(
       'How to Play House Civil War (Tug-of-War)',
       `Today the room is split into 2 GIANT ALLIANCES: ${teamANames} vs ${teamBNames}!`,
@@ -1781,6 +1806,9 @@ function renderRelayChessMode(cms) {
   const wHouse = HOUSES[g.whiteHouse] || HOUSES.victory;
   const bHouse = HOUSES[g.blackHouse] || HOUSES.warrior;
 
+  const shouldRelaySlide =
+    Boolean(g.lastMove) && Date.now() - Number(g.slideAnimAt || 0) < 500;
+
   let squaresHtml = '';
   for (let r = 0; r < 8; r++) {
     for (let c = 0; c < 8; c++) {
@@ -1798,6 +1826,15 @@ function renderRelayChessMode(cms) {
       if (isLast) bg = isLight ? '#fde68a' : '#d97706';
       if (isSel) bg = '#38bdf8';
 
+      const isRelaySlideSq =
+        shouldRelaySlide &&
+        ch !== '.' &&
+        g.lastMove.to[0] === r &&
+        g.lastMove.to[1] === c;
+      const relaySlideCss = isRelaySlideSq
+        ? `--rl-dx: ${(g.lastMove.from[1] - c) * 100}%; --rl-dy: ${(g.lastMove.from[0] - r) * 100}%; animation: relayPieceSlide 0.42s cubic-bezier(0.25, 0.82, 0.25, 1) both; will-change: transform;`
+        : '';
+
       const pColor = isWhiteCode(ch) ? '#ffffff' : '#0f172a';
       const pStroke = isWhiteCode(ch)
         ? '-webkit-text-stroke: 1.8px #0f172a; paint-order: stroke fill; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.45));'
@@ -1805,8 +1842,8 @@ function renderRelayChessMode(cms) {
 
       squaresHtml += `
         <div onclick="window.handleRelaySquareTap(${r}, ${c})"
-             style="background: ${bg}; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: clamp(1.7rem, 4.1vh, 2.85rem); font-family: 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', serif; color: ${pColor}; cursor: pointer; user-select: none; position: relative;">
-          <span style="${pStroke} line-height: 1;">${glyph}</span>
+             style="background: ${bg}; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: clamp(1.7rem, 4.1vh, 2.85rem); font-family: 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', serif; color: ${pColor}; cursor: pointer; user-select: none; position: relative; ${isRelaySlideSq ? 'z-index: 12;' : ''}">
+          <span style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; ${pStroke} line-height: 1; ${relaySlideCss}">${glyph}</span>
           ${
             isTarget
               ? ch === '.'
@@ -1820,6 +1857,12 @@ function renderRelayChessMode(cms) {
   }
 
   return `
+    <style>
+      @keyframes relayPieceSlide {
+        from { transform: translate(var(--rl-dx, 0%), var(--rl-dy, 0%)); }
+        to { transform: translate(0%, 0%); }
+      }
+    </style>
     ${renderSimpleThreeRulesStrip(
       'How to Play Touch-TV Relay Bullet',
       'Make 2 lines in front of the TV (White Queue on Left, Black Queue on Right). ZERO TALKING!',
@@ -1967,6 +2010,12 @@ function renderPuzzleStormMode(cms) {
   const timeFmt = `${m}:${String(s).padStart(2, '0')}`;
 
   return `
+    <style>
+      @keyframes relayPieceSlide {
+        from { transform: translate(var(--rl-dx, 0%), var(--rl-dy, 0%)); }
+        to { transform: translate(0%, 0%); }
+      }
+    </style>
     ${renderSimpleThreeRulesStrip(
       'How to Play House Puzzle Storm',
       'Pick which House is stepping up to the Touch TV & hit "START 2-MIN STORM!"',
@@ -2051,6 +2100,12 @@ function renderBountyBoardMode(cms, chessState) {
   const log = cms.bountyClaimsLog || [];
 
   return `
+    <style>
+      @keyframes relayPieceSlide {
+        from { transform: translate(var(--rl-dx, 0%), var(--rl-dy, 0%)); }
+        to { transform: translate(0%, 0%); }
+      }
+    </style>
     ${renderSimpleThreeRulesStrip(
       'How the Live Bounty Board Works',
       'Leave this screen up on the TV while everyone plays chess around the room!',

@@ -2518,6 +2518,10 @@ function renderBethHarmonCeilingBoard() {
   };
 
   const boardMatrix = chessState.activePuzzleBoard;
+  const puzSlide =
+    chessState.puzzleLastMove && Date.now() - Number(chessState.puzzleLastMove.at || 0) < 500
+      ? chessState.puzzleLastMove
+      : null;
 
   let squaresHtml = '';
   for (let r = 0; r < 8; r++) {
@@ -2532,6 +2536,14 @@ function renderBethHarmonCeilingBoard() {
         chessState.selectedSquare &&
         chessState.selectedSquare[0] === r &&
         chessState.selectedSquare[1] === c;
+      const isPuzSlideDest =
+        puzSlide &&
+        glyph &&
+        puzSlide.to[0] === r &&
+        puzSlide.to[1] === c;
+      const puzSlideCss = isPuzSlideDest
+        ? `--bp-dx: ${(puzSlide.from[1] - c) * 100}%; --bp-dy: ${(puzSlide.from[0] - r) * 100}%; animation: bethPieceSlide 0.42s cubic-bezier(0.25, 0.82, 0.25, 1) both; will-change: transform;`
+        : '';
 
       let bg = isLight ? '#f2ebe0' : '#785338';
       if (isSelected) {
@@ -2555,8 +2567,8 @@ function renderBethHarmonCeilingBoard() {
              ondrop="window.handleBethDrop(event, ${r}, ${c})"
              draggable="${glyph ? 'true' : 'false'}"
              title="${titleAttr}"
-             style="background: ${bg}; display: flex; align-items: center; justify-content: center; font-size: clamp(1.2rem, 2.7vw, 2.05rem); font-family: 'Apple Symbols', 'Segoe UI Symbol', 'DejaVu Sans', serif; color: ${color}; text-shadow: ${textShadow}; user-select: none; position: relative; cursor: ${glyph || chessState.selectedSquare ? 'pointer' : 'default'}; box-shadow: ${isSelected ? 'inset 0 0 0 3px #fbbf24, 0 0 12px rgba(251, 191, 36, 0.7)' : 'none'}; z-index: ${isSelected ? 3 : 1}; transition: all 0.15s ease;">
-          ${glyph}
+             style="background: ${bg}; display: flex; align-items: center; justify-content: center; font-size: clamp(1.2rem, 2.7vw, 2.05rem); font-family: 'Apple Symbols', 'Segoe UI Symbol', 'DejaVu Sans', serif; color: ${color}; text-shadow: ${textShadow}; user-select: none; position: relative; cursor: ${glyph || chessState.selectedSquare ? 'pointer' : 'default'}; box-shadow: ${isSelected ? 'inset 0 0 0 3px #fbbf24, 0 0 12px rgba(251, 191, 36, 0.7)' : 'none'}; z-index: ${isPuzSlideDest ? 12 : isSelected ? 3 : 1}; transition: background 0.15s ease;">
+          ${glyph ? `<span style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; pointer-events: none; ${puzSlideCss}">${glyph}</span>` : ''}
           ${c === 0 ? `<span style="position: absolute; top: 1px; left: 2px; font-size: 8px; font-family: monospace; font-weight: bold; color: ${isLight ? '#785338' : '#f2ebe0'}; opacity: 0.75; pointer-events: none;">${8 - r}</span>` : ''}
           ${r === 7 ? `<span style="position: absolute; bottom: 1px; right: 2px; font-size: 8px; font-family: monospace; font-weight: bold; color: ${isLight ? '#785338' : '#f2ebe0'}; opacity: 0.75; pointer-events: none;">${String.fromCharCode(97 + c)}</span>` : ''}
         </div>
@@ -2565,6 +2577,12 @@ function renderBethHarmonCeilingBoard() {
   }
 
   return `
+    <style>
+      @keyframes bethPieceSlide {
+        from { transform: translate(var(--bp-dx, 0%), var(--bp-dy, 0%)); }
+        to { transform: translate(0%, 0%); }
+      }
+    </style>
     <div id="chess-interactive-board-container" style="background: #1c1917; border: 2px solid #44403c; border-radius: 12px; padding: 20px; box-shadow: 0 12px 30px rgba(0,0,0,0.35); color: #fafaf9; margin-bottom: 22px;">
       
       <!-- Top Title Bar -->
@@ -2755,6 +2773,7 @@ function executeBethMove(fromR, fromC, toR, toC, puzzle) {
   if (chessState.sandboxMode) {
     chessState.activePuzzleBoard[toR][toC] = sourcePiece;
     chessState.activePuzzleBoard[fromR][fromC] = '.';
+    chessState.puzzleLastMove = { from: [fromR, fromC], to: [toR, toC], at: Date.now() };
     chessState.selectedSquare = null;
     chessState.puzzleFeedback = {
       text: `Moved ${sourcePiece} to ${String.fromCharCode(97 + toC)}${8 - toR} (Sandbox Mode)`,
@@ -2798,6 +2817,7 @@ function executeBethMove(fromR, fromC, toR, toC, puzzle) {
 
     chessState.activePuzzleBoard[toR][toC] = finalPiece;
     chessState.activePuzzleBoard[fromR][fromC] = '.';
+    chessState.puzzleLastMove = { from: [fromR, fromC], to: [toR, toC], at: Date.now() };
     chessState.selectedSquare = null;
 
     if (currentStep.replyFrom && currentStep.replyTo) {
@@ -2810,8 +2830,13 @@ function executeBethMove(fromR, fromC, toR, toC, puzzle) {
         const repTo = currentStep.replyTo;
         const repPiece =
           currentStep.replyPiece || chessState.activePuzzleBoard[repFrom[0]][repFrom[1]];
-        chessState.activePuzzleBoard[repTo][toC] = repPiece;
+        chessState.activePuzzleBoard[repTo[0]][repTo[1]] = repPiece;
         chessState.activePuzzleBoard[repFrom[0]][repFrom[1]] = '.';
+        chessState.puzzleLastMove = {
+          from: [repFrom[0], repFrom[1]],
+          to: [repTo[0], repTo[1]],
+          at: Date.now(),
+        };
         chessState.puzzleMoveStep = stepIdx + 1;
         chessState.puzzleFeedback = { text: currentStep.replyMsg, type: 'info' };
         renderChessHubView();
@@ -3505,9 +3530,9 @@ function renderActiveBoardPairingsGrid() {
               <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; margin-bottom: 12px;">
                 
                 <!-- White Player -->
-                <div style="background: #f8fafc; border: 1.5px solid ${wH.borderColor}; border-radius: 6px; padding: 8px 10px;">
+                <div style="background: #f8fafc; border: 1.5px solid ${wH.borderColor}; border-radius: 6px; padding: 8px 10px; min-width: 0;">
                   <div style="font-size: 0.65rem; color: #64748b; font-weight: 700; text-transform: uppercase;">♔ White</div>
-                  <div style="font-size: 0.95rem; font-weight: 800; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                  <div style="font-size: 0.9rem; line-height: 1.22; font-weight: 800; color: #0f172a; white-space: normal; overflow-wrap: break-word;">
                     ${wName}
                   </div>
                   <div style="display: flex; align-items: center; gap: 4px; margin-top: 3px;">
@@ -3522,9 +3547,9 @@ function renderActiveBoardPairingsGrid() {
                 </div>
 
                 <!-- Black Player -->
-                <div style="background: #f8fafc; border: 1.5px solid ${bH.borderColor}; border-radius: 6px; padding: 8px 10px; text-align: right;">
+                <div style="background: #f8fafc; border: 1.5px solid ${bH.borderColor}; border-radius: 6px; padding: 8px 10px; text-align: right; min-width: 0;">
                   <div style="font-size: 0.65rem; color: #64748b; font-weight: 700; text-transform: uppercase;">♚ Black</div>
-                  <div style="font-size: 0.95rem; font-weight: 800; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                  <div style="font-size: 0.9rem; line-height: 1.22; font-weight: 800; color: #0f172a; white-space: normal; overflow-wrap: break-word;">
                     ${bName}
                   </div>
                   <div style="display: flex; align-items: center; gap: 4px; margin-top: 3px; justify-content: flex-end;">
@@ -3574,12 +3599,12 @@ function renderActiveBoardPairingsGrid() {
                             onmouseover="this.style.borderColor='#2563eb';this.style.background='#eff6ff'"
                             onmouseout="this.style.borderColor='#cbd5e1';this.style.background='#ffffff'"
                             title="White wins (+3 House pts)">
-                      <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">♔ ${wName} Won</span>
+                      <span style="white-space: normal; overflow-wrap: break-word; line-height: 1.2; text-align: center; max-width: 100%;">♔ ${wName} Won</span>
                       <span style="font-size: 0.65rem; color: #16a34a; font-weight: 700;">+3 Pts</span>
                     </button>
 
                     <button type="button" onclick="window.recordQuickMatchResult(${p.board}, 'draw')"
-                            style="background: #f8fafc; color: #334155; border: 1.5px solid #cbd5e1; border-radius: 6px; padding: 8px 4px; font-weight: 800; font-size: 0.8rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; transition: all 0.15s;"
+                            style="background: #f8fafc; color: #334155; border: 1.5px solid #cbd5e1; border-radius: 6px; padding: 8px 4px; font-weight: 800; font-size: 0.8rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; transition: all 0.15s;"
                             onmouseover="this.style.borderColor='#ca8a04';this.style.background='#fefce8'"
                             onmouseout="this.style.borderColor='#cbd5e1';this.style.background='#f8fafc'"
                             title="Draw: +2 House pts each">
@@ -3588,11 +3613,11 @@ function renderActiveBoardPairingsGrid() {
                     </button>
 
                     <button type="button" onclick="window.recordQuickMatchResult(${p.board}, 'black')"
-                            style="background: #1e293b; color: #fafaf9; border: 1.5px solid #0f172a; border-radius: 6px; padding: 8px 4px; font-weight: 800; font-size: 0.8rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; transition: all 0.15s;"
+                            style="background: #1e293b; color: #fafaf9; border: 1.5px solid #0f172a; border-radius: 6px; padding: 8px 4px; font-weight: 800; font-size: 0.8rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; transition: all 0.15s;"
                             onmouseover="this.style.background='#0f172a';this.style.borderColor='#dc2626'"
                             onmouseout="this.style.background='#1e293b';this.style.borderColor='#0f172a'"
                             title="Black wins (+3 House pts)">
-                      <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">♚ ${bName} Won</span>
+                      <span style="white-space: normal; overflow-wrap: break-word; line-height: 1.2; text-align: center; max-width: 100%;">♚ ${bName} Won</span>
                       <span style="font-size: 0.65rem; color: #86efac; font-weight: 700;">+3 Pts</span>
                     </button>
                   </div>
@@ -9408,15 +9433,15 @@ export function renderWhiteboardModeView(sortedHouses) {
                     
                     <!-- Headline: Board & Matchup -->
                     <div style="margin-bottom: 4px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); padding-bottom: 3px; display: flex; align-items: center; justify-content: space-between; gap: 4px;">
-                      <div style="display: flex; align-items: center; gap: 6px; overflow: hidden;">
-                        <span style="background: #0284c7; color: #ffffff; font-family: monospace; font-size: 0.72rem; font-weight: 900; padding: 2px 6px; border-radius: 4px; letter-spacing: 0.5px;">
+                      <div style="display: flex; align-items: center; gap: 6px; min-width: 0;">
+                        <span style="background: #0284c7; color: #ffffff; font-family: monospace; font-size: 0.72rem; font-weight: 900; padding: 2px 6px; border-radius: 4px; letter-spacing: 0.5px; flex-shrink: 0;">
                           B${m.boardNum}
                         </span>
-                        <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.95rem; font-weight: 800; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.88rem; line-height: 1.18; font-weight: 800; color: #ffffff; white-space: normal; overflow-wrap: break-word;">
                           ${m.p1.name} vs ${m.p2.name}
                         </span>
                       </div>
-                      <span style="font-size: 0.6rem; color: #94a3b8; font-family: monospace; background: rgba(255, 255, 255, 0.06); padding: 2px 5px; border-radius: 3px;">
+                      <span style="font-size: 0.6rem; color: #94a3b8; font-family: monospace; background: rgba(255, 255, 255, 0.06); padding: 2px 5px; border-radius: 3px; flex-shrink: 0;">
                         P6
                       </span>
                     </div>
@@ -9424,12 +9449,12 @@ export function renderWhiteboardModeView(sortedHouses) {
                     <!-- Two Player Panels -->
                     <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 4px; align-items: center; margin-bottom: 4px;">
                       <!-- White Player -->
-                      <div style="background: rgba(255, 255, 255, 0.03); border: 1.5px solid ${h1.color || '#38bdf8'}; border-radius: 6px; padding: 4px 6px; text-align: left; overflow: hidden;">
+                      <div style="background: rgba(255, 255, 255, 0.03); border: 1.5px solid ${h1.color || '#38bdf8'}; border-radius: 6px; padding: 4px 6px; text-align: left; min-width: 0;">
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
                           <span style="font-size: 0.62rem; font-weight: 800; color: #cbd5e1; font-family: monospace;">♔ W</span>
                           <span style="background: ${h1.color || '#444'}; color: #fff; font-size: 0.58rem; font-weight: 700; padding: 1px 4px; border-radius: 2px;">${h1.name.slice(0, 4)}</span>
                         </div>
-                        <div style="font-size: 1rem; font-weight: 800; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.15;">
+                        <div style="font-size: 0.88rem; font-weight: 800; color: #ffffff; white-space: normal; overflow-wrap: break-word; line-height: 1.18;">
                           ${m.p1.name}
                         </div>
                         <div style="font-size: 0.64rem; color: #94a3b8; font-family: monospace;">
@@ -9440,12 +9465,12 @@ export function renderWhiteboardModeView(sortedHouses) {
                       <div style="font-size: 0.68rem; font-weight: 900; color: #475569; font-family: monospace;">VS</div>
 
                       <!-- Black Player -->
-                      <div style="background: rgba(255, 255, 255, 0.03); border: 1.5px solid ${h2.color || '#dc2626'}; border-radius: 6px; padding: 4px 6px; text-align: right; overflow: hidden;">
+                      <div style="background: rgba(255, 255, 255, 0.03); border: 1.5px solid ${h2.color || '#dc2626'}; border-radius: 6px; padding: 4px 6px; text-align: right; min-width: 0;">
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
                           <span style="background: ${h2.color || '#444'}; color: #fff; font-size: 0.58rem; font-weight: 700; padding: 1px 4px; border-radius: 2px;">${h2.name.slice(0, 4)}</span>
                           <span style="font-size: 0.62rem; font-weight: 800; color: #cbd5e1; font-family: monospace;">♚ B</span>
                         </div>
-                        <div style="font-size: 1rem; font-weight: 800; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.15;">
+                        <div style="font-size: 0.88rem; font-weight: 800; color: #ffffff; white-space: normal; overflow-wrap: break-word; line-height: 1.18;">
                           ${m.p2.name}
                         </div>
                         <div style="font-size: 0.64rem; color: #94a3b8; font-family: monospace;">
@@ -9457,21 +9482,21 @@ export function renderWhiteboardModeView(sortedHouses) {
                     <!-- 1-Click Scoring Buttons -->
                     <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px;">
                       <button onclick="window.recordBoardResult('${m.type}', ${m.rIdx}, ${m.mIdx}, '${m.p1.id}', '${m.id}')"
-                              style="background: #ffffff; color: #0f172a; border: 1px solid #e2e8f0; border-radius: 6px; padding: 5px 2px; font-weight: 800; font-size: 0.7rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 1px;"
+                              style="background: #ffffff; color: #0f172a; border: 1px solid #e2e8f0; border-radius: 6px; padding: 5px 2px; font-weight: 800; font-size: 0.68rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;"
                               title="White wins (+3 House pts)">
-                        <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">♔ ${getPlayerButtonShortName(m.p1)}</span>
+                        <span style="white-space: normal; overflow-wrap: break-word; line-height: 1.15; text-align: center; max-width: 100%;">♔ ${getPlayerButtonShortName(m.p1)}</span>
                         <span style="font-size: 0.58rem; color: #16a34a; font-weight: 900; font-family: monospace;">+3 PTS</span>
                       </button>
                       <button onclick="window.recordBoardResult('${m.type}', ${m.rIdx}, ${m.mIdx}, 'draw', '${m.id}')"
-                              style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 6px; padding: 5px 2px; font-weight: 800; font-size: 0.7rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 1px;"
+                              style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 6px; padding: 5px 2px; font-weight: 800; font-size: 0.7rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;"
                               title="Draw (+2 House pts each)">
                         <span>½ Draw</span>
                         <span style="font-size: 0.58rem; color: #facc15; font-weight: 900; font-family: monospace;">+2 EACH</span>
                       </button>
                       <button onclick="window.recordBoardResult('${m.type}', ${m.rIdx}, ${m.mIdx}, '${m.p2.id}', '${m.id}')"
-                              style="background: #0f172a; color: #ffffff; border: 1px solid #334155; border-radius: 6px; padding: 5px 2px; font-weight: 800; font-size: 0.7rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 1px;"
+                              style="background: #0f172a; color: #ffffff; border: 1px solid #334155; border-radius: 6px; padding: 5px 2px; font-weight: 800; font-size: 0.68rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;"
                               title="Black wins (+3 House pts)">
-                        <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">♚ ${getPlayerButtonShortName(m.p2)}</span>
+                        <span style="white-space: normal; overflow-wrap: break-word; line-height: 1.15; text-align: center; max-width: 100%;">♚ ${getPlayerButtonShortName(m.p2)}</span>
                         <span style="font-size: 0.58rem; color: #16a34a; font-weight: 900; font-family: monospace;">+3 PTS</span>
                       </button>
                     </div>
@@ -9516,12 +9541,12 @@ export function renderWhiteboardModeView(sortedHouses) {
 
                   <!-- Two Player Panels -->
                   <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; margin-bottom: 10px;">
-                    <div style="background: rgba(255, 255, 255, 0.03); border: 2px solid ${h1.color || '#38bdf8'}; border-radius: 10px; padding: 8px 12px;">
+                    <div style="background: rgba(255, 255, 255, 0.03); border: 2px solid ${h1.color || '#38bdf8'}; border-radius: 10px; padding: 8px 12px; min-width: 0;">
                       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 2px;">
                         <span style="font-size: 0.7rem; font-weight: 800; color: #cbd5e1; text-transform: uppercase; font-family: monospace;">♔ White</span>
                         <span style="background: ${h1.color || '#444'}; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 4px; font-family: monospace;">${h1.name}</span>
                       </div>
-                      <div style="font-size: ${nameFont}; font-weight: 800; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.2;">
+                      <div style="font-size: ${nameFont}; font-weight: 800; color: #ffffff; white-space: normal; overflow-wrap: break-word; line-height: 1.2;">
                         ${m.p1.name}
                       </div>
                       <div style="font-size: 0.74rem; color: #94a3b8; margin-top: 2px; font-family: monospace;">
@@ -9533,12 +9558,12 @@ export function renderWhiteboardModeView(sortedHouses) {
                       VS
                     </div>
 
-                    <div style="background: rgba(255, 255, 255, 0.03); border: 2px solid ${h2.color || '#dc2626'}; border-radius: 10px; padding: 8px 12px; text-align: right;">
+                    <div style="background: rgba(255, 255, 255, 0.03); border: 2px solid ${h2.color || '#dc2626'}; border-radius: 10px; padding: 8px 12px; text-align: right; min-width: 0;">
                       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 2px;">
                         <span style="background: ${h2.color || '#444'}; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 4px; font-family: monospace;">${h2.name}</span>
                         <span style="font-size: 0.7rem; font-weight: 800; color: #cbd5e1; text-transform: uppercase; font-family: monospace;">♚ Black</span>
                       </div>
-                      <div style="font-size: ${nameFont}; font-weight: 800; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.2;">
+                      <div style="font-size: ${nameFont}; font-weight: 800; color: #ffffff; white-space: normal; overflow-wrap: break-word; line-height: 1.2;">
                         ${m.p2.name}
                       </div>
                       <div style="font-size: 0.74rem; color: #94a3b8; margin-top: 2px; font-family: monospace;">
@@ -9550,23 +9575,23 @@ export function renderWhiteboardModeView(sortedHouses) {
                   <!-- 1-Click Smartboard Touch Result Buttons -->
                   <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px;">
                     <button onclick="window.recordBoardResult('${m.type}', ${m.rIdx}, ${m.mIdx}, '${m.p1.id}', '${m.id}')"
-                            style="background: #ffffff; color: #0f172a; border: 1.5px solid #e2e8f0; border-radius: 7px; padding: ${btnPad}; font-weight: 800; font-size: ${btnFont}; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.25);"
+                            style="background: #ffffff; color: #0f172a; border: 1.5px solid #e2e8f0; border-radius: 7px; padding: ${btnPad}; font-weight: 800; font-size: ${btnFont}; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.25);"
                             title="White wins (+3 House pts)">
-                      <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">♔ ${m.p1.name} Won</span>
+                      <span style="white-space: normal; overflow-wrap: break-word; line-height: 1.18; text-align: center; max-width: 100%;">♔ ${m.p1.name} Won</span>
                       <span style="font-size: 0.62rem; color: #16a34a; font-weight: 900; font-family: monospace;">+3 PTS</span>
                     </button>
 
                     <button onclick="window.recordBoardResult('${m.type}', ${m.rIdx}, ${m.mIdx}, 'draw', '${m.id}')"
-                            style="background: #1e293b; color: #f8fafc; border: 1.5px solid #475569; border-radius: 7px; padding: ${btnPad}; font-weight: 800; font-size: ${btnFont}; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.25);"
+                            style="background: #1e293b; color: #f8fafc; border: 1.5px solid #475569; border-radius: 7px; padding: ${btnPad}; font-weight: 800; font-size: ${btnFont}; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.25);"
                             title="Draw (+2 House pts each)">
                       <span style="color: #facc15;">½ Draw</span>
                       <span style="font-size: 0.62rem; color: #facc15; font-weight: 900; font-family: monospace;">+2 EACH</span>
                     </button>
 
                     <button onclick="window.recordBoardResult('${m.type}', ${m.rIdx}, ${m.mIdx}, '${m.p2.id}', '${m.id}')"
-                            style="background: #0f172a; color: #ffffff; border: 1.5px solid #334155; border-radius: 7px; padding: ${btnPad}; font-weight: 800; font-size: ${btnFont}; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.25);"
+                            style="background: #0f172a; color: #ffffff; border: 1.5px solid #334155; border-radius: 7px; padding: ${btnPad}; font-weight: 800; font-size: ${btnFont}; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.25);"
                             title="Black wins (+3 House pts)">
-                      <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">♚ ${m.p2.name} Won</span>
+                      <span style="white-space: normal; overflow-wrap: break-word; line-height: 1.18; text-align: center; max-width: 100%;">♚ ${m.p2.name} Won</span>
                       <span style="font-size: 0.62rem; color: #16a34a; font-weight: 900; font-family: monospace;">+3 PTS</span>
                     </button>
                   </div>

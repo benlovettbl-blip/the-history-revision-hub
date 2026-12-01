@@ -634,6 +634,22 @@ export async function sendOnlineDuelReaction(payload) {
   }
 }
 
+export async function requestOnlineDuelQuickEnd(payload) {
+  if (!payload || isAirgapModeActive()) return { ok: false };
+  try {
+    const res = await fetch(buildActionUrl('duel_quick_end'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'duel_quick_end', ...payload }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) return { ok: false, error: data.error };
+    return { ok: true, room: data.room, finalized: Boolean(data.finalized) };
+  } catch {
+    return { ok: false };
+  }
+}
+
 export async function postClubHighlightToCloud(payload) {
   if (!payload || isAirgapModeActive()) return { ok: false };
   try {

@@ -29,6 +29,7 @@ import {
   leaveOnlineDuelRoom,
   pushOnlineDuelMove,
   sendOnlineDuelReaction,
+  requestOnlineDuelQuickEnd,
   postClubHighlightToCloud,
   recordBotResultToCloud,
 } from './chess_realtime.js';
@@ -278,6 +279,10 @@ export function createDefaultVirtualChessState() {
     winner: null, // 'w' | 'b' | 'draw' | null
     mode: 'ai', // 'ai' | 'online' | 'daily' | 'pass'
     aiLevel: 'elizabeth_i', // 'henry_viii' | 'boudicca' | 'elizabeth_i' | 'napoleon' | 'eleanor' | 'turing'
+    lockedBotId: 'elizabeth_i', // Immutable bot ID locked from Move 1 to block mid/post-game bot-swap exploits
+    pendingSwitchBotId: null,
+    gameEndedOnce: false,
+    unrankedRetry: false,
     botQuip: '',
     humanSide: 'w', // 'w' | 'b'
     aiThinking: false,
@@ -1464,6 +1469,27 @@ function computeMaterialDiff(board) {
   return w - b;
 }
 
+function computeMaterialAdjudicationTally(board) {
+  let whitePts = 0;
+  let blackPts = 0;
+  for (let r = 0; r < 8; r++) {
+    for (let c = 0; c < 8; c++) {
+      const ch = board?.[r]?.[c];
+      if (!ch || ch === '.') continue;
+      const pts = PIECE_VALUES[ch.toLowerCase()] || 0;
+      if (isWhitePiece(ch)) whitePts += pts;
+      else blackPts += pts;
+    }
+  }
+  const winner = whitePts > blackPts ? 'w' : blackPts > whitePts ? 'b' : 'draw';
+  return {
+    whitePts,
+    blackPts,
+    diff: Math.abs(whitePts - blackPts),
+    winner,
+  };
+}
+
 function renderCapturedRow(capturedList, advantagePts, isWhiteRow) {
   const order = { q: 1, r: 2, b: 3, n: 4, p: 5 };
   const sorted = [...(capturedList || [])].sort((a, b) => (order[a] || 9) - (order[b] || 9));
@@ -1587,6 +1613,26 @@ function getStatusBannerInfo(vc, whiteLabel, blackLabel, botProfile) {
       showReopenResult: Boolean(vc.hideEndOverlay),
     };
   }
+  if (vc.status === 'adjudicated') {
+    const adj = vc.adjudication || computeMaterialAdjudicationTally(vc.board);
+    if (vc.winner === 'w' || vc.winner === 'b') {
+      const winName = vc.winner === 'w' ? whiteLabel : blackLabel;
+      return {
+        bg: '#065f46',
+        border: '#10b981',
+        color: '#ffffff',
+        text: `⚖️ QUICK END! ${winName} wins on Piece Points (♔ ${adj.whitePts} – ♚ ${adj.blackPts} pts)!`,
+        showReopenResult: Boolean(vc.hideEndOverlay),
+      };
+    }
+    return {
+      bg: '#78350f',
+      border: '#f59e0b',
+      color: '#fef3c7',
+      text: `⚖️ QUICK END — TIED ON POINTS! ½–½ Draw (♔ ${adj.whitePts} – ♚ ${adj.blackPts} pts)`,
+      showReopenResult: Boolean(vc.hideEndOverlay),
+    };
+  }
   if (vc.status === 'stalemate') {
     return {
       bg: '#78350f',
@@ -1680,7 +1726,12 @@ function renderVirtualChessInner(chessState) {
   }
   const vc = chessState.virtualChess;
   const players = chessState.players || [];
-  const botProfile = resolveBotProfile(vc.aiLevel);
+  if (vc.mode === 'ai' && !vc.lockedBotId) {
+    vc.lockedBotId = vc.aiLevel;
+  }
+  const botProfile = resolveBotProfile(
+    vc.mode === 'ai' && vc.moveLog.length > 0 ? vc.lockedBotId || vc.aiLevel : vc.aiLevel,
+  );
 
   const whiteRoster = vc.whitePlayerId ? players.find((p) => p.id === vc.whitePlayerId) : null;
   const blackRoster = vc.blackPlayerId ? players.find((p) => p.id === vc.blackPlayerId) : null;
@@ -1810,10 +1861,31 @@ function renderVirtualChessInner(chessState) {
   const lastLight = pal.lastLight;
   const lastDark = pal.lastDark;
   const hiSet = new Set(vc.highlightedSquares || []);
+  const activeSlideTimestamp = isReplaying ? vc.replaySlideAt : vc.slideAnimAt;
   const shouldSlide =
-    !isReplaying &&
+    Boolean(displayLastMove) &&
+    Date.now() - Number(activeSlideTimestamp || 0) < 500;
+
+  // Detect Castling Rook companion slide so both King and Rook glide smoothly together
+  let castlingRookSlide = null;
+  if (
+    shouldSlide &&
     displayLastMove &&
-    Date.now() - Number(vc.slideAnimAt || 0) < 280;
+    displayLastMove.from[0] === displayLastMove.to[0] &&
+    Math.abs(displayLastMove.to[1] - displayLastMove.from[1]) === 2
+  ) {
+    const movedPiece = displayBoard[displayLastMove.to[0]]?.[displayLastMove.to[1]];
+    if (movedPiece && movedPiece.toLowerCase() === 'k') {
+      const rank = displayLastMove.to[0];
+      const isKingside = displayLastMove.to[1] > displayLastMove.from[1];
+      castlingRookSlide = {
+        fromR: rank,
+        fromC: isKingside ? 7 : 0,
+        toR: rank,
+        toC: isKingside ? 5 : 3,
+      };
+    }
+  }
 
   // Render 64 squares respecting board orientation
   let squaresHtml = '';
@@ -1853,6 +1925,7 @@ function renderVirtualChessInner(chessState) {
           (Boolean(premoveSide) && sideOf(piece) === premoveSide));
 
       let slideStyle = '';
+      let isSlidingSq = false;
       if (
         shouldSlide &&
         piece !== '.' &&
@@ -1863,7 +1936,20 @@ function renderVirtualChessInner(chessState) {
         const fromViewC = vc.flipped ? 7 - displayLastMove.from[1] : displayLastMove.from[1];
         const dxPct = (fromViewC - viewC) * 100;
         const dyPct = (fromViewR - viewR) * 100;
-        slideStyle = `--vc-dx: ${dxPct}%; --vc-dy: ${dyPct}%; animation: vcPieceSlide 0.165s cubic-bezier(0.22, 1, 0.36, 1); z-index: 8;`;
+        slideStyle = `--vc-dx: ${dxPct}%; --vc-dy: ${dyPct}%; animation: vcPieceSlide 0.42s cubic-bezier(0.25, 0.82, 0.25, 1) both; will-change: transform;`;
+        isSlidingSq = true;
+      } else if (
+        castlingRookSlide &&
+        piece !== '.' &&
+        castlingRookSlide.toR === r &&
+        castlingRookSlide.toC === c
+      ) {
+        const fromViewR = vc.flipped ? 7 - castlingRookSlide.fromR : castlingRookSlide.fromR;
+        const fromViewC = vc.flipped ? 7 - castlingRookSlide.fromC : castlingRookSlide.fromC;
+        const dxPct = (fromViewC - viewC) * 100;
+        const dyPct = (fromViewR - viewR) * 100;
+        slideStyle = `--vc-dx: ${dxPct}%; --vc-dy: ${dyPct}%; animation: vcPieceSlide 0.42s cubic-bezier(0.25, 0.82, 0.25, 1) both; will-change: transform;`;
+        isSlidingSq = true;
       }
 
       const rankLabel =
@@ -1913,7 +1999,7 @@ function renderVirtualChessInner(chessState) {
              draggable="${canDrag ? 'true' : 'false'}"
              data-sq="${sqStr}"
              class="${isCheckSq && vc.status === 'playing' && !isReplaying ? 'vc-king-in-check-sq' : ''}"
-             style="background: ${bg}; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; position: relative; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; cursor: ${canDrag || isTarget || isPremoveTarget ? 'pointer' : 'default'}; touch-action: manipulation; ${sqInsetShadow}">
+             style="background: ${bg}; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; position: relative; ${isSlidingSq ? 'z-index: 14;' : ''} user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; cursor: ${canDrag || isTarget || isPremoveTarget ? 'pointer' : 'default'}; touch-action: manipulation; ${sqInsetShadow}">
           ${rankLabel}
           ${fileLabel}
           ${pieceInner}
@@ -1986,15 +2072,14 @@ function renderVirtualChessInner(chessState) {
     const lowTime = vc.timeControlMins > 0 && secs <= 30;
 
     return `
-      <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; height: 52px; overflow: hidden; box-sizing: border-box; background: ${isActiveTurn ? '#ffffff' : '#f8fafc'}; border: 1.5px solid ${isActiveTurn ? '#0284c7' : '#e2e8f0'}; border-radius: 9px; padding: 5px 10px; box-shadow: ${isActiveTurn ? '0 2px 8px rgba(2,132,199,0.12)' : 'none'};">
-        <div style="display: flex; align-items: center; gap: 9px; min-width: 0; flex: 1; overflow: hidden;">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 52px; box-sizing: border-box; background: ${isActiveTurn ? '#ffffff' : '#f8fafc'}; border: 1.5px solid ${isActiveTurn ? '#0284c7' : '#e2e8f0'}; border-radius: 9px; padding: 6px 10px; box-shadow: ${isActiveTurn ? '0 2px 8px rgba(2,132,199,0.12)' : 'none'};">
+        <div style="display: flex; align-items: center; gap: 9px; min-width: 0; flex: 1;">
           <span style="width: 26px; height: 26px; border-radius: 6px; background: ${isWhite ? '#f8fafc' : '#1e293b'}; color: ${isWhite ? '#0f172a' : '#ffffff'}; border: 1.5px solid #cbd5e1; display: inline-flex; align-items: center; justify-content: center; font-size: 0.95rem; font-weight: 900; flex-shrink: 0;">
             ${isWhite ? '♔\uFE0E' : '♚\uFE0E'}
           </span>
-          <div style="min-width: 0; flex: 1; overflow: hidden;">
-            <div style="font-size: 0.88rem; line-height: 1.25; font-weight: 800; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-              ${name}
-              ${isActiveTurn ? `<span style="display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #16a34a; margin-left: 5px; vertical-align: middle;"></span>` : ''}
+          <div style="min-width: 0; flex: 1;">
+            <div style="font-size: 0.86rem; line-height: 1.24; font-weight: 800; color: #0f172a; white-space: normal; overflow-wrap: break-word;">
+              ${name}${isActiveTurn ? `<span style="display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #16a34a; margin-left: 5px; vertical-align: middle;"></span>` : ''}
             </div>
             ${renderCapturedRow(captured, adv, isWhite)}
           </div>
@@ -2135,14 +2220,14 @@ function renderVirtualChessInner(chessState) {
   let checkFloatingToastHtml = '';
   if (recentIllegalCheck) {
     checkFloatingToastHtml = `
-      <div style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: rgba(153, 27, 27, 0.96); color: #ffffff; border: 2px solid #fde047; border-radius: 10px; padding: 7px 14px; font-size: 0.78rem; font-weight: 900; z-index: 17; pointer-events: none; box-shadow: 0 8px 20px rgba(0,0,0,0.4); white-space: nowrap; max-width: 92%; overflow: hidden; text-overflow: ellipsis; animation: vcCheckPop 0.22s ease-out;">
+      <div style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: rgba(153, 27, 27, 0.96); color: #ffffff; border: 2px solid #fde047; border-radius: 10px; padding: 7px 14px; font-size: 0.78rem; line-height: 1.25; font-weight: 900; z-index: 17; pointer-events: none; box-shadow: 0 8px 20px rgba(0,0,0,0.4); white-space: normal; text-align: center; width: max-content; max-width: 92%; animation: vcCheckPop 0.22s ease-out;">
         🚨 Illegal move — your King is in CHECK! Block, capture, or move King
       </div>
     `;
   } else if (recentCheckAlert) {
     const checkedName = checkSide === 'w' ? whiteLabel : blackLabel;
     checkFloatingToastHtml = `
-      <div style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%); color: #ffffff; border: 2px solid #fef08a; border-radius: 999px; padding: 6px 16px; font-size: 0.82rem; font-weight: 900; z-index: 17; pointer-events: none; box-shadow: 0 8px 22px rgba(153,27,27,0.48); white-space: nowrap; max-width: 92%; overflow: hidden; text-overflow: ellipsis; animation: vcCheckBannerLife 2.75s ease forwards;">
+      <div style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%); color: #ffffff; border: 2px solid #fef08a; border-radius: 12px; padding: 6px 14px; font-size: 0.8rem; line-height: 1.25; font-weight: 900; z-index: 17; pointer-events: none; box-shadow: 0 8px 22px rgba(153,27,27,0.48); white-space: normal; text-align: center; width: max-content; max-width: 92%; animation: vcCheckBannerLife 2.75s ease forwards;">
         🚨 CHECK! ${checkedName} is under attack!
       </div>
     `;
@@ -2168,7 +2253,28 @@ function renderVirtualChessInner(chessState) {
         ? 'linear-gradient(135deg, #78350f 0%, #b45309 100%)'
         : 'linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%)';
 
-    if (vc.status === 'checkmate') {
+    let adjudicationBoxHtml = '';
+    if (vc.status === 'adjudicated') {
+      const adj = vc.adjudication || computeMaterialAdjudicationTally(vc.board);
+      badgeTitle = '⚖️ QUICK END · POINTS CALCULATED';
+      headline = isDrawResult ? '½ – ½ Tied on Points!' : `${winSideName} Wins on Points!`;
+      subtitle = isDrawResult
+        ? `Both players agreed to Quick End with equal surviving piece points (${adj.whitePts} pts each).`
+        : `Both players pressed Quick End — surviving pieces tallied (+${adj.diff} pt advantage)!`;
+      adjudicationBoxHtml = `
+        <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 6px; align-items: center; background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 9px; padding: 7px 9px; margin-bottom: 10px;">
+          <div style="text-align: center;">
+            <div style="font-size: 0.63rem; font-weight: 800; color: #64748b; text-transform: uppercase;">♔ White</div>
+            <div style="font-size: 1.05rem; font-weight: 900; font-family: monospace; color: ${vc.winner === 'w' ? '#059669' : '#0f172a'};">${adj.whitePts} pts</div>
+          </div>
+          <div style="font-size: 0.68rem; font-weight: 900; color: #94a3b8; font-family: monospace;">VS</div>
+          <div style="text-align: center;">
+            <div style="font-size: 0.63rem; font-weight: 800; color: #64748b; text-transform: uppercase;">♚ Black</div>
+            <div style="font-size: 1.05rem; font-weight: 900; font-family: monospace; color: ${vc.winner === 'b' ? '#059669' : '#0f172a'};">${adj.blackPts} pts</div>
+          </div>
+        </div>
+      `;
+    } else if (vc.status === 'checkmate') {
       badgeTitle = '👑 CHECKMATE!';
       headline = `${winSideName} Wins!`;
       subtitle = `${loseSideName}’s King is in check and has no legal escape moves.`;
@@ -2225,6 +2331,7 @@ function renderVirtualChessInner(chessState) {
             </div>
           </div>
           <div style="padding: 12px 14px 14px 14px;">
+            ${adjudicationBoxHtml}
             <div style="font-size: 0.8rem; color: #334155; font-weight: 700; line-height: 1.4; margin-bottom: 12px;">
               ${subtitle}
             </div>
@@ -2354,9 +2461,9 @@ function renderVirtualChessInner(chessState) {
         <!-- LEFT COLUMN: Playable Staunton Chessboard + Top/Bottom Player Bars -->
         <div style="display: flex; flex-direction: column; gap: 6px; width: 100%;">
           
-          <!-- Fixed-Height Status Banner (Strict 0px Vertical Shift) -->
-          <div style="background: ${banner.bg}; border: 1.5px solid ${banner.border}; color: ${banner.color}; border-radius: 8px; padding: 0 8px; height: 36px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 0.78rem; font-weight: 800; text-align: center; overflow: hidden;">
-            <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1;">${banner.text}</span>
+          <!-- Fixed-Height Status Banner (Strict 0px Vertical Shift, Zero Truncation) -->
+          <div style="background: ${banner.bg}; border: 1.5px solid ${banner.border}; color: ${banner.color}; border-radius: 8px; padding: 4px 10px; min-height: 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 0.76rem; line-height: 1.24; font-weight: 800; text-align: center;">
+            <span style="white-space: normal; overflow-wrap: break-word; flex: 1;">${banner.text}</span>
             ${
               banner.showCancelPremove
                 ? `
@@ -2502,12 +2609,30 @@ function renderVirtualChessInner(chessState) {
                     const active = botProfile.id === b.id;
                     return `
                       <button type="button" onclick="window.setVirtualAiLevel('${b.id}')" style="background: ${active ? b.accent : '#ffffff'}; color: ${active ? '#ffffff' : '#0f172a'}; border: 1.5px solid ${active ? b.accent : '#cbd5e1'}; border-radius: 8px; padding: 6px 4px; cursor: pointer; text-align: center; transition: transform 0.1s;">
-                        <div style="font-size: 0.75rem; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${b.icon} ${b.shortName}</div>
+                        <div style="font-size: 0.74rem; line-height: 1.18; font-weight: 800; white-space: normal; overflow-wrap: break-word;">${b.icon} ${b.shortName}</div>
                         <div style="font-size: 0.64rem; opacity: ${active ? '0.92' : '0.72'}; font-weight: 700; font-family: monospace;">${b.elo} ELO · +${b.winXp}XP</div>
                       </button>
                     `;
                   }).join('')}
                 </div>
+                ${
+                  vc.pendingSwitchBotId && vc.pendingSwitchBotId !== botProfile.id && vc.status === 'playing'
+                    ? (() => {
+                        const targetBot = resolveBotProfile(vc.pendingSwitchBotId);
+                        return `
+                          <div style="margin-top: 6px; background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 8px; padding: 7px 9px; display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap;">
+                            <span style="font-size: 0.72rem; font-weight: 800; color: #92400e; line-height: 1.25;">
+                              Start a new game vs <strong>${targetBot.icon} ${targetBot.shortName}</strong>? (Resets current board)
+                            </span>
+                            <div style="display: inline-flex; gap: 4px;">
+                              <button type="button" onclick="window.confirmSwitchVirtualBot('${targetBot.id}')" style="background: #d97706; color: #ffffff; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.7rem; font-weight: 900; cursor: pointer;">New Game</button>
+                              <button type="button" onclick="window.cancelSwitchVirtualBot()" style="background: #ffffff; color: #475569; border: 1px solid #cbd5e1; border-radius: 5px; padding: 3px 7px; font-size: 0.7rem; font-weight: 700; cursor: pointer;">Stay</button>
+                            </div>
+                          </div>
+                        `;
+                      })()
+                    : ''
+                }
               </div>
 
               <!-- Selected Historical Bot Persona Card & Live Quip -->
@@ -2588,9 +2713,9 @@ function renderVirtualChessInner(chessState) {
                           .slice(0, 3)
                           .map(
                             (d) => `
-                          <button type="button" onclick="window.spectateLiveOnlineDuel('${d.roomCode}')" style="display: flex; justify-content: space-between; align-items: center; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 7px; padding: 5px 8px; font-size: 0.73rem; font-weight: 800; color: #0f172a; cursor: pointer; text-align: left;">
-                            <span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">♔ ${d.white?.callsign || 'Waiting'} vs ♚ ${d.black?.callsign || 'Waiting'}</span>
-                            <span style="color: #0284c7; flex-shrink: 0; margin-left: 6px;">👁️ Watch</span>
+                          <button type="button" onclick="window.spectateLiveOnlineDuel('${d.roomCode}')" style="display: flex; justify-content: space-between; align-items: center; gap: 6px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 7px; padding: 5px 8px; font-size: 0.73rem; font-weight: 800; color: #0f172a; cursor: pointer; text-align: left;">
+                            <span style="white-space: normal; overflow-wrap: break-word; line-height: 1.24;">♔ ${d.white?.callsign || 'Waiting'} vs ♚ ${d.black?.callsign || 'Waiting'}</span>
+                            <span style="color: #0284c7; flex-shrink: 0;">👁️ Watch</span>
                           </button>
                         `,
                           )
@@ -2618,6 +2743,55 @@ function renderVirtualChessInner(chessState) {
                         : `⚔️ Connected! You are playing <strong>${vc.onlineSide === 'w' ? '♔ White' : '♚ Black'}</strong>.`
                     }
                   </div>
+                  ${
+                    vc.onlineRoomData?.status === 'playing' && vc.status === 'playing'
+                      ? (() => {
+                          const liveTally = computeMaterialAdjudicationTally(vc.board);
+                          const qOffer = vc.onlineRoomData?.quickEndOfferBy || null;
+                          if (qOffer && qOffer !== vc.onlineSide) {
+                            return `
+                              <div style="background: linear-gradient(135deg, #ecfdf5 0%, #fefce8 100%); border: 2px solid #10b981; border-radius: 8px; padding: 8px 10px; margin-bottom: 7px;">
+                                <div style="font-size: 0.76rem; font-weight: 900; color: #065f46; margin-bottom: 3px;">
+                                  ⚖️ Opponent pressed Quick End!
+                                </div>
+                                <div style="font-size: 0.71rem; color: #334155; line-height: 1.35; margin-bottom: 6px;">
+                                  Press below to tally piece points now (<strong>♔ ${liveTally.whitePts} pts</strong> vs <strong>♚ ${liveTally.blackPts} pts</strong>) &amp; decide the winner:
+                                </div>
+                                <div style="display: flex; gap: 5px;">
+                                  <button type="button" onclick="window.pressOnlineQuickEnd(false)" style="flex: 1; background: linear-gradient(135deg, #059669 0%, #047857 100%); color: #ffffff; border: none; border-radius: 6px; padding: 6px 9px; font-size: 0.73rem; font-weight: 900; cursor: pointer;">
+                                    ⚖️ Press Quick End (Calculate Winner)
+                                  </button>
+                                  <button type="button" onclick="window.declineOnlineQuickEnd()" style="background: #e2e8f0; color: #334155; border: none; border-radius: 6px; padding: 6px 9px; font-size: 0.71rem; font-weight: 700; cursor: pointer;">
+                                    Keep Playing
+                                  </button>
+                                </div>
+                              </div>
+                            `;
+                          }
+                          if (qOffer === vc.onlineSide) {
+                            return `
+                              <div style="background: #eff6ff; border: 1.5px solid #38bdf8; border-radius: 8px; padding: 7px 9px; margin-bottom: 7px; display: flex; justify-content: space-between; align-items: center; gap: 6px;">
+                                <span style="font-size: 0.72rem; font-weight: 800; color: #0369a1; line-height: 1.3;">
+                                  ⏳ Waiting for opponent to press <strong>Quick End</strong>… (♔ ${liveTally.whitePts} · ♚ ${liveTally.blackPts} pts)
+                                </span>
+                                <button type="button" onclick="window.pressOnlineQuickEnd(true)" style="background: #ffffff; color: #475569; border: 1px solid #cbd5e1; border-radius: 5px; padding: 3px 8px; font-size: 0.69rem; font-weight: 800; cursor: pointer; flex-shrink: 0;">
+                                  Cancel
+                                </button>
+                              </div>
+                            `;
+                          }
+                          if (vc.moveLog.length >= 2) {
+                            return `
+                              <button type="button" onclick="window.pressOnlineQuickEnd(false)" style="width: 100%; margin-bottom: 7px; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); color: #92400e; border: 1.5px solid #f59e0b; border-radius: 8px; padding: 7px 10px; font-size: 0.75rem; font-weight: 900; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 6px;" title="Short on lesson time? When BOTH players press Quick End, surviving piece points (♙1 ♘3 ♗3 ♖5 ♕9) are calculated automatically and a winner is crowned!">
+                                <span>⚖️ Quick End &amp; Count Points (Both Press)</span>
+                                <span style="font-family: monospace; font-size: 0.7rem; background: rgba(255,255,255,0.75); padding: 1px 6px; border-radius: 999px; color: #78350f;">♔${liveTally.whitePts}·♚${liveTally.blackPts}</span>
+                              </button>
+                            `;
+                          }
+                          return '';
+                        })()
+                      : ''
+                  }
                   ${
                     vc.onlineRoomData?.drawOfferBy && vc.onlineRoomData.drawOfferBy !== vc.onlineSide && vc.status === 'playing'
                       ? `
@@ -2763,7 +2937,7 @@ function renderVirtualChessInner(chessState) {
               ${
                 vc.mode === 'online'
                   ? `<div style="background: #f1f5f9; color: #64748b; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 10px; font-size: 0.74rem; font-weight: 800; display: flex; align-items: center; justify-content: center;">🔒 Fair-Play (No Hints)</div>`
-                  : `<button type="button" onclick="window.undoVirtualMove()" ${vc.history.length === 0 || vc.aiThinking ? 'disabled' : ''} style="background: #ffffff; color: ${vc.history.length === 0 ? '#94a3b8' : '#0f172a'}; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 10px; font-size: 0.8rem; font-weight: 800; cursor: ${vc.history.length === 0 ? 'not-allowed' : 'pointer'};">
+                  : `<button type="button" onclick="window.undoVirtualMove()" ${isFinished || vc.gameEndedOnce || vc.history.length === 0 || vc.aiThinking ? 'disabled' : ''} style="background: #ffffff; color: ${isFinished || vc.gameEndedOnce || vc.history.length === 0 ? '#94a3b8' : '#0f172a'}; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 10px; font-size: 0.8rem; font-weight: 800; cursor: ${isFinished || vc.gameEndedOnce || vc.history.length === 0 ? 'not-allowed' : 'pointer'};">
                       ↩️ Undo
                     </button>`
               }
@@ -2812,14 +2986,27 @@ function renderVirtualChessInner(chessState) {
               !isFinished && vc.moveLog.length > 0 && vc.mode !== 'daily' && vc.mode !== 'spectate'
                 ? vc.confirmAction
                   ? `
-                  <div style="display: inline-flex; align-items: center; gap: 5px;">
-                    <span style="font-size: 0.72rem; font-weight: 800; color: #b91c1c;">${vc.confirmAction === 'resign' ? 'Resign?' : vc.mode === 'online' ? 'Send Draw Offer?' : 'Agree Draw?'}</span>
-                    <button type="button" onclick="window.confirmVirtualEndAction()" style="background: #dc2626; color: #ffffff; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.72rem; font-weight: 800; cursor: pointer;">Yes</button>
+                  <div style="display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap;">
+                    <span style="font-size: 0.72rem; font-weight: 800; color: ${vc.confirmAction === 'quick_end_pass' ? '#065f46' : '#b91c1c'};">${
+                      vc.confirmAction === 'quick_end_pass'
+                        ? '♔ Player 1 Ready — ♚ Player 2 Confirm Quick End?'
+                        : vc.confirmAction === 'resign'
+                          ? 'Resign?'
+                          : vc.mode === 'online'
+                            ? 'Send Draw Offer?'
+                            : 'Agree Draw?'
+                    }</span>
+                    <button type="button" onclick="window.confirmVirtualEndAction()" style="background: ${vc.confirmAction === 'quick_end_pass' ? '#059669' : '#dc2626'}; color: #ffffff; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.72rem; font-weight: 800; cursor: pointer;">${vc.confirmAction === 'quick_end_pass' ? '⚖️ Count Points' : 'Yes'}</button>
                     <button type="button" onclick="window.cancelVirtualEndAction()" style="background: #e2e8f0; color: #334155; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.72rem; font-weight: 700; cursor: pointer;">No</button>
                   </div>
                 `
                   : `
-                  <div style="display: inline-flex; gap: 5px;">
+                  <div style="display: inline-flex; gap: 5px; flex-wrap: wrap;">
+                    ${
+                      vc.mode === 'pass' && vc.moveLog.length >= 2
+                        ? `<button type="button" onclick="window.promptVirtualEndAction('quick_end_pass')" style="background: #fffbeb; border: 1px solid #f59e0b; color: #92400e; border-radius: 6px; padding: 4px 8px; font-size: 0.72rem; font-weight: 800; cursor: pointer;" title="Both players agree to end now and decide winner by Piece Points">⚖️ Quick End</button>`
+                        : ''
+                    }
                     ${
                       vc.mode === 'pass' || vc.mode === 'online'
                         ? `<button type="button" onclick="window.promptVirtualEndAction('draw')" style="background: transparent; border: 1px solid #cbd5e1; color: #475569; border-radius: 6px; padding: 4px 8px; font-size: 0.72rem; font-weight: 700; cursor: pointer;">🤝 ${vc.mode === 'online' ? 'Offer Draw' : 'Draw'}</button>`
@@ -2980,7 +3167,10 @@ export function registerVirtualChessHandlers(ctx) {
   const evaluateGameEndPracticeXp = () => {
     const st = ctx.getState();
     const vc = getVc();
-    if (vc.status === 'playing' || vc.xpEvaluated) return false;
+    if (vc.status === 'playing') return false;
+    vc.gameEndedOnce = true;
+    vc.pendingSwitchBotId = null;
+    if (vc.xpEvaluated || vc.unrankedRetry) return false;
     vc.xpEvaluated = true;
 
     if (vc.mode === 'daily') return false;
@@ -3002,10 +3192,11 @@ export function registerVirtualChessHandlers(ctx) {
     }
 
     const plies = vc.moveLog.length;
-    const bot = resolveBotProfile(vc.aiLevel);
+    const botWasTampered = vc.mode === 'ai' && vc.lockedBotId && vc.lockedBotId !== vc.aiLevel;
+    const bot = resolveBotProfile(vc.lockedBotId || vc.aiLevel);
 
-    // Record Historical Bot Ranking & Conquest stats even for Guest (and credit Callsign when tapped in!)
-    if (vc.mode === 'ai' && plies >= 6) {
+    // Record Historical Bot Ranking & Conquest stats ONLY if played legitimately from Move 1 against lockedBotId!
+    if (vc.mode === 'ai' && !botWasTampered && plies >= 6) {
       const pupilWonBot = vc.winner === vc.humanSide;
       const isBotDraw = vc.winner === 'draw';
       const botOutcome = pupilWonBot ? 'pupil_win' : isBotDraw ? 'draw' : 'bot_win';
@@ -3034,7 +3225,8 @@ export function registerVirtualChessHandlers(ctx) {
     // 1. LIVE 2-LAPTOP ONLINE DUEL REWARDS (+1 EXTRA HOUSE POINT!)
     if (vc.mode === 'online') {
       writeSavedOnlineDuelCode('');
-      if (plies < 6) return false;
+      const minPliesForReward = vc.status === 'adjudicated' ? 4 : 6;
+      if (plies < minPliesForReward) return false;
       const myWon = vc.winner === vc.onlineSide;
       const isDraw = vc.winner === 'draw';
       const oppSeat =
@@ -3044,7 +3236,7 @@ export function registerVirtualChessHandlers(ctx) {
 
       let rawXp = myWon ? 45 : isDraw ? 30 : 20;
       if (accuracyPct !== null && accuracyPct >= 85 && plies >= 10) rawXp += 15;
-      const bonusHousePts = plies >= 10 ? 1 : 0;
+      const bonusHousePts = plies >= (vc.status === 'adjudicated' ? 6 : 10) ? 1 : 0;
 
       const bankRes = bankPupilXpHelper(pupil, rawXp, {
         source: 'online_duel',
@@ -3084,7 +3276,7 @@ export function registerVirtualChessHandlers(ctx) {
     }
 
     // 2. HISTORICAL BOT REWARDS + ACCURACY MASTERY BONUS
-    if (vc.mode !== 'ai') return false;
+    if (vc.mode !== 'ai' || botWasTampered) return false;
     const pupilWon = vc.winner === vc.humanSide;
     const isDraw = vc.winner === 'draw';
 
@@ -3186,6 +3378,8 @@ export function registerVirtualChessHandlers(ctx) {
     if (!room) return;
     const vc = getVc();
     const prevStatus = vc.onlineRoomData?.status;
+    const prevDrawOffer = vc.onlineRoomData?.drawOfferBy ?? null;
+    const prevQuickEndOffer = vc.onlineRoomData?.quickEndOfferBy ?? null;
     const prevMoveCount = vc.moveLog.length;
     const prevCapCount = (vc.capturedByWhite?.length || 0) + (vc.capturedByBlack?.length || 0);
     const prevReactionAt = vc.onlineReactionToast?.at || 0;
@@ -3204,6 +3398,9 @@ export function registerVirtualChessHandlers(ctx) {
 
     vc.onlineRoomData = room;
     vc.onlineSeq = room.seq || 1;
+    if (room.adjudication) {
+      vc.adjudication = room.adjudication;
+    }
 
     if (room.lastReaction && room.lastReaction.at > prevReactionAt) {
       vc.onlineReactionToast = room.lastReaction;
@@ -3282,6 +3479,9 @@ export function registerVirtualChessHandlers(ctx) {
         else if (nowInCheck) playClubSound('check');
         else if (nextCapCount > prevCapCount) playClubSound('capture');
         else playClubSound('move');
+      } else if (vc.status === 'adjudicated') {
+        vc.adjudication = room.adjudication || computeMaterialAdjudicationTally(vc.board);
+        playClubSound(vc.winner === 'draw' ? 'draw' : 'win');
       } else if (vc.status === 'resigned') {
         playClubSound('win');
       } else if (vc.status !== 'playing') {
@@ -3298,7 +3498,22 @@ export function registerVirtualChessHandlers(ctx) {
         }
       }
       forceRender = true;
-    } else if (room.drawOfferBy !== (vc.onlineRoomData?.drawOfferBy ?? null)) {
+    } else if (
+      (room.drawOfferBy ?? null) !== prevDrawOffer ||
+      (room.quickEndOfferBy ?? null) !== prevQuickEndOffer
+    ) {
+      if (
+        room.quickEndOfferBy &&
+        room.quickEndOfferBy !== vc.onlineSide &&
+        room.quickEndOfferBy !== prevQuickEndOffer &&
+        vc.mode === 'online'
+      ) {
+        playClubSound('bounty');
+        ctx.showChessToast(
+          '⚖️ Opponent pressed Quick End! Press Quick End to count points & crown the winner.',
+          'info',
+        );
+      }
       forceRender = true;
     }
 
@@ -3411,7 +3626,7 @@ export function registerVirtualChessHandlers(ctx) {
         currentVc.aiThinking = false;
         return;
       }
-      const bot = resolveBotProfile(currentVc.aiLevel);
+      const bot = resolveBotProfile(currentVc.lockedBotId || currentVc.aiLevel);
       const chosen = chooseBestMove(currentVc, bot.id);
       currentVc.aiThinking = false;
       let unlockedHousePt = false;
@@ -3425,23 +3640,41 @@ export function registerVirtualChessHandlers(ctx) {
         unlockedHousePt = evaluateGameEndPracticeXp();
       }
 
-      // If pupil queued a Pre-Move while the Bot was thinking, execute it right away!
-      let needNextAiReply = false;
+      // If pupil queued a Pre-Move while the Bot was thinking, render the Bot's glide first, then glide the Pre-Move!
       if (
         currentVc.status === 'playing' &&
         currentVc.turn === currentVc.humanSide &&
         currentVc.premove
       ) {
-        const pmRes = tryExecuteQueuedPremove(currentVc);
-        if (pmRes.executed) {
-          unlockedHousePt = evaluateGameEndPracticeXp() || unlockedHousePt;
-          if (currentVc.status === 'playing' && currentVc.turn !== currentVc.humanSide) {
-            currentVc.aiThinking = true;
-            needNextAiReply = true;
-          }
-        } else if (pmRes.cancelledIllegal) {
-          ctx.showChessToast('⚠️ Pre-move cancelled — no longer legal.', 'info');
+        if (unlockedHousePt) {
+          ctx.renderChessHubView();
+        } else {
+          rerenderBoardOnly(true);
         }
+        setTimeout(() => {
+          const nextVc = getVc();
+          if (
+            nextVc.status !== 'playing' ||
+            nextVc.mode !== 'ai' ||
+            nextVc.turn !== nextVc.humanSide ||
+            !nextVc.premove
+          ) {
+            return;
+          }
+          const pmRes = tryExecuteQueuedPremove(nextVc);
+          if (pmRes.executed) {
+            const pmHousePt = evaluateGameEndPracticeXp();
+            const needReply = nextVc.status === 'playing' && nextVc.turn !== nextVc.humanSide;
+            if (needReply) nextVc.aiThinking = true;
+            if (pmHousePt) ctx.renderChessHubView();
+            else rerenderBoardOnly(true);
+            if (needReply) maybeScheduleAiReply(true);
+          } else if (pmRes.cancelledIllegal) {
+            ctx.showChessToast('⚠️ Pre-move cancelled — no longer legal.', 'info');
+            rerenderBoardOnly(true);
+          }
+        }, 460);
+        return;
       }
 
       if (unlockedHousePt) {
@@ -3449,10 +3682,7 @@ export function registerVirtualChessHandlers(ctx) {
       } else {
         rerenderBoardOnly(true);
       }
-      if (needNextAiReply) {
-        maybeScheduleAiReply(true);
-      }
-    }, 240);
+    }, 620);
   };
 
   // 1-Second Chess Clock Ticker
@@ -3909,10 +4139,13 @@ export function registerVirtualChessHandlers(ctx) {
   // Interactive Move History Scrubbing & "Retry Your Mistake"
   window.scrubVirtualMove = function (plyIdx) {
     const vc = getVc();
+    const prevIdx = vc.replayPlyIndex === null ? vc.history.length : vc.replayPlyIndex;
     if (plyIdx === null || plyIdx === undefined || plyIdx >= vc.history.length) {
       vc.replayPlyIndex = null;
+      vc.slideAnimAt = Date.now();
     } else {
       vc.replayPlyIndex = Math.max(0, plyIdx);
+      vc.replaySlideAt = vc.replayPlyIndex > prevIdx || vc.replayPlyIndex > 0 ? Date.now() : 0;
     }
     rerenderBoardOnly();
   };
@@ -3922,8 +4155,13 @@ export function registerVirtualChessHandlers(ctx) {
     if (vc.history.length === 0) return;
     const cur = vc.replayPlyIndex === null ? vc.history.length : vc.replayPlyIndex;
     const next = cur + delta;
-    if (next >= vc.history.length) vc.replayPlyIndex = null;
-    else vc.replayPlyIndex = Math.max(0, next);
+    if (next >= vc.history.length) {
+      vc.replayPlyIndex = null;
+      if (delta > 0) vc.slideAnimAt = Date.now();
+    } else {
+      vc.replayPlyIndex = Math.max(0, next);
+      vc.replaySlideAt = delta > 0 ? Date.now() : 0;
+    }
     rerenderBoardOnly();
   };
 
@@ -3949,6 +4187,8 @@ export function registerVirtualChessHandlers(ctx) {
     vc.gameReview = null;
     vc.replayPlyIndex = null;
     vc.selected = null;
+    vc.unrankedRetry = true;
+    vc.xpEvaluated = true;
     if (vc.mode === 'online') {
       stopOnlinePolling();
       vc.mode = 'ai';
@@ -4138,6 +4378,49 @@ export function registerVirtualChessHandlers(ctx) {
     }
   };
 
+  window.pressOnlineQuickEnd = async function (cancel = false) {
+    const vc = getVc();
+    if (vc.mode !== 'online' || !vc.onlineRoomCode || vc.status !== 'playing') return;
+    const res = await requestOnlineDuelQuickEnd({
+      roomCode: vc.onlineRoomCode,
+      side: vc.onlineSide || 'w',
+      cancel: Boolean(cancel),
+    });
+    if (!res.ok || !res.room) {
+      ctx.showChessToast(res.error || 'Could not sync Quick End — check Wi-Fi.', 'warning');
+      return;
+    }
+    syncLocalStateFromRoom(res.room, true);
+    if (res.finalized || res.room.status === 'adjudicated') {
+      const adj = res.room.adjudication || computeMaterialAdjudicationTally(vc.board);
+      ctx.showChessToast(
+        res.room.winner === 'draw'
+          ? `⚖️ Quick End! Tied on ${adj.whitePts}–${adj.blackPts} pts (½–½ Draw).`
+          : `⚖️ Quick End! ${res.room.winner === 'w' ? '♔ White' : '♚ Black'} wins on Piece Points (${adj.whitePts}–${adj.blackPts} pts)!`,
+        'success',
+      );
+    } else if (!cancel) {
+      ctx.showChessToast(
+        '⚖️ Quick End pressed! Ask your opponent to press Quick End on their laptop too.',
+        'info',
+      );
+    }
+  };
+
+  window.declineOnlineQuickEnd = async function () {
+    const vc = getVc();
+    if (vc.mode !== 'online' || !vc.onlineRoomCode) return;
+    const oppSide = vc.onlineSide === 'w' ? 'b' : 'w';
+    const res = await requestOnlineDuelQuickEnd({
+      roomCode: vc.onlineRoomCode,
+      side: oppSide,
+      cancel: true,
+    });
+    if (res.ok && res.room) {
+      syncLocalStateFromRoom(res.room, true);
+    }
+  };
+
   window.respondOnlineDrawOffer = async function (accept) {
     const vc = getVc();
     if (vc.mode !== 'online' || !vc.onlineRoomCode) return;
@@ -4208,6 +4491,10 @@ export function registerVirtualChessHandlers(ctx) {
     const fresh = createDefaultVirtualChessState();
     fresh.mode = prev.mode;
     fresh.aiLevel = bot.id;
+    fresh.lockedBotId = bot.id;
+    fresh.pendingSwitchBotId = null;
+    fresh.gameEndedOnce = false;
+    fresh.unrankedRetry = false;
     fresh.botQuip = prev.mode === 'ai' ? bot.quips.start : '';
     fresh.humanSide = prev.humanSide;
     fresh.boardTheme = prev.boardTheme;
@@ -4259,14 +4546,44 @@ export function registerVirtualChessHandlers(ctx) {
   window.setVirtualAiLevel = function (level) {
     const vc = getVc();
     const bot = resolveBotProfile(level);
-    vc.aiLevel = bot.id;
-    vc.botQuip = bot.quips.start;
-    if (vc.moveLog.length === 0) {
+    const currentLockedId = vc.lockedBotId || vc.aiLevel;
+
+    // If game already finished OR hasn't really started (< 2 plies), immediately start a clean Move-1 game vs the selected bot!
+    if (vc.status !== 'playing' || vc.gameEndedOnce || vc.moveLog.length < 2) {
+      vc.aiLevel = bot.id;
+      vc.lockedBotId = bot.id;
+      vc.pendingSwitchBotId = null;
       window.startNewVirtualGame();
-    } else {
-      rerenderBoardOnly();
-      ctx.showChessToast(`${bot.icon} Opponent set to ${bot.name} (${bot.elo} ELO)`, 'info');
+      ctx.showChessToast(`⚔️ New game started vs ${bot.icon} ${bot.name} (${bot.elo} ELO)!`, 'info');
+      return;
     }
+
+    // If clicking the bot we are already playing mid-game, clear any pending switch prompt
+    if (bot.id === currentLockedId) {
+      vc.pendingSwitchBotId = null;
+      rerenderBoardOnly();
+      return;
+    }
+
+    // Mid-game: NEVER swap the bot onto the current board — prompt to start a fresh Move-1 game!
+    vc.pendingSwitchBotId = bot.id;
+    rerenderBoardOnly();
+  };
+
+  window.confirmSwitchVirtualBot = function (level) {
+    const vc = getVc();
+    const bot = resolveBotProfile(level);
+    vc.aiLevel = bot.id;
+    vc.lockedBotId = bot.id;
+    vc.pendingSwitchBotId = null;
+    window.startNewVirtualGame();
+    ctx.showChessToast(`⚔️ New game started vs ${bot.icon} ${bot.name} (${bot.elo} ELO)!`, 'info');
+  };
+
+  window.cancelSwitchVirtualBot = function () {
+    const vc = getVc();
+    vc.pendingSwitchBotId = null;
+    rerenderBoardOnly();
   };
 
   window.setVirtualHumanSide = function (side) {
@@ -4371,7 +4688,15 @@ export function registerVirtualChessHandlers(ctx) {
   window.undoVirtualMove = function () {
     if (aiMoveTimeout) clearTimeout(aiMoveTimeout);
     const vc = getVc();
-    if (vc.mode === 'online' || vc.mode === 'spectate' || vc.history.length === 0) return;
+    if (
+      vc.mode === 'online' ||
+      vc.mode === 'spectate' ||
+      vc.status !== 'playing' ||
+      vc.gameEndedOnce ||
+      vc.history.length === 0
+    ) {
+      return;
+    }
 
     const restoreSnap = (snap) => {
       vc.board = snap.board;
@@ -4418,7 +4743,11 @@ export function registerVirtualChessHandlers(ctx) {
     vc.tappedInPlayerId = playerId || '';
     saveTappedInPlayerId(vc.tappedInPlayerId);
     vc.lastXpNotice = null;
-    rerenderBoardOnly();
+    if ((vc.status !== 'playing' || vc.gameEndedOnce) && vc.mode !== 'spectate') {
+      window.startNewVirtualGame();
+    } else {
+      rerenderBoardOnly();
+    }
     if (vc.tappedInPlayerId) {
       const p = (ctx.getState().players || []).find((x) => x.id === vc.tappedInPlayerId);
       if (p)
@@ -4483,7 +4812,16 @@ export function registerVirtualChessHandlers(ctx) {
       return;
     }
 
-    if (act === 'resign') {
+    if (act === 'quick_end_pass') {
+      const adj = computeMaterialAdjudicationTally(vc.board);
+      vc.status = 'adjudicated';
+      vc.winner = adj.winner;
+      vc.adjudication = adj;
+      vc.clockActive = false;
+      vc.premove = null;
+      vc.hideEndOverlay = false;
+      playClubSound(adj.winner === 'draw' ? 'draw' : 'win');
+    } else if (act === 'resign') {
       vc.status = 'resigned';
       vc.winner = vc.turn === 'w' ? 'b' : 'w';
       vc.clockActive = false;

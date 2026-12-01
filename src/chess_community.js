@@ -127,6 +127,8 @@ function formatMiniClock(secs) {
   return `${m}:${String(rem).padStart(2, '0')}`;
 }
 
+const miniBoardSeqTracker = new Map();
+
 /**
  * Renders a Lichess-TV / Chess.com-style Live Mini-Board Card for Spectators & Classroom Projector
  * Strictly Fair-Play: zero evaluation bar, zero engine hints.
@@ -135,6 +137,18 @@ export function renderMiniLiveBoardCard(duel, darkTheme = false) {
   if (!duel || !duel.roomCode) return '';
   const board = Array.isArray(duel.board) && duel.board.length === 8 ? duel.board : null;
   if (!board) return '';
+
+  const prevTracked = miniBoardSeqTracker.get(duel.roomCode);
+  const curSeq = Number(duel.seq || 0);
+  let shouldMiniSlide = false;
+  if (prevTracked && curSeq > prevTracked.seq && duel.lastMove) {
+    miniBoardSeqTracker.set(duel.roomCode, { seq: curSeq, slideAt: Date.now() });
+    shouldMiniSlide = true;
+  } else if (prevTracked && Date.now() - prevTracked.slideAt < 480 && duel.lastMove) {
+    shouldMiniSlide = true;
+  } else if (!prevTracked) {
+    miniBoardSeqTracker.set(duel.roomCode, { seq: curSeq, slideAt: 0 });
+  }
 
   const wCallsign = duel.white?.callsign || 'White Challenger';
   const wHouse = HOUSES[duel.white?.house] || HOUSES.warrior;
@@ -161,9 +175,18 @@ export function renderMiniLiveBoardCard(duel, darkTheme = false) {
           ? '#ebecd0'
           : '#739552';
       const piece = board[r]?.[c] || null;
-      squaresHtml += `<div style="background:${bg};display:flex;align-items:center;justify-content:center;width:100%;height:100%;">${
-        piece
-          ? `<div style="width:86%;height:86%;display:flex;align-items:center;justify-content:center;">${renderStauntonSvg(piece)}</div>`
+      const isMiniSlideDest =
+        shouldMiniSlide &&
+        piece &&
+        piece !== '.' &&
+        duel.lastMove.to[0] === r &&
+        duel.lastMove.to[1] === c;
+      const miniSlideCss = isMiniSlideDest
+        ? `--mini-dx:${(duel.lastMove.from[1] - c) * 100}%;--mini-dy:${(duel.lastMove.from[0] - r) * 100}%;animation:miniTvPieceSlide 0.42s cubic-bezier(0.25,0.82,0.25,1) both;will-change:transform;`
+        : '';
+      squaresHtml += `<div style="background:${bg};display:flex;align-items:center;justify-content:center;width:100%;height:100%;position:relative;${isMiniSlideDest ? 'z-index:8;' : ''}">${
+        piece && piece !== '.'
+          ? `<div style="width:100%;height:100%;padding:7%;box-sizing:border-box;display:flex;align-items:center;justify-content:center;${miniSlideCss}">${renderStauntonSvg(piece)}</div>`
           : ''
       }</div>`;
     }
@@ -192,6 +215,12 @@ export function renderMiniLiveBoardCard(duel, darkTheme = false) {
     : `if(window.toggleChessWhiteboardMode)window.toggleChessWhiteboardMode(false);window.spectateLiveOnlineDuel('${escapeHtml(duel.roomCode)}');`;
 
   return `
+    <style>
+      @keyframes miniTvPieceSlide {
+        from { transform: translate(var(--mini-dx, 0%), var(--mini-dy, 0%)); }
+        to { transform: translate(0%, 0%); }
+      }
+    </style>
     <div class="live-tv-miniboard-card" style="background:${cardBg};border:${cardBorder};border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:7px;box-shadow:${darkTheme ? '0 8px 24px rgba(0,0,0,0.45)' : '0 4px 14px rgba(15,23,42,0.07)'};">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
         ${statusBadge}
@@ -199,13 +228,13 @@ export function renderMiniLiveBoardCard(duel, darkTheme = false) {
       </div>
 
       <!-- Black Player Row -->
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;background:${stripBg};padding:4px 7px;border-radius:6px;">
-        <div style="display:flex;align-items:center;gap:5px;min-width:0;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;background:${stripBg};padding:5px 7px;border-radius:6px;">
+        <div style="display:flex;align-items:center;gap:5px;min-width:0;flex:1;">
           <span style="width:9px;height:9px;border-radius:2px;background:#0f172a;border:1px solid #94a3b8;flex-shrink:0;"></span>
-          <span style="font-size:0.76rem;font-weight:800;color:${textPrimary};white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(bCallsign)}</span>
+          <span style="font-size:0.76rem;line-height:1.22;font-weight:800;color:${textPrimary};white-space:normal;overflow-wrap:break-word;">${escapeHtml(bCallsign)}</span>
           ${bHouse ? `<span style="background:${bHouse.bgLight};color:${bHouse.color};font-size:0.58rem;font-weight:800;padding:0 5px;border-radius:999px;flex-shrink:0;">${bHouse.name.slice(0, 4)}</span>` : ''}
         </div>
-        ${duel.timeControlMins > 0 ? `<span style="font-family:monospace;font-size:0.72rem;font-weight:900;color:${duel.turn === 'b' && isPlaying ? '#0284c7' : textSub};">${formatMiniClock(duel.blackTimeSecs)}</span>` : ''}
+        ${duel.timeControlMins > 0 ? `<span style="font-family:monospace;font-size:0.72rem;font-weight:900;color:${duel.turn === 'b' && isPlaying ? '#0284c7' : textSub};flex-shrink:0;">${formatMiniClock(duel.blackTimeSecs)}</span>` : ''}
       </div>
 
       <!-- Crisp 8x8 Mini Staunton Board -->
@@ -214,13 +243,13 @@ export function renderMiniLiveBoardCard(duel, darkTheme = false) {
       </div>
 
       <!-- White Player Row -->
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;background:${stripBg};padding:4px 7px;border-radius:6px;">
-        <div style="display:flex;align-items:center;gap:5px;min-width:0;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;background:${stripBg};padding:5px 7px;border-radius:6px;">
+        <div style="display:flex;align-items:center;gap:5px;min-width:0;flex:1;">
           <span style="width:9px;height:9px;border-radius:2px;background:#ffffff;border:1px solid #475569;flex-shrink:0;"></span>
-          <span style="font-size:0.76rem;font-weight:800;color:${textPrimary};white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(wCallsign)}</span>
+          <span style="font-size:0.76rem;line-height:1.22;font-weight:800;color:${textPrimary};white-space:normal;overflow-wrap:break-word;">${escapeHtml(wCallsign)}</span>
           <span style="background:${wHouse.bgLight};color:${wHouse.color};font-size:0.58rem;font-weight:800;padding:0 5px;border-radius:999px;flex-shrink:0;">${wHouse.name.slice(0, 4)}</span>
         </div>
-        ${duel.timeControlMins > 0 ? `<span style="font-family:monospace;font-size:0.72rem;font-weight:900;color:${duel.turn === 'w' && isPlaying ? '#0284c7' : textSub};">${formatMiniClock(duel.whiteTimeSecs)}</span>` : ''}
+        ${duel.timeControlMins > 0 ? `<span style="font-family:monospace;font-size:0.72rem;font-weight:900;color:${duel.turn === 'w' && isPlaying ? '#0284c7' : textSub};flex-shrink:0;">${formatMiniClock(duel.whiteTimeSecs)}</span>` : ''}
       </div>
 
       <!-- Fair-Play Footer + Action -->
@@ -921,7 +950,7 @@ export function renderPlayerProfileModalHtml(playerId, chessState, helpers) {
               return `
                 <div style="background: ${won ? '#fefce8' : '#f8fafc'}; border: 1.5px solid ${won ? '#eab308' : '#e2e8f0'}; border-radius: 8px; padding: 6px 8px; opacity: ${won ? '1' : '0.68'}; display: flex; align-items: center; justify-content: space-between; gap: 4px;">
                   <div style="min-width: 0;">
-                    <div style="font-size: 0.74rem; font-weight: 800; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${b.icon} ${escapeHtml(b.shortName)}</div>
+                    <div style="font-size: 0.74rem; line-height: 1.2; font-weight: 800; color: #0f172a; white-space: normal; overflow-wrap: break-word;">${b.icon} ${escapeHtml(b.shortName)}</div>
                     <div style="font-size: 0.63rem; font-family: monospace; color: #64748b;">${b.elo} ELO</div>
                   </div>
                   <span style="font-size: 0.78rem; font-weight: 900; color: ${won ? '#ca8a04' : '#cbd5e1'};">${won ? '🏆' : '🔒'}</span>

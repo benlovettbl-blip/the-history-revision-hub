@@ -18,35 +18,126 @@ const DEFAULT_STAFF_DIGESTS = [
 ];
 
 const MASTER_CALLSIGN_POOL = [
-  'The RAMC Field Medic', 'The Golden Stresemann', 'The Shuttle Diplomat', 'Andreas Vesalius',
-  'The Tudor Spymaster', 'Alexander Fleming', 'Sir Francis Drake', 'The White Rose',
-  'The Thomas Splint', 'William Harvey', 'Joseph Lister', 'The Armada Fireship',
-  'The Bar Lev Defender', 'Florence Nightingale', 'John Snow', 'Robert Koch',
-  'Louis Pasteur', 'Edward Jenner', 'Mary Seacole', 'James Simpson', 'Aneurin Bevan',
-  'Francis Walsingham', 'Sir Walter Raleigh', 'Lord Burghley', 'Robert Dudley',
-  'The Enigma Codebreaker', 'The Berlin Airlift', 'The Iron Curtain', 'The Marshall Planner',
-  'The Prague Spring', 'Dietrich Bonhoeffer', 'Rosa Parks', 'The Little Rock Nine',
-  'The Freedom Rider', 'Admiral Nelson', 'The Duke of Wellington', 'William Marshal',
-  'Eleanor of Aquitaine', 'The Domesday Commissioner', 'The Silk Road Envoy',
-  'The House of Wisdom', 'The Bletchley Park Analyst', 'The Western Front Sapper',
-  'The Archival Detective', 'The Maritime Cartographer', 'The Courtroom Chronicler',
-  'The Abolitionist Envoy', 'The Mughal Envoy', 'The Maroon Strategist', 'The Boston Printer',
-  'The Parliamentary Clerk', 'The Treaty Negotiator', 'The Pamphlet Publisher',
-  'The Hansard Reporter', 'The Port Ledger Clerk', 'The Blue Mountain Scout',
-  'The Petition Organiser', 'The Admiralty Surveyor', 'The Chancery Scribe',
-  'Olaudah Equiano', 'Queen Nanny', 'Toussaint Louverture', 'Granville Sharp',
-  'The Royal Castellan', 'The Witan Elder', 'The Saxon Housecarl', 'The Bayeux Chronicler',
-  'The Domesday Scribe', 'The Shield-Wall Captain', 'The Papal Envoy', 'The Norman Archer',
-  'The Fyrd Watchman', 'The Exchequer Clerk', 'The Shire Reeve', 'The Tower Mason',
-  'The Abbey Illuminator', 'The Senlac Standard-Bearer', 'The Stamford Scout',
-  'The Feudal Baron', 'The Manor Reeve', 'The Portchester Garrison', 'The Pevensey Pilot',
-  'The Westminster Monk', 'The Reliquary Keeper', 'The Royal Marshal', 'The Border Warden',
-  'The Longboat Navigator', 'Rosalind Franklin', 'Edwin Chadwick', 'Howard Florey',
-  'Ernst Chain', 'The Broad Street Mapper', 'The Scutari Matron',
-  'The Tilbury Standard-Bearer', 'The Checkpoint Charlie Scout', 'The Helsinki Accord Envoy',
-  'The Camp David Mediator', 'The Sinai Peacekeeper', 'The Pony Express Rider',
-  'The Oregon Trail Scout', 'The Transcontinental Surveyor', 'The Weimar Envoy',
-  'The Suffragette Printer',
+  "The RAMC Field Medic", "The Golden Stresemann", "The Shuttle Diplomat", "Andreas Vesalius",
+  "The Tudor Spymaster", "Alexander Fleming", "Sir Francis Drake", "The White Rose",
+  "The Thomas Splint", "William Harvey", "Joseph Lister", "The Armada Fireship",
+  "The Bar Lev Defender", "Florence Nightingale", "John Snow", "Robert Koch",
+  "Louis Pasteur", "Edward Jenner", "Mary Seacole", "James Simpson",
+  "Aneurin Bevan", "Francis Walsingham", "Sir Walter Raleigh", "Lord Burghley",
+  "Robert Dudley", "The Enigma Codebreaker", "The Berlin Airlift", "The Iron Curtain",
+  "The Marshall Planner", "The Prague Spring", "Dietrich Bonhoeffer", "Rosa Parks",
+  "The Little Rock Nine", "The Freedom Rider", "Admiral Nelson", "The Duke of Wellington",
+  "William Marshal", "Eleanor of Aquitaine", "The Domesday Commissioner", "The Silk Road Envoy",
+  "The House of Wisdom", "The Bletchley Park Analyst", "The Western Front Sapper", "The Archival Detective",
+  "The Maritime Cartographer", "The Courtroom Chronicler", "The Abolitionist Envoy", "The Mughal Envoy",
+  "The Maroon Strategist", "The Boston Printer", "The Parliamentary Clerk", "The Treaty Negotiator",
+  "The Pamphlet Publisher", "The Hansard Reporter", "The Port Ledger Clerk", "The Blue Mountain Scout",
+  "The Petition Organiser", "The Admiralty Surveyor", "The Chancery Scribe", "Olaudah Equiano",
+  "Queen Nanny", "Toussaint Louverture", "Granville Sharp", "The Royal Castellan",
+  "The Witan Elder", "The Saxon Housecarl", "The Bayeux Chronicler", "The Domesday Scribe",
+  "The Shield-Wall Captain", "The Papal Envoy", "The Norman Archer", "The Fyrd Watchman",
+  "The Exchequer Clerk", "The Shire Reeve", "The Tower Mason", "The Abbey Illuminator",
+  "The Senlac Standard-Bearer", "The Stamford Scout", "The Feudal Baron", "The Manor Reeve",
+  "The Portchester Garrison", "The Pevensey Pilot", "The Westminster Monk", "The Reliquary Keeper",
+  "The Royal Marshal", "The Border Warden", "The Longboat Navigator", "Rosalind Franklin",
+  "Edwin Chadwick", "Howard Florey", "Ernst Chain", "The Broad Street Mapper",
+  "The Scutari Matron", "The Tilbury Standard-Bearer", "The Checkpoint Charlie Scout", "The Helsinki Accord Envoy",
+  "The Camp David Mediator", "The Sinai Peacekeeper", "The Pony Express Rider", "The Oregon Trail Scout",
+  "The Transcontinental Surveyor", "The Weimar Envoy", "The Suffragette Printer", "The Bow Street Runner",
+  "The Newgate Reformer", "The H Division Detective", "Edith Cavell", "Noel Chavasse",
+  "Walter Tull", "Harold Gillies", "Vera Brittain", "Wilfred Owen",
+  "Siegfried Sassoon", "Flora Sandes", "Elsie Inglis", "Mairi Chisholm",
+  "Khudadad Khan", "Mir Dast", "Hardit Singh Malik", "Henry Johnson",
+  "The Somme Stretcher-Bearer", "The Ypres Tunneller", "The Passchendaele Runner", "The Vimy Ridge Mapper",
+  "The Arras Quarry Sapper", "The Jutland Signaller", "The Atlantic Convoy Escort", "The Munitionette Inspector",
+  "The Land Army Ploughwoman", "The Sopwith Camel Pilot", "The Cambrai Tank Pioneer", "The Casualty Clearing Nurse",
+  "Alan Turing", "Joan Clarke", "Mavis Batey", "Bill Tutte",
+  "Tommy Flowers", "Noor Inayat Khan", "Violette Szabo", "Odette Hallowes",
+  "Nancy Wake", "Irena Sendler", "Sir Nicholas Winton", "Janusz Korczak",
+  "Chiune Sugihara", "Raoul Wallenberg", "Sophie Scholl", "The Spitfire Ferry Pilot",
+  "The Blitz Air-Raid Warden", "The Mulberry Harbour Engineer", "The Dunkirk Little Ship", "The Dowding System Plotter",
+  "The Navajo Code Talker", "The Normandy Pathfinder", "The Billeting Officer", "Hippocrates of Cos",
+  "Claudius Galen", "Ibn Sina", "Al-Razi", "Ibn al-Nafis",
+  "Lady Grace Mildmay", "Thomas Sydenham", "Nicholas Culpeper", "Ambroise Pare",
+  "John Hunter", "Elizabeth Garrett Anderson", "Sophia Jex-Blake", "Ignaz Semmelweis",
+  "Paul Ehrlich", "Sahachiro Hata", "Gerhard Domagk", "Archibald McIndoe",
+  "Marie Curie", "Irene Joliot-Curie", "Francis Crick", "James Watson",
+  "Maurice Wilkins", "Dorothy Hodgkin", "Tu Youyou", "Charles Drew",
+  "Dame Cicely Saunders", "Willem Kolff", "Christiaan Barnard", "Patrick Steptoe",
+  "Jean Purdy", "The Monastery Herbalist", "The Guild Barber-Surgeon", "The Tudor Apothecary",
+  "The Royal Society Fellow", "The Public Health Inspector", "The FANY Ambulance Driver", "The Penicillin Lab Chemist",
+  "The NHS District Midwife", "The Clean Air Campaigner", "The Genome Researcher", "King Alfred the Great",
+  "Aethelflaed Lady of Mercia", "King Aethelstan", "The Venerable Bede", "Alcuin of York",
+  "Hild of Whitby", "Queen Emma of Normandy", "Earl Harold Godwinson", "Edgar the Aetheling",
+  "Hereward the Wake", "Archbishop Lanfranc", "Saint Anselm", "Orderic Vitalis",
+  "William of Malmesbury", "Empress Matilda", "Henry FitzEmpress", "Archbishop Thomas Becket",
+  "Stephen Langton", "Hubert Walter", "Simon de Montfort", "Roger Bacon",
+  "Robert Grosseteste", "Geoffrey Chaucer", "Julian of Norwich", "Margery Kempe",
+  "Christine de Pizan", "William Caxton", "Dick Whittington", "Owain Glyndwr",
+  "Robert the Bruce", "The Lindisfarne Illuminator", "The Sutton Hoo Master", "The Wessex Burh Captain",
+  "The Motte-and-Bailey Builder", "The Runnymede Witness", "The Model Parliament Burgess", "The Calais Wool Stapler",
+  "The Master Guild Weaver", "The Agincourt Longbowman", "The Cinque Ports Pilot", "The Cistercian Chronicler",
+  "The Guildhall Alderman", "The Exchequer Tally-Clerk", "The Canterbury Pilgrim", "Queen Elizabeth I",
+  "Catherine of Aragon", "Anne Boleyn", "Catherine Parr", "Lady Margaret Beaufort",
+  "Thomas More", "William Tyndale", "Thomas Cranmer", "John Blanke",
+  "Jacques Francis", "Diego the Circumnavigator", "Catalina of Motril", "Bess of Hardwick",
+  "William Shakespeare", "Christopher Marlowe", "Ben Jonson", "Nicholas Hilliard",
+  "John Dee", "Martin Frobisher", "John Hawkins", "Richard Hakluyt",
+  "Ralph Lane", "Thomas Harriot", "Manteo of Croatoan", "John Hampden",
+  "John Pym", "Sir Thomas Fairfax", "Lucy Hutchinson", "Brilliana Harley",
+  "Aphra Behn", "John Lilburne", "Richard Overton", "Gerrard Winstanley",
+  "Samuel Pepys", "John Evelyn", "Sir Christopher Wren", "Robert Hooke",
+  "Robert Boyle", "Sir Isaac Newton", "Edmond Halley", "The Hampton Court Steward",
+  "The Globe Stage Manager", "The Cipher Secretary", "The Golden Hind Navigator", "The Roanoke Naturalist",
+  "The New Model Ironside", "The Putney Debater", "The Greenwich Astronomer", "Elizabeth Fry",
+  "John Howard", "Sir Robert Peel", "Henry Fielding", "John Fielding",
+  "George Loveless", "The Tolpuddle Martyr", "William Cuffay", "Feargus O Connor",
+  "Millicent Fawcett", "Emmeline Pankhurst", "Sylvia Pankhurst", "Emily Wilding Davison",
+  "Sophia Duleep Singh", "Annie Kenney", "Hannah Mitchell", "Constance Lytton",
+  "Lilian Lenton", "Ada Lovelace", "Mary Anning", "Mary Somerville",
+  "Isambard Kingdom Brunel", "George Stephenson", "Robert Stephenson", "Michael Faraday",
+  "James Watt", "Matthew Boulton", "Josiah Wedgwood", "Titus Salt",
+  "Robert Owen", "Lord Shaftesbury", "Joseph Bazalgette", "Octavia Hill",
+  "Josephine Butler", "Seebohm Rowntree", "Charles Booth", "William Beveridge",
+  "Ellen Wilkinson", "Barbara Castle", "Claudia Jones", "Sam King",
+  "Alford Gardner", "Learie Constantine", "Paul Stephenson", "Roy Hackett",
+  "Guy Bailey", "Jayaben Desai", "Olive Morris", "Darcus Howe",
+  "Altheia Jones-LeCointe", "The Jarrow Marcher", "The Bryant and May Striker", "The Clydeside Rent Striker",
+  "The Empire Windrush Pioneer", "The Huguenot Master Silk-Weaver", "The Flemish Clothier", "The Lascars Maritime Steward",
+  "Harriet Tubman", "Frederick Douglass", "Sojourner Truth", "Ida B. Wells",
+  "W.E.B. Du Bois", "Booker T. Washington", "A. Philip Randolph", "Thurgood Marshall",
+  "Constance Baker Motley", "Ella Baker", "Fannie Lou Hamer", "Diane Nash",
+  "John Lewis", "Ruby Bridges", "Elizabeth Eckford", "Minnijean Brown",
+  "Septima Clark", "Jo Ann Robinson", "Claudette Colvin", "Bayard Rustin",
+  "Coretta Scott King", "Dorothy Height", "Shirley Chisholm", "Fred Hampton",
+  "Cesar Chavez", "Dolores Huerta", "Chief Joseph", "Red Cloud",
+  "Sitting Bull", "Crazy Horse", "Black Kettle", "Little Crow",
+  "Sacagawea", "Sarah Winnemucca", "Suzette La Flesche", "Susan La Flesche Picotte",
+  "Bass Reeves", "Mary Fields", "Nat Love", "Exoduster Pioneer",
+  "Homestead Sodbuster", "Ignatius Sancho", "Mary Prince", "Ottobah Cugoano",
+  "Phillis Wheatley", "William Wilberforce", "Thomas Clarkson", "Elizabeth Heyrick",
+  "Hannah More", "Josiah Henson", "Raja Ram Mohan Roy", "Dadabhai Naoroji",
+  "Cornelia Sorabji", "Sarojini Naidu", "B.R. Ambedkar", "Yaa Asantewaa",
+  "Mansa Musa", "Sundiata Keita", "Ibn Battuta", "Zheng He",
+  "Wangari Maathai", "Funmilayo Ransome-Kuti", "Eleanor Roosevelt", "Ralph Bunche",
+  "Dag Hammarskjold", "U Thant", "Vijaya Lakshmi Pandit", "Willy Brandt",
+  "Alexander Dubcek", "Vaclav Havel", "Lech Walesa", "Anna Walentynowicz",
+  "Andrei Sakharov", "Yelena Bonner", "Katherine Johnson", "Dorothy Vaughan",
+  "Mary Jackson", "Margaret Hamilton", "Yuri Gagarin", "Valentina Tereshkova",
+  "Alexei Leonov", "Neil Armstrong", "Buzz Aldrin", "Michael Collins",
+  "Sally Ride", "Helen Sharman", "Cyrus the Great", "Darius the Great",
+  "Queen Atossa", "Herodotus of Halicarnassus", "Thucydides of Athens", "Xenophon of Athens",
+  "Solon of Athens", "Cleisthenes of Athens", "Pericles of Athens", "Themistocles of Athens",
+  "Leonidas of Sparta", "Gorgo of Sparta", "Socrates of Athens", "Aristotle of Stagira",
+  "Archimedes of Syracuse", "Eratosthenes of Cyrene", "Hypatia of Alexandria", "Alexander of Macedon",
+  "Cleopatra Philopator", "Lucius Quinctius Cincinnatus", "Scipio Africanus", "Cornelia Africana",
+  "Marcus Tullius Cicero", "Boudicca of the Iceni", "Cartimandua of the Brigantes", "Septimius Severus",
+  "Ivory Bangle Lady", "Beachy Head Lady", "Hatshepsut of Thebes", "Imhotep of Memphis",
+  "Al-Khwarizmi", "Fatima al-Fihri", "Mariam al-Asturlabi", "Al-Jazari",
+  "Oba Ewuare of Benin", "Queen Idia of Benin", "Pakal the Great", "Lady Six Sky",
+  "The Vindolanda Scribe", "The Hadrians Wall Centurion", "The Athenian Trireme Trierarch", "The Persepolis Royal Envoy",
+  "The Rosetta Hieroglyphist", "The Apollo Flight Director", "The Geneva Summit Envoy", "The Ostpolitik Diplomat",
+  "The Gdansk Shipyard Delegate", "The Velvet Revolution Chronicler",
 ];
 
 const ALLOWED_JOIN_CALLSIGNS = new Set(MASTER_CALLSIGN_POOL);
@@ -305,6 +396,30 @@ function createInitialDuelBoard() {
   ];
 }
 
+function computeDuelMaterialAdjudication(board) {
+  const vals = { p: 1, n: 3, b: 3, r: 5, q: 9 };
+  let whitePts = 0;
+  let blackPts = 0;
+  if (Array.isArray(board)) {
+    for (let r = 0; r < 8; r++) {
+      for (let c = 0; c < 8; c++) {
+        const ch = board[r]?.[c];
+        if (!ch || ch === '.') continue;
+        const pts = vals[ch.toLowerCase()] || 0;
+        if (ch === ch.toUpperCase()) whitePts += pts;
+        else blackPts += pts;
+      }
+    }
+  }
+  const winner = whitePts > blackPts ? 'w' : blackPts > whitePts ? 'b' : 'draw';
+  return {
+    whitePts,
+    blackPts,
+    diff: Math.abs(whitePts - blackPts),
+    winner,
+  };
+}
+
 export async function handleChessSyncRequest(request, env) {
   const secHeaders = buildSecurityHeaders(request.headers.get('origin'));
   if (request.method === 'OPTIONS') {
@@ -323,6 +438,276 @@ export async function handleChessSyncRequest(request, env) {
   const botBlobKey = scopedKey('bot_stats', roomParam);
   const activeDuelsKey = scopedKey('active_duels', roomParam);
   const siegeBoardKey = scopedKey('siege_leaderboard_v1', roomParam);
+  const recallBoardKey = scopedKey('recall_leaderboard_v1', roomParam);
+  const schoolBoardKey = scopedKey('school_rankings_v1', roomParam);
+
+  function computeCurrentMondayIso(d = new Date()) {
+    const dow = d.getUTCDay() || 7;
+    const mon = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - dow + 1));
+    return mon.toISOString().slice(0, 10);
+  }
+
+  // Automatic 15 August UTC academic-year boundary (e.g. "2026-27" from 2026-08-15 through 2027-08-14)
+  function computeAcademicYearKey(d = new Date()) {
+    const y = d.getUTCFullYear();
+    const m = d.getUTCMonth(); // 0-indexed: 7 = August
+    const day = d.getUTCDate();
+    const startYear = m > 7 || (m === 7 && day >= 15) ? y : y - 1;
+    const endTwoDigit = String((startYear + 1) % 100).padStart(2, '0');
+    return `${startYear}-${endTwoDigit}`;
+  }
+
+  function advanceYearGroupOneStep(yg) {
+    const map = {
+      Y3: 'Y4',
+      Y4: 'Y5',
+      Y5: 'Y6',
+      Y6: 'Y7',
+      Y7: 'Y8',
+      Y8: 'Y9',
+      Y9: 'Y10',
+      Y10: 'Y11',
+      Y11: 'GRADUATED',
+    };
+    return map[yg] || 'GRADUATED';
+  }
+
+  function computePassportSlotKey(callsign, initials, yearGroup, house) {
+    if (callsign) {
+      return `cs:${callsign.toLowerCase()}::${yearGroup}`;
+    }
+    return `in:${initials}::${yearGroup}::${house}`;
+  }
+
+  function performYearUpPromotion(board, targetAcademicYear, currentWeekKey) {
+    const prevEntries = Array.isArray(board.entries) ? board.entries : [];
+    const prevAlumni = Array.isArray(board.alumniHall) ? board.alumniHall : [];
+
+    const graduatedY11 = prevEntries
+      .filter((e) => e && e.yearGroup === 'Y11')
+      .sort((a, b) => (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0))
+      .slice(0, 10)
+      .map((e) => ({
+        callsign: e.callsign || '',
+        initials: e.initials || '',
+        house: e.house || 'victory',
+        seasonPts: Number(e.seasonPts) || 0,
+        graduatedYear: board.academicYear || targetAcademicYear,
+      }));
+
+    const promotedEntries = [];
+    for (const item of prevEntries) {
+      if (!item) continue;
+      const nextYg = advanceYearGroupOneStep(item.yearGroup);
+      if (nextYg === 'GRADUATED') continue; // Frees all outgoing Y11 Callsigns & Initials!
+      const nextSlot = computePassportSlotKey(item.callsign || '', item.initials || '', nextYg, item.house || 'victory');
+      promotedEntries.push({
+        ...item,
+        yearGroup: nextYg,
+        slotKey: nextSlot,
+        seasonPts: 0,
+        weeklyPts: 0,
+        blitzPts: 0,
+        siegePts: 0,
+        chessPts: 0,
+        updatedAt: Date.now(),
+      });
+    }
+
+    return {
+      academicYear: targetAcademicYear,
+      weekKey: currentWeekKey,
+      entries: promotedEntries,
+      houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+      alumniHall: [...graduatedY11, ...prevAlumni].slice(0, 20),
+      updatedAt: Date.now(),
+    };
+  }
+
+  async function readAndNormalizeSchoolBoard() {
+    const currentAcadYear = computeAcademicYearKey();
+    const currentWeekKey = computeCurrentMondayIso();
+    let board = await readStoreOrMemory(kv, schoolBoardKey, {
+      academicYear: currentAcadYear,
+      weekKey: currentWeekKey,
+      entries: [],
+      houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+      alumniHall: [],
+      updatedAt: 0,
+    });
+
+    let dirty = false;
+    if (!board.academicYear) {
+      board = { ...board, academicYear: currentAcadYear };
+      dirty = true;
+    } else if (board.academicYear !== currentAcadYear) {
+      // Automatic August 15th Rollover: graduate Y11 (freeing names) & move Y3..Y10 up +1 year!
+      board = performYearUpPromotion(board, currentAcadYear, currentWeekKey);
+      dirty = true;
+    }
+
+    if (board.weekKey !== currentWeekKey) {
+      board = {
+        ...board,
+        weekKey: currentWeekKey,
+        entries: (Array.isArray(board.entries) ? board.entries : []).map((e) => ({
+          ...e,
+          weeklyPts: 0,
+        })),
+        updatedAt: Date.now(),
+      };
+      dirty = true;
+    }
+
+    if (dirty) {
+      await writeStoreAndMemory(kv, schoolBoardKey, board);
+    }
+    return board;
+  }
+
+  function sanitizeSchoolEntriesForPublic(entries) {
+    return (Array.isArray(entries) ? entries : []).map((e) => {
+      const { pinHash, ...rest } = e || {};
+      return {
+        ...rest,
+        pinLocked: Boolean(pinHash),
+      };
+    });
+  }
+
+  async function upsertUnifiedSchoolEntry({
+    callsign = '',
+    initials,
+    yearGroup,
+    house,
+    rawPin,
+    source = 'blitz', // 'blitz' | 'siege' | 'passport'
+    grantedPts = 0,
+    grantedHousePts = 0,
+    maxCombo = 0,
+    wave = 0,
+    accuracy = 0,
+    relicsCount = 0,
+    unitId = '',
+  }) {
+    const board = await readAndNormalizeSchoolBoard();
+    const pinHash = await computeDigest(`school_pin_v1:${rawPin}`);
+    const slotKey = computePassportSlotKey(callsign, initials, yearGroup, house);
+    const entries = Array.isArray(board.entries) ? [...board.entries] : [];
+
+    // Locate matching identity slot (by Callsign+Year if callsign chosen, else Initials+Year+House)
+    let existingIdx = entries.findIndex((e) => e && e.slotKey === slotKey);
+    if (existingIdx < 0 && callsign) {
+      existingIdx = entries.findIndex(
+        (e) =>
+          e &&
+          e.callsign &&
+          e.callsign.toLowerCase() === callsign.toLowerCase() &&
+          e.yearGroup === yearGroup,
+      );
+    }
+
+    if (existingIdx >= 0) {
+      const prev = entries[existingIdx];
+      // First-Claim Lock: if prev already has a pinHash, require exact match; if reset/unclaimed (''), lock to new PIN!
+      if (prev.pinHash && prev.pinHash !== pinHash) {
+        return {
+          ok: false,
+          pinLocked: true,
+          error: callsign
+            ? `"${callsign}" (${yearGroup}) is already locked with a 4-digit PIN. Enter your PIN if this is you, or choose another Historical Callsign!`
+            : `${initials} (${yearGroup}) is already locked with a different 4-digit PIN.`,
+        };
+      }
+
+      const nextSeason = (Number(prev.seasonPts) || 0) + grantedPts;
+      const nextWeekly = (Number(prev.weeklyPts) || 0) + grantedPts;
+      entries[existingIdx] = {
+        ...prev,
+        slotKey,
+        pinHash, // Locks unclaimed/reset slot on first valid claim!
+        callsign: callsign || prev.callsign || '',
+        initials: initials || prev.initials,
+        house,
+        yearGroup,
+        seasonPts: nextSeason,
+        weeklyPts: nextWeekly,
+        blitzPts: (Number(prev.blitzPts) || 0) + (source === 'blitz' ? grantedPts : 0),
+        siegePts: (Number(prev.siegePts) || 0) + (source === 'siege' ? grantedPts : 0),
+        maxCombo: Math.max(Number(prev.maxCombo) || 0, maxCombo),
+        bestWave: Math.max(Number(prev.bestWave) || 0, wave),
+        accuracy: Math.max(Number(prev.accuracy) || 0, accuracy),
+        relicsCount: Math.max(Number(prev.relicsCount) || 0, relicsCount),
+        runs: (Number(prev.runs) || 0) + (source === 'passport' ? 0 : 1),
+        unitId: unitId || prev.unitId || '',
+        updatedAt: Date.now(),
+      };
+    } else {
+      entries.push({
+        id: `sr_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+        slotKey,
+        pinHash,
+        callsign: callsign || '',
+        initials,
+        house,
+        yearGroup,
+        seasonPts: grantedPts,
+        weeklyPts: grantedPts,
+        blitzPts: source === 'blitz' ? grantedPts : 0,
+        siegePts: source === 'siege' ? grantedPts : 0,
+        maxCombo,
+        bestWave: wave,
+        accuracy,
+        relicsCount,
+        runs: source === 'passport' ? 0 : 1,
+        unitId,
+        createdAt: Date.now(),
+        updatedAt: Date.now(),
+      });
+    }
+
+    const houseTotals = {
+      victory: Number(board.houseTotals?.victory) || 0,
+      warrior: Number(board.houseTotals?.warrior) || 0,
+      dreadnought: Number(board.houseTotals?.dreadnought) || 0,
+      invincible: Number(board.houseTotals?.invincible) || 0,
+    };
+    if (grantedHousePts > 0 && ALLOWED_HOUSES.has(house)) {
+      houseTotals[house] = (houseTotals[house] || 0) + grantedHousePts;
+    }
+
+    // Preserve up to top 20 entries per Year Group (capped at 140 overall) so Y6..Y11 each retain full rosters
+    entries.sort(
+      (a, b) =>
+        (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0) ||
+        (Number(b.weeklyPts) || 0) - (Number(a.weeklyPts) || 0) ||
+        (Number(b.updatedAt) || 0) - (Number(a.updatedAt) || 0),
+    );
+    const perYear = {};
+    const trimmed = [];
+    for (const item of entries) {
+      const yg = item.yearGroup || 'Y11';
+      perYear[yg] = (perYear[yg] || 0) + 1;
+      if (perYear[yg] <= 20 && trimmed.length < 140) {
+        trimmed.push(item);
+      }
+    }
+
+    const nextBoard = {
+      ...board,
+      entries: trimmed,
+      houseTotals,
+      updatedAt: Date.now(),
+    };
+    await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+    return {
+      ok: true,
+      board: {
+        ...nextBoard,
+        entries: sanitizeSchoolEntriesForPublic(trimmed),
+      },
+    };
+  }
 
   async function pruneAndReadActiveDuels() {
     const box = await readStoreOrMemory(kv, activeDuelsKey, { rooms: [] });
@@ -597,6 +982,22 @@ export async function handleChessSyncRequest(request, env) {
     const clubFeed = Array.isArray(feedBox?.items) ? feedBox.items : [];
     const botStats = botBox?.bots && typeof botBox.bots === 'object' ? botBox.bots : {};
 
+    if (actionParam === 'school_rankings') {
+      const board = await readAndNormalizeSchoolBoard();
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: board.academicYear,
+          weekKey: board.weekKey,
+          entries: sanitizeSchoolEntriesForPublic(board.entries),
+          houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+          alumniHall: Array.isArray(board.alumniHall) ? board.alumniHall : [],
+          updatedAt: board.updatedAt || 0,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
     if (actionParam === 'siege_leaderboard') {
       const board = await readStoreOrMemory(kv, siegeBoardKey, {
         entries: [],
@@ -608,6 +1009,25 @@ export async function handleChessSyncRequest(request, env) {
           ok: true,
           entries: Array.isArray(board.entries) ? board.entries.slice(0, 20) : [],
           houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+          updatedAt: board.updatedAt || 0,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    if (actionParam === 'recall_leaderboard') {
+      const board = await readStoreOrMemory(kv, recallBoardKey, {
+        entries: [],
+        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+        weekKey: '',
+        updatedAt: 0,
+      });
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          entries: Array.isArray(board.entries) ? board.entries.slice(0, 60) : [],
+          houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+          weekKey: board.weekKey || '',
           updatedAt: board.updatedAt || 0,
         }),
         { status: 200, headers: secHeaders },
@@ -1398,6 +1818,14 @@ export async function handleChessSyncRequest(request, env) {
             ? parsedPayload.drawOfferBy
             : null;
       }
+      if ('quickEndOfferBy' in parsedPayload) {
+        room.quickEndOfferBy =
+          parsedPayload.quickEndOfferBy === 'w' || parsedPayload.quickEndOfferBy === 'b'
+            ? parsedPayload.quickEndOfferBy
+            : null;
+      } else if (Array.isArray(parsedPayload.board)) {
+        room.quickEndOfferBy = null;
+      }
 
       room.seq = (room.seq || 1) + 1;
       room.lastPlayerSeenAt = Date.now();
@@ -1406,6 +1834,83 @@ export async function handleChessSyncRequest(request, env) {
       await writeStoreAndMemory(kv, duelKey, room, 7200);
       await upsertActiveDuelSummary(room);
       return new Response(JSON.stringify({ ok: true, room }), {
+        status: 200,
+        headers: secHeaders,
+      });
+    }
+
+    if (effectiveAction === 'duel_quick_end') {
+      const duelCode = normalizeDuelCode(parsedPayload.roomCode);
+      const side = parsedPayload.side === 'b' ? 'b' : 'w';
+      const cancel = Boolean(parsedPayload.cancel);
+      if (!duelCode) {
+        return new Response(JSON.stringify({ error: 'Invalid room code' }), {
+          status: 400,
+          headers: secHeaders,
+        });
+      }
+      const duelKey = scopedKey(`duel_room_${duelCode}`, roomParam);
+      const room = await readStoreOrMemory(kv, duelKey, null);
+      if (!room) {
+        return new Response(JSON.stringify({ error: 'Room expired' }), {
+          status: 404,
+          headers: secHeaders,
+        });
+      }
+      if (room.status === 'adjudicated') {
+        return new Response(JSON.stringify({ ok: true, room, finalized: true }), {
+          status: 200,
+          headers: secHeaders,
+        });
+      }
+      if (room.status !== 'playing') {
+        return new Response(JSON.stringify({ error: 'Match is not currently in play' }), {
+          status: 400,
+          headers: secHeaders,
+        });
+      }
+
+      if (cancel) {
+        if (room.quickEndOfferBy === side) {
+          room.quickEndOfferBy = null;
+          room.seq = (room.seq || 1) + 1;
+          room.updatedAt = Date.now();
+          await writeStoreAndMemory(kv, duelKey, room, 7200);
+        }
+        return new Response(JSON.stringify({ ok: true, room, finalized: false }), {
+          status: 200,
+          headers: secHeaders,
+        });
+      }
+
+      if (room.quickEndOfferBy && room.quickEndOfferBy !== side) {
+        const adj = computeDuelMaterialAdjudication(room.board);
+        room.status = 'adjudicated';
+        room.winner = adj.winner;
+        room.adjudication = {
+          whitePts: adj.whitePts,
+          blackPts: adj.blackPts,
+          diff: adj.diff,
+        };
+        room.quickEndOfferBy = null;
+        room.drawOfferBy = null;
+        room.seq = (room.seq || 1) + 1;
+        room.lastPlayerSeenAt = Date.now();
+        room.updatedAt = Date.now();
+        await writeStoreAndMemory(kv, duelKey, room, 3600);
+        await upsertActiveDuelSummary(room);
+        return new Response(JSON.stringify({ ok: true, room, finalized: true }), {
+          status: 200,
+          headers: secHeaders,
+        });
+      }
+
+      room.quickEndOfferBy = side;
+      room.seq = (room.seq || 1) + 1;
+      room.lastPlayerSeenAt = Date.now();
+      room.updatedAt = Date.now();
+      await writeStoreAndMemory(kv, duelKey, room, 7200);
+      return new Response(JSON.stringify({ ok: true, room, finalized: false }), {
         status: 200,
         headers: secHeaders,
       });
@@ -1745,6 +2250,58 @@ export async function handleChessSyncRequest(request, env) {
         dailyTotals,
       });
 
+      // Mirror Chess Club XP into Whole-School Rankings if Callsign is valid (creates unclaimed PIN slot if new!)
+      if (ALLOWED_JOIN_CALLSIGNS.has(callsign) && ALLOWED_HOUSES.has(house) && grantedXp > 0) {
+        const sBoard = await readAndNormalizeSchoolBoard();
+        const sEntries = Array.isArray(sBoard.entries) ? [...sBoard.entries] : [];
+        const matchIdx = sEntries.findIndex(
+          (e) => e && e.callsign && e.callsign.toLowerCase() === callsign.toLowerCase(),
+        );
+        if (matchIdx >= 0) {
+          const prev = sEntries[matchIdx];
+          sEntries[matchIdx] = {
+            ...prev,
+            seasonPts: (Number(prev.seasonPts) || 0) + grantedXp,
+            weeklyPts: (Number(prev.weeklyPts) || 0) + grantedXp,
+            chessPts: (Number(prev.chessPts) || 0) + grantedXp,
+            updatedAt: Date.now(),
+          };
+        } else {
+          sEntries.push({
+            id: `sr_ch_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+            slotKey: `cs:${callsign.toLowerCase()}::UNSET`,
+            pinHash: '', // Unclaimed Club Member — locks automatically when pupil sets their 4-digit PIN!
+            callsign,
+            initials: '',
+            house,
+            yearGroup: 'Y9',
+            seasonPts: grantedXp,
+            weeklyPts: grantedXp,
+            blitzPts: 0,
+            siegePts: 0,
+            chessPts: grantedXp,
+            runs: 1,
+            createdAt: Date.now(),
+            updatedAt: Date.now(),
+          });
+        }
+        const nextHouseTotals = {
+          victory: Number(sBoard.houseTotals?.victory) || 0,
+          warrior: Number(sBoard.houseTotals?.warrior) || 0,
+          dreadnought: Number(sBoard.houseTotals?.dreadnought) || 0,
+          invincible: Number(sBoard.houseTotals?.invincible) || 0,
+        };
+        if (bonusHousePts > 0) {
+          nextHouseTotals[house] = (nextHouseTotals[house] || 0) + bonusHousePts;
+        }
+        await writeStoreAndMemory(kv, schoolBoardKey, {
+          ...sBoard,
+          entries: sEntries,
+          houseTotals: nextHouseTotals,
+          updatedAt: Date.now(),
+        });
+      }
+
       return new Response(
         JSON.stringify({
           success: true,
@@ -1756,9 +2313,79 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
+    // Public Self-Service Pupil Passport Claim & PIN Verification (Zero Teacher Admin)
+    if (effectiveAction === 'passport_claim') {
+      const initials = validateSafeInitials(parsedPayload.initials);
+      const rawCallsign = String(parsedPayload.callsign || '').trim();
+      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const house = String(parsedPayload.house || '').trim().toLowerCase();
+      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
+
+      if (!initials) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please enter 3 valid letters (A–Z) for your initials.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (rawCallsign && !callsign) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please choose an official Historical Callsign from the list.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!ALLOWED_HOUSES.has(house)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please choose a valid House.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!ALLOWED_SIEGE_YEARS.has(yearGroup)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please choose a valid Year group (Y6–Y11 or KS2).' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!/^\d{4}$/.test(rawPin)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Choose a 4-digit Claim PIN (e.g. 4829).' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const claimRes = await upsertUnifiedSchoolEntry({
+        callsign,
+        initials,
+        yearGroup,
+        house,
+        rawPin,
+        source: 'passport',
+        grantedPts: 0,
+        grantedHousePts: 0,
+      });
+
+      if (!claimRes.ok) {
+        return new Response(JSON.stringify(claimRes), { status: 409, headers: secHeaders });
+      }
+
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: claimRes.board.academicYear,
+          weekKey: claimRes.board.weekKey,
+          entries: claimRes.board.entries,
+          houseTotals: claimRes.board.houseTotals,
+          updatedAt: claimRes.board.updatedAt,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
     // Public Safeguarding-Validated Siege Defense Season Ladder Submission (with 4-digit Claim PIN)
     if (effectiveAction === 'siege_submit') {
       const initials = validateSafeInitials(parsedPayload.initials);
+      const rawCallsign = String(parsedPayload.callsign || '').trim();
+      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
       const house = String(parsedPayload.house || '').trim().toLowerCase();
       const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
@@ -1848,6 +2475,7 @@ export async function handleChessSyncRequest(request, env) {
         const prev = entries[existingIdx];
         entries[existingIdx] = {
           ...prev,
+          callsign: callsign || prev.callsign || '',
           seasonPts: (Number(prev.seasonPts) || Number(prev.score) || 0) + grantedLadderPts,
           bestScore: Math.max(Number(prev.bestScore) || Number(prev.score) || 0, clampedScore),
           score: (Number(prev.seasonPts) || Number(prev.score) || 0) + grantedLadderPts,
@@ -1861,6 +2489,7 @@ export async function handleChessSyncRequest(request, env) {
         entries.push({
           id: `sd_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
           pinTag,
+          callsign,
           initials,
           house,
           yearGroup,
@@ -1874,6 +2503,24 @@ export async function handleChessSyncRequest(request, env) {
           createdAt: Date.now(),
           updatedAt: Date.now(),
         });
+      }
+
+      // Verify First-Claim PIN Lock & mirror points into Whole-School Unified Rankings
+      const schoolSync = await upsertUnifiedSchoolEntry({
+        callsign,
+        initials,
+        yearGroup,
+        house,
+        rawPin,
+        source: 'siege',
+        grantedPts: grantedLadderPts,
+        grantedHousePts: grantedHousePts,
+        wave,
+        accuracy,
+        unitId,
+      });
+      if (!schoolSync.ok) {
+        return new Response(JSON.stringify(schoolSync), { status: 409, headers: secHeaders });
       }
 
       entries.sort((a, b) => (b.seasonPts || b.score || 0) - (a.seasonPts || a.score || 0) || b.wave - a.wave);
@@ -1896,6 +2543,201 @@ export async function handleChessSyncRequest(request, env) {
           runsToday: dailyRuns[runKey] || runsToday,
           entries: trimmedEntries.slice(0, 20),
           houseTotals,
+          updatedAt: nextBoard.updatedAt,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    // Public Safeguarding-Validated Recall Blitz Leaderboard Submission (Weekly League + Season + Year Group + 4-digit PIN)
+    if (effectiveAction === 'recall_submit') {
+      const initials = validateSafeInitials(parsedPayload.initials);
+      const rawCallsign = String(parsedPayload.callsign || '').trim();
+      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const house = String(parsedPayload.house || '').trim().toLowerCase();
+      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
+      const cardsMastered = Math.max(1, Math.min(40, Math.round(Number(parsedPayload.cardsMastered) || 1)));
+      const maxCombo = Math.max(1, Math.min(40, Math.round(Number(parsedPayload.maxCombo) || 1)));
+      const accuracy = Math.max(0, Math.min(100, Math.round(Number(parsedPayload.accuracy) || 0)));
+      const relicsCount = Math.max(0, Math.min(20, Math.round(Number(parsedPayload.relicsCount) || 0)));
+      const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
+
+      if (!initials) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please enter 3 valid letters for your initials.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!ALLOWED_HOUSES.has(house)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please choose a valid House.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!ALLOWED_SIEGE_YEARS.has(yearGroup)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please choose a valid Year group.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!/^\d{4}$/.test(rawPin)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Valid 4-digit Claim PIN required.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (accuracy < 60) {
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            error: 'Score at least 60% first-try accuracy to post to the Recall Blitz Leaderboard!',
+          }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const pinDigest = await computeDigest(`recall_pin:${initials}:${yearGroup}:${house}:${rawPin}`);
+      const pinTag = pinDigest.slice(0, 10);
+
+      const scholarMult = accuracy >= 85 ? 1.5 : 1.0;
+      const basePts = Math.min(320, cardsMastered * 12 + Math.min(15, maxCombo) * 6);
+      const rawLadderPts = Math.round(basePts * scholarMult);
+      const rawHousePts =
+        (cardsMastered >= 15 ? 4 : cardsMastered >= 10 ? 2 : 1) + (accuracy >= 85 ? 1 : 0);
+
+      // Compute Monday ISO week key (YYYY-MM-DD of current UTC Monday)
+      const nowDate = new Date();
+      const dayOfWeek = nowDate.getUTCDay() || 7;
+      const mondayDate = new Date(
+        Date.UTC(nowDate.getUTCFullYear(), nowDate.getUTCMonth(), nowDate.getUTCDate() - dayOfWeek + 1),
+      );
+      const currentWeekKey = mondayDate.toISOString().slice(0, 10);
+
+      const board = await readStoreOrMemory(kv, recallBoardKey, {
+        entries: [],
+        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+        dailyRuns: {},
+        weekKey: currentWeekKey,
+        updatedAt: 0,
+      });
+
+      const weekRolledOver = board.weekKey && board.weekKey !== currentWeekKey;
+      const entries = (Array.isArray(board.entries) ? board.entries : []).map((e) =>
+        weekRolledOver ? { ...e, weeklyPts: 0 } : { ...e },
+      );
+
+      const houseTotals = {
+        victory: Number(board.houseTotals?.victory) || 0,
+        warrior: Number(board.houseTotals?.warrior) || 0,
+        dreadnought: Number(board.houseTotals?.dreadnought) || 0,
+        invincible: Number(board.houseTotals?.invincible) || 0,
+      };
+      const dailyRuns = board.dailyRuns && typeof board.dailyRuns === 'object' ? { ...board.dailyRuns } : {};
+      const dayKey = nowDate.toISOString().slice(0, 10);
+      for (const k of Object.keys(dailyRuns)) {
+        if (!k.startsWith(dayKey)) delete dailyRuns[k];
+      }
+      const runKey = `${dayKey}:${pinTag}`;
+      const runsToday = Number(dailyRuns[runKey]) || 0;
+      const dailyCapped = runsToday >= 5;
+      const grantedLadderPts = dailyCapped ? 0 : rawLadderPts;
+      const grantedHousePts = dailyCapped ? 0 : rawHousePts;
+
+      if (!dailyCapped) {
+        dailyRuns[runKey] = runsToday + 1;
+        houseTotals[house] = (houseTotals[house] || 0) + grantedHousePts;
+      }
+
+      const existingIdx = entries.findIndex((e) => e.pinTag === pinTag);
+      if (existingIdx >= 0) {
+        const prev = entries[existingIdx];
+        const nextSeason = (Number(prev.seasonPts) || 0) + grantedLadderPts;
+        const nextWeekly = (Number(prev.weeklyPts) || 0) + grantedLadderPts;
+        entries[existingIdx] = {
+          ...prev,
+          callsign: callsign || prev.callsign || '',
+          seasonPts: nextSeason,
+          weeklyPts: nextWeekly,
+          maxCombo: Math.max(Number(prev.maxCombo) || 1, maxCombo),
+          runs: (Number(prev.runs) || 1) + 1,
+          cardsTotal: (Number(prev.cardsTotal) || 0) + cardsMastered,
+          accuracy: Math.max(Number(prev.accuracy) || 0, accuracy),
+          relicsCount: Math.max(Number(prev.relicsCount) || 0, relicsCount),
+          unitId,
+          updatedAt: Date.now(),
+        };
+      } else {
+        entries.push({
+          id: `rb_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+          pinTag,
+          callsign,
+          initials,
+          house,
+          yearGroup,
+          seasonPts: grantedLadderPts,
+          weeklyPts: grantedLadderPts,
+          maxCombo,
+          runs: 1,
+          cardsTotal: cardsMastered,
+          accuracy,
+          relicsCount,
+          unitId,
+          createdAt: Date.now(),
+          updatedAt: Date.now(),
+        });
+      }
+
+      // Verify First-Claim PIN Lock & mirror points into Whole-School Unified Rankings
+      const schoolSync = await upsertUnifiedSchoolEntry({
+        callsign,
+        initials,
+        yearGroup,
+        house,
+        rawPin,
+        source: 'blitz',
+        grantedPts: grantedLadderPts,
+        grantedHousePts: grantedHousePts,
+        maxCombo,
+        accuracy,
+        relicsCount,
+        unitId,
+      });
+      if (!schoolSync.ok) {
+        return new Response(JSON.stringify(schoolSync), { status: 409, headers: secHeaders });
+      }
+
+      // Preserve up to top 15 entries per Year Group (capped at 60 overall) so every year group retains its own ladder
+      entries.sort((a, b) => (b.seasonPts || 0) - (a.seasonPts || 0) || (b.maxCombo || 0) - (a.maxCombo || 0));
+      const perYearCounts = {};
+      const trimmedEntries = [];
+      for (const item of entries) {
+        const yg = item.yearGroup || 'Y11';
+        perYearCounts[yg] = (perYearCounts[yg] || 0) + 1;
+        if (perYearCounts[yg] <= 15 && trimmedEntries.length < 60) {
+          trimmedEntries.push(item);
+        }
+      }
+
+      const nextBoard = {
+        entries: trimmedEntries,
+        houseTotals,
+        dailyRuns,
+        weekKey: currentWeekKey,
+        updatedAt: Date.now(),
+      };
+      await writeStoreAndMemory(kv, recallBoardKey, nextBoard);
+
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          dailyCapped,
+          grantedLadderPts,
+          grantedHousePts,
+          runsToday: dailyRuns[runKey] || runsToday,
+          entries: trimmedEntries,
+          houseTotals,
+          weekKey: currentWeekKey,
           updatedAt: nextBoard.updatedAt,
         }),
         { status: 200, headers: secHeaders },
@@ -1940,6 +2782,121 @@ export async function handleChessSyncRequest(request, env) {
           ok: true,
           entries: nextBoard.entries.slice(0, 20),
           houseTotals: nextBoard.houseTotals,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    if (effectiveAction === 'recall_clear') {
+      const targetId = parsedPayload.entryId ? String(parsedPayload.entryId) : '';
+      const board = await readStoreOrMemory(kv, recallBoardKey, {
+        entries: [],
+        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+        dailyRuns: {},
+        weekKey: '',
+        updatedAt: 0,
+      });
+      const nextBoard = targetId
+        ? {
+            ...board,
+            entries: (board.entries || []).filter((e) => e.id !== targetId),
+            updatedAt: Date.now(),
+          }
+        : {
+            entries: [],
+            houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+            dailyRuns: {},
+            weekKey: '',
+            updatedAt: Date.now(),
+          };
+      await writeStoreAndMemory(kv, recallBoardKey, nextBoard);
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          entries: nextBoard.entries.slice(0, 60),
+          houseTotals: nextBoard.houseTotals,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    if (effectiveAction === 'school_reset_pin') {
+      const entryId = String(parsedPayload.entryId || '');
+      const board = await readAndNormalizeSchoolBoard();
+      const nextEntries = (board.entries || []).map((e) =>
+        e && e.id === entryId ? { ...e, pinHash: '', updatedAt: Date.now() } : e,
+      );
+      const nextBoard = { ...board, entries: nextEntries, updatedAt: Date.now() };
+      await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: nextBoard.academicYear,
+          entries: sanitizeSchoolEntriesForPublic(nextEntries),
+          houseTotals: nextBoard.houseTotals,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    if (effectiveAction === 'school_delete_entry') {
+      const entryId = String(parsedPayload.entryId || '');
+      const board = await readAndNormalizeSchoolBoard();
+      const nextEntries = (board.entries || []).filter((e) => e && e.id !== entryId);
+      const nextBoard = { ...board, entries: nextEntries, updatedAt: Date.now() };
+      await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: nextBoard.academicYear,
+          entries: sanitizeSchoolEntriesForPublic(nextEntries),
+          houseTotals: nextBoard.houseTotals,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    if (effectiveAction === 'school_new_term') {
+      // Resets Season/Weekly/House points for the next Chocolate Bar race while keeping all Callsigns & 4-digit PINs intact!
+      const board = await readAndNormalizeSchoolBoard();
+      const nextEntries = (board.entries || []).map((e) => ({
+        ...e,
+        seasonPts: 0,
+        weeklyPts: 0,
+        blitzPts: 0,
+        siegePts: 0,
+        chessPts: 0,
+        updatedAt: Date.now(),
+      }));
+      const nextBoard = {
+        ...board,
+        entries: nextEntries,
+        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+        updatedAt: Date.now(),
+      };
+      await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: nextBoard.academicYear,
+          entries: sanitizeSchoolEntriesForPublic(nextEntries),
+          houseTotals: nextBoard.houseTotals,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    if (effectiveAction === 'school_promote_year') {
+      const board = await readAndNormalizeSchoolBoard();
+      const promoted = performYearUpPromotion(board, board.academicYear, computeCurrentMondayIso());
+      await writeStoreAndMemory(kv, schoolBoardKey, promoted);
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: promoted.academicYear,
+          entries: sanitizeSchoolEntriesForPublic(promoted.entries),
+          houseTotals: promoted.houseTotals,
+          alumniHall: promoted.alumniHall,
         }),
         { status: 200, headers: secHeaders },
       );
