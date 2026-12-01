@@ -1,0 +1,3089 @@
+{
+  "unitId": "aqa_health_people",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "8145/2A/A",
+  "paperType": "AQA Paper 2A",
+  "paperLabel": "AQA Paper 2 · Section A (Thematic Study)",
+  "courseTitle": "Britain: Health and the People, c1000 to the Present Day",
+  "examDateBoundary": "c1000–Present",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/2A/A). Independent educational resource — not endorsed by AQA.",
+  "contextBoundaryNote": "Traces 1,000 years of British disease, surgery, and public health across four eras (Medieval, Renaissance, 19th-Century Revolution, Modern) weighed through AQA’s 7 named factors.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Health & the People",
+    "subLabel": "AQA 8145/2A/A",
+    "dateChip": "c1000–Present",
+    "gloss": "A thousand-year thematic study of how War, Superstition & Religion, Chance, Government, Communication, Science & Technology, and Role of the Individual shaped British medicine and public health.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#92400e",
+        "label": "Part 1: Medieval c1000–c1500",
+        "dateChip": "c1000–c1500",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Galen",
+        "gloss": "Part one: Medicine stands still, c1000–c1500 — Medieval medicine: natural, supernatural, and Islamic influences: Approaches including natural, supernatural, ideas of Hippocratic and Galenic methods and treatments; Medieval doctors: training, beliefs about cause of illness Four Humours, miasma, astrology, God; Contribution of Christianity to medical progress and hospitals; nature and importance of Islamic medicine and surgery Rhazes, Avicenna, Abulcasis | Medieval surgery and medical practitioners: Surgery in medieval times: ideas and techniques barber-surgeons, John of Arderne, cauterisation, wound men; Role of apothecaries, wise women, and herbal remedies | Public health in the Middle Ages: Towns and monasteries: sanitation, water supplies, cesspits, rakers, and monastic hygiene systems; Limits of medieval town councils and king’s ordinances on street cleanliness | The Black Death in Britain, 1348–1349: Beliefs about causes of the Black Death God, planets, miasma, humours; Treatments, prevention attempts flagellants, quarantine, herbal posies, and social/public health impact",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1 Medieval medicine: natural",
+            "dateChip": "c1000–c1500",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Four Humours",
+            "q2Chain": "Supernatural Beliefs → Hippocrates & the Four → Galen’s Theory of Opposi",
+            "gloss": "Medieval medicine: natural, supernatural, and Islamic influences: Approaches including natural, supernatural, ideas of Hippocratic and Galenic methods and treatments; Medieval doctors: training, beliefs about cause of illness Four Humours, miasma, astrology, God; Contribution of Christianity to medical progress and hospitals; nature and importance of Islamic medicine and surgery Rhazes, Avicenna, Abulcasis",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "Supernatural Beliefs: God & Astrology &",
+                "dateChip": "c1000–1500",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Four Humours",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "supernatural → God",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "supernatural",
+                    "gloss": "Belief that God sent illness to punish sin and that planetary movements governed health. Taught ordinary people to seek spiritual forgiveness and consult star charts before questioning physical causes.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "supernatural: Belief that God sent illness",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "supernatural",
+                        "gloss": "supernatural: Belief that God sent illness"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "God: Taught ordinary people to seek",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "God",
+                        "gloss": "God: Taught ordinary people to seek"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Hippocrates & the Four Humours",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "natural",
+                    "gloss": "Ancient Greek natural theory explaining disease as an imbalance of four bodily liquids. Offered a logical natural explanation of illness that shaped medical diagnosis across Europe for over a thousand years.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "natural: Ancient Greek natural theory",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "natural",
+                        "gloss": "natural: Ancient Greek natural theory"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Hippocratic: Offered a logical natural",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Hippocrates",
+                        "gloss": "Hippocratic: Offered a logical natural"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Galen’s Theory of Opposites & Miasma to",
+                "dateChip": "AD 129–1500",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Four Humours",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Galenic → Theory of Opposites",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Galenic",
+                    "gloss": "Roman expansion of humoral medicine endorsed by the medieval Christian Church. Locked Christian universities onto Galenic textbooks for centuries while making any challenge look like heresy.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Galenic: Roman expansion of humoral",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Galenic",
+                        "gloss": "Galenic: Roman expansion of humoral"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Theory of Opposites: Locked Christian",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Theory of Opposites",
+                        "gloss": "Theory of Opposites: Locked Christian"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Training Medieval Doctors & Diagnosis",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "medieval doctors",
+                    "gloss": "Seven-year book-based university degrees focused on Latin theory rather than bedside experiments. Produced expensive scholarly physicians who relied on urine flasks and old texts rather than testing fresh ideas.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "medieval doctors: Seven-year book-based",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "medieval doctors",
+                        "gloss": "medieval doctors: Seven-year book-based"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "seven-year training: Produced expensive",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "urine chart",
+                        "gloss": "seven-year training: Produced expensive"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Humoral Treatments: Bloodletting & Purging",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Bloodletting",
+                    "gloss": "Attempt to drain excess humours from the body through bleeding, vomiting, and enemas. Frequently weakened sick patients through blood loss and dehydration, yet endured because doctors trusted Galenic logic.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "bloodletting: Attempt to drain excess",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Bloodletting",
+                        "gloss": "bloodletting: Attempt to drain excess"
+                      },
+                      {
+                        "id": "kt1_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "leeches: Frequently weakened sick patients",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "purging",
+                        "gloss": "leeches: Frequently weakened sick patients"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "2 Medieval surgery and medical",
+            "dateChip": "c1000–c1500",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Islamic medicine",
+            "q2Chain": "Islamic Medicine: Rhazes → Abulcasis & Knowledge → Barber-Surgeons, Cauteri",
+            "gloss": "Medieval surgery and medical practitioners: Surgery in medieval times: ideas and techniques barber-surgeons, John of Arderne, cauterisation, wound men; Role of apothecaries, wise women, and herbal remedies",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "Islamic Medicine: Rhazes & Avicenna &",
+                "dateChip": "c850–1200",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Islamic medicine",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Islamic medicine → Rhazes",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Islamic medicine",
+                    "gloss": "Islamic religious duty to care for the sick and translate Greek texts at Baghdad’s House of Wisdom. Preserved ancient Greek medicine while advancing clinical diagnosis, hospital wards, and pharmacology far beyond Western Europe.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Islamic medicine: Islamic religious duty to",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Islamic medicine",
+                        "gloss": "Islamic medicine: Islamic religious duty to"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Rhazes: Preserved ancient Greek medicine",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Rhazes",
+                        "gloss": "Rhazes: Preserved ancient Greek medicine"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Abulcasis & Knowledge Reaching Europe",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Abulcasis",
+                    "gloss": "Illustrated surgical encyclopaedias translated into Latin via Spain, Italy, and Crusades contact. Carried advanced surgical instruments and translated Greek-Arabic textbooks straight into European universities.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Abulcasis: Illustrated surgical",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Abulcasis",
+                        "gloss": "Abulcasis: Illustrated surgical"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "200 surgical instruments: Carried advanced",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Abulcasis",
+                        "gloss": "200 surgical instruments: Carried advanced"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "Barber-Surgeons, Cauterisation & Wound",
+                "dateChip": "c1100–1450",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Islamic medicine",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "barber-surgeons → cauterisation",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "barber-surgeons",
+                    "gloss": "Constant medieval warfare demanding fast external wound repair without safe pain relief or germ theory. Forced surgeons to stick to surface wounds and fast amputations because opening the body cavity meant near-certain death.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "barber-surgeons: Constant medieval warfare",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "barber-surgeons",
+                        "gloss": "barber-surgeons: Constant medieval warfare"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "cauterisation: Forced surgeons to stick to",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "wound men",
+                        "gloss": "cauterisation: Forced surgeons to stick to"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "John of Arderne: England’s Master Surgeon",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "John of Arderne",
+                    "gloss": "Battlefield experience in the Hundred Years’ War combined with careful hands-on surgical innovation. Proved an English surgeon could challenge risky traditional habits through practical skill, cleanliness, and written manuals.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "John of Arderne: Battlefield experience in",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "John of Arderne",
+                        "gloss": "John of Arderne: Battlefield experience in"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Practica: Proved an English surgeon could",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "John of Arderne",
+                        "gloss": "Practica: Proved an English surgeon could"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Apothecaries, Wise Women & Herbal Remedies",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "apothecaries",
+                    "gloss": "Ordinary families needing affordable, practical everyday remedies when university physicians were out of reach. Provided Britain’s real everyday healthcare, blending practical natural plant cures with folk charms.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "apothecaries: Ordinary families needing",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "apothecaries",
+                        "gloss": "apothecaries: Ordinary families needing"
+                      },
+                      {
+                        "id": "kt1_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "wise women: Provided Britain’s real",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "wise women",
+                        "gloss": "wise women: Provided Britain’s real"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "3 Public health in the Middle Ages",
+            "dateChip": "c1000–c1500",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Monastic hygiene",
+            "q2Chain": "Christianity: Helping & → Christian Hospitals → Monastic Hygiene Systems",
+            "gloss": "Public health in the Middle Ages: Towns and monasteries: sanitation, water supplies, cesspits, rakers, and monastic hygiene systems; Limits of medieval town councils and king’s ordinances on street cleanliness",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "Christianity: Helping & Hindering",
+                "dateChip": "c1000–1500",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Monastic hygiene",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Christianity → monastic libraries",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Christianity",
+                    "gloss": "Church control over universities, manuscript copying, and limits on scientific dissection. Kept medical literacy alive across Europe yet discouraged doctors from testing or questioning Galenic authority.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Christianity: Church control over",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Christianity",
+                        "gloss": "Christianity: Church control over"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "monastic libraries: Kept medical literacy",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Roger Bacon",
+                        "gloss": "monastic libraries: Kept medical literacy"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Christian Hospitals: Care, Not Cure",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "hospitals",
+                    "gloss": "Christian charity creating over 1,100 small hospices and infirmaries across medieval England. Offered clean bedding, warm broth, and spiritual comfort for the elderly and poor, though turning away contagious sufferers.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Christian hospitals: Christian charity",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "hospitals",
+                        "gloss": "Christian hospitals: Christian charity"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "St Bartholomew’s: Offered clean bedding",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "St Bartholomew’s",
+                        "gloss": "St Bartholomew’s: Offered clean bedding"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "Monastic Hygiene Systems & Clean Water",
+                "dateChip": "c1150–1500",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Monastic hygiene",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "monasteries → monastic hygiene systems",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "monasteries",
+                    "gloss": "Monastic rules linking physical cleanliness to spiritual purity, backed by wealth and remote river sites. Engineered Britain’s cleanest water supplies and flushing drains, proving medieval engineers could achieve high sanitation when funded.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "monasteries: Monastic rules linking",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "monasteries",
+                        "gloss": "monasteries: Monastic rules linking"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "monastic hygiene systems: Engineered",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "monastic hygiene systems",
+                        "gloss": "monastic hygiene systems: Engineered"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Medieval Towns: Cesspits, Water & Rakers",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "towns",
+                    "gloss": "Rapid urban crowding, animal slaughter, and leaking cesspits contaminating local rivers and wells. Exposed urban citizens to fouled water and rotting waste despite towns hiring workers to clear streets.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "towns: Rapid urban crowding",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "towns",
+                        "gloss": "towns: Rapid urban crowding"
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "sanitation: Exposed urban citizens to",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "water supplies",
+                        "gloss": "sanitation: Exposed urban citizens to"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Limits of Town Councils & King’s Ordinances",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "town councils",
+                    "gloss": "Royal decrees and local by-laws trying to clean streets without taxes, police, or germ knowledge. Left medieval public health patchy because rulers lacked the money, inspectors, and scientific proof to enforce cleanliness permanently.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "town councils: Royal decrees and local",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "town councils",
+                        "gloss": "town councils: Royal decrees and local"
+                      },
+                      {
+                        "id": "kt1_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "king’s ordinances: Left medieval public",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "king’s ordinances",
+                        "gloss": "king’s ordinances: Left medieval public"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "4 The Black Death in Britain",
+            "dateChip": "1348–1350",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Black Death",
+            "q2Chain": "Arrival & Symptoms of → Beliefs About Causes → Supernatural Responses",
+            "gloss": "The Black Death in Britain, 1348–1349: Beliefs about causes of the Black Death God, planets, miasma, humours; Treatments, prevention attempts flagellants, quarantine, herbal posies, and social/public health impact",
+            "children": [
+              {
+                "id": "kt1_4_s1",
+                "tier": 3,
+                "label": "Arrival & Symptoms of the Black Death &",
+                "dateChip": "Jun 1348–1350",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Black Death",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt1_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Black Death → Melcombe Regis",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Black Death",
+                    "gloss": "Plague-carrying rats and fleas arriving on merchant ships at Melcombe Regis in June 1348. Swept through crowded ports and rural villages alike within eighteen months, killing over a third of Britain’s population.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Black Death: Plague-carrying rats and fleas",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Black Death",
+                        "gloss": "Black Death: Plague-carrying rats and fleas"
+                      },
+                      {
+                        "id": "kt1_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Melcombe Regis: Swept through crowded ports",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "buboes",
+                        "gloss": "Melcombe Regis: Swept through crowded ports"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Beliefs About Causes: God, Planets & Miasma",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "God",
+                    "gloss": "Total ignorance of bacteria forcing people to combine religious fear with astrology, miasma, and humours. Prevented medieval Britons from targeting rats or fleas because every trusted theory pointed in the wrong direction.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "God’s punishment: Total ignorance of",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "God",
+                        "gloss": "God’s punishment: Total ignorance of"
+                      },
+                      {
+                        "id": "kt1_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "planets: Prevented medieval Britons from",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "planets",
+                        "gloss": "planets: Prevented medieval Britons from"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s2",
+                "tier": 3,
+                "label": "Supernatural Responses: Flagellants &",
+                "dateChip": "1348–1349",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Black Death",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt1_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "flagellants → whipping",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "flagellants",
+                    "gloss": "Desperate efforts to beg God for mercy through public suffering, fasting, and candlelit processions. Gathered thousands into crowded processions that accidentally helped airborne plague spread even faster.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "flagellants: Desperate efforts to beg God",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "flagellants",
+                        "gloss": "flagellants: Desperate efforts to beg God"
+                      },
+                      {
+                        "id": "kt1_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "whipping: Gathered thousands into crowded",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "flagellants",
+                        "gloss": "whipping: Gathered thousands into crowded"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Treatments & Prevention: Posies & Quarantine",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "herbal posies",
+                    "gloss": "Doctors drained blood, lanced swollen buboes, and strapped live chickens onto sores while towns burned herbs and imposed forty-day quarantine. Quarantine and keeping strangers out slowed plague transmission, even though medical treatments like bleeding and buboes lancing failed.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "lancing buboes: Doctors drained blood",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "herbal posies",
+                        "gloss": "lancing buboes: Doctors drained blood"
+                      },
+                      {
+                        "id": "kt1_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "bloodletting: Quarantine and keeping",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "quarantine",
+                        "gloss": "bloodletting: Quarantine and keeping"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Social, Economic & Public Health Impact",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Peasants’ Revolt of 1381",
+                    "gloss": "Loss of 30–40% of Britain’s population shattering feudal control and prompting clean-up orders. Shook England’s social order and sparked temporary royal clean-up rules, yet left Galenic medical theory completely intact.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "30–40% population loss: Loss of 30–40% of",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Peasants’ Revolt of 1381",
+                        "gloss": "30–40% population loss: Loss of 30–40% of"
+                      },
+                      {
+                        "id": "kt1_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "labour shortages: Shook England’s social",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Peasants’ Revolt of 1381",
+                        "gloss": "labour shortages: Shook England’s social"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#1d4ed8",
+        "label": "Part 2: Renaissance c1500–c1800",
+        "dateChip": "c1500–c1800",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Vesalius",
+        "gloss": "Part two: The beginnings of change, c1500–c1800 — The impact of the Renaissance on Britain: Challenge to medical authority in anatomy, physiology, and surgery: Andreas Vesalius, Ambroise Paré, and William Harvey; Role of the printing press, Royal Society, and scientific method in spreading ideas | Dealing with disease and the Great Plague of 1665: Traditional and new methods of treatments; quackery and patent medicines; The Great Plague of London 1665: beliefs about causes, plague doctors, and Lord Mayor’s orders | Growth of hospitals and John Hunter: Changes to the training and status of surgeons and physicians; founding of voluntary hospitals e.g. Guy’s, Foundling Hospital; Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons | Prevention of disease: inoculation and Edward Jenner: Smallpox inoculation Lady Mary Wortley Montagu and Edward Jenner’s 1796 cowpox vaccination; Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "1 The impact of the Renaissance on",
+            "dateChip": "c1500–1660",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Renaissance",
+            "q2Chain": "Renaissance, Print & → Andreas Vesalius & the → Ambroise Paré & Battlefi",
+            "gloss": "The impact of the Renaissance on Britain: Challenge to medical authority in anatomy, physiology, and surgery: Andreas Vesalius, Ambroise Paré, and William Harvey; Role of the printing press, Royal Society, and scientific method in spreading ideas",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "Renaissance, Print & the Royal Society",
+                "dateChip": "c1450–1660",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Renaissance",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Renaissance → printing press",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Renaissance",
+                    "gloss": "Movable-type printing and experimental science weakening Church control over medical learning. Allowed accurate anatomical drawings and experimental results to circulate cheaply across Europe and Britain.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Renaissance: Movable-type printing and",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Renaissance",
+                        "gloss": "Renaissance: Movable-type printing and"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "printing press: Allowed accurate anatomical",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "printing press",
+                        "gloss": "printing press: Allowed accurate anatomical"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Andreas Vesalius & the Anatomical Revolution",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "anatomy",
+                    "gloss": "Hands-on human dissections in Padua exposing over 300 errors in Galen’s animal-based books. Proved doctors had to inspect real human bodies with their own eyes instead of trusting ancient textbooks.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Andreas Vesalius: Hands-on human",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "anatomy",
+                        "gloss": "Andreas Vesalius: Hands-on human"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "anatomy: Proved doctors had to inspect real",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Andreas Vesalius",
+                        "gloss": "anatomy: Proved doctors had to inspect real"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Ambroise Paré & Battlefield Surgery to",
+                "dateChip": "1536–1575",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Renaissance",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Ambroise Paré → surgery",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Ambroise Paré",
+                    "gloss": "Chance shortage of boiling oil at the 1536 Siege of Turin inspiring gentle wound care and silk ligatures. Replaced agonising boiling oil and red-hot irons with silk threads and gentle ointments, though dirty hands still risked infection.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Ambroise Paré: Chance shortage of boiling",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Ambroise Paré",
+                        "gloss": "Ambroise Paré: Chance shortage of boiling"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "surgery: Replaced agonising boiling oil and",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "surgery",
+                        "gloss": "surgery: Replaced agonising boiling oil and"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "William Harvey & Blood Circulation",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "William Harvey",
+                    "gloss": "Careful measurements and experiments on hearts and veins proving blood circulates in one closed loop. Shattered Galen’s theory of how the living body worked, proving blood was pumped endlessly rather than burnt up.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "William Harvey: Careful measurements and",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "William Harvey",
+                        "gloss": "William Harvey: Careful measurements and"
+                      },
+                      {
+                        "id": "kt2_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "physiology: Shattered Galen’s theory of how",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "physiology",
+                        "gloss": "physiology: Shattered Galen’s theory of how"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Limits of Renaissance Change on Everyday Care",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "capillaries",
+                    "gloss": "Stubborn loyalty to humoral medicine and weak microscopes preventing immediate everyday cures. Meant ordinary sick Britons felt little immediate benefit in the 1600s, even though science had broken Galen’s monopoly forever.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "slow acceptance: Stubborn loyalty to",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "capillaries",
+                        "gloss": "slow acceptance: Stubborn loyalty to"
+                      },
+                      {
+                        "id": "kt2_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "lost patients: Meant ordinary sick Britons",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "capillaries",
+                        "gloss": "lost patients: Meant ordinary sick Britons"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2 Dealing with disease and the Great",
+            "dateChip": "c1500–1760",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Cinchona bark",
+            "q2Chain": "Traditional vs New Treat → Quackery & Patent Medici → The Great Plague of",
+            "gloss": "Dealing with disease and the Great Plague of 1665: Traditional and new methods of treatments; quackery and patent medicines; The Great Plague of London 1665: beliefs about causes, plague doctors, and Lord Mayor’s orders",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "Traditional vs New Treatments &",
+                "dateChip": "1500–1750",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Cinchona bark",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "traditional and new methods → cinchona bark",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "traditional and new methods",
+                    "gloss": "Global voyages bringing New World plants alongside bedside observation challenging humoral theory. Added genuine imported cures like quinine bark to British pharmacies even while humours remained widespread.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "traditional and new methods: Global voyages",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "traditional and new methods",
+                        "gloss": "traditional and new methods: Global voyages"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "cinchona bark: Added genuine imported cures",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "cinchona bark",
+                        "gloss": "cinchona bark: Added genuine imported cures"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Quackery & Patent Medicines",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "quackery",
+                    "gloss": "Growing towns, cheap newspaper adverts, and zero medical regulation creating a boom in fake cures. Exploited desperate sick Britons with sugary, alcoholic cure-alls because licensed physicians remained rare and expensive.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "quackery: Growing towns",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "quackery",
+                        "gloss": "quackery: Growing towns"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "patent medicines: Exploited desperate sick",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "patent medicines",
+                        "gloss": "patent medicines: Exploited desperate sick"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "The Great Plague of London to Voluntary",
+                "dateChip": "1665",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Cinchona bark",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Great Plague of London → 100,000 dead",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Great Plague of London",
+                    "gloss": "Catastrophic return of bubonic plague killing around 100,000 Londoners while beliefs barely changed since 1348. Exposed how little medical understanding of epidemic causes had progressed in three centuries since the Black Death.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Great Plague of London: Catastrophic return",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Great Plague of London",
+                        "gloss": "Great Plague of London: Catastrophic return"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "100,000 dead: Exposed how little medical",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Bills of Mortality",
+                        "gloss": "100,000 dead: Exposed how little medical"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "The Lord Mayor’s Orders & Strict Quarantine",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Lord Mayor’s orders",
+                    "gloss": "Stronger local government intervention trying to contain contagion and sweep away miasma. Showed much tougher local government action than 1348, even though killing cats and dogs accidentally helped plague rats thrive.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Lord Mayor’s orders: Stronger local",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Lord Mayor’s orders",
+                        "gloss": "Lord Mayor’s orders: Stronger local"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "red crosses: Showed much tougher local",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Lord Mayor’s orders",
+                        "gloss": "red crosses: Showed much tougher local"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Voluntary Hospitals: Guy’s & Foundling",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "voluntary hospitals",
+                    "gloss": "Enlightenment charity rebuilding Britain’s hospital network after Henry VIII’s closure of monasteries. Transformed British hospitals from medieval prayer hospices into medical centres dedicated to curing patients and training doctors.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "voluntary hospitals: Enlightenment charity",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "voluntary hospitals",
+                        "gloss": "voluntary hospitals: Enlightenment charity"
+                      },
+                      {
+                        "id": "kt2_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Guy’s Hospital: Transformed British",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Guy’s Hospital",
+                        "gloss": "Guy’s Hospital: Transformed British"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "3 Growth of hospitals and John Hunter",
+            "dateChip": "c1745–c1800",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Company of Surgeons",
+            "q2Chain": "Rising Status & Training → John Hunter’s Scientific → Hunter’s Anatomical",
+            "gloss": "Growth of hospitals and John Hunter: Changes to the training and status of surgeons and physicians; founding of voluntary hospitals e.g. Guy’s, Foundling Hospital; Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "Rising Status & Training of Surgeons &",
+                "dateChip": "1745–1800",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Company of Surgeons",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "training and status → surgeons and physicians",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "surgeons",
+                    "gloss": "Surgeons breaking away from barbers and training directly on busy voluntary hospital wards. Raised British surgery from a low manual trade into an examined medical profession linked to voluntary hospitals.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "training and status: Surgeons breaking away",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "surgeons",
+                        "gloss": "training and status: Surgeons breaking away"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "surgeons and physicians: Raised British",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "physicians",
+                        "gloss": "surgeons and physicians: Raised British"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "John Hunter’s Scientific Surgery",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "John Hunter",
+                    "gloss": "Applying Enlightenment experimentation to anatomy, battlefield wounds, and conservative limb-saving operations. Proved careful anatomical experiments could save patients’ limbs instead of relying on hasty amputations.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "John Hunter: Applying Enlightenment",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "John Hunter",
+                        "gloss": "John Hunter: Applying Enlightenment"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "scientific surgery: Proved careful",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "scientific surgery",
+                        "gloss": "scientific surgery: Proved careful"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "Hunter’s Anatomical Collections &",
+                "dateChip": "1760–1793",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Company of Surgeons",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "anatomical collections → 14,000 specimens",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "anatomical collections",
+                    "gloss": "Collecting thousands of preserved specimens to compare healthy and diseased tissues across species. Created Britain’s greatest anatomical research archive while exposing the grim shortage of legal corpses for dissection.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "anatomical collections: Collecting",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "anatomical collections",
+                        "gloss": "anatomical collections: Collecting"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "14,000 specimens: Created Britain’s",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "\"resurrection men\"",
+                        "gloss": "14,000 specimens: Created Britain’s"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Training a Generation of British Surgeons",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "training British surgeons",
+                    "gloss": "Teaching hundreds of surgical pupils through direct observation, lectures, and influential English books. Passed Hunter’s experimental spirit straight to Britain’s next generation of surgical and medical pioneers.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "training British surgeons: Teaching",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "training British surgeons",
+                        "gloss": "training British surgeons: Teaching"
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "St George’s Hospital: Passed Hunter’s",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Edward Jenner",
+                        "gloss": "St George’s Hospital: Passed Hunter’s"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Limits of 18th-Century Surgery & Exclusion",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "anaesthetics",
+                    "gloss": "Continued absence of anaesthetics and antiseptics alongside formal medical colleges excluding women. Left operations terrifyingly painful and deadly from infection until the great Victorian surgical revolution of the 1840s–1860s.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "no anaesthetics: Continued absence of",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "anaesthetics",
+                        "gloss": "no anaesthetics: Continued absence of"
+                      },
+                      {
+                        "id": "kt2_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "no germ theory: Left operations",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "anaesthetics",
+                        "gloss": "no germ theory: Left operations"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "4 Prevention of disease: inoculation",
+            "dateChip": "1717–1871",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Smallpox",
+            "q2Chain": "Smallpox & Lady Mary → Edward Jenner’s 1796 → Opposition to Vaccinatio",
+            "gloss": "Prevention of disease: inoculation and Edward Jenner: Smallpox inoculation Lady Mary Wortley Montagu and Edward Jenner’s 1796 cowpox vaccination; Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act",
+            "children": [
+              {
+                "id": "kt2_4_s1",
+                "tier": 3,
+                "label": "Smallpox & Lady Mary Wortley Montagu &",
+                "dateChip": "1717–1790",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Smallpox",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt2_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "smallpox → inoculation",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "smallpox",
+                    "gloss": "Terrifying smallpox epidemics prompting British adoption of Turkish variolation. Introduced Britain’s first real preventative protection against smallpox, yet remained costly and dangerously unpredictable.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "smallpox: Terrifying smallpox epidemics",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "smallpox",
+                        "gloss": "smallpox: Terrifying smallpox epidemics"
+                      },
+                      {
+                        "id": "kt2_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "inoculation: Introduced Britain’s first",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Lady Mary Wortley Montagu",
+                        "gloss": "inoculation: Introduced Britain’s first"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Edward Jenner’s 1796 Cowpox Vaccination",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Edward Jenner",
+                    "gloss": "Testing country folklore through Hunter’s experimental method to prove mild cowpox prevented deadly smallpox. Created the world’s first safe vaccine using mild cowpox rather than live smallpox, opening a new era in disease prevention.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Edward Jenner: Testing country folklore",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Edward Jenner",
+                        "gloss": "Edward Jenner: Testing country folklore"
+                      },
+                      {
+                        "id": "kt2_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "1796 cowpox vaccination: Created the",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Sarah Nelmes’s",
+                        "gloss": "1796 cowpox vaccination: Created the"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s2",
+                "tier": 3,
+                "label": "Opposition to Vaccination: Doctors &",
+                "dateChip": "1798–1820",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Smallpox",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt2_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "opposition to vaccination → inoculators’",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "opposition to vaccination",
+                    "gloss": "Financial self-interest, religious disgust at animal matter, and Jenner’s inability to explain how immunity worked. Delayed rapid adoption across Britain because Jenner had proved vaccination worked without knowing the scientific reason why.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "opposition to vaccination: Financial",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "opposition to vaccination",
+                        "gloss": "opposition to vaccination: Financial"
+                      },
+                      {
+                        "id": "kt2_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "inoculators’ profits: Delayed rapid",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "James Gillray",
+                        "gloss": "inoculators’ profits: Delayed rapid"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Parliament & the Royal Jennerian Society",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Royal Jennerian Society",
+                    "gloss": "Clear proof of falling smallpox deaths persuading Parliament and charities to back free vaccination. Marked Britain’s first major government intervention funding preventative medicine for ordinary citizens.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Parliamentary grants: Clear proof of",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Royal Jennerian Society",
+                        "gloss": "Parliamentary grants: Clear proof of"
+                      },
+                      {
+                        "id": "kt2_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Royal Jennerian Society: Marked Britain’s",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "1840 Vaccination Act",
+                        "gloss": "Royal Jennerian Society: Marked Britain’s"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "1853 Compulsory Act & Global Legacy",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "1853 compulsory Vaccination Act",
+                    "gloss": "Making infant vaccination legally compulsory despite fierce protests over personal liberty. Proved government enforcement could defeat a historic killer—and inspired Pasteur’s nineteenth-century vaccines.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "1853 compulsory Vaccination Act: Making",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "1853 compulsory Vaccination Act",
+                        "gloss": "1853 compulsory Vaccination Act: Making"
+                      },
+                      {
+                        "id": "kt2_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "fines: Proved government enforcement could",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "1853 compulsory Vaccination Act",
+                        "gloss": "fines: Proved government enforcement could"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#047857",
+        "label": "Part 3: Revolution c1800–c1900",
+        "dateChip": "c1800–c1900",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Germ Theory",
+        "gloss": "Part three: A revolution in medicine, c1800–c1900 — The development of Germ Theory and its impact on Britain: Louis Pasteur’s Germ Theory 1861 and its challenge to spontaneous generation and miasma; Robert Koch’s microbe hunting anthrax, TB, cholera, Paul Ehrlich’s magic bullets, and British vaccines | A revolution in surgery: anaesthetics and antiseptics: Anaesthetics: James Simpson and chloroform 1847, Hannah Greener, Queen Victoria, and John Snow’s inhaler; Antiseptics and aseptic surgery: Joseph Lister carbolic acid, 1865, opposition to Lister, and aseptic operating theatres | Industrial cities, cholera, and Edwin Chadwick: Public health problems in industrial Britain: overcrowding, back-to-back housing, cholera epidemics, and laissez-faire attitudes; Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery | The Great Stink, Joseph Bazalgette, and the 1875 Public Health Act: The Great Stink 1858 and Joseph Bazalgette’s London sewer network; The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "1 The development of Germ Theory and",
+            "dateChip": "c1800–c1900",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Anaesthetics",
+            "q2Chain": "Three Surgical Barriers → Simpson, Chloroform → Joseph Lister & Carbolic",
+            "gloss": "The development of Germ Theory and its impact on Britain: Louis Pasteur’s Germ Theory 1861 and its challenge to spontaneous generation and miasma; Robert Koch’s microbe hunting anthrax, TB, cholera, Paul Ehrlich’s magic bullets, and British vaccines",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "Three Surgical Barriers & Early",
+                "dateChip": "1800–1846",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Anaesthetics",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "pain, bleeding, infection → Robert Liston",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Robert Liston",
+                    "gloss": "Terrifying surgical agony prompting trials of nitrous oxide and ether. Showed pain could be stopped chemically, yet early gases remained flammable, irritating, or unreliable.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "pain, bleeding, infection: Terrifying",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "Robert Liston",
+                        "gloss": "pain, bleeding, infection: Terrifying"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Robert Liston: Showed pain could be stopped",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "ether",
+                        "gloss": "Robert Liston: Showed pain could be stopped"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Simpson, Chloroform, Greener & Victoria",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "James Simpson",
+                    "gloss": "Discovering smooth chloroform anaesthesia, overcoming overdose fears, and winning royal approval. Conquered pain—yet unexpectedly raised death rates during the \"Black Period\" as longer, deeper operations spread lethal infection.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "James Simpson: Discovering smooth",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "James Simpson",
+                        "gloss": "James Simpson: Discovering smooth"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "chloroform: Conquered pain—yet unexpectedly",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "chloroform",
+                        "gloss": "chloroform: Conquered pain—yet unexpectedly"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "Joseph Lister & Carbolic Acid",
+                "dateChip": "1865–1867",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Anaesthetics",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "antiseptics → Joseph Lister",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Joseph Lister",
+                    "gloss": "Connecting Louis Pasteur’s 1861 Germ Theory directly to rotting wounds in Glasgow wards. Proved killing invisible airborne and surface microbes inside operating rooms dramatically slashed surgical gangrene.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "antiseptics: Connecting Louis Pasteur’s",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "Joseph Lister",
+                        "gloss": "antiseptics: Connecting Louis Pasteur’s"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Joseph Lister: Proved killing invisible",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "carbolic acid",
+                        "gloss": "Joseph Lister: Proved killing invisible"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Opposition to Joseph Lister’s Methods",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "opposition to Lister",
+                    "gloss": "Harsh side-effects of carbolic spray combined with stubborn disbelief in invisible microbes. Delayed full adoption of antiseptics for over a decade until Robert Koch’s microbe proof ended doubts.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "opposition to Lister: Harsh side-effects of",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "opposition to Lister",
+                        "gloss": "opposition to Lister: Harsh side-effects of"
+                      },
+                      {
+                        "id": "kt3_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "cracked burning hands: Delayed full",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "opposition to Lister",
+                        "gloss": "cracked burning hands: Delayed full"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Aseptic Operating Theatres & Women Doctors",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "aseptic surgery",
+                    "gloss": "Shifting from killing germs during operations to removing every microbe before surgery even began. Made internal chest, brain, and abdominal operations safe by 1900 while women broke into British medicine.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "aseptic surgery: Shifting from killing",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "aseptic surgery",
+                        "gloss": "aseptic surgery: Shifting from killing"
+                      },
+                      {
+                        "id": "kt3_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "aseptic operating theatres: Made internal",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "rubber gloves",
+                        "gloss": "aseptic operating theatres: Made internal"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "2 A revolution in surgery",
+            "dateChip": "1861–1909",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Germ Theory",
+            "q2Chain": "Louis Pasteur’s Germ → Robert Koch’s Microbe → New Vaccines & Acceptanc",
+            "gloss": "A revolution in surgery: anaesthetics and antiseptics: Anaesthetics: James Simpson and chloroform 1847, Hannah Greener, Queen Victoria, and John Snow’s inhaler; Antiseptics and aseptic surgery: Joseph Lister carbolic acid, 1865, opposition to Lister, and aseptic operating theatres",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "Louis Pasteur’s Germ Theory & Robert",
+                "dateChip": "1857–1861",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Germ Theory",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Louis Pasteur → Germ Theory",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "miasma",
+                    "gloss": "French brewers asking chemist Louis Pasteur why beer and milk went sour, smashing spontaneous generation. Destroyed centuries-old beliefs in spontaneous generation and miasma by proving invisible airborne germs caused decay.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Louis Pasteur: French brewers asking",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "miasma",
+                        "gloss": "Louis Pasteur: French brewers asking"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Germ Theory: Destroyed centuries-old",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "spontaneous generation",
+                        "gloss": "Germ Theory: Destroyed centuries-old"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Robert Koch’s Microbe Hunting",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Robert Koch",
+                    "gloss": "Franco-Prussian War rivalry and brilliant laboratory techniques linking exact microbes to human killers. Turned Pasteur’s general theory into precise medical science by proving specific bacteria caused specific killer diseases.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Robert Koch: Franco-Prussian War rivalry",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "Robert Koch",
+                        "gloss": "Robert Koch: Franco-Prussian War rivalry"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "microbe hunting: Turned Pasteur’s general",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "microbe hunting",
+                        "gloss": "microbe hunting: Turned Pasteur’s general"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "New Vaccines & Acceptance in Britain to",
+                "dateChip": "1879–1895",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Germ Theory",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "chicken cholera → anthrax",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "John Tyndall",
+                    "gloss": "Chance holiday mishap creating weakened germ vaccines while British scientists overcame conservative resistance. Finally explained how Edward Jenner’s 1796 vaccine worked and sparked a wave of life-saving vaccines across Britain.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "chicken cholera: Chance holiday mishap",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "John Tyndall",
+                        "gloss": "chicken cholera: Chance holiday mishap"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "anthrax: Finally explained how Edward",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "British vaccines",
+                        "gloss": "anthrax: Finally explained how Edward"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Paul Ehrlich & the First Magic Bullet",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "Paul Ehrlich",
+                    "gloss": "Applying chemical dye staining to hunt targeted compounds that destroyed microbes inside the body. Created the world’s first targeted chemical cure for an internal bacterial infection without poisoning the patient.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Paul Ehrlich: Applying chemical dye",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Paul Ehrlich",
+                        "gloss": "Paul Ehrlich: Applying chemical dye"
+                      },
+                      {
+                        "id": "kt3_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "magic bullets: Created the world’s first",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "\"magic bullets\"",
+                        "gloss": "magic bullets: Created the world’s first"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Why Germ Theory Was a Turning Point — & Its",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "end of miasma",
+                    "gloss": "Pasteur, Koch, and Ehrlich swept away Four Humours, bad air, and spontaneous generation, proving exact microbes caused infectious disease. Germ Theory swept away two thousand years of humours and bad air, proving why Lister and clean water worked while antibiotics remained decades away.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "end of miasma: Pasteur",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Why Germ Theory Was a Turning Point — & Its Limits",
+                        "gloss": "end of miasma: Pasteur"
+                      },
+                      {
+                        "id": "kt3_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "transformed surgery & public health: Germ",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Why Germ Theory Was a Turning Point — & Its Limits",
+                        "gloss": "transformed surgery & public health: Germ"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3 Industrial cities, cholera, and",
+            "dateChip": "c1800–1854",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Back-to-back housing",
+            "q2Chain": "Overcrowding & Back-to-B → Cholera Epidemics & → Edwin Chadwick’s 1842",
+            "gloss": "Industrial cities, cholera, and Edwin Chadwick: Public health problems in industrial Britain: overcrowding, back-to-back housing, cholera epidemics, and laissez-faire attitudes; Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "Overcrowding & Back-to-Back Housing &",
+                "dateChip": "1800–1850",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Back-to-back housing",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "industrial Britain → overcrowding",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "back-to-back housing",
+                    "gloss": "Explosive Industrial Revolution migration cramming millions into cheap, unsewered urban slums. Turned Manchester, Leeds, Liverpool, and East London into lethal breeding grounds for typhoid, TB, and cholera.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "industrial Britain: Explosive Industrial",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "back-to-back housing",
+                        "gloss": "industrial Britain: Explosive Industrial"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "overcrowding: Turned Manchester",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "overcrowding",
+                        "gloss": "overcrowding: Turned Manchester"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Cholera Epidemics & Laissez-Faire Attitudes",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "cholera",
+                    "gloss": "Terrifying Asian cholera waves exposing Britain’s refusal to interfere in private property or taxes. Left Victorian cities defenceless against recurring epidemics because wealthy voters rejected state interference and higher local rates.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "cholera epidemics: Terrifying Asian cholera",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "cholera",
+                        "gloss": "cholera epidemics: Terrifying Asian cholera"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "King Cholera: Left Victorian cities",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "cholera epidemics",
+                        "gloss": "King Cholera: Left Victorian cities"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "Edwin Chadwick’s 1842 Sanitary Report",
+                "dateChip": "1842",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Back-to-back housing",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Edwin Chadwick’s 1842 Report → 10,000 copies",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Edwin Chadwick",
+                    "gloss": "Shocking statistical proof linking urban filth directly to working-class illness and rising poor rates. Gave reformers powerful economic ammunition proving clean towns would actually save wealthy taxpayers money.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Edwin Chadwick’s 1842 Report: Shocking",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Edwin Chadwick",
+                        "gloss": "Edwin Chadwick’s 1842 Report: Shocking"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "10,000 copies: Gave reformers powerful",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Edwin Chadwick",
+                        "gloss": "10,000 copies: Gave reformers powerful"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "The 1848 Public Health Act & Its Limits",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "1848 Public Health Act",
+                    "gloss": "A second cholera panic forcing Parliament to pass Britain’s first—yet purely voluntary—Public Health Act. Set an important precedent for state health boards, yet failed to clean most towns because councils could ignore it.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "1848 Public Health Act: A second cholera",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "1848 Public Health Act",
+                        "gloss": "1848 Public Health Act: A second cholera"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Central Board of Health: Set an important",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "voluntary",
+                        "gloss": "Central Board of Health: Set an important"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "John Snow & the Broad Street Pump",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "John Snow",
+                    "gloss": "Mapping 500 Soho cholera deaths to prove polluted drinking water—not bad air—carried cholera. Proved cholera was waterborne seven years before Germ Theory, though Parliament ignored him until Pasteur arrived.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "John Snow’s 1854 Broad Street pump: Mapping",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "John Snow",
+                        "gloss": "John Snow’s 1854 Broad Street pump: Mapping"
+                      },
+                      {
+                        "id": "kt3_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "spot map: Proved cholera was waterborne",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "spot map",
+                        "gloss": "spot map: Proved cholera was waterborne"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "4 The Great Stink, Joseph Bazalgette",
+            "dateChip": "1858–1900",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Great Stink",
+            "q2Chain": "The Great Stink of Londo → Joseph Bazalgette’s → Germ Theory & the 1867",
+            "gloss": "The Great Stink, Joseph Bazalgette, and the 1875 Public Health Act: The Great Stink 1858 and Joseph Bazalgette’s London sewer network; The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire",
+            "children": [
+              {
+                "id": "kt3_4_s1",
+                "tier": 3,
+                "label": "The Great Stink of London & Joseph",
+                "dateChip": "Summer 1858",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Great Stink",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt3_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Great Stink → River Thames",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Great Stink",
+                    "gloss": "A scorching heatwave baking raw sewage on the River Thames directly outside the Houses of Parliament. Terrified MPs into approving £3 million for London’s sewers within just eighteen days.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Great Stink: A scorching heatwave baking",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "Great Stink",
+                        "gloss": "Great Stink: A scorching heatwave baking"
+                      },
+                      {
+                        "id": "kt3_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "River Thames: Terrified MPs into approving",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "Great Stink",
+                        "gloss": "River Thames: Terrified MPs into approving"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Joseph Bazalgette’s London Sewer Network",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Joseph Bazalgette",
+                    "gloss": "Metropolitan Board of Works funding one of the greatest public engineering projects in British history. Permanently separated London’s sewage from its drinking water and wiped out cholera in the capital forever.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Joseph Bazalgette: Metropolitan Board of",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Joseph Bazalgette",
+                        "gloss": "Joseph Bazalgette: Metropolitan Board of"
+                      },
+                      {
+                        "id": "kt3_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "London sewer network: Permanently separated",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "London sewer network",
+                        "gloss": "London sewer network: Permanently separated"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s2",
+                "tier": 3,
+                "label": "Germ Theory & the 1867 Reform Act to",
+                "dateChip": "1861–1867",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Great Stink",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt3_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Germ Theory → 1867 Reform Act",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Louis Pasteur’s Germ Theory",
+                    "gloss": "Scientific proof of waterborne germs converging with democratic reform giving town workers the vote. Forced Conservative and Liberal leaders to compete for working-class votes by promising cleaner homes and cities.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Germ Theory: Scientific proof of waterborne",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Louis Pasteur’s Germ Theory",
+                        "gloss": "Germ Theory: Scientific proof of waterborne"
+                      },
+                      {
+                        "id": "kt3_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "1867 Reform Act: Forced Conservative and",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "1867 Reform Act",
+                        "gloss": "1867 Reform Act: Forced Conservative and"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "The Compulsory 1875 Public Health Act",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "Benjamin Disraeli",
+                    "gloss": "Disraeli’s Conservative government replacing weak voluntary rules with legally binding national standards. Legally forced every local council across Britain to provide clean water, drainage, and sanitary inspection.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "compulsory 1875 Public Health Act",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Benjamin Disraeli",
+                        "gloss": "compulsory 1875 Public Health Act"
+                      },
+                      {
+                        "id": "kt3_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Benjamin Disraeli: Legally forced every",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "compulsory 1875 Public Health Act",
+                        "gloss": "Benjamin Disraeli: Legally forced every"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "The End of Laissez-Faire & Turning Point",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "end of laissez-faire",
+                    "gloss": "Permanent acceptance that national government had a legal duty to protect citizens’ health. Permanently overturned laissez-faire in British public health and prepared the way for twentieth-century social welfare.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "end of laissez-faire: Permanent acceptance",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "end of laissez-faire",
+                        "gloss": "end of laissez-faire: Permanent acceptance"
+                      },
+                      {
+                        "id": "kt3_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "falling death rates: Permanently overturned",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "end of laissez-faire",
+                        "gloss": "falling death rates: Permanently overturned"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "Part 4: Modern c1900–Present",
+        "dateChip": "c1900–Present",
+        "lessonIndex": 12,
+        "stageIndex": 0,
+        "searchTerm": "NHS",
+        "gloss": "Part four: Modern medicine, c1900–present — Modern treatment of disease: penicillin and pharmaceuticals: Discovery and development of penicillin: Alexander Fleming 1928, Howard Florey, Ernst Chain, and US wartime mass production; Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments | The impact of war and technology on surgery and health: First and Second World Wars: plastic surgery Harold Gillies, Archibald McIndoe, blood transfusions, X-rays, and shell shock; Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics | Liberal Social Reforms and the Beveridge Report: Booth and Rowntree’s poverty surveys, Boer War fitness crisis, and the Liberal Social Reforms 1906–11: Free School Meals, Old Age Pensions, 1911 National Insurance; Impact of the Second World War, the 1942 Beveridge Report Five Giants, and changing expectations of state welfare | The NHS and modern public health challenges: Creation of the National Health Service 1948 under Aneurin Bevan and opposition from the BMA; Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns smoking, obesity, epidemics",
+        "children": [
+          {
+            "id": "kt4_1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "1 Modern treatment of disease",
+            "dateChip": "1928–Present",
+            "lessonIndex": 12,
+            "stageIndex": 0,
+            "searchTerm": "Penicillin",
+            "q2Chain": "Alexander Fleming’s → Howard Florey, Ernst → US Wartime Mass Producti",
+            "gloss": "Modern treatment of disease: penicillin and pharmaceuticals: Discovery and development of penicillin: Alexander Fleming 1928, Howard Florey, Ernst Chain, and US wartime mass production; Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments",
+            "children": [
+              {
+                "id": "kt4_1_s1",
+                "tier": 3,
+                "label": "Alexander Fleming’s Chance Discovery &",
+                "dateChip": "Sep 1928",
+                "lessonIndex": 12,
+                "stageIndex": 0,
+                "searchTerm": "Penicillin",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt4_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Alexander Fleming → Penicillium notatum",
+                    "lessonIndex": 12,
+                    "stageIndex": 0,
+                    "searchTerm": "Alexander Fleming",
+                    "gloss": "A stray mould spore landing on an unwashed laboratory dish at St Mary’s Hospital, London. Revealed a natural bacteria-killer by chance, yet sat forgotten for a decade because Fleming lacked chemical skills and funding.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Alexander Fleming: A stray mould spore",
+                        "lessonIndex": 12,
+                        "stageIndex": 0,
+                        "searchTerm": "Alexander Fleming",
+                        "gloss": "Alexander Fleming: A stray mould spore"
+                      },
+                      {
+                        "id": "kt4_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Penicillium notatum: Revealed a natural",
+                        "lessonIndex": 12,
+                        "stageIndex": 0,
+                        "searchTerm": "penicillin",
+                        "gloss": "Penicillium notatum: Revealed a natural"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Howard Florey, Ernst Chain & the Oxford Team",
+                    "lessonIndex": 12,
+                    "stageIndex": 1,
+                    "searchTerm": "Howard Florey",
+                    "gloss": "Oxford scientists rediscovering Fleming’s article and purifying penicillin in makeshift laboratory vessels. Proved penicillin cured deadly bacterial infections inside living humans—if only factories could produce enough.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Howard Florey: Oxford scientists",
+                        "lessonIndex": 12,
+                        "stageIndex": 1,
+                        "searchTerm": "Howard Florey",
+                        "gloss": "Howard Florey: Oxford scientists"
+                      },
+                      {
+                        "id": "kt4_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Ernst Chain: Proved penicillin cured deadly",
+                        "lessonIndex": 12,
+                        "stageIndex": 1,
+                        "searchTerm": "Ernst Chain",
+                        "gloss": "Ernst Chain: Proved penicillin cured deadly"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_1_s2",
+                "tier": 3,
+                "label": "US Wartime Mass Production & D-Day to",
+                "dateChip": "1941–1945",
+                "lessonIndex": 12,
+                "stageIndex": 2,
+                "searchTerm": "Penicillin",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt4_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "US wartime mass production → WWII",
+                    "lessonIndex": 12,
+                    "stageIndex": 2,
+                    "searchTerm": "US wartime mass production",
+                    "gloss": "Second World War casualty needs persuading the US government to invest $80m in deep-tank fermentation. Turned a rare laboratory powder into an abundant wonder drug that saved hundreds of thousands of Allied troops.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "US wartime mass production: Second World",
+                        "lessonIndex": 12,
+                        "stageIndex": 2,
+                        "searchTerm": "US wartime mass production",
+                        "gloss": "US wartime mass production: Second World"
+                      },
+                      {
+                        "id": "kt4_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "WWII: Turned a rare laboratory powder into",
+                        "lessonIndex": 12,
+                        "stageIndex": 2,
+                        "searchTerm": "2.3 million doses",
+                        "gloss": "WWII: Turned a rare laboratory powder into"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "The Pharmaceutical Industry & Drug Safety",
+                    "lessonIndex": 12,
+                    "stageIndex": 3,
+                    "searchTerm": "Prontosil",
+                    "gloss": "Post-war explosion of antibiotics and synthetic drugs tempered by the 1957–61 thalidomide disaster. Delivered vaccines and cures for TB and infections while forcing strict government testing laws to protect patients.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "pharmaceutical industry: Post-war explosion",
+                        "lessonIndex": 12,
+                        "stageIndex": 3,
+                        "searchTerm": "Prontosil",
+                        "gloss": "pharmaceutical industry: Post-war explosion"
+                      },
+                      {
+                        "id": "kt4_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Prontosil: Delivered vaccines and cures for",
+                        "lessonIndex": 12,
+                        "stageIndex": 3,
+                        "searchTerm": "pharmaceutical industry",
+                        "gloss": "Prontosil: Delivered vaccines and cures for"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Antibiotic Resistance & Alternative Treatments",
+                    "lessonIndex": 12,
+                    "stageIndex": 4,
+                    "searchTerm": "antibiotic resistance",
+                    "gloss": "Over-prescribing antibiotics breeding resistant superbugs while patients also explore complementary therapies. Reminded modern medicine that bacteria constantly evolve, pushing stricter prescribing alongside holistic patient choices.",
+                    "children": [
+                      {
+                        "id": "kt4_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "antibiotic resistance: Over-prescribing",
+                        "lessonIndex": 12,
+                        "stageIndex": 4,
+                        "searchTerm": "antibiotic resistance",
+                        "gloss": "antibiotic resistance: Over-prescribing"
+                      },
+                      {
+                        "id": "kt4_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "MRSA superbugs: Reminded modern medicine",
+                        "lessonIndex": 12,
+                        "stageIndex": 4,
+                        "searchTerm": "MRSA",
+                        "gloss": "MRSA superbugs: Reminded modern medicine"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "2 The impact of war and technology on",
+            "dateChip": "1900–Present",
+            "lessonIndex": 13,
+            "stageIndex": 0,
+            "searchTerm": "Blood transfusions",
+            "q2Chain": "WWI Surgery: X-Rays → Plastic Surgery: Harold → DNA, Genetics & Targeted",
+            "gloss": "The impact of war and technology on surgery and health: First and Second World Wars: plastic surgery Harold Gillies, Archibald McIndoe, blood transfusions, X-rays, and shell shock; Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics",
+            "children": [
+              {
+                "id": "kt4_2_s1",
+                "tier": 3,
+                "label": "WWI Surgery: X-Rays, Blood Banks &",
+                "dateChip": "1914–1918",
+                "lessonIndex": 13,
+                "stageIndex": 0,
+                "searchTerm": "Blood transfusions",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt4_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "First World War → X-rays",
+                    "lessonIndex": 13,
+                    "stageIndex": 0,
+                    "searchTerm": "First World War",
+                    "gloss": "Industrial trench warfare forcing rapid scaling of X-rays, stored blood transfusions, and trauma psychology. Conquered surgery’s third historic killer—blood loss—while forcing medicine to recognise psychological war trauma.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "First World War: Industrial trench warfare",
+                        "lessonIndex": 13,
+                        "stageIndex": 0,
+                        "searchTerm": "First World War",
+                        "gloss": "First World War: Industrial trench warfare"
+                      },
+                      {
+                        "id": "kt4_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "X-rays: Conquered surgery’s third historic",
+                        "lessonIndex": 13,
+                        "stageIndex": 0,
+                        "searchTerm": "X-rays",
+                        "gloss": "X-rays: Conquered surgery’s third historic"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Plastic Surgery: Harold Gillies & Archibald",
+                    "lessonIndex": 13,
+                    "stageIndex": 1,
+                    "searchTerm": "plastic surgery",
+                    "gloss": "Shattered trench faces in WWI and horrific fighter-pilot burns in WWII inspiring skin-graft reconstruction. Created modern reconstructive plastic surgery and pioneered psychological rehabilitation for disfigured patients.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "plastic surgery: Shattered trench faces in",
+                        "lessonIndex": 13,
+                        "stageIndex": 1,
+                        "searchTerm": "plastic surgery",
+                        "gloss": "plastic surgery: Shattered trench faces in"
+                      },
+                      {
+                        "id": "kt4_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Harold Gillies: Created modern",
+                        "lessonIndex": 13,
+                        "stageIndex": 1,
+                        "searchTerm": "Harold Gillies",
+                        "gloss": "Harold Gillies: Created modern"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s2",
+                "tier": 3,
+                "label": "DNA, Genetics & Targeted Medicine to",
+                "dateChip": "1953–2003",
+                "lessonIndex": 13,
+                "stageIndex": 2,
+                "searchTerm": "Blood transfusions",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt4_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "genetics → DNA double helix",
+                    "lessonIndex": 13,
+                    "stageIndex": 2,
+                    "searchTerm": "DNA",
+                    "gloss": "Unlocking the molecular blueprint of human inheritance through X-ray crystallography and computing. Explained inherited diseases that Germ Theory could never explain and unlocked genetic screening and tailored therapies.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "genetics: Unlocking the molecular blueprint",
+                        "lessonIndex": 13,
+                        "stageIndex": 2,
+                        "searchTerm": "DNA",
+                        "gloss": "genetics: Unlocking the molecular blueprint"
+                      },
+                      {
+                        "id": "kt4_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "DNA double helix: Explained inherited",
+                        "lessonIndex": 13,
+                        "stageIndex": 2,
+                        "searchTerm": "Rosalind Franklin",
+                        "gloss": "DNA double helix: Explained inherited"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Diagnostic Scanners & Radiation Therapy",
+                    "lessonIndex": 13,
+                    "stageIndex": 3,
+                    "searchTerm": "CT scanner",
+                    "gloss": "Harnessing computers, magnets, sound waves, and targeted beams to diagnose and destroy tumours without cutting. Eliminated risky exploratory operations and turned many once-fatal cancers into treatable conditions.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "CT/MRI scanners: Harnessing computers",
+                        "lessonIndex": 13,
+                        "stageIndex": 3,
+                        "searchTerm": "CT scanner",
+                        "gloss": "CT/MRI scanners: Harnessing computers"
+                      },
+                      {
+                        "id": "kt4_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Godfrey Hounsfield: Eliminated risky",
+                        "lessonIndex": 13,
+                        "stageIndex": 3,
+                        "searchTerm": "MRI scanners",
+                        "gloss": "Godfrey Hounsfield: Eliminated risky"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Transplants, Keyhole & Robotic Surgery",
+                    "lessonIndex": 13,
+                    "stageIndex": 4,
+                    "searchTerm": "cyclosporine",
+                    "gloss": "Anti-rejection drugs, micro-cameras, lasers, and robotic arms minimising physical trauma. Allowed failing hearts and kidneys to be replaced and turned weeks-long hospital stays into same-day recovery.",
+                    "children": [
+                      {
+                        "id": "kt4_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "transplants: Anti-rejection drugs",
+                        "lessonIndex": 13,
+                        "stageIndex": 4,
+                        "searchTerm": "cyclosporine",
+                        "gloss": "transplants: Anti-rejection drugs"
+                      },
+                      {
+                        "id": "kt4_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Christiaan Barnard: Allowed failing hearts",
+                        "lessonIndex": 13,
+                        "stageIndex": 4,
+                        "searchTerm": "transplants",
+                        "gloss": "Christiaan Barnard: Allowed failing hearts"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "3 Liberal Social Reforms and the",
+            "dateChip": "1889–1945",
+            "lessonIndex": 14,
+            "stageIndex": 0,
+            "searchTerm": "Charles Booth",
+            "q2Chain": "Booth, Rowntree & the → Liberal Reforms: School → The 1911 National Insura",
+            "gloss": "Liberal Social Reforms and the Beveridge Report: Booth and Rowntree’s poverty surveys, Boer War fitness crisis, and the Liberal Social Reforms 1906–11: Free School Meals, Old Age Pensions, 1911 National Insurance; Impact of the Second World War, the 1942 Beveridge Report Five Giants, and changing expectations of state welfare",
+            "children": [
+              {
+                "id": "kt4_3_s1",
+                "tier": 3,
+                "label": "Booth, Rowntree & the Boer War Crisis &",
+                "dateChip": "1889–1902",
+                "lessonIndex": 14,
+                "stageIndex": 0,
+                "searchTerm": "Charles Booth",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt4_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Booth and Rowntree’s poverty surveys → 30%",
+                    "lessonIndex": 14,
+                    "stageIndex": 0,
+                    "searchTerm": "Charles Booth",
+                    "gloss": "Scientific poverty surveys and army medical rejections destroying the myth that poverty was laziness. Alarmed politicians that hunger and sickness threatened both Britain’s morality and its ability to defend the Empire.",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Booth and Rowntree’s poverty surveys",
+                        "lessonIndex": 14,
+                        "stageIndex": 0,
+                        "searchTerm": "Charles Booth",
+                        "gloss": "Booth and Rowntree’s poverty surveys"
+                      },
+                      {
+                        "id": "kt4_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "30% London: Alarmed politicians that hunger",
+                        "lessonIndex": 14,
+                        "stageIndex": 0,
+                        "searchTerm": "Seebohm Rowntree",
+                        "gloss": "30% London: Alarmed politicians that hunger"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Liberal Reforms: School Meals & Pensions",
+                    "lessonIndex": 14,
+                    "stageIndex": 1,
+                    "searchTerm": "David Lloyd George",
+                    "gloss": "1906 Liberal landslide launching Britain’s first national welfare laws protecting children and the elderly. Broke Victorian Poor Law attitudes permanently by helping vulnerable children and pensioners outside the workhouse.",
+                    "children": [
+                      {
+                        "id": "kt4_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Liberal Social Reforms: 1906 Liberal",
+                        "lessonIndex": 14,
+                        "stageIndex": 1,
+                        "searchTerm": "David Lloyd George",
+                        "gloss": "Liberal Social Reforms: 1906 Liberal"
+                      },
+                      {
+                        "id": "kt4_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Free School Meals: Broke Victorian Poor Law",
+                        "lessonIndex": 14,
+                        "stageIndex": 1,
+                        "searchTerm": "Liberal Social Reforms",
+                        "gloss": "Free School Meals: Broke Victorian Poor Law"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_s2",
+                "tier": 3,
+                "label": "The 1911 National Insurance Act & Its",
+                "dateChip": "1911",
+                "lessonIndex": 14,
+                "stageIndex": 2,
+                "searchTerm": "Charles Booth",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt4_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "1911 National Insurance → 4d worker, 3d",
+                    "lessonIndex": 14,
+                    "stageIndex": 2,
+                    "searchTerm": "1911 National Insurance Act",
+                    "gloss": "Creating Britain’s first contributory sick-pay and free-doctor scheme for low-paid workers. Gave millions of wage-earners free doctors for the first time, yet left wives, children, and hospital bills uncovered.",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "1911 National Insurance: Creating Britain’s",
+                        "lessonIndex": 14,
+                        "stageIndex": 2,
+                        "searchTerm": "1911 National Insurance Act",
+                        "gloss": "1911 National Insurance: Creating Britain’s"
+                      },
+                      {
+                        "id": "kt4_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "4d worker, 3d employer, 2d state: Gave",
+                        "lessonIndex": 14,
+                        "stageIndex": 2,
+                        "searchTerm": "1911 National Insurance Act",
+                        "gloss": "4d worker, 3d employer, 2d state: Gave"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "Impact of the Second World War on Welfare",
+                    "lessonIndex": 14,
+                    "stageIndex": 3,
+                    "searchTerm": "Second World War",
+                    "gloss": "Total war exposing urban slum poverty and proving national state-run hospitals and rationing worked. Convinced British voters across all social classes that the nation must never return to 1930s poverty after victory.",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Second World War: Total war exposing urban",
+                        "lessonIndex": 14,
+                        "stageIndex": 3,
+                        "searchTerm": "Second World War",
+                        "gloss": "Second World War: Total war exposing urban"
+                      },
+                      {
+                        "id": "kt4_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "evacuation: Convinced British voters across",
+                        "lessonIndex": 14,
+                        "stageIndex": 3,
+                        "searchTerm": "changing expectations of state welfare",
+                        "gloss": "evacuation: Convinced British voters across"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "The 1942 Beveridge Report & the Five Giants",
+                    "lessonIndex": 14,
+                    "stageIndex": 4,
+                    "searchTerm": "Sir William Beveridge",
+                    "gloss": "A bestselling 1942 government blueprint declaring total war on Britain’s five social evils. Inspired Labour’s 1945 landslide victory and laid the exact blueprint for Britain’s Welfare State and NHS.",
+                    "children": [
+                      {
+                        "id": "kt4_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "1942 Beveridge Report: A bestselling 1942",
+                        "lessonIndex": 14,
+                        "stageIndex": 4,
+                        "searchTerm": "Sir William Beveridge",
+                        "gloss": "1942 Beveridge Report: A bestselling 1942"
+                      },
+                      {
+                        "id": "kt4_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "600,000 copies: Inspired Labour’s 1945",
+                        "lessonIndex": 14,
+                        "stageIndex": 4,
+                        "searchTerm": "1942 Beveridge Report",
+                        "gloss": "600,000 copies: Inspired Labour’s 1945"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_4",
+            "code": "4.4",
+            "tier": 2,
+            "label": "4 The NHS and modern public health",
+            "dateChip": "1948–Present",
+            "lessonIndex": 15,
+            "stageIndex": 0,
+            "searchTerm": "National Health Service",
+            "q2Chain": "Aneurin Bevan, BMA Oppos → Immediate Impact of the → Rising Healthcare Costs",
+            "gloss": "The NHS and modern public health challenges: Creation of the National Health Service 1948 under Aneurin Bevan and opposition from the BMA; Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns smoking, obesity, epidemics",
+            "children": [
+              {
+                "id": "kt4_4_s1",
+                "tier": 3,
+                "label": "Aneurin Bevan, BMA Opposition & the NHS",
+                "dateChip": "1945–1948",
+                "lessonIndex": 15,
+                "stageIndex": 0,
+                "searchTerm": "National Health Service",
+                "gloss": " ",
+                "children": [
+                  {
+                    "id": "kt4_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "National Health Service → Aneurin Bevan",
+                    "lessonIndex": 15,
+                    "stageIndex": 0,
+                    "searchTerm": "Aneurin Bevan",
+                    "gloss": "Labour’s 1946 NHS Act colliding with furious doctors’ protests before Bevan’s compromise launched free healthcare. Created Britain’s first universal healthcare system free at the point of use for every resident.",
+                    "children": [
+                      {
+                        "id": "kt4_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "National Health Service: Labour’s 1946 NHS",
+                        "lessonIndex": 15,
+                        "stageIndex": 0,
+                        "searchTerm": "Aneurin Bevan",
+                        "gloss": "National Health Service: Labour’s 1946 NHS"
+                      },
+                      {
+                        "id": "kt4_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Aneurin Bevan: Created Britain’s first",
+                        "lessonIndex": 15,
+                        "stageIndex": 0,
+                        "searchTerm": "opposition from the BMA",
+                        "gloss": "Aneurin Bevan: Created Britain’s first"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Q1 Utility",
+                    "label": "Immediate Impact of the NHS on British Health",
+                    "lessonIndex": 15,
+                    "stageIndex": 1,
+                    "searchTerm": "impact of the NHS",
+                    "gloss": "Removing upfront medical fees unleashing huge pent-up demand for doctors, spectacles, and maternity care. Dramatically raised working-class health and life expectancy while revealing how costly universal care would become.",
+                    "children": [
+                      {
+                        "id": "kt4_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "impact of the NHS: Removing upfront medical",
+                        "lessonIndex": 15,
+                        "stageIndex": 1,
+                        "searchTerm": "impact of the NHS",
+                        "gloss": "impact of the NHS: Removing upfront medical"
+                      },
+                      {
+                        "id": "kt4_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "free GPs, hospitals, dentists, opticians",
+                        "lessonIndex": 15,
+                        "stageIndex": 1,
+                        "searchTerm": "impact of the NHS",
+                        "gloss": "free GPs, hospitals, dentists, opticians"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_4_s2",
+                "tier": 3,
+                "label": "Rising Healthcare Costs & Ageing",
+                "dateChip": "1970–Present",
+                "lessonIndex": 15,
+                "stageIndex": 2,
+                "searchTerm": "National Health Service",
+                "gloss": "  ",
+                "children": [
+                  {
+                    "id": "kt4_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Q2 Significance",
+                    "label": "rising healthcare costs → ageing population",
+                    "lessonIndex": 15,
+                    "stageIndex": 2,
+                    "searchTerm": "ageing population",
+                    "gloss": "Medical success extending human life alongside expensive modern scanners, drugs, and chronic care. Created a modern paradox where the NHS’s own success in keeping people alive makes funding healthcare ever harder.",
+                    "children": [
+                      {
+                        "id": "kt4_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "rising healthcare costs: Medical success",
+                        "lessonIndex": 15,
+                        "stageIndex": 2,
+                        "searchTerm": "ageing population",
+                        "gloss": "rising healthcare costs: Medical success"
+                      },
+                      {
+                        "id": "kt4_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "ageing population: Created a modern paradox",
+                        "lessonIndex": 15,
+                        "stageIndex": 2,
+                        "searchTerm": "rising healthcare costs",
+                        "gloss": "ageing population: Created a modern paradox"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Q3 Compare",
+                    "label": "Modern Public Health: Smoking, Obesity &",
+                    "lessonIndex": 15,
+                    "stageIndex": 3,
+                    "searchTerm": "modern public health campaigns",
+                    "gloss": "Rising lifestyle diseases and sudden global pandemics demanding active twenty-first-century state prevention. Expanded British public health from cleaning drains into shaping everyday personal habits and rapid pandemic defence.",
+                    "children": [
+                      {
+                        "id": "kt4_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "modern public health campaigns: Rising",
+                        "lessonIndex": 15,
+                        "stageIndex": 3,
+                        "searchTerm": "modern public health campaigns",
+                        "gloss": "modern public health campaigns: Rising"
+                      },
+                      {
+                        "id": "kt4_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "smoking: Expanded British public health",
+                        "lessonIndex": 15,
+                        "stageIndex": 3,
+                        "searchTerm": "smoking",
+                        "gloss": "smoking: Expanded British public health"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Q4 Factors",
+                    "label": "Weighing AQA’s 7 Factors Across 1,000 Years",
+                    "lessonIndex": 15,
+                    "stageIndex": 4,
+                    "searchTerm": "Superstition and Religion",
+                    "gloss": "Synthesising a thousand years of British health to master AQA Paper 2A Q4 factor essays. Proves top AQA historians never isolate one factor alone—they show how factors enabled, accelerated, or blocked each other across centuries.",
+                    "children": [
+                      {
+                        "id": "kt4_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "War: Synthesising a thousand years of",
+                        "lessonIndex": 15,
+                        "stageIndex": 4,
+                        "searchTerm": "Superstition and Religion",
+                        "gloss": "War: Synthesising a thousand years of"
+                      },
+                      {
+                        "id": "kt4_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Superstition & Religion: Proves top AQA",
+                        "lessonIndex": 15,
+                        "stageIndex": 4,
+                        "searchTerm": "Role of the Individual",
+                        "gloss": "Superstition & Religion: Proves top AQA"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

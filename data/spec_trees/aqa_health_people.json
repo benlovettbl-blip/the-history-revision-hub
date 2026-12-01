@@ -1,0 +1,1251 @@
+{
+  "unitId": "aqa_health_people",
+  "optionCode": "8145/2A/A",
+  "paperLabel": "AQA Paper 2 · Section A (Thematic Study)",
+  "courseTitle": "Britain: Health and the People, c1000 to the Present Day",
+  "examDateBoundary": "c1000–Present",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/2A/A). Independent educational resource — not endorsed by AQA.",
+  "nonExaminedContextNote": "Ancient Greek (Hippocrates) and Roman (Galen) ideas provide essential foundational context; every exam answer must stay rooted in British medicine and public health from c1000 to the present day.",
+  "rescueTop10": [
+    {
+      "year": "c1000–c1500",
+      "event": "Four Humours, Galen, Islamic Medicine & John of Arderne",
+      "significance": "Church-backed Galenic ideas dominated medieval training, while Rhazes, Avicenna, Abulcasis, and English surgeon John of Arderne preserved and advanced practical skill."
+    },
+    {
+      "year": "1165–1388",
+      "event": "Monastic Hygiene, Towns, Black Death (1348) & Statute of Cambridge",
+      "significance": "Monasteries built lead pipes and flushing drains while crowded towns suffered leaking cesspits; the 1348–50 Black Death killed 30–40% without changing medical theory."
+    },
+    {
+      "year": "1536–1660",
+      "event": "Vesalius (1543), Paré (1536), Harvey (1628) & Royal Society (1660)",
+      "significance": "Printing and direct experiments broke Galenic anatomy and physiology—though conservative doctors and lack of germ theory limited immediate everyday cures."
+    },
+    {
+      "year": "1665–1796",
+      "event": "Great Plague (1665), Voluntary Hospitals, John Hunter & Edward Jenner",
+      "significance": "Tougher 1665 quarantine, 1700s voluntary hospitals (Guy’s, Coram), Hunter’s scientific surgery, and Jenner’s 1796 smallpox vaccine launched Enlightenment change."
+    },
+    {
+      "year": "1847–1900",
+      "event": "Simpson’s Chloroform (1847), Lister (1865) & Aseptic Theatres",
+      "significance": "Anaesthetics conquered pain yet triggered the Black Period until Lister’s carbolic acid (1865) and 1890s steam-sterilised aseptic theatres conquered wound infection."
+    },
+    {
+      "year": "1861–1909",
+      "event": "Pasteur’s Germ Theory (1861), Koch’s Microbes & Ehrlich’s Salvarsan 606",
+      "significance": "Proving specific microbes caused disease overturned 2,000 years of miasma and unlocked vaccines (anthrax, rabies, typhoid) and targeted chemical magic bullets."
+    },
+    {
+      "year": "1842–1875",
+      "event": "Chadwick, John Snow (1854), Great Stink, Bazalgette & 1875 Health Act",
+      "significance": "Snow’s Soho spot map, Bazalgette’s London sewers, Germ Theory, and 1867 urban votes ended laissez-faire permanently in Disraeli’s compulsory 1875 Public Health Act."
+    },
+    {
+      "year": "1928–1945",
+      "event": "Penicillin (Fleming, Florey, Chain, US WWII) & Pharmaceutical Boom",
+      "significance": "Chance, Oxford biochemistry, and $80m US wartime loans produced 2.3 million doses for D-Day—sparking antibiotics, the 1968 Medicines Act, and modern MRSA debates."
+    },
+    {
+      "year": "1914–2003",
+      "event": "WWI/WWII Surgery (Gillies, McIndoe), DNA (1953), CT/MRI & Keyhole",
+      "significance": "World wars scaled blood banks, X-rays, and plastic surgery; peacetime computing delivered DNA genetics, 1971 CT/MRI scanners, radiotherapy, transplants, and keyhole robotics."
+    },
+    {
+      "year": "1906–Present",
+      "event": "Liberal Reforms (1906–11), Beveridge (1942), 1948 NHS & Modern Campaigns",
+      "significance": "Poverty surveys and two world wars drove Britain from laissez-faire to Bevan’s universal 1948 NHS, now balancing £180bn+ costs, ageing, smoking bans, sugar tax, and epidemics."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Part one: Medicine stands still, c1000–c1500",
+      "dateFence": "c1000–c1500",
+      "outsideFenceWarning": "Part 1 focuses strictly on Medieval Britain (c1000–c1500): supernatural/humoral ideas, Islamic medicine, barber-surgeons, John of Arderne, monasteries vs towns, and the 1348 Black Death.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "Medieval medicine: natural, supernatural, and Islamic influences",
+          "dateFence": "c1000–c1500",
+          "outsideFenceTrap": "Part 1 focuses strictly on Medieval Britain (c1000–c1500): supernatural/humoral ideas, Islamic medicine, barber-surgeons, John of Arderne, monasteries vs towns, and the 1348 Black Death.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Supernatural Beliefs: God & Astrology & Hippocrates & the Four Humours",
+              "dateTag": "c1000–1500",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did medieval people link illness to God and astrology?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Approaches including natural, supernatural, ideas of Hippocratic and Galenic methods and treatments; Medieval doctors: training, beliefs about cause of illness Four Humours, miasma, astrology, God."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on supernatural beliefs: god & astrology."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "four humours"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Galen’s Theory of Opposites & Miasma, Training Medieval Doctors & Diagnosis & Humoral Treatments: Bloodletting & Purging",
+              "dateTag": "c1100–1500",
+              "lessonIndex": 0,
+              "recallPrompt": "How were medieval doctors trained, and how did they diagnose illness?",
+              "facts": [
+                null,
+                null,
+                "undefined (Contribution of Christianity to medical progress and hospitals; nature and importance of Islamic medicine and surgery Rhazes, Avicenna, Abulcasis)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link c1000–c1500 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "miasma"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "Medieval surgery and medical practitioners",
+          "dateFence": "c1000–c1500",
+          "outsideFenceTrap": "Part 1 focuses strictly on Medieval Britain (c1000–c1500): supernatural/humoral ideas, Islamic medicine, barber-surgeons, John of Arderne, monasteries vs towns, and the 1348 Black Death.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Islamic Medicine: Rhazes & Avicenna & Abulcasis & Knowledge Reaching Europe",
+              "dateTag": "c850–1200",
+              "lessonIndex": 1,
+              "recallPrompt": "Why was Islamic medicine under Rhazes and Avicenna so important?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Surgery in medieval times: ideas and techniques barber-surgeons, John of Arderne, cauterisation, wound men."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on islamic medicine: rhazes & avicenna."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "islamic medicine"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "Barber-Surgeons, Cauterisation & Wound Men, John of Arderne: England’s Master Surgeon & Apothecaries, Wise Women & Herbal Remedies",
+              "dateTag": "1307–1392",
+              "lessonIndex": 1,
+              "recallPrompt": "Why was John of Arderne such an unusual and successful medieval surgeon?",
+              "facts": [
+                null,
+                null,
+                "undefined (Role of apothecaries, wise women, and herbal remedies)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link c1000–c1500 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "barber-surgeons"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "Public health in the Middle Ages",
+          "dateFence": "c1000–c1500",
+          "outsideFenceTrap": "Part 1 focuses strictly on Medieval Britain (c1000–c1500): supernatural/humoral ideas, Islamic medicine, barber-surgeons, John of Arderne, monasteries vs towns, and the 1348 Black Death.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "Christianity: Helping & Hindering Medicine & Christian Hospitals: Care, Not Cure",
+              "dateTag": "c1000–1500",
+              "lessonIndex": 2,
+              "recallPrompt": "In what ways did Christianity both help and hinder medieval medicine?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Towns and monasteries: sanitation, water supplies, cesspits, rakers, and monastic hygiene systems."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on christianity: helping & hindering medicine."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "monastic hygiene"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "Monastic Hygiene Systems & Clean Water, Medieval Towns: Cesspits, Water & Rakers & Limits of Town Councils & King’s Ordinances",
+              "dateTag": "c1200–1500",
+              "lessonIndex": 2,
+              "recallPrompt": "What sanitation problems did medieval towns face, and how did they respond?",
+              "facts": [
+                null,
+                null,
+                "undefined (Limits of medieval town councils and king’s ordinances on street cleanliness)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link c1000–c1500 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "lavatorium"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "The Black Death in Britain, 1348–1349",
+          "dateFence": "1348–1350",
+          "outsideFenceTrap": "Part 1 focuses strictly on Medieval Britain (c1000–c1500): supernatural/humoral ideas, Islamic medicine, barber-surgeons, John of Arderne, monasteries vs towns, and the 1348 Black Death.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "Arrival & Symptoms of the Black Death & Beliefs About Causes: God, Planets & Miasma",
+              "dateTag": "Jun 1348–1350",
+              "lessonIndex": 3,
+              "recallPrompt": "How did the Black Death reach Britain, and what symptoms terrified victims?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Beliefs about causes of the Black Death God, planets, miasma, humours."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on arrival & symptoms of the black death."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "black death"
+            },
+            {
+              "id": "kt1_4_a2",
+              "title": "Supernatural Responses: Flagellants & Prayer, Treatments & Prevention: Posies & Quarantine & Social, Economic & Public Health Impact",
+              "dateTag": "1348–1349",
+              "lessonIndex": 3,
+              "recallPrompt": "What medical treatments and prevention attempts were used against the plague?",
+              "facts": [
+                null,
+                null,
+                "undefined (Treatments, prevention attempts flagellants, quarantine, herbal posies, and social/public health impact)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link 1348–1350 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "pneumonic plague"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Part two: The beginnings of change, c1500–c1800",
+      "dateFence": "c1500–c1800",
+      "outsideFenceWarning": "Part 2 tracks Renaissance & Enlightenment change (c1500–c1800): Vesalius, Paré, Harvey, quackery, 1665 Great Plague, voluntary hospitals, John Hunter, and Edward Jenner (plus 1853 vaccination legacy).",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "The impact of the Renaissance on Britain",
+          "dateFence": "c1500–1660",
+          "outsideFenceTrap": "Part 2 tracks Renaissance & Enlightenment change (c1500–c1800): Vesalius, Paré, Harvey, quackery, 1665 Great Plague, voluntary hospitals, John Hunter, and Edward Jenner (plus 1853 vaccination legacy).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Renaissance, Print & the Royal Society & Andreas Vesalius & the Anatomical Revolution",
+              "dateTag": "c1450–1660",
+              "lessonIndex": 4,
+              "recallPrompt": "How did the printing press and Royal Society encourage new medical ideas?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Challenge to medical authority in anatomy, physiology, and surgery: Andreas Vesalius, Ambroise Paré, and William Harvey."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on renaissance, print & the royal society."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "renaissance"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "Ambroise Paré & Battlefield Surgery, William Harvey & Blood Circulation & Limits of Renaissance Change on Everyday Care",
+              "dateTag": "1628",
+              "lessonIndex": 4,
+              "recallPrompt": "How did William Harvey prove that blood circulates around the body?",
+              "facts": [
+                null,
+                null,
+                "undefined (Role of the printing press, Royal Society, and scientific method in spreading ideas)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link c1500–1660 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "royal society"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "Dealing with disease and the Great Plague of 1665",
+          "dateFence": "c1500–1760",
+          "outsideFenceTrap": "Part 2 tracks Renaissance & Enlightenment change (c1500–c1800): Vesalius, Paré, Harvey, quackery, 1665 Great Plague, voluntary hospitals, John Hunter, and Edward Jenner (plus 1853 vaccination legacy).",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Traditional vs New Treatments & Sydenham & Quackery & Patent Medicines",
+              "dateTag": "1500–1750",
+              "lessonIndex": 5,
+              "recallPrompt": "How did new remedies and Thomas Sydenham begin to change treatment in the 1600s?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Traditional and new methods of treatments; quackery and patent medicines."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on traditional vs new treatments & sydenham."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "cinchona bark"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "The Great Plague of London (1665), The Lord Mayor’s Orders & Strict Quarantine & Voluntary Hospitals: Guy’s & Foundling Hospital",
+              "dateTag": "1665",
+              "lessonIndex": 5,
+              "recallPrompt": "How did London’s 1665 Lord Mayor’s orders go further than 1348 rules?",
+              "facts": [
+                null,
+                null,
+                "undefined (The Great Plague of London 1665: beliefs about causes, plague doctors, and Lord Mayor’s orders)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link c1500–1760 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "quackery"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "Growth of hospitals and John Hunter",
+          "dateFence": "c1745–c1800",
+          "outsideFenceTrap": "Part 2 tracks Renaissance & Enlightenment change (c1500–c1800): Vesalius, Paré, Harvey, quackery, 1665 Great Plague, voluntary hospitals, John Hunter, and Edward Jenner (plus 1853 vaccination legacy).",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Rising Status & Training of Surgeons & John Hunter’s Scientific Surgery",
+              "dateTag": "1745–1800",
+              "lessonIndex": 6,
+              "recallPrompt": "How did the training and status of surgeons and physicians change in the 1700s?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Changes to the training and status of surgeons and physicians; founding of voluntary hospitals e.g. Guy’s, Foundling Hospital."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on rising status & training of surgeons."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "company of surgeons"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "Hunter’s Anatomical Collections & Cadavers, Training a Generation of British Surgeons & Limits of 18th-Century Surgery & Exclusion",
+              "dateTag": "1768–1800",
+              "lessonIndex": 6,
+              "recallPrompt": "How did Hunter influence the training of future British surgeons?",
+              "facts": [
+                null,
+                null,
+                "undefined (Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link c1745–c1800 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "scientific surgery"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "Prevention of disease: inoculation and Edward Jenner",
+          "dateFence": "1717–1871",
+          "outsideFenceTrap": "Part 2 tracks Renaissance & Enlightenment change (c1500–c1800): Vesalius, Paré, Harvey, quackery, 1665 Great Plague, voluntary hospitals, John Hunter, and Edward Jenner (plus 1853 vaccination legacy).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "Smallpox & Lady Mary Wortley Montagu & Edward Jenner’s 1796 Cowpox Vaccination",
+              "dateTag": "1717–1790",
+              "lessonIndex": 7,
+              "recallPrompt": "How did Lady Mary Montagu bring inoculation to Britain, and why was it risky?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Smallpox inoculation Lady Mary Wortley Montagu and Edward Jenner’s 1796 cowpox vaccination."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on smallpox & lady mary wortley montagu."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "smallpox"
+            },
+            {
+              "id": "kt2_4_a2",
+              "title": "Opposition to Vaccination: Doctors & Fear, Parliament & the Royal Jennerian Society & 1853 Compulsory Act & Global Legacy",
+              "dateTag": "1802–1840",
+              "lessonIndex": 7,
+              "recallPrompt": "How did the Royal Jennerian Society and Parliament help vaccination spread?",
+              "facts": [
+                null,
+                null,
+                "undefined (Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link 1717–1871 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "lady mary wortley montagu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Part three: A revolution in medicine, c1800–c1900",
+      "dateFence": "c1800–c1900",
+      "outsideFenceWarning": "Part 3 covers the 19th-Century Revolution (c1800–c1900): Simpson, Lister, aseptic surgery, Pasteur, Koch, Ehrlich, industrial slums, cholera, Chadwick, Snow, Great Stink, Bazalgette, and 1875 Act.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "The development of Germ Theory and its impact on Britain",
+          "dateFence": "c1800–c1900",
+          "outsideFenceTrap": "Part 3 covers the 19th-Century Revolution (c1800–c1900): Simpson, Lister, aseptic surgery, Pasteur, Koch, Ehrlich, industrial slums, cholera, Chadwick, Snow, Great Stink, Bazalgette, and 1875 Act.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Three Surgical Barriers & Early Anaesthetics & Simpson, Chloroform, Greener & Victoria",
+              "dateTag": "1800–1846",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did early anaesthetics like nitrous oxide and ether have major flaws?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Louis Pasteur’s Germ Theory 1861 and its challenge to spontaneous generation and miasma."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on three surgical barriers & early anaesthetics."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "anaesthetics"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Joseph Lister & Carbolic Acid Antiseptics, Opposition to Joseph Lister’s Methods & Aseptic Operating Theatres & Women Doctors",
+              "dateTag": "1867–1880",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
+              "facts": [
+                null,
+                null,
+                "undefined (Robert Koch’s microbe hunting anthrax, TB, cholera, Paul Ehrlich’s magic bullets, and British vaccines)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link c1800–c1900 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "black period of surgery"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "A revolution in surgery: anaesthetics and antiseptics",
+          "dateFence": "1861–1909",
+          "outsideFenceTrap": "Part 3 covers the 19th-Century Revolution (c1800–c1900): Simpson, Lister, aseptic surgery, Pasteur, Koch, Ehrlich, industrial slums, cholera, Chadwick, Snow, Great Stink, Bazalgette, and 1875 Act.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Louis Pasteur’s Germ Theory (1861) & Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
+              "dateTag": "1857–1861",
+              "lessonIndex": 9,
+              "recallPrompt": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Anaesthetics: James Simpson and chloroform 1847, Hannah Greener, Queen Victoria, and John Snow’s inhaler."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on louis pasteur’s germ theory (1861)."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "germ theory"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "New Vaccines & Acceptance in Britain, Paul Ehrlich & the First Magic Bullet & Why Germ Theory Was a Turning Point — & Its Limits",
+              "dateTag": "1890–1909",
+              "lessonIndex": 9,
+              "recallPrompt": "How did Paul Ehrlich and Sahachiro Hata create the first magic bullet (1909)?",
+              "facts": [
+                null,
+                null,
+                "undefined (Antiseptics and aseptic surgery: Joseph Lister carbolic acid, 1865, opposition to Lister, and aseptic operating theatres)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link 1861–1909 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "swan-neck flask"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "Industrial cities, cholera, and Edwin Chadwick",
+          "dateFence": "c1800–1854",
+          "outsideFenceTrap": "Part 3 covers the 19th-Century Revolution (c1800–c1900): Simpson, Lister, aseptic surgery, Pasteur, Koch, Ehrlich, industrial slums, cholera, Chadwick, Snow, Great Stink, Bazalgette, and 1875 Act.",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Overcrowding & Back-to-Back Housing & Cholera Epidemics & Laissez-Faire Attitudes",
+              "dateTag": "1800–1850",
+              "lessonIndex": 10,
+              "recallPrompt": "Why did public health worsen sharply in Britain’s 19th-century industrial towns?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Public health problems in industrial Britain: overcrowding, back-to-back housing, cholera epidemics, and laissez-faire attitudes."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on overcrowding & back-to-back housing."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "back-to-back housing"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "Edwin Chadwick’s 1842 Sanitary Report, The 1848 Public Health Act & Its Limits & John Snow & the Broad Street Pump (1854)",
+              "dateTag": "1848–1854",
+              "lessonIndex": 10,
+              "recallPrompt": "Why did the 1848 Public Health Act have only limited impact across Britain?",
+              "facts": [
+                null,
+                null,
+                "undefined (Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link c1800–1854 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "laissez-faire"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "The Great Stink, Joseph Bazalgette, and the 1875 Public Health Act",
+          "dateFence": "1858–1900",
+          "outsideFenceTrap": "Part 3 covers the 19th-Century Revolution (c1800–c1900): Simpson, Lister, aseptic surgery, Pasteur, Koch, Ehrlich, industrial slums, cholera, Chadwick, Snow, Great Stink, Bazalgette, and 1875 Act.",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "The Great Stink of London (1858) & Joseph Bazalgette’s London Sewer Network",
+              "dateTag": "Summer 1858",
+              "lessonIndex": 11,
+              "recallPrompt": "Why did the Great Stink of 1858 force Parliament to act after years of delay?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: The Great Stink 1858 and Joseph Bazalgette’s London sewer network."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on the great stink of london (1858)."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "great stink"
+            },
+            {
+              "id": "kt3_4_a2",
+              "title": "Germ Theory & the 1867 Reform Act, The Compulsory 1875 Public Health Act & The End of Laissez-Faire & Turning Point",
+              "dateTag": "1875",
+              "lessonIndex": 11,
+              "recallPrompt": "What did the compulsory 1875 Public Health Act force British councils to provide?",
+              "facts": [
+                null,
+                null,
+                "undefined (The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link 1858–1900 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "interceptor sewers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt4",
+      "number": 4,
+      "title": "Part four: Modern medicine, c1900–present",
+      "dateFence": "c1900–Present",
+      "outsideFenceWarning": "Part 4 covers Modern Medicine (c1900–Present): penicillin, pharma & resistance, WWI/WWII surgery, DNA/scanners/keyhole, Booth & Rowntree, Liberal Reforms, Beveridge, 1948 NHS, and 21st-century public health.",
+      "subTopics": [
+        {
+          "id": "kt4_1",
+          "code": "4.1",
+          "title": "Modern treatment of disease: penicillin and pharmaceuticals",
+          "dateFence": "1928–Present",
+          "outsideFenceTrap": "Part 4 covers Modern Medicine (c1900–Present): penicillin, pharma & resistance, WWI/WWII surgery, DNA/scanners/keyhole, Booth & Rowntree, Liberal Reforms, Beveridge, 1948 NHS, and 21st-century public health.",
+          "linkedLessonIndices": [
+            12
+          ],
+          "anchors": [
+            {
+              "id": "kt4_1_a1",
+              "title": "Alexander Fleming’s Chance Discovery (1928) & Howard Florey, Ernst Chain & the Oxford Team",
+              "dateTag": "Sep 1928",
+              "lessonIndex": 12,
+              "recallPrompt": "How did Fleming find penicillin in 1928, and why was it ignored for ten years?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Discovery and development of penicillin: Alexander Fleming 1928, Howard Florey, Ernst Chain, and US wartime mass production."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on alexander fleming’s chance discovery (1928)."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "penicillin"
+            },
+            {
+              "id": "kt4_1_a2",
+              "title": "US Wartime Mass Production & D-Day, The Pharmaceutical Industry & Drug Safety & Antibiotic Resistance & Alternative Treatments",
+              "dateTag": "1932–1990",
+              "lessonIndex": 12,
+              "recallPrompt": "How did the pharmaceutical industry grow, and what changed after thalidomide?",
+              "facts": [
+                null,
+                null,
+                "undefined (Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link 1928–Present directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "howard florey & ernst chain"
+            }
+          ]
+        },
+        {
+          "id": "kt4_2",
+          "code": "4.2",
+          "title": "The impact of war and technology on surgery and health",
+          "dateFence": "1900–Present",
+          "outsideFenceTrap": "Part 4 covers Modern Medicine (c1900–Present): penicillin, pharma & resistance, WWI/WWII surgery, DNA/scanners/keyhole, Booth & Rowntree, Liberal Reforms, Beveridge, 1948 NHS, and 21st-century public health.",
+          "linkedLessonIndices": [
+            13
+          ],
+          "anchors": [
+            {
+              "id": "kt4_2_a1",
+              "title": "WWI Surgery: X-Rays, Blood Banks & Shell Shock & Plastic Surgery: Harold Gillies & Archibald McIndoe",
+              "dateTag": "1914–1918",
+              "lessonIndex": 13,
+              "recallPrompt": "What medical advances did WWI spark in X-rays, blood, and shell shock?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: First and Second World Wars: plastic surgery Harold Gillies, Archibald McIndoe, blood transfusions, X-rays, and shell shock."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on wwi surgery: x-rays, blood banks & shell shock."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "blood transfusions"
+            },
+            {
+              "id": "kt4_2_a2",
+              "title": "DNA, Genetics & Targeted Medicine, Diagnostic Scanners & Radiation Therapy & Transplants, Keyhole & Robotic Surgery",
+              "dateTag": "1950–Present",
+              "lessonIndex": 13,
+              "recallPrompt": "How have CT/MRI scanners and radiation therapy transformed diagnosis and care?",
+              "facts": [
+                null,
+                null,
+                "undefined (Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link 1900–Present directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "harold gillies"
+            }
+          ]
+        },
+        {
+          "id": "kt4_3",
+          "code": "4.3",
+          "title": "Liberal Social Reforms and the Beveridge Report",
+          "dateFence": "1889–1945",
+          "outsideFenceTrap": "Part 4 covers Modern Medicine (c1900–Present): penicillin, pharma & resistance, WWI/WWII surgery, DNA/scanners/keyhole, Booth & Rowntree, Liberal Reforms, Beveridge, 1948 NHS, and 21st-century public health.",
+          "linkedLessonIndices": [
+            14
+          ],
+          "anchors": [
+            {
+              "id": "kt4_3_a1",
+              "title": "Booth, Rowntree & the Boer War Crisis & Liberal Reforms: School Meals & Pensions",
+              "dateTag": "1889–1902",
+              "lessonIndex": 14,
+              "recallPrompt": "Why did Booth, Rowntree, and the Boer War push politicians to welfare reform?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Booth and Rowntree’s poverty surveys, Boer War fitness crisis, and the Liberal Social Reforms 1906–11: Free School Meals, Old Age Pensions, 1911 National Insurance."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on booth, rowntree & the boer war crisis."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "charles booth"
+            },
+            {
+              "id": "kt4_3_a2",
+              "title": "The 1911 National Insurance Act & Its Limits, Impact of the Second World War on Welfare & The 1942 Beveridge Report & the Five Giants",
+              "dateTag": "1939–1945",
+              "lessonIndex": 14,
+              "recallPrompt": "How did the Second World War transform British attitudes towards state welfare?",
+              "facts": [
+                null,
+                null,
+                "undefined (Impact of the Second World War, the 1942 Beveridge Report Five Giants, and changing expectations of state welfare)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link 1889–1945 directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "boer war fitness crisis"
+            }
+          ]
+        },
+        {
+          "id": "kt4_4",
+          "code": "4.4",
+          "title": "The NHS and modern public health challenges",
+          "dateFence": "1948–Present",
+          "outsideFenceTrap": "Part 4 covers Modern Medicine (c1900–Present): penicillin, pharma & resistance, WWI/WWII surgery, DNA/scanners/keyhole, Booth & Rowntree, Liberal Reforms, Beveridge, 1948 NHS, and 21st-century public health.",
+          "linkedLessonIndices": [
+            15
+          ],
+          "anchors": [
+            {
+              "id": "kt4_4_a1",
+              "title": "Aneurin Bevan, BMA Opposition & the NHS & Immediate Impact of the NHS on British Health",
+              "dateTag": "1945–1948",
+              "lessonIndex": 15,
+              "recallPrompt": "Why did the BMA oppose Bevan’s NHS plans before July 1948?",
+              "facts": [
+                null,
+                null,
+                "Specification focus: Creation of the National Health Service 1948 under Aneurin Bevan and opposition from the BMA."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Evaluate visual/written details, exact-date provenance, and contextual knowledge on aneurin bevan, bma opposition & the nhs."
+                  },
+                  {
+                    "label": "Q2 Explain Significance (8m)",
+                    "text": "Weigh BOTH short-term impact at the time AND long-term significance across later centuries."
+                  },
+                  {
+                    "label": "Q3 Compare Two Periods (8m)",
+                    "text": "Develop two explicit thematic comparisons grounded in both periods’ broader historical context."
+                  }
+                ]
+              },
+              "questionSearchTerm": "national health service"
+            },
+            {
+              "id": "kt4_4_a2",
+              "title": "Rising Healthcare Costs & Ageing Population, Modern Public Health: Smoking, Obesity & Epidemics & Weighing AQA’s 7 Factors Across 1,000 Years",
+              "dateTag": "1950–Present",
+              "lessonIndex": 15,
+              "recallPrompt": "How have modern public health campaigns fought smoking, obesity, and epidemics?",
+              "facts": [
+                null,
+                null,
+                "undefined (Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns smoking, obesity, epidemics)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/A)",
+                "points": [
+                  {
+                    "label": "Q1 Utility Trap",
+                    "text": "Never criticise a source for events after its date; analyse cartoons’ serious satirical purpose."
+                  },
+                  {
+                    "label": "Q3 Cross-Era Bridge",
+                    "text": "Link 1948–Present directly to another era to prove thematic mastery."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named AQA factor against 2+ other factors across 3+ eras with explicit factor links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "british medical association"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

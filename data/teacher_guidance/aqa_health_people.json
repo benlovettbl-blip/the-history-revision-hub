@@ -1,0 +1,394 @@
+{
+  "unit_id": "aqa_health_people",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 2 Section A Option AA: Britain: Health and the People, c1000 to the Present Day (8145/2A/A).",
+    "disciplinary_threads": "Strict AQA Paper 2A Tariffs (40 marks + 4 SPaG = 44 marks, 60 mins): Q1 How useful is Source A? (8m), Q2 Explain the significance of X (8m), Q3 Compare X and Y in two ways (8m), Q4 Factor evaluation essay across eras (16m + 4 SPaG) weighing War, Superstition & Religion, Chance, Government, Communication, Science & Technology, and Role of the Individual.",
+    "non_specialist_summary": "AQA Option 2A/A spans 1,000 years across four balanced Parts: Part 1 Medicine Stands Still (c1000–c1500), Part 2 The Beginnings of Change (c1500–c1800), Part 3 A Revolution in Medicine (c1800–c1900), and Part 4 Modern Medicine (c1900–Present)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 Medieval medicine: Approaches including natural, supernatural, ideas of Hippocratic and Galenic methods and treatments; Medieval doctors: training, beliefs about cause of illness (Four Humours, miasma, astrology, God). (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did ancient Greek and Roman theories dominate medieval British medicine for five centuries?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor c1000–c1500 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did ancient Greek and Roman theories dominate medieval British medicine for five centuries?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Because most medieval villagers could not read Latin, parish churches used dramatic wall paintings to teach religious obedience and divine punishment. Class Discussion: Why did seeing paintings like Source A every Sunday make medieval people slow to challenge Church-backed medical ideas?",
+        "Source B": "Physicians and barber-surgeons hung vein charts beside zodiac diagrams to guide bleeding treatments according to both the patient’s symptoms and the calendar. Class Discussion: How could a systematic chart like Source B make doctors feel scientific even when bloodletting actually harmed weak patients?",
+        "Source C": "University physicians guarded their elite gentleman status carefully, leaving manual bleeding and surgery to lower-status barber-surgeons. Class Discussion: Why did separating book-trained physicians from hands-on surgeons hold back practical medical discoveries?",
+        "Source D": "Monks, nobles, and ordinary patients underwent regular preventative bloodletting several times a year to keep their humours balanced. Class Discussion: What limits does a physical artefact like Source D have when trying to find out whether patients survived bloodletting?",
+        "Source E": "Chaucer wrote for educated English audiences who immediately recognised a stereotypical physician’s obsession with astrology, old books, and gold fees. Class Discussion: Why does Chaucer’s list of Rhazes and Avicenna alongside Hippocrates and Galen prove medieval English medicine was connected to the wider world?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "1.2 Medieval surgery & Islamic medicine: Nature and importance of Islamic medicine and surgery (Rhazes, Avicenna, Abulcasis); Surgery in medieval times: ideas and techniques (barber-surgeons, John of Arderne, cauterisation, wound men); Role of apothecaries, wise women, and herbal remedies. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How far did Islamic scholarship and skilled medieval surgeons overcome the dangers of medieval surgery?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor c1000–c1500 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How far did Islamic scholarship and skilled medieval surgeons overcome the dangers of medieval surgery?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Gerard of Cremona worked at Toledo in Spain translating over seventy Arabic scientific and medical books—including Rhazes and Avicenna—into Latin for European readers. Class Discussion: Why did the European illustrator paint the Persian doctor Rhazes wearing European clerical robes in Source A?",
+        "Source B": "Major wars such as the Crusades and the Hundred Years’ War gave barber-surgeons and John of Arderne vital hands-on experience that university lecturers never gained. Class Discussion: How did medieval warfare both injure thousands of men AND push practical surgery forward?",
+        "Source C": "In 1368 Arderne helped establish the Fellowship of Surgeons in London to separate skilled practitioners from ordinary barber-surgeons. Class Discussion: Why was advising clean hands and trimmed nails accidentally helpful in 1376 even though Arderne knew nothing about germs?",
+        "Source D": "Despite being excluded from Oxford and Cambridge, women worked widely as wise women, midwives, nurses, and wives running family herb gardens. Class Discussion: Why do fewer written records survive from medieval wise women than from university physicians?",
+        "Source E": "Midwives held respected positions in medieval parishes and were even licensed by bishops to baptise fragile newborns in emergencies. Class Discussion: How did female practical experience in childbirth compare with the book-based training of medieval university physicians?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "1.3 Public health & Christianity: Contribution of Christianity to medical progress and hospitals; Towns and monasteries: sanitation, water supplies, cesspits, rakers, and monastic hygiene systems; Limits of medieval town councils and king’s ordinances on street cleanliness. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why were medieval monasteries so much cleaner than medieval English towns?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor c1000–c1500 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why were medieval monasteries so much cleaner than medieval English towns?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Bacon studied at Oxford and Paris and criticised medieval scholars for blindly repeating ancient Greek texts without testing them in nature. Class Discussion: Why did medieval Church leaders view challenging ancient textbooks like Galen as dangerous to religious stability?",
+        "Source B": "Monks at Canterbury washed their hands and faces inside this water tower before meals, dramatically lowering stomach infections compared with crowded cities. Class Discussion: If medieval engineers could build Source B for monks in 1160, why did English towns still wait until the 1860s for proper sewers?",
+        "Source C": "London repeatedly ordered butchers to slaughter animals outside city walls or carry guts to designated river jetties, yet offenders kept breaking the rules. Class Discussion: Why were medieval town councils reluctant to shut down polluting trades like butchers and tanners completely?",
+        "Source D": "Over 200 lazar (leper) houses were founded across medieval England, funded by charity yet strictly separating sufferers from healthy citizens. Class Discussion: Was separating lepers into lazar houses motivated by medical understanding, Christian charity, or fear of sin?",
+        "Source E": "Edward III issued this decree during the height of the 1349 plague, yet identical complaints in 1357 and 1388 show royal orders were rarely enforced for long. Class Discussion: Why did Edward III link dirty streets to \"corrupted air\" rather than polluted drinking water in Source E?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "1.4 The Black Death in Britain, 1348–1349: Beliefs about causes of the Black Death (God, planets, miasma, humours); Treatments, prevention attempts (flagellants, quarantine, herbal posies), and social/public health impact. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why were medieval Britons powerless to stop the Black Death, and how did it change society?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor 1348–1350 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why were medieval Britons powerless to stop the Black Death, and how did it change society?",
+      "safeguarding_impartiality": "Handle epidemic mass mortality (1348 Black Death, 1665 Great Plague) with calm historical sensitivity, noting antisemitic scapegoating on mainland Europe without graphic sensationalism.",
+      "source_context": {
+        "Source A": "Growing medieval trade connected Asia, the Mediterranean, France, and English ports—making communication and commerce unintended carriers of global pandemics. Class Discussion: Why did coastal towns like Bristol and London suffer catastrophic outbreaks before remote highland villages?",
+        "Source B": "As a wealthy abbey canon and landowner, Knighton viewed peasants demanding higher wages with disapproval, calling them \"proud and stubborn\". Class Discussion: How does Henry Knighton’s position as a monastery landowner shape the tone he uses to describe surviving labourers?",
+        "Source C": "Medieval Christians prayed especially to Saint Sebastian and Saint Roch for protection during recurring waves of plague throughout the fourteenth and fifteenth centuries. Class Discussion: Why did recurring plague outbreaks across the 1360s–1490s reinforce religious faith rather than destroy it?",
+        "Source D": "Archaeological excavations at East Smithfield in London reveal neatly dug emergency trenches holding hundreds of 1348–49 plague victims. Class Discussion: How does archaeology like Source D add to what written monastery chronicles tell us about ordinary victims?",
+        "Source E": "King Philip VI commissioned Europe’s most prestigious medical faculty to explain the disaster, and their astrological-miasma verdict circulated widely across Britain. Class Discussion: If Europe’s forty-nine top medical professors agreed on planets and miasma in 1348, why was it almost impossible for an ordinary English doctor to disagree?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 The impact of the Renaissance on Britain: Challenge to medical authority in anatomy, physiology, and surgery: Andreas Vesalius, Ambroise Paré, and William Harvey; Role of the printing press, Royal Society, and scientific method in spreading ideas. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Renaissance breakthroughs transform medical knowledge faster than everyday medical cures?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor c1500–1660 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did Renaissance breakthroughs transform medical knowledge faster than everyday medical cures?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing. Class Discussion: Why did Vesalius include a dog and a monkey near the bottom corners of Source A while dissecting a human body at the centre?",
+        "Source B": "Working alongside locksmiths and armourers, Paré designed mechanical limbs that could bend elbows and hold weapons or pens for injured veterans. Class Discussion: How did gunpowder warfare in the 1500s force surgeons like Paré to invent solutions medieval barber-surgeons had never needed?",
+        "Source C": "Because Harvey’s experiment worked on any living human arm without special equipment, critics found it harder and harder to deny his evidence. Class Discussion: Why was publishing a clear diagram like Source C inside a printed book so much more persuasive than writing a long speech?",
+        "Source D": "Samuel Pepys stayed up until two in the morning reading Hooke’s Micrographia, calling it the most ingenious book he had ever read—though nobody yet knew fleas carried plague bacteria. Class Discussion: Why is it ironic that Robert Hooke published this giant picture of a flea in 1665—the exact year of the Great Plague of London?",
+        "Source E": "Paré’s honest account shows how deeply terrified Renaissance surgeons initially felt when departing from accepted medical rules. Class Discussion: Would chance alone have changed Renaissance surgery without Paré’s personal observation and the printing press?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "2.2 Dealing with disease & hospitals: Traditional and new methods of treatments; quackery and patent medicines; The Great Plague of London (1665): beliefs about causes, plague doctors, and Lord Mayor’s orders; Founding of voluntary hospitals (e.g. Guy’s, Foundling Hospital). (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How much had everyday medical treatments and hospitals really changed between 1348 and the 1750s?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor c1500–1760 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How much had everyday medical treatments and hospitals really changed between 1348 and the 1750s?",
+      "safeguarding_impartiality": "Handle epidemic mass mortality (1348 Black Death, 1665 Great Plague) with calm historical sensitivity, noting antisemitic scapegoating on mainland Europe without graphic sensationalism.",
+      "source_context": {
+        "Source A": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies. Class Discussion: How does Source A reveal the stark divide between rich and poor Londoners during the 1665 outbreak?",
+        "Source B": "Because Pepys wrote his diary in secret shorthand for himself alone, his unguarded fears give rare, candid insight into everyday seventeenth-century attitudes. Class Discussion: Why is a private shorthand diary like Source B differently useful from an official Lord Mayor’s decree?",
+        "Source C": "Although officials acted to prevent bad air, banning large crowded funerals accidentally reduced airborne and close-contact transmission. Class Discussion: What limitation must a historian note when using an illustration made later rather than in 1665 itself?",
+        "Source D": "Merchant Thomas Guy left over £200,000 in his will to found Guy’s Hospital in 1724, expanding London’s hospital beds dramatically. Class Discussion: Who still struggled to gain admission to voluntary hospitals like Guy’s even after they opened in the 1700s?",
+        "Source E": "Sydenham worked closely with philosopher John Locke and transformed English clinical diagnosis during the late seventeenth century. Class Discussion: How did Sydenham’s bedside methods contrast with the showmanship of seventeenth-century quacks?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "2.3 Growth of hospitals and John Hunter: Changes to the training and status of surgeons and physicians; Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did John Hunter turn eighteenth-century surgery from a rough craft into a respected science?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor c1745–c1800 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did John Hunter turn eighteenth-century surgery from a rough craft into a respected science?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death. Class Discussion: How did Hunter’s mentoring style in Source A directly help Edward Jenner later prove cowpox vaccination in 1796?",
+        "Source B": "Ordinary families feared their loved ones’ graves would be raided by resurrection men, sometimes paying guards or placing iron \"mortsafe\" cages over fresh graves. Class Discussion: Why did British anatomists feel forced to deal with resurrection men before the 1832 Anatomy Act?",
+        "Source C": "Before anaesthetics and antiseptics, a thigh amputation killed roughly half of patients and left survivors unable to work as coachmen. Class Discussion: Why might Everard Home, as Hunter’s own brother-in-law and assistant, present Hunter’s achievement especially favourably in Source C?",
+        "Source D": "Elizabeth Nihell trained for two years at Paris’s famous Hôtel-Dieu maternity hospital and was one of the few eighteenth-century women able to publish a medical treatise in defence of female midwives. Class Discussion: Why does pairing Source D with Source C give a more balanced picture of eighteenth-century medical progress?",
+        "Source E": "Surgeons prized ornate ivory- and wood-handled instrument boxes as symbols of gentlemanly status, completely unaware they harboured lethal microbes. Class Discussion: How would a surgical kit from 1900 look physically different from Source E?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "2.4 Prevention of disease: Smallpox inoculation (Lady Mary Wortley Montagu) and Edward Jenner’s 1796 cowpox vaccination; Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Edward Jenner’s smallpox vaccine face fierce opposition before transforming global health?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor 1717–1871 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did Edward Jenner’s smallpox vaccine face fierce opposition before transforming global health?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Montagu’s glowing letter slightly overstated safety—later British inoculations still killed around 1 in 50—yet her determination persuaded London doctors to trial variolation in 1721. Class Discussion: Why were male British physicians initially reluctant to trust a procedure learned from \"a set of old women\" in the Ottoman Empire?",
+        "Source B": "Within five years, Jenner’s 1798 pamphlet was translated into French, German, Spanish, and Italian, accelerating vaccination across Europe. Class Discussion: How did print communication help Jenner overcome opposition from elite London medical societies?",
+        "Source C": "By 1808 Parliament had awarded Jenner £30,000 in grants and the Royal Jennerian Society had dramatically lowered London smallpox deaths. Class Discussion: Compare Source C (1808) with James Gillray’s 1802 Cow-Pock cartoon: how had public debate shifted in just six years?",
+        "Source D": "Over 100,000 protesters marched in Leicester in March 1885, eventually forcing Parliament in 1898 to add a \"conscientious objector\" clause. Class Discussion: Should governments force citizens to accept life-saving vaccines, or protect individual freedom of choice?",
+        "Source E": "Jenner had to write urgently to Woodville explaining that contaminated lancets—not cowpox—caused the rashes, proving how hard vaccination was to standardise before Germ Theory. Class Discussion: Why was Jenner’s discovery of vaccination almost impossible to copy for other diseases like cholera or TB in 1799?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "3.2 A revolution in surgery: Anaesthetics: James Simpson and chloroform (1847), Hannah Greener, Queen Victoria, and John Snow’s inhaler; Antiseptics and aseptic surgery: Joseph Lister (carbolic acid, 1865), opposition to Lister, and aseptic operating theatres. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did painless anaesthetics initially make Victorian surgery more deadly until Joseph Lister fought infection?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor c1800–c1900 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did painless anaesthetics initially make Victorian surgery more deadly until Joseph Lister fought infection?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Dr John Snow administered small, carefully measured doses of chloroform on a folded handkerchief to Queen Victoria in 1853 and again in 1857. Class Discussion: Why did a monarch’s personal endorsement sway Victorian doctors faster than medical journals alone?",
+        "Source B": "Without John Snow’s metered inhaler on chaotic Crimean battlefields, rough handkerchief dosing risked fatal overdoses. Class Discussion: Was Dr John Hall simply being cruel in Source B, or did he have understandable fears in 1854?",
+        "Source C": "Publishing in Britain’s leading weekly medical journal, The Lancet, allowed Lister to share exact case notes of eleven-year-old Jamie Greenlees and other Glasgow patients nationwide. Class Discussion: Why did Lister still face over a decade of British opposition even after publishing clear statistics in Source C?",
+        "Source D": "After qualifying in 1865, the Society of Apothecaries immediately changed its rules to stop any other woman using the same loophole—yet Anderson’s campaign helped pass the 1876 Enabling Act opening medical degrees to women. Class Discussion: Why did working-class women in London welcome Elizabeth Garrett Anderson opening a hospital staffed entirely by female doctors?",
+        "Source E": "The shift from Lister’s chemical antiseptic sprays (1865) to Bergmann’s steam-sterilised aseptic theatres (1886–1900) eliminated hospital gangrene. Class Discussion: Which remaining surgical killer still needed solving in 1902 before safe major blood-loss operations became routine?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "3.1 The development of Germ Theory and its impact on Britain: Louis Pasteur’s Germ Theory (1861) and its challenge to spontaneous generation and miasma; Robert Koch’s microbe hunting (anthrax, TB, cholera), Paul Ehrlich’s magic bullets, and British vaccines. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why was the discovery of Germ Theory the greatest intellectual turning point in the history of medicine?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor 1861–1909 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why was the discovery of Germ Theory the greatest intellectual turning point in the history of medicine?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "In July 1885 Pasteur famously used this weakened rabies vaccine to save nine-year-old Joseph Meister, who had been mauled fourteen times by a rabid dog. Class Discussion: How does Source A’s setting contrast with a medieval physician’s study full of dusty Latin books?",
+        "Source B": "Koch’s 1883 discovery of the cholera microbe in Egypt and India finally gave scientific proof confirming Dr John Snow’s 1854 Broad Street pump theory. Class Discussion: How did staining bacteria with industrial chemical dyes lead directly to Paul Ehrlich’s idea of chemical magic bullets?",
+        "Source C": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim. Class Discussion: Why did national competition between France (Pasteur) and Germany (Koch) speed up medical discoveries in the 1870s–1880s?",
+        "Source D": "Bastian’s flawed experiments failed to boil bacterial spores hot enough; physicist John Tyndall later exposed his errors publicly at the Royal Institution. Class Discussion: Why did British medical scepticism towards Pasteur in 1872 also slow down acceptance of Joseph Lister’s antiseptic surgery?",
+        "Source E": "Only a year after this lecture, Ehrlich and Sahachiro Hata identified compound 606 (Salvarsan) to cure syphilis, launching the modern pharmaceutical quest that later produced Prontosil and antibiotics. Class Discussion: How did Paul Ehrlich’s 1909 approach differ fundamentally from Edward Jenner’s 1796 vaccination?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "3.3 Industrial cities, cholera, and Edwin Chadwick: Public health problems in industrial Britain: overcrowding, back-to-back housing, cholera epidemics, and laissez-faire attitudes; Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Victorian governments refuse to clean deadly industrial slums even after Edwin Chadwick and John Snow proved the danger?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor c1800–1854 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did Victorian governments refuse to clean deadly industrial slums even after Edwin Chadwick and John Snow proved the danger?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Britain’s booming steamships and global trading network accelerated the arrival of international pandemics like cholera. Class Discussion: Why did tracking cholera’s arrival on a map in 1831 still not tell Victorian doctors how to stop it inside British cities?",
+        "Source B": "Chadwick compiled detailed parish death figures gathered by Britain’s newly created Registrar-General’s office (established 1837). Class Discussion: Why did Chadwick compare urban death rates to the famous Battle of Waterloo rather than simply describing dirty streets?",
+        "Source C": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies. Class Discussion: Why did seeing organic filth in Source C still fail to convince the General Board of Health to abandon miasma in 1855?",
+        "Source D": "Lambeth Water Company had recently moved its intake pipe upstream above London’s sewage, while Southwark & Vauxhall still pumped filthy tidal water straight from central London. Class Discussion: Why was comparing neighbours on the exact same South London street an even stronger test against miasma than the Broad Street map alone?",
+        "Source E": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began. Class Discussion: Why did wealthy readers of The Times feel comfortable mocking Chadwick in August 1854 when Manchester labourers were dying at seventeen?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "3.4 The Great Stink, Joseph Bazalgette, and the 1875 Public Health Act: The Great Stink (1858) and Joseph Bazalgette’s London sewer network; The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "What finally forced the British government to abandon laissez-faire and clean Britain’s cities by 1875?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor 1858–1900 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: What finally forced the British government to abandon laissez-faire and clean Britain’s cities by 1875?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Faraday’s famous July 1855 letter to The Times warned that the Thames had turned into \"a fermenting sewer,\" yet Parliament still delayed spending £3 million until the 1858 Great Stink choked Westminster directly. Class Discussion: Why did Faraday’s scientific warning in 1855 fail to move Parliament while the hot summer of 1858 succeeded in just eighteen days?",
+        "Source B": "Crossness housed four giant coal-fired beam engines decorated with ornate Victorian ironwork, nicknamed \"the Cathedral on the Marsh.\" Class Discussion: Why was investing £3 million in public sewers celebrated by 1865 when Edwin Chadwick had been sacked for proposing sewers in 1854?",
+        "Source C": "Disraeli’s rivals mocked his \"policy of sewage,\" yet his victory in the 1874 general election delivered Britain’s decisive 1875 sanitary laws. Class Discussion: Does Source C suggest Disraeli passed the 1875 Public Health Act out of compassion, political self-interest, or both?",
+        "Source D": "The 1875 Act consolidated over a hundred scattered Victorian health rules into one enforceable national code. Class Discussion: Why did hiring paid local Medical Officers of Health make the 1875 Act far harder for slum landlords to ignore?",
+        "Source E": "Because MPs still believed miasma carried cholera in 1858, smelling raw sewage directly under Parliament convinced them their own lives were in danger. Class Discussion: How did the wrong theory (miasma) accidentally produce the right solution (Bazalgette’s sewers) in 1858?"
+      }
+    },
+    "lesson_13": {
+      "curriculum_link": "4.1 Modern treatment of disease: Discovery and development of penicillin: Alexander Fleming (1928), Howard Florey, Ernst Chain, and US wartime mass production; Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did chance, teamwork, and the Second World War turn penicillin into a global medical revolution?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor 1928–Present firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did chance, teamwork, and the Second World War turn penicillin into a global medical revolution?",
+      "safeguarding_impartiality": "Teach wartime facial injuries (Gillies/McIndoe), shell shock, and the 1957–61 thalidomide tragedy with dignified clinical focus on medical care, rehabilitation, and drug-safety ethics.",
+      "source_context": {
+        "Source A": "Fleming preserved this exact glass dish in formalin as a keepsake—yet for ten years nobody turned the mould into an injectable medicine. Class Discussion: Would penicillin have changed medicine if Fleming had simply washed out Source A in September 1928—or if Florey and Chain had never read his 1929 paper?",
+        "Source B": "Six \"Penicillin Girls\" worked long shifts tending hundreds of ceramic bedpans at Oxford to harvest just a few grams of pure brown powder. Class Discussion: Why does Source B prove that Alexander Fleming alone should never get 100% of the credit for penicillin?",
+        "Source C": "US wartime output jumped from enough penicillin to treat just 100 patients in early 1943 to 2.3 million doses by D-Day in June 1944. Class Discussion: How long might penicillin have taken to reach ordinary British patients if the Second World War had never happened?",
+        "Source D": "Britain quickly restricted antibiotics to doctor prescriptions, yet decades of global overuse in medicine and farming still produced dangerous resistant strains. Class Discussion: Why do modern NHS campaigns tell patients to finish every prescribed antibiotic course and never demand antibiotics for viral colds?",
+        "Source E": "Modern British patients often combine NHS pharmaceuticals with osteopathy or acupuncture for chronic conditions that pills alone cannot easily resolve. Class Discussion: How do regulated modern complementary therapies differ from eighteenth-century unregulated quackery?"
+      }
+    },
+    "lesson_14": {
+      "curriculum_link": "4.2 The impact of war and technology on surgery and health: First and Second World Wars: plastic surgery (Harold Gillies, Archibald McIndoe), blood transfusions, X-rays, and shell shock; Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did two world wars and modern technology transform diagnosis, surgery, and human survival?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor 1900–Present firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did two world wars and modern technology transform diagnosis, surgery, and human survival?",
+      "safeguarding_impartiality": "Teach wartime facial injuries (Gillies/McIndoe), shell shock, and the 1957–61 thalidomide tragedy with dignified clinical focus on medical care, rehabilitation, and drug-safety ethics.",
+      "source_context": {
+        "Source A": "Early X-ray machines delivered dangerous radiation doses and broke fragile glass tubes easily until WWI forced rapid engineering improvements. Class Discussion: How did the First World War turn Röntgen’s 1895 laboratory breakthrough into an everyday battlefield tool?",
+        "Source B": "Sadly, treatment remained unequal: officers at Craiglockhart received humane therapy, while hundreds of ordinary private soldiers were still court-martialled or treated harshly early in the war. Class Discussion: Why was society so much slower to understand invisible mental wounds like shell shock than physical shrapnel injuries?",
+        "Source C": "Anna Zinkeisen served as a wartime nurse herself before painting medical scenes from direct observation inside British hospitals. Class Discussion: Compare Source C (1944) with nineteenth-century operating scenes: what four visual clues prove surgery had transformed completely?",
+        "Source D": "Precision scanners and linear accelerators save thousands of lives every year—yet also drive up modern NHS equipment budgets dramatically. Class Discussion: What new challenge does ultra-expensive machinery like Source D create for a tax-funded health service like the NHS?",
+        "Source E": "Over 600 severely burned Allied airmen joined the Guinea Pig Club, proving holistic mental and physical rehabilitation worked together. Class Discussion: How did WWII aircraft technology create brand-new injuries that pushed McIndoe beyond even Gillies’s WWI methods?"
+      }
+    },
+    "lesson_15": {
+      "curriculum_link": "4.3 Liberal Social Reforms and the Beveridge Report: Booth and Rowntree’s poverty surveys, Boer War fitness crisis, and the Liberal Social Reforms (1906–11: Free School Meals, Old Age Pensions, 1911 National Insurance); Impact of the Second World War, the 1942 Beveridge Report (Five Giants), and changing expectations of state welfare. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did poverty surveys and two wars transform British expectations of the state from laissez-faire to the Welfare State?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor 1889–1945 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did poverty surveys and two wars transform British expectations of the state from laissez-faire to the Welfare State?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Politicians had dismissed Charles Booth’s earlier London survey as unique to the giant capital; Rowntree’s York study proved poverty was a nationwide crisis. Class Discussion: Why was a survey of York—a relatively small, historic city—even more shocking to MPs than Booth’s survey of London’s East End?",
+        "Source B": "In 1904 an official Inter-Departmental Committee on Physical Deterioration confirmed poverty and poor diets—not hereditary weakness—made young men unfit. Class Discussion: How did imperial war worries in 1900 combine with Booth and Rowntree’s moral evidence to trigger the 1906–11 Liberal Reforms?",
+        "Source C": "Memories of the 1930s Means Test and unpaid doctors’ bills convinced millions of voters in 1945 to embrace the Beveridge Report wholeheartedly. Class Discussion: How did memories of scenes like Source C shape what British voters demanded from Clement Attlee’s government in 1945?",
+        "Source D": "Churchill initially worried Beveridge’s promises would cost too much in wartime, yet huge public enthusiasm made the Five Giants impossible to ignore. Class Discussion: Why did Beveridge’s catchy image of slaying \"Five Giants\" capture ordinary voters’ imaginations so powerfully?",
+        "Source E": "Over 1.5 million children and mothers were evacuated from industrial towns in September 1939, bringing Britain’s hidden class health gap into public view. Class Discussion: How did evacuation reinforce the exact same lesson that Booth and Rowntree had tried to prove forty years earlier?"
+      }
+    },
+    "lesson_16": {
+      "curriculum_link": "4.4 The NHS and modern public health challenges: Creation of the National Health Service (1948) under Aneurin Bevan and opposition from the BMA; Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns (smoking, obesity, epidemics); Weighing AQA’s 7 Factors (War, Superstition & Religion, Chance, Government, Communication, Science & Technology, Role of the Individual). (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did the NHS transform British life after 1948, and which AQA factors shaped health most since c1000?",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary medical engraving or cartoon on AQA Q1 (8m) for omitting discoveries made *after* its date, or dismissing Punch satire as \"just funny\".",
+          "correction": "Remind pupils to evaluate utility strictly at the source’s exact date and recognise serious social/political campaigning behind Victorian cartoons."
+        },
+        {
+          "misconception": "Writing a pure biography on AQA Q2 (8m) or listing isolated factors in silos on Q4 (16+4m) without linking how factors enabled one another.",
+          "correction": "Anchor 1948–Present firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+      "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did the NHS transform British life after 1948, and which AQA factors shaped health most since c1000?",
+      "safeguarding_impartiality": "Ensure balanced, non-partisan discussion of modern NHS funding, private partnerships, and public-health campaigns (smoking, sugar tax, COVID-19 vaccines).",
+      "source_context": {
+        "Source A": "Growing up in a Welsh mining valley, Bevan had watched working-class miners pool pennies into the Tredegar Medical Aid Society, which inspired his vision for a national NHS. Class Discussion: Did Bevan betray socialist principles by letting consultants keep private beds, or was compromise essential to save the NHS?",
+        "Source B": "Unexpectedly high demand for free spectacles and dentures led Labour Chancellor Hugh Gaitskell to introduce modest NHS charges in 1951. Class Discussion: Why do ordinary objects like Source B often tell historians more about working-class life than parliamentary speeches alone?",
+        "Source C": "In 1948 over 80% of British men smoked, and tobacco taxes raised huge Treasury revenue—delaying Britain’s full indoor smoking ban until 2007. Class Discussion: Why did British governments hesitate for over fifty years between Richard Doll’s 1950 discovery and the 2007 indoor smoking ban?",
+        "Source D": "Conservative newspapers echoed BMA warnings, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948. Class Discussion: Were BMA doctors mainly protecting patient freedom in Source D, or mainly protecting their own private incomes?",
+        "Source E": "Standing directly across the River Thames from the Houses of Parliament, St Thomas’ remains a visual reminder of the link between government and public health. Class Discussion: If a medieval monk from 1150 walked into St Thomas’ Hospital today, what would shock him most?"
+      }
+    }
+  }
+}
