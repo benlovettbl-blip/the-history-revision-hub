@@ -10409,7 +10409,8 @@ export default {
       ],
       "audio_file": "/audio/reading/medieval_england/r4.mp3",
       "studio_audio": "/audio/reading/medieval_england/r4.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Literature"
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "plain_english": "After the Black Death killed nearly half of England’s population, surviving farmworkers knew their labour was scarce and valuable. Yet Parliament froze wages by law and charged three Poll Taxes—forcing poor labourers to pay the exact same twelve pence as wealthy nobles.\n\nIn the late 1300s, poet Geoffrey Chaucer praised the quiet honesty of an ordinary country Ploughman in <em>The Canterbury Tales</em>.\n\nChaucer describes the Ploughman as a faithful brother who had carted countless loads of manure across the fields—a true, hard-working labourer (“swinker”) living in peace and Christian kindness.\n\nBy June 1381, however, anger exploded across Essex and Kent. Rebels broke into Maidstone prison to free radical priest John Ball, and thousands marched to Blackheath overlooking London. There, Ball shouted a famous two-line rhyme that spread from village to village:\n\n“When Adam dug the earth and Eve spun wool, where were the noble gentlemen then?”\n\nIn the Garden of Eden, Ball argued, God created neither lords nor serfs. Led by Wat Tyler, the rebels crossed London Bridge, burned the manor tax rolls, and demanded their freedom from fourteen-year-old King Richard II."
     }
   ],
   "cover_caption": "Scene 57 of the Bayeux Tapestry (c. 1070s), inscribed 'Harold Rex Interfectus Est', depicting the death of Anglo-Saxon King Harold II during Duke William’s Norman victory at Hastings in October 1066.",

@@ -207,6 +207,14 @@ function auditUnit(unitId, errors, summaryTable) {
       errors.push(`${tag} Raw markdown asterisks (*...*) found in extract — use <em>...</em> or <strong>...</strong> HTML tags instead`);
     }
 
+    if (item.plain_english !== undefined) {
+      if (typeof item.plain_english !== 'string' || item.plain_english.trim().length < 40) {
+        errors.push(`${tag} Optional plain_english must be a non-empty string (>= 40 chars)`);
+      } else if (/\*[^*\n]+\*/.test(item.plain_english)) {
+        errors.push(`${tag} Raw markdown asterisks (*...*) found in plain_english — use <em>...</em> or <strong>...</strong> HTML tags instead`);
+      }
+    }
+
     const vocab = Array.isArray(item.vocabVault) ? item.vocabVault : [];
     if (vocab.length < 4 || vocab.length > 6) {
       errors.push(`${tag} vocabVault must have 4–6 items (found ${vocab.length})`);

@@ -8379,7 +8379,8 @@ export default {
       ],
       "audio_file": "/audio/reading/industrialisation_and_empire/r0.mp3",
       "studio_audio": "/audio/reading/industrialisation_and_empire/r0.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Literature"
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "plain_english": "In the late 1700s, coal furnaces replaced quiet oak woods. Blast furnaces roared at Coalbrookdale in Shropshire, while ironworks in Hampshire forged metal for the Royal Navy. Walking beside the smoky River Thames in 1794, poet and artist William Blake wrote “London.”\n\nBlake describes walking through London’s tightly controlled (“chartered”) streets beside a River Thames owned and taxed by merchants. In every passer-by’s face he sees exhaustion and sorrow.\n\nIn every adult’s shout, every frightened baby’s cry, and every harsh law, he hears invisible chains—“mind-forged manacles”—trapping people in poverty and fear.\n\nTen years later, James Watt’s steam engines packed even more smoky factories into crowded towns. In 1804, Blake asked a haunting question.\n\nCould God’s goodness still shine on England’s smoke-darkened hills? Could a fair, heavenly city (“Jerusalem”) really be built beside these grim, dangerous factories (“dark Satanic Mills”)?\n\nTravellers riding near Shropshire’s iron valleys at night shared Blake’s shock. Red furnace flames lit the clouds while steam hammers shook the earth. Molten iron poured into sand moulds to build warships and bridges—but quiet green rural England had changed forever."
     },
     {
       "lesson_index": 1,
@@ -8585,7 +8586,8 @@ export default {
       ],
       "audio_file": "/audio/reading/industrialisation_and_empire/r2.mp3",
       "studio_audio": "/audio/reading/industrialisation_and_empire/r2.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Literature"
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "plain_english": "In 1842, investigator Edwin Chadwick showed that a factory worker in smoky Manchester lived on average only 17 years, compared with 38 years for a farmworker in rural Rutland. Visiting Lancashire in 1854, novelist Charles Dickens created the imaginary factory town of “Coketown” in <em>Hard Times</em>.\n\nDickens writes that Coketown ought to have been red brick, except coal smoke and ash coated every wall in dirty black and red. Tall factory chimneys poured out endless coils of black smoke that never cleared from the sky.\n\nA black canal cut through the town, beside a river stained purple with foul-smelling factory dye. Huge brick factories shook and rattled all day as giant steam-engine pistons pumped up and down endlessly—like the head of an elephant going slowly mad.\n\nEvery big street looked identical to every other big street, and every narrow side street looked the same too. Crowds of workers dressed alike walked out at the exact same hour, with the exact same footsteps on the pavement, to do the exact same repetitive work."
     },
     {
       "lesson_index": 3,

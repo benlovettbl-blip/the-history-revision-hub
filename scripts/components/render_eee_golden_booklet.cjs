@@ -747,7 +747,6 @@ function buildBackCoverRows(booklet) {
     enquiryQuestion: l.enquiryQuestion,
     qrUrl: `${l.qrUrl}&quiz=true&count=10`,
     doNowMarks: 10,
-    q1aMarks: 2,
     extLabel: l.extended.shortLabel || (l.extended.marks === 16 ? 'Q3 Agree' : 'Q2 Why'),
     extMarks: l.extended.marks,
   }));
@@ -756,15 +755,13 @@ function buildBackCoverRows(booklet) {
     isWorkout: true,
     pages: 'pp. 12–13',
     code: `KT ${booklet.keyTopicNum} Exam Workout`,
-    title: 'Rapid Essay Blueprints & 6 × Q1 Feature Drills',
+    title: 'Rapid Essay Blueprints & Spec Feature Drills',
     enquiryQuestion:
-      'Blueprint A 12m plan [6m], Blueprint B 16m plan [6m] & six 2-mark spec feature drills [12m].',
+      'Blueprint A 12-mark essay plan [6m] & Blueprint B 16-mark essay plan [6m].',
     wCol1Label: 'Plan A',
     wCol1Marks: 6,
     wCol2Label: 'Plan B',
     wCol2Marks: 6,
-    wCol3Label: '6&times;Q1',
-    wCol3Marks: 12,
   });
 
   return lessonRows;

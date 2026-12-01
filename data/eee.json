@@ -362,9 +362,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 3 (KT1 Booklet)",
             "question": "1(a). Describe one feature of the French threat in 1558. [2 marks]",
-            "model": "<p>One feature of the French threat in 1558 was the strategic encirclement of England through France’s traditional Auld Alliance with Scotland. Battle-hardened French garrison troops were stationed along the Scottish border under Regent Mary of Guise while England had just lost Calais in January 1558, exposing the realm to a two-front Catholic invasion.</p>",
+            "model": "<p>One feature of the French threat in 1558 was the Auld Alliance with Scotland, where French garrison troops sat on England’s northern border.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -375,19 +375,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of the French threat in 1558 was that France had soldiers stationed north of England in Scotland.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. the Franco-Scottish Auld Alliance or losing Calais in January 1558) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>France had soldiers stationed in Scotland.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the French threat in 1558 was the strategic encirclement of England through France’s traditional Auld Alliance with Scotland. Battle-hardened French garrison troops were stationed along the Scottish border under Regent Mary of Guise while England had just lost Calais in January 1558, exposing the realm to a two-front Catholic invasion.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (French troops in Scotland under Mary of Guise and losing Calais in January 1558)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the French threat in 1558 was the Auld Alliance with Scotland, where French garrison troops sat on England’s northern border.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• England had just lost Calais to France in January 1558, leaving the south coast exposed to invasion.<br>• Catholic Mary, Queen of Scots was married to the French Dauphin Francis, uniting French power behind her claim to England’s throne."
               }
             }
           },
@@ -397,9 +397,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(a) (KT1 Booklet)",
             "question": "1(b). Describe one feature of Elizabeth’s character and strengths. [2 marks]",
-            "model": "<p>One feature of Elizabeth’s character and strengths was her exceptional humanist education and linguistic skill. Tutored by Roger Ascham, she spoke Latin, French, Italian, and Greek fluently, enabling her to negotiate directly with foreign ambassadors and craft persuasive speeches to Parliament.</p>",
+            "model": "<p>One feature of Elizabeth’s character and strengths was her humanist education, speaking Latin, French, and Italian fluently with foreign ambassadors.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -410,19 +410,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of Elizabeth’s strengths was that she was very well educated and could speak several foreign languages.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. tutor Roger Ascham or speaking Latin, French, Italian, and Greek) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Elizabeth was well educated and spoke several languages.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Elizabeth’s character and strengths was her exceptional humanist education and linguistic skill. Tutored by Roger Ascham, she spoke Latin, French, Italian, and Greek fluently, enabling her to negotiate directly with foreign ambassadors and craft persuasive speeches to Parliament.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (tutoring under Roger Ascham in Latin, French, Italian, and Greek to address ambassadors directly)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Elizabeth’s character and strengths was her humanist education, speaking Latin, French, and Italian fluently with foreign ambassadors.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Her imprisonment in the Tower under Mary I taught her political caution, making her reluctant to trust factions rashly.<br>• She possessed natural royal charisma, using progresses and parliamentary speeches to win public loyalty."
               }
             }
           },
@@ -2311,9 +2311,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 5 (KT1 Booklet)",
             "question": "1(a). Describe one feature of the role of the Church of England in society. [2 marks]",
-            "model": "<p>One feature of the role of the Church of England in society was enforcing moral discipline and royal obedience through local Church courts. These ecclesiastical courts supervised everyday community behaviour by prosecuting slander, adultery, non-attendance at Sunday worship, and disputes over wills and marriage contracts.</p>",
+            "model": "<p>One feature of the Church of England’s role in society was running local Church courts, which prosecuted moral offences like slander and missing Sunday services.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -2324,19 +2324,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of the Church of England’s role in society was controlling how ordinary people behaved in every village.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. Church courts prosecuting slander, adultery, or missing Sunday service) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Church courts checked people’s behaviour.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the role of the Church of England in society was enforcing moral discipline and royal obedience through local Church courts. These ecclesiastical courts supervised everyday community behaviour by prosecuting slander, adultery, non-attendance at Sunday worship, and disputes over wills and marriage contracts.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (local Church courts prosecuting slander, adultery, wills, and Sunday non-attendance)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Church of England’s role in society was running local Church courts, which prosecuted moral offences like slander and missing Sunday services.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Parish priests preached government-approved homilies from the pulpit, reinforcing obedience to the Queen.<br>• Local parishes collected alms and supported poor relief during bad harvests."
               }
             }
           },
@@ -2346,9 +2346,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(b) (KT1 Booklet)",
             "question": "1(b). Describe one feature of religious divisions in England in 1558. [2 marks]",
-            "model": "<p>One feature of religious divisions in 1558 was the sharp geographical split between regions. While London, the south-east, and East Anglia strongly favoured Protestantism—reinforced by returning Protestant exiles from Mary I's reign—northern and western shires under traditional earls remained deeply loyal to Roman Catholic Mass.</p>",
+            "model": "<p>One feature of religious divisions in 1558 was a regional split, with London and the south-east favouring Protestantism while the north remained strongly Catholic.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -2359,19 +2359,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of religious divisions in 1558 was that different regions of England followed different Christian beliefs.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. Protestant London and East Anglia versus Catholic northern counties) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Different parts of England preferred different religions.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of religious divisions in 1558 was the sharp geographical split between regions. While London, the south-east, and East Anglia strongly favoured Protestantism—reinforced by returning Protestant exiles from Mary I's reign—northern and western shires under traditional earls remained deeply loyal to Roman Catholic Mass.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (Protestant London, East Anglia, and returning Protestant exiles from Mary I's reign versus strongly Catholic northern counties)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of religious divisions in 1558 was a regional split, with London and the south-east favouring Protestantism while the north remained strongly Catholic.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Returning Marian exiles came back from Geneva demanding a far more radical Puritan Reformation.<br>• Most bishops in the House of Lords in 1558 were committed Marian Catholics who opposed Protestant change."
               }
             }
           },
@@ -4177,9 +4177,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 7 (KT1 Booklet)",
             "question": "1(a). Describe one feature of the Puritan challenge to the religious settlement. [2 marks]",
-            "model": "<p>One feature of the Puritan challenge was fierce opposition to traditional clerical vestments such as the white linen surplice, which Puritans condemned as ‘rags of Rome’. When Archbishop Matthew Parker enforced uniformity through his 1566 Book of Advertisements, 37 London Puritan ministers refused to conform and were dismissed from their livings.</p>",
+            "model": "<p>One feature of the Puritan challenge was opposition to clerical vestments, with 37 London ministers dismissed in 1566 for refusing to wear the white surplice.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -4190,19 +4190,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of the Puritan challenge was that Puritan clergy refused to wear the traditional church robes Elizabeth ordered.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. the white linen surplice or sacking 37 London ministers in 1566) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Puritans objected to priests wearing special robes.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the Puritan challenge was fierce opposition to traditional clerical vestments such as the white linen surplice, which Puritans condemned as ‘rags of Rome’. When Archbishop Matthew Parker enforced uniformity through his 1566 Book of Advertisements, 37 London Puritan ministers refused to conform and were dismissed from their livings.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (rejecting the white surplice, Parker's 1566 Book of Advertisements, and sacking 37 London preachers)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Puritan challenge was opposition to clerical vestments, with 37 London ministers dismissed in 1566 for refusing to wear the white surplice.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Puritans demanded the removal of crucifixes and ornaments from churches, condemning them as Catholic superstition.<br>• Some Puritans pressed to abolish bishops altogether in favour of elected presbyteries."
               }
             }
           },
@@ -4212,9 +4212,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(c) (KT1 Booklet)",
             "question": "1(b). Describe one feature of the role of the Papacy and foreign powers in the Catholic challenge, 1559–69. [2 marks]",
-            "model": "<p>One feature of the Papacy’s role before 1569 was cautious restraint rather than active crusade. In 1566 Pope Pius V instructed English Catholics not to attend Anglican services, yet stopped short of excommunicating Elizabeth or backing military rebellion during the 1560s, limiting domestic Catholic resistance.</p>",
+            "model": "<p>One feature of the Papacy’s role in 1559–69 was cautious restraint, as Pope Pius IV avoided excommunicating Elizabeth in hope she might return to Catholicism.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -4225,19 +4225,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of the Papacy’s role between 1559 and 1569 was that the Pope did not launch a war against Elizabeth.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. Pope Pius V's 1566 ban on attending Protestant church services) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>The Pope did not immediately call for war against Elizabeth.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the Papacy’s role before 1569 was cautious restraint rather than active crusade. In 1566 Pope Pius V instructed English Catholics not to attend Anglican services, yet stopped short of excommunicating Elizabeth or backing military rebellion during the 1560s, limiting domestic Catholic resistance.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (Pope Pius V's 1566 instruction to boycott Anglican services without excommunicating Elizabeth in the 1560s)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Papacy’s role in 1559–69 was cautious restraint, as Pope Pius IV avoided excommunicating Elizabeth in hope she might return to Catholicism.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• In 1566 Pope Pius V instructed English Catholics not to attend Church of England services, encouraging passive recusancy rather than rebellion.<br>• King Philip II of Spain blocked early Catholic plots against Elizabeth to prevent French-backed Mary Stuart taking England."
               }
             }
           },
@@ -5963,9 +5963,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 11 (KT1 Booklet)",
             "question": "1(a). Describe one feature of relations between Elizabeth and Mary, Queen of Scots, in the years 1568–69. [2 marks]",
-            "model": "<p>One feature of relations between Elizabeth and Mary in 1568–69 was Elizabeth’s decision to detain Mary under guarded house arrest while convening the York and Westminster Inquiry (October 1568–January 1569). By examining the disputed Casket Letters without passing a formal guilty or innocent verdict, Elizabeth avoided restoring Mary to Scotland while keeping her neutralised in English custody.</p>",
+            "model": "<p>One feature of relations in 1568–69 was Elizabeth detaining Mary under guarded house arrest, holding the inconclusive York–Westminster Inquiry to avoid freeing or executing her.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -5976,19 +5976,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of relations in 1568–69 was that Elizabeth kept Mary locked under guard in England instead of helping her.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. custody under the Earl of Shrewsbury or the 1568–69 Casket Letters inquiry) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Elizabeth kept Mary locked up in England.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of relations between Elizabeth and Mary in 1568–69 was Elizabeth’s decision to detain Mary under guarded house arrest while convening the York and Westminster Inquiry (October 1568–January 1569). By examining the disputed Casket Letters without passing a formal guilty or innocent verdict, Elizabeth avoided restoring Mary to Scotland while keeping her neutralised in English custody.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (the October 1568–January 1569 York Inquiry into the Casket Letters to keep Mary detained)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of relations in 1568–69 was Elizabeth detaining Mary under guarded house arrest, holding the inconclusive York–Westminster Inquiry to avoid freeing or executing her.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• The inquiry examined the disputed Casket Letters over Lord Darnley’s murder without delivering a formal verdict.<br>• Secret court plans emerged in 1569 to marry Mary to the Protestant Duke of Norfolk, provoking Elizabeth’s anger."
               }
             }
           },
@@ -5998,9 +5998,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(d) (KT1 Booklet)",
             "question": "1(b). Describe one feature of Mary, Queen of Scots’ claim to the English throne. [2 marks]",
-            "model": "<p>One feature of Mary, Queen of Scots’ claim was her legitimate Tudor descent as the granddaughter of Henry VIII’s elder sister, Margaret Tudor. Because Catholics deemed Elizabeth illegitimate, they viewed Catholic Mary Stuart as England’s rightful monarch and immediate heir.</p>",
+            "model": "<p>One feature of Mary, Queen of Scots’ claim was her legitimate Tudor bloodline, as the granddaughter of Henry VIII’s elder sister Margaret Tudor.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -6011,19 +6011,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of Mary’s claim to the English throne was that she was closely related to the Tudor royal family.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. descent from Henry VIII's sister Margaret Tudor or Catholic doubts over Elizabeth's legitimacy) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Mary was related to the Tudor royal family.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Mary, Queen of Scots’ claim was her legitimate Tudor descent as the granddaughter of Henry VIII’s elder sister, Margaret Tudor. Because Catholics deemed Elizabeth illegitimate, they viewed Catholic Mary Stuart as England’s rightful monarch and immediate heir.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (legitimate descent from Henry VIII's elder sister Margaret Tudor, making Mary rightful queen to Catholics)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Mary, Queen of Scots’ claim was her legitimate Tudor bloodline, as the granddaughter of Henry VIII’s elder sister Margaret Tudor.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Catholics viewed Henry VIII’s marriage to Anne Boleyn as invalid, making Catholic Mary Stuart rightful Queen in their eyes.<br>• Elizabeth had no children and refused to name an heir, leaving Mary as the strongest royal claimant."
               }
             }
           },
@@ -7924,9 +7924,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 3 (KT2 Booklet)",
             "question": "1(a). Describe one feature of Walsingham and the use of spies. [2 marks]",
-            "model": "<p>One feature of Walsingham’s use of spies was an extensive network of double agents and expert codebreakers across England and Europe. In the 1586 Babington Plot, double agent Gilbert Gifford smuggled Mary Stuart’s secret letters inside Chartley Manor beer barrels straight to Walsingham’s cryptographer Thomas Phelippes to decipher.</p>",
+            "model": "<p>One feature of Walsingham’s spy network was using double agents and codebreakers, such as deciphering Mary’s beer-barrel letters in the 1586 Babington Plot.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -7937,19 +7937,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of Walsingham’s use of spies was employing secret agents across England and Europe to uncover Catholic plots.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. double agent Gilbert Gifford, Chartley beer barrels, or codebreaker Thomas Phelippes) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Walsingham paid spies to watch Catholic plotters.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Walsingham’s use of spies was an extensive network of double agents and expert codebreakers across England and Europe. In the 1586 Babington Plot, double agent Gilbert Gifford smuggled Mary Stuart’s secret letters inside Chartley Manor beer barrels straight to Walsingham’s cryptographer Thomas Phelippes to decipher.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (Gilbert Gifford intercepting Chartley beer-barrel letters and Thomas Phelippes decoding them in 1586)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Walsingham’s spy network was using double agents and codebreakers, such as deciphering Mary’s beer-barrel letters in the 1586 Babington Plot.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Walsingham stationed informants in foreign ports like Rome, Madrid, and Paris to track Jesuit priests and Armada preparations.<br>• Agents used controlled torture and surveillance to uncover Catholic safe houses and printing presses."
               }
             }
           },
@@ -7959,9 +7959,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(a) (KT2 Booklet)",
             "question": "1(b). Describe one feature of the Revolt of the Northern Earls, 1569–70. [2 marks]",
-            "model": "<p>One feature of the Revolt of the Northern Earls was its religious defiance against Elizabeth’s Protestant settlement. In November 1569, the Catholic Earls of Northumberland and Westmorland seized Durham Cathedral, tore up the English Bible and Prayer Book, and celebrated a traditional Latin Mass.</p>",
+            "model": "<p>One feature of the Revolt of the Northern Earls was open Catholic defiance, when rebels seized Durham Cathedral in November 1569 and celebrated a Latin Mass.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -7972,19 +7972,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of the Revolt of the Northern Earls was that northern Catholic nobles rebelled to restore Catholicism in England.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. Northumberland and Westmorland holding Latin Mass in Durham Cathedral in November 1569) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Northern Catholic earls rebelled against Elizabeth in 1569.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the Revolt of the Northern Earls was its religious defiance against Elizabeth’s Protestant settlement. In November 1569, the Catholic Earls of Northumberland and Westmorland seized Durham Cathedral, tore up the English Bible and Prayer Book, and celebrated a traditional Latin Mass.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (Northumberland and Westmorland seizing Durham Cathedral, tearing up the English Bible, and holding Latin Mass in 1569)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Revolt of the Northern Earls was open Catholic defiance, when rebels seized Durham Cathedral in November 1569 and celebrated a Latin Mass.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Led by the Earls of Northumberland and Westmorland, the rebels aimed to free Mary Stuart and marry her to the Duke of Norfolk.<br>• After royal troops crushed the rising, Elizabeth ordered around 450 rebels executed across northern villages."
               }
             }
           },
@@ -9943,9 +9943,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 5 (KT2 Booklet)",
             "question": "1(a). Describe one feature of privateering and the activities of Drake. [2 marks]",
-            "model": "<p>One feature of Drake’s privateering was Crown-backed raiding against Spanish treasure ships and ports in the Americas. During his 1577–80 circumnavigation aboard the Golden Hind, Drake captured the Spanish treasure galleon Cacafuego off Peru with £140,000 of silver and jewels, before Elizabeth knighted him at Deptford in 1581.</p>",
+            "model": "<p>One feature of Drake’s privateering was raiding Spanish New World treasure ships, capturing £140,000 of silver aboard the Cacafuego in 1579.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -9956,19 +9956,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of Drake’s privateering was attacking Spanish ships and colonies in the New World to steal silver and treasure.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. capturing £140,000 from the Cacafuego or Drake's 1581 knighthood on the Golden Hind) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Francis Drake attacked Spanish ships for treasure.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Drake’s privateering was Crown-backed raiding against Spanish treasure ships and ports in the Americas. During his 1577–80 circumnavigation aboard the Golden Hind, Drake captured the Spanish treasure galleon Cacafuego off Peru with £140,000 of silver and jewels, before Elizabeth knighted him at Deptford in 1581.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (the 1577–80 Golden Hind voyage, £140,000 from the Cacafuego, and Drake's 1581 knighthood)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Drake’s privateering was raiding Spanish New World treasure ships, capturing £140,000 of silver aboard the Cacafuego in 1579.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Elizabeth secretly invested in Drake’s voyages and knighted him aboard the Golden Hind in 1581, infuriating Philip II.<br>• Privateering disrupted Spain’s silver supply to its unpaid army in the Netherlands."
               }
             }
           },
@@ -9978,9 +9978,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(f) (KT2 Booklet)",
             "question": "1(b). Describe one feature of political and religious rivalry between England and Spain. [2 marks]",
-            "model": "<p>One feature of Anglo-Spanish political and religious rivalry was conflict over the Protestant Dutch Revolt in the Spanish Netherlands. Elizabeth covertly sent loans, volunteers, and temporary harbour shelter to William of Orange’s rebels to stop Catholic Spain stationing a hostile army opposite the Thames.</p>",
+            "model": "<p>One feature of Anglo-Spanish rivalry was Elizabeth covertly sending money and volunteers to Dutch Protestant rebels fighting Spanish rule in the Netherlands.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -9991,19 +9991,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of political and religious rivalry was tension because England was Protestant under Elizabeth while Spain was strongly Catholic.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. Elizabeth secretly funding Dutch Protestant rebels or Spain backing Catholic plots) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>England and Spain disagreed over religion and the Netherlands.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Anglo-Spanish political and religious rivalry was conflict over the Protestant Dutch Revolt in the Spanish Netherlands. Elizabeth covertly sent loans, volunteers, and temporary harbour shelter to William of Orange’s rebels to stop Catholic Spain stationing a hostile army opposite the Thames.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (Elizabeth sheltering Sea Beggars and secretly funding William of Orange's Dutch Protestant rebels against Spain)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Anglo-Spanish rivalry was Elizabeth covertly sending money and volunteers to Dutch Protestant rebels fighting Spanish rule in the Netherlands.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Philip II backed Catholic plots such as the Ridolfi and Throckmorton plots to replace Protestant Elizabeth with Mary Stuart.<br>• In 1568 Elizabeth seized £85,000 of Spanish Genoese loan gold sheltering in English Channel ports."
               }
             }
           },
@@ -11713,9 +11713,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 7 (KT2 Booklet)",
             "question": "1(a). Describe one feature of Drake and the raid on Cadiz (1587). [2 marks]",
-            "model": "<p>One feature of Drake’s raid on Cadiz in April 1587—nicknamed ‘singeing the King of Spain’s beard’—was the preemptive destruction of Spanish shipping and supplies. Sailing straight into Cadiz harbour, Drake destroyed around 30 warships and burned thousands of seasoned oak barrel staves, delaying the Armada’s launch by a crucial year.</p>",
+            "model": "<p>One feature of Drake’s April 1587 raid on Cadiz was destroying around 30 Spanish ships and burning seasoned barrel staves, delaying the Armada by a year.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -11726,19 +11726,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of Drake’s raid on Cadiz in 1587 was a surprise English attack that destroyed Spanish warships and supplies.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. destroying 30 Spanish ships, burning oak barrel staves, or delaying the Armada a year) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Drake burned Spanish ships in Cadiz harbour.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Drake’s raid on Cadiz in April 1587—nicknamed ‘singeing the King of Spain’s beard’—was the preemptive destruction of Spanish shipping and supplies. Sailing straight into Cadiz harbour, Drake destroyed around 30 warships and burned thousands of seasoned oak barrel staves, delaying the Armada’s launch by a crucial year.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (destroying around 30 ships at Cadiz, burning seasoned barrel staves, and delaying Spain's Armada by a year)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Drake’s April 1587 raid on Cadiz was destroying around 30 Spanish ships and burning seasoned barrel staves, delaying the Armada by a year.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Nicknamed \"singeing the King of Spain’s beard\", the raid forced Spanish warships away from blockading the Netherlands.<br>• Spoiling Spain’s wooden food-and-water casks caused Armada provisions to rot during the 1588 voyage."
               }
             }
           },
@@ -11748,9 +11748,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 14 • Mini-Mock 1(a) (KT2 Booklet)",
             "question": "1(b). Describe one feature of English direct involvement in the Netherlands. [2 marks]",
-            "model": "<p>One feature of English direct involvement in the Netherlands was the August 1585 Treaty of Nonsuch. Under its terms, Elizabeth agreed to fund and dispatch 7,400 English soldiers under Robert Dudley, Earl of Leicester, to protect Dutch Protestant rebels and Channel ports against Spain.</p>",
+            "model": "<p>One feature of direct involvement in the Netherlands was the 1585 Treaty of Nonsuch, committing 7,400 English troops under the Earl of Leicester to aid Dutch rebels.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -11761,19 +11761,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of English direct involvement in the Netherlands was Elizabeth sending an English army to help Dutch Protestant rebels.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. the August 1585 Treaty of Nonsuch or sending 7,400 soldiers under Robert Dudley) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Elizabeth sent an English army to help the Dutch.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of English direct involvement in the Netherlands was the August 1585 Treaty of Nonsuch. Under its terms, Elizabeth agreed to fund and dispatch 7,400 English soldiers under Robert Dudley, Earl of Leicester, to protect Dutch Protestant rebels and Channel ports against Spain.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (the August 1585 Treaty of Nonsuch sending 7,400 English troops under Robert Dudley, Earl of Leicester)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of direct involvement in the Netherlands was the 1585 Treaty of Nonsuch, committing 7,400 English troops under the Earl of Leicester to aid Dutch rebels.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Leicester angered Elizabeth in January 1586 by accepting the title of Governor-General of the Netherlands without her permission.<br>• English campaigns struggled due to underfunding and the defection of Catholic captains like Rowland Yorke at Zutphen."
               }
             }
           },
@@ -13492,9 +13492,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 11 (KT2 Booklet)",
             "question": "1(a). Describe one feature of Spanish invasion plans in 1588. [2 marks]",
-            "model": "<p>One feature of Spanish invasion plans in 1588 was the combined naval-and-land rendezvous in the English Channel. Philip II ordered the Duke of Medina Sidonia to sail 130 ships up the Channel to link up with the Duke of Parma’s 27,000 veteran soldiers in the Netherlands and escort their invasion barges across to Kent.</p>",
+            "model": "<p>One feature of Spanish invasion plans in 1588 was Medina Sidonia’s 130-ship Armada linking up at Calais with the Duke of Parma’s 27,000 troops from the Netherlands.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -13505,19 +13505,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of Spanish invasion plans in 1588 was sending a large fleet to escort an army across the Channel.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. Medina Sidonia's 130 ships meeting Parma's 27,000 soldiers to invade Kent) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Philip II sent a huge fleet up the English Channel.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Spanish invasion plans in 1588 was the combined naval-and-land rendezvous in the English Channel. Philip II ordered the Duke of Medina Sidonia to sail 130 ships up the Channel to link up with the Duke of Parma’s 27,000 veteran soldiers in the Netherlands and escort their invasion barges across to Kent.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (Medina Sidonia's 130 ships linking up with Parma's 27,000 troops in the Netherlands to land in Kent)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Spanish invasion plans in 1588 was Medina Sidonia’s 130-ship Armada linking up at Calais with the Duke of Parma’s 27,000 troops from the Netherlands.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Spanish warships sailed in a tight defensive crescent formation to protect troop-carrying barges crossing to Kent.<br>• The plan lacked a deep-water Dutch port under Spanish control, leaving Medina Sidonia unable to meet Parma safely."
               }
             }
           },
@@ -13527,9 +13527,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(d) (KT2 Booklet)",
             "question": "1(b). Describe one feature of the key events of the Spanish Armada. [2 marks]",
-            "model": "<p>One feature of the key events of the Spanish Armada was the midnight fireship attack at Calais Roads on 7 August 1588. English commanders sent eight burning ships toward the anchored Spanish fleet, panicking Spanish captains into cutting their anchors and scattering into English broadsides at Gravelines.</p>",
+            "model": "<p>One feature of the Armada campaign was the midnight fireship attack at Calais on 7 August 1588, forcing panicked Spanish captains to cut their anchors.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -13540,19 +13540,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of the key events of the Spanish Armada was the English using fireships to break the Spanish formation.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. sending eight burning fireships into Calais on 7 August 1588 before the Battle of Gravelines) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>The English sent burning ships into the Spanish fleet.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the key events of the Spanish Armada was the midnight fireship attack at Calais Roads on 7 August 1588. English commanders sent eight burning ships toward the anchored Spanish fleet, panicking Spanish captains into cutting their anchors and scattering into English broadsides at Gravelines.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (eight fireships at Calais on 7 August 1588 scattering anchorless Spanish galleons before Gravelines)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Armada campaign was the midnight fireship attack at Calais on 7 August 1588, forcing panicked Spanish captains to cut their anchors.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• At the Battle of Gravelines on 8 August, faster English race-built galleons shattered Spain’s scattered formation with close-range broadsides.<br>• Fierce Atlantic gales wrecked dozens of retreating Spanish ships along the Scottish and Irish coasts."
               }
             }
           },
@@ -15395,9 +15395,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 3 (KT3 Booklet)",
             "question": "1(a). Describe one feature of sport and pastimes in early Elizabethan England. [2 marks]",
-            "model": "<p>One feature of sport and pastimes in early Elizabethan England was sharp division by social class alongside shared blood sports. While nobles practised expensive pursuits like hunting deer, hawking, and real tennis, all social ranks attended Southwark arenas such as the Paris Garden to gamble on bear-baiting and cockfighting.</p>",
+            "model": "<p>One feature of Elizabethan sport was division by social class, with nobles hunting deer and hawking while poorer labourers played rough mob football.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -15408,19 +15408,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of Elizabethan sport and pastimes was that different social classes took part in different leisure activities.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. noble deer hunting and real tennis, or bear-baiting at Southwark's Paris Garden) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Rich and poor people enjoyed different sports.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of sport and pastimes in early Elizabethan England was sharp division by social class alongside shared blood sports. While nobles practised expensive pursuits like hunting deer, hawking, and real tennis, all social ranks attended Southwark arenas such as the Paris Garden to gamble on bear-baiting and cockfighting.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (noble deer hunting, hawking, real tennis, and all classes gambling on bear-baiting at the Paris Garden)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Elizabethan sport was division by social class, with nobles hunting deer and hawking while poorer labourers played rough mob football.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Spectator blood sports like bear-baiting and cockfighting drew crowds of all social classes who gambled on the outcome.<br>• Purpose-built London theatres like The Theatre (1576) offered penny standing tickets in the pit alongside covered gallery seats for the gentry."
               }
             }
           },
@@ -15430,9 +15430,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(a) (KT3 Booklet)",
             "question": "1(b). Describe one feature of education in the home in early Elizabethan England. [2 marks]",
-            "model": "<p>One feature of education in the home was private tuition for children of the nobility. Wealthy noble boys and girls were taught at home by university-educated tutors in Latin, French, music, dancing, and horse-riding, though noble girls also learned needlework and household management.</p>",
+            "model": "<p>One feature of education in the home was private tuition for noble children, learning Latin, French, music, and riding from university-educated tutors.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -15443,19 +15443,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of education in the home was that wealthy noble children were taught privately inside their own households.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. private tutors teaching Latin, French, and horse-riding, or noble girls learning needlework) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Wealthy children were taught at home by tutors.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of education in the home was private tuition for children of the nobility. Wealthy noble boys and girls were taught at home by university-educated tutors in Latin, French, music, dancing, and horse-riding, though noble girls also learned needlework and household management.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (private tutors teaching Latin, French, music, and riding, while noble girls learned needlework and household skills)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of education in the home was private tuition for noble children, learning Latin, French, music, and riding from university-educated tutors.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Noble teenagers were often sent to another aristocratic household to complete their training in courtly manners and estate management.<br>• Noble girls learned languages, music, needlework, and household medicine rather than attending grammar schools or universities."
               }
             }
           },
@@ -17253,9 +17253,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 5 (KT3 Booklet)",
             "question": "1(a). Describe one feature of policies towards the poor in early Elizabethan England. [2 marks]",
-            "model": "<p>One feature of Elizabethan policies towards the poor was combining harsh physical punishment for idle vagrants with compulsory local taxation for genuine relief. Under the 1572 Vagabonds Act, JPs levied a compulsory parish poor rate to support the impotent poor while ordering unlicensed sturdy beggars to be whipped and bored through the ear with a hot iron.</p>",
+            "model": "<p>One feature of Elizabethan poor policy was the 1572 Vagabonds Act, which introduced a compulsory local poor rate alongside whipping for unlicensed beggars.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -17266,19 +17266,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of policies towards the poor in early Elizabethan England was punishing beggars harshly while helping genuinely needy people.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. the 1572 Vagabonds Act poor rate and ear-boring, or the 1576 Poor Relief Act) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Laws punished beggars and raised money for the poor.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Elizabethan policies towards the poor was combining harsh physical punishment for idle vagrants with compulsory local taxation for genuine relief. Under the 1572 Vagabonds Act, JPs levied a compulsory parish poor rate to support the impotent poor while ordering unlicensed sturdy beggars to be whipped and bored through the ear with a hot iron.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (the 1572 Vagabonds Act's compulsory parish poor rate alongside whipping and ear-boring for sturdy beggars)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Elizabethan poor policy was the 1572 Vagabonds Act, which introduced a compulsory local poor rate alongside whipping for unlicensed beggars.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• The 1576 Poor Relief Act ordered parishes to supply raw wool and flax so able-bodied unemployed people could earn a living.<br>• Persistent vagrants who refused work were sent to Houses of Correction (Bridewells) for hard labour."
               }
             }
           },
@@ -17288,9 +17288,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(c) (KT3 Booklet)",
             "question": "1(b). Describe one feature of changing attitudes towards the poor in early Elizabethan England. [2 marks]",
-            "model": "<p>One feature of changing attitudes towards the poor was Parliament’s recognition by the 1576 Poor Relief Act that some able-bodied people were genuinely unemployed rather than lazy criminals, leading parishes to provide raw wool and flax so the deserving unemployed could earn a living.</p>",
+            "model": "<p>One feature of changing attitudes was distinguishing between the \"impotent poor\" unable to work through age or illness and \"able-bodied\" vagrants.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -17301,19 +17301,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of changing attitudes towards the poor was realising that some able-bodied adults wanted work rather than choosing idleness.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. the 1576 Poor Relief Act giving unemployed workers raw wool or flax to spin) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>People started realising not all poor people were lazy.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of changing attitudes towards the poor was Parliament’s recognition by the 1576 Poor Relief Act that some able-bodied people were genuinely unemployed rather than lazy criminals, leading parishes to provide raw wool and flax so the deserving unemployed could earn a living.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (recognising genuine unemployment in the 1576 Poor Relief Act by supplying parish stocks of wool and flax)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of changing attitudes was distinguishing between the \"impotent poor\" unable to work through age or illness and \"able-bodied\" vagrants.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Parliament recognised by 1576 that enclosure and cloth-trade slumps caused genuine unemployment rather than mere idleness.<br>• Rising fear of wandering vagabonds spreading crime and plague pushed JPs to fund organised parish relief."
               }
             }
           },
@@ -19106,9 +19106,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 7 (KT3 Booklet)",
             "question": "1(a). Describe one feature of the impact of new technology on ships and sailing. [2 marks]",
-            "model": "<p>One feature of the impact of new technology on sailing was accurate open-ocean navigation using brass astrolabes, quadrants, and Gerardus Mercator’s 1569 world map projection. By plotting true compass bearings as straight lines and measuring star latitude accurately, English captains could sail safely across vast oceans out of sight of coastlines.</p>",
+            "model": "<p>One feature of new sailing technology was using quadrants and astrolabes, allowing navigators to calculate latitude accurately from the sun and stars.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -19119,19 +19119,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of new technology on sailing was that improved navigation instruments helped English captains steer more accurately across oceans.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. brass astrolabes and quadrants, Mercator's 1569 world map, or race-built galleons) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Sailors used new instruments to find their way at sea.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the impact of new technology on sailing was accurate open-ocean navigation using brass astrolabes, quadrants, and Gerardus Mercator’s 1569 world map projection. By plotting true compass bearings as straight lines and measuring star latitude accurately, English captains could sail safely across vast oceans out of sight of coastlines.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (brass astrolabes and quadrants to measure latitude alongside Gerardus Mercator's accurate 1569 world map)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of new sailing technology was using quadrants and astrolabes, allowing navigators to calculate latitude accurately from the sun and stars.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Mercator’s 1569 map projection plotted accurate compass bearings across open oceans.<br>• John Hawkins’s faster, lower-built race-built galleons carried heavier broadside cannon and handled Atlantic storms better."
               }
             }
           },
@@ -19141,9 +19141,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 13 • Workout 1(d) (KT3 Booklet)",
             "question": "1(b). Describe one feature of Drake’s circumnavigation of the globe. [2 marks]",
-            "model": "<p>One feature of Drake’s 1577–80 circumnavigation was raiding Spanish Pacific ports and treasure ships along South America. Sailing the Golden Hind through the Strait of Magellan, Drake captured the Spanish galleon Cacafuego carrying £140,000 in silver and jewels before crossing the Pacific home.</p>",
+            "model": "<p>One feature of Drake’s circumnavigation was claiming \"Nova Albion\" (California) for Elizabeth in 1579, encouraging future English overseas colonization.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -19154,19 +19154,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of Drake's circumnavigation was attacking Spanish ports and capturing huge amounts of silver and treasure at sea.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. sailing the Golden Hind in 1577–80 or capturing £140,000 from the Spanish ship Cacafuego) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Drake sailed all the way around the world in 1577–80.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Drake’s 1577–80 circumnavigation was raiding Spanish Pacific ports and treasure ships along South America. Sailing the Golden Hind through the Strait of Magellan, Drake captured the Spanish galleon Cacafuego carrying £140,000 in silver and jewels before crossing the Pacific home.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (sailing the Golden Hind through the Strait of Magellan and seizing £140,000 from the Cacafuego)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Drake’s circumnavigation was claiming \"Nova Albion\" (California) for Elizabeth in 1579, encouraging future English overseas colonization.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Sailing the Golden Hind, Drake raided unguarded Spanish Pacific ports and returned with roughly £400,000 of treasure.<br>• Drake’s survival proved English ships could cross the Pacific and Indian Oceans, boosting merchant investment in trade companies."
               }
             }
           },
@@ -21067,9 +21067,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 11 (KT3 Booklet)",
             "question": "1(a). Describe one feature of the significance of Raleigh in the attempted colonisation of Virginia. [2 marks]",
-            "model": "<p>One feature of Raleigh’s significance was masterminding, funding, and promoting the entire Virginia venture despite Elizabeth forbidding him to sail in person. Armed with his 1584 royal patent, Raleigh sent Barlowe’s reconnaissance voyage, named ‘Virginia’ to honour the Queen, commissioned Richard Hakluyt’s propaganda, and recruited court investors and colonists.</p>",
+            "model": "<p>One feature of Raleigh’s significance was raising private investment and royal backing under his 1584 patent, since Elizabeth forbade him from sailing himself.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -21080,19 +21080,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of Raleigh's significance was that he organised and raised money for the expeditions sent to settle Virginia.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. the March 1584 royal patent, raising £40,000, or sending Barlowe's 1584 scouting voyage) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>Raleigh organised and paid for voyages to Virginia.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of Raleigh’s significance was masterminding, funding, and promoting the entire Virginia venture despite Elizabeth forbidding him to sail in person. Armed with his 1584 royal patent, Raleigh sent Barlowe’s reconnaissance voyage, named ‘Virginia’ to honour the Queen, commissioned Richard Hakluyt’s propaganda, and recruited court investors and colonists.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (Raleigh's 1584 royal patent, Barlowe's scouting trip, naming Virginia, and Richard Hakluyt's promotional writing)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Raleigh’s significance was raising private investment and royal backing under his 1584 patent, since Elizabeth forbade him from sailing himself.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Raleigh dispatched Barlowe’s 1584 reconnaissance voyage and brought Manteo and Wanchese to England to learn Algonquian.<br>• He commissioned Richard Hakluyt’s \"Discourse of Western Planting\" to persuade investors and the Crown to back North American colonies."
               }
             }
           },
@@ -21102,9 +21102,9 @@
             "marks": 2,
             "workbook_badge": "In Printed Workbook • Page 14 • Mini-Mock 1(b) (KT3 Booklet)",
             "question": "1(b). Describe one feature of the first settlement in Virginia. [2 marks]",
-            "model": "<p>One feature of the first Virginia settlement at Roanoke (1585–86) was its flawed recruitment of 107 all-male colonists under Ralph Lane and Richard Grenville. Roughly half were gentlemen soldiers seeking gold rather than skilled farmers capable of growing crops to make the colony self-sufficient.</p>",
+            "model": "<p>One feature of the first Virginia settlement (1585–86) was a shortage of farmers among its 107 all-male colonists, leaving Roanoke reliant on Algonquian food supplies.</p>",
             "scaffolding": {
-              "acronym": "1 Feature (1m) + 1 Specific Fact (1m) • 3m",
+              "acronym": "1 Feature [1m] + 1 Simple Supporting Fact [1m] • 2m",
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
@@ -21115,19 +21115,19 @@
             },
             "model_tiers": {
               "tier_1m": {
-                "title": "1/2 Simple Statement",
+                "title": "1/2 Feature Only",
                 "score": "1 / 2 Marks",
-                "level": "AO1 (1 Mark — Unsupported Feature)",
-                "text": "<p>One feature of the first settlement in Virginia was that the colonists ran short of food and struggled to survive.</p>",
-                "verdict": "1/2 marks — Valid feature identified, but add one specific fact (e.g. 107 male colonists lacking farmers, ruined seed corn on the Tiger, or fighting Chief Wingina) for 2/2."
+                "level": "AO1 (1 Mark — Valid Feature Without Detail)",
+                "text": "<p>The first Roanoke settlers ran short of food.</p>",
+                "verdict": "1/2 marks — Identifies a valid feature, but needs one brief supporting fact after a comma to gain the second mark."
               },
               "tier_2m": {
-                "title": "2/2 Grade 9 Exam ★",
+                "title": "2/2 Full Marks ★",
                 "score": "2 / 2 Marks",
-                "level": "AO1 Full Marks (Supported Feature)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the first Virginia settlement at Roanoke (1585–86) was its flawed recruitment of 107 all-male colonists under Ralph Lane and Richard Grenville. Roughly half were gentlemen soldiers seeking gold rather than skilled farmers capable of growing crops to make the colony self-sufficient.</p>",
-                "verdict": "2/2 marks — Clear feature supported by precise historical detail (sending 107 all-male soldiers and gentlemen under Ralph Lane with too few skilled farmers)."
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the first Virginia settlement (1585–86) was a shortage of farmers among its 107 all-male colonists, leaving Roanoke reliant on Algonquian food supplies.</p>",
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• The flagship Tiger struck a sandbar on arrival, ruining seawater-soaked seed corn and preserved food.<br>• Governor Ralph Lane’s killing of Chief Wingina destroyed local trade relations, forcing the colonists to abandon Roanoke with Drake in June 1586."
               }
             }
           },

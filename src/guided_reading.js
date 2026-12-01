@@ -1,5 +1,6 @@
 import { getAssetUrl } from './engine/assets.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { LITERARY_FURTHER_READING } from './data/literary_further_reading.js';
 import {
   getCleanPathForReading,
   buildCleanReadingPageTitle,
@@ -39,11 +40,13 @@ function loadComfortPrefs() {
           tint: ['white', 'cream', 'sage'].includes(parsed.tint) ? parsed.tint : 'white',
           font: parsed.font === 'sans' ? 'sans' : 'serif',
           size: parsed.size === 'large' ? 'large' : 'normal',
+          readMode: ['aloud', 'listen', 'shared'].includes(parsed.readMode) ? parsed.readMode : 'aloud',
+          turnsSwapped: Boolean(parsed.turnsSwapped),
         };
       }
     }
   } catch (_) {}
-  return { tint: 'white', font: 'serif', size: 'normal' };
+  return { tint: 'white', font: 'serif', size: 'normal', readMode: 'aloud', turnsSwapped: false };
 }
 
 function saveComfortPrefs(prefs) {
@@ -56,6 +59,11 @@ function saveComfortPrefs(prefs) {
 
 export function cancelReadingSpeech() {
   cancelSpeech();
+  if (typeof window !== 'undefined' && window.speechSynthesis) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch (_) {}
+  }
 }
 
 function speakVocabularyTerm(termText, btnEl) {
@@ -257,6 +265,9 @@ export function ensureGuidedReadingStyles() {
     .reading-extract-sheet.sheet-wide {
       max-width: 75ch;
     }
+    .reading-extract-sheet.plain-english-open {
+      max-width: 100%;
+    }
     .reading-extract-sheet.tint-cream {
       background: #fdf8eb;
       border-color: #e9dcc0;
@@ -264,6 +275,218 @@ export function ensureGuidedReadingStyles() {
     .reading-extract-sheet.tint-sage {
       background: #f1f7f2;
       border-color: #cbe0cf;
+    }
+    .reading-mode-bar {
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .reading-mode-segmented {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: #e2e8f0;
+      border-radius: 8px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .reading-mode-btn {
+      border: none;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 0.79rem;
+      font-weight: 800;
+      font-family: 'Inter', sans-serif;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      color: #334155;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .reading-mode-btn:hover {
+      color: #0f172a;
+      background: rgba(255, 255, 255, 0.55);
+    }
+    .reading-mode-btn.is-active {
+      background: #1e3a8a;
+      color: #ffffff;
+      box-shadow: 0 1px 4px rgba(30, 58, 138, 0.28);
+    }
+    .reading-plain-toggle-btn {
+      border: 1.5px solid #6366f1;
+      background: #eef2ff;
+      color: #3730a3;
+      border-radius: 7px;
+      padding: 6px 12px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      font-family: 'Inter', sans-serif;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .reading-plain-toggle-btn.is-active {
+      background: #4f46e5;
+      color: #ffffff;
+      border-color: #4338ca;
+    }
+    .reading-mode-helper {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 8px 13px;
+      margin-bottom: 12px;
+      font-size: 0.81rem;
+      color: #1e3a8a;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .reading-mode-helper.is-shared-helper {
+      background: #f0fdf4;
+      border-color: #86efac;
+      color: #14532d;
+    }
+    .audio-docked-bar.audio-bar-emphasized {
+      border-color: #38bdf8;
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.28), 0 8px 20px rgba(15, 23, 42, 0.22);
+    }
+    .reading-extract-columns {
+      display: block;
+    }
+    .reading-extract-sheet.plain-english-open .reading-extract-columns {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .reading-col-pill {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid #e2e8f0;
+    }
+    .reading-extract-sheet.plain-english-open .reading-col-pill {
+      display: flex;
+    }
+    #extract-plain-english-panel {
+      display: none;
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-left: 4px solid #4f46e5;
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .reading-extract-sheet.plain-english-open #extract-plain-english-panel {
+      display: block;
+    }
+    .plain-english-listen-btn {
+      border: 1px solid #6366f1;
+      background: #ffffff;
+      color: #3730a3;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .plain-english-listen-btn.is-speaking {
+      background: #4f46e5;
+      color: #ffffff;
+    }
+    .reading-extract-sheet.mode-shared [data-turn] {
+      position: relative;
+      padding: 12px 15px 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 1.15rem !important;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .reading-extract-sheet.mode-shared [data-turn]::before {
+      display: inline-block;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.67rem;
+      font-weight: 900;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .reading-extract-sheet.mode-shared:not(.turns-swapped) [data-turn="a"],
+    .reading-extract-sheet.mode-shared.turns-swapped [data-turn="b"] {
+      background: rgba(37, 99, 235, 0.055);
+      border-left: 4px solid #2563eb;
+    }
+    .reading-extract-sheet.mode-shared:not(.turns-swapped) [data-turn="b"],
+    .reading-extract-sheet.mode-shared.turns-swapped [data-turn="a"] {
+      background: rgba(5, 150, 105, 0.065);
+      border-left: 4px solid #059669;
+    }
+    .reading-extract-sheet.mode-shared:not(.is-upper-ks3):not(.turns-swapped) [data-turn="a"]::before,
+    .reading-extract-sheet.mode-shared:not(.is-upper-ks3).turns-swapped [data-turn="b"]::before {
+      content: "ADULT READS";
+      background: #dbeafe;
+      color: #1e40af;
+    }
+    .reading-extract-sheet.mode-shared:not(.is-upper-ks3):not(.turns-swapped) [data-turn="b"]::before,
+    .reading-extract-sheet.mode-shared:not(.is-upper-ks3).turns-swapped [data-turn="a"]::before {
+      content: "CHILD'S TURN";
+      background: #d1fae5;
+      color: #065f46;
+    }
+    .reading-extract-sheet.mode-shared.is-upper-ks3:not(.turns-swapped) [data-turn="a"]::before,
+    .reading-extract-sheet.mode-shared.is-upper-ks3.turns-swapped [data-turn="b"]::before {
+      content: "READER A";
+      background: #dbeafe;
+      color: #1e40af;
+    }
+    .reading-extract-sheet.mode-shared.is-upper-ks3:not(.turns-swapped) [data-turn="b"]::before,
+    .reading-extract-sheet.mode-shared.is-upper-ks3.turns-swapped [data-turn="a"]::before {
+      content: "READER B";
+      background: #d1fae5;
+      color: #065f46;
+    }
+    .reading-go-further-drawer {
+      margin-top: 18px;
+      background: #fffbeb;
+      border: 1.5px solid #fcd34d;
+      border-left: 5px solid #d97706;
+      border-radius: 10px;
+      padding: 12px 18px;
+    }
+    .reading-go-further-drawer > summary {
+      list-style: none;
+      cursor: pointer;
+      outline: none;
+      user-select: none;
+    }
+    .reading-go-further-drawer > summary::-webkit-details-marker {
+      display: none;
+    }
+    .reading-go-further-drawer[open] .go-further-chevron {
+      transform: rotate(180deg);
     }
     .reading-extract-body {
       font-family: 'Lora', Georgia, Cambria, serif;
@@ -362,14 +585,31 @@ export function ensureGuidedReadingStyles() {
       .reading-mobile-select-wrap,
       .reading-howto-drawer,
       .reading-hero-cover-col,
+      .reading-mode-bar,
+      .reading-mode-helper,
+      .reading-col-pill,
+      #extract-plain-english-panel,
       .audio-docked-bar,
       .reading-comfort-toolbar,
       .reading-story-check-card,
+      .reading-go-further-drawer,
       .reading-staff-cold-call,
       .reading-optional-quiz-bar,
       .parent-guide-details,
       .no-print-reading {
         display: none !important;
+      }
+      .reading-extract-sheet.mode-shared [data-turn] {
+        background: transparent !important;
+        border-left: none !important;
+        padding: 0 !important;
+      }
+      .reading-extract-sheet.mode-shared [data-turn]::before {
+        display: none !important;
+        content: none !important;
+      }
+      .reading-extract-sheet.plain-english-open .reading-extract-columns {
+        display: block !important;
       }
       .print-only-homework-header {
         display: flex !important;
@@ -440,6 +680,13 @@ export function ensureGuidedReadingStyles() {
         font-size: 9pt;
         font-weight: 700;
         color: #000000;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .reading-extract-sheet.plain-english-open .reading-extract-columns {
+        grid-template-columns: 1fr !important;
+        gap: 16px !important;
       }
     }
 
@@ -530,6 +777,16 @@ export function ensureGuidedReadingStyles() {
         max-width: 100% !important;
         padding: 14px 13px !important;
         border-radius: 9px !important;
+      }
+      .reading-mode-bar {
+        padding: 9px 10px !important;
+      }
+      .reading-mode-btn {
+        padding: 5px 9px !important;
+        font-size: 0.74rem !important;
+      }
+      .reading-go-further-drawer {
+        padding: 11px 12px !important;
       }
       .reading-extract-body {
         font-size: 1.06rem !important;
@@ -919,7 +1176,7 @@ function renderCollapsibleHowToHTML(isUpperKs3, noun) {
           <strong style="color: #1d4ed8;">1. Key Words (1 min):</strong> Check the helpful terms (tap any blue pill to hear it spoken).
         </div>
         <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 7px; padding: 8px 11px; font-size: 0.81rem; color: #1e293b; line-height: 1.4;">
-          <strong style="color: #1d4ed8;">2. Read Aloud (2–3 mins):</strong> Read the ${noun.lower} aloud or press <strong>Listen</strong> to follow along.
+          <strong style="color: #1d4ed8;">2. Read Together (2–3 mins):</strong> Pick a mode—<strong>${isUpperKs3 ? 'Read Aloud' : 'Parent Reads Aloud'}</strong>, <strong>Listen Together</strong>, or <strong>${isUpperKs3 ? 'Shared Read' : 'Take Turns'}</strong>.
         </div>
         <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 7px; padding: 8px 11px; font-size: 0.81rem; color: #1e293b; line-height: 1.4;">
           <strong style="color: #1d4ed8;">3. Discuss & Check (2 mins):</strong> Talk through the 3 prompts and tap the 3-question check.
@@ -1044,6 +1301,83 @@ function renderBottomPracticeSectionHTML(readingData, unitId, lessonIndex, actua
   `;
 }
 
+function extractStretchPrompt(readingData) {
+  const raw = String(readingData?.hinge_question || '').trim();
+  if (!raw) return '';
+  const shareMatch = raw.match(/<strong>\s*Share:\s*<\/strong>\s*([\s\S]+)$/i);
+  const picked = shareMatch ? shareMatch[1] : raw;
+  return picked.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function renderGoFurtherDrawerHTML(readingData, unitId, isUpperKs3) {
+  const stretchPrompt = extractStretchPrompt(readingData);
+  const books = Array.isArray(LITERARY_FURTHER_READING[unitId])
+    ? LITERARY_FURTHER_READING[unitId]
+    : [];
+
+  if (!stretchPrompt && books.length === 0) return '';
+
+  return `
+    <details class="reading-go-further-drawer no-print-reading">
+      <summary style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+        <span style="display: inline-flex; align-items: center; gap: 9px;">
+          <span style="width: 26px; height: 26px; border-radius: 50%; background: #d97706; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-size: 0.78rem; flex-shrink: 0;">
+            <i class="fa-solid fa-compass"></i>
+          </span>
+          <span style="font-size: 0.94rem; font-weight: 800; color: #78350f;">
+            Want to Go Further? ${isUpperKs3 ? '(Deeper Debate & Reading Next)' : '(Curious Minds & Books to Read Next)'}
+          </span>
+        </span>
+        <span style="display: inline-flex; align-items: center; gap: 8px;">
+          <span style="font-size: 0.71rem; font-weight: 700; color: #92400e; background: #fef3c7; border: 1px solid #fde68a; padding: 2px 9px; border-radius: 999px;">
+            Optional Stretch
+          </span>
+          <i class="fa-solid fa-chevron-down go-further-chevron" style="font-size: 0.75rem; color: #b45309; transition: transform 0.15s ease;"></i>
+        </span>
+      </summary>
+      <div style="margin-top: 12px; padding-top: 12px; border-top: 1px dashed #fcd34d; display: flex; flex-direction: column; gap: 12px;">
+        ${
+          stretchPrompt
+            ? `<div style="background: #ffffff; border: 1px solid #fde68a; border-radius: 8px; padding: 11px 14px;">
+                <div style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #b45309; margin-bottom: 4px;">
+                  Big Curiosity Question
+                </div>
+                <div style="font-size: 0.91rem; font-weight: 700; color: #0f172a; line-height: 1.46;">
+                  ${stretchPrompt}
+                </div>
+              </div>`
+            : ''
+        }
+        ${
+          books.length > 0
+            ? `<div>
+                <div style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #92400e; margin-bottom: 7px;">
+                  Real Books to Explore Next
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 9px;">
+                  ${books
+                    .map(
+                      (bk) => `
+                    <div style="background: #ffffff; border: 1px solid #fde68a; border-radius: 8px; padding: 10px 13px;">
+                      <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 3px; flex-wrap: wrap;">
+                        <strong style="font-size: 0.88rem; color: #0f172a;">${bk.title}</strong>
+                        <span style="font-size: 0.68rem; font-weight: 800; color: #92400e; background: #fef3c7; padding: 1px 7px; border-radius: 999px;">${bk.kind}</span>
+                      </div>
+                      <div style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 4px;">by ${bk.author}</div>
+                      <div style="font-size: 0.81rem; color: #334155; line-height: 1.42;">${bk.pitch}</div>
+                    </div>
+                  `
+                    )
+                    .join('')}
+                </div>
+              </div>`
+            : ''
+        }
+      </div>
+    </details>
+  `;
+}
+
 function normalizeInlineMarkdown(htmlStr) {
   return String(htmlStr || '')
     .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
@@ -1058,11 +1392,12 @@ function formatExtractBlocksHTML(bodyExtractOnly) {
     .filter(Boolean);
 
   return chunks
-    .map((chunk) => {
+    .map((chunk, idx) => {
+      const turn = idx % 2 === 0 ? 'a' : 'b';
       if (/^<div\s+class=["']reading-stanza["']/i.test(chunk)) {
-        return chunk;
+        return chunk.replace(/^<div\b/i, `<div data-turn="${turn}"`);
       }
-      return `<p class="reading-prose-para">${chunk}</p>`;
+      return `<p class="reading-prose-para" data-turn="${turn}">${chunk}</p>`;
     })
     .join('');
 }
@@ -1410,6 +1745,41 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
       : [];
 
     const comfort = loadComfortPrefs();
+    const readWordCount = cleanText ? cleanText.split(/\s+/).filter(Boolean).length : 0;
+    const estReadMins = Math.max(1, Math.round(readWordCount / 130));
+    const hasPlainEnglish =
+      typeof readingData.plain_english === 'string' && readingData.plain_english.trim().length > 20;
+    const plainEnglishText = hasPlainEnglish ? readingData.plain_english.trim() : '';
+    const plainEnglishClean = plainEnglishText
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const readModeLabels = {
+      aloud: isUpperKs3 ? 'Read Aloud' : 'Parent Reads Aloud',
+      listen: 'Listen Together',
+      shared: isUpperKs3 ? 'Shared Read' : 'Take Turns',
+    };
+    const buildModeHelperHTML = (mode, swapped) => {
+      if (mode === 'listen') {
+        return `<span><i class="fa-solid fa-headphones" style="margin-right: 6px;"></i><strong>Listen Together:</strong> Press <strong>Listen Aloud</strong> below (or tap any sentence) to follow along with the UK narrator.</span>`;
+      }
+      if (mode === 'shared') {
+        const whoStarts = isUpperKs3
+          ? swapped
+            ? 'Reader B starts'
+            : 'Reader A starts'
+          : swapped
+            ? 'Child starts'
+            : 'Adult starts';
+        return `
+          <span><i class="fa-solid fa-people-arrows" style="margin-right: 6px;"></i><strong>${readModeLabels.shared} (${whoStarts}):</strong> Alternate blocks below—blue and green bars show whose turn it is.</span>
+          <button type="button" id="btn-swap-turns" style="background: #ffffff; color: #065f46; border: 1px solid #34d399; border-radius: 6px; padding: 3px 10px; font-size: 0.74rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
+            <i class="fa-solid fa-arrows-rotate"></i> <span>Swap who starts</span>
+          </button>
+        `;
+      }
+      return `<span><i class="fa-solid fa-book-open-reader" style="margin-right: 6px;"></i><strong>${readModeLabels.aloud}:</strong> Read smoothly at your own pace—check Step 1 blue pronunciation pills first if any historical names look unfamiliar.</span>`;
+    };
     const homeworkUrl = buildCleanHomeworkUrl(unitId, lessonIdx, readingData);
     let inlinePrintQr = '';
     try {
@@ -1506,10 +1876,16 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
             ${
               readingData.author_context
                 ? `
-              <div id="author-drawer-${lessonIdx}" style="padding: 10px 13px; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; font-size: 0.86rem; color: #1e293b; line-height: 1.48;">
-                <strong style="color: #1e40af; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.4px; margin-right: 5px;">
-                  <i class="fa-solid fa-compass no-print-reading"></i> Context:
-                </strong>${readingData.author_context}
+              <div id="author-drawer-${lessonIdx}" style="padding: 10px 13px; background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; font-size: 0.86rem; color: #1e293b; line-height: 1.48;">
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 4px;">
+                  <strong style="color: #1e40af; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.4px; display: inline-flex; align-items: center; gap: 5px;">
+                    <i class="fa-solid fa-compass no-print-reading"></i> <span>Before You Start (10 secs)</span>
+                  </strong>
+                  <span class="no-print-reading" style="font-size: 0.71rem; font-weight: 800; color: #1d4ed8; background: #ffffff; border: 1px solid #bfdbfe; padding: 1px 8px; border-radius: 999px;">
+                    ~${estReadMins} min read aloud
+                  </span>
+                </div>
+                <div>${readingData.author_context}</div>
               </div>
             `
                 : ''
@@ -1561,8 +1937,39 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
             </div>
           </div>
 
+          <!-- "How Are You Reading Tonight?" Mode Switcher + Archaic Plain-English Toggle -->
+          <div class="reading-mode-bar no-print-reading">
+            <div style="display: flex; align-items: center; gap: 9px; flex-wrap: wrap;">
+              <span style="font-size: 0.77rem; font-weight: 800; color: #1e293b;">
+                ${isUpperKs3 ? 'Reading Mode:' : 'How are you reading tonight?'}
+              </span>
+              <div class="reading-mode-segmented" role="group" aria-label="Reading mode">
+                <button type="button" class="reading-mode-btn${comfort.readMode === 'aloud' ? ' is-active' : ''}" data-read-mode="aloud">
+                  <i class="fa-solid fa-book-open-reader"></i> <span>${readModeLabels.aloud}</span>
+                </button>
+                <button type="button" class="reading-mode-btn${comfort.readMode === 'listen' ? ' is-active' : ''}" data-read-mode="listen">
+                  <i class="fa-solid fa-headphones"></i> <span>${readModeLabels.listen}</span>
+                </button>
+                <button type="button" class="reading-mode-btn${comfort.readMode === 'shared' ? ' is-active' : ''}" data-read-mode="shared">
+                  <i class="fa-solid fa-people-arrows"></i> <span>${readModeLabels.shared}</span>
+                </button>
+              </div>
+            </div>
+            ${
+              hasPlainEnglish
+                ? `<button type="button" id="btn-toggle-plain-english" class="reading-plain-toggle-btn" aria-pressed="false">
+                    <i class="fa-solid fa-language"></i> <span id="plain-english-btn-label">Plain English Alongside</span>
+                  </button>`
+                : ''
+            }
+          </div>
+
+          <div id="reading-mode-helper" class="reading-mode-helper no-print-reading${comfort.readMode === 'shared' ? ' is-shared-helper' : ''}">
+            ${buildModeHelperHTML(comfort.readMode, comfort.turnsSwapped)}
+          </div>
+
           <!-- Sticky Docked Audio Player (Directly Attached to Step 2!) -->
-          <div class="audio-docked-bar">
+          <div class="audio-docked-bar${comfort.readMode === 'listen' ? ' audio-bar-emphasized' : ''}">
             <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
               <button type="button" id="btn-read-aloud-play" class="btn btn-primary" style="padding: 7px 14px; font-size: 0.86rem; font-weight: 800; background: #2563eb; color: #ffffff; border: 1.5px solid #3b82f6; border-radius: 6px; display: inline-flex; align-items: center; gap: 7px; cursor: pointer; white-space: nowrap; box-shadow: 0 2px 6px rgba(37,99,235,0.35);">
                 <i class="fa-solid fa-play" id="play-icon"></i> <span id="play-btn-text">Listen Aloud</span>
@@ -1602,9 +2009,35 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
           </div>
 
           <!-- Optimal 68ch Reading Sheet (Full-Width on Mobile, Zero Pilcrow Gutter) -->
-          <div id="extract-comfort-sheet" class="reading-extract-sheet ${comfort.size === 'large' ? 'sheet-wide' : ''} ${comfort.tint === 'cream' ? 'tint-cream' : comfort.tint === 'sage' ? 'tint-sage' : ''}">
-            <div id="extract-body-container" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
-              ${formatExtractBlocksHTML(bodyExtractOnly)}
+          <div id="extract-comfort-sheet" class="reading-extract-sheet ${isUpperKs3 ? 'is-upper-ks3 ' : ''}${comfort.readMode === 'shared' ? 'mode-shared ' : ''}${comfort.turnsSwapped ? 'turns-swapped ' : ''}${comfort.size === 'large' ? 'sheet-wide ' : ''}${comfort.tint === 'cream' ? 'tint-cream' : comfort.tint === 'sage' ? 'tint-sage' : ''}">
+            <div class="reading-extract-columns">
+              <div>
+                <div class="reading-col-pill no-print-reading">
+                  <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #1e3a8a; background: #dbeafe; padding: 2px 9px; border-radius: 999px;">
+                    Original Text
+                  </span>
+                </div>
+                <div id="extract-body-container" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
+                  ${formatExtractBlocksHTML(bodyExtractOnly)}
+                </div>
+              </div>
+              ${
+                hasPlainEnglish
+                  ? `<div id="extract-plain-english-panel" class="no-print-reading">
+                      <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #cbd5e1;">
+                        <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #3730a3; background: #e0e7ff; padding: 2px 9px; border-radius: 999px;">
+                          Plain English Meaning
+                        </span>
+                        <button type="button" id="btn-listen-plain-english" class="plain-english-listen-btn">
+                          <i class="fa-solid fa-volume-high"></i> <span id="plain-listen-label">Listen (Plain English)</span>
+                        </button>
+                      </div>
+                      <div id="extract-plain-english-body" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
+                        ${formatExtractBlocksHTML(plainEnglishText)}
+                      </div>
+                    </div>`
+                  : ''
+              }
             </div>
           </div>
 
@@ -1683,6 +2116,9 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
           <!-- 60-Second Interactive 2x2 A/B/C/D Check -->
           ${renderStoryCheckHTML(readingData.story_check, unitId, lessonIdx, noun)}
 
+          <!-- Optional Collapsed Stretch & Library Recommendations -->
+          ${renderGoFurtherDrawerHTML(readingData, unitId, isUpperKs3)}
+
           <!-- Staff-Only 15-Second Monday Cold-Call Check -->
           ${renderStaffColdCallHTML(readingData.monday_cold_call)}
 
@@ -1716,10 +2152,126 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
     // Wire Labeled Comfort Controls (Tint, Segmented Font, A+ Size, Print)
     const sheetEl = target.querySelector('#extract-comfort-sheet');
     const bodyEl = target.querySelector('#extract-body-container');
+    const plainBodyEl = target.querySelector('#extract-plain-english-body');
     const tintBtns = target.querySelectorAll('.comfort-tint-btn');
     const fontOpts = target.querySelectorAll('.comfort-font-opt');
     const sizeBtn = target.querySelector('#btn-comfort-size');
     const printBtn = target.querySelector('#btn-print-single-sheet');
+
+    // Wire "How Are You Reading Tonight?" Mode Switcher + Swap Turns
+    const modeBtns = target.querySelectorAll('.reading-mode-btn');
+    const modeHelperEl = target.querySelector('#reading-mode-helper');
+    const audioBarEl = target.querySelector('.audio-docked-bar');
+
+    const wireSwapTurnsBtn = () => {
+      const swapBtn = target.querySelector('#btn-swap-turns');
+      if (!swapBtn) return;
+      swapBtn.onclick = () => {
+        const cur = loadComfortPrefs();
+        cur.turnsSwapped = !cur.turnsSwapped;
+        saveComfortPrefs(cur);
+        if (sheetEl) sheetEl.classList.toggle('turns-swapped', cur.turnsSwapped);
+        if (modeHelperEl) {
+          modeHelperEl.innerHTML = buildModeHelperHTML(cur.readMode, cur.turnsSwapped);
+          wireSwapTurnsBtn();
+        }
+      };
+    };
+    wireSwapTurnsBtn();
+
+    modeBtns.forEach((btn) => {
+      btn.onclick = () => {
+        const nextMode = btn.dataset.readMode || 'aloud';
+        const cur = loadComfortPrefs();
+        cur.readMode = ['aloud', 'listen', 'shared'].includes(nextMode) ? nextMode : 'aloud';
+        saveComfortPrefs(cur);
+
+        modeBtns.forEach((b) => {
+          b.classList.toggle('is-active', b.dataset.readMode === cur.readMode);
+        });
+        if (sheetEl) {
+          sheetEl.classList.toggle('mode-shared', cur.readMode === 'shared');
+        }
+        if (audioBarEl) {
+          audioBarEl.classList.toggle('audio-bar-emphasized', cur.readMode === 'listen');
+        }
+        if (modeHelperEl) {
+          modeHelperEl.classList.toggle('is-shared-helper', cur.readMode === 'shared');
+          modeHelperEl.innerHTML = buildModeHelperHTML(cur.readMode, cur.turnsSwapped);
+          wireSwapTurnsBtn();
+        }
+      };
+    });
+
+    // Wire 1-Tap Plain English Side-by-Side Toggle + Listen Button
+    const plainToggleBtn = target.querySelector('#btn-toggle-plain-english');
+    const plainListenBtn = target.querySelector('#btn-listen-plain-english');
+    let isSpeakingPlain = false;
+
+    const resetPlainListenUI = () => {
+      isSpeakingPlain = false;
+      if (plainListenBtn) {
+        plainListenBtn.classList.remove('is-speaking');
+        const lbl = plainListenBtn.querySelector('#plain-listen-label');
+        const ico = plainListenBtn.querySelector('i');
+        if (lbl) lbl.textContent = 'Listen (Plain English)';
+        if (ico) ico.className = 'fa-solid fa-volume-high';
+      }
+    };
+
+    if (plainToggleBtn && sheetEl) {
+      plainToggleBtn.onclick = () => {
+        const isOpen = sheetEl.classList.toggle('plain-english-open');
+        plainToggleBtn.classList.toggle('is-active', isOpen);
+        plainToggleBtn.setAttribute('aria-pressed', isOpen ? 'true' : 'false');
+        const lbl = plainToggleBtn.querySelector('#plain-english-btn-label');
+        if (lbl) lbl.textContent = isOpen ? 'Hide Plain English' : 'Plain English Alongside';
+        if (!isOpen && isSpeakingPlain) {
+          cancelReadingSpeech();
+          resetPlainListenUI();
+        }
+      };
+    }
+
+    if (plainListenBtn && plainEnglishClean) {
+      plainListenBtn.onclick = () => {
+        if (isSpeakingPlain) {
+          cancelReadingSpeech();
+          resetPlainListenUI();
+          return;
+        }
+        cancelReadingSpeech();
+        if (typeof window === 'undefined' || !window.speechSynthesis) return;
+        try {
+          const utter = new SpeechSynthesisUtterance(plainEnglishClean);
+          utter.lang = 'en-GB';
+          utter.rate = getSpeechRate() || 1.0;
+          const voices = window.speechSynthesis.getVoices() || [];
+          const wantMale = getVoiceGender() === 'male';
+          const ukVoices = voices.filter((v) => /en[-_]GB/i.test(v.lang));
+          const preferred =
+            ukVoices.find((v) =>
+              wantMale
+                ? /male|ryan|george|daniel|oliver/i.test(v.name)
+                : /female|sonia|libby|serena|kate|hazel/i.test(v.name)
+            ) ||
+            ukVoices.find((v) => /natural|google/i.test(v.name)) ||
+            ukVoices[0];
+          if (preferred) utter.voice = preferred;
+          isSpeakingPlain = true;
+          plainListenBtn.classList.add('is-speaking');
+          const lbl = plainListenBtn.querySelector('#plain-listen-label');
+          const ico = plainListenBtn.querySelector('i');
+          if (lbl) lbl.textContent = 'Stop Plain English';
+          if (ico) ico.className = 'fa-solid fa-stop';
+          utter.onend = resetPlainListenUI;
+          utter.onerror = resetPlainListenUI;
+          window.speechSynthesis.speak(utter);
+        } catch (_) {
+          resetPlainListenUI();
+        }
+      };
+    }
 
     tintBtns.forEach((btn) => {
       btn.onclick = () => {
@@ -1743,6 +2295,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
         cur.font = opt.dataset.font === 'sans' ? 'sans' : 'serif';
         saveComfortPrefs(cur);
         if (bodyEl) bodyEl.classList.toggle('font-sans', cur.font === 'sans');
+        if (plainBodyEl) plainBodyEl.classList.toggle('font-sans', cur.font === 'sans');
         fontOpts.forEach((b) => {
           const active = b.dataset.font === cur.font;
           b.style.background = active ? '#1e3a8a' : 'transparent';
@@ -1758,6 +2311,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
         saveComfortPrefs(cur);
         const isLarge = cur.size === 'large';
         if (bodyEl) bodyEl.classList.toggle('size-large', isLarge);
+        if (plainBodyEl) plainBodyEl.classList.toggle('size-large', isLarge);
         if (sheetEl) sheetEl.classList.toggle('sheet-wide', isLarge);
         sizeBtn.style.background = isLarge ? '#1e3a8a' : '#f8fafc';
         sizeBtn.style.color = isLarge ? '#ffffff' : '#1e293b';
@@ -1975,6 +2529,10 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
 
     if (playBtn && extractContainer) {
       playBtn.onclick = () => {
+        if (isSpeakingPlain) {
+          cancelReadingSpeech();
+          resetPlainListenUI();
+        }
         readAloudContainer(extractContainer, {
           playBtn,
           stopBtn,
@@ -1986,7 +2544,10 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
       };
     }
     if (stopBtn) {
-      stopBtn.onclick = () => { cancelSpeech(); };
+      stopBtn.onclick = () => {
+        cancelReadingSpeech();
+        resetPlainListenUI();
+      };
     }
   }
 }

@@ -10,10 +10,12 @@ import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
 
 let searchIndex = [];
 let isInitialized = false;
-let activeFilter = 'all'; // 'all' | 'resource' | 'figure' | 'vocab' | 'source' | 'lesson' | 'timeline'
+let activeFilter = 'all'; // 'all' | 'resource' | 'figure' | 'vocab' | 'source' | 'lesson' | 'timeline' | 'exam'
 let activeStageFilter = 'all'; // 'all' | 'this_unit' | 'Key Stage 2' | 'Key Stage 3' | 'GCSE'
 let currentResults = [];
 let selectedResultIndex = -1;
+let searchDebounceTimer = null;
+let isHydratingFullDb = false;
 
 const RECENT_SEARCHES_KEY = 'hh_recent_searches_v1';
 
@@ -182,12 +184,46 @@ function getYearStageBadge(unitId) {
 }
 
 /**
+ * Pre-computes a compact lowercase searchable text blob for each lesson ONCE per unit,
+ * eliminating hundreds of redundant JSON.stringify(l) calls during index construction.
+ */
+function buildLessonSearchBlobs(lessons) {
+  if (!Array.isArray(lessons) || !lessons.length) return [];
+  return lessons.map((l) => {
+    const parts = [
+      l.title || '',
+      l.enquiry || '',
+      l.subtitle || '',
+      l.key_individual?.name || '',
+    ];
+    if (Array.isArray(l.narrative_blocks)) {
+      for (const nb of l.narrative_blocks) {
+        if (nb.title) parts.push(nb.title);
+        if (nb.theme_heading) parts.push(nb.theme_heading);
+        if (nb.text) parts.push(nb.text);
+      }
+    }
+    const vocabList = l.vocab || l.vocabulary || l.flashcards;
+    if (Array.isArray(vocabList)) {
+      for (const v of vocabList) {
+        if (v.term) parts.push(v.term);
+      }
+    }
+    return {
+      titleLower: ((l.title || '') + ' ' + (l.enquiry || '') + ' ' + (l.subtitle || '')).toLowerCase(),
+      kiLower: (l.key_individual?.name || '').toLowerCase(),
+      bodyLower: parts.join(' ').toLowerCase(),
+    };
+  });
+}
+
+/**
  * Intelligently resolves the most relevant lesson index for a key historical figure
  * by scoring lesson titles, enquiries, key individuals, and text occurrences.
  */
-function findBestLessonIndexForFigure(ki, lessons) {
+function findBestLessonIndexForFigure(ki, lessonBlobs) {
   if (typeof ki.lessonIndex === 'number') return ki.lessonIndex;
-  if (!lessons || !lessons.length) return 0;
+  if (!lessonBlobs || !lessonBlobs.length) return 0;
 
   const rawName = (ki.name || '').trim().toLowerCase();
   const cleanName = rawName
@@ -199,55 +235,42 @@ function findBestLessonIndexForFigure(ki, lessons) {
   let bestIdx = 0;
   let maxScore = 0;
 
-  lessons.forEach((l, idx) => {
+  for (let idx = 0; idx < lessonBlobs.length; idx++) {
+    const blob = lessonBlobs[idx];
     let score = 0;
-    const lTitle = (
-      (l.title || '') +
-      ' ' +
-      (l.enquiry || '') +
-      ' ' +
-      (l.subtitle || '')
-    ).toLowerCase();
-    const lStr = JSON.stringify(l).toLowerCase();
 
-    // Direct key_individual property match
-    if (l.key_individual && l.key_individual.name) {
-      const kiLName = l.key_individual.name.toLowerCase();
-      if (kiLName.includes(lastName) || (cleanName && kiLName.includes(cleanName))) {
-        score += 100;
-      }
+    if (blob.kiLower && (blob.kiLower.includes(lastName) || (cleanName && blob.kiLower.includes(cleanName)))) {
+      score += 100;
     }
 
-    // Title / Enquiry match
-    if (rawName && lTitle.includes(rawName)) score += 60;
-    else if (cleanName && cleanName.length > 2 && lTitle.includes(cleanName)) score += 45;
-    else if (lastName && lastName.length > 3 && lTitle.includes(lastName)) score += 30;
+    if (rawName && blob.titleLower.includes(rawName)) score += 60;
+    else if (cleanName && cleanName.length > 2 && blob.titleLower.includes(cleanName)) score += 45;
+    else if (lastName && lastName.length > 3 && blob.titleLower.includes(lastName)) score += 30;
 
-    // Body content match count
     if (cleanName && cleanName.length > 2) {
-      let countClean = 0,
-        pos = 0;
-      while ((pos = lStr.indexOf(cleanName, pos)) !== -1) {
+      let countClean = 0;
+      let pos = 0;
+      while ((pos = blob.bodyLower.indexOf(cleanName, pos)) !== -1) {
         countClean++;
         pos += cleanName.length;
       }
       score += countClean * 4;
     }
     if (lastName && lastName.length > 3 && lastName !== cleanName) {
-      let countLast = 0,
-        pos = 0;
-      while ((pos = lStr.indexOf(lastName, pos)) !== -1) {
+      let countLast = 0;
+      let pos = 0;
+      while ((pos = blob.bodyLower.indexOf(lastName, pos)) !== -1) {
         countLast++;
         pos += lastName.length;
       }
-      score += countLast * 1;
+      score += countLast;
     }
 
     if (score > maxScore) {
       maxScore = score;
       bestIdx = idx;
     }
-  });
+  }
 
   return maxScore > 0 ? bestIdx : 0;
 }
@@ -255,9 +278,9 @@ function findBestLessonIndexForFigure(ki, lessons) {
 /**
  * Resolves the best lesson index for a timeline event by matching year and title keywords.
  */
-function findBestLessonIndexForTimeline(te, lessons) {
+function findBestLessonIndexForTimeline(te, lessonBlobs) {
   if (typeof te.lessonIndex === 'number') return te.lessonIndex;
-  if (!lessons || !lessons.length) return 0;
+  if (!lessonBlobs || !lessonBlobs.length) return 0;
 
   const title = (te.title || '').toLowerCase();
   const year = (te.year || '').replace(/[^0-9]/g, '');
@@ -265,16 +288,16 @@ function findBestLessonIndexForTimeline(te, lessons) {
   let bestIdx = 0;
   let maxScore = 0;
 
-  lessons.forEach((l, idx) => {
+  for (let idx = 0; idx < lessonBlobs.length; idx++) {
+    const blob = lessonBlobs[idx];
     let score = 0;
-    const lStr = JSON.stringify(l).toLowerCase();
-    if (year && year.length === 4 && lStr.includes(year)) score += 30;
-    if (title && lStr.includes(title)) score += 40;
+    if (year && year.length === 4 && blob.bodyLower.includes(year)) score += 30;
+    if (title && blob.bodyLower.includes(title)) score += 40;
     if (score > maxScore) {
       maxScore = score;
       bestIdx = idx;
     }
-  });
+  }
 
   return maxScore > 0 ? bestIdx : 0;
 }
@@ -292,6 +315,7 @@ export function buildKeywordSearchIndex(db) {
     const unitTitle = getCleanUnitTitle(unitId, unitData);
     const stageBadge = getYearStageBadge(unitId);
     const lessons = unitData.lessons || unitData.subtopics || [];
+    const lessonBlobs = buildLessonSearchBlobs(lessons);
 
     // 1. Index Key Historical Figures (unitData.key_individuals & unitData.portraits)
     const individuals = unitData.key_individuals || unitData.portraits || [];
@@ -300,7 +324,7 @@ export function buildKeywordSearchIndex(db) {
       const role = (ki.role || ki.title || '').trim();
       const bio = (ki.bio || ki.description || '').trim();
       if (name) {
-        const resolvedLessonIdx = findBestLessonIndexForFigure(ki, lessons);
+        const resolvedLessonIdx = findBestLessonIndexForFigure(ki, lessonBlobs);
         const resolvedLesson = lessons[resolvedLessonIdx];
         index.push({
           type: 'figure',
@@ -331,7 +355,7 @@ export function buildKeywordSearchIndex(db) {
       const year = (te.year || '').trim();
       const detail = (te.detail || te.description || '').trim();
       if (title) {
-        const resolvedLessonIdx = findBestLessonIndexForTimeline(te, lessons);
+        const resolvedLessonIdx = findBestLessonIndexForTimeline(te, lessonBlobs);
         const resolvedLesson = lessons[resolvedLessonIdx];
         index.push({
           type: 'timeline',
@@ -683,6 +707,17 @@ export function buildKeywordSearchIndex(db) {
     }
   }
 
+  // Pre-compute normalized lowercase strings, words, and dedupe keys once per index build
+  for (let i = 0; i < index.length; i++) {
+    const it = index[i];
+    const termLower = (it.term || it.title || '').toLowerCase();
+    const defLower = (it.definition || it.enquiry || it.subtitle || '').toLowerCase();
+    it._termLower = termLower;
+    it._defLower = defLower;
+    it._termWords = termLower.split(/[^a-z0-9]+/).filter(Boolean);
+    it._dedupeKey = `${it.unitId}:${it.type}:${termLower.replace(/[^a-z0-9]/g, '')}`;
+  }
+
   return index;
 }
 
@@ -694,14 +729,14 @@ function escapeRegex(str) {
 }
 
 /**
- * High-precision scoring algorithm with word boundary prioritization, historical alias expansion,
- * active unit context boost, and fuzzy typo tolerance.
+ * High-precision scoring algorithm with word boundary prioritization, pre-computed historical aliases,
+ * active unit context boost, and fast-pathed fuzzy typo tolerance.
  */
-function scoreSearchItem(item, q, qTokens, activeUnit = null) {
+function scoreSearchItem(item, q, qTokens, tokenRegexes, matchedAliasSynonyms, activeUnit = null) {
   let score = 0;
-  const termOrTitle = (item.term || item.title || '').toLowerCase();
-  const defOrEnquiry = (item.definition || item.enquiry || item.subtitle || '').toLowerCase();
-  const termWords = termOrTitle.split(/[^a-z0-9]+/).filter(Boolean);
+  const termOrTitle = item._termLower ?? (item.term || item.title || '').toLowerCase();
+  const defOrEnquiry = item._defLower ?? (item.definition || item.enquiry || item.subtitle || '').toLowerCase();
+  const termWords = item._termWords ?? termOrTitle.split(/[^a-z0-9]+/).filter(Boolean);
 
   // 1. Exact full phrase match in term or title
   if (termOrTitle === q) {
@@ -712,22 +747,23 @@ function scoreSearchItem(item, q, qTokens, activeUnit = null) {
 
   let allTokensMatched = true;
 
-  for (const tok of qTokens) {
-    const wordBoundaryRegex = new RegExp('\\b' + escapeRegex(tok) + '\\b', 'i');
-    const isWordMatch = wordBoundaryRegex.test(termOrTitle);
+  for (let tIdx = 0; tIdx < qTokens.length; tIdx++) {
+    const tok = qTokens[tIdx];
+    const wordBoundaryRegex = tokenRegexes[tIdx];
     const isSubMatch = termOrTitle.includes(tok);
 
-    if (isWordMatch) {
+    if (isSubMatch && wordBoundaryRegex.test(termOrTitle)) {
       score += 160;
     } else if (isSubMatch) {
       score += 75;
     } else {
-      // Check typo / fuzzy match on term words only if no exact match
+      // Check typo / fuzzy match on term words only when token is 4+ chars and length is close
       let foundFuzzy = false;
       if (tok.length >= 4) {
-        for (const w of termWords) {
-          if (w.length >= 4) {
-            const maxDist = tok.length <= 6 ? 1 : 2;
+        const maxDist = tok.length <= 6 ? 1 : 2;
+        for (let wIdx = 0; wIdx < termWords.length; wIdx++) {
+          const w = termWords[wIdx];
+          if (w.length >= 4 && Math.abs(tok.length - w.length) <= maxDist) {
             const dist = damerauLevenshtein(tok, w);
             if (dist <= maxDist) {
               score += dist === 1 ? 110 : 70;
@@ -739,11 +775,8 @@ function scoreSearchItem(item, q, qTokens, activeUnit = null) {
       }
       if (!foundFuzzy) {
         // Fall back to definition match
-        const defWordMatch = wordBoundaryRegex.test(defOrEnquiry);
-        if (defWordMatch) {
-          score += 45;
-        } else if (defOrEnquiry.includes(tok)) {
-          score += 25;
+        if (defOrEnquiry.includes(tok)) {
+          score += wordBoundaryRegex.test(defOrEnquiry) ? 45 : 25;
         } else {
           allTokensMatched = false;
         }
@@ -756,26 +789,26 @@ function scoreSearchItem(item, q, qTokens, activeUnit = null) {
     score += 60;
   }
 
-  // Historical Synonyms / Alias expansion bonus
-  for (const [aliasKey, synonyms] of Object.entries(HISTORICAL_ALIASES)) {
-    if (q.includes(aliasKey) || qTokens.includes(aliasKey)) {
-      for (const syn of synonyms) {
-        if (termOrTitle.includes(syn) || defOrEnquiry.includes(syn)) {
-          score += 75;
-          break;
-        }
+  // Pre-computed Historical Synonyms / Alias expansion bonus
+  if (matchedAliasSynonyms.length > 0) {
+    for (let sIdx = 0; sIdx < matchedAliasSynonyms.length; sIdx++) {
+      const syn = matchedAliasSynonyms[sIdx];
+      if (termOrTitle.includes(syn) || defOrEnquiry.includes(syn)) {
+        score += 75;
+        break;
       }
     }
   }
 
   // Priority boosts for primary historical entities over generic mentions
   if (score > 0) {
-    if (item.type === 'resource') score += 35;
     if (item.type === 'figure') score += 30;
-    if (item.type === 'source') score += 25;
-    if (item.type === 'vocab') score += 20;
-    if (item.type === 'timeline') score += 15;
-    if (item.type === 'lesson') score += 10;
+    else if (item.type === 'lesson') score += 26;
+    else if (item.type === 'vocab') score += 24;
+    else if (item.type === 'source') score += 20;
+    else if (item.type === 'exam') score += 18;
+    else if (item.type === 'timeline') score += 15;
+    else if (item.type === 'resource') score += 12;
 
     // Active Unit priority boost
     if (activeUnit && item.unitId === activeUnit) {
@@ -787,34 +820,75 @@ function scoreSearchItem(item, q, qTokens, activeUnit = null) {
 }
 
 /**
- * Searches the index and returns ranked, deduplicated results.
+ * Single-pass search engine: computes accurate per-type counts AND ranked deduplicated results
+ * in one scan over the index (eliminating redundant double scans per keystroke).
  */
-export function searchCurriculum(
+function searchCurriculumWithCounts(
   query,
   index = searchIndex,
   filter = activeFilter,
   stageFilter = activeStageFilter,
+  maxResults = 25,
 ) {
-  if (!query || !query.trim()) return [];
+  const emptyCounts = {
+    all: 0,
+    exam: 0,
+    resource: 0,
+    lesson: 0,
+    figure: 0,
+    vocab: 0,
+    source: 0,
+    timeline: 0,
+  };
+  if (!query || !query.trim()) return { results: [], counts: emptyCounts };
+
   const q = query.toLowerCase().trim();
   const qTokens = q.split(/\s+/).filter(Boolean);
+  const tokenRegexes = qTokens.map((tok) => new RegExp('\\b' + escapeRegex(tok) + '\\b', 'i'));
   const activeUnit = getActiveUnitId();
 
-  const scored = [];
+  // Pre-compute matching aliases ONCE per query instead of per item
+  const matchedAliasSynonyms = [];
+  for (const [aliasKey, synonyms] of Object.entries(HISTORICAL_ALIASES)) {
+    if (q.includes(aliasKey) || qTokens.includes(aliasKey)) {
+      for (const syn of synonyms) matchedAliasSynonyms.push(syn);
+    }
+  }
 
+  // Pre-compute session & safeguarding guards ONCE per query
+  const staffActive = isStaffModeActive();
   const isMobilePupilSearch =
     typeof document !== 'undefined' &&
     document.body &&
     document.body.classList.contains('hh-mobile-pupil-mode') &&
-    !isStaffModeActive();
+    !staffActive;
 
   const enforceKs2SafeguardFence =
     isKs2ActiveContext(activeUnit) &&
     !(typeof window !== 'undefined' && window.__hhSearchUnlockAllStages === true);
 
-  for (const item of index) {
-    if (item.staffOnly && !isStaffModeActive()) continue;
-    // Primary School Safeguarding Fence: never surface KS3/GCSE (e.g. Shoah / Weimar / Middle East) hits to KS2 pupils
+  const urlParams =
+    typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+  const isLocked = Boolean(
+    urlParams &&
+      (urlParams.get('locked') === 'true' ||
+        urlParams.get('mode') === 'pupil' ||
+        urlParams.get('safeguard') === 'true'),
+  );
+  let hasKs2SessionPortal = false;
+  try {
+    hasKs2SessionPortal =
+      typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks2';
+  } catch (_) {}
+  const isKs2PortalActive =
+    isLocked && (hasKs2SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks2'));
+
+  const scored = [];
+
+  for (let i = 0; i < index.length; i++) {
+    const item = index[i];
+    if (item.staffOnly && !staffActive) continue;
+    // Primary School Safeguarding Fence: never surface KS3/GCSE hits to KS2 pupils
     if (enforceKs2SafeguardFence) {
       if (item.type === 'exam' || !isKs2UnitId(item.unitId)) continue;
     }
@@ -822,31 +896,6 @@ export function searchCurriculum(
     if (isMobilePupilSearch && item.type === 'resource' && item.resourceKind === 'booklet') {
       continue;
     }
-    // Entity type filter
-    if (filter === 'exam' && item.type !== 'exam') continue;
-    if (filter === 'resource' && item.type !== 'resource') continue;
-    if (filter === 'figure' && item.type !== 'figure') continue;
-    if (filter === 'vocab' && item.type !== 'vocab') continue;
-    if (filter === 'source' && item.type !== 'source') continue;
-    if (filter === 'lesson' && item.type !== 'lesson') continue;
-    if (filter === 'timeline' && item.type !== 'timeline') continue;
-
-    // Safety check for locked classroom safeguard sessions (and locked KS2 pupil portal)
-    const urlParams =
-      typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
-    const isLocked =
-      urlParams &&
-      (urlParams.get('locked') === 'true' ||
-        urlParams.get('mode') === 'pupil' ||
-        urlParams.get('safeguard') === 'true');
-    let hasKs2SessionPortal = false;
-    try {
-      hasKs2SessionPortal =
-        typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks2';
-    } catch (_) {}
-    const isKs2PortalActive =
-      isLocked &&
-      (hasKs2SessionPortal || (urlParams && urlParams.get('portal') === 'ks2'));
     if (isKs2PortalActive && item.stageBadge !== 'Key Stage 2') {
       continue;
     }
@@ -861,7 +910,14 @@ export function searchCurriculum(
       if (item.stageBadge !== stageFilter) continue;
     }
 
-    const score = scoreSearchItem(item, q, qTokens, activeUnit);
+    const score = scoreSearchItem(
+      item,
+      q,
+      qTokens,
+      tokenRegexes,
+      matchedAliasSynonyms,
+      activeUnit,
+    );
     if (score > 0) {
       scored.push({ item, score });
     }
@@ -870,22 +926,43 @@ export function searchCurriculum(
   // Sort descending by score
   scored.sort((a, b) => b.score - a.score);
 
-  // Intelligent deduplication (e.g. figure vs vocab in same unit, or repeated terms)
+  // Deduplicate once while accumulating accurate counts across all entity types
   const seen = new Set();
+  const counts = { ...emptyCounts };
   const results = [];
-  for (const entry of scored) {
-    const it = entry.item;
-    const nameKey = (it.term || it.title || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-    const dedupeKey = `${it.unitId}:${it.type}:${nameKey}`;
 
-    if (!seen.has(dedupeKey)) {
-      seen.add(dedupeKey);
-      results.push(it);
+  for (let i = 0; i < scored.length; i++) {
+    const it = scored[i].item;
+    const dedupeKey =
+      it._dedupeKey ||
+      `${it.unitId}:${it.type}:${(it.term || it.title || '').toLowerCase().replace(/[^a-z0-9]/g, '')}`;
+
+    if (seen.has(dedupeKey)) continue;
+    seen.add(dedupeKey);
+
+    counts.all++;
+    if (counts[it.type] !== undefined) counts[it.type]++;
+
+    if (filter === 'all' || it.type === filter) {
+      if (results.length < maxResults) {
+        results.push(it);
+      }
     }
-    if (results.length >= 40) break;
   }
 
-  return results;
+  return { results, counts };
+}
+
+/**
+ * Searches the index and returns ranked, deduplicated results.
+ */
+export function searchCurriculum(
+  query,
+  index = searchIndex,
+  filter = activeFilter,
+  stageFilter = activeStageFilter,
+) {
+  return searchCurriculumWithCounts(query, index, filter, stageFilter, 25).results;
 }
 
 /**
@@ -931,7 +1008,7 @@ function ensureModalDOM() {
   if (document.getElementById('keyword-search-modal')) return;
 
   const modalHtml = `
-    <div id="keyword-search-modal" class="search-modal-backdrop" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="keyword-search-title">
+    <div id="keyword-search-modal" class="search-modal-backdrop" style="display: none;" role="dialog" aria-modal="true" aria-label="Search curriculum">
       <div class="search-modal-window">
         <!-- Search Header -->
         <div class="search-modal-header">
@@ -940,11 +1017,14 @@ function ensureModalDOM() {
             type="text" 
             id="keyword-search-input" 
             class="search-modal-input" 
-            placeholder="Search figures, terms, or lessons (e.g. 'Martin Luther', 'miasma', 'reparations', 'cholera')..." 
+            placeholder="Search people, key terms, lessons, or dates..." 
             autocomplete="off" 
             spellcheck="false"
             aria-label="Search curriculum keywords, historical figures and lessons"
           />
+          <span id="keyword-search-status" class="search-modal-status" style="display: none;" aria-live="polite">
+            <i class="fa-solid fa-spinner fa-spin"></i> Indexing…
+          </span>
           <button type="button" id="keyword-search-clear-btn" class="search-modal-clear-btn" aria-label="Clear search query" style="display: none;">
             <i class="fa-solid fa-xmark"></i>
           </button>
@@ -953,55 +1033,56 @@ function ensureModalDOM() {
           </button>
         </div>
 
-        <!-- Filter Chips Bar (Entity Type) -->
-        <div class="search-modal-filters" role="tablist">
-          <button type="button" class="search-filter-chip active" data-filter="all">
-            <i class="fa-solid fa-layer-group"></i> All Results <span class="search-filter-count" id="count-all"></span>
-          </button>
-          <button type="button" class="search-filter-chip" data-filter="exam">
-            <i class="fa-solid fa-bullseye"></i> Exam Qs <span class="search-filter-count" id="count-exam"></span>
-          </button>
-          <button type="button" class="search-filter-chip lp-lbl-desktop" data-filter="resource">
-            <i class="fa-solid fa-file-pdf"></i> PDFs &amp; Quick Stories <span class="search-filter-count" id="count-resource"></span>
-          </button>
-          <button type="button" class="search-filter-chip" data-filter="lesson">
-            <i class="fa-solid fa-book-open"></i> Enquiry Lessons <span class="search-filter-count" id="count-lesson"></span>
-          </button>
-          <button type="button" class="search-filter-chip" data-filter="figure">
-            <i class="fa-solid fa-user-tie"></i> Key Figures <span class="search-filter-count" id="count-figure"></span>
-          </button>
-          <button type="button" class="search-filter-chip" data-filter="vocab">
-            <i class="fa-solid fa-key"></i> Terms &amp; Vocab <span class="search-filter-count" id="count-vocab"></span>
-          </button>
-          <button type="button" class="search-filter-chip" data-filter="source">
-            <i class="fa-solid fa-scroll"></i> Sources <span class="search-filter-count" id="count-source"></span>
-          </button>
-          <button type="button" class="search-filter-chip" data-filter="timeline">
-            <i class="fa-solid fa-timeline"></i> Timeline <span class="search-filter-count" id="count-timeline"></span>
-          </button>
-        </div>
-
-        <!-- Key Stage & Current Unit Filters Bar -->
-        <div class="search-modal-stage-filters" role="tablist">
-          <span class="search-stage-filter-label">Key Stage:</span>
-          <button type="button" class="search-stage-chip active" data-stage="all">All</button>
-          <button type="button" class="search-stage-chip" data-stage="this_unit"><i class="fa-solid fa-location-dot"></i> This Unit</button>
-          <button type="button" class="search-stage-chip" data-stage="Key Stage 2">KS2</button>
-          <button type="button" class="search-stage-chip" data-stage="Key Stage 3">KS3</button>
-          <button type="button" class="search-stage-chip" data-stage="GCSE">GCSE</button>
+        <!-- Single Unified Toolbar: Type Tabs + Scope Select -->
+        <div class="search-modal-toolbar">
+          <div class="search-modal-filters" role="tablist" aria-label="Filter by result type">
+            <button type="button" class="search-filter-chip active" data-filter="all">
+              All <span class="search-filter-count" id="count-all"></span>
+            </button>
+            <button type="button" class="search-filter-chip" data-filter="lesson">
+              Lessons <span class="search-filter-count" id="count-lesson"></span>
+            </button>
+            <button type="button" class="search-filter-chip" data-filter="vocab">
+              Vocab <span class="search-filter-count" id="count-vocab"></span>
+            </button>
+            <button type="button" class="search-filter-chip" data-filter="figure">
+              Figures <span class="search-filter-count" id="count-figure"></span>
+            </button>
+            <button type="button" class="search-filter-chip" data-filter="source">
+              Sources <span class="search-filter-count" id="count-source"></span>
+            </button>
+            <button type="button" class="search-filter-chip" data-filter="timeline">
+              Timeline <span class="search-filter-count" id="count-timeline"></span>
+            </button>
+            <button type="button" class="search-filter-chip" data-filter="exam">
+              Exam Qs <span class="search-filter-count" id="count-exam"></span>
+            </button>
+            <button type="button" class="search-filter-chip lp-lbl-desktop" data-filter="resource">
+              PDFs <span class="search-filter-count" id="count-resource"></span>
+            </button>
+          </div>
+          <div class="search-scope-wrap">
+            <select id="keyword-search-stage-select" class="search-scope-select" aria-label="Filter by Key Stage or current unit">
+              <option value="all">All Stages</option>
+              <option value="this_unit">This Unit</option>
+              <option value="Key Stage 2" data-stage="Key Stage 2">KS2</option>
+              <option value="Key Stage 3" data-stage="Key Stage 3">KS3</option>
+              <option value="GCSE" data-stage="GCSE">GCSE</option>
+            </select>
+          </div>
         </div>
 
         <!-- Results / Suggestions Container -->
-        <div id="keyword-search-results" class="search-modal-results">
+        <div id="keyword-search-results" class="search-modal-results" role="listbox">
           <!-- Rendered dynamically -->
         </div>
 
         <!-- Footer Shortcuts -->
         <div class="search-modal-footer">
           <div class="search-footer-shortcuts">
-            <span class="search-shortcut-item"><kbd>↑</kbd><kbd>↓</kbd> to navigate</span>
-            <span class="search-shortcut-item"><kbd>↵</kbd> to select</span>
-            <span class="search-shortcut-item"><kbd>Esc</kbd> to close</span>
+            <span class="search-shortcut-item"><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+            <span class="search-shortcut-item"><kbd>↵</kbd> open</span>
+            <span class="search-shortcut-item"><kbd>Esc</kbd> close</span>
           </div>
           <span class="search-footer-brand">The History Revision Hub</span>
         </div>
@@ -1016,6 +1097,7 @@ function ensureModalDOM() {
   const input = document.getElementById('keyword-search-input');
   const clearBtn = document.getElementById('keyword-search-clear-btn');
   const closeBtn = document.getElementById('keyword-search-close-btn');
+  const stageSelect = document.getElementById('keyword-search-stage-select');
   const resultsContainer = document.getElementById('keyword-search-results');
 
   // Backdrop click to close
@@ -1030,6 +1112,10 @@ function ensureModalDOM() {
 
   // Clear query button
   clearBtn.addEventListener('click', () => {
+    if (searchDebounceTimer) {
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = null;
+    }
     input.value = '';
     input.focus();
     renderSearchResults('');
@@ -1045,19 +1131,32 @@ function ensureModalDOM() {
     });
   });
 
-  // Stage & Unit filters click
-  modal.querySelectorAll('.search-stage-chip').forEach((chip) => {
-    chip.addEventListener('click', () => {
-      modal.querySelectorAll('.search-stage-chip').forEach((c) => c.classList.remove('active'));
-      chip.classList.add('active');
-      activeStageFilter = chip.getAttribute('data-stage') || 'all';
+  // Stage & Unit scope select
+  if (stageSelect) {
+    stageSelect.addEventListener('change', () => {
+      activeStageFilter = stageSelect.value || 'all';
       renderSearchResults(input.value);
     });
-  });
+  }
 
-  // Input event
+  // Debounced input event (prevents main-thread freeze while typing)
   input.addEventListener('input', () => {
-    renderSearchResults(input.value);
+    const val = input.value;
+    if (clearBtn) {
+      clearBtn.style.display = val.trim() ? 'flex' : 'none';
+    }
+    if (searchDebounceTimer) {
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = null;
+    }
+    if (!val.trim()) {
+      renderSearchResults('');
+      return;
+    }
+    searchDebounceTimer = setTimeout(() => {
+      searchDebounceTimer = null;
+      renderSearchResults(input.value);
+    }, 120);
   });
 
   // Keyboard navigation within modal
@@ -1092,9 +1191,11 @@ function ensureModalDOM() {
       if (drawer) {
         drawer.classList.toggle('open');
         const isOpen = drawer.classList.contains('open');
+        previewBtn.classList.toggle('active', isOpen);
+        previewBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         previewBtn.innerHTML = isOpen
-          ? '<i class="fa-solid fa-chevron-up"></i> Hide'
-          : '<i class="fa-solid fa-eye"></i> Quick Fact';
+          ? '<i class="fa-solid fa-chevron-up"></i>'
+          : '<i class="fa-solid fa-eye"></i>';
       }
       return;
     }
@@ -1165,14 +1266,38 @@ function moveSelection(direction) {
 }
 
 /**
- * Renders the results or discovery recommendations.
+ * Updates the subtle "Indexing…" status badge in the modal header.
+ */
+function setHydrationStatus(loading) {
+  isHydratingFullDb = loading;
+  const statusEl = document.getElementById('keyword-search-status');
+  if (statusEl) {
+    statusEl.style.display = loading ? 'inline-flex' : 'none';
+  }
+}
+
+/**
+ * Applies pre-computed result counts to each filter chip in O(1).
+ */
+function applyFilterCounts(counts) {
+  const keys = ['all', 'exam', 'resource', 'figure', 'vocab', 'source', 'lesson', 'timeline'];
+  for (let i = 0; i < keys.length; i++) {
+    const f = keys[i];
+    const el = document.getElementById(`count-${f}`);
+    if (!el) continue;
+    const n = counts ? counts[f] || 0 : 0;
+    el.textContent = n > 0 ? String(n) : '';
+  }
+}
+
+/**
+ * Renders the results or discovery recommendations using a single search pass.
  */
 function renderSearchResults(query = '') {
   const container = document.getElementById('keyword-search-results');
   const clearBtn = document.getElementById('keyword-search-clear-btn');
   if (!container) return;
 
-  // Always reset scroll to top on every search query to keep best matches in view
   container.scrollTop = 0;
 
   const trimmed = (query || '').trim();
@@ -1180,22 +1305,40 @@ function renderSearchResults(query = '') {
     clearBtn.style.display = trimmed ? 'flex' : 'none';
   }
 
-  // Update dynamic counts on tabs
-  updateFilterCounts(trimmed);
-
-  // If query is empty, show curated popular suggestions & recent history
+  // If query is empty, clear counts and show concise discovery suggestions
   if (!trimmed) {
+    applyFilterCounts(null);
     selectedResultIndex = -1;
     currentResults = [];
     container.innerHTML = getDiscoverySuggestionsHTML();
     return;
   }
 
-  const results = searchCurriculum(trimmed, searchIndex, activeFilter, activeStageFilter);
+  const { results, counts } = searchCurriculumWithCounts(
+    trimmed,
+    searchIndex,
+    activeFilter,
+    activeStageFilter,
+    25,
+  );
+
+  applyFilterCounts(counts);
 
   if (results.length === 0) {
     currentResults = [];
     selectedResultIndex = -1;
+    if (isHydratingFullDb) {
+      container.innerHTML = `
+        <div class="search-empty-state">
+          <div class="search-empty-icon">
+            <i class="fa-solid fa-spinner fa-spin"></i>
+          </div>
+          <div class="search-empty-title">Loading full course library…</div>
+          <div class="search-empty-hint">Searching across all lessons, key terms, and sources in a moment.</div>
+        </div>
+      `;
+      return;
+    }
     const isKs2SafeEmpty = isKs2ActiveContext(getActiveUnitId()) && !isStaffModeActive();
     const canExpandAll =
       !isKs2SafeEmpty &&
@@ -1205,19 +1348,19 @@ function renderSearchResults(query = '') {
     container.innerHTML = `
       <div class="search-empty-state">
         <div class="search-empty-icon">
-          <i class="fa-solid fa-book-open-reader"></i>
+          <i class="fa-solid fa-magnifying-glass"></i>
         </div>
         <div class="search-empty-title">No matches found for "${escapeHtml(trimmed)}"</div>
         <div class="search-empty-hint">
           ${
             isKs2SafeEmpty
-              ? 'Try searching for topics or people like <strong>Stonehenge</strong>, <strong>Pharaoh</strong>, <strong>Boudicca</strong>, or <strong>Benin</strong>.'
-              : 'Try searching for topics or figures like <strong>Suez</strong>, <strong>John Snow</strong>, <strong>Berlin</strong>, or <strong>Reparations</strong>.'
+              ? 'Try searching for <strong>Stonehenge</strong>, <strong>Pharaoh</strong>, <strong>Boudicca</strong>, or <strong>Benin</strong>.'
+              : 'Try a shorter keyword or check your stage filter (e.g. <strong>John Snow</strong>, <strong>Berlin</strong>, <strong>Reparations</strong>).'
           }
         </div>
         ${
           canExpandAll
-            ? `<button type="button" onclick="window.hhExpandSearchAllCourses && window.hhExpandSearchAllCourses(this)" style="margin-top:12px;padding:9px 16px;border-radius:999px;border:1.5px solid #3b82f6;background:#eff6ff;color:#1d4ed8;font-weight:800;font-size:0.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px;"><i class="fa-solid fa-earth-europe"></i> <span>Search all 30 courses</span></button>`
+            ? `<button type="button" class="search-expand-all-btn" onclick="window.hhExpandSearchAllCourses && window.hhExpandSearchAllCourses(this)"><i class="fa-solid fa-earth-europe"></i> <span>Search all courses</span></button>`
             : ''
         }
       </div>
@@ -1225,150 +1368,28 @@ function renderSearchResults(query = '') {
     return;
   }
 
-  let html = '';
+  // Single clean relevance-ranked list (no 7-section fragmentation; exact matches stay at top)
+  currentResults = results;
+  selectedResultIndex = 0;
 
-  if (activeFilter === 'all') {
-    // Group items by category if viewing 'all'
-    const examItems = results.filter((r) => r.type === 'exam');
-    const resourceItems = results.filter((r) => r.type === 'resource');
-    const lessonItems = results.filter((r) => r.type === 'lesson');
-    const figureItems = results.filter((r) => r.type === 'figure');
-    const vocabItems = results.filter((r) => r.type === 'vocab');
-    const sourceItems = results.filter((r) => r.type === 'source');
-    const timelineItems = results.filter((r) => r.type === 'timeline');
+  const totalMatching = activeFilter === 'all' ? counts.all : counts[activeFilter] || results.length;
+  const headerLabel =
+    activeFilter === 'all'
+      ? `Top ${results.length}${totalMatching > results.length ? ` of ${totalMatching}` : ''} matches`
+      : `${totalMatching} match${totalMatching === 1 ? '' : 'es'}`;
 
-    // Align currentResults strictly with the rendered DOM order so keyboard selection is 100% faithful
-    const orderedDisplay = [
-      ...examItems,
-      ...lessonItems,
-      ...figureItems,
-      ...vocabItems,
-      ...sourceItems,
-      ...timelineItems,
-      ...resourceItems,
-    ];
-    currentResults = orderedDisplay;
-    selectedResultIndex = orderedDisplay.length > 0 ? 0 : -1;
-
-    // 0a. GCSE Exam Questions & Model Answers
-    if (examItems.length > 0) {
-      html += `
-        <div class="search-results-group">
-          <div class="search-group-header">
-            <span><i class="fa-solid fa-bullseye"></i> GCSE Exam Questions &amp; Model Answers</span>
-            <span class="search-group-count">${examItems.length} match${examItems.length > 1 ? 'es' : ''}</span>
-          </div>
-          <div class="search-group-list">
-            ${examItems.map((item) => renderResultItemHTML(item, orderedDisplay.indexOf(item), trimmed)).join('')}
-          </div>
-        </div>
-      `;
-    }
-
-    // 0b. PDFs, Booklets & Infographics
-    if (resourceItems.length > 0) {
-      html += `
-        <div class="search-results-group">
-          <div class="search-group-header">
-            <span><i class="fa-solid fa-file-pdf"></i> PDFs, Booklets &amp; Quick Stories</span>
-            <span class="search-group-count">${resourceItems.length} match${resourceItems.length > 1 ? 'es' : ''}</span>
-          </div>
-          <div class="search-group-list">
-            ${resourceItems.map((item) => renderResultItemHTML(item, orderedDisplay.indexOf(item), trimmed)).join('')}
-          </div>
-        </div>
-      `;
-    }
-
-    // 1. Enquiry Lessons
-    if (lessonItems.length > 0) {
-      html += `
-        <div class="search-results-group">
-          <div class="search-group-header">
-            <span><i class="fa-solid fa-book-open"></i> Enquiry Lessons</span>
-            <span class="search-group-count">${lessonItems.length} match${lessonItems.length > 1 ? 'es' : ''}</span>
-          </div>
-          <div class="search-group-list">
-            ${lessonItems.map((item) => renderResultItemHTML(item, orderedDisplay.indexOf(item), trimmed)).join('')}
-          </div>
-        </div>
-      `;
-    }
-
-    // 2. Key Historical Figures
-    if (figureItems.length > 0) {
-      html += `
-        <div class="search-results-group">
-          <div class="search-group-header">
-            <span><i class="fa-solid fa-user-tie"></i> Key Historical Figures</span>
-            <span class="search-group-count">${figureItems.length} match${figureItems.length > 1 ? 'es' : ''}</span>
-          </div>
-          <div class="search-group-list">
-            ${figureItems.map((item) => renderResultItemHTML(item, orderedDisplay.indexOf(item), trimmed)).join('')}
-          </div>
-        </div>
-      `;
-    }
-
-    // 3. Key Terms & Definitions
-    if (vocabItems.length > 0) {
-      html += `
-        <div class="search-results-group">
-          <div class="search-group-header">
-            <span><i class="fa-solid fa-key"></i> Key Terms &amp; Definitions</span>
-            <span class="search-group-count">${vocabItems.length} match${vocabItems.length > 1 ? 'es' : ''}</span>
-          </div>
-          <div class="search-group-list">
-            ${vocabItems.map((item) => renderResultItemHTML(item, orderedDisplay.indexOf(item), trimmed)).join('')}
-          </div>
-        </div>
-      `;
-    }
-
-    // 4. Primary & Historical Sources
-    if (sourceItems.length > 0) {
-      html += `
-        <div class="search-results-group">
-          <div class="search-group-header">
-            <span><i class="fa-solid fa-scroll"></i> Primary &amp; Historical Sources</span>
-            <span class="search-group-count">${sourceItems.length} match${sourceItems.length > 1 ? 'es' : ''}</span>
-          </div>
-          <div class="search-group-list">
-            ${sourceItems.map((item) => renderResultItemHTML(item, orderedDisplay.indexOf(item), trimmed)).join('')}
-          </div>
-        </div>
-      `;
-    }
-
-    // 5. Timeline Milestones
-    if (timelineItems.length > 0) {
-      html += `
-        <div class="search-results-group">
-          <div class="search-group-header">
-            <span><i class="fa-solid fa-timeline"></i> Timeline Milestones</span>
-            <span class="search-group-count">${timelineItems.length} match${timelineItems.length > 1 ? 'es' : ''}</span>
-          </div>
-          <div class="search-group-list">
-            ${timelineItems.map((item) => renderResultItemHTML(item, orderedDisplay.indexOf(item), trimmed)).join('')}
-          </div>
-        </div>
-      `;
-    }
-  } else {
-    currentResults = results;
-    selectedResultIndex = results.length > 0 ? 0 : -1;
-    html = `
-      <div class="search-results-group">
-        <div class="search-group-list">
-          ${results.map((item, idx) => renderResultItemHTML(item, idx, trimmed)).join('')}
-        </div>
+  container.innerHTML = `
+    <div class="search-results-group">
+      <div class="search-group-header">
+        <span>${headerLabel}</span>
+        ${activeStageFilter === 'this_unit' ? '<span class="search-group-scope">This Unit only</span>' : ''}
       </div>
-    `;
-  }
+      <div class="search-group-list">
+        ${results.map((item, idx) => renderResultItemHTML(item, idx, trimmed)).join('')}
+      </div>
+    </div>
+  `;
 
-  container.innerHTML = html;
-
-  // Highlight first item as selected by default
   const firstItem = container.querySelector('.search-result-item');
   if (firstItem) {
     firstItem.classList.add('selected');
@@ -1376,35 +1397,7 @@ function renderSearchResults(query = '') {
 }
 
 /**
- * Updates result counts for each filter chip dynamically.
- */
-function updateFilterCounts(query) {
-  if (!query) {
-    ['all', 'exam', 'resource', 'figure', 'vocab', 'source', 'lesson', 'timeline'].forEach((f) => {
-      const el = document.getElementById(`count-${f}`);
-      if (el) el.textContent = '';
-    });
-    return;
-  }
-
-  const all = searchCurriculum(query, searchIndex, 'all', activeStageFilter);
-  const setEl = (id, count) => {
-    const el = document.getElementById(id);
-    if (el) el.textContent = count > 0 ? `(${count})` : '';
-  };
-
-  setEl('count-all', all.length);
-  setEl('count-exam', all.filter((r) => r.type === 'exam').length);
-  setEl('count-resource', all.filter((r) => r.type === 'resource').length);
-  setEl('count-figure', all.filter((r) => r.type === 'figure').length);
-  setEl('count-vocab', all.filter((r) => r.type === 'vocab').length);
-  setEl('count-source', all.filter((r) => r.type === 'source').length);
-  setEl('count-lesson', all.filter((r) => r.type === 'lesson').length);
-  setEl('count-timeline', all.filter((r) => r.type === 'timeline').length);
-}
-
-/**
- * Generates the HTML for an individual search result card.
+ * Generates a clean, scannable 2-line search result card.
  */
 function renderResultItemHTML(item, globalIndex, query) {
   const isExam = item.type === 'exam';
@@ -1413,77 +1406,79 @@ function renderResultItemHTML(item, globalIndex, query) {
   const isVocab = item.type === 'vocab';
   const isSource = item.type === 'source';
   const isTimeline = item.type === 'timeline';
-  const isLesson = item.type === 'lesson';
 
   const isCurrentUnit = item.unitId && item.unitId === getActiveUnitId();
 
   const displayTitle = item.term || item.title;
   const highlightedTitle = highlightMatch(displayTitle, query);
-  const snippet = item.definition || item.enquiry || '';
+  const snippet = item.definition || item.enquiry || item.subtitle || '';
   const highlightedSnippet = snippet ? highlightMatch(snippet, query) : '';
 
-  const stageClass = item.stageBadge
-    ? item.stageBadge.toLowerCase().replace(/\s+/g, '')
-    : 'curriculum';
-
   let typeClass = 'is-lesson';
-  let iconHtml = '<i class="fa-solid fa-graduation-cap"></i>';
+  let typeLabel = 'Lesson';
+  let iconHtml = '<i class="fa-solid fa-book-open"></i>';
 
   if (isExam) {
-    typeClass = 'is-vocab';
+    typeClass = 'is-exam';
+    typeLabel = item.marks ? `${item.marks}m Exam` : 'Exam Q';
     iconHtml = '<i class="fa-solid fa-bullseye"></i>';
   } else if (isResource) {
-    typeClass = 'is-source';
+    typeClass = 'is-resource';
+    typeLabel = item.resourceKind === 'infographic' ? 'Quick Story' : 'PDF';
     iconHtml =
       item.resourceKind === 'infographic'
         ? '<i class="fa-solid fa-image"></i>'
         : '<i class="fa-solid fa-file-pdf"></i>';
   } else if (isFigure) {
     typeClass = 'is-figure';
+    typeLabel = 'Figure';
     if (item.image) {
-      iconHtml = `<img src="${escapeHtml(item.image)}" class="search-result-avatar" alt="${escapeHtml(item.term)}" onerror="this.outerHTML='<i class=\\'fa-solid fa-user-tie\\'></i>'" />`;
+      iconHtml = `<img src="${escapeHtml(item.image)}" class="search-result-avatar" loading="lazy" decoding="async" alt="${escapeHtml(item.term)}" onerror="this.outerHTML='<i class=\\'fa-solid fa-user-tie\\'></i>'" />`;
     } else {
       iconHtml = '<i class="fa-solid fa-user-tie"></i>';
     }
   } else if (isVocab) {
     typeClass = 'is-vocab';
+    typeLabel = 'Vocab';
     iconHtml = '<i class="fa-solid fa-key"></i>';
   } else if (isSource) {
     typeClass = 'is-source';
+    typeLabel = 'Source';
     if (item.image) {
-      iconHtml = `<img src="${escapeHtml(item.image)}" class="search-result-avatar" alt="${escapeHtml(item.term)}" onerror="this.outerHTML='<i class=\\'fa-solid fa-scroll\\'></i>'" />`;
+      iconHtml = `<img src="${escapeHtml(item.image)}" class="search-result-avatar" loading="lazy" decoding="async" alt="${escapeHtml(item.term)}" onerror="this.outerHTML='<i class=\\'fa-solid fa-scroll\\'></i>'" />`;
     } else {
       iconHtml = '<i class="fa-solid fa-scroll"></i>';
     }
   } else if (isTimeline) {
     typeClass = 'is-timeline';
+    typeLabel = 'Timeline';
     iconHtml = '<i class="fa-solid fa-timeline"></i>';
   }
 
-  const actionText = isExam
-    ? 'Practise Exam Q'
-    : isResource
-      ? item.resourceKind === 'infographic'
-        ? 'Open Quick Story'
-        : 'Open PDF / Booklet'
-      : isFigure
-        ? 'View Historical Figure'
-        : isSource
-          ? 'View Historical Source'
-          : isTimeline
-            ? 'View Milestone'
-            : isVocab
-              ? 'Jump to Definition'
-              : 'Open Enquiry Lesson';
+  // Compact metadata trail (max 1 context badge + clean dot-separated location)
+  const stageShort =
+    item.stageBadge === 'Key Stage 2'
+      ? 'KS2'
+      : item.stageBadge === 'Key Stage 3'
+        ? 'KS3'
+        : item.stageBadge || '';
+  const metaParts = [];
+  if (isCurrentUnit) {
+    metaParts.push('<span class="search-meta-current">This Unit</span>');
+  } else if (stageShort) {
+    metaParts.push(`<span class="search-meta-stage">${escapeHtml(stageShort)}</span>`);
+  }
+  if (item.unitTitle) {
+    metaParts.push(`<span class="search-meta-unit" title="${escapeHtml(item.unitTitle)}">${escapeHtml(item.unitTitle)}</span>`);
+  }
+  if (item.lessonIndex !== undefined && !isTimeline && !isResource) {
+    metaParts.push(`<span class="search-meta-lesson">L${item.lessonIndex + 1}</span>`);
+  }
 
-  // Quick Fact content for in-modal preview
+  const canQuickPreview = (isVocab || isSource) && Boolean(item.definition || item.fullText);
   const previewText = isSource
-    ? `<div><strong>${escapeHtml(item.term)}</strong></div>${item.provenance ? `<div style="font-size:0.75rem; color:#64748b; margin-top:3px;"><strong>Provenance:</strong> ${escapeHtml(item.provenance)}</div>` : ''}${item.fullText ? `<div style="margin-top:6px; font-style:italic; border-left:2px solid #fdba74; padding-left:8px;">"${escapeHtml(item.fullText.length > 280 ? item.fullText.slice(0, 277) + '...' : item.fullText)}"</div>` : ''}`
-    : isFigure
-      ? `<div><strong>${escapeHtml(item.term)}:</strong> ${escapeHtml(item.definition)}</div>`
-      : isVocab
-        ? `<div><strong>Definition:</strong> ${escapeHtml(item.definition)}</div>`
-        : `<div><strong>Enquiry:</strong> ${escapeHtml(item.enquiry || item.definition || item.subtitle)}</div>`;
+    ? `<div><strong>${escapeHtml(item.term)}</strong></div>${item.provenance ? `<div class="search-preview-prov">${escapeHtml(item.provenance)}</div>` : ''}${item.fullText ? `<div class="search-preview-quote">"${escapeHtml(item.fullText.length > 260 ? item.fullText.slice(0, 257) + '…' : item.fullText)}"</div>` : ''}`
+    : `<div><strong>${escapeHtml(item.term)}:</strong> ${escapeHtml(item.definition)}</div>`;
 
   return `
     <div class="search-result-item ${typeClass}" data-result-index="${globalIndex}" role="option" tabindex="0">
@@ -1491,33 +1486,27 @@ function renderResultItemHTML(item, globalIndex, query) {
         ${iconHtml}
       </div>
       <div class="search-result-body">
-        <div class="search-result-header">
+        <div class="search-result-top">
           <div class="search-result-title">${highlightedTitle}</div>
-          <div class="search-result-badges">
-            ${isCurrentUnit ? `<span class="search-current-unit-pill"><i class="fa-solid fa-location-dot"></i> This Unit</span>` : ''}
-            <span class="search-stage-pill ${stageClass}">${escapeHtml(item.stageBadge || 'Curriculum')}</span>
-            <span class="search-unit-pill" title="${escapeHtml(item.unitTitle)}">${escapeHtml(item.unitTitle)}</span>
-            ${item.lessonIndex !== undefined && !isTimeline ? `<span class="search-lesson-pill">Lesson ${item.lessonIndex + 1}</span>` : ''}
-          </div>
+          <span class="search-type-tag ${typeClass}">${escapeHtml(typeLabel)}</span>
         </div>
-        ${item.subtitle ? `<div class="search-result-subtitle">${escapeHtml(item.subtitle)}</div>` : ''}
+        ${highlightedSnippet ? `<div class="search-result-snippet">${highlightedSnippet}</div>` : ''}
+        <div class="search-result-meta">
+          ${metaParts.join('<span class="search-meta-sep">·</span>')}
+        </div>
         ${
-          highlightedSnippet
-            ? `<div class="search-result-snippet">${isVocab ? '<strong>Definition:</strong> ' : isFigure ? '<strong>Bio:</strong> ' : isSource ? '<strong>Context:</strong> ' : ''}${highlightedSnippet}</div>`
+          canQuickPreview
+            ? `<div class="search-result-preview-drawer" id="preview-drawer-${globalIndex}">${previewText}</div>`
             : ''
         }
-        <div class="search-result-preview-drawer" id="preview-drawer-${globalIndex}">
-          ${previewText}
-        </div>
       </div>
-      <div class="search-result-actions" style="display:flex; align-items:center; gap:6px;">
-        <button type="button" class="search-preview-btn" data-preview-idx="${globalIndex}" title="Quick Fact Preview">
-          <i class="fa-solid fa-eye"></i> Quick Fact
-        </button>
-        <div class="search-result-action" title="${actionText}">
-          <span>${actionText}</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </div>
+      <div class="search-result-actions">
+        ${
+          canQuickPreview
+            ? `<button type="button" class="search-preview-btn" data-preview-idx="${globalIndex}" title="Quick preview" aria-label="Quick preview" aria-expanded="false"><i class="fa-solid fa-eye"></i></button>`
+            : ''
+        }
+        <span class="search-result-chevron" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
       </div>
     </div>
   `;
@@ -1534,32 +1523,24 @@ function getDiscoverySuggestionsHTML() {
 
   const popularTerms = isKs2Discovery
     ? [
-        { term: 'Stonehenge', stage: 'Stone Age' },
-        { term: 'Boudicca', stage: 'Roman Britain' },
-        { term: 'Sutton Hoo', stage: 'Anglo-Saxons' },
-        { term: 'Tutankhamun', stage: 'Ancient Egypt' },
-        { term: 'Rosetta Stone', stage: 'Ancient Egypt' },
-        { term: 'Olympics', stage: 'Ancient Greece' },
-        { term: 'House of Wisdom', stage: 'Baghdad AD 900' },
-        { term: 'Chichén Itzá', stage: 'Ancient Maya' },
-        { term: 'Oba Ewuare', stage: 'Kingdom of Benin' },
-        { term: 'Queen Victoria', stage: 'Victorians' },
-        { term: 'Elizabeth Fry', stage: 'Crime & Law' },
-        { term: 'Evacuation', stage: 'WWII Home Front' },
+        { term: 'Stonehenge' },
+        { term: 'Boudicca' },
+        { term: 'Sutton Hoo' },
+        { term: 'Tutankhamun' },
+        { term: 'Olympics' },
+        { term: 'House of Wisdom' },
+        { term: 'Oba Ewuare' },
+        { term: 'Evacuation' },
       ]
     : [
-        { term: 'John Snow', stage: 'KS3 / GCSE' },
-        { term: 'Broad Street Pump', stage: 'KS3 Sanitation' },
-        { term: 'Great Stink', stage: 'KS3 Sanitation' },
-        { term: 'Miasma Theory', stage: 'KS3 / GCSE' },
-        { term: 'Andreas Vesalius', stage: 'GCSE Medicine' },
-        { term: 'Germ Theory', stage: 'KS3 / GCSE' },
-        { term: 'Martin Luther', stage: 'KS3 Reformation' },
-        { term: 'Reparations', stage: 'KS3 / GCSE' },
-        { term: 'Treaty of Versailles', stage: 'KS3 Great War' },
-        { term: 'Rosa Parks', stage: 'GCSE USA' },
-        { term: 'Alexander Fleming', stage: 'GCSE Medicine' },
-        { term: 'Oliver Cromwell', stage: 'KS3 Crown & Church' },
+        { term: 'John Snow' },
+        { term: 'Miasma Theory' },
+        { term: 'Germ Theory' },
+        { term: 'Martin Luther' },
+        { term: 'Reparations' },
+        { term: 'Treaty of Versailles' },
+        { term: 'Rosa Parks' },
+        { term: 'Alexander Fleming' },
       ];
 
   let recentHtml = '';
@@ -1567,15 +1548,15 @@ function getDiscoverySuggestionsHTML() {
     recentHtml = `
       <div class="search-recent-box">
         <div class="search-recent-header">
-          <span><i class="fa-solid fa-clock-rotate-left"></i> Recent Searches</span>
-          <button type="button" class="search-clear-recent-btn" id="btn-clear-recent">Clear History</button>
+          <span><i class="fa-solid fa-clock-rotate-left"></i> Recent</span>
+          <button type="button" class="search-clear-recent-btn" id="btn-clear-recent">Clear</button>
         </div>
         <div class="search-recent-chips">
           ${recentSearches
+            .slice(0, 6)
             .map(
               (t) => `
             <button type="button" class="search-recent-chip" data-term="${escapeHtml(t)}">
-              <i class="fa-solid fa-clock-rotate-left"></i>
               <span>${escapeHtml(t)}</span>
             </button>
           `,
@@ -1590,31 +1571,19 @@ function getDiscoverySuggestionsHTML() {
     <div class="search-discovery-box">
       ${recentHtml}
       <div class="search-discovery-title">
-        <i class="fa-solid fa-compass"></i> Popular Figures, Keywords &amp; Quick Lookups
+        <i class="fa-solid fa-compass"></i> Quick Lookups
       </div>
-      <p class="search-discovery-sub">
-        ${
-          isKs2Discovery
-            ? 'Tap a topic clue below or type any person, key word, or lesson across our Primary History topics.'
-            : 'Click any keyword below or start typing to search across 2,400+ historical figures, definitions, primary sources, timelines, and lesson enquiries.'
-        }
-      </p>
       <div class="search-quick-tags-grid">
         ${popularTerms
           .map(
             (pt) => `
           <button type="button" class="search-quick-tag" data-term="${escapeHtml(pt.term)}">
-            <i class="fa-solid fa-magnifying-glass-arrow-right"></i>
+            <i class="fa-solid fa-magnifying-glass"></i>
             <span class="quick-tag-term">${escapeHtml(pt.term)}</span>
-            <span class="quick-tag-stage">${escapeHtml(pt.stage)}</span>
           </button>
         `,
           )
           .join('')}
-      </div>
-      <div class="search-discovery-tip">
-        <i class="fa-solid fa-lightbulb"></i>
-        <span><strong>Pro-Tip:</strong> Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anywhere in the app to open this search instantly.</span>
       </div>
     </div>
   `;
@@ -1798,6 +1767,7 @@ export function openKeywordSearch(initialQuery = '') {
   ensureModalDOM();
   const modal = document.getElementById('keyword-search-modal');
   const input = document.getElementById('keyword-search-input');
+  const stageSelect = document.getElementById('keyword-search-stage-select');
   if (!modal || !input) return;
 
   const ks2Safeguard =
@@ -1805,8 +1775,18 @@ export function openKeywordSearch(initialQuery = '') {
     !(typeof window !== 'undefined' && window.__hhSearchUnlockAllStages === true);
   modal.classList.toggle('ks2-safeguard-search', ks2Safeguard);
   input.placeholder = ks2Safeguard
-    ? "Search people, key words, or lessons (e.g. 'Stonehenge', 'Pharaoh', 'Boudicca')..."
-    : "Search any keyword, figure, event, or term (e.g. 'hyperinflation', 'Nightingale', '1948')...";
+    ? "Search people, key words, or lessons (e.g. 'Stonehenge', 'Boudicca')..."
+    : "Search people, key terms, lessons, or dates...";
+
+  if (stageSelect) {
+    const ks3Opt = stageSelect.querySelector('option[value="Key Stage 3"]');
+    const gcseOpt = stageSelect.querySelector('option[value="GCSE"]');
+    const allOpt = stageSelect.querySelector('option[value="all"]');
+    if (ks3Opt) ks3Opt.hidden = ks2Safeguard;
+    if (gcseOpt) gcseOpt.hidden = ks2Safeguard;
+    if (allOpt) allOpt.textContent = ks2Safeguard ? 'All KS2' : 'All Stages';
+  }
+
   if (ks2Safeguard) {
     if (activeFilter === 'exam') {
       activeFilter = 'all';
@@ -1816,9 +1796,15 @@ export function openKeywordSearch(initialQuery = '') {
     }
     if (activeStageFilter === 'Key Stage 3' || activeStageFilter === 'GCSE') {
       activeStageFilter = 'all';
-      modal.querySelectorAll('.search-stage-chip').forEach((c) => {
-        c.classList.toggle('active', c.getAttribute('data-stage') === 'all');
-      });
+      if (stageSelect) stageSelect.value = 'all';
+    }
+  }
+
+  // Ensure at least the currently loaded DB is indexed immediately if searchIndex is empty
+  if (searchIndex.length === 0) {
+    const partialDb = (window.state && window.state.db) || window.db;
+    if (partialDb && Object.keys(partialDb).length > 0) {
+      searchIndex = buildKeywordSearchIndex(partialDb);
     }
   }
 
@@ -1828,9 +1814,8 @@ export function openKeywordSearch(initialQuery = '') {
   if (initialQuery) {
     input.value = initialQuery;
   }
-  renderSearchResults(input.value);
 
-  // On mobile pupil mode, hydrate Pinned Courses + Active Unit first (~90% less 4G data than 20.7 MB full DB!)
+  // On mobile pupil mode, hydrate Pinned Courses + Active Unit first (~90% less 4G data than full DB)
   if (typeof window !== 'undefined' && !window.__isFullDbHydrated) {
     const isMobPupil =
       window.innerWidth < 933 &&
@@ -1844,44 +1829,67 @@ export function openKeywordSearch(initialQuery = '') {
       const actUnit = getActiveUnitId();
       const targetUnits = [...new Set([...(Array.isArray(pinnedIds) ? pinnedIds : []), actUnit].filter(Boolean))];
       if (targetUnits.length > 0) {
-        import('./storage.js').then(async ({ ensureUnitLoaded }) => {
-          await Promise.allSettled(targetUnits.map((uId) => ensureUnitLoaded(uId)));
-          const partialDb = (window.state && window.state.db) || window.db || {};
-          searchIndex = buildKeywordSearchIndex(partialDb);
-          if (modal.style.display === 'flex') {
-            renderSearchResults(input.value);
-          }
-        });
+        setHydrationStatus(true);
+        import('./storage.js')
+          .then(async ({ ensureUnitLoaded }) => {
+            await Promise.allSettled(targetUnits.map((uId) => ensureUnitLoaded(uId)));
+            const partialDb = (window.state && window.state.db) || window.db || {};
+            searchIndex = buildKeywordSearchIndex(partialDb);
+          })
+          .finally(() => {
+            setHydrationStatus(false);
+            if (modal.style.display === 'flex') {
+              renderSearchResults(input.value);
+            }
+          });
       } else if (typeof window.ensureFullDatabaseLoaded === 'function') {
-        window.ensureFullDatabaseLoaded().then((fullDb) => {
-          searchIndex = buildKeywordSearchIndex(fullDb);
-          if (modal.style.display === 'flex') {
-            renderSearchResults(input.value);
-          }
-        });
+        setHydrationStatus(true);
+        window
+          .ensureFullDatabaseLoaded()
+          .then((fullDb) => {
+            searchIndex = buildKeywordSearchIndex(fullDb);
+          })
+          .finally(() => {
+            setHydrationStatus(false);
+            if (modal.style.display === 'flex') {
+              renderSearchResults(input.value);
+            }
+          });
       }
     } else if (typeof window.ensureFullDatabaseLoaded === 'function') {
-      window.ensureFullDatabaseLoaded().then((fullDb) => {
-        searchIndex = buildKeywordSearchIndex(fullDb);
-        if (modal.style.display === 'flex') {
-          renderSearchResults(input.value);
-        }
-      });
+      setHydrationStatus(true);
+      window
+        .ensureFullDatabaseLoaded()
+        .then((fullDb) => {
+          searchIndex = buildKeywordSearchIndex(fullDb);
+        })
+        .finally(() => {
+          setHydrationStatus(false);
+          if (modal.style.display === 'flex') {
+            renderSearchResults(input.value);
+          }
+        });
     }
   }
+
+  renderSearchResults(input.value);
 
   setTimeout(() => {
     input.focus();
     if (input.value) {
       input.select();
     }
-  }, 50);
+  }, 40);
 }
 
 /**
  * Closes the keyword search modal.
  */
 export function closeKeywordSearch() {
+  if (searchDebounceTimer) {
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = null;
+  }
   const modal = document.getElementById('keyword-search-modal');
   if (modal) {
     modal.style.display = 'none';

@@ -102,10 +102,12 @@ async function main() {
         totalMale++;
       }
 
-      const imgDisk = path.join(ROOT, 'public', String(t.image || '').replace(/^\/+/, ''));
-      if (!fs.existsSync(imgDisk)) {
-        console.error(`❌ [${u}:${tid}] Missing image: ${t.image}`);
-        totalErrors++;
+      if (t.mode !== 'written_utility_note') {
+        const imgDisk = path.join(ROOT, 'public', String(t.image || '').replace(/^\/+/, ''));
+        if (!fs.existsSync(imgDisk)) {
+          console.error(`❌ [${u}:${tid}] Missing image: ${t.image}`);
+          totalErrors++;
+        }
       }
       const mp3Disk = path.join(ROOT, 'public', String(t.audio || '').replace(/^\/+/, ''));
       if (!fs.existsSync(mp3Disk) || fs.statSync(mp3Disk).size < 8000) {

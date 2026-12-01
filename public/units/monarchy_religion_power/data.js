@@ -3123,9 +3123,9 @@ export default {
           "question": "Which parliamentary law of early 1559 restored royal authority over the English Church under Elizabeth I?",
           "q": "Which parliamentary law of early 1559 restored royal authority over the English Church under Elizabeth I?",
           "options": [
-            "The Act in Restraint of Appeals",
-            "The Bill of Rights",
-            "The Constitutions of Clarendon",
+            "The 1533 Act in Restraint of Appeals",
+            "The 1559 Act of Uniformity",
+            "The Act of Six Articles (1539)",
             "The 1559 Act of Supremacy"
           ],
           "answer": "The 1559 Act of Supremacy",
@@ -3137,10 +3137,10 @@ export default {
           "question": "How did Elizabeth I respond when all but one of Queen Mary I's Catholic bishops refused to swear the 1559 loyalty oath?",
           "q": "How did Elizabeth I respond when all but one of Queen Mary I's Catholic bishops refused to swear the 1559 loyalty oath?",
           "options": [
-            "She resigned the throne in favour of Mary Stuart",
-            "She invited the Pope to choose replacement bishops",
+            "She offered to resign the English throne in favour of Mary Queen of Scots",
+            "She invited Pope Paul IV to nominate loyal English replacement bishops",
             "She sacked the Catholic bishops and appointed moderate Protestants",
-            "She abolished all bishops across England"
+            "She permanently abolished all bishoprics across England and Wales"
           ],
           "answer": "She sacked the Catholic bishops and appointed moderate Protestants",
           "a": "She sacked the Catholic bishops and appointed moderate Protestants",
@@ -3151,10 +3151,10 @@ export default {
           "question": "Why did Elizabeth I choose the title Supreme Governor rather than Henry VIII's title Supreme Head in 1559?",
           "q": "Why did Elizabeth I choose the title Supreme Governor rather than Henry VIII's title Supreme Head in 1559?",
           "options": [
-            "Because Parliament refused to let a woman wear a crown",
+            "Because Parliament passed a law forbidding any female monarch from wearing a crown",
             "To soothe Catholics who believed only Christ or the Pope could lead the Church",
-            "To please King Philip II of Spain during marriage talks",
-            "Because Thomas Cromwell wrote the title into Henry's will"
+            "To persuade King Philip II of Spain to accept a Protestant marriage alliance",
+            "Because Thomas Cromwell had reserved the older title exclusively for male Tudor heirs"
           ],
           "answer": "To soothe Catholics who believed only Christ or the Pope could lead the Church",
           "a": "To soothe Catholics who believed only Christ or the Pope could lead the Church",
@@ -3207,10 +3207,10 @@ export default {
           "question": "Which 1559 statute introduced one shared English prayer book for every parish and made Sunday attendance compulsory?",
           "q": "Which 1559 statute introduced one shared English prayer book for every parish and made Sunday attendance compulsory?",
           "options": [
-            "The Statute of Labourers",
+            "The 1539 Act of Six Articles",
             "The 1559 Act of Uniformity",
-            "The Triennial Act",
-            "The Act of Settlement"
+            "The 1559 Elizabethan Act of Supremacy",
+            "The Act of Settlement (1701)"
           ],
           "answer": "The 1559 Act of Uniformity",
           "a": "The 1559 Act of Uniformity",
@@ -5156,9 +5156,9 @@ export default {
           "q": "How did panicked Spanish captains escape the eight blazing English fireships at Calais at midnight?",
           "options": [
             "They cut their anchor ropes in panic and scattered into the North Sea",
-            "They towed the fireships onto the French beach",
-            "They sank their own flagship to block the harbour",
-            "They surrendered immediately to Francis Drake"
+            "They towed the burning English hulks onto the shallow Calais beaches",
+            "They scuttled their own lead flagship to block the narrow harbour entrance",
+            "They lowered their sails and surrendered immediately to Sir Francis Drake"
           ],
           "answer": "They cut their anchor ropes in panic and scattered into the North Sea",
           "a": "They cut their anchor ropes in panic and scattered into the North Sea",
@@ -6886,10 +6886,10 @@ export default {
           "question": "What was the return of the monarchy in 1660 under Charles II officially called?",
           "q": "What was the return of the monarchy in 1660 under Charles II officially called?",
           "options": [
-            "The Glorious Revolution",
+            "The 1688 Glorious Revolution",
             "The 1660 Restoration",
-            "The Protectorate",
-            "The Settlement"
+            "The 1653 Protectorate",
+            "The 1689 Bill of Rights"
           ],
           "answer": "The 1660 Restoration",
           "a": "The 1660 Restoration",
@@ -8566,9 +8566,9 @@ export default {
           "q": "Why did Henry VIII’s use of Parliament during the Reformation inadvertently increase Parliament’s power?",
           "options": [
             "He used statute laws passed by Parliament to validate royal supremacy and seize church land",
-            "He made MPs permanent generals in the Royal Navy",
-            "He gave Parliament the royal crown jewels as security",
-            "He allowed the House of Commons to choose his wives"
+            "He appointed ordinary MPs as permanent admirals commanding the Royal Navy fleet",
+            "He handed the royal crown jewels to the Speaker as security for wartime loans",
+            "He granted the House of Commons formal authority to approve future royal marriages and taxes"
           ],
           "answer": "He used statute laws passed by Parliament to validate royal supremacy and seize church land",
           "a": "He used statute laws passed by Parliament to validate royal supremacy and seize church land",
@@ -8635,9 +8635,9 @@ export default {
           "question": "What naval victory convinced generations of English citizens that God had chosen England as a Protestant champion?",
           "q": "What naval victory convinced generations of English citizens that God had chosen England as a Protestant champion?",
           "options": [
-            "The Battle of Trafalgar",
-            "The Battle of Lepanto",
-            "The raid on Cadiz",
+            "The 1805 Battle of Trafalgar",
+            "The 1571 Battle of Lepanto",
+            "The 1587 English raid on Cadiz",
             "Defeating the 1588 Armada"
           ],
           "answer": "Defeating the 1588 Armada",
@@ -8649,10 +8649,10 @@ export default {
           "question": "What 1559 compromise settlement established a moderate Protestant national church without harsh religious inquisitions?",
           "q": "What 1559 compromise settlement established a moderate Protestant national church without harsh religious inquisitions?",
           "options": [
-            "The Constitutions of Clarendon",
-            "The Eleven Years' Tyranny",
+            "The 1164 Constitutions of Clarendon",
+            "The 1629–1640 Eleven Years' Tyranny",
             "The 1559 Elizabethan Religious Settlement",
-            "The Petition of Right"
+            "The 1689 Toleration and Settlement Statute"
           ],
           "answer": "The 1559 Elizabethan Religious Settlement",
           "a": "The 1559 Elizabethan Religious Settlement",
@@ -8734,9 +8734,9 @@ export default {
           "q": "What revolutionary republic was established following Pride's Purge and the execution of the King?",
           "options": [
             "A revolutionary Commonwealth republic",
-            "An imperial dictatorship",
-            "A baronial oligarchy",
-            "A Scandinavian federation"
+            "An absolute military imperial dictatorship",
+            "An aristocratic baronial council oligarchy",
+            "A constitutional Hanoverian federation"
           ],
           "answer": "A revolutionary Commonwealth republic",
           "a": "A revolutionary Commonwealth republic",
@@ -8803,9 +8803,9 @@ export default {
           "question": "What historic event in 1688 permanently ended the Stuart ambition for absolute royal power?",
           "q": "What historic event in 1688 permanently ended the Stuart ambition for absolute royal power?",
           "options": [
-            "The Battle of Naseby",
-            "The Gunpowder Plot",
-            "The Great Fire of London",
+            "The 1645 Battle of Naseby",
+            "The 1605 Catholic Gunpowder Plot",
+            "The 1666 Great Fire of London",
             "The 1688 Glorious Revolution"
           ],
           "answer": "The 1688 Glorious Revolution",
@@ -8817,10 +8817,10 @@ export default {
           "question": "After 170 years of violent conflict from 1517 to 1689, how was Britain ultimately ruled?",
           "q": "After 170 years of violent conflict from 1517 to 1689, how was Britain ultimately ruled?",
           "options": [
-            "By an absolute monarch answerable only to the Pope",
-            "By a military junta commanded by the Army",
+            "By an absolute Catholic monarch answerable solely to the Pope in Rome",
+            "By a permanent military council commanded by New Model Army generals",
             "By the King-in-Parliament rather than the personal will of a King",
-            "By an unelected council of wealthy merchants"
+            "By an unelected council of wealthy London merchants and guild masters"
           ],
           "answer": "By the King-in-Parliament rather than the personal will of a King",
           "a": "By the King-in-Parliament rather than the personal will of a King",
@@ -10079,7 +10079,8 @@ export default {
       ],
       "audio_file": "/audio/reading/monarchy_religion_power/r2.mp3",
       "studio_audio": "/audio/reading/monarchy_religion_power/r2.mp3",
-      "studio_voice_label": "Studio Female Historian · Historic Speech"
+      "studio_voice_label": "Studio Female Historian · Historic Speech",
+      "plain_english": "On 9 August 1588, England still feared a Spanish invasion. Fireships had scattered Spain’s Armada off Calais, yet the Duke of Parma’s veteran army waited just across the English Channel. Ignoring nervous guards, Queen Elizabeth rode a white warhorse into Tilbury army camp wearing a silver breastplate over white velvet. Her chaplain Dr Leonel Sharp wrote down her speech.\n\nElizabeth told her soldiers: some advisers warned me not to trust an armed crowd in case of betrayal, but I have no wish to live if I cannot trust my own loyal people. Let tyrants be afraid! My greatest strength is the love of my subjects. I have not come here for fun—I am ready to live or die beside you in the heat of battle.\n\nI know I have the body of a weak woman, she declared, but I have the heart and courage (“stomach”) of a king—and a king of England too! I despise the idea that Parma or Spain would dare invade my kingdom.\n\nSeven years later, William Shakespeare echoed that fierce island pride in his play <em>Richard II</em>.\n\nHe calls England a royal throne of kings, a sceptred island built by Nature itself like a fortress against disease and invasion—a precious jewel set inside the silver sea."
     },
     {
       "lesson_index": 3,
@@ -10285,7 +10286,8 @@ export default {
       ],
       "audio_file": "/audio/reading/monarchy_religion_power/r4.mp3",
       "studio_audio": "/audio/reading/monarchy_religion_power/r4.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Literature"
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "plain_english": "In summer 1650, England had no king. Radical soldiers called Levellers argued for wider voting rights in army camps, while poet Andrew Marvell reflected on how old royal power had fallen before Parliament’s New Model Army.\n\nMarvell writes that even if Justice protests against fate and pleads for ancient royal rights, laws and crowns only survive when rulers have the strength to defend them.\n\nUnlike bitter propagandists, Marvell also paints a calm, respectful picture of King Charles I at his 1649 execution—testing the sharpness of the axe blade without panic or anger, and bowing his head peacefully onto the block as if lying down to sleep.\n\nEven when the monarchy returned in 1660, no Stuart king could safely ignore Parliament again. When Catholic King James II suspended laws without MPs’ consent, Parliament invited William of Orange and Mary Stuart to take the throne in 1688. On 13 February 1689, William and Mary accepted the Bill of Rights—banning any monarch from taxing Britons, cancelling laws, or keeping a peacetime army without Parliament."
     }
   ],
   "cover_caption": "The Family of Henry VIII (c. 1545), showing Henry VIII enthroned beside Jane Seymour and his Protestant heir Prince Edward, flanked by Princesses Mary and Elizabeth amid Tudor dynastic upheaval.",

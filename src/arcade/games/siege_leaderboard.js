@@ -6,6 +6,7 @@
 
 import { getScopedChessEndpoint } from '../../engine/staff_auth.js';
 import { MASTER_HISTORICAL_CALLSIGNS } from '../../data/historical_callsigns.js';
+import { upsertLocalSchoolMirror } from '../../engine/school_rankings.js';
 
 export const SIEGE_HOUSES = {
   victory: {
@@ -268,6 +269,16 @@ export async function submitSiegeScore({
         return { ok: false, error: remote?.error || 'Could not bank points.' };
       }
       if (remote && remote.ok) {
+        upsertLocalSchoolMirror({
+          callsign: cleanCallsign,
+          initials: cleanInitials,
+          yearGroup,
+          house,
+          source: 'siege',
+          grantedPts: remote.grantedLadderPts ?? grantedLadderPts,
+          grantedHousePts: remote.grantedHousePts ?? grantedHousePts,
+          wave,
+        });
         return {
           ok: true,
           dailyCapped: Boolean(remote.dailyCapped),
@@ -278,6 +289,17 @@ export async function submitSiegeScore({
       }
     } catch (_) {}
   }
+
+  upsertLocalSchoolMirror({
+    callsign: cleanCallsign,
+    initials: cleanInitials,
+    yearGroup,
+    house,
+    source: 'siege',
+    grantedPts: grantedLadderPts,
+    grantedHousePts: grantedHousePts,
+    wave,
+  });
 
   if (!dailyCapped) {
     dailyRuns[runKey] = runsToday + 1;

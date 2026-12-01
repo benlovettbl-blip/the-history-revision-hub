@@ -2525,6 +2525,7 @@
       "id": "med_l5_1_src",
       "mode": "source_tour",
       "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
         "med_l21_source_a"
       ],
@@ -2532,34 +2533,34 @@
         "aerial_trench_ypres.jpg"
       ],
       "title": "Vertical Aerial Reconnaissance of Flanders Trenches near Ypres (3 January 1918)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BELGIAN MILITARY AVIATION, 1,500M",
+      "eyebrow": "EDEXCEL UTILITY TOUR • BELGIAN MILITARY AVIATION, 1,500M",
       "image": "/images/aerial_trench_ypres.jpg",
       "credit": "Belgian Military Aviation vertical aerial photograph, Av. M. B. Z 2842, Tranchée du Cimetière near Ypres (3 January 1918) • Royal Museum of the Armed Forces, Brussels / Wikimedia Commons (Public Domain)",
-      "styleSuffix": "speaking with crisp reconnaissance clarity, teaching pupils to read trench geometry from above",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Zig-Zagging Trench Bays",
+          "label": "1. Why It Was Taken",
           "scale": 2.2,
           "originX": 74,
           "originY": 22,
-          "text": "Look at the pale jagged lines snaking across the upper right: trenches were dug in sharp zig-zag bays with traverses so shell blasts could not sweep straight along."
+          "text": "A Belgian pilot shot this from 1,500 metres in January 1918 to map enemy ground—not for propaganda. That means those sharp zig-zag traverses and tight corners are the real trench layout."
         },
         {
           "id": "b2",
-          "label": "2. Flooded Shell-Crater Lakes",
-          "scale": 2.05,
+          "label": "2. Craters & Clay",
+          "scale": 2.1,
           "originX": 28,
           "originY": 28,
-          "text": "Across the upper left, smashed field drains turned low-lying Flanders clay into black water-filled craters that drowned wounded men and blocked wheeled stretchers."
+          "text": "Up on the left, smashed field drains have turned Flanders clay into black, flooded craters."
         },
         {
           "id": "b3",
-          "label": "3. Railway Spine and Recon Strip",
-          "scale": 2.05,
-          "originX": 48,
-          "originY": 46,
-          "text": "Trace the straight dark railway embankment slicing across the centre above the pilot’s 1,500-metre data strip, showing why stretcher-bearers faced tortuous right-angled corners."
+          "label": "3. The Blind Spot",
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 85,
+          "text": "Yet from 1,500 metres up, you cannot see the waist-deep mud inside. How typical was Ypres of drier ground like Arras?"
         }
       ]
     },
@@ -2769,41 +2770,44 @@
       "id": "med_l5_3_src",
       "mode": "source_tour",
       "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
-        "source_e_british_ph_gas_helmet_1916"
+        "source_e_british_ph_gas_helmet_1916",
+        "med_l23_wb_source_a"
       ],
       "matchImageSubstrings": [
+        "british_ph_gas_helmet.jpg",
         "med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg"
       ],
       "title": "British Vickers Machine-Gun Crew in PH Anti-Gas Helmets, Somme (July 1916)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • NEAR OVILLERS, SOMME, JULY 1916",
-      "image": "/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg",
-      "credit": "Lieutenant John Warwick Brooke, British Vickers Machine-Gunners Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916) • Imperial War Museums, Q 3995 (Public Domain)",
-      "styleSuffix": "speaking with sharp battlefield equipment precision, explaining chemical counter-measures",
+      "eyebrow": "EDEXCEL UTILITY TOUR • OFFICIAL WAR OFFICE PHOTOGRAPH",
+      "image": "/images/british_ph_gas_helmet.jpg",
+      "credit": "Lieutenant Ernest Brooks, Vickers machine-gun crew near Ovillers, Battle of the Somme (July 1916) • Imperial War Museums (IWM Q 3995, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Chemical-Soaked Flannel Hoods",
-          "scale": 2.1,
+          "label": "1. Inside the Hood",
+          "scale": 2.35,
           "originX": 52,
-          "originY": 46,
-          "text": "Look closely at the ghostly flannel hoods tucked inside both gunners’ collars: dipped in phenate and hexamine chemicals, PH helmets neutralised deadly phosgene gas."
+          "originY": 44,
+          "text": "Look at the glass eyepieces and the rubber tube gripped between this gunner’s teeth. By July 1916, chemical-soaked PH hoods protected troops against chlorine and phosgene."
         },
         {
           "id": "b2",
-          "label": "2. Glass Eyepieces and Mouth Tube",
-          "scale": 2.2,
-          "originX": 66,
-          "originY": 54,
-          "text": "Spot the round glass eyepieces and the rubber exhaust tube clenched in the gunner’s teeth, letting soldiers breathe out stale air without fogging or leaking."
+          "label": "2. Spot the Clue",
+          "scale": 2.8,
+          "originX": 92,
+          "originY": 18,
+          "text": "Wait—look in the top-right corner. That soldier is not wearing a gas mask at all. This War Office photo was posed to reassure the public back home."
         },
         {
           "id": "b3",
-          "label": "3. Steel Helmets and Heavy Fire",
-          "scale": 1.95,
-          "originX": 34,
-          "originY": 62,
-          "text": "Beside their water-cooled Vickers gun, while a Brodie-helmeted sentry watches top right, these rapid 1915–16 upgrades kept casualties fighting until box respirators arrived."
+          "label": "3. What’s Missing?",
+          "scale": 1.5,
+          "originX": 62,
+          "originY": 56,
+          "text": "A staged shot hides misted eyepieces and frontline panic—so what can we still trust here, and what does it leave out?"
         }
       ]
     },
@@ -2891,41 +2895,43 @@
       "id": "med_l5_4_src",
       "mode": "source_tour",
       "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
         "med_l24_source_a"
       ],
       "matchImageSubstrings": [
-        "med_kt5_l54_s0_passchendaele_bearers_q5935.jpg"
+        "med_kt5_l54_s0_passchendaele_bearers_q5935.jpg",
+        "stretcher_bearers_passchendaele_1917.jpg"
       ],
-      "title": "Stretcher Bearers Carrying a Wounded Man Through Passchendaele Mud (August 1917)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BOESINGHE, YPRES, AUGUST 1917",
+      "title": "Stretcher-Bearers Carrying a Wounded Soldier Through Passchendaele Mud (August 1917)",
+      "eyebrow": "EDEXCEL FOLLOW-UP TOUR • OFFICIAL WAR OFFICE PHOTOGRAPH",
       "image": "/images/edexcel_medicine/kt5/med_kt5_l54_s0_passchendaele_bearers_q5935.jpg",
-      "credit": "Lieutenant John Warwick Brooke, Stretcher-Bearers Struggling Through Mud near Boesinghe, Third Battle of Ypres (August 1917) • Imperial War Museums, Q 5935 (Public Domain)",
-      "styleSuffix": "speaking with solemn battlefield empathy and sharp Paper 1 analytical precision",
+      "credit": "Official British War Office Photograph, Stretcher-bearers near Boesinghe, Third Battle of Ypres (August 1917) • Imperial War Museums (IWM Q 5935, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Six Men for One Stretcher",
-          "scale": 1.95,
-          "originX": 50,
-          "originY": 42,
-          "text": "Count the steel helmets around the canvas stretcher: where dry ground needed two bearers, liquid Passchendaele mud forced six exhausted men to haul one casualty."
+          "label": "1. Count the Bearers",
+          "scale": 2,
+          "originX": 52,
+          "originY": 70,
+          "text": "Just count the men here—it takes six stretcher-bearers, sinking knee-deep in Passchendaele mud, to carry a single wounded soldier."
         },
         {
           "id": "b2",
-          "label": "2. Sinking Knee-Deep Every Step",
-          "scale": 2.1,
-          "originX": 52,
-          "originY": 74,
-          "text": "Drop to their legs plunged knee-deep in sucking clay: carrying a wounded soldier just a few hundred yards to the Regimental Aid Post took hours."
+          "label": "2. Exposed Above Ground",
+          "scale": 2.2,
+          "originX": 80,
+          "originY": 42,
+          "text": "Spot the Red Cross armbands and chest respirators: exposed above ground, teams often spent six hours reaching a Regimental Aid Post under shellfire."
         },
         {
           "id": "b3",
-          "label": "3. Gas Satchels and Golden Hours",
-          "scale": 2.1,
-          "originX": 78,
-          "originY": 42,
-          "text": "With Small Box Respirator satchels strapped across their chests, these RAMC bearers show why mud-delayed evacuation let shock, blood loss, and gas gangrene turn fatal."
+          "label": "3. Follow-Up Move",
+          "scale": 1.5,
+          "originX": 48,
+          "originY": 54,
+          "text": "This freezes one brutal moment in August 1917. What detail would you chase further, and which RAMC record would prove how long carries took?"
         }
       ]
     },
@@ -3170,6 +3176,206 @@
           "originX": 46,
           "originY": 62,
           "text": "Below that, Captain Wade’s anaesthesia chapter records another breakthrough: passing breathing tubes safely into the windpipe so surgeons could operate freely across the face."
+        }
+      ]
+    },
+    {
+      "id": "med_l5_1_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "med_l21_source_b"
+      ],
+      "title": "Examiner's Provenance Note: RAMC Field Ambulance War Diary, Ypres (October 1917)",
+      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "credit": "RAMC Field Ambulance War Diaries, Ypres Sector, The National Archives (WO 95, October 1917)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Listen to that opening line: the state of the ground defies description. An RAMC officer logged this in an October 1917 war diary for military headquarters—not public sympathy. Six bearers taking six hours to carry one casualty two miles proves why Ypres mud crippled evacuation. Still, it is just one muddy sector—so how far can one war diary speak for the whole Western Front?"
+        }
+      ]
+    },
+    {
+      "id": "med_l5_2_wb_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "med_l22_wb_source_a"
+      ],
+      "matchImageSubstrings": [
+        "cheshire_regiment_trench_opt.jpg"
+      ],
+      "title": "1st Battalion, Cheshire Regiment in a Captured Somme Trench (July 1916)",
+      "eyebrow": "EDEXCEL FOLLOW-UP TOUR • OFFICIAL WAR OFFICE PHOTOGRAPH",
+      "image": "/images/cheshire_regiment_trench_opt.jpg",
+      "credit": "Lieutenant Ernest Brooks, 1st Battalion Cheshire Regiment at Ovillers-la-Boisselle, Battle of the Somme (July 1916) • Imperial War Museums (IWM Q 3990, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Watch & Collapse",
+          "scale": 2,
+          "originX": 74,
+          "originY": 26,
+          "text": "July 1916—the opening weeks of the Somme. While one Cheshire Regiment sentry keeps watch above, his exhausted comrades sleep collapsed along the trench floor."
+        },
+        {
+          "id": "b2",
+          "label": "2. Illness Clues",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 78,
+          "text": "Look at them huddled in wet boots and woollen tunics on damp duckboards—exact conditions for trench foot and louse-borne trench fever."
+        },
+        {
+          "id": "b3",
+          "label": "3. Follow-Up Move",
+          "scale": 1.9,
+          "originX": 22,
+          "originY": 58,
+          "text": "One afternoon photo cannot show how many fell sick. Which detail here would you follow up, and what army medical log would prove it?"
+        }
+      ]
+    },
+    {
+      "id": "med_l5_3_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "med_l23_wb_source_b",
+        "med_l23_source_b"
+      ],
+      "title": "Examiner's Provenance Note: RAMC Medical Officer at Second Ypres (22 April 1915)",
+      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "credit": "Account by an RAMC Medical Officer, Second Ypres (22 April 1915) • British Medical Journal / Wellcome Collection",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "22 April 1915—Germany’s first chlorine attack at Second Ypres. Because an eyewitness RAMC doctor wrote this for a medical journal, those details—slate-blue faces and desperate urine-soaked cloths—are clinically reliable. Yet check the date: April 1915. It captures the first shock, before phosgene or 1917 mustard gas even existed. How does that exact date shape its usefulness?"
+        }
+      ]
+    },
+    {
+      "id": "med_l5_5_wb_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "med_l25_wb_source_a"
+      ],
+      "matchImageSubstrings": [
+        "thomas_splint_authentic.jpg"
+      ],
+      "title": "RAMC Surgical Training Diagram: Applying the Thomas Splint (c.1916)",
+      "eyebrow": "EDEXCEL UTILITY TOUR • CONTEMPORARY SURGICAL MANUAL",
+      "image": "/images/thomas_splint_authentic.jpg",
+      "credit": "Contemporary RAMC Surgical Training Manual Diagram illustrating the Thomas Splint (c.1916) • Wellcome Collection (Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. How Traction Worked",
+          "scale": 2.2,
+          "originX": 24,
+          "originY": 52,
+          "text": "It looks almost too neat for the Western Front—a padded ring at the thigh and two steel rods pulling a broken femur straight."
+        },
+        {
+          "id": "b2",
+          "label": "2. Why It Saved Lives",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 44,
+          "text": "Because this came from an RAMC training manual, the mechanics are spot-on: keeping that bone still stopped severed arteries and cut thigh-fracture deaths from 80% to 20%."
+        },
+        {
+          "id": "b3",
+          "label": "3. Theory vs. Trench",
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 52,
+          "text": "Yet look at that spotless bed and calm orderly. What does this clean manual leave out about fitting a splint in a muddy aid post?"
+        }
+      ]
+    },
+    {
+      "id": "med_l5_5_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "med_l25_wb_source_b",
+        "med_l25_source_b"
+      ],
+      "title": "Examiner's Provenance Note: Sir Robert Jones on the Thomas Splint (1917)",
+      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "credit": "Official Medical Report by Sir Robert Jones, Inspector of Military Orthopaedics (1917) • Wellcome Collection",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "From an 80% death rate down to under 20%. As Inspector of Military Orthopaedics in 1917, Sir Robert Jones held army-wide casualty returns, giving that statistic real authority. Still, remember who he was: Hugh Owen Thomas’s nephew, championing his uncle’s splint and looking only at leg fractures. How does knowing who wrote this shape your judgement?"
+        }
+      ]
+    },
+    {
+      "id": "med_l5_6_wb_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "med_l26_wb_source_a"
+      ],
+      "matchImageSubstrings": [
+        "robertson_blood_depot_1917.jpg"
+      ],
+      "title": "British Army Portable Blood Transfusion Apparatus Kit (1917)",
+      "eyebrow": "EDEXCEL FOLLOW-UP TOUR • PRIMARY MEDICAL ARTEFACT",
+      "image": "/images/robertson_blood_depot_1917.jpg",
+      "credit": "British Army Medical Service Portable Blood Transfusion Apparatus Case (1917) • Science Museum Group / Wellcome Collection (CC BY 4.0)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inside the Case",
+          "scale": 2.3,
+          "originX": 48,
+          "originY": 68,
+          "text": "Open this 1917 British Army wooden case and you see a 500-millilitre glass bottle, glass tubing, and rows of steel needles."
+        },
+        {
+          "id": "b2",
+          "label": "2. War Department Instructions",
+          "scale": 2.35,
+          "originX": 78,
+          "originY": 32,
+          "text": "Inside the lid sits a War Department instruction sheet: sodium citrate stopped clotting, letting Oswald Robertson store blood before Cambrai in November 1917."
+        },
+        {
+          "id": "b3",
+          "label": "3. Follow-Up Move",
+          "scale": 1.9,
+          "originX": 76,
+          "originY": 58,
+          "text": "A kit proves the equipment existed, not how many survived. Which detail inside this box would you follow up, and what hospital log would test it?"
         }
       ]
     }

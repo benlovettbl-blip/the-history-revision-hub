@@ -1210,9 +1210,9 @@ export default {
           "question": "Which secret 1887 agreement did Bismarck sign with Tsarist Russia promising mutual neutrality?",
           "q": "Which secret 1887 agreement did Bismarck sign with Tsarist Russia promising mutual neutrality?",
           "options": [
-            "The Treaty of Frankfurt",
-            "The Entente Cordiale",
-            "The Treaty of London",
+            "The 1887 Anglo-German Alliance",
+            "The 1887 Balkan Neutrality Pact",
+            "The 1887 Franco-Austrian Treaty",
             "The 1887 Reinsurance Treaty"
           ],
           "answer": "The 1887 Reinsurance Treaty",
@@ -2644,9 +2644,9 @@ export default {
           "question": "What was the purpose of the 1884 Berlin Conference?",
           "q": "What was the purpose of the 1884 Berlin Conference?",
           "options": [
-            "To form a military alliance against Britain",
-            "To ban slavery worldwide",
-            "To divide Asia among European powers",
+            "To form a permanent military alliance against the British Empire",
+            "To abolish all European colonies across the African continent",
+            "To divide Chinese and Indian trading ports among European rivals",
             "To regulate European colonisation and trade in Africa"
           ],
           "answer": "To regulate European colonisation and trade in Africa",
@@ -2700,9 +2700,9 @@ export default {
           "question": "Why did Kaiser Wilhelm II demand a 'place in the sun'?",
           "q": "Why did Kaiser Wilhelm II demand a 'place in the sun'?",
           "options": [
-            "He wanted to control the Mediterranean Sea",
-            "He wanted a holiday home in Africa",
-            "He wanted to conquer South America",
+            "He wanted Germany to control every trading port across the Mediterranean",
+            "He wanted to establish a peaceful holiday resort for Prussian officers",
+            "He wanted German troops to conquer Spanish territories in South America",
             "He wanted Germany to have a global empire like Britain and France"
           ],
           "answer": "He wanted Germany to have a global empire like Britain and France",
@@ -2770,10 +2770,10 @@ export default {
           "question": "Which 1904 Anglo-French colonial agreement was Kaiser Wilhelm II trying to split at Tangier in 1905?",
           "q": "Which 1904 Anglo-French colonial agreement was Kaiser Wilhelm II trying to split at Tangier in 1905?",
           "options": [
-            "The Triple Alliance",
-            "The Reinsurance Treaty",
+            "The 1904 Triple Alliance Pact",
+            "The 1904 Mediterranean Charter",
             "The 1904 Entente Cordiale",
-            "The Treaty of Versailles"
+            "The 1904 Tangier Accord Treaty"
           ],
           "answer": "The 1904 Entente Cordiale",
           "a": "The 1904 Entente Cordiale",
@@ -2812,9 +2812,9 @@ export default {
           "question": "At which 1906 international summit in Spain was the First Moroccan Crisis diplomatically settled?",
           "q": "At which 1906 international summit in Spain was the First Moroccan Crisis diplomatically settled?",
           "options": [
-            "The Berlin Conference",
-            "The Paris Peace Conference",
-            "The Congress of Vienna",
+            "The 1906 Madrid Peace Conference",
+            "The 1906 Seville Diplomatic Summit",
+            "The 1906 Barcelona Colonial Accord",
             "The 1906 Algeciras Conference"
           ],
           "answer": "The 1906 Algeciras Conference",
@@ -2855,9 +2855,9 @@ export default {
           "q": "What sparked the Second Moroccan Crisis (Agadir Crisis) in 1911?",
           "options": [
             "Germany sent the gunboat Panther to the port of Agadir",
-            "France declared war on Germany",
-            "Britain blockaded the Moroccan coast",
-            "Moroccans attacked German tourists"
+            "France declared immediate war on Germany across the Rhine",
+            "Britain blockaded every Moroccan port along the Atlantic coast",
+            "Austrian troops landed in Tangier to seize French railways"
           ],
           "answer": "Germany sent the gunboat Panther to the port of Agadir",
           "a": "Germany sent the gunboat Panther to the port of Agadir",
@@ -2896,10 +2896,10 @@ export default {
           "question": "Why did the anchoring of SMS Panther at Agadir particularly alarm the British government in July 1911?",
           "q": "Why did the anchoring of SMS Panther at Agadir particularly alarm the British government in July 1911?",
           "options": [
-            "Agadir controlled the Suez Canal to India",
+            "Agadir controlled Britain's main Suez Canal shipping route to India",
             "British leaders feared Germany sought an Atlantic naval base",
-            "Germany threatened to annex Scotland",
-            "The Panther carried nuclear torpedoes"
+            "Germany threatened to invade Scotland from Moroccan coastal ports",
+            "The German gunboat Panther carried long-range dreadnought artillery"
           ],
           "answer": "British leaders feared Germany sought an Atlantic naval base",
           "a": "British leaders feared Germany sought an Atlantic naval base",
@@ -4211,10 +4211,10 @@ export default {
           "question": "Why did Britain feel so threatened by the German naval expansion?",
           "q": "Why did Britain feel so threatened by the German naval expansion?",
           "options": [
-            "They were worried Germany would steal their ships",
-            "They wanted to attack Germany",
+            "British admirals worried German sailors would capture older wooden warships",
+            "Britain planned an immediate amphibious invasion of Berlin in 1898",
             "Britain is an island and relied entirely on its navy for survival and trade",
-            "They had no army at all"
+            "Britain had disbanded its entire regular army after the Boer War"
           ],
           "answer": "Britain is an island and relied entirely on its navy for survival and trade",
           "a": "Britain is an island and relied entirely on its navy for survival and trade",
@@ -4267,10 +4267,10 @@ export default {
           "question": "What laws were passed in Germany to fund their massive naval buildup?",
           "q": "What laws were passed in Germany to fund their massive naval buildup?",
           "options": [
-            "The Tirpitz Decrees",
-            "The Imperial Fleet Bills",
+            "The Tirpitz Decrees of 1895 and 1897",
+            "The Imperial Fleet Bills of 1902",
             "The Naval Laws of 1898 and 1900",
-            "The Shipyard Acts"
+            "The Kiel Dockyard Acts of 1906"
           ],
           "answer": "The Naval Laws of 1898 and 1900",
           "a": "The Naval Laws of 1898 and 1900",
@@ -4323,10 +4323,10 @@ export default {
           "question": "Why did HMS Dreadnought transform naval warfare when launched in 1906?",
           "q": "Why did HMS Dreadnought transform naval warfare when launched in 1906?",
           "options": [
-            "It was the first submarine to dive underwater",
-            "It was completely invisible to enemy lookouts",
+            "It was the world's first long-range diesel submarine capable of ocean patrols",
+            "It carried stealth iron plating that made the ship invisible to coastal lookouts",
             "It was the world's first all-big-gun battleship powered by modern steam turbines",
-            "It could launch aircraft from a wooden flight deck"
+            "It could launch twin-engine reconnaissance biplanes from a wooden flight deck"
           ],
           "answer": "It was the world's first all-big-gun battleship powered by modern steam turbines",
           "a": "It was the world's first all-big-gun battleship powered by modern steam turbines",
@@ -4365,9 +4365,9 @@ export default {
           "question": "What slogan did the British public chant in 1909 to demand more ships?",
           "q": "What slogan did the British public chant in 1909 to demand more ships?",
           "options": [
-            "'Rule Britannia!'",
-            "'Sink the Kaiser!'",
-            "'More dreadnoughts now!'",
+            "'Rule Britannia across all seven seas!'",
+            "'Sink the Kaiser's battle fleet today!'",
+            "'Build twelve new dreadnoughts right now!'",
             "'We want eight and we won't wait!'"
           ],
           "answer": "'We want eight and we won't wait!'",
@@ -4393,10 +4393,10 @@ export default {
           "question": "What alarming rumour along the Baltic coast fuelled public anxiety during the 1909 British Naval Panic?",
           "q": "What alarming rumour along the Baltic coast fuelled public anxiety during the 1909 British Naval Panic?",
           "options": [
-            "A German tunnel dug beneath the North Sea",
+            "A secret German railway tunnel dug beneath the North Sea",
             "Secret German docks constructing hidden battleships",
-            "Russian submarines anchored in the Thames",
-            "French privateers raiding Portsmouth"
+            "Russian battleships anchored silently inside the Thames",
+            "French cruisers raiding British shipyards at Portsmouth"
           ],
           "answer": "Secret German docks constructing hidden battleships",
           "a": "Secret German docks constructing hidden battleships",
@@ -5834,9 +5834,9 @@ export default {
           "q": "Which two empires signed the secret Dual Alliance in October 1879?",
           "options": [
             "Germany and Austria-Hungary",
-            "Britain and France",
-            "France and Russia",
-            "Italy and Russia"
+            "Great Britain and the French Republic",
+            "The Russian Empire and Ottoman Turkey",
+            "The Kingdom of Italy and Tsarist Russia"
           ],
           "answer": "Germany and Austria-Hungary",
           "a": "Germany and Austria-Hungary",
@@ -5918,9 +5918,9 @@ export default {
           "q": "How did French financial loans help strengthen Russia near Germany's eastern frontier after 1894?",
           "options": [
             "Financing Russian industrialisation and strategic military railways",
-            "Buying HMS Dreadnought for the Russian Tsar",
-            "Building stone castles in Siberia",
-            "Paying Ottoman soldiers to guard Moscow"
+            "Purchasing modern dreadnought battleships directly from Portsmouth",
+            "Constructing medieval stone fortresses across western Siberia",
+            "Paying Ottoman regiments to patrol Russia's western borders"
           ],
           "answer": "Financing Russian industrialisation and strategic military railways",
           "a": "Financing Russian industrialisation and strategic military railways",
@@ -5931,9 +5931,9 @@ export default {
           "question": "Which 1904 agreement settled colonial disputes between Great Britain and France?",
           "q": "Which 1904 agreement settled colonial disputes between Great Britain and France?",
           "options": [
-            "The Dual Alliance",
-            "The Reinsurance Treaty",
-            "The Treaty of Frankfurt",
+            "The 1904 Anglo-French Dual Alliance",
+            "The 1904 Colonial Reinsurance Pact",
+            "The 1904 Treaty of Tangier Bay",
             "The 1904 Entente Cordiale"
           ],
           "answer": "The 1904 Entente Cordiale",
@@ -6015,10 +6015,10 @@ export default {
           "question": "Why did Austria's 1908 annexation of Bosnia provoke such intense anger inside neighbouring Serbia?",
           "q": "Why did Austria's 1908 annexation of Bosnia provoke such intense anger inside neighbouring Serbia?",
           "options": [
-            "Bosnia contained Serbia's only Atlantic naval port",
+            "Bosnia contained Serbia's only deep-water Atlantic naval harbour",
             "Serbian nationalists dreamed of uniting South Slavs into a single state",
-            "The Serbian king lived inside Sarajevo castle",
-            "Bosnia supplied all of Serbia's North Sea oil"
+            "The reigning Serbian king resided inside Sarajevo's royal palace",
+            "Bosnia supplied virtually all of Serbia's imported North Sea coal and oil"
           ],
           "answer": "Serbian nationalists dreamed of uniting South Slavs into a single state",
           "a": "Serbian nationalists dreamed of uniting South Slavs into a single state",
@@ -7411,9 +7411,9 @@ export default {
           "q": "What was the 'Blank Cheque'?",
           "options": [
             "Germany's promise of unconditional support to Austria-Hungary against Serbia",
-            "A bribe paid to the assassins",
-            "A peace offer from Russia",
-            "The money used to buy the guns"
+            "A secret cash bribe paid by Vienna officials to the Sarajevo assassins",
+            "A diplomatic peace proposal sent by Tsar Nicholas II to stop mobilisation",
+            "An open treasury loan used by Black Hand conspirators to buy pistols"
           ],
           "answer": "Germany's promise of unconditional support to Austria-Hungary against Serbia",
           "a": "Germany's promise of unconditional support to Austria-Hungary against Serbia",
@@ -7425,9 +7425,9 @@ export default {
           "q": "Why did Austro-Hungarian leaders seek Germany's 'Blank Cheque' before attacking Serbia in July 1914?",
           "options": [
             "They feared an invasion of Serbia would trigger Russian military intervention to protect Slavic independence",
-            "They needed German permission to sign a trade treaty with Great Britain",
-            "They wanted Germany to arrest Gavrilo Princip inside Berlin",
-            "They hoped Germany would force Serbia to join the Triple Entente"
+            "They needed German diplomatic permission to sign a major trade agreement with Great Britain in July 1914",
+            "They wanted German secret police to cross into Belgrade and arrest Gavrilo Princip before trial",
+            "They hoped Berlin's military backing would force Serbia to join the Triple Entente alliance immediately"
           ],
           "answer": "They feared an invasion of Serbia would trigger Russian military intervention to protect Slavic independence",
           "a": "They feared an invasion of Serbia would trigger Russian military intervention to protect Slavic independence",
@@ -7452,10 +7452,10 @@ export default {
           "question": "Why did Austria-Hungary design its July 1914 ten-point ultimatum to Serbia with such harsh demands?",
           "q": "Why did Austria-Hungary design its July 1914 ten-point ultimatum to Serbia with such harsh demands?",
           "options": [
-            "To reward Serbia for accepting nine of the ten conditions",
-            "To encourage peaceful diplomatic talks led by the Russian Tsar",
+            "To reward Serbian leaders peacefully for accepting nine of the ten conditions",
+            "To encourage calm diplomatic negotiations led by the Russian Tsar in Vienna",
             "To ensure Serbia would reject it and give Austria-Hungary an excuse to declare war",
-            "To persuade Britain to join the Austro-Hungarian Empire"
+            "To persuade Great Britain to join the Austro-Hungarian alliance against Russia"
           ],
           "answer": "To ensure Serbia would reject it and give Austria-Hungary an excuse to declare war",
           "a": "To ensure Serbia would reject it and give Austria-Hungary an excuse to declare war",
@@ -7467,9 +7467,9 @@ export default {
           "q": "What happened on July 23, 1914?",
           "options": [
             "Austria-Hungary sent an impossibly harsh ultimatum to Serbia",
-            "Germany invaded Belgium",
-            "Russia declared war",
-            "Britain joined the war"
+            "German armies marched across the neutral Belgian frontier",
+            "Tsarist Russia formally declared war on Austria-Hungary",
+            "Great Britain entered the European conflict against Germany"
           ],
           "answer": "Austria-Hungary sent an impossibly harsh ultimatum to Serbia",
           "a": "Austria-Hungary sent an impossibly harsh ultimatum to Serbia",
@@ -7494,10 +7494,10 @@ export default {
           "question": "Which specific demand in Austria-Hungary's ten-point ultimatum directly threatened Serbia's independent sovereignty?",
           "q": "Which specific demand in Austria-Hungary's ten-point ultimatum directly threatened Serbia's independent sovereignty?",
           "options": [
-            "Demanding that Serbia close the River Danube to all German ships",
-            "Demanding that Serbia declare war on the Russian Empire immediately",
+            "Demanding that Serbia close the entire River Danube to all European shipping",
+            "Demanding that Serbia immediately declare war upon the Russian Empire",
             "Demanding that Austrian police be allowed into Belgrade to arrest dissidents",
-            "Demanding that Serbia hand over its entire railway network to France"
+            "Demanding that Serbia hand over its national railway network to France"
           ],
           "answer": "Demanding that Austrian police be allowed into Belgrade to arrest dissidents",
           "a": "Demanding that Austrian police be allowed into Belgrade to arrest dissidents",
@@ -7536,9 +7536,9 @@ export default {
           "question": "Why did European military chiefs insist railway mobilisation schedules could not be halted once started in July 1914?",
           "q": "Why did European military chiefs insist railway mobilisation schedules could not be halted once started in July 1914?",
           "options": [
-            "Locomotives had no brakes installed in 1914",
-            "Coal supplies would explode if trains stopped",
-            "Soldiers had already burned their civilian clothes",
+            "Steam locomotives in 1914 lacked braking systems to stop troop convoys",
+            "Army coal supplies would overheat inside stationary railway boilers",
+            "Called-up soldiers had already surrendered their civilian identity papers",
             "Halting trains risked leaving borders unready and suffering total defeat"
           ],
           "answer": "Halting trains risked leaving borders unready and suffering total defeat",
@@ -7564,10 +7564,10 @@ export default {
           "question": "Why did Britain declare war on Germany on August 4, 1914?",
           "q": "Why did Britain declare war on Germany on August 4, 1914?",
           "options": [
-            "Because France surrendered",
+            "France surrendered rapidly in July 1914 under the Schlieffen Plan",
             "Germany invaded neutral Belgium, violating the 1839 Treaty of London",
-            "Because Germany sank a British ship",
-            "Because of the assassination in Sarajevo"
+            "German battleships sank three British liners in the North Sea in 1914",
+            "Austria-Hungary invaded British colonies after Sarajevo in 1914"
           ],
           "answer": "Germany invaded neutral Belgium, violating the 1839 Treaty of London",
           "a": "Germany invaded neutral Belgium, violating the 1839 Treaty of London",
@@ -7592,9 +7592,9 @@ export default {
           "question": "Which German Chancellor infamously dismissed the 1839 Treaty of London protecting Belgium as a mere \"scrap of paper\"?",
           "q": "Which German Chancellor infamously dismissed the 1839 Treaty of London protecting Belgium as a mere \"scrap of paper\"?",
           "options": [
-            "Otto von Bismarck",
-            "Admiral von Tirpitz",
-            "Gavrilo Princip",
+            "Chancellor Otto von Bismarck",
+            "Grand Admiral Alfred Tirpitz",
+            "Field Marshal Helmuth Moltke",
             "Chancellor Bethmann-Hollweg"
           ],
           "answer": "Chancellor Bethmann-Hollweg",
@@ -7606,9 +7606,9 @@ export default {
           "question": "What was the strategic aim of Germany's Schlieffen Plan when German troops marched into neutral Belgium in August 1914?",
           "q": "What was the strategic aim of Germany's Schlieffen Plan when German troops marched into neutral Belgium in August 1914?",
           "options": [
-            "To protect Belgian neutrality against a threatened French invasion",
-            "To persuade Britain to stay neutral by avoiding the Belgian coastline",
-            "To capture Austrian railway junctions before winter arrived",
+            "To defend neutral Belgian towns against an immediate French cavalry invasion",
+            "To keep Great Britain neutral by avoiding all Belgian coastal cities and ports",
+            "To capture Austro-Hungarian railway junctions before winter snowstorms arrived",
             "To knock France out swiftly before slow-moving Russian armies could fully mobilise"
           ],
           "answer": "To knock France out swiftly before slow-moving Russian armies could fully mobilise",
@@ -9062,10 +9062,10 @@ export default {
           "question": "Instead of spending time on a conclusion, what should students focus their effort on in the 1914 assessment?",
           "q": "Instead of spending time on a conclusion, what should students focus their effort on in the 1914 assessment?",
           "options": [
-            "Drawing maps of the Schlieffen Plan",
+            "Drawing detailed battle maps of the Schlieffen Plan",
             "Precise historical evidence and detailed explanation",
-            "Listing every king of Prussia since 1701",
-            "Copying out textbook headings twice"
+            "Listing every Hohenzollern king of Prussia since 1701",
+            "Copying out textbook subheadings word for word twice"
           ],
           "answer": "Precise historical evidence and detailed explanation",
           "a": "Precise historical evidence and detailed explanation",
@@ -9174,10 +9174,10 @@ export default {
           "question": "Which valuable colonial raw materials are highlighted in Reason 2 as prizes during the Scramble for Africa?",
           "q": "Which valuable colonial raw materials are highlighted in Reason 2 as prizes during the Scramble for Africa?",
           "options": [
-            "Spices, porcelain, and tea",
+            "Fine spices, Chinese porcelain, and black tea",
             "Mineral wealth, valuable copper, and raw rubber",
-            "Furs, cod, and whale blubber",
-            "Maple syrup and tobacco"
+            "Beaver furs, Atlantic cod, and boiled whale oil",
+            "Canadian maple syrup, timber, and Virginian leaf"
           ],
           "answer": "Mineral wealth, valuable copper, and raw rubber",
           "a": "Mineral wealth, valuable copper, and raw rubber",
@@ -9259,9 +9259,9 @@ export default {
           "q": "How did the Sarajevo assassination of Archduke Franz Ferdinand escalate from a regional Balkan crisis into a continental war?",
           "options": [
             "Austrian retaliation activated Europe's interlocking mutual alliances, pulling all five great powers into conflict",
-            "Britain immediately invaded Austria-Hungary to avenge the Archduke's death",
-            "The Triple Alliance and Triple Entente dissolved, leaving every nation fighting alone",
-            "Germany surrendered Alsace-Lorraine to France in a failed attempt to keep peace"
+            "Great Britain immediately invaded Austria-Hungary by sea to avenge the Archduke's assassination in Sarajevo",
+            "Both the Triple Alliance and Triple Entente collapsed instantly, leaving every European nation fighting alone",
+            "Kaiser Wilhelm II voluntarily returned Alsace-Lorraine to France in a failed bid to prevent European warfare"
           ],
           "answer": "Austrian retaliation activated Europe's interlocking mutual alliances, pulling all five great powers into conflict",
           "a": "Austrian retaliation activated Europe's interlocking mutual alliances, pulling all five great powers into conflict",
@@ -10827,7 +10827,8 @@ export default {
       ],
       "audio_file": "/audio/reading/great_war/r1.mp3",
       "studio_audio": "/audio/reading/great_war/r1.mp3",
-      "studio_voice_label": "Edwardian Narrator · Joseph Conrad"
+      "studio_voice_label": "Edwardian Narrator · Joseph Conrad",
+      "plain_english": "In 1899, former Congo riverboat captain Joseph Conrad wrote about the greed and violence behind Europe’s scramble for African colonies.\n\nHe says openly that conquering the earth mostly means taking land by force from people with a different skin colour—and that it looks ugly if you examine it too closely, dressed up only by empty imperial ideas.\n\nConrad remembers sailing along the African coast on a French steamer that stopped at every port simply to drop off soldiers and tax officials. Out at sea, they came across a French warship firing heavy shells straight into empty coastal jungle, because France was fighting one of its colonial wars nearby.\n\nThe warship’s flag hung limp in the heat, and its long guns jutted out across the water. Firing blindly into a whole continent looked absurd and meaningless: a flash, a puff of smoke, a faint screech—and nothing happened at all.\n\nConrad calls the scene bleakly ridiculous. Someone on board seriously claimed there was a hidden camp of “enemies” out there in the bush. Conrad’s ship handed over the mail—hearing that sailors on that lonely warship were dying of tropical fever at three men a day—and steamed away."
     },
     {
       "lesson_index": 2,
@@ -10930,7 +10931,8 @@ export default {
       ],
       "audio_file": "/audio/reading/great_war/r2.mp3",
       "studio_audio": "/audio/reading/great_war/r2.mp3",
-      "studio_voice_label": "Edwardian Yachtsman · Erskine Childers"
+      "studio_voice_label": "Edwardian Yachtsman · Erskine Childers",
+      "plain_english": "In Erskine Childers’s bestselling 1903 spy novel <em>The Riddle of the Sands</em>, two young British sailors—Davies and Carruthers—creep through thick North Sea fog behind the German island of Memmert to scout hidden coastal waterways.\n\nDavies warns that they must cross the sandbank channel (the See Gat) and find the marker-buoyed waterway called the Memmert Balje without drifting an inch off course, before the dropping tide strands even a small rowing boat.\n\nCarruthers asks how they will get back, and Davies explains they will ride the rising tide—asking whether Carruthers can keep his nerve in total fog and darkness.\n\nCarruthers replies that darkness is fine as long as they have a small shaded light to read the compass and sea chart. Davies tells him to light the anchor lamp instead of the compass lamp, hand over the scissors, stay silent for ten minutes, and quietly load the rowing boat without making a sound.\n\nHiding in the mist, Carruthers uncovers a secret German rehearsal for invading Britain, summed up at the end of the novel.\n\nThe German plan is to pack infantry soldiers into huge sea-going barges towed by shallow-water tugboats and guarded by warships. Whole fleets of barges—loaded with troops instead of coal—would slip out together from seven hidden tidal channels and cross the North Sea straight onto English beaches."
     },
     {
       "lesson_index": 3,
@@ -11033,7 +11035,7 @@ export default {
       ],
       "audio_file": "/audio/reading/great_war/r3.mp3",
       "studio_audio": "/audio/reading/great_war/r3.mp3",
-      "studio_voice_label": "Studio Historian · Sarajevo Micro-Story"
+      "studio_voice_label": "Studio Male Historian · Historical Story"
     },
     {
       "lesson_index": 4,
@@ -11136,7 +11138,8 @@ export default {
       ],
       "audio_file": "/audio/reading/great_war/r4.mp3",
       "studio_audio": "/audio/reading/great_war/r4.mp3",
-      "studio_voice_label": "War Poets · Brooke vs Sassoon"
+      "studio_voice_label": "Frontline Poets · Brooke & Sassoon",
+      "plain_english": "When war began in late 1914, twenty-seven-year-old volunteer Rupert Brooke praised fighting as noble and pure. Three winters later, decorated frontline officer Siegfried Sassoon answered cheering home-front crowds with the grim truth of the trenches.\n\nIn “The Soldier” (1914), Brooke tells readers: if I die in battle, just remember that a corner of a foreign field will belong to England forever. He pictures his body enriching the soil with peaceful memories of English countryside, laughter, and friendship under a gentle “English heaven.”\n\nIn “Suicide in the Trenches” (1918), Sassoon tells a very different story. He knew a cheerful young soldier who smiled through life, slept soundly at night, and whistled early in the morning.\n\nThen came winter in the trenches: terrified, miserable, deafened by exploding shells (“crumps”), crawling with lice, and out of rum. The young soldier shot himself—and nobody ever spoke of him again.\n\nSassoon turns angrily on the comfortable, cheering crowds watching parades at home: go home quietly, he warns, and pray you never have to see the hell where young lives and laughter are destroyed.\n\nRead side by side, the two poems trace how Europe’s mood changed—from the patriotic confidence of August 1914 to winter mud, lice, and industrial artillery."
     },
     {
       "lesson_index": 5,
@@ -11239,7 +11242,7 @@ export default {
       ],
       "audio_file": "/audio/reading/great_war/r5.mp3",
       "studio_audio": "/audio/reading/great_war/r5.mp3",
-      "studio_voice_label": "Eyewitness · August 1914 Mobilisation"
+      "studio_voice_label": "Princess Evelyn Blücher · 1914 Diary"
     }
   ],
   "assessments": [

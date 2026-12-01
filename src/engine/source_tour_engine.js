@@ -760,9 +760,156 @@ export function openSourceTour(tourId) {
   updatePlayButton();
 }
 
+let activeWrittenNoteAudio = null;
+let activeWrittenNoteBtn = null;
+let activeWrittenNoteDrawer = null;
+
+function formatMmSs(sec) {
+  const s = Math.max(0, Math.round(Number(sec) || 0));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${m}:${r < 10 ? '0' : ''}${r}`;
+}
+
+export function playWrittenUtilityNote(tourId, btnEl = null) {
+  const tour = SOURCE_TOUR_REGISTRY[tourId];
+  if (!tour || !tour.audio) return;
+
+  const baseLbl = String(tour.ctaLabel || "Examiner's Provenance Note").replace(/\s*\(\d+:\d+\)\s*$/, '');
+  const defaultLabel = tour.durationSec
+    ? `${baseLbl} (${formatMmSs(tour.durationSec)})`
+    : baseLbl;
+
+  // Toggle pause/resume if clicking the same note
+  if (activeWrittenNoteAudio && activeWrittenNoteAudio.dataset?.tourId === tourId) {
+    if (!activeWrittenNoteAudio.paused) {
+      try {
+        activeWrittenNoteAudio.pause();
+      } catch (_) {}
+      if (btnEl) {
+        btnEl.classList.remove('is-playing');
+        btnEl.innerHTML = `<i class="fa-solid fa-play"></i> Resume Note`;
+      }
+      return;
+    } else if (activeWrittenNoteAudio.currentTime > 0 && !activeWrittenNoteAudio.ended) {
+      pauseAllOtherPageAudio(activeWrittenNoteAudio);
+      if (btnEl) {
+        btnEl.classList.add('is-playing');
+        btnEl.innerHTML = `<i class="fa-solid fa-pause"></i> Pause Note`;
+      }
+      activeWrittenNoteAudio.play().catch(() => {});
+      return;
+    }
+  }
+
+  // Stop any previously playing written note or visual tour
+  if (activeWrittenNoteAudio) {
+    try {
+      activeWrittenNoteAudio.pause();
+    } catch (_) {}
+    if (activeWrittenNoteBtn) {
+      const prevTour = SOURCE_TOUR_REGISTRY[activeWrittenNoteAudio.dataset?.tourId];
+      const prevBase = String(prevTour?.ctaLabel || "Examiner's Provenance Note").replace(/\s*\(\d+:\d+\)\s*$/, '');
+      const prevLbl = prevTour?.durationSec
+        ? `${prevBase} (${formatMmSs(prevTour.durationSec)})`
+        : prevBase;
+      activeWrittenNoteBtn.classList.remove('is-playing');
+      activeWrittenNoteBtn.innerHTML = `<i class="fa-solid fa-headphones"></i> ${prevLbl}`;
+    }
+    if (activeWrittenNoteDrawer) {
+      activeWrittenNoteDrawer.remove();
+      activeWrittenNoteDrawer = null;
+    }
+  }
+  stopActiveSourceTourAudio();
+
+  const audio = new Audio(getAssetUrl(tour.audio));
+  audio.dataset.tourId = tourId;
+  pauseAllOtherPageAudio(audio);
+  activeWrittenNoteAudio = audio;
+  activeWrittenNoteBtn = btnEl;
+  window.__hrhActiveTourAudio = audio;
+
+  // Mount an inline Historian's Utility Note bar directly beneath the source header so pupils SEE and HEAR it
+  const hostCard = btnEl ? btnEl.closest('.p3-pane-cell, .proj-pane, .archival-source-box') : null;
+  if (hostCard) {
+    const existing = hostCard.querySelector('.hrh-utility-note-drawer');
+    if (existing) existing.remove();
+    const transcript = (tour.beats || []).map((b) => b.subtitle || b.text || '').join(' ');
+    const drawer = document.createElement('div');
+    drawer.className = 'hrh-utility-note-drawer no-print';
+    drawer.style.cssText =
+      'background: linear-gradient(90deg, #fffbeb 0%, #fef3c7 100%); border-bottom: 1.5px solid #fcd34d; padding: 10px 14px; font-family: "Inter", sans-serif;';
+    drawer.innerHTML = `
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+        <span style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;color:#92400e;display:inline-flex;align-items:center;gap:5px;">
+          <i class="fa-solid fa-microphone-lines" style="color:#d97706;"></i> ${tour.voice || 'Studio Historian'} &bull; Examiner's Provenance &amp; Utility Note
+        </span>
+        <div style="display:inline-flex;align-items:center;gap:8px;">
+          <span class="hrh-un-time" style="font-size:0.72rem;font-weight:700;color:#78350f;font-variant-numeric:tabular-nums;">0:00 / ${formatMmSs(tour.durationSec || 30)}</span>
+          <button type="button" class="hrh-un-close" title="Close note" style="background:transparent;border:none;color:#92400e;font-size:0.95rem;font-weight:800;cursor:pointer;padding:0 4px;line-height:1;">&times;</button>
+        </div>
+      </div>
+      <div style="height:4px;background:#fde68a;border-radius:999px;overflow:hidden;margin-bottom:7px;">
+        <div class="hrh-un-bar" style="height:100%;width:0%;background:#d97706;transition:width 0.15s linear;"></div>
+      </div>
+      <div style="font-size:0.84rem;line-height:1.48;color:#451a03;font-weight:500;">${transcript}</div>
+    `;
+    const headerEl = hostCard.querySelector('.p3-pane-header, .proj-pane-header');
+    if (headerEl && headerEl.parentNode) {
+      headerEl.parentNode.insertBefore(drawer, headerEl.nextSibling);
+    } else {
+      hostCard.prepend(drawer);
+    }
+    activeWrittenNoteDrawer = drawer;
+
+    const timeEl = drawer.querySelector('.hrh-un-time');
+    const barEl = drawer.querySelector('.hrh-un-bar');
+    const closeEl = drawer.querySelector('.hrh-un-close');
+
+    audio.addEventListener('timeupdate', () => {
+      const dur = audio.duration || tour.durationSec || 30;
+      const cur = audio.currentTime || 0;
+      if (timeEl) timeEl.textContent = `${formatMmSs(cur)} / ${formatMmSs(dur)}`;
+      if (barEl && dur > 0) barEl.style.width = `${Math.min(100, (cur / dur) * 100)}%`;
+    });
+
+    if (closeEl) {
+      closeEl.addEventListener('click', (ev) => {
+        ev.stopPropagation();
+        try {
+          audio.pause();
+          audio.currentTime = 0;
+        } catch (_) {}
+        drawer.remove();
+        if (activeWrittenNoteDrawer === drawer) activeWrittenNoteDrawer = null;
+        if (btnEl) {
+          btnEl.classList.remove('is-playing');
+          btnEl.innerHTML = `<i class="fa-solid fa-headphones"></i> ${defaultLabel}`;
+        }
+      });
+    }
+  }
+
+  const resetBtn = () => {
+    if (btnEl) {
+      btnEl.classList.remove('is-playing');
+      btnEl.innerHTML = `<i class="fa-solid fa-headphones"></i> ${defaultLabel}`;
+    }
+  };
+
+  if (btnEl) {
+    btnEl.classList.add('is-playing');
+    btnEl.innerHTML = `<i class="fa-solid fa-pause"></i> Pause Note`;
+  }
+  audio.addEventListener('ended', resetBtn);
+  audio.play().catch(resetBtn);
+}
+
 if (typeof window !== 'undefined') {
   window.openSourceTour = openSourceTour;
   window.closeSourceTour = closeSourceTour;
   window.preloadUnitSourceTours = preloadUnitSourceTours;
   window.stopActiveSourceTourAudio = stopActiveSourceTourAudio;
+  window.playWrittenUtilityNote = playWrittenUtilityNote;
 }

@@ -5639,10 +5639,10 @@ export default {
           "question": "What did King Henry II famously scream in Normandy when told of Becket's latest excommunications?",
           "q": "What did King Henry II famously scream in Normandy when told of Becket's latest excommunications?",
           "options": [
-            "\"Off with his head!\"",
-            "\"Let the Church burn!\"",
+            "\"Arrest every rebellious bishop across England and seize their cathedrals!\"",
+            "\"Send royal knights at once to burn Canterbury Cathedral to the ground!\"",
             "\"What miserable drones and traitors have I nourished in my household...\"",
-            "\"No man can serve two masters!\""
+            "\"Tell the Archbishop that no English priest can serve two rival masters!\""
           ],
           "answer": "\"What miserable drones and traitors have I nourished in my household...\"",
           "a": "\"What miserable drones and traitors have I nourished in my household...\"",
@@ -7273,9 +7273,9 @@ export default {
           "question": "What were the consequences of the Papal Interdict for ordinary English churchgoers?",
           "q": "What were the consequences of the Papal Interdict for ordinary English churchgoers?",
           "options": [
-            "Priests were required to join the royal army",
-            "Tithes were doubled for all farm labourers",
-            "Monasteries were converted into military barracks",
+            "Parish priests were required to fight in King John's Normandy army against French knights",
+            "Annual Church tithes were tripled across every English village to pay Pope Innocent's fine",
+            "English stone abbeys and monasteries were permanently seized to house royal barracks",
             "Churches were locked, bells were silenced, and the dead were buried in unhallowed ditches"
           ],
           "answer": "Churches were locked, bells were silenced, and the dead were buried in unhallowed ditches",
@@ -9076,9 +9076,9 @@ export default {
           "question": "What visible physical symptom gave the bubonic plague its distinctive name?",
           "q": "What visible physical symptom gave the bubonic plague its distinctive name?",
           "options": [
-            "A red ring-shaped rash across the chest",
-            "Loss of sight and hearing",
-            "Sudden paralysis of the limbs",
+            "Bright red ring-shaped rashes spreading slowly across the back",
+            "Sudden loss of eyesight and permanent deafness after high fever",
+            "Violent trembling and complete paralysis of both arms and legs",
             "Agonising black swellings (buboes) in the groin and armpits"
           ],
           "answer": "Agonising black swellings (buboes) in the groin and armpits",
@@ -9119,9 +9119,9 @@ export default {
           "q": "Why did surviving agricultural labourers gain sudden economic bargaining power after the Black Death?",
           "options": [
             "A severe labour shortage meant landlords were desperate for workers to harvest crops",
-            "Peasants purchased all manor houses from impoverished lords",
-            "The King granted all farm workers royal knighthoods",
-            "The Church gave all tithes directly to agricultural labourers"
+            "Surviving village peasants purchased every stone manor house from ruined noble lords",
+            "King Edward III granted all surviving English ploughmen royal knighthoods and coats",
+            "English bishops handed over all monastery tithes and lands to surviving farm workers"
           ],
           "answer": "A severe labour shortage meant landlords were desperate for workers to harvest crops",
           "a": "A severe labour shortage meant landlords were desperate for workers to harvest crops",
@@ -9175,9 +9175,9 @@ export default {
           "q": "What physical punishment was prescribed for labourers who repeatedly demanded higher pay under the 1351 statute?",
           "options": [
             "Being branded on the forehead with the letter 'F' (for Falsity)",
-            "Having their ears cropped",
-            "Immediate public hanging",
-            "Three years in the stocks"
+            "Having both ears cropped publicly inside the nearest market town",
+            "Immediate public hanging at the county sheriff's stone gallows",
+            "Three years of chained imprisonment inside the local village stocks"
           ],
           "answer": "Being branded on the forehead with the letter 'F' (for Falsity)",
           "a": "Being branded on the forehead with the letter 'F' (for Falsity)",
@@ -9188,9 +9188,9 @@ export default {
           "question": "Which laws of 1363 banned commoners from wearing fur, silk, or fine dyed cloth above their social rank?",
           "q": "Which laws of 1363 banned commoners from wearing fur, silk, or fine dyed cloth above their social rank?",
           "options": [
-            "The Constitutions of Clarendon",
-            "The Provisions of Oxford",
-            "The Statute of Winchester",
+            "The 1164 Constitutions of Clarendon",
+            "The 1258 Provisions of Oxford",
+            "The 1285 Statute of Winchester",
             "The 1363 Sumptuary Laws"
           ],
           "answer": "The 1363 Sumptuary Laws",
@@ -10409,7 +10409,8 @@ export default {
       ],
       "audio_file": "/audio/reading/medieval_england/r4.mp3",
       "studio_audio": "/audio/reading/medieval_england/r4.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Literature"
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "plain_english": "After the Black Death killed nearly half of England’s population, surviving farmworkers knew their labour was scarce and valuable. Yet Parliament froze wages by law and charged three Poll Taxes—forcing poor labourers to pay the exact same twelve pence as wealthy nobles.\n\nIn the late 1300s, poet Geoffrey Chaucer praised the quiet honesty of an ordinary country Ploughman in <em>The Canterbury Tales</em>.\n\nChaucer describes the Ploughman as a faithful brother who had carted countless loads of manure across the fields—a true, hard-working labourer (“swinker”) living in peace and Christian kindness.\n\nBy June 1381, however, anger exploded across Essex and Kent. Rebels broke into Maidstone prison to free radical priest John Ball, and thousands marched to Blackheath overlooking London. There, Ball shouted a famous two-line rhyme that spread from village to village:\n\n“When Adam dug the earth and Eve spun wool, where were the noble gentlemen then?”\n\nIn the Garden of Eden, Ball argued, God created neither lords nor serfs. Led by Wat Tyler, the rebels crossed London Bridge, burned the manor tax rolls, and demanded their freedom from fourteen-year-old King Richard II."
     }
   ],
   "cover_caption": "Scene 57 of the Bayeux Tapestry (c. 1070s), inscribed 'Harold Rex Interfectus Est', depicting the death of Anglo-Saxon King Harold II during Duke William’s Norman victory at Hastings in October 1066.",

@@ -61,12 +61,15 @@ const BANNED_SPOKEN_PATTERNS = [
 ];
 
 function validateTourSpec(unitId, t) {
-  if (!t.id || !t.image || !Array.isArray(t.beats) || t.beats.length < 2) {
+  const isWrittenNote = t.mode === 'written_utility_note';
+  if (!t.id || (!isWrittenNote && !t.image) || !Array.isArray(t.beats) || t.beats.length < (isWrittenNote ? 1 : 2)) {
     throw new Error(`[${unitId}] Invalid tour spec for ${t.id || '(missing id)'}`);
   }
-  const diskImg = path.join(ROOT, 'public', t.image.replace(/^\/+/, ''));
-  if (!fs.existsSync(diskImg)) {
-    throw new Error(`[${unitId}] Missing image on disk for ${t.id}: ${diskImg}`);
+  if (!isWrittenNote) {
+    const diskImg = path.join(ROOT, 'public', t.image.replace(/^\/+/, ''));
+    if (!fs.existsSync(diskImg)) {
+      throw new Error(`[${unitId}] Missing image on disk for ${t.id}: ${diskImg}`);
+    }
   }
   if (!['male_historian', 'female_historian'].includes(t.voiceKey)) {
     throw new Error(`[${unitId}] ${t.id}: voiceKey must be male_historian or female_historian`);

@@ -145,6 +145,8 @@ import {
   escStimAttr,
   renderSingleStimulus,
   renderProjectorPane,
+  buildFollowUpExamLayoutHTML,
+  buildAqaPeelStampHTML,
   initLessonTripMap,
 } from './lesson_renderer_helpers.js';
 export * from './lesson_renderer_helpers.js';
@@ -1264,7 +1266,9 @@ export function renderLesson(lesson) {
 
         const drawerTourMatch = getSourceTourForAsset(sourceImgUrl, source?.id);
         const drawerTourSummaryPill = drawerTourMatch
-          ? `<span style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 7px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</span>`
+          ? drawerTourMatch.mode === 'written_utility_note'
+            ? `<button type="button" class="no-print" onclick="event.preventDefault(); event.stopPropagation(); const det = this.closest('details'); if (det && !det.open) det.open = true; const innerBtn = det ? det.querySelector('.hrh-drawer-utility-btn') : null; window.playWrittenUtilityNote && window.playWrittenUtilityNote('${drawerTourMatch.id}', innerBtn || this);" style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fffbeb; border: 1px solid #f59e0b; padding: 2px 8px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Examiner's Provenance Note</button>`
+            : `<button type="button" class="no-print" onclick="event.preventDefault(); event.stopPropagation(); window.openSourceTour && window.openSourceTour('${drawerTourMatch.id}');" style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 8px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</button>`
           : '';
 
         htmlSources1 += `
@@ -1330,7 +1334,21 @@ export function renderLesson(lesson) {
               `;
                     })()
                   : sourceText
-                    ? renderArchivalSourceBody(sourceText, source, { maxHeight: '350px', marginBottom: '4px', accentColor: '#1e3a8a' })
+                    ? `${
+                        drawerTourMatch && drawerTourMatch.mode === 'written_utility_note'
+                          ? (() => {
+                              const cleanLbl = String(drawerTourMatch.ctaLabel || "Examiner's Provenance Note").replace(/\s*\(\d+:\d+\)\s*$/, '');
+                              const durLbl = drawerTourMatch.durationSec
+                                ? ` (${Math.floor(Math.round(drawerTourMatch.durationSec) / 60)}:${String(Math.round(drawerTourMatch.durationSec) % 60).padStart(2, '0')})`
+                                : '';
+                              return `<div class="p3-pane-header no-print" style="display: flex; justify-content: flex-end; margin-bottom: 8px; padding: 0; background: transparent; border: none;">
+                                <button type="button" class="hrh-drawer-utility-btn" onclick="event.stopPropagation(); window.playWrittenUtilityNote && window.playWrittenUtilityNote('${drawerTourMatch.id}', this)" style="display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; border: 1px solid #f59e0b; background: #fffbeb; color: #92400e; font-size: 0.78rem; font-weight: 700; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,0.06);">
+                                  <i class="fa-solid fa-headphones"></i> ${cleanLbl}${durLbl}
+                                </button>
+                              </div>`;
+                            })()
+                          : ''
+                      }${renderArchivalSourceBody(sourceText, source, { maxHeight: '350px', marginBottom: '4px', accentColor: '#1e3a8a' })}`
                     : ''
               }
               ${
@@ -3070,13 +3088,16 @@ export function renderLesson(lesson) {
               </div>
             </div>
             <div class="sc-lightbox-body">
-              <div id="cw-lightbox-mount" class="concept-widget-card cw-is-enlarged"></div>
+              <div id="cw-lightbox-mount" class="${cwBlock.type === 'stepper_cards' ? 'cw-stepper-enlarged-mount' : 'concept-widget-card cw-is-enlarged'}" ${cwBlock.type === 'stepper_cards' ? 'style="background:#ffffff;border:1.5px solid #cbd5e1;border-radius:14px;padding:20px 22px;width:min(820px, 94vw);max-height:82vh;overflow-y:auto;box-shadow:0 18px 40px rgba(15,23,42,0.28);"' : ''}></div>
             </div>
           `;
           document.body.appendChild(modal);
           const mount = modal.querySelector('#cw-lightbox-mount');
           if (mount) {
-            mount.innerHTML = buildConceptWidgetBodyHTML(cwBlock);
+            mount.innerHTML =
+              cwBlock.type === 'stepper_cards'
+                ? buildStepperCardsInnerHTML(cwBlock, { isEnlarged: true })
+                : buildConceptWidgetBodyHTML(cwBlock);
             bindConceptWidgetInstance(mount, cwBlock, false);
           }
           const closeModal = () => {
@@ -3219,79 +3240,234 @@ export function renderLesson(lesson) {
       return '';
     };
 
+    const normalizeConceptWidgetToStepper = (cwBlock) => {
+      if (!cwBlock || typeof cwBlock !== 'object') return cwBlock;
+      const wType = cwBlock.type || 'spectrum_slider';
+      if (wType === 'stepper_cards') return cwBlock;
+
+      const base = {
+        type: 'stepper_cards',
+        eyebrow: cwBlock.eyebrow || 'Historical Mechanism',
+        title: cwBlock.title || '',
+        caption: cwBlock.caption || '',
+        archive_source: cwBlock.archive_source || '',
+        default_index: 0,
+        steps: [],
+      };
+
+      if (wType === 'profile_deck' && Array.isArray(cwBlock.items) && cwBlock.items.length > 0) {
+        base.steps = cwBlock.items.map((it, idx) => {
+          const kickerParts = [it.badge, it.dates].filter(Boolean);
+          return {
+            kicker: kickerParts.join(' • ') || it.tab_label || `Part ${idx + 1}`,
+            pill_title: it.tab_label || it.title || `Step ${idx + 1}`,
+            heading: it.title || it.tab_label || '',
+            portrait: it.portrait || '',
+            facts: Array.isArray(it.metrics)
+              ? it.metrics
+                  .filter((m) => m && (m.label || m.value))
+                  .map((m) => ({ label: m.label || '', value: m.value || '' }))
+              : [],
+            body: it.summary || it.prose || '',
+            so_what: it.takeaway || '',
+            so_what_label: 'Key Takeaway:',
+          };
+        });
+        return base;
+      }
+
+      if (wType === 'spectrum_slider' && Array.isArray(cwBlock.stops) && cwBlock.stops.length > 0) {
+        base.steps = cwBlock.stops.map((st, idx) => ({
+          kicker: st.short_label || `Stage ${idx + 1}`,
+          pill_title: st.short_label || st.label || `Step ${idx + 1}`,
+          heading: st.label || st.short_label || '',
+          body: st.summary || '',
+          facts: Array.isArray(st.traits)
+            ? st.traits
+                .filter((tr) => tr && (tr.category || tr.value))
+                .map((tr) => ({ label: tr.category || '', value: tr.value || '' }))
+            : [],
+        }));
+        return base;
+      }
+
+      if ((wType === 'causal_stepper' || Array.isArray(cwBlock.steps)) && Array.isArray(cwBlock.steps) && cwBlock.steps.length > 0) {
+        base.steps = cwBlock.steps.map((st, idx) => ({
+          kicker: [st.date, st.badge].filter(Boolean).join(' • ') || st.tab_label || `Step ${idx + 1}`,
+          pill_title: st.tab_label || st.title || `Step ${idx + 1}`,
+          heading: st.heading || st.title || '',
+          body: st.body || st.prose || st.summary || st.detail || '',
+          so_what: st.so_what || '',
+        }));
+        return base;
+      }
+
+      if (wType === 'power_seesaw' && Array.isArray(cwBlock.eras) && cwBlock.eras.length > 0) {
+        base.steps = cwBlock.eras.map((er, idx) => ({
+          kicker: er.year || `Era ${idx + 1}`,
+          pill_title: er.year || er.headline || `Era ${idx + 1}`,
+          heading: er.headline || er.title || er.year || '',
+          body: er.summary || '',
+          pillars: Array.isArray(er.pillars) ? er.pillars : [],
+        }));
+        return base;
+      }
+
+      if (wType === 'archival_ledger' && Array.isArray(cwBlock.records) && cwBlock.records.length > 0) {
+        base.steps = cwBlock.records.map((rec, idx) => ({
+          kicker: [rec.ref, rec.category].filter(Boolean).join(' • ') || rec.tab_label || `Record ${idx + 1}`,
+          pill_title: rec.tab_label || rec.title || `Record ${idx + 1}`,
+          heading: rec.title || '',
+          quote: rec.quote || '',
+          facts: Array.isArray(rec.fields)
+            ? rec.fields
+                .filter((f) => f && (f.label || f.value))
+                .map((f) => ({ label: f.label || '', value: f.value || '' }))
+            : [],
+          so_what: rec.significance || '',
+          so_what_label: 'What this proves:',
+        }));
+        return base;
+      }
+
+      return cwBlock;
+    };
+
+    const buildStepperCardsInnerHTML = (cwBlock, { isEnlarged = false } = {}) => {
+      const eyebrow = cwBlock.eyebrow || 'Historical Mechanism';
+      const steps = Array.isArray(cwBlock.steps) ? cwBlock.steps : [];
+      const total = steps.length;
+      return `
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+          <span style="font-size:0.73rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:#9a3412;">
+            <i class="fa-solid fa-layer-group"></i> ${escHtmlSafe(eyebrow)}
+          </span>
+          <div class="no-print" style="display:flex;align-items:center;gap:6px;">
+            <button type="button" data-sc-show-all="1" style="background:#f8fafc;border:1px solid #94a3b8;color:#0f172a;border-radius:7px;padding:4px 10px;font-size:0.75rem;font-weight:800;cursor:pointer;">
+              Show All (${total})
+            </button>
+            ${
+              !isEnlarged
+                ? `<button type="button" class="cw-enlarge-btn" title="Enlarge for Whiteboard" style="background:#f8fafc;border:1px solid #cbd5e1;color:#334155;border-radius:7px;padding:4px 9px;font-size:0.74rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;">
+                    <i class="fa-solid fa-up-right-and-down-left-from-center"></i> Enlarge
+                  </button>`
+                : ''
+            }
+          </div>
+        </div>
+        ${cwBlock.title ? `<div style="font-family:'Playfair Display',Georgia,serif;font-size:${isEnlarged ? '1.22rem' : '1.05rem'};font-weight:800;color:#0f172a;margin-bottom:${cwBlock.archive_source ? '6px' : '10px'};line-height:1.3;">${escHtmlSafe(cwBlock.title)}</div>` : ''}
+        ${cwBlock.archive_source ? `<div style="background:#fffbeb;border:1px solid #fde68a;border-radius:6px;padding:5px 10px;margin-bottom:10px;font-size:0.76rem;color:#92400e;font-weight:700;"><i class="fa-solid fa-building-columns" style="margin-right:5px;"></i>Archive: ${escHtmlSafe(cwBlock.archive_source)}</div>` : ''}
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          ${steps
+            .map((st, idx) => {
+              const factsHtml =
+                Array.isArray(st.facts) && st.facts.length > 0
+                  ? `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:7px;margin:${st.body || st.quote ? '9px 0' : '8px 0 0 0'};">
+                      ${st.facts
+                        .map(
+                          (f) => `
+                        <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:7px;padding:6px 9px;">
+                          <div style="font-size:0.65rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;color:#64748b;line-height:1.25;">${escHtmlSafe(f.label)}</div>
+                          <div style="font-size:0.84rem;font-weight:800;color:#0f172a;margin-top:2px;line-height:1.3;">${escHtmlSafe(f.value)}</div>
+                        </div>`,
+                        )
+                        .join('')}
+                    </div>`
+                  : '';
+              const pillarsHtml =
+                Array.isArray(st.pillars) && st.pillars.length > 0
+                  ? `<div style="display:flex;flex-direction:column;gap:7px;margin:9px 0;">
+                      ${st.pillars
+                        .map(
+                          (p) => `
+                        <div>
+                          <div style="display:flex;justify-content:space-between;gap:8px;font-size:0.78rem;font-weight:700;color:#1e293b;margin-bottom:3px;">
+                            <span>${escHtmlSafe(p.actor || '')}</span>
+                            <span style="color:#475569;">${Number(p.share) || 0}%${p.status ? ` &mdash; ${escHtmlSafe(p.status)}` : ''}</span>
+                          </div>
+                          <div style="height:8px;background:#e2e8f0;border-radius:999px;overflow:hidden;">
+                            <div style="height:100%;width:${Math.max(2, Number(p.share) || 0)}%;background:${escAttrSafe(p.color || '#ea580c')};border-radius:999px;"></div>
+                          </div>
+                        </div>`,
+                        )
+                        .join('')}
+                    </div>`
+                  : '';
+              const quoteHtml = st.quote
+                ? `<blockquote style="margin:6px 0 8px 0;padding:8px 11px;background:#fefce8;color:#1e293b;border-left:3.5px solid #b45309;border-radius:5px;font-size:0.86rem;line-height:1.48;font-style:italic;">&ldquo;${escHtmlSafe(st.quote)}&rdquo;</blockquote>`
+                : '';
+              const portraitHtml = st.portrait
+                ? `<img src="${getAssetUrl(st.portrait)}" alt="${escAttrSafe(st.heading || st.title || '')}" style="width:52px;height:52px;border-radius:9px;object-fit:cover;object-position:center 20%;border:1.5px solid #fed7aa;flex-shrink:0;background:#f8fafc;" onerror="this.style.display='none'" />`
+                : '';
+              const bodyText = st.body || st.prose || st.summary || '';
+              return `
+            <div data-sc-card="${idx}" style="display:${idx === 0 ? 'block' : 'none'};background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);border:1.5px solid #fed7aa;border-left:5px solid #ea580c;border-radius:11px;padding:${isEnlarged ? '18px 20px' : '15px 17px'};cursor:pointer;transition:border-color 0.15s ease;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+                <span style="background:#ffedd5;color:#9a3412;font-size:0.72rem;font-weight:800;padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">
+                  Step ${idx + 1} of ${total}${st.kicker || st.date ? ` &bull; ${escHtmlSafe(st.kicker || st.date)}` : ''}
+                </span>
+                <span class="sc-tap-hint no-print" style="font-size:0.72rem;color:#64748b;font-weight:700;">Tap card for next &#9656;</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:11px;margin-bottom:${bodyText || factsHtml || pillarsHtml || quoteHtml ? '6px' : '0'};">
+                ${portraitHtml}
+                <div style="font-size:${isEnlarged ? '1.12rem' : '1.02rem'};font-weight:800;color:#0f172a;line-height:1.35;">
+                  ${escHtmlSafe(st.heading || st.title || '')}
+                </div>
+              </div>
+              ${quoteHtml}
+              ${bodyText ? `<p style="margin:0;font-size:${isEnlarged ? '1.02rem' : '0.94rem'};line-height:1.6;color:#1e293b;">${escHtmlSafe(bodyText)}</p>` : ''}
+              ${pillarsHtml}
+              ${factsHtml}
+              ${
+                st.so_what
+                  ? `<div style="margin-top:9px;padding:7px 10px;background:#fff7ed;border-left:3px solid #c2410c;border-radius:6px;font-size:0.86rem;line-height:1.45;color:#7c2d12;"><strong style="text-transform:uppercase;font-size:0.71rem;letter-spacing:0.04em;color:#9a3412;margin-right:4px;">&#10132; ${escHtmlSafe(st.so_what_label || 'Why it mattered:')}</strong>${escHtmlSafe(st.so_what)}</div>`
+                  : ''
+              }
+            </div>
+          `;
+            })
+            .join('')}
+        </div>
+        <div class="no-print" data-sc-nav="1" style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px;padding-top:9px;border-top:1px solid #f1f5f9;">
+          <button type="button" data-sc-prev="1" style="background:#f8fafc;border:1px solid #cbd5e1;color:#334155;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
+            &#9664; Prev
+          </button>
+          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center;">
+            ${steps
+              .map(
+                (st, idx) => `
+              <button type="button" data-sc-pill="${idx}" title="Step ${idx + 1}: ${escAttrSafe(st.pill_title || st.heading || st.title || '')}" style="width:28px;height:28px;border-radius:999px;border:1.5px solid ${idx === 0 ? '#ea580c' : '#cbd5e1'};background:${idx === 0 ? '#ea580c' : '#ffffff'};color:${idx === 0 ? '#ffffff' : '#334155'};font-size:0.78rem;font-weight:800;cursor:pointer;">
+                ${idx + 1}
+              </button>
+            `,
+              )
+              .join('')}
+          </div>
+          <button type="button" data-sc-next="1" style="background:#9a3412;border:1px solid #9a3412;color:#ffffff;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
+            Next &#9654;
+          </button>
+        </div>
+        ${cwBlock.caption ? `<div style="margin-top:9px;font-size:0.86rem;line-height:1.48;color:#475569;">${escHtmlSafe(cwBlock.caption)}</div>` : ''}
+      `;
+    };
+
     const renderConceptWidgetHTML = (cwBlock, sIndex) => {
       if (!cwBlock || typeof cwBlock !== 'object') return '';
+      const normBlock = normalizeConceptWidgetToStepper(cwBlock);
       const cwId = `concept-widget-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${sIndex}`;
-      const eyebrow = cwBlock.eyebrow || 'Historical Mechanism';
+      const eyebrow = normBlock.eyebrow || 'Historical Mechanism';
 
       window.postRenderHooks.push(() => {
         const el = document.getElementById(cwId);
         if (el) {
-          bindConceptWidgetInstance(el, cwBlock, cwBlock.type !== 'stepper_cards');
+          bindConceptWidgetInstance(el, normBlock, true);
         }
       });
 
-      if (cwBlock.type === 'stepper_cards') {
-        const steps = Array.isArray(cwBlock.steps) ? cwBlock.steps : [];
-        const total = steps.length;
+      if (normBlock.type === 'stepper_cards') {
         return `
           <div id="${cwId}" style="background:#ffffff;border:1.5px solid #cbd5e1;border-radius:14px;padding:15px 16px;box-shadow:0 4px 12px rgba(15,23,42,0.05);">
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
-              <span style="font-size:0.73rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:#9a3412;">
-                <i class="fa-solid fa-layer-group"></i> ${escHtmlSafe(eyebrow)}
-              </span>
-              <button type="button" class="no-print" data-sc-show-all="1" style="background:#f8fafc;border:1px solid #94a3b8;color:#0f172a;border-radius:7px;padding:4px 10px;font-size:0.75rem;font-weight:800;cursor:pointer;">
-                Show All (${total})
-              </button>
-            </div>
-            ${cwBlock.title ? `<div style="font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;font-weight:800;color:#0f172a;margin-bottom:10px;line-height:1.3;">${escHtmlSafe(cwBlock.title)}</div>` : ''}
-            <div style="display:flex;flex-direction:column;gap:10px;">
-              ${steps
-                .map(
-                  (st, idx) => `
-                <div data-sc-card="${idx}" style="display:${idx === 0 ? 'block' : 'none'};background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);border:1.5px solid #fed7aa;border-left:5px solid #ea580c;border-radius:11px;padding:15px 17px;cursor:pointer;transition:border-color 0.15s ease;">
-                  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
-                    <span style="background:#ffedd5;color:#9a3412;font-size:0.72rem;font-weight:800;padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">
-                      Step ${idx + 1} of ${total}${st.kicker || st.date ? ` &bull; ${escHtmlSafe(st.kicker || st.date)}` : ''}
-                    </span>
-                    <span class="sc-tap-hint no-print" style="font-size:0.72rem;color:#64748b;font-weight:700;">Tap card for next &#9656;</span>
-                  </div>
-                  <div style="font-size:1.02rem;font-weight:800;color:#0f172a;margin-bottom:6px;line-height:1.35;">
-                    ${escHtmlSafe(st.heading || st.title || '')}
-                  </div>
-                  <p style="margin:0;font-size:0.95rem;line-height:1.6;color:#1e293b;">
-                    ${escHtmlSafe(st.body || st.prose || st.summary || '')}
-                  </p>
-                  ${
-                    st.so_what
-                      ? `<div style="margin-top:9px;padding:7px 10px;background:#fff7ed;border-left:3px solid #c2410c;border-radius:6px;font-size:0.86rem;line-height:1.45;color:#7c2d12;"><strong style="text-transform:uppercase;font-size:0.71rem;letter-spacing:0.04em;color:#9a3412;margin-right:4px;">&#10132; Why it mattered:</strong>${escHtmlSafe(st.so_what)}</div>`
-                      : ''
-                  }
-                </div>
-              `,
-                )
-                .join('')}
-            </div>
-            <div class="no-print" data-sc-nav="1" style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px;padding-top:9px;border-top:1px solid #f1f5f9;">
-              <button type="button" data-sc-prev="1" style="background:#f8fafc;border:1px solid #cbd5e1;color:#334155;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
-                &#9664; Prev
-              </button>
-              <div style="display:flex;gap:6px;align-items:center;">
-                ${steps
-                  .map(
-                    (_, idx) => `
-                  <button type="button" data-sc-pill="${idx}" style="width:28px;height:28px;border-radius:999px;border:1.5px solid ${idx === 0 ? '#ea580c' : '#cbd5e1'};background:${idx === 0 ? '#ea580c' : '#ffffff'};color:${idx === 0 ? '#ffffff' : '#334155'};font-size:0.78rem;font-weight:800;cursor:pointer;">
-                    ${idx + 1}
-                  </button>
-                `,
-                  )
-                  .join('')}
-              </div>
-              <button type="button" data-sc-next="1" style="background:#9a3412;border:1px solid #9a3412;color:#ffffff;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
-                Next &#9654;
-              </button>
-            </div>
-            ${cwBlock.caption ? `<div style="margin-top:9px;font-size:0.86rem;line-height:1.48;color:#475569;">${escHtmlSafe(cwBlock.caption)}</div>` : ''}
+            ${buildStepperCardsInnerHTML(normBlock, { isEnlarged: false })}
           </div>
         `;
       }
@@ -3303,14 +3479,14 @@ export function renderLesson(lesson) {
               <span class="concept-widget-eyebrow">
                 <i class="fa-solid fa-sliders"></i> ${escHtmlSafe(eyebrow)}
               </span>
-              <h3 class="concept-widget-title">${escHtmlSafe(cwBlock.title || '')}</h3>
+              <h3 class="concept-widget-title">${escHtmlSafe(normBlock.title || '')}</h3>
             </div>
             <button type="button" class="hotspot-whiteboard-btn cw-enlarge-btn no-print" title="Enlarge Interactive Concept Diagram for Whiteboard">
               <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
               <span>Enlarge</span>
             </button>
           </div>
-          ${buildConceptWidgetBodyHTML(cwBlock)}
+          ${buildConceptWidgetBodyHTML(normBlock)}
         </div>
       `;
     };
@@ -3335,15 +3511,23 @@ export function renderLesson(lesson) {
               <span class="oral-hinge-prompt">${typeof formatBold === 'function' ? formatBold(escHtmlSafe(promptText)) : escHtmlSafe(promptText)}</span>
             </div>
             <span class="oral-hinge-toggle">
-              <span class="hinge-lbl-closed">Open Debate Scale</span>
+              <span class="hinge-lbl-closed">Open Turn &amp; Talk</span>
               <span class="hinge-lbl-open">Collapse</span>
               <span class="hinge-caret">&#9662;</span>
             </span>
           </summary>
           <div class="oral-hinge-body">
             <div class="oral-hinge-toolbar">
-              <div class="oral-hinge-expanded-prompt">
-                ${typeof formatBold === 'function' ? formatBold(escHtmlSafe(promptText)) : escHtmlSafe(promptText)}
+              <div class="oral-hinge-prompt-col">
+                <div class="oral-hinge-phase-pill" aria-live="polite">
+                  <span class="phase-lbl-talk"><i class="fa-solid fa-comments"></i> Step 1: Turn &amp; Talk &middot; Discuss before revealing</span>
+                  <span class="phase-lbl-live"><i class="fa-solid fa-hourglass-half"></i> Timer Running &middot; Discuss with your partner</span>
+                  <span class="phase-lbl-timesup"><i class="fa-solid fa-bell"></i> Time&rsquo;s Up &middot; Cold-call pairs, then reveal</span>
+                  <span class="phase-lbl-revealed"><i class="fa-solid fa-circle-check"></i> Step 2: Class Debrief &middot; Debate Scale Revealed</span>
+                </div>
+                <div class="oral-hinge-expanded-prompt">
+                  ${typeof formatBold === 'function' ? formatBold(escHtmlSafe(promptText)) : escHtmlSafe(promptText)}
+                </div>
               </div>
               <div class="oral-hinge-timers">
                 <button type="button" class="oral-hinge-timer-btn ${timerSecs === firstSecs ? 'is-primary' : ''}" data-action="start-tps-timer" data-seconds="${firstSecs}">
@@ -3358,32 +3542,57 @@ export function renderLesson(lesson) {
               ds && ds.side_a && ds.side_b
                 ? `
               <div class="oral-hinge-scale">
-                ${ds.title ? `<div class="oral-hinge-scale-title"><i class="fa-solid fa-scale-balanced"></i> <span>${escHtmlSafe(ds.title)}</span></div>` : ''}
+                <div class="oral-hinge-scale-hdr">
+                  ${ds.title ? `<div class="oral-hinge-scale-title"><i class="fa-solid fa-scale-balanced"></i> <span>${escHtmlSafe(ds.title)}</span></div>` : '<div class="oral-hinge-scale-title"><i class="fa-solid fa-scale-balanced"></i> <span>Debate Scale</span></div>'}
+                  <div class="oral-hinge-lock-chip">
+                    <span class="lock-lbl-hidden"><i class="fa-solid fa-lock"></i> Evidence hidden during pair talk</span>
+                    <span class="lock-lbl-shown"><i class="fa-solid fa-lock-open"></i> Debrief evidence shown</span>
+                  </div>
+                </div>
                 <div class="oral-hinge-scale-grid">
                   <div class="oral-hinge-side side-a">
                     <div class="oral-hinge-side-hdr">
-                      <strong class="oral-hinge-actor">${escHtmlSafe(ds.side_a.actor || '')}</strong>
-                      ${ds.side_a.tag ? `<span class="oral-hinge-tag">${escHtmlSafe(ds.side_a.tag)}</span>` : ''}
+                      <div class="oral-hinge-side-title-group">
+                        <span class="oral-hinge-corner-kicker">Side A</span>
+                        <strong class="oral-hinge-actor">${escHtmlSafe(ds.side_a.actor || '')}</strong>
+                      </div>
+                      ${ds.side_a.tag ? `<span class="oral-hinge-tag oral-hinge-reveal-item">${escHtmlSafe(ds.side_a.tag)}</span>` : ''}
                     </div>
+                    <p class="oral-hinge-think-cue">What evidence from this lesson backs this side? Discuss with your partner first.</p>
                     ${
                       Array.isArray(ds.side_a.points) && ds.side_a.points.length > 0
-                        ? `<ul class="oral-hinge-points">${ds.side_a.points.map((pt) => `<li>${typeof formatBold === 'function' ? formatBold(escHtmlSafe(pt)) : escHtmlSafe(pt)}</li>`).join('')}</ul>`
+                        ? `<ul class="oral-hinge-points oral-hinge-reveal-item">${ds.side_a.points.map((pt) => `<li>${typeof formatBold === 'function' ? formatBold(escHtmlSafe(pt)) : escHtmlSafe(pt)}</li>`).join('')}</ul>`
                         : ''
                     }
                   </div>
                   <div class="oral-hinge-side side-b">
                     <div class="oral-hinge-side-hdr">
-                      <strong class="oral-hinge-actor">${escHtmlSafe(ds.side_b.actor || '')}</strong>
-                      ${ds.side_b.tag ? `<span class="oral-hinge-tag">${escHtmlSafe(ds.side_b.tag)}</span>` : ''}
+                      <div class="oral-hinge-side-title-group">
+                        <span class="oral-hinge-corner-kicker">Side B</span>
+                        <strong class="oral-hinge-actor">${escHtmlSafe(ds.side_b.actor || '')}</strong>
+                      </div>
+                      ${ds.side_b.tag ? `<span class="oral-hinge-tag oral-hinge-reveal-item">${escHtmlSafe(ds.side_b.tag)}</span>` : ''}
                     </div>
+                    <p class="oral-hinge-think-cue">What evidence from this lesson backs this counter-argument? Discuss first.</p>
                     ${
                       Array.isArray(ds.side_b.points) && ds.side_b.points.length > 0
-                        ? `<ul class="oral-hinge-points">${ds.side_b.points.map((pt) => `<li>${typeof formatBold === 'function' ? formatBold(escHtmlSafe(pt)) : escHtmlSafe(pt)}</li>`).join('')}</ul>`
+                        ? `<ul class="oral-hinge-points oral-hinge-reveal-item">${ds.side_b.points.map((pt) => `<li>${typeof formatBold === 'function' ? formatBold(escHtmlSafe(pt)) : escHtmlSafe(pt)}</li>`).join('')}</ul>`
                         : ''
                     }
                   </div>
                 </div>
-                ${ds.pivot ? `<div class="oral-hinge-pivot"><strong>Pivot:</strong> ${typeof formatBold === 'function' ? formatBold(escHtmlSafe(ds.pivot)) : escHtmlSafe(ds.pivot)}</div>` : ''}
+                ${
+                  ds.pivot
+                    ? `<div class="oral-hinge-pivot oral-hinge-reveal-item"><span class="oral-hinge-pivot-badge"><i class="fa-solid fa-compass"></i> Key Pivot</span><span class="oral-hinge-pivot-text">${typeof formatBold === 'function' ? formatBold(escHtmlSafe(ds.pivot)) : escHtmlSafe(ds.pivot)}</span></div>`
+                    : ''
+                }
+                <div class="oral-hinge-reveal-bar">
+                  <button type="button" class="oral-hinge-reveal-btn" data-action="toggle-oral-hinge-reveal" aria-expanded="false">
+                    <span class="reveal-lbl-show"><i class="fa-solid fa-eye"></i> Reveal Debate Scale &amp; Pivot</span>
+                    <span class="reveal-lbl-nudge">Time&rsquo;s up!</span>
+                    <span class="reveal-lbl-hide"><i class="fa-solid fa-eye-slash"></i> Hide Debate Scale &amp; Pivot</span>
+                  </button>
+                </div>
               </div>
             `
                 : ''
@@ -8993,11 +9202,24 @@ export function renderLesson(lesson) {
         const hasSpag =
           ['crime_punishment', 'edexcel_medicine', 'weimar_nazi_germany', 'usa'].includes(unitId) &&
           (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(combined) || marks === 16 || marks === 20);
-        const marksDisplay = hasSpag ? '16+4m' : `${cleanMarks}m`;
-        const projectorMarksLabel = hasSpag ? '16 Marks + 4 SPaG' : `${cleanMarks} Marks`;
+        const isSplitTwoPartFeatures =
+          /\(a\)\s*describe\s+one\s+feature/i.test(qRaw) &&
+          /\(b\)\s*describe\s+one\s+feature/i.test(qRaw);
+        const marksDisplay = hasSpag
+          ? '16+4m'
+          : isSplitTwoPartFeatures
+            ? '2+2m'
+            : `${cleanMarks}m`;
+        const projectorMarksLabel = hasSpag
+          ? '16 Marks + 4 SPaG'
+          : isSplitTwoPartFeatures
+            ? '2 + 2 Marks (4m Total)'
+            : `${cleanMarks} Marks`;
 
         let qCode = String(q.qCode || '').trim();
-        if (/^3([a-d])$/i.test(qCode)) {
+        if (isSplitTwoPartFeatures && (!qCode || qCode === '1')) {
+          qCode = '1(a) & 1(b)';
+        } else if (/^3([a-d])$/i.test(qCode)) {
           qCode = `3(${qCode[1].toLowerCase()})`;
         } else if (/^2([a-b])$/i.test(qCode)) {
           qCode = `2(${qCode[1].toLowerCase()})`;
@@ -9413,195 +9635,7 @@ export function renderLesson(lesson) {
 
         let stampHtml = '';
         if (isAqaQuestion) {
-          const aqaSpec = (() => {
-            if (qType.includes('aqa_interp_diff_4')) {
-              return {
-                title: 'AQA 4-Mark ‘How Do Interpretations Differ?’ Structure Strip (Paper 1A Q1)',
-                badge: '4 marks • 5 mins • Content ONLY',
-                rows: [
-                  ['A', '<strong>Interpretation A View [1–2m]:</strong> State what Interpretation A says about the topic, supported with a short direct quote.'],
-                  ['B', '<strong>Contrast with Interpretation B [3–4m]:</strong> Explicitly contrast what Interpretation B says instead (<em>"Whereas Interpretation A argues..., Interpretation B disagrees by claiming..."</em>).'],
-                ],
-                tip: 'Compare CONTENT ONLY (what the two extracts actually say). Zero marks for provenance, author background, or own knowledge on Q1 — save those for Q2 and Q3!',
-              };
-            }
-            if (qType.includes('aqa_interp_why_4')) {
-              return {
-                title: 'AQA 4-Mark ‘Why Might Authors Differ?’ Structure Strip (Paper 1A Q2)',
-                badge: '4 marks • 5 mins • Provenance ONLY',
-                rows: [
-                  ['P1', '<strong>Author &amp; Context of Interpretation A [2m]:</strong> Explain how Author A’s background, date, audience, or purpose shaped their view.'],
-                  ['P2', '<strong>Contrast with Author B’s Provenance [2m]:</strong> Contrast directly with Author B’s different position, time period, or motive to explain why their accounts diverge.'],
-                ],
-                tip: 'Focus strictly on PROVENANCE (who wrote each extract, when, and why). Do not simply repeat what they say from Q1.',
-              };
-            }
-            if (qType.includes('aqa_interp_convincing_8')) {
-              const isPaper2B = String(unitId || '').includes('elizabethan') || String(unitId || '').includes('norman');
-              return {
-                title: isPaper2B
-                  ? 'AQA 8-Mark ‘How Convincing Is Interpretation A?’ Structure Strip (Paper 2B Q1)'
-                  : 'AQA 8-Mark ‘Which Interpretation Is More Convincing?’ Structure Strip (Paper 1A Q3)',
-                badge: '8 marks • 10 mins • Own Knowledge (AO4)',
-                rows: isPaper2B
-                  ? [
-                      ['C1', '<strong>Convincing Claims [3–4m]:</strong> Pick 2 specific claims in Interpretation A and test them against precise own contextual knowledge that confirms them.'],
-                      ['C2', '<strong>Limits &amp; Overall Verdict [3–4m]:</strong> Explain what Interpretation A exaggerates or omits using own knowledge, then finish with a clear judgement on how convincing it is overall.'],
-                    ]
-                  : [
-                      ['A', '<strong>Test Interpretation A [3m]:</strong> Measure specific claims in Interpretation A against accurate own contextual knowledge (what it gets right and what it leaves out).'],
-                      ['B', '<strong>Test Interpretation B [3m]:</strong> Measure Interpretation B against precise own knowledge in the same way.'],
-                      ['V', '<strong>Decisive Verdict [2m]:</strong> State clearly which interpretation is more convincing overall and explain why.'],
-                    ],
-                tip: 'Test historical accuracy using OWN CONTEXTUAL KNOWLEDGE — zero marks for author provenance or bias on this question!',
-              };
-            }
-            if (qType.includes('aqa_describe_4')) {
-              return {
-                title: 'AQA 4-Mark ‘Describe Two Problems / Features’ Structure Strip (Paper 1A Q4)',
-                badge: '4 marks • 5 mins • 2 × 2m',
-                rows: [
-                  ['P1', '<strong>Point 1 [2 Marks]:</strong> Identify one distinct problem, feature, or consequence [1m] + add a crisp sentence of specific factual detail (names, dates, figures, or laws) [1m].'],
-                  ['P2', '<strong>Point 2 [2 Marks]:</strong> Identify a second distinct point [1m] + develop it with accurate historical evidence [1m].'],
-                ],
-                tip: 'Keep it crisp and factual: two short, separate paragraphs with concrete names and dates earn full 4/4 marks in 5 minutes.',
-              };
-            }
-            if (qType.includes('aqa_in_what_ways_8')) {
-              return {
-                title: 'AQA 8-Mark ‘In What Ways Were Lives Affected?’ Structure Strip (Paper 1A Q5)',
-                badge: '8 marks • 10 mins • Complexity (AO1+AO2)',
-                rows: [
-                  ['G1', '<strong>Impact / Group 1 [3m]:</strong> Explain one major way lives changed (or one social group’s experience) backed by concrete historical evidence.'],
-                  ['G2', '<strong>Impact / Group 2 [3m]:</strong> Explain a second distinct impact or a contrasting group (e.g. workers vs middle classes, or urban vs rural).'],
-                  ['L4', '<strong>Level 4 Complexity Link [2m]:</strong> Show how impact changed over time (early vs late) or affected different groups in opposite ways.'],
-                ],
-                tip: 'Level 4 (7–8m) rewards COMPLEXITY: explicitly compare contrasting social groups or show how impact shifted across time.',
-              };
-            }
-            if (qType.includes('aqa_two_bullets_12')) {
-              return {
-                title: 'AQA 12-Mark Two-Bullet Essay Structure Strip (Paper 1A Q6 • 0 SPaG)',
-                badge: '12 marks • 15 mins • Both Bullets + Verdict',
-                rows: [
-                  ['B1', '<strong>Bullet Point 1 [4m]:</strong> Explain how the first printed bullet point caused the outcome using precise dates, events, and causal links.'],
-                  ['B2', '<strong>Bullet Point 2 [4m]:</strong> Analyse the second printed bullet point in equal depth with concrete contextual knowledge.'],
-                  ['V', '<strong>Interaction &amp; Verdict [4m]:</strong> Explain how the two bullets interacted and deliver a decisive judgement on which was more important.'],
-                ],
-                tip: 'Stick strictly to the TWO printed bullet points — never waste time inventing a third unprinted factor on Paper 1A Q6 (0 SPaG marks).',
-              };
-            }
-            if (qType.includes('aqa_source_know_4')) {
-              return {
-                title: 'AQA 4-Mark ‘Source A Supports / Opposes — How Do You Know?’ Strip (Paper 1B Q1)',
-                badge: '4 marks • 5 mins • Detail + Context',
-                rows: [
-                  ['S', '<strong>Source Detail [2m]:</strong> Pick 1–2 concrete visual or written details directly from Source A showing its attitude.'],
-                  ['K', '<strong>Contextual Knowledge [2m]:</strong> Explain what those details refer to using precise historical knowledge from the period.'],
-                ],
-                tip: 'Always pair what you literally SEE/READ in Source A with your own historical knowledge of that event.',
-              };
-            }
-            if (qType.includes('aqa_utility_12') || qType.includes('aqa_utility_8')) {
-              const is12 = qType.includes('12');
-              return {
-                title: is12
-                  ? 'AQA 12-Mark Two-Source Utility Structure Strip (Paper 1B Q2)'
-                  : 'AQA 8-Mark Source Utility Structure Strip (Paper 2A Q1)',
-                badge: is12 ? '12 marks • 15 mins • Sources B & C' : '8 marks • 10 mins • Source A',
-                rows: is12
-                  ? [
-                      ['B', '<strong>Source B (Content + Provenance + Context) [5–6m]:</strong> Evaluate what Source B reveals, check against own knowledge, and judge author, date, and purpose.'],
-                      ['C', '<strong>Source C + Combined Verdict [5–6m]:</strong> Repeat for Source C, then finish with a brief comparative judgement on both sources together.'],
-                    ]
-                  : [
-                      ['C', '<strong>Content + Own Knowledge [4m]:</strong> Explain what Source A shows and verify it against your contextual knowledge.'],
-                      ['P', '<strong>Provenance (Author, Date &amp; Purpose) [4m]:</strong> Evaluate how the origin and purpose affect usefulness and finish with an overall verdict.'],
-                    ],
-                tip: 'Top-band utility answers combine what the source says (Content), who made it and why (Provenance), and accurate own knowledge.',
-              };
-            }
-            if (qType.includes('aqa_account_8')) {
-              return {
-                title: 'AQA 8-Mark ‘Write an Account’ Structure Strip (Paper 1B Q3 / Paper 2B Q3)',
-                badge: '8 marks • 10 mins • Analytical Narrative',
-                rows: [
-                  ['1', '<strong>Catalyst / Cause [2–3m]:</strong> Explain how the event or crisis began with precise factual detail.'],
-                  ['2', '<strong>Turning Point &amp; Escalation [3m]:</strong> Sequence key developments chronologically while showing <em>how and why</em> each triggered the next.'],
-                  ['3', '<strong>Wider Consequence [2–3m]:</strong> Link the outcome directly to wider international tension or national change.'],
-                ],
-                tip: 'Never just tell a story — explain CAUSATION and wider historical consequence at every step.',
-              };
-            }
-            if (qType.includes('aqa_significance_8') || qType.includes('aqa_importance_8') || qType.includes('aqa_compare_8')) {
-              const label = qType.includes('significance')
-                ? 'AQA 8-Mark Significance Structure Strip (Paper 2A Q2)'
-                : qType.includes('compare')
-                  ? 'AQA 8-Mark Similarity / Difference Structure Strip (Paper 2A Q3)'
-                  : 'AQA 8-Mark ‘Explain What Was Important’ Structure Strip (Paper 2B Q2)';
-              return {
-                title: label,
-                badge: '8 marks • 10 mins • 2 Developed Paragraphs',
-                rows: [
-                  ['P1', '<strong>Developed Point 1 [4m]:</strong> Explain your first major point/comparison (or short-term impact) with precise named evidence.'],
-                  ['P2', '<strong>Developed Point 2 [4m]:</strong> Develop a second distinct point/comparison (or long-term impact across time) to reach Level 4.'],
-                ],
-                tip: 'Two sharply explained, evidence-rich paragraphs showing change or significance across time earn Level 4 (7–8m).',
-              };
-            }
-            if (qType.includes('aqa_historic_env_16')) {
-              return {
-                title: 'AQA 16-Mark Historic Environment Essay Structure Strip (Paper 2B Q4 • 0 SPaG)',
-                badge: '16 marks • 25 mins • Site + Wider Context',
-                rows: [
-                  ['S1', '<strong>Named Factor (Physical Feature &rarr; Wider Context) [5m]:</strong> Use 2–3 concrete physical details of the site to prove the named factor in the statement.'],
-                  ['S2', '<strong>Alternative Factors Shown by Site [7m]:</strong> Analyse 2 other factors revealed by the site’s design, location, function, or key people.'],
-                  ['V', '<strong>Sustained Level 4 Verdict [4m]:</strong> Weigh how far the site supports the statement overall.'],
-                ],
-                tip: 'Avoid the Tour-Guide Trap: every physical feature of the site MUST be linked directly to wider historical context!',
-              };
-            }
-            return {
-              title: 'AQA 16-Mark (+4 SPaG) Extended Essay Structure Strip (Paper 1B Q4 / Paper 2A Q4)',
-              badge: '16 marks + 4 SPaG • 24 mins',
-              rows: [
-                ['F1', '<strong>Named Factor [5m]:</strong> Evaluate the factor named in the statement with rich factual evidence and direct links to the question.'],
-                ['F2', '<strong>Two Alternative Factors [7m]:</strong> Analyse two other major factors (spanning 3+ eras on Health &amp; the People) and explain how factors interacted.'],
-                ['V', '<strong>Sustained Judgement (+4 SPaG) [4m]:</strong> Deliver a decisive, well-written conclusion weighing the main factor overall.'],
-              ],
-              tip: 'Write with accurate spelling, punctuation, and specialist historical vocabulary to secure all +4 SPaG bonus marks!',
-            };
-          })();
-
-          stampHtml = `
-            <div class="aqa-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #5b21b6; border-radius: 8px; background: #faf5ff; padding: 12px 16px;">
-              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; border-bottom: 1.5px solid #ddd6fe; padding-bottom: 6px;">
-                <span style="font-weight: 800; font-size: 0.9rem; color: #4c1d95; text-transform: uppercase; letter-spacing: 0.4px;"><i class="fa-solid fa-graduation-cap" style="margin-right: 6px;"></i> ${aqaSpec.title}</span>
-                <span style="background: #5b21b6; color: white; font-size: 0.76rem; font-weight: 700; padding: 2px 9px; border-radius: 12px;">[${aqaSpec.badge}]</span>
-              </div>
-              <div style="display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; font-size: 0.88rem; line-height: 1.42; color: #0f172a;">
-                ${aqaSpec.rows
-                  .map(
-                    ([code, body]) => `
-                  <span style="background: #5b21b6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">${code}</span>
-                  <div>${body}</div>`
-                  )
-                  .join('')}
-                <div style="grid-column: 1 / -1; margin-top: 6px; padding: 7px 10px; background: #ede9fe; border-left: 3px solid #5b21b6; border-radius: 4px; font-size: 0.81rem; color: #4c1d95; font-weight: 600;">
-                  <i class="fa-solid fa-lightbulb"></i> <strong>AQA Strategy Tip:</strong> ${aqaSpec.tip}
-                </div>
-                ${
-                  q.examiner_tip
-                    ? `
-                  <div style="grid-column: 1 / -1; margin-top: 4px; padding: 6px 10px; background: #fff1f2; border-left: 3px solid #e11d48; border-radius: 4px; font-size: 0.8rem; color: #9f1239; font-weight: 600;">
-                    <i class="fa-solid fa-triangle-exclamation"></i> <strong>Topic Trap Alert:</strong> ${q.examiner_tip}
-                  </div>
-                `
-                    : ''
-                }
-              </div>
-            </div>
-          `;
+          stampHtml = buildAqaPeelStampHTML(unitId, qType, q);
         } else if (isConsequence) {
           stampHtml = `
             <div class="edexcel-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #0284c7; border-radius: 8px; background: #f0f9ff; padding: 12px 16px;">
@@ -10228,6 +10262,13 @@ export function renderLesson(lesson) {
           `;
         }
 
+        let followUpTemplateHtml = '';
+        let fuModelPartsForProjector = null;
+        if (isFollowUp) {
+          const fuBuilt = buildFollowUpExamLayoutHTML(q, qUid, modelAns);
+          followUpTemplateHtml = fuBuilt.html;
+          fuModelPartsForProjector = fuBuilt.parts;
+        }
         const effectiveStampHtml = isGcseCleanExam ? '' : stampHtml;
         const effectivePromptHtml = isGcseCleanExam ? '' : promptHtml;
 
@@ -10251,6 +10292,7 @@ export function renderLesson(lesson) {
             questionText: String(q.question || '').replace(/\n/g, '<br>'),
             stimulus: bulletItems || [],
             sourceExtract: embeddedStim.projectorHtml || '',
+            followUpParts: fuModelPartsForProjector,
           });
         }
 
@@ -10335,6 +10377,7 @@ export function renderLesson(lesson) {
               ${embeddedStim.html}
               <div class="wb-writing-workspace">
                 ${bulletHtml}
+                ${followUpTemplateHtml}
                 ${effectiveStampHtml}
                 ${effectivePromptHtml}
                 ${actionBarHtml}

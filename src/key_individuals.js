@@ -120,9 +120,54 @@ export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
     const items = Array.isArray(person.strategic_actions)
       ? person.strategic_actions
       : [person.strategic_actions];
-    actionsList = `<ul style="margin: 0; padding-left: 18px; font-size: 0.88rem; color: #1e293b; line-height: 1.5;">${items.map((a) => `<li style="margin-bottom: 4px;">${fmtInlineDossierText(a)}</li>`).join('')}</ul>`;
+    if (isOrg && !isKs2) {
+      actionsList = `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px;">${items
+        .map(
+          (a, idx) => `
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 8px 11px; font-size: 0.85rem; color: #1e293b; line-height: 1.48; display: flex; align-items: flex-start; gap: 8px;">
+          <span style="flex-shrink: 0; width: 20px; height: 20px; border-radius: 999px; background: ${badgeLightBg}; color: ${badgeBg}; border: 1px solid ${badgeLightBorder}; font-size: 0.7rem; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; margin-top: 1px;">${idx + 1}</span>
+          <span>${fmtInlineDossierText(a)}</span>
+        </div>`,
+        )
+        .join('')}</div>`;
+    } else {
+      actionsList = `<ul style="margin: 0; padding-left: 18px; font-size: 0.88rem; color: #1e293b; line-height: 1.5;">${items.map((a) => `<li style="margin-bottom: 4px;">${fmtInlineDossierText(a)}</li>`).join('')}</ul>`;
+    }
   } else if (person.actions) {
     actionsList = `<div style="font-size: 0.88rem; color: #1e293b; line-height: 1.5;">${fmtInlineDossierText(person.actions)}</div>`;
+  }
+
+  // Optional visual operational pipeline (e.g. 5-Stage Chain of Evacuation)
+  let pipelineHtml = '';
+  if (!isKs2 && Array.isArray(person.pipeline_steps) && person.pipeline_steps.length > 0) {
+    const pipeTitle = person.pipeline_title || 'Operational Pipeline';
+    const pipeSubtitle = person.pipeline_subtitle || '';
+    pipelineHtml = `
+      <div style="margin-top: 12px; padding: 12px 14px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 9px;">
+        <div style="display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 9px;">
+          <strong style="color: #0f172a; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; display: inline-flex; align-items: center; gap: 6px;">
+            <i class="fa-solid fa-route" style="color: ${badgeBg};"></i> ${fmtInlineDossierText(pipeTitle)}
+          </strong>
+          ${pipeSubtitle ? `<span style="font-size: 0.75rem; color: #64748b; font-weight: 600;">${fmtInlineDossierText(pipeSubtitle)}</span>` : ''}
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 8px;">
+          ${person.pipeline_steps
+            .map((step, idx) => {
+              const accent = step.accent || badgeBg;
+              return `
+            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 3.5px solid ${accent}; border-radius: 7px; padding: 8px 10px; display: flex; flex-direction: column; gap: 4px;">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 4px; flex-wrap: wrap;">
+                <span style="background: ${accent}; color: #ffffff; font-size: 0.66rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;">Stage ${step.stage || idx + 1}</span>
+                ${step.distance ? `<span style="font-size: 0.67rem; font-weight: 700; color: #475569;">${fmtInlineDossierText(step.distance)}</span>` : ''}
+              </div>
+              <div style="font-size: 0.85rem; font-weight: 800; color: #0f172a; line-height: 1.25;">${fmtInlineDossierText(step.label || '')}</div>
+              ${step.detail ? `<div style="font-size: 0.78rem; color: #334155; line-height: 1.42;">${fmtInlineDossierText(step.detail)}</div>` : ''}
+            </div>`;
+            })
+            .join('')}
+        </div>
+      </div>
+    `;
   }
 
   // Neutralised from legacy celebratory green "Impact & Achievements" -> impartial slate/navy "Key Roles & Turning Points" / "Methods & Key Actions"
@@ -136,16 +181,28 @@ export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
   const originsHtml =
     !isKs2 && person.origins
       ? `
-      <div style="margin-top: 8px; font-size: 0.88rem; color: #334155; line-height: 1.5; background: #f8fafc; border-left: 3px solid #64748b; padding: 7px 12px; border-radius: 0 4px 4px 0;">
-        <strong style="color: #0f172a;">${isOrg ? 'Origins &amp; Ideology:' : 'Origins &amp; Worldview:'}</strong> ${fmtInlineDossierText(person.origins)}
+      <div style="font-size: 0.85rem; color: #334155; line-height: 1.5; background: #f8fafc; border: 1px solid #e2e8f0; border-left: 3.5px solid #64748b; padding: 9px 12px; border-radius: 6px;">
+        <strong style="display: block; color: #0f172a; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 3px;">${isOrg ? 'Origins &amp; Scale' : 'Origins &amp; Worldview'}</strong>
+        ${fmtInlineDossierText(person.origins)}
+      </div>
+    `
+      : '';
+
+  const significanceCardHtml =
+    person.significance || (person.bio && isKs2)
+      ? `
+      <div style="font-size: 0.86rem; color: #334155; line-height: 1.5; background: #f8fafc; border: 1px solid #e2e8f0; border-left: 3.5px solid ${badgeBg}; padding: 9px 12px; border-radius: 6px;">
+        <strong style="display: block; color: ${badgeBg}; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 3px;">${isKs2 ? '🌟 Why They Mattered' : 'Historical Significance'}</strong>
+        ${fmtInlineDossierText(isKs2 ? extractKs2ShortHook(person.significance || person.bio, 1, 30) : person.significance || person.bio)}
       </div>
     `
       : '';
 
   const distinctionHtml = person.key_distinction
     ? `
-      <div style="margin-top: 8px; font-size: 0.87rem; color: #78350f; line-height: 1.48; background: #fffbeb; border-left: 3px solid #d97706; padding: 7px 12px; border-radius: 0 4px 4px 0;">
-        <strong style="color: #92400e;">${isKs2 ? '🔎 Cool Clue to Spot:' : 'Key Historical Distinction:'}</strong> ${fmtInlineDossierText(isKs2 ? extractKs2ShortHook(person.key_distinction, 1, 26) : person.key_distinction)}
+      <div style="font-size: 0.85rem; color: #78350f; line-height: 1.48; background: #fffbeb; border: 1px solid #fde68a; border-left: 3.5px solid #d97706; padding: 9px 12px; border-radius: 6px;">
+        <strong style="display: block; color: #92400e; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 3px;">${isKs2 ? '🔎 Cool Clue to Spot' : 'Key Exam Distinction'}</strong>
+        ${fmtInlineDossierText(isKs2 ? extractKs2ShortHook(person.key_distinction, 1, 26) : person.key_distinction)}
       </div>
     `
     : '';
@@ -153,10 +210,22 @@ export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
   const limitationsHtml =
     !isKs2 && person.limitations
       ? `
-      <div style="margin-top: 8px; font-size: 0.87rem; color: #7f1d1d; line-height: 1.48; background: #fef2f2; border-left: 3px solid #ef4444; padding: 7px 12px; border-radius: 0 4px 4px 0;">
-        <strong style="color: #b91c1c;">Historical Limitations &amp; Constraints:</strong> ${fmtInlineDossierText(person.limitations)}
+      <div style="font-size: 0.85rem; color: #7f1d1d; line-height: 1.48; background: #fef2f2; border: 1px solid #fecaca; border-left: 3.5px solid #ef4444; padding: 9px 12px; border-radius: 6px;">
+        <strong style="display: block; color: #b91c1c; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 3px;">Historical Limitations &amp; Constraints</strong>
+        ${fmtInlineDossierText(person.limitations)}
       </div>
     `
+      : '';
+
+  const metaCards = [originsHtml, significanceCardHtml, distinctionHtml, limitationsHtml].filter(Boolean);
+  const metaGridHtml =
+    metaCards.length > 0
+      ? `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; margin-top: 12px;">${metaCards.join('')}</div>`
+      : '';
+
+  const headerLeadBioHtml =
+    !isKs2 && person.bio && person.bio !== person.significance
+      ? `<p style="margin: 6px 0 0 0; font-size: 0.88rem; color: #334155; line-height: 1.5;">${fmtInlineDossierText(person.bio)}</p>`
       : '';
 
   const rationaleHtml = person.anchor_rationale
@@ -236,7 +305,7 @@ export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
       </summary>
       <div class="key-individual-dossier-card archival-drawer-content" style="padding: 16px 20px; background: #ffffff; border-top: 1px solid #e2e8f0;">
         ${anchorBannerInside}
-        <div style="display: flex; align-items: flex-start; gap: 16px; flex-wrap: wrap;">
+        <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding-bottom: 12px; border-bottom: 1px solid #f1f5f9;">
           ${imgSrcHtml}
           <div style="flex: 1; min-width: 240px;">
             <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px;">
@@ -252,19 +321,11 @@ export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
               ${buildEntityPronounceBtnHTML(person, false)}
             </div>
             ${person.role ? `<div style="font-size: 0.85rem; color: #475569; font-weight: 600; margin-top: 2px;">${person.role}</div>` : ''}
-            ${originsHtml}
-            ${person.significance || person.bio
-      ? `
-              <div style="margin-top: 8px; font-size: 0.9rem; color: #334155; line-height: 1.5; background: #f8fafc; border-left: 3px solid ${badgeBg}; padding: 8px 12px; border-radius: 0 4px 4px 0;">
-                <strong>${isKs2 ? '🌟 Why They Mattered:' : 'Historical Significance:'}</strong> ${fmtInlineDossierText(isKs2 ? extractKs2ShortHook(person.significance || person.bio, 1, 30) : person.significance || person.bio)}
-              </div>
-            `
-      : ''
-    }
-            ${distinctionHtml}
-            ${limitationsHtml}
+            ${headerLeadBioHtml}
           </div>
         </div>
+        ${pipelineHtml}
+        ${metaGridHtml}
         ${actionsList
       ? `
           <div style="margin-top: 12px; padding-top: 10px; border-top: 1px dashed #e2e8f0;">

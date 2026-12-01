@@ -1252,15 +1252,12 @@ function renderStandardBackCover({
       ? 'Parents / Carers: Point your phone camera at the QR code for a 10-question quiz, gap fill &amp; flashcards on this lesson, record their score &amp; sign.'
       : 'Parents / Carers: Point your phone camera at the QR code to quiz your child (20 questions: this lesson + prior topics), record their score &amp; sign.';
     const commentLineHeightMm = enquiries.length <= 3 ? '7.4' : '6.3';
-    const q1ColHeader = isEEE
-      ? `Q1<span style="font-size: 5.9pt; color: #ffffff;">(/2)</span>`
-      : `Q1<span style="font-size: 5.9pt; color: #ffffff;">(/4)</span>`;
+    const hideQ1Col = isEEE;
+    const gridColsCss = hideQ1Col ? '26mm 1fr 20mm 25mm' : '26mm 1fr 18mm 17mm 21mm';
+    const q1ColHeader = `Q1<span style="font-size: 5.9pt; color: #ffffff;">(/4)</span>`;
     const extColHeader = isEEE
       ? `Q2 / Q3<span style="font-size: 5.9pt; color: #ffffff;">(/12&bull;16)</span>`
       : `Q2 / Q3<span style="font-size: 5.9pt; color: #ffffff;">(/8)</span>`;
-    const q1RowLabel = isEEE ? 'Q1 Feat' : 'Q1 Conseq';
-    const defaultQ1Marks = isEEE ? 2 : 4;
-    const defaultExtMarks = isEEE ? 12 : 8;
 
     const cmeRowsHtml = enquiries
       .map((enq, idx) => {
@@ -1274,13 +1271,13 @@ function renderStandardBackCover({
 
         if (isWorkout) {
           const wCol1Label = enq.wCol1Label || 'Chronology';
-          const wCol1Marks = enq.wCol1Marks || enq.doNowMarks || (isEEE ? 8 : 10);
-          const wCol2Label = enq.wCol2Label || (isEEE ? 'Causal' : 'Drill 1');
-          const wCol2Marks = enq.wCol2Marks || 4;
-          const wCol3Label = enq.wCol3Label || (isEEE ? '4&times;Q1' : 'Drill 2');
-          const wCol3Marks = enq.wCol3Marks || (isEEE ? 8 : 4);
+          const wCol1Marks = enq.wCol1Marks || enq.doNowMarks || (isEEE ? 6 : 10);
+          const wCol2Label = enq.wCol2Label || (isEEE ? 'Plan B' : 'Drill 1');
+          const wCol2Marks = enq.wCol2Marks || (isEEE ? 6 : 4);
+          const wCol3Label = enq.wCol3Label || 'Drill 2';
+          const wCol3Marks = enq.wCol3Marks || 4;
           return `
-            <div style="display: grid; grid-template-columns: 26mm 1fr 18mm 17mm 21mm; flex: 1; min-height: 0; ${rowBorder} background: #ffffff;">
+            <div style="display: grid; grid-template-columns: ${gridColsCss}; flex: 1; min-height: 0; ${rowBorder} background: #ffffff;">
               <div style="padding: 4px 3px; border-right: 1.4px solid #000000; display: flex; align-items: center; justify-content: center; text-align: center;">
                 <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; color: #000000; line-height: 1.2;">
                   Revision<br>Spread<br><span style="font-size: 6.4pt; color: #000000;">${enq.pages || 'pp. 12–13'}</span>
@@ -1292,7 +1289,7 @@ function renderStandardBackCover({
                     ${enq.code ? `${enq.code}: ` : ''}${enq.title}
                   </div>
                   <div style="font-family: 'Georgia', serif; font-size: 7.0pt; color: #000000; font-style: italic; margin-top: 1px; line-height: 1.16;">
-                    ${enq.enquiryQuestion || (isEEE ? '8-event chronological order, 4-row cause-to-consequence matrix &amp; four 2-mark Q1 feature drills.' : 'Chronological sequencing, cause-to-consequence matrix &amp; two 4-mark consequence drills.')}
+                    ${enq.enquiryQuestion || (isEEE ? '8-event chronological order &amp; rapid essay blueprints.' : 'Chronological sequencing, cause-to-consequence matrix &amp; two 4-mark consequence drills.')}
                   </div>
                 </div>
                 <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin-top: 3px;">
@@ -1306,23 +1303,23 @@ function renderStandardBackCover({
                 <div style="font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${wCol1Label}</div>
                 <span style="font-size: 8.6pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 8.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${wCol1Marks}</strong></span>
               </div>
-              <div style="padding: 3px 2px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
+              <div style="padding: 3px 2px; ${hideQ1Col ? '' : 'border-right: 1.4px solid #000000;'} display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
                 <div style="font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${wCol2Label}</div>
                 <span style="font-size: 8.6pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 7.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${wCol2Marks}</strong></span>
               </div>
-              <div style="padding: 3px 2px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
+              ${
+                hideQ1Col
+                  ? ''
+                  : `<div style="padding: 3px 2px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
                 <div style="font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${wCol3Label}</div>
                 <span style="font-size: 8.6pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 7.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${wCol3Marks}</strong></span>
-              </div>
+              </div>`
+              }
             </div>`;
         }
 
-        const fallbackExtLabel = isEEE
-          ? (enq.extType === 'Q2' ? 'Q2 Why' : 'Q3 Agree')
-          : (enq.extType === 'Q2' ? 'Q2 Narr' : 'Q3 Imp');
-
         return `
-            <div style="display: grid; grid-template-columns: 26mm 1fr 18mm 17mm 21mm; flex: 1; min-height: 0; ${rowBorder} background: #ffffff;">
+            <div style="display: grid; grid-template-columns: ${gridColsCss}; flex: 1; min-height: 0; ${rowBorder} background: #ffffff;">
               <!-- Col 1: HW Set/Due (Generous Top Headroom for Writing Dates) + 12.5mm Parent Quiz QR -->
               <div style="padding: 15px 3px 6px 3px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: space-between; align-items: center;">
                 <div style="width: 100%; font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; color: #000000; display: flex; align-items: baseline; gap: 2px;">
@@ -1372,8 +1369,7 @@ function renderStandardBackCover({
               <!-- Col 3: Do Now Starter (Clean Blank Marking Box) -->
               <div style="padding: 3px 2px; border-right: 1.4px solid #000000;"></div>
 
-              <!-- Col 4: Q1 (Clean Blank Marking Box) -->
-              <div style="padding: 3px 2px; border-right: 1.4px solid #000000;"></div>
+              ${hideQ1Col ? '' : '<!-- Col 4: Q1 (Clean Blank Marking Box) --><div style="padding: 3px 2px; border-right: 1.4px solid #000000;"></div>'}
 
               <!-- Col 5: Q2 / Q3 (Clean Blank Marking Box) -->
               <div style="padding: 3px 2px;"></div>
@@ -1431,14 +1427,14 @@ function renderStandardBackCover({
       <!-- 3. Per-Lesson Homework QR, Parent Quiz Sign-Off, Teacher Comments & Exam Practice Marking Grid -->
       <div style="border: 1.5px solid #000000; border-radius: 3px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column; font-family: 'Inter', sans-serif;">
         <!-- Grid Header -->
-        <div style="display: grid; grid-template-columns: 26mm 1fr 18mm 17mm 21mm; border-bottom: 1.5px solid #000000; background: #000000; color: #ffffff; flex-shrink: 0;">
+        <div style="display: grid; grid-template-columns: ${gridColsCss}; border-bottom: 1.5px solid #000000; background: #000000; color: #ffffff; flex-shrink: 0;">
           <div style="padding: 4px 2px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">HW &amp; Quiz QR</div>
           <div style="padding: 4px 7px; border-right: 1px solid rgba(255,255,255,0.25);">
             <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; line-height: 1.14;">${parentQuizHeaderTitle}</div>
             <div style="font-size: 6.0pt; font-weight: 700; color: #ffffff; line-height: 1.15; margin-top: 1px;">${parentQuizHeaderSub}</div>
           </div>
           <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Do Now<span style="font-size: 5.9pt; color: #ffffff;">(/10)</span></div>
-          <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">${q1ColHeader}</div>
+          ${hideQ1Col ? '' : `<div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">${q1ColHeader}</div>`}
           <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase;">${extColHeader}</div>
         </div>
         <!-- Grid Body -->

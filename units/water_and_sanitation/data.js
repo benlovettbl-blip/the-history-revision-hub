@@ -11029,7 +11029,8 @@ export default {
       ],
       "audio_file": "/audio/reading/water_and_sanitation/r3.mp3",
       "studio_audio": "/audio/reading/water_and_sanitation/r3.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Literature"
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "plain_english": "By the 1850s, new flushing toilets in London homes were washing raw sewage straight through old drains into the River Thames—while private water companies pumped drinking water from that same river. <em>Punch</em> magazine mocked “Father Thames” in sharp rhymes.\n\nThe poem addresses the river directly: filthy, polluted from London all the way to the sea—what are you now except one giant open gutter and sewer?\n\nThe whole city dumps its foulest waste into you, the verse warns—and you, a giant cesspool, are the very water used to brew the beer Londoners drink!\n\nOn 7 July 1855, scientist Michael Faraday took a Thames steamboat between London Bridge and Hungerford Bridge. He tore white cards into pieces and dropped them into the murky brown water at each pier: every card vanished from sight before sinking even one inch. Faraday wrote to <em>The Times</em> warning that a hot summer would bring a disaster. Three years later, the July 1858 heatwave baked the exposed sewage right beside Parliament—creating “The Great Stink” and forcing gasping MPs to fund new sewers in eighteen days."
     },
     {
       "lesson_index": 4,

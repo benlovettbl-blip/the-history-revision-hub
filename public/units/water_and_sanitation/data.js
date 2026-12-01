@@ -1673,9 +1673,9 @@ export default {
           "q": "What was the central water distribution tower in a Roman city called?",
           "options": [
             "Castella (distribution towers)",
-            "Basilica",
-            "Forum",
-            "Colosseum"
+            "Basilica (public law courts)",
+            "Forum (central market square)",
+            "Aqueductum (overhead stone bridge)"
           ],
           "answer": "Castella (distribution towers)",
           "a": "Castella (distribution towers)",
@@ -1700,10 +1700,10 @@ export default {
           "question": "Which three urban destinations received priority from pressurised Roman lead and terracotta water pipes?",
           "q": "Which three urban destinations received priority from pressurised Roman lead and terracotta water pipes?",
           "options": [
-            "Celtic roundhouses, farm ditches, and stables",
-            "Military prisons, quarries, and mines",
+            "Rural Celtic roundhouses, farm drainage ditches, and cattle stables",
+            "Roman military prisons, stone quarries, and underground lead mines",
             "Public street fountains, communal thermae baths, and wealthy private villas",
-            "Dockyard warehouses, tanneries, and dye works"
+            "Commercial dockyard warehouses, smelly leather tanneries, and wool dye works"
           ],
           "answer": "Public street fountains, communal thermae baths, and wealthy private villas",
           "a": "Public street fountains, communal thermae baths, and wealthy private villas",
@@ -3667,10 +3667,10 @@ export default {
           "question": "What bacterium caused the Black Death and what creature carried it?",
           "q": "What bacterium caused the Black Death and what creature carried it?",
           "options": [
-            "Breathing cold wind",
-            "Contaminated water pipes",
+            "Miasmatic vapours rising from rotting river waste and open cesspits",
+            "Contaminated spring water carried through medieval wooden conduits",
             "The bacterium Yersinia pestis carried on flea-infested black rats",
-            "Eating bad meat"
+            "Spoiled grain and salted meat traded across crowded port markets"
           ],
           "answer": "The bacterium Yersinia pestis carried on flea-infested black rats",
           "a": "The bacterium Yersinia pestis carried on flea-infested black rats",
@@ -5424,10 +5424,10 @@ export default {
           "question": "Why was Samuel Pepys’ cellar flooded with sewage?",
           "q": "Why was Samuel Pepys’ cellar flooded with sewage?",
           "options": [
-            "The Thames overflowed its banks",
-            "He forgot to empty his chamber pot",
+            "The tidal River Thames overflowed its stone embankments at night",
+            "His servants forgot to empty the household chamber pots outdoors",
             "His neighbour’s cesspit cracked and leaked through the wall",
-            "A burst water main"
+            "A pressurised wooden elm water main burst beneath Seething Lane"
           ],
           "answer": "His neighbour’s cesspit cracked and leaked through the wall",
           "a": "His neighbour’s cesspit cracked and leaked through the wall",
@@ -5480,10 +5480,10 @@ export default {
           "question": "What sign was painted on the doors of plague-infected houses in 1665?",
           "q": "What sign was painted on the doors of plague-infected houses in 1665?",
           "options": [
-            "A green dragon",
-            "A black skull and crossbones",
+            "A yellow quarantine flag with \"Keep Out\"",
+            "A black skull and crossbones with \"Plague\"",
             "A red cross with \"Lord Have Mercy Upon Us\"",
-            "A blue anchor"
+            "A white circle with \"God Save the King\""
           ],
           "answer": "A red cross with \"Lord Have Mercy Upon Us\"",
           "a": "A red cross with \"Lord Have Mercy Upon Us\"",
@@ -5509,9 +5509,9 @@ export default {
           "q": "Did the Scientific Revolution of Harvey and Hooke immediately lead to better treatments for epidemic disease?",
           "options": [
             "No, epidemic medicine remained trapped in medieval miasma theory",
-            "Yes, cholera was cured instantly",
-            "Yes, antibiotics were invented in 1670",
-            "No, all science was banned"
+            "Yes, Asiatic cholera was cured across London within a single decade",
+            "Yes, early antibiotics were developed using Hooke's microscopes in 1670",
+            "No, Parliament banned all anatomical and medical research until 1750"
           ],
           "answer": "No, epidemic medicine remained trapped in medieval miasma theory",
           "a": "No, epidemic medicine remained trapped in medieval miasma theory",
@@ -7012,10 +7012,10 @@ export default {
           "question": "Why did nineteenth-century Britons terrifyingly nickname Asiatic cholera the \"Blue Death\"?",
           "q": "Why did nineteenth-century Britons terrifyingly nickname Asiatic cholera the \"Blue Death\"?",
           "options": [
-            "Victims were painted with blue woad dye in hospital",
+            "Victims were painted with blue dye inside municipal isolation hospitals",
             "Catastrophic dehydration thickened victims' blood and turned their skin blue",
-            "Only sailors wearing dark blue uniforms caught it",
-            "Doctors prescribed blue copper pills to treat it"
+            "The earliest British outbreaks only struck Royal Navy sailors in blue uniforms",
+            "Apothecaries prescribed bright blue copper sulphate pills to treat fever"
           ],
           "answer": "Catastrophic dehydration thickened victims' blood and turned their skin blue",
           "a": "Catastrophic dehydration thickened victims' blood and turned their skin blue",
@@ -8567,10 +8567,10 @@ export default {
           "question": "How did senior doctors in the medical establishment mistakenly explain the 1854 Soho cholera outbreak?",
           "q": "How did senior doctors in the medical establishment mistakenly explain the 1854 Soho cholera outbreak?",
           "options": [
-            "Microscopic Vibrio cholerae bacteria in well water",
-            "Rat fleas carried ashore on merchant ships",
+            "Microscopic Vibrio cholerae bacteria multiplying in Broad Street well water",
+            "Flea-infested black rats brought ashore on East India merchant ships",
             "Poisonous miasmatic vapours rising from decaying matter in cesspools",
-            "Lead poisoning from Roman terracotta pipes"
+            "Chronic lead poisoning absorbed from corroded subterranean water pipes"
           ],
           "answer": "Poisonous miasmatic vapours rising from decaying matter in cesspools",
           "a": "Poisonous miasmatic vapours rising from decaying matter in cesspools",
@@ -10335,10 +10335,10 @@ export default {
           "question": "Why had many ratepayers and politicians resisted paying for costly sewers before Pasteur's Germ Theory?",
           "q": "Why had many ratepayers and politicians resisted paying for costly sewers before Pasteur's Germ Theory?",
           "options": [
-            "They thought cholera only affected horses and cattle",
+            "They insisted Asiatic cholera only infected working horses and cattle in urban stables",
             "They believed disease arose mysteriously from decaying matter by spontaneous generation",
-            "They believed salt water from the sea cured all fevers",
-            "They thought steel pipes caused earthquakes"
+            "They believed tidal saltwater from the Thames estuary naturally cured urban fevers",
+            "They argued that deep brick intercepting sewers would cause Westminster buildings to sink"
           ],
           "answer": "They believed disease arose mysteriously from decaying matter by spontaneous generation",
           "a": "They believed disease arose mysteriously from decaying matter by spontaneous generation",
@@ -10391,10 +10391,10 @@ export default {
           "question": "What four statutory duties did the compulsory 1875 Public Health Act require every local authority to carry out?",
           "q": "What four statutory duties did the compulsory 1875 Public Health Act require every local authority to carry out?",
           "options": [
-            "Build marble baths, distribute olive oil, dig cesspits, and burn tar",
+            "Build public Roman baths, distribute olive oil, dig open cesspits, and burn tar barrels nightly",
             "Appoint a medical officer of health, pave streets, collect refuse, and provide clean piped water",
-            "Close factories, ban water closets, tax soap, and quarantine ports",
-            "Supply free beer, dig parish wells, hire gong farmers, and fine bakers"
+            "Close urban steam factories, outlaw household water closets, tax soap, and quarantine coastal ports",
+            "Supply filtered river water, dig parish wells, hire nightsoil carters, and fine local bakers"
           ],
           "answer": "Appoint a medical officer of health, pave streets, collect refuse, and provide clean piped water",
           "a": "Appoint a medical officer of health, pave streets, collect refuse, and provide clean piped water",
@@ -11029,7 +11029,8 @@ export default {
       ],
       "audio_file": "/audio/reading/water_and_sanitation/r3.mp3",
       "studio_audio": "/audio/reading/water_and_sanitation/r3.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Literature"
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "plain_english": "By the 1850s, new flushing toilets in London homes were washing raw sewage straight through old drains into the River Thames—while private water companies pumped drinking water from that same river. <em>Punch</em> magazine mocked “Father Thames” in sharp rhymes.\n\nThe poem addresses the river directly: filthy, polluted from London all the way to the sea—what are you now except one giant open gutter and sewer?\n\nThe whole city dumps its foulest waste into you, the verse warns—and you, a giant cesspool, are the very water used to brew the beer Londoners drink!\n\nOn 7 July 1855, scientist Michael Faraday took a Thames steamboat between London Bridge and Hungerford Bridge. He tore white cards into pieces and dropped them into the murky brown water at each pier: every card vanished from sight before sinking even one inch. Faraday wrote to <em>The Times</em> warning that a hot summer would bring a disaster. Three years later, the July 1858 heatwave baked the exposed sewage right beside Parliament—creating “The Great Stink” and forcing gasping MPs to fund new sewers in eighteen days."
     },
     {
       "lesson_index": 4,

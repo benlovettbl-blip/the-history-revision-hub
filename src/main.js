@@ -49,6 +49,11 @@ if (typeof window !== 'undefined') {
     window.openSchoolRankingsModal = mod.openSchoolRankingsModal;
     return mod.openSchoolRankingsModal(...args);
   };
+  setTimeout(() => {
+    import('./engine/study_xp_tracker.js')
+      .then((mod) => mod.initStudyXpTracker?.())
+      .catch(() => {});
+  }, 1500);
   window.openLiveWarRoomJoin = async (...args) => {
     const mod = await import('./live_war_room.js');
     mod.registerLiveWarRoomGlobals();

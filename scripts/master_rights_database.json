@@ -60693,5 +60693,18 @@
     "license": "CC BY-SA 3.0 (Commercial Use Permitted)",
     "commercial_use_permitted": true,
     "unit": "ocr_persian_empire"
+  },
+  "/images/cheshire_regiment_trench_opt.jpg": {
+    "title": "Soldiers of the 1st Battalion, Cheshire Regiment in a Captured Trench at Ovillers-la-Boisselle, Battle of the Somme",
+    "date": "July 1916",
+    "creator": "Lieutenant Ernest Brooks (Official British War Office Photographer)",
+    "archive": "Imperial War Museums (IWM)",
+    "accession_id": "Q 3990",
+    "url": "https://www.iwm.org.uk/collections/item/object/205193135",
+    "rights_tier": "Public Domain (Crown Copyright Expired)",
+    "commercial_use_permitted": true,
+    "units": [
+      "edexcel_medicine"
+    ]
   }
 }

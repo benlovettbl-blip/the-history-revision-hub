@@ -7555,7 +7555,8 @@ export default {
       ],
       "audio_file": "/audio/reading/second_british_empire/r3.mp3",
       "studio_audio": "/audio/reading/second_british_empire/r3.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Literature"
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "plain_english": "In February 1899, poet Rudyard Kipling urged Western empires to rule colonised peoples as a harsh “moral duty.” Days later, British MP Henry Labouchère mocked Kipling stanza for stanza in <em>Truth</em> magazine.\n\nIn “The White Man’s Burden,” Kipling tells imperial nations to send their best young men abroad to serve and rule conquered peoples—whom he dismissively insults as restless, “half-devil and half-child.”\n\nKipling claims these colonial wars are actually “savage wars of peace,” meant to feed hungry countries and cure disease.\n\nLabouchère flips Kipling’s argument upside down in “The Brown Man’s Burden.” Force colonised people to be “free,” he writes sarcastically; make every speech drip with fake charity—and if anyone dares disagree with your rule, shoot them at once in the name of freedom.\n\nIf you stir up anger, Labouchère continues, answer their complaints with modern Maxim machine guns and deadly dumdum bullets—proving a hundred times over that the empire’s gain always comes at the colonised people’s loss.\n\nTogether, these rival 1899 poems show that while supporters of empire claimed to be helping the world, critics in Britain were already exposing its gunfire and greed."
     },
     {
       "lesson_index": 4,

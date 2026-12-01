@@ -10079,7 +10079,8 @@ export default {
       ],
       "audio_file": "/audio/reading/monarchy_religion_power/r2.mp3",
       "studio_audio": "/audio/reading/monarchy_religion_power/r2.mp3",
-      "studio_voice_label": "Studio Female Historian · Historic Speech"
+      "studio_voice_label": "Studio Female Historian · Historic Speech",
+      "plain_english": "On 9 August 1588, England still feared a Spanish invasion. Fireships had scattered Spain’s Armada off Calais, yet the Duke of Parma’s veteran army waited just across the English Channel. Ignoring nervous guards, Queen Elizabeth rode a white warhorse into Tilbury army camp wearing a silver breastplate over white velvet. Her chaplain Dr Leonel Sharp wrote down her speech.\n\nElizabeth told her soldiers: some advisers warned me not to trust an armed crowd in case of betrayal, but I have no wish to live if I cannot trust my own loyal people. Let tyrants be afraid! My greatest strength is the love of my subjects. I have not come here for fun—I am ready to live or die beside you in the heat of battle.\n\nI know I have the body of a weak woman, she declared, but I have the heart and courage (“stomach”) of a king—and a king of England too! I despise the idea that Parma or Spain would dare invade my kingdom.\n\nSeven years later, William Shakespeare echoed that fierce island pride in his play <em>Richard II</em>.\n\nHe calls England a royal throne of kings, a sceptred island built by Nature itself like a fortress against disease and invasion—a precious jewel set inside the silver sea."
     },
     {
       "lesson_index": 3,
@@ -10285,7 +10286,8 @@ export default {
       ],
       "audio_file": "/audio/reading/monarchy_religion_power/r4.mp3",
       "studio_audio": "/audio/reading/monarchy_religion_power/r4.mp3",
-      "studio_voice_label": "Studio Male Historian · Classic Literature"
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "plain_english": "In summer 1650, England had no king. Radical soldiers called Levellers argued for wider voting rights in army camps, while poet Andrew Marvell reflected on how old royal power had fallen before Parliament’s New Model Army.\n\nMarvell writes that even if Justice protests against fate and pleads for ancient royal rights, laws and crowns only survive when rulers have the strength to defend them.\n\nUnlike bitter propagandists, Marvell also paints a calm, respectful picture of King Charles I at his 1649 execution—testing the sharpness of the axe blade without panic or anger, and bowing his head peacefully onto the block as if lying down to sleep.\n\nEven when the monarchy returned in 1660, no Stuart king could safely ignore Parliament again. When Catholic King James II suspended laws without MPs’ consent, Parliament invited William of Orange and Mary Stuart to take the throne in 1688. On 13 February 1689, William and Mary accepted the Bill of Rights—banning any monarch from taxing Britons, cancelling laws, or keeping a peacetime army without Parliament."
     }
   ],
   "cover_caption": "The Family of Henry VIII (c. 1545), showing Henry VIII enthroned beside Jane Seymour and his Protestant heir Prince Edward, flanked by Princesses Mary and Elizabeth amid Tudor dynastic upheaval.",

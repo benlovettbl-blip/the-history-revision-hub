@@ -679,17 +679,37 @@ export function initLessonExamPractice(unitId, lesson) {
       .replace(/\*\*/g, '')
       .match(/follow[\s-]+up\s+(Source\s+[A-Z0-9]+)/i);
     const projSrcLabel = projSrcMatch ? projSrcMatch[1] : 'the source';
+    const projFuParts = Array.isArray(q.followUpParts) ? q.followUpParts : [];
+    const projFuLabels = [
+      `Detail in ${projSrcLabel} that I would follow up:`,
+      'Question I would ask:',
+      'What type of source I could use:',
+      'How this might help answer my question:',
+    ];
     const projectorFollowUpStemsHtml = isProjectorFollowUp
       ? `
-        <div style="margin-top: 12px; background: #f8fafc; border: 2px solid #94a3b8; border-left: 5px solid #0d9488; border-radius: 10px; padding: 12px 18px;">
-          <div style="font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #0f766e; margin-bottom: 8px;">
-            Paper 1 Q2(b) Follow-Up Answer Stems (Write All 4 in Exercise Book &bull; 1 Mark Each)
+        <div class="hrh-edexcel-followup-sheet" id="proj-fu-sheet" style="margin-top: 12px; background: #ffffff; border: 2px solid #94a3b8; border-left: 5px solid #0d9488; border-radius: 10px; padding: 12px 16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <div style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #0f766e;">
+              Edexcel Q2(b) Follow-Up Layout &bull; Tap Any Row to Reveal Just That Answer (1 Mark Each)
+            </div>
           </div>
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 8px 18px; font-size: 1rem; font-weight: 700; color: #0f172a; line-height: 1.4;">
-            <div><span style="color: #0d9488;">1.</span> Detail in ${projSrcLabel} that I would follow up:</div>
-            <div><span style="color: #0d9488;">2.</span> Question I would ask:</div>
-            <div><span style="color: #0d9488;">3.</span> What type of source I could use:</div>
-            <div><span style="color: #0d9488;">4.</span> How this might help answer my question:</div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 8px 14px;">
+            ${projFuLabels
+              .map((lbl, idx) => {
+                const ans = projFuParts[idx] || '';
+                return `
+                  <div class="hrh-fu-tap-row" data-revealed="false" ${ans ? `role="button" tabindex="0" onclick="window.toggleFollowUpSingleRow && window.toggleFollowUpSingleRow(this)"` : ''} style="padding: 8px 11px; border: 1.5px solid #cbd5e1; border-radius: 8px; background: #ffffff; cursor: ${ans ? 'pointer' : 'default'}; user-select: none;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                      <span style="font-size: 0.94rem; font-weight: 700; color: #0f172a;"><span style="color: #0d9488;">${idx + 1}.</span> ${lbl}</span>
+                      ${ans ? `<span class="hrh-fu-tap-pill" style="font-size:0.68rem;font-weight:700;color:#15803d;background:#f0fdf4;border:1px solid #bbf7d0;padding:1px 7px;border-radius:999px;">Tap</span>` : ''}
+                    </div>
+                    <div class="hrh-fu-dots" style="border-bottom: 1.5px dotted #94a3b8; height: 14px; margin-top: 6px;"></div>
+                    ${ans ? `<div class="hrh-fu-ans" style="display:none;margin-top:6px;padding-top:5px;border-top:1px dashed #86efac;font-size:0.92rem;line-height:1.42;color:#14532d;font-weight:600;user-select:text;">${ans}</div>` : ''}
+                  </div>
+                `;
+              })
+              .join('')}
           </div>
         </div>
       `

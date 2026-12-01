@@ -1297,11 +1297,7 @@ function renderWfExamQuestionPage(cfg, pageNum, primarySource, b64Img) {
   if (isQ2a) {
     writingAreaHtml = `
       <!-- Question 2(a) Open Ruled Writing Lines (~8.5mm Pitch) -->
-      <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-style: italic; color: #222222; margin: 2px 0 1px 0; display: flex; justify-content: space-between; flex-shrink: 0;">
-        <span><strong>Write your response to Question 2(a) below:</strong></span>
-        <span style="font-size: 6.6pt; color: #555555;">(Response continues on facing page &rarr;)</span>
-      </div>
-      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 1px 0 3px 0;"></div>
+      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 2px 0 3px 0;"></div>
     `;
   } else {
     writingAreaHtml = `
@@ -1402,9 +1398,9 @@ function renderWfExamQuestionPage(cfg, pageNum, primarySource, b64Img) {
             : ''
         }
 
-        <!-- Question Stem & Strategy Box (Larger 10.0pt Stem + Unboxed Mark Label) -->
-        <div style="border: 1.3px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; padding: 3.5px 7px; background: #ffffff; margin-bottom: 3.5px;">
-          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 2.5px;">
+        <!-- Question Stem (Clean Edexcel Open Layout — Zero Scaffolding) -->
+        <div style="padding: 2px 0 4px 0; margin-bottom: 2px;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
             <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.8pt; font-weight: 800; color: #000000; line-height: 1.2; flex: 1;">
               ${cfg.examStem}
             </div>
@@ -1412,19 +1408,12 @@ function renderWfExamQuestionPage(cfg, pageNum, primarySource, b64Img) {
               Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / ${markTotal}
             </span>
           </div>
-          <div style="background: #f4f4f5; border-left: 2.5px solid #000000; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 6.6pt; line-height: 1.18;">
-            ${
-              isQ2a
-                ? `<strong>Provenance Clue:</strong> ${cfg.provenanceClue}`
-                : `<strong>Examiner Strategy:</strong> Follow up an exact quotation or visual detail. Your question must directly target your chosen detail. Your named source type must be authentic and specific (e.g. RAMC casualty returns, battalion war diaries).`
-            }
-          </div>
         </div>
 
-        <!-- Analytical Connectives -->
-        <div style="border: 1.1px solid #000000; border-radius: 3px; padding: 2.5px 6px; background: #ffffff; margin-bottom: 3px;">
+        <!-- Analytical Connectives (Open Strip — Zero Outer Box) -->
+        <div style="border-top: 0.8px solid #cccccc; border-bottom: 0.8px solid #cccccc; padding: 2.5px 0; margin-bottom: 3px;">
           <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; display: inline-block; margin-right: 4px; color: #000000;">Analytical Connectives:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-style: italic; color: #222222; line-height: 1.2;">${cfg.connectives}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-style: italic; color: #222222; line-height: 1.22;">${cfg.connectives}</span>
         </div>
       </div>
 
@@ -1450,21 +1439,16 @@ function renderWfExamContinuationPage(cfg, pageNum) {
   const featuresHtml = featureList
     .map(
       (f, idx) => `
-        <div style="margin-bottom: ${idx < featureList.length - 1 ? '6px' : '0'};">
-          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 1px;">
+        <div style="margin-bottom: ${idx < featureList.length - 1 ? '8px' : '0'};">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 2px;">
             <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.6pt; font-weight: 800; color: #000000; line-height: 1.18;">
               ${f.label} ${f.q}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; white-space: nowrap; flex-shrink: 0;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 2</span>
           </div>
-          <div style="display: flex; align-items: flex-end; gap: 6px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; width: 15mm; padding-bottom: 1.5px;">Feature:</span>
-            <div style="flex: 1; border-bottom: 1.05px solid #000000; height: 8.0mm;"></div>
-          </div>
-          <div style="display: flex; align-items: flex-end; gap: 6px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; width: 15mm; padding-bottom: 1.5px;">Detail:</span>
-            <div style="flex: 1; border-bottom: 1.05px solid #000000; height: 8.0mm;"></div>
-          </div>
+          <div style="border-bottom: 1.0px solid #000000; height: 8.5mm;"></div>
+          <div style="border-bottom: 1.0px solid #000000; height: 8.5mm;"></div>
+          <div style="border-bottom: 1.0px solid #000000; height: 8.5mm;"></div>
         </div>`,
     )
     .join('\n');
@@ -1482,32 +1466,23 @@ function renderWfExamContinuationPage(cfg, pageNum) {
             ${cfg.title}
           </h2>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px;">
-            Question 2(a) Continued &amp; Q1 Feature Drills
+            Question 2(a) Continued &amp; Question 1
           </span>
-        </div>
-
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-style: italic; color: #333333; margin-bottom: 2px;">
-          Complete your Dual-Source Question 2(a) evaluation (Sources A &amp; B) below:
         </div>
       </div>
 
-      <!-- Q2(a) Continuation Lines (~12 Open 8.5mm Lines) -->
+      <!-- Q2(a) Continuation Lines (Open 8.5mm Lines) -->
       <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 1px 0 8px 0;"></div>
 
-      <!-- 3x Question 1 Feature Drills [3 x 2 = 6 marks] -->
-      <div style="flex-shrink: 0; margin-bottom: 3px;">
-        <div style="border: 1.3px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; padding: 3.5px 7px; background: #ffffff; margin-bottom: 5px;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px;">
-              Edexcel Section A: Question 1 Feature Drills [${featureTotalMarks} marks &bull; 7 mins]
-            </strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase;">
-              ${featureList.length} Separate Questions &bull; 2 Marks Each
-            </span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; line-height: 1.18; color: #000000; border-top: 0.8px dashed #000000; padding-top: 2px;">
-            <strong>Mark Scheme:</strong> 1 mark for identifying a valid historical feature + 1 mark for supporting factual detail that develops that feature.
-          </div>
+      <!-- 3x Question 1 Feature Questions [3 x 2 = 6 marks] (Clean Edexcel Open Lines) -->
+      <div style="flex-shrink: 0; margin-bottom: 3px; border-top: 2px solid #000000; padding-top: 5px;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px;">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px;">
+            Question 1 Practice [${featureTotalMarks} marks]
+          </strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase;">
+            2 Marks Each
+          </span>
         </div>
 
         ${featuresHtml}
@@ -2067,28 +2042,28 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
         </span>
       </div>
 
-      <!-- Pupil Identification Card -->
-      <div style="border: 1.5px solid #000; border-radius: 4px; padding: 5.5px 14px; background: #fff; margin-bottom: 3px;">
-        <div style="display: grid; grid-template-columns: 2.2fr 1.1fr 1.3fr; gap: 18px; font-family: 'Inter', sans-serif; font-size: 8.0pt;">
+      <!-- Pupil Identification Strip (Clean Open Layout — Zero Outer Box) -->
+      <div style="padding: 4px 0 6px 0; margin-bottom: 2px;">
+        <div style="display: grid; grid-template-columns: 2.2fr 1.1fr 1.3fr; gap: 18px; font-family: 'Inter', sans-serif; font-size: 8.2pt;">
           <div style="display: flex; align-items: baseline;">
-            <strong style="text-transform: uppercase; width: 50px; font-size: 7.6pt; color: #000; font-weight: 800; letter-spacing: 0.5px;">Name:</strong>
-            <div style="flex: 1; border-bottom: 1.4px solid #000; height: 15px;"></div>
+            <strong style="text-transform: uppercase; width: 46px; font-size: 7.8pt; color: #0f284e; font-weight: 800; letter-spacing: 0.5px;">Name:</strong>
+            <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 14px;"></div>
           </div>
           <div style="display: flex; align-items: baseline;">
-            <strong style="text-transform: uppercase; width: 46px; font-size: 7.6pt; color: #000; font-weight: 800; letter-spacing: 0.5px;">Class:</strong>
-            <div style="flex: 1; border-bottom: 1.4px solid #000; height: 15px;"></div>
+            <strong style="text-transform: uppercase; width: 44px; font-size: 7.8pt; color: #0f284e; font-weight: 800; letter-spacing: 0.5px;">Class:</strong>
+            <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 14px;"></div>
           </div>
           <div style="display: flex; align-items: baseline;">
-            <strong style="text-transform: uppercase; width: 62px; font-size: 7.6pt; color: #000; font-weight: 800; letter-spacing: 0.5px;">Teacher:</strong>
-            <div style="flex: 1; border-bottom: 1.4px solid #000; height: 15px;"></div>
+            <strong style="text-transform: uppercase; width: 60px; font-size: 7.8pt; color: #0f284e; font-weight: 800; letter-spacing: 0.5px;">Teacher:</strong>
+            <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 14px;"></div>
           </div>
         </div>
       </div>
 
       <!-- Main Title Block -->
       <div style="text-align: center; margin: 2px 0 4px 0;">
-        <div style="display: inline-block; border: 1.5px solid #0f284e; color: #0f284e; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; padding: 1.5px 10px; border-radius: 3px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; background: #ffffff;">
-          Key Topic 5 &bull; 6 Enquiry Hours &bull; 1914–1918
+        <div style="color: #b91c1c; font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 2px;">
+          Key Topic 5 &bull; 1914&ndash;1918
         </div>
         <h1 style="font-family: 'Playfair Display', serif; font-size: 20pt; line-height: 1.12; color: #0f284e; margin: 1px 0 1px 0; font-weight: 900;">
           The British Sector of the Western Front, 1914–1918
@@ -2100,7 +2075,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
 
       <!-- Master Colour Painting Plate + Historical Overview (Clean Split Layout — Zero Black Sidebars) -->
       <div style="margin: 2px 0 4px 0; border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff;">
-        <div style="display: grid; grid-template-columns: 94mm 1fr; height: 96mm; background: #ffffff;">
+        <div style="display: grid; grid-template-columns: 97mm 1fr; height: 99mm; background: #ffffff;">
           <div style="background: #ffffff; border-right: 1.4px solid #0f284e; display: flex; justify-content: center; align-items: center; overflow: hidden;">
             <img src="${coverImgBase64}" alt="Stretcher Bearers of the Royal Army Medical Corps (RAMC) Lifting a Wounded Man out of a Trench by Gilbert Rogers (c1919)" style="width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block;">
           </div>
@@ -2125,81 +2100,60 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
             </div>
           </div>
         </div>
-        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.0pt; color: #0f284e; padding: 3px 8px; border-top: 1.5px solid #0f284e; background: #ffffff;">
-          <span><strong>Primary Visual Evidence:</strong> <em>Stretcher Bearers of the RAMC Lifting a Wounded Man out of a Trench</em> &bull; Gilbert Rogers (c. 1919)</span>
-          <span style="font-weight: 700; color: #475569;">OFFICIAL EDEXCEL SOURCE ARCHIVE &bull; IWM ART 2485 / RAMC HISTORIC COLLECTION</span>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #0f284e; padding: 3px 8px; border-top: 1.5px solid #0f284e; background: #ffffff;">
+          <span><em>Stretcher Bearers of the RAMC Lifting a Wounded Man out of a Trench</em> &mdash; Gilbert Rogers (c. 1919)</span>
+          <span style="font-weight: 600; color: #475569;">Imperial War Museum (IWM ART 2485)</span>
         </div>
       </div>
 
-      <!-- Edexcel Paper 1 Section A Examination Targeting Matrix -->
+      <!-- Paper 1 Section A Exam Matrix (Enlarged High-Legibility Typography) -->
       <div style="border: 1.4px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff; margin: 2px 0 3px 0;">
-        <div style="background: linear-gradient(135deg, #0f284e 0%, #1e3a5f 100%); color: #ffffff; padding: 2.5px 8px; display: flex; justify-content: space-between; align-items: center;">
-          <div style="display: flex; align-items: center; gap: 6px;">
-            <span style="background: #0284c7; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; padding: 1px 5px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.6px;">Exam Matrix</span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #f8fafc;">
-              Edexcel Paper 1 Section A Examination Targeting Matrix &bull; Historic Environment [16 Marks &bull; 25 Mins]
-            </span>
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 700; color: #94a3b8; text-transform: uppercase;">
-            Specification 1HI0/11
+        <div style="background: #0f284e; color: #ffffff; padding: 4px 10px; display: flex; justify-content: space-between; align-items: center;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #ffffff;">
+            Paper 1 Section A Exam Guide &bull; 16 Marks &bull; 25 Mins
+          </span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
+            Edexcel 1HI0/11
           </span>
         </div>
-        <div style="padding: 4px 6px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; background: #f8fafc;">
+        <div style="padding: 6px 7px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; background: #f8fafc;">
           <!-- Card 1: Question 1 -->
-          <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.5px solid #0284c7; border-radius: 3px; padding: 4px 6px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box;">
-            <div>
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-                <span style="background: #0f172a; color: #38bdf8; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q1 &bull; 4 MARKS</span>
-                <span style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; color: #0369a1; text-transform: uppercase;">AO1 Historic Site</span>
-              </div>
-              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 7.3pt; font-weight: 900; color: #0f172a; line-height: 1.15; margin-bottom: 2px;">
-                Describe Two Features of [Site Focus]
-              </div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.24; color: #334155;">
-                <strong>Format:</strong> Two distinct feature pairs (2m + 2m).<br>
-                <strong>Rule:</strong> State 1 valid feature + add 1 specific supporting factual detail per feature (5 mins).
-              </div>
+          <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #0284c7; border-radius: 3px; padding: 6px 8px; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+              <span style="background: #0f172a; color: #38bdf8; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; padding: 1.5px 6px; border-radius: 2px;">Q1 &bull; 4 MARKS</span>
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 800; color: #0369a1;">5 mins</span>
             </div>
-            <div style="margin-top: 3px; padding: 1.5px 4px; background: #e0f2fe; border-left: 2px solid #0284c7; border-radius: 2px; font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; color: #0369a1;">
-              Practice: In-Workbook Feature Drills
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.6pt; font-weight: 900; color: #0f172a; line-height: 1.16; margin-bottom: 4px;">
+              Describe Two Features
+            </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.35; color: #1e293b;">
+              Two separate 2-mark questions. Identify 1 valid feature and add 1 specific factual detail for each.
             </div>
           </div>
           <!-- Card 2: Question 2(a) -->
-          <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.5px solid #2563eb; border-radius: 3px; padding: 4px 6px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box;">
-            <div>
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-                <span style="background: #0f172a; color: #60a5fa; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q2(a) &bull; 8 MARKS</span>
-                <span style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; color: #1d4ed8; text-transform: uppercase;">AO3 Dual Source Utility</span>
-              </div>
-              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 7.3pt; font-weight: 900; color: #0f172a; line-height: 1.15; margin-bottom: 2px;">
-                How Useful Are Sources A and B?
-              </div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.24; color: #334155;">
-                <strong>Format:</strong> Evaluate both sources systematically.<br>
-                <strong>Rule:</strong> Assess Content detail, Provenance (Nature, Origin, Motive), and contextual accuracy (12 mins).
-              </div>
+          <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #2563eb; border-radius: 3px; padding: 6px 8px; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+              <span style="background: #0f172a; color: #60a5fa; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; padding: 1.5px 6px; border-radius: 2px;">Q2(a) &bull; 8 MARKS</span>
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 800; color: #1d4ed8;">12 mins</span>
             </div>
-            <div style="margin-top: 3px; padding: 1.5px 4px; background: #eff6ff; border-left: 2px solid #2563eb; border-radius: 2px; font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; color: #1e40af;">
-              Practice: Dual-Source Utility Evaluation Pages
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.6pt; font-weight: 900; color: #0f172a; line-height: 1.16; margin-bottom: 4px;">
+              How Useful Are Sources A &amp; B?
+            </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.35; color: #1e293b;">
+              Evaluate both sources using content, provenance (nature, origin, purpose), and your own historical knowledge.
             </div>
           </div>
           <!-- Card 3: Question 2(b) -->
-          <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.5px solid #d97706; border-radius: 3px; padding: 4px 6px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box;">
-            <div>
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-                <span style="background: #0f172a; color: #fbbf24; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q2(b) &bull; 4 MARKS</span>
-                <span style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; color: #b45309; text-transform: uppercase;">AO3 Historical Enquiry</span>
-              </div>
-              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 7.3pt; font-weight: 900; color: #0f172a; line-height: 1.15; margin-bottom: 2px;">
-                4-Prompt Follow-Up Matrix
-              </div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.24; color: #334155;">
-                <strong>Format:</strong> 4-step tabular enquiry.<br>
-                <strong>Rule:</strong> (1) Detail to follow up, (2) Question to ask, (3) Source type to use, (4) Clinical/military value (8 mins).
-              </div>
+          <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #d97706; border-radius: 3px; padding: 6px 8px; box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+              <span style="background: #0f172a; color: #fbbf24; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; padding: 1.5px 6px; border-radius: 2px;">Q2(b) &bull; 4 MARKS</span>
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 800; color: #b45309;">8 mins</span>
             </div>
-            <div style="margin-top: 3px; padding: 1.5px 4px; background: #fefce8; border-left: 2px solid #d97706; border-radius: 2px; font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; color: #854d0e;">
-              Practice: 4-Prompt Tabular Follow-Up Matrix
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.6pt; font-weight: 900; color: #0f172a; line-height: 1.16; margin-bottom: 4px;">
+              Follow-Up Enquiry
+            </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.35; color: #1e293b;">
+              Pick a detail from the source, ask a linked question, name a specific source type, and explain how it helps.
             </div>
           </div>
         </div>
@@ -2337,21 +2291,18 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
     <div class="page-body-full" style="position: relative;">
       
       <!-- Top Spread Masthead -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
+      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-            CHRONOLOGY SPREAD &bull; PART 1
+            REVISION TIMELINE &bull; 1914&ndash;1915
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-            THE WESTERN FRONT &bull; CAUSAL TURNING POINTS (1914–1915)
+            THE BRITISH SECTOR OF THE WESTERN FRONT
           </span>
         </div>
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-          Frontline Terrain, Acute Trauma &amp; Early Medical Responses
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 12pt; color: #000000; margin: 1px 0 0 0; font-weight: 900; line-height: 1.15;">
+          Revision Timeline: Frontline Terrain, Trauma &amp; Early Medical Responses
         </h2>
-        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Conditions &amp; Trauma to the left &bull; RAMC Treatments to the right).
-        </div>
       </div>
 
       <!-- Central Vertical Spine Highway Container -->
@@ -2415,7 +2366,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
 
       <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
         <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Causal Highway Continues to 1916–1917 (Page 3) ➔
+          Continues on Page 3 (1916&ndash;1917) &rarr;
         </span>
       </div>
 
@@ -2423,26 +2374,23 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
     </div>
   </div>
 
-  <!-- PAGE 3: CHRONOLOGY REVISION ANCHOR PART 2 (MILESTONES 4–6: 1916–1917) -->
+  <!-- PAGE 3: REVISION TIMELINE PART 2 (MILESTONES 4–6: 1916–1917) -->
   <div class="page page-container recto-page" id="page-3" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="position: relative;">
       
       <!-- Top Spread Masthead -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
+      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-            CHRONOLOGY SPREAD &bull; PART 2
+            REVISION TIMELINE &bull; 1916&ndash;1917
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-            THE WESTERN FRONT &bull; CAUSAL TURNING POINTS (1916–1917)
+            THE BRITISH SECTOR OF THE WESTERN FRONT
           </span>
         </div>
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-          Mass Attrition, The Triage Crisis &amp; Clinical Innovation
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 12pt; color: #000000; margin: 1px 0 0 0; font-weight: 900; line-height: 1.15;">
+          Revision Timeline: Mass Casualties, Evacuation &amp; Surgical Innovation
         </h2>
-        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Attrition &amp; Logistics to the left &bull; Surgical Innovations to the right).
-        </div>
       </div>
 
       <!-- Central Vertical Spine Highway Container -->
@@ -2502,12 +2450,6 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
           </div>
         </div>
 
-      </div>
-
-      <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Western Front Chronological Mastery Complete ➔
-        </span>
       </div>
 
       ${renderFooterStrip(3, quipList[2], 28)}
@@ -2627,10 +2569,8 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
               <span>Due: <span style="display: inline-block; width: 12mm; border-bottom: 0.9px solid #64748b; height: 8px;"></span></span>
             </div>
           </div>
-          <div style="display: flex; align-items: center; justify-content: space-between; background: #f8fafc; border-top: 0.9px solid #cbd5e1; border-bottom: 0.9px solid #cbd5e1; padding: 3.5px 6px; font-family: 'Inter', sans-serif;">
+          <div style="display: flex; align-items: center; justify-content: space-between; background: #f8fafc; border-top: 0.9px solid #cbd5e1; border-bottom: 0.9px solid #cbd5e1; padding: 3.5px 8px; font-family: 'Inter', sans-serif;">
             <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.5pt;">Do Now</span><span style="font-weight: 800; color: #0f172a; min-width: 9mm; text-align: right;">/ 10</span></div>
-            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.5pt;">3&times;Q1</span><span style="font-weight: 800; color: #0f172a; min-width: 8mm; text-align: right;">/ 6</span></div>
             <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
             <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.5pt;">Q2(a)</span><span style="font-weight: 800; color: #0f172a; min-width: 8mm; text-align: right;">/ 8</span></div>
             <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
@@ -2686,8 +2626,8 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
           </div>
         </div>
 
-        <!-- Pupil Identity Bar -->
-        <div style="display: grid; grid-template-columns: 2.2fr 1fr 0.9fr 0.9fr; gap: 10px; background: #f8fafc; border: 1.2px solid #cbd5e1; border-left: 3.5px solid #0f284e; border-radius: 3px; padding: 5.5px 10px; margin-bottom: 7px;">
+        <!-- Pupil Identity Strip (Clean Open Layout — Zero Outer Box) -->
+        <div style="display: grid; grid-template-columns: 2.2fr 1fr 0.9fr 0.9fr; gap: 12px; padding: 4px 0 6px 0; margin-bottom: 5px;">
           <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Name:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
           <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Class:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
           <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Target:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
@@ -2743,8 +2683,8 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
       </div>
 
       <div>
-        <!-- Section 3: Six Anchor Dates to Know Cold -->
-        <div style="border: 1.2px solid #cbd5e1; border-top: 2px solid #0f284e; border-radius: 3.5px; padding: 5.5px 9px; background: #ffffff; margin-bottom: 6px;">
+        <!-- Section 3: Six Anchor Dates to Know Cold (Clean Top Rule — Zero Outer Box) -->
+        <div style="border-top: 1.8px solid #0f284e; padding: 5px 0 4px 0; margin-bottom: 6px;">
           <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e; margin-bottom: 4.5px; display: flex; justify-content: space-between; align-items: baseline;">
             <span>Western Front &bull; Six Anchor Dates to Know Cold</span>
             <span style="font-weight: 600; text-transform: none; letter-spacing: 0; color: #64748b; font-size: 6.9pt;">Cover the events and test yourself from the dates</span>

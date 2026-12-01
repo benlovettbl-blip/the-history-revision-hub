@@ -130,9 +130,10 @@ export function upsertLocalSchoolMirror({
   initials = '',
   yearGroup = 'Y10',
   house = 'victory',
-  source = 'blitz',
+  source = 'blitz', // 'blitz' | 'siege' | 'study' | 'passport'
   grantedPts = 0,
   grantedHousePts = 0,
+  lessonsIncrement = 0,
   maxCombo = 0,
   wave = 0,
 }) {
@@ -143,16 +144,21 @@ export function upsertLocalSchoolMirror({
 
   if (idx >= 0) {
     const prev = entries[idx];
+    const nextBlitz = (Number(prev.blitzPts) || 0) + (source === 'blitz' ? grantedPts : 0);
+    const nextSiege = (Number(prev.siegePts) || 0) + (source === 'siege' ? grantedPts : 0);
+    const nextStudy = (Number(prev.studyPts) || 0) + (source === 'study' ? grantedPts : 0);
     entries[idx] = {
       ...prev,
       callsign: callsign || prev.callsign || '',
       initials: initials || prev.initials || '',
       house,
       yearGroup,
-      seasonPts: (Number(prev.seasonPts) || 0) + grantedPts,
+      seasonPts: nextBlitz + nextSiege + nextStudy, // Pure Academic Revision (excludes Chess XP)
       weeklyPts: (Number(prev.weeklyPts) || 0) + grantedPts,
-      blitzPts: (Number(prev.blitzPts) || 0) + (source === 'blitz' ? grantedPts : 0),
-      siegePts: (Number(prev.siegePts) || 0) + (source === 'siege' ? grantedPts : 0),
+      blitzPts: nextBlitz,
+      siegePts: nextSiege,
+      studyPts: nextStudy,
+      lessonsRead: (Number(prev.lessonsRead) || 0) + lessonsIncrement,
       maxCombo: Math.max(Number(prev.maxCombo) || 0, maxCombo),
       bestWave: Math.max(Number(prev.bestWave) || 0, wave),
       pinLocked: true,
@@ -170,6 +176,8 @@ export function upsertLocalSchoolMirror({
       weeklyPts: grantedPts,
       blitzPts: source === 'blitz' ? grantedPts : 0,
       siegePts: source === 'siege' ? grantedPts : 0,
+      studyPts: source === 'study' ? grantedPts : 0,
+      lessonsRead: lessonsIncrement,
       chessPts: 0,
       maxCombo,
       bestWave: wave,
@@ -282,7 +290,7 @@ async function runStaffModerationAction(action, payload = {}) {
 
 let modalState = {
   board: null,
-  pillar: 'all', // 'all' | 'blitz' | 'siege' | 'chess'
+  pillar: 'academic', // 'academic' | 'blitz' | 'study' | 'siege' | 'chess'
   timeframe: 'season', // 'season' | 'weekly'
   yearFilter: 'ALL',
   passportOpen: false,
@@ -315,12 +323,18 @@ export function renderCallsignSelectOptionsHTML(selectedCallsign = '', filterQue
   ].join('');
 }
 
+function getAcademicSeasonTotal(entry) {
+  const sum = (Number(entry.blitzPts) || 0) + (Number(entry.siegePts) || 0) + (Number(entry.studyPts) || 0);
+  return sum > 0 ? sum : Math.max(0, (Number(entry.seasonPts) || 0) - (Number(entry.chessPts) || 0));
+}
+
 function getPointsForEntry(entry, pillar, timeframe) {
   if (pillar === 'blitz') return Number(entry.blitzPts) || 0;
+  if (pillar === 'study') return Number(entry.studyPts) || 0;
   if (pillar === 'siege') return Number(entry.siegePts) || 0;
   if (pillar === 'chess') return Number(entry.chessPts) || 0;
-  if (timeframe === 'weekly') return Number(entry.weeklyPts ?? entry.seasonPts) || 0;
-  return Number(entry.seasonPts) || 0;
+  if (timeframe === 'weekly') return Number(entry.weeklyPts) || 0;
+  return getAcademicSeasonTotal(entry);
 }
 
 function renderWholeSchoolModalDOM() {
@@ -362,14 +376,20 @@ function renderWholeSchoolModalDOM() {
     })
     .join('');
 
+  const ks2AllowedSet = new Set(['Y3', 'Y4', 'Y5', 'Y6']);
+  const chessWindowUntil = Number(board.chessClaimWindowUntil || 0);
+  const chessWindowMinsLeft =
+    chessWindowUntil > Date.now() ? Math.max(1, Math.ceil((chessWindowUntil - Date.now()) / 60000)) : 0;
+
   const filtered = (Array.isArray(board.entries) ? board.entries : [])
+    .filter((e) => !isKs2 || ks2AllowedSet.has(e.yearGroup))
     .filter((e) => modalState.yearFilter === 'ALL' || e.yearGroup === modalState.yearFilter)
     .map((e) => ({
       ...e,
       displayPts: getPointsForEntry(e, modalState.pillar, modalState.timeframe),
     }))
-    .filter((e) => e.displayPts > 0 || modalState.pillar === 'all')
-    .sort((a, b) => b.displayPts - a.displayPts || (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0))
+    .filter((e) => (modalState.pillar === 'academic' ? e.displayPts > 0 || !e.chessPts : e.displayPts > 0))
+    .sort((a, b) => b.displayPts - a.displayPts || getAcademicSeasonTotal(b) - getAcademicSeasonTotal(a))
     .slice(0, 30);
 
   const rowsHtml =
@@ -391,9 +411,15 @@ function renderWholeSchoolModalDOM() {
               ? '<span title="Protected by 4-digit PIN" style="font-size:0.68rem;color:#34d399;">🔒</span>'
               : '<span title="Unclaimed Club PIN — claim above to lock!" style="font-size:0.68rem;color:#fbbf24;">🔓</span>';
             const splitParts = [];
-            if (e.blitzPts) splitParts.push(`⚡${e.blitzPts}`);
-            if (e.siegePts) splitParts.push(`🏰${e.siegePts}`);
-            if (e.chessPts) splitParts.push(`♟️${e.chessPts}`);
+            if (modalState.pillar === 'chess') {
+              splitParts.push(`♟️ ${e.chessPts || 0} Chess XP`);
+            } else if (modalState.pillar === 'study') {
+              splitParts.push(`📖 ${e.lessonsRead || Math.round((e.studyPts || 0) / 10)} Lessons`);
+            } else {
+              if (e.blitzPts) splitParts.push(`⚡${e.blitzPts}`);
+              if (e.studyPts) splitParts.push(`📖${e.studyPts}`);
+              if (e.siegePts) splitParts.push(`🏰${e.siegePts}`);
+            }
 
             return `
               <div class="wsr-t-row ${i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}">
@@ -446,7 +472,7 @@ function renderWholeSchoolModalDOM() {
         <div class="wsr-prize-banner">
           <span class="choc-emoji">🍫</span>
           <div>
-            <strong style="color:#fde68a;">END-OF-TERM WHOLE-SCHOOL PRIZE:</strong> Whoever holds <strong>#1 on the Season Rankings on the last day of term</strong> wins a <strong>Large Chocolate Bar</strong> from their teacher! Keep your self-chosen <strong>4-digit Claim PIN</strong> safe to prove your handle.
+            <strong style="color:#fde68a;">END-OF-TERM ACADEMIC REVISION PRIZE:</strong> Whoever holds <strong>#1 on the Academic Revision Rankings on the last day of term</strong> (Rapid Blitz + Active Reading + Siege Defense) wins a <strong>Large Chocolate Bar</strong> from their teacher! Chess Club is ranked on its own dedicated tab.
           </div>
         </div>
 
@@ -456,16 +482,36 @@ function renderWholeSchoolModalDOM() {
           <div class="wsr-staff-bar">
             <div>
               <strong style="color:#ddd6fe;">🛡️ Staff Controls:</strong>
-              <span style="color:#cbd5e1;">Tap <strong>🔓 PIN</strong> on any row if a pupil forgets their PIN. Academic Year rolls over automatically every <strong>15 August</strong> (graduates Y11 &amp; promotes Y6&rarr;Y7 … Y10&rarr;Y11).</span>
+              <span style="color:#cbd5e1;">
+                ${
+                  chessWindowMinsLeft > 0
+                    ? `<strong style="color:#6ee7b7;">🟢 Chess Club Claim Window OPEN (${chessWindowMinsLeft}m left)</strong> — Club members can lock their Reserved Callsigns now!`
+                    : 'Chess Club roster Callsigns are 🛡️ Protected against squatting until you open the 10-Min Claim Window.'
+                }
+              </span>
             </div>
             <div style="display:inline-flex;gap:6px;flex-wrap:wrap;">
+              ${
+                chessWindowMinsLeft > 0
+                  ? `<button type="button" class="wsr-staff-mini-btn danger" onclick="window.wsrStaffToggleChessWindow(0);">🔒 Close Chess Window</button>`
+                  : `<button type="button" class="wsr-staff-mini-btn" style="border-color:#34d399;color:#a7f3d0;background:rgba(16,185,129,0.18);" onclick="window.wsrStaffToggleChessWindow(10);">♟️ Open 10-Min Chess Claim Window</button>`
+              }
               <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffNewTermReset();">
                 🍫 Reset Scores for New Term (Keep PINs)
               </button>
             </div>
           </div>
         `
-            : ''
+            : chessWindowMinsLeft > 0
+              ? `
+          <div class="wsr-staff-bar" style="border-color:#34d399;background:rgba(16,185,129,0.16);">
+            <div>
+              <strong style="color:#6ee7b7;">🟢 Chess Club 10-Minute Claim Window is OPEN (${chessWindowMinsLeft}m left)!</strong>
+              <span style="color:#e2e8f0;">Chess Team: pick your Club Callsign below and lock your 4-digit PIN now!</span>
+            </div>
+          </div>
+        `
+              : ''
         }
 
         <details class="wsr-passport-box" ${modalState.passportOpen || !passport.initials ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
@@ -533,11 +579,12 @@ function renderWholeSchoolModalDOM() {
 
         <div class="wsr-filters-wrap">
           <div class="wsr-pill-group">
-            <button type="button" class="wsr-pill ${modalState.pillar === 'all' && modalState.timeframe === 'season' ? 'active' : ''}" onclick="window.wsrSetView('all','season');">🏆 Term Season</button>
-            <button type="button" class="wsr-pill ${modalState.pillar === 'all' && modalState.timeframe === 'weekly' ? 'active' : ''}" onclick="window.wsrSetView('all','weekly');">🔥 This Week</button>
+            <button type="button" class="wsr-pill ${modalState.pillar === 'academic' && modalState.timeframe === 'season' ? 'active' : ''}" onclick="window.wsrSetView('academic','season');">🎓 Academic Season</button>
+            <button type="button" class="wsr-pill ${modalState.pillar === 'academic' && modalState.timeframe === 'weekly' ? 'active' : ''}" onclick="window.wsrSetView('academic','weekly');">🔥 Academic Week</button>
             <button type="button" class="wsr-pill ${modalState.pillar === 'blitz' ? 'active' : ''}" onclick="window.wsrSetView('blitz','season');">⚡ Rapid Blitz</button>
+            <button type="button" class="wsr-pill ${modalState.pillar === 'study' ? 'active' : ''}" onclick="window.wsrSetView('study','season');">📖 Active Readers</button>
             <button type="button" class="wsr-pill ${modalState.pillar === 'siege' ? 'active' : ''}" onclick="window.wsrSetView('siege','season');">🏰 Siege Defense</button>
-            <button type="button" class="wsr-pill ${modalState.pillar === 'chess' ? 'active' : ''}" onclick="window.wsrSetView('chess','season');">♟️ Chess XP</button>
+            <button type="button" class="wsr-pill ${modalState.pillar === 'chess' ? 'active' : ''}" onclick="window.wsrSetView('chess','season');">♟️ Chess Club</button>
           </div>
 
           <div class="wsr-pill-group">
@@ -652,13 +699,32 @@ if (typeof window !== 'undefined') {
     const res = await claimPupilPassportOnCloud({ callsign, initials, yearGroup, house, claimPin });
     if (res.ok) {
       modalState.board = res.board || modalState.board;
+      if (typeof window.hhFlushPendingStudyXp === 'function') {
+        await window.hhFlushPendingStudyXp();
+        modalState.board = await fetchWholeSchoolRankings();
+      }
       modalState.statusMsg = {
         ok: true,
-        text: `✅ Saved & PIN-Locked! Remember your 4-digit PIN (${claimPin}) — it works across Rapid Blitz, Siege Defense & Whole-School Rankings.`,
+        text: `✅ Saved & PIN-Locked! Remember your 4-digit PIN (${claimPin}) — it works across Rapid Blitz, Active Reading, Siege Defense & Chess.`,
       };
     } else {
       modalState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
     }
+    renderWholeSchoolModalDOM();
+  };
+
+  window.wsrStaffToggleChessWindow = async function (minutes = 10) {
+    const res = await runStaffModerationAction('school_chess_window', { minutes });
+    modalState.statusMsg = res.ok
+      ? {
+          ok: true,
+          text:
+            minutes > 0
+              ? `🟢 Chess Club Claim Window opened for ${minutes} minutes! Club members can lock their Callsigns now.`
+              : '🔒 Chess Club Claim Window closed.',
+        }
+      : { ok: false, text: `⚠️ ${res.error}` };
+    if (res.board) modalState.board = res.board;
     renderWholeSchoolModalDOM();
   };
 

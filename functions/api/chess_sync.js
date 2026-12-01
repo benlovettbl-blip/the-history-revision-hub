@@ -142,6 +142,23 @@ const MASTER_CALLSIGN_POOL = [
 
 const ALLOWED_JOIN_CALLSIGNS = new Set(MASTER_CALLSIGN_POOL);
 
+// Founding Chess Club Roster Callsigns (protected against non-club squatting until Teacher opens 10-Min Claim Window)
+const RESERVED_FOUNDING_CHESS_LOWER = new Set([
+  'the ramc field medic',
+  'the golden stresemann',
+  'the shuttle diplomat',
+  'the tudor spymaster',
+  'andreas vesalius',
+  'sir francis drake',
+  'the thomas splint',
+  'william harvey',
+  'alexander fleming',
+  'joseph lister',
+  'the white rose',
+  'the armada fireship',
+  'the bar lev defender',
+]);
+
 const ALLOWED_HOUSES = new Set(['victory', 'warrior', 'dreadnought', 'invincible']);
 const ALLOWED_SIEGE_YEARS = new Set(['Y3', 'Y4', 'Y5', 'Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11']);
 
@@ -509,6 +526,8 @@ export async function handleChessSyncRequest(request, env) {
         weeklyPts: 0,
         blitzPts: 0,
         siegePts: 0,
+        studyPts: 0,
+        lessonsRead: 0,
         chessPts: 0,
         updatedAt: Date.now(),
       });
@@ -519,6 +538,8 @@ export async function handleChessSyncRequest(request, env) {
       weekKey: currentWeekKey,
       entries: promotedEntries,
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+      studyDailyLedger: {},
+      chessClaimWindowUntil: 0,
       alumniHall: [...graduatedY11, ...prevAlumni].slice(0, 20),
       updatedAt: Date.now(),
     };
@@ -575,27 +596,42 @@ export async function handleChessSyncRequest(request, env) {
     });
   }
 
+  async function isReservedChessClubHandle(callsign) {
+    if (!callsign) return false;
+    const lower = callsign.trim().toLowerCase();
+    if (RESERVED_FOUNDING_CHESS_LOWER.has(lower)) return true;
+    const liveChess = await readStoreOrMemory(kv, blobKey, null);
+    if (liveChess && Array.isArray(liveChess.players)) {
+      return liveChess.players.some(
+        (p) => p && String(p.name || p.callsign || '').trim().toLowerCase() === lower,
+      );
+    }
+    return false;
+  }
+
   async function upsertUnifiedSchoolEntry({
     callsign = '',
     initials,
     yearGroup,
     house,
     rawPin,
-    source = 'blitz', // 'blitz' | 'siege' | 'passport'
+    source = 'blitz', // 'blitz' | 'siege' | 'study' | 'passport'
     grantedPts = 0,
     grantedHousePts = 0,
+    lessonsIncrement = 0,
     maxCombo = 0,
     wave = 0,
     accuracy = 0,
     relicsCount = 0,
     unitId = '',
+    extraBoardUpdates = null,
   }) {
     const board = await readAndNormalizeSchoolBoard();
     const pinHash = await computeDigest(`school_pin_v1:${rawPin}`);
     const slotKey = computePassportSlotKey(callsign, initials, yearGroup, house);
     const entries = Array.isArray(board.entries) ? [...board.entries] : [];
 
-    // Locate matching identity slot (by Callsign+Year if callsign chosen, else Initials+Year+House)
+    // Locate matching identity slot (also merges ::UNSET Chess Club rows regardless of placeholder Year Group!)
     let existingIdx = entries.findIndex((e) => e && e.slotKey === slotKey);
     if (existingIdx < 0 && callsign) {
       existingIdx = entries.findIndex(
@@ -603,8 +639,23 @@ export async function handleChessSyncRequest(request, env) {
           e &&
           e.callsign &&
           e.callsign.toLowerCase() === callsign.toLowerCase() &&
-          e.yearGroup === yearGroup,
+          (e.yearGroup === yearGroup || String(e.slotKey || '').endsWith('::UNSET')),
       );
+    }
+
+    const existingEntry = existingIdx >= 0 ? entries[existingIdx] : null;
+    const isCurrentlyLocked = Boolean(existingEntry && existingEntry.pinHash);
+
+    // Reserved Chess Club Protection: unclaimed club handles can ONLY be locked while the 10-Min Claim Window is open!
+    if (callsign && !isCurrentlyLocked && (await isReservedChessClubHandle(callsign))) {
+      const windowUntil = Number(board.chessClaimWindowUntil || 0);
+      if (Date.now() > windowUntil) {
+        return {
+          ok: false,
+          reservedChess: true,
+          error: `🛡️ "${callsign}" is a Reserved Chess Club Handle! Ask your teacher to open the 10-Minute Chess Claim Window during Chess Club to lock your PIN, or pick another Historical Callsign.`,
+        };
+      }
     }
 
     if (existingIdx >= 0) {
@@ -620,12 +671,16 @@ export async function handleChessSyncRequest(request, env) {
         };
       }
 
-      const nextSeason = (Number(prev.seasonPts) || 0) + grantedPts;
+      // Academic Revision Season & Weekly Points strictly exclude Chess XP!
+      const prevAcademicSeason =
+        (Number(prev.blitzPts) || 0) + (Number(prev.siegePts) || 0) + (Number(prev.studyPts) || 0);
+      const nextSeason = prevAcademicSeason + grantedPts;
       const nextWeekly = (Number(prev.weeklyPts) || 0) + grantedPts;
+
       entries[existingIdx] = {
         ...prev,
         slotKey,
-        pinHash, // Locks unclaimed/reset slot on first valid claim!
+        pinHash,
         callsign: callsign || prev.callsign || '',
         initials: initials || prev.initials,
         house,
@@ -634,11 +689,14 @@ export async function handleChessSyncRequest(request, env) {
         weeklyPts: nextWeekly,
         blitzPts: (Number(prev.blitzPts) || 0) + (source === 'blitz' ? grantedPts : 0),
         siegePts: (Number(prev.siegePts) || 0) + (source === 'siege' ? grantedPts : 0),
+        studyPts: (Number(prev.studyPts) || 0) + (source === 'study' ? grantedPts : 0),
+        lessonsRead: (Number(prev.lessonsRead) || 0) + lessonsIncrement,
+        chessPts: Number(prev.chessPts) || 0,
         maxCombo: Math.max(Number(prev.maxCombo) || 0, maxCombo),
         bestWave: Math.max(Number(prev.bestWave) || 0, wave),
         accuracy: Math.max(Number(prev.accuracy) || 0, accuracy),
         relicsCount: Math.max(Number(prev.relicsCount) || 0, relicsCount),
-        runs: (Number(prev.runs) || 0) + (source === 'passport' ? 0 : 1),
+        runs: (Number(prev.runs) || 0) + (source === 'passport' || source === 'study' ? 0 : 1),
         unitId: unitId || prev.unitId || '',
         updatedAt: Date.now(),
       };
@@ -655,11 +713,14 @@ export async function handleChessSyncRequest(request, env) {
         weeklyPts: grantedPts,
         blitzPts: source === 'blitz' ? grantedPts : 0,
         siegePts: source === 'siege' ? grantedPts : 0,
+        studyPts: source === 'study' ? grantedPts : 0,
+        lessonsRead: lessonsIncrement,
+        chessPts: 0,
         maxCombo,
         bestWave: wave,
         accuracy,
         relicsCount,
-        runs: source === 'passport' ? 0 : 1,
+        runs: source === 'passport' || source === 'study' ? 0 : 1,
         unitId,
         createdAt: Date.now(),
         updatedAt: Date.now(),
@@ -676,11 +737,11 @@ export async function handleChessSyncRequest(request, env) {
       houseTotals[house] = (houseTotals[house] || 0) + grantedHousePts;
     }
 
-    // Preserve up to top 20 entries per Year Group (capped at 140 overall) so Y6..Y11 each retain full rosters
+    // Sort by Academic Season Pts first, then Chess Pts so pure Chess Club members are also retained cleanly
     entries.sort(
       (a, b) =>
         (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0) ||
-        (Number(b.weeklyPts) || 0) - (Number(a.weeklyPts) || 0) ||
+        (Number(b.chessPts) || 0) - (Number(a.chessPts) || 0) ||
         (Number(b.updatedAt) || 0) - (Number(a.updatedAt) || 0),
     );
     const perYear = {};
@@ -688,13 +749,14 @@ export async function handleChessSyncRequest(request, env) {
     for (const item of entries) {
       const yg = item.yearGroup || 'Y11';
       perYear[yg] = (perYear[yg] || 0) + 1;
-      if (perYear[yg] <= 20 && trimmed.length < 140) {
+      if (perYear[yg] <= 25 && trimmed.length < 180) {
         trimmed.push(item);
       }
     }
 
     const nextBoard = {
       ...board,
+      ...(extraBoardUpdates || {}),
       entries: trimmed,
       houseTotals,
       updatedAt: Date.now(),
@@ -989,6 +1051,7 @@ export async function handleChessSyncRequest(request, env) {
           ok: true,
           academicYear: board.academicYear,
           weekKey: board.weekKey,
+          chessClaimWindowUntil: Number(board.chessClaimWindowUntil || 0),
           entries: sanitizeSchoolEntriesForPublic(board.entries),
           houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
           alumniHall: Array.isArray(board.alumniHall) ? board.alumniHall : [],
@@ -2259,10 +2322,9 @@ export async function handleChessSyncRequest(request, env) {
         );
         if (matchIdx >= 0) {
           const prev = sEntries[matchIdx];
+          // Chess XP is tracked strictly on the dedicated Chess tab (never mixed into Academic seasonPts!)
           sEntries[matchIdx] = {
             ...prev,
-            seasonPts: (Number(prev.seasonPts) || 0) + grantedXp,
-            weeklyPts: (Number(prev.weeklyPts) || 0) + grantedXp,
             chessPts: (Number(prev.chessPts) || 0) + grantedXp,
             updatedAt: Date.now(),
           };
@@ -2270,15 +2332,17 @@ export async function handleChessSyncRequest(request, env) {
           sEntries.push({
             id: `sr_ch_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
             slotKey: `cs:${callsign.toLowerCase()}::UNSET`,
-            pinHash: '', // Unclaimed Club Member — locks automatically when pupil sets their 4-digit PIN!
+            pinHash: '', // Protected by Reserved Chess Roster until Teacher opens 10-Min Claim Window!
             callsign,
             initials: '',
             house,
             yearGroup: 'Y9',
-            seasonPts: grantedXp,
-            weeklyPts: grantedXp,
+            seasonPts: 0,
+            weeklyPts: 0,
             blitzPts: 0,
             siegePts: 0,
+            studyPts: 0,
+            lessonsRead: 0,
             chessPts: grantedXp,
             runs: 1,
             createdAt: Date.now(),
@@ -2373,9 +2437,89 @@ export async function handleChessSyncRequest(request, env) {
           ok: true,
           academicYear: claimRes.board.academicYear,
           weekKey: claimRes.board.weekKey,
+          chessClaimWindowUntil: Number(claimRes.board.chessClaimWindowUntil || 0),
           entries: claimRes.board.entries,
           houseTotals: claimRes.board.houseTotals,
           updatedAt: claimRes.board.updatedAt,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    // Public Anti-Spam Active Reader / Study XP Submission (25s+ active lesson engagement, max 8 unique lessons/day)
+    if (effectiveAction === 'study_submit') {
+      const initials = validateSafeInitials(parsedPayload.initials);
+      const rawCallsign = String(parsedPayload.callsign || '').trim();
+      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const house = String(parsedPayload.house || '').trim().toLowerCase();
+      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
+      const lessonKey = sanitizeLabel(parsedPayload.lessonKey || '', 72);
+      const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
+
+      if (!initials || !ALLOWED_HOUSES.has(house) || !ALLOWED_SIEGE_YEARS.has(yearGroup) || !/^\d{4}$/.test(rawPin) || !lessonKey) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Valid Pupil Passport & lesson key required for Study XP.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const board = await readAndNormalizeSchoolBoard();
+      const todayKey = new Date().toISOString().slice(0, 10);
+      const rawLedger = board.studyDailyLedger && typeof board.studyDailyLedger === 'object' ? { ...board.studyDailyLedger } : {};
+      for (const k of Object.keys(rawLedger)) {
+        if (!k.startsWith(todayKey + ':')) delete rawLedger[k];
+      }
+
+      const slotKey = computePassportSlotKey(callsign, initials, yearGroup, house);
+      const daySlotKey = `${todayKey}:${slotKey}`;
+      const prevRec = rawLedger[daySlotKey] || { lessons: [] };
+      const seenLessons = Array.isArray(prevRec.lessons) ? [...prevRec.lessons] : [];
+
+      if (seenLessons.includes(lessonKey)) {
+        return new Response(
+          JSON.stringify({ ok: true, alreadyCredited: true, grantedPts: 0 }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+      if (seenLessons.length >= 8) {
+        return new Response(
+          JSON.stringify({ ok: true, dailyCapped: true, grantedPts: 0 }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      seenLessons.push(lessonKey);
+      rawLedger[daySlotKey] = { lessons: seenLessons };
+      const grantedPts = 10;
+      const grantedHousePts = seenLessons.length % 2 === 0 ? 1 : 0;
+
+      const syncRes = await upsertUnifiedSchoolEntry({
+        callsign,
+        initials,
+        yearGroup,
+        house,
+        rawPin,
+        source: 'study',
+        grantedPts,
+        grantedHousePts,
+        lessonsIncrement: 1,
+        unitId,
+        extraBoardUpdates: { studyDailyLedger: rawLedger },
+      });
+
+      if (!syncRes.ok) {
+        return new Response(JSON.stringify(syncRes), { status: 409, headers: secHeaders });
+      }
+
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          grantedPts,
+          grantedHousePts,
+          lessonsToday: seenLessons.length,
+          entries: syncRes.board.entries,
+          houseTotals: syncRes.board.houseTotals,
         }),
         { status: 200, headers: secHeaders },
       );
@@ -2856,6 +3000,28 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
+    if (effectiveAction === 'school_chess_window') {
+      const minutes = Math.max(0, Math.min(60, Math.round(Number(parsedPayload.minutes) || 0)));
+      const board = await readAndNormalizeSchoolBoard();
+      const chessClaimWindowUntil = minutes > 0 ? Date.now() + minutes * 60 * 1000 : 0;
+      const nextBoard = {
+        ...board,
+        chessClaimWindowUntil,
+        updatedAt: Date.now(),
+      };
+      await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: nextBoard.academicYear,
+          chessClaimWindowUntil,
+          entries: sanitizeSchoolEntriesForPublic(nextBoard.entries),
+          houseTotals: nextBoard.houseTotals,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
     if (effectiveAction === 'school_new_term') {
       // Resets Season/Weekly/House points for the next Chocolate Bar race while keeping all Callsigns & 4-digit PINs intact!
       const board = await readAndNormalizeSchoolBoard();
@@ -2865,12 +3031,15 @@ export async function handleChessSyncRequest(request, env) {
         weeklyPts: 0,
         blitzPts: 0,
         siegePts: 0,
+        studyPts: 0,
+        lessonsRead: 0,
         chessPts: 0,
         updatedAt: Date.now(),
       }));
       const nextBoard = {
         ...board,
         entries: nextEntries,
+        studyDailyLedger: {},
         houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
         updatedAt: Date.now(),
       };

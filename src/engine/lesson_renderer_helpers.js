@@ -32,6 +32,7 @@ import {
 import { renderGcseDoNowPanelHTML, initGcseDoNowEngine } from './gcse_donow_engine.js';
 import { getLessonInfographicCount, getLessonInfographicsSync } from '../infographic_viewer.js';
 import { updateLeitnerBox, generateQuestionId } from '../storage.js';
+import { getSourceTourForAsset } from './source_tour_engine.js';
 
 
 // Canonical Key Stage Taxonomy Constants
@@ -499,13 +500,13 @@ export function getWbThinStripStylesHTML() {
       .wb-strip-body .p3-pane-header {
         display: flex !important;
         flex-direction: row !important;
-        flex-wrap: nowrap !important;
-        align-items: flex-start !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
         justify-content: space-between !important;
-        padding: 5px 8px !important;
+        padding: 7px 10px !important;
         margin: 0 !important;
-        gap: 6px !important;
-        min-height: 26px !important;
+        gap: 6px 10px !important;
+        min-height: 28px !important;
         box-sizing: border-box !important;
       }
       .wb-strip-body .p3-pane-interp > .p3-pane-header {
@@ -519,10 +520,27 @@ export function getWbThinStripStylesHTML() {
       .wb-strip-body .p3-pane-header-left {
         display: flex !important;
         align-items: flex-start !important;
-        gap: 6px !important;
-        min-width: 0 !important;
+        gap: 7px !important;
+        min-width: 200px !important;
+        flex: 1 1 240px !important;
+        overflow: visible !important;
+      }
+      .wb-strip-body .p3-pane-img-only {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 12px 14px !important;
         flex: 1 1 auto !important;
-        overflow: hidden !important;
+        background: #f8fafc !important;
+      }
+      .wb-strip-body .p3-pane-img-only img.archival-image {
+        max-height: 260px !important;
+        width: auto !important;
+        max-width: 100% !important;
+        object-fit: contain !important;
+        border-radius: 6px !important;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08) !important;
       }
       .wb-strip-body .p3-pane-badge {
         color: #ffffff !important;
@@ -772,6 +790,13 @@ export function cleanStemForStripSummary(rawText) {
     .trim();
   if (s && !/[.?!:;]['"”’)\]]*$/.test(s)) {
     s += '.';
+  }
+  // Format split Edexcel Paper 1 Section A Q1(a) & Q1(b) two-part stems cleanly on two lines
+  if (/^\(a\)\s+Describe one feature/i.test(s) && /\s+\(b\)\s+Describe one feature/i.test(s)) {
+    s = s
+      .replace(/^\(a\)\s+/i, '<strong>1(a)</strong> ')
+      .replace(/\s+\(b\)\s+/i, ' <span style="color:#64748b;font-weight:600;">[2m]</span><br><strong>1(b)</strong> ')
+      + ' <span style="color:#64748b;font-weight:600;">[2m]</span>';
   }
   return s || String(rawText).replace(/<[^>]+>/g, ' ').trim();
 }
@@ -7285,14 +7310,30 @@ export function ensureSourceEnquiryGlobalsAndStyles() {
       window._tpsTimerEnhanced = true;
       window.startTPSTimer = function (btn, fallbackSeconds) {
         if (!btn) return;
+        const hingeStrip = btn.closest ? btn.closest('.oral-hinge-strip') : null;
         const secs = Number(btn.dataset && btn.dataset.seconds) || Number(fallbackSeconds) || 60;
         if (btn.timerInterval) {
           clearInterval(btn.timerInterval);
           btn.timerInterval = null;
           btn.classList.remove('is-running', 'is-finished');
+          if (hingeStrip) hingeStrip.classList.remove('is-counting-down');
           if (btn.originalHTML) btn.innerHTML = btn.originalHTML;
           if (btn.originalBg !== undefined) btn.style.background = btn.originalBg;
           return;
+        }
+        // Stop any sibling running timer inside the same Stop-the-Clock strip
+        if (hingeStrip) {
+          hingeStrip.querySelectorAll('.oral-hinge-timer-btn').forEach((otherBtn) => {
+            if (otherBtn !== btn && otherBtn.timerInterval) {
+              clearInterval(otherBtn.timerInterval);
+              otherBtn.timerInterval = null;
+              otherBtn.classList.remove('is-running', 'is-finished');
+              if (otherBtn.originalHTML) otherBtn.innerHTML = otherBtn.originalHTML;
+              if (otherBtn.originalBg !== undefined) otherBtn.style.background = otherBtn.originalBg;
+            }
+          });
+          hingeStrip.classList.add('is-counting-down');
+          hingeStrip.classList.remove('is-timer-finished');
         }
         btn.originalHTML = btn.innerHTML;
         btn.originalBg = btn.style.background || '';
@@ -7316,6 +7357,12 @@ export function ensureSourceEnquiryGlobalsAndStyles() {
             btn.timerInterval = null;
             btn.classList.remove('is-running');
             btn.classList.add('is-finished');
+            if (hingeStrip) {
+              hingeStrip.classList.remove('is-counting-down');
+              if (!hingeStrip.classList.contains('is-revealed')) {
+                hingeStrip.classList.add('is-timer-finished');
+              }
+            }
             btn.innerHTML = '<i class="fa-regular fa-bell"></i> Time!';
             btn.style.background = '#d97706';
             setTimeout(() => {
@@ -7806,10 +7853,26 @@ export const renderSingleStimulus = (stim, sIdx, uidSuffix = '') => {
             typeof stim === 'object' && stim?.studio_audio
               ? ` data-studio-source-audio="${escStimAttr(stim.studio_audio)}" data-studio-voice-label="${escStimAttr(stim.studio_voice_label || 'Living Archive')}"`
               : '';
+          const stimTourMatch = getSourceTourForAsset(
+            stimImgUrl || stimImg || '',
+            typeof stim === 'object' && stim?.id ? stim.id : '',
+          );
           const paneVoicePill =
-            typeof stim === 'object' && stim?.studio_audio && stim?.studio_voice_label
+            !stimTourMatch && typeof stim === 'object' && stim?.studio_audio && stim?.studio_voice_label
               ? `<span class="living-archive-voice-pill" style="font-size: 0.64rem; font-weight: 700; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 1px 6px; border-radius: 999px; white-space: nowrap; margin-left: 6px;">${escStimAttr(stim.studio_voice_label)}</span>`
               : '';
+          const fmtTourDur = (sec) => {
+            const n = Math.max(0, Math.round(Number(sec) || 0));
+            if (!n) return '';
+            const m = Math.floor(n / 60);
+            const r = n % 60;
+            return ` (${m}:${r < 10 ? '0' : ''}${r})`;
+          };
+          const examTourBtnHtml = stimTourMatch
+            ? stimTourMatch.mode === 'written_utility_note'
+              ? `<button type="button" class="no-print" onclick="event.stopPropagation(); window.playWrittenUtilityNote && window.playWrittenUtilityNote('${escStimAttr(stimTourMatch.id)}', this)" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid #f59e0b;background:#fffbeb;color:#92400e;font-size:0.74rem;font-weight:700;cursor:pointer;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,0.06);" title="Listen to the Examiner's Provenance Note for this source"><i class="fa-solid fa-headphones"></i> ${escStimAttr((stimTourMatch.ctaLabel || "Examiner's Provenance Note").replace(/\s*\(\d+:\d+\)\s*$/, ''))}${fmtTourDur(stimTourMatch.durationSec)}</button>`
+              : `<button type="button" class="no-print" onclick="event.stopPropagation(); window.openSourceTour && window.openSourceTour('${escStimAttr(stimTourMatch.id)}')" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid #6366f1;background:#eef2ff;color:#3730a3;font-size:0.74rem;font-weight:700;cursor:pointer;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,0.06);" title="Launch Guided Source Tour"><i class="fa-solid fa-compass"></i> ${escStimAttr((stimTourMatch.ctaLabel || 'Audio Tour').replace(/\s*\(\d+:\d+\)\s*$/, ''))}${fmtTourDur(stimTourMatch.durationSec)}</button>`
+            : '';
           return `
             <div class="archival-source-box flat-stimulus-card p3-pane-cell p3-pane-source" id="${sourceCardId}" data-source-letter="${srcLetter}"${paneStudioAttr}>
               <div class="flat-stimulus-header p3-pane-header">
@@ -7817,7 +7880,7 @@ export const renderSingleStimulus = (stim, sIdx, uidSuffix = '') => {
                   <span class="p3-pane-badge p3-pane-badge-source">SOURCE ${srcLetter}</span>
                   <span class="p3-pane-prov${provSpeechClass}" title="${escStimAttr(stimHeaderText)}">${stimHeaderText}</span>${paneVoicePill}
                 </div>
-                ${inlineAudioHtml ? `<div class="p3-pane-header-right">${inlineAudioHtml}</div>` : ''}
+                ${inlineAudioHtml || examTourBtnHtml ? `<div class="p3-pane-header-right" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">${examTourBtnHtml}${inlineAudioHtml}</div>` : ''}
               </div>
               ${paneBodyHtml}
             </div>
@@ -7934,17 +7997,335 @@ export const renderProjectorPane = (stim, idx) => {
           bodyInner = proseText;
         }
 
+        const projTourMatch = getSourceTourForAsset(
+          imgUrl || imgRaw || '',
+          typeof stim === 'object' && stim?.id ? stim.id : '',
+        );
+        const projTourBtnHtml = projTourMatch
+          ? projTourMatch.mode === 'written_utility_note'
+            ? `<button type="button" onclick="event.stopPropagation(); window.playWrittenUtilityNote && window.playWrittenUtilityNote('${escStimAttr(projTourMatch.id)}', this)" style="margin-left:auto;display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;border:1px solid #f59e0b;background:#fffbeb;color:#92400e;font-size:0.75rem;font-weight:700;cursor:pointer;white-space:nowrap;"><i class="fa-solid fa-headphones"></i> ${escStimAttr((projTourMatch.ctaLabel || "Examiner's Provenance Note").replace(/\s*\(\d+:\d+\)\s*$/, ''))}</button>`
+            : `<button type="button" onclick="event.stopPropagation(); window.openSourceTour && window.openSourceTour('${escStimAttr(projTourMatch.id)}')" style="margin-left:auto;display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;border:1px solid #6366f1;background:#eef2ff;color:#3730a3;font-size:0.75rem;font-weight:700;cursor:pointer;white-space:nowrap;"><i class="fa-solid fa-compass"></i> ${escStimAttr((projTourMatch.ctaLabel || 'Audio Tour').replace(/\s*\(\d+:\d+\)\s*$/, ''))}</button>`
+          : '';
+
         return `
           <div class="proj-pane proj-pane-source">
-            <div class="proj-pane-header">
+            <div class="proj-pane-header" style="display:flex;align-items:center;gap:8px;">
               <span class="proj-badge proj-badge-source">SOURCE ${srcLetter}</span>
               <span class="proj-prov">${stimHeaderText}</span>
+              ${projTourBtnHtml}
             </div>
             <div class="proj-pane-body">${bodyInner}</div>
           </div>
         `;
       };
 
+
+export function buildFollowUpExamLayoutHTML(q, qUid, modelAns) {
+  const fuSrcMatch = String(q.question || '').match(/follow\s+up\s+(Source\s+[A-E])/i);
+  const fuSrcLabel = fuSrcMatch ? fuSrcMatch[1] : 'the Source';
+  const stripHtmlTags = (str) =>
+    String(str || '')
+      .replace(/<br\s*\/?>/gi, '\n')
+      .replace(/<[^>]+>/g, '')
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;|&apos;/g, "'")
+      .replace(/&amp;/g, '&')
+      .replace(/&bull;/g, '•')
+      .replace(/\*\*/g, '')
+      .trim();
+  const rawFuModel = stripHtmlTags(modelAns);
+  const extractField = (startRe, endRe) => {
+    const m = rawFuModel.match(new RegExp(startRe + '[\\s:–-]*([\\s\\S]*?)(?=' + endRe + '|$)', 'i'));
+    return m ? m[1].trim().replace(/^\n+|\n+$/g, '').replace(/\s+/g, ' ') : '';
+  };
+  const fuModelParts = [
+    extractField('(?:1\\.\\s*)?Detail\\s+in\\s+Source[^:\\n]*:', '(?:2\\.\\s*)?Question\\s+I\\s+would\\s+ask'),
+    extractField('(?:2\\.\\s*)?Question\\s+I\\s+would\\s+ask[^:\\n]*:', '(?:3\\.\\s*)?(?:What\\s+)?type\\s+of\\s+source'),
+    extractField('(?:3\\.\\s*)?(?:What\\s+)?type\\s+of\\s+source[^:\\n]*:', '(?:4\\.\\s*)?How\\s+this\\s+(?:might|would)\\s+help'),
+    extractField('(?:4\\.\\s*)?How\\s+this\\s+(?:might|would)\\s+help[^:\\n]*:', '$^'),
+  ];
+  const hasParsedFu = fuModelParts.some((p) => p.length > 0);
+
+  if (typeof window !== 'undefined' && !window.toggleFollowUpSingleRow) {
+    window.toggleFollowUpSingleRow = function (rowEl) {
+      if (!rowEl) return;
+      const isOpen = rowEl.dataset.revealed === 'true';
+      const dotsEl = rowEl.querySelector('.hrh-fu-dots');
+      const ansEl = rowEl.querySelector('.hrh-fu-ans');
+      const pillEl = rowEl.querySelector('.hrh-fu-tap-pill');
+      if (isOpen) {
+        rowEl.dataset.revealed = 'false';
+        rowEl.style.background = '#ffffff';
+        rowEl.style.borderColor = '#e2e8f0';
+        if (dotsEl) dotsEl.style.display = 'block';
+        if (ansEl) ansEl.style.display = 'none';
+        if (pillEl) {
+          pillEl.innerHTML = '<i class="fa-regular fa-hand-pointer"></i> Tap to reveal';
+          pillEl.style.background = '#f0fdf4';
+          pillEl.style.color = '#15803d';
+          pillEl.style.borderColor = '#bbf7d0';
+        }
+      } else {
+        rowEl.dataset.revealed = 'true';
+        rowEl.style.background = '#f0fdf4';
+        rowEl.style.borderColor = '#86efac';
+        if (dotsEl) dotsEl.style.display = 'none';
+        if (ansEl) ansEl.style.display = 'block';
+        if (pillEl) {
+          pillEl.innerHTML = '<i class="fa-regular fa-eye-slash"></i> Hide';
+          pillEl.style.background = '#ffffff';
+          pillEl.style.color = '#475569';
+          pillEl.style.borderColor = '#cbd5e1';
+        }
+      }
+      const sheet = rowEl.closest('.hrh-edexcel-followup-sheet');
+      if (sheet) {
+        const allBtn = sheet.querySelector('.hrh-fu-toggle-all-btn');
+        const rows = Array.from(sheet.querySelectorAll('.hrh-fu-tap-row'));
+        const anyOpen = rows.some((r) => r.dataset.revealed === 'true');
+        const allOpen = rows.every((r) => r.dataset.revealed === 'true');
+        if (allBtn) {
+          allBtn.innerHTML = allOpen
+            ? '<i class="fa-solid fa-rotate-left"></i> Reset All'
+            : anyOpen
+              ? '<i class="fa-regular fa-eye"></i> Reveal Remaining'
+              : '<i class="fa-regular fa-eye"></i> Reveal All 4';
+        }
+      }
+    };
+    window.toggleAllFollowUpRows = function (sheetId) {
+      const sheet = document.getElementById(sheetId);
+      if (!sheet) return;
+      const rows = Array.from(sheet.querySelectorAll('.hrh-fu-tap-row'));
+      const allOpen = rows.every((r) => r.dataset.revealed === 'true');
+      rows.forEach((r) => {
+        const isOpen = r.dataset.revealed === 'true';
+        if (allOpen && isOpen) window.toggleFollowUpSingleRow(r);
+        else if (!allOpen && !isOpen) window.toggleFollowUpSingleRow(r);
+      });
+    };
+  }
+
+  const fuRows = [
+    `Detail in ${fuSrcLabel} that I would follow up:`,
+    'Question I would ask:',
+    'What type of source I could use:',
+    'How this might help answer my question:',
+  ];
+
+  const html = `
+    <div id="fu-template-${qUid}" class="hrh-edexcel-followup-sheet" style="margin: 10px 0 12px 0; border: 1.5px solid #94a3b8; border-radius: 10px; overflow: hidden; background: #ffffff; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);">
+      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 8px 14px; background: #f8fafc; border-bottom: 1.5px solid #cbd5e1;">
+        <span style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #0f172a; display: inline-flex; align-items: center; gap: 6px;">
+          <i class="fa-solid fa-file-pen" style="color: #0d9488;"></i> Edexcel Q2(b) Exam Layout &bull; Tap Any Prompt to Reveal Just That Step
+        </span>
+        ${
+          hasParsedFu
+            ? `<button type="button" class="hrh-fu-toggle-all-btn no-print" onclick="window.toggleAllFollowUpRows('fu-template-${qUid}', this)" style="background: #ffffff; color: #0f766e; border: 1px solid #99f6e4; border-radius: 6px; padding: 3px 10px; font-size: 0.74rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;"><i class="fa-regular fa-eye"></i> Reveal All 4</button>`
+            : ''
+        }
+      </div>
+      <div style="padding: 10px 12px; display: flex; flex-direction: column; gap: 8px;">
+        ${fuRows
+          .map((label, rIdx) => {
+            const ansText = fuModelParts[rIdx] || '';
+            const canTap = Boolean(ansText);
+            return `<div class="hrh-fu-tap-row" data-revealed="false" ${canTap ? `role="button" tabindex="0" onclick="window.toggleFollowUpSingleRow(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.toggleFollowUpSingleRow(this);}"` : ''} style="padding: 10px 12px; border: 1.5px solid #e2e8f0; border-radius: 8px; background: #ffffff; cursor: ${canTap ? 'pointer' : 'default'}; transition: all 0.15s ease; user-select: none;">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.9rem; font-weight: 700; color: #0f172a;">${label}</span>
+                <div style="display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0;">
+                  ${canTap ? `<span class="hrh-fu-tap-pill no-print" style="font-size: 0.71rem; font-weight: 700; color: #15803d; background: #f0fdf4; border: 1px solid #bbf7d0; padding: 2px 8px; border-radius: 999px; display: inline-flex; align-items: center; gap: 4px;"><i class="fa-regular fa-hand-pointer"></i> Tap to reveal</span>` : ''}
+                  <span style="font-size: 0.72rem; font-weight: 700; color: #64748b;">(1)</span>
+                </div>
+              </div>
+              <div class="hrh-fu-dots" style="margin-top: 8px;"><div style="border-bottom: 1.5px dotted #94a3b8; height: 14px;"></div><div style="border-bottom: 1.5px dotted #94a3b8; height: 18px;"></div></div>
+              ${canTap ? `<div class="hrh-fu-ans" style="display: none; margin-top: 7px; padding-top: 6px; border-top: 1px dashed #86efac; font-size: 0.92rem; line-height: 1.5; color: #14532d; font-weight: 600; user-select: text;">${ansText}</div>` : ''}
+            </div>`;
+          })
+          .join('')}
+      </div>
+    </div>
+  `;
+  return { html, parts: hasParsedFu ? fuModelParts : null };
+}
+
+export function buildAqaPeelStampHTML(unitId, qType, q) {
+  const aqaSpec = (() => {
+    if (qType.includes('aqa_interp_diff_4')) {
+      return {
+        title: 'AQA 4-Mark ‘How Do Interpretations Differ?’ Structure Strip (Paper 1A Q1)',
+        badge: '4 marks • 5 mins • Content ONLY',
+        rows: [
+          ['A', '<strong>Interpretation A View [1–2m]:</strong> State what Interpretation A says about the topic, supported with a short direct quote.'],
+          ['B', '<strong>Contrast with Interpretation B [3–4m]:</strong> Explicitly contrast what Interpretation B says instead (<em>"Whereas Interpretation A argues..., Interpretation B disagrees by claiming..."</em>).'],
+        ],
+        tip: 'Compare CONTENT ONLY (what the two extracts actually say). Zero marks for provenance, author background, or own knowledge on Q1 — save those for Q2 and Q3!',
+      };
+    }
+    if (qType.includes('aqa_interp_why_4')) {
+      return {
+        title: 'AQA 4-Mark ‘Why Might Authors Differ?’ Structure Strip (Paper 1A Q2)',
+        badge: '4 marks • 5 mins • Provenance ONLY',
+        rows: [
+          ['P1', '<strong>Author &amp; Context of Interpretation A [2m]:</strong> Explain how Author A’s background, date, audience, or purpose shaped their view.'],
+          ['P2', '<strong>Contrast with Author B’s Provenance [2m]:</strong> Contrast directly with Author B’s different position, time period, or motive to explain why their accounts diverge.'],
+        ],
+        tip: 'Focus strictly on PROVENANCE (who wrote each extract, when, and why). Do not simply repeat what they say from Q1.',
+      };
+    }
+    if (qType.includes('aqa_interp_convincing_8')) {
+      const isPaper2B = String(unitId || '').includes('elizabethan') || String(unitId || '').includes('norman');
+      return {
+        title: isPaper2B
+          ? 'AQA 8-Mark ‘How Convincing Is Interpretation A?’ Structure Strip (Paper 2B Q1)'
+          : 'AQA 8-Mark ‘Which Interpretation Is More Convincing?’ Structure Strip (Paper 1A Q3)',
+        badge: '8 marks • 10 mins • Own Knowledge (AO4)',
+        rows: isPaper2B
+          ? [
+              ['C1', '<strong>Convincing Claims [3–4m]:</strong> Pick 2 specific claims in Interpretation A and test them against precise own contextual knowledge that confirms them.'],
+              ['C2', '<strong>Limits &amp; Overall Verdict [3–4m]:</strong> Explain what Interpretation A exaggerates or omits using own knowledge, then finish with a clear judgement on how convincing it is overall.'],
+            ]
+          : [
+              ['A', '<strong>Test Interpretation A [3m]:</strong> Measure specific claims in Interpretation A against accurate own contextual knowledge (what it gets right and what it leaves out).'],
+              ['B', '<strong>Test Interpretation B [3m]:</strong> Measure Interpretation B against precise own knowledge in the same way.'],
+              ['V', '<strong>Decisive Verdict [2m]:</strong> State clearly which interpretation is more convincing overall and explain why.'],
+            ],
+        tip: 'Test historical accuracy using OWN CONTEXTUAL KNOWLEDGE — zero marks for author provenance or bias on this question!',
+      };
+    }
+    if (qType.includes('aqa_describe_4')) {
+      return {
+        title: 'AQA 4-Mark ‘Describe Two Problems / Features’ Structure Strip (Paper 1A Q4)',
+        badge: '4 marks • 5 mins • 2 × 2m',
+        rows: [
+          ['P1', '<strong>Point 1 [2 Marks]:</strong> Identify one distinct problem, feature, or consequence [1m] + add a crisp sentence of specific factual detail (names, dates, figures, or laws) [1m].'],
+          ['P2', '<strong>Point 2 [2 Marks]:</strong> Identify a second distinct point [1m] + develop it with accurate historical evidence [1m].'],
+        ],
+        tip: 'Keep it crisp and factual: two short, separate paragraphs with concrete names and dates earn full 4/4 marks in 5 minutes.',
+      };
+    }
+    if (qType.includes('aqa_in_what_ways_8')) {
+      return {
+        title: 'AQA 8-Mark ‘In What Ways Were Lives Affected?’ Structure Strip (Paper 1A Q5)',
+        badge: '8 marks • 10 mins • Complexity (AO1+AO2)',
+        rows: [
+          ['G1', '<strong>Impact / Group 1 [3m]:</strong> Explain one major way lives changed (or one social group’s experience) backed by concrete historical evidence.'],
+          ['G2', '<strong>Impact / Group 2 [3m]:</strong> Explain a second distinct impact or a contrasting group (e.g. workers vs middle classes, or urban vs rural).'],
+          ['L4', '<strong>Level 4 Complexity Link [2m]:</strong> Show how impact changed over time (early vs late) or affected different groups in opposite ways.'],
+        ],
+        tip: 'Level 4 (7–8m) rewards COMPLEXITY: explicitly compare contrasting social groups or show how impact shifted across time.',
+      };
+    }
+    if (qType.includes('aqa_two_bullets_12')) {
+      return {
+        title: 'AQA 12-Mark Two-Bullet Essay Structure Strip (Paper 1A Q6 • 0 SPaG)',
+        badge: '12 marks • 15 mins • Both Bullets + Verdict',
+        rows: [
+          ['B1', '<strong>Bullet Point 1 [4m]:</strong> Explain how the first printed bullet point caused the outcome using precise dates, events, and causal links.'],
+          ['B2', '<strong>Bullet Point 2 [4m]:</strong> Analyse the second printed bullet point in equal depth with concrete contextual knowledge.'],
+          ['V', '<strong>Interaction &amp; Verdict [4m]:</strong> Explain how the two bullets interacted and deliver a decisive judgement on which was more important.'],
+        ],
+        tip: 'Stick strictly to the TWO printed bullet points — never waste time inventing a third unprinted factor on Paper 1A Q6 (0 SPaG marks).',
+      };
+    }
+    if (qType.includes('aqa_source_know_4')) {
+      return {
+        title: 'AQA 4-Mark ‘Source A Supports / Opposes — How Do You Know?’ Strip (Paper 1B Q1)',
+        badge: '4 marks • 5 mins • Detail + Context',
+        rows: [
+          ['S', '<strong>Source Detail [2m]:</strong> Pick 1–2 concrete visual or written details directly from Source A showing its attitude.'],
+          ['K', '<strong>Contextual Knowledge [2m]:</strong> Explain what those details refer to using precise historical knowledge from the period.'],
+        ],
+        tip: 'Always pair what you literally SEE/READ in Source A with your own historical knowledge of that event.',
+      };
+    }
+    if (qType.includes('aqa_utility_12') || qType.includes('aqa_utility_8')) {
+      const is12 = qType.includes('12');
+      return {
+        title: is12
+          ? 'AQA 12-Mark Two-Source Utility Structure Strip (Paper 1B Q2)'
+          : 'AQA 8-Mark Source Utility Structure Strip (Paper 2A Q1)',
+        badge: is12 ? '12 marks • 15 mins • Sources B & C' : '8 marks • 10 mins • Source A',
+        rows: is12
+          ? [
+              ['B', '<strong>Source B (Content + Provenance + Context) [5–6m]:</strong> Evaluate what Source B reveals, check against own knowledge, and judge author, date, and purpose.'],
+              ['C', '<strong>Source C + Combined Verdict [5–6m]:</strong> Repeat for Source C, then finish with a brief comparative judgement on both sources together.'],
+            ]
+          : [
+              ['C', '<strong>Content + Own Knowledge [4m]:</strong> Explain what Source A shows and verify it against your contextual knowledge.'],
+              ['P', '<strong>Provenance (Author, Date &amp; Purpose) [4m]:</strong> Evaluate how the origin and purpose affect usefulness and finish with an overall verdict.'],
+            ],
+        tip: 'Top-band utility answers combine what the source says (Content), who made it and why (Provenance), and accurate own knowledge.',
+      };
+    }
+    if (qType.includes('aqa_account_8')) {
+      return {
+        title: 'AQA 8-Mark ‘Write an Account’ Structure Strip (Paper 1B Q3 / Paper 2B Q3)',
+        badge: '8 marks • 10 mins • Analytical Narrative',
+        rows: [
+          ['1', '<strong>Catalyst / Cause [2–3m]:</strong> Explain how the event or crisis began with precise factual detail.'],
+          ['2', '<strong>Turning Point &amp; Escalation [3m]:</strong> Sequence key developments chronologically while showing <em>how and why</em> each triggered the next.'],
+          ['3', '<strong>Wider Consequence [2–3m]:</strong> Link the outcome directly to wider international tension or national change.'],
+        ],
+        tip: 'Never just tell a story — explain CAUSATION and wider historical consequence at every step.',
+      };
+    }
+    if (qType.includes('aqa_significance_8') || qType.includes('aqa_importance_8') || qType.includes('aqa_compare_8')) {
+      const label = qType.includes('significance')
+        ? 'AQA 8-Mark Significance Structure Strip (Paper 2A Q2)'
+        : qType.includes('compare')
+          ? 'AQA 8-Mark Similarity / Difference Structure Strip (Paper 2A Q3)'
+          : 'AQA 8-Mark ‘Explain What Was Important’ Structure Strip (Paper 2B Q2)';
+      return {
+        title: label,
+        badge: '8 marks • 10 mins • 2 Developed Paragraphs',
+        rows: [
+          ['P1', '<strong>Developed Point 1 [4m]:</strong> Explain your first major point/comparison (or short-term impact) with precise named evidence.'],
+          ['P2', '<strong>Developed Point 2 [4m]:</strong> Develop a second distinct point/comparison (or long-term impact across time) to reach Level 4.'],
+        ],
+        tip: 'Two sharply explained, evidence-rich paragraphs showing change or significance across time earn Level 4 (7–8m).',
+      };
+    }
+    if (qType.includes('aqa_historic_env_16')) {
+      return {
+        title: 'AQA 16-Mark Historic Environment Essay Structure Strip (Paper 2B Q4 • 0 SPaG)',
+        badge: '16 marks • 25 mins • Site + Wider Context',
+        rows: [
+          ['S1', '<strong>Named Factor (Physical Feature &rarr; Wider Context) [5m]:</strong> Use 2–3 concrete physical details of the site to prove the named factor in the statement.'],
+          ['S2', '<strong>Alternative Factors Shown by Site [7m]:</strong> Analyse 2 other factors revealed by the site’s design, location, function, or key people.'],
+          ['V', '<strong>Sustained Level 4 Verdict [4m]:</strong> Weigh how far the site supports the statement overall.'],
+        ],
+        tip: 'Avoid the Tour-Guide Trap: every physical feature of the site MUST be linked directly to wider historical context!',
+      };
+    }
+    return {
+      title: 'AQA 16-Mark (+4 SPaG) Extended Essay Structure Strip (Paper 1B Q4 / Paper 2A Q4)',
+      badge: '16 marks + 4 SPaG • 24 mins',
+      rows: [
+        ['F1', '<strong>Named Factor [5m]:</strong> Evaluate the factor named in the statement with rich factual evidence and direct links to the question.'],
+        ['F2', '<strong>Two Alternative Factors [7m]:</strong> Analyse two other major factors (spanning 3+ eras on Health &amp; the People) and explain how factors interacted.'],
+        ['V', '<strong>Sustained Judgement (+4 SPaG) [4m]:</strong> Deliver a decisive, well-written conclusion weighing the main factor overall.'],
+      ],
+      tip: 'Write with accurate spelling, punctuation, and specialist historical vocabulary to secure all +4 SPaG bonus marks!',
+    };
+  })();
+
+  return `
+    <div class="aqa-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #5b21b6; border-radius: 8px; background: #faf5ff; padding: 12px 16px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; border-bottom: 1.5px solid #ddd6fe; padding-bottom: 6px;">
+        <span style="font-weight: 800; font-size: 0.9rem; color: #4c1d95; text-transform: uppercase; letter-spacing: 0.4px;"><i class="fa-solid fa-graduation-cap" style="margin-right: 6px;"></i> ${aqaSpec.title}</span>
+        <span style="background: #5b21b6; color: white; font-size: 0.76rem; font-weight: 700; padding: 2px 9px; border-radius: 12px;">[${aqaSpec.badge}]</span>
+      </div>
+      <div style="display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; font-size: 0.88rem; line-height: 1.42; color: #0f172a;">
+        ${aqaSpec.rows.map(([code, body]) => `<span style="background: #5b21b6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">${code}</span><div>${body}</div>`).join('')}
+        <div style="grid-column: 1 / -1; margin-top: 6px; padding: 7px 10px; background: #ede9fe; border-left: 3px solid #5b21b6; border-radius: 4px; font-size: 0.81rem; color: #4c1d95; font-weight: 600;">
+          <i class="fa-solid fa-lightbulb"></i> <strong>AQA Strategy Tip:</strong> ${aqaSpec.tip}
+        </div>
+        ${q.examiner_tip ? `<div style="grid-column: 1 / -1; margin-top: 4px; padding: 6px 10px; background: #fff1f2; border-left: 3px solid #e11d48; border-radius: 4px; font-size: 0.8rem; color: #9f1239; font-weight: 600;"><i class="fa-solid fa-triangle-exclamation"></i> <strong>Topic Trap Alert:</strong> ${q.examiner_tip}</div>` : ''}
+      </div>
+    </div>
+  `;
+}
 
 export function initLessonTripMap(lesson) {
     // Initialize Trip Map

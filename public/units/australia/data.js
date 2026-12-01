@@ -10571,7 +10571,8 @@ export default {
       ],
       "audio_file": "/audio/reading/australia/r3.mp3",
       "studio_audio": "/audio/reading/australia/r3.mp3",
-      "studio_voice_label": "Studio Female Historian · Classic Literature"
+      "studio_voice_label": "Studio Female Historian · Classic Literature",
+      "plain_english": "During the 1800s, rich British settlers called “squatters” drove millions of sheep inland to produce wool for British factories. Popular bush poems by Banjo Paterson made life on these huge sheep farms look peaceful and heroic.\n\nIn “Clancy of the Overflow” (1889), Paterson imagines a cattle drover named Clancy riding happily along Cooper Creek out west. He pictures Clancy singing behind his herd, hearing friendly breezes in the bush, and sleeping under open, sunlit plains and bright stars—a life far freer than working in a crowded city.\n\nIn “Waltzing Matilda” (1895), Paterson tells of a wandering traveller who catches a sheep by a waterhole (a billabong), only to be chased down by the rich landowner on his thoroughbred horse and three mounted police troopers.\n\nYet these famous bush poems leave out the people who were already there. Every “sunlit plain” and waterhole was stolen Aboriginal Country. Settlers’ sheep destroyed native grasslands and sparked violent frontier conflict—including Tasmania’s Black War, survived by Nuennonne leader Truganini, and mainland killings like the 1838 Myall Creek massacre."
     },
     {
       "lesson_index": 4,

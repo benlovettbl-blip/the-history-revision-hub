@@ -3521,10 +3521,10 @@ export default {
           "question": "What manufactured goods did British merchants trade with coastal African elites in exchange for human captives?",
           "q": "What manufactured goods did British merchants trade with coastal African elites in exchange for human captives?",
           "options": [
-            "Raw sugar, rum, and cotton",
-            "Tea chests and Chinese silk",
+            "Raw plantation sugar, molasses, and cotton",
+            "Chinese porcelain tea chests and silk cloth",
             "Guns, brass pans, iron bars, and textiles",
-            "Locomotives and telegraph wire"
+            "Steam railway engines and telegraph cable"
           ],
           "answer": "Guns, brass pans, iron bars, and textiles",
           "a": "Guns, brass pans, iron bars, and textiles",
@@ -3535,10 +3535,10 @@ export default {
           "question": "What plantation commodities did merchant ships bring back to Britain on the final leg of the triangular trade?",
           "q": "What plantation commodities did merchant ships bring back to Britain on the final leg of the triangular trade?",
           "options": [
-            "Pepper, cloves, and nutmeg",
+            "Moluccan pepper, cloves, and nutmeg",
             "Sugar, rum, tobacco, and cotton",
-            "Coal, iron ore, and wool",
-            "Wheat, oats, and barley"
+            "Welsh coal, iron ore, and wool cloth",
+            "English wheat, oats, and barley grain"
           ],
           "answer": "Sugar, rum, tobacco, and cotton",
           "a": "Sugar, rum, tobacco, and cotton",
@@ -3563,9 +3563,9 @@ export default {
           "question": "Which royal brother of King Charles II headed the Royal African Company founded in 1672?",
           "q": "Which royal brother of King Charles II headed the Royal African Company founded in 1672?",
           "options": [
-            "Prince Rupert",
-            "Sir Thomas Roe",
-            "Lord Dunmore",
+            "Prince Rupert of Rhine",
+            "Sir Thomas Roe, envoy",
+            "Governor Lord Dunmore",
             "James, Duke of York"
           ],
           "answer": "James, Duke of York",
@@ -3619,9 +3619,9 @@ export default {
           "question": "How were African men, women, and children stowed below deck during the Middle Passage?",
           "q": "How were African men, women, and children stowed below deck during the Middle Passage?",
           "options": [
-            "Housed in private passenger cabins",
-            "Quartered in open upper-deck tents",
-            "Assigned individual hammocks",
+            "Housed comfortably inside private ship cabins",
+            "Quartered beneath open upper-deck canvas tents",
+            "Assigned individual numbered sailor hammocks",
             "Packed chained on wooden shelves below deck"
           ],
           "answer": "Packed chained on wooden shelves below deck",
@@ -3647,10 +3647,10 @@ export default {
           "question": "Approximately what fraction of captive Africans died during the Middle Passage crossing?",
           "q": "Approximately what fraction of captive Africans died during the Middle Passage crossing?",
           "options": [
-            "One in a hundred",
+            "Roughly one in a hundred people",
             "One in six captive Africans",
-            "One in fifty",
-            "Nine out of ten"
+            "Barely one in fifty passengers",
+            "Almost nine out of every ten"
           ],
           "answer": "One in six captive Africans",
           "a": "One in six captive Africans",
@@ -3718,9 +3718,9 @@ export default {
           "q": "Who was the captain of the slave ship Zong who ordered chained captives thrown overboard in November 1781?",
           "options": [
             "Captain Luke Collingwood",
-            "James Lancaster",
-            "Guy Carleton",
-            "Sir Thomas Roe"
+            "Captain James Lancaster Esq.",
+            "Governor Guy Carleton",
+            "Ambassador Thomas Roe"
           ],
           "answer": "Captain Luke Collingwood",
           "a": "Captain Luke Collingwood",
@@ -3732,9 +3732,9 @@ export default {
           "q": "Which survivor and campaigner exposed the March 1783 Zong insurance appeal in Westminster?",
           "options": [
             "Olaudah Equiano and Granville Sharp",
-            "Robert Clive and Mir Jafar",
-            "Edward Trelawny and George III",
-            "John Lee and Luke Collingwood"
+            "General Robert Clive and Mir Jafar",
+            "Governor Edward Trelawny and George III",
+            "Lawyer John Lee and Captain Collingwood"
           ],
           "answer": "Olaudah Equiano and Granville Sharp",
           "a": "Olaudah Equiano and Granville Sharp",
@@ -3759,9 +3759,9 @@ export default {
           "question": "Which Crown lawyer declared in 1783 that drowning captives off the Zong was legally identical to throwing horses overboard?",
           "q": "Which Crown lawyer declared in 1783 that drowning captives off the Zong was legally identical to throwing horses overboard?",
           "options": [
-            "Granville Sharp",
-            "Olaudah Equiano",
-            "James Somerset",
+            "Abolitionist Granville Sharp",
+            "Author Olaudah Equiano",
+            "Claimant James Somerset",
             "Solicitor-General John Lee"
           ],
           "answer": "Solicitor-General John Lee",
@@ -5555,10 +5555,10 @@ export default {
           "question": "How did enslaved field hands use everyday covert sabotage to disrupt sugar estate production?",
           "q": "How did enslaved field hands use everyday covert sabotage to disrupt sugar estate production?",
           "options": [
-            "Petitioning Westminster MPs",
-            "Filing lawsuits in London",
+            "Sending formal printed petitions directly to Westminster MPs",
+            "Filing property compensation lawsuits inside London courts",
             "Breaking tool handles, working slowly, and feigning sudden sickness",
-            "Imposing import tariffs"
+            "Organising formal parish boycotts against Liverpool merchant vessels"
           ],
           "answer": "Breaking tool handles, working slowly, and feigning sudden sickness",
           "a": "Breaking tool handles, working slowly, and feigning sudden sickness",
@@ -5653,9 +5653,9 @@ export default {
           "question": "Which British Governor of Jamaica sent messengers with a white truce flag to negotiate peace with the Maroons in 1739?",
           "q": "Which British Governor of Jamaica sent messengers with a white truce flag to negotiate peace with the Maroons in 1739?",
           "options": [
-            "Lord Dunmore",
-            "Sir Guy Carleton",
-            "Robert Clive",
+            "Governor Lord Dunmore",
+            "General Sir Guy Carleton KB",
+            "Commander Robert Clive",
             "Governor Edward Trelawny"
           ],
           "answer": "Governor Edward Trelawny",
@@ -5681,10 +5681,10 @@ export default {
           "question": "How many sovereign acres of fertile mountain land did the 1739 peace treaty formally grant to the Maroons?",
           "q": "How many sovereign acres of fertile mountain land did the 1739 peace treaty formally grant to the Maroons?",
           "options": [
-            "50 acres",
+            "Barely 50 coastal acres",
             "1,500 sovereign acres",
-            "30 acres",
-            "100,000 acres"
+            "Only 30 rocky hill acres",
+            "Over 100,000 flat acres"
           ],
           "answer": "1,500 sovereign acres",
           "a": "1,500 sovereign acres",
@@ -5696,9 +5696,9 @@ export default {
           "q": "What painful compromise did the 1739 peace treaty oblige the Maroons to accept?",
           "options": [
             "Returning enslaved fugitives who escaped plantations",
-            "Paying £10,000 in tea duties",
-            "Disbanding all mountain settlements",
-            "Exporting sugar exclusively to Bristol"
+            "Paying £10,000 each year in British tea duties",
+            "Disbanding all Blue Mountain Maroon settlements",
+            "Exporting raw plantation sugar exclusively to Bristol"
           ],
           "answer": "Returning enslaved fugitives who escaped plantations",
           "a": "Returning enslaved fugitives who escaped plantations",
@@ -7647,9 +7647,9 @@ export default {
           "question": "Why did American colonists block British tea ships in 1773 despite the lower price of East India Company tea?",
           "q": "Why did American colonists block British tea ships in 1773 despite the lower price of East India Company tea?",
           "options": [
-            "The tea chests had spoiled at sea",
-            "Colonists preferred French coffee",
-            "Spain blockaded colonial harbours",
+            "The East India Company tea chests had rotted during the Atlantic voyage",
+            "New England colonists strongly preferred imported French coffee beans",
+            "Spanish warships had blockaded all Boston and Philadelphia harbours",
             "Bypassing local merchants and enforcing taxes without consent"
           ],
           "answer": "Bypassing local merchants and enforcing taxes without consent",
@@ -7661,10 +7661,10 @@ export default {
           "question": "How did Sons of Liberty protesters disguise themselves when boarding tea ships in Boston Harbour on 16 December 1773?",
           "q": "How did Sons of Liberty protesters disguise themselves when boarding tea ships in Boston Harbour on 16 December 1773?",
           "options": [
-            "Dressed in British redcoat uniforms",
-            "Wearing French naval uniforms",
+            "Dressed in captured British infantry redcoats",
+            "Wearing French royal navy officers' uniforms",
             "Disguised as Mohawks with war paint and blankets",
-            "Masked in white linen hoods"
+            "Masked in white linen hoods and black wool cloaks"
           ],
           "answer": "Disguised as Mohawks with war paint and blankets",
           "a": "Disguised as Mohawks with war paint and blankets",
@@ -7703,9 +7703,9 @@ export default {
           "question": "What harsh laws did Parliament pass in 1774 to shut Boston port and suspend Massachusetts government?",
           "q": "What harsh laws did Parliament pass in 1774 to shut Boston port and suspend Massachusetts government?",
           "options": [
-            "Quartering Acts",
-            "Calico Acts",
-            "Navigation Acts",
+            "Quartering Acts of 1774",
+            "Navigation Acts of 1774",
+            "Boston Stamp Acts of 1774",
             "Coercive Acts of 1774"
           ],
           "answer": "Coercive Acts of 1774",
@@ -11261,9 +11261,9 @@ export default {
           "q": "Why did Thomas Clarkson pack West African woven cloth, cotton, and spices alongside shackles inside his wooden chest?",
           "options": [
             "To prove Britain could profit from peaceful African trade without buying captives",
-            "To sell luxury souvenirs at country fairs",
-            "To show Parliament that Africa had no natural resources",
-            "To test new dyes for Yorkshire wool mills"
+            "To sell West African souvenirs at provincial English country fairs across Britain",
+            "To convince Parliament that West Africa possessed no valuable natural resources",
+            "To test exotic vegetable dyes inside Yorkshire woollen textile mills and workshops"
           ],
           "answer": "To prove Britain could profit from peaceful African trade without buying captives",
           "correctIndex": 0,
@@ -11396,9 +11396,9 @@ export default {
           "q": "What historic legal step was the French Republic forced to take in 1794 because of Louverture’s victories?",
           "options": [
             "Abolishing slavery across French colonies",
-            "Selling Saint-Domingue to Spain",
-            "Crown Toussaint King of France",
-            "Signing the Treaty of Allahabad"
+            "Selling Saint-Domingue directly to Spain",
+            "Crowning Toussaint Louverture King of France",
+            "Signing the Treaty of Allahabad with Britain"
           ],
           "answer": "Abolishing slavery across French colonies",
           "correctIndex": 0,
@@ -11456,9 +11456,9 @@ export default {
           "q": "Which general defeated Napoleon’s forces and proclaimed the independent republic of Haiti on 1 January 1804?",
           "options": [
             "Jean-Jacques Dessalines",
-            "Old Cudjoe",
-            "Lord Cornwallis",
-            "Thomas Clarkson"
+            "Maroon Leader Cudjoe",
+            "General Lord Cornwallis",
+            "Campaigner Thomas Clarkson"
           ],
           "answer": "Jean-Jacques Dessalines",
           "correctIndex": 0,
@@ -11486,9 +11486,9 @@ export default {
           "q": "How did the birth of independent Haiti in 1804 influence British MPs debating the slave trade in 1806–1807?",
           "options": [
             "MPs feared importing newly captured Africans would spark a similar revolution in Jamaica",
-            "Haiti paid £20 million to buy British ships",
-            "MPs wanted to copy Napoleon’s colonial policy",
-            "It convinced MPs to expand the Royal African Company"
+            "Haitian diplomats paid £20 million in gold to purchase Liverpool merchant slave ships",
+            "British MPs wanted to imitate Napoleon Bonaparte's Caribbean plantation restoration",
+            "The revolt convinced Westminster MPs to expand the Royal African Company slave monopoly"
           ],
           "answer": "MPs feared importing newly captured Africans would spark a similar revolution in Jamaica",
           "correctIndex": 0,
@@ -11514,10 +11514,10 @@ export default {
           "question": "What major limitation remained after Parliament passed the Slave Trade Abolition Act on 25 March 1807?",
           "q": "What major limitation remained after Parliament passed the Slave Trade Abolition Act on 25 March 1807?",
           "options": [
-            "Liverpool ships received Crown bounties to buy captives",
-            "Only French colonies freed their plantations",
+            "Liverpool slave ships still received Crown bounties to buy captives",
+            "Only French Caribbean islands freed enslaved sugar estate workers",
             "Seven hundred thousand Caribbean captives remained still enslaved",
-            "All Caribbean sugar estates were closed"
+            "All British West Indian sugar plantations closed down permanently"
           ],
           "answer": "Seven hundred thousand Caribbean captives remained still enslaved",
           "correct": 2,
@@ -12840,9 +12840,9 @@ export default {
           "q": "What was the immediate effect of the 1807 Slave Trade Act on people already enslaved across British Caribbean estates?",
           "options": [
             "Seven hundred thousand people remained trapped on British estates",
-            "It freed half of all enslaved workers in Jamaica",
-            "It paid wages to every plantation worker",
-            "It granted land across Barbados and Guiana"
+            "It immediately freed half of all enslaved workers across Jamaica",
+            "It guaranteed full weekly silver wages to every plantation labourer",
+            "It granted independent freehold plots in Barbados and Demerara"
           ],
           "answer": "Seven hundred thousand people remained trapped on British estates",
           "correct": 0,
@@ -12886,9 +12886,9 @@ export default {
           "q": "In which colony did 10,000 enslaved workers rise in August 1823 after believing planters were hiding freedom rules from London?",
           "options": [
             "Demerara (British Guiana)",
-            "Nova Scotia",
-            "Bengal",
-            "Virginia"
+            "Nova Scotia (Maritime Canada)",
+            "Bengal (East India Company)",
+            "Virginia (Chesapeake Bay)"
           ],
           "answer": "Demerara (British Guiana)",
           "correctIndex": 0,
@@ -12929,10 +12929,10 @@ export default {
           "question": "How many prisoners did colonial authorities hang after crushing the ten-day Baptist War?",
           "q": "How many prisoners did colonial authorities hang after crushing the ten-day Baptist War?",
           "options": [
-            "Fourteen prisoners",
-            "Forty-two prisoners",
+            "Fourteen convicted rebel leaders",
+            "Forty-two Baptist church deacons",
             "Three hundred and forty-four prisoners",
-            "Nine hundred prisoners"
+            "Over nine hundred plantation prisoners"
           ],
           "answer": "Three hundred and forty-four prisoners",
           "correct": 2,
@@ -12960,9 +12960,9 @@ export default {
           "q": "How did the 1832 Great Reform Act weaken pro-slavery sugar barons in Westminster?",
           "options": [
             "It stripped fifty-six rotten boroughs away from absentee sugar barons",
-            "It abolished the House of Lords permanently",
-            "It gave votes to Jamaican plantation workers",
-            "It outlawed sugar imports from the Americas"
+            "It abolished the hereditary House of Lords across Great Britain",
+            "It granted immediate parliamentary votes to all Jamaican planters",
+            "It outlawed raw cane sugar imports from all British Caribbean islands"
           ],
           "answer": "It stripped fifty-six rotten boroughs away from absentee sugar barons",
           "correct": 0,
@@ -12976,9 +12976,9 @@ export default {
           "q": "How many signatures did British citizens—led heavily by women’s societies—place on anti-slavery petitions in 1833?",
           "options": [
             "1.3 million signatures (including 187,000 women on one giant scroll)",
-            "12,000 signatures",
-            "50,000 signatures",
-            "10 million signatures"
+            "Barely 12,000 signatures (gathered mostly from Liverpool merchants)",
+            "Roughly 50,000 signatures (presented solely by Yorkshire clergymen)",
+            "Over 10 million signatures (representing nearly every adult in Britain)"
           ],
           "answer": "1.3 million signatures (including 187,000 women on one giant scroll)",
           "correctIndex": 0,
@@ -13126,9 +13126,9 @@ export default {
           "q": "How did emancipated congregations in Jamaican towns like Falmouth symbolically mark midnight on 1 August 1838?",
           "options": [
             "By burying iron shackles, chains, and whips inside a mahogany coffin",
-            "By sailing immediately to London",
-            "By burning the 1833 Abolition Act",
-            "By crowning a Jamaican king"
+            "By boarding merchant ships immediately to sail for London ports",
+            "By publicly burning copies of the 1833 Slavery Abolition Act",
+            "By crowning an independent constitutional Jamaican king inside Kingston"
           ],
           "answer": "By burying iron shackles, chains, and whips inside a mahogany coffin",
           "correctIndex": 0,
@@ -14271,7 +14271,8 @@ export default {
       ],
       "audio_file": "/audio/reading/first_british_empire/r3.mp3",
       "studio_audio": "/audio/reading/first_british_empire/r3.mp3",
-      "studio_voice_label": "Studio Female Historian · Classic Literature"
+      "studio_voice_label": "Studio Female Historian · Classic Literature",
+      "plain_english": "In October 1772, white colonists in Boston complained that British taxes without elected MPs treated them like “slaves.” Watching from a Boston household where she herself was legally enslaved, nineteen-year-old poet Phillis Wheatley wrote these lines to King George III’s minister, the Earl of Dartmouth.\n\nWheatley asks the minister why he might wonder where her love of freedom comes from. She explains that she was torn away from Africa as a child—leaving her parents in agonising grief. Having suffered that loss herself, she prays that no one else will ever have to live under cruel, absolute rule.\n\nFourteen months later, on the freezing night of 16 December 1773, Boston’s tax protest erupted at Griffin’s Wharf. Poor shoemaker George Hewes blackened his face and hands with coal dust in a blacksmith’s shop and picked up a small hatchet. Disguised as Mohawk warriors, he and the Sons of Liberty boarded three East India Company ships in silence. In three hours, they smashed open 342 chests of tea and tipped them into the harbour, refusing to let anyone keep a single ounce."
     },
     {
       "lesson_index": 4,
@@ -14477,7 +14478,8 @@ export default {
       ],
       "audio_file": "/audio/reading/first_british_empire/r5.mp3",
       "studio_audio": "/audio/reading/first_british_empire/r5.mp3",
-      "studio_voice_label": "Studio Female Historian · Classic Literature"
+      "studio_voice_label": "Studio Female Historian · Classic Literature",
+      "plain_english": "Forced away from my home and everything I loved, I left the coast of Africa heartbroken. I was carried across stormy oceans just to make a stranger richer. Men from England bought and sold me for a pitiful sum of gold. Yet even though they wrote my name down as a slave, a human mind can never be bought or sold.\n\nMy thoughts are still as free as ever. What right does England have, I ask, to tear me away from my happiness, to torture me, and to force me to labour? Curly hair and dark skin cannot wipe out what is naturally fair: skin colour may differ, but love and feeling live in white and Black people alike.\n\nWhy did God create the sugar cane we toil over? Our sighs must fan it, our tears must water it, and our sweat must feed the soil. Think, you hard-hearted masters, lounging at your cheerful dinner tables—think how many backs have bled and stung for the sugar you stir into your food!\n\nAs you yourselves sometimes preach, is there a God ruling in heaven? Did He ever tell you to buy and sell human beings? Listen! Wild hurricanes smashing ships along the coast and tearing through towns and plantations are the voice with which He answers.\n\nStop treating our people like animals unless you can find some real reason—stronger and worthier than skin colour. You are enslaved to greed yourselves, staining everything you boast about. Prove that you have real human feeling before you dare question ours!"
     },
     {
       "lesson_index": 6,
