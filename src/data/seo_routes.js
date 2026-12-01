@@ -11,9 +11,9 @@ export const SCHOOLS_SEO_PAGE = {
   aliases: ['for-schools', 'departments', 'for-departments'],
   heading: 'For UK Schools & History Departments',
   seoTitle:
-    'For Schools & History Departments | KS2, KS3 & Edexcel GCSE Curriculum Packs | The History Revision Hub',
+    'For Schools & History Departments | 41 KS2, KS3 & GCSE Curriculum Packs | The History Revision Hub',
   metaDescription:
-    'Zero-login UK History curriculum and printable classroom booklets for Schools and History Departments across KS2, KS3, and Pearson Edexcel GCSE (9–1): Master Textbooks, Pupil Workbooks, Retrieval Companions, and Studio Audio.',
+    'Zero-login UK History curriculum and printable classroom packs for Schools and History Departments across 41 courses (KS2, KS3, Edexcel, AQA & OCR GCSE): 2-Page Lesson Sheets, Master Textbooks, Pupil Workbooks, Retrieval Companions, and Studio Audio.',
   priority: '0.9',
 };
 

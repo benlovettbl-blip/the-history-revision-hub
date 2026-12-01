@@ -140,7 +140,7 @@
     },
     {
       "id": "mb_wb_notting_hill",
-      "title": "Era 5 Historic Environment Workbook: Notting Hill, c1948–c1970 (16 Pages)",
+      "title": "Era 5 Historic Environment Workbook: Notting Hill, c1948–c1970 (20 Pages)",
       "url": "/pdfs/migrants_britain_pupil_workbook_notting_hill.pdf",
       "markscheme_url": "/pdfs/migrants_britain_pupil_workbook_notting_hill_markscheme.pdf"
     },
@@ -153,6 +153,12 @@
       "id": "mb_retrieval_notting_hill",
       "title": "Historic Environment Retrieval Companion: Notting Hill c1948–c1970 (8 Pages)",
       "url": "/pdfs/migrants_britain_notting_hill_retrieval_companion.pdf"
+    },
+    {
+      "id": "mb_wb_master",
+      "title": "Complete Course Pupil Workbook: Migrants in Britain & Notting Hill (84 Pages)",
+      "url": "/pdfs/migrants_britain_pupil_workbook_master.pdf",
+      "markscheme_url": "/pdfs/migrants_britain_pupil_workbook_master_markscheme.pdf"
     }
   ],
   "textbooks": [
@@ -447,6 +453,64 @@
       ],
       "significance": "Overturned stereotypes of South Asian migrant women as passive workers and forged lasting anti-racist solidarity inside the British trade-union movement.",
       "exam_distinction": "Contrast union indifference during Leicester’s 1974 Imperial Typewriters strike with mass TUC solidarity behind Jayaben Desai at Grunwick in 1976–78."
+    },
+    {
+      "id": "org_notting_hill_housing_trust",
+      "name": "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+      "role": "Community Savings Pools & Charitable Fair-Rent Housing Association (1950s–1960s)",
+      "lifespan": "1950s–1963+ Notting Hill Self-Help & Housing Pipeline",
+      "entity_type": "organisation",
+      "monogram": "NH",
+      "lesson": "lesson_17",
+      "pipeline_steps": [
+        {
+          "stage": "1. Exclusion & HMO Trap",
+          "detail": "“No Coloureds” signs, bank mortgage refusals, and Kensington Council’s 5-year rule forced Caribbean newcomers into costly Colville/Golborne HMOs after the 1957 Rent Act."
+        },
+        {
+          "stage": "2. Weekly ‘Pardner’ Pools",
+          "detail": "Groups of neighbours or Westbourne Park busmen paid fixed Friday ‘hands’ to a trusted ‘banker’, giving each member an interest-free lump ‘draw’ for a house deposit."
+        },
+        {
+          "stage": "3. Dec 1963 NHHT Launch",
+          "detail": "Scots Church minister Rev. Bruce Kenrick raised £7,000 from public donations and 100 housing-trust volunteers to buy run-down W11 houses off predatory landlords."
+        },
+        {
+          "stage": "4. Fair-Rent Homes Rebuilt",
+          "detail": "NHHT converted crumbling multi-occupied terraces into self-contained fair-rent flats housing around 1,000 North Kensington residents by 1970."
+        }
+      ],
+      "significance": "Demonstrates how Caribbean mutual-aid economics (‘pardner’) and voluntary civic action (NHHT) tackled Notting Hill’s housing crisis before anti-discrimination laws were enforced.",
+      "exam_distinction": "Use NHHT minute books (1963–70) and Colville sanitary inspection logs as named archival records in Paper 1 Section A Q2(b) Follow-Up answers."
+    },
+    {
+      "id": "org_mangrove_black_panthers",
+      "name": "British Black Panthers & Mangrove Community Defence",
+      "role": "Grassroots Civil-Rights & Anti-Harassment Legal Defence Network (1968–1970)",
+      "lifespan": "1968–1970 All Saints Road to the Old Bailey Pipeline",
+      "entity_type": "organisation",
+      "monogram": "BP",
+      "lesson": "lesson_20",
+      "pipeline_steps": [
+        {
+          "stage": "1. Mangrove Hub (Mar 1968)",
+          "detail": "Frank Crichlow opened the Mangrove Restaurant at 8 All Saints Road as a late-night Caribbean diner, housing/employment advice hub, and meeting room."
+        },
+        {
+          "stage": "2. 12 Empty Police Raids",
+          "detail": "Between January 1969 and July 1970, Metropolitan Police F Division raided the Mangrove twelve times on drug warrants without finding a single illegal drug."
+        },
+        {
+          "stage": "3. 9 Aug 1970 Protest March",
+          "detail": "Working with British Black Panther leaders Altheia Jones-LeCointe and Darcus Howe, 150 residents marched past three police stations against ~500–700 officers; 9 were charged."
+        },
+        {
+          "stage": "4. Old Bailey Victory (Dec 1970)",
+          "detail": "Across a 55-day trial, self-represented defendants secured two Black jurors, won acquittal for all nine on riot charges, and forced Judge Clarke to admit police racial hatred."
+        }
+      ],
+      "significance": "Turned a grassroots campaign against W11 police harassment into the first British courtroom judgement acknowledging racial prejudice inside the Metropolitan Police.",
+      "exam_distinction": "Pair Old Bailey exhibit CRIM 1/5261 (Visual Source A) with Home Office/MEPO memo HO 325/31 (Written Source B) in Paper 1 Q2(a) and Q2(b)."
     }
   ],
   "lessons": [
@@ -2332,24 +2396,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "q": "In which year did the Great Heathen Army land in East Anglia to begin permanent Viking conquest and settlement?",
-            "a": "AD 865."
+            "stage": 1,
+            "question": "In which year did the Viking raid on Lindisfarne monastery mark the start of major Scandinavian attacks on Britain?",
+            "answer": "AD 793",
+            "explanation": "The sack of Lindisfarne in 793 opened decades of seasonal coastal raiding before full conquest began in 865."
           },
           {
-            "q": "What name was given to the region of northern and eastern England governed under Scandinavian custom after 878?",
-            "a": "The Danelaw."
+            "stage": 2,
+            "question": "Which West Saxon king defeated Danish leader Guthrum in 878 and agreed the Danelaw boundary?",
+            "answer": "King Alfred",
+            "explanation": "Following victory at Edington in 878, King Alfred agreed peace with baptised Guthrum, defining the Danelaw."
           },
           {
-            "q": "What do English village names ending in ‘-by’ and ‘-thorpe’ indicate?",
-            "a": "Rural settlement by Scandinavian Viking farming families."
+            "stage": 3,
+            "question": "Whose childless death in January 1066 triggered the succession crisis that brought the Normans to England?",
+            "answer": "King Edward the Confessor",
+            "explanation": "Edward the Confessor’s death on 5 January 1066 pitted Harold Godwinson against Duke William of Normandy."
           },
           {
-            "q": "According to the 1086 Domesday Book, roughly what percentage of English land had passed to Norman lords and prelates?",
-            "a": "Around 95 per cent (leaving barely 5 per cent in Anglo-Saxon hands)."
+            "stage": 4,
+            "question": "Roughly how many French-speaking migrants settled in England after 1066 among two million English subjects?",
+            "answer": "10,000 to 20,000",
+            "explanation": "Normans formed a tiny minority of around 10,000–20,000 nobles, knights, churchmen, and burgesses."
           },
           {
-            "q": "Approximately how many castles did the Normans build across England to enforce control?",
-            "a": "Around 500 castles."
+            "stage": 5,
+            "question": "What was the main geographical difference between Viking and Norman patterns of settlement?",
+            "answer": "Vikings concentrated in the northern and eastern Danelaw, while Normans took control across every shire",
+            "explanation": "Viking settlement was regional and heavy at village level; Norman settlement was nationwide but elite."
+          },
+          {
+            "stage": 1,
+            "question": "What pushed many young Scandinavians to leave Norway and Denmark during the ninth century?",
+            "answer": "Shortage of fertile ploughland amid steep fjords and sandy soils",
+            "explanation": "Growing populations and limited arable land pushed younger sons overseas toward England’s rich fields and silver."
+          },
+          {
+            "stage": 2,
+            "question": "What do over 1,500 English village names ending in ‘-by’ and ‘-thorpe’ prove about Viking migration?",
+            "answer": "Broad rural settlement by Scandinavian farming families across northern and eastern shires",
+            "explanation": "Old Norse ‘-by’ (farm/village) and ‘-thorpe’ (outlying hamlet) map dense peasant settlement across the Danelaw."
+          },
+          {
+            "stage": 3,
+            "question": "How did England’s position within Catholic Christendom assist Duke William’s 1066 invasion?",
+            "answer": "Pope Alexander II blessed the invasion with a papal banner, helping recruit French knights",
+            "explanation": "Promising Church reform won papal backing, attracting Breton, Flemish, and Norman warriors with hopes of land."
+          },
+          {
+            "stage": 4,
+            "question": "According to the 1086 Domesday Book, what proportion of English land remained in Anglo-Saxon hands?",
+            "answer": "Barely 5 per cent",
+            "explanation": "Confiscations after 1066–71 transferred around 95 per cent of land to roughly 190 Norman barons and prelates."
+          },
+          {
+            "stage": 5,
+            "question": "How did the Norman Conquest alter England’s main overseas trading and political links?",
+            "answer": "It pivoted England away from Scandinavia toward France, Flanders, and continental Christendom",
+            "explanation": "Cross-Channel Anglo-Norman rule tied England closely to French, Flemish, and Italian trade and finance."
           }
         ]
       },
@@ -3699,24 +3803,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "q": "Why did medieval Catholic Church law create a need for Jewish financiers after 1070?",
-            "a": "Church law forbade Christians from lending money at interest (usury)."
+            "stage": 1,
+            "question": "Why could medieval Christian merchants not openly charge interest on cash loans to the Crown?",
+            "answer": "Catholic Church law condemned lending at interest as the sin of usury",
+            "explanation": "Canon law banned Christian usury, prompting William I to invite Jewish financiers from Rouen."
           },
           {
-            "q": "Name one prominent medieval Jewish financier in twelfth- or thirteenth-century England.",
-            "a": "Aaron of Lincoln or Licoricia of Winchester."
+            "stage": 2,
+            "question": "Before the 1330s, where was most raw English wool shipped to be woven into high-quality cloth?",
+            "answer": "Flanders (Bruges, Ghent, and Ypres)",
+            "explanation": "Flemish textile cities bought raw English fleeces and sold finished cloth back at high profit."
           },
           {
-            "q": "Which Flemish master weaver received King Edward III’s letter of royal protection in 1331?",
-            "a": "John Kempe."
+            "stage": 3,
+            "question": "Where did medieval England’s Lombard merchant-bankers originate?",
+            "answer": "Northern Italian cities such as Lucca, Siena, and Florence",
+            "explanation": "Families such as the Riccardi of Lucca and Bardi and Frescobaldi of Florence were known as Lombards."
           },
           {
-            "q": "What was the name of the walled Thames-side compound where German Hanseatic merchants lived and traded in London?",
-            "a": "The Steelyard (Stahlhof)."
+            "stage": 4,
+            "question": "What was the London Steelyard (Stahlhof)?",
+            "answer": "The walled, self-governing Thames-side headquarters of German Hanseatic League merchants",
+            "explanation": "Located on the north bank of the Thames, the Steelyard had its own wharves, warehouses, guildhall, and council."
           },
           {
-            "q": "Which group of northern Italian merchant-bankers gave their name to a famous banking street in the City of London?",
-            "a": "Lombard bankers (such as the Riccardi, Bardi, and Frescobaldi families)."
+            "stage": 5,
+            "question": "Which two Italian-born churchmen served successively as Archbishops of Canterbury after 1070?",
+            "answer": "Lanfranc and Anselm",
+            "explanation": "Both Lanfranc and Anselm were born in northern Italy and educated at Bec in Normandy before leading the English Church."
+          },
+          {
+            "stage": 1,
+            "question": "From which Norman city did King William I invite Jewish families to settle in London around 1070?",
+            "answer": "Rouen",
+            "explanation": "French-speaking Jewish families crossed from William’s ducal capital at Rouen around 1070."
+          },
+          {
+            "stage": 2,
+            "question": "Which Flemish master weaver received personal royal protection from King Edward III in 1331?",
+            "answer": "John Kempe",
+            "explanation": "Edward III’s 1331 letter protected John Kempe of Flanders and invited weavers, fullers, and dyers."
+          },
+          {
+            "stage": 3,
+            "question": "How did Christian Lombard bankers sidestep the Catholic Church’s ban on usury?",
+            "answer": "By charging administrative gifts, late penalties, and currency-exchange fees instead of open interest",
+            "explanation": "Exchange fees and ‘gifts’ gave Italian banking houses a lawful way to profit from royal loans."
+          },
+          {
+            "stage": 4,
+            "question": "Which goods did Hanseatic merchants import into eastern English ports such as Boston, Hull, and London?",
+            "answer": "Baltic ship-timber, pitch, furs, beeswax, iron, and salted herring",
+            "explanation": "North Sea and Baltic raw materials were vital for English shipbuilding, church candles, and winter food."
+          },
+          {
+            "stage": 5,
+            "question": "How did French monastic orders such as the Cistercians contribute directly to England’s medieval economy?",
+            "answer": "They established vast sheep-farming abbeys like Rievaulx and Fountains that drove wool exports",
+            "explanation": "Continental Cistercian monks turned upland Yorkshire and Welsh valleys into powerhouse wool estates."
           }
         ]
       },
@@ -5091,24 +5235,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "q": "In which year did King Edward I sign the Edict of Expulsion banishing England’s Jewish population?",
-            "a": "1290."
+            "stage": 1,
+            "question": "In which English city was the first false medieval ‘blood libel’ accusation recorded in 1144?",
+            "answer": "Norwich",
+            "explanation": "The death of William of Norwich in 1144 sparked Europe’s first recorded blood-libel accusation."
           },
           {
-            "q": "How did the Black Death of 1348–50 affect demand for migrant workers in England?",
-            "a": "High mortality created severe labour shortages, pulling migrant craftworkers and farmhands into jobs."
+            "stage": 2,
+            "question": "How did the Black Death of 1348–50 affect economic opportunities for migrants in England?",
+            "answer": "Severe population loss created high demand for foreign craftworkers and farm labourers",
+            "explanation": "Losing over a third of the workforce forced landlords and master artisans to welcome migrant labour."
           },
           {
-            "q": "Which group of skilled migrants was attacked in London during the June 1381 Peasants’ Revolt?",
-            "a": "Flemish weavers."
+            "stage": 3,
+            "question": "In late-medieval English law, who was classed as an ‘alien’?",
+            "answer": "Anyone born outside the territories and allegiance of the English monarch",
+            "explanation": "Birth outside royal allegiance defined legal ‘alien’ status."
           },
           {
-            "q": "What paid royal document allowed a wealthy ‘alien’ migrant to buy English land and sue in English courts?",
-            "a": "Letters of Denization."
+            "stage": 4,
+            "question": "Roughly what share of fifteenth-century England’s population appears in the 1440 Alien Subsidy rolls?",
+            "answer": "Around 1 per cent (over 16,000 named adults)",
+            "explanation": "Historians studying England’s Immigrants 1330–1550 found migrants living across every county."
           },
           {
-            "q": "Give three everyday English words that came from Old Norse spoken in the Danelaw.",
-            "a": "Any three of: sky, egg, window, husband, law, knife, they/them."
+            "stage": 5,
+            "question": "Which everyday English words entered the language from Old Norse spoken in the Viking Danelaw?",
+            "answer": "Sky, egg, window, husband, law, knife, and they/them",
+            "explanation": "Core everyday nouns, verbs, and pronouns entered English directly from Old Norse settlement."
+          },
+          {
+            "stage": 1,
+            "question": "Where did around 150 Jewish men, women, and children perish in March 1190 when besieged by indebted nobles and a crusading mob?",
+            "answer": "Clifford’s Tower (York Castle)",
+            "explanation": "Seeking royal protection inside York Castle’s tower in March 1190, York’s Jewish community was fatally besieged."
+          },
+          {
+            "stage": 2,
+            "question": "Why were forty to sixty Flemish residents murdered in London during the June 1381 Peasants’ Revolt?",
+            "answer": "Jealous London textile workers resented Flemish weavers’ royal protections and rival workshops",
+            "explanation": "Economic guild rivalry in London—not nationwide hatred—drove the 1381 killings at St Martin Vintry."
+          },
+          {
+            "stage": 3,
+            "question": "What legal restriction applied to foreign-born ‘aliens’ who had not obtained denization?",
+            "answer": "They could not inherit or pass on English freehold land",
+            "explanation": "Aliens could rent workshops and own movable goods, but could not own or bequeath freehold land."
+          },
+          {
+            "stage": 4,
+            "question": "Why did many Low Countries brewers, shoemakers, and hatters choose to live in Southwark or Westminster?",
+            "answer": "Those suburbs lay outside the strict monopoly rules of City of London craft guilds",
+            "explanation": "Living just outside City guild jurisdiction let migrant masters and women brewsters run independent workshops."
+          },
+          {
+            "stage": 5,
+            "question": "Why did English gain words like ‘beef’, ‘pork’, and ‘mutton’ for cooked meat alongside Anglo-Saxon ‘cow’, ‘pig’, and ‘sheep’?",
+            "answer": "French-speaking Norman lords ate the meat at castle tables while English-speaking peasants tended the animals",
+            "explanation": "Social hierarchy embedded French dining, legal, and political terms above Anglo-Saxon farming vocabulary."
           }
         ]
       },
@@ -6483,24 +6667,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "q": "In which year did the Great Heathen Army capture Anglian Eoforwic and rename it Jorvik?",
-            "a": "AD 866."
+            "stage": 1,
+            "question": "What was York called by Anglo-Saxons before the Vikings captured it in 866?",
+            "answer": "Eoforwic",
+            "explanation": "Anglian Eoforwic was renamed Jorvik by Scandinavian settlers, evolving into modern ‘York’."
           },
           {
-            "q": "What does the Old Norse street-name ending ‘-gate’ (as in Coppergate) mean?",
-            "a": "Street (from Old Norse ‘gata’)."
+            "stage": 2,
+            "question": "Roughly how large did Jorvik’s population grow in the tenth century, making it England’s second city after London?",
+            "answer": "10,000 to 15,000 people",
+            "explanation": "Jorvik’s 10,000–15,000 residents made it a major European commercial metropolis for the tenth century."
           },
           {
-            "q": "Name two distant non-European finds excavated at Coppergate that prove Jorvik’s international trade links.",
-            "a": "The Samarkand silver coin (dirham), Red Sea cowrie shell, or Byzantine/Central Asian silk cap."
+            "stage": 3,
+            "question": "Which raw material imported from the Baltic Sea was carved on Coppergate lathes into beads and rings?",
+            "answer": "Amber",
+            "explanation": "Baltic amber offcuts and finished beads were abundant inside Coppergate jewellery workshops."
           },
           {
-            "q": "Who was the last independent Viking King of Jorvik, expelled in 954?",
-            "a": "Eric Bloodaxe."
+            "stage": 4,
+            "question": "How did Viking King Guthfrith (c883–895) stabilise relations with native English Christians in York?",
+            "answer": "He converted to Christianity, partnered with the Archbishop of York, and was buried in York Minster",
+            "explanation": "Cooperating with the Archbishop legitimised Scandinavian kingship and kept York peaceful."
           },
           {
-            "q": "Why had England had no open Jewish community since July 1290?",
-            "a": "King Edward I banished England’s Jewish population under the 1290 Edict of Expulsion."
+            "stage": 5,
+            "question": "Who was the last independent Viking King of Jorvik, driven out by York’s citizens in 954?",
+            "answer": "Eric Bloodaxe",
+            "explanation": "Expelling Eric Bloodaxe in 954 brought York permanently inside the united Kingdom of England."
+          },
+          {
+            "stage": 1,
+            "question": "Which two rivers met at York, giving Viking longships direct tidal access via the Humber to the North Sea?",
+            "answer": "The Rivers Ouse and Foss",
+            "explanation": "The Ouse–Foss confluence made Jorvik naturally defensible and ideal for shallow-draught ships."
+          },
+          {
+            "stage": 2,
+            "question": "What does the Old Norse street-name ending ‘-gate’ (as in Coppergate and Micklegate) actually mean?",
+            "answer": "Street (from Old Norse ‘gata’)",
+            "explanation": "In York, ‘-gate’ means ‘street’ (from Norse ‘gata’), while the city gates themselves are called ‘Bars’ (like Monk Bar)."
+          },
+          {
+            "stage": 3,
+            "question": "From which European region did Jorvik import red-painted Pingsdorf wine jars and basalt lava grindstones?",
+            "answer": "The German Rhineland",
+            "explanation": "Rhineland wine jars and Mayen lava quernstones reached York regularly across the North Sea."
+          },
+          {
+            "stage": 4,
+            "question": "What combination of symbols appeared on early tenth-century ‘St Peter’ silver pennies minted in Jorvik?",
+            "answer": "Christian Latin text (‘St Peter’s Money’) alongside a Viking sword and Thor’s hammer",
+            "explanation": "Dual religious imagery appealed simultaneously to Christian townsfolk and Norse settlers."
+          },
+          {
+            "stage": 5,
+            "question": "Why did York’s Anglo-Scandinavian citizens accept English kings peacefully after 954?",
+            "answer": "English kings respected Danelaw legal customs, appointed Anglo-Danish earls, and protected peaceful sea trade",
+            "explanation": "Local autonomy under Anglo-Danish earls let York’s merchants prosper without constant dynastic wars."
           }
         ]
       },
@@ -7873,24 +8097,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "q": "How did Elizabeth I’s 1559 Religious Settlement change England’s religious identity?",
-            "a": "It established England as a predominantly Protestant nation."
+            "stage": 1,
+            "question": "How did Elizabeth I’s 1559 Religious Settlement change England’s role in European migration?",
+            "answer": "It established England as a predominantly Protestant nation, attracting persecuted Protestant refugees",
+            "explanation": "Protestant England became a natural sanctuary for Low Countries Calvinists and French Huguenots."
           },
           {
-            "q": "Name the Black Tudor royal trumpeter depicted on the 1511 Westminster Tournament Roll who successfully petitioned Henry VIII to double his wages.",
-            "a": "John Blanke."
+            "stage": 2,
+            "question": "What was the legal and economic status of the 300+ documented Africans living in Tudor England?",
+            "answer": "They lived as free individuals earning wages, learning crafts, testifying in court, and marrying in local parishes",
+            "explanation": "Tudor common law did not recognise chattel slavery in England; Black Tudors lived and worked freely."
           },
           {
-            "q": "Which global trading company chartered in 1600 brought the first South Asian ayahs and lascar sailors to English ports?",
-            "a": "The East India Company."
+            "stage": 3,
+            "question": "Who was Diego, who sailed from Plymouth aboard Sir Francis Drake’s Golden Hind in 1577?",
+            "answer": "A formerly enslaved African from Panama who joined Drake as a free navigator, shipbuilder, and ally against Spain",
+            "explanation": "Escaping Spanish enslavement in 1572, Diego sailed freely with Drake on his circumnavigation."
           },
           {
-            "q": "Which Tudor law of 1530 ordered the expulsion of nomadic Romani Gypsies?",
-            "a": "The Egyptians Act (1530)."
+            "stage": 4,
+            "question": "Why did Tudor lawmakers pass the Egyptians Act of 1530 against Romani Gypsies?",
+            "answer": "Authorities feared mobile, masterless travellers living outside fixed parish control and accused them of deception",
+            "explanation": "Tudor vagrancy fears targeted nomadic Romani families, though local villagers often welcomed their horse-dealing and music."
           },
           {
-            "q": "Who petitioned Oliver Cromwell in 1655, leading to the informal readmission of Jews to England in 1656?",
-            "a": "Rabbi Menasseh ben Israel."
+            "stage": 5,
+            "question": "By the 1580s, roughly what proportion of Norwich’s population consisted of Dutch and Walloon Protestant ‘Strangers’?",
+            "answer": "Around one-third (roughly 4,000–6,000 people)",
+            "explanation": "Invited in 1565 to revive Norwich’s textile economy, Strangers grew to roughly a third of the city."
+          },
+          {
+            "stage": 1,
+            "question": "Which violent event in Paris in August 1572 drove thousands of French Huguenots to flee to England?",
+            "answer": "The St Bartholomew’s Day Massacre",
+            "explanation": "Thousands of French Protestants were killed across France in August 1572, sparking immediate flight across the Channel."
+          },
+          {
+            "stage": 2,
+            "question": "What court post did John Blanke hold under Kings Henry VII and Henry VIII?",
+            "answer": "Salaried royal trumpeter",
+            "explanation": "John Blanke played at royal funerals, coronations, and the 1511 Westminster Tournament, doubling his pay to 16d a day."
+          },
+          {
+            "stage": 3,
+            "question": "In which year did Queen Elizabeth I grant a royal charter founding the East India Company?",
+            "answer": "1600",
+            "explanation": "Chartered on 31 December 1600, the East India Company connected London directly to Indian ports."
+          },
+          {
+            "stage": 4,
+            "question": "Where had Romani people originally migrated from centuries before reaching Britain around 1505–14?",
+            "answer": "Northern India",
+            "explanation": "Linguistic evidence proves Romani people originated in northern India, though Tudors mistakenly called them ‘Egyptians’."
+          },
+          {
+            "stage": 5,
+            "question": "Which group of early modern migrants primarily settled in London’s Aldgate district after 1656?",
+            "answer": "Sephardic Jewish families with Iberian and Dutch trading links",
+            "explanation": "Spanish- and Portuguese-heritage Sephardic merchants opened England’s first post-readmission synagogue at Creechurch Lane, Aldgate."
           }
         ]
       },
@@ -9242,24 +9506,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "q": "What was the name of the 1 May 1517 London apprentice riot against foreign artisans and merchants?",
-            "a": "Evil May Day."
+            "stage": 1,
+            "question": "What triggered the Evil May Day riot in London on 1 May 1517?",
+            "answer": "Xenophobic preaching by Dr Bell blaming foreign artisans and merchants for taking livelihoods from Englishmen",
+            "explanation": "Stirred up by John Lincoln and Dr Bell’s Easter sermon, around 1,000 apprentices looted foreign workshops."
           },
           {
-            "q": "In which year did Queen Elizabeth I close the German Hanseatic Steelyard in London?",
-            "a": "1598."
+            "stage": 2,
+            "question": "Which young monarch granted the 1550 royal charter founding London’s Dutch and French Stranger Churches?",
+            "answer": "King Edward VI",
+            "explanation": "Protestant King Edward VI chartered Austin Friars (Dutch) and Threadneedle Street (French) in July 1550."
           },
           {
-            "q": "How did Dutch and French Stranger Churches avoid costing English parishes money under the Poor Law?",
-            "a": "They collected charity from their own congregations to care for their own poor, sick, widows, and orphans."
+            "stage": 3,
+            "question": "Which Dutch engineer was hired from 1626 to drain Hatfield Chase and the East Anglian Fens?",
+            "answer": "Cornelius Vermuyden",
+            "explanation": "Knighted in 1629, Vermuyden directed major drainage works across Yorkshire, Lincolnshire, and Cambridgeshire."
           },
           {
-            "q": "Which Dutch engineer was hired from 1626 to drain Hatfield Chase and the East Anglian Fens?",
-            "a": "Cornelius Vermuyden."
+            "stage": 4,
+            "question": "What were the ‘new draperies’ introduced by sixteenth-century Flemish and Walloon weavers?",
+            "answer": "Lighter, cheaper, colourful worsted fabrics (such as bays and says) suited to warm export markets",
+            "explanation": "Light bays and says revived Norwich, Colchester, and Sandwich when traditional heavy woollens stalled."
           },
           {
-            "q": "Who served as the first Governor of the Bank of England when it opened in 1694?",
-            "a": "Sir John Houblon (of Huguenot heritage)."
+            "stage": 5,
+            "question": "Which Alsatian-born migrant moved Caxton’s printing press to Fleet Street in 1500 and published over 800 titles?",
+            "answer": "Wynkyn de Worde",
+            "explanation": "Wynkyn de Worde turned Fleet Street into the home of affordable English print and school textbooks."
+          },
+          {
+            "stage": 1,
+            "question": "How many foreign migrants were killed during London’s Evil May Day riot of 1517?",
+            "answer": "None (zero deaths, though workshops were looted)",
+            "explanation": "Although homes and shoe stalls were wrecked, zero foreigners died before royal forces restored order and executed 13 ringleaders."
+          },
+          {
+            "stage": 2,
+            "question": "How did Stranger Churches prevent local resentment over Poor Law taxes?",
+            "answer": "They raised voluntary collections to fund their own poor, sick, widows, and orphans independently",
+            "explanation": "Self-financed welfare reassured town councils that welcoming refugees cost local ratepayers nothing."
+          },
+          {
+            "stage": 3,
+            "question": "Why did local villagers nicknamed ‘Fen Tigers’ sabotage Dutch dykes and sluices in the 1630s–40s?",
+            "answer": "Draining common marshes destroyed their free fishing, reed-cutting, and wildfowling livelihoods",
+            "explanation": "Enclosure of drained fenland transferred common resources to wealthy aristocratic investors and settlers."
+          },
+          {
+            "stage": 4,
+            "question": "Why did Elizabeth I’s government recruit 400 German miners to Keswick in Cumbria in 1564?",
+            "answer": "To mine and smelt copper ore needed for English brass and naval bronze cannon",
+            "explanation": "Led by Daniel Höchstetter from Augsburg, German miners ended England’s dangerous dependence on imported war metals."
+          },
+          {
+            "stage": 5,
+            "question": "Which two European migrant court painters shaped iconic royal portraits of Henry VIII and Charles I respectively?",
+            "answer": "Hans Holbein (Germany) and Anthony van Dyck (Flanders)",
+            "explanation": "Holbein and Van Dyck revolutionised British portraiture and visual court culture."
           }
         ]
       },
@@ -10632,24 +10936,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "q": "Why did Sandwich’s town council petition Queen Elizabeth I in 1561 to welcome Flemish Strangers?",
-            "a": "The River Stour had silted up, ruining Sandwich’s medieval harbour trade and leaving houses empty."
+            "stage": 1,
+            "question": "What local geographical problem had crippled Sandwich’s medieval port economy by 1560?",
+            "answer": "Silting up of the River Stour prevented large trading ships from reaching the harbour",
+            "explanation": "Sand and silt choked the Wantsum Channel and River Stour, leaving Sandwich desperate for a new industry."
           },
           {
-            "q": "What were the light worsted ‘new draperies’ woven by Flemish migrants in Sandwich called?",
-            "a": "Bays and says."
+            "stage": 2,
+            "question": "By the 1570s, roughly how large had Sandwich’s Stranger community grown?",
+            "answer": "Around 2,400–2,900 people (over one-third of Sandwich’s population)",
+            "explanation": "Chain migration turned Strangers into more than a third of Sandwich’s residents."
           },
           {
-            "q": "Why had Canterbury suffered economic decline before inviting French-speaking Walloons in 1575?",
-            "a": "Henry VIII destroyed Thomas Becket’s pilgrimage shrine in 1538, ending pilgrim tourism."
+            "stage": 3,
+            "question": "Why did tension rise between native Sandwich townsfolk and Strangers between 1569 and 1582?",
+            "answer": "Some Strangers branched out into retail shops, baking, tailoring, and shoemaking, competing directly with English tradesmen",
+            "explanation": "Local shopkeepers welcomed export weaving but opposed competition in everyday domestic retail."
           },
           {
-            "q": "Where inside Canterbury Cathedral were Walloon refugees permitted to worship in French and run a school?",
-            "a": "The western crypt (undercroft) of Canterbury Cathedral."
+            "stage": 4,
+            "question": "Why had Canterbury suffered economic decline in the decades before inviting Walloons in 1575?",
+            "answer": "Henry VIII’s 1538 destruction of Thomas Becket’s shrine ended medieval pilgrim tourism, leaving houses and inns empty",
+            "explanation": "Losing Becket’s pilgrim trade left Canterbury eager for a productive new industry to fill empty properties."
           },
           {
-            "q": "How did Flemish and Walloon Strangers in Kent prove their military loyalty to England in 1588?",
-            "a": "They formed armed militia companies to defend the Kent coast against the Catholic Spanish Armada."
+            "stage": 5,
+            "question": "How did Canterbury’s Walloon master weavers directly help poor native English families in the city?",
+            "answer": "They employed over a thousand poor English women and children to card, spin, and wind yarn for their looms",
+            "explanation": "Each loom required several spinners, turning unemployed English poor into wage-earners."
+          },
+          {
+            "stage": 1,
+            "question": "On 6 July 1561, how many Stranger households did Elizabeth I’s initial Letters Patent license to settle in Sandwich?",
+            "answer": "20 to 25 households (around 400 people including servants)",
+            "explanation": "Up to 25 master households with up to 12 servants/apprentices each brought roughly 406 initial Flemish settlers."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Sandwich officials attach stamped lead seals to bolts of Flemish ‘bays and says’?",
+            "answer": "To guarantee strict length, weight, and weave quality so ‘Sandwich bays’ fetched premium prices in London",
+            "explanation": "Strict Stranger Drapery Hall inspections made Sandwich’s seal a trusted mark of excellence."
+          },
+          {
+            "stage": 3,
+            "question": "What ruling did Sandwich’s council and the Privy Council enforce in 1581–82?",
+            "answer": "Non-denizen Strangers in Sandwich could practise only new-drapery clothmaking and fishing, not retail crafts",
+            "explanation": "Enforcing the 1561 occupational limits calmed native guilds while nudging some artisans to relocate."
+          },
+          {
+            "stage": 4,
+            "question": "Which historic space was granted to Canterbury’s French-speaking Walloons from 1575–76 for worship and schooling?",
+            "answer": "The western crypt (undercroft) of Canterbury Cathedral",
+            "explanation": "The Cathedral’s western crypt hosted Walloon French services, elders’ meetings, and children’s schooling."
+          },
+          {
+            "stage": 5,
+            "question": "How did Stranger deacons contribute financially to Poor Law relief in Canterbury and Sandwich?",
+            "answer": "They funded all care for their own needy refugees AND still paid parish poor rates toward English neighbours",
+            "explanation": "Paying both their own church charity and local parish rates silenced accusations of being a financial burden."
           }
         ]
       },
@@ -12085,24 +12429,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 2.3 (Lesson 8): Which October 1685 decree by King Louis XIV drove 40,000–50,000 French Huguenots to Britain?",
-            "answer": "The Revocation of the Edict of Nantes (Edict of Fontainebleau, October 1685)."
+            "stage": 1,
+            "question": "What were the ‘dragonnades’ launched by King Louis XIV in France from 1681?",
+            "answer": "Billeting violent mounted soldiers in Huguenot homes to bully Protestant families into converting to Catholicism",
+            "explanation": "Abusive dragoons quartered inside families’ homes drove thousands to convert or flee even before 1685."
           },
           {
-            "question": "From KT 2.3 (Lesson 8): Name the public relief fund that raised £40,000–£64,000+ in English churches to support destitute Huguenots.",
-            "answer": "The Royal Bounty."
+            "stage": 2,
+            "question": "Why was King James II’s authorisation of the 1686 Royal Bounty collection politically striking?",
+            "answer": "James II was personally a Catholic monarch, yet fierce English Protestant public sympathy forced him to aid Huguenots",
+            "explanation": "Outraged Protestant sermons and pamphlets compelled reluctant James II to authorise nationwide church briefs."
           },
           {
-            "question": "From KT 2.3 (Lesson 7): Where did Archbishop Matthew Parker allow Canterbury’s Walloon weavers to worship in French from 1575?",
-            "answer": "In the Western Crypt (undercroft) beneath Canterbury Cathedral."
+            "stage": 3,
+            "question": "Why did 15,000–20,000 Huguenot silk-weavers choose Spitalfields just east of Bishopsgate?",
+            "answer": "It lay just outside City of London guild restrictions while staying right beside wealthy London buyers",
+            "explanation": "Suburban freedom plus proximity to court and merchant customers made Spitalfields ideal."
           },
           {
-            "question": "From KT 2.1 (Lesson 5): Which Black royal court trumpeter successfully petitioned King Henry VIII in 1507 to double his daily wage?",
-            "answer": "John Blanke."
+            "stage": 4,
+            "question": "By what factor did English silk exports multiply within thirty years of the 1685 Huguenot arrival?",
+            "answer": "Roughly twentyfold (20×)",
+            "explanation": "Domestic silk output soared twentyfold while expensive imports from Lyon plummeted."
           },
           {
-            "question": "From KT 1.2 (Lesson 3): Which medieval monarch issued the Edict of Expulsion in July 1290 banishing England’s Jewish population?",
-            "answer": "King Edward I."
+            "stage": 5,
+            "question": "How did the City of London’s Weavers’ Company respond to skilled Huguenot master weavers?",
+            "answer": "It pragmatically admitted Huguenot masters as foreign brethren rather than launching violent riots",
+            "explanation": "Growing export demand allowed English and Huguenot weavers to coexist inside an expanding market."
+          },
+          {
+            "stage": 1,
+            "question": "What did Louis XIV’s Revocation of the Edict of Nantes (October 1685) do?",
+            "answer": "Outlawed Protestant worship across France, demolished Huguenot churches, and forbade ordinary Protestants to emigrate",
+            "explanation": "Signing the Edict of Fontainebleau in October 1685 stripped Huguenots of all religious and civil liberties."
+          },
+          {
+            "stage": 2,
+            "question": "Roughly how much money did ordinary English parishes and donors raise through the Royal Bounty briefs in the late 1680s?",
+            "answer": "£40,000 to £64,000+",
+            "explanation": "Tens of thousands of pounds—worth millions today—purchased food, tools, looms, and sea passage to provincial towns."
+          },
+          {
+            "stage": 3,
+            "question": "Which distinctive architectural feature still identifies Huguenot houses along Fournier Street in Spitalfields?",
+            "answer": "Wide, multi-paned top-floor attic windows designed to flood silk looms with natural daylight",
+            "explanation": "Long horizontal ‘weaver’s windows’ in bright attics allowed fine pattern weaving from dawn till dusk."
+          },
+          {
+            "stage": 4,
+            "question": "Which Huguenot refugee became Britain’s most celebrated eighteenth-century Rococo silversmith?",
+            "answer": "Paul de Lamerie",
+            "explanation": "Working in Soho, Paul de Lamerie set the gold standard for British decorative silverwork."
+          },
+          {
+            "stage": 5,
+            "question": "Why did Tory MPs repeal the 1709 Foreign Protestants Naturalisation Act in 1712?",
+            "answer": "They feared naturalised Protestant Dissenters voted Whig and pointed to destitute German ‘Palatine’ arrivals",
+            "explanation": "Party politics and concern over 13,000 poor Palatine Germans led Tories to repeal the 1709 Act, though Huguenots stayed secure."
           }
         ]
       },
@@ -13534,24 +13918,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 3.1 (Lesson 9): What did Lord Chief Justice Mansfield rule in the 1772 Somerset Case?",
-            "answer": "Enslaved people in England could not be forcibly seized and deported to colonial plantations."
+            "stage": 1,
+            "question": "Roughly how many Irish-born residents were recorded living across Britain in the 1861 Census?",
+            "answer": "Over 805,000",
+            "explanation": "Industrial jobs and the 1845–52 Great Famine raised Britain’s Irish-born population above 805,000 by 1861."
           },
           {
-            "question": "From KT 3.1 (Lesson 9): Which 1869 waterway halved steamship sailing times between India and Britain?",
-            "answer": "The Suez Canal."
+            "stage": 2,
+            "question": "Roughly how many Black people lived in Britain by the 1770s–1780s, concentrated in London, Liverpool, and Bristol?",
+            "answer": "Around 10,000 to 15,000",
+            "explanation": "Historians estimate around 10,000–15,000 African people lived in late-eighteenth-century Britain, mostly in London and slave-trading ports."
           },
           {
-            "question": "From KT 2.2 (Lesson 6): Which Dutch engineer drained 400,000 acres of East Anglian Fens under Charles I and Cromwell?",
-            "answer": "Sir Cornelius Vermuyden."
+            "stage": 3,
+            "question": "Which 1869 engineering breakthrough halved steamship sailing times between India and Britain, boosting lascar recruitment?",
+            "answer": "Opening of the Suez Canal in Egypt",
+            "explanation": "The Suez Canal cut weeks off voyages to Bombay and Calcutta, multiplying steam traffic and lascar crews."
           },
           {
-            "question": "From KT 2.2 (Lesson 6): Who served in 1694 as the very first Governor of the Bank of England?",
-            "answer": "Sir John Houblon (grandson of French/Flemish Protestant refugees)."
+            "stage": 4,
+            "question": "Between 1826 and the Aliens Act of 1905, how many peacetime refugees or migrants did the British government turn away at its borders?",
+            "answer": "Zero—Victorian Britain operated unrestricted peacetime entry without passport checks",
+            "explanation": "For nearly eighty years Victorian Britain prided itself on open-door asylum without border deportations."
           },
           {
-            "question": "From KT 1.3 (Lesson 4): What Old Norse street suffix in York names streets such as Coppergate (‘cup-makers’ street’)?",
-            "answer": "‘-gate’ (from Old Norse ‘gata’, meaning street)."
+            "stage": 5,
+            "question": "In which Yorkshire worsted-textile city did wealthy German Jewish and Protestant wool merchants create ‘Little Germany’?",
+            "answer": "Bradford",
+            "explanation": "German textile exporters built neoclassical warehouses in Bradford’s Little Germany and helped fund civic halls."
+          },
+          {
+            "stage": 1,
+            "question": "Which transport changes dramatically lowered the cost and time of migrating from Ireland and Europe to Britain?",
+            "answer": "Regular steamships and expanding railway networks",
+            "explanation": "Cheap steam packet deck fares across the Irish Sea and North Sea enabled mass working-class migration."
+          },
+          {
+            "stage": 2,
+            "question": "What did Lord Chief Justice Mansfield actually rule in the landmark Somerset Case of June 1772?",
+            "answer": "Chattel slavery had no basis in English statute law, so masters could not forcibly deport James Somerset from England",
+            "explanation": "Mansfield stopped forced removal into colonial slavery from England, though colonial emancipation waited until 1833."
+          },
+          {
+            "stage": 3,
+            "question": "Why did shipping companies employ tens of thousands of South Asian and Yemeni ‘lascars’ on imperial steamers?",
+            "answer": "Under colonial ‘Lascar Articles’ they could be paid one-fifth to one-quarter of British sailors’ wages and given smaller rations",
+            "explanation": "Unequal colonial contracts made lascars indispensable to British steam lines while leaving many stranded in cold UK ports."
+          },
+          {
+            "stage": 4,
+            "question": "Which two landmark laws of 1829 and 1858 expanded religious civil liberties in Parliament?",
+            "answer": "The Catholic Relief Act (1829) and the Jews Relief Act (1858, allowing Lionel de Rothschild to sit as an MP)",
+            "explanation": "Removing Anglican-only oaths enabled Catholic and Jewish citizens to sit as Members of Parliament."
+          },
+          {
+            "stage": 5,
+            "question": "Which Welsh coal-exporting port developed a famous multi-ethnic seafaring community of Somali, Yemeni, West African, and Caribbean families in Butetown (‘Tiger Bay’)?",
+            "answer": "Cardiff",
+            "explanation": "As the world’s premier steam-coal port, Cardiff’s Butetown became one of Britain’s oldest diverse communities."
           }
         ]
       },
@@ -14985,24 +15409,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 3.2 (Lesson 10): Which Chatham-born Black tailor was elected president of the London Chartists in 1848?",
-            "answer": "William Cuffay."
+            "stage": 1,
+            "question": "What does historian Edward Said’s term ‘Orientalism’ describe in nineteenth-century British culture?",
+            "answer": "Depicting Asian and Middle Eastern peoples as exotic, unchanging, and inferior to justify unequal imperial rule",
+            "explanation": "Said showed how Victorian newspapers, exhibitions, and novels framed ‘the East’ as exotic and backwards."
           },
           {
-            "question": "From KT 3.2 (Lesson 10): Who became Britain’s first Asian Member of Parliament in 1892 (Central Finsbury)?",
-            "answer": "Dadabhai Naoroji."
+            "stage": 2,
+            "question": "Who was elected president of the London Chartists in 1848 before being transported to Tasmania?",
+            "answer": "William Cuffay",
+            "explanation": "Chatham-born tailor William Cuffay, son of a formerly enslaved Kittitian, led militant London Chartism in 1848."
           },
           {
-            "question": "From KT 3.2 (Lesson 10): What term did historian Edward Said coin for Western stereotypes portraying Asian societies as exotic and inferior?",
-            "answer": "Orientalism."
+            "stage": 3,
+            "question": "Roughly what proportion of Britain’s nineteenth-century railway construction ‘navvies’ were Irish migrants?",
+            "answer": "Around one-third (30%+)",
+            "explanation": "Around thirty per cent of railway navvies—higher in northern England and Scotland—were Irish labourers."
           },
           {
-            "question": "From KT 2.3 (Lesson 7): What fine light worsted cloths did Flemish ‘Strangers’ introduce to revive sixteenth-century Sandwich?",
-            "answer": "Bays and says (the ‘new draperies’)."
+            "stage": 4,
+            "question": "What British culinary first did Bengali migrant Sake Dean Mahomed open near Portman Square, London in 1810?",
+            "answer": "Britain’s first Indian restaurant, the Hindoostanee Coffee House",
+            "explanation": "Mahomed’s 1810 Hindoostanee Coffee House served authentic Indian dishes before he became ‘Shampooing Surgeon’ to George IV in Brighton."
           },
           {
-            "question": "From KT 1.2 (Lesson 3): Which Flemish community was murdered in Southwark and Cheapside during the June 1381 Peasants’ Revolt?",
-            "answer": "Flemish weavers and clothworkers (tested via the ‘bread and cheese’ shibboleth)."
+            "stage": 5,
+            "question": "Which landmark church opened on Clerkenwell Road in 1863 as the heart of London’s ‘Little Italy’?",
+            "answer": "St Peter’s Italian Catholic Church",
+            "explanation": "Designed on the model of a Roman basilica, St Peter’s served over 10,000 Italian migrants in Victorian London."
+          },
+          {
+            "stage": 1,
+            "question": "How did the Merchant Shipping Act of 1823 discriminate against Indian ‘lascars’?",
+            "answer": "It legally denied lascars British sailor status, allowing lower pay, smaller quarters, and restrictions on staying in Britain",
+            "explanation": "Compulsory ‘Lascar Articles’ locked South Asian seamen into unequal colonial terms into the twentieth century."
+          },
+          {
+            "stage": 2,
+            "question": "Which Irish-born MP edited the ‘Northern Star’ newspaper and addressed the 1848 Kennington Common Chartist rally?",
+            "answer": "Feargus O’Connor",
+            "explanation": "Feargus O’Connor was the most charismatic national orator and press organiser of the Chartist movement."
+          },
+          {
+            "stage": 3,
+            "question": "Which Polish-Belarusian Jewish refugee opened a Penny Bazaar in Leeds Kirkgate Market in 1884, co-founding Marks & Spencer?",
+            "answer": "Michael Marks",
+            "explanation": "Knowing little English at first, Marks displayed the famous sign “Don’t Ask the Price, It’s a Penny” before partnering with Thomas Spencer in 1894."
+          },
+          {
+            "stage": 4,
+            "question": "How did Britain’s iconic dish of ‘fish and chips’ emerge in East London around 1860?",
+            "answer": "Sephardic and Ashkenazi Jewish fried-fish traditions combined with fried chipped potatoes at shops like Joseph Malin’s",
+            "explanation": "Jewish migrant cooks introduced battered fried fish (‘pescado frito’), which Joseph Malin paired with fried potatoes in Bow around 1860."
+          },
+          {
+            "stage": 5,
+            "question": "Which two famous Scottish football clubs were founded in 1875 and 1887 by Irish Catholic communities to raise charity funds for the poor?",
+            "answer": "Hibernian FC (Edinburgh) and Celtic FC (Glasgow)",
+            "explanation": "Brother Walfrid founded Celtic in Glasgow’s East End in 1887 to fund soup kitchens for poor Irish families."
           }
         ]
       },
@@ -16434,24 +16898,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 3.3 (Lesson 11): Roughly how many Irish migrants landed at Liverpool’s Clarence Dock in 1847 alone?",
-            "answer": "Around 300,000."
+            "stage": 1,
+            "question": "Roughly how many European emigrants passed through Liverpool as a ‘transshipment port’ en route to North America and Australasia between 1830 and 1930?",
+            "answer": "Around nine million",
+            "explanation": "Liverpool was Europe’s premier transatlantic departure gateway for Irish, German, Scandinavian, and Jewish emigrants."
           },
           {
-            "question": "From KT 3.3 (Lesson 11): Who was appointed in January 1847 as Liverpool’s—and Britain’s—first Medical Officer of Health?",
-            "answer": "Dr William Henry Duncan."
+            "stage": 2,
+            "question": "Approximately how many Irish migrants landed at Liverpool’s Clarence Dock during ‘Black ’47’ (1847) alone?",
+            "answer": "Around 300,000",
+            "explanation": "Nearly 300,000 Irish Famine arrivals disembarked at Liverpool in 1847; roughly 130,000 sailed on to North America."
           },
           {
-            "question": "From KT 3.3 (Lesson 11): Around which Liverpool street did Blue Funnel Line seamen establish Europe’s oldest Chinatown?",
-            "answer": "Pitt Street."
+            "stage": 3,
+            "question": "Who was appointed by Liverpool in January 1847 as Britain’s very first Medical Officer of Health?",
+            "answer": "Dr William Henry Duncan",
+            "explanation": "Under the 1846 Liverpool Sanitary Act, Dr Duncan pioneered municipal public health inspection."
           },
           {
-            "question": "From KT 2.1 (Lesson 5): Under which Lord Protector was Jewish resettlement informally permitted in England in 1656?",
-            "answer": "Oliver Cromwell (following Rabbi Menasseh ben Israel’s 1655 petition)."
+            "stage": 4,
+            "question": "Which Liverpool shipping company’s West African palm-oil steamers brought Liberian and Sierra Leonean ‘Kru’ sailors to settle in south-end Liverpool?",
+            "answer": "Elder Dempster",
+            "explanation": "Elder Dempster hired skilled West African Kru seamen, anchoring one of Britain’s oldest Black communities."
           },
           {
-            "question": "From KT 1.1 (Lesson 2): Name the twelfth-century businesswoman who lent thousands of pounds to King Henry III for Westminster Abbey.",
-            "answer": "Licoricia of Winchester."
+            "stage": 5,
+            "question": "Which Londonderry-born Irish migrant pioneered public laundry hygiene during Liverpool’s 1832 cholera outbreak, inspiring Britain’s first public wash-house in 1842?",
+            "answer": "Kitty Wilkinson (‘Saint of the Slums’)",
+            "explanation": "Kitty Wilkinson boiled neighbours’ infected linens in her kitchen, leading Liverpool to open Frederick Street Baths and Wash-house in 1842."
+          },
+          {
+            "stage": 1,
+            "question": "How rapidly did Liverpool’s population grow between the 1801 and 1901 Censuses?",
+            "answer": "From around 78,000 in 1801 to 685,000 in 1901",
+            "explanation": "Seven miles of enclosed docks and massive inward migration multiplied Liverpool’s population nearly ninefold."
+          },
+          {
+            "stage": 2,
+            "question": "According to the 1851 Census, what percentage of Liverpool’s population had been born in Ireland?",
+            "answer": "22.3 per cent (83,813 Irish-born residents)",
+            "explanation": "Over a fifth of Liverpool’s residents in 1851 were Irish-born, rising higher still when counting Liverpool-born children."
+          },
+          {
+            "stage": 3,
+            "question": "Roughly how many destitute Irish paupers did Liverpool authorities deport back to Ireland under Poor Law removal powers in 1847?",
+            "answer": "Around 15,000",
+            "explanation": "Overburdened parish guardians used Poor Removal laws to ship around 15,000 destitute non-settled Irish claimants back across the Irish Sea in 1847."
+          },
+          {
+            "stage": 4,
+            "question": "Around which Liverpool street did Alfred Holt’s Blue Funnel Line seamen establish Europe’s oldest Chinatown from the 1860s?",
+            "answer": "Pitt Street (and Cleveland Square)",
+            "explanation": "Direct steam trade between Liverpool and Shanghai/Hong Kong created Pitt Street Chinatown."
+          },
+          {
+            "stage": 5,
+            "question": "What European housing milestone did Liverpool Corporation open at St Martin’s Cottages in Vauxhall in 1869?",
+            "answer": "The very first municipal council housing flats in Europe",
+            "explanation": "St Martin’s Cottages (1869) pioneered local council housebuilding to replace cleared cellar slums."
           }
         ]
       },
@@ -17786,24 +18290,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 3.3 (Lesson 12): Which 1901 East End organisation campaigned for border controls under the slogan ‘England for the English’?",
-            "answer": "The British Brothers’ League (backed by Stepney MP Major Evans-Gordon)."
+            "stage": 1,
+            "question": "What event in March 1881 triggered waves of violent anti-Jewish ‘pogroms’ across the Russian Empire?",
+            "answer": "The assassination of Tsar Alexander II, for which Jews were falsely scapegoated",
+            "explanation": "Scapegoating after Alexander II’s assassination unleashed pogroms and Tsar Alexander III’s 1882 May Laws."
           },
           {
-            "question": "From KT 3.3 (Lesson 12): Name the Bell Lane school in Spitalfields that educated and anglicised 4,000 Jewish pupils at a time.",
-            "answer": "The Jews’ Free School (JFS)."
+            "stage": 2,
+            "question": "Why did the Anglo-Jewish community fund the Jewish Board of Guardians and Brune Street Soup Kitchen so generously?",
+            "answer": "Out of religious charity and to ensure poor newcomers did not burden English parish Poor Law rates and provoke antisemitism",
+            "explanation": "Self-funded communal welfare meant Jewish refugees rarely claimed municipal Poor Law relief."
           },
           {
-            "question": "From KT 3.1 (Lesson 9): How many Irish-born residents lived in Britain according to the 1861 Census?",
-            "answer": "Over 805,000."
+            "stage": 3,
+            "question": "Why did orthodox Jewish migrants prefer small East End ‘sweating’ workshops over large English factories?",
+            "answer": "Yiddish was spoken at work and workshops closed from Friday dusk through Saturday to honour the Jewish Sabbath",
+            "explanation": "Small Jewish-run workshops accommodated Yiddish speech and Saturday Sabbath rest while working on Sundays."
           },
           {
-            "question": "From KT 2.2 (Lesson 6): What violent London apprentice riot attacked foreign merchants and artisans on 1 May 1517?",
-            "answer": "Evil May Day (1517)."
+            "stage": 4,
+            "question": "Which Whitechapel Road playhouse became famous as the packed Saturday-night home of London Yiddish theatre?",
+            "answer": "The Pavilion Theatre",
+            "explanation": "At 85 Whitechapel Road, the Pavilion Theatre staged Yiddish drama and music for decades."
           },
           {
-            "question": "From KT 1.1 (Lesson 1): What proportion of English land had passed into Norman baronial and Church hands by the 1086 Domesday Book?",
-            "answer": "Around 95 per cent (leaving barely 5 per cent in Anglo-Saxon hands)."
+            "stage": 5,
+            "question": "What was ‘key-money’ in late-Victorian Stepney and Whitechapel?",
+            "answer": "An illegal or informal upfront cash bribe demanded by landlords from desperate tenants just to obtain the key to a vacant room",
+            "explanation": "Cottage demolitions for railways and warehouses created acute room shortages that let landlords extract key-money."
+          },
+          {
+            "stage": 1,
+            "question": "Roughly how many Eastern European ‘Ashkenazi’ Jewish migrants settled permanently in Britain between 1881 and 1914?",
+            "answer": "120,000 to 150,000",
+            "explanation": "Between 120,000 and 150,000 Ashkenazi Jews settled permanently in Britain, roughly half in London’s East End."
+          },
+          {
+            "stage": 2,
+            "question": "Up to how many pupils attended the Jews’ Free School (JFS) on Bell Lane, Spitalfields—making it the largest school in the world?",
+            "answer": "Around 4,000 pupils",
+            "explanation": "Under long-serving headmaster Moses Angel, JFS educated up to 4,000 boys and girls at one time."
+          },
+          {
+            "stage": 3,
+            "question": "Which three trades employed the largest numbers of late-nineteenth-century Jewish workers in East London?",
+            "answer": "Tailoring/garments, boot-and-shoe making, and cabinet/furniture making",
+            "explanation": "Subdivided garment, boot, cap, and furniture workshops formed the economic backbone of Jewish Whitechapel."
+          },
+          {
+            "stage": 4,
+            "question": "Which Spitalfields-born author wrote the bestselling 1892 novel ‘Children of the Ghetto’?",
+            "answer": "Israel Zangwill",
+            "explanation": "Educated at JFS, Israel Zangwill portrayed Spitalfields’ tensions between orthodox tradition and modern English life."
+          },
+          {
+            "stage": 5,
+            "question": "Which Stepney Conservative MP helped lead anti-alien agitation alongside the British Brothers’ League from 1901?",
+            "answer": "Major William Evans-Gordon",
+            "explanation": "Elected for Stepney in 1900, Evans-Gordon allied with the British Brothers’ League to demand an Aliens Act."
           }
         ]
       },
@@ -19235,24 +19779,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 4.1 (Lesson 13): Which 1905 law introduced Britain’s first modern peacetime border checks on steerage passengers?",
-            "answer": "The Aliens Act (1905)."
+            "stage": 1,
+            "question": "Why is the ‘Aliens Act (1905)’ a major turning point in British migration history?",
+            "answer": "It introduced Britain’s first modern peacetime border inspections and power to refuse ‘undesirable’ poor steerage arrivals",
+            "explanation": "Passed under Arthur Balfour in 1905, it ended nearly eighty years of unrestricted Victorian entry."
           },
           {
-            "question": "From KT 4.1 (Lesson 13): Which 1948 law confirmed shared ‘Citizen of the United Kingdom and Colonies’ status across the Empire and Commonwealth?",
-            "answer": "The British Nationality Act (1948)."
+            "stage": 2,
+            "question": "Approximately how many Belgian civilians arrived in Britain as refugees after Germany invaded Belgium in 1914?",
+            "answer": "Around 250,000",
+            "explanation": "Supported by 2,500 local War Refugees Committees, ~250,000 Belgians sheltered in Britain during WWI before returning home by 1919."
           },
           {
-            "question": "From KT 4.1 (Lesson 13): How many Polish servicemen and dependants settled in Britain under the 1947 Polish Resettlement Act?",
-            "answer": "Around 160,000."
+            "stage": 3,
+            "question": "What legal status did the ‘British Nationality Act (1948)’ confirm for 800 million people across Britain and its Empire/Commonwealth?",
+            "answer": "Citizen of the United Kingdom and Colonies (CUKC), carrying full right to enter, live, and work in Britain",
+            "explanation": "Caribbean and South Asian arrivals between 1948 and 1962 entered Britain as full British citizens."
           },
           {
-            "question": "From KT 3.2 (Lesson 10): Which Bengali migrant opened Britain’s first Indian restaurant, the Hindoostanee Coffee House, in 1810?",
-            "answer": "Sake Dean Mahomed."
+            "stage": 4,
+            "question": "On what date did troopship ‘HMT Empire Windrush’ dock at Tilbury in Essex, becoming the symbol of post-war Caribbean migration?",
+            "answer": "22 June 1948",
+            "explanation": "Empire Windrush docked at Tilbury on 22 June 1948, two weeks before the NHS launched."
           },
           {
-            "question": "From KT 2.2 (Lesson 6): What legal status granted by royal letters patent gave early modern foreigners partial rights to own property?",
-            "answer": "Denization (becoming a denizen)."
+            "stage": 5,
+            "question": "What major European shift in May 2004 brought over 800,000 Polish, Lithuanian, and Central/Eastern European workers to Britain?",
+            "answer": "EU enlargement to eight Central/Eastern European ‘A8’ nations, with Britain granting immediate labour-market access",
+            "explanation": "Only Britain, Ireland, and Sweden opened labour markets immediately in May 2004, drawing hundreds of thousands of A8 workers."
+          },
+          {
+            "stage": 1,
+            "question": "Which vital humanitarian safeguard did Liberal MPs preserve inside the Aliens Act of 1905?",
+            "answer": "An asylum exemption protecting immigrants fleeing religious or political persecution",
+            "explanation": "Section 1(3) protected genuine political and religious refugees from refusal at port."
+          },
+          {
+            "stage": 2,
+            "question": "What was the 1938–39 ‘Kindertransport’?",
+            "answer": "A rescue mission after Kristallnacht bringing nearly 10,000 unaccompanied Jewish children from Nazi-occupied Central Europe to Britain",
+            "explanation": "Between December 1938 and September 1939, nearly 10,000 children arrived via Harwich and Liverpool Street Station."
+          },
+          {
+            "stage": 3,
+            "question": "How did the ‘Commonwealth Immigrants Act (1962)’ restrict Commonwealth migration—and what unintended effect did it produce?",
+            "answer": "It required scarce work vouchers, prompting workers already in Britain to bring wives and children permanently to ‘beat the ban’",
+            "explanation": "Before 1962 many solo workers planned to return home; voucher barriers turned temporary stays into permanent family settlement."
+          },
+          {
+            "stage": 4,
+            "question": "Which single national group actually formed the largest number of migrants living and working in post-war Britain in the 1950s–60s?",
+            "answer": "Irish migrants (over half a million working in construction, nursing, and manufacturing)",
+            "explanation": "Exempt from the 1962 Commonwealth Immigrants Act, Irish citizens remained Britain’s largest post-war migrant group."
+          },
+          {
+            "stage": 5,
+            "question": "How did post-2004 EU migration alter traditional ‘patterns of settlement’ inside Britain?",
+            "answer": "Alongside big cities, tens of thousands settled in rural farming and food-processing towns like Boston in Lincolnshire",
+            "explanation": "Horticulture, food packing, and logistics spread Eastern European communities into East Anglian and Lincolnshire market towns."
           }
         ]
       },
@@ -20686,24 +21270,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 4.2 (Lesson 14): Which two major areas of daily life were left OUT of the first Race Relations Act (1965) until 1968?",
-            "answer": "Housing and employment."
+            "stage": 1,
+            "question": "How many days after ‘HMT Empire Windrush’ docked at Tilbury (22 June 1948) did the National Health Service launch?",
+            "answer": "13 days later, on 5 July 1948",
+            "explanation": "Windrush (22 June 1948) and the NHS (5 July 1948) arrived within a fortnight, growing up side by side."
           },
           {
-            "question": "From KT 4.2 (Lesson 14): Who led the 1976–78 Grunwick film-processing strike in Willesden?",
-            "answer": "Jayaben Desai."
+            "stage": 2,
+            "question": "What triggered the deadly 1919 port race riots in Cardiff, Liverpool, Glasgow, South Shields, and London?",
+            "answer": "Post-WWI shipping unemployment and demobilised white sailors blaming Black, Arab, and Chinese seamen for scarce ship berths",
+            "explanation": "Five people died during the 1919 riots, including Jamaican seaman Charles Wotten in Liverpool."
           },
           {
-            "question": "From KT 4.1 (Lesson 13): On what exact date did HMT Empire Windrush dock at Tilbury in Essex?",
-            "answer": "22 June 1948."
+            "stage": 3,
+            "question": "What did Britain’s first ‘Race Relations Act (1965)’ make unlawful—and what two major areas did it leave out?",
+            "answer": "It outlawed racial discrimination in public places (pubs, hotels, transport), but left out housing and employment",
+            "explanation": "Housing and employment were only brought under anti-discrimination law by the second Race Relations Act in 1968."
           },
           {
-            "question": "From KT 3.3 (Lesson 11): Which constituency elected Irish Nationalist MP T.P. O’Connor from 1885 to 1929?",
-            "answer": "Liverpool Scotland."
+            "stage": 4,
+            "question": "Who led the famous 1976–78 ‘Grunwick Strike’ in Willesden, uniting British trade unions behind East African Asian women workers?",
+            "answer": "Jayaben Desai",
+            "explanation": "Jayaben Desai’s two-year leadership won mass TUC, miners’, and postal-worker solidarity."
           },
           {
-            "question": "From KT 1.3 (Lesson 4): In what year did the Great Heathen Army capture Anglo-Saxon York (Eoforwic), renaming it Jorvik?",
-            "answer": "November 866."
+            "stage": 5,
+            "question": "Which German-Jewish refugee neurologist at Stoke Mandeville Hospital founded the Paralympic Games movement in 1948?",
+            "answer": "Sir Ludwig Guttmann",
+            "explanation": "Fleeing Nazi Breslau in 1939, Dr Ludwig Guttmann revolutionised spinal-injury rehabilitation and launched the 1948 Stoke Mandeville Games."
+          },
+          {
+            "stage": 1,
+            "question": "By the 1970s, roughly what proportion of all NHS hospital doctors had qualified overseas (especially in India, Pakistan, Sri Lanka, and Bangladesh)?",
+            "answer": "Over 30 per cent (around one-third)",
+            "explanation": "Overseas-qualified South Asian doctors were particularly vital in general practice, geriatrics, and northern/Midlands hospitals."
+          },
+          {
+            "stage": 2,
+            "question": "Which Conservative Shadow Cabinet MP was sacked by Edward Heath after delivering his inflammatory April 1968 ‘Rivers of Blood’ speech in Birmingham?",
+            "answer": "Enoch Powell",
+            "explanation": "Powell’s 20 April 1968 speech inflamed street hostility and boosted support for tighter immigration controls."
+          },
+          {
+            "stage": 3,
+            "question": "How did the ‘Race Relations Act (1976)’ strengthen earlier 1965 and 1968 laws?",
+            "answer": "It outlawed indirect discrimination and created the Commission for Racial Equality (CRE) with investigative powers",
+            "explanation": "Banning rules that unfairly disadvantaged minority groups in practice (‘indirect discrimination’) was a major legal advance."
+          },
+          {
+            "stage": 4,
+            "question": "Why was the July 1977 solidarity march outside Grunwick a turning point in British labour history?",
+            "answer": "Around 20,000 mostly white trade unionists—including Yorkshire miners and local postmen—marched in support of South Asian women strikers",
+            "explanation": "After earlier union indifference in 1965–74, Grunwick forged lasting anti-racist solidarity inside the British labour movement."
+          },
+          {
+            "stage": 5,
+            "question": "Which Somalia-born British distance runner won four Olympic gold medals in the 5,000m and 10,000m at London 2012 and Rio 2016?",
+            "answer": "Sir Mo Farah",
+            "explanation": "Arriving in West London aged eight, Mo Farah became Britain’s most decorated Olympic track athlete."
           }
         ]
       },
@@ -22135,24 +22759,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 4.3 (Lesson 15): On what exact date in 1963 did the Bristol Omnibus Company lift its colour bar?",
-            "answer": "28 August 1963."
+            "stage": 1,
+            "question": "Roughly how many Caribbean migrants lived in Bristol by 1962, and which island did around 90 per cent come from?",
+            "answer": "Around 3,000 residents, roughly 90 per cent from Jamaica",
+            "explanation": "Around 3,000 Caribbean citizens lived in early-1960s Bristol, predominantly from rural and urban Jamaica."
           },
           {
-            "question": "From KT 4.3 (Lesson 15): Who was hired in September 1963 as Bristol’s first non-white bus conductor?",
-            "answer": "Raghbir Singh."
+            "stage": 2,
+            "question": "Who owned the ‘Bristol Omnibus Company’ in 1963 when it enforced a strict ban on Black bus crews?",
+            "answer": "The British government (nationalised since 1950 under the state Transport Holding Company)",
+            "explanation": "Public ownership made the company’s open racial bar a sharp embarrassment to Westminster ministers."
           },
           {
-            "question": "From KT 4.2 (Lesson 14): Which 1999 public inquiry into Stephen Lawrence’s murder defined ‘institutional racism’?",
-            "answer": "The Macpherson Report (Sir William Macpherson)."
+            "stage": 3,
+            "question": "Which four Jamaican Bristolians founded the ‘West Indian Development Council (WIDC)’ to challenge discrimination in the city?",
+            "answer": "Roy Hackett, Owen Henry, Audley Evans, and Prince Brown",
+            "explanation": "Dissatisfied with older passive associations, Hackett, Henry, Evans, and Brown formed WIDC and recruited Paul Stephenson."
           },
           {
-            "question": "From KT 3.2 (Lesson 10): Which Polish-Belarusian Jewish refugee opened a Penny Bazaar in Leeds Market in 1884, founding Marks & Spencer?",
-            "answer": "Michael Marks."
+            "stage": 4,
+            "question": "On what historic date—coinciding with Martin Luther King Jr’s ‘I Have a Dream’ speech—did Bristol Omnibus announce the end of the colour bar?",
+            "answer": "28 August 1963",
+            "explanation": "Following a 500-strong TGWU mass vote on 27 August, Ian Patey declared the colour bar dead on 28 August 1963."
           },
           {
-            "question": "From KT 2.3 (Lesson 8): Which Spitalfields street still displays high-windowed 1720s townhouses built for master Huguenot silk weavers?",
-            "answer": "Fournier Street."
+            "stage": 5,
+            "question": "What did Paul Stephenson do at Bristol’s Bay Horse pub in 1964 that further highlighted the need for the 1965 Race Relations Act?",
+            "answer": "He staged a peaceful one-man sit-in after the manager refused to serve him half a pint because of his skin colour, winning arrest dismissal and headlines",
+            "explanation": "Stephenson’s 1964 Bay Horse sit-in directly demonstrated why public-house colour bars had to be outlawed in the 1965 Act."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Caribbean families in 1950s Bristol cluster heavily in the inner-city district of ‘St Paul’s’?",
+            "answer": "Council waiting-list barriers and private suburban ‘No Coloureds’ housing and mortgage bans left war-damaged St Paul’s terraces one of the few accessible areas",
+            "explanation": "Housing discrimination pushed families to pool ‘pardner’ savings for multi-occupied terraces around Grosvenor Road."
+          },
+          {
+            "stage": 2,
+            "question": "What hypocritical employment pattern did the Bristol Omnibus Company operate before August 1963?",
+            "answer": "It hired Black workers in lower-paid hidden depot canteens and maintenance sheds, while barring them from better-paid visible driver and conductor posts",
+            "explanation": "Excluding Black staff strictly from public-facing platform roles proved the bar was about status, pay, and prejudice."
+          },
+          {
+            "stage": 3,
+            "question": "Which 1955–56 American civil-rights protest directly inspired Paul Stephenson and WIDC to boycott Bristol’s buses?",
+            "answer": "Rosa Parks and the Montgomery Bus Boycott in Alabama",
+            "explanation": "Stephenson had visited the United States and adapted Montgomery’s peaceful direct-action strategy to Bristol."
+          },
+          {
+            "stage": 4,
+            "question": "Who stepped onto a Bristol bus on 17 September 1963 as the company’s very first non-white conductor?",
+            "answer": "Raghbir Singh, a Punjabi-born Sikh university graduate",
+            "explanation": "Raghbir Singh was joined days later by Jamaican conductors Norman Samuels and Norris Edwards and Pakistani crews."
+          },
+          {
+            "stage": 5,
+            "question": "Which Jamaican-born nurse and Bristol’s first Community Relations Officer co-founded the St Paul’s Festival (now Carnival) in 1968?",
+            "answer": "Carmen Beckford MBE",
+            "explanation": "Arriving aged seventeen to train as an NHS midwife, Carmen Beckford co-founded St Paul’s Festival in 1968."
           }
         ]
       },
@@ -23591,24 +24255,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 4.3 (Lesson 16): Why did Leicester City Council’s 15 September 1972 advert in the ‘Uganda Argus’ backfire?",
-            "answer": "Warning Ugandan Asians away alerted families that Leicester already had a settled Asian community, drawing 10,000+ arrivals."
+            "stage": 1,
+            "question": "Which traditional Leicester industries first attracted Punjabi, Gujarati, and Kashmiri workers between 1945 and 1967?",
+            "answer": "Hosiery, knitwear, boot-and-shoe manufacturing, and light engineering",
+            "explanation": "Prosperous East Midlands textile, shoe, and engineering factories had acute post-war labour shortages."
           },
           {
-            "question": "From KT 4.3 (Lesson 16): What nickname did Leicester’s revitalised Belgrave Road shopping street earn?",
-            "answer": "The ‘Golden Mile’."
+            "stage": 2,
+            "question": "Who ordered the sudden 90-day expulsion of Uganda’s entire Asian population on 4 August 1972?",
+            "answer": "Ugandan military dictator Idi Amin",
+            "explanation": "Idi Amin confiscated Asian businesses and bank accounts, allowing departing families barely £55 and one suitcase."
           },
           {
-            "question": "From KT 4.3 (Lesson 15): Which young Boys’ Brigade officer’s cancelled April 1963 interview triggered the Bristol Bus Boycott?",
-            "answer": "Guy Bailey."
+            "stage": 3,
+            "question": "What triggered the twelve-week ‘Imperial Typewriters Strike’ in Leicester in May 1974?",
+            "answer": "500 mostly South Asian women and men walked out over higher output targets, lower bonuses than white staff, and local TGWU refusal to allow Asian shop stewards",
+            "explanation": "Imperial Typewriters exposed dual discrimination by factory managers and local union officials."
           },
           {
-            "question": "From KT 4.1 (Lesson 13): Which July 1948 Act confirmed ‘Citizen of the United Kingdom and Colonies’ status across the Empire and Commonwealth?",
-            "answer": "The British Nationality Act (1948)."
+            "stage": 4,
+            "question": "What invisible advantages helped Ugandan and Kenyan Asian families launch businesses rapidly despite arriving with £55?",
+            "answer": "Fluent English, professional/clerical education, commercial retail know-how, and close extended-family pooling of capital",
+            "explanation": "Human and social capital enabled rapid recovery from complete material confiscation."
           },
           {
-            "question": "From KT 3.3 (Lesson 12): What was ‘key-money’ in late-nineteenth-century Whitechapel and Stepney?",
-            "answer": "An upfront cash bribe demanded by landlords from desperate tenants just to obtain the key to a scarce room."
+            "stage": 5,
+            "question": "What global distinction do Leicester’s annual ‘Diwali’ celebrations on Belgrave Road hold?",
+            "answer": "They are the largest Diwali street celebrations anywhere outside India, drawing 35,000–40,000 visitors",
+            "explanation": "Co-sponsored by the council since 1983, Leicester’s Diwali switch-on and Diwali Day attract massive diverse crowds."
+          },
+          {
+            "stage": 1,
+            "question": "In which inner-city Leicester district did early post-1945 South Asian factory workers settle first?",
+            "answer": "Highfields (and Spinney Hills)",
+            "explanation": "Affordable Victorian terraces in Highfields lay close to the city station and hosiery factories."
+          },
+          {
+            "stage": 2,
+            "question": "Roughly how many UK-passport-holding Ugandan Asian refugees did Edward Heath’s British government admit in autumn 1972?",
+            "answer": "Around 27,000 to 28,000",
+            "explanation": "Honouring their UK passports, Heath’s government airlifted ~27,000–28,000 Ugandan Asians to Britain while Canada and India took others."
+          },
+          {
+            "stage": 3,
+            "question": "How close did the far-right ‘National Front’ come to winning seats on Leicester City Council in the May 1976 local elections?",
+            "answer": "It won 18.5 per cent of the vote (43,733 votes), missing a council seat in Abbey Ward by just 63 votes",
+            "explanation": "1976 marked the dangerous high-water mark of National Front electoral support in Leicester."
+          },
+          {
+            "stage": 4,
+            "question": "What had Leicester City Council originally planned for the run-down ‘Belgrave’ neighbourhood before Ugandan Asian families bought and renovated its terraces?",
+            "answer": "Widespread slum-clearance demolition",
+            "explanation": "Owner-occupier renovation and council improvement grants saved thousands of Victorian terraces from the bulldozer."
+          },
+          {
+            "stage": 5,
+            "question": "What double political milestone did Leicester reach in 1987?",
+            "answer": "Inaugurating its first Asian Lord Mayor (Gordhan Parmar) and electing Keith Vaz as Labour MP for Leicester East",
+            "explanation": "1987 cemented British Asian leadership in both Leicester Town Hall and Westminster."
           }
         ]
       },
@@ -23974,31 +24678,35 @@
             "wordBank": "Houses in Multiple Occupation (HMOs) &bull; Colville & Golborne &bull; 1957 Rent Act &bull; Peter Rachman &bull; furnished tenancies &bull; Rent Tribunal &bull; 5-year council residency rule &bull; colour bar",
             "sources": [
               {
-                "id": "mb_l17_ep_src_a",
+                "id": "mb_l17_wb_source_a",
                 "letter": "A",
+                "type": "visual",
+                "title": "Source A: Photograph of multi-storey Victorian stucco terraced houses converted into flats and multi-occupied rooms in Notting Hill (W11).",
+                "provenance": "Modern street-level heritage photograph of North Kensington terraced housing stock originally erected in the 1850s–1860s (Wikimedia Commons, CC BY-SA 2.0).",
+                "citation": "Multi-storey Victorian stucco terraces in North Kensington / Notting Hill W11 (Wikimedia Commons, CC BY-SA 2.0).",
+                "image": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
+                "image_url": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
+                "src": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
+                "content": "[Visual Photograph: Colour street photograph looking up at four- and five-storey pastel stucco-fronted Victorian terraced houses in Notting Hill, showing tall upper windows, classical porch columns, narrow basement stairs, and modern cars parked along the kerb.]",
+                "text": "[Visual Photograph: Four- and five-storey pastel Victorian terraced houses in Notting Hill showing tall upper storeys, porch columns, basement stairs, and modern parked cars.]",
+                "caption": "Four- and five-storey Victorian terraced houses in Notting Hill W11 — grand single-family townhouses that landlords subdivided into overcrowded HMOs in the 1950s.",
+                "studio_voice_label": "Source A: Photograph of multi-st…"
+              },
+              {
+                "id": "mb_l17_wb_source_b",
+                "letter": "B",
                 "type": "written",
-                "title": "Source A: From Pearl Jephcott, A Troubled Area: Notes on Notting Hill, a sociological fieldwork study of North Kensington published in 1964.",
+                "title": "Source B: From Pearl Jephcott, A Troubled Area: Notes on Notting Hill, a sociological fieldwork study of North Kensington published in 1964.",
                 "provenance": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
                 "citation": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
                 "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
                 "text": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
                 "studio_audio": "/audio/sources/migrants_britain/lesson_17_sB.mp3",
-                "studio_voice_label": "Social Researcher Pearl Jephcott…"
-              },
-              {
-                "id": "mb_l17_ep_src_b",
-                "letter": "B",
-                "type": "written",
-                "title": "Source B: From an oral history interview with a Trinidadian railway worker recalling renting from Peter Rachman in St Stephen’s Gardens in 1958.",
-                "provenance": "Recorded for a North Kensington community history project in the 1990s.",
-                "citation": "Recorded for a North Kensington community history project in the 1990s.",
-                "content": "Every boarding-house card in Paddington and Hammersmith said “No Coloureds” or “Europeans Only”. When you went to Rachman’s office on Westbourne Grove, he never asked your colour so long as Friday’s five pounds was paid on the nail. Yet rain dripped onto our baby’s cot, Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.",
-                "text": "Every boarding-house card in Paddington and Hammersmith said “No Coloureds” or “Europeans Only”. When you went to Rachman’s office on Westbourne Grove, he never asked your colour so long as Friday’s five pounds was paid on the nail. Yet rain dripped onto our baby’s cot, Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_17_ep2_sB.mp3",
-                "studio_voice_label": "From an oral history interview w…"
+                "studio_voice_label": "Social Researcher Pearl Jephcott…",
+                "provenance_clue": "Sociological field observation published in 1964 from LSE interviews across Colville and Golborne wards, naming exact room counts, rents, and Rent Tribunal fears."
               }
             ],
-            "model": "<p><strong>Source A</strong> is highly useful for investigating Caribbean housing problems in Notting Hill because it supplies precise, quantitative room-by-room evidence of conditions inside Houses in Multiple Occupation (HMOs). Jephcott documents thirty residents crammed into eleven rooms of one Victorian Colville house with zero baths, one basement cold tap, and an unbolted yard toilet, while paying £4 10s weekly for nominally “furnished” rooms. From contextual knowledge, Kensington Borough Council’s five-year residency barrier excluded newcomers from council housing, while landlords deliberately added minimal furniture because furnished tenancies lacked statutory security at the Rent Tribunal. As a systematic 1962–63 door-to-door fieldwork survey by an independent LSE sociologist rather than sensational journalism, Source A provides objective, representative evidence of physical squalor—though as an outsider’s snapshot it captures less of the emotional fear of daily intimidation.</p><p><strong>Source B</strong> is equally valuable because it illuminates the human mechanics of racial exclusion and ‘Rachmanism’ around St Stephen’s Gardens in 1958. The Trinidadian railway worker reveals why hardworking migrants ended up in Rachman’s empire: widespread “No Coloureds” signs across West London gave Rachman a captive market paying £5 weekly for leaking rooms, while Alsatian dogs harassed rent-controlled white sitting tenants out under the 1957 Rent Act’s decontrol loophole and summary padlock changes deterred complaints. Although recorded decades later from personal memory of one street, cross-checking Source B’s testimony against Source A’s survey data gives a complete picture of both physical HMO overcrowding and ruthless landlord exploitation.</p>",
+            "model": "<p><strong>Source A</strong> is useful for showing the physical structure of Notting Hill’s mid-Victorian terraced housing stock that shaped post-war overcrowding. Looking at the four- and five-storey stucco houses, pupils can see tall individual floors and sunken basements that had originally been designed for wealthy Victorian single-family households with servants. From contextual knowledge, once middle-class residents moved out after the Second World War, landlords such as Peter Rachman bought decaying leases around Colville Terrace and Powis Square and subdivided each floor into high-rent single rooms following the 1957 Rent Act. However, because Source A is a modern street photograph showing repainted, affluent gentrified exteriors, it cannot reveal internal slum disrepair, leaking roofs, or shared basement cold taps inside 1950s HMOs.</p><p><strong>Source B</strong> is exceptionally useful because it provides direct, quantitative interior evidence from sociologist Pearl Jephcott’s 1962–63 fieldwork in Colville and Golborne wards. She documents nineteen adults and eleven children squeezed into eleven rooms with one basement cold tap, no bath, an unbolted yard toilet, and £4 10s weekly “furnished” rents designed to dodge the Rent Tribunal. Published by the LSE North Kensington Family Study in 1964 with the explicit purpose of prompting civic reform and charitable action like Bruce Kenrick’s Notting Hill Housing Trust, Source B’s exact contemporary measurements make it highly reliable.</p>",
             "scaffolding": {
               "acronym": "2 Paragraphs (Source A + Source B): Content + W11 Own Knowledge + Provenance (NOP) • 12 mins",
               "button_label": "Starters & Word Bank",
@@ -24060,14 +24768,14 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (Notting Hill Booklet)",
-            "question": "2(b). Study Source A. How could you follow up Source A to find out more about housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Complete all four parts: (i) Detail in Source A that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source B. How could you follow up Source B to find out more about housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard… paying four pounds ten shillings a week”",
               "question_ask": "How widespread were unhygienic HMO conditions and extortionate furnished rents across all streets of North Kensington in the late 1950s?",
               "source_type": "Royal Borough of Kensington Public Health / Sanitary Inspectors’ house-inspection registers and North Kensington Rent Tribunal case records (1957–63).",
               "how_helps": "Sanitary inspection registers record street-by-street numbers of HMOs lacking baths, hot water, or safe sanitation across Colville and Golborne, while Rent Tribunal files show actual weekly rents charged and complaints lodged against landlords."
             },
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong> “There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard… paying four pounds ten shillings a week”</p><p><strong>Question I would ask:</strong> How widespread were unhygienic HMO conditions and extortionate furnished rents across all streets of North Kensington in the late 1950s?</p><p><strong>What type of source I could use:</strong> Royal Borough of Kensington Public Health / Sanitary Inspectors’ house-inspection registers and North Kensington Rent Tribunal case records (1957–63).</p><p><strong>How this might help answer my question:</strong> Sanitary inspection registers record street-by-street numbers of HMOs lacking baths, hot water, or safe sanitation across Colville and Golborne, while Rent Tribunal files show actual weekly rents charged and complaints lodged against landlords.</p>",
+            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”</p><p><strong>Question I would ask:</strong> How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?</p><p><strong>What type of source I could use:</strong> Royal Borough of Kensington Public Health / Sanitary Inspector reports, Rent Tribunal case registers, and early Notting Hill Housing Trust (NHHT) purchase ledgers (1958–64, RBKC Local Studies Archive).</p><p><strong>How this might help answer my question:</strong> Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how effectively landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints.</p>",
             "scaffolding": {
               "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
               "button_label": "4-Step Chain Guide",
@@ -24114,7 +24822,28 @@
                 "text": "<p><strong>Detail in Source A that I would follow up:</strong> “There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard… paying four pounds ten shillings a week”</p><p><strong>Question I would ask:</strong> How widespread were unhygienic HMO conditions and extortionate furnished rents across all streets of North Kensington in the late 1950s?</p><p><strong>What type of source I could use:</strong> Royal Borough of Kensington Public Health / Sanitary Inspectors’ house-inspection registers and North Kensington Rent Tribunal case records (1957–63).</p><p><strong>How this might help answer my question:</strong> Sanitary inspection registers record street-by-street numbers of HMOs lacking baths, hot water, or safe sanitation across Colville and Golborne, while Rent Tribunal files show actual weekly rents charged and complaints lodged against landlords.</p>",
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
               }
-            }
+            },
+            "sources": [
+              {
+                "id": "mb_l17_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From Pearl Jephcott, A Troubled Area: Notes on Notting Hill, a sociological fieldwork study of North Kensington published in 1964.",
+                "provenance": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
+                "citation": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
+                "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
+                "text": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_17_sB.mp3",
+                "studio_voice_label": "Social Researcher Pearl Jephcott…",
+                "provenance_clue": "Sociological field observation published in 1964 from LSE interviews across Colville and Golborne wards, naming exact room counts, rents, and Rent Tribunal fears."
+              }
+            ],
+            "followUpParts": [
+              "“Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”",
+              "How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?",
+              "Royal Borough of Kensington Public Health / Sanitary Inspector reports, Rent Tribunal case registers, and early Notting Hill Housing Trust (NHHT) purchase ledgers (1958–64, RBKC Local Studies Archive).",
+              "Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how effectively landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints."
+            ]
           }
         ]
       },
@@ -24471,7 +25200,9 @@
             "def": "Notorious Notting Hill slum landlord (1919–62) who used intimidation and shell companies."
           }
         ]
-      }
+      },
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 4–7",
+      "key_individual": "org_notting_hill_housing_trust"
     },
     {
       "id": "lesson_18",
@@ -25135,24 +25866,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 5.1 (Lesson 17): Which 1957 housing law removed rent caps on vacated flats, encouraging ‘Rachmanism’?",
-            "answer": "The Rent Act (1957)."
+            "stage": 1,
+            "question": "Which part of the Royal Borough of Kensington did Notting Hill (W11/W10) occupy, and how did its social character compare with South Kensington?",
+            "answer": "Working-class North Kensington—marked by multi-occupied Victorian slums and poverty, in sharp contrast to wealthy South Kensington",
+            "explanation": "North Kensington’s decaying 1850s terraces around Colville and Golborne suffered some of London’s worst post-war poverty."
           },
           {
-            "question": "From KT 5.1 (Lesson 17): Who founded the Notting Hill Housing Trust in 1963 and co-founded Shelter in 1966?",
-            "answer": "Reverend Bruce Kenrick."
+            "stage": 2,
+            "question": "What does the housing abbreviation ‘HMO’ stand for in Notting Hill?",
+            "answer": "House in Multiple Occupation (or house of multiple occupation)",
+            "explanation": "Large Victorian townhouses were split into ten or more separately rented single furnished rooms."
           },
           {
-            "question": "From KT 5.1 (Lesson 17): Why couldn’t newly arrived Caribbean citizens join Kensington Borough Council’s flat waiting list?",
-            "answer": "Kensington required at least five years’ prior residency in the borough."
+            "stage": 3,
+            "question": "How did the Conservative government’s ‘Rent Act (1957)’ unintentionally reward ruthless slum landlords?",
+            "answer": "It removed rent caps whenever controlled sitting tenants vacated, giving landlords a huge financial incentive to harass protected tenants out",
+            "explanation": "‘Creeping decontrol’ meant emptying a £1-a-week controlled flat let a landlord split it into four £5-a-week rooms."
           },
           {
-            "question": "From KT 4.2 (Lesson 14): Where did London Transport open a direct overseas recruiting office in 1956?",
-            "answer": "Bridgetown, Barbados."
+            "stage": 4,
+            "question": "Who founded the charitable ‘Notting Hill Housing Trust (NHHT)’ in late 1963 to buy and renovate multi-occupied slum houses?",
+            "answer": "Reverend Bruce Kenrick",
+            "explanation": "Church of Scotland minister Bruce Kenrick launched NHHT in 1963 and rehoused nearly 1,000 people in its first five years."
           },
           {
-            "question": "From KT 3.1 (Lesson 9): Which formerly enslaved writer published his bestselling ‘Interesting Narrative’ in London in 1789?",
-            "answer": "Olaudah Equiano."
+            "stage": 5,
+            "question": "How did Caribbean shoppers and traders change the central food section of ‘Portobello Road market’ in the 1950s–60s?",
+            "answer": "Stalls and shops began importing and selling yams, green bananas, plantain, sweet potatoes, dasheen, okra, and saltfish",
+            "explanation": "Caribbean ingredients made Portobello Road and Golborne Road culinary anchors for West London’s Black community."
+          },
+          {
+            "stage": 1,
+            "question": "Why did nearby transport and hospital hubs make Notting Hill an attractive base for newly arrived Caribbean workers?",
+            "answer": "Proximity to Paddington Station, St Mary’s Hospital, and Westbourne Park Underground/bus depots",
+            "explanation": "Early-morning shift workers on trains, buses, and hospital wards needed rooms within walking or short Tube distance."
+          },
+          {
+            "stage": 2,
+            "question": "Why could newly arrived Caribbean British citizens NOT simply rent a Kensington Borough Council flat in the 1950s?",
+            "answer": "Kensington Council required at least five years’ prior residency in the borough even to join its long waiting list",
+            "explanation": "Strict residency points rules locked recent arrivals out of municipal housing throughout the 1950s."
+          },
+          {
+            "stage": 3,
+            "question": "Which notorious Notting Hill slum landlord gave his name to the dictionary term ‘Rachmanism’?",
+            "answer": "Peter Rachman",
+            "explanation": "Polish-born Perec ‘Peter’ Rachman controlled over eighty houses and clubs around St Stephen’s Gardens and Powis Square before dying in 1962."
+          },
+          {
+            "stage": 4,
+            "question": "How did the Notting Hill Housing Trust turn £500 donations into renovated family homes?",
+            "answer": "It combined public donations with council mortgage loans to purchase decaying townhouses, install kitchens and bathrooms, and charge fair rents",
+            "explanation": "Charitable renovation preserved W11’s Victorian streetscape while giving families clean, secure homes."
+          },
+          {
+            "stage": 5,
+            "question": "What simultaneous cultural trend transformed the southern end of Portobello Road during the late 1950s and 1960s?",
+            "answer": "London’s ‘Swinging Sixties’ antiques arcades, vintage fashion stalls, photographers, and bohemian music culture",
+            "explanation": "Fashionable Swinging Sixties visitors mingled just streets away from overcrowded Colville tenements."
           }
         ]
       },
@@ -25518,31 +26289,35 @@
             "wordBank": "shebeens &bull; blues parties &bull; Duke Vin & Count Suckle &bull; Swinging Sixties &bull; pardner (sou-sou) schemes &bull; weekly hand & draw &bull; Frank Crichlow &bull; El Rio & All Saints Road &bull; Portobello Road market",
             "sources": [
               {
-                "id": "mb_l18_ep_src_a",
+                "id": "mb_l18_wb_source_a",
                 "letter": "A",
+                "type": "visual",
+                "title": "Source A: Street photograph looking along Talbot Road toward All Saints Church tower at the All Saints Road and Portobello music junction, Notting Hill (W11).",
+                "provenance": "Geograph / Wikimedia Commons architectural photograph by Robert Lamb (November 2010, CC BY-SA 2.0) depicting All Saints Church tower and West London independent record shops.",
+                "citation": "All Saints Church and Talbot Road / All Saints Road music quarter, Notting Hill (Wikimedia Commons, CC BY-SA 2.0).",
+                "image": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
+                "image_url": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
+                "src": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
+                "content": "[Visual Photograph: Street view looking east toward the tall Gothic stone tower of All Saints Church in Notting Hill, flanked by brick Victorian terraced shopfronts including an independent record shop, modern CCTV pole, and upper-floor flats.]",
+                "text": "[Visual Photograph: Gothic tower of All Saints Church framed by Victorian terraced shopfronts and independent record store in Notting Hill W11.]",
+                "caption": "All Saints Church tower and Talbot Road shopfronts beside All Saints Road — the physical streetscape that anchored Caribbean music, shops, and the Mangrove Restaurant.",
+                "studio_voice_label": "Source A: Street photograph look…"
+              },
+              {
+                "id": "mb_l18_wb_source_b",
+                "letter": "B",
                 "type": "written",
-                "title": "Source A: From an internal Metropolitan Police F Division report on Saturday-night ‘blues parties’ in North Kensington (1961).",
+                "title": "Source B: From an internal Metropolitan Police F Division report on Saturday-night ‘blues parties’ in North Kensington (1961).",
                 "provenance": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
                 "citation": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
                 "content": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
                 "text": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
                 "studio_audio": "/audio/sources/migrants_britain/lesson_18_sC.mp3",
-                "studio_voice_label": "Notting Hill Police Officer’s Re…"
-              },
-              {
-                "id": "mb_l18_ep_src_b",
-                "letter": "B",
-                "type": "written",
-                "title": "Source B: From an oral history interview with a Jamaican bus conductor at Westbourne Park Garage recalling community life around Ladbroke Grove and All Saints Road in the early 1960s.",
-                "provenance": "Recorded for a West London community archive in 1998.",
-                "citation": "Recorded for a West London community archive in 1998.",
-                "content": "Barclays on Ladbroke Grove wouldn’t lend a Black conductor a penny for a mortgage, and half the local pubs looked through you at the bar. So twenty of us at the garage threw a five-pound pardner hand every Friday to buy our own houses, bought yams on Portobello on Saturday morning, ate Frank Crichlow’s rice and peas on Westbourne Park Road, and danced to Count Suckle’s sound system at night.",
-                "text": "Barclays on Ladbroke Grove wouldn’t lend a Black conductor a penny for a mortgage, and half the local pubs looked through you at the bar. So twenty of us at the garage threw a five-pound pardner hand every Friday to buy our own houses, bought yams on Portobello on Saturday morning, ate Frank Crichlow’s rice and peas on Westbourne Park Road, and danced to Count Suckle’s sound system at night.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_18_ep2_sB.mp3",
-                "studio_voice_label": "From an oral history interview w…"
+                "studio_voice_label": "Notting Hill Police Officer’s Re…",
+                "provenance_clue": "Internal Metropolitan Police F Division observation report (MEPO 2, 1961) — reliable for underground party locations, music equipment, and crowd size, yet framed around unlicensed disorder."
               }
             ],
-            "model": "<p><strong>Source A</strong> is valuable for an enquiry into Caribbean cultural influence in Notting Hill because it documents the vibrancy and cross-cultural pull of unlicensed basement ‘shebeens’ and blues parties around Powis Terrace and Talbot Road in 1961. It confirms custom-built amplified sound systems—pioneered locally by Duke Vin and Count Suckle—playing imported Jamaican ska/bluebeat until 4 a.m., serving curried goat, and drawing young white Londoners during the ‘Swinging Sixties’. From contextual knowledge, these basement venues emerged because West End clubs enforced colour bars and 11 p.m. pub closing ignored shift workers. Evaluating provenance, as an internal F Division police report (MEPO 2) compiled to justify licensing raids, Source A reliably records street locations and crowd sizes, yet frames creative Caribbean entertainment purely as a policing nuisance and omits daytime self-help.</p><p><strong>Source B</strong> strongly complements Source A by supplying an insider’s view of holistic economic and cultural self-reliance around Westbourne Park and All Saints Road. The Jamaican conductor explains how exclusion by Barclays Bank and local pubs prompted twenty garage colleagues to pool £5 Friday ‘pardner’ hands into interest-free lump ‘draws’ for house deposits, alongside buying yams at Portobello Road market and dining at Frank Crichlow’s El Rio cafe. Although recalled in 1998 from memory, its detail aligns precisely with W11 historical context—proving together with Source A that Caribbean residents transformed Notting Hill’s food, music, nightlife, and homeownership despite institutional barriers.</p>",
+            "model": "<p><strong>Source A</strong> is useful for an enquiry into Caribbean cultural influence around All Saints Road because it preserves the tight Victorian streetscape of terraced ground-floor shops, basement levels, and All Saints Church that formed the heart of W11’s Black cultural quarter. The survival of independent record shops along Talbot Road highlights Notting Hill’s long legacy of Caribbean ska, bluebeat, and reggae music pioneered by sound-system operators like Count Suckle and Duke Vin and promoted beside Portobello stalls. Contextual knowledge confirms that All Saints Road also housed the Apollo Club, Calypso and Colherne cafes, and Frank Crichlow’s El Rio and Mangrove restaurants. As a 2010 colour street photograph, however, Source A reveals later urban continuity rather than direct 1950s–60s interiors or night-time ‘blues party’ crowds.</p><p><strong>Source B</strong> is highly useful for documenting 1960s basement culture and police attitudes inside Notting Hill. In this 1961 Metropolitan Police F Division report (TNA MEPO 2), officers record 40 to 80 Black Londoners and young white women packing basement flats on Powis Terrace and Talbot Road until 4 a.m., dancing to custom-built amplified gramophones playing imported Jamaican records over curried goat and bottled beer. Written internally to justify licensing patrols rather than public propaganda, Source B candidly reveals both why ‘blues parties’ flourished amid West End colour bars and why police hostility toward Caribbean venues intensified.</p>",
             "scaffolding": {
               "acronym": "2 Paragraphs (Source A + Source B): Content + W11 Own Knowledge + Provenance (NOP) • 12 mins",
               "button_label": "Starters & Word Bank",
@@ -25604,14 +26379,14 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (Notting Hill Booklet)",
-            "question": "2(b). Study Source A. How could you follow up Source A to find out more about the policing of Caribbean cafes, shebeens, and clubs in Notting Hill in the 1960s? Complete all four parts: (i) Detail in Source A that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source B. How could you follow up Source B to find out more about the policing of Caribbean cafes, shebeens, and clubs in Notting Hill in the 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“Uniform patrols pay frequent visits to break up these noisy gatherings.”",
               "question_ask": "How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or offences?",
               "source_type": "Notting Hill Police Station (F Division) search-warrant registers and Marylebone Magistrates’ Court charge sheets (MEPO files, 1960–70), paired with West Indian Gazette reports.",
               "how_helps": "Search-warrant registers record exact dates, addresses (such as 8 All Saints Road), officers involved, and whether contraband was found—revealing whether raids were proportionate law enforcement or targeted harassment."
             },
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”</p><p><strong>Question I would ask:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or offences?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) search-warrant registers and Marylebone Magistrates’ Court charge sheets (MEPO files, 1960–70), paired with West Indian Gazette reports.</p><p><strong>How this might help answer my question:</strong> Search-warrant registers record exact dates, addresses (such as 8 All Saints Road), officers involved, and whether contraband was found—revealing whether raids were proportionate law enforcement or targeted harassment.</p>",
+            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”</p><p><strong>Question I would ask:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, The National Archives MEPO 2 & RBKC Archives).</p><p><strong>How this might help answer my question:</strong> Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately compared with white pubs.</p>",
             "scaffolding": {
               "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
               "button_label": "4-Step Chain Guide",
@@ -25658,7 +26433,28 @@
                 "text": "<p><strong>Detail in Source A that I would follow up:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”</p><p><strong>Question I would ask:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or offences?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) search-warrant registers and Marylebone Magistrates’ Court charge sheets (MEPO files, 1960–70), paired with West Indian Gazette reports.</p><p><strong>How this might help answer my question:</strong> Search-warrant registers record exact dates, addresses (such as 8 All Saints Road), officers involved, and whether contraband was found—revealing whether raids were proportionate law enforcement or targeted harassment.</p>",
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
               }
-            }
+            },
+            "sources": [
+              {
+                "id": "mb_l18_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From an internal Metropolitan Police F Division report on Saturday-night ‘blues parties’ in North Kensington (1961).",
+                "provenance": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
+                "citation": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
+                "content": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
+                "text": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_18_sC.mp3",
+                "studio_voice_label": "Notting Hill Police Officer’s Re…",
+                "provenance_clue": "Internal Metropolitan Police F Division observation report (MEPO 2, 1961) — reliable for underground party locations, music equipment, and crowd size, yet framed around unlicensed disorder."
+              }
+            ],
+            "followUpParts": [
+              "“Uniform patrols pay frequent visits to break up these noisy gatherings.”",
+              "How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?",
+              "Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, The National Archives MEPO 2 & RBKC Archives).",
+              "Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately compared with white pubs."
+            ]
           }
         ]
       },
@@ -26015,7 +26811,8 @@
             "def": "Informal mutual rotating-credit savings pools (called sou-sou in Trinidad) where trusted."
           }
         ]
-      }
+      },
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 8–11"
     },
     {
       "id": "lesson_19",
@@ -26679,24 +27476,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 5.1 (Lesson 18): At what address on All Saints Road did Frank Crichlow open the Mangrove Restaurant in 1968?",
-            "answer": "8 All Saints Road, W11."
+            "stage": 1,
+            "question": "Why were Caribbean-owned cafes and barbershops far more than just commercial shops in 1950s–60s Notting Hill?",
+            "answer": "Because damp single HMO rooms lacked living space and white pubs operated colour bars, cafes served as warm community living rooms and advice hubs",
+            "explanation": "Cafes gave shift workers affordable island food, newspapers from home, and informal housing/legal support."
           },
           {
-            "question": "From KT 5.1 (Lesson 18): Which Trinidadian musician’s steelband trio led the spontaneous September 1966 Portobello Road street parade?",
-            "answer": "Russ Henderson."
+            "stage": 2,
+            "question": "At what address did Frank Crichlow open the famous ‘Mangrove Restaurant’ in March 1968?",
+            "answer": "8 All Saints Road, Notting Hill (W11)",
+            "explanation": "8 All Saints Road became the cultural and civil-rights landmark of Notting Hill."
           },
           {
-            "question": "From KT 5.1 (Lesson 17): Which notorious W11 slum landlord used Alsatian dogs and shell companies to exploit the 1957 Rent Act?",
-            "answer": "Peter Rachman."
+            "stage": 3,
+            "question": "What were ‘shebeens’ and Saturday ‘blues parties’ in 1950s–60s Notting Hill?",
+            "answer": "Unlicensed basement music, dancing, and drinking gatherings charging small entry fees where Black patrons were safe from pub/West End colour bars",
+            "explanation": "Basement shebeens bypassed both discriminatory club doormen and 11 p.m. licensing laws."
           },
           {
-            "question": "From KT 4.2 (Lesson 14): Which April 1978 music movement united 100,000 punk and reggae fans at Victoria Park against the National Front?",
-            "answer": "Rock Against Racism."
+            "stage": 4,
+            "question": "Which Trinidadian calypso star arrived on ‘Empire Windrush’ in 1948 singing ‘London Is the Place for Me’ and chronicled Notting Hill life in 1950s records?",
+            "answer": "Lord Kitchener (Aldwyn Roberts)",
+            "explanation": "Lord Kitchener’s witty calypsos (‘My Landlady’, ‘Underground Train’, ‘Sweet Jamaica’) captured migrant optimism and daily trials."
           },
           {
-            "question": "From KT 1.2 (Lesson 3): In which city were roughly 150 Jews besieged inside Clifford’s Tower during the March 1190 pogrom?",
-            "answer": "York."
+            "stage": 5,
+            "question": "Why did Caribbean families in 1950s–60s Notting Hill rely on ‘pardner’ (or ‘sou-sou’) schemes rather than high-street bank loans?",
+            "answer": "High-street banks and building societies routinely discriminated against Black applicants and refused mortgages on multi-occupied W11 streets",
+            "explanation": "Before the 1968 Race Relations Act, banks could lawfully refuse mortgages or business loans on racial grounds."
+          },
+          {
+            "stage": 1,
+            "question": "Which popular coffee bar did Trinidadian veteran Frank Crichlow open at 127 Westbourne Park Road in 1959?",
+            "answer": "El Rio",
+            "explanation": "El Rio (1959–68) was Crichlow’s lively precursor to the Mangrove Restaurant on All Saints Road."
+          },
+          {
+            "stage": 2,
+            "question": "Alongside local bus conductors, nurses, and activists, which international figures dined at the Mangrove Restaurant?",
+            "answer": "Nina Simone, Diana Ross, Sammy Davis Jr, Jimi Hendrix, Vanessa Redgrave, and C.L.R. James",
+            "explanation": "The Mangrove united grassroots W11 working life with global Black music, literature, and bohemian culture."
+          },
+          {
+            "stage": 3,
+            "question": "Which Jamaican selector launched Britain’s very first custom-built sound system in Ladbroke Grove in 1955?",
+            "answer": "Duke Vin (Vincent Forbes)",
+            "explanation": "Arriving from Kingston in 1954, Duke Vin built Tickler’s Sound System in 1955—pioneering UK sound-system culture."
+          },
+          {
+            "stage": 4,
+            "question": "From what everyday industrial object had Trinidadian musicians originally crafted ‘steel pans’ before bringing them to Notting Hill?",
+            "answer": "55-gallon steel oil drums hammered and tuned into chromatic musical notes",
+            "explanation": "Invented in Trinidad in the 1930s–40s, steelpan orchestras became the signature acoustic sound of Notting Hill Carnival."
+          },
+          {
+            "stage": 5,
+            "question": "How did a ‘pardner’ rotating-savings pool actually operate each week?",
+            "answer": "Trusted members each paid a fixed weekly ‘hand’ to an honest ‘banker’, and each week one member took home the full interest-free lump-sum ‘draw’",
+            "explanation": "Every participant received back the exact total they contributed, concentrated into a single life-changing lump sum."
           }
         ]
       },
@@ -27062,31 +27899,35 @@
             "wordBank": "Kelso Cochrane (17 May 1959) &bull; Southam St & Golborne Rd &bull; White Defence League (Princedale Rd) &bull; West Indian Gazette &bull; Claudia Jones &bull; Interracial Committee &bull; Kensal Green Cemetery &bull; Notting Hill Police Station",
             "sources": [
               {
-                "id": "mb_l19_ep_src_a",
+                "id": "mb_l19_wb_source_a",
                 "letter": "A",
+                "type": "visual",
+                "title": "Source A: Nubian Jak Community Trust memorial blue plaque erected at 59 Golborne Road (site of Kelso Cochrane’s fatal attack on 17 May 1959).",
+                "provenance": "Commemorative photograph of the Golborne Road W10 blue plaque (Nubian Jak Community Trust / History Talk in association with Kensington Housing Trust, Wikimedia Commons, CC BY-SA 4.0).",
+                "citation": "Kelso Cochrane Memorial Blue Plaque, Golborne Road, North Kensington W10 (Wikimedia Commons, CC BY-SA 4.0).",
+                "image": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
+                "image_url": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
+                "src": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
+                "content": "[Visual Photograph: Close-up photograph of a dark-blue circular commemorative plaque reading “NUBIAN JAK COMMUNITY TRUST • KELSO COCHRANE 1927–1959 • ANTIGUAN CARPENTER WAS FATALLY WOUNDED ON THIS SITE. HIS DEATH OUTRAGED AND UNIFIED THE COMMUNITY, LEADING TO THE LASTING COSMOPOLITAN TRADITION IN NORTH KENSINGTON”, beside a Golborne Road W10 street sign.]",
+                "text": "[Visual Photograph: Nubian Jak Community Trust blue plaque on Golborne Road W10 honouring Antiguan carpenter Kelso Cochrane (1927–1959) and noting how his murder “outraged and unified the community”.]",
+                "caption": "Nubian Jak Blue Plaque at 59 Golborne Road W10 commemorating Kelso Cochrane’s May 1959 killing and its unifying civic legacy.",
+                "studio_voice_label": "Source A: Nubian Jak Community T…"
+              },
+              {
+                "id": "mb_l19_wb_source_b",
+                "letter": "B",
                 "type": "written",
-                "title": "Source A: From an editorial in the West Indian Gazette commenting on the police investigation into the murder of Kelso Cochrane (June 1959).",
+                "title": "Source B: From an editorial in the West Indian Gazette commenting on the police investigation into the murder of Kelso Cochrane (June 1959).",
                 "provenance": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
                 "citation": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
                 "content": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
                 "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
                 "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sA.mp3",
-                "studio_voice_label": "From an editorial in the West In…"
-              },
-              {
-                "id": "mb_l19_ep_src_b",
-                "letter": "B",
-                "type": "written",
-                "title": "Source B: From a report in the local newspaper Kensington News and West London Times describing Kelso Cochrane’s funeral on 6 June 1959.",
-                "provenance": "Eyewitness report by a local Kensington journalist watching the funeral cortege along Ladbroke Grove.",
-                "citation": "Eyewitness report by a local Kensington journalist watching the funeral cortege along Ladbroke Grove.",
-                "content": "Over twelve hundred mourners walked five abreast up Ladbroke Grove behind the flower-laden hearse toward Kensal Green Cemetery—West Indian busmen and nurses in dark suits side by side with white Irish and English mothers from Golborne and Portobello Road. As the silent column passed Notting Hill Police Station, shopkeepers stood bareheaded on the pavement in quiet solidarity.",
-                "text": "Over twelve hundred mourners walked five abreast up Ladbroke Grove behind the flower-laden hearse toward Kensal Green Cemetery—West Indian busmen and nurses in dark suits side by side with white Irish and English mothers from Golborne and Portobello Road. As the silent column passed Notting Hill Police Station, shopkeepers stood bareheaded on the pavement in quiet solidarity.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sB.mp3",
-                "studio_voice_label": "From a report in the local newsp…"
+                "studio_voice_label": "From an editorial in the West In…",
+                "provenance_clue": "Editorial in Claudia Jones’s West Indian Gazette (June 1959) — campaigning Black journalism that captures immediate eyewitness contradictions of the police ‘robbery’ claim."
               }
             ],
-            "model": "<p><strong>Source A</strong> is highly useful for an enquiry into racism and policing in 1959 Notting Hill because it pinpoints the gulf between street reality and official Metropolitan Police claims after Antiguan carpenter Kelso Cochrane was fatally stabbed at Southam Street and Golborne Road on 17 May 1959. It highlights hard physical details—Cochrane’s untouched wallet and clothes alongside “Keep Britain White” graffiti from Colin Jordan’s nearby Princedale Road White Defence League—that contradicted senior detectives’ hasty claim of “attempted robbery”. From contextual knowledge, police had similarly downplayed racism as mere “hooliganism” after the August 1958 riots, and zero suspects were ever convicted of Cochrane’s murder. As an editorial in Claudia Jones’s <em>West Indian Gazette</em>—the leading publication written for Britain’s Caribbean community—Source A is passionately campaigning in purpose, yet invaluable as direct evidence of Black anger and distrust toward F Division policing.</p><p><strong>Source B</strong> strongly complements Source A by capturing the remarkable cross-racial reaction of the wider local community on 6 June 1959. The <em>Kensington News</em> eyewitness records over 1,200 Caribbean busworkers and nurses walking five abreast alongside white English and Irish neighbours past Ladbroke Road’s Notting Hill Police Station to Kensal Green Cemetery while shopkeepers bowed their heads. Contextual knowledge confirms that the Interracial Committee channelled grief into peaceful solidarity that helped humiliate Oswald Mosley’s Union Movement with just 8.1% of the vote four months later. As a contemporaneous local newspaper report written for all North Kensington readers, Source B provides credible independent verification that most ordinary W11 residents rejected racist violence.</p>",
+            "model": "<p><strong>Source A</strong> is useful for evaluating the long-term local impact of Kelso Cochrane’s murder because the Golborne Road memorial plaque pins the exact location of the 17 May 1959 attack and summarises its lasting historical significance: that Cochrane’s death “outraged and unified the community, leading to the lasting cosmopolitan tradition in North Kensington.” Contextual knowledge confirms that over 1,200 Black and white residents joined Cochrane’s funeral procession to Kensal Green Cemetery on 6 June 1959 and that local voters humiliated fascist Oswald Mosley with just 8.1% of the Kensington North vote in October 1959. Sponsored decades later by the Nubian Jak Community Trust and Kensington Housing Trust, Source A is valuable as evidence of public memory and community reconciliation, though its celebratory retrospective tone omits the police failures of 1959.</p><p><strong>Source B</strong> supplies that missing contemporary perspective from Claudia Jones’s June 1959 <em>West Indian Gazette</em> editorial. It highlights stark physical evidence—Cochrane’s untouched wallet and clothes next to White Defence League “Keep Britain White” slogans—against senior police officers’ claim that the killing was “merely an attempted robbery”. Although campaigning in purpose as Britain’s leading Black newspaper, Source B is invaluable contemporary evidence of Caribbean outrage and broken trust in F Division policing.</p>",
             "scaffolding": {
               "acronym": "2 Paragraphs (Source A + Source B): Content + W11 Own Knowledge + Provenance (NOP) • 12 mins",
               "button_label": "Starters & Word Bank",
@@ -27148,14 +27989,14 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (Notting Hill Booklet)",
-            "question": "2(b). Study Source A. How could you follow up Source A to find out more about how police investigated racial violence and the murder of Kelso Cochrane in Notting Hill in 1958–59? Complete all four parts: (i) Detail in Source A that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source B. How could you follow up Source B to find out more about how police investigated racial violence and the murder of Kelso Cochrane in Notting Hill in 1958–59? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“within hours senior police officers assured reporters the killing was merely an attempted robbery”",
               "question_ask": "Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?",
               "source_type": "Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).",
               "how_helps": "Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic."
             },
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”</p><p><strong>Question I would ask:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?</p><p><strong>What type of source I could use:</strong> Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).</p><p><strong>How this might help answer my question:</strong> Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic.</p>",
+            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”</p><p><strong>Question I would ask:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?</p><p><strong>What type of source I could use:</strong> Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).</p><p><strong>How this might help answer my question:</strong> Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic.</p>",
             "scaffolding": {
               "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
               "button_label": "4-Step Chain Guide",
@@ -27202,7 +28043,28 @@
                 "text": "<p><strong>Detail in Source A that I would follow up:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”</p><p><strong>Question I would ask:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?</p><p><strong>What type of source I could use:</strong> Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).</p><p><strong>How this might help answer my question:</strong> Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic.</p>",
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
               }
-            }
+            },
+            "sources": [
+              {
+                "id": "mb_l19_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From an editorial in the West Indian Gazette commenting on the police investigation into the murder of Kelso Cochrane (June 1959).",
+                "provenance": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
+                "citation": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
+                "content": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
+                "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sA.mp3",
+                "studio_voice_label": "From an editorial in the West In…",
+                "provenance_clue": "Editorial in Claudia Jones’s West Indian Gazette (June 1959) — campaigning Black journalism that captures immediate eyewitness contradictions of the police ‘robbery’ claim."
+              }
+            ],
+            "followUpParts": [
+              "“within hours senior police officers assured reporters the killing was merely an attempted robbery”",
+              "Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?",
+              "Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).",
+              "Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic."
+            ]
           }
         ]
       },
@@ -27559,7 +28421,8 @@
             "def": "Seven nights of racist mob attacks on Black residents and homes across Bramley Road, Lat."
           }
         ]
-      }
+      },
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 12–15"
     },
     {
       "id": "lesson_20",
@@ -28227,24 +29090,64 @@
         "derived_from_prev": true,
         "items": [
           {
-            "question": "From KT 5.1 (Lesson 19): What happened to Antiguan carpenter Kelso Cochrane on 17 May 1959, and how many killers were convicted?",
-            "answer": "He was fatally stabbed by a gang of white youths at Southam Street / Golborne Road; zero killers were ever convicted."
+            "stage": 1,
+            "question": "What was the ‘‘sus’ law’ used heavily by London police officers against Black men in 1950s–70s Notting Hill?",
+            "answer": "Section 4 of the 1824 Vagrancy Act, allowing two officers to arrest anyone merely ‘suspected’ of loitering with intent to commit an offence",
+            "explanation": "Because ‘sus’ required zero actual victim witness, subjective police stereotypes led to disproportionate arrests of young Black men."
           },
           {
-            "question": "From KT 5.1 (Lesson 19): What vote share and position did fascist Oswald Mosley finish with in North Kensington in October 1959?",
-            "answer": "Dead last (4th of 4) with just 8.1 per cent (2,821 votes), forfeiting his election deposit."
+            "stage": 2,
+            "question": "Which couple’s harassment outside Latimer Road Station on 29–30 August 1958 sparked the week-long ‘Notting Hill Riots’?",
+            "answer": "Swedish woman Majbritt Morrison and her Jamaican husband Raymond Morrison",
+            "explanation": "When Majbritt refused to back down against racist jeers at Latimer Road, a gang returned with iron bars and milk bottles."
           },
           {
-            "question": "From KT 5.1 (Lesson 19): Which Old Bailey judge jailed nine white youths for four years each in September 1958?",
-            "answer": "Mr Justice Cyril Salmon."
+            "stage": 3,
+            "question": "What exemplary sentence did ‘Mr Justice Cyril Salmon’ pass at the Old Bailey on 15 September 1958 on nine white youths convicted of ‘n*****-hunting’?",
+            "answer": "Four years’ imprisonment each",
+            "explanation": "Four-year prison terms shocked Teddy Boy gangs and affirmed equal protection before the courts."
           },
           {
-            "question": "From KT 5.1 (Lesson 18): How did Caribbean ‘pardner’ (or ‘sou-sou’) savings schemes operate?",
-            "answer": "Trusted members paid fixed weekly ‘hands’ to a ‘banker’ and took turns collecting the interest-free lump-sum ‘draw’."
+            "stage": 4,
+            "question": "Who was ‘Kelso Cochrane’, and what happened to him shortly after midnight on 17 May 1959?",
+            "answer": "A 32-year-old Antiguan carpenter walking home from hospital with a bandaged thumb, fatally stabbed by a gang of white youths at Southam Street / Golborne Road",
+            "explanation": "Engaged to marry nurse Olivia Ellington days later, Cochrane’s murder deeply shocked Britain."
           },
           {
-            "question": "From KT 4.3 (Lesson 15): Which nationalised bus company lifted its colour bar on 28 August 1963 after a four-month boycott?",
-            "answer": "The Bristol Omnibus Company."
+            "stage": 5,
+            "question": "Who led the ‘Union Movement’ and stood as parliamentary candidate in North Kensington in the October 1959 General Election?",
+            "answer": "Sir Oswald Mosley (former 1930s leader of the British Union of Fascists)",
+            "explanation": "Mosley came out of exile hoping Notting Hill’s racial tensions would carry him back into Westminster."
+          },
+          {
+            "stage": 1,
+            "question": "Which neo-fascist ‘anti-immigrant group’ opened headquarters right inside Notting Hill at 74 Princedale Road under Colin Jordan?",
+            "answer": "The White Defence League",
+            "explanation": "From 74 Princedale Road, the White Defence League painted ‘Keep Britain White’ slogans and held provocative street rallies."
+          },
+          {
+            "stage": 2,
+            "question": "Roughly how large were the white mobs that marched through Bramley Road and toward Blenheim Crescent during the peak of the August–September 1958 riots?",
+            "answer": "300 to 400 strong",
+            "explanation": "Crowds of 300–400 armed with iron railings, knives, and milk-bottle petrol bombs attacked Black homes over seven nights."
+          },
+          {
+            "stage": 3,
+            "question": "Which senior Caribbean political leader flew immediately to London in September 1958 to visit Notting Hill residents and demand British government protection?",
+            "answer": "Jamaican Chief Minister Norman Manley (joined by Barbadian Premier Grantley Adams)",
+            "explanation": "Manley toured Notting Hill personally, reassuring shaken families and pressing Whitehall for firm policing."
+          },
+          {
+            "stage": 4,
+            "question": "Why did Caribbean residents and the ‘West Indian Gazette’ reject the police claim that Kelso Cochrane’s murder was a ‘robbery’?",
+            "answer": "Cochrane had no money on him, nothing was stolen, and fascist White Defence League activity saturated the surrounding streets",
+            "explanation": "Claiming ‘robbery’ without a shred of theft evidence looked like a deliberate cover-up to avoid admitting a racist murder."
+          },
+          {
+            "stage": 5,
+            "question": "What central policy did Oswald Mosley campaign on in North Kensington in autumn 1959?",
+            "answer": "Halting Black immigration completely and enforcing compulsory ‘assisted repatriation’ of Caribbean residents",
+            "explanation": "Mosley tried to exploit HMO overcrowding through racist repatriation slogans."
           }
         ]
       },
@@ -28610,22 +29513,22 @@
             "wordBank": "Frank Crichlow &bull; 8 All Saints Road &bull; 12 raids (0 drugs) &bull; British Black Panthers &bull; Darcus Howe & Altheia Jones-LeCointe &bull; 9 August 1970 march &bull; Mangrove Nine &bull; Old Bailey &bull; Judge Edward Clarke",
             "sources": [
               {
-                "id": "mb_l20_ep_src_a",
+                "id": "mb_l20_wb_source_a",
                 "letter": "A",
                 "type": "visual",
                 "title": "Source A: Evidentiary street photograph from the 9 August 1970 ‘Hands Off the Mangrove’ march in Notting Hill, preserved in the Old Bailey prosecution file.",
-                "provenance": "Central Criminal Court file R v Boyce and Others, The National Archives, Kew (CRIM 1/5261).",
+                "provenance": "Central Criminal Court prosecution exhibit R v Boyce and Others, The National Archives, Kew (CRIM 1/5261).",
                 "citation": "Central Criminal Court file R v Boyce and Others, The National Archives, Kew (CRIM 1/5261).",
-                "content": "[Visual Photograph: Black-and-white photograph taken on 9 August 1970 showing peaceful community demonstrators holding British Black Panther Movement placards closely flanked by lines of uniformed Metropolitan Police officers along Notting Hill terraced streets.]",
-                "text": "[Visual Photograph: Black-and-white photograph taken on 9 August 1970 showing peaceful community demonstrators holding British Black Panther Movement placards closely flanked by lines of uniformed Metropolitan Police officers along Notting Hill terraced streets.]",
                 "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
                 "image_url": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
                 "src": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sA.mp3",
-                "studio_voice_label": "Evidentiary street photograph fr…"
+                "content": "[Visual Photograph: Black-and-white photograph taken on 9 August 1970 outside Lansdowne Lodge in Notting Hill, showing peaceful community demonstrators holding British Black Panther Movement flags and placards closely flanked by lines of uniformed Metropolitan Police officers.]",
+                "text": "[Visual Photograph: 9 August 1970 ‘Hands Off the Mangrove’ marchers carrying Black Panther flags closely flanked by uniformed Metropolitan Police officers outside Lansdowne Lodge, W11.]",
+                "caption": "9 August 1970 ‘Hands Off the Mangrove’ demonstration in Notting Hill preserved in Old Bailey trial exhibit TNA CRIM 1/5261.",
+                "studio_voice_label": "Source A: Evidentiary street pho…"
               },
               {
-                "id": "mb_l20_ep_src_b",
+                "id": "mb_l20_wb_source_b",
                 "letter": "B",
                 "type": "written",
                 "title": "Source B: From a confidential Home Office and Metropolitan Police memorandum commenting on Judge Edward Clarke’s summing-up at the end of the Mangrove Nine trial (December 1970).",
@@ -28634,7 +29537,8 @@
                 "content": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
                 "text": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
                 "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sB.mp3",
-                "studio_voice_label": "From a confidential Home Office…"
+                "studio_voice_label": "From a confidential Home Office…",
+                "provenance_clue": "Confidential internal Whitehall / New Scotland Yard correspondence (HO 325 / MEPO 31, Dec 1970) — candid private admission of “grave concern” after Judge Clarke’s historic finding."
               }
             ],
             "model": "<p><strong>Source A</strong> is highly useful for investigating Black activism and police harassment in Notting Hill because it provides direct, contemporaneous visual evidence of the 9 August 1970 ‘Hands Off the Mangrove’ demonstration. The photograph shows disciplined community marchers carrying British Black Panther Movement banners while closely hemmed in by uniformed officers. From contextual knowledge, Trinidadian activists Altheia Jones-LeCointe and Darcus Howe helped organise 150 residents to march past Notting Hill, Notting Dale, and Harrow Road police stations after PC Frank Pulley’s squad repeatedly targeted 8 All Saints Road, only to be met by over 500 uniformed and Special Branch officers. Preserved as an evidentiary exhibit in Old Bailey file CRIM 1/5261, Source A reliably captures street-level over-policing at one moment, though a still frame cannot show the subsequent courtroom battle or earlier raids.</p><p><strong>Source B</strong> powerfully completes the enquiry by revealing the private Whitehall and Scotland Yard fallout after the 55-day Old Bailey trial in December 1970. It confirms three decisive facts: twelve police raids on Frank Crichlow’s Mangrove Restaurant had found zero illegal drugs; self-represented defendants helped win acquittal for all nine on incitement to riot; and Judge Edward Clarke’s summing-up acknowledged “evidence of racial hatred on both sides”. Evaluating provenance, because Source B is a confidential internal government/MEPO memorandum never intended for publication, its candid admission of “grave concern” at New Scotland Yard proves how decisively the Mangrove Nine shattered decades of official police denial.</p>",
@@ -28753,7 +29657,28 @@
                 "text": "<p><strong>Detail in Source B that I would follow up:</strong> “twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”</p><p><strong>Question I would ask:</strong> On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).</p><p><strong>How this might help answer my question:</strong> Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Darcus Howe and Altheia Jones-LeCointe.</p>",
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
               }
-            }
+            },
+            "sources": [
+              {
+                "id": "mb_l20_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From a confidential Home Office and Metropolitan Police memorandum commenting on Judge Edward Clarke’s summing-up at the end of the Mangrove Nine trial (December 1970).",
+                "provenance": "Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).",
+                "citation": "Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).",
+                "content": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
+                "text": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sB.mp3",
+                "studio_voice_label": "From a confidential Home Office…",
+                "provenance_clue": "Confidential internal Whitehall / New Scotland Yard correspondence (HO 325 / MEPO 31, Dec 1970) — candid private admission of “grave concern” after Judge Clarke’s historic finding."
+              }
+            ],
+            "followUpParts": [
+              "“twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”",
+              "On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?",
+              "Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).",
+              "Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Darcus Howe and Altheia Jones-LeCointe."
+            ]
           }
         ]
       },
@@ -29110,7 +30035,9 @@
             "def": "Annual celebration of Caribbean culture in W11, combining Claudia Jones’s 1959 indoor Ca."
           }
         ]
-      }
+      },
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 16–19",
+      "key_individual": "org_mangrove_black_panthers"
     }
   ]
 }

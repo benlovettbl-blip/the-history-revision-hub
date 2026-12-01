@@ -141,7 +141,7 @@ export default {
     },
     {
       "id": "mb_wb_notting_hill",
-      "title": "Era 5 Historic Environment Workbook: Notting Hill, c1948–c1970 (16 Pages)",
+      "title": "Era 5 Historic Environment Workbook: Notting Hill, c1948–c1970 (20 Pages)",
       "url": "/pdfs/migrants_britain_pupil_workbook_notting_hill.pdf",
       "markscheme_url": "/pdfs/migrants_britain_pupil_workbook_notting_hill_markscheme.pdf"
     },
@@ -154,6 +154,12 @@ export default {
       "id": "mb_retrieval_notting_hill",
       "title": "Historic Environment Retrieval Companion: Notting Hill c1948–c1970 (8 Pages)",
       "url": "/pdfs/migrants_britain_notting_hill_retrieval_companion.pdf"
+    },
+    {
+      "id": "mb_wb_master",
+      "title": "Complete Course Pupil Workbook: Migrants in Britain & Notting Hill (84 Pages)",
+      "url": "/pdfs/migrants_britain_pupil_workbook_master.pdf",
+      "markscheme_url": "/pdfs/migrants_britain_pupil_workbook_master_markscheme.pdf"
     }
   ],
   "textbooks": [
@@ -448,6 +454,64 @@ export default {
       ],
       "significance": "Overturned stereotypes of South Asian migrant women as passive workers and forged lasting anti-racist solidarity inside the British trade-union movement.",
       "exam_distinction": "Contrast union indifference during Leicester’s 1974 Imperial Typewriters strike with mass TUC solidarity behind Jayaben Desai at Grunwick in 1976–78."
+    },
+    {
+      "id": "org_notting_hill_housing_trust",
+      "name": "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+      "role": "Community Savings Pools & Charitable Fair-Rent Housing Association (1950s–1960s)",
+      "lifespan": "1950s–1963+ Notting Hill Self-Help & Housing Pipeline",
+      "entity_type": "organisation",
+      "monogram": "NH",
+      "lesson": "lesson_17",
+      "pipeline_steps": [
+        {
+          "stage": "1. Exclusion & HMO Trap",
+          "detail": "“No Coloureds” signs, bank mortgage refusals, and Kensington Council’s 5-year rule forced Caribbean newcomers into costly Colville/Golborne HMOs after the 1957 Rent Act."
+        },
+        {
+          "stage": "2. Weekly ‘Pardner’ Pools",
+          "detail": "Groups of neighbours or Westbourne Park busmen paid fixed Friday ‘hands’ to a trusted ‘banker’, giving each member an interest-free lump ‘draw’ for a house deposit."
+        },
+        {
+          "stage": "3. Dec 1963 NHHT Launch",
+          "detail": "Scots Church minister Rev. Bruce Kenrick raised £7,000 from public donations and 100 housing-trust volunteers to buy run-down W11 houses off predatory landlords."
+        },
+        {
+          "stage": "4. Fair-Rent Homes Rebuilt",
+          "detail": "NHHT converted crumbling multi-occupied terraces into self-contained fair-rent flats housing around 1,000 North Kensington residents by 1970."
+        }
+      ],
+      "significance": "Demonstrates how Caribbean mutual-aid economics (‘pardner’) and voluntary civic action (NHHT) tackled Notting Hill’s housing crisis before anti-discrimination laws were enforced.",
+      "exam_distinction": "Use NHHT minute books (1963–70) and Colville sanitary inspection logs as named archival records in Paper 1 Section A Q2(b) Follow-Up answers."
+    },
+    {
+      "id": "org_mangrove_black_panthers",
+      "name": "British Black Panthers & Mangrove Community Defence",
+      "role": "Grassroots Civil-Rights & Anti-Harassment Legal Defence Network (1968–1970)",
+      "lifespan": "1968–1970 All Saints Road to the Old Bailey Pipeline",
+      "entity_type": "organisation",
+      "monogram": "BP",
+      "lesson": "lesson_20",
+      "pipeline_steps": [
+        {
+          "stage": "1. Mangrove Hub (Mar 1968)",
+          "detail": "Frank Crichlow opened the Mangrove Restaurant at 8 All Saints Road as a late-night Caribbean diner, housing/employment advice hub, and meeting room."
+        },
+        {
+          "stage": "2. 12 Empty Police Raids",
+          "detail": "Between January 1969 and July 1970, Metropolitan Police F Division raided the Mangrove twelve times on drug warrants without finding a single illegal drug."
+        },
+        {
+          "stage": "3. 9 Aug 1970 Protest March",
+          "detail": "Working with British Black Panther leaders Altheia Jones-LeCointe and Darcus Howe, 150 residents marched past three police stations against ~500–700 officers; 9 were charged."
+        },
+        {
+          "stage": "4. Old Bailey Victory (Dec 1970)",
+          "detail": "Across a 55-day trial, self-represented defendants secured two Black jurors, won acquittal for all nine on riot charges, and forced Judge Clarke to admit police racial hatred."
+        }
+      ],
+      "significance": "Turned a grassroots campaign against W11 police harassment into the first British courtroom judgement acknowledging racial prejudice inside the Metropolitan Police.",
+      "exam_distinction": "Pair Old Bailey exhibit CRIM 1/5261 (Visual Source A) with Home Office/MEPO memo HO 325/31 (Written Source B) in Paper 1 Q2(a) and Q2(b)."
     }
   ],
   "lessons": [
@@ -23975,31 +24039,35 @@ export default {
             "wordBank": "Houses in Multiple Occupation (HMOs) &bull; Colville & Golborne &bull; 1957 Rent Act &bull; Peter Rachman &bull; furnished tenancies &bull; Rent Tribunal &bull; 5-year council residency rule &bull; colour bar",
             "sources": [
               {
-                "id": "mb_l17_ep_src_a",
+                "id": "mb_l17_wb_source_a",
                 "letter": "A",
+                "type": "visual",
+                "title": "Source A: Photograph of multi-storey Victorian stucco terraced houses converted into flats and multi-occupied rooms in Notting Hill (W11).",
+                "provenance": "Modern street-level heritage photograph of North Kensington terraced housing stock originally erected in the 1850s–1860s (Wikimedia Commons, CC BY-SA 2.0).",
+                "citation": "Multi-storey Victorian stucco terraces in North Kensington / Notting Hill W11 (Wikimedia Commons, CC BY-SA 2.0).",
+                "image": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
+                "image_url": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
+                "src": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
+                "content": "[Visual Photograph: Colour street photograph looking up at four- and five-storey pastel stucco-fronted Victorian terraced houses in Notting Hill, showing tall upper windows, classical porch columns, narrow basement stairs, and modern cars parked along the kerb.]",
+                "text": "[Visual Photograph: Four- and five-storey pastel Victorian terraced houses in Notting Hill showing tall upper storeys, porch columns, basement stairs, and modern parked cars.]",
+                "caption": "Four- and five-storey Victorian terraced houses in Notting Hill W11 — grand single-family townhouses that landlords subdivided into overcrowded HMOs in the 1950s.",
+                "studio_voice_label": "Source A: Photograph of multi-st…"
+              },
+              {
+                "id": "mb_l17_wb_source_b",
+                "letter": "B",
                 "type": "written",
-                "title": "Source A: From Pearl Jephcott, A Troubled Area: Notes on Notting Hill, a sociological fieldwork study of North Kensington published in 1964.",
+                "title": "Source B: From Pearl Jephcott, A Troubled Area: Notes on Notting Hill, a sociological fieldwork study of North Kensington published in 1964.",
                 "provenance": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
                 "citation": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
                 "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
                 "text": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
                 "studio_audio": "/audio/sources/migrants_britain/lesson_17_sB.mp3",
-                "studio_voice_label": "Social Researcher Pearl Jephcott…"
-              },
-              {
-                "id": "mb_l17_ep_src_b",
-                "letter": "B",
-                "type": "written",
-                "title": "Source B: From an oral history interview with a Trinidadian railway worker recalling renting from Peter Rachman in St Stephen’s Gardens in 1958.",
-                "provenance": "Recorded for a North Kensington community history project in the 1990s.",
-                "citation": "Recorded for a North Kensington community history project in the 1990s.",
-                "content": "Every boarding-house card in Paddington and Hammersmith said “No Coloureds” or “Europeans Only”. When you went to Rachman’s office on Westbourne Grove, he never asked your colour so long as Friday’s five pounds was paid on the nail. Yet rain dripped onto our baby’s cot, Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.",
-                "text": "Every boarding-house card in Paddington and Hammersmith said “No Coloureds” or “Europeans Only”. When you went to Rachman’s office on Westbourne Grove, he never asked your colour so long as Friday’s five pounds was paid on the nail. Yet rain dripped onto our baby’s cot, Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_17_ep2_sB.mp3",
-                "studio_voice_label": "From an oral history interview w…"
+                "studio_voice_label": "Social Researcher Pearl Jephcott…",
+                "provenance_clue": "Sociological field observation published in 1964 from LSE interviews across Colville and Golborne wards, naming exact room counts, rents, and Rent Tribunal fears."
               }
             ],
-            "model": "<p><strong>Source A</strong> is highly useful for investigating Caribbean housing problems in Notting Hill because it supplies precise, quantitative room-by-room evidence of conditions inside Houses in Multiple Occupation (HMOs). Jephcott documents thirty residents crammed into eleven rooms of one Victorian Colville house with zero baths, one basement cold tap, and an unbolted yard toilet, while paying £4 10s weekly for nominally “furnished” rooms. From contextual knowledge, Kensington Borough Council’s five-year residency barrier excluded newcomers from council housing, while landlords deliberately added minimal furniture because furnished tenancies lacked statutory security at the Rent Tribunal. As a systematic 1962–63 door-to-door fieldwork survey by an independent LSE sociologist rather than sensational journalism, Source A provides objective, representative evidence of physical squalor—though as an outsider’s snapshot it captures less of the emotional fear of daily intimidation.</p><p><strong>Source B</strong> is equally valuable because it illuminates the human mechanics of racial exclusion and ‘Rachmanism’ around St Stephen’s Gardens in 1958. The Trinidadian railway worker reveals why hardworking migrants ended up in Rachman’s empire: widespread “No Coloureds” signs across West London gave Rachman a captive market paying £5 weekly for leaking rooms, while Alsatian dogs harassed rent-controlled white sitting tenants out under the 1957 Rent Act’s decontrol loophole and summary padlock changes deterred complaints. Although recorded decades later from personal memory of one street, cross-checking Source B’s testimony against Source A’s survey data gives a complete picture of both physical HMO overcrowding and ruthless landlord exploitation.</p>",
+            "model": "<p><strong>Source A</strong> is useful for showing the physical structure of Notting Hill’s mid-Victorian terraced housing stock that shaped post-war overcrowding. Looking at the four- and five-storey stucco houses, pupils can see tall individual floors and sunken basements that had originally been designed for wealthy Victorian single-family households with servants. From contextual knowledge, once middle-class residents moved out after the Second World War, landlords such as Peter Rachman bought decaying leases around Colville Terrace and Powis Square and subdivided each floor into high-rent single rooms following the 1957 Rent Act. However, because Source A is a modern street photograph showing repainted, affluent gentrified exteriors, it cannot reveal internal slum disrepair, leaking roofs, or shared basement cold taps inside 1950s HMOs.</p><p><strong>Source B</strong> is exceptionally useful because it provides direct, quantitative interior evidence from sociologist Pearl Jephcott’s 1962–63 fieldwork in Colville and Golborne wards. She documents nineteen adults and eleven children squeezed into eleven rooms with one basement cold tap, no bath, an unbolted yard toilet, and £4 10s weekly “furnished” rents designed to dodge the Rent Tribunal. Published by the LSE North Kensington Family Study in 1964 with the explicit purpose of prompting civic reform and charitable action like Bruce Kenrick’s Notting Hill Housing Trust, Source B’s exact contemporary measurements make it highly reliable.</p>",
             "scaffolding": {
               "acronym": "2 Paragraphs (Source A + Source B): Content + W11 Own Knowledge + Provenance (NOP) • 12 mins",
               "button_label": "Starters & Word Bank",
@@ -24061,14 +24129,14 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (Notting Hill Booklet)",
-            "question": "2(b). Study Source A. How could you follow up Source A to find out more about housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Complete all four parts: (i) Detail in Source A that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source B. How could you follow up Source B to find out more about housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard… paying four pounds ten shillings a week”",
               "question_ask": "How widespread were unhygienic HMO conditions and extortionate furnished rents across all streets of North Kensington in the late 1950s?",
               "source_type": "Royal Borough of Kensington Public Health / Sanitary Inspectors’ house-inspection registers and North Kensington Rent Tribunal case records (1957–63).",
               "how_helps": "Sanitary inspection registers record street-by-street numbers of HMOs lacking baths, hot water, or safe sanitation across Colville and Golborne, while Rent Tribunal files show actual weekly rents charged and complaints lodged against landlords."
             },
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong> “There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard… paying four pounds ten shillings a week”</p><p><strong>Question I would ask:</strong> How widespread were unhygienic HMO conditions and extortionate furnished rents across all streets of North Kensington in the late 1950s?</p><p><strong>What type of source I could use:</strong> Royal Borough of Kensington Public Health / Sanitary Inspectors’ house-inspection registers and North Kensington Rent Tribunal case records (1957–63).</p><p><strong>How this might help answer my question:</strong> Sanitary inspection registers record street-by-street numbers of HMOs lacking baths, hot water, or safe sanitation across Colville and Golborne, while Rent Tribunal files show actual weekly rents charged and complaints lodged against landlords.</p>",
+            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”</p><p><strong>Question I would ask:</strong> How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?</p><p><strong>What type of source I could use:</strong> Royal Borough of Kensington Public Health / Sanitary Inspector reports, Rent Tribunal case registers, and early Notting Hill Housing Trust (NHHT) purchase ledgers (1958–64, RBKC Local Studies Archive).</p><p><strong>How this might help answer my question:</strong> Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how effectively landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints.</p>",
             "scaffolding": {
               "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
               "button_label": "4-Step Chain Guide",
@@ -24115,7 +24183,28 @@ export default {
                 "text": "<p><strong>Detail in Source A that I would follow up:</strong> “There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard… paying four pounds ten shillings a week”</p><p><strong>Question I would ask:</strong> How widespread were unhygienic HMO conditions and extortionate furnished rents across all streets of North Kensington in the late 1950s?</p><p><strong>What type of source I could use:</strong> Royal Borough of Kensington Public Health / Sanitary Inspectors’ house-inspection registers and North Kensington Rent Tribunal case records (1957–63).</p><p><strong>How this might help answer my question:</strong> Sanitary inspection registers record street-by-street numbers of HMOs lacking baths, hot water, or safe sanitation across Colville and Golborne, while Rent Tribunal files show actual weekly rents charged and complaints lodged against landlords.</p>",
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
               }
-            }
+            },
+            "sources": [
+              {
+                "id": "mb_l17_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From Pearl Jephcott, A Troubled Area: Notes on Notting Hill, a sociological fieldwork study of North Kensington published in 1964.",
+                "provenance": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
+                "citation": "Pearl Jephcott, LSE North Kensington Family Study (fieldwork conducted 1962–63 across Colville and Golborne wards).",
+                "content": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
+                "text": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_17_sB.mp3",
+                "studio_voice_label": "Social Researcher Pearl Jephcott…",
+                "provenance_clue": "Sociological field observation published in 1964 from LSE interviews across Colville and Golborne wards, naming exact room counts, rents, and Rent Tribunal fears."
+              }
+            ],
+            "followUpParts": [
+              "“Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”",
+              "How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?",
+              "Royal Borough of Kensington Public Health / Sanitary Inspector reports, Rent Tribunal case registers, and early Notting Hill Housing Trust (NHHT) purchase ledgers (1958–64, RBKC Local Studies Archive).",
+              "Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how effectively landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints."
+            ]
           }
         ]
       },
@@ -24472,7 +24561,9 @@ export default {
             "def": "Notorious Notting Hill slum landlord (1919–62) who used intimidation and shell companies."
           }
         ]
-      }
+      },
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 4–7",
+      "key_individual": "org_notting_hill_housing_trust"
     },
     {
       "id": "lesson_18",
@@ -25519,31 +25610,35 @@ export default {
             "wordBank": "shebeens &bull; blues parties &bull; Duke Vin & Count Suckle &bull; Swinging Sixties &bull; pardner (sou-sou) schemes &bull; weekly hand & draw &bull; Frank Crichlow &bull; El Rio & All Saints Road &bull; Portobello Road market",
             "sources": [
               {
-                "id": "mb_l18_ep_src_a",
+                "id": "mb_l18_wb_source_a",
                 "letter": "A",
+                "type": "visual",
+                "title": "Source A: Street photograph looking along Talbot Road toward All Saints Church tower at the All Saints Road and Portobello music junction, Notting Hill (W11).",
+                "provenance": "Geograph / Wikimedia Commons architectural photograph by Robert Lamb (November 2010, CC BY-SA 2.0) depicting All Saints Church tower and West London independent record shops.",
+                "citation": "All Saints Church and Talbot Road / All Saints Road music quarter, Notting Hill (Wikimedia Commons, CC BY-SA 2.0).",
+                "image": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
+                "image_url": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
+                "src": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
+                "content": "[Visual Photograph: Street view looking east toward the tall Gothic stone tower of All Saints Church in Notting Hill, flanked by brick Victorian terraced shopfronts including an independent record shop, modern CCTV pole, and upper-floor flats.]",
+                "text": "[Visual Photograph: Gothic tower of All Saints Church framed by Victorian terraced shopfronts and independent record store in Notting Hill W11.]",
+                "caption": "All Saints Church tower and Talbot Road shopfronts beside All Saints Road — the physical streetscape that anchored Caribbean music, shops, and the Mangrove Restaurant.",
+                "studio_voice_label": "Source A: Street photograph look…"
+              },
+              {
+                "id": "mb_l18_wb_source_b",
+                "letter": "B",
                 "type": "written",
-                "title": "Source A: From an internal Metropolitan Police F Division report on Saturday-night ‘blues parties’ in North Kensington (1961).",
+                "title": "Source B: From an internal Metropolitan Police F Division report on Saturday-night ‘blues parties’ in North Kensington (1961).",
                 "provenance": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
                 "citation": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
                 "content": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
                 "text": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
                 "studio_audio": "/audio/sources/migrants_britain/lesson_18_sC.mp3",
-                "studio_voice_label": "Notting Hill Police Officer’s Re…"
-              },
-              {
-                "id": "mb_l18_ep_src_b",
-                "letter": "B",
-                "type": "written",
-                "title": "Source B: From an oral history interview with a Jamaican bus conductor at Westbourne Park Garage recalling community life around Ladbroke Grove and All Saints Road in the early 1960s.",
-                "provenance": "Recorded for a West London community archive in 1998.",
-                "citation": "Recorded for a West London community archive in 1998.",
-                "content": "Barclays on Ladbroke Grove wouldn’t lend a Black conductor a penny for a mortgage, and half the local pubs looked through you at the bar. So twenty of us at the garage threw a five-pound pardner hand every Friday to buy our own houses, bought yams on Portobello on Saturday morning, ate Frank Crichlow’s rice and peas on Westbourne Park Road, and danced to Count Suckle’s sound system at night.",
-                "text": "Barclays on Ladbroke Grove wouldn’t lend a Black conductor a penny for a mortgage, and half the local pubs looked through you at the bar. So twenty of us at the garage threw a five-pound pardner hand every Friday to buy our own houses, bought yams on Portobello on Saturday morning, ate Frank Crichlow’s rice and peas on Westbourne Park Road, and danced to Count Suckle’s sound system at night.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_18_ep2_sB.mp3",
-                "studio_voice_label": "From an oral history interview w…"
+                "studio_voice_label": "Notting Hill Police Officer’s Re…",
+                "provenance_clue": "Internal Metropolitan Police F Division observation report (MEPO 2, 1961) — reliable for underground party locations, music equipment, and crowd size, yet framed around unlicensed disorder."
               }
             ],
-            "model": "<p><strong>Source A</strong> is valuable for an enquiry into Caribbean cultural influence in Notting Hill because it documents the vibrancy and cross-cultural pull of unlicensed basement ‘shebeens’ and blues parties around Powis Terrace and Talbot Road in 1961. It confirms custom-built amplified sound systems—pioneered locally by Duke Vin and Count Suckle—playing imported Jamaican ska/bluebeat until 4 a.m., serving curried goat, and drawing young white Londoners during the ‘Swinging Sixties’. From contextual knowledge, these basement venues emerged because West End clubs enforced colour bars and 11 p.m. pub closing ignored shift workers. Evaluating provenance, as an internal F Division police report (MEPO 2) compiled to justify licensing raids, Source A reliably records street locations and crowd sizes, yet frames creative Caribbean entertainment purely as a policing nuisance and omits daytime self-help.</p><p><strong>Source B</strong> strongly complements Source A by supplying an insider’s view of holistic economic and cultural self-reliance around Westbourne Park and All Saints Road. The Jamaican conductor explains how exclusion by Barclays Bank and local pubs prompted twenty garage colleagues to pool £5 Friday ‘pardner’ hands into interest-free lump ‘draws’ for house deposits, alongside buying yams at Portobello Road market and dining at Frank Crichlow’s El Rio cafe. Although recalled in 1998 from memory, its detail aligns precisely with W11 historical context—proving together with Source A that Caribbean residents transformed Notting Hill’s food, music, nightlife, and homeownership despite institutional barriers.</p>",
+            "model": "<p><strong>Source A</strong> is useful for an enquiry into Caribbean cultural influence around All Saints Road because it preserves the tight Victorian streetscape of terraced ground-floor shops, basement levels, and All Saints Church that formed the heart of W11’s Black cultural quarter. The survival of independent record shops along Talbot Road highlights Notting Hill’s long legacy of Caribbean ska, bluebeat, and reggae music pioneered by sound-system operators like Count Suckle and Duke Vin and promoted beside Portobello stalls. Contextual knowledge confirms that All Saints Road also housed the Apollo Club, Calypso and Colherne cafes, and Frank Crichlow’s El Rio and Mangrove restaurants. As a 2010 colour street photograph, however, Source A reveals later urban continuity rather than direct 1950s–60s interiors or night-time ‘blues party’ crowds.</p><p><strong>Source B</strong> is highly useful for documenting 1960s basement culture and police attitudes inside Notting Hill. In this 1961 Metropolitan Police F Division report (TNA MEPO 2), officers record 40 to 80 Black Londoners and young white women packing basement flats on Powis Terrace and Talbot Road until 4 a.m., dancing to custom-built amplified gramophones playing imported Jamaican records over curried goat and bottled beer. Written internally to justify licensing patrols rather than public propaganda, Source B candidly reveals both why ‘blues parties’ flourished amid West End colour bars and why police hostility toward Caribbean venues intensified.</p>",
             "scaffolding": {
               "acronym": "2 Paragraphs (Source A + Source B): Content + W11 Own Knowledge + Provenance (NOP) • 12 mins",
               "button_label": "Starters & Word Bank",
@@ -25605,14 +25700,14 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (Notting Hill Booklet)",
-            "question": "2(b). Study Source A. How could you follow up Source A to find out more about the policing of Caribbean cafes, shebeens, and clubs in Notting Hill in the 1960s? Complete all four parts: (i) Detail in Source A that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source B. How could you follow up Source B to find out more about the policing of Caribbean cafes, shebeens, and clubs in Notting Hill in the 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“Uniform patrols pay frequent visits to break up these noisy gatherings.”",
               "question_ask": "How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or offences?",
               "source_type": "Notting Hill Police Station (F Division) search-warrant registers and Marylebone Magistrates’ Court charge sheets (MEPO files, 1960–70), paired with West Indian Gazette reports.",
               "how_helps": "Search-warrant registers record exact dates, addresses (such as 8 All Saints Road), officers involved, and whether contraband was found—revealing whether raids were proportionate law enforcement or targeted harassment."
             },
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”</p><p><strong>Question I would ask:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or offences?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) search-warrant registers and Marylebone Magistrates’ Court charge sheets (MEPO files, 1960–70), paired with West Indian Gazette reports.</p><p><strong>How this might help answer my question:</strong> Search-warrant registers record exact dates, addresses (such as 8 All Saints Road), officers involved, and whether contraband was found—revealing whether raids were proportionate law enforcement or targeted harassment.</p>",
+            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”</p><p><strong>Question I would ask:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, The National Archives MEPO 2 & RBKC Archives).</p><p><strong>How this might help answer my question:</strong> Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately compared with white pubs.</p>",
             "scaffolding": {
               "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
               "button_label": "4-Step Chain Guide",
@@ -25659,7 +25754,28 @@ export default {
                 "text": "<p><strong>Detail in Source A that I would follow up:</strong> “Uniform patrols pay frequent visits to break up these noisy gatherings.”</p><p><strong>Question I would ask:</strong> How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or offences?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) search-warrant registers and Marylebone Magistrates’ Court charge sheets (MEPO files, 1960–70), paired with West Indian Gazette reports.</p><p><strong>How this might help answer my question:</strong> Search-warrant registers record exact dates, addresses (such as 8 All Saints Road), officers involved, and whether contraband was found—revealing whether raids were proportionate law enforcement or targeted harassment.</p>",
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
               }
-            }
+            },
+            "sources": [
+              {
+                "id": "mb_l18_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From an internal Metropolitan Police F Division report on Saturday-night ‘blues parties’ in North Kensington (1961).",
+                "provenance": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
+                "citation": "Metropolitan Police files, The National Archives, Kew (MEPO 2).",
+                "content": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
+                "text": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_18_sC.mp3",
+                "studio_voice_label": "Notting Hill Police Officer’s Re…",
+                "provenance_clue": "Internal Metropolitan Police F Division observation report (MEPO 2, 1961) — reliable for underground party locations, music equipment, and crowd size, yet framed around unlicensed disorder."
+              }
+            ],
+            "followUpParts": [
+              "“Uniform patrols pay frequent visits to break up these noisy gatherings.”",
+              "How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?",
+              "Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, The National Archives MEPO 2 & RBKC Archives).",
+              "Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately compared with white pubs."
+            ]
           }
         ]
       },
@@ -26016,7 +26132,8 @@ export default {
             "def": "Informal mutual rotating-credit savings pools (called sou-sou in Trinidad) where trusted."
           }
         ]
-      }
+      },
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 8–11"
     },
     {
       "id": "lesson_19",
@@ -27063,31 +27180,35 @@ export default {
             "wordBank": "Kelso Cochrane (17 May 1959) &bull; Southam St & Golborne Rd &bull; White Defence League (Princedale Rd) &bull; West Indian Gazette &bull; Claudia Jones &bull; Interracial Committee &bull; Kensal Green Cemetery &bull; Notting Hill Police Station",
             "sources": [
               {
-                "id": "mb_l19_ep_src_a",
+                "id": "mb_l19_wb_source_a",
                 "letter": "A",
+                "type": "visual",
+                "title": "Source A: Nubian Jak Community Trust memorial blue plaque erected at 59 Golborne Road (site of Kelso Cochrane’s fatal attack on 17 May 1959).",
+                "provenance": "Commemorative photograph of the Golborne Road W10 blue plaque (Nubian Jak Community Trust / History Talk in association with Kensington Housing Trust, Wikimedia Commons, CC BY-SA 4.0).",
+                "citation": "Kelso Cochrane Memorial Blue Plaque, Golborne Road, North Kensington W10 (Wikimedia Commons, CC BY-SA 4.0).",
+                "image": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
+                "image_url": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
+                "src": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
+                "content": "[Visual Photograph: Close-up photograph of a dark-blue circular commemorative plaque reading “NUBIAN JAK COMMUNITY TRUST • KELSO COCHRANE 1927–1959 • ANTIGUAN CARPENTER WAS FATALLY WOUNDED ON THIS SITE. HIS DEATH OUTRAGED AND UNIFIED THE COMMUNITY, LEADING TO THE LASTING COSMOPOLITAN TRADITION IN NORTH KENSINGTON”, beside a Golborne Road W10 street sign.]",
+                "text": "[Visual Photograph: Nubian Jak Community Trust blue plaque on Golborne Road W10 honouring Antiguan carpenter Kelso Cochrane (1927–1959) and noting how his murder “outraged and unified the community”.]",
+                "caption": "Nubian Jak Blue Plaque at 59 Golborne Road W10 commemorating Kelso Cochrane’s May 1959 killing and its unifying civic legacy.",
+                "studio_voice_label": "Source A: Nubian Jak Community T…"
+              },
+              {
+                "id": "mb_l19_wb_source_b",
+                "letter": "B",
                 "type": "written",
-                "title": "Source A: From an editorial in the West Indian Gazette commenting on the police investigation into the murder of Kelso Cochrane (June 1959).",
+                "title": "Source B: From an editorial in the West Indian Gazette commenting on the police investigation into the murder of Kelso Cochrane (June 1959).",
                 "provenance": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
                 "citation": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
                 "content": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
                 "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
                 "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sA.mp3",
-                "studio_voice_label": "From an editorial in the West In…"
-              },
-              {
-                "id": "mb_l19_ep_src_b",
-                "letter": "B",
-                "type": "written",
-                "title": "Source B: From a report in the local newspaper Kensington News and West London Times describing Kelso Cochrane’s funeral on 6 June 1959.",
-                "provenance": "Eyewitness report by a local Kensington journalist watching the funeral cortege along Ladbroke Grove.",
-                "citation": "Eyewitness report by a local Kensington journalist watching the funeral cortege along Ladbroke Grove.",
-                "content": "Over twelve hundred mourners walked five abreast up Ladbroke Grove behind the flower-laden hearse toward Kensal Green Cemetery—West Indian busmen and nurses in dark suits side by side with white Irish and English mothers from Golborne and Portobello Road. As the silent column passed Notting Hill Police Station, shopkeepers stood bareheaded on the pavement in quiet solidarity.",
-                "text": "Over twelve hundred mourners walked five abreast up Ladbroke Grove behind the flower-laden hearse toward Kensal Green Cemetery—West Indian busmen and nurses in dark suits side by side with white Irish and English mothers from Golborne and Portobello Road. As the silent column passed Notting Hill Police Station, shopkeepers stood bareheaded on the pavement in quiet solidarity.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sB.mp3",
-                "studio_voice_label": "From a report in the local newsp…"
+                "studio_voice_label": "From an editorial in the West In…",
+                "provenance_clue": "Editorial in Claudia Jones’s West Indian Gazette (June 1959) — campaigning Black journalism that captures immediate eyewitness contradictions of the police ‘robbery’ claim."
               }
             ],
-            "model": "<p><strong>Source A</strong> is highly useful for an enquiry into racism and policing in 1959 Notting Hill because it pinpoints the gulf between street reality and official Metropolitan Police claims after Antiguan carpenter Kelso Cochrane was fatally stabbed at Southam Street and Golborne Road on 17 May 1959. It highlights hard physical details—Cochrane’s untouched wallet and clothes alongside “Keep Britain White” graffiti from Colin Jordan’s nearby Princedale Road White Defence League—that contradicted senior detectives’ hasty claim of “attempted robbery”. From contextual knowledge, police had similarly downplayed racism as mere “hooliganism” after the August 1958 riots, and zero suspects were ever convicted of Cochrane’s murder. As an editorial in Claudia Jones’s <em>West Indian Gazette</em>—the leading publication written for Britain’s Caribbean community—Source A is passionately campaigning in purpose, yet invaluable as direct evidence of Black anger and distrust toward F Division policing.</p><p><strong>Source B</strong> strongly complements Source A by capturing the remarkable cross-racial reaction of the wider local community on 6 June 1959. The <em>Kensington News</em> eyewitness records over 1,200 Caribbean busworkers and nurses walking five abreast alongside white English and Irish neighbours past Ladbroke Road’s Notting Hill Police Station to Kensal Green Cemetery while shopkeepers bowed their heads. Contextual knowledge confirms that the Interracial Committee channelled grief into peaceful solidarity that helped humiliate Oswald Mosley’s Union Movement with just 8.1% of the vote four months later. As a contemporaneous local newspaper report written for all North Kensington readers, Source B provides credible independent verification that most ordinary W11 residents rejected racist violence.</p>",
+            "model": "<p><strong>Source A</strong> is useful for evaluating the long-term local impact of Kelso Cochrane’s murder because the Golborne Road memorial plaque pins the exact location of the 17 May 1959 attack and summarises its lasting historical significance: that Cochrane’s death “outraged and unified the community, leading to the lasting cosmopolitan tradition in North Kensington.” Contextual knowledge confirms that over 1,200 Black and white residents joined Cochrane’s funeral procession to Kensal Green Cemetery on 6 June 1959 and that local voters humiliated fascist Oswald Mosley with just 8.1% of the Kensington North vote in October 1959. Sponsored decades later by the Nubian Jak Community Trust and Kensington Housing Trust, Source A is valuable as evidence of public memory and community reconciliation, though its celebratory retrospective tone omits the police failures of 1959.</p><p><strong>Source B</strong> supplies that missing contemporary perspective from Claudia Jones’s June 1959 <em>West Indian Gazette</em> editorial. It highlights stark physical evidence—Cochrane’s untouched wallet and clothes next to White Defence League “Keep Britain White” slogans—against senior police officers’ claim that the killing was “merely an attempted robbery”. Although campaigning in purpose as Britain’s leading Black newspaper, Source B is invaluable contemporary evidence of Caribbean outrage and broken trust in F Division policing.</p>",
             "scaffolding": {
               "acronym": "2 Paragraphs (Source A + Source B): Content + W11 Own Knowledge + Provenance (NOP) • 12 mins",
               "button_label": "Starters & Word Bank",
@@ -27149,14 +27270,14 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (Notting Hill Booklet)",
-            "question": "2(b). Study Source A. How could you follow up Source A to find out more about how police investigated racial violence and the murder of Kelso Cochrane in Notting Hill in 1958–59? Complete all four parts: (i) Detail in Source A that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source B. How could you follow up Source B to find out more about how police investigated racial violence and the murder of Kelso Cochrane in Notting Hill in 1958–59? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“within hours senior police officers assured reporters the killing was merely an attempted robbery”",
               "question_ask": "Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?",
               "source_type": "Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).",
               "how_helps": "Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic."
             },
-            "model": "<p><strong>Detail in Source A that I would follow up:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”</p><p><strong>Question I would ask:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?</p><p><strong>What type of source I could use:</strong> Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).</p><p><strong>How this might help answer my question:</strong> Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic.</p>",
+            "model": "<p><strong>Detail in Source B that I would follow up:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”</p><p><strong>Question I would ask:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?</p><p><strong>What type of source I could use:</strong> Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).</p><p><strong>How this might help answer my question:</strong> Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic.</p>",
             "scaffolding": {
               "acronym": "4 Linked Steps: Specific Quote → Linked Question → Named Archive → Exact Evidence Gained • 5 mins",
               "button_label": "4-Step Chain Guide",
@@ -27203,7 +27324,28 @@ export default {
                 "text": "<p><strong>Detail in Source A that I would follow up:</strong> “within hours senior police officers assured reporters the killing was merely an attempted robbery”</p><p><strong>Question I would ask:</strong> Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?</p><p><strong>What type of source I could use:</strong> Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).</p><p><strong>How this might help answer my question:</strong> Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic.</p>",
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
               }
-            }
+            },
+            "sources": [
+              {
+                "id": "mb_l19_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From an editorial in the West Indian Gazette commenting on the police investigation into the murder of Kelso Cochrane (June 1959).",
+                "provenance": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
+                "citation": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
+                "content": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
+                "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sA.mp3",
+                "studio_voice_label": "From an editorial in the West In…",
+                "provenance_clue": "Editorial in Claudia Jones’s West Indian Gazette (June 1959) — campaigning Black journalism that captures immediate eyewitness contradictions of the police ‘robbery’ claim."
+              }
+            ],
+            "followUpParts": [
+              "“within hours senior police officers assured reporters the killing was merely an attempted robbery”",
+              "Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?",
+              "Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–December 1959).",
+              "Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in public press briefings to prevent panic."
+            ]
           }
         ]
       },
@@ -27560,7 +27702,8 @@ export default {
             "def": "Seven nights of racist mob attacks on Black residents and homes across Bramley Road, Lat."
           }
         ]
-      }
+      },
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 12–15"
     },
     {
       "id": "lesson_20",
@@ -28611,22 +28754,22 @@ export default {
             "wordBank": "Frank Crichlow &bull; 8 All Saints Road &bull; 12 raids (0 drugs) &bull; British Black Panthers &bull; Darcus Howe & Altheia Jones-LeCointe &bull; 9 August 1970 march &bull; Mangrove Nine &bull; Old Bailey &bull; Judge Edward Clarke",
             "sources": [
               {
-                "id": "mb_l20_ep_src_a",
+                "id": "mb_l20_wb_source_a",
                 "letter": "A",
                 "type": "visual",
                 "title": "Source A: Evidentiary street photograph from the 9 August 1970 ‘Hands Off the Mangrove’ march in Notting Hill, preserved in the Old Bailey prosecution file.",
-                "provenance": "Central Criminal Court file R v Boyce and Others, The National Archives, Kew (CRIM 1/5261).",
+                "provenance": "Central Criminal Court prosecution exhibit R v Boyce and Others, The National Archives, Kew (CRIM 1/5261).",
                 "citation": "Central Criminal Court file R v Boyce and Others, The National Archives, Kew (CRIM 1/5261).",
-                "content": "[Visual Photograph: Black-and-white photograph taken on 9 August 1970 showing peaceful community demonstrators holding British Black Panther Movement placards closely flanked by lines of uniformed Metropolitan Police officers along Notting Hill terraced streets.]",
-                "text": "[Visual Photograph: Black-and-white photograph taken on 9 August 1970 showing peaceful community demonstrators holding British Black Panther Movement placards closely flanked by lines of uniformed Metropolitan Police officers along Notting Hill terraced streets.]",
                 "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
                 "image_url": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
                 "src": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sA.mp3",
-                "studio_voice_label": "Evidentiary street photograph fr…"
+                "content": "[Visual Photograph: Black-and-white photograph taken on 9 August 1970 outside Lansdowne Lodge in Notting Hill, showing peaceful community demonstrators holding British Black Panther Movement flags and placards closely flanked by lines of uniformed Metropolitan Police officers.]",
+                "text": "[Visual Photograph: 9 August 1970 ‘Hands Off the Mangrove’ marchers carrying Black Panther flags closely flanked by uniformed Metropolitan Police officers outside Lansdowne Lodge, W11.]",
+                "caption": "9 August 1970 ‘Hands Off the Mangrove’ demonstration in Notting Hill preserved in Old Bailey trial exhibit TNA CRIM 1/5261.",
+                "studio_voice_label": "Source A: Evidentiary street pho…"
               },
               {
-                "id": "mb_l20_ep_src_b",
+                "id": "mb_l20_wb_source_b",
                 "letter": "B",
                 "type": "written",
                 "title": "Source B: From a confidential Home Office and Metropolitan Police memorandum commenting on Judge Edward Clarke’s summing-up at the end of the Mangrove Nine trial (December 1970).",
@@ -28635,7 +28778,8 @@ export default {
                 "content": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
                 "text": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
                 "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sB.mp3",
-                "studio_voice_label": "From a confidential Home Office…"
+                "studio_voice_label": "From a confidential Home Office…",
+                "provenance_clue": "Confidential internal Whitehall / New Scotland Yard correspondence (HO 325 / MEPO 31, Dec 1970) — candid private admission of “grave concern” after Judge Clarke’s historic finding."
               }
             ],
             "model": "<p><strong>Source A</strong> is highly useful for investigating Black activism and police harassment in Notting Hill because it provides direct, contemporaneous visual evidence of the 9 August 1970 ‘Hands Off the Mangrove’ demonstration. The photograph shows disciplined community marchers carrying British Black Panther Movement banners while closely hemmed in by uniformed officers. From contextual knowledge, Trinidadian activists Altheia Jones-LeCointe and Darcus Howe helped organise 150 residents to march past Notting Hill, Notting Dale, and Harrow Road police stations after PC Frank Pulley’s squad repeatedly targeted 8 All Saints Road, only to be met by over 500 uniformed and Special Branch officers. Preserved as an evidentiary exhibit in Old Bailey file CRIM 1/5261, Source A reliably captures street-level over-policing at one moment, though a still frame cannot show the subsequent courtroom battle or earlier raids.</p><p><strong>Source B</strong> powerfully completes the enquiry by revealing the private Whitehall and Scotland Yard fallout after the 55-day Old Bailey trial in December 1970. It confirms three decisive facts: twelve police raids on Frank Crichlow’s Mangrove Restaurant had found zero illegal drugs; self-represented defendants helped win acquittal for all nine on incitement to riot; and Judge Edward Clarke’s summing-up acknowledged “evidence of racial hatred on both sides”. Evaluating provenance, because Source B is a confidential internal government/MEPO memorandum never intended for publication, its candid admission of “grave concern” at New Scotland Yard proves how decisively the Mangrove Nine shattered decades of official police denial.</p>",
@@ -28754,7 +28898,28 @@ export default {
                 "text": "<p><strong>Detail in Source B that I would follow up:</strong> “twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”</p><p><strong>Question I would ask:</strong> On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?</p><p><strong>What type of source I could use:</strong> Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).</p><p><strong>How this might help answer my question:</strong> Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Darcus Howe and Altheia Jones-LeCointe.</p>",
                 "verdict": "4/4 marks — Specific detail, enquiry-linked question, precise archival record, and clear explanation of the evidence gained."
               }
-            }
+            },
+            "sources": [
+              {
+                "id": "mb_l20_wb_source_b",
+                "letter": "B",
+                "type": "written",
+                "title": "Source B: From a confidential Home Office and Metropolitan Police memorandum commenting on Judge Edward Clarke’s summing-up at the end of the Mangrove Nine trial (December 1970).",
+                "provenance": "Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).",
+                "citation": "Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).",
+                "content": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
+                "text": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sB.mp3",
+                "studio_voice_label": "From a confidential Home Office…",
+                "provenance_clue": "Confidential internal Whitehall / New Scotland Yard correspondence (HO 325 / MEPO 31, Dec 1970) — candid private admission of “grave concern” after Judge Clarke’s historic finding."
+              }
+            ],
+            "followUpParts": [
+              "“twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”",
+              "On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?",
+              "Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).",
+              "Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Darcus Howe and Altheia Jones-LeCointe."
+            ]
           }
         ]
       },
@@ -29111,7 +29276,9 @@ export default {
             "def": "Annual celebration of Caribbean culture in W11, combining Claudia Jones’s 1959 indoor Ca."
           }
         ]
-      }
+      },
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 16–19",
+      "key_individual": "org_mangrove_black_panthers"
     }
   ]
 }

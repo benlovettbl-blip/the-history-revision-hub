@@ -5,7 +5,7 @@
   "exam_board": "Pearson Edexcel GCSE (9–1) History Paper 1 Option 13 (1HI0/13)",
   "legal_notice": "Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by The History Revision Hub — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.",
   "total_lessons": 20,
-  "total_sources": 191,
+  "total_sources": 192,
   "sources": [
     {
       "lesson_num": 0,
@@ -2680,6 +2680,20 @@
       "commercial_use_permitted": true,
       "source_url": "https://www.nationalarchives.gov.uk/",
       "asset_path": null
+    },
+    {
+      "lesson_num": 19,
+      "lesson_title": "KT 5.1: Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
+      "source_id": "Workbook Source 19.A",
+      "artifact_title": "Kelso Cochrane Memorial Blue Plaque (59 Golborne Road, North Kensington)",
+      "date": "2019 (commemorating 17 May 1959)",
+      "creator": "Nubian Jak Community Trust / Wikimedia Commons Contributor",
+      "repository": "Wikimedia Commons (File:Kelso Cochrane plaque Golborne Road.jpg)",
+      "accession_id": "Nubian Jak Blue Plaque W10",
+      "rights_status": "CC BY-SA 4.0 (Creative Commons Attribution-Share Alike 4.0 — Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kelso_Cochrane_plaque.jpg",
+      "asset_path": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg"
     }
   ]
 }

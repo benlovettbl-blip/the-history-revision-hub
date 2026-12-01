@@ -1,26 +1,24 @@
 /**
  * scripts/render_migrants_britain_workbooks.cjs
  *
- * Compiles the FIVE 16-Page (4 folded A3 sheets) Golden-Template Pupil Workbooks AND
- * the 80-Page Combined Master Workbook for Pearson Edexcel GCSE (9–1) History
+ * Compiles the FIVE Golden-Template Monochrome Pupil Workbooks (KT1–KT4 16p + KT5 Notting Hill 20p)
+ * AND the 84-Page Combined Master Workbook for Pearson Edexcel GCSE (9–1) History
  * Paper 1 Option 13 (1HI0/13): Migrants in Britain, c800–present & Notting Hill, c1948–c1970:
  *
  *  1. `migrants_britain_pupil_workbook_medieval.pdf`      (16p — KT1: c800–c1500, Section B)
  *  2. `migrants_britain_pupil_workbook_early_modern.pdf`  (16p — KT2: c1500–c1700, Section B)
  *  3. `migrants_britain_pupil_workbook_18th_19th.pdf`     (16p — KT3: c1700–c1900, Section B)
  *  4. `migrants_britain_pupil_workbook_modern.pdf`        (16p — KT4: c1900–present, Section B)
- *  5. `migrants_britain_pupil_workbook_notting_hill.pdf`  (16p — KT5: Notting Hill c1948–c1970, Section A)
- *  + `migrants_britain_pupil_workbook.pdf` / `_master.pdf` (80p combined, < 25 MiB)
+ *  5. `migrants_britain_pupil_workbook_notting_hill.pdf`  (20p — KT5: Notting Hill c1948–c1970, Western Front Section A Blueprint)
+ *  + `migrants_britain_pupil_workbook.pdf` / `_master.pdf` (84p combined, < 18 MiB)
  *
  * Enforces:
- *  - Multi-Perspective Archival Covers across all 5 booklets (zero lone imperial general, zero "Hinge" labels)
- *  - Authentic Paper 1 Option 13 Tariffs:
- *      * Section B (Eras 1–4): Q3 Similarity/Difference (4m) + Q4 Explain Why (12m) / Q5 How Far Agree (16m + 4 SPaG)
- *      * Section A (Era 5 Notting Hill): Q1(a)/(b) Two Features (4m) + Q2(a) Source Utility w/ Sources A & B (8m) + Q2(b) 4-Row Follow-Up Table (4m)
- *  - Uniform 8.5mm handwriting line pitch across Verso & Recto
- *  - Stage 1 Worked Historian Shorthand Example on Medieval Enquiry 1 (Page 2) ONLY
- *  - Pure #000000 monochrome interior (Pages 2–15) + 0px overflow + exact 16-page Skia gate
- *  - Zero edits to shared Hub files
+ *  - Single-layer mirrored narrow margins (@page margin: 0; verso 7mm 9mm 7mm 6mm; recto 7mm 6mm 7mm 9mm)
+ *  - Split-column colour Front Covers (zero sidebars, uncropped contain artwork, 100% Spec Checklist)
+ *  - Pure #000000 monochrome interior (zero grey boxes around writing lines)
+ *  - Borderless open 8.5mm handwriting lines + unboxed bold Mark labels
+ *  - Stage 1 worked historian shorthand on Medieval Enquiry 1 (Page 2) ONLY
+ *  - 1-to-1 digital parity on KT5 Q2(a) Sources A & B with Triangle Source Tours & Examiner's Provenance Notes
  */
 
 const fs = require('fs');
@@ -29,19 +27,63 @@ const { execSync } = require('child_process');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { PDFDocument } = require('pdf-lib');
+const sharp = require('sharp');
 const {
-  renderStandardFrontCover,
-  renderStandardBackCover,
   renderVersoLessonQr,
   generateQrSvg,
 } = require('./components/render_standard_cover.cjs');
-const { UNIT_SPEC_MAP } = require('./components/get_canonical_spec.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const HUB_BASE = 'https://historyrevisionhub.co.uk';
 const SPEC_JSON = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'public', 'data', 'specifications', 'paper1_13_migrants_britain.json'), 'utf8'),
 );
+
+const cmeGoldenSrc = fs.readFileSync(path.join(__dirname, 'components', 'render_cme_golden_booklet.cjs'), 'utf8');
+const styleBlockMatch = cmeGoldenSrc.match(/<style>[\s\S]*?<\/style>/);
+if (!styleBlockMatch) throw new Error('Could not extract CSS from render_cme_golden_booklet.cjs');
+const GOLDEN_STYLE = styleBlockMatch[0];
+
+const MB_EXTRA_STYLE = `
+  <style>
+    .task-line, .wb-ruled-line, .cornell-row {
+      height: 8.5mm !important;
+      flex: none !important;
+      border-bottom: 1.0px solid #000000;
+      width: 100%;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    .exam-provenance-pill {
+      font-family: 'Inter', sans-serif;
+      font-size: 5.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      padding: 1px 5px;
+      border-radius: 2px;
+      border: 1.2px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      white-space: nowrap;
+      display: inline-block;
+    }
+    .exam-provenance-pill.forecast {
+      background: #000000;
+      color: #ffffff;
+    }
+    .exam-provenance-pill.unexamined {
+      background: #f4f4f5;
+      color: #000000;
+    }
+    @media print {
+      .page:last-of-type, .a4-page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+    }
+  </style>
+`;
 
 function esc(s) {
   return String(s ?? '')
@@ -61,9 +103,16 @@ function stripTags(s) {
 
 function cleanQuestionStem(q) {
   return String(q || '')
-    .replace(/^(?:\d+(?:\([a-c]\))?(?:\((?:i|ii)\))?\.?\s*)/i, '')
+    .replace(/^(?:Q?\d+(?:\([a-c]\))?(?:\((?:i|ii)\))?\.?\s*)/i, '')
     .replace(/\s*\[\d+\s*marks?(?:\s*\+\s*4\s*marks?\s*SPaG)?\]\s*$/i, '')
     .trim();
+}
+
+function formatMarksNowrap(text) {
+  return String(text || '').replace(
+    /\[(\d+\s*marks?(?:\s*\+\s*\d+\s*(?:marks?\s*)?SPaG)?)\]/gi,
+    '<span style="white-space: nowrap;">[$1]</span>',
+  );
 }
 
 const RAW_LESSON_VOCAB_10 = {
@@ -96,211 +145,201 @@ function getShuffledVocab10(globalIdx) {
   return SHUFFLE_ORDER.map((i) => raw[i]).filter(Boolean);
 }
 
+const PROVENANCE_PILL_ROTATION = [
+  { cls: 'forecast', text: '★ High-Yield Forecast' },
+  { cls: 'unexamined', text: 'Unexamined Spec Target' },
+  { cls: 'forecast', text: '★ High-Yield Forecast' },
+  { cls: 'unexamined', text: 'Unexamined Spec Target' },
+];
+
+async function buildCompressedImageMap(relPaths) {
+  const map = {};
+  for (const rel of relPaths) {
+    if (!rel || map[rel]) continue;
+    const clean = rel.replace(/^\//, '');
+    const diskPath = path.join(ROOT, 'public', clean);
+    if (!fs.existsSync(diskPath)) {
+      throw new Error(`Missing visual asset on disk: ${diskPath}`);
+    }
+    const buf = await sharp(diskPath)
+      .resize({ width: 960, height: 960, fit: 'inside', withoutEnlargement: true })
+      .jpeg({ quality: 82, mozjpeg: true })
+      .toBuffer();
+    map[rel] = `data:image/jpeg;base64,${buf.toString('base64')}`;
+  }
+  return map;
+}
+
+// Extras enabling 4-page-per-lesson Western Front parity across Notting Hill (KT5 — pp. 4–19)
+const NOTTING_HILL_4P_EXTRAS = {
+  lesson_17: {
+    partC: 'Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]',
+    partCName: 'Portobello Road Market in Notting Hill',
+    partCAnswer: 'One feature of Portobello Road market was becoming a vibrant multicultural supply line where Caribbean food stalls selling yams, green bananas, plantains, and saltfish traded alongside Irish, Jewish, and English traders, turning the street into a daily meeting hub.',
+    followUpC: {
+      badge: 'SOURCE C',
+      subtitle: 'Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study)',
+      date: '1964',
+      type: 'written',
+      extract: 'In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door lacks a bolt. Because the rooms contain a bed and table they count as “furnished”, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.',
+      stem: 'How could you follow up Source C to find out more about housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s?',
+      followupTable: {
+        detail: '“Because the rooms contain a bed and table they count as ‘furnished’, leaving West Indian tenants paying four pounds ten shillings a week afraid to approach the Rent Tribunal.”',
+        question: 'How many Notting Hill tenants appealed to the local Rent Tribunal between 1957 and 1964, and what proportion suffered retaliatory eviction?',
+        source_type: 'Royal Borough of Kensington Public Health / Sanitary Inspector reports, Rent Tribunal case registers, and early Notting Hill Housing Trust (NHHT) purchase ledgers (1958–64, RBKC Local Studies Archive).',
+        how_helps: 'Sanitary inspection records and tribunal logs reveal whether Jephcott’s £4 10s figure was typical across Colville Ward and show how landlords used the 1957 Rent Act ‘furnished’ loophole to block complaints.',
+      },
+    },
+    followUpD: {
+      badge: 'SOURCE D',
+      subtitle: 'Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal',
+      date: '1958 / 1963',
+      type: 'written',
+      extract: 'Every boarding-house card in Paddington and Hammersmith said “No Coloureds” or “Europeans Only”. When you went to Rachman’s office on Westbourne Grove, he never asked your colour so long as Friday’s five pounds was paid on the nail. Yet rain dripped onto our baby’s cot, Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.',
+      stem: 'How could you follow up Source D to find out more about how Peter Rachman operated his slum property empire and how residents fought back?',
+      followupTable: {
+        detail: '“Alsatian dogs barked on the stairs when he wanted controlled white tenants out, and complaining meant finding your padlock changed.”',
+        question: 'Which companies did Peter Rachman use to obscure ownership of Colville and St Stephen’s Gardens properties, and how effectively did the 1965 Rent Act stop intimidation?',
+        source_type: '1963 Parliamentary Select Committee / Milner Holland Committee evidence on Housing in Greater London and Kensington County Court eviction files (RBKC / TNA HLG).',
+        how_helps: 'The Milner Holland Committee evidence uncovers shell company deeds, harassment complaints, and official comparisons of Notting Hill overcrowding against other London boroughs.',
+      },
+    },
+  },
+  lesson_18: {
+    partC: 'Describe one feature of Caribbean cafes, social clubs, or barbershops in Notting Hill during the 1960s. [2 marks]',
+    partCName: 'Caribbean Cafes, Clubs & Barbershops',
+    partCAnswer: 'One feature of W11’s Caribbean cafes and barbershops—such as Frank Crichlow’s El Rio on Westbourne Park Road and Mangrove on All Saints Road—was acting as warm, colour-bar-free daytime community hubs offering familiar food, job leads, housing warnings, and Domino club camaraderie.',
+    followUpC: {
+      badge: 'SOURCE C',
+      subtitle: 'Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2)',
+      date: '1961',
+      type: 'written',
+      extract: 'Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where custom-built amplified gramophones play imported Jamaican records until four in the morning and bottled beer and curried goat are sold without a justices’ licence. Uniform patrols pay frequent visits to break up these noisy gatherings.',
+      stem: 'How could you follow up Source C to find out more about the policing of Caribbean cafes, shebeens, and clubs in Notting Hill in the 1960s?',
+      followupTable: {
+        detail: '“Uniform patrols pay frequent visits to break up these noisy gatherings.”',
+        question: 'How frequently did Notting Hill police raid Caribbean-run cafes and basement clubs between 1960 and 1970, and how many raids actually found illegal drugs or serious offences?',
+        source_type: 'Notting Hill Police Station (F Division) Occurrence Books, Refreshment House prosecution registers, and community oral history interviews (1960–70, TNA MEPO 2 & RBKC Archives).',
+        how_helps: 'Police occurrence books and magistrates’ fine ledgers establish exact raid dates and acquittal/conviction rates, testing whether policing targeted Black social life disproportionately.',
+      },
+    },
+    followUpD: {
+      badge: 'SOURCE D',
+      subtitle: 'Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings',
+      date: 'c1962 (1998 Archive)',
+      type: 'written',
+      extract: 'When I walked into Barclays on Ladbroke Grove in 1960 wearing my smart London Transport uniform to ask for a three-hundred-pound house deposit loan, the manager shook his head before I even sat down. So twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker; when my twentieth week came, that hundred-pound draw plus my wife’s nursing draw bought the lease on our house.',
+      stem: 'How could you follow up Source D to find out more about how Caribbean migrants used mutual-aid saving networks to overcome mortgage exclusion in Notting Hill?',
+      followupTable: {
+        detail: '“twenty of us at Westbourne Park Garage threw five pounds every Friday to Auntie Mae as banker… bought the lease on our house.”',
+        question: 'How widespread were ‘pardner’ savings circles among West London transport and NHS staff in the 1950s–60s, and did they significantly raise Black homeownership in W11?',
+        source_type: 'Kensington Rate Books / 1961–71 Census housing tenure tables and Black Cultural Archives oral history collections from Westbourne Park transport staff.',
+        how_helps: 'Rate books and census tenure tables reveal exact changes in owner-occupation vs private landlordism around Colville and Powis wards alongside firsthand banker accounts.',
+      },
+    },
+  },
+  lesson_19: {
+    partC: 'Describe one feature of Oswald Mosley’s 1959 Kensington North general election campaign or anti-racist opposition to it. [2 marks]',
+    partCName: 'Oswald Mosley’s 1959 Election Defeat',
+    partCAnswer: 'One feature was that fascist leader Oswald Mosley stood for Kensington North in October 1959 on a forced-repatriation Union Movement platform, but multi-racial anti-racist campaigning and local outrage over Kelso Cochrane’s murder crushed him to bottom of the poll with 2,821 votes (8.1%).',
+    followUpC: {
+      badge: 'SOURCE C',
+      subtitle: 'West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones)',
+      date: 'June 1959',
+      type: 'written',
+      extract: 'Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.',
+      stem: 'How could you follow up Source C to find out more about how police investigated racial violence and the murder of Kelso Cochrane in Notting Hill in 1958–59?',
+      followupTable: {
+        detail: '“within hours senior police officers assured reporters the killing was merely an attempted robbery”',
+        question: 'Why did senior detectives publicly deny a racial motive in Kelso Cochrane’s murder despite eyewitness accounts and local fascist activity?',
+        source_type: 'Declassified Metropolitan Police CID murder investigation files and Home Office correspondence on Kelso Cochrane (The National Archives, MEPO 2/9854 & HO 325, May–Dec 1959).',
+        how_helps: 'Internal CID witness statements and private memos to the Home Secretary reveal suspects’ links to the White Defence League and whether senior officers deliberately downplayed race in press briefings.',
+      },
+    },
+    followUpD: {
+      badge: 'SOURCE D',
+      subtitle: 'Kensington News and West London Times Report on Kelso Cochrane’s Funeral',
+      date: '6 June 1959',
+      type: 'written',
+      extract: 'Over twelve hundred mourners walked five abreast up Ladbroke Grove behind the flower-laden hearse toward Kensal Green Cemetery—West Indian busmen and nurses in dark suits side by side with white Irish and English mothers from Golborne and Portobello Road. As the silent column passed Notting Hill Police Station, shopkeepers stood bareheaded on the pavement in quiet solidarity.',
+      stem: 'How could you follow up Source D to find out more about cross-racial community responses and anti-fascist organising in Notting Hill during 1959?',
+      followupTable: {
+        detail: '“Over twelve hundred mourners walked five abreast up Ladbroke Grove… West Indian busmen and nurses side by side with white Irish and English mothers”',
+        question: 'Which local church groups, trade unions, and community committees joined the Inter-Racial Friendship Co-ordinating Council in June–October 1959?',
+        source_type: 'Minutes of the North Kensington Inter-Racial Council, Kensington North October 1959 General Election agents’ pamphlets, and local church newsletters (RBKC Local Studies).',
+        how_helps: 'Committee minutes and election circulars show how grassroots Black–white coalition building translated public grief at Cochrane’s funeral into active anti-Mosley campaigning.',
+      },
+    },
+  },
+  lesson_20: {
+    partC: 'Describe one feature of Rhaune Laslett’s 1966 Notting Hill Fayre and Russell Henderson’s steelband street procession. [2 marks]',
+    partCName: '1966 Outdoor Fayre & Steelband Parade',
+    partCAnswer: 'One feature of the September 1966 Notting Hill Fayre organised by community worker Rhaune Laslett was bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road.',
+    followUpC: {
+      badge: 'SOURCE C',
+      subtitle: 'Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31)',
+      date: 'December 1970',
+      type: 'written',
+      extract: 'Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.',
+      stem: 'How could you follow up Source C to find out more about Black activism and police harassment of the Mangrove Restaurant in Notting Hill, 1968–70?',
+      followupTable: {
+        detail: '“twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs”',
+        question: 'On what grounds did Notting Hill officers obtain twelve separate search warrants against 8 All Saints Road when previous raids repeatedly found zero drugs?',
+        source_type: 'Notting Hill Police Station (F Division) search-warrant applications, PC Frank Pulley’s pocketbook/witness depositions, and Kensington Council Catering Licensing minutes (1968–70, TNA CRIM 1/5261 & RBKC Archives).',
+        how_helps: 'Warrant applications and trial depositions reveal the exact allegations presented to magistrates before each raid and cross-examination inconsistencies exposed by Howe and Jones-LeCointe.',
+      },
+    },
+    followUpD: {
+      badge: 'SOURCE D',
+      subtitle: 'Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall)',
+      date: 'January 1959',
+      type: 'written',
+      extract: 'If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat against racial discrimination and intolerance, showing Britain the dignity and vitality of West Indian culture.',
+      stem: 'How could you follow up Source D to find out more about how Claudia Jones used the 1959 Carnival and West Indian Gazette to challenge discrimination?',
+      followupTable: {
+        detail: '“testament to the role of the arts in bringing people together for common combat against racial discrimination”',
+        question: 'How much money did ticket sales and souvenir adverts from the 1959 Carnival raise, and how did the West Indian Gazette use those funds to support Notting Hill defendants?',
+        source_type: 'Back issues of the West Indian Gazette and Afro-Asian Caribbean News (Feb–Dec 1959) and BBC Television Panorama / News broadcasts from St Pancras Town Hall (British Library / BBC Archive).',
+        how_helps: 'Subsequent 1959 issues of the Gazette list legal-defence fund donations, circulation figures, and follow-up campaigns directly linking Caribbean arts to civil rights.',
+      },
+    },
+  },
+};
+
 function buildOption13SpecBox(ktNum) {
   const sec = SPEC_JSON.sections.find((s) => Number(s.keyTopicNumber) === Number(ktNum));
-  const label = ktNum === 5 ? 'Section A Historic Environment' : `Section B • Key Topic ${ktNum}`;
+  const label = ktNum === 5 ? 'Section A: Notting Hill' : `Key Topic ${ktNum}`;
+  const maxLen = ktNum === 5 ? 165 : 999;
   return {
-    title: `Pearson Edexcel GCSE (1HI0/13) Checklist • ${label}`,
+    title: `Pearson Edexcel GCSE (1HI0/13) Topic Checklist • ${label}`,
     subtopics: (sec ? sec.topics : []).map((t) => ({
-      title: t.title,
-      items: t.points.map((p) => (p.length > 105 ? p.slice(0, 102).replace(/\s+\S*$/, '') + '…' : p)),
+      title: String(t.title || '').replace(/^(?:\d+\.)?\d+\.?\s*/, '').trim(),
+      items: (t.points || []).map((p) => (p.length > maxLen ? p.slice(0, maxLen - 3).replace(/\s+\S*$/, '') + '…' : p)),
     })),
   };
 }
 
-function adaptCoverHtmlToOption13(rawHtml, isHistoricEnv) {
-  let out = rawHtml
-    .replace(/Early Elizabethan England,\s*1558[–-]88/g, 'Migrants in Britain, c800–present &amp; Notting Hill')
-    .replace(/Paper 2:\s*British Depth Study\s*&bull;\s*Option B4 \(1HI0\/B4\)/gi, 'Paper 1: Thematic &amp; Historic Environment &bull; Option 13 (1HI0/13)')
-    .replace(/Paper 2/g, 'Paper 1')
-    .replace(/Option B4 \(1HI0\/B4\)/g, 'Option 13 (1HI0/13)')
-    .replace(/Hinge Question/gi, 'Class Discussion')
-    .replace(/Diagnostic Hinge/gi, 'Class Discussion')
-    .replace(/unit=eee/g, 'unit=migrants_britain');
-
-  if (isHistoricEnv) {
-    out = out
-      .replace(
-        /<!-- 5\. Paper 1 Option 13 \(1HI0\/13\) Exam Question Guide Strip -->[\s\S]*?(?=\s*<!-- 6\.)/,
-        `<!-- 5. Paper 1 Section A (1HI0/13) Exam Question Guide Strip -->
-      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; flex-shrink: 0;">
-        <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0284c7; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.5pt; color: #0f172a; text-transform: uppercase;">Q1 &bull; Two Features</strong>
-            <span style="font-size: 6.0pt; font-weight: 900; background: #e0f2fe; color: #0369a1; padding: 0.5px 4px; border-radius: 2px;">4m (2&times;2m)</span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.05pt; color: #334155; line-height: 1.17;">
-            Two separate 2-mark Notting Hill features (1a &amp; 1b). Identify a valid feature (1m) + 1 sentence of specific W11 detail (1m) (5 mins).
-          </div>
-        </div>
-        <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0f766e; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.5pt; color: #0f172a; text-transform: uppercase;">Q2(a) &bull; Source Utility</strong>
-            <span style="font-size: 6.0pt; font-weight: 900; background: #ccfbf1; color: #0f766e; padding: 0.5px 4px; border-radius: 2px;">8 Marks</span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.05pt; color: #334155; line-height: 1.17;">
-            Evaluate <strong>BOTH</strong> Sources A &amp; B for the specific enquiry using Content + W11 Own Knowledge + Provenance (NOP) (13 mins).
-          </div>
-        </div>
-        <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #b91c1c; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.5pt; color: #0f172a; text-transform: uppercase;">Q2(b) &bull; Source Follow-Up</strong>
-            <span style="font-size: 6.0pt; font-weight: 900; background: #fee2e2; color: #b91c1c; padding: 0.5px 4px; border-radius: 2px;">4 Marks</span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.05pt; color: #334155; line-height: 1.17;">
-            4 linked steps: Quote Detail &rarr; Focused Question &rarr; Specific W11 Archive (never &lsquo;books&rsquo;) &rarr; Exact Evidence Gained (7 mins).
-          </div>
-        </div>
-      </div>`,
-      )
-      .replace(/Q1<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/2\)<\/span>/g, 'Q1<span style="font-size: 5.7pt; color: #cbd5e1;">(/4)</span>')
-      .replace(/Q2 \/ Q3<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/12&bull;16\)<\/span>/g, 'Q2a+2b<span style="font-size: 5.7pt; color: #cbd5e1;">(/12)</span>')
-      .replace(/>Q1 Feat</g, '>Q1 Feat<');
-  } else {
-    out = out
-      .replace(
-        /<!-- 5\. Paper 1 Option 13 \(1HI0\/13\) Exam Question Guide Strip -->[\s\S]*?(?=\s*<!-- 6\.)/,
-        `<!-- 5. Paper 1 Section B (1HI0/13) Exam Question Guide Strip -->
-      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; flex-shrink: 0;">
-        <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0284c7; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.5pt; color: #0f172a; text-transform: uppercase;">Q3 &bull; Similarity / Diff</strong>
-            <span style="font-size: 6.0pt; font-weight: 900; background: #e0f2fe; color: #0369a1; padding: 0.5px 4px; border-radius: 2px;">4 Marks</span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.05pt; color: #334155; line-height: 1.17;">
-            State ONE clear shared or contrasting category (1–2m), then prove it with specific named detail from <strong>BOTH eras</strong> (3–4m) (5 mins).
-          </div>
-        </div>
-        <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0f766e; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.5pt; color: #0f172a; text-transform: uppercase;">Q4 &bull; Explain Why</strong>
-            <span style="font-size: 6.0pt; font-weight: 900; background: #ccfbf1; color: #0f766e; padding: 0.5px 4px; border-radius: 2px;">12 Marks</span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.05pt; color: #334155; line-height: 1.17;">
-            3 PEEL causation paragraphs explaining <em>why</em>. Include independent own knowledge beyond the 2 stimulus bullets (18 mins).
-          </div>
-        </div>
-        <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #b91c1c; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.5pt; color: #0f172a; text-transform: uppercase;">Q5 / Q6 &bull; How Far Agree</strong>
-            <span style="font-size: 6.0pt; font-weight: 900; background: #fee2e2; color: #b91c1c; padding: 0.5px 4px; border-radius: 2px;">16+4 SPaG</span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.05pt; color: #334155; line-height: 1.17;">
-            Choose Q5 OR Q6 (20m total). Weigh stated factor vs rival factors across the whole period + criteria verdict (30 mins).
-          </div>
-        </div>
-      </div>`,
-      )
-      .replace(/Q1<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/2\)<\/span>/g, 'Q3<span style="font-size: 5.7pt; color: #cbd5e1;">(/4)</span>')
-      .replace(/Q2 \/ Q3<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/12&bull;16\)<\/span>/g, 'Q4 / Q5<span style="font-size: 5.7pt; color: #cbd5e1;">(/12&bull;20)</span>')
-      .replace(/>Q1 Feat</g, '>Q3 Comp<');
+function renderClassicFooter(pageNum, booklet, totalPages = 16) {
+  if (pageNum === totalPages) {
+    return `
+      <div class="page-footer-strip">
+        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
+        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
+      </div>`;
   }
-  return out;
-}
-
-function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
-  const code = `KT ${ktNum}.${idxInKt + 1}`;
-  const pages = idxInKt === 3 ? 'pp. 10–11' : `pp. ${2 + idxInKt * 2}–${3 + idxInKt * 2}`;
-  const startTbPage = 4 + idxInKt * 2;
-  const textbookPages = `pp. ${startTbPage}–${startTbPage + 1}`;
-  const subTitle = lesson.title
-    .replace(/^(?:KT|Key Topic)\s*\d+(?:\.\d+)?(?:[–-]\d+(?:\.\d+)?)?\s*:?\s*/i, '')
-    .trim();
-  const qs = (lesson.exam_practice && lesson.exam_practice.questions) || [];
-
-  const stages = lesson.workbook_stages.map((st, sIdx) => ({
-    step: sIdx + 1,
-    date: st.date || st.dates || '',
-    theme: st.theme || '',
-    questionHeading: st.questionHeading || st.question,
-  }));
-
-  if (ktNum === 5) {
-    const q1 = qs.find((q) => q.type === 'features_4m' || q.marks === 4) || {};
-    const q2a = qs.find((q) => q.type === 'utility_8m' || q.marks === 8) || {};
-    const q2b = qs.find((q) => q.type === 'followup_4m') || qs[2] || {};
-    const feats = q1.features || [];
-    return {
-      isHistoricEnv: true,
-      code,
-      pages,
-      lessonId: lesson.id,
-      inquiryQuestion: lesson.enquiry || lesson.enquiry_question,
-      subTitle,
-      textbookPages,
-      spineMode: lesson.spine_mode || 'chronological',
-      stages,
-      vocabBank: getShuffledVocab10(globalIdx),
-      nh: {
-        q1Question: cleanQuestionStem(q1.question || ''),
-        featAName: feats[0] ? feats[0].name : 'Feature 1',
-        featAAns: feats[0] ? feats[0].answer : '',
-        featBName: feats[1] ? feats[1].name : 'Feature 2',
-        featBAns: feats[1] ? feats[1].answer : '',
-        q1Wagoll: q1.model || '',
-        q2aStem: `${cleanQuestionStem(q2a.question || '')} [8 marks]`,
-        sources: (q2a.sources || []).map((s) => ({
-          letter: s.letter || 'A',
-          title: s.title || '',
-          text: stripTags(s.text || s.content || ''),
-        })),
-        q2aWagoll: q2a.model || '',
-        q2bStem: `${cleanQuestionStem(q2b.question || '')} [4 marks]`,
-        q2bWagoll: q2b.model || '',
-        sourceLetter: /Source B/i.test(q2b.question || '') ? 'B' : 'A',
-      },
-      extended: {
-        extType: 'Q2',
-        extLabel: 'Q2a+2b',
-        marks: 12,
-      },
-    };
+  const isEven = pageNum % 2 === 0;
+  if (isEven) {
+    return `
+      <div class="page-footer-strip">
+        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
+        <span class="footer-quip" style="text-align: right;">${booklet.runningFooterLeft}</span>
+      </div>`;
   }
-
-  const q3 = qs.find((q) => q.marks === 4 || /similarity|difference/i.test(q.type || '')) || {};
-  const q4 = qs.find((q) => q.marks === 12 || /explain/i.test(q.type || '')) || null;
-  const q5 = qs.find((q) => q.marks === 16 || /evaluative/i.test(q.type || '')) || null;
-  const chosenExt = q5 || q4 || {};
-  const isEval = Boolean(q5);
-
-  return {
-    isHistoricEnv: false,
-    code,
-    pages,
-    lessonId: lesson.id,
-    inquiryQuestion: lesson.enquiry || lesson.enquiry_question,
-    subTitle,
-    textbookPages,
-    spineMode: lesson.spine_mode || 'chronological',
-    stages,
-    vocabBank: getShuffledVocab10(globalIdx),
-    q3: {
-      isDifference: /different/i.test(q3.question || ''),
-      question: `${cleanQuestionStem(q3.question || '')} [4 marks]`,
-      wagoll: q3.model || '',
-    },
-    extended: isEval
-      ? {
-          type: 'evaluative_16',
-          marks: 20,
-          extType: 'Q3',
-          extLabel: 'Q5 Agree',
-          tariff: 'Question 5 &bull; How Far Do You Agree? (25 mins &bull; 16m + 4 SPaG)',
-          stem: `${cleanQuestionStem(chosenExt.question)} [16 marks + 4 marks SPaG]`,
-          stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
-          wagoll: chosenExt.model || '',
-        }
-      : {
-          type: 'explain_12',
-          marks: 12,
-          extType: 'Q2',
-          extLabel: 'Q4 Why',
-          tariff: 'Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)',
-          stem: `${cleanQuestionStem(chosenExt.question)} [12 marks]`,
-          stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
-          wagoll: chosenExt.model || '',
-        },
-  };
+  return `
+      <div class="page-footer-strip">
+        <span class="footer-quip" style="text-align: left;">${booklet.runningFooterRight}</span>
+        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
+      </div>`;
 }
 
 const ERA_METADATA = {
@@ -315,22 +354,26 @@ const ERA_METADATA = {
     runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
     runningFooterRight: 'Key Topic 1: Migration in Medieval England, c800–c1500',
     lessonIndices: [0, 1, 2, 3],
+    anchorDates: [
+      { date: '865–878', event: 'Great Heathen Army captures Jorvik; Treaty of Wedmore creates Danelaw' },
+      { date: '1066–70', event: 'Norman Conquest replaces English elites; William I invites Rouen Jews' },
+      { date: '1190', event: 'York Pogrom inside Clifford’s Tower after debts &amp; Crusading fever' },
+      { date: '1290', event: 'Edward I issues Edict of Expulsion turning instead to Lombard bankers' },
+      { date: '1337', event: 'Edward III protects John Kempe &amp; Flemish broadcloth master weavers' },
+      { date: '1381–1474', event: 'London Flemish killings (1381); Utrecht seals Steelyard trade (1474)' },
+    ],
     cover: {
       imgRel: '/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg',
-      mime: 'image/jpeg',
-      cmeHeroHeightMm: 60,
+      isLandscape: false,
       alt: 'Eighth-century Coppergate Helmet excavated among Anglo-Scandinavian craft workshops in York (Jorvik), York Castle Museum',
-      photographer: 'York Archaeological Trust / York Castle Museum',
-      date: 'c750–775 (excavated 1982 at Coppergate, York)',
-      repository: 'York Castle Museum (CC BY-SA)',
-      title: 'Coppergate & Viking Jorvik: Craft, Conquest & Trade in Medieval England',
-      caption: 'Uncovered amid waterlogged timber workshops at Coppergate in York, the Anglian helmet and surrounding tenth-century Scandinavian finds reveal how Viking conquerors turned Eoforwic into bustling Jorvik—a cosmopolitan craft and North Sea trading metropolis.',
-      clues: [
-        'Waterlogged Coppergate tenements preserved iron dies for St Peter silver pennies, Baltic amber, and antler combs.',
-        'Shows how Scandinavian warriors settled alongside English artisans, giving Yorkshire -by and -thorpe place names.',
-        'Contrasts Viking armed conquest with later royal invitations to Jewish lenders (1070) and Flemish weavers (1337).',
-      ],
-      hingeQuestion: 'Why were some medieval migrant groups welcomed with royal charters while others faced heavy taxes, violence, or the 1290 Expulsion?',
+      photographer: 'York Museums Trust',
+      date: 'c750–775 (excavated 1982)',
+      repository: 'York Castle Museum (CC BY-SA 4.0)',
+      heading: 'Conquest, Royal Charters & North Sea Trade',
+      para1: 'Between 800 and 1500, migration reshaped England through armed invasions by Vikings and Normans alongside targeted royal invitations to Rouen Jewish financiers, Italian Lombard bankers, German Hanseatic merchants, and Flemish master weavers.',
+      para2: 'While Viking Jorvik blended English and Scandinavian craft communities, shifting Crown finances and guild rivalries sparked heavy taxes, Letters of Denization, the 1381 London murders, and the 1290 Expulsion.',
+      title: 'The Coppergate Helmet — Excavated Among Jorvik’s Craft Workshops',
+      discussionPrompt: 'Why were some medieval migrant groups welcomed with royal charters while others faced heavy taxes, violence, or the 1290 Expulsion?',
       hubUrl: `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=lesson_1`,
     },
     centrefold: {
@@ -407,22 +450,26 @@ const ERA_METADATA = {
     runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
     runningFooterRight: 'Key Topic 2: Migration in Early Modern England, c1500–c1700',
     lessonIndices: [4, 5, 6, 7],
+    anchorDates: [
+      { date: '1507–17', event: 'John Blanke wage petition (1507); London Evil May Day riots (1517)' },
+      { date: '1550', event: 'Edward VI charters Austin Friars Dutch &amp; French Stranger Churches' },
+      { date: '1561–75', event: 'Flemish/Walloon weavers revive Sandwich (1561) &amp; Canterbury (1575)' },
+      { date: '1626–50s', event: 'Cornelius Vermuyden drains the Fens amid local ‘Fen Tiger’ sabotage' },
+      { date: '1655–56', event: 'Cromwell’s informal Jewish readmission after Menasseh ben Israel plea' },
+      { date: '1685–94', event: 'Fontainebleau sparks Huguenot influx; Bank of England founded (1694)' },
+    ],
     cover: {
       imgRel: '/images/migrants_britain/ki_john_blanke_tournament_roll.jpg',
-      mime: 'image/jpeg',
-      cmeHeroHeightMm: 60,
+      isLandscape: true,
       alt: 'Illuminated detail of royal trumpeter John Blanke on horseback from the 1511 Westminster Tournament Roll (College of Arms)',
-      photographer: 'Tudor Court Heraldic Artists (Workshop of Sir Thomas Wriothesley)',
+      photographer: 'Tudor Court Heraldic Artists',
       date: '1511',
       repository: 'College of Arms, London (Public Domain)',
-      title: 'John Blanke on the 1511 Westminster Tournament Roll: Diverse Tudor England',
-      caption: 'Painted in vibrant heraldic colours to celebrate the birth of Henry VIII’s son in 1511, court trumpeter John Blanke rides in yellow-and-grey royal livery—paired in Exchequer rolls with his successful November 1507 petition doubling his wages to 16d a day.',
-      clues: [
-        'Proves Africans in Tudor England—like Blanke, diver Jacques Francis, and weaver Reasonable Blackman—lived as free waged subjects.',
-        'Sits alongside huge Protestant refugee arrivals from the Low Countries and France after England’s break with Rome.',
-        'Highlights how royal patronage protected skilled court and textile newcomers while Egyptians Acts persecuted Gypsies.',
-      ],
-      hingeQuestion: 'Did religious solidarity or economic skill matter more in shaping how early modern England treated newcomers between 1500 and 1700?',
+      heading: 'Black Tudors, Stranger Churches & Refuge',
+      para1: 'Religious persecution in Europe turned Protestant England into a haven for tens of thousands of Flemish, Walloon, and French Huguenot refugees—whose ‘new draperies’, Spitalfields silks, Fenland drainage, and finance reshaped the economy.',
+      para2: 'At the same time, Tudor ports and courts welcomed free waged Black subjects such as trumpeter John Blanke, while chartered East India and Royal African ventures tied Britain to global trade and coerced bondage.',
+      title: 'John Blanke Riding in Royal Livery — 1511 Westminster Tournament Roll',
+      discussionPrompt: 'Did religious solidarity or economic skill matter more in shaping how early modern England treated newcomers between 1500 and 1700?',
       hubUrl: `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=lesson_5`,
     },
     centrefold: {
@@ -499,22 +546,26 @@ const ERA_METADATA = {
     runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
     runningFooterRight: 'Key Topic 3: Migration in 18th- & 19th-Century Britain, c1700–c1900',
     lessonIndices: [8, 9, 10, 11],
+    anchorDates: [
+      { date: '1772–1833', event: 'Somerset Ruling (1772); Equiano’s book (1789); Slave Trade &amp; Slavery Acts' },
+      { date: '1826–1905', event: 'Victorian open-border era (no peacetime passports) until 1905 Aliens Act' },
+      { date: '1845–52', event: 'Irish Great Famine brings 300,000+ via Liverpool; Dr Duncan appointed (1847)' },
+      { date: '1855–57', event: 'Mary Seacole in Crimea (1855); Strangers’ Home Limehouse opens (1857)' },
+      { date: '1881', event: 'Russian pogroms trigger 120,000+ Eastern European Jewish arrivals' },
+      { date: '1901–02', event: 'Stepney British Brothers’ League campaigns against East End ‘aliens’' },
+    ],
     cover: {
-      imgRel: '/images/migrants_britain/l11_b1_pier_head_mersey_liverpool.jpg',
-      mime: 'image/jpeg',
-      cmeHeroHeightMm: 60,
-      alt: 'Nineteenth-century archival photograph of Liverpool’s Albert Dock warehouses and sailing/steam vessels along the River Mersey',
-      photographer: 'Victorian Maritime Photographic Archive (Library of Congress Photochrom)',
-      date: 'c1890s',
-      repository: 'Library of Congress Prints & Photographs Division (Public Domain)',
-      title: 'Victorian Liverpool & the Mersey Docks: Gateway of Famine & Empire',
-      caption: 'Handling over forty per cent of world maritime trade at its peak, nineteenth-century Liverpool saw more than a million Irish famine refugees step ashore alongside West African Kru seamen, South Asian lascars, and Britain’s oldest Chinatown around Pitt Street.',
-      clues: [
-        'Vast fireproof dock warehouses relied on casual daily gangs of Irish dockers and stevedores.',
-        'Overcrowded Scotland Road cellar dwellings prompted Britain’s first Medical Officer of Health, Dr William Duncan (1847).',
-        'Links Britain’s open Victorian borders (1826–1905) to both Liverpool’s Irish port wards and East London’s Jewish workshops.',
-      ],
-      hingeQuestion: 'Why did Britain keep completely open borders between 1826 and 1905 yet end the century campaigning for the 1905 Aliens Act?',
+      imgRel: '/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg',
+      isLandscape: false,
+      alt: 'Phil May illustration in Punch’s Almanack for 1898 showing crowded Petticoat Lane garment stalls and East End Jewish traders in 1897',
+      photographer: 'Philip May (Punch’s Almanack for 1898)',
+      date: '1897',
+      repository: 'Wikimedia Commons / Punch Archive (Public Domain)',
+      heading: 'Ports of Empire, Famine & Petticoat Lane',
+      para1: 'Victorian open borders (1826–1905) and industrial growth drew Irish famine refugees, German merchants, Clerkenwell Italians, African-Caribbean abolitionists, South Asian lascars and ayahs, and 120,000+ Jewish refugees fleeing Tsarist pogroms.',
+      para2: 'In bustling port wards around Liverpool’s Albert Dock and London’s Petticoat Lane, newcomers built mutual-aid institutions while confronting cellar slums, Orientalist attitudes, and British Brothers’ League hostility.',
+      title: '“Scene I — Petticoat Lane” — Punch’s Almanack Drawn by Phil May (1897)',
+      discussionPrompt: 'Why did Britain keep completely open borders between 1826 and 1905 yet end the century campaigning for the 1905 Aliens Act?',
       hubUrl: `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=lesson_9`,
     },
     centrefold: {
@@ -591,22 +642,26 @@ const ERA_METADATA = {
     runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
     runningFooterRight: 'Key Topic 4: Migration in Modern Britain, c1900–present',
     lessonIndices: [12, 13, 14, 15],
+    anchorDates: [
+      { date: '1905', event: 'Aliens Act ends Victorian open-border immigration system' },
+      { date: '1938–47', event: 'Kindertransport (~10,000 children); 1947 Polish Resettlement Act' },
+      { date: 'June 1948', event: 'British Nationality Act (CUKC); HMT Empire Windrush docks at Tilbury' },
+      { date: '1962–71', event: 'Commonwealth Immigrants Acts (1962, 1968) &amp; 1971 ‘patrial’ rule' },
+      { date: '1963–76', event: 'Bristol Bus Boycott victory (1963); Race Relations Acts (1965, 1968, 1976)' },
+      { date: '1972 &amp; 2004', event: 'Ugandan Asian arrivals in Leicester (1972); EU A8 free movement (2004)' },
+    ],
     cover: {
       imgRel: '/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg',
-      mime: 'image/jpeg',
-      cmeHeroHeightMm: 60,
+      isLandscape: true,
       alt: 'Royal Navy photograph of troopship HMT Empire Windrush at sea, which brought post-war Caribbean citizens to Tilbury Docks on 22 June 1948',
       photographer: 'Royal Navy Official Photographer',
       date: 'c1948',
-      repository: 'Imperial War Museums / Royal Navy Official Collection (Public Domain)',
-      title: 'HMT Empire Windrush (1948): Citizenship, Rebuilding & Equal Rights',
-      caption: 'Carrying hundreds of Caribbean passengers—including RAF veterans, nurses, engineers, and calypsonian Lord Kitchener—to Tilbury Docks in June 1948, Windrush symbolised how Citizens of the UK and Colonies rebuilt post-war Britain while campaigning against colour bars.',
-      clues: [
-        'Arrived in the exact summer Parliament passed the British Nationality Act 1948 and launched the NHS (5 July 1948).',
-        'Connects wartime service to post-war struggles such as the 1963 Bristol Bus Boycott and 1965–76 Race Relations Acts.',
-        'Sits alongside Kindertransport, Polish Resettlement (1947), 1972 Ugandan Asians in Leicester, and 2004 EU free movement.',
-      ],
-      hingeQuestion: 'Why did British governments actively recruit Commonwealth workers after 1948 yet pass increasingly strict immigration controls from 1962 onward?',
+      repository: 'Imperial War Museums (Public Domain)',
+      heading: 'Citizenship, Rebuilding & Equal Rights',
+      para1: 'From the 1905 Aliens Act through two World Wars, post-1948 NHS and transport recruitment, Ugandan Asian arrivals in Leicester, and 2004 EU migration, the twentieth century transformed British citizenship and border law.',
+      para2: 'Migrant communities and civil-rights pioneers countered ‘colour bars’ through landmarks such as the 1963 Bristol Bus Boycott and Jayaben Desai’s Grunwick strike, driving the 1965, 1968, and 1976 Race Relations Acts.',
+      title: 'HMT Empire Windrush at Sea — Tilbury Arrival, 22 June 1948',
+      discussionPrompt: 'Why did British governments actively recruit Commonwealth workers after 1948 yet pass increasingly strict immigration controls from 1962 onward?',
       hubUrl: `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=lesson_13`,
     },
     centrefold: {
@@ -676,231 +731,552 @@ const ERA_METADATA = {
     id: 'notting_hill',
     keyTopicNum: 5,
     isHistoricEnv: true,
-    totalPages: 16,
+    totalPages: 20,
     dateRange: 'c1948–c1970',
     title: 'Notting Hill, c1948–c1970 (Historic Environment)',
-    subtitle: 'HMOs & Rachman, Portobello & All Saints Rd, 1958 Riots, Kelso Cochrane, Carnival & Mangrove Nine',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Section A Historic Environment',
-    runningFooterRight: 'Notting Hill, c1948–c1970 (16 Marks • Sources & Archival Follow-Up)',
+    subtitle: 'HMOs & Rachman • Portobello & All Saints Rd • 1958 Riots & Kelso Cochrane • Carnival & Mangrove Nine',
+    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Paper 1 Section A Historic Environment',
+    runningFooterRight: 'Notting Hill, c1948–c1970 (4p-per-Enquiry Blueprint • Sources & Follow-Up)',
     lessonIndices: [16, 17, 18, 19],
+    anchorDates: [
+      { date: '1957', event: 'Rent Act creates furnished-room loophole exploited by Peter Rachman' },
+      { date: 'Aug–Sept 1958', event: 'Notting Hill Racial Riots; Justice Salmon jails 9 attackers for 4 years' },
+      { date: 'Jan &amp; May 1959', event: 'Claudia Jones’s St Pancras Carnival (Jan); Kelso Cochrane murder (17 May)' },
+      { date: '1963', event: 'Rev. Bruce Kenrick founds Notting Hill Housing Trust (NHHT)' },
+      { date: 'Sept 1966', event: 'Rhaune Laslett’s Notting Hill Fayre &amp; Henderson’s steelband march' },
+      { date: 'Aug–Dec 1970', event: 'Mangrove Nine march (9 Aug) &amp; 55-day Old Bailey riot acquittals' },
+    ],
     cover: {
       imgRel: '/images/migrants_britain/l17_banner_portobello_road_market_notting_hill.jpg',
-      mime: 'image/jpeg',
-      cmeHeroHeightMm: 62,
-      alt: 'Busy street scene along Portobello Road market in Notting Hill, North Kensington',
-      photographer: 'London Urban Documentary Archive',
-      date: 'c1950s–1960s',
-      repository: 'Wikimedia Commons Archive (CC BY-SA)',
-      title: 'Portobello Road Market: Heartbeat of W11',
-      caption: 'Portobello Road and nearby All Saints Road anchored post-war Caribbean West London—where families overcame slums, the 1958 riots, and police raids via ‘pardner’ savings, Carnival, and the Mangrove Nine.',
-      clues: [
-        'Caribbean stalls sold yams, green bananas, and saltfish beside Irish and Jewish traders.',
-        'Nearby Colville HMOs exploited the 1957 Rent Act until NHHT launched in 1963.',
-        'Links 1959/1966 Carnival roots to Frank Crichlow’s Mangrove at 8 All Saints Road.',
-      ],
-      hingeQuestion: 'How did W11’s Caribbean community turn slum streets into a hub of Carnival and civil rights?',
+      isLandscape: true,
+      alt: 'Busy street market scene along Portobello Road in Notting Hill, North Kensington W11',
+      photographer: 'Cristian Bortes',
+      date: '2008 (depicting c1950s–present corridor)',
+      repository: 'Wikimedia Commons (CC BY 2.0)',
+      heading: 'Slums, Resilience & Civil Rights in W11',
+      para1: 'After 1948, colour bars and Kensington’s five-year council residency rule steered Caribbean newcomers into crowded Victorian terraces around Colville, Golborne, and Portobello Road—where landlords like Peter Rachman exploited the 1957 Rent Act.',
+      para2: 'Residents fought back through ‘pardner’ savings pools, Bruce Kenrick’s 1963 Housing Trust, basement sound systems, the 1959/1966 Carnival, solidarity after Kelso Cochrane’s 1959 murder, and the 1970 Mangrove Nine Old Bailey victory.',
+      title: 'Portobello Road Market, Notting Hill W11 — Heartbeat of the Community',
+      discussionPrompt: 'How did W11’s Caribbean community transform overcrowded slum streets into an enduring hub of Carnival and British civil rights?',
       hubUrl: `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=lesson_17`,
     },
-    centrefold: {
-      subtitle: 'HISTORIC ENVIRONMENT MASTER TIMELINE (c1948–c1970)',
-      titleLeft: 'HMOs, Rachman, NHHT, Portobello Rd & Caribbean Culture',
-      titleRight: '1958 Riots, Kelso Cochrane, Carnival & the Mangrove Nine',
-      qrUrl: `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=lesson_17`,
-      leftBoxes: [
-        { boxNum: 1, date: '1948–1957', title: 'Caribbean Arrival & HMOs', kt: 'KT 5.1', leftCue: '‘No Coloureds’ & 5-Year Rule', rightCue: 'Colville & Golborne Multi-Lets', teacherLeft: 'Private colour bars and Kensington’s 5-year council housing barrier shut newcomers out of decent flats.', teacherRight: 'Decaying Victorian terraces around Colville/Golborne became overcrowded HMOs sharing one basement tap.' },
-        { boxNum: 2, date: '1957–1963', title: 'Rachmanism & NHHT (1963)', kt: 'KT 5.1', leftCue: '1957 Rent Act Decontrol', rightCue: 'Bruce Kenrick Founds NHHT', teacherLeft: 'Peter Rachman intimidated protected white tenants out, then charged Black families £4–£6 for ‘furnished’ rooms.', teacherRight: 'Minister Bruce Kenrick founded Notting Hill Housing Trust (1963), converting slums for ~1,000 residents.' },
-        { boxNum: 3, date: '1950s–1960s', title: 'Portobello Rd & ‘Pardner’ Pools', kt: 'KT 5.1', leftCue: 'Rotating ‘Sou-Sou’ Deposits', rightCue: 'Yams, Saltfish & Barber Shops', teacherLeft: 'Refused bank mortgages, families pooled weekly ‘hands’ with a trusted ‘banker’ to buy W11 houses.', teacherRight: 'Portobello Road stalls, tailors, and hair salons supplied Caribbean food, newspapers, and community warmth.' },
-        { boxNum: 4, date: '1955–1968', title: 'Shebeens, Sound Systems & All Saints Rd', kt: 'KT 5.1', leftCue: 'Count Suckle, Calypso & Ska', rightCue: 'Frank Crichlow’s El Rio & Mangrove', teacherLeft: 'Barred from white pubs, basement shebeens and sound systems played Trinidadian calypso and Jamaican ska.', teacherRight: 'Crichlow opened El Rio (Westbourne Park Rd) and in March 1968 the Mangrove Restaurant at 8 All Saints Rd.' },
-      ],
-      rightBoxes: [
-        { boxNum: 5, date: 'AUG–SEPT 1958', title: 'Notting Hill Racial Riots', kt: 'KT 5.1', leftCue: 'Teddy Boy Mobs vs Self-Defence', rightCue: '140+ Arrests & Justice Salmon', teacherLeft: 'Four nights of white mob attacks around Bramley Rd and Blenheim Crescent met organised Black defence.', teacherRight: 'Justice Salmon jailed 9 white youths for 4 years, though police denied racial motives and arrested defenders.' },
-        { boxNum: 6, date: 'MAY–OCT 1959', title: 'Kelso Cochrane & Mosley Defeated', kt: 'KT 5.1', leftCue: '17 May 1959 Southam St Murder', rightCue: '1,200 Mourners & Election Loss', teacherLeft: 'Antiguan carpenter Kelso Cochrane’s unsolved racist murder shocked Britain and exposed police failures.', teacherRight: '1,200 Black and white mourners marched to Kensal Green; voters rejected fascist Oswald Mosley (8.1%) in Oct 1959.' },
-        { boxNum: 7, date: '1959 & 1966', title: 'Claudia Jones & Street Carnival', kt: 'KT 5.1', leftCue: 'Jan 1959 St Pancras Carnival', rightCue: '1966 Laslett Fayre & Henderson', teacherLeft: 'West Indian Gazette editor Claudia Jones staged a televised indoor Trinidad-style Carnival to heal 1958 wounds.', teacherRight: 'In Sept 1966 Rhaune Laslett’s multi-ethnic Fayre and Russell Henderson’s steelband took Carnival outdoors.' },
-        { boxNum: 8, date: 'AUG–DEC 1970', title: 'Mangrove Nine Trial Victory', kt: 'KT 5.1/2', leftCue: '12 Raids & 9 Aug Protest March', rightCue: '55-Day Old Bailey Acquittal', teacherLeft: 'After 12 empty drug raids on 8 All Saints Rd, 700 police clashed with 150 marchers, charging the Mangrove Nine.', teacherRight: 'Darcus Howe & Altheia Jones-LeCointe won riot acquittals and judicial recognition of police racial hatred.' },
-      ],
-    },
-    workout: {
-      kicker: 'Section A Historic Environment Consolidation • Notting Hill (1948–70)',
-      titleLeft: 'Sequencing Notting Hill Housing, Riots, Carnival & Activism (1948–70)',
-      specColLabel: 'Notting Hill Historic Environment Event (c1948–c1970)',
-      chronologyItems: [
-        { letter: 'A', event: 'Old Bailey jury acquits all Mangrove Nine defendants of incitement to riot after a 55-day trial', year: 'Dec 1970', order: 8 },
-        { letter: 'B', event: 'Parliament passes the Rent Act, decontrolling vacant properties and fuelling Peter Rachman’s empire', year: '1957', order: 1 },
-        { letter: 'C', event: 'Antiguan carpenter Kelso Cochrane is fatally stabbed on Southam Street; 1,200 join his funeral march', year: 'May 1959', order: 4 },
-        { letter: 'D', event: 'White ‘Teddy Boy’ mobs attack Black homes across Notting Hill over the August Bank Holiday', year: 'Aug–Sept 1958', order: 2 },
-        { letter: 'E', event: 'Rhaune Laslett’s multi-ethnic Notting Hill Fayre and Russell Henderson’s steelband march through W11', year: 'Sept 1966', order: 6 },
-        { letter: 'F', event: 'Claudia Jones stages the televised indoor Caribbean Carnival at St Pancras Town Hall', year: 'Jan 1959', order: 3 },
-        { letter: 'G', event: 'Frank Crichlow opens the Mangrove Restaurant at 8 All Saints Road as a Black community hub', year: 'Mar 1968', order: 7 },
-        { letter: 'H', event: 'Minister Bruce Kenrick founds the Notting Hill Housing Trust (NHHT) to buy and convert slum HMOs', year: '1963', order: 5 },
-      ],
-      causeConsequenceRows: [
-        { cause: '1. Kensington Council enforces a 5-year residency rule while private landlords post “No Coloureds” cards', prompt: 'Explain why Caribbean newcomers were pushed into overcrowded ‘furnished’ HMOs in Colville and Golborne:', answer: 'Excluded from council flats and fair rentals, newcomers had to rent single subdivided rooms with shared taps at £4–£6 weekly.' },
-        { cause: '2. Notting Hill police deny a racial motive after Kelso Cochrane’s unsolved murder on 17 May 1959', prompt: 'Explain both the community coalition formed in 1959 and the impact on policing trust:', answer: 'Activists formed the Inter-Racial Friendship Co-ordinating Council while Black trust in Metropolitan Police protection collapsed.' },
-        { cause: '3. Claudia Jones launches the West Indian Gazette (1958) and indoor Caribbean Carnival (Jan 1959)', prompt: 'Explain how cultural activism countered racist violence and merged with Laslett’s 1966 Fayre:', answer: 'Steelbands, calypso, and positive Black journalism built pride, inspiring the outdoor Notting Hill Carnival from 1966.' },
-        { cause: '4. Police raid Frank Crichlow’s Mangrove Restaurant 12 times in 18 months without finding drugs (1969–70)', prompt: 'Explain the historic legal outcome of the 9 August 1970 march and Old Bailey trial:', answer: 'Self-representation by Howe and Jones-LeCointe won riot acquittals and the first judicial admission of Met Police racial hatred.' },
-      ],
-      titleRight: 'Paper 1 Section A Feature & Archival Follow-Up Drills (8 Marks)',
-      drill1: {
-        question: 'Describe two features of Claudia Jones’s contribution to the Caribbean community in Britain (1958–64). [4 marks]',
-        wagoll: 'One feature of Claudia Jones’s contribution was founding Britain’s first major commercial Black newspaper, the monthly West Indian Gazette, in March 1958. Edited above Theo Campbell’s record shop in Brixton and read widely across Notting Hill, it campaigned against the 1962 Commonwealth Immigrants Act and reported police harassment.\n\nA second feature was organising the first televised indoor ‘Caribbean Carnival’ at St Pancras Town Hall on 30 January 1959. Featuring Trinidadian steelbands, calypso, and a Carnival Queen contest after the 1958 Notting Hill riots, ticket proceeds helped pay Black youths’ legal defence fines.',
-      },
-      drill2: {
-        question: 'Describe two features of the Mangrove Nine trial at the Old Bailey (October–December 1970). [4 marks]',
-        wagoll: 'One feature of the Mangrove Nine trial was the defendants’ bold legal strategy of representing themselves in court. Darcus Howe and Altheia Jones-LeCointe demanded an all-Black jury under Magna Carta (securing two Black jurors after sixty-three challenges) and cross-examined Notting Hill police officers directly.\n\nA second feature was its landmark verdict exposing institutional police bias. After 55 days all nine defendants were acquitted of the main charge of incitement to riot, and Judge Edward Clarke stated that the evidence had regrettably shown ‘racial hatred on both sides’.',
-      },
-    },
-    miniMock: {
-      title: 'Section A Mini-Mock: Notting Hill, c1948–c1970 (Closed Book • 16 Marks)',
-      q1a: 'Describe one feature of basement shebeens and sound systems in Notting Hill.',
-      q1aWagoll: 'One feature of basement shebeens in Notting Hill was providing safe, welcoming late-night music and social spaces for Caribbean workers excluded by colour bars in white pubs. Hosted in North Kensington basements with Jamaican sound-system operators like Count Suckle playing ska, bluebeat, and calypso records, shebeens sold drinks and Caribbean food while occasionally facing police raids.',
-      q1b: 'Describe one feature of Oswald Mosley’s 1959 general election campaign in Kensington North.',
-      q1bWagoll: 'One feature of fascist leader Oswald Mosley’s October 1959 Kensington North campaign was attempting to exploit post-riot tensions with anti-immigration Union Movement loudspeakers and leaflets demanding forced repatriation. Voters decisively humiliated Mosley: he came bottom of the poll with just 2,821 votes (8.1%), forfeiting his election deposit.',
-      q2aStem: 'Study Sources A and B. How useful are Sources A and B for an enquiry into the impact of the murder of Kelso Cochrane in Notting Hill in May 1959? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
-      sourceA: {
-        title: 'Source A: From a front-page report in the West Indian Gazette, June 1959, describing Kelso Cochrane’s funeral in North Kensington.',
-        text: 'Over twelve hundred men, women, and children—Black and white side by side—lined Ladbroke Grove and followed the hearse of thirty-two-year-old Antiguan carpenter Kelso Cochrane to Kensal Green Cemetery on 6 June 1959. Attacked by a gang of white youths on Southam Street as he walked home from Paddington General Hospital with a fractured thumb, Cochrane died without a single arrest being made.',
-      },
-      sourceB: {
-        title: 'Source B: From a confidential Metropolitan Police report to the Home Secretary (TNA MEPO 2/9839), late May 1959.',
-        text: 'Careful inquiries around Southam Street and Golborne Road suggest that the fatal stabbing of Kelso Benjamin Cochrane in the early hours of Whitsun, 17 May, was most likely the outcome of an attempted street robbery for money rather than an organised racial attack. Public statements emphasising robbery are advisable to calm excitement in North Kensington.',
-      },
-      q2aWagoll: 'Source A is highly useful for investigating the impact of Kelso Cochrane’s May 1959 murder because it captures both the circumstances of the killing and the powerful inter-racial solidarity of his 6 June 1959 funeral. The West Indian Gazette records Cochrane walking home from Paddington General Hospital along Southam Street when white youths fatally stabbed him, and documents over 1,200 Black and white mourners lining Ladbroke Grove to Kensal Green Cemetery. Contextual knowledge confirms that activists led by Claudia Jones and Amy Ashwood Garvey formed the Inter-Racial Friendship Co-ordinating Council to turn grief into peaceful anti-racist campaigning that helped defeat Oswald Mosley that October. Written by Britain’s leading Black newspaper, Source A directly reflects Caribbean anger at zero arrests.\n\nSource B is equally useful because its confidential Home Office provenance (MEPO 2) reveals why Cochrane’s murder permanently damaged Black confidence in the Metropolitan Police. Senior officers claim the stabbing was an ordinary street robbery and explicitly advise framing public statements around robbery to ‘calm excitement’. From contextual knowledge, local eyewitnesses heard racist abuse during the attack and knew Cochrane was a poorly paid carpenter carrying almost no cash, convincing W11’s Black community that police cared more about downplaying racism than catching white killers.',
-      q2bSourceLetter: 'B',
-      q2bStem: 'Study Source B. How could you follow up Source B to find out more about the police investigation into the murder of Kelso Cochrane in 1959? [4 marks]',
-      q2bDetail: '“the fatal stabbing of Kelso Benjamin Cochrane… was most likely the outcome of an attempted street robbery for money rather than an organised racial attack.”',
-      q2bQuestion: 'What witness statements and suspect leads did detectives collect around Southam Street in May–June 1959, and why was nobody ever prosecuted?',
-      q2bSourceType: 'Metropolitan Police CID murder investigation file and witness deposition transcripts at The National Archives (MEPO 2/9839).',
-      q2bHowHelps: 'CID witness statements show what local residents actually reported seeing and hearing on Southam Street, testing whether internal evidence contradicted the official ‘robbery’ claim.',
-    },
+    spineNodes: [
+      { num: 1, date: '1948–1957', title: 'Caribbean Arrival & Colville HMOs', kt: 'KT 5.1', leftCue: '‘No Coloureds’ & 5-Yr Council Rule', rightCue: 'Subdivided Terraces & Shared Taps', teacherLeft: 'Private colour bars and Kensington’s 5-year residency barrier pushed Black workers into Colville and Golborne rooms.', teacherRight: 'Victorian four-storey houses held 20–30 tenants sharing one cold basement tap and unbolted yard toilet.' },
+      { num: 2, date: '1957–1963', title: 'Peter Rachman & Bruce Kenrick’s NHHT', kt: 'KT 5.1', leftCue: '1957 Rent Act Furnished Loophole', rightCue: 'Dec 1963 NHHT Fair-Rent Homes', teacherLeft: 'Peter Rachman intimidated controlled white tenants out, charging Black families £4–£6 for damp ‘furnished’ rooms.', teacherRight: 'Minister Bruce Kenrick raised £7,000+ to found NHHT in Dec 1963, converting slums for ~1,000 residents.' },
+      { num: 3, date: '1950s–1968', title: 'Portobello Rd, ‘Pardner’ & All Saints Rd', kt: 'KT 5.1', leftCue: 'Weekly Sou-Sou Savings Pools', rightCue: 'Shebeens, Calypso, Ska & Mangrove', teacherLeft: 'Excluded from bank loans, 20 neighbours pooled £5 ‘hands’ to buy W11 leases and patronised Portobello market.', teacherRight: 'Count Suckle’s sound systems, cafes, and Frank Crichlow’s El Rio & Mangrove (1968) anchored W11 culture.' },
+      { num: 4, date: 'AUG–SEPT 1958', title: 'Notting Hill Racial Riots', kt: 'KT 5.1', leftCue: 'Latimer/Bramley Rd Teddy Boy Mobs', rightCue: 'Blenheim Cres Defence & Justice Salmon', teacherLeft: 'Seven nights of white mob violence hit Black homes around Bramley Road; residents organised community defence.', teacherRight: 'Justice Salmon jailed 9 white attackers for 4 years, while police denied racism and arrested Black defenders.' },
+      { num: 5, date: 'MAY–OCT 1959', title: 'Kelso Cochrane & Oswald Mosley Defeated', kt: 'KT 5.1', leftCue: '17 May Murder & Police ‘Robbery’ Claim', rightCue: '1,200 Mourners & 8.1% Mosley Defeat', teacherLeft: 'Antiguan carpenter Kelso Cochrane’s unsolved Southam St murder exposed police denial despite WDL slogans.', teacherRight: '1,200 Black and white mourners marched to Kensal Green; voters humiliated fascist Mosley in October 1959.' },
+      { num: 6, date: '1959–DEC 1970', title: 'Carnival Roots & The Mangrove Nine Trial', kt: 'KT 5.1/2', leftCue: 'Claudia Jones (1959) & Laslett (1966)', rightCue: '12 Raids → 55-Day Old Bailey Victory', teacherLeft: 'Jones’s 1959 indoor Carnival and Laslett/Henderson’s 1966 street Fayre turned W11 into Britain’s Carnival capital.', teacherRight: 'After 12 empty raids and a 9 Aug 1970 march, all Mangrove Nine won riot acquittals and exposed Met Police prejudice.' },
+    ],
   },
 };
 
-const cmeGoldenSrc = fs.readFileSync(path.join(__dirname, 'components', 'render_cme_golden_booklet.cjs'), 'utf8');
-const styleBlockMatch = cmeGoldenSrc.match(/<style>[\s\S]*?<\/style>/);
-if (!styleBlockMatch) throw new Error('Could not extract CSS from render_cme_golden_booklet.cjs');
-const GOLDEN_STYLE = styleBlockMatch[0].replace(
-  '</style>',
-  'svg g { opacity: 1 !important; }\n</style>',
-);
+function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum, eraMeta) {
+  const code = `KT ${ktNum}.${idxInKt + 1}`;
+  const isSecA = ktNum === 5;
+  const startPage = isSecA ? 4 + idxInKt * 4 : idxInKt === 3 ? 10 : 2 + idxInKt * 2;
+  const endPage = isSecA ? startPage + 3 : startPage + 1;
+  const pages = `pp. ${startPage}–${endPage}`;
+  const textbookPages = `pp. ${4 + idxInKt * 2}–${5 + idxInKt * 2}`;
+  const subTitle = lesson.title
+    .replace(/^(?:KT|Key Topic)\s*\d+(?:\.\d+)?(?:[–-]\d+(?:\.\d+)?)?\s*:?\s*/i, '')
+    .trim();
+  const qs = (lesson.exam_practice && lesson.exam_practice.questions) || [];
+  const provPill = PROVENANCE_PILL_ROTATION[idxInKt % PROVENANCE_PILL_ROTATION.length];
 
-function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  if (pageNum === totalPages) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
-      </div>`;
+  const stages = (lesson.workbook_stages || []).map((st, sIdx) => ({
+    step: sIdx + 1,
+    date: st.date || st.dates || '',
+    theme: st.theme || '',
+    question: st.questionHeading || st.question,
+  }));
+
+  if (isSecA) {
+    const q1 = qs.find((q) => q.type === 'features_4m' || q.marks === 4) || {};
+    const q2a = qs.find((q) => q.type === 'utility_8m' || q.marks === 8) || {};
+    const q2b = qs.find((q) => q.type === 'followup_4m') || qs[2] || {};
+    const feats = q1.features || [];
+    const extra = NOTTING_HILL_4P_EXTRAS[lesson.id];
+
+    const q2aSrcA = (q2a.sources && q2a.sources[0]) || {};
+    const q2aSrcB = (q2a.sources && q2a.sources[1]) || {};
+
+    return {
+      isHistoricEnv: true,
+      code,
+      startPage,
+      endPage,
+      pages,
+      lessonId: lesson.id,
+      inquiryQuestion: lesson.enquiry || lesson.enquiry_question,
+      subTitle,
+      textbookPages,
+      provPill,
+      spineMode: lesson.spine_mode || 'chronological',
+      stages,
+      vocabBank: getShuffledVocab10(globalIdx),
+      sourceA: {
+        id: q2aSrcA.id,
+        title: q2aSrcA.title || 'Source A',
+        provenance: q2aSrcA.citation || q2aSrcA.provenance || '',
+        caption: q2aSrcA.caption || '',
+        image: q2aSrcA.image || q2aSrcA.src || null,
+        text: stripTags(q2aSrcA.content || q2aSrcA.text || ''),
+      },
+      sourceB: {
+        id: q2aSrcB.id,
+        title: q2aSrcB.title || 'Source B',
+        provenance: q2aSrcB.citation || q2aSrcB.provenance || '',
+        image: q2aSrcB.image || q2aSrcB.src || null,
+        text: stripTags(q2aSrcB.content || q2aSrcB.text || ''),
+      },
+      q1: {
+        intro: 'Describe one feature of each aspect of Notting Hill, c1948–c1970:',
+        partA: `Describe one feature of ${feats[0] ? feats[0].name : 'aspect 1'}. [2 marks]`,
+        partB: `Describe one feature of ${feats[1] ? feats[1].name : 'aspect 2'}. [2 marks]`,
+        partC: extra.partC,
+        features: [
+          ...feats,
+          { name: extra.partCName, answer: extra.partCAnswer },
+        ],
+        model: q1.model || '',
+      },
+      q2a: {
+        stem: `${cleanQuestionStem(q2a.question || '')} [8 marks]`,
+        model: q2a.model || '',
+      },
+      q2b: {
+        stem: `${cleanQuestionStem(q2b.question || '')} [4 marks]`,
+        model: q2b.model || '',
+        followUpParts: q2b.followUpParts || [],
+      },
+      followUpC: extra.followUpC,
+      followUpD: extra.followUpD,
+      extended: { extType: 'Q2', extLabel: 'Q2(a)+2(b)', marks: 16 },
+    };
   }
-  const isEven = pageNum % 2 === 0;
-  if (isEven) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">${booklet.runningFooterLeft}</span>
+
+  const q3 = qs.find((q) => q.marks === 4 || /similarity|difference/i.test(q.type || '')) || {};
+  const q4 = qs.find((q) => q.marks === 12 || /explain/i.test(q.type || '')) || null;
+  const q5 = qs.find((q) => q.marks === 16 || /evaluative/i.test(q.type || '')) || null;
+  const chosenExt = q5 || q4 || {};
+  const isEval = Boolean(q5);
+
+  return {
+    isHistoricEnv: false,
+    code,
+    startPage,
+    endPage,
+    pages,
+    lessonId: lesson.id,
+    inquiryQuestion: lesson.enquiry || lesson.enquiry_question,
+    subTitle,
+    textbookPages,
+    provPill,
+    spineMode: lesson.spine_mode || 'chronological',
+    stages,
+    vocabBank: getShuffledVocab10(globalIdx),
+    q3: {
+      isDifference: /different/i.test(q3.question || ''),
+      question: `${cleanQuestionStem(q3.question || '')} [4 marks]`,
+      wagoll: q3.model || '',
+    },
+    extended: isEval
+      ? {
+          type: 'evaluative_16',
+          marks: 20,
+          extType: 'Q5',
+          extLabel: 'Q5 Essay',
+          scoreBoxText: 'Mark: &nbsp;&nbsp;&nbsp; / 16 &nbsp;+&nbsp; SPaG: &nbsp;&nbsp; / 4',
+          tariff: 'Question 5 &bull; How Far Do You Agree? (25 mins &bull; 16m + 4 SPaG)',
+          stem: `${cleanQuestionStem(chosenExt.question)} [16 marks + 4 marks SPaG]`,
+          stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
+          wagoll: chosenExt.model || '',
+        }
+      : {
+          type: 'explain_12',
+          marks: 12,
+          extType: 'Q4',
+          extLabel: 'Q4 Why',
+          scoreBoxText: 'Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 12',
+          tariff: 'Question 4 &bull; Explain Why (18 mins &bull; 12 Marks)',
+          stem: `${cleanQuestionStem(chosenExt.question)} [12 marks]`,
+          stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
+          wagoll: chosenExt.model || '',
+        },
+  };
+}
+
+// ============================================================================
+// PAGE 1: SPLIT-COLUMN COLOUR FRONT COVER (WESTERN FRONT STANDARD — ZERO SIDEBARS)
+// ============================================================================
+function renderMbFrontCover(booklet, imgMap) {
+  const c = booklet.cover;
+  const coverB64 = imgMap[c.imgRel];
+  const specBox = buildOption13SpecBox(booklet.keyTopicNum);
+  const totalPages = booklet.totalPages;
+  const paperSec = booklet.isHistoricEnv
+    ? 'Paper 1 Section A: Historic Environment'
+    : 'Paper 1 Section B: Thematic Study';
+  const guideHeader = booklet.isHistoricEnv
+    ? 'Paper 1 Section A Exam Guide &bull; 16 Marks &bull; 25 Mins'
+    : 'Paper 1 Section B Exam Guide &bull; 36 Marks &bull; 50 Mins';
+
+  const totalSpecPoints = specBox.subtopics.reduce((acc, s) => acc + (s.items ? s.items.length : 0), 0);
+  const isDenseChecklist = totalSpecPoints >= 9 || specBox.subtopics.length >= 4;
+  const isSparseChecklist = !isDenseChecklist && totalSpecPoints <= 6;
+  const chkPad = isDenseChecklist ? '1.8px 7px' : isSparseChecklist ? '5.5px 9px' : '3.2px 8px';
+  const chkFont = isDenseChecklist ? '6.45pt' : isSparseChecklist ? '7.5pt' : '7.1pt';
+  const chkLh = isDenseChecklist ? '1.14' : isSparseChecklist ? '1.24' : '1.20';
+  const subHdrPad = isDenseChecklist ? '2px 7px' : isSparseChecklist ? '4px 9px' : '3px 8px';
+  const subHdrFont = isDenseChecklist ? '6.6pt' : isSparseChecklist ? '7.5pt' : '7.1pt';
+
+  const specRowsHtml = specBox.subtopics
+    .map((sub, sIdx) => {
+      const hdr = `
+        <tr style="height: 20px; background: #f1f5f9; border-bottom: 1px solid #cbd5e1; border-top: ${sIdx > 0 ? '1.1px solid #0f284e' : 'none'};">
+          <td colspan="3" style="padding: ${subHdrPad}; font-family: 'Inter', sans-serif; font-size: ${subHdrFont}; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px; color: #0f284e;">
+            ${booklet.keyTopicNum}.${sIdx + 1} &bull; ${esc(sub.title)}
+          </td>
+        </tr>`;
+      const items = (sub.items || [])
+        .map(
+          (pt) => `
+        <tr style="border-bottom: 0.75px solid #e2e8f0; background: #ffffff;">
+          <td style="padding: ${chkPad}; font-family: 'Inter', sans-serif; font-size: ${chkFont}; line-height: ${chkLh}; color: #0f172a; border-right: 1px solid #cbd5e1;">${esc(pt)}</td>
+          <td style="width: 48px; text-align: center; vertical-align: middle; border-right: 1px solid #cbd5e1;"><div style="width: 10.5px; height: 10.5px; border: 1.3px solid #0f284e; border-radius: 1.5px; margin: 0 auto; background: #ffffff;"></div></td>
+          <td style="width: 48px; text-align: center; vertical-align: middle;"><div style="width: 10.5px; height: 10.5px; border: 1.3px solid #0f284e; border-radius: 1.5px; margin: 0 auto; background: #ffffff;"></div></td>
+        </tr>`,
+        )
+        .join('');
+      return hdr + items;
+    })
+    .join('');
+
+  const guideCardsHtml = booklet.isHistoricEnv
+    ? `
+      <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #0284c7; border-radius: 3px; padding: 5px 7px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+          <span style="background: #0f172a; color: #38bdf8; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q1 &bull; 4 MARKS</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #0369a1;">5 mins</span>
+        </div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #0f172a; margin-bottom: 2px;">Describe Two Features</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.25; color: #1e293b;">Two separate 2-mark features (1a &amp; 1b). Name 1 valid feature and add 1 sentence of specific W11 detail each.</div>
+      </div>
+      <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #2563eb; border-radius: 3px; padding: 5px 7px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+          <span style="background: #0f172a; color: #60a5fa; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q2(a) &bull; 8 MARKS</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #1d4ed8;">12 mins</span>
+        </div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #0f172a; margin-bottom: 2px;">How Useful Are Sources A &amp; B?</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.25; color: #1e293b;">Evaluate both sources using content, provenance (nature, origin, purpose), and own W11 knowledge.</div>
+      </div>
+      <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #d97706; border-radius: 3px; padding: 5px 7px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+          <span style="background: #0f172a; color: #fbbf24; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q2(b) &bull; 4 MARKS</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #b45309;">8 mins</span>
+        </div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #0f172a; margin-bottom: 2px;">Follow-Up Enquiry</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.25; color: #1e293b;">Pick 1 detail from the source, ask a linked question, name a specific archive, and explain how it helps.</div>
+      </div>`
+    : `
+      <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #0284c7; border-radius: 3px; padding: 5px 7px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+          <span style="background: #0f172a; color: #38bdf8; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q3 &bull; 4 MARKS</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #0369a1;">5 mins</span>
+        </div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #0f172a; margin-bottom: 2px;">Similarity or Difference</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.25; color: #1e293b;">Explain one clear similarity or difference across two eras, supporting BOTH periods with exact detail.</div>
+      </div>
+      <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #0f766e; border-radius: 3px; padding: 5px 7px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+          <span style="background: #0f172a; color: #5eead4; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q4 &bull; 12 MARKS</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #0f766e;">18 mins</span>
+        </div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #0f172a; margin-bottom: 2px;">Explain Why (Causation)</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.25; color: #1e293b;">Write 3 PEEL paragraphs explaining why change or continuity happened, adding own knowledge beyond stimulus.</div>
+      </div>
+      <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #b91c1c; border-radius: 3px; padding: 5px 7px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+          <span style="background: #0f172a; color: #fca5a5; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q5/Q6 &bull; 16m + 4</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #b91c1c;">30 mins</span>
+        </div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #0f172a; margin-bottom: 2px;">Verdict Essay (+ SPaG)</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.25; color: #1e293b;">Choose Q5 or Q6. Weigh the stated factor against rival factors across the era to reach a sustained judgement.</div>
       </div>`;
-  }
+
+  const imgColW = c.isLandscape ? '86mm' : '68mm';
+  const heroBoxH = c.isLandscape ? '76mm' : '86mm';
+
   return `
-      <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left;">${booklet.runningFooterRight}</span>
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-      </div>`;
+  <div class="page page-container recto-page" id="page-1">
+    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; gap: 4px;">
+
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; flex-shrink: 0;">
+        <span data-department-name="The History Department" style="font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; color: #0f284e;">
+          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+        </span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
+          Edexcel GCSE (1HI0/13) &bull; ${paperSec}
+        </span>
+      </div>
+
+      <div style="padding: 2px 0 3px 0; flex-shrink: 0;">
+        <div style="display: grid; grid-template-columns: 2.2fr 1.1fr 1.3fr; gap: 16px; font-family: 'Inter', sans-serif; font-size: 8.0pt;">
+          <div style="display: flex; align-items: baseline;">
+            <strong style="text-transform: uppercase; width: 44px; font-size: 7.5pt; color: #0f284e; font-weight: 800;">Name:</strong>
+            <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 13px;"></div>
+          </div>
+          <div style="display: flex; align-items: baseline;">
+            <strong style="text-transform: uppercase; width: 42px; font-size: 7.5pt; color: #0f284e; font-weight: 800;">Class:</strong>
+            <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 13px;"></div>
+          </div>
+          <div style="display: flex; align-items: baseline;">
+            <strong style="text-transform: uppercase; width: 58px; font-size: 7.5pt; color: #0f284e; font-weight: 800;">Teacher:</strong>
+            <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 13px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin: 1px 0; flex-shrink: 0;">
+        <div style="color: #b91c1c; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 1.1px; margin-bottom: 1px;">
+          Key Topic ${booklet.keyTopicNum} &bull; ${esc(booklet.dateRange)} &bull; ${totalPages}-Page Pupil Workbook
+        </div>
+        <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 17.0pt; line-height: 1.1; color: #0f284e; margin: 0 0 2px 0; font-weight: 900;">
+          ${esc(booklet.title)}
+        </h1>
+        <div style="font-family: 'Georgia', serif; font-size: 8.2pt; color: #334155; font-style: italic; font-weight: 600;">
+          ${esc(booklet.subtitle)}
+        </div>
+      </div>
+
+      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff; flex-shrink: 0;">
+        <div style="display: grid; grid-template-columns: ${imgColW} 1fr; height: ${heroBoxH}; background: #ffffff;">
+          <div style="background: #ffffff; border-right: 1.4px solid #0f284e; padding: 4px; display: flex; justify-content: center; align-items: center; overflow: hidden;">
+            <img src="${coverB64}" alt="${esc(c.alt)}" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block;">
+          </div>
+          <div style="padding: 7px 11px; display: flex; flex-direction: column; justify-content: space-between; background: #ffffff;">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
+                <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.7px; text-transform: uppercase; color: #0f284e;">
+                  ${booklet.isHistoricEnv ? 'Historic Environment Overview' : 'Thematic Period Overview'}
+                </span>
+                <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 800; color: #0f284e; background: #f1f5f9; padding: 1px 6px; border-radius: 2px;">
+                  ${esc(booklet.dateRange)}
+                </span>
+              </div>
+              <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.4pt; font-weight: 900; color: #0f284e; margin: 0 0 4px 0; line-height: 1.14;">
+                ${esc(c.heading)}
+              </h2>
+              <p style="font-family: 'Georgia', serif; font-size: 8.3pt; line-height: 1.36; color: #1e293b; margin: 0 0 4.5px 0;">
+                ${esc(c.para1)}
+              </p>
+              <p style="font-family: 'Georgia', serif; font-size: 8.3pt; line-height: 1.36; color: #1e293b; margin: 0;">
+                ${esc(c.para2)}
+              </p>
+            </div>
+            <div style="border-left: 3.2px solid #b91c1c; background: #f8fafc; padding: 4px 8px; font-family: 'Inter', sans-serif; font-size: 7.4pt; line-height: 1.25; color: #0f172a;">
+              <strong style="color: #b91c1c; text-transform: uppercase;">Key Question:</strong> <em>${esc(c.discussionPrompt)}</em>
+            </div>
+          </div>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.7pt; color: #0f284e; padding: 2.5px 8px; border-top: 1.4px solid #0f284e; background: #ffffff;">
+          <span><em>${esc(c.title)}</em> &mdash; ${esc(c.photographer)} (${esc(c.date)})</span>
+          <span style="font-weight: 600; color: #475569;">${esc(c.repository)}</span>
+        </div>
+      </div>
+
+      <div style="border: 1.4px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff; flex-shrink: 0;">
+        <div style="background: #0f284e; color: #ffffff; padding: 3px 9px; display: flex; justify-content: space-between; align-items: center;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.45px; color: #ffffff;">
+            ${guideHeader}
+          </span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
+            Edexcel 1HI0/13
+          </span>
+        </div>
+        <div style="padding: 4px 6px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: #f8fafc;">
+          ${guideCardsHtml}
+        </div>
+      </div>
+
+      <div style="border: 1.4px solid #0f284e; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        <table style="width: 100%; height: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif;">
+          <thead>
+            <tr style="height: 22px; border-bottom: 1.4px solid #0f284e; background: #0f284e; color: #ffffff;">
+              <th style="padding: 3px 8px; text-align: left; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; border-right: 1px solid rgba(255,255,255,0.25);">
+                ${esc(specBox.title)}
+              </th>
+              <th style="padding: 3px; width: 48px; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Learnt</th>
+              <th style="padding: 3px; width: 48px; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase;">Revised</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${specRowsHtml}
+          </tbody>
+        </table>
+      </div>
+
+      ${renderClassicFooter(1, booklet, totalPages)}
+    </div>
+  </div>`;
 }
 
-function formatMarksNowrap(text) {
-  return String(text || '').replace(/\[(\d+\s*marks?(?:\s*\+\s*4\s*marks?\s*SPaG)?)\]/gi, '<span style="white-space: nowrap;">[$1]</span>');
+// ============================================================================
+// KT5 PAGES 2–3: 2-PAGE REVISION TIMELINE & CENTER-SPINE MIND-MAP CANVAS
+// (Exact Western Front Standard: 3 Milestones per Page, Zero Giveaways)
+// ============================================================================
+function renderKt5TimelineSpread(booklet) {
+  const nodes = booklet.spineNodes;
+  const renderPart = (pageNum, isFirst) => {
+    const parity = pageNum % 2 === 0 ? 'verso-page' : 'recto-page';
+    const slice = isFirst ? nodes.slice(0, 3) : nodes.slice(3, 6);
+    const subPeriod = isFirst ? '1948&ndash;1968' : '1958&ndash;1970';
+    const subHeading = isFirst
+      ? 'Revision Timeline: Colville HMOs, Rachman, NHHT &amp; Caribbean Culture'
+      : 'Revision Timeline: 1958 Riots, Kelso Cochrane, Carnival &amp; Mangrove Nine';
+
+    const nodesHtml = slice
+      .map(
+        (b) => `
+        <div style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; padding: 8px 0;">
+          <div style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;">
+            <div style="flex: 1; text-align: right; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.3px;">
+              &#9666; ${esc(b.leftCue)}
+            </div>
+            <div style="background: #000000; color: #ffffff; padding: 5px 13px; border-radius: 20px; font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-align: center; white-space: nowrap; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 0 0 6px #ffffff; border: 1.5px solid #000000; flex-shrink: 0;">
+              <span style="background: #ffffff; color: #000000; padding: 1.5px 6.5px; border-radius: 10px; font-size: 7.1pt; font-weight: 900;">${esc(b.date)}</span>
+              <span>${esc(b.title)}</span>
+              <span style="font-size: 6.7pt; font-weight: 700; color: #ffffff;">(${esc(b.kt)})</span>
+            </div>
+            <div style="flex: 1; text-align: left; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.3px;">
+              ${esc(b.rightCue)} &#9656;
+            </div>
+          </div>
+        </div>`,
+      )
+      .join('\n');
+
+    return `
+  <div class="page page-container ${parity} interior-monochrome" id="page-${pageNum}">
+    <div class="page-body-full" style="position: relative; display: flex; flex-direction: column; height: 100%;">
+      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px; flex-shrink: 0;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
+            REVISION TIMELINE &bull; ${subPeriod}
+          </span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
+            NOTTING HILL, c1948&ndash;c1970 (PAPER 1 SECTION A)
+          </span>
+        </div>
+        <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.4pt; color: #000000; margin: 1px 0 0 0; font-weight: 900; line-height: 1.15;">
+          ${subHeading}
+        </h2>
+      </div>
+
+      <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
+        <div style="position: absolute; left: 50%; top: 15px; bottom: 15px; width: 2.5px; background: #000000; transform: translateX(-50%); z-index: 1;"></div>
+        ${nodesHtml}
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed #000000; padding-top: 2px; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 800; color: #000000; flex-shrink: 0; margin-bottom: 1px;">
+        <span>&#9666; Branch housing, laws &amp; causes to the left</span>
+        <span>${isFirst ? 'Continues on Page 3 (1958&ndash;1970) &rarr;' : 'Use Consolidate Station to grow branches &#9656;'}</span>
+      </div>
+
+      ${renderClassicFooter(pageNum, booklet, 20)}
+    </div>
+  </div>`;
+  };
+
+  return renderPart(2, true) + renderPart(3, false);
 }
 
-function renderVersoSpinePage(cfg, leftPageNum, booklet, totalPages = 16) {
+// ============================================================================
+// OPEN EXERCISE-BOOK VERSO SPINE (16MM MARGIN + OPEN 8.5MM LINES)
+// ============================================================================
+function renderEnquirySpinePage(cfg, pageNum, booklet, totalPages = 16) {
+  const pageParityClass = pageNum % 2 === 0 ? 'verso-page' : 'recto-page';
   const lessonUrl = `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=${cfg.lessonId}`;
+  const isWorkedPage2 = booklet.keyTopicNum === 1 && pageNum === 2;
   const isThematic = cfg.spineMode === 'thematic';
 
-  const stagesHtml = cfg.stages
-    .map((st) => {
-      const pillText = isThematic ? st.theme || st.date || '' : st.date || st.theme || '';
-      const badgeHtml = pillText
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.3px 4.5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-        : '';
-
-      const isWorkedStage1 = leftPageNum === 2 && booklet.id === 'medieval' && st.step === 1;
-
+  const roadmapRowsHtml = cfg.stages
+    .map((st, sIdx) => {
+      const stageDate = isThematic ? st.theme || st.date || '' : st.date || st.theme || '';
       return `
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 2.5px; overflow: hidden; background: #ffffff;">
-          <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2.5px 7px; display: flex; align-items: baseline; gap: 5.5px; border-bottom: 1.2px solid #000000; flex-shrink: 0;">
-            <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-              Stage ${st.step}
-            </span>
-            ${badgeHtml}
-            ${pillText ? '<span style="font-weight: 900; font-size: 7.3pt; flex-shrink: 0;">&bull;</span>' : ''}
-            <span style="font-family: 'Georgia', serif; font-size: 7.7pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: normal; flex: 1; min-width: 0;">
-              ${esc(st.questionHeading)}
-            </span>
-          </div>
-          ${
-            isWorkedStage1
-              ? `<div style="display: flex; flex-direction: column; flex: 1; min-height: 0; justify-content: flex-start; padding: 0 5px;">
-                  <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-style: italic; color: #334155;">
-                    <strong style="font-style: normal; color: #000000; margin-right: 4px;">[MODELLED STAGE 1 SHORTHAND]:</strong> 793 Lindisfarne raid &rarr; seasonal silver plunder vs 865 Great Heathen Army overwintering
-                  </div>
-                  <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-style: italic; color: #334155;">
-                    Push/Pull: scarce Norwegian fjord land + rich English arable soil/trade &rarr; permanent settlement
-                  </div>
-                  <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000;"></div>
-                </div>`
-              : `<div data-auto-lines data-line-height="8.5" style="display: flex; flex-direction: column; flex: 1; min-height: 0; justify-content: flex-start; padding: 0 5px;"></div>`
-          }
-        </div>`;
+            <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.9pt; line-height: 1.24; border-bottom: ${sIdx < cfg.stages.length - 1 ? '0.65px dotted #71717a' : 'none'}; padding-bottom: ${sIdx < cfg.stages.length - 1 ? '1.8px' : '0'};">
+              <span style="font-weight: 900; font-size: 7.5pt; min-width: 18px; color: #000000;">Q${st.step}.</span>
+              <span style="font-weight: 800; font-size: 7.2pt; min-width: 68px; color: #000000; white-space: nowrap;">${esc(stageDate)}</span>
+              <span style="font-weight: 700; color: #000000; flex: 1;">${esc(st.question)}</span>
+            </div>`;
     })
     .join('\n');
+
+  const workedAttr = isWorkedPage2
+    ? `data-worked-cue="Q1. c800–1066" data-worked-note="[MODELLED Q1 NOTE] Fast clinker longships raided Lindisfarne (793) &rarr; Great Army (865) seized fertile Danelaw farmland"`
+    : '';
 
   const vocabItemsHtml = (cfg.vocabBank || [])
     .slice(0, 10)
     .map(
       (term) => `
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 700; color: #000000; line-height: 1.14; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
           <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span>${esc(term)}</span>
+          <span style="overflow: hidden; text-overflow: ellipsis;">${esc(term)}</span>
         </div>`,
     )
     .join('\n');
 
   return `
-  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container ${pageParityClass} interior-monochrome" id="page-${pageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${cfg.code} &bull; 5-Stage Enquiry Spine
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
+              ${cfg.code} &bull; Start Here
             </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
-              Era Textbook ${cfg.textbookPages}
+            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
+              Edexcel GCSE (1HI0/13) &bull; ${booklet.isHistoricEnv ? 'Paper 1 Section A' : 'Paper 1 Section B'} &bull; ${cfg.pages} &bull; Textbook ${cfg.textbookPages}
             </span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.7pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
             ${esc(cfg.inquiryQuestion)}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 600; color: #000000; line-height: 1.14;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; line-height: 1.14;">
             ${esc(cfg.subTitle)}
           </div>
         </div>
-        ${renderVersoLessonQr({
-          unitId: 'migrants_britain',
-          lessonId: cfg.lessonId,
-          hubUrl: lessonUrl,
-          label: 'Story &bull; Quiz',
-          sizeMm: 13.5,
-        })}
+        <div style="flex-shrink: 0;">
+          ${renderVersoLessonQr({
+            unitId: 'migrants_britain',
+            lessonId: cfg.lessonId,
+            hubUrl: lessonUrl,
+            label: 'Audio &bull; Quiz',
+            sizeMm: 13.0,
+          })}
+        </div>
       </div>
 
-      <div class="spine-notes-container" style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 3px; margin-bottom: 3px;">
-        ${stagesHtml}
+      <div style="border: 1.4px solid #000000; border-radius: 3px; margin-bottom: 3.5px; background: #ffffff; overflow: hidden; flex-shrink: 0;">
+        <div style="background: #000000; color: #ffffff; padding: 2.5px 7px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
+          <span>Narrative Questions 1&ndash;5</span>
+          <span style="color: #ffffff;">Jot Q1&ndash;Q5 &amp; Dates in Margin &bull; Write Notes Below</span>
+        </div>
+        <div style="padding: 3.5px 7px; display: flex; flex-direction: column; gap: 2px;">
+          ${roadmapRowsHtml}
+        </div>
+      </div>
+
+      <div style="flex: 1; min-height: 0; background: #ffffff; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 4px; position: relative;">
+        <div style="position: absolute; top: 0; bottom: 0; left: 16mm; width: 1.2px; background: #000000; pointer-events: none; z-index: 2;"></div>
+        <div data-auto-lines data-line-height="8.5" ${workedAttr} style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
         <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms &bull; Tick Each Term Used in Your Stage Notes</span>
+          <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
           <span>10 Core Terms</span>
         </div>
         <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
@@ -908,219 +1284,297 @@ function renderVersoSpinePage(cfg, leftPageNum, booklet, totalPages = 16) {
         </div>
       </div>
 
-      ${renderClassicFooter(leftPageNum, booklet, totalPages)}
+      ${renderClassicFooter(pageNum, booklet, totalPages)}
     </div>
   </div>`;
 }
 
+// ============================================================================
+// KT1–KT4 THEMATIC RECTO PAGE (BORDERLESS OPEN 8.5MM LINES & UNBOXED MARKS)
+// ============================================================================
 function renderThematicRectoPage(cfg, rightPageNum, booklet, totalPages = 16) {
   const rx = cfg.extended;
-  const methodStripHtml =
-    rx.type === 'evaluative_16'
-      ? `
-        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #000000; background: #f4f4f5;">
-          <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.14;">
-            <strong style="display: block; text-transform: uppercase;">1. Case FOR Statement</strong>
-            <span>Opening thesis + named case-study detail testing stated factor</span>
-          </div>
-          <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.14;">
-            <strong style="display: block; text-transform: uppercase;">2. Rival Factors</strong>
-            <span>Weigh two other factors + independent own knowledge beyond bullets</span>
-          </div>
-          <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.14;">
-            <strong style="display: block; text-transform: uppercase;">3. Verdict + 4 SPaG</strong>
-            <span>Criteria judgement + accurate specialist spelling &amp; punctuation</span>
-          </div>
-        </div>
-        <div style="padding: 2px 6px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.1pt; color: #000000; line-height: 1.14;">
-          <strong>Bridge From Left Page:</strong> Use Stages 1–5 &bull; <strong>Analytical Connectives:</strong> <em>Unquestionably... &bull; By contrast... &bull; Overall, while...</em>
-        </div>`
-      : `
-        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #000000; background: #f4f4f5;">
-          <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.14;">
-            <strong style="display: block; text-transform: uppercase;">Paragraph 1 &bull; Factor 1</strong>
-            <span>Clear causal point + named evidence + explain <em>why</em> it caused change</span>
-          </div>
-          <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.14;">
-            <strong style="display: block; text-transform: uppercase;">Paragraph 2 &bull; Factor 2</strong>
-            <span>Second distinct factor + precise dates/laws + link back to stem</span>
-          </div>
-          <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.14;">
-            <strong style="display: block; text-transform: uppercase;">Paragraph 3 &bull; Own Knowledge</strong>
-            <span>Third factor/example beyond the 2 bullets (capped at 6/12 without)</span>
-          </div>
-        </div>
-        <div style="padding: 2px 6px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.1pt; color: #000000; line-height: 1.14;">
-          <strong>Bridge From Left Page:</strong> Use Stages 1–5 &bull; <strong>Analytical Connectives:</strong> <em>Consequently... &bull; Furthermore... &bull; This directly meant that...</em>
-        </div>`;
+  const compLabel = cfg.q3.isDifference ? 'Difference Across Two Eras' : 'Similarity Across Two Eras';
+  const totalRectoMarks = 4 + rx.marks;
+  const totalRectoMins = rx.marks === 20 ? 30 : 23;
+
+  const rxConnectives = rx.type === 'evaluative_16'
+    ? 'On the one hand, the stated factor was decisive because... &bull; However, an equally influential factor was... &bull; Overall, while... acted as a catalyst, the underlying driver was...'
+    : 'One major reason why this occurred was... &bull; Consequently, authorities responded by... &bull; Furthermore, independent own knowledge shows that...';
 
   const stimulusHtml =
     Array.isArray(rx.stimulus) && rx.stimulus.length >= 2
-      ? `
-        <div style="background: #f4f4f5; border: 1px solid #000000; border-left: 3px solid #000000; padding: 2px 6px; margin-top: 2px; font-family: 'Inter', sans-serif; font-size: 6.5pt; line-height: 1.14; color: #000000;">
-          <strong>You may use the following in your answer:</strong> &bull; ${esc(rx.stimulus[0])} &bull; ${esc(rx.stimulus[1])} &mdash; <em>You must also use information of your own.</em>
+      ? `<div style="background: #f4f4f5; border: 1px solid #000000; border-left: 3px solid #000000; padding: 2.5px 7px; margin-top: 2.5px; font-family: 'Inter', sans-serif; font-size: 6.8pt; line-height: 1.18; color: #000000;">
+          <strong>You may use the following in your answer:</strong> &bull; ${esc(rx.stimulus[0])} &nbsp;&bull;&nbsp; ${esc(rx.stimulus[1])} &mdash; <em>You must also use information of your own.</em>
         </div>`
       : '';
 
-  const totalRectoMarks = 4 + rx.marks;
-  const totalRectoMins = rx.marks === 20 ? 30 : 23;
-  const compLabel = cfg.q3.isDifference ? 'Difference Across Two Eras' : 'Similarity Across Two Eras';
-
   return `
-  <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 3px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0; gap: 6px;">
         <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px;">
-          ${cfg.code} &bull; Edexcel Paper 1 Section B (Option 13 / 1HI0/13) Exam Practice
+          ${cfg.code} &bull; Edexcel Paper 1 Section B (1HI0/13) Exam Practice
         </span>
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase;">
-          ${totalRectoMarks} Marks Total &bull; ${totalRectoMins} Minutes
-        </span>
+        <div style="display: flex; align-items: center; gap: 6px;">
+          <span class="exam-provenance-pill ${cfg.provPill.cls}">${cfg.provPill.text}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase;">${totalRectoMarks}m &bull; ${totalRectoMins}m</span>
+        </div>
       </div>
 
-      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3px 7px; margin-bottom: 3.5px; background: #ffffff; flex-shrink: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; gap: 8px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">
-            Question 3 &bull; ${compLabel} (5 mins &bull; 4 Marks)
+      <!-- Q3 Short Comparison Task (Open 8.5mm Lines + Unboxed Mark) -->
+      <div style="padding: 1px 0 5px 0; border-bottom: 1.8px solid #000000; margin-bottom: 5px; flex-shrink: 0;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.5px; gap: 8px;">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">
+            Question 3 &bull; ${compLabel} (5 mins)
           </strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">
-            Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; color: #000000; white-space: nowrap;">
+            Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4
           </span>
         </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.4pt; font-weight: 800; color: #000000; line-height: 1.15; margin-bottom: 2px;">
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.8pt; font-weight: 800; color: #000000; line-height: 1.18; margin-bottom: 2px;">
           ${formatMarksNowrap(esc(cfg.q3.question))}
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; color: #000000; margin-bottom: 1px; border-top: 0.8px dashed #000000; padding-top: 1.5px;">
-          <strong>Method:</strong> State ONE clear ${cfg.q3.isDifference ? 'contrasting' : 'shared'} category (1–2m), then prove it with specific named evidence from <strong>BOTH named eras</strong> (3–4m).
+        <div style="font-family: 'Inter', sans-serif; font-size: 6.35pt; color: #000000; border-top: 0.8px solid #999999; border-bottom: 0.8px solid #999999; padding: 1.5px 0; margin-bottom: 1px;">
+          <strong>Bridge From Left Page:</strong> State ONE clear ${cfg.q3.isDifference ? 'contrasting' : 'shared'} category (1–2m), then prove it with specific named evidence from <strong>BOTH named eras</strong> (3–4m).
         </div>
-        <div class="task-line" style="height: 8.5mm; flex: none;"></div>
-        <div class="task-line" style="height: 8.5mm; flex: none;"></div>
-        <div class="task-line" style="height: 8.5mm; flex: none;"></div>
-        <div class="task-line" style="height: 8.5mm; flex: none;"></div>
+        <div class="task-line"></div>
+        <div class="task-line"></div>
+        <div class="task-line"></div>
+        <div class="task-line"></div>
       </div>
 
-      <div style="border: 1.3px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 2.5px; background: #ffffff; flex-shrink: 0;">
-        <div style="padding: 3px 7px; border-bottom: 1px solid #000000; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; gap: 8px;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">
-              ${rx.tariff}
-            </strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">
-              Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / ${rx.marks}
-            </span>
-          </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.4pt; font-weight: 800; color: #000000; line-height: 1.15;">
-            ${formatMarksNowrap(esc(rx.stem))}
-          </div>
-          ${stimulusHtml}
+      <!-- Extended Essay Prompt (Q4 12m or Q5 16m+4 SPaG) -->
+      <div style="padding: 1px 0 3px 0; flex-shrink: 0;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.5px; gap: 8px;">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">
+            ${rx.tariff}
+          </strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; color: #000000; white-space: nowrap;">
+            ${rx.scoreBoxText}
+          </span>
         </div>
-        ${methodStripHtml}
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.9pt; font-weight: 800; color: #000000; line-height: 1.18;">
+          ${formatMarksNowrap(esc(rx.stem))}
+        </div>
+        ${stimulusHtml}
       </div>
 
-      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin: 1px 0 2px 0;"></div>
+      <div style="border-top: 0.8px solid #999999; border-bottom: 0.8px solid #999999; padding: 2px 0; margin-bottom: 2px; font-family: 'Inter', sans-serif; font-size: 6.45pt; line-height: 1.22; color: #000000; flex-shrink: 0;">
+        <div><strong>Bridge From Page ${cfg.startPage}:</strong> Select 3 dates, statutes, or case studies from your notes. &bull; <strong>Analytical Connectives:</strong> <em>${rxConnectives}</em></div>
+      </div>
+
+      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin-bottom: 2px;"></div>
 
       ${renderClassicFooter(rightPageNum, booklet, totalPages)}
     </div>
   </div>`;
 }
 
-function truncateWords(str, maxWords) {
-  const words = String(str || '').trim().split(/\s+/);
-  if (words.length <= maxWords) return words.join(' ');
-  return words.slice(0, maxWords).join(' ') + '…';
-}
+// ============================================================================
+// KT5 NOTTING HILL 4-PAGE-PER-LESSON EXAM PAGES (EXACT WESTERN FRONT BLUEPRINT)
+// ============================================================================
+function renderNottingHillExamPages(cfg, page2Num, page3Num, page4Num, booklet, imgMap, totalPages = 20) {
+  const b64A = cfg.sourceA.image ? imgMap[cfg.sourceA.image] : '';
+  const srcACap = cfg.sourceA.caption || `${cfg.sourceA.title} (${cfg.sourceA.provenance})`;
+  const cleanBTitle = cfg.sourceB.title.replace(/^Source\s+[A-Z]:\s*/i, '').replace(/^From\s+/i, '').replace(/\.+\s*$/, '');
+  const cleanBProv = String(cfg.sourceB.provenance || '').replace(/\.+\s*$/, '');
+  const srcBProv = cleanBProv ? `From ${cleanBTitle} \u2014 ${cleanBProv}.` : `${cleanBTitle}.`;
 
-function renderNottingHillRectoPage(cfg, rightPageNum, booklet, totalPages = 16) {
-  const nh = cfg.nh;
-  const srcA = nh.sources[0] || { letter: 'A', title: 'Source A', text: '' };
-  const srcB = nh.sources[1] || { letter: 'B', title: 'Source B', text: '' };
+  const featureList = [
+    { label: '1(a)', q: cfg.q1.partA },
+    { label: '1(b)', q: cfg.q1.partB },
+    { label: '1(c)', q: cfg.q1.partC },
+  ];
+
+  const featuresHtml = featureList
+    .map(
+      (f, idx) => `
+        <div style="margin-bottom: ${idx < featureList.length - 1 ? '7px' : '0'};">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 2px;">
+            <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 800; color: #000000; line-height: 1.18;">
+              ${f.label} ${formatMarksNowrap(esc(f.q))}
+            </span>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; white-space: nowrap; flex-shrink: 0;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 2</span>
+          </div>
+          <div style="border-bottom: 1.0px solid #000000; height: 8.5mm;"></div>
+          <div style="border-bottom: 1.0px solid #000000; height: 8.5mm;"></div>
+          <div style="border-bottom: 1.0px solid #000000; height: 8.5mm;"></div>
+        </div>`,
+    )
+    .join('\n');
+
+  const renderFollowUpLines = (sourceLetter) => `
+      <div style="display: flex; flex-direction: column; flex: 1; justify-content: space-between; gap: 3px; font-family: 'Inter', sans-serif;">
+        <div>
+          <div style="font-size: 7.7pt; font-weight: 800; color: #000000; margin-bottom: 1px;">Detail in ${sourceLetter} that I would follow up:</div>
+          <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
+          <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
+        </div>
+        <div>
+          <div style="font-size: 7.7pt; font-weight: 800; color: #000000; margin-bottom: 1px;">Question I would ask:</div>
+          <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
+          <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
+        </div>
+        <div>
+          <div style="font-size: 7.7pt; font-weight: 800; color: #000000; margin-bottom: 1px;">What type of source I could use:</div>
+          <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
+          <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
+        </div>
+        <div>
+          <div style="font-size: 7.7pt; font-weight: 800; color: #000000; margin-bottom: 1px;">How this might help answer my question:</div>
+          <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
+          <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
+        </div>
+      </div>`;
+
+  const renderFollowUpSourceCard = (src) => {
+    const labelClean = src.badge.replace(/^SOURCE\s+/i, 'Source ');
+    const subClean = String(src.subtitle || '').replace(/\.+\s*$/, '');
+    const dateClean = String(src.date || '').replace(/\.+\s*$/, '');
+    return `
+          <div style="border: 1.3px solid #000000; padding: 4.5px 8px; background: #ffffff; margin-bottom: 4px; flex-shrink: 0;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; line-height: 1.24; color: #000000; margin-bottom: 2px;">
+              <strong>${esc(labelClean)}:</strong> From ${esc(subClean)} (${esc(dateClean)}).
+            </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.32; color: #000000; font-weight: 400;">
+              &ldquo;${esc(src.extract)}&rdquo;
+            </div>
+          </div>`;
+  };
 
   return `
-  <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}" style="padding: 4mm 6mm;">
+  <!-- MODULE PAGE 2 (RECTO): SOURCES A & B + Q2(a) SOURCE UTILITY [8m] (PAGE ${page2Num}) -->
+  <div class="page page-container recto-page interior-monochrome" id="page-${page2Num}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 2.5px; flex-shrink: 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">
-          ${cfg.code} &bull; Edexcel Paper 1 Section A: Notting Hill Historic Environment
+      <div style="flex-shrink: 0;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; gap: 6px;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
+            ${cfg.code} &bull; Paper 1 Section A Source Utility
+          </span>
+          <span class="exam-provenance-pill ${cfg.provPill.cls}">${cfg.provPill.text}</span>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 0.94fr 1.06fr; gap: 6px; margin-bottom: 4px;">
+          <div style="border: 1.3px solid #000000; padding: 5px 7px; background: #ffffff; display: flex; flex-direction: column; gap: 3px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.3pt; line-height: 1.24; color: #000000;">
+              <strong>Source A:</strong> ${esc(srcACap)}
+            </div>
+            <div style="flex: 1; min-height: 31mm; max-height: 39mm; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #ffffff;">
+              <img src="${b64A}" alt="${esc(cfg.sourceA.title)}" class="archival-image" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%); display: block;">
+            </div>
+          </div>
+
+          <div style="border: 1.3px solid #000000; padding: 5px 8px; background: #ffffff; display: flex; flex-direction: column; gap: 3px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.3pt; line-height: 1.24; color: #000000;">
+              <strong>Source B:</strong> ${esc(srcBProv)}
+            </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.32; color: #000000; font-weight: 400;">
+              &ldquo;${esc(cfg.sourceB.text)}&rdquo;
+            </div>
+          </div>
+        </div>
+
+        <div style="padding: 2px 0 3px 0;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 800; color: #000000; line-height: 1.18; flex: 1;">
+              Q2(a). ${formatMarksNowrap(esc(cfg.q2a.stem.replace(/^2\(a\)\.?\s*/i, '')))}
+            </div>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">
+              Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 8
+            </span>
+          </div>
+        </div>
+
+        <div style="border-top: 0.8px solid #999999; border-bottom: 0.8px solid #999999; padding: 2px 0; margin-bottom: 2px;">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 6.7pt; text-transform: uppercase; margin-right: 4px; color: #000000;">Analytical Connectives:</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-style: italic; color: #222222; line-height: 1.2;">Source A is useful because its content reveals... &bull; However, its origin and purpose mean that... &bull; Cross-referencing with Notting Hill facts from Page ${cfg.startPage} confirms...</span>
+        </div>
+      </div>
+
+      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 1px 0 2px 0;"></div>
+
+      ${renderClassicFooter(page2Num, booklet, totalPages)}
+    </div>
+  </div>
+
+  <!-- MODULE PAGE 3 (VERSO): Q2(a) CONTINUED + 3x Q1 FEATURE DRILLS [6m] (PAGE ${page3Num}) -->
+  <div class="page page-container verso-page interior-monochrome" id="page-${page3Num}">
+    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
+      <div style="flex-shrink: 0;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3px;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.8pt; color: #000000; margin: 0; font-weight: 800; line-height: 1.15;">
+            ${esc(cfg.subTitle)}
+          </h2>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; white-space: nowrap;">
+            Question 2(a) Continued &amp; Question 1
+          </span>
+        </div>
+      </div>
+
+      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 1px 0 7px 0;"></div>
+
+      <div style="flex-shrink: 0; margin-bottom: 3px; border-top: 2px solid #000000; padding-top: 5px;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px;">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px;">
+            Question 1 Practice [6 marks] &bull; ${esc(cfg.q1.intro)}
+          </strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 800; text-transform: uppercase; white-space: nowrap;">
+            2 Marks Each
+          </span>
+        </div>
+
+        ${featuresHtml}
+      </div>
+
+      ${renderClassicFooter(page3Num, booklet, totalPages)}
+    </div>
+  </div>
+
+  <!-- MODULE PAGE 4 (RECTO): 2x OFFICIAL EDEXCEL Q2(b) FOLLOW-UP ENQUIRIES (PAGE ${page4Num}) -->
+  <div class="page page-container recto-page interior-monochrome" id="page-${page4Num}">
+    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
+          ${cfg.code} &bull; Paper 1 Section A Follow-Up Practice
         </span>
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase;">
-          16 Marks Total &bull; 25 Minutes
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; text-transform: uppercase; color: #000000;">
+          Question 2(b): 2&times; Follow-Up Enquiries [2&times;4 = 8 marks &bull; 10 mins]
         </span>
       </div>
 
-      <!-- Question 1: Two Features (2 x 2m = 4m) -->
-      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 2.5px 6px; margin-bottom: 2.5px; background: #ffffff; flex-shrink: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; text-transform: uppercase;">
-            Question 1 &bull; Describe Two Features of Notting Hill, c1948–c1970 (5 mins &bull; 2 &times; 2m)
-          </strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.3px 5px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; margin-bottom: 2px;">
+        <div style="flex: 1; display: flex; flex-direction: column; padding-bottom: 6px; border-bottom: 1.6px dashed #000000;">
+          ${renderFollowUpSourceCard(cfg.followUpC)}
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 3px; flex-shrink: 0;">
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 800; color: #000000; line-height: 1.18; flex: 1;">
+              2(b)(i) ${esc(cfg.followUpC.stem)} [4 marks]
+            </div>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+          </div>
+          ${renderFollowUpLines('Source C')}
         </div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
-          <div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800; line-height: 1.14; margin-bottom: 1px;">(a) Feature of <strong>${esc(nh.featAName)}</strong> [2m]:</div>
-            <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000;"></div>
-            <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000;"></div>
+
+        <div style="flex: 1; display: flex; flex-direction: column;">
+          ${renderFollowUpSourceCard(cfg.followUpD)}
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 3px; flex-shrink: 0;">
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 800; color: #000000; line-height: 1.18; flex: 1;">
+              2(b)(ii) ${esc(cfg.followUpD.stem)} [4 marks]
+            </div>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
           </div>
-          <div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800; line-height: 1.14; margin-bottom: 1px;">(b) Feature of <strong>${esc(nh.featBName)}</strong> [2m]:</div>
-            <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000;"></div>
-            <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000;"></div>
-          </div>
+          ${renderFollowUpLines('Source D')}
         </div>
       </div>
 
-      <!-- Question 2(a): Source Utility (8m) + Compact Sources A & B -->
-      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 2.5px 6px; margin-bottom: 2px; background: #ffffff; flex-shrink: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; gap: 6px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; text-transform: uppercase;">
-            Question 2(a) &bull; Source Utility: Content + W11 Own Knowledge + Provenance (13 mins)
-          </strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.3px 5px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 8</span>
-        </div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-bottom: 2px;">
-          <div style="border: 1px solid #000000; background: #f4f4f5; padding: 2.5px 5px; border-radius: 2px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; line-height: 1.13; margin-bottom: 1.5px;">${esc(truncateWords(srcA.title, 22))}</div>
-            <div style="font-family: 'Georgia', serif; font-size: 6.1pt; line-height: 1.15;">“${esc(truncateWords(srcA.text, 58))}”</div>
-          </div>
-          <div style="border: 1px solid #000000; background: #f4f4f5; padding: 2.5px 5px; border-radius: 2px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; line-height: 1.13; margin-bottom: 1.5px;">${esc(truncateWords(srcB.title, 22))}</div>
-            <div style="font-family: 'Georgia', serif; font-size: 6.1pt; line-height: 1.15;">“${esc(truncateWords(srcB.text, 58))}”</div>
-          </div>
-        </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 7.7pt; font-weight: 800; line-height: 1.14;">
-          ${formatMarksNowrap(esc(nh.q2aStem))}
-        </div>
-      </div>
-
-      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin: 0 0 2.5px 0;"></div>
-
-      <!-- Question 2(b): 4-Row Follow-Up Investigation Table (4m) -->
-      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 2.5px 6px; margin-bottom: 2px; background: #ffffff; flex-shrink: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase;">
-            Question 2(b) &bull; Follow Up Source ${esc(nh.sourceLetter)} (7 mins &bull; Specific W11 Archive Required)
-          </strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.3px 5px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
-        </div>
-        <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">1. Detail in Source ${esc(nh.sourceLetter)}:</div>
-        <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">2. Question I would ask:</div>
-        <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">3. Specific archival source:</div>
-        <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">4. How it helps answer:</div>
-      </div>
-
-      ${renderClassicFooter(rightPageNum, booklet, totalPages)}
+      ${renderClassicFooter(page4Num, booklet, totalPages)}
     </div>
   </div>`;
 }
 
-function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages = 16) {
-  const verso = renderVersoSpinePage(cfg, leftPageNum, booklet, totalPages);
-  const recto = cfg.isHistoricEnv
-    ? renderNottingHillRectoPage(cfg, rightPageNum, booklet, totalPages)
-    : renderThematicRectoPage(cfg, rightPageNum, booklet, totalPages);
-  return verso + '\n' + recto;
-}
-
+// ============================================================================
+// KT1–KT4 CENTREFOLD (pp. 8–9), CONSOLIDATION WORKOUT (pp. 12–13) & COLD MOCK (pp. 14–15)
+// ============================================================================
 function renderCentrefoldTimeline(booklet, leftPageNum = 8, rightPageNum = 9, totalPages = 16) {
   const cf = booklet.centrefold;
   const timelineQrSvg = generateQrSvg(cf.qrUrl);
@@ -1148,7 +1602,7 @@ function renderCentrefoldTimeline(booklet, leftPageNum = 8, rightPageNum = 9, to
       .join('\n');
 
   return `
-  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; position: relative;">
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
@@ -1179,7 +1633,7 @@ function renderCentrefoldTimeline(booklet, leftPageNum = 8, rightPageNum = 9, to
     </div>
   </div>
 
-  <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; position: relative;">
       <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0; gap: 8px;">
         <div style="flex: 1; min-width: 0;">
@@ -1211,7 +1665,7 @@ function renderCentrefoldTimeline(booklet, leftPageNum = 8, rightPageNum = 9, to
       </div>
       <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0; flex-shrink: 0;">
         <span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          ${booklet.isHistoricEnv ? 'Notting Hill Historic Environment' : `Key Topic ${booklet.keyTopicNum}`} Spine Complete &#10132;
+          Key Topic ${booklet.keyTopicNum} Spine Complete &#10132;
         </span>
       </div>
       ${renderClassicFooter(rightPageNum, booklet, totalPages)}
@@ -1225,10 +1679,10 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
     .map(
       (item) => `
       <tr style="border-bottom: 1px solid #000000;">
-        <td style="width: 9mm; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; border-right: 1px solid #000000; padding: 3px 2px;">${item.letter}</td>
-        <td style="padding: 3px 6px; font-family: 'Georgia', serif; font-size: 7.3pt; line-height: 1.14; border-right: 1px solid #000000;">${esc(item.event)}</td>
-        <td style="width: 22mm; text-align: center; border-right: 1px solid #000000; padding: 2px 4px;"><div style="border-bottom: 1.2px solid #000000; height: 13px; width: 100%;"></div></td>
-        <td style="width: 16mm; text-align: center; padding: 2px 3px;"><span style="display: inline-block; width: 18px; height: 16px; border: 1.3px solid #000000; border-radius: 2px;"></span></td>
+        <td style="width: 9mm; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; border-right: 1px solid #000000; padding: 2.5px 2px;">${item.letter}</td>
+        <td style="padding: 2.5px 6px; font-family: 'Georgia', serif; font-size: 7.2pt; line-height: 1.15; border-right: 1px solid #000000;">${esc(item.event)}</td>
+        <td style="width: 22mm; text-align: center; border-right: 1px solid #000000; padding: 2px 4px;"><div style="border-bottom: 1.1px solid #000000; height: 12px; width: 100%;"></div></td>
+        <td style="width: 15mm; text-align: center; padding: 2px 3px;"><span style="display: inline-block; width: 17px; height: 15px; border: 1.2px solid #000000; border-radius: 2px;"></span></td>
       </tr>`,
     )
     .join('\n');
@@ -1236,36 +1690,28 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
   const matrixRowsHtml = wk.causeConsequenceRows
     .map(
       (row) => `
-      <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 3px 6px; background: #ffffff; flex: 1; min-height: 0; display: flex; flex-direction: column;">
+      <div style="padding: 2px 0; flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div style="flex-shrink: 0; margin-bottom: 1px;">
           <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; color: #000000;">${esc(row.cause)}</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; font-style: italic; color: #000000;">${esc(row.prompt)}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-style: italic; color: #000000;">${esc(row.prompt)}</div>
         </div>
         <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start;"></div>
       </div>`,
     )
     .join('\n');
 
-  const drillHeaderLabel = booklet.isHistoricEnv
-    ? 'Section A Exam Workout • Q1 Two-Features Practice'
-    : `Key Topic ${booklet.keyTopicNum} Exam Workout • Q3 Similarity/Difference Practice`;
-
-  const drillChecklist = booklet.isHistoricEnv
-    ? '<strong>Checklist:</strong> &#9633; Feature 1 + specific W11 detail (2m) &nbsp;&bull;&nbsp; &#9633; Feature 2 + specific W11 detail (2m)'
-    : '<strong>Checklist:</strong> &#9633; One clear shared/contrasting category stated &nbsp;&bull;&nbsp; &#9633; Specific named evidence from BOTH eras';
-
   return `
-  <div class="page page-container verso-page interior-monochrome" id="page-12" style="padding: 4mm 6mm;">
+  <div class="page page-container verso-page interior-monochrome" id="page-12">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">${esc(wk.kicker)}</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Score: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 12</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; color: #000000;">Score: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 12</span>
         </div>
         <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.0pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.15;">${esc(wk.titleLeft)}</h2>
       </div>
       <div style="border: 1.3px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 4px; flex-shrink: 0;">
-        <div style="background: #f4f4f5; border-bottom: 1.2px solid #000000; padding: 2.5px 7px; font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; display: flex; justify-content: space-between;">
+        <div style="background: #f4f4f5; border-bottom: 1.2px solid #000000; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; display: flex; justify-content: space-between;">
           <span>TASK A &bull; Number Events A–H in Chronological Order (1 = Earliest, 8 = Latest) &amp; Write the Year</span>
           <span>[8 Marks]</span>
         </div>
@@ -1290,27 +1736,27 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
     </div>
   </div>
 
-  <div class="page page-container recto-page interior-monochrome" id="page-13" style="padding: 4mm 6mm;">
+  <div class="page page-container recto-page interior-monochrome" id="page-13">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
+      <div style="border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 5px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">${esc(drillHeaderLabel)}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Key Topic ${booklet.keyTopicNum} Exam Workout &bull; Q3 Similarity/Difference Practice</span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase;">8 Marks Total &bull; 10 Minutes</span>
         </div>
         <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.0pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.15;">${esc(wk.titleRight)}</h2>
       </div>
-      <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 6px; margin-bottom: 3px;">
+      <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 8px; margin-bottom: 3px;">
         ${[wk.drill1, wk.drill2]
           .map(
             (dr, idx) => `
-        <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px; flex-shrink: 0;">
+        <div style="flex: 1; min-height: 0; border-top: ${idx > 0 ? '1.8px solid #000000' : 'none'}; padding-top: ${idx > 0 ? '6px' : '0'}; display: flex; flex-direction: column;">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px; gap: 8px; flex-shrink: 0;">
             <strong style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; text-transform: uppercase;">4-Mark Exam Drill ${idx + 1} (5 mins)</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; color: #000000; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
           </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.7pt; font-weight: 800; color: #000000; line-height: 1.18; margin-bottom: 2px; flex-shrink: 0;">${formatMarksNowrap(esc(dr.question))}</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.3pt; color: #000000; border-top: 0.8px dashed #000000; padding-top: 2px; margin-bottom: 2px; flex-shrink: 0;">
-            ${drillChecklist}
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.8pt; font-weight: 800; color: #000000; line-height: 1.18; margin-bottom: 2px; flex-shrink: 0;">${formatMarksNowrap(esc(dr.question))}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 6.35pt; color: #000000; border-top: 0.8px solid #999999; border-bottom: 0.8px solid #999999; padding: 1.5px 0; margin-bottom: 2px; flex-shrink: 0;">
+            <strong>Checklist:</strong> &#9633; One clear shared/contrasting category stated &nbsp;&bull;&nbsp; &#9633; Specific named evidence from BOTH eras
           </div>
           <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start;"></div>
         </div>`,
@@ -1324,118 +1770,31 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
 
 function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, totalPages = 16) {
   const mm = booklet.miniMock;
-
-  if (booklet.isHistoricEnv) {
-    return `
-    <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
-      <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-        <div style="border: 1.8px solid #000000; border-radius: 3px; padding: 3.5px 8px; margin-bottom: 4px; background: #f4f4f5; flex-shrink: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding-bottom: 2px; margin-bottom: 2px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 7px; border-radius: 2px;">Section A Mini-Mock &bull; Closed Book</span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">25 Minutes &bull; Total Score (pp. 14–15): &nbsp;&nbsp;&nbsp;&nbsp; / 16</span>
-          </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.1pt; font-weight: 900;">${esc(mm.title)}</div>
-        </div>
-
-        <!-- Q1(a) & Q1(b) -->
-        <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3px 7px; margin-bottom: 3.5px; flex-shrink: 0;">
-          <div style="display: flex; justify-content: space-between; margin-bottom: 2px;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">1 &bull; Describe Two Features (2 &times; 2m)</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 5px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 800; margin-bottom: 1px;">(a) ${esc(mm.q1a)} [2m]</div>
-          <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000;"></div>
-          <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000; margin-bottom: 2px;"></div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 800; margin-bottom: 1px;">(b) ${esc(mm.q1b)} [2m]</div>
-          <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000;"></div>
-          <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000;"></div>
-        </div>
-
-        <!-- Sources Booklet A & B -->
-        <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3.5px 7px; margin-bottom: 3.5px; background: #f4f4f5; flex-shrink: 0;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; text-transform: uppercase; margin-bottom: 2px;">Sources Booklet for Questions 2(a) &amp; 2(b)</div>
-          <div style="margin-bottom: 3px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">${esc(mm.sourceA.title)}</div>
-            <div style="font-family: 'Georgia', serif; font-size: 6.6pt; line-height: 1.18;">“${esc(mm.sourceA.text)}”</div>
-          </div>
-          <div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">${esc(mm.sourceB.title)}</div>
-            <div style="font-family: 'Georgia', serif; font-size: 6.6pt; line-height: 1.18;">“${esc(mm.sourceB.text)}”</div>
-          </div>
-        </div>
-
-        <!-- Q2(b) Follow-Up Table -->
-        <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3px 7px; flex: 1; min-height: 0; display: flex; flex-direction: column; margin-bottom: 2px;">
-          <div style="display: flex; justify-content: space-between; margin-bottom: 1.5px; flex-shrink: 0;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">2(b) &bull; Follow Up Source ${esc(mm.q2bSourceLetter)} [4 Marks]</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 5px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-weight: 700; line-height: 1.15; margin-bottom: 2px; flex-shrink: 0;">${esc(mm.q2bStem)}</div>
-          <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">1. Detail in Source ${esc(mm.q2bSourceLetter)}:</div>
-          <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">2. Question I would ask:</div>
-          <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">3. Specific archival source:</div>
-          <div class="task-line" style="height: 8.5mm; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800;">4. How it helps answer:</div>
-        </div>
-
-        ${renderClassicFooter(leftPageNum, booklet, totalPages)}
-      </div>
-    </div>
-
-    <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}" style="padding: 4mm 6mm;">
-      <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-        <div style="border: 1.5px solid #000000; border-radius: 3px; padding: 4px 8px; margin-bottom: 4px; background: #ffffff; flex-shrink: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">Question 2(a) &bull; Unscaffolded Source Utility (13 mins)</span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 7px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 8</span>
-          </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.8pt; font-weight: 900; color: #000000; line-height: 1.18;"><strong>2(a)</strong> &nbsp;${formatMarksNowrap(esc(mm.q2aStem))}</div>
-        </div>
-        <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin: 1px 0 4px 0;"></div>
-        <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 3.5px 8px; background: #f4f4f5; margin-bottom: 2px; flex-shrink: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase;">Post-Mock Green-Pen Feedback &amp; Improvement Target (DIRT)</span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.3pt; font-weight: 700;">Record your total (/16) on Page 16</span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; display: flex; align-items: baseline; gap: 5px; margin-bottom: 2px;">
-            <span style="white-space: nowrap;">Strength (WWW):</span><div style="flex: 1; border-bottom: 1.1px solid #000000; height: 12px;"></div>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; display: flex; align-items: baseline; gap: 5px;">
-            <span style="white-space: nowrap;">Target / Missing W11 Detail or Archive (EBI):</span><div style="flex: 1; border-bottom: 1.1px solid #000000; height: 12px;"></div>
-          </div>
-        </div>
-        ${renderClassicFooter(rightPageNum, booklet, totalPages)}
-      </div>
-    </div>`;
-  }
-
   const stimulusBoxHtml =
     Array.isArray(mm.q4.stimulus) && mm.q4.stimulus.length >= 2
-      ? `
-        <div style="background: #f4f4f5; border: 1px solid #000000; border-left: 3px solid #000000; padding: 3px 7px; margin-top: 3px; font-family: 'Inter', sans-serif; font-size: 6.8pt; line-height: 1.18; color: #000000;">
-          <strong>You may use the following in your answer:</strong>
-          <div style="margin: 1.5px 0 1.5px 6px;">&bull; ${esc(mm.q4.stimulus[0])}<br>&bull; ${esc(mm.q4.stimulus[1])}</div>
-          <em>You must also use information of your own.</em>
+      ? `<div style="background: #f4f4f5; border: 1px solid #000000; border-left: 3px solid #000000; padding: 3px 7px; margin-top: 3px; font-family: 'Inter', sans-serif; font-size: 6.8pt; line-height: 1.18; color: #000000;">
+          <strong>You may use the following in your answer:</strong> &bull; ${esc(mm.q4.stimulus[0])} &nbsp;&bull;&nbsp; ${esc(mm.q4.stimulus[1])} &mdash; <em>You must also use information of your own.</em>
         </div>`
       : '';
 
   return `
-  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="border: 1.8px solid #000000; border-radius: 3px; padding: 4px 8px; margin-bottom: 5px; background: #f4f4f5; flex-shrink: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding-bottom: 2px; margin-bottom: 2px;">
+      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 5px; flex-shrink: 0;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 7px; border-radius: 2px;">End-of-Topic Mini-Mock &bull; Closed Book</span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">23 Minutes &bull; Total Score (pp. ${leftPageNum}–${rightPageNum}): &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 16</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px;">
-          <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 900;">${esc(mm.title)}</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.3pt; font-weight: 700; white-space: nowrap;">Answer BOTH Q3 (p. ${leftPageNum}) and Q4 (p. ${rightPageNum}) without notes.</span>
+          <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.4pt; font-weight: 900;">${esc(mm.title)}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 700; white-space: nowrap;">Answer BOTH Q3 (p. ${leftPageNum}) and Q4 (p. ${rightPageNum}) without notes.</span>
         </div>
       </div>
 
-      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 3px; background: #ffffff;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; flex-shrink: 0;">
+      <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 3px;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3px; flex-shrink: 0;">
           <strong style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">Question 3 &bull; Cross-Period Comparison (5 mins)</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 6px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; color: #000000; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
         </div>
         <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #000000; line-height: 1.2; margin-bottom: 4px; flex-shrink: 0;"><strong>3</strong> &nbsp;${formatMarksNowrap(esc(mm.q3.stem))}</div>
         <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start;"></div>
@@ -1445,14 +1804,14 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
     </div>
   </div>
 
-  <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="border: 1.5px solid #000000; border-radius: 3px; padding: 4px 8px; margin-bottom: 4px; background: #ffffff; flex-shrink: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">${mm.q4.tariff} &bull; Unscaffolded Exam Practice (18 mins)</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 7px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 12</span>
+      <div style="padding-bottom: 4px; border-bottom: 1.4px solid #000000; margin-bottom: 3px; flex-shrink: 0;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px; gap: 8px;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">${mm.q4.tariff} &bull; Unscaffolded Exam Practice (18 mins)</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; color: #000000; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 12</span>
         </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.9pt; font-weight: 900; color: #000000; line-height: 1.18;"><strong>4</strong> &nbsp;${formatMarksNowrap(esc(mm.q4.stem))}</div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #000000; line-height: 1.18;"><strong>4</strong> &nbsp;${formatMarksNowrap(esc(mm.q4.stem))}</div>
         ${stimulusBoxHtml}
       </div>
       <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin: 1px 0 4px 0;"></div>
@@ -1473,99 +1832,208 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
   </div>`;
 }
 
+// ============================================================================
+// EDITORIAL BACK COVER (OUTSIDE BACK COVER / PAGE 16 OR PAGE 20)
+// ============================================================================
+function renderMbEditorialBackCover(booklet) {
+  const totalPages = booklet.totalPages;
+  const unitHubUrl = `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=${booklet.lessons[0].lessonId}`;
+  const unitHubQrSvg = generateQrSvg(unitHubUrl);
+  const timelinePages = booklet.isHistoricEnv ? 'pp. 2–3' : 'pp. 8–9';
+
+  const lessonCardsHtml = booklet.lessons
+    .map((l) => {
+      const qrUrl = `${HUB_BASE}/?view=quiz&unit=migrants_britain&lesson=${l.lessonId}`;
+      const qrSvg = generateQrSvg(qrUrl);
+      const qShortLbl = booklet.isHistoricEnv ? 'Q1 Feat' : 'Q3 Comp';
+      const qShortMax = booklet.isHistoricEnv ? 6 : 4;
+      const qExtLbl = booklet.isHistoricEnv ? 'Q2(a)+2(b)' : l.extended.extLabel;
+      const qExtMax = booklet.isHistoricEnv ? 16 : l.extended.marks;
+
+      return `
+      <div style="display: flex; align-items: center; gap: 10px; border: 1.2px solid #cbd5e1; border-left: 3.5px solid #0f284e; border-radius: 3.5px; padding: 6.5px 10px; background: #ffffff;">
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+            <div style="display: flex; align-items: center; gap: 6px; min-width: 0;">
+              <span style="background: #0f284e; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; padding: 1.5px 6px; border-radius: 2px; letter-spacing: 0.3px; flex-shrink: 0;">${esc(l.code)}</span>
+              <span style="font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 800; color: #0f172a; line-height: 1.15;">${esc(l.subTitle)}</span>
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 700; color: #475569; background: #f1f5f9; padding: 1px 5px; border-radius: 2px; flex-shrink: 0;">${esc(l.pages)}</span>
+            </div>
+            <div style="display: flex; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 700; color: #334155; flex-shrink: 0;">
+              <span>Set: <span style="display: inline-block; width: 12mm; border-bottom: 0.9px solid #64748b; height: 8px;"></span></span>
+              <span>Due: <span style="display: inline-block; width: 12mm; border-bottom: 0.9px solid #64748b; height: 8px;"></span></span>
+            </div>
+          </div>
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 8.2pt; color: #334155; line-height: 1.18;">
+            ${esc(l.inquiryQuestion)}
+          </div>
+          <div style="display: flex; align-items: center; justify-content: space-between; background: #f8fafc; border-top: 0.9px solid #cbd5e1; border-bottom: 0.9px solid #cbd5e1; padding: 3.5px 8px; margin-top: 1px; font-family: 'Inter', sans-serif;">
+            <div style="display: flex; align-items: baseline; gap: 5px; font-size: 7.5pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.7pt;">Do Now</span><span style="font-weight: 800; color: #0f172a; min-width: 11mm; text-align: right;">/ 10</span></div>
+            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
+            <div style="display: flex; align-items: baseline; gap: 5px; font-size: 7.5pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.7pt;">${esc(qShortLbl)}</span><span style="font-weight: 800; color: #0f172a; min-width: 10mm; text-align: right;">/ ${qShortMax}</span></div>
+            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
+            <div style="display: flex; align-items: baseline; gap: 5px; font-size: 7.5pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.7pt;">${esc(qExtLbl)}</span><span style="font-weight: 800; color: #0f172a; min-width: 11mm; text-align: right;">/ ${qExtMax}</span></div>
+            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
+            <div style="display: flex; align-items: baseline; gap: 5px; font-size: 7.5pt;"><span style="font-weight: 800; text-transform: uppercase; color: #b91c1c; font-size: 6.7pt;">10-Q Home Quiz</span><span style="font-weight: 800; color: #0f172a; min-width: 11mm; text-align: right;">/ 10</span></div>
+          </div>
+        </div>
+        <div style="width: 17.5mm; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border-left: 1px dashed #cbd5e1; padding-left: 7px;">
+          <div style="width: 14.5mm; height: 14.5mm; padding: 1.5px; border: 1px solid #0f284e; background: #ffffff;">${qrSvg}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 5.5pt; font-weight: 900; letter-spacing: 0.4px; color: #0f284e; margin-top: 2px; text-align: center;">10-Q QUIZ</div>
+        </div>
+      </div>`;
+    })
+    .join('\n');
+
+  const anchorDatesHtml = booklet.anchorDates
+    .map(
+      (d) => `
+      <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.22;">
+        <span style="background: #f1f5f9; border: 0.9px solid #0f284e; color: #0f284e; font-weight: 900; font-size: 6.6pt; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">${d.date}</span>
+        <span style="color: #1e293b; font-weight: 600;">${d.event}</span>
+      </div>`,
+    )
+    .join('\n');
+
+  const linesBlock = (n) =>
+    Array.from({ length: n })
+      .map(() => `<div style="height: 8.1mm; border-bottom: 0.85px solid #475569;"></div>`)
+      .join('');
+
+  return `
+  <div class="page page-container verso-page" id="page-${totalPages}" data-department-name="The History Department">
+    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; font-family: 'Inter', sans-serif; color: #0f172a;">
+      <div>
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.5px solid #0f284e; padding-bottom: 4px; margin-bottom: 6px;">
+          <div>
+            <div style="font-size: 7.2pt; font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase; color: #b91c1c; margin-bottom: 1.5px;">
+              Key Topic ${booklet.keyTopicNum} &bull; Progress, Homework &amp; Home Revision
+            </div>
+            <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 14.5pt; font-weight: 900; color: #0f284e; margin: 0; line-height: 1.06;">
+              ${esc(booklet.title)}
+            </h1>
+          </div>
+          <div style="text-align: right; flex-shrink: 0;">
+            <div style="font-size: 9.5pt; font-weight: 900; letter-spacing: 0.7px; text-transform: uppercase; color: #0f284e;">
+              <span class="school-brand-target">The History Department</span>
+            </div>
+            <div style="font-size: 7.2pt; font-weight: 600; color: #475569;">
+              The History Revision Hub &bull; Edexcel GCSE (1HI0/13)
+            </div>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 2.2fr 1fr 0.9fr 0.9fr; gap: 12px; background: #f8fafc; border: 1.2px solid #cbd5e1; border-left: 3.5px solid #0f284e; border-radius: 3px; padding: 5.5px 10px; margin-bottom: 6px;">
+          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 7.9pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Name:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
+          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 7.9pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Class:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
+          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 7.9pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Target:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
+          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 7.9pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>CWA:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3.5px;">
+          <h2 style="font-size: 8.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e; margin: 0;">
+            Lesson Progress &amp; Home Quiz Tracker
+          </h2>
+          <span style="font-size: 7.1pt; font-weight: 600; color: #475569;">
+            Scan any QR on a phone for a 2-minute 10-question quiz &amp; audio summary
+          </span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 5px; margin-bottom: 6px;">
+          ${lessonCardsHtml}
+        </div>
+      </div>
+
+      <div style="border: 1.3px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 6px; flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        <div style="background: #0f284e; color: #ffffff; padding: 4px 10px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
+          <span style="font-size: 7.8pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase;">
+            Whole-Topic Teacher Feedback &amp; Green-Pen Action (DIRT)
+          </span>
+          <div style="display: flex; gap: 14px; font-size: 7.3pt; font-weight: 800;">
+            <span>${booklet.isHistoricEnv ? 'Sec A Total' : 'Mini-Mock'}: <span style="display: inline-block; width: 10mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span> / 16</span>
+            <span>Topic Grade: <span style="display: inline-block; width: 12mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span></span>
+          </div>
+        </div>
+        <div style="padding: 5px 10px; display: flex; flex-direction: column; justify-content: flex-start; gap: 5px; flex: 1; min-height: 0;">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+            <div>
+              <div style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">What Went Well (WWW)</div>
+              ${linesBlock(3)}
+            </div>
+            <div>
+              <div style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #b91c1c; margin-bottom: 1px;">Priority Next Step (EBI)</div>
+              ${linesBlock(3)}
+            </div>
+          </div>
+          <div>
+            <div style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">Pupil Green-Pen Response (What I will improve in my next exam answer)</div>
+            ${linesBlock(4)}
+          </div>
+          <div style="display: grid; grid-template-columns: 1.2fr 1.2fr 0.7fr; gap: 12px; margin-top: auto; padding-top: 4px; border-top: 1px dashed #cbd5e1; font-size: 7.1pt; font-weight: 800; color: #334155; text-transform: uppercase;">
+            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Teacher:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
+            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Parent / Carer Sign:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
+            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Date:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div style="border: 1.2px solid #cbd5e1; border-top: 2px solid #0f284e; border-radius: 3.5px; padding: 5px 9px; background: #ffffff; margin-bottom: 5.5px;">
+          <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.45px; color: #0f284e; margin-bottom: 3.5px; display: flex; justify-content: space-between; align-items: baseline;">
+            <span>Key Topic ${booklet.keyTopicNum} &bull; Six Anchor Dates to Know Cold</span>
+            <span style="font-weight: 600; text-transform: none; letter-spacing: 0; color: #64748b; font-size: 6.7pt;">Cover the events and test yourself from the dates</span>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3.5px 12px;">
+            ${anchorDatesHtml}
+          </div>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #f8fafc; border: 1.2px solid #0f284e; border-left: 4px solid #b91c1c; border-radius: 3.5px; padding: 5px 10px; margin-bottom: 4px;">
+          <div style="flex: 1;">
+            <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 2px;">How Parents &amp; Carers Can Help in 5 Minutes a Week</div>
+            <p style="font-size: 6.9pt; line-height: 1.28; color: #334155; margin: 0;">Point any phone camera at a lesson QR above to open a <strong>10-question retrieval quiz</strong>, <strong>audio narration</strong>, and <strong>key-term flashcards</strong> &mdash; no login needed. Ask your child to talk through the timeline (${timelinePages}) before assessments.</p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 7px; flex-shrink: 0; padding-left: 10px; border-left: 1px solid #cbd5e1;">
+            <div style="text-align: right; font-size: 6.4pt; line-height: 1.22; color: #0f284e;">
+              <strong style="display: block; font-size: 7.1pt; text-transform: uppercase;">Full KT${booklet.keyTopicNum} Hub</strong>
+              Audio &bull; Maps &bull; Quizzes<br/>
+              historyrevisionhub.co.uk
+            </div>
+            <div style="width: 14.5mm; height: 14.5mm; border: 1px solid #0f284e; padding: 1.5px; background: #ffffff;">${unitHubQrSvg}</div>
+          </div>
+        </div>
+
+        ${renderClassicFooter(totalPages, booklet, totalPages)}
+      </div>
+    </div>
+  </div>`;
+}
+
 function buildBookletConfig(eraKey) {
   const freshUnitData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'migrants_britain.json'), 'utf8'));
   const meta = ERA_METADATA[eraKey];
   const lessons = meta.lessonIndices.map((lIdx, idxInKt) =>
-    buildLessonConfig(freshUnitData.lessons[lIdx], lIdx, idxInKt, meta.keyTopicNum),
+    buildLessonConfig(freshUnitData.lessons[lIdx], lIdx, idxInKt, meta.keyTopicNum, meta),
   );
   return { ...meta, lessons };
 }
 
-function buildBookletHtml(eraKey) {
-  const booklet = buildBookletConfig(eraKey);
-  const { lessons } = booklet;
-  const coverDiskPath = path.join(ROOT, 'public', booklet.cover.imgRel.replace(/^\//, ''));
-  const coverB64 = `data:${booklet.cover.mime};base64,${fs.readFileSync(coverDiskPath).toString('base64')}`;
-
-  const backCoverRows = [
-    ...lessons.map((l, idx) => ({
-      num: idx + 1,
-      code: l.code,
-      pages: l.pages,
-      title: l.subTitle,
-      enquiryQuestion: l.inquiryQuestion,
-      qrUrl: `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=${l.lessonId}`,
-      doNowMarks: 10,
-      q1aMarks: 4,
-      extType: l.extended.extType,
-      extLabel: l.extended.extLabel,
-      extMarks: l.extended.marks,
-    })),
-    {
-      isWorkout: true,
-      code: `KT ${booklet.keyTopicNum}.W`,
-      pages: 'pp. 12–13',
-      title: booklet.isHistoricEnv
-        ? 'Chronology, Causation & Section A Q1 Feature Drills'
-        : 'Chronology, Causation & Section B Q3 Comparison Drills',
-      enquiryQuestion: '8-event chronological order, 4-row cause-to-consequence matrix & two 4-mark exam drills.',
-      wCol1Label: 'Chronology',
-      wCol1Marks: 8,
-      wCol2Label: 'Causal',
-      wCol2Marks: 4,
-      wCol3Label: booklet.isHistoricEnv ? '2×Q1' : '2×Q3',
-      wCol3Marks: 8,
-    },
-  ];
-
-  const savedEeeSpec = UNIT_SPEC_MAP.eee;
-  let frontCoverHtml = '';
-  let backCoverHtml = '';
-  try {
-    delete UNIT_SPEC_MAP.eee;
-    frontCoverHtml = adaptCoverHtmlToOption13(
-      renderStandardFrontCover({
-        unitId: 'eee',
-        keyTopicNum: booklet.keyTopicNum,
-        dateRange: booklet.dateRange,
-        title: booklet.title,
-        subtitle: booklet.subtitle,
-        specBox: buildOption13SpecBox(booklet.keyTopicNum),
-        heroImage: {
-          src: coverB64,
-          cmeHeroHeightMm: booklet.cover.cmeHeroHeightMm,
-          alt: booklet.cover.alt,
-          photographer: booklet.cover.photographer,
-          date: booklet.cover.date,
-          repository: booklet.cover.repository,
-          title: booklet.cover.title,
-          caption: booklet.cover.caption,
-          clues: booklet.cover.clues,
-          hingeQuestion: booklet.cover.hingeQuestion,
-          hubUrl: booklet.cover.hubUrl,
-        },
-        footerQuip: `${booklet.runningFooterLeft} • ${booklet.runningFooterRight}`,
-        totalPageCount: 16,
-        renderFooterStrip: (p, _q, tot) => renderClassicFooter(p, booklet, tot),
-      }),
-      booklet.isHistoricEnv,
-    );
-
-    backCoverHtml = adaptCoverHtmlToOption13(
-      renderStandardBackCover({
-        unitId: 'eee',
-        keyTopicNum: booklet.keyTopicNum,
-        enquiries: backCoverRows,
-        footerQuip: booklet.runningFooterLeft,
-        totalPageCount: 16,
-        renderFooterStrip: (p, _q, tot) => renderClassicFooter(p, booklet, tot),
-      }),
-      booklet.isHistoricEnv,
-    );
-  } finally {
-    if (savedEeeSpec !== undefined) UNIT_SPEC_MAP.eee = savedEeeSpec;
+function collectRequiredImages(booklets) {
+  const set = new Set();
+  for (const b of booklets) {
+    if (b.cover && b.cover.imgRel) set.add(b.cover.imgRel);
+    for (const l of b.lessons) {
+      if (l.isHistoricEnv && l.sourceA && l.sourceA.image) {
+        set.add(l.sourceA.image);
+      }
+    }
   }
+  return Array.from(set);
+}
+
+function buildBookletHtml(booklet, imgMap) {
+  const { lessons, totalPages } = booklet;
+  const frontCoverHtml = renderMbFrontCover(booklet, imgMap);
+  const backCoverHtml = renderMbEditorialBackCover(booklet);
 
   let html = `<!DOCTYPE html>
 <html lang="en">
@@ -1576,18 +2044,34 @@ function buildBookletHtml(eraKey) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
   ${GOLDEN_STYLE}
+  ${MB_EXTRA_STYLE}
 </head>
 <body>
 `;
 
   html += frontCoverHtml;
-  html += renderLessonSpread(lessons[0], 2, 3, booklet, 16);
-  html += renderLessonSpread(lessons[1], 4, 5, booklet, 16);
-  html += renderLessonSpread(lessons[2], 6, 7, booklet, 16);
-  html += renderCentrefoldTimeline(booklet, 8, 9, 16);
-  html += renderLessonSpread(lessons[3], 10, 11, booklet, 16);
-  html += renderWorkoutSpread(booklet, 16);
-  html += renderColdMiniMockSpread(booklet, 14, 15, 16);
+
+  if (booklet.isHistoricEnv) {
+    html += renderKt5TimelineSpread(booklet);
+    for (const lessonCfg of lessons) {
+      const p1 = lessonCfg.startPage;
+      html += renderEnquirySpinePage(lessonCfg, p1, booklet, totalPages);
+      html += renderNottingHillExamPages(lessonCfg, p1 + 1, p1 + 2, p1 + 3, booklet, imgMap, totalPages);
+    }
+  } else {
+    html += renderEnquirySpinePage(lessons[0], 2, booklet, totalPages);
+    html += renderThematicRectoPage(lessons[0], 3, booklet, totalPages);
+    html += renderEnquirySpinePage(lessons[1], 4, booklet, totalPages);
+    html += renderThematicRectoPage(lessons[1], 5, booklet, totalPages);
+    html += renderEnquirySpinePage(lessons[2], 6, booklet, totalPages);
+    html += renderThematicRectoPage(lessons[2], 7, booklet, totalPages);
+    html += renderCentrefoldTimeline(booklet, 8, 9, totalPages);
+    html += renderEnquirySpinePage(lessons[3], 10, booklet, totalPages);
+    html += renderThematicRectoPage(lessons[3], 11, booklet, totalPages);
+    html += renderWorkoutSpread(booklet, totalPages);
+    html += renderColdMiniMockSpread(booklet, 14, 15, totalPages);
+  }
+
   html += backCoverHtml;
 
   html += `
@@ -1599,9 +2083,25 @@ function buildBookletHtml(eraKey) {
         var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
         var lineHPx = lineHMm * (96 / 25.4);
         var count = Math.max(1, Math.floor(availablePx / lineHPx));
-        el.innerHTML = Array(count)
-          .fill('<div class="task-line" style="height: ' + lineHMm + 'mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>')
-          .join('');
+        var workedCue = el.dataset.workedCue || '';
+        var workedNote = el.dataset.workedNote || '';
+        var rows = [];
+        for (var i = 0; i < count; i++) {
+          if (i === 0 && workedNote) {
+            rows.push(
+              '<div class="task-line wb-ruled-line" style="height: ' + lineHMm + 'mm; flex: none; display: flex; align-items: flex-end; padding-bottom: 2px; font-family: Inter, sans-serif; font-style: italic; color: #334155;">' +
+                '<span style="width: 16mm; flex-shrink: 0; padding: 0 2.5px 0 0; font-size: 6.0pt; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden;">' +
+                workedCue +
+                '</span>' +
+                '<span style="flex: 1; padding: 0 6px; font-size: 6.85pt; font-weight: 600; white-space: nowrap; overflow: hidden;">' +
+                workedNote +
+                '</span></div>'
+            );
+          } else {
+            rows.push('<div class="task-line wb-ruled-line" style="height: ' + lineHMm + 'mm; flex: none;"></div>');
+          }
+        }
+        el.innerHTML = rows.join('');
       });
     }
     window.addEventListener('DOMContentLoaded', autoFillWritingLines);
@@ -1614,6 +2114,10 @@ function buildBookletHtml(eraKey) {
 }
 
 async function compileAll() {
+  const eraKeys = ['medieval', 'early_modern', '18th_19th', 'modern', 'notting_hill'];
+  const booklets = eraKeys.map((k) => buildBookletConfig(k));
+  const imgMap = await buildCompressedImageMap(collectRequiredImages(booklets));
+
   const chromePath =
     process.env.PUPPETEER_EXECUTABLE_PATH ||
     (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
@@ -1623,16 +2127,17 @@ async function compileAll() {
   const browser = await puppeteer.launch({
     headless: 'new',
     executablePath: chromePath,
-    args: ['--no-sandbox', '--disable-setuid-sandbox'],
+    args: ['--allow-file-access-from-files', '--no-sandbox', '--disable-setuid-sandbox'],
   });
 
-  const eraKeys = ['medieval', 'early_modern', '18th_19th', 'modern', 'notting_hill'];
   const compiledPdfs = [];
   const combinedBodyChunks = [];
 
   try {
-    for (const eraKey of eraKeys) {
-      const html = buildBookletHtml(eraKey);
+    for (const booklet of booklets) {
+      const eraKey = booklet.id;
+      const expectedPages = booklet.totalPages;
+      const html = buildBookletHtml(booklet, imgMap);
       const pubHtml = path.join(ROOT, 'public', 'units', 'migrants_britain', `pupil_workbook_${eraKey}.html`);
       const srcHtml = path.join(ROOT, 'units', 'migrants_britain', `pupil_workbook_${eraKey}.html`);
       fs.mkdirSync(path.dirname(pubHtml), { recursive: true });
@@ -1640,7 +2145,10 @@ async function compileAll() {
       fs.writeFileSync(pubHtml, html, 'utf8');
       fs.writeFileSync(srcHtml, html, 'utf8');
 
-      const bodyInner = (html.match(/<body>([\s\S]*?)<script>/) || [])[1] || '';
+      const bodyInner = ((html.match(/<body>([\s\S]*?)<script>/) || [])[1] || '').replace(
+        /id="page-(\d+)"/g,
+        `id="${eraKey}-page-$1"`,
+      );
       combinedBodyChunks.push(bodyInner);
 
       const page = await browser.newPage();
@@ -1663,18 +2171,23 @@ async function compileAll() {
       });
       await page.close();
 
-      const parsed = await pdfParse(fs.readFileSync(pdfPath));
-      if (parsed.numpages !== 16) {
-        throw new Error(`❌ Skia Spillover on ${eraKey}: got ${parsed.numpages} pages (expected 16)!`);
+      const pdfBytes = fs.readFileSync(pdfPath);
+      const sizeMiB = pdfBytes.length / (1024 * 1024);
+      const parsed = await pdfParse(pdfBytes);
+      if (parsed.numpages !== expectedPages) {
+        throw new Error(`❌ Skia Spillover on ${eraKey}: got ${parsed.numpages} pages (expected ${expectedPages})!`);
+      }
+      if (sizeMiB >= 24) {
+        throw new Error(`❌ PDF Size Gate failed on ${eraKey}: ${sizeMiB.toFixed(2)} MiB >= 24 MiB!`);
       }
       compiledPdfs.push(pdfPath);
-      console.log(`✅ Compiled & Verified ${eraKey}: 16/16 pages, 0px overflow -> ${pdfPath}`);
+      console.log(`✅ Compiled & Verified ${eraKey}: ${parsed.numpages}/${expectedPages} pages, ${sizeMiB.toFixed(2)} MiB, 0px overflow -> ${pdfPath}`);
     }
   } finally {
     await browser.close();
   }
 
-  // Merge all 5 x 16p booklets into 80-page Master Pupil Workbook (< 25 MiB)
+  // Merge all 5 booklets (4×16p + 20p = 84p) into Master Pupil Workbook (< 18 MiB)
   const mergedPdf = await PDFDocument.create();
   for (const p of compiledPdfs) {
     const doc = await PDFDocument.load(fs.readFileSync(p));
@@ -1686,20 +2199,24 @@ async function compileAll() {
   fs.writeFileSync(masterPdfPath, masterBytes);
   fs.writeFileSync(path.join(ROOT, 'public', 'pdfs', 'migrants_britain_pupil_workbook.pdf'), masterBytes);
 
+  const masterMiB = masterBytes.length / (1024 * 1024);
   const masterParsed = await pdfParse(fs.readFileSync(masterPdfPath));
-  if (masterParsed.numpages !== 80) {
-    throw new Error(`❌ Master Workbook expected 80 pages, got ${masterParsed.numpages}`);
+  if (masterParsed.numpages !== 84) {
+    throw new Error(`❌ Master Workbook expected 84 pages, got ${masterParsed.numpages}`);
+  }
+  if (masterMiB >= 18) {
+    throw new Error(`❌ Master Workbook PDF too heavy: ${masterMiB.toFixed(2)} MiB >= 18 MiB`);
   }
 
   const sampleHtml = fs.readFileSync(path.join(ROOT, 'public', 'units', 'migrants_britain', 'pupil_workbook_medieval.html'), 'utf8');
-  const headPart = sampleHtml.split('<body>')[0];
+  const headPart = sampleHtml.split('<body>')[0].replace(/Migration in Medieval England, c800–c1500/, 'Complete Master Pupil Workbook (KT1–KT5 • 84 Pages)');
   const tailPart = '  <script>' + sampleHtml.split('<script>')[1];
   const masterHtml = `${headPart}<body>\n${combinedBodyChunks.join('\n')}\n${tailPart}`;
   fs.writeFileSync(path.join(ROOT, 'public', 'units', 'migrants_britain', 'pupil_workbook.html'), masterHtml, 'utf8');
   fs.writeFileSync(path.join(ROOT, 'units', 'migrants_britain', 'pupil_workbook.html'), masterHtml, 'utf8');
 
   console.log(
-    `✅ Merged & Verified Master Pupil Workbook: ${masterParsed.numpages}/80 pages (${(masterBytes.length / 1024).toFixed(0)} KB) -> ${masterPdfPath}`,
+    `✅ Merged & Verified Master Pupil Workbook: ${masterParsed.numpages}/84 pages, ${masterMiB.toFixed(2)} MiB -> ${masterPdfPath}`,
   );
 }
 

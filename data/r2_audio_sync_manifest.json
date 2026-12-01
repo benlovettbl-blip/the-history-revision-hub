@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-01T18:35:25.272Z",
+  "updatedAt": "2026-12-01T21:49:12.876Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -52642,6 +52642,118 @@
       "bytes": 224444,
       "mtimeMs": 1796150115453,
       "uploadedAt": "2026-12-01T18:35:25.108Z"
+    },
+    "audio/source_tours/cp_l5_1_wb_src_b_note.mp3": {
+      "sha256": "45e62a4af8f3b9b4c965cbf2c0db1cbaf2dcd66a44f604c572d90470d5fe4554",
+      "md5": "69a01122b53a3eb4b11319749de84255",
+      "bytes": 201692,
+      "mtimeMs": 1796160043474,
+      "uploadedAt": "2026-12-01T21:21:17.907Z"
+    },
+    "audio/source_tours/cp_l5_3_wb_src_b_note.mp3": {
+      "sha256": "e64ab2ea8cec0017cf89121bf50f54c5f7853be759a95afe98050b8677e15804",
+      "md5": "4aa14f9d1f18f5fcb82e1dda4a16ab62",
+      "bytes": 190316,
+      "mtimeMs": 1796160042416,
+      "uploadedAt": "2026-12-01T21:21:17.908Z"
+    },
+    "audio/source_tours/cp_l5_4_wb_src_a.mp3": {
+      "sha256": "5cc077e5a06b2b74a397980126eff762a41db25174af2ab3007810f09123e290",
+      "md5": "724cc85d57ebc6c061c78a937fce062e",
+      "bytes": 302348,
+      "mtimeMs": 1796160049967,
+      "uploadedAt": "2026-12-01T21:21:17.912Z"
+    },
+    "audio/source_tours/cp_l5_3_wb_src_a.mp3": {
+      "sha256": "76111968fdd52bbc9b18bf5f85c352a12ed9d1697b22c80e62df00e56b97c884",
+      "md5": "3c23130b08bccca1201a60895a3e1ad8",
+      "bytes": 308108,
+      "mtimeMs": 1796160045522,
+      "uploadedAt": "2026-12-01T21:21:17.914Z"
+    },
+    "audio/source_tours/cp_l5_2_wb_src_b_note.mp3": {
+      "sha256": "bd792ab152ac27d669e6a605ce6ce8796721723214802ddd943d1ad50c15520a",
+      "md5": "e634716361dbea2af5b85be33e1ea391",
+      "bytes": 204284,
+      "mtimeMs": 1796160042982,
+      "uploadedAt": "2026-12-01T21:21:17.919Z"
+    },
+    "audio/source_tours/cp_l5_4_wb_src_b_note.mp3": {
+      "sha256": "e3c3cbf8914b88fa1beb8f21737ae9735a871c1c66967f2b5b22680ee8ef6afa",
+      "md5": "28995816d261154fbde6f301defc27b3",
+      "bytes": 185276,
+      "mtimeMs": 1796160048030,
+      "uploadedAt": "2026-12-01T21:21:17.926Z"
+    },
+    "audio/source_tours/cp_l5_2_wb_src_a.mp3": {
+      "sha256": "11c3aaa1afca8b339c48ca6cac43adc21cc5d46b8b857dd2bb6214e990523f34",
+      "md5": "6fd709d238462acfb12f700f49784d63",
+      "bytes": 300764,
+      "mtimeMs": 1796160044333,
+      "uploadedAt": "2026-12-01T21:21:17.967Z"
+    },
+    "audio/source_tours/cp_l5_1_wb_src_a.mp3": {
+      "sha256": "3d299bacf12e5c7c2a601df9239f582885dc7bf0acefe7e06b7ff18973c19fb5",
+      "md5": "9b252c0b4512845b2b8528446d10a17b",
+      "bytes": 294572,
+      "mtimeMs": 1796160044923,
+      "uploadedAt": "2026-12-01T21:21:17.975Z"
+    },
+    "audio/source_tours/mb_l19_wb_src_b_note.mp3": {
+      "sha256": "9fe2e3f9a1c5dacaa8ed3be254b9f54afd5740d463eaecca32d9411e74b869ad",
+      "md5": "d9fef1386f331e02ccbf64be2cc49a29",
+      "bytes": 203420,
+      "mtimeMs": 1796161698647,
+      "uploadedAt": "2026-12-01T21:49:12.715Z"
+    },
+    "audio/source_tours/mb_l18_wb_src_b_note.mp3": {
+      "sha256": "5f60e59d08d67e245362765315e053c3bdddf123299f3015aab0577b7a8cb3e0",
+      "md5": "88c146561aba676572f612c38c457281",
+      "bytes": 188876,
+      "mtimeMs": 1796161701200,
+      "uploadedAt": "2026-12-01T21:49:12.717Z"
+    },
+    "audio/source_tours/mb_l20_wb_src_b_note.mp3": {
+      "sha256": "5c19671b304c5e9e4ae9065e3c8d18c3e38e89f947623cfd1a727adb5ef400f5",
+      "md5": "90c66171eb2c2fbc48e73306a9e9d719",
+      "bytes": 201548,
+      "mtimeMs": 1796161711968,
+      "uploadedAt": "2026-12-01T21:49:12.764Z"
+    },
+    "audio/source_tours/mb_l17_wb_src_b_note.mp3": {
+      "sha256": "7d707594f4836257bc93284f311ac03e206e68c793e8f1cf7cadf61141432edf",
+      "md5": "b039d1013e9f8d67675a657322fc57c6",
+      "bytes": 212060,
+      "mtimeMs": 1796161700240,
+      "uploadedAt": "2026-12-01T21:49:12.764Z"
+    },
+    "audio/source_tours/mb_l19_wb_src_a.mp3": {
+      "sha256": "348ba21e622bf6f25e343eeb70a00292bad4e4a0a2f2b7432f5f5720981d2fac",
+      "md5": "8cf4be3aec0404a98e0419f9b2de5b61",
+      "bytes": 379244,
+      "mtimeMs": 1796161707226,
+      "uploadedAt": "2026-12-01T21:49:12.775Z"
+    },
+    "audio/source_tours/mb_l18_wb_src_a.mp3": {
+      "sha256": "4c7753b1a94d2c8accd4b985bbbe6b38c52a08dfb43c5fa0ec391cb74e645bea",
+      "md5": "d83ed0a87980665bc5e101593ed3df73",
+      "bytes": 392780,
+      "mtimeMs": 1796161704198,
+      "uploadedAt": "2026-12-01T21:49:12.784Z"
+    },
+    "audio/source_tours/mb_l17_wb_src_a.mp3": {
+      "sha256": "a13495c713096479e4578fe25e2bc1d54546af1e49c531d19f56ea7e1eb27041",
+      "md5": "a5367032fa6d09ff4d1f449bef5bd42c",
+      "bytes": 405164,
+      "mtimeMs": 1796161709325,
+      "uploadedAt": "2026-12-01T21:49:12.795Z"
+    },
+    "audio/source_tours/mb_l20_wb_src_a.mp3": {
+      "sha256": "b41e144828affa0381e4621d1f7411e3ac6630e65c8e2356dc3f7617f17049f6",
+      "md5": "e62952df8a69eb4b43f8d5647bb489f9",
+      "bytes": 408620,
+      "mtimeMs": 1796161714243,
+      "uploadedAt": "2026-12-01T21:49:12.876Z"
     }
   }
 }

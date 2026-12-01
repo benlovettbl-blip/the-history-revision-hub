@@ -35,54 +35,77 @@ function formatProseHtml(text) {
 
 function renderLessonMarkSchemeSection(lesson, leftPage, rightPage) {
   if (lesson.isHistoricEnv) {
-    const nh = lesson.nh;
+    const p1 = lesson.startPage || leftPage;
+    const p2 = p1 + 1;
+    const p3 = p1 + 2;
+    const p4 = p1 + 3;
+    const feats = (lesson.q1 && lesson.q1.features) || [];
+    const featHtml = feats
+      .map(
+        (f, idx) => `
+        <div class="wagoll-label" style="${idx > 0 ? 'margin-top: 8px;' : ''}">(${String.fromCharCode(97 + idx)}) ${f.name} (2 / 2 Marks):</div>
+        ${formatProseHtml(f.answer)}`,
+      )
+      .join('\n');
+
+    const renderFollowUpTable = (badgeLabel, stem, ft) => `
+      <div style="margin-top: 8px;">
+        <div class="stem-line" style="margin-bottom: 4px;">${stem}</div>
+        <table class="level-table">
+          <tbody>
+            <tr><th style="width: 32%;">1. Detail in ${badgeLabel} [1m]</th><td>${ft.detail || ''}</td></tr>
+            <tr><th>2. Question I would ask [1m]</th><td>${ft.question || ''}</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>${ft.source_type || ''}</td></tr>
+            <tr><th>4. How this helps answer [1m]</th><td>${ft.how_helps || ''}</td></tr>
+          </tbody>
+        </table>
+      </div>`;
+
+    const fuC = lesson.followUpC || {};
+    const fuD = lesson.followUpD || {};
+
     return `
       <div class="q-card">
         <div class="page-pill-row">
-          <span class="page-pill">Printed Workbook Pages ${leftPage}–${rightPage}</span>
-          <span class="spec-pill">${lesson.code} &bull; Section A Historic Environment &bull; Textbook ${lesson.textbookPages}</span>
+          <span class="page-pill">Printed Workbook ${lesson.pages}</span>
+          <span class="spec-pill">${lesson.code} &bull; Paper 1 Section A: Notting Hill Historic Environment &bull; Textbook ${lesson.textbookPages}</span>
         </div>
         <div class="q-title">${lesson.subTitle}</div>
         <div style="font-size: 0.88rem; color: #334155; margin-bottom: 12px;">
-          <strong>Enquiry Question (Page ${leftPage}):</strong> ${lesson.inquiryQuestion}
+          <strong>Enquiry Question (Page ${p1}):</strong> ${lesson.inquiryQuestion}
         </div>
 
         <div class="sub-q-block">
           <div class="sub-q-header">
-            <span>Page ${rightPage} &bull; Question 1(a) &amp; 1(b): Describe Two Features [4 Marks]</span>
-            <span class="tariff-chip">2 &times; 2m (1m feature + 1m W11 detail)</span>
-          </div>
-          <div class="model-box">
-            <div class="wagoll-label">(a) ${nh.featAName} (2 / 2 Marks):</div>
-            ${formatProseHtml(nh.featAAns)}
-            <div class="wagoll-label" style="margin-top: 8px;">(b) ${nh.featBName} (2 / 2 Marks):</div>
-            ${formatProseHtml(nh.featBAns)}
-          </div>
-        </div>
-
-        <div class="sub-q-block" style="margin-top: 12px;">
-          <div class="sub-q-header">
-            <span>Page ${rightPage} &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
+            <span>Pages ${p2}–${p3} &bull; Question 2(a): Source Utility (Sources A &amp; B) [8 Marks]</span>
             <span class="tariff-chip">8 Marks (AO3)</span>
           </div>
-          <div class="stem-line">${nh.q2aStem}</div>
+          <div class="stem-line">${lesson.q2a.stem}</div>
           <div class="clue-box"><strong>Level 3 (6–8 Marks):</strong> Evaluates BOTH Sources A and B using Content + W11 Own Knowledge + Provenance (Nature, Origin, Purpose) directed at the specific enquiry.</div>
           <div class="model-box">
             <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-            ${formatProseHtml(nh.q2aWagoll)}
+            ${formatProseHtml(lesson.q2a.model)}
           </div>
         </div>
 
         <div class="sub-q-block" style="margin-top: 12px;">
           <div class="sub-q-header">
-            <span>Page ${rightPage} &bull; Question 2(b): Follow-Up Enquiry Table [4 Marks]</span>
-            <span class="tariff-chip">4 Linked Steps (AO3)</span>
+            <span>Page ${p3} &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+            <span class="tariff-chip">3 &times; 2m (1m feature + 1m W11 detail)</span>
           </div>
-          <div class="stem-line">${nh.q2bStem}</div>
+          <div class="stem-line">${lesson.q1.intro} (a) ${lesson.q1.partA} (b) ${lesson.q1.partB} (c) ${lesson.q1.partC}</div>
           <div class="model-box">
-            <div class="wagoll-label">Grade 9 Model 4-Step Chain (4 / 4 Marks):</div>
-            ${formatProseHtml(nh.q2bWagoll)}
+            ${featHtml}
           </div>
+        </div>
+
+        <div class="sub-q-block" style="margin-top: 12px;">
+          <div class="sub-q-header">
+            <span>Page ${p4} &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks]</span>
+            <span class="tariff-chip">2 &times; 4 Linked Steps (AO3)</span>
+          </div>
+          ${renderFollowUpTable('Source C', `2(b)(i) ${fuC.stem || ''} [4 marks]`, fuC.followupTable || {})}
+          ${renderFollowUpTable('Source D', `2(b)(ii) ${fuD.stem || ''} [4 marks]`, fuD.followupTable || {})}
         </div>
       </div>`;
   }
@@ -136,6 +159,40 @@ function renderLessonMarkSchemeSection(lesson, leftPage, rightPage) {
 }
 
 function renderCentrefoldTimelineKeySection(booklet) {
+  if (booklet.isHistoricEnv) {
+    const spineRows = (booklet.spineNodes || [])
+      .map(
+        (b) => `
+      <tr>
+        <td style="font-weight: 800; white-space: nowrap; width: 70px;">Node ${b.num}</td>
+        <td style="font-weight: 700; width: 175px;">${b.date}<br><span style="color: #0f766e;">${b.title}</span> (${b.kt})</td>
+        <td><strong>&#9666; ${b.leftCue}:</strong><br>${b.teacherLeft}</td>
+        <td><strong>${b.rightCue} &#9656;:</strong><br>${b.teacherRight}</td>
+      </tr>`,
+      )
+      .join('\n');
+
+    return `
+    <div class="q-card" style="border-color: #0f766e;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0f766e;">Printed Workbook Pages 2–3 &bull; Revision Timeline &amp; Mind-Map Key</span>
+        <span class="spec-pill">Key Topic 5 Notting Hill Milestones (1948–1970)</span>
+      </div>
+      <div class="q-title">Teacher Key &bull; Pages 2–3 Revision Timeline Spine (Nodes 1–6)</div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Node</th>
+            <th>Specification Turning Point</th>
+            <th>Left Margin Branch (Housing, Laws &amp; Causes)</th>
+            <th>Right Margin Branch (Policing, Evidence &amp; Impact)</th>
+          </tr>
+        </thead>
+        <tbody>${spineRows}</tbody>
+      </table>
+    </div>`;
+  }
+
   const cf = booklet.centrefold;
   const allBoxes = [...cf.leftBoxes, ...cf.rightBoxes];
   const rowsHtml = allBoxes
@@ -331,6 +388,7 @@ function renderColdMiniMockKeySection(booklet) {
 }
 
 function renderBookletMarkSchemeBody(booklet) {
+  const pagesLabel = booklet.totalPages === 20 ? '20-Page' : '16-Page';
   let out = `
     <div class="banner" data-department-name="The History Department">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
@@ -340,7 +398,7 @@ function renderBookletMarkSchemeBody(booklet) {
         ${booklet.title}
       </h1>
       <div style="font-size: 0.9rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
+        Matches ${pagesLabel} Printed Pupil Workbook Page-for-Page (Pages 1–${booklet.totalPages}) &bull; Pearson Edexcel GCSE History Paper 1 (Option 13 / 1HI0/13)
       </div>
     </div>
 
@@ -350,10 +408,18 @@ function renderBookletMarkSchemeBody(booklet) {
         <span class="spec-pill">${booklet.cover.title} (${booklet.cover.date})</span>
       </div>
       <div style="font-size: 0.88rem; line-height: 1.55;">
-        <strong>Cover Class Discussion Prompt:</strong> <em>${booklet.cover.hingeQuestion}</em>
+        <strong>Cover Class Discussion Prompt:</strong> <em>${booklet.cover.discussionPrompt || booklet.cover.hingeQuestion || ''}</em>
       </div>
     </div>
   `;
+
+  if (booklet.isHistoricEnv) {
+    out += renderCentrefoldTimelineKeySection(booklet);
+    for (const lesson of booklet.lessons) {
+      out += renderLessonMarkSchemeSection(lesson, lesson.startPage, lesson.endPage);
+    }
+    return out;
+  }
 
   out += renderLessonMarkSchemeSection(booklet.lessons[0], 2, 3);
   out += renderLessonMarkSchemeSection(booklet.lessons[1], 4, 5);

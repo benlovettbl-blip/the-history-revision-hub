@@ -2419,6 +2419,277 @@
           "text": "Lacking fingerprinting or blood-typing—and hindered by press hoax letters and rivalry between Met and City Police—how fairly does Punch judge 1888 detectives?"
         }
       ]
+    },
+    {
+      "id": "cp_l5_1_wb_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "cp_l5_1_wb_source_a",
+        "cp_lesson_5_1_source_a"
+      ],
+      "matchImageSubstrings": [
+        "kt5_booth_poverty_map_whitechapel_1889.jpg"
+      ],
+      "title": "Charles Booth’s Descriptive Map of London Poverty — Whitechapel (1889)",
+      "eyebrow": "EDEXCEL UTILITY & FOLLOW-UP TOUR • SOURCE A",
+      "image": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
+      "credit": "Charles Booth’s Descriptive Map of London Poverty (1889) • LSE Charles Booth Archive / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Black-Shaded Rookeries",
+          "scale": 2.1,
+          "originX": 44,
+          "originY": 42,
+          "text": "Start with Content. Look straight at those solid black blocks along Flower and Dean Street and Dorset Street, just behind the wealthier red-shaded shopfronts on Commercial Street and Whitechapel High Street."
+        },
+        {
+          "id": "b2",
+          "label": "2. Booth’s Survey Provenance",
+          "scale": 1.9,
+          "originX": 65,
+          "originY": 54,
+          "text": "Now test Provenance. Charles Booth compiled this 1889 street map using School Board visitors and police reports—brilliant for pinpointing where poverty clustered, yet his black label \"vicious, semi-criminal\" mixed poverty with moral blame."
+        },
+        {
+          "id": "b3",
+          "label": "3. Own Knowledge Cross-Check",
+          "scale": 1.85,
+          "originX": 30,
+          "originY": 32,
+          "text": "Anchor your Own Knowledge. Even after the 1875 Artisans’ Dwellings Act cleared land nearby, the 1881 Peabody Estate charged 3 to 6 shillings a week—pricing out casual hawkers and forcing families back into these black-shaded rookeries."
+        }
+      ]
+    },
+    {
+      "id": "cp_l5_1_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "cp_l5_1_wb_source_b",
+        "cp_lesson_5_1_source_b"
+      ],
+      "title": "Examiner's Provenance Note: Dr John Liddle’s Sanitary Report on Whitechapel Rookeries (1881)",
+      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "credit": "Whitechapel District Board of Works Sanitary Reports, London Metropolitan Archives (1881, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look closely at who wrote Source B: Dr John Liddle was Whitechapel’s official Medical Officer of Health inspecting these courts in 1881. Specific measurements like ten-foot rooms for eight people and twenty minutes of daily stand-pipe water make his report highly reliable on physical squalor. Yet remember his purpose—he was urging reluctant vestrymen to fund slum clearance, so he spotlighted the worst condemned courts rather than typical artisan streets."
+        }
+      ]
+    },
+    {
+      "id": "cp_l5_2_wb_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "cp_l5_2_wb_source_a",
+        "cp_lesson_5_2_source_a"
+      ],
+      "matchImageSubstrings": [
+        "kt5_dorset_street_spitalfields_1900.jpg"
+      ],
+      "title": "Common Lodging Houses on Dorset Street, Spitalfields/Whitechapel (c1900)",
+      "eyebrow": "EDEXCEL UTILITY & FOLLOW-UP TOUR • SOURCE A",
+      "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
+      "credit": "Dorset Street, Whitechapel/Spitalfields (c1900) • Museum of London / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Street & Tenement Fronts",
+          "scale": 2,
+          "originX": 18,
+          "originY": 74,
+          "text": "Begin with Content. On the left, a barefoot woman cradles an infant beside another resident on the littered cobbles outside tall multi-storey brick tenements—nearly every doorway on Dorset Street let fourpenny doss-house beds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Daylight Camera Limits",
+          "scale": 1.9,
+          "originX": 42,
+          "originY": 42,
+          "text": "Now judge Provenance. Because early street photography required bright daylight around 1900, this lens captures external crowding reliably—yet it cannot take us indoors after dark into the packed kitchens and eightpenny dormitories."
+        },
+        {
+          "id": "b3",
+          "label": "3. Transience & Own Knowledge",
+          "scale": 1.9,
+          "originX": 76,
+          "originY": 46,
+          "text": "Bring in Own Knowledge. Whitechapel held over two hundred common lodging houses sleeping around eight thousand five hundred transient lodgers nightly, so police struggled to trace suspects or witnesses who moved on before dawn."
+        }
+      ]
+    },
+    {
+      "id": "cp_l5_2_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "cp_l5_2_wb_source_b",
+        "cp_lesson_5_2_source_b"
+      ],
+      "title": "Examiner's Provenance Note: Hugh Edward Hoare Inside a Whitechapel Lodging House (1888)",
+      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "credit": "Hugh Edward Hoare, National Review / Cambridge Independent Press (14 September 1888, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Notice the exact date of Source B: 14 September 1888, printed right in the middle of the Whitechapel murder panic. Hugh Edward Hoare gives priceless eyewitness detail on the deputy’s window, the fourpenny nightly fee, and strangers never asking real names—explaining why H Division could not trace suspects. Still, he visited as a middle-class outsider writing for shocked newspaper readers, so we must cross-check his impressions against Leman Street police records."
+        }
+      ]
+    },
+    {
+      "id": "cp_l5_3_wb_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "cp_l5_3_wb_source_a",
+        "cp_lesson_5_3_source_a"
+      ],
+      "matchImageSubstrings": [
+        "kt5_punch_blind_mans_buff_1888.jpg"
+      ],
+      "title": "“Blind-Man’s Buff (As Played by the Police)” — Punch Cartoon (22 September 1888)",
+      "eyebrow": "EDEXCEL UTILITY & FOLLOW-UP TOUR • SOURCE A",
+      "image": "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
+      "credit": "John Tenniel, Punch Magazine (22 September 1888) • British Library / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blindfolded Constable",
+          "scale": 2,
+          "originX": 48,
+          "originY": 32,
+          "text": "Start with Content. John Tenniel draws a uniformed Metropolitan Police constable stumbling blindfolded with arms outstretched while street toughs pick his pocket and jeer beside a torn \"MURDER\" wall poster."
+        },
+        {
+          "id": "b2",
+          "label": "2. Satirical Punch Provenance",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 88,
+          "text": "Test Provenance carefully. Published in Punch on 22 September 1888 for wealthy middle-class readers, this satire deliberately mocks Commissioner Sir Charles Warren—making it great evidence of press outrage, not an objective record of daily patrol work."
+        },
+        {
+          "id": "b3",
+          "label": "3. Real H Division Constraints",
+          "scale": 2,
+          "originX": 68,
+          "originY": 28,
+          "text": "Apply Own Knowledge. In reality, H Division had roughly 575 officers policing 176,000 residents on fixed, predictable night beats without radios or forensic science, while hostility after 1887’s Bloody Sunday made crowds reluctant to help police."
+        }
+      ]
+    },
+    {
+      "id": "cp_l5_3_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "cp_l5_3_wb_source_b",
+        "cp_lesson_5_3_source_b"
+      ],
+      "title": "Examiner's Provenance Note: H Division Night Sergeant’s Beat Report (1888)",
+      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "credit": "Metropolitan Police H Division Records / East End Policing Inquiries (1888, Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Unlike Punch’s outsider satire in Source A, Source B is an internal operational account from an H Division night sergeant who actually walked Flower and Dean Street. His details on regulation boots alerting lookouts, escape through back courts, and flying brickbats show why beat policing broke down in dark alleys. Just remember a sergeant reporting to superiors had every reason to blame hostile crowds when explaining why arrests failed."
+        }
+      ]
+    },
+    {
+      "id": "cp_l5_4_wb_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "cp_l5_4_wb_source_a",
+        "cp_lesson_5_4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "kt5_whitechapel_police_notice_handbill_1888.jpg"
+      ],
+      "title": "Metropolitan Police Handbill — “POLICE NOTICE. TO THE OCCUPIER.” (30 September 1888)",
+      "eyebrow": "EDEXCEL UTILITY & FOLLOW-UP TOUR • SOURCE A",
+      "image": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
+      "credit": "Metropolitan Police Office Handbill (30 September 1888) • The National Archives, MEPO 3/140 (Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Appeal to Neighbours",
+          "scale": 2,
+          "originX": 50,
+          "originY": 42,
+          "text": "Read Content closely. Issued after the 30 September double murder, this leaflet begs every Whitechapel householder to report \"any person to whom suspicion is attached\" at the nearest police station."
+        },
+        {
+          "id": "b2",
+          "label": "2. Official CID Provenance",
+          "scale": 2.1,
+          "originX": 35,
+          "originY": 86,
+          "text": "Check Provenance at the foot: printed by the Metropolitan Police Office on 30 September 1888, 80,000 copies went door-to-door. It proves CID launched massive householder enquiries, yet exposes that detectives had no prime suspect or description."
+        },
+        {
+          "id": "b3",
+          "label": "3. Investigation Limits",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 66,
+          "text": "Weigh Own Knowledge. Without fingerprints or blood-typing, Abberline’s team relied on public tip-offs and 2,000 interviews—while Sir Charles Warren’s fear of antisemitic riots and rivalry with City of London Police slowed the hunt."
+        }
+      ]
+    },
+    {
+      "id": "cp_l5_4_wb_src_b_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Examiner's Provenance Note",
+      "matchSourceIds": [
+        "cp_l5_4_wb_source_b"
+      ],
+      "title": "Examiner's Provenance Note: The Red-Ink “Dear Boss” Letter (25 September 1888)",
+      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "credit": "Central News Agency Letter (25 September 1888) • The National Archives, MEPO 3/142 (Public Domain)",
+      "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Utility & Provenance",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Here is a classic Edexcel Provenance trap. The \"Dear Boss\" letter coined the name \"Jack the Ripper\" and taunted police in red ink—so it is genuinely useful for showing how sensational newspapers sparked a flood of copycat hoax mail that wasted hundreds of hours of CID time. However, detectives themselves quickly suspected a journalist or prankster wrote it, meaning it cannot be trusted as real evidence of the killer’s identity or motives."
+        }
+      ]
     }
   ]
 }

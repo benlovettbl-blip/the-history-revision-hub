@@ -161,15 +161,31 @@ function renderThematicLessonMarkScheme(lesson) {
 function renderWhitechapelLessonMarkScheme(lesson) {
   const p2 = lesson.startPage + 1;
   const p3 = lesson.startPage + 2;
-  const ft = lesson.q2b.followupTable || {};
+  const p4 = lesson.startPage + 3;
 
   const featHtml = (lesson.q1.features || [])
     .map(
       (f, idx) => `
-      <div class="wagoll-label" style="${idx > 0 ? 'margin-top: 8px;' : ''}">Part (${idx === 0 ? 'a' : 'b'}) — ${esc(f.name)} (2 / 2 Marks):</div>
+      <div class="wagoll-label" style="${idx > 0 ? 'margin-top: 8px;' : ''}">Part (${String.fromCharCode(97 + idx)}) — ${esc(f.name)} (2 / 2 Marks):</div>
       ${formatProseHtml(f.answer)}`,
     )
     .join('\n');
+
+  const renderFollowUpTable = (badgeLabel, stem, ft) => `
+      <div style="margin-top: 8px;">
+        <div class="stem-line" style="margin-bottom: 4px;">${esc(stem)}</div>
+        <table class="level-table">
+          <tbody>
+            <tr><th style="width: 32%;">1. Detail in ${esc(badgeLabel)} [1m]</th><td>${esc(ft.detail || '')}</td></tr>
+            <tr><th>2. Question I would ask [1m]</th><td>${esc(ft.question || '')}</td></tr>
+            <tr><th>3. Type of source I could use [1m]</th><td>${esc(ft.source_type || '')}</td></tr>
+            <tr><th>4. How this helps answer [1m]</th><td>${esc(ft.how_helps || '')}</td></tr>
+          </tbody>
+        </table>
+      </div>`;
+
+  const fuC = lesson.followUpC || {};
+  const fuD = lesson.followUpD || {};
 
   return `
     <div class="q-card">
@@ -186,18 +202,7 @@ function renderWhitechapelLessonMarkScheme(lesson) {
 
       <div class="sub-q-block">
         <div class="sub-q-header">
-          <span>Page ${p2} &bull; Question 1(a) &amp; (b): Describe Two Features [4 Marks — 2 &times; 2m]</span>
-          <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
-        </div>
-        <div class="stem-line">${esc(lesson.q1.intro)} (a) ${esc(lesson.q1.partA)} (b) ${esc(lesson.q1.partB)}</div>
-        <div class="model-box">
-          ${featHtml || formatProseHtml(lesson.q1.model)}
-        </div>
-      </div>
-
-      <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page ${p3} &bull; Question 2(a): Source Utility Assessment [8 Marks]</span>
+          <span>Pages ${p2}–${p3} &bull; Question 2(a): Source Utility Assessment (Sources A &amp; B) [8 Marks]</span>
           <span class="tariff-chip">AO3 Source Analysis &amp; Evaluation</span>
         </div>
         <div class="stem-line">${esc(lesson.q2a.stem)}</div>
@@ -215,21 +220,25 @@ function renderWhitechapelLessonMarkScheme(lesson) {
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header">
-          <span>Page ${p3} &bull; Question 2(b): 4-Row Follow-Up Enquiry Table [4 Marks]</span>
+          <span>Page ${p3} &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
+          <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
+        </div>
+        <div class="stem-line">${esc(lesson.q1.intro)} (a) ${esc(lesson.q1.partA)} (b) ${esc(lesson.q1.partB)} (c) ${esc(lesson.q1.partC)}</div>
+        <div class="model-box">
+          ${featHtml || formatProseHtml(lesson.q1.model)}
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Page ${p4} &bull; Question 2(b): 2&times; 4-Row Follow-Up Enquiry Tables (Sources C &amp; D) [8 Marks — 2 &times; 4m]</span>
           <span class="tariff-chip">1 Mark Per Linked Step (AO3)</span>
         </div>
-        <div class="stem-line">${esc(lesson.q2b.stem)}</div>
         <div class="clue-box">
-          <strong>Examiner Rule:</strong> Award 1 mark each for: (1) Selecting a specific detail from Source ${esc(lesson.q2b.targetSource)}, (2) Asking a focused historical question directly linked to that detail, (3) Naming a specific contemporary archival record (not vague &ldquo;police records&rdquo; or &ldquo;newspapers&rdquo;), and (4) Explaining how that record helps answer the question.
+          <strong>Examiner Rule:</strong> Award 1 mark each for: (1) Selecting a specific detail from the source, (2) Asking a focused historical question directly linked to that detail, (3) Naming a specific contemporary archival record (not vague &ldquo;police records&rdquo; or &ldquo;newspapers&rdquo;), and (4) Explaining how that record helps answer the question.
         </div>
-        <table class="level-table">
-          <tbody>
-            <tr><th style="width: 32%;">1. Detail in Source ${esc(lesson.q2b.targetSource)} [1m]</th><td>${esc(ft.detail || '')}</td></tr>
-            <tr><th>2. Question I would ask [1m]</th><td>${esc(ft.question || '')}</td></tr>
-            <tr><th>3. Type of source I could use [1m]</th><td>${esc(ft.source_type || '')}</td></tr>
-            <tr><th>4. How this helps answer [1m]</th><td>${esc(ft.how_helps || '')}</td></tr>
-          </tbody>
-        </table>
+        ${renderFollowUpTable('Source C', `2(b)(i) ${fuC.stem || ''}`, fuC.followupTable || {})}
+        ${renderFollowUpTable('Source D', `2(b)(ii) ${fuD.stem || ''}`, fuD.followupTable || {})}
       </div>
     </div>`;
 }
@@ -246,6 +255,28 @@ function renderSynopticKeySection(booklet) {
       </tr>`,
     )
     .join('\n');
+
+  if (booklet.isHistoricEnv) {
+    return `
+    <div class="q-card" style="border-color: #0284c7;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline Mind-Map Key</span>
+        <span class="spec-pill">Key Topic 5 Specification Turning Points (${esc(booklet.dateRange)})</span>
+      </div>
+      <div class="q-title">Teacher Key &bull; Pages 2–3 Revision Timeline &amp; Mind-Map Canvas</div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Node</th>
+            <th>Specification Turning Point</th>
+            <th>Left Margin Branch (Causes, Laws &amp; Environment)</th>
+            <th>Right Margin Branch (Policing, Evidence &amp; Impact)</th>
+          </tr>
+        </thead>
+        <tbody>${spineRows}</tbody>
+      </table>
+    </div>`;
+  }
 
   const sortedSeq = [...booklet.synoptic.chronologyItems].sort((a, b) => a.order - b.order);
   const seqSummary = sortedSeq.map((it) => `<strong>${it.order}. ${it.letter}</strong> (${esc(it.year)})`).join(' &rarr; ');
@@ -324,7 +355,7 @@ function renderBookletMarkSchemeBody(booklet) {
         Key Topic ${booklet.keyTopicNum}: ${esc(booklet.title)}
       </h1>
       <div style="font-size: 0.88rem; color: #ecfdf5;">
-        Matches 16-Page Printed Pupil Workbook Page-for-Page (Pages 1–16) &bull; Pearson Edexcel GCSE History Paper 1 (Option 10 / 1HI0/10)
+        Matches ${booklet.totalPages}-Page Printed Pupil Workbook Page-for-Page (Pages 1–${booklet.totalPages}) &bull; Pearson Edexcel GCSE History Paper 1 (Option 10 / 1HI0/10)
       </div>
     </div>
 

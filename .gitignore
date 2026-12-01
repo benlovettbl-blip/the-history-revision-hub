@@ -47,3 +47,4 @@ local_reference_only/
 scripts/audit_usa_unit_comprehensive.cjs
 scripts/qa_screenshots/
 exports/
+.youtube_oauth/

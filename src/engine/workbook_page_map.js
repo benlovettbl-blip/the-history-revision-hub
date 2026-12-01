@@ -228,34 +228,34 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonIndex": 15
     },
     "lesson_17": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Notting Hill Booklet (16p)",
+      "page": 4,
+      "endPage": 7,
+      "spread": "pp. 4–7",
+      "booklet": "Notting Hill Booklet (20p)",
       "unitId": "migrants_britain",
       "lessonIndex": 16
     },
     "lesson_18": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Notting Hill Booklet (16p)",
+      "page": 8,
+      "endPage": 11,
+      "spread": "pp. 8–11",
+      "booklet": "Notting Hill Booklet (20p)",
       "unitId": "migrants_britain",
       "lessonIndex": 17
     },
     "lesson_19": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Notting Hill Booklet (16p)",
+      "page": 12,
+      "endPage": 15,
+      "spread": "pp. 12–15",
+      "booklet": "Notting Hill Booklet (20p)",
       "unitId": "migrants_britain",
       "lessonIndex": 18
     },
     "lesson_20": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Notting Hill Booklet (16p)",
+      "page": 16,
+      "endPage": 19,
+      "spread": "pp. 16–19",
+      "booklet": "Notting Hill Booklet (20p)",
       "unitId": "migrants_britain",
       "lessonIndex": 19
     }
@@ -2445,10 +2445,10 @@ export const WORKBOOK_PAGE_MAP = {
     "lesson_4_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 13 },
     "lesson_4_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 14 },
     "lesson_4_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 4 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 15 },
-    "lesson_5_1": { "page": 2, "endPage": 4, "spread": "pp. 2–4", "booklet": "Key Topic 5 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 16 },
-    "lesson_5_2": { "page": 5, "endPage": 7, "spread": "pp. 5–7", "booklet": "Key Topic 5 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 17 },
-    "lesson_5_3": { "page": 8, "endPage": 10, "spread": "pp. 8–10", "booklet": "Key Topic 5 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 18 },
-    "lesson_5_4": { "page": 11, "endPage": 13, "spread": "pp. 11–13", "booklet": "Key Topic 5 Booklet (16p)", "unitId": "crime_punishment", "lessonIndex": 19 }
+    "lesson_5_1": { "page": 4, "endPage": 7, "spread": "pp. 4–7", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 16 },
+    "lesson_5_2": { "page": 8, "endPage": 11, "spread": "pp. 8–11", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 17 },
+    "lesson_5_3": { "page": 12, "endPage": 15, "spread": "pp. 12–15", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 18 },
+    "lesson_5_4": { "page": 16, "endPage": 19, "spread": "pp. 16–19", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 19 }
   }
 };
 
