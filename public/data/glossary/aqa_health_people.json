@@ -1,0 +1,642 @@
+[
+  {
+    "term": "Four Humours",
+    "pronunciation": "Four Humours",
+    "definition": "Ancient Greek theory that the body held four liquids (blood, phlegm, yellow bile, black bile) whose imbalance caused disease."
+  },
+  {
+    "term": "Theory of Opposites",
+    "pronunciation": "Theory of Opposites",
+    "definition": "Galen’s treatment system prescribing an opposite quality (such as hot pepper for cold phlegm) to rebalance the humours."
+  },
+  {
+    "term": "Miasma",
+    "pronunciation": "my-AZ-muh",
+    "definition": "The medieval belief that poisonous, foul-smelling bad air from rotting waste or swamps caused deadly diseases."
+  },
+  {
+    "term": "Astrology",
+    "pronunciation": "Astrology",
+    "definition": "The study of planetary and star positions, which medieval doctors believed influenced illness and safe treatment days."
+  },
+  {
+    "term": "Bloodletting",
+    "pronunciation": "Bloodletting",
+    "definition": "Draining blood using lancets, leeches, or heated cups to remove excess blood and restore humoral balance."
+  },
+  {
+    "term": "Purging",
+    "pronunciation": "Purging",
+    "definition": "Forcing a patient to vomit or empty their bowels using emetics, laxatives, or enemas to expel unbalanced humours."
+  },
+  {
+    "term": "Urine chart",
+    "pronunciation": "Urine chart",
+    "definition": "A colour-coded diagnostic diagram physicians used to judge a patient’s humoral balance from a glass urine flask."
+  },
+  {
+    "term": "Supernatural",
+    "pronunciation": "Supernatural",
+    "definition": "Explanations of illness beyond nature, especially believing God sent disease as punishment for sin."
+  },
+  {
+    "term": "Islamic medicine",
+    "pronunciation": "Islamic medicine",
+    "definition": "Advanced medical scholarship across medieval Baghdad, Cairo, and Spain that preserved Greek texts and pioneered hospitals and clinical study."
+  },
+  {
+    "term": "Canon of Medicine",
+    "pronunciation": "Canon of Medicine",
+    "definition": "Avicenna’s million-word medical encyclopaedia listing 760 drugs, used in European universities until the seventeenth century."
+  },
+  {
+    "term": "Barber-surgeons",
+    "pronunciation": "Barber-surgeons",
+    "definition": "Apprentice-trained craftsmen who cut hair, pulled teeth, let blood, and performed external operations in medieval Britain."
+  },
+  {
+    "term": "Cauterisation",
+    "pronunciation": "kaw-ter-eye-ZAY-shun",
+    "definition": "Sealing bleeding wounds by pressing red-hot irons or boiling oil onto torn flesh, causing severe pain and shock."
+  },
+  {
+    "term": "Wound Man",
+    "pronunciation": "Wound Man",
+    "definition": "An illustrated surgical chart mapping common battlefield sword, arrow, and club injuries to guide emergency wound care."
+  },
+  {
+    "term": "John of Arderne",
+    "pronunciation": "John of Arderne",
+    "definition": "Fourteenth-century English master surgeon who wrote Practica, devised a painkilling ointment, and pioneered anal fistula surgery."
+  },
+  {
+    "term": "Apothecaries",
+    "pronunciation": "Apothecaries",
+    "definition": "Guild-trained town shopkeepers who compounded spices, herbs, and resins into affordable medicines and ointments."
+  },
+  {
+    "term": "Wise women",
+    "pronunciation": "Wise women",
+    "definition": "Local female healers and midwives who cared for ordinary villages using inherited herbal remedies and practical experience."
+  },
+  {
+    "term": "Monastic hygiene",
+    "pronunciation": "Monastic hygiene",
+    "definition": "Advanced abbey sanitation systems including lead water conduits, settling tanks, lavatorium washrooms, and flushing latrines."
+  },
+  {
+    "term": "Rere-dorter",
+    "pronunciation": "REER-dor-ter",
+    "definition": "A medieval monastery’s communal latrine block built over a diverted stream to flush sewage cleanly away."
+  },
+  {
+    "term": "Lavatorium",
+    "pronunciation": "lav-uh-TOR-ee-um",
+    "definition": "The washing room inside a medieval monastery supplied with piped fresh water where monks washed before meals."
+  },
+  {
+    "term": "Cesspits",
+    "pronunciation": "Cesspits",
+    "definition": "Stone- or wood-lined pits dug under medieval town houses to hold human sewage, which frequently leaked into nearby wells."
+  },
+  {
+    "term": "Rakers",
+    "pronunciation": "Rakers",
+    "definition": "Workers hired by medieval town councils to sweep street dung, mud, and rubbish into carts and dump it outside town walls."
+  },
+  {
+    "term": "Gong farmers",
+    "pronunciation": "Gong farmers",
+    "definition": "Night-time labourers employed in medieval towns to dig out overflowing cesspits and carry away human waste."
+  },
+  {
+    "term": "Leper houses",
+    "pronunciation": "Leper houses",
+    "definition": "Isolated Christian hospices (lazar houses) built outside medieval towns to house and separate people suffering from leprosy."
+  },
+  {
+    "term": "King’s ordinances",
+    "pronunciation": "King’s ordinances",
+    "definition": "Royal commands, such as Edward III’s 1349 decree and the 1388 Statute of Cambridge, ordering towns to clean streets and rivers."
+  },
+  {
+    "term": "Black Death",
+    "pronunciation": "Black Death",
+    "definition": "Catastrophic pandemic of bubonic and pneumonic plague that struck Britain in 1348–1350, killing 30–40% of the population."
+  },
+  {
+    "term": "Buboes",
+    "pronunciation": "BYOO-bohz",
+    "definition": "Painful, apple-sized dark swellings in the armpits and groin that marked bubonic plague infection."
+  },
+  {
+    "term": "Pneumonic plague",
+    "pronunciation": "Pneumonic plague",
+    "definition": "Deadly airborne form of plague spread by coughing directly from person to person, killing almost every victim."
+  },
+  {
+    "term": "Flagellants",
+    "pronunciation": "FLAJ-uh-lunts",
+    "definition": "Religious zealots who marched between towns whipping themselves publicly to beg God to end the Black Death."
+  },
+  {
+    "term": "Herbal posies",
+    "pronunciation": "Herbal posies",
+    "definition": "Bundles of sweet-smelling flowers and herbs carried to the nose to block supposedly poisonous miasma air."
+  },
+  {
+    "term": "Quarantine",
+    "pronunciation": "Quarantine",
+    "definition": "Isolating ships, travellers, or infected households (often for forty days) to stop contagious disease spreading."
+  },
+  {
+    "term": "Statute of Labourers",
+    "pronunciation": "Statute of Labourers",
+    "definition": "The 1351 royal law attempting to freeze peasant wages at pre-plague levels despite severe labour shortages."
+  },
+  {
+    "term": "Peasants’ Revolt",
+    "pronunciation": "Peasants’ Revolt",
+    "definition": "The 1381 English uprising partly fuelled by post-plague anger over frozen wages, poll taxes, and feudal restrictions."
+  },
+  {
+    "term": "Renaissance",
+    "pronunciation": "Renaissance",
+    "definition": "The European cultural \"rebirth\" from c1500 that encouraged questioning ancient authorities through observation and experiment."
+  },
+  {
+    "term": "Printing press",
+    "pronunciation": "Printing press",
+    "definition": "Gutenberg’s movable-type invention that reproduced accurate, affordable medical books and diagrams rapidly across Europe."
+  },
+  {
+    "term": "Royal Society",
+    "pronunciation": "Royal Society",
+    "definition": "British scientific society founded in London in 1660 (motto: Nullius in verba) to promote experiments and share discoveries."
+  },
+  {
+    "term": "Scientific method",
+    "pronunciation": "Scientific method",
+    "definition": "Investigating nature through direct observation, repeatable experiments, and measurement rather than blind trust in old books."
+  },
+  {
+    "term": "Andreas Vesalius",
+    "pronunciation": "Andreas Vesalius",
+    "definition": "Renaissance anatomist whose 1543 human-dissection book On the Fabric of the Human Body exposed over 300 Galenic errors."
+  },
+  {
+    "term": "Ambroise Paré",
+    "pronunciation": "ahm-BWAHZ pah-RAY",
+    "definition": "French army surgeon who replaced boiling oil with soothing ointment (1536), used silk ligatures instead of cautery, and designed prosthetics."
+  },
+  {
+    "term": "William Harvey",
+    "pronunciation": "William Harvey",
+    "definition": "English physician who published De Motu Cordis (1628), proving the heart pumps one continuous supply of blood around the body."
+  },
+  {
+    "term": "Ligatures",
+    "pronunciation": "Ligatures",
+    "definition": "Silk threads tied tightly around severed arteries and veins to stop bleeding instead of burning wounds with hot irons."
+  },
+  {
+    "term": "Cinchona bark",
+    "pronunciation": "sin-KOH-nuh bark",
+    "definition": "Peruvian tree bark imported during the 1600s containing natural quinine, providing an effective new cure for malaria."
+  },
+  {
+    "term": "Thomas Sydenham",
+    "pronunciation": "Thomas Sydenham",
+    "definition": "Seventeenth-century London doctor (\"the English Hippocrates\") who championed bedside observation, iron for anaemia, and cool therapy."
+  },
+  {
+    "term": "Quackery",
+    "pronunciation": "Quackery",
+    "definition": "The unregulated sale of fake or exaggerated miracle cures by untrained travelling salesmen at markets and via newspapers."
+  },
+  {
+    "term": "Patent medicines",
+    "pronunciation": "Patent medicines",
+    "definition": "Branded commercial cure-alls like Daffy’s Elixir often laced with alcohol or opium that numbed pain without curing disease."
+  },
+  {
+    "term": "Plague doctors",
+    "pronunciation": "Plague doctors",
+    "definition": "Civic doctors hired during 1600s outbreaks who wore waxed coats and herb-stuffed beak masks to keep away miasma."
+  },
+  {
+    "term": "Lord Mayor’s orders",
+    "pronunciation": "Lord Mayor’s orders",
+    "definition": "Strict 1665 London rules imposing 40-day red-cross house quarantine, watchmen, crowd bans, street fires, and animal culls."
+  },
+  {
+    "term": "Voluntary hospitals",
+    "pronunciation": "Voluntary hospitals",
+    "definition": "Eighteenth-century hospitals such as Guy’s (1724) funded by wealthy private subscribers to cure sick patients and train doctors."
+  },
+  {
+    "term": "Foundling Hospital",
+    "pronunciation": "Foundling Hospital",
+    "definition": "London charity hospital opened by Captain Thomas Coram in 1741 to rescue, nurse, and educate abandoned babies."
+  },
+  {
+    "term": "Company of Surgeons",
+    "pronunciation": "Company of Surgeons",
+    "definition": "Independent professional guild formed in 1745 when London surgeons broke away from barbers; became the Royal College of Surgeons in 1800."
+  },
+  {
+    "term": "John Hunter",
+    "pronunciation": "John Hunter",
+    "definition": "Scottish Enlightenment anatomist and surgeon (1728–1793) who pioneered scientific surgery, built a 14,000-specimen museum, and trained Edward Jenner."
+  },
+  {
+    "term": "Scientific surgery",
+    "pronunciation": "Scientific surgery",
+    "definition": "Basing operations on careful anatomical knowledge, observation, and repeatable experiments rather than guesswork or habit."
+  },
+  {
+    "term": "Popliteal aneurysm",
+    "pronunciation": "pop-LIT-ee-ul AN-yoo-riz-um",
+    "definition": "A dangerous swelling of the artery behind the knee which John Hunter cured in 1785 by tying the thigh artery instead of amputating."
+  },
+  {
+    "term": "Hunterian Museum",
+    "pronunciation": "Hunterian Museum",
+    "definition": "John Hunter’s extraordinary collection of nearly 14,000 human and animal specimens bought by Parliament for the Royal College of Surgeons."
+  },
+  {
+    "term": "Resurrection men",
+    "pronunciation": "Resurrection men",
+    "definition": "Illegal eighteenth- and early nineteenth-century grave-robbers who dug up fresh corpses to sell to anatomy schools."
+  },
+  {
+    "term": "Anatomy Act",
+    "pronunciation": "Anatomy Act",
+    "definition": "The 1832 law allowing unclaimed workhouse bodies to be legally used for medical dissection, ending body-snatching."
+  },
+  {
+    "term": "Man-midwives",
+    "pronunciation": "Man-midwives",
+    "definition": "Eighteenth-century male doctors using forceps who increasingly displaced traditional female midwives among wealthy families."
+  },
+  {
+    "term": "Smallpox",
+    "pronunciation": "Smallpox",
+    "definition": "Deadly viral disease that killed around 30% of eighteenth-century victims and scarred or blinded survivors."
+  },
+  {
+    "term": "Inoculation",
+    "pronunciation": "Inoculation",
+    "definition": "Scratching live pus from a mild smallpox sore into a healthy arm (variolation) to build immunity; effective yet risky."
+  },
+  {
+    "term": "Lady Mary Wortley Montagu",
+    "pronunciation": "Lady Mary Wortley Montagu",
+    "definition": "British aristocrat who observed Turkish variolation in 1717 and introduced smallpox inoculation to London in 1721."
+  },
+  {
+    "term": "Edward Jenner",
+    "pronunciation": "Edward Jenner",
+    "definition": "Gloucestershire doctor (1749–1823) who proved cowpox vaccination prevented smallpox on James Phipps in 1796."
+  },
+  {
+    "term": "Vaccination",
+    "pronunciation": "Vaccination",
+    "definition": "Infecting a person with harmless cowpox (from Latin vacca, cow) to create safe lifelong immunity against deadly smallpox."
+  },
+  {
+    "term": "Royal Jennerian Society",
+    "pronunciation": "Royal Jennerian Society",
+    "definition": "Charity founded in London in 1803 that vaccinated over 12,000 poor citizens in eighteen months, slashing smallpox deaths."
+  },
+  {
+    "term": "Compulsory Vaccination Act",
+    "pronunciation": "Compulsory Vaccination Act",
+    "definition": "The 1853 law legally requiring all British infants to be vaccinated against smallpox, breaking Victorian laissez-faire."
+  },
+  {
+    "term": "Anti-Vaccination League",
+    "pronunciation": "Anti-Vaccination League",
+    "definition": "Victorian protest movement opposing compulsory vaccination fines as state interference in personal and parental liberty."
+  },
+  {
+    "term": "Anaesthetics",
+    "pronunciation": "Anaesthetics",
+    "definition": "Pain-blocking drugs such as ether and chloroform that rendered surgical patients unconscious and stopped surgical shock."
+  },
+  {
+    "term": "Chloroform",
+    "pronunciation": "Chloroform",
+    "definition": "Smooth, non-flammable anaesthetic discovered by James Simpson in Edinburgh in 1847 and endorsed by Queen Victoria in 1853."
+  },
+  {
+    "term": "Black Period of Surgery",
+    "pronunciation": "Black Period of Surgery",
+    "definition": "The 1850s–1860s when anaesthetics let surgeons attempt longer, deeper operations with dirty hands, causing infection deaths to rise."
+  },
+  {
+    "term": "Antiseptic surgery",
+    "pronunciation": "Antiseptic surgery",
+    "definition": "Joseph Lister’s 1865 method of using carbolic acid to kill germs on wounds, hands, instruments, and air during operations."
+  },
+  {
+    "term": "Carbolic acid",
+    "pronunciation": "Carbolic acid",
+    "definition": "Strong germ-killing chemical adapted from sewage treatment by Joseph Lister in 1865 to slash ward gangrene mortality."
+  },
+  {
+    "term": "Aseptic surgery",
+    "pronunciation": "Aseptic surgery",
+    "definition": "Late nineteenth-century practice of keeping all germs out of operating theatres beforehand via steam sterilisers, gowns, masks, and gloves."
+  },
+  {
+    "term": "Autoclave",
+    "pronunciation": "AW-toh-klayv",
+    "definition": "Pressurised steam steriliser introduced by Ernst von Bergmann in 1886 to boil surgical instruments and dressings completely germ-free."
+  },
+  {
+    "term": "Elizabeth Garrett Anderson",
+    "pronunciation": "Elizabeth Garrett Anderson",
+    "definition": "Britain’s first qualified female doctor (1865), who fought male college bans and founded London’s New Hospital for Women."
+  },
+  {
+    "term": "Germ Theory",
+    "pronunciation": "Germ Theory",
+    "definition": "Louis Pasteur’s 1861 proof that invisible living microorganisms cause decay and infectious disease, overturning miasma."
+  },
+  {
+    "term": "Spontaneous generation",
+    "pronunciation": "Spontaneous generation",
+    "definition": "The mistaken pre-1861 belief that rotting matter magically created microbes as a result of decay rather than its cause."
+  },
+  {
+    "term": "Swan-neck flask",
+    "pronunciation": "Swan-neck flask",
+    "definition": "Curved-neck glass vessel used by Louis Pasteur in 1861 to trap airborne dust and prove boiled broth stayed sterile without germs."
+  },
+  {
+    "term": "Robert Koch",
+    "pronunciation": "Robert Koch",
+    "definition": "German bacteriologist who pioneered microbe hunting with agar plates and chemical dyes, isolating anthrax (1876), TB (1882), and cholera (1883)."
+  },
+  {
+    "term": "Agar",
+    "pronunciation": "Agar",
+    "definition": "Solid jelly-like growth medium inside Petri dishes allowing Robert Koch to grow pure, separate colonies of specific bacteria."
+  },
+  {
+    "term": "Paul Ehrlich",
+    "pronunciation": "Paul Ehrlich",
+    "definition": "German scientist who developed the concept of chemical \"magic bullets\" and co-created Salvarsan 606 in 1909."
+  },
+  {
+    "term": "Magic bullets",
+    "pronunciation": "Magic bullets",
+    "definition": "Targeted laboratory chemicals designed to kill a specific invading microbe inside the human body without harming healthy tissue."
+  },
+  {
+    "term": "Salvarsan 606",
+    "pronunciation": "Salvarsan 606",
+    "definition": "World’s first targeted chemical cure (1909), discovered by Paul Ehrlich and Sahachiro Hata on their 606th test to cure syphilis."
+  },
+  {
+    "term": "Back-to-back housing",
+    "pronunciation": "Back-to-back housing",
+    "definition": "Cheap, cramped Victorian working-class terraces sharing three walls with poor ventilation, damp cellars, and shared outdoor privies."
+  },
+  {
+    "term": "Cholera",
+    "pronunciation": "Cholera",
+    "definition": "Deadly waterborne bacterial disease causing severe dehydration and blue skin, striking Britain in 1831–32, 1848–49, and 1853–54."
+  },
+  {
+    "term": "Laissez-faire",
+    "pronunciation": "LESS-ay FAIR",
+    "definition": "The Victorian political belief (\"leave it alone\") that governments should not interfere in business, landlords, or public health."
+  },
+  {
+    "term": "Edwin Chadwick",
+    "pronunciation": "Edwin Chadwick",
+    "definition": "Poor Law reformer whose 1842 Sanitary Report proved urban filth caused poverty and urged clean piped water and sewers."
+  },
+  {
+    "term": "1848 Public Health Act",
+    "pronunciation": "1848 Public Health Act",
+    "definition": "Britain’s first national public health law, creating a Central Board of Health yet leaving local sanitary action largely voluntary."
+  },
+  {
+    "term": "Dirty Party",
+    "pronunciation": "Dirty Party",
+    "definition": "Nickname for greedy landlords, private water owners, and councillors who opposed spending local rates on public health after 1848."
+  },
+  {
+    "term": "John Snow",
+    "pronunciation": "John Snow",
+    "definition": "London doctor (1813–1858) who proved cholera spread through polluted water via his 1854 Soho Broad Street pump investigation."
+  },
+  {
+    "term": "Broad Street pump",
+    "pronunciation": "Broad Street pump",
+    "definition": "Contaminated Soho drinking pump whose handle John Snow had removed in September 1854 after mapping 500 clustered cholera deaths."
+  },
+  {
+    "term": "Great Stink",
+    "pronunciation": "Great Stink",
+    "definition": "The scorching summer of 1858 when raw sewage baked in the River Thames outside Parliament, forcing MPs to fund London’s sewers."
+  },
+  {
+    "term": "Joseph Bazalgette",
+    "pronunciation": "JOH-zef BAZ-ul-jet",
+    "definition": "Chief engineer who designed London’s 83-mile brick interceptor sewer network (1858–1865), ending capital cholera forever."
+  },
+  {
+    "term": "Interceptor sewers",
+    "pronunciation": "Interceptor sewers",
+    "definition": "Massive underground oval brick tunnels built by Bazalgette beneath the Thames Embankments to carry sewage downriver away from drinking water."
+  },
+  {
+    "term": "1867 Reform Act",
+    "pronunciation": "1867 Reform Act",
+    "definition": "Law granting the vote to over one million skilled urban working-class men, forcing political parties to promise sanitary reform."
+  },
+  {
+    "term": "1875 Public Health Act",
+    "pronunciation": "1875 Public Health Act",
+    "definition": "Compulsory law passed by Benjamin Disraeli’s government forcing every council to provide clean water, sewers, rubbish collection, and health officers."
+  },
+  {
+    "term": "Medical Officer of Health",
+    "pronunciation": "Medical Officer of Health",
+    "definition": "Qualified local doctor councils were legally required to employ after 1875 to monitor disease and enforce sanitary standards."
+  },
+  {
+    "term": "Artisans’ Dwellings Act",
+    "pronunciation": "Artisans’ Dwellings Act",
+    "definition": "Companion 1875 law giving British town councils legal powers to buy, demolish, and replace rotting slum housing."
+  },
+  {
+    "term": "End of laissez-faire",
+    "pronunciation": "End of laissez-faire",
+    "definition": "The decisive late Victorian shift in which Parliament accepted a permanent state duty to protect citizens’ public health."
+  },
+  {
+    "term": "Penicillin",
+    "pronunciation": "Penicillin",
+    "definition": "World’s first mass-produced antibiotic, discovered by Alexander Fleming (1928) and purified by Florey and Chain (1940)."
+  },
+  {
+    "term": "Alexander Fleming",
+    "pronunciation": "Alexander Fleming",
+    "definition": "Scottish bacteriologist who spotted Penicillium mould killing Staphylococcus bacteria by chance at St Mary’s Hospital in 1928."
+  },
+  {
+    "term": "Howard Florey & Ernst Chain",
+    "pronunciation": "Howard Florey & Ernst Chain",
+    "definition": "Oxford scientists who rediscovered Fleming’s paper, purified penicillin with Norman Heatley, and ran 1940–41 animal and human trials."
+  },
+  {
+    "term": "Mass production",
+    "pronunciation": "Mass production",
+    "definition": "US wartime government-funded deep-tank fermentation (1941–44) producing 2.3 million penicillin doses for D-Day."
+  },
+  {
+    "term": "Pharmaceutical industry",
+    "pronunciation": "Pharmaceutical industry",
+    "definition": "Global commercial drug-making sector that expanded rapidly after 1945 producing antibiotics, vaccines, and synthetic medicines."
+  },
+  {
+    "term": "Thalidomide",
+    "pronunciation": "thuh-LID-oh-myde",
+    "definition": "Poorly tested morning-sickness pill (1957–61) that caused 10,000 birth defects and led to strict drug testing under the 1968 Medicines Act."
+  },
+  {
+    "term": "Antibiotic resistance",
+    "pronunciation": "Antibiotic resistance",
+    "definition": "Evolution of bacteria such as MRSA superbugs that survive standard antibiotics due to over-prescribing and unfinished courses."
+  },
+  {
+    "term": "Alternative treatments",
+    "pronunciation": "Alternative treatments",
+    "definition": "Non-conventional therapies such as acupuncture, homeopathy, osteopathy, and herbalism used alongside or outside drug medicine."
+  },
+  {
+    "term": "Blood transfusions",
+    "pronunciation": "Blood transfusions",
+    "definition": "Transferring compatible blood using Landsteiner’s 1901 ABO blood groups and sodium citrate, scaled via Robertson’s 1917 WWI blood banks."
+  },
+  {
+    "term": "Shell shock",
+    "pronunciation": "Shell shock",
+    "definition": "Severe psychological trauma suffered by WWI trench soldiers, forcing doctors to begin recognising mental illness at hospitals like Craiglockhart."
+  },
+  {
+    "term": "Harold Gillies",
+    "pronunciation": "Harold Gillies",
+    "definition": "WWI plastic surgery pioneer at Queen’s Hospital, Sidcup, who invented tubed pedicle skin grafts to rebuild shattered faces."
+  },
+  {
+    "term": "Archibald McIndoe",
+    "pronunciation": "Archibald McIndoe",
+    "definition": "WWII plastic surgeon at East Grinstead who rebuilt burned RAF pilots using saline baths, skin grafts, and the Guinea Pig Club."
+  },
+  {
+    "term": "DNA double helix",
+    "pronunciation": "DNA double helix",
+    "definition": "The twisted molecular blueprint of human inheritance discovered in 1953 by Crick and Watson using Rosalind Franklin’s X-ray images."
+  },
+  {
+    "term": "CT & MRI scanners",
+    "pronunciation": "CT & MRI scanners",
+    "definition": "Computerised X-ray (Hounsfield, 1971) and magnetic resonance imaging machines revealing crisp 3D internal organs without cutting."
+  },
+  {
+    "term": "Radiation therapy",
+    "pronunciation": "Radiation therapy",
+    "definition": "Targeting high-energy beams precisely at cancerous tumours to destroy malignant cells while sparing surrounding healthy tissue."
+  },
+  {
+    "term": "Keyhole surgery",
+    "pronunciation": "Keyhole surgery",
+    "definition": "Minimally invasive operations using tiny incisions, micro-cameras, and slim instruments or robotic arms to cut infection and recovery time."
+  },
+  {
+    "term": "Charles Booth",
+    "pronunciation": "Charles Booth",
+    "definition": "Wealthy shipowner whose 1889–1903 London poverty maps proved 30% of Londoners lived in stark poverty."
+  },
+  {
+    "term": "Seebohm Rowntree",
+    "pronunciation": "Seebohm Rowntree",
+    "definition": "York reformer whose 1901 survey defined a scientific poverty line and proved 28% lived in poverty due to low pay, illness, or old age."
+  },
+  {
+    "term": "Boer War fitness crisis",
+    "pronunciation": "Boer War fitness crisis",
+    "definition": "National shock during 1899–1902 when roughly 40% of British working-class army recruits failed medical exams."
+  },
+  {
+    "term": "Liberal Social Reforms",
+    "pronunciation": "Liberal Social Reforms",
+    "definition": "1906–1911 welfare laws including Free School Meals, School Medical Inspections, Old Age Pensions, and National Insurance."
+  },
+  {
+    "term": "Old Age Pensions Act",
+    "pronunciation": "Old Age Pensions Act",
+    "definition": "1908 Liberal law paying 5 shillings a week to poor Britons aged over 70, helping rescue elderly workers from the workhouse."
+  },
+  {
+    "term": "1911 National Insurance",
+    "pronunciation": "1911 National Insurance",
+    "definition": "Contributory scheme (\"ninepence for fourpence\") providing insured workers sick pay and free GP visits, though excluding wives and children."
+  },
+  {
+    "term": "Emergency Medical Service",
+    "pronunciation": "Emergency Medical Service",
+    "definition": "WWII national state-run hospital network providing free treatment for Blitz casualties, proving a unified health service worked."
+  },
+  {
+    "term": "Beveridge Report",
+    "pronunciation": "Beveridge Report",
+    "definition": "Sir William Beveridge’s bestselling December 1942 blueprint declaring war on Five Giants and proposing a free National Health Service."
+  },
+  {
+    "term": "National Health Service",
+    "pronunciation": "National Health Service",
+    "definition": "Britain’s universal, tax-funded healthcare system launched on 5 July 1948 providing free GPs, hospitals, maternity care, and prescriptions."
+  },
+  {
+    "term": "Aneurin Bevan",
+    "pronunciation": "uh-NYE-rin BEV-un",
+    "definition": "Labour Minister of Health (1945–51) who overcame BMA opposition to pass the 1946 NHS Act and launch the NHS in 1948."
+  },
+  {
+    "term": "British Medical Association",
+    "pronunciation": "British Medical Association",
+    "definition": "Doctors’ union (BMA) that initially voted 90% against the NHS over fears of losing private fees and clinical independence."
+  },
+  {
+    "term": "Ageing population",
+    "pronunciation": "Ageing population",
+    "definition": "Growing proportion of Britons living into their eighties and nineties thanks to modern medicine, increasing long-term chronic care needs."
+  },
+  {
+    "term": "Rising healthcare costs",
+    "pronunciation": "Rising healthcare costs",
+    "definition": "Steep growth in NHS spending driven by longer lifespans, expensive CT/MRI scanners, robotic surgery, and targeted cancer drugs."
+  },
+  {
+    "term": "Smoking ban",
+    "pronunciation": "Smoking ban",
+    "definition": "Britain’s 2007 law prohibiting smoking in enclosed public spaces, following Richard Doll’s 1950 lung-cancer proof and 2003 advert ban."
+  },
+  {
+    "term": "Sugar tax",
+    "pronunciation": "Sugar tax",
+    "definition": "The 2018 UK Soft Drinks Industry Levy designed to cut childhood obesity and Type 2 diabetes by encouraging low-sugar recipes."
+  },
+  {
+    "term": "Seven AQA factors",
+    "pronunciation": "Seven AQA factors",
+    "definition": "War, Superstition & Religion, Chance, Government, Communication, Science & Technology, and Role of the Individual."
+  }
+]

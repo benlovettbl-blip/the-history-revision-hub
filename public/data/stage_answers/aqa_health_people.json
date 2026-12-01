@@ -1,0 +1,3957 @@
+{
+  "unit_id": "aqa_health_people",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "supernatural",
+            "bullet": "supernatural → Belief that God sent illness to punish sin and that planetary movements governed health"
+          },
+          {
+            "hint": "God",
+            "bullet": "God → Across medieval villages and towns, church bells tolled whenever fever struck"
+          },
+          {
+            "hint": "astrology",
+            "bullet": "astrology → Most people explained sickness through supernatural causes"
+          },
+          {
+            "hint": "Zodiac Man",
+            "bullet": "Zodiac Man → Taught ordinary people to seek spiritual forgiveness and consult star charts before questioning physical causes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Hippocrates & the Four Humours → How did Hippocrates explain the natural causes of human illness?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 1.1",
+            "bullet": "Anchor exact names, dates, and AQA factors from c1000–1500 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor c1000–1500 clearly and weigh both short-term limits and long-term impact for supernatural",
+        "prose_hash": "abe1d9b84c",
+        "prose_fp": "00463d8c",
+        "question_hash": "a53f4d9f97"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "natural",
+            "bullet": "natural → Ancient Greek natural theory explaining disease as an imbalance of four bodily liquids"
+          },
+          {
+            "hint": "Hippocrates",
+            "bullet": "Hippocrates → Alongside religious faith, educated doctors relied on natural theories inherited from ancient Greece"
+          },
+          {
+            "hint": "Hippocratic",
+            "bullet": "Hippocratic → Around 400 BC, the Greek doctor Hippocrates rejected supernatural myths and argued that sickness came from physical changes"
+          },
+          {
+            "hint": "Four Humours",
+            "bullet": "Four Humours → Offered a logical natural explanation of illness that shaped medical diagnosis across Europe for over a thousand years"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Galen’s Theory of Opposites & Miasma → Why did Galenic ideas and miasma remain unchallenged for centuries?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Supernatural Beliefs: God & Astrology → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor c460 BC–1500 clearly and weigh both short-term limits and long-term impact for natural",
+        "prose_hash": "b1efc09c3f",
+        "prose_fp": "8fa268cd",
+        "question_hash": "4e9b39b0d5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Galenic",
+            "bullet": "Galenic → Roman expansion of humoral medicine endorsed by the medieval Christian Church"
+          },
+          {
+            "hint": "Theory of Opposites",
+            "bullet": "Theory of Opposites → Five hundred years after Hippocrates, the Roman physician Claudius Galen expanded humoral theory into a complete system"
+          },
+          {
+            "hint": "miasma",
+            "bullet": "miasma → His Galenic methods introduced the Theory of Opposites"
+          },
+          {
+            "hint": "Church backing",
+            "bullet": "Church backing → Locked Christian universities onto Galenic textbooks for centuries while making any challenge look like heresy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Training Medieval Doctors & Diagnosis → How were medieval doctors trained, and how did they diagnose illness?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Hippocrates & the Four Humours → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor AD 129–1500 clearly and weigh both short-term limits and long-term impact for Galenic",
+        "prose_hash": "66af467530",
+        "prose_fp": "a8d89bd0",
+        "question_hash": "b381d0406e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "medieval doctors",
+            "bullet": "medieval doctors → Seven-year book-based university degrees focused on Latin theory rather than bedside experiments"
+          },
+          {
+            "hint": "urine chart",
+            "bullet": "urine chart → Becoming one of England’s licensed medieval doctors required seven to ten years of expensive university study at Oxford"
+          },
+          {
+            "hint": "seven-year training",
+            "bullet": "seven-year training → Students spent their years memorising Latin translations of Hippocrates, Galen, and Islamic scholars"
+          },
+          {
+            "hint": "urine charts",
+            "bullet": "urine charts → Produced expensive scholarly physicians who relied on urine flasks and old texts rather than testing fresh ideas"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Humoral Treatments: Bloodletting & Purging → What treatments did medieval doctors prescribe to rebalance humours?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Galen’s Theory of Opposites & Miasma → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor c1100–1500 clearly and weigh both short-term limits and long-term impact for medieval doctors",
+        "prose_hash": "845d535b41",
+        "prose_fp": "a87be4e0",
+        "question_hash": "0b23cf6ffd"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Bloodletting",
+            "bullet": "Bloodletting → Attempt to drain excess humours from the body through bleeding, vomiting, and enemas"
+          },
+          {
+            "hint": "purging",
+            "bullet": "purging → Once a physician decided which humour was excessive, he ordered drastic treatments to drain it away"
+          },
+          {
+            "hint": "theriac",
+            "bullet": "theriac → Bloodletting was the most common Galenic remedy"
+          },
+          {
+            "hint": "leeches",
+            "bullet": "leeches → Frequently weakened sick patients through blood loss and dehydration, yet endured because doctors trusted Galenic logic"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.2",
+            "bullet": "KT 1.2 → How far did Islamic scholarship and skilled medieval surgeons overcome the dangers of medieval surgery?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Training Medieval Doctors & Diagnosis → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor c1000–1500 clearly and weigh both short-term limits and long-term impact for Bloodletting",
+        "prose_hash": "2a9254f5e1",
+        "prose_fp": "8b2dfa0d",
+        "question_hash": "30f0fafc48"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Islamic medicine",
+            "bullet": "Islamic medicine → Islamic religious duty to care for the sick and translate Greek texts at Baghdad’s House of Wisdom"
+          },
+          {
+            "hint": "Rhazes",
+            "bullet": "Rhazes → While Western Europe lost many Greek books after Rome fell, the vital importance of Islamic medicine grew across"
+          },
+          {
+            "hint": "Avicenna",
+            "bullet": "Avicenna → Inspired by Islamic teachings urging charity and medical learning, caliphs funded libraries and clean public hospitals called bimaristans"
+          },
+          {
+            "hint": "smallpox and measles",
+            "bullet": "smallpox and measles → Preserved ancient Greek medicine while advancing clinical diagnosis, hospital wards, and pharmacology far beyond Western Europe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Abulcasis & Knowledge Reaching Europe → How did Abulcasis advance surgery, and how did Islamic ideas reach Europe?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 1.2",
+            "bullet": "Anchor exact names, dates, and AQA factors from c850–1200 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor c850–1200 clearly and weigh both short-term limits and long-term impact for Islamic medicine",
+        "prose_hash": "c98a112de4",
+        "prose_fp": "0c29bba7",
+        "question_hash": "8148aba850"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Abulcasis",
+            "bullet": "Abulcasis → Illustrated surgical encyclopaedias translated into Latin via Spain, Italy, and Crusades contact"
+          },
+          {
+            "hint": "200 surgical instruments",
+            "bullet": "200 surgical instruments → In Muslim Spain, the great Córdoba surgeon Abulcasis transformed practical surgery"
+          },
+          {
+            "hint": "catgut stitches",
+            "bullet": "catgut stitches → His thirty-volume encyclopaedia, Al-Tasrif, included clear drawings of over two hundred surgical instruments—including forceps, scalpels, bone saws, and"
+          },
+          {
+            "hint": "Crusades",
+            "bullet": "Crusades → Carried advanced surgical instruments and translated Greek-Arabic textbooks straight into European universities"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Barber-Surgeons, Cauterisation & Wound Men → What techniques and dangers shaped medieval barber-surgeons’ work?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Islamic Medicine: Rhazes & Avicenna → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor c936–1250 clearly and weigh both short-term limits and long-term impact for Abulcasis",
+        "prose_hash": "90827da861",
+        "prose_fp": "13976f51",
+        "question_hash": "a7d5484c81"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "barber-surgeons",
+            "bullet": "barber-surgeons → Constant medieval warfare demanding fast external wound repair without safe pain relief or germ theory"
+          },
+          {
+            "hint": "wound men",
+            "bullet": "wound men → In medieval Britain, most operations relied on practical techniques carried out by barber-surgeons trained through apprenticeships rather than"
+          },
+          {
+            "hint": "cauterisation",
+            "bullet": "cauterisation → Alongside cutting hair and pulling teeth, they lanced boils, set broken limbs, and treated battlefield injuries"
+          },
+          {
+            "hint": "wine antiseptic",
+            "bullet": "wine antiseptic → Forced surgeons to stick to surface wounds and fast amputations because opening the body cavity meant near-certain death"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "John of Arderne: England’s Master Surgeon → Why was John of Arderne such an unusual and successful medieval surgeon?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Abulcasis & Knowledge Reaching Europe → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor c1100–1450 clearly and weigh both short-term limits and long-term impact for barber-surgeons",
+        "prose_hash": "4386bde53e",
+        "prose_fp": "dcfcd8cb",
+        "question_hash": "ccde8b6cea"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "John of Arderne",
+            "bullet": "John of Arderne → Battlefield experience in the Hundred Years’ War combined with careful hands-on surgical innovation"
+          },
+          {
+            "hint": "Practica",
+            "bullet": "Practica → One remarkable English pioneer stood well above ordinary barber-surgeons"
+          },
+          {
+            "hint": "anal fistula",
+            "bullet": "anal fistula → John of Arderne served as an army surgeon during the Hundred Years’ War before practising in Newark and"
+          },
+          {
+            "hint": "painkilling ointment",
+            "bullet": "painkilling ointment → Proved an English surgeon could challenge risky traditional habits through practical skill, cleanliness, and written manuals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Apothecaries, Wise Women & Herbal Remedies → How did apothecaries and wise women care for ordinary medieval people?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Barber-Surgeons, Cauterisation & Wound Men → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1307–1392 clearly and weigh both short-term limits and long-term impact for John of Arderne",
+        "prose_hash": "00bb436236",
+        "prose_fp": "8a1c088d",
+        "question_hash": "3139b64c4a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "apothecaries",
+            "bullet": "apothecaries → Ordinary families needing affordable, practical everyday remedies when university physicians were out of reach"
+          },
+          {
+            "hint": "wise women",
+            "bullet": "wise women → Because university doctors were scarce and costly, most medieval townspeople turned to apothecaries"
+          },
+          {
+            "hint": "herbal remedies",
+            "bullet": "herbal remedies → Trained through guild apprenticeships, apothecaries mixed imported spices, tree resins, and local plants into syrups, poultices, and ointments"
+          },
+          {
+            "hint": "midwives",
+            "bullet": "midwives → Provided Britain’s real everyday healthcare, blending practical natural plant cures with folk charms"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.3",
+            "bullet": "KT 1.3 → Why were medieval monasteries so much cleaner than medieval English towns?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to John of Arderne: England’s Master Surgeon → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor c1000–1500 clearly and weigh both short-term limits and long-term impact for apothecaries",
+        "prose_hash": "73afabc6ff",
+        "prose_fp": "1f486e94",
+        "question_hash": "509426f877"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Christianity",
+            "bullet": "Christianity → Church control over universities, manuscript copying, and limits on scientific dissection"
+          },
+          {
+            "hint": "Roger Bacon",
+            "bullet": "Roger Bacon → Assessing the contribution of Christianity to medieval medical progress reveals sharp contradictions"
+          },
+          {
+            "hint": "monastic libraries",
+            "bullet": "monastic libraries → On the positive side, monks preserved ancient Greek and Arabic medical books by copying manuscripts painstakingly by hand"
+          },
+          {
+            "hint": "copying manuscripts",
+            "bullet": "copying manuscripts → Kept medical literacy alive across Europe yet discouraged doctors from testing or questioning Galenic authority"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Christian Hospitals: Care, Not Cure → How did medieval Christian hospitals care for the sick?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 1.3",
+            "bullet": "Anchor exact names, dates, and AQA factors from c1000–1500 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor c1000–1500 clearly and weigh both short-term limits and long-term impact for Christianity",
+        "prose_hash": "e4aebee693",
+        "prose_fp": "ada37198",
+        "question_hash": "16cb09fff4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "hospitals",
+            "bullet": "hospitals → Christian charity creating over 1,100 small hospices and infirmaries across medieval England"
+          },
+          {
+            "hint": "St Bartholomews",
+            "bullet": "St Bartholomews → Between 1000 and 1500, the Christian Church founded over 1,100 hospitals across England"
+          },
+          {
+            "hint": "St Leonards",
+            "bullet": "St Leonards → Major institutions like St Bartholomew’s in London and St Leonard’s in York held dozens of beds, though most"
+          },
+          {
+            "hint": "leper houses",
+            "bullet": "leper houses → Offered clean bedding, warm broth, and spiritual comfort for the elderly and poor, though turning away contagious sufferers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Monastic Hygiene Systems & Clean Water → Why were monastic hygiene systems so much cleaner than medieval towns?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Christianity: Helping & Hindering Medicine → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1123–1500 clearly and weigh both short-term limits and long-term impact for hospitals",
+        "prose_hash": "cf6f250091",
+        "prose_fp": "d5293e2c",
+        "question_hash": "f80616b1ef"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "monasteries",
+            "bullet": "monasteries → Monastic rules linking physical cleanliness to spiritual purity, backed by wealth and remote river sites"
+          },
+          {
+            "hint": "monastic hygiene systems",
+            "bullet": "monastic hygiene systems → While English towns struggled with filth, medieval monasteries achieved remarkable standards of public health"
+          },
+          {
+            "hint": "lavatorium",
+            "bullet": "lavatorium → Monastic rules taught that cleanliness stood next to godliness, and wealthy abbeys owned vast farmland to pay skilled"
+          },
+          {
+            "hint": "rere-dorters",
+            "bullet": "rere-dorters → Engineered Britain’s cleanest water supplies and flushing drains, proving medieval engineers could achieve high sanitation when funded"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Medieval Towns: Cesspits, Water & Rakers → What sanitation problems did medieval towns face, and how did they respond?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Christian Hospitals: Care, Not Cure → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor c1150–1500 clearly and weigh both short-term limits and long-term impact for monasteries",
+        "prose_hash": "f9085fd5b4",
+        "prose_fp": "482c5947",
+        "question_hash": "968d1be03b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "towns",
+            "bullet": "towns → Rapid urban crowding, animal slaughter, and leaking cesspits contaminating local rivers and wells"
+          },
+          {
+            "hint": "water supplies",
+            "bullet": "water supplies → Medieval towns were far dirtier than monasteries, though not completely neglected"
+          },
+          {
+            "hint": "cesspits",
+            "bullet": "cesspits → As trade grew in London, York, and Bristol, timber houses packed tightly inside town walls"
+          },
+          {
+            "hint": "gong farmers",
+            "bullet": "gong farmers → Exposed urban citizens to fouled water and rotting waste despite towns hiring workers to clear streets"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Limits of Town Councils & King’s → Why did medieval town councils and king’s ordinances achieve only limited success?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Monastic Hygiene Systems & Clean Water → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor c1200–1500 clearly and weigh both short-term limits and long-term impact for towns",
+        "prose_hash": "537100d055",
+        "prose_fp": "fac867fe",
+        "question_hash": "d2c0f75f5f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "town councils",
+            "bullet": "town councils → Royal decrees and local by-laws trying to clean streets without taxes, police, or germ knowledge"
+          },
+          {
+            "hint": "kings ordinances",
+            "bullet": "kings ordinances → Medieval rulers did not ignore urban filth completely"
+          },
+          {
+            "hint": "1388 Statute of Cambridge",
+            "bullet": "1388 Statute of Cambridge → Alarmed by stench and plague, town councils fined householders who threw chamber-pots from windows or left dung heaps"
+          },
+          {
+            "hint": "fines",
+            "bullet": "fines → Left medieval public health patchy because rulers lacked the money, inspectors, and scientific proof to enforce cleanliness permanently"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.4",
+            "bullet": "KT 1.4 → Why were medieval Britons powerless to stop the Black Death, and how did it change society?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Medieval Towns: Cesspits, Water & Rakers → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1349–1480 clearly and weigh both short-term limits and long-term impact for town councils",
+        "prose_hash": "bce6a42b9f",
+        "prose_fp": "a5acc668",
+        "question_hash": "f36ce8cf70"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Black Death",
+            "bullet": "Black Death → Plague-carrying rats and fleas arriving on merchant ships at Melcombe Regis in June 1348"
+          },
+          {
+            "hint": "buboes",
+            "bullet": "buboes → In June 1348, a trading ship from France docked at the Dorset port of Melcombe Regis carrying a"
+          },
+          {
+            "hint": "Melcombe Regis",
+            "bullet": "Melcombe Regis → Within weeks, the Black Death raced along roads and rivers through Bristol, London, and northern England, reaching Scotland"
+          },
+          {
+            "hint": "bubonic plague",
+            "bullet": "bubonic plague → Swept through crowded ports and rural villages alike within eighteen months, killing over a third of Britain’s population"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Beliefs About Causes: God, Planets & → What did medieval Britons believe caused the plague?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 1.4",
+            "bullet": "Anchor exact names, dates, and AQA factors from Jun 1348–1350 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor Jun 1348–1350 clearly and weigh both short-term limits and long-term impact for Black Death",
+        "prose_hash": "91a6eaf44d",
+        "prose_fp": "9a5a6e30",
+        "question_hash": "d9449671d4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "God",
+            "bullet": "God → Total ignorance of bacteria forcing people to combine religious fear with astrology, miasma, and humours"
+          },
+          {
+            "hint": "planets",
+            "bullet": "planets → Terrified by death on an unimaginable scale, medieval Britons searched desperately for explanations"
+          },
+          {
+            "hint": "miasma",
+            "bullet": "miasma → Above all, bishops and villagers blamed God, convinced that pride, greed, and sin had provoked divine punishment"
+          },
+          {
+            "hint": "humours",
+            "bullet": "humours → Prevented medieval Britons from targeting rats or fleas because every trusted theory pointed in the wrong direction"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Supernatural Responses: Flagellants & Prayer → How did medieval people use religious actions to stop the plague?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Arrival & Symptoms of the Black → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1348–1349 clearly and weigh both short-term limits and long-term impact for God",
+        "prose_hash": "3eafc934ba",
+        "prose_fp": "a68923a5",
+        "question_hash": "c6102cc3c4"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "flagellants",
+            "bullet": "flagellants → Desperate efforts to beg God for mercy through public suffering, fasting, and candlelit processions"
+          },
+          {
+            "hint": "whipping",
+            "bullet": "whipping → Because most Britons believed God had sent the plague, religious responses dominated 1348 and 1349"
+          },
+          {
+            "hint": "public processions",
+            "bullet": "public processions → Archbishops ordered nationwide fasting, special Masses, and solemn barefoot processions carrying relics through plague-struck towns"
+          },
+          {
+            "hint": "fasting",
+            "bullet": "fasting → Gathered thousands into crowded processions that accidentally helped airborne plague spread even faster"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Treatments & Prevention: Posies & Quarantine → What medical treatments and prevention attempts were used against the plague?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Beliefs About Causes: God, Planets & → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1348–1349 clearly and weigh both short-term limits and long-term impact for flagellants",
+        "prose_hash": "015c11b693",
+        "prose_fp": "d3bcb51c",
+        "question_hash": "65645f4644"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "herbal posies",
+            "bullet": "herbal posies → Doctors drained blood, lanced swollen buboes, and strapped live chickens onto sores while towns burned herbs and imposed"
+          },
+          {
+            "hint": "quarantine",
+            "bullet": "quarantine → Medical treatments proved painfully ineffective"
+          },
+          {
+            "hint": "lancing buboes",
+            "bullet": "lancing buboes → Doctors drained blood to clear poisoned humours, lanced swollen buboes with knives, and smeared sores with butter, onion"
+          },
+          {
+            "hint": "bloodletting",
+            "bullet": "bloodletting → Quarantine and keeping strangers out slowed plague transmission, even though medical treatments like bleeding and buboes lancing failed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Social, Economic & Public Health Impact → What were the social, economic, and public health consequences of the Black Death?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Supernatural Responses: Flagellants & Prayer → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1348–1349 clearly and weigh both short-term limits and long-term impact for herbal posies",
+        "prose_hash": "268788f5e8",
+        "prose_fp": "e641a535",
+        "question_hash": "ea908c3bba"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Peasants Revolt of 1381",
+            "bullet": "Peasants Revolt of 1381 → Loss of 30–40% of Britain’s population shattering feudal control and prompting clean-up orders"
+          },
+          {
+            "hint": "30–40% population loss",
+            "bullet": "30–40% population loss → By 1350 the Black Death had killed between thirty and forty per cent of Britain’s population—around one and"
+          },
+          {
+            "hint": "labour shortages",
+            "bullet": "labour shortages → Whole villages stood abandoned, crops rotted in unharvested fields, and surviving farmworkers suddenly held rare bargaining power"
+          },
+          {
+            "hint": "rising wages",
+            "bullet": "rising wages → Shook England’s social order and sparked temporary royal clean-up rules, yet left Galenic medical theory completely intact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.1",
+            "bullet": "KT 2.1 → Why did Renaissance breakthroughs transform medical knowledge faster than everyday medical cures?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Treatments & Prevention: Posies & Quarantine → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1349–1381 clearly and weigh both short-term limits and long-term impact for Peasants Revolt of 1381",
+        "prose_hash": "59bca84dc1",
+        "prose_fp": "e4739158",
+        "question_hash": "b4241ff835"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Renaissance",
+            "bullet": "Renaissance → Movable-type printing and experimental science weakening Church control over medical learning"
+          },
+          {
+            "hint": "printing press",
+            "bullet": "printing press → From around 1500, the European Renaissance encouraged scholars to question ancient authority rather than copy it blindly"
+          },
+          {
+            "hint": "scientific method",
+            "bullet": "scientific method → Johannes Gutenberg’s printing press transformed communication"
+          },
+          {
+            "hint": "Royal Society",
+            "bullet": "Royal Society → Allowed accurate anatomical drawings and experimental results to circulate cheaply across Europe and Britain"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Andreas Vesalius & the Anatomical Revolution → How did Andreas Vesalius challenge Galen’s ideas about human anatomy?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 2.1",
+            "bullet": "Anchor exact names, dates, and AQA factors from c1450–1660 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor c1450–1660 clearly and weigh both short-term limits and long-term impact for Renaissance",
+        "prose_hash": "25ff308b97",
+        "prose_fp": "82eea8f5",
+        "question_hash": "776d659cf1"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "anatomy",
+            "bullet": "anatomy → Hands-on human dissections in Padua exposing over 300 errors in Galen’s animal-based books"
+          },
+          {
+            "hint": "Andreas Vesalius",
+            "bullet": "Andreas Vesalius → The first dramatic blow against Galenic authority came in anatomy"
+          },
+          {
+            "hint": "human dissection",
+            "bullet": "human dissection → At the University of Padua in Italy, young Belgian professor Andreas Vesalius climbed down from the lecturer’s throne"
+          },
+          {
+            "hint": "Fabric of the Human",
+            "bullet": "Fabric of the Human → Proved doctors had to inspect real human bodies with their own eyes instead of trusting ancient textbooks"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Ambroise Paré & Battlefield Surgery → How did war and chance help Ambroise Paré transform surgery?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Renaissance, Print & the Royal Society → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1543 clearly and weigh both short-term limits and long-term impact for anatomy",
+        "prose_hash": "1b28610fa6",
+        "prose_fp": "763a41a8",
+        "question_hash": "006cae6174"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Ambroise Paré",
+            "bullet": "Ambroise Paré → Chance shortage of boiling oil at the 1536 Siege of Turin inspiring gentle wound care and silk ligatures"
+          },
+          {
+            "hint": "surgery",
+            "bullet": "surgery → While Vesalius rebuilt anatomy, French army surgeon Ambroise Paré transformed practical surgery through war and chance"
+          },
+          {
+            "hint": "silk ligatures",
+            "bullet": "silk ligatures → Surgeons traditionally poured boiling elderberry oil into gunshot wounds to burn out supposed poison"
+          },
+          {
+            "hint": "chance",
+            "bullet": "chance → Replaced agonising boiling oil and red-hot irons with silk threads and gentle ointments, though dirty hands still risked"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "William Harvey & Blood Circulation → How did William Harvey prove that blood circulates around the body?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Andreas Vesalius & the Anatomical Revolution → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1536–1575 clearly and weigh both short-term limits and long-term impact for Ambroise Paré",
+        "prose_hash": "9467ce9f61",
+        "prose_fp": "76fe3440",
+        "question_hash": "056377fbf0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "William Harvey",
+            "bullet": "William Harvey → Careful measurements and experiments on hearts and veins proving blood circulates in one closed loop"
+          },
+          {
+            "hint": "physiology",
+            "bullet": "physiology → English physician William Harvey completed the attack on Galenic physiology —the study of how living organs work"
+          },
+          {
+            "hint": "De Motu Cordis",
+            "bullet": "De Motu Cordis → Harvey trained at Padua under Girolamo Fabricius, who spotted tiny valves inside veins"
+          },
+          {
+            "hint": "heart as a pump",
+            "bullet": "heart as a pump → Shattered Galen’s theory of how the living body worked, proving blood was pumped endlessly rather than burnt up"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Limits of Renaissance Change on Everyday → Why did Vesalius, Paré, and Harvey have limited immediate impact on cures?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Ambroise Paré & Battlefield Surgery → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1628 clearly and weigh both short-term limits and long-term impact for William Harvey",
+        "prose_hash": "735b1091b6",
+        "prose_fp": "028cfc29",
+        "question_hash": "0858bc8bfe"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "capillaries",
+            "bullet": "capillaries → Stubborn loyalty to humoral medicine and weak microscopes preventing immediate everyday cures"
+          },
+          {
+            "hint": "slow acceptance",
+            "bullet": "slow acceptance → Despite these brilliant discoveries, ordinary sick Britons saw surprisingly little immediate improvement in everyday treatment"
+          },
+          {
+            "hint": "lost patients",
+            "bullet": "lost patients → Conservative doctors attacked Harvey as \"crack-brained,\" and frightened patients stopped hiring him"
+          },
+          {
+            "hint": "bloodletting continued",
+            "bullet": "bloodletting continued → Meant ordinary sick Britons felt little immediate benefit in the 1600s, even though science had broken Galen’s monopoly"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.2",
+            "bullet": "KT 2.2 → How much had everyday medical treatments and hospitals really changed between 1348 and the 1750s?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to William Harvey & Blood Circulation → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1543–1700 clearly and weigh both short-term limits and long-term impact for capillaries",
+        "prose_hash": "d2fe5f2917",
+        "prose_fp": "3684ff56",
+        "question_hash": "efaed02f17"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "traditional and new methods",
+            "bullet": "traditional and new methods → Global voyages bringing New World plants alongside bedside observation challenging humoral theory"
+          },
+          {
+            "hint": "cinchona bark",
+            "bullet": "cinchona bark → Between 1500 and 1750, British sickrooms blended traditional and new methods of treatment"
+          },
+          {
+            "hint": "Thomas Sydenham",
+            "bullet": "Thomas Sydenham → Ordinary families still relied on bleeding, purging, and printed English herbals like Nicholas Culpeper’s Complete Herbal"
+          },
+          {
+            "hint": "tobacco",
+            "bullet": "tobacco → Added genuine imported cures like quinine bark to British pharmacies even while humours remained widespread"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Quackery & Patent Medicines → Why did quackery and patent medicines flourish in 17th- and 18th-century Britain?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 2.2",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1500–1750 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1500–1750 clearly and weigh both short-term limits and long-term impact for traditional and new methods",
+        "prose_hash": "621c01f731",
+        "prose_fp": "f07ccdca",
+        "question_hash": "aef34e85ff"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "quackery",
+            "bullet": "quackery → Growing towns, cheap newspaper adverts, and zero medical regulation creating a boom in fake cures"
+          },
+          {
+            "hint": "patent medicines",
+            "bullet": "patent medicines → As British cities expanded, a colourful and dangerous trade boomed: quackery"
+          },
+          {
+            "hint": "Daffys Elixir",
+            "bullet": "Daffys Elixir → \"Quacks\" were untrained travelling salesmen who set up stages at market fairs, dressed in flamboyant coats, and promised"
+          },
+          {
+            "hint": "Dr Jamess Fever Powder",
+            "bullet": "Dr Jamess Fever Powder → Exploited desperate sick Britons with sugary, alcoholic cure-alls because licensed physicians remained rare and expensive"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Great Plague of London → What did the Great Plague of 1665 reveal about continuity in beliefs since 1348?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Traditional vs New Treatments & Sydenham → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1650–1790 clearly and weigh both short-term limits and long-term impact for quackery",
+        "prose_hash": "46cc8786ba",
+        "prose_fp": "346c917e",
+        "question_hash": "5048b09abf"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Great Plague of London",
+            "bullet": "Great Plague of London → Catastrophic return of bubonic plague killing around 100,000 Londoners while beliefs barely changed since 1348"
+          },
+          {
+            "hint": "Bills of Mortality",
+            "bullet": "Bills of Mortality → In the scorching summer of 1665, the Great Plague of London killed between 70,000 and 100,000 people—almost a"
+          },
+          {
+            "hint": "miasma",
+            "bullet": "miasma → Weekly printed Bills of Mortality tallied the rising horror parish by parish, peaking at over 7,000 deaths in"
+          },
+          {
+            "hint": "plague doctors",
+            "bullet": "plague doctors → Exposed how little medical understanding of epidemic causes had progressed in three centuries since the Black Death"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Lord Mayor’s Orders & Strict → How did London’s 1665 Lord Mayor’s orders go further than 1348 rules?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Quackery & Patent Medicines → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1665 clearly and weigh both short-term limits and long-term impact for Great Plague of London",
+        "prose_hash": "cce10bbd1d",
+        "prose_fp": "0955a6da",
+        "question_hash": "0fa0add226"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Lord Mayors orders",
+            "bullet": "Lord Mayors orders → Stronger local government intervention trying to contain contagion and sweep away miasma"
+          },
+          {
+            "hint": "red crosses",
+            "bullet": "red crosses → While medical beliefs barely moved since 1348, local government organisation in 1665 proved far stricter"
+          },
+          {
+            "hint": "watchmen",
+            "bullet": "watchmen → London’s Lord Mayor’s orders appointed elderly women called \"searchers\" to inspect corpses and report plague cases"
+          },
+          {
+            "hint": "searchers",
+            "bullet": "searchers → Showed much tougher local government action than 1348, even though killing cats and dogs accidentally helped plague rats"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Voluntary Hospitals: Guy’s & Foundling Hospital → How did eighteenth-century voluntary hospitals change British healthcare?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The Great Plague of London → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1665 clearly and weigh both short-term limits and long-term impact for Lord Mayors orders",
+        "prose_hash": "6e153a6011",
+        "prose_fp": "684e5ae3",
+        "question_hash": "4df325491f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "voluntary hospitals",
+            "bullet": "voluntary hospitals → Enlightenment charity rebuilding Britain’s hospital network after Henry VIII’s closure of monasteries"
+          },
+          {
+            "hint": "Guys Hospital",
+            "bullet": "Guys Hospital → When King Henry VIII closed England’s monasteries in the 1530s, almost every medieval hospital vanished overnight, leaving only"
+          },
+          {
+            "hint": "Thomas Coram",
+            "bullet": "Thomas Coram → During the 1700s, however, wealthy merchants and Enlightenment philanthropists launched a wave of new voluntary hospitals funded by"
+          },
+          {
+            "hint": "Foundling Hospital",
+            "bullet": "Foundling Hospital → Transformed British hospitals from medieval prayer hospices into medical centres dedicated to curing patients and training doctors"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.3",
+            "bullet": "KT 2.3 → How did John Hunter turn eighteenth-century surgery from a rough craft into a respected science?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Lord Mayor’s Orders & Strict → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1720–1760 clearly and weigh both short-term limits and long-term impact for voluntary hospitals",
+        "prose_hash": "2ea895fc2f",
+        "prose_fp": "bea95671",
+        "question_hash": "5e1098fa35"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "surgeons",
+            "bullet": "surgeons → Surgeons breaking away from barbers and training directly on busy voluntary hospital wards"
+          },
+          {
+            "hint": "physicians",
+            "bullet": "physicians → During the eighteenth century, major changes reshaped the training and status of surgeons and physicians"
+          },
+          {
+            "hint": "Company of Surgeons",
+            "bullet": "Company of Surgeons → For centuries, university-educated physicians at London’s Royal College of Physicians had looked down on surgeons as lowly craftsmen"
+          },
+          {
+            "hint": "training and status",
+            "bullet": "training and status → Raised British surgery from a low manual trade into an examined medical profession linked to voluntary hospitals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "John Hunter’s Scientific Surgery → How did John Hunter pioneer scientific surgery in eighteenth-century Britain?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 2.3",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1745–1800 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1745–1800 clearly and weigh both short-term limits and long-term impact for surgeons",
+        "prose_hash": "a25ca62c38",
+        "prose_fp": "681db9d1",
+        "question_hash": "49a508d334"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "John Hunter",
+            "bullet": "John Hunter → Applying Enlightenment experimentation to anatomy, battlefield wounds, and conservative limb-saving operations"
+          },
+          {
+            "hint": "scientific surgery",
+            "bullet": "scientific surgery → No individual did more to transform British surgery into an evidence-based science than Scottish anatomist John Hunter"
+          },
+          {
+            "hint": "Seven Years War",
+            "bullet": "Seven Years War → Moving to London in 1748 to assist his brother William’s anatomy school, Hunter dissected hundreds of corpses and"
+          },
+          {
+            "hint": "1785 aneurysm operation",
+            "bullet": "1785 aneurysm operation → Proved careful anatomical experiments could save patients’ limbs instead of relying on hasty amputations"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Hunter’s Anatomical Collections & Cadavers → Why were Hunter’s collections valuable, and how did schools get bodies?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Rising Status & Training of Surgeons → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1748–1785 clearly and weigh both short-term limits and long-term impact for John Hunter",
+        "prose_hash": "c5adf75860",
+        "prose_fp": "c6152b69",
+        "question_hash": "55b43bc7e2"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "anatomical collections",
+            "bullet": "anatomical collections → Collecting thousands of preserved specimens to compare healthy and diseased tissues across species"
+          },
+          {
+            "hint": "resurrection men",
+            "bullet": "resurrection men → To unlock how disease altered the body, Hunter spent his fortune building extraordinary anatomical collections at his Leicester"
+          },
+          {
+            "hint": "14,000 specimens",
+            "bullet": "14,000 specimens → By his death in 1793, he had preserved nearly 14,000 human and animal specimens"
+          },
+          {
+            "hint": "Hunterian Museum",
+            "bullet": "Hunterian Museum → Created Britain’s greatest anatomical research archive while exposing the grim shortage of legal corpses for dissection"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Training a Generation of British Surgeons → How did Hunter influence the training of future British surgeons?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to John Hunter’s Scientific Surgery → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1760–1793 clearly and weigh both short-term limits and long-term impact for anatomical collections",
+        "prose_hash": "41af7b981b",
+        "prose_fp": "17964e22",
+        "question_hash": "df8f9a9b7d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "training British surgeons",
+            "bullet": "training British surgeons → Teaching hundreds of surgical pupils through direct observation, lectures, and influential English books"
+          },
+          {
+            "hint": "Edward Jenner",
+            "bullet": "Edward Jenner → Beyond his own operations, Hunter transformed training British surgeons"
+          },
+          {
+            "hint": "St Georges Hospital",
+            "bullet": "St Georges Hospital → He was elected to the Royal Society in 1767 and appointed surgeon at St George’s Hospital in 1768"
+          },
+          {
+            "hint": "Dont think, try",
+            "bullet": "Dont think, try → Passed Hunter’s experimental spirit straight to Britain’s next generation of surgical and medical pioneers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Limits of 18th-Century Surgery & Exclusion → What limits still held back 18th-century surgery despite Hunter’s work?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Hunter’s Anatomical Collections & Cadavers → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1768–1800 clearly and weigh both short-term limits and long-term impact for training British surgeons",
+        "prose_hash": "e42ca33dbb",
+        "prose_fp": "82199587",
+        "question_hash": "de5dec171c"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "anaesthetics",
+            "bullet": "anaesthetics → Continued absence of anaesthetics and antiseptics alongside formal medical colleges excluding women"
+          },
+          {
+            "hint": "no anaesthetics",
+            "bullet": "no anaesthetics → Even with Hunter’s brilliance, eighteenth-century surgery faced brutal limits"
+          },
+          {
+            "hint": "no germ theory",
+            "bullet": "no germ theory → Surgeons still had no safe anaesthetics to stop agony, so patients had to be strapped down while surgeons"
+          },
+          {
+            "hint": "high infection mortality",
+            "bullet": "high infection mortality → Left operations terrifyingly painful and deadly from infection until the great Victorian surgical revolution of the 1840s–1860s"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.4",
+            "bullet": "KT 2.4 → Why did Edward Jenner’s smallpox vaccine face fierce opposition before transforming global health?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Training a Generation of British Surgeons → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1750–1800 clearly and weigh both short-term limits and long-term impact for anaesthetics",
+        "prose_hash": "d1f50c9f02",
+        "prose_fp": "ae9d2650",
+        "question_hash": "ec63f0a2f3"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "smallpox",
+            "bullet": "smallpox → Terrifying smallpox epidemics prompting British adoption of Turkish variolation"
+          },
+          {
+            "hint": "Lady Mary Wortley Montagu",
+            "bullet": "Lady Mary Wortley Montagu → In eighteenth-century Britain, smallpox was the most feared killer of all"
+          },
+          {
+            "hint": "smallpox inoculation",
+            "bullet": "smallpox inoculation → Sweeping across rich palaces and poor slums alike, it killed roughly thirty per cent of victims and left"
+          },
+          {
+            "hint": "inoculation",
+            "bullet": "inoculation → Introduced Britain’s first real preventative protection against smallpox, yet remained costly and dangerously unpredictable"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Edward Jenner’s 1796 Cowpox Vaccination → How did Edward Jenner discover and test cowpox vaccination in 1796?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 2.4",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1717–1790 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1717–1790 clearly and weigh both short-term limits and long-term impact for smallpox",
+        "prose_hash": "de6737ed6b",
+        "prose_fp": "e3fd938e",
+        "question_hash": "f393eb0e1e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Edward Jenner",
+            "bullet": "Edward Jenner → Testing country folklore through Hunter’s experimental method to prove mild cowpox prevented deadly smallpox"
+          },
+          {
+            "hint": "Sarah Nelmess",
+            "bullet": "Sarah Nelmess → Gloucestershire country doctor Edward Jenner —trained in London by John Hunter—noticed local folklore claiming milkmaids who caught harmless"
+          },
+          {
+            "hint": "James Phipps",
+            "bullet": "James Phipps → Remembering Hunter’s rule to test ideas carefully, Jenner ran a bold experiment on 14 May 1796"
+          },
+          {
+            "hint": "vaccination",
+            "bullet": "vaccination → Created the world’s first safe vaccine using mild cowpox rather than live smallpox, opening a new era in"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Opposition to Vaccination: Doctors & Fear → Why did Jenner’s cowpox vaccination face such fierce opposition?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Smallpox & Lady Mary Wortley Montagu → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 14 May 1796 clearly and weigh both short-term limits and long-term impact for Edward Jenner",
+        "prose_hash": "227be11844",
+        "prose_fp": "a8baaa3b",
+        "question_hash": "ed293369b6"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "opposition to vaccination",
+            "bullet": "opposition to vaccination → Financial self-interest, religious disgust at animal matter, and Jenner’s inability to explain how immunity worked"
+          },
+          {
+            "hint": "James Gillray",
+            "bullet": "James Gillray → Despite its brilliance, Jenner’s breakthrough met intense opposition to vaccination"
+          },
+          {
+            "hint": "inoculators profits",
+            "bullet": "inoculators profits → First, London’s wealthy smallpox inoculators launched bitter attacks because cheap cowpox threatened to wipe out their lucrative businesses"
+          },
+          {
+            "hint": "Royal Society doubts",
+            "bullet": "Royal Society doubts → Delayed rapid adoption across Britain because Jenner had proved vaccination worked without knowing the scientific reason why"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Parliament & the Royal Jennerian Society → How did the Royal Jennerian Society and Parliament help vaccination spread?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Edward Jenner’s 1796 Cowpox Vaccination → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1798–1820 clearly and weigh both short-term limits and long-term impact for opposition to vaccination",
+        "prose_hash": "85bb7a6242",
+        "prose_fp": "6adbe0e5",
+        "question_hash": "fea6176865"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Royal Jennerian Society",
+            "bullet": "Royal Jennerian Society → Clear proof of falling smallpox deaths persuading Parliament and charities to back free vaccination"
+          },
+          {
+            "hint": "1840 Vaccination Act",
+            "bullet": "1840 Vaccination Act → Over time, undeniable results won over powerful allies"
+          },
+          {
+            "hint": "Parliamentary grants",
+            "bullet": "Parliamentary grants → Impressed by plummeting smallpox rates, Parliament granted Jenner £10,000 in 1802 and a further £20,000 in 1807 to"
+          },
+          {
+            "hint": "inoculation banned",
+            "bullet": "inoculation banned → Marked Britain’s first major government intervention funding preventative medicine for ordinary citizens"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "1853 Compulsory Act & Global Legacy → Why was the 1853 compulsory Vaccination Act a major public health turning point?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Opposition to Vaccination: Doctors & Fear → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1802–1840 clearly and weigh both short-term limits and long-term impact for Royal Jennerian Society",
+        "prose_hash": "368f212b67",
+        "prose_fp": "e1d77c64",
+        "question_hash": "485faa1ecf"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1853 compulsory Vaccination Act",
+            "bullet": "1853 compulsory Vaccination Act → Making infant vaccination legally compulsory despite fierce protests over personal liberty"
+          },
+          {
+            "hint": "fines",
+            "bullet": "fines → Many parents still avoided free clinics, so Parliament passed the 1853 compulsory Vaccination Act"
+          },
+          {
+            "hint": "Anti-Vaccination League",
+            "bullet": "Anti-Vaccination League → It legally required every British infant to be vaccinated against smallpox or face fines"
+          },
+          {
+            "hint": "1871 enforcement",
+            "bullet": "1871 enforcement → Proved government enforcement could defeat a historic killer—and inspired Pasteur’s nineteenth-century vaccines"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.1",
+            "bullet": "KT 3.1 → Why did painless anaesthetics initially make Victorian surgery more deadly until Joseph Lister fought infection?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Parliament & the Royal Jennerian Society → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1853–1980 clearly and weigh both short-term limits and long-term impact for 1853 compulsory Vaccination Act",
+        "prose_hash": "b0c98a0678",
+        "prose_fp": "e95777fc",
+        "question_hash": "062f6f883d"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Robert Liston",
+            "bullet": "Robert Liston → Terrifying surgical agony prompting trials of nitrous oxide and ether"
+          },
+          {
+            "hint": "ether",
+            "bullet": "ether → In 1800, surgery remained a race against three deadly killers: agony, blood loss, and infection"
+          },
+          {
+            "hint": "pain, bleeding, infection",
+            "bullet": "pain, bleeding, infection → Surgeons like Scottish speed-king Robert Liston could amputate a leg in under thirty seconds while assistants pinned down"
+          },
+          {
+            "hint": "Humphry Davy",
+            "bullet": "Humphry Davy → Showed pain could be stopped chemically, yet early gases remained flammable, irritating, or unreliable"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Simpson, Chloroform, Greener & Victoria → How did Simpson, Snow, and Queen Victoria establish chloroform, and what followed?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 3.1",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1800–1846 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1800–1846 clearly and weigh both short-term limits and long-term impact for Robert Liston",
+        "prose_hash": "93a9754afe",
+        "prose_fp": "cfec91ef",
+        "question_hash": "01a0d28b1f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "James Simpson",
+            "bullet": "James Simpson → Discovering smooth chloroform anaesthesia, overcoming overdose fears, and winning royal approval"
+          },
+          {
+            "hint": "chloroform",
+            "bullet": "chloroform → In November 1847, Edinburgh midwifery professor James Simpson and two friends sniffed chemicals after dinner and woke under"
+          },
+          {
+            "hint": "Hannah Greener",
+            "bullet": "Hannah Greener → Smooth and non-flammable, chloroform swiftly spread across Britain"
+          },
+          {
+            "hint": "John Snow",
+            "bullet": "John Snow → Conquered pain—yet unexpectedly raised death rates during the \"Black Period\" as longer, deeper operations spread lethal infection"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Joseph Lister & Carbolic Acid Antiseptics → How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Three Surgical Barriers & Early Anaesthetics → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1847–1853 clearly and weigh both short-term limits and long-term impact for James Simpson",
+        "prose_hash": "da3cc93203",
+        "prose_fp": "a7d20f42",
+        "question_hash": "cfec824928"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Joseph Lister",
+            "bullet": "Joseph Lister → Connecting Louis Pasteur’s 1861 Germ Theory directly to rotting wounds in Glasgow wards"
+          },
+          {
+            "hint": "carbolic acid",
+            "bullet": "carbolic acid → The answer to surgical infection came from Glasgow Royal Infirmary surgeon Joseph Lister"
+          },
+          {
+            "hint": "antiseptic",
+            "bullet": "antiseptic → Horrified that almost half his amputation patients died of ward gangrene, Lister read Louis Pasteur’s 1861 Germ Theory"
+          },
+          {
+            "hint": "Jamie Greenlees",
+            "bullet": "Jamie Greenlees → Proved killing invisible airborne and surface microbes inside operating rooms dramatically slashed surgical gangrene"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Opposition to Joseph Lister’s Methods → Why did many British surgeons initially oppose Lister’s antiseptic methods?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Simpson, Chloroform, Greener & Victoria → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1865–1867 clearly and weigh both short-term limits and long-term impact for Joseph Lister",
+        "prose_hash": "2cada11646",
+        "prose_fp": "bb1a90fd",
+        "question_hash": "7819a80dc5"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "opposition to Lister",
+            "bullet": "opposition to Lister → Harsh side-effects of carbolic spray combined with stubborn disbelief in invisible microbes"
+          },
+          {
+            "hint": "cracked burning hands",
+            "bullet": "cracked burning hands → Despite publishing stunning survival statistics in The Lancet in 1867, Lister faced stubborn opposition to Lister across Britain"
+          },
+          {
+            "hint": "choking carbolic mist",
+            "bullet": "choking carbolic mist → Practical complaints came first: carbolic acid smelled foul, burned and cracked surgeons’ skin, stung their eyes, and made"
+          },
+          {
+            "hint": "slow operations",
+            "bullet": "slow operations → Delayed full adoption of antiseptics for over a decade until Robert Koch’s microbe proof ended doubts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Aseptic Operating Theatres & Women Doctors → How did surgery evolve from Lister’s antiseptics to aseptic theatres by 1900?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Joseph Lister & Carbolic Acid Antiseptics → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1867–1880 clearly and weigh both short-term limits and long-term impact for opposition to Lister",
+        "prose_hash": "993b7619c8",
+        "prose_fp": "dcc07cd1",
+        "question_hash": "4cc6765da4"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "aseptic surgery",
+            "bullet": "aseptic surgery → Shifting from killing germs during operations to removing every microbe before surgery even began"
+          },
+          {
+            "hint": "rubber gloves",
+            "bullet": "rubber gloves → By the 1880s, Lister’s chemical sprays gave way to an even cleaner system: aseptic surgery —keeping germs completely"
+          },
+          {
+            "hint": "aseptic operating theatres",
+            "bullet": "aseptic operating theatres → In 1886, German surgeon Ernst von Bergmann introduced steam sterilisers to boil every metal instrument and dressing germ-free"
+          },
+          {
+            "hint": "Elizabeth Garrett Anderson",
+            "bullet": "Elizabeth Garrett Anderson → Made internal chest, brain, and abdominal operations safe by 1900 while women broke into British medicine"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.2",
+            "bullet": "KT 3.2 → Why was the discovery of Germ Theory the greatest intellectual turning point in the history of"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Opposition to Joseph Lister’s Methods → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1880–1900 clearly and weigh both short-term limits and long-term impact for aseptic surgery",
+        "prose_hash": "89d54b5e51",
+        "prose_fp": "ba76a597",
+        "question_hash": "6c7cdcf531"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "miasma",
+            "bullet": "miasma → French brewers asking chemist Louis Pasteur why beer and milk went sour, smashing spontaneous generation"
+          },
+          {
+            "hint": "spontaneous generation",
+            "bullet": "spontaneous generation → In 1860, most British doctors still blamed disease on miasma or spontaneous generation —the mistaken idea that rotting"
+          },
+          {
+            "hint": "Louis Pasteur",
+            "bullet": "Louis Pasteur → Everything changed when French brewers asked chemist Louis Pasteur why vats of beer and wine kept turning sour"
+          },
+          {
+            "hint": "swan-neck flasks",
+            "bullet": "swan-neck flasks → Destroyed centuries-old beliefs in spontaneous generation and miasma by proving invisible airborne germs caused decay"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Robert Koch’s Microbe Hunting → How did Robert Koch advance microbe hunting between 1876 and 1883?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 3.2",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1857–1861 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1857–1861 clearly and weigh both short-term limits and long-term impact for miasma",
+        "prose_hash": "1371f4ca35",
+        "prose_fp": "ca78a64c",
+        "question_hash": "d3e85d7a04"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Robert Koch",
+            "bullet": "Robert Koch → Franco-Prussian War rivalry and brilliant laboratory techniques linking exact microbes to human killers"
+          },
+          {
+            "hint": "microbe hunting",
+            "bullet": "microbe hunting → Pasteur had proved germs caused decay, yet he had not yet linked specific microbes to specific human diseases"
+          },
+          {
+            "hint": "anthrax",
+            "bullet": "anthrax → That leap came from German country doctor Robert Koch, fuelled by intense patriotic rivalry with France after the"
+          },
+          {
+            "hint": "tuberculosis",
+            "bullet": "tuberculosis → Turned Pasteur’s general theory into precise medical science by proving specific bacteria caused specific killer diseases"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "New Vaccines & Acceptance in Britain → How did Pasteur develop new vaccines, and how did Britain react?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Louis Pasteur’s Germ Theory → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1876–1884 clearly and weigh both short-term limits and long-term impact for Robert Koch",
+        "prose_hash": "9b049464fa",
+        "prose_fp": "1fa9f0a8",
+        "question_hash": "300f1d2817"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "John Tyndall",
+            "bullet": "John Tyndall → Chance holiday mishap creating weakened germ vaccines while British scientists overcame conservative resistance"
+          },
+          {
+            "hint": "British vaccines",
+            "bullet": "British vaccines → Spurred by Koch’s successes, Pasteur raced to turn microbe hunting into cures"
+          },
+          {
+            "hint": "chicken cholera",
+            "bullet": "chicken cholera → In 1879, chance struck: his assistant Charles Chamberland left chicken cholera germs sitting out during a summer holiday"
+          },
+          {
+            "hint": "anthrax",
+            "bullet": "anthrax → Finally explained how Edward Jenner’s 1796 vaccine worked and sparked a wave of life-saving vaccines across Britain"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Paul Ehrlich & the First Magic → How did Paul Ehrlich and Sahachiro Hata create the first magic bullet?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Robert Koch’s Microbe Hunting → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1879–1895 clearly and weigh both short-term limits and long-term impact for John Tyndall",
+        "prose_hash": "289c35070e",
+        "prose_fp": "266c608d",
+        "question_hash": "5d346962e0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Paul Ehrlich",
+            "bullet": "Paul Ehrlich → Applying chemical dye staining to hunt targeted compounds that destroyed microbes inside the body"
+          },
+          {
+            "hint": "magic bullets",
+            "bullet": "magic bullets → Vaccines prevented disease, yet doctors still lacked drugs to cure patients already infected with deadly bacteria"
+          },
+          {
+            "hint": "syphilis",
+            "bullet": "syphilis → German scientist Paul Ehrlich, a former colleague of Robert Koch, noticed that industrial dyes attached selectively to certain"
+          },
+          {
+            "hint": "Sahachiro Hata",
+            "bullet": "Sahachiro Hata → Created the world’s first targeted chemical cure for an internal bacterial infection without poisoning the patient"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Why Germ Theory Was a Turning → Why was Germ Theory a major turning point, yet still limited in cures?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to New Vaccines & Acceptance in Britain → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1890–1909 clearly and weigh both short-term limits and long-term impact for Paul Ehrlich",
+        "prose_hash": "4a7692fab2",
+        "prose_fp": "90d9b74a",
+        "question_hash": "65d430960f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "end of miasma",
+            "bullet": "end of miasma → Pasteur, Koch, and Ehrlich swept away Four Humours, bad air, and spontaneous generation, proving exact microbes caused infectious"
+          },
+          {
+            "hint": "transformed surgery & public",
+            "bullet": "transformed surgery & public → Germ Theory stood as the single greatest intellectual turning point in British medical history"
+          },
+          {
+            "hint": "vaccines",
+            "bullet": "vaccines → Within forty years, Pasteur, Koch, and Ehrlich swept away two thousand years of Four Humours, bad air, and"
+          },
+          {
+            "hint": "still no cure for",
+            "bullet": "still no cure for → Germ Theory swept away two thousand years of humours and bad air, proving why Lister and clean water"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.3",
+            "bullet": "KT 3.3 → Why did Victorian governments refuse to clean deadly industrial slums even after Edwin Chadwick and John"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Paul Ehrlich & the First Magic → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1861–1910 clearly and weigh both short-term limits and long-term impact for end of miasma",
+        "prose_hash": "766bd1ee82",
+        "prose_fp": "b8645fce",
+        "question_hash": "82713db7fe"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "back-to-back housing",
+            "bullet": "back-to-back housing → Explosive Industrial Revolution migration cramming millions into cheap, unsewered urban slums"
+          },
+          {
+            "hint": "overcrowding",
+            "bullet": "overcrowding → Between 1800 and 1850, Britain’s Industrial Revolution drove millions of rural families into booming factory cities like Manchester"
+          },
+          {
+            "hint": "industrial Britain",
+            "bullet": "industrial Britain → To house workers cheaply near mills, greedy builders threw up rows of cramped back-to-back housing sharing three walls"
+          },
+          {
+            "hint": "shared privies",
+            "bullet": "shared privies → Turned Manchester, Leeds, Liverpool, and East London into lethal breeding grounds for typhoid, TB, and cholera"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Cholera Epidemics & Laissez-Faire Attitudes → Why did laissez-faire attitudes block action against Britain’s cholera epidemics?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 3.3",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1800–1850 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1800–1850 clearly and weigh both short-term limits and long-term impact for back-to-back housing",
+        "prose_hash": "ceb74157a0",
+        "prose_fp": "c83f38d4",
+        "question_hash": "c8630001ac"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "cholera",
+            "bullet": "cholera → Terrifying Asian cholera waves exposing Britain’s refusal to interfere in private property or taxes"
+          },
+          {
+            "hint": "cholera epidemics",
+            "bullet": "cholera epidemics → In October 1831, a terrifying new killer landed at Sunderland and raced across Britain: cholera"
+          },
+          {
+            "hint": "laissez-faire attitudes",
+            "bullet": "laissez-faire attitudes → Victims suffered violent diarrhoea and vomiting so severe that their blood thickened and their skin turned ghostly blue"
+          },
+          {
+            "hint": "King Cholera",
+            "bullet": "King Cholera → Left Victorian cities defenceless against recurring epidemics because wealthy voters rejected state interference and higher local rates"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Edwin Chadwick’s 1842 Sanitary Report → What did Edwin Chadwick argue in his 1842 Report, and why was it persuasive?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Overcrowding & Back-to-Back Housing → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1831–1854 clearly and weigh both short-term limits and long-term impact for cholera",
+        "prose_hash": "48929156f8",
+        "prose_fp": "e49099ae",
+        "question_hash": "11b8af0a71"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Edwin Chadwick",
+            "bullet": "Edwin Chadwick → Shocking statistical proof linking urban filth directly to working-class illness and rising poor rates"
+          },
+          {
+            "hint": "Edwin Chadwicks 1842 Report",
+            "bullet": "Edwin Chadwicks 1842 Report → The first major blow against laissez-faire came from an unlikely civil servant: Poor Law Commissioner Edwin Chadwick"
+          },
+          {
+            "hint": "10,000 copies",
+            "bullet": "10,000 copies → Investigating why local poor rates kept soaring, Chadwick sent doctors to inspect slums across England and Scotland"
+          },
+          {
+            "hint": "filth causes poverty",
+            "bullet": "filth causes poverty → Gave reformers powerful economic ammunition proving clean towns would actually save wealthy taxpayers money"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The 1848 Public Health Act & → Why did the 1848 Public Health Act have only limited impact across Britain?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Cholera Epidemics & Laissez-Faire Attitudes → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1842 clearly and weigh both short-term limits and long-term impact for Edwin Chadwick",
+        "prose_hash": "fc29311c38",
+        "prose_fp": "18fe2736",
+        "question_hash": "6b580558da"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "1848 Public Health Act",
+            "bullet": "1848 Public Health Act → A second cholera panic forcing Parliament to pass Britain’s first—yet purely voluntary—Public Health Act"
+          },
+          {
+            "hint": "voluntary",
+            "bullet": "voluntary → At first Parliament ignored Chadwick’s 1842 Report completely"
+          },
+          {
+            "hint": "Central Board of Health",
+            "bullet": "Central Board of Health → Then, in 1848, a second terrifying cholera wave struck Britain, killing 53,000 people and panicking MPs into passing"
+          },
+          {
+            "hint": "voluntary / permissive",
+            "bullet": "voluntary / permissive → Set an important precedent for state health boards, yet failed to clean most towns because councils could ignore"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "John Snow & the Broad Street → How did John Snow prove cholera was waterborne in 1854, and why was he ignored?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Edwin Chadwick’s 1842 Sanitary Report → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1848–1854 clearly and weigh both short-term limits and long-term impact for 1848 Public Health Act",
+        "prose_hash": "dd31720656",
+        "prose_fp": "7854ef3c",
+        "question_hash": "688d9ab208"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "John Snow",
+            "bullet": "John Snow → Mapping 500 Soho cholera deaths to prove polluted drinking water—not bad air—carried cholera"
+          },
+          {
+            "hint": "spot map",
+            "bullet": "spot map → In late August 1854, cholera exploded in Soho, London, killing over 500 people within ten days and triggering"
+          },
+          {
+            "hint": "Broad Street water pump",
+            "bullet": "Broad Street water pump → Local doctor John Snow doubted miasma and suspected polluted drinking water"
+          },
+          {
+            "hint": "John Snows 1854 Broad",
+            "bullet": "John Snows 1854 Broad → Proved cholera was waterborne seven years before Germ Theory, though Parliament ignored him until Pasteur arrived"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.4",
+            "bullet": "KT 3.4 → What finally forced the British government to abandon laissez-faire and clean Britain’s cities by 1875?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The 1848 Public Health Act & → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor Aug–Sep 1854 clearly and weigh both short-term limits and long-term impact for John Snow",
+        "prose_hash": "29701f59eb",
+        "prose_fp": "8dc0c76f",
+        "question_hash": "d272f4f770"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Great Stink",
+            "bullet": "Great Stink → A scorching heatwave baking raw sewage on the River Thames directly outside the Houses of Parliament"
+          },
+          {
+            "hint": "River Thames",
+            "bullet": "River Thames → What fifty thousand poor cholera deaths had failed to achieve, one scorching London summer finally forced in weeks"
+          },
+          {
+            "hint": "chloride of lime curtains",
+            "bullet": "chloride of lime curtains → By 1858, new flushing toilets had washed millions of gallons of raw human sewage straight into the River"
+          },
+          {
+            "hint": "Benjamin Disraeli",
+            "bullet": "Benjamin Disraeli → Terrified MPs into approving £3 million for London’s sewers within just eighteen days"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Joseph Bazalgette’s London Sewer Network → How did Joseph Bazalgette’s London sewer network transform the capital’s health?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 3.4",
+            "bullet": "Anchor exact names, dates, and AQA factors from Summer 1858 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor Summer 1858 clearly and weigh both short-term limits and long-term impact for Great Stink",
+        "prose_hash": "6c121c2038",
+        "prose_fp": "a06aa993",
+        "question_hash": "ccbf21ed31"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Joseph Bazalgette",
+            "bullet": "Joseph Bazalgette → Metropolitan Board of Works funding one of the greatest public engineering projects in British history"
+          },
+          {
+            "hint": "London sewer network",
+            "bullet": "London sewer network → Parliament handed the giant task to chief engineer Joseph Bazalgette of the Metropolitan Board of Works"
+          },
+          {
+            "hint": "Abbey Mills",
+            "bullet": "Abbey Mills → Bazalgette designed an extraordinary gravity-fed London sewer network using 318 million bricks and newly invented waterproof Portland cement"
+          },
+          {
+            "hint": "Crossness",
+            "bullet": "Crossness → Permanently separated London’s sewage from its drinking water and wiped out cholera in the capital forever"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Germ Theory & the 1867 Reform → How did Germ Theory and the 1867 Reform Act transform public health politics?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to The Great Stink of London → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1858–1865 clearly and weigh both short-term limits and long-term impact for Joseph Bazalgette",
+        "prose_hash": "cb531aef5e",
+        "prose_fp": "32f851ef",
+        "question_hash": "e4f9c81780"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Louis Pasteurs Germ Theory",
+            "bullet": "Louis Pasteurs Germ Theory → Scientific proof of waterborne germs converging with democratic reform giving town workers the vote"
+          },
+          {
+            "hint": "1867 Reform Act",
+            "bullet": "1867 Reform Act → While Bazalgette cleaned London, most industrial northern towns still lacked compulsory sanitary rules"
+          },
+          {
+            "hint": "Germ Theory",
+            "bullet": "Germ Theory → Two powerful forces changed British politics during the 1860s"
+          },
+          {
+            "hint": "urban working-class voters",
+            "bullet": "urban working-class voters → Forced Conservative and Liberal leaders to compete for working-class votes by promising cleaner homes and cities"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Compulsory 1875 Public Health Act → What did the compulsory 1875 Public Health Act force British councils to provide?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Joseph Bazalgette’s London Sewer Network → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1861–1867 clearly and weigh both short-term limits and long-term impact for Louis Pasteurs Germ Theory",
+        "prose_hash": "55b9f084a2",
+        "prose_fp": "5080a1ed",
+        "question_hash": "1fad1a4a91"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Benjamin Disraeli",
+            "bullet": "Benjamin Disraeli → Disraeli’s Conservative government replacing weak voluntary rules with legally binding national standards"
+          },
+          {
+            "hint": "compulsory 1875 Public Health",
+            "bullet": "compulsory 1875 Public Health → Winning the 1874 election on a pledge of \"sanitary reform,\" Conservative Prime Minister Benjamin Disraeli passed the landmark"
+          },
+          {
+            "hint": "Medical Officer of Health",
+            "bullet": "Medical Officer of Health → Unlike the weak voluntary law of 1848, the 1875 Act legally forced every town council across Britain to"
+          },
+          {
+            "hint": "Artisans Dwellings Act",
+            "bullet": "Artisans Dwellings Act → Legally forced every local council across Britain to provide clean water, drainage, and sanitary inspection"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The End of Laissez-Faire & Turning → Why did the 1875 Public Health Act mark the end of laissez-faire in Britain?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Germ Theory & the 1867 Reform → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1875 clearly and weigh both short-term limits and long-term impact for Benjamin Disraeli",
+        "prose_hash": "3a44c5e7f8",
+        "prose_fp": "85a2af71",
+        "question_hash": "26517cf878"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "end of laissez-faire",
+            "bullet": "end of laissez-faire → Permanent acceptance that national government had a legal duty to protect citizens’ health"
+          },
+          {
+            "hint": "falling death rates",
+            "bullet": "falling death rates → Together, the reforms of 1875 marked the decisive end of laissez-faire in British public health"
+          },
+          {
+            "hint": "clean cities",
+            "bullet": "clean cities → Parliament had finally accepted that protecting ordinary citizens from preventable disease outweighed landlords’ freedom to rent filthy slums"
+          },
+          {
+            "hint": "government, science & individuals",
+            "bullet": "government, science & individuals → Permanently overturned laissez-faire in British public health and prepared the way for twentieth-century social welfare"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 4.1",
+            "bullet": "KT 4.1 → How did chance, teamwork, and the Second World War turn penicillin into a global medical revolution?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Compulsory 1875 Public Health Act → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1875–1900 clearly and weigh both short-term limits and long-term impact for end of laissez-faire",
+        "prose_hash": "5c1e5ae3c8",
+        "prose_fp": "b92a24e8",
+        "question_hash": "f9066e8259"
+      }
+    ],
+    "lesson_13": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Alexander Fleming",
+            "bullet": "Alexander Fleming → A stray mould spore landing on an unwashed laboratory dish at St Mary’s Hospital, London"
+          },
+          {
+            "hint": "penicillin",
+            "bullet": "penicillin → Haunted by WWI soldiers dying of infected wounds, Scottish bacteriologist Alexander Fleming spent the 1920s hunting natural germ-killers"
+          },
+          {
+            "hint": "Penicillium notatum",
+            "bullet": "Penicillium notatum → In September 1928, returning from holiday to a messy lab bench, Fleming noticed a fuzzy blue-green mould— Penicillium"
+          },
+          {
+            "hint": "Staphylococcus",
+            "bullet": "Staphylococcus → Revealed a natural bacteria-killer by chance, yet sat forgotten for a decade because Fleming lacked chemical skills and"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Howard Florey, Ernst Chain & the → How did Howard Florey, Ernst Chain, and their Oxford team prove penicillin worked?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 4.1",
+            "bullet": "Anchor exact names, dates, and AQA factors from Sep 1928 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor Sep 1928 clearly and weigh both short-term limits and long-term impact for Alexander Fleming",
+        "prose_hash": "4a6b98979f",
+        "prose_fp": "73a33837",
+        "question_hash": "c06b109b2b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Howard Florey",
+            "bullet": "Howard Florey → Oxford scientists rediscovering Fleming’s article and purifying penicillin in makeshift laboratory vessels"
+          },
+          {
+            "hint": "Ernst Chain",
+            "bullet": "Ernst Chain → In 1938, Australian pathologist Howard Florey and German-Jewish refugee biochemist Ernst Chain spotted Fleming’s forgotten 1929 article at"
+          },
+          {
+            "hint": "Albert Alexander",
+            "bullet": "Albert Alexander → Backed by modest grants and assisted by ingenious biochemist Norman Heatley, the team grew mould inside milk churns"
+          },
+          {
+            "hint": "Norman Heatley",
+            "bullet": "Norman Heatley → Proved penicillin cured deadly bacterial infections inside living humans—if only factories could produce enough"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "US Wartime Mass Production & D-Day → Why was US wartime mass production essential to penicillin’s success?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Alexander Fleming’s Chance Discovery → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1938–1941 clearly and weigh both short-term limits and long-term impact for Howard Florey",
+        "prose_hash": "b772aad28b",
+        "prose_fp": "01c05e59",
+        "question_hash": "707bf8ce66"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "US wartime mass production",
+            "bullet": "US wartime mass production → Second World War casualty needs persuading the US government to invest $80m in deep-tank fermentation"
+          },
+          {
+            "hint": "2.3 million doses",
+            "bullet": "2.3 million doses → Wartime Britain under Nazi Blitz bombing could not spare factories to brew mould, so Florey flew to America"
+          },
+          {
+            "hint": "WWII",
+            "bullet": "WWII → When the United States entered the Second World War in December 1941, saving wounded soldiers from gangrene became"
+          },
+          {
+            "hint": "$80m US loans",
+            "bullet": "$80m US loans → Turned a rare laboratory powder into an abundant wonder drug that saved hundreds of thousands of Allied troops"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Pharmaceutical Industry & Drug Safety → How did the pharmaceutical industry grow, and what changed after thalidomide?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Howard Florey, Ernst Chain & the → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1941–1945 clearly and weigh both short-term limits and long-term impact for US wartime mass production",
+        "prose_hash": "a68c95fc45",
+        "prose_fp": "1415e085",
+        "question_hash": "6230d0df64"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Prontosil",
+            "bullet": "Prontosil → Post-war explosion of antibiotics and synthetic drugs tempered by the 1957–61 thalidomide disaster"
+          },
+          {
+            "hint": "pharmaceutical industry",
+            "bullet": "pharmaceutical industry → Penicillin’s wartime triumph—building on German scientist Gerhard Domagk’s 1932 sulphonamide drug Prontosil —triggered a massive global pharmaceutical industry"
+          },
+          {
+            "hint": "thalidomide",
+            "bullet": "thalidomide → Funded by profits and university labs, firms developed streptomycin, tetracycline, insulin, heart drugs, and mass childhood vaccines against"
+          },
+          {
+            "hint": "1968 Medicines Act",
+            "bullet": "1968 Medicines Act → Delivered vaccines and cures for TB and infections while forcing strict government testing laws to protect patients"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Antibiotic Resistance & Alternative Treatments → Why are antibiotic resistance and alternative treatments modern health debates?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to US Wartime Mass Production & D-Day → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1932–1990 clearly and weigh both short-term limits and long-term impact for Prontosil",
+        "prose_hash": "4c5241f751",
+        "prose_fp": "f523f404",
+        "question_hash": "f3c8297920"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "antibiotic resistance",
+            "bullet": "antibiotic resistance → Over-prescribing antibiotics breeding resistant superbugs while patients also explore complementary therapies"
+          },
+          {
+            "hint": "MRSA",
+            "bullet": "MRSA → In his 1945 Nobel speech, Alexander Fleming already warned of a looming danger: antibiotic resistance"
+          },
+          {
+            "hint": "alternative treatments",
+            "bullet": "alternative treatments → Whenever doctors over-prescribed antibiotics for viral colds, farmers fed them to livestock, or patients stopped taking pills early"
+          },
+          {
+            "hint": "MRSA superbugs",
+            "bullet": "MRSA superbugs → Reminded modern medicine that bacteria constantly evolve, pushing stricter prescribing alongside holistic patient choices"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 4.2",
+            "bullet": "KT 4.2 → How did two world wars and modern technology transform diagnosis, surgery, and human survival?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The Pharmaceutical Industry & Drug Safety → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1980–Present clearly and weigh both short-term limits and long-term impact for antibiotic resistance",
+        "prose_hash": "c81677d5f4",
+        "prose_fp": "86480fad",
+        "question_hash": "8b453cabfa"
+      }
+    ],
+    "lesson_14": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "First World War",
+            "bullet": "First World War → Industrial trench warfare forcing rapid scaling of X-rays, stored blood transfusions, and trauma psychology"
+          },
+          {
+            "hint": "X-rays",
+            "bullet": "X-rays → Industrial warfare in the First World War flooded British surgeons with horrific shrapnel wounds, forcing rapid innovation"
+          },
+          {
+            "hint": "blood transfusions",
+            "bullet": "blood transfusions → Building on Wilhelm Röntgen’s 1895 discovery, mobile X-rays mounted in lorries helped surgeons spot deep bullets and broken"
+          },
+          {
+            "hint": "shell shock",
+            "bullet": "shell shock → Conquered surgery’s third historic killer—blood loss—while forcing medicine to recognise psychological war trauma"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Plastic Surgery: Harold Gillies & Archibald → How did Gillies and McIndoe pioneer plastic surgery in WWI and WWII?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 4.2",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1914–1918 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1914–1918 clearly and weigh both short-term limits and long-term impact for First World War",
+        "prose_hash": "2e1ed2ef14",
+        "prose_fp": "834ec8ac",
+        "question_hash": "0c6940e2ad"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "plastic surgery",
+            "bullet": "plastic surgery → Shattered trench faces in WWI and horrific fighter-pilot burns in WWII inspiring skin-graft reconstruction"
+          },
+          {
+            "hint": "Harold Gillies",
+            "bullet": "Harold Gillies → Two New Zealand-born cousins pioneered modern plastic surgery across the First and Second World Wars"
+          },
+          {
+            "hint": "tubed pedicle",
+            "bullet": "tubed pedicle → In 1917, army surgeon Harold Gillies opened Queen’s Hospital in Sidcup specifically for men with jaws and noses"
+          },
+          {
+            "hint": "Second World War",
+            "bullet": "Second World War → Created modern reconstructive plastic surgery and pioneered psychological rehabilitation for disfigured patients"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "DNA, Genetics & Targeted Medicine → How did DNA and modern genetics change understanding and prevention of disease?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to WWI Surgery: X-Rays, Blood Banks & → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1917–1945 clearly and weigh both short-term limits and long-term impact for plastic surgery",
+        "prose_hash": "bce665e0c6",
+        "prose_fp": "cd8d8c5c",
+        "question_hash": "359d850de1"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "DNA",
+            "bullet": "DNA → Unlocking the molecular blueprint of human inheritance through X-ray crystallography and computing"
+          },
+          {
+            "hint": "Rosalind Franklin",
+            "bullet": "Rosalind Franklin → While Germ Theory explained infectious diseases, doctors still could not explain inherited illnesses like cystic fibrosis or Down’s"
+          },
+          {
+            "hint": "Human Genome Project",
+            "bullet": "Human Genome Project → In 1953 at Cambridge, Francis Crick and James Watson uncovered the twisted double-helix structure of DNA, the chemical"
+          },
+          {
+            "hint": "genetics",
+            "bullet": "genetics → Explained inherited diseases that Germ Theory could never explain and unlocked genetic screening and tailored therapies"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Diagnostic Scanners & Radiation Therapy → How have CT/MRI scanners and radiation therapy transformed diagnosis and care?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Plastic Surgery: Harold Gillies & Archibald → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1953–2003 clearly and weigh both short-term limits and long-term impact for DNA",
+        "prose_hash": "d5c753ab6b",
+        "prose_fp": "1430b0d9",
+        "question_hash": "812aba0806"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "CT scanner",
+            "bullet": "CT scanner → Harnessing computers, magnets, sound waves, and targeted beams to diagnose and destroy tumours without cutting"
+          },
+          {
+            "hint": "MRI scanners",
+            "bullet": "MRI scanners → Before the 1970s, surgeons often had to cut patients open just to discover what was wrong inside"
+          },
+          {
+            "hint": "radiation therapy",
+            "bullet": "radiation therapy → Modern diagnostic technology ended blind exploratory surgery"
+          },
+          {
+            "hint": "CT/MRI scanners",
+            "bullet": "CT/MRI scanners → Eliminated risky exploratory operations and turned many once-fatal cancers into treatable conditions"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Transplants, Keyhole & Robotic Surgery → How have transplants and keyhole operations transformed modern surgery?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to DNA, Genetics & Targeted Medicine → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1950–Present clearly and weigh both short-term limits and long-term impact for CT scanner",
+        "prose_hash": "bc4be83fbf",
+        "prose_fp": "fa57ec27",
+        "question_hash": "ea967fb9ae"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "cyclosporine",
+            "bullet": "cyclosporine → Anti-rejection drugs, micro-cameras, lasers, and robotic arms minimising physical trauma"
+          },
+          {
+            "hint": "transplants",
+            "bullet": "transplants → Modern surgical care achieved feats unimaginable in 1900"
+          },
+          {
+            "hint": "keyhole surgery",
+            "bullet": "keyhole surgery → After kidney transplants began in the 1950s, South African surgeon Christiaan Barnard performed the world’s first human heart"
+          },
+          {
+            "hint": "Christiaan Barnard",
+            "bullet": "Christiaan Barnard → Allowed failing hearts and kidneys to be replaced and turned weeks-long hospital stays into same-day recovery"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 4.3",
+            "bullet": "KT 4.3 → How did poverty surveys and two wars transform British expectations of the state from laissez-faire to"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Diagnostic Scanners & Radiation Therapy → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1967–Present clearly and weigh both short-term limits and long-term impact for cyclosporine",
+        "prose_hash": "95d73f143c",
+        "prose_fp": "1d6201b6",
+        "question_hash": "59cf035ce8"
+      }
+    ],
+    "lesson_15": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Charles Booth",
+            "bullet": "Charles Booth → Scientific poverty surveys and army medical rejections destroying the myth that poverty was laziness"
+          },
+          {
+            "hint": "Seebohm Rowntree",
+            "bullet": "Seebohm Rowntree → By 1900, clean sewers had ended cholera, yet many wealthy Britons still assumed poor families stayed poor through"
+          },
+          {
+            "hint": "Boer War",
+            "bullet": "Boer War → Two landmark investigations shattered that myth"
+          },
+          {
+            "hint": "Booth and Rowntrees poverty",
+            "bullet": "Booth and Rowntrees poverty → Alarmed politicians that hunger and sickness threatened both Britain’s morality and its ability to defend the Empire"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Liberal Reforms: School Meals & Pensions → How did the 1906–1909 Liberal Reforms help poor children and older Britons?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 4.3",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1889–1902 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1889–1902 clearly and weigh both short-term limits and long-term impact for Charles Booth",
+        "prose_hash": "cca0ebfe88",
+        "prose_fp": "984863dd",
+        "question_hash": "5466879c67"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "David Lloyd George",
+            "bullet": "David Lloyd George → 1906 Liberal landslide launching Britain’s first national welfare laws protecting children and the elderly"
+          },
+          {
+            "hint": "Liberal Social Reforms",
+            "bullet": "Liberal Social Reforms → After a 1906 landslide—and facing Labour competition—New Liberals including David Lloyd George and Winston Churchill launched the Liberal"
+          },
+          {
+            "hint": "1906 Free School Meals",
+            "bullet": "1906 Free School Meals → First they targeted Britain’s children"
+          },
+          {
+            "hint": "1907 School Medical Inspections",
+            "bullet": "1907 School Medical Inspections → Broke Victorian Poor Law attitudes permanently by helping vulnerable children and pensioners outside the workhouse"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The 1911 National Insurance Act & → What did 1911 National Insurance achieve, and who did it still exclude?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Booth, Rowntree & the Boer War → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1906–1909 clearly and weigh both short-term limits and long-term impact for David Lloyd George",
+        "prose_hash": "a2eaebe6b4",
+        "prose_fp": "6ba8068e",
+        "question_hash": "f29ca6f59a"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1911 National Insurance Act",
+            "bullet": "1911 National Insurance Act → Creating Britain’s first contributory sick-pay and free-doctor scheme for low-paid workers"
+          },
+          {
+            "hint": "1911 National Insurance",
+            "bullet": "1911 National Insurance → In 1911, Lloyd George introduced the boldest Liberal measure yet: the 1911 National Insurance Act"
+          },
+          {
+            "hint": "4d worker, 3d employer",
+            "bullet": "4d worker, 3d employer → Famously sold as \"ninepence for fourpence,\" it created a compulsory insurance scheme for workers earning under £160 a"
+          },
+          {
+            "hint": "free GP & 10s",
+            "bullet": "free GP & 10s → Gave millions of wage-earners free doctors for the first time, yet left wives, children, and hospital bills uncovered"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Impact of the Second World War → How did the Second World War transform British attitudes towards state welfare?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Liberal Reforms: School Meals & Pensions → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1911 clearly and weigh both short-term limits and long-term impact for 1911 National Insurance Act",
+        "prose_hash": "0e811ada92",
+        "prose_fp": "83a24793",
+        "question_hash": "c301c173ef"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Second World War",
+            "bullet": "Second World War → Total war exposing urban slum poverty and proving national state-run hospitals and rationing worked"
+          },
+          {
+            "hint": "changing expectations of state",
+            "bullet": "changing expectations of state → The Second World War shattered old class barriers and permanently reshaped changing expectations of state welfare"
+          },
+          {
+            "hint": "Emergency Medical Service",
+            "bullet": "Emergency Medical Service → In September 1939, over 1.5 million city children were evacuated to rural villages"
+          },
+          {
+            "hint": "evacuation",
+            "bullet": "evacuation → Convinced British voters across all social classes that the nation must never return to 1930s poverty after victory"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The 1942 Beveridge Report & the → What did the 1942 Beveridge Report propose, and why did voters welcome it?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to The 1911 National Insurance Act & → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1939–1945 clearly and weigh both short-term limits and long-term impact for Second World War",
+        "prose_hash": "feb0566e03",
+        "prose_fp": "209ea36e",
+        "question_hash": "b9cf892f11"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Sir William Beveridge",
+            "bullet": "Sir William Beveridge → A bestselling 1942 government blueprint declaring total war on Britain’s five social evils"
+          },
+          {
+            "hint": "1942 Beveridge Report",
+            "bullet": "1942 Beveridge Report → In December 1942, civil servant Sir William Beveridge published the 1942 Beveridge Report"
+          },
+          {
+            "hint": "Five Giants",
+            "bullet": "Five Giants → Britons queued outside bookshops and bought over 600,000 copies, while summaries were dropped to inspire Allied troops"
+          },
+          {
+            "hint": "National Health Service",
+            "bullet": "National Health Service → Inspired Labour’s 1945 landslide victory and laid the exact blueprint for Britain’s Welfare State and NHS"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 4.4",
+            "bullet": "KT 4.4 → How did the NHS transform British life after 1948, and which AQA factors shaped health most"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Impact of the Second World War → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor Dec 1942 clearly and weigh both short-term limits and long-term impact for Sir William Beveridge",
+        "prose_hash": "20ee042135",
+        "prose_fp": "7b875cee",
+        "question_hash": "8601405e2c"
+      }
+    ],
+    "lesson_16": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Aneurin Bevan",
+            "bullet": "Aneurin Bevan → Labour’s 1946 NHS Act colliding with furious doctors’ protests before Bevan’s compromise launched free healthcare"
+          },
+          {
+            "hint": "opposition from the BMA",
+            "bullet": "opposition from the BMA → Former Welsh coalminer Aneurin Bevan became Health Minister in Clement Attlee’s 1945 Labour government"
+          },
+          {
+            "hint": "5 July 1948",
+            "bullet": "5 July 1948 → He drafted the 1946 National Health Service Act to nationalise over 2,600 hospitals and make healthcare completely free"
+          },
+          {
+            "hint": "National Health Service",
+            "bullet": "National Health Service → Created Britain’s first universal healthcare system free at the point of use for every resident"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Immediate Impact of the NHS on → How did the creation of the NHS immediately transform everyday British health?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 4.4",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1945–1948 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, medical practice in Britain"
+          },
+          {
+            "badge": "KEY BREAKTHROUGH",
+            "stem": "Through ____________ and ____________, understanding shifted"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1945–1948 clearly and weigh both short-term limits and long-term impact for Aneurin Bevan",
+        "prose_hash": "dda97a93b4",
+        "prose_fp": "916d0bde",
+        "question_hash": "e9bbf3c6d9"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "impact of the NHS",
+            "bullet": "impact of the NHS → Removing upfront medical fees unleashing huge pent-up demand for doctors, spectacles, and maternity care"
+          },
+          {
+            "hint": "free GPs, hospitals, dentists",
+            "bullet": "free GPs, hospitals, dentists → The immediate impact of the NHS was breathtaking—especially for working-class women and children left out of 1911 National"
+          },
+          {
+            "hint": "working-class women",
+            "bullet": "working-class women → Millions visited doctors, dentists, and opticians for the first time"
+          },
+          {
+            "hint": "1951 charges",
+            "bullet": "1951 charges → Dramatically raised working-class health and life expectancy while revealing how costly universal care would become"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Rising Healthcare Costs & Ageing Population → Why do rising healthcare costs and an ageing population strain the modern NHS?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Aneurin Bevan, BMA Opposition & the → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGE VS CONTINUITY",
+            "stem": "Whereas ____________ kept old ideas alive, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ was proven, doctors and councils"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate progress stayed limited because"
+          }
+        ],
+        "watch_out": "Anchor 1948–1970 clearly and weigh both short-term limits and long-term impact for impact of the NHS",
+        "prose_hash": "253b5bcb91",
+        "prose_fp": "c4f1c8e5",
+        "question_hash": "b5575b3e7d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "ageing population",
+            "bullet": "ageing population → Medical success extending human life alongside expensive modern scanners, drugs, and chronic care"
+          },
+          {
+            "hint": "rising healthcare costs",
+            "bullet": "rising healthcare costs → Ironically, the NHS became a victim of its own extraordinary success"
+          },
+          {
+            "hint": "expensive scanners & drugs",
+            "bullet": "expensive scanners & drugs → Vaccines, antibiotics, and heart care produced an ageing population: whereas few Britons reached eighty in 1948, millions now"
+          },
+          {
+            "hint": "waiting lists",
+            "bullet": "waiting lists → Created a modern paradox where the NHS’s own success in keeping people alive makes funding healthcare ever harder"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Modern Public Health: Smoking, Obesity & → How have modern public health campaigns fought smoking, obesity, and epidemics?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Immediate Impact of the NHS on → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "PUBLIC HEALTH SHIFT",
+            "stem": "Faced with ____________, British authorities moved from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1970–Present clearly and weigh both short-term limits and long-term impact for ageing population",
+        "prose_hash": "2fbd5e8fc7",
+        "prose_fp": "a19546ad",
+        "question_hash": "9300663118"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "modern public health campaigns",
+            "bullet": "modern public health campaigns → Rising lifestyle diseases and sudden global pandemics demanding active twenty-first-century state prevention"
+          },
+          {
+            "hint": "smoking",
+            "bullet": "smoking → Preventing illness proved far cheaper than curing it, driving ambitious modern public health campaigns"
+          },
+          {
+            "hint": "obesity",
+            "bullet": "obesity → In 1950, British epidemiologist Sir Richard Doll proved smoking caused lung cancer"
+          },
+          {
+            "hint": "epidemics",
+            "bullet": "epidemics → Expanded British public health from cleaning drains into shaping everyday personal habits and rapid pandemic defence"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Weighing AQA’s 7 Factors Across 1,000 → How have AQA’s seven factors interacted to transform British health since c1000?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Rising Healthcare Costs & Ageing Population → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier era, ____________ showed"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, ordinary Britons struggled because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families and patients, ____________ meant"
+          }
+        ],
+        "watch_out": "Anchor 1950–Present clearly and weigh both short-term limits and long-term impact for modern public health campaigns",
+        "prose_hash": "500e279c14",
+        "prose_fp": "e75031df",
+        "question_hash": "732b3f2c14"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Superstition and Religion",
+            "bullet": "Superstition and Religion → Synthesising a thousand years of British health to master AQA Paper 2A Q4 factor essays"
+          },
+          {
+            "hint": "Role of the Individual",
+            "bullet": "Role of the Individual → Looking back across a thousand years shows that none of AQA’s seven factors acted in isolation"
+          },
+          {
+            "hint": "Communication",
+            "bullet": "Communication → In medieval Britain, Superstition and Religion preserved books and built hospitals yet kept Galen unchallenged"
+          },
+          {
+            "hint": "Chance",
+            "bullet": "Chance → Proves top AQA historians never isolate one factor alone—they show how factors enabled, accelerated, or blocked each other"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Millennial Synthesis",
+            "bullet": "Completes the 1,000-year arc from medieval humours and monasteries to the modern NHS and seven AQA factors"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Modern Public Health: Smoking, Obesity & → trace change, continuity, and key factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ sparked change, ____________ was essential to"
+          },
+          {
+            "badge": "SCIENTIFIC PROOF",
+            "stem": "By testing ____________ through observation, ____________ overturned"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor c1000–Present clearly and weigh both short-term limits and long-term impact for Superstition and Religion",
+        "prose_hash": "3c0c89cc6d",
+        "prose_fp": "57dccd9d",
+        "question_hash": "d5cc56faf4"
+      }
+    ]
+  }
+}

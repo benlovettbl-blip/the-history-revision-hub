@@ -1,0 +1,1650 @@
+{
+  "unitId": "aqa_health_people",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Britain: Health and the People, c1000 to the Present Day",
+  "eyebrow": "AQA GCSE 8145/2A/A (PAPER 2A) • 1,000-YEAR THEMATIC & 7-FACTOR TIMELINE • 28 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Context / Factor Catalyst",
+    "turningPoint": "2. Breakthrough / Turning Point",
+    "impact": "3. Short & Long-Term Impact (Q2/Q3/Q4)",
+    "bridgeBadge": "🔗 Millennial Change Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "disease_infection",
+      "label": "Disease, Causes & Treatment"
+    },
+    {
+      "id": "surgery_anatomy",
+      "label": "Surgery & Anatomy"
+    },
+    {
+      "id": "public_health",
+      "label": "Public Health & Welfare"
+    },
+    {
+      "id": "individuals_institutions",
+      "label": "Hospitals, Religion & Institutions"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "Part 1",
+      "badge": "PART 1 (KT1)",
+      "pillLabel": "Part 1: Medieval (c1000–c1500)",
+      "title": "Part 1: Medicine Stands Still, c1000–c1500",
+      "color": "#92400e",
+      "accent": "#b45309",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "Part 2",
+      "badge": "PART 2 (KT2)",
+      "pillLabel": "Part 2: Renaissance (c1500–c1800)",
+      "title": "Part 2: The Beginnings of Change, c1500–c1800",
+      "color": "#1d4ed8",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt3",
+      "code": "Part 3",
+      "badge": "PART 3 (KT3)",
+      "pillLabel": "Part 3: Revolution (c1800–c1900)",
+      "title": "Part 3: A Revolution in Medicine, c1800–c1900",
+      "color": "#047857",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    },
+    {
+      "id": "kt4",
+      "code": "Part 4",
+      "badge": "PART 4 (KT4)",
+      "pillLabel": "Part 4: Modern (c1900–Present)",
+      "title": "Part 4: Modern Medicine, c1900–Present",
+      "color": "#b91c1c",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aqa_health_people_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "kt1",
+      "stream": "disease_infection",
+      "date": "c1000–1500",
+      "shortDate": "c1000",
+      "shortTitle": "Four Humours & Church",
+      "title": "Supernatural Faith, Hippocrates’s Four Humours & Galenic Authority",
+      "specTag": "Part 1.1 • Superstition & Religion",
+      "factorTags": [
+        "Superstition & Religion",
+        "Communication"
+      ],
+      "q3Compare": "Compare medieval Galenic continuity with Vesalius (1543) & Harvey (1628) challenging Galen.",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_health_people/l01_b3_galen_portrait.jpg",
+      "image": "/images/aqa_health_people/l01_b3_galen_portrait.jpg",
+      "caption": "Classical engraving of Claudius Galen of Pergamon, whose Galenic treatments and anatomy dominated medieval universities (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_1_medieval.svg",
+      "mapCaption": "Reference Map: Medieval British Medicine & Public Health — Canterbury, St Bartholomew’s, St Leonard’s, Melcombe Regis, Oxford & Newark (c1000–c1500).",
+      "catalyst": "The medieval Christian Church taught that God sent sickness for sin and endorsed Galen’s belief in one Creator.",
+      "turningPoint": "Universities like Oxford taught Hippocrates’s Four Humours, Galen’s Theory of Opposites, astrology, and urine charts unchallenged.",
+      "impact": "Bloodletting, purging, and miasma fears dominated British medicine for five centuries while discouraging experiments.",
+      "bridgeToNext": "Meanwhile, Islamic scholars preserved and advanced Greek medicine across Baghdad and Córdoba.",
+      "keyAgents": [
+        "Hippocrates & Galen",
+        "Christian Church",
+        "University Physicians"
+      ],
+      "keyTerms": [
+        {
+          "term": "Four Humours",
+          "definition": "Ancient Greek theory that the body held four liquids (blood, phlegm, yellow bile, black bile) whose imbalance caused disease."
+        },
+        {
+          "term": "Theory of Opposites",
+          "definition": "Galen’s treatment system prescribing an opposite quality (such as hot pepper for cold phlegm) to rebalance the humours."
+        },
+        {
+          "term": "Miasma",
+          "definition": "The medieval belief that poisonous, foul-smelling bad air from rotting waste or swamps caused deadly diseases."
+        }
+      ],
+      "vocabTerms": [
+        "Four Humours",
+        "Theory of Opposites",
+        "Miasma"
+      ],
+      "stageQuestion": "Why did Galenic ideas and miasma remain unchallenged for centuries?"
+    },
+    {
+      "id": "aqa_health_people_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "kt1",
+      "stream": "individuals_institutions",
+      "date": "c865–1250",
+      "shortDate": "c1025",
+      "shortTitle": "Islamic Medicine & Surgery",
+      "title": "Rhazes, Avicenna’s Canon & Abulcasis’s 200 Surgical Tools",
+      "specTag": "Part 1.2 • Religion & Communication",
+      "factorTags": [
+        "Superstition & Religion",
+        "Communication",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare Islamic bimaristan bedside training with 18th-century voluntary teaching hospitals.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_health_people/l02_b1_avicenna_ibn_sina.jpg",
+      "image": "/images/aqa_health_people/l02_b1_avicenna_ibn_sina.jpg",
+      "caption": "Portrait of Avicenna (Ibn Sina, 980–1037), author of the million-word Canon of Medicine used in European universities until the 1600s (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_1_medieval.svg",
+      "mapCaption": "Reference Map: Medieval British Medicine & Public Health — Canterbury, St Bartholomew’s, St Leonard’s, Melcombe Regis, Oxford & Newark (c1000–c1500).",
+      "catalyst": "Islamic teachings encouraged charity, public bimaristan hospitals, and preserving ancient Greek texts.",
+      "turningPoint": "Rhazes separated smallpox from measles, Avicenna wrote the million-word Canon of Medicine, and Abulcasis designed 200 tools and catgut stitches.",
+      "impact": "Trade and the Crusades carried Latin translations straight into Oxford and Cambridge medical curricula.",
+      "bridgeToNext": "In Britain, practical surgery fell to apprentice-trained barber-surgeons and battlefield pioneers.",
+      "keyAgents": [
+        "Rhazes (Al-Razi)",
+        "Avicenna (Ibn Sina)",
+        "Abulcasis (Al-Zahrawi)"
+      ],
+      "keyTerms": [
+        {
+          "term": "Islamic medicine",
+          "definition": "Advanced medical scholarship across medieval Baghdad, Cairo, and Spain that preserved Greek texts and pioneered hospitals and clinical study."
+        },
+        {
+          "term": "Canon of Medicine",
+          "definition": "Avicenna’s million-word medical encyclopaedia listing 760 drugs, used in European universities until the seventeenth century."
+        },
+        {
+          "term": "Barber-surgeons",
+          "definition": "Apprentice-trained craftsmen who cut hair, pulled teeth, let blood, and performed external operations in medieval Britain."
+        }
+      ],
+      "vocabTerms": [
+        "Islamic medicine",
+        "Canon of Medicine",
+        "Barber-surgeons"
+      ],
+      "stageQuestion": "Why was Islamic medicine under Rhazes and Avicenna so important?"
+    },
+    {
+      "id": "aqa_health_people_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "kt1",
+      "stream": "surgery_anatomy",
+      "date": "1307–1392",
+      "shortDate": "1376",
+      "shortTitle": "John of Arderne’s Practica",
+      "title": "Medieval Barber-Surgeons, Wound Men & John of Arderne",
+      "specTag": "Part 1.2 • War & Individual",
+      "factorTags": [
+        "War",
+        "Role of the Individual",
+        "Communication"
+      ],
+      "q3Compare": "Compare John of Arderne’s 1376 fistula surgery with Ambroise Paré’s 1536 battlefield innovations.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_health_people/l02_b4_john_of_arderne_instruments.jpg",
+      "image": "/images/aqa_health_people/l02_b4_john_of_arderne_instruments.jpg",
+      "caption": "Original English manuscript from John of Arderne’s Practica showing his specialist instruments for operating on painful anal abscesses (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_1_medieval.svg",
+      "mapCaption": "Reference Map: Medieval British Medicine & Public Health — Canterbury, St Bartholomew’s, St Leonard’s, Melcombe Regis, Oxford & Newark (c1000–c1500).",
+      "catalyst": "Constant warfare in the Hundred Years’ War exposed English surgeons to horrific arrow and riding injuries.",
+      "turningPoint": "John of Arderne brewed a painkilling ointment, achieved over 50% survival on anal fistulas, wrote Practica (1376), and co-founded the Guild of Surgeons.",
+      "impact": "Proved hands-on skill beat blind textbook obedience—yet without anaesthetics or germ theory, most surgery stayed risky.",
+      "bridgeToNext": "Outside battlefields, monasteries built England’s earliest hospitals and clean waterworks.",
+      "keyAgents": [
+        "John of Arderne",
+        "Barber-Surgeons",
+        "Wise Women & Apothecaries"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cauterisation",
+          "definition": "Sealing bleeding wounds by pressing red-hot irons or boiling oil onto torn flesh, causing severe pain and shock."
+        },
+        {
+          "term": "Wound Man",
+          "definition": "An illustrated surgical chart mapping common battlefield sword, arrow, and club injuries to guide emergency wound care."
+        },
+        {
+          "term": "John of Arderne",
+          "definition": "Fourteenth-century English master surgeon who wrote Practica, devised a painkilling ointment, and pioneered anal fistula surgery."
+        }
+      ],
+      "vocabTerms": [
+        "Cauterisation",
+        "Wound Man",
+        "John of Arderne"
+      ],
+      "stageQuestion": "Why was John of Arderne such an unusual and successful medieval surgeon?"
+    },
+    {
+      "id": "aqa_health_people_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "kt1",
+      "stream": "individuals_institutions",
+      "date": "1123–1500",
+      "shortDate": "1123",
+      "shortTitle": "1,100 Christian Hospitals",
+      "title": "Christian Hospitals (\"Care, Not Cure\") & Roger Bacon’s Limits",
+      "specTag": "Part 1.3 • Superstition & Religion",
+      "factorTags": [
+        "Superstition & Religion"
+      ],
+      "q3Compare": "Compare medieval monastic care-not-cure infirmaries with 1700s Guy’s Hospital and the 1948 NHS.",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_health_people/l03_b2_hotel_dieu_infirmary.jpg",
+      "image": "/images/aqa_health_people/l03_b2_hotel_dieu_infirmary.jpg",
+      "caption": "Medieval infirmary ward where nuns provided rest, warmth, food, and prayer—focusing on care rather than surgical cure (Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_1_medieval.svg",
+      "mapCaption": "Reference Map: Medieval British Medicine & Public Health — Canterbury, St Bartholomew’s, St Leonard’s, Melcombe Regis, Oxford & Newark (c1000–c1500).",
+      "catalyst": "Christian charity funded over 1,100 English hospitals including St Bartholomew’s (1123) and St Leonard’s in York.",
+      "turningPoint": "Monks and nuns provided clean linen, broth, rest, and prayer while excluding contagious sufferers—yet the Church restricted dissection and jailed Roger Bacon.",
+      "impact": "Showed religion was double-edged: compassionate care paired with strict blocks on questioning Galen.",
+      "bridgeToNext": "Inside abbeys themselves, monks engineered Britain’s cleanest medieval water systems.",
+      "keyAgents": [
+        "Monks & Nuns",
+        "Roger Bacon",
+        "Leper Houses"
+      ],
+      "keyTerms": [
+        {
+          "term": "Leper houses",
+          "definition": "Isolated Christian hospices (lazar houses) built outside medieval towns to house and separate people suffering from leprosy."
+        },
+        {
+          "term": "King’s ordinances",
+          "definition": "Royal commands, such as Edward III’s 1349 decree and the 1388 Statute of Cambridge, ordering towns to clean streets and rivers."
+        }
+      ],
+      "vocabTerms": [
+        "Leper houses",
+        "King’s ordinances"
+      ],
+      "stageQuestion": "How did medieval Christian hospitals care for the sick?"
+    },
+    {
+      "id": "aqa_health_people_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "kt1",
+      "stream": "public_health",
+      "date": "c1165",
+      "shortDate": "1165",
+      "shortTitle": "Canterbury Monastic Pipes",
+      "title": "Monastic Hygiene Systems vs Crowded Medieval Town Sanitation",
+      "specTag": "Part 1.3 • Public Health Contrast",
+      "factorTags": [
+        "Superstition & Religion",
+        "Science & Technology"
+      ],
+      "q3Compare": "Compare Canterbury’s 1165 monastic conduits with medieval town cesspits and Victorian 1840s slums.",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_health_people/l03_b3_canterbury_waterworks_1165.jpg",
+      "image": "/images/aqa_health_people/l03_b3_canterbury_waterworks_1165.jpg",
+      "caption": "The 1165 Canterbury Priory waterworks plan mapping lead freshwater pipes, settling tanks, and separate sewage drains (Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_1_medieval.svg",
+      "mapCaption": "Reference Map: Medieval British Medicine & Public Health — Canterbury, St Bartholomew’s, St Leonard’s, Melcombe Regis, Oxford & Newark (c1000–c1500).",
+      "catalyst": "Wealthy abbeys stood beside fast rivers and linked physical cleanliness directly to godliness.",
+      "turningPoint": "Canterbury Priory’s 1165 plan mapped lead pipes, settling tanks, lavatorium wash-basins, and flushing rere-dorters—contrasting starkly with leaking town cesspits.",
+      "impact": "Proved medieval engineers possessed real sanitary skill, even while underfunded town rakers and gong farmers struggled.",
+      "bridgeToNext": "All medieval beliefs and towns were soon overwhelmed by Europe’s deadliest pandemic.",
+      "keyAgents": [
+        "Christ Church Priory Monks",
+        "Town Rakers",
+        "Gong Farmers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Monastic hygiene",
+          "definition": "Advanced abbey sanitation systems including lead water conduits, settling tanks, lavatorium washrooms, and flushing latrines."
+        },
+        {
+          "term": "Rere-dorter",
+          "definition": "A medieval monastery’s communal latrine block built over a diverted stream to flush sewage cleanly away."
+        },
+        {
+          "term": "Lavatorium",
+          "definition": "The washing room inside a medieval monastery supplied with piped fresh water where monks washed before meals."
+        },
+        {
+          "term": "Cesspits",
+          "definition": "Stone- or wood-lined pits dug under medieval town houses to hold human sewage, which frequently leaked into nearby wells."
+        }
+      ],
+      "vocabTerms": [
+        "Monastic hygiene",
+        "Rere-dorter",
+        "Lavatorium",
+        "Cesspits"
+      ],
+      "stageQuestion": "Why were monastic hygiene systems so much cleaner than medieval towns?"
+    },
+    {
+      "id": "aqa_health_people_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "kt1",
+      "stream": "disease_infection",
+      "date": "Jun 1348–50",
+      "shortDate": "1348",
+      "shortTitle": "Black Death Strikes Britain",
+      "title": "Arrival of the Black Death (1348–50): Flagellants, Posies & Quarantine",
+      "specTag": "Part 1.4 • Black Death",
+      "factorTags": [
+        "Superstition & Religion",
+        "Government"
+      ],
+      "q3Compare": "Compare 1348 Black Death responses (flagellants, posies) with 1665 Great Plague Lord Mayor’s Orders and 2020 COVID-19.",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_health_people/l04_b3_flagellants_1349.jpg",
+      "image": "/images/aqa_health_people/l04_b3_flagellants_1349.jpg",
+      "caption": "The Flagellants of Tournai (1349) marching barefoot and whipping themselves publicly to beg God to end the Black Death (Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_1_medieval.svg",
+      "mapCaption": "Reference Map: Medieval British Medicine & Public Health — Canterbury, St Bartholomew’s, St Leonard’s, Melcombe Regis, Oxford & Newark (c1000–c1500).",
+      "catalyst": "Rat fleas aboard trading ships landed bubonic and pneumonic plague at Melcombe Regis in June 1348.",
+      "turningPoint": "Blaming God, 1345 planets, and miasma, Britons turned to flagellants, herbal posies, lancing buboes, and early 40-day quarantine.",
+      "impact": "Killed 30–40% of Britain’s population (1.5–2m), triggering labour shortages, higher wages, and the 1381 Peasants’ Revolt.",
+      "bridgeToNext": "Alarmed monarchs issued royal ordinances trying to clean filthy urban streets.",
+      "keyAgents": [
+        "Flagellants",
+        "Parish Priests",
+        "Surviving Peasants"
+      ],
+      "keyTerms": [
+        {
+          "term": "Black Death",
+          "definition": "Catastrophic pandemic of bubonic and pneumonic plague that struck Britain in 1348–1350, killing 30–40% of the population."
+        },
+        {
+          "term": "Buboes",
+          "definition": "Painful, apple-sized dark swellings in the armpits and groin that marked bubonic plague infection."
+        },
+        {
+          "term": "Flagellants",
+          "definition": "Religious zealots who marched between towns whipping themselves publicly to beg God to end the Black Death."
+        },
+        {
+          "term": "Quarantine",
+          "definition": "Isolating ships, travellers, or infected households (often for forty days) to stop contagious disease spreading."
+        }
+      ],
+      "vocabTerms": [
+        "Black Death",
+        "Buboes",
+        "Flagellants",
+        "Quarantine"
+      ],
+      "stageQuestion": "How did medieval people use religious actions to stop the plague?"
+    },
+    {
+      "id": "aqa_health_people_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "kt1",
+      "stream": "public_health",
+      "date": "1349 & 1388",
+      "shortDate": "1388",
+      "shortTitle": "1388 Statute of Cambridge",
+      "title": "Edward III’s Ordinances & Parliament’s 1388 Statute of Cambridge",
+      "specTag": "Part 1.3 • Medieval Government",
+      "factorTags": [
+        "Government"
+      ],
+      "q3Compare": "Compare the weak 1388 Statute of Cambridge with the voluntary 1848 and compulsory 1875 Public Health Acts.",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_health_people/l03_banner_monastic_hospital.jpg",
+      "image": "/images/aqa_health_people/l03_banner_monastic_hospital.jpg",
+      "caption": "Interior of the medieval monastic hospital ward at Hôtel-Dieu, Paris, where religious sisters cared for the sick (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_1_medieval.svg",
+      "mapCaption": "Reference Map: Medieval British Medicine & Public Health — Canterbury, St Bartholomew’s, St Leonard’s, Melcombe Regis, Oxford & Newark (c1000–c1500).",
+      "catalyst": "Plague stench and rotting butchers’ waste pushed kings and Parliament into early sanitary legislation.",
+      "turningPoint": "Edward III’s 1349 writ ordered London streets cleared, and the 1388 Statute of Cambridge fined anyone dumping animal guts into town rivers.",
+      "impact": "Without regular local taxes, sanitary inspectors, or germ theory, enforcement faded once epidemics passed.",
+      "bridgeToNext": "From 1500, printing and Renaissance curiosity finally cracked Galen’s 1,300-year monopoly.",
+      "keyAgents": [
+        "King Edward III",
+        "English Parliament",
+        "Medieval Town Councils"
+      ],
+      "keyTerms": [
+        {
+          "term": "King’s ordinances",
+          "definition": "Royal commands, such as Edward III’s 1349 decree and the 1388 Statute of Cambridge, ordering towns to clean streets and rivers."
+        },
+        {
+          "term": "Rakers",
+          "definition": "Workers hired by medieval town councils to sweep street dung, mud, and rubbish into carts and dump it outside town walls."
+        },
+        {
+          "term": "Gong farmers",
+          "definition": "Night-time labourers employed in medieval towns to dig out overflowing cesspits and carry away human waste."
+        }
+      ],
+      "vocabTerms": [
+        "King’s ordinances",
+        "Rakers",
+        "Gong farmers"
+      ],
+      "stageQuestion": "Why did medieval town councils and king’s ordinances achieve only limited success?"
+    },
+    {
+      "id": "aqa_health_people_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "kt2",
+      "stream": "surgery_anatomy",
+      "date": "1543",
+      "shortDate": "1543",
+      "shortTitle": "Vesalius Rebuilds Anatomy",
+      "title": "Gutenberg’s Printing Press & Andreas Vesalius’s Fabric of the Human Body",
+      "specTag": "Part 2.1 • Communication & Individual",
+      "factorTags": [
+        "Communication",
+        "Role of the Individual",
+        "Science & Technology"
+      ],
+      "q3Compare": "Compare Vesalius’s 1543 human dissections with medieval university lectures reading Galen aloud.",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_health_people/l05_b2_vesalius_muscle_man.jpg",
+      "image": "/images/aqa_health_people/l05_b2_vesalius_muscle_man.jpg",
+      "caption": "Detailed muscle-man woodcut from Andreas Vesalius’s On the Fabric of the Human Body (1543), drawn directly from human dissection (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_2_renaissance.svg",
+      "mapCaption": "Reference Map: Renaissance & Enlightenment Medicine — London (Harvey, 1665 Plague, Guy’s, Coram, Hunter), Edinburgh & Berkeley (c1500–c1800).",
+      "catalyst": "Renaissance questioning and Gutenberg’s movable-type printing press freed medical books from monastic copying.",
+      "turningPoint": "Dissecting executed criminals at Padua, Andreas Vesalius published On the Fabric of the Human Body (1543), exposing over 300 errors in Galen’s animal anatomy.",
+      "impact": "Shattered blind loyalty to ancient books and made direct visual dissection the foundation of European anatomy.",
+      "bridgeToNext": "On Renaissance battlefields, war and chance reshaped surgical wound care simultaneously.",
+      "keyAgents": [
+        "Andreas Vesalius",
+        "Johannes Gutenberg",
+        "Thomas Geminus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Printing press",
+          "definition": "Gutenberg’s movable-type invention that reproduced accurate, affordable medical books and diagrams rapidly across Europe."
+        },
+        {
+          "term": "Andreas Vesalius",
+          "definition": "Renaissance anatomist whose 1543 human-dissection book On the Fabric of the Human Body exposed over 300 Galenic errors."
+        }
+      ],
+      "vocabTerms": [
+        "Printing press",
+        "Andreas Vesalius"
+      ],
+      "stageQuestion": "How did Andreas Vesalius challenge Galen’s ideas about human anatomy?"
+    },
+    {
+      "id": "aqa_health_people_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "kt2",
+      "stream": "surgery_anatomy",
+      "date": "1536–1575",
+      "shortDate": "1536",
+      "shortTitle": "Paré: Ointment & Ligatures",
+      "title": "Ambroise Paré’s Battlefield Ointment, Silk Ligatures & Prosthetics",
+      "specTag": "Part 2.1 • War & Chance",
+      "factorTags": [
+        "War",
+        "Chance",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare Paré’s 1536 battlefield innovations with medieval cauterisation and WWI Gillies/McIndoe surgery.",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_health_people/l05_b3_ambroise_pare.jpg",
+      "image": "/images/aqa_health_people/l05_b3_ambroise_pare.jpg",
+      "caption": "Engraved portrait of French army surgeon Ambroise Paré aged 45, whose battlefield discoveries transformed Renaissance surgery (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_2_renaissance.svg",
+      "mapCaption": "Reference Map: Renaissance & Enlightenment Medicine — London (Harvey, 1665 Plague, Guy’s, Coram, Hunter), Edinburgh & Berkeley (c1500–c1800).",
+      "catalyst": "Gunpowder warfare at the 1536 Siege of Turin caused Paré to run out of boiling elderberry oil by chance.",
+      "turningPoint": "Paré improvised an egg-yolk, rose-oil, and turpentine ointment that healed wounds cleanly, replaced hot cautery with silk ligatures, and designed mechanical limbs.",
+      "impact": "Published in Works on Surgery (1575), Paré eased patient agony—though unwashed silk still risked wound infection.",
+      "bridgeToNext": "Next, an English royal physician overturned Galen’s theory of how blood worked.",
+      "keyAgents": [
+        "Ambroise Paré",
+        "Renaissance Army Surgeons"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ambroise Paré",
+          "definition": "French army surgeon who replaced boiling oil with soothing ointment (1536), used silk ligatures instead of cautery, and designed prosthetics."
+        },
+        {
+          "term": "Ligatures",
+          "definition": "Silk threads tied tightly around severed arteries and veins to stop bleeding instead of burning wounds with hot irons."
+        }
+      ],
+      "vocabTerms": [
+        "Ambroise Paré",
+        "Ligatures"
+      ],
+      "stageQuestion": "How did war and chance help Ambroise Paré transform surgery?"
+    },
+    {
+      "id": "aqa_health_people_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "kt2",
+      "stream": "surgery_anatomy",
+      "date": "1628 & 1660",
+      "shortDate": "1628",
+      "shortTitle": "Harvey & Royal Society",
+      "title": "William Harvey’s Blood Circulation (1628) & the Royal Society (1660)",
+      "specTag": "Part 2.1 • Science & Method",
+      "factorTags": [
+        "Science & Technology",
+        "Role of the Individual",
+        "Communication"
+      ],
+      "q3Compare": "Compare Harvey’s 1628 scientific method with John Hunter’s 1785 experiments and Pasteur’s 1861 flasks.",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_health_people/l05_b4_harvey_circulation.jpg",
+      "image": "/images/aqa_health_people/l05_b4_harvey_circulation.jpg",
+      "caption": "Dr William Harvey demonstrating his physiological heart experiments to his royal patron King Charles I (Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_2_renaissance.svg",
+      "mapCaption": "Reference Map: Renaissance & Enlightenment Medicine — London (Harvey, 1665 Plague, Guy’s, Coram, Hunter), Edinburgh & Berkeley (c1500–c1800).",
+      "catalyst": "Mechanical water pumps and Fabricius’s vein valves inspired Harvey to measure heart output mathematically.",
+      "turningPoint": "De Motu Cordis (1628) proved the heart pumped one fixed blood supply in a closed loop; in 1660 London’s Royal Society championed experimental science.",
+      "impact": "Conservative doctors mocked Harvey and bleeding continued, yet Malpighi spotted capillaries (1661) and modern physiology was born.",
+      "bridgeToNext": "Yet when plague returned to London in 1665, everyday medical cures still lagged far behind.",
+      "keyAgents": [
+        "William Harvey",
+        "King Charles II",
+        "Robert Hooke"
+      ],
+      "keyTerms": [
+        {
+          "term": "Royal Society",
+          "definition": "British scientific society founded in London in 1660 (motto: Nullius in verba) to promote experiments and share discoveries."
+        },
+        {
+          "term": "Scientific method",
+          "definition": "Investigating nature through direct observation, repeatable experiments, and measurement rather than blind trust in old books."
+        },
+        {
+          "term": "William Harvey",
+          "definition": "English physician who published De Motu Cordis (1628), proving the heart pumps one continuous supply of blood around the body."
+        }
+      ],
+      "vocabTerms": [
+        "Royal Society",
+        "Scientific method",
+        "William Harvey"
+      ],
+      "stageQuestion": "How did William Harvey prove that blood circulates around the body?"
+    },
+    {
+      "id": "aqa_health_people_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "kt2",
+      "stream": "disease_infection",
+      "date": "1665",
+      "shortDate": "1665",
+      "shortTitle": "Great Plague & Mayor Orders",
+      "title": "Great Plague of London (1665), Plague Doctors & Lord Mayor’s Orders",
+      "specTag": "Part 2.2 • Continuity & Local Action",
+      "factorTags": [
+        "Government",
+        "Superstition & Religion"
+      ],
+      "q3Compare": "Compare 1665 Lord Mayor’s Orders (red crosses, searchers, bans) with 1348 Black Death and 1854 cholera.",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_health_people/l06_b4_bill_of_mortality_1665.jpg",
+      "image": "/images/aqa_health_people/l06_b4_bill_of_mortality_1665.jpg",
+      "caption": "The 1665 London General Bill of Mortality listing 68,596 recorded plague deaths—compiled by parish searchers under city orders (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_2_renaissance.svg",
+      "mapCaption": "Reference Map: Renaissance & Enlightenment Medicine — London (Harvey, 1665 Plague, Guy’s, Coram, Hunter), Edinburgh & Berkeley (c1500–c1800).",
+      "catalyst": "A scorching summer brought bubonic plague back to London, killing up to 100,000 citizens in 1665.",
+      "turningPoint": "Beliefs stayed stuck on miasma and beak masks, yet the Lord Mayor enforced strict 40-day red-cross quarantine, female searchers, crowd bans, and animal culls.",
+      "impact": "Showed stronger local government organisation than 1348—even while slaughtering cats and dogs helped plague rats thrive.",
+      "bridgeToNext": "Outside epidemics, Enlightenment charity rebuilt Britain’s hospital system in the 1700s.",
+      "keyAgents": [
+        "Lord Mayor of London",
+        "Female Searchers",
+        "Thomas Sydenham"
+      ],
+      "keyTerms": [
+        {
+          "term": "Quackery",
+          "definition": "The unregulated sale of fake or exaggerated miracle cures by untrained travelling salesmen at markets and via newspapers."
+        },
+        {
+          "term": "Patent medicines",
+          "definition": "Branded commercial cure-alls like Daffy’s Elixir often laced with alcohol or opium that numbed pain without curing disease."
+        },
+        {
+          "term": "Plague doctors",
+          "definition": "Civic doctors hired during 1600s outbreaks who wore waxed coats and herb-stuffed beak masks to keep away miasma."
+        }
+      ],
+      "vocabTerms": [
+        "Quackery",
+        "Patent medicines",
+        "Plague doctors"
+      ],
+      "stageQuestion": "How did London’s 1665 Lord Mayor’s orders go further than 1348 rules?"
+    },
+    {
+      "id": "aqa_health_people_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "kt2",
+      "stream": "individuals_institutions",
+      "date": "1724–1741",
+      "shortDate": "1741",
+      "shortTitle": "Voluntary Hospitals & Coram",
+      "title": "Voluntary Hospitals (Guy’s 1724) & Thomas Coram’s Foundling Hospital (1741)",
+      "specTag": "Part 2.2 • Enlightenment Charity",
+      "factorTags": [
+        "Role of the Individual",
+        "Individuals & Institutions"
+      ],
+      "q3Compare": "Compare 1700s voluntary curing/teaching hospitals with medieval prayer hospices and the 1948 NHS.",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_health_people/l06_b5_foundling_hospital_coram.jpg",
+      "image": "/images/aqa_health_people/l06_b5_foundling_hospital_coram.jpg",
+      "caption": "Eighteenth-century engraving of Thomas Coram’s Foundling Hospital in London (opened 1741), caring for abandoned infants and children (Wellcome Collection, Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_2_renaissance.svg",
+      "mapCaption": "Reference Map: Renaissance & Enlightenment Medicine — London (Harvey, 1665 Plague, Guy’s, Coram, Hunter), Edinburgh & Berkeley (c1500–c1800).",
+      "catalyst": "Wealthy merchants and philanthropists moved to replace monastic hospices destroyed by Henry VIII while quackery boomed.",
+      "turningPoint": "Private donors opened Guy’s Hospital (1724), St George’s (1733), and Captain Thomas Coram’s Foundling Hospital (1741) for abandoned babies.",
+      "impact": "Transformed British hospitals from religious rest homes into medical centres dedicated to curing patients and training ward students.",
+      "bridgeToNext": "Inside these new hospital wards, British surgery began rising into a respected scientific profession.",
+      "keyAgents": [
+        "Thomas Guy",
+        "Captain Thomas Coram",
+        "Hospital Students"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lord Mayor’s orders",
+          "definition": "Strict 1665 London rules imposing 40-day red-cross house quarantine, watchmen, crowd bans, street fires, and animal culls."
+        },
+        {
+          "term": "Voluntary hospitals",
+          "definition": "Eighteenth-century hospitals such as Guy’s (1724) funded by wealthy private subscribers to cure sick patients and train doctors."
+        },
+        {
+          "term": "Foundling Hospital",
+          "definition": "London charity hospital opened by Captain Thomas Coram in 1741 to rescue, nurse, and educate abandoned babies."
+        }
+      ],
+      "vocabTerms": [
+        "Lord Mayor’s orders",
+        "Voluntary hospitals",
+        "Foundling Hospital"
+      ],
+      "stageQuestion": "How did eighteenth-century voluntary hospitals change British healthcare?"
+    },
+    {
+      "id": "aqa_health_people_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "kt2",
+      "stream": "surgery_anatomy",
+      "date": "1745–1793",
+      "shortDate": "1785",
+      "shortTitle": "John Hunter’s Scientific Surgery",
+      "title": "1745 Company of Surgeons, John Hunter’s 1785 Operation & 14,000 Specimens",
+      "specTag": "Part 2.3 • Surgical Science",
+      "factorTags": [
+        "Role of the Individual",
+        "Science & Technology"
+      ],
+      "q3Compare": "Compare John Hunter’s 1785 limb-saving surgery with Joseph Lister’s 1865 antiseptics and modern keyhole surgery.",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_health_people/l07_b2_john_hunter_portrait.jpg",
+      "image": "/images/aqa_health_people/l07_b2_john_hunter_portrait.jpg",
+      "caption": "Portrait of John Hunter (1728–1793) after Sir Joshua Reynolds, surrounded by the anatomical drawings and specimens that defined his scientific surgery (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_2_renaissance.svg",
+      "mapCaption": "Reference Map: Renaissance & Enlightenment Medicine — London (Harvey, 1665 Plague, Guy’s, Coram, Hunter), Edinburgh & Berkeley (c1500–c1800).",
+      "catalyst": "Surgeons split from barbers in 1745 (Royal College, 1800) as Scottish anatomist John Hunter championed \"Don’t think, try.\"",
+      "turningPoint": "Using animal experiments, Hunter saved a coachman’s leg from a knee aneurysm in 1785, amassed 14,000 specimens, and mentored Edward Jenner.",
+      "impact": "Elevated surgery into a respected science—yet without anaesthetics or germ theory, operations remained agonising and women were excluded.",
+      "bridgeToNext": "Hunter’s most famous pupil soon applied experimental proof to conquer Britain’s deadliest virus.",
+      "keyAgents": [
+        "John Hunter",
+        "Company of Surgeons",
+        "Resurrection Men"
+      ],
+      "keyTerms": [
+        {
+          "term": "Company of Surgeons",
+          "definition": "Independent professional guild formed in 1745 when London surgeons broke away from barbers; became the Royal College of Surgeons in 1800."
+        },
+        {
+          "term": "John Hunter",
+          "definition": "Scottish Enlightenment anatomist and surgeon (1728–1793) who pioneered scientific surgery, built a 14,000-specimen museum, and trained Edward Jenner."
+        },
+        {
+          "term": "Scientific surgery",
+          "definition": "Basing operations on careful anatomical knowledge, observation, and repeatable experiments rather than guesswork or habit."
+        }
+      ],
+      "vocabTerms": [
+        "Company of Surgeons",
+        "John Hunter",
+        "Scientific surgery"
+      ],
+      "stageQuestion": "How did John Hunter pioneer scientific surgery in eighteenth-century Britain?"
+    },
+    {
+      "id": "aqa_health_people_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "kt2",
+      "stream": "disease_infection",
+      "date": "14 May 1796",
+      "shortDate": "1796",
+      "shortTitle": "Jenner’s Smallpox Vaccine",
+      "title": "Edward Jenner’s Cowpox Vaccination (1796) & 1853 Compulsory Act",
+      "specTag": "Part 2.4 • Prevention Revolution",
+      "factorTags": [
+        "Role of the Individual",
+        "Government",
+        "Communication"
+      ],
+      "q3Compare": "Compare Jenner’s 1796 one-off cowpox vaccine with Pasteur’s 1880s Germ-Theory vaccines and 2020 COVID-19 vaccines.",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_health_people/l08_b2_sarah_nelmes_cowpox.jpg",
+      "image": "/images/aqa_health_people/l08_b2_sarah_nelmes_cowpox.jpg",
+      "caption": "Plate from Edward Jenner’s 1798 Inquiry depicting cowpox blisters on the hand of milkmaid Sarah Nelmes, source of the 1796 vaccination matter (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_2_renaissance.svg",
+      "mapCaption": "Reference Map: Renaissance & Enlightenment Medicine — London (Harvey, 1665 Plague, Guy’s, Coram, Hunter), Edinburgh & Berkeley (c1500–c1800).",
+      "catalyst": "Lady Mary Montagu’s 1721 Turkish smallpox inoculation still killed 1 in 50 because it used live smallpox.",
+      "turningPoint": "Jenner vaccinated James Phipps with Sarah Nelmes’s mild cowpox (1796); despite Gillray’s satire and inoculator backlash, Parliament funded clinics and passed the 1853 compulsory Act.",
+      "impact": "Created the world’s first safe vaccine, cracked Victorian laissez-faire, and launched smallpox’s global eradication (1980).",
+      "bridgeToNext": "By 1800, Britain stood on the brink of a total revolution in surgery, microbiology, and public health.",
+      "keyAgents": [
+        "Edward Jenner",
+        "Lady Mary Montagu",
+        "James Phipps & Sarah Nelmes"
+      ],
+      "keyTerms": [
+        {
+          "term": "Inoculation",
+          "definition": "Scratching live pus from a mild smallpox sore into a healthy arm (variolation) to build immunity; effective yet risky."
+        },
+        {
+          "term": "Edward Jenner",
+          "definition": "Gloucestershire doctor (1749–1823) who proved cowpox vaccination prevented smallpox on James Phipps in 1796."
+        },
+        {
+          "term": "Vaccination",
+          "definition": "Infecting a person with harmless cowpox (from Latin vacca, cow) to create safe lifelong immunity against deadly smallpox."
+        },
+        {
+          "term": "Compulsory Vaccination Act",
+          "definition": "The 1853 law legally requiring all British infants to be vaccinated against smallpox, breaking Victorian laissez-faire."
+        }
+      ],
+      "vocabTerms": [
+        "Inoculation",
+        "Edward Jenner",
+        "Vaccination",
+        "Compulsory Vaccination Act"
+      ],
+      "stageQuestion": "How did Edward Jenner discover and test cowpox vaccination in 1796?"
+    },
+    {
+      "id": "aqa_health_people_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "kt3",
+      "stream": "public_health",
+      "date": "1831–1848",
+      "shortDate": "1842",
+      "shortTitle": "Cholera, Chadwick & 1848 Act",
+      "title": "Industrial Slums, Cholera, Chadwick’s 1842 Report & 1848 Public Health Act",
+      "specTag": "Part 3.3 • Industrial Crisis",
+      "factorTags": [
+        "Role of the Individual",
+        "Government",
+        "Communication"
+      ],
+      "q3Compare": "Compare 1840s industrial slum sanitation with medieval towns and 1900s Booth/Rowntree poverty.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_health_people/l11_b3_chadwick_report_1842.jpg",
+      "image": "/images/aqa_health_people/l11_b3_chadwick_report_1842.jpg",
+      "caption": "Title page of Edwin Chadwick’s landmark 1842 Report on the Sanitary Condition of the Labouring Population—a national bestseller selling over 10,000 copies (Wellcome Collection, Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_3_nineteenth.svg",
+      "mapCaption": "Reference Map: Nineteenth-Century Medical & Sanitary Revolution — Sunderland (1831 Cholera), Manchester, Edinburgh (Simpson), Glasgow (Lister), Soho & Crossness (c1800–c1900).",
+      "catalyst": "Rapid factory crowding packed workers into damp back-to-back slums where 1831 and 1848 cholera waves killed tens of thousands.",
+      "turningPoint": "Edwin Chadwick’s 1842 Report proved filth raised poor rates, leading to the 1848 Public Health Act—yet voluntary loopholes let the \"Dirty Party\" sack him in 1854.",
+      "impact": "Exposed the fatal weakness of Victorian laissez-faire and proved voluntary sanitary laws could not clean Britain.",
+      "bridgeToNext": "Just weeks after Chadwick’s sacking, a Soho doctor exposed cholera’s true killer.",
+      "keyAgents": [
+        "Edwin Chadwick",
+        "The Dirty Party",
+        "Industrial Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Back-to-back housing",
+          "definition": "Cheap, cramped Victorian working-class terraces sharing three walls with poor ventilation, damp cellars, and shared outdoor privies."
+        },
+        {
+          "term": "Cholera",
+          "definition": "Deadly waterborne bacterial disease causing severe dehydration and blue skin, striking Britain in 1831–32, 1848–49, and 1853–54."
+        },
+        {
+          "term": "Edwin Chadwick",
+          "definition": "Poor Law reformer whose 1842 Sanitary Report proved urban filth caused poverty and urged clean piped water and sewers."
+        },
+        {
+          "term": "1848 Public Health Act",
+          "definition": "Britain’s first national public health law, creating a Central Board of Health yet leaving local sanitary action largely voluntary."
+        }
+      ],
+      "vocabTerms": [
+        "Back-to-back housing",
+        "Cholera",
+        "Edwin Chadwick",
+        "1848 Public Health Act"
+      ],
+      "stageQuestion": "What did Edwin Chadwick argue in his 1842 Report, and why was it persuasive?"
+    },
+    {
+      "id": "aqa_health_people_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "kt3",
+      "stream": "surgery_anatomy",
+      "date": "1847–1853",
+      "shortDate": "1847",
+      "shortTitle": "Simpson & Chloroform",
+      "title": "James Simpson’s Chloroform (1847), John Snow’s Inhaler & Queen Victoria",
+      "specTag": "Part 3.2 • Anaesthetics",
+      "factorTags": [
+        "Chance",
+        "Role of the Individual",
+        "Science & Technology"
+      ],
+      "q3Compare": "Compare 1847 chloroform conquering pain with medieval herbal sponges and 1865 carbolic acid conquering sepsis.",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_health_people/l09_b2_simpson_chloroform_1847.jpg",
+      "image": "/images/aqa_health_people/l09_b2_simpson_chloroform_1847.jpg",
+      "caption": "James Simpson and his assistants discovering chloroform’s knockout effect around his Edinburgh dining table in November 1847 (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_3_nineteenth.svg",
+      "mapCaption": "Reference Map: Nineteenth-Century Medical & Sanitary Revolution — Sunderland (1831 Cholera), Manchester, Edinburgh (Simpson), Glasgow (Lister), Soho & Crossness (c1800–c1900).",
+      "catalyst": "Early 1846 ether burned lungs and risked explosions near Victorian operating-theatre candles.",
+      "turningPoint": "James Simpson discovered smooth chloroform in 1847; after Hannah Greener’s 1848 death, John Snow’s inhaler and Queen Victoria’s 1853 birth secured acceptance.",
+      "impact": "Conquered surgical pain—yet paradoxically triggered the deadly \"Black Period of Surgery\" as deeper cuts spread infection.",
+      "bridgeToNext": "Meanwhile, John Snow also solved London’s deadly Soho cholera mystery.",
+      "keyAgents": [
+        "James Simpson",
+        "Dr John Snow",
+        "Queen Victoria"
+      ],
+      "keyTerms": [
+        {
+          "term": "Anaesthetics",
+          "definition": "Pain-blocking drugs such as ether and chloroform that rendered surgical patients unconscious and stopped surgical shock."
+        },
+        {
+          "term": "Chloroform",
+          "definition": "Smooth, non-flammable anaesthetic discovered by James Simpson in Edinburgh in 1847 and endorsed by Queen Victoria in 1853."
+        },
+        {
+          "term": "Black Period of Surgery",
+          "definition": "The 1850s–1860s when anaesthetics let surgeons attempt longer, deeper operations with dirty hands, causing infection deaths to rise."
+        }
+      ],
+      "vocabTerms": [
+        "Anaesthetics",
+        "Chloroform",
+        "Black Period of Surgery"
+      ],
+      "stageQuestion": "How did Simpson, Snow, and Queen Victoria establish chloroform, and what followed?"
+    },
+    {
+      "id": "aqa_health_people_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "kt3",
+      "stream": "public_health",
+      "date": "Aug–Sep 1854",
+      "shortDate": "1854",
+      "shortTitle": "John Snow: Broad St Pump",
+      "title": "Dr John Snow’s 1854 Broad Street Pump Spot Map & Grand Experiment",
+      "specTag": "Part 3.3 • Epidemiology",
+      "factorTags": [
+        "Role of the Individual",
+        "Science & Technology"
+      ],
+      "q3Compare": "Compare John Snow’s 1854 statistical mapping with Edwin Chadwick’s 1842 miasma report and Koch’s 1883 cholera microbe.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
+      "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
+      "caption": "Dr John Snow’s iconic 1854 Soho spot map plotting cholera deaths in black bars clustered tightly around the contaminated Broad Street water pump (Wellcome Collection, Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_3_nineteenth.svg",
+      "mapCaption": "Reference Map: Nineteenth-Century Medical & Sanitary Revolution — Sunderland (1831 Cholera), Manchester, Edinburgh (Simpson), Glasgow (Lister), Soho & Crossness (c1800–c1900).",
+      "catalyst": "Cholera killed over 500 Soho residents in ten days while authorities still insisted miasma caused it.",
+      "turningPoint": "Plotting deaths on his spot map around the Broad Street pump, Snow had the handle removed, exposed a leaking cesspit, and proved Southwark & Vauxhall water killed 14x faster.",
+      "impact": "Proved cholera was waterborne seven years before Germ Theory—though Parliament ignored him until Pasteur arrived.",
+      "bridgeToNext": "Four summers later, a scorching heatwave forced Westminster itself to act.",
+      "keyAgents": [
+        "Dr John Snow",
+        "Soho Residents",
+        "Lion Brewery Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "John Snow",
+          "definition": "London doctor (1813–1858) who proved cholera spread through polluted water via his 1854 Soho Broad Street pump investigation."
+        },
+        {
+          "term": "Broad Street pump",
+          "definition": "Contaminated Soho drinking pump whose handle John Snow had removed in September 1854 after mapping 500 clustered cholera deaths."
+        }
+      ],
+      "vocabTerms": [
+        "John Snow",
+        "Broad Street pump"
+      ],
+      "stageQuestion": "How did John Snow prove cholera was waterborne in 1854, and why was he ignored?"
+    },
+    {
+      "id": "aqa_health_people_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "kt3",
+      "stream": "public_health",
+      "date": "1858–1865",
+      "shortDate": "1858",
+      "shortTitle": "Great Stink & Bazalgette",
+      "title": "The 1858 Great Stink & Sir Joseph Bazalgette’s London Sewer Network",
+      "specTag": "Part 3.4 • Engineering Triumph",
+      "factorTags": [
+        "Government",
+        "Science & Technology",
+        "Communication"
+      ],
+      "q3Compare": "Compare Bazalgette’s £3m London sewers with Canterbury’s 1165 monastic drains and the 1875 national Act.",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_health_people/l12_b2_bazalgette_sewers_1859.jpg",
+      "image": "/images/aqa_health_people/l12_b2_bazalgette_sewers_1859.jpg",
+      "caption": "Construction of Sir Joseph Bazalgette’s massive oval brick interceptor sewers in East London (1859)—built twice the size required so they still serve London today (Wellcome Collection, Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_3_nineteenth.svg",
+      "mapCaption": "Reference Map: Nineteenth-Century Medical & Sanitary Revolution — Sunderland (1831 Cholera), Manchester, Edinburgh (Simpson), Glasgow (Lister), Soho & Crossness (c1800–c1900).",
+      "catalyst": "In July 1858, raw Thames sewage baked outside Parliament while Punch’s Father Thames cartoon shamed MPs.",
+      "turningPoint": "Parliament approved £3 million in 18 days; Joseph Bazalgette built 83 miles of oval brick interceptor sewers, 1,100 miles of drains, and Abbey Mills & Crossness pumping stations.",
+      "impact": "Permanently separated sewage from drinking water and eliminated cholera from London after 1866.",
+      "bridgeToNext": "Simultaneously, French and German laboratories discovered the invisible cause of infectious disease.",
+      "keyAgents": [
+        "Sir Joseph Bazalgette",
+        "Benjamin Disraeli",
+        "Punch Satirists"
+      ],
+      "keyTerms": [
+        {
+          "term": "Great Stink",
+          "definition": "The scorching summer of 1858 when raw sewage baked in the River Thames outside Parliament, forcing MPs to fund London’s sewers."
+        },
+        {
+          "term": "Joseph Bazalgette",
+          "definition": "Chief engineer who designed London’s 83-mile brick interceptor sewer network (1858–1865), ending capital cholera forever."
+        },
+        {
+          "term": "Interceptor sewers",
+          "definition": "Massive underground oval brick tunnels built by Bazalgette beneath the Thames Embankments to carry sewage downriver away from drinking water."
+        }
+      ],
+      "vocabTerms": [
+        "Great Stink",
+        "Joseph Bazalgette",
+        "Interceptor sewers"
+      ],
+      "stageQuestion": "How did Joseph Bazalgette’s London sewer network transform the capital’s health?"
+    },
+    {
+      "id": "aqa_health_people_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "kt3",
+      "stream": "disease_infection",
+      "date": "1861–1883",
+      "shortDate": "1861",
+      "shortTitle": "Pasteur & Koch: Germ Theory",
+      "title": "Louis Pasteur’s Germ Theory (1861), Robert Koch’s Microbes & Vaccines",
+      "specTag": "Part 3.1 • Intellectual Turning Point",
+      "factorTags": [
+        "Science & Technology",
+        "War",
+        "Chance",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare Germ Theory (1861) overturning miasma with Vesalius/Harvey overturning Galen and 1953 DNA explaining heredity.",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
+      "image": "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
+      "caption": "One of Louis Pasteur’s original curved swan-neck glass flasks (1861), which trapped airborne dust and proved broth never decayed spontaneously (Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_3_nineteenth.svg",
+      "mapCaption": "Reference Map: Nineteenth-Century Medical & Sanitary Revolution — Sunderland (1831 Cholera), Manchester, Edinburgh (Simpson), Glasgow (Lister), Soho & Crossness (c1800–c1900).",
+      "catalyst": "French brewers asked Pasteur why beer soured; Franco-Prussian War rivalry then supercharged French vs German science.",
+      "turningPoint": "Pasteur’s swan-neck flasks (1861) proved Germ Theory and unlocked anthrax/rabies vaccines (1881–85), while Koch’s agar plates and dyes isolated anthrax, TB (1882), and cholera (1883).",
+      "impact": "Destroyed 2,000 years of humours and miasma, vindicated Snow and Lister, and launched modern microbiology.",
+      "bridgeToNext": "A Glasgow surgeon immediately turned Pasteur’s theory into life-saving operating-room practice.",
+      "keyAgents": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "John Tyndall"
+      ],
+      "keyTerms": [
+        {
+          "term": "Germ Theory",
+          "definition": "Louis Pasteur’s 1861 proof that invisible living microorganisms cause decay and infectious disease, overturning miasma."
+        },
+        {
+          "term": "Spontaneous generation",
+          "definition": "The mistaken pre-1861 belief that rotting matter magically created microbes as a result of decay rather than its cause."
+        },
+        {
+          "term": "Swan-neck flask",
+          "definition": "Curved-neck glass vessel used by Louis Pasteur in 1861 to trap airborne dust and prove boiled broth stayed sterile without germs."
+        },
+        {
+          "term": "Robert Koch",
+          "definition": "German bacteriologist who pioneered microbe hunting with agar plates and chemical dyes, isolating anthrax (1876), TB (1882), and cholera (1883)."
+        }
+      ],
+      "vocabTerms": [
+        "Germ Theory",
+        "Spontaneous generation",
+        "Swan-neck flask",
+        "Robert Koch"
+      ],
+      "stageQuestion": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?"
+    },
+    {
+      "id": "aqa_health_people_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "kt3",
+      "stream": "surgery_anatomy",
+      "date": "1865–1900",
+      "shortDate": "1865",
+      "shortTitle": "Lister & Aseptic Theatres",
+      "title": "Joseph Lister’s Carbolic Acid (1865), Aseptic Surgery & Women Doctors",
+      "specTag": "Part 3.2 • Antiseptics & Asepsis",
+      "factorTags": [
+        "Science & Technology",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare Lister’s 1865 chemical antiseptics with 1890s steam-sterilised aseptic theatres and 21st-century keyhole robotics.",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_health_people/l09_b3_lister_carbolic_spray.jpg",
+      "image": "/images/aqa_health_people/l09_b3_lister_carbolic_spray.jpg",
+      "caption": "Surgeons operating under Joseph Lister’s carbolic acid steam spray (from W. Watson Cheyne’s 1882 manual; Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_3_nineteenth.svg",
+      "mapCaption": "Reference Map: Nineteenth-Century Medical & Sanitary Revolution — Sunderland (1831 Cholera), Manchester, Edinburgh (Simpson), Glasgow (Lister), Soho & Crossness (c1800–c1900).",
+      "catalyst": "Shocked by 46% amputation gangrene deaths during the Black Period, Joseph Lister read Pasteur’s 1861 paper.",
+      "turningPoint": "Carbolic acid saved Jamie Greenlees (1865) and slashed deaths to 15%; despite fierce opposition, Bergmann’s steam autoclaves (1886) and Halsted’s rubber gloves (1889) built aseptic theatres.",
+      "impact": "Conquered surgical infection as Elizabeth Garrett Anderson (1865) broke male medical college bans for women.",
+      "bridgeToNext": "Armed with Germ Theory and 1867 working-class votes, Parliament finally ended laissez-faire.",
+      "keyAgents": [
+        "Joseph Lister",
+        "Ernst von Bergmann",
+        "Elizabeth Garrett Anderson"
+      ],
+      "keyTerms": [
+        {
+          "term": "Antiseptic surgery",
+          "definition": "Joseph Lister’s 1865 method of using carbolic acid to kill germs on wounds, hands, instruments, and air during operations."
+        },
+        {
+          "term": "Carbolic acid",
+          "definition": "Strong germ-killing chemical adapted from sewage treatment by Joseph Lister in 1865 to slash ward gangrene mortality."
+        },
+        {
+          "term": "Aseptic surgery",
+          "definition": "Late nineteenth-century practice of keeping all germs out of operating theatres beforehand via steam sterilisers, gowns, masks, and gloves."
+        },
+        {
+          "term": "Elizabeth Garrett Anderson",
+          "definition": "Britain’s first qualified female doctor (1865), who fought male college bans and founded London’s New Hospital for Women."
+        }
+      ],
+      "vocabTerms": [
+        "Antiseptic surgery",
+        "Carbolic acid",
+        "Aseptic surgery",
+        "Elizabeth Garrett Anderson"
+      ],
+      "stageQuestion": "How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?"
+    },
+    {
+      "id": "aqa_health_people_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "kt3",
+      "stream": "public_health",
+      "date": "1867 & 1875",
+      "shortDate": "1875",
+      "shortTitle": "Compulsory 1875 Health Act",
+      "title": "1867 Reform Act, Compulsory 1875 Public Health Act & End of Laissez-Faire",
+      "specTag": "Part 3.4 • Compulsory State Duty",
+      "factorTags": [
+        "Government",
+        "Science & Technology"
+      ],
+      "q3Compare": "Compare the compulsory 1875 Public Health Act with the voluntary 1848 Act and the 1948 National Health Service.",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_health_people/l12_b4_disraeli_portrait.jpg",
+      "image": "/images/aqa_health_people/l12_b4_disraeli_portrait.jpg",
+      "caption": "Prime Minister Benjamin Disraeli, whose Conservative ministry passed the compulsory 1875 Public Health Act, Artisans’ Dwellings Act, and Food and Drugs Act (Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_3_nineteenth.svg",
+      "mapCaption": "Reference Map: Nineteenth-Century Medical & Sanitary Revolution — Sunderland (1831 Cholera), Manchester, Edinburgh (Simpson), Glasgow (Lister), Soho & Crossness (c1800–c1900).",
+      "catalyst": "Germ Theory removed scientific excuses while the 1867 Reform Act gave over one million urban working men the vote.",
+      "turningPoint": "Prime Minister Disraeli’s compulsory 1875 Public Health Act forced every council to supply clean water, sewers, rubbish collection, and Medical Officers—backed by slum and food laws.",
+      "impact": "Marked the permanent end of laissez-faire in public health, eliminating cholera and pushing life expectancy toward 50 by 1900.",
+      "bridgeToNext": "Yet clean streets could not feed hungry families or pay medical bills—sparking twentieth-century welfare reform.",
+      "keyAgents": [
+        "Benjamin Disraeli",
+        "Medical Officers of Health",
+        "Joseph Chamberlain"
+      ],
+      "keyTerms": [
+        {
+          "term": "1867 Reform Act",
+          "definition": "Law granting the vote to over one million skilled urban working-class men, forcing political parties to promise sanitary reform."
+        },
+        {
+          "term": "1875 Public Health Act",
+          "definition": "Compulsory law passed by Benjamin Disraeli’s government forcing every council to provide clean water, sewers, rubbish collection, and health officers."
+        },
+        {
+          "term": "Medical Officer of Health",
+          "definition": "Qualified local doctor councils were legally required to employ after 1875 to monitor disease and enforce sanitary standards."
+        },
+        {
+          "term": "End of laissez-faire",
+          "definition": "The decisive late Victorian shift in which Parliament accepted a permanent state duty to protect citizens’ public health."
+        }
+      ],
+      "vocabTerms": [
+        "1867 Reform Act",
+        "1875 Public Health Act",
+        "Medical Officer of Health",
+        "End of laissez-faire"
+      ],
+      "stageQuestion": "What did the compulsory 1875 Public Health Act force British councils to provide?"
+    },
+    {
+      "id": "aqa_health_people_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "kt4",
+      "stream": "disease_infection",
+      "date": "1909 & 1932",
+      "shortDate": "1909",
+      "shortTitle": "Salvarsan 606 & Prontosil",
+      "title": "Paul Ehrlich’s Salvarsan 606 (1909) & Domagk’s Prontosil (1932)",
+      "specTag": "Part 3.1 / 4.1 • Magic Bullets",
+      "factorTags": [
+        "Science & Technology",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare Ehrlich’s synthetic chemical magic bullets (1909) with Fleming/Florey’s natural antibiotic penicillin (1940–44).",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_health_people/l10_b4_ehrlich_hata_salvarsan.jpg",
+      "image": "/images/aqa_health_people/l10_b4_ehrlich_hata_salvarsan.jpg",
+      "caption": "Paul Ehrlich (left) and Sahachiro Hata (right), whose teamwork produced Salvarsan 606 in 1909—the world’s first chemical magic bullet against syphilis (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_4_modern.svg",
+      "mapCaption": "Reference Map: Modern Medicine & the NHS — York (Rowntree), St Mary’s & Oxford (Penicillin), Sidcup & East Grinstead (Plastic Surgery), Cambridge (DNA) & Park Hospital Manchester (1948 NHS).",
+      "catalyst": "Watching chemical dyes cling selectively to bacteria inspired Paul Ehrlich to hunt targeted germ-killing compounds.",
+      "turningPoint": "In 1909 Ehrlich and Sahachiro Hata cured syphilis with Salvarsan 606, followed in 1932 by Gerhard Domagk’s sulphonamide Prontosil for blood poisoning.",
+      "impact": "Launched modern targeted chemotherapy and proved internal bacterial infections could be cured chemically inside living bodies.",
+      "bridgeToNext": "Meanwhile, poverty surveys and the Boer War pushed Britain’s government into social welfare.",
+      "keyAgents": [
+        "Paul Ehrlich",
+        "Sahachiro Hata",
+        "Gerhard Domagk"
+      ],
+      "keyTerms": [
+        {
+          "term": "Paul Ehrlich",
+          "definition": "German scientist who developed the concept of chemical \"magic bullets\" and co-created Salvarsan 606 in 1909."
+        },
+        {
+          "term": "Magic bullets",
+          "definition": "Targeted laboratory chemicals designed to kill a specific invading microbe inside the human body without harming healthy tissue."
+        },
+        {
+          "term": "Salvarsan 606",
+          "definition": "World’s first targeted chemical cure (1909), discovered by Paul Ehrlich and Sahachiro Hata on their 606th test to cure syphilis."
+        }
+      ],
+      "vocabTerms": [
+        "Paul Ehrlich",
+        "Magic bullets",
+        "Salvarsan 606"
+      ],
+      "stageQuestion": "How did Paul Ehrlich and Sahachiro Hata create the first magic bullet (1909)?"
+    },
+    {
+      "id": "aqa_health_people_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "kt4",
+      "stream": "public_health",
+      "date": "1889–1911",
+      "shortDate": "1906–11",
+      "shortTitle": "Booth, Rowntree & Liberals",
+      "title": "Poverty Surveys, Boer War Crisis & Liberal Social Reforms (1906–1911)",
+      "specTag": "Part 4.3 • Welfare Origins",
+      "factorTags": [
+        "Government",
+        "War",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare 1906–11 Liberal Social Reforms (partial insurance) with the universal 1948 NHS.",
+      "lessonId": "lesson_15",
+      "lessonIndex": 14,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_health_people/l15_b2_old_age_pension_1909.jpg",
+      "image": "/images/aqa_health_people/l15_b2_old_age_pension_1909.jpg",
+      "caption": "Liberal government reform leaflet \"The Dawn of Hope\" (June 1911), promoting David Lloyd George’s social welfare legislation (Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_4_modern.svg",
+      "mapCaption": "Reference Map: Modern Medicine & the NHS — York (Rowntree), St Mary’s & Oxford (Penicillin), Sidcup & East Grinstead (Plastic Surgery), Cambridge (DNA) & Park Hospital Manchester (1948 NHS).",
+      "catalyst": "Booth (30% London), Rowntree (28% York), and 40% unfit Boer War recruits proved low pay and sickness—not laziness—caused poverty.",
+      "turningPoint": "Lloyd George and Churchill passed Free School Meals (1906), School Medical Inspections (1907), Old Age Pensions (1908), and 1911 National Insurance (\"9d for 4d\").",
+      "impact": "Broke Victorian Poor Law attitudes forever—yet 1911 insurance still excluded wives, children, and hospital operations.",
+      "bridgeToNext": "Three years later, industrial world war violently accelerated modern trauma surgery.",
+      "keyAgents": [
+        "Charles Booth",
+        "Seebohm Rowntree",
+        "David Lloyd George"
+      ],
+      "keyTerms": [
+        {
+          "term": "Charles Booth",
+          "definition": "Wealthy shipowner whose 1889–1903 London poverty maps proved 30% of Londoners lived in stark poverty."
+        },
+        {
+          "term": "Seebohm Rowntree",
+          "definition": "York reformer whose 1901 survey defined a scientific poverty line and proved 28% lived in poverty due to low pay, illness, or old age."
+        },
+        {
+          "term": "Boer War fitness crisis",
+          "definition": "National shock during 1899–1902 when roughly 40% of British working-class army recruits failed medical exams."
+        },
+        {
+          "term": "1911 National Insurance",
+          "definition": "Contributory scheme (\"ninepence for fourpence\") providing insured workers sick pay and free GP visits, though excluding wives and children."
+        }
+      ],
+      "vocabTerms": [
+        "Charles Booth",
+        "Seebohm Rowntree",
+        "Boer War fitness crisis",
+        "1911 National Insurance"
+      ],
+      "stageQuestion": "How did the 1906–1909 Liberal Reforms help poor children and older Britons?"
+    },
+    {
+      "id": "aqa_health_people_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "kt4",
+      "stream": "surgery_anatomy",
+      "date": "1914–1945",
+      "shortDate": "1917–44",
+      "shortTitle": "WWI/WWII Blood & Plastic",
+      "title": "WWI Blood Banks, X-Rays, Shell Shock & Gillies/McIndoe Plastic Surgery",
+      "specTag": "Part 4.2 • Impact of War",
+      "factorTags": [
+        "War",
+        "Science & Technology",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare WWI/WWII military surgical leaps with Ambroise Paré’s 1536 battlefield innovations.",
+      "lessonId": "lesson_14",
+      "lessonIndex": 13,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_health_people/l14_b2_gillies_tubed_pedicle.jpg",
+      "image": "/images/aqa_health_people/l14_b2_gillies_tubed_pedicle.jpg",
+      "caption": "Clinical diagram illustrating Sir Harold Gillies’s pioneering \"tubed pedicle\" skin graft developed at Queen’s Hospital, Sidcup (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_4_modern.svg",
+      "mapCaption": "Reference Map: Modern Medicine & the NHS — York (Rowntree), St Mary’s & Oxford (Penicillin), Sidcup & East Grinstead (Plastic Surgery), Cambridge (DNA) & Park Hospital Manchester (1948 NHS).",
+      "catalyst": "Trench shrapnel in WWI and cockpit fires in WWII confronted British surgeons with devastating mass trauma.",
+      "turningPoint": "WWI scaled mobile X-rays, Thomas Splints, Robertson’s 1917 chilled blood banks, shell shock care, and Gillies’s tubed pedicles; WWII brought McIndoe’s saline burns care and Guinea Pig Club.",
+      "impact": "Conquered surgery’s third historic killer (blood loss) and created modern reconstructive and psychological rehabilitation.",
+      "bridgeToNext": "World War II simultaneously turned a forgotten 1928 laboratory mould into a global wonder drug.",
+      "keyAgents": [
+        "Oswald Robertson",
+        "Sir Harold Gillies",
+        "Sir Archibald McIndoe"
+      ],
+      "keyTerms": [
+        {
+          "term": "Blood transfusions",
+          "definition": "Transferring compatible blood using Landsteiner’s 1901 ABO blood groups and sodium citrate, scaled via Robertson’s 1917 WWI blood banks."
+        },
+        {
+          "term": "Shell shock",
+          "definition": "Severe psychological trauma suffered by WWI trench soldiers, forcing doctors to begin recognising mental illness at hospitals like Craiglockhart."
+        },
+        {
+          "term": "Harold Gillies",
+          "definition": "WWI plastic surgery pioneer at Queen’s Hospital, Sidcup, who invented tubed pedicle skin grafts to rebuild shattered faces."
+        },
+        {
+          "term": "Archibald McIndoe",
+          "definition": "WWII plastic surgeon at East Grinstead who rebuilt burned RAF pilots using saline baths, skin grafts, and the Guinea Pig Club."
+        }
+      ],
+      "vocabTerms": [
+        "Blood transfusions",
+        "Shell shock",
+        "Harold Gillies",
+        "Archibald McIndoe"
+      ],
+      "stageQuestion": "How did Gillies and McIndoe pioneer plastic surgery in WWI and WWII?"
+    },
+    {
+      "id": "aqa_health_people_ms_25",
+      "num": 25,
+      "order": 25,
+      "era": "kt4",
+      "stream": "disease_infection",
+      "date": "1928–1945",
+      "shortDate": "1928–44",
+      "shortTitle": "Penicillin & Mass Production",
+      "title": "Fleming (1928), Florey & Chain (1940) & US Wartime Mass Production (1944)",
+      "specTag": "Part 4.1 • Chance, Science & War",
+      "factorTags": [
+        "Chance",
+        "Science & Technology",
+        "War",
+        "Government",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare penicillin’s 4-factor chain (Chance + Teamwork + War + US Government) with Jenner’s 1796 vaccine.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg",
+      "image": "/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg",
+      "caption": "Second World War Allied campaign poster celebrating penicillin’s life-saving impact on battlefield wounds (Wellcome Collection, Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_4_modern.svg",
+      "mapCaption": "Reference Map: Modern Medicine & the NHS — York (Rowntree), St Mary’s & Oxford (Penicillin), Sidcup & East Grinstead (Plastic Surgery), Cambridge (DNA) & Park Hospital Manchester (1948 NHS).",
+      "catalyst": "Alexander Fleming spotted Penicillium mould killing bacteria by chance in 1928, yet lacked chemistry and funds to purify it.",
+      "turningPoint": "Oxford scientists Florey, Chain, and Heatley proved it worked (1940–41); after Pearl Harbor, $80m in US government loans drove deep-tank mass production of 2.3 million doses for D-Day.",
+      "impact": "Saved ~15% of wounded Allied troops, launched the global pharmaceutical industry, and later faced MRSA antibiotic resistance.",
+      "bridgeToNext": "At home, Blitz solidarity and wartime planning transformed public expectations of state healthcare.",
+      "keyAgents": [
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "Norman Heatley"
+      ],
+      "keyTerms": [
+        {
+          "term": "Penicillin",
+          "definition": "World’s first mass-produced antibiotic, discovered by Alexander Fleming (1928) and purified by Florey and Chain (1940)."
+        },
+        {
+          "term": "Alexander Fleming",
+          "definition": "Scottish bacteriologist who spotted Penicillium mould killing Staphylococcus bacteria by chance at St Mary’s Hospital in 1928."
+        },
+        {
+          "term": "Howard Florey & Ernst Chain",
+          "definition": "Oxford scientists who rediscovered Fleming’s paper, purified penicillin with Norman Heatley, and ran 1940–41 animal and human trials."
+        },
+        {
+          "term": "Mass production",
+          "definition": "US wartime government-funded deep-tank fermentation (1941–44) producing 2.3 million penicillin doses for D-Day."
+        }
+      ],
+      "vocabTerms": [
+        "Penicillin",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "Mass production"
+      ],
+      "stageQuestion": "Why was US wartime mass production essential to penicillin’s success?"
+    },
+    {
+      "id": "aqa_health_people_ms_26",
+      "num": 26,
+      "order": 26,
+      "era": "kt4",
+      "stream": "public_health",
+      "date": "Dec 1942 & 1948",
+      "shortDate": "1948",
+      "shortTitle": "Beveridge & Birth of NHS",
+      "title": "1942 Beveridge Report (Five Giants) & Aneurin Bevan’s NHS (5 July 1948)",
+      "specTag": "Part 4.3 & 4.4 • Universal Healthcare",
+      "factorTags": [
+        "Government",
+        "War",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare Bevan’s universal 1948 NHS with 1911 National Insurance, 1700s voluntary hospitals, and medieval infirmaries.",
+      "lessonId": "lesson_16",
+      "lessonIndex": 15,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_health_people/l16_b1_bevan_first_day_nhs_1948.jpg",
+      "image": "/images/aqa_health_people/l16_b1_bevan_first_day_nhs_1948.jpg",
+      "caption": "Health Minister Aneurin Bevan greeting thirteen-year-old Sylvia Beckingham—the first NHS patient—at Park Hospital, Manchester on 5 July 1948 (Public Domain).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_4_modern.svg",
+      "mapCaption": "Reference Map: Modern Medicine & the NHS — York (Rowntree), St Mary’s & Oxford (Penicillin), Sidcup & East Grinstead (Plastic Surgery), Cambridge (DNA) & Park Hospital Manchester (1948 NHS).",
+      "catalyst": "WWII evacuation, rationing, and free EMS hospitals led 600,000 Britons to buy Beveridge’s 1942 Five Giants blueprint.",
+      "turningPoint": "Overcoming 90% BMA doctors’ opposition with private-bed compromises, Aneurin Bevan launched the free National Health Service on 5 July 1948 at Park Hospital, Manchester.",
+      "impact": "Gave working-class women and children free doctors, spectacles, and maternity care—lifting British life expectancy past 80.",
+      "bridgeToNext": "Post-war science next decoded human heredity and rebuilt diagnosis and surgery from the inside out.",
+      "keyAgents": [
+        "Sir William Beveridge",
+        "Aneurin Bevan",
+        "Windrush NHS Nurses"
+      ],
+      "keyTerms": [
+        {
+          "term": "National Health Service",
+          "definition": "Britain’s universal, tax-funded healthcare system launched on 5 July 1948 providing free GPs, hospitals, maternity care, and prescriptions."
+        },
+        {
+          "term": "Aneurin Bevan",
+          "definition": "Labour Minister of Health (1945–51) who overcame BMA opposition to pass the 1946 NHS Act and launch the NHS in 1948."
+        },
+        {
+          "term": "British Medical Association",
+          "definition": "Doctors’ union (BMA) that initially voted 90% against the NHS over fears of losing private fees and clinical independence."
+        }
+      ],
+      "vocabTerms": [
+        "National Health Service",
+        "Aneurin Bevan",
+        "British Medical Association"
+      ],
+      "stageQuestion": "Why did the BMA oppose Bevan’s NHS plans before July 1948?"
+    },
+    {
+      "id": "aqa_health_people_ms_27",
+      "num": 27,
+      "order": 27,
+      "era": "kt4",
+      "stream": "surgery_anatomy",
+      "date": "1953–2003",
+      "shortDate": "1953–71",
+      "shortTitle": "DNA, Scanners & Keyhole",
+      "title": "DNA (1953), CT/MRI Scanners (1971), Transplants (1967) & Keyhole Surgery",
+      "specTag": "Part 4.2 • High-Tech Medicine",
+      "factorTags": [
+        "Science & Technology",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare 1971 CT/MRI non-invasive scanning & robotic keyhole surgery with 1800 speed-amputations and 1895 X-rays.",
+      "lessonId": "lesson_14",
+      "lessonIndex": 13,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_health_people/l14_b4_emi_ct_scanner.jpg",
+      "image": "/images/aqa_health_people/l14_b4_emi_ct_scanner.jpg",
+      "caption": "The world’s first clinical CT brain scanner developed in Britain by Sir Godfrey Hounsfield at EMI (1971; Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_4_modern.svg",
+      "mapCaption": "Reference Map: Modern Medicine & the NHS — York (Rowntree), St Mary’s & Oxford (Penicillin), Sidcup & East Grinstead (Plastic Surgery), Cambridge (DNA) & Park Hospital Manchester (1948 NHS).",
+      "catalyst": "Computing, physics, and X-ray crystallography enabled scientists to peer inside living genes and organs without cutting.",
+      "turningPoint": "Franklin’s X-rays unlocked Crick & Watson’s 1953 DNA helix (Human Genome 2003); Hounsfield built the 1971 CT scanner; Barnard’s 1967 heart transplant, cyclosporine, radiotherapy, and keyhole robotics followed.",
+      "impact": "Ended blind exploratory surgery, explained inherited illnesses, and turned weeks-long recovery into rapid precision care.",
+      "bridgeToNext": "Yet medical triumphs created brand-new twenty-first-century pressures over costs, ageing, and lifestyles.",
+      "keyAgents": [
+        "Rosalind Franklin",
+        "Sir Godfrey Hounsfield",
+        "Christiaan Barnard"
+      ],
+      "keyTerms": [
+        {
+          "term": "DNA double helix",
+          "definition": "The twisted molecular blueprint of human inheritance discovered in 1953 by Crick and Watson using Rosalind Franklin’s X-ray images."
+        },
+        {
+          "term": "CT & MRI scanners",
+          "definition": "Computerised X-ray (Hounsfield, 1971) and magnetic resonance imaging machines revealing crisp 3D internal organs without cutting."
+        },
+        {
+          "term": "Radiation therapy",
+          "definition": "Targeting high-energy beams precisely at cancerous tumours to destroy malignant cells while sparing surrounding healthy tissue."
+        },
+        {
+          "term": "Keyhole surgery",
+          "definition": "Minimally invasive operations using tiny incisions, micro-cameras, and slim instruments or robotic arms to cut infection and recovery time."
+        }
+      ],
+      "vocabTerms": [
+        "DNA double helix",
+        "CT & MRI scanners",
+        "Radiation therapy",
+        "Keyhole surgery"
+      ],
+      "stageQuestion": "How have CT/MRI scanners and radiation therapy transformed diagnosis and care?"
+    },
+    {
+      "id": "aqa_health_people_ms_28",
+      "num": 28,
+      "order": 28,
+      "era": "kt4",
+      "stream": "public_health",
+      "date": "1950–Present",
+      "shortDate": "2007–Now",
+      "shortTitle": "Modern NHS & Campaigns",
+      "title": "Rising NHS Costs, Smoking Ban (2007), Sugar Tax (2018) & Modern Epidemics",
+      "specTag": "Part 4.4 • 21st-Century Public Health",
+      "factorTags": [
+        "Government",
+        "Science & Technology",
+        "Communication"
+      ],
+      "q3Compare": "Compare modern anti-smoking, sugar-tax & COVID-19 state campaigns with 1665 quarantine, 1853 vaccination & 1875 Act.",
+      "lessonId": "lesson_16",
+      "lessonIndex": 15,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_health_people/l16_b4_plain_cigarette_packaging.jpg",
+      "image": "/images/aqa_health_people/l16_b4_plain_cigarette_packaging.jpg",
+      "caption": "Standardised UK plain cigarette packaging with graphic health warnings—part of modern British public health campaigns against smoking (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_health_people/atlas/aqa_health_people_era_4_modern.svg",
+      "mapCaption": "Reference Map: Modern Medicine & the NHS — York (Rowntree), St Mary’s & Oxford (Penicillin), Sidcup & East Grinstead (Plastic Surgery), Cambridge (DNA) & Park Hospital Manchester (1948 NHS).",
+      "catalyst": "Longer lifespans and £180bn+ high-tech costs combined with smoking, obesity, HIV/AIDS, MRSA, and COVID-19.",
+      "turningPoint": "Following Richard Doll’s 1950 cancer proof, governments passed the 2007 smoking ban, 2016 plain packs, 2018 sugar tax, and rapid 2020–21 NHS COVID-19 mass vaccination.",
+      "impact": "Proves all seven AQA factors still interlock today—balancing personal liberty, scientific innovation, and state responsibility.",
+      "bridgeToNext": "Synthesise all 1,000 years (c1000–Present) to weigh AQA’s 7 factors cleanly in Paper 2A Question 4.",
+      "keyAgents": [
+        "Sir Richard Doll",
+        "NHS Clinical Staff",
+        "UK Public Health Ministers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ageing population",
+          "definition": "Growing proportion of Britons living into their eighties and nineties thanks to modern medicine, increasing long-term chronic care needs."
+        },
+        {
+          "term": "Rising healthcare costs",
+          "definition": "Steep growth in NHS spending driven by longer lifespans, expensive CT/MRI scanners, robotic surgery, and targeted cancer drugs."
+        },
+        {
+          "term": "Smoking ban",
+          "definition": "Britain’s 2007 law prohibiting smoking in enclosed public spaces, following Richard Doll’s 1950 lung-cancer proof and 2003 advert ban."
+        },
+        {
+          "term": "Sugar tax",
+          "definition": "The 2018 UK Soft Drinks Industry Levy designed to cut childhood obesity and Type 2 diabetes by encouraging low-sugar recipes."
+        },
+        {
+          "term": "Seven AQA factors",
+          "definition": "War, Superstition & Religion, Chance, Government, Communication, Science & Technology, and Role of the Individual."
+        }
+      ],
+      "vocabTerms": [
+        "Ageing population",
+        "Rising healthcare costs",
+        "Smoking ban",
+        "Sugar tax",
+        "Seven AQA factors"
+      ],
+      "stageQuestion": "How have modern public health campaigns fought smoking, obesity, and epidemics?"
+    }
+  ]
+}
